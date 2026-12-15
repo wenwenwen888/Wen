@@ -1,84 +1,180 @@
 [
   {
     "id": "gd-qy-ln-survey",
-    "name": "连南温氏散居普查档案（附排瑶“温不”防混淆考证）",
-    "aliases": [
-      "连南瑶族自治县温姓线索"
-    ],
+    "name": "连南瑶族自治县 · 温姓村落普查入口",
+    "aliases": [],
     "regionPath": [
       "广东省",
       "清远市",
       "连南瑶族自治县",
-      "全县各镇（普查待考）",
-      "连南温氏散居线索"
+      "全域待查",
+      "普查入口"
     ],
     "district": "连南瑶族自治县",
-    "town": "三江 / 寨岗 / 大麦山等镇",
+    "town": "全域待查",
     "coordinates": {
       "lng": 112.291,
       "lat": 24.719,
       "precision": "county",
       "note": "连南县城三江镇参考标点"
     },
-    "clusterGroup": "连阳粤北温氏分布与普查线索",
-    "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "clusterGroup": "待考",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
     "tags": [
-      "区域普查待考",
-      "连南自治县",
-      "文化考证防混淆",
-      "诚征补充"
+      "普查入口"
     ],
-    "summary": "连南瑶族自治县三江、寨岗、大麦山等镇有少量散居汉/客温姓；本档案同时特别考证区分了连南排瑶血缘房族音译词“温不”，防止误当作温姓村落。",
-    "introduction": "连南瑶族自治县是中国唯一的排瑶聚居区，下辖三江、寨岗、大麦山、三排、涡水、大坪、香坪 7 镇。明清以来，汉族客家人及广府人主要在三江、寨岗等河谷平原与墟镇聚居，其中散居有少量温姓家庭，但目前公开行政村及自然村名录中尚未发现独姓“温屋”村落。\n\n【重要文化考证提示】：在查阅《连南瑶族自治县志》及连南政府公开民俗资料时，常会出现“温不”一词——该词是连南排瑶语言中对同祖血缘“房族”组织的音译，并非汉族的“温”姓家族。本平台在严谨检核后特意单列说明，避免寻根检索时发生误读。",
+    "summary": "已找到寨岗镇部分自然村对照表和三排、三江、大坪三镇的传统村落名录。资料可核对地名，尚不能确认温姓聚居。",
+    "introduction": "已找到寨岗镇部分自然村对照表和三排、三江、大坪三镇的传统村落名录。资料可核对地名，尚不能确认温姓聚居。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "连南三江、寨岗等镇散居（具体自然村待补充）"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "连南散居温氏先祖（待核实）",
-      "generationNumber": null,
-      "generationBase": "待结合连南三江/寨岗当地温氏宗亲纸质族谱核补",
-      "branchId": "branch-lianyang-survey",
-      "branchName": "连阳粤北温氏分布与普查线索",
-      "generationPoem": [],
-      "generationPoemNote": "暂缺连南温氏公开字辈。"
+      "branchId": "",
+      "branchName": "待考",
+      "founder": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤北连州 / 阳山 / 客家迁入通道",
-          "dynastyOrPeriod": "明清—现代",
-          "detail": "主要随商贸、垦殖进入三江、寨岗等镇聚居。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "2026年12月",
-        "title": "完成连南公开检索与排瑶“温不”词源辨析",
-        "detail": "排除瑶语房族音译词“温不”的检索干扰，如实保留连南散居温姓普查入口。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/lianyang-mountain-guofeng.jpg",
-        "caption": "连南温氏散居普查档案（附排瑶“温不”防混淆考证） · 连阳粤北峡谷山村与古道风貌示意",
+        "caption": "粤北山地风貌 · AI 示意",
         "kind": "ai_guofeng",
         "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "连南瑶族自治县排瑶传统“房族（温不）”文化资料辨析",
-        "publisher": "连南瑶族自治县人民政府网（liannan.gov.cn）",
-        "summary": "核实排瑶语音译“温不”指同祖血缘房族而非汉族温姓，保证温姓村落资料库考证严谨性。",
+        "title": "连南瑶族自治县地方志事业发展规划",
+        "publisher": "www.liannan.gov.cn",
+        "summary": "县级规划列有自然村落普查目标。待查成果中的村名及姓氏表，不能据规划认定收录结果。",
+        "url": "https://www.liannan.gov.cn/zwgk/zfwj/content/post_559086.html",
         "grade": "A",
-        "url": "https://www.liannan.gov.cn/zjln/ljln/"
+        "reviewed": true
+      },
+      {
+        "title": "清远市史志办公室 · 清远卷出版进度",
+        "publisher": "www.qyjj.gov.cn",
+        "summary": "《全粤村情》清远卷共42册。出版记录仅作查书指引，不证明某村有温姓。",
+        "url": "https://www.qyjj.gov.cn/qyjj/file/2024-06-20/17188551785552c9c3e8b8a407829256019033c0993b1b8e.pdf#page=3",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "旧档待核 · 连南瑶族自治县排瑶传统“房族（温不）”文化资料辨析",
+        "publisher": "连南瑶族自治县人民政府网（liannan.gov.cn）",
+        "summary": "旧档来源，尚未核对该链接能否支持原结论。",
+        "grade": "A",
+        "url": "https://www.liannan.gov.cn/zjln/ljln/",
+        "originalExcerpt": "核实排瑶语音译“温不”指同祖血缘房族而非汉族温姓，保证温姓村落资料库考证严谨性。"
+      },
+      {
+        "title": "连南农村生活污水治理专项规划（2022—2030），PDF 第48页",
+        "publisher": "连南县政府门户网站",
+        "summary": "规划表第247至250项把万角村委会的车桥，与社墩村委会的河边、新和、中心分别列出。查谱时可按镇、村委会、自然村三级核对，避免同名村误配。",
+        "grade": "A",
+        "url": "https://www.liannan.gov.cn/attachment/0/185/185705/1644081.pdf#page=48"
+      },
+      {
+        "title": "连南县住建局 · 政协提案第2023-68号答复",
+        "publisher": "连南县政府门户网站",
+        "summary": "县住建局2023年答复列举三排镇的三排、南岗、油岭，三江镇的石泉和大坪镇的大掌。传统村落保护资料可用于核对旧称，不证明村民姓氏。",
+        "grade": "A",
+        "url": "https://www.liannan.gov.cn/ztzl/tyyabljg/zxtabljg/content/post_1777520.html"
+      },
+      {
+        "title": "潘渊祥 · 寨岗地方史文章作者简介",
+        "publisher": "潘渊祥",
+        "summary": "《寨岗“五旗六姓”的由来与现况》文末简介提到潘渊祥参与编纂连南卷。仅作编纂线索，村落分布须另核卷内条目。",
+        "url": "https://yanshi.ws/news/bencandy.php?fid=55&id=7844",
+        "grade": "C"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-16",
+    "findings": [
+      {
+        "item": "地名与归属",
+        "detail": "请查县域自然村名录和村志。",
+        "source": "本轮公开检索未定位",
+        "status": "待核"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "尚未定位具体村组。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "祠名",
+        "detail": "待补祠额、祠碑或文物登记原件。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查迁出地、迁入时间及始迁祖。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核世次起算祖及连续谱页。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "《全粤村情》清远卷共42册。出版记录仅作查书指引，不证明某村有温姓。",
+        "source": "清远市史志办公室 · 清远卷出版进度",
+        "url": "https://www.qyjj.gov.cn/qyjj/file/2024-06-20/17188551785552c9c3e8b8a407829256019033c0993b1b8e.pdf#page=3",
+        "status": "已核出版信息"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "县级规划列有自然村落普查目标。待查成果中的村名及姓氏表，不能据规划认定收录结果。",
+        "source": "连南瑶族自治县地方志事业发展规划",
+        "url": "https://www.liannan.gov.cn/zwgk/zfwj/content/post_559086.html",
+        "status": "已核规划"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "规划表第247至250项把万角村委会的车桥，与社墩村委会的河边、新和、中心分别列出。查谱时可按镇、村委会、自然村三级核对，避免同名村误配。",
+        "source": "连南农村生活污水治理专项规划（2022—2030），PDF 第48页",
+        "url": "https://www.liannan.gov.cn/attachment/0/185/185705/1644081.pdf#page=48",
+        "status": "已核村名表"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "县住建局2023年答复列举三排镇的三排、南岗、油岭，三江镇的石泉和大坪镇的大掌。传统村落保护资料可用于核对旧称，不证明村民姓氏。",
+        "source": "连南县住建局 · 政协提案第2023-68号答复",
+        "url": "https://www.liannan.gov.cn/ztzl/tyyabljg/zxtabljg/content/post_1777520.html",
+        "status": "已核保护名录"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "《寨岗“五旗六姓”的由来与现况》文末简介提到潘渊祥参与编纂连南卷。仅作编纂线索，村落分布须另核卷内条目。",
+        "source": "潘渊祥 · 寨岗地方史文章作者简介",
+        "url": "https://yanshi.ws/news/bencandy.php?fid=55&id=7844",
+        "status": "二手线索"
+      }
+    ],
+    "auditGroup": "普查入口"
   }
 ]

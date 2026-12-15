@@ -8,7 +8,7 @@ export const VerificationBadge: React.FC<{ status: VerificationStatus }> = ({ st
       className: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     },
     partial: {
-      label: '已收录 · 部分世系待补',
+      label: '部分事项有据',
       className: 'bg-amber-50 text-amber-800 border-amber-200',
     },
     clue: {
@@ -43,6 +43,7 @@ export const SourceGradeBadge: React.FC<{ grade: SourceGrade }> = ({ grade }) =>
 };
 
 export const ImageKindBadge: React.FC<{ kind: ImageKind }> = ({ kind }) => {
+  if (kind === 'ai_guofeng' || kind === 'ai_realistic') return null;
   const map: Record<ImageKind, { label: string; className: string }> = {
     public_photo: { label: '公开实景资料', className: 'bg-emerald-900/80 text-white' },
     historical_doc: { label: '历史文献图像', className: 'bg-stone-900/80 text-amber-100' },

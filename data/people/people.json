@@ -1,0 +1,69 @@
+{
+  "people": [
+    {
+      "id": "bingxi",
+      "name": "秉習公",
+      "villageId": "gd-qy-qc-lt-jtl",
+      "note": "与秉習温公祠相关。是否为开基祖待考。",
+      "source": "井头寮宗亲口述",
+      "status": "待核"
+    },
+    {
+      "id": "yilin",
+      "name": "以霖公",
+      "villageId": "gd-qy-qc-lt-jtl",
+      "note": "与秉習公之间两代名讳待考。",
+      "source": "井头寮宗亲口述",
+      "status": "待核"
+    },
+    {
+      "id": "wen-nangang",
+      "name": "温南纲",
+      "villageId": "gd-qy-yd-hyd",
+      "role": "谱目所列始祖",
+      "aliases": [
+        "念五",
+        "温南纲公"
+      ],
+      "note": "字念五。二手条目称其由嘉应州经英德花园墩迁至清远滨江井塘。花园墩为途中地名，今址待核。",
+      "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
+      "status": "已核目录 · 世系待核",
+      "url": "https://www.jiapudata.com/jiapu/19779.html",
+      "routeUrl": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309",
+      "relatedVillageId": "gd-qy-qx-th-jt"
+    },
+    {
+      "id": "wen-zhaoji",
+      "name": "温肇基",
+      "villageId": "gd-qy-qx-th-jt",
+      "role": "井塘一世祖",
+      "aliases": [],
+      "note": "书目以温肇基为井塘一世祖。与温南纲之间的代距及亲属关系待核，不能仅凭堂号推定。",
+      "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
+      "status": "已核目录 · 世系待核",
+      "url": "https://www.jiapudata.com/jiapu/19779.html"
+    },
+    {
+      "id": "wen-jiulang",
+      "name": "温九郎",
+      "villageId": "gd-qy-qx-th-jt",
+      "role": "梅县大始祖",
+      "aliases": [
+        "九郎公"
+      ],
+      "note": "此称谓见井塘相关谱目，仅作上游人物索引。是否与长宁支脉同名人物为同一人、是否到过井塘，均待考。",
+      "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
+      "status": "已核目录 · 世系待核",
+      "url": "https://www.jiapudata.com/jiapu/19779.html"
+    }
+  ],
+  "relations": [
+    {
+      "from": "bingxi",
+      "to": "yilin",
+      "kind": "greatGrandson",
+      "source": "井头寮宗亲口述",
+      "status": "待核"
+    }
+  ]
+}

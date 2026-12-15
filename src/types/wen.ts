@@ -30,6 +30,8 @@ export interface LineageInfo {
 }
 
 export interface MigrationNodeRef {
+  findingItem?: string;
+  graphLabel?: string;
   place: string;
   dynastyOrPeriod?: string;
   ancestor?: string;
@@ -44,6 +46,7 @@ export interface TimelineEvent {
 }
 
 export interface MediaAsset {
+  subject?: string;
   url: string;
   caption: string;
   kind: ImageKind;
@@ -69,7 +72,7 @@ export interface Village {
   coordinates: Coordinates;
   clusterGroup: string; // 群落/支脉归类（地图着色）
   dialectGroup: '广府民系' | '客家民系' | '广府与客家交融' | '待考';
-  settlementType: '温姓聚居村' | '多姓合居含温姓' | '宗祠/片区聚落';
+  settlementType: '待考' | '温姓聚居村' | '多姓合居含温姓' | '宗祠/片区聚落';
   tags: string[];
   summary: string;
   introduction: string;
@@ -82,6 +85,8 @@ export interface Village {
   timeline: TimelineEvent[];
   images: MediaAsset[];
   newsAndSources: NewsAndSource[];
+  auditGroup?: string;
+  findings?: { url?: string; item: string; detail: string; source: string; status: string }[];
   verificationStatus: VerificationStatus;
   updatedAt: string;
 }
@@ -164,6 +169,10 @@ export interface MigrationGraphNode {
 }
 
 export interface MigrationGraphEdge {
+  status?: string;
+  reference?: string;
+  url?: string;
+  detail?: string;
   source: string;
   target: string;
   label: string;

@@ -1,3 +1,6 @@
+import peopleDb from '../../data/people/people.json';
+import {hallMatches} from '../coverage.js';
+import { matchesPerson, normalizeText, poemIndex } from '../search.js';
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import Fuse from 'fuse.js';
@@ -23,7 +26,7 @@ import type { Village } from '../types/wen';
 type ViewMode = 'split' | 'map' | 'list';
 
 export const VillagesPage: React.FC = () => {
-  const { villages, lineageData, regionIndex } = useApp();
+  const { isLocalEditable, villages, lineageData, regionIndex } = useApp();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -33,6 +36,7 @@ export const VillagesPage: React.FC = () => {
   const [selectedTown, setSelectedTown] = useState('');
   const [selectedVillageId, setSelectedVillageId] = useState('');
   const [selectedBranch, setSelectedBranch] = useState(searchParams.get('branch') || '');
+  const [auditGroup,setAuditGroup] = useState('');
   const [selectedDialect, setSelectedDialect] = useState('');
   const [query, setQuery] = useState(searchParams.get('q') || '');
   const [viewMode, setViewMode] = useState<ViewMode>('split');
@@ -81,7 +85,8 @@ export const VillagesPage: React.FC = () => {
           { name: 'district', weight: 1.2 },
           { name: 'lineage.founder', weight: 1.6 },
           { name: 'lineage.branchName', weight: 1.2 },
-          { name: 'lineage.generationPoem', weight: 1.8 },
+          { name: 'ancestralHall.shrineName', weight: 1.8 },
+          { name: 'findings.detail', weight: 1.6 },
           { name: 'tags', weight: 1.2 },
           { name: 'summary', weight: 0.9 },
         ],
@@ -91,10 +96,14 @@ export const VillagesPage: React.FC = () => {
 
   const filteredVillages = useMemo(() => {
     let base: Village[] = villages;
-    const trimmed = query.trim();
+    const trimmed = normalizeText(query);
     if (trimmed) {
       const poemMatches = villages.filter((v) =>
-        (v.lineage.generationPoem || []).join('').includes(trimmed)
+        hallMatches(v,peopleDb.people).some(p=>normalizeText(p.name).includes(trimmed)) ||
+        peopleDb.people.some(p=>(p.villageId===v.id || p.relatedVillageId===v.id) && matchesPerson(p,trimmed)) ||
+        poemIndex(v.lineage.generationPoem, trimmed) >= 0 ||
+        normalizeText(v.ancestralHall.shrineName).includes(trimmed) ||
+        v.findings?.some(f => normalizeText(f.detail).includes(trimmed))
       );
       const fuseResults = fuse.search(trimmed).map((r) => r.item);
       const mergedMap = new Map<string, Village>();
@@ -109,6 +118,7 @@ export const VillagesPage: React.FC = () => {
       if (selectedTown && v.town !== selectedTown) return false;
       if (selectedVillageId && v.id !== selectedVillageId) return false;
       if (selectedBranch && v.lineage.branchId !== selectedBranch) return false;
+      if (auditGroup && v.auditGroup !== auditGroup) return false;
       if (selectedDialect && v.dialectGroup !== selectedDialect) return false;
       return true;
     });
@@ -121,6 +131,7 @@ export const VillagesPage: React.FC = () => {
     selectedVillageId,
     selectedBranch,
     selectedDialect,
+    auditGroup,
   ]);
 
   const activeFilterCount = [
@@ -128,6 +139,7 @@ export const VillagesPage: React.FC = () => {
     selectedTown,
     selectedBranch,
     selectedDialect,
+    auditGroup,
     query.trim(),
   ].filter(Boolean).length;
 
@@ -149,6 +161,7 @@ export const VillagesPage: React.FC = () => {
     setSelectedVillageId('');
     setSelectedBranch('');
     setSelectedDialect('');
+    setAuditGroup('');
     setQuery('');
     setSearchParams({}, { replace: true });
   };
@@ -440,6 +453,12 @@ export const VillagesPage: React.FC = () => {
             </div>
             <div className="md:col-span-6 lg:col-span-3">
               <select
+                value={auditGroup} onChange={e=>setAuditGroup(e.target.value)} aria-label="核实范围"
+                className="mb-2 w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm">
+                <option value="">全部核实范围</option>
+                {Array.from(new Set(villages.map(v=>v.auditGroup))).filter(Boolean).map(g=><option key={g} value={g}>{g}</option>)}
+              </select>
+              <select
                 value={selectedDialect}
                 onChange={(e) => setSelectedDialect(e.target.value)}
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
@@ -465,7 +484,7 @@ export const VillagesPage: React.FC = () => {
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-3.5 py-2.5 sm:px-4 sm:py-3">
                   <div>
                     <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
-                      清远市温姓群落分布图示（离线地图）
+                      清远村落与调查线索（不含普查入口、文物线索）
                     </h2>
                     <p className="text-[11px] text-ink-muted">
                       默认“滑页优先”防止手机滑动冲突；点击点位直达档案，右下角可解锁拖动缩放
@@ -538,13 +557,13 @@ export const VillagesPage: React.FC = () => {
                 <span className="font-medium text-ink">
                   共匹配 <strong className="text-accent">{filteredVillages.length}</strong> 处温姓村落/档案
                 </span>
-                <Link
+                {isLocalEditable && (<Link
                   to="/editor"
                   className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
                 >
                   <FilePlus2 className="h-3.5 w-3.5" />
                   <span>补充新村落</span>
-                </Link>
+                </Link>)}
               </div>
 
               {filteredVillages.length === 0 ? (
@@ -563,12 +582,12 @@ export const VillagesPage: React.FC = () => {
                     >
                       查看全部清远村落
                     </button>
-                    <Link
+                    {isLocalEditable && (<Link
                       to={`/editor${selectedDistrict ? `?district=${encodeURIComponent(selectedDistrict)}` : ''}`}
                       className="rounded-lg bg-accent px-4 py-2 text-xs font-medium text-white"
                     >
                       前往本地表单补充 →
-                    </Link>
+                    </Link>)}
                   </div>
                 </div>
               ) : (
@@ -604,7 +623,7 @@ export const VillagesPage: React.FC = () => {
                             <MapPin className="h-3 w-3 text-accent" />
                             {v.district} · {v.town}
                           </span>
-                          <VerificationBadge status={v.verificationStatus} />
+                          <span className="text-xs text-accent">{v.auditGroup}</span><VerificationBadge status={v.verificationStatus} />
                         </div>
 
                         <h3 className="mt-2 font-serif text-base font-bold text-ink group-hover:text-accent sm:text-lg">

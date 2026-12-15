@@ -1,3 +1,6 @@
+import { FamilyTree } from '../components/FamilyTree';
+import {coverage,relatedRecords} from '../coverage.js';
+import peopleDb from '../../data/people/people.json';
 import React, { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
@@ -26,7 +29,7 @@ import type { MediaAsset } from '../types/wen';
 export const VillageDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { villages, lineageData, openGlossary } = useApp();
+  const { isLocalEditable, villages, lineageData, openGlossary } = useApp();
   const [lightboxImage, setLightboxImage] = useState<MediaAsset | null>(null);
 
   const village = villages.find((v) => v.id === id);
@@ -47,6 +50,7 @@ export const VillageDetailPage: React.FC = () => {
     );
   }
 
+  const materials = coverage(village)
   const nearbyVillages = villages
     .filter((v) => v.id !== village.id && v.district === village.district)
     .slice(0, 4);
@@ -75,13 +79,13 @@ export const VillageDetailPage: React.FC = () => {
               </div>
             </div>
 
-            <Link
+            {isLocalEditable && (<Link
               to={`/editor?id=${encodeURIComponent(village.id)}`}
               className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink hover:border-accent hover:text-accent sm:hidden"
             >
               <FileEdit className="h-3 w-3" />
               <span>编辑</span>
-            </Link>
+            </Link>)}
           </div>
 
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
@@ -101,13 +105,13 @@ export const VillageDetailPage: React.FC = () => {
                 {item.label}
               </a>
             ))}
-            <Link
+            {isLocalEditable && (<Link
               to={`/editor?id=${encodeURIComponent(village.id)}`}
               className="hidden shrink-0 items-center gap-1 rounded-full bg-accent px-3 py-1 font-medium text-white hover:opacity-95 sm:inline-flex"
             >
               <FileEdit className="h-3 w-3" />
               <span>补充/编辑</span>
-            </Link>
+            </Link>)}
           </div>
         </div>
       </div>
@@ -138,7 +142,7 @@ export const VillageDetailPage: React.FC = () => {
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
             <div className="lg:col-span-7">
               <div className="flex flex-wrap items-center gap-2">
-                <VerificationBadge status={village.verificationStatus} />
+                <b>{village.auditGroup}</b><VerificationBadge status={village.verificationStatus} />
                 <span className="rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
                   {village.dialectGroup}
                 </span>
@@ -253,8 +257,9 @@ export const VillageDetailPage: React.FC = () => {
           <section id="sec-intro" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
             <h2 className="font-serif text-xl font-bold text-ink">一、村落概况与风物介绍</h2>
             <p className="mt-4 whitespace-pre-line text-sm leading-loose text-ink">
-              {village.introduction}
+              {village.introduction.split(" 原档摘记")[0]}
             </p>
+            {village.introduction.includes(' 原档摘记') && <details className="my-3 text-sm"><summary>查看旧档摘记（待核）</summary>{village.introduction.split(' 原档摘记')[1]}</details>}
             {village.ancestralHall.description && (
               <div className="exhibit-plaque mt-5 rounded-r-lg p-4 text-xs leading-relaxed text-ink">
                 <span className="font-semibold text-accent">祠堂与人文说明：</span>
@@ -273,6 +278,28 @@ export const VillageDetailPage: React.FC = () => {
                 查看全局迁徙图谱 →
               </Link>
             </div>
+            <FamilyTree key={village.id} villageId={village.id} />
+            {relatedRecords(village,villages,peopleDb.people).map(other=>
+              <Link className="my-3 block text-accent underline" key={other.id} to={'/villages/'+other.id}>人物与祠名关联 · 身份待核 · {other.name} ›</Link>)}
+            {materials.score!==null && <section className="my-4 rounded-xl border border-borderc p-4 text-sm">
+              <b>材料覆盖 {materials.score}% · {materials.complete.length}/7 项</b>
+              <p>有线索待核　{materials.pending.join('、')||'无'}</p>
+              <p>缺直接材料　{materials.missing.join('、')||'无'}</p>
+              <small>按原文依据和有出处的实拍或原件等权统计。口述、目录和 AI 配图不计分。</small>
+            </section>}
+            {village.findings?.length ? (
+              <div className="mt-4 rounded-xl border border-borderc bg-canvas p-4">
+                <h3 className="font-bold text-accent">逐项考证</h3><p className="mt-1 text-sm text-ink-muted">已核仅限所列事项。未列证据的支脉、世系和字辈均待复核。</p>
+                {village.findings.map(f => (
+                  <div key={f.item+'-'+village.findings?.indexOf(f)} className="mt-3 border-t border-borderc pt-3">
+                    <b>{f.item}</b> <span className="text-xs text-ink-muted">{f.url?.startsWith('https://')?<a href={f.url} target="_blank" rel="noreferrer" className="text-accent underline">{f.source} ↗</a>:f.source} · {f.status}</span>
+                    <p className="mt-1 text-sm leading-relaxed">{f.detail}</p>
+                    {village.images.filter(img=>img.subject?.trim()===f.item.trim()).map(img=>
+                      <button key={img.url} className="mr-2 text-sm text-accent underline" onClick={()=>setLightboxImage(img)}>查看图片 · {img.caption}</button>)}
+                  </div>
+                ))}
+              </div>
+            ) : null}
 
             {/* 开基始祖与世次起算基准 */}
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -430,7 +457,7 @@ export const VillageDetailPage: React.FC = () => {
                 </div>
               ) : (
                 <p className="mt-2 text-xs text-ink-muted">
-                  当前暂缺公开网络核实的本村字辈诗，欢迎本村宗亲点击右上方“补充/编辑本村资料”录入。
+                  当前暂缺公开网络核实的本村字辈诗，待补充原谱。
                 </p>
               )}
 
@@ -479,13 +506,13 @@ export const VillageDetailPage: React.FC = () => {
                 <p className="mt-1.5 text-xs text-ink-muted">
                   为避免误用不相关网图，本平台坚持仅收录确属本村的公开实拍图或宗祠资料图。如果你手头有本村村貌、宗祠或碑刻照片，可在本地编辑表单添加图片路径或链接。
                 </p>
-                <Link
+                {isLocalEditable && (<Link
                   to={`/editor?id=${encodeURIComponent(village.id)}`}
                   className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-4 py-2 text-xs font-medium text-accent hover:border-accent"
                 >
                   <FileEdit className="h-3.5 w-3.5" />
                   <span>前往为本村补充图片</span>
-                </Link>
+                </Link>)}
               </div>
             ) : (
               <div className="mt-4 grid gap-4 sm:grid-cols-2">
@@ -508,7 +535,7 @@ export const VillageDetailPage: React.FC = () => {
                     </div>
                     <div className="p-3">
                       <div className="text-xs font-medium text-ink">{img.caption}</div>
-                      <div className="mt-0.5 text-[11px] text-ink-muted">来源：{img.source}</div>
+                      <div className="mt-0.5 text-[11px] text-ink-muted">来源：{img.source}{img.subject && ' · '+img.subject}</div>
                     </div>
                   </button>
                 ))}

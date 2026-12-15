@@ -6,7 +6,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "test": "node --test scripts/kinship.test.mjs && node scripts/check.mjs",
+    "review": "node scripts/review.mjs",
+    "check:data": "node scripts/check.mjs",
+    "mobile": "npm run build && node scripts/serve.mjs",
+    "review:mobile": "node scripts/mobile.mjs",
+    "build": "tsc -b && vite build && node scripts/build-review.mjs",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview"
   },

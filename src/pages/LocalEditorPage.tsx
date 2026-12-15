@@ -1,3 +1,4 @@
+import peopleDb from '../../data/people/people.json';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -26,7 +27,7 @@ const QINGYUAN_DISTRICTS = [
 ];
 
 function createEmptyVillage(defaultDistrict = '清城区'): Village {
-  const suffix = Math.random().toString(36).slice(2, 6);
+  const suffix = crypto.randomUUID();
   return {
     id: `gd-qy-custom-${suffix}`,
     name: '',
@@ -35,19 +36,19 @@ function createEmptyVillage(defaultDistrict = '清城区'): Village {
     district: defaultDistrict,
     town: '',
     coordinates: {
-      lng: 113.05,
-      lat: 23.7,
+      lng: 0,
+      lat: 0,
       precision: 'town',
       note: '在下方离线地图点击可自动拾取坐标',
     },
-    clusterGroup: '温九郎—长宁（新丰）南迁支脉',
-    dialectGroup: '广府与客家交融',
-    settlementType: '温姓聚居村',
+    clusterGroup: '待考',
+    dialectGroup: '待考',
+    settlementType: '待考',
     tags: ['清远温氏'],
     summary: '',
     introduction: '',
     ancestralHall: {
-      hallName: '太原堂',
+      hallName: '待考',
       shrineName: '',
       locationNote: '',
       description: '',
@@ -56,8 +57,8 @@ function createEmptyVillage(defaultDistrict = '清城区'): Village {
       founder: '',
       generationNumber: null,
       generationBase: '',
-      branchId: 'branch-jiulang-changning',
-      branchName: '温九郎—长宁（新丰）南迁支脉',
+      branchId: '',
+      branchName: '待考',
       generationPoem: [],
       generationPoemNote: '',
     },
@@ -73,16 +74,16 @@ function createEmptyVillage(defaultDistrict = '清城区'): Village {
         publisher: '本地录入',
         date: new Date().toISOString().slice(0, 10),
         summary: '',
-        grade: 'B',
+        grade: 'C',
       },
     ],
-    verificationStatus: 'partial',
+    verificationStatus: 'clue',
     updatedAt: new Date().toISOString().slice(0, 10),
   };
 }
 
 export const LocalEditorPage: React.FC = () => {
-  const { villages, lineageData, isLocalEditable, saveVillageLocal, deleteVillageLocal } =
+  const { rawVillages: villages, lineageData, isLocalEditable, saveVillageLocal, deleteVillageLocal } =
     useApp();
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -146,15 +147,57 @@ export const LocalEditorPage: React.FC = () => {
     setSearchParams({}, { replace: true });
   };
 
+  const [uploading,setUploading] = useState(false);
+  const attachPhoto = async (file:File, index:number) => {
+    const record = form.images[index];
+    const preview = URL.createObjectURL(file);
+    setUploading(true);
+    try {
+      if(file.size > 8*1024*1024) throw Error('图片不得超过 8 MB');
+      const img = new Image();
+      img.src=preview;
+      await img.decode();
+      const res=await fetch('/api/local-data/photo',{method:'POST',body:file});
+      const result=await res.json();
+      if(!result.ok) throw Error(result.error);
+      setForm(prev=>prev.images[index]!==record ? prev : {...prev, images:prev.images.map((x,i)=>i===index?
+        {...x,url:result.url,kind:x.kind==='historical_doc'?'historical_doc':'public_photo'}:x)});
+      setStatusMessage({type:'success',text:'图片已存入本地，请填写说明与来源后保存村档。'});
+    } catch(e) {
+      setStatusMessage({type:'error',text:e instanceof Error?e.message:'无法读取图片'});
+    } finally {
+      URL.revokeObjectURL(preview);
+      setUploading(false);
+    }
+  };
+
   const handleSave = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatusMessage(null);
 
+    if (uploading) return;
+    if (form.images.some(img=>img.url.startsWith('/images/archive/') && (!img.source.trim() || !img.caption.trim()))) {
+      setStatusMessage({type:'error',text:'请为上传的图片补充说明和出处。'});
+      return;
+    }
     if (!form.name.trim() || !form.town.trim()) {
       setStatusMessage({ type: 'error', text: '请至少填写“村落名称”和“所在镇/街道”。' });
       return;
     }
 
+    const { lng, lat } = form.coordinates;
+    if (!(lng > 110 && lng < 115 && lat > 22 && lat < 26)) {
+      setStatusMessage({ type: 'error', text: '请在清远地图选点或填写有效坐标，并核对精度。' });
+      return;
+    }
+    if (form.migrations.to.some(m=>m.graphLabel!==undefined && (!m.graphLabel.trim() || !m.detail.trim() || !m.villageId))) {
+      setStatusMessage({type:'error',text:'请选择迁出目标，补齐图谱标签和迁徙依据。'});
+      return;
+    }
+    if (form.findings?.some(f => ![f.item,f.detail,f.source,f.status].every(s=>s.trim()))) {
+      setStatusMessage({type:'error',text:'请完整填写考证事项、内容、来源和核实状态。'});
+      return;
+    }
     const aliases = aliasesInput
       .split(/[、,，\s]+/)
       .map((s) => s.trim())
@@ -181,7 +224,7 @@ export const LocalEditorPage: React.FC = () => {
         form.regionPath[0] || '广东省',
         form.regionPath[1] || '清远市',
         form.district,
-        form.town.trim(),
+        villages.find(v=>v.id===form.id && v.town===form.town && v.district===form.district)?.regionPath[3] || form.town.trim(),
         form.regionPath[4]?.trim() || form.name.trim(),
       ],
       lineage: {
@@ -244,6 +287,7 @@ export const LocalEditorPage: React.FC = () => {
     return map;
   }, [villages]);
 
+  if (!isLocalEditable) return <p className="p-6">当前为只读预览。请在本机开发服务通过 localhost 打开编辑器。</p>;
   return (
     <div className="pb-10">
       {/* 下滑吸顶：本地录入与编辑操作标题栏 */}
@@ -272,7 +316,7 @@ export const LocalEditorPage: React.FC = () => {
             </button>
             <button
               type="button"
-              onClick={() => downloadJson(villages, 'qingyuan-wen-villages-backup.json')}
+              onClick={() => downloadJson({villages, family: peopleDb, graph: lineageData}, 'qingyuan-wen-archive-backup.json')}
               className="hidden items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs font-medium text-ink hover:border-accent sm:inline-flex"
             >
               <Download className="h-3.5 w-3.5 text-accent" />
@@ -297,9 +341,7 @@ export const LocalEditorPage: React.FC = () => {
             本地温姓村落数据录入与编辑表单
           </h1>
           <p className="mt-1 text-xs text-ink-muted sm:text-sm">
-            {isLocalEditable
-              ? '当前已连接本地 JSON 读写服务：点击保存自动回写 data/villages/guangdong/qingyuan/*.json，刷新即生效。'
-              : '当前为纯静态构建预览：支持填写预览并一键导出标准 JSON 文件。本地运行 npm run dev 可直写磁盘。'}
+            保存后会更新本机村落文件。修改前可先导出全库备份。
           </p>
         </div>
 
@@ -568,7 +610,9 @@ export const LocalEditorPage: React.FC = () => {
                 <span>2. 地图位置标注（直接点击清远地图拾取坐标）</span>
               </h2>
               <span className="text-xs text-ink-muted">
-                当前：{form.coordinates.lng}, {form.coordinates.lat}
+                <select aria-label="坐标精度" value={form.coordinates.precision} onChange={e => setForm({...form, coordinates: {...form.coordinates, precision: e.target.value as Village['coordinates']['precision']}})}>
+                  <option value="town">镇街近似</option><option value="county">区县近似</option><option value="exact">已核实精确坐标</option>
+                </select>
               </span>
             </div>
 
@@ -578,7 +622,7 @@ export const LocalEditorPage: React.FC = () => {
                   <label className="mb-1 block text-xs font-medium text-ink">经度 (lng)</label>
                   <input
                     type="number"
-                    step="0.0001"
+                    step="any"
                     value={form.coordinates.lng}
                     onChange={(e) =>
                       setForm({
@@ -593,7 +637,7 @@ export const LocalEditorPage: React.FC = () => {
                   <label className="mb-1 block text-xs font-medium text-ink">纬度 (lat)</label>
                   <input
                     type="number"
-                    step="0.0001"
+                    step="any"
                     value={form.coordinates.lat}
                     onChange={(e) =>
                       setForm({
@@ -653,16 +697,17 @@ export const LocalEditorPage: React.FC = () => {
                     const br = lineageData.branches.find((b) => b.id === e.target.value);
                     setForm({
                       ...form,
-                      clusterGroup: br ? br.name : form.clusterGroup,
+                      clusterGroup: br ? br.name : '待考',
                       lineage: {
                         ...form.lineage,
                         branchId: e.target.value,
-                        branchName: br ? br.name : form.lineage.branchName,
+                        branchName: br ? br.name : '待考',
                       },
                     });
                   }}
                   className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
                 >
+                  <option value="">支脉待考</option>
                   {lineageData.branches.map((b) => (
                     <option key={b.id} value={b.id}>
                       {b.name}
@@ -784,6 +829,39 @@ export const LocalEditorPage: React.FC = () => {
             </div>
           </div>
 
+          <section className="exhibit-card space-y-4 rounded-2xl p-5">
+            <h2 className="font-serif text-xl font-bold">逐项考证</h2>
+            {form.findings?.map((finding,i)=><div key={i} className="grid gap-3 border-t border-borderc pt-3 sm:grid-cols-2">
+              {(['item','detail','source','status','url'] as const).map((key,index)=><label key={key}>
+                {['事项','考证内容','出处或谱页','核实状态','来源网址（选填）'][index]}
+                <textarea required={key!=='url'} rows={key==='detail'?3:2} className="w-full rounded-lg border border-borderc bg-canvas p-2 text-sm" value={finding[key]||''}
+                  onChange={e=>setForm({...form,findings:form.findings?.map((f,n)=>n===i?{...f,[key]:e.target.value}:f)})}/>
+              </label>)}
+              <button type="button" onClick={()=>setForm({...form,findings:form.findings?.filter((_,n)=>n!==i)})}>移除此项</button>
+            </div>)}
+            <button type="button" className="text-accent underline" onClick={()=>setForm({...form,findings:[...(form.findings||[]),{item:'',detail:'',source:'',status:'待核'}]})}>＋ 新增考证记录</button>
+          </section>
+          <section className="exhibit-card space-y-3 rounded-2xl p-5">
+            <h2 className="font-serif text-xl font-bold">村际迁出连线</h2>
+            <p className="text-sm text-ink-muted">只登记有依据的迁出关系。保存后生成图谱箭头与对方村档迁入记录。原有独立记载会保留。</p>
+            {form.migrations.to.map((m,i)=>{
+              if(m.graphLabel===undefined) return null;
+              const update=(values:Partial<typeof m>)=>setForm({...form,migrations:{...form.migrations,
+                to:form.migrations.to.map((x,n)=>i===n?{...x,...values}:x)}});
+              return <div key={i} className="grid gap-3 border-t border-borderc pt-3 sm:grid-cols-2">
+                <select className="rounded-lg border border-borderc bg-canvas p-2" aria-label="迁入村" required value={m.villageId||''}
+                  onChange={e=>update({villageId:e.target.value,place:villages.find(v=>v.id===e.target.value)?.name||''})}>
+                  <option value="">选择迁入村</option>
+                  {villages.filter(v=>v.id!==form.id).map(v=><option key={v.id} value={v.id}>{v.name}</option>)}
+                </select>
+                {(['graphLabel','dynastyOrPeriod','detail'] as const).map((k,n)=><label key={k}>{['图谱标签','年代','迁徙依据及来源'][n]}
+                  <textarea className="w-full rounded-lg border border-borderc bg-canvas p-2" value={m[k]||''} onChange={e=>update({[k]:e.target.value})}/></label>)}
+                <button type="button" onClick={()=>setForm({...form,migrations:{...form.migrations,to:form.migrations.to.filter((_,n)=>i!==n)}})}>移除连线</button>
+              </div>
+            })}
+            <button type="button" className="text-accent underline" onClick={()=>setForm({...form,migrations:{...form.migrations,
+              to:[...form.migrations.to,{place:'',graphLabel:'分迁待核',detail:''}]}})}>＋ 添加迁出关系</button>
+          </section>
           {/* 区块 4：历史时间轴、图片与新闻来源 */}
           <div className="exhibit-card rounded-2xl p-6">
             <div className="flex items-center justify-between border-b border-borderc pb-3">
@@ -881,11 +959,22 @@ export const LocalEditorPage: React.FC = () => {
                 </button>
               </div>
               <div className="mt-2 space-y-2.5">
+                <p className="text-xs text-ink-muted">单张不超过 8 MB。上传即存入公开图片目录，移除记录不会删除文件。请先遮盖隐私并清除定位信息。</p>
                 {form.images.map((img, idx) => (
                   <div
                     key={idx}
                     className="grid gap-2 rounded-xl border border-borderc bg-canvas p-3 sm:grid-cols-12"
                   >
+                    <div className="flex flex-wrap items-center gap-3 sm:col-span-12">
+                      {img.url && <img src={img.url} className="h-20 w-28 rounded object-contain" alt={img.caption || '图片预览'} />}
+                      <input disabled={uploading} type="file" aria-label="上传公开资料图片" className="min-w-0 max-w-full text-sm"
+                        accept="image/png,image/jpeg,image/webp" onChange={e=>{
+                          const file=e.target.files?.[0]; e.target.value='';
+                          if(file) void attachPhoto(file,idx);
+                        }}/>
+                      <input placeholder="对应考证事项，如祠名、世系" value={img.subject||''} className="w-full rounded border border-borderc bg-surface p-2 text-sm"
+                        onChange={e=>setForm({...form,images:form.images.map((x,i)=>i===idx?{...x,subject:e.target.value}:x)})}/>
+                    </div>
                     <input
                       value={img.url}
                       onChange={(e) => {
@@ -958,7 +1047,7 @@ export const LocalEditorPage: React.FC = () => {
                       ...form,
                       newsAndSources: [
                         ...form.newsAndSources,
-                        { title: '', publisher: '', summary: '', grade: 'B', url: '' },
+                        { title: '', publisher: '', summary: '', grade: 'C', url: '' },
                       ],
                     })
                   }
@@ -1076,9 +1165,7 @@ export const LocalEditorPage: React.FC = () => {
               <span>
                 {saving
                   ? '正在写入本地 JSON...'
-                  : isLocalEditable
-                    ? '保存并回写本地 JSON 文件'
-                    : '应用修改（静态模式请同时导出）'}
+                  : '保存并回写本地 JSON 文件'}
               </span>
             </button>
           </div>

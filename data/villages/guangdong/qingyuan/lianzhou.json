@@ -1,85 +1,180 @@
 [
   {
     "id": "gd-qy-lz-survey",
-    "name": "连州市温氏散居普查档案（待补充具体自然村）",
-    "aliases": [
-      "连州太原堂温氏线索",
-      "东陂/星子/西岸排查区"
-    ],
+    "name": "连州市 · 温姓村落普查入口",
+    "aliases": [],
     "regionPath": [
       "广东省",
       "清远市",
       "连州市",
-      "全市10镇2乡（普查待考）",
-      "连州温氏散居线索"
+      "全域待查",
+      "普查入口"
     ],
     "district": "连州市",
-    "town": "全市10镇2乡",
+    "town": "全域待查",
     "coordinates": {
       "lng": 112.379,
       "lat": 24.784,
       "precision": "county",
       "note": "连州市区域普查标点（待补充具体自然村后替换精确坐标）"
     },
-    "clusterGroup": "连阳粤北温氏分布与普查线索",
-    "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "clusterGroup": "待考",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
     "tags": [
-      "区域普查待考",
-      "连州市",
-      "太原堂",
-      "诚征补充"
+      "普查入口"
     ],
-    "summary": "公开检索确认连州现行行政村中无独姓“温屋/温村”建制，温姓族人散居于星子、东陂、西岸等镇多姓村落，待结合《连州市自然村落历史人文调查》线下补充。",
-    "introduction": "连州市地处粤、湘、桂三省交界，自隋唐设州以来便是中原及江南移民南下岭南的古道咽喉，现辖连州、星子、大路边、龙坪、西岸、保安、丰阳、东陂、九陂、西江 10 镇及瑶安、三水 2 民族乡。\n\n经系统核查现行行政区划名录、康熙/民国版《连州志》数字化文献与农村集体经济公示，连州市**并无直接以“温屋”或“温村”命名的行政村**；当地温姓多尊奉“太原堂”，与其他大姓散居于东陂、星子、西岸等商贸及农耕古镇的自然村中。为严格避免张冠李戴（注：公开搜索中常混入“连州温德姆酒店”及“连州温氏畜牧有限公司”等非宗族村落词条，均已剔除），特建立本条区域普查档案，欢迎熟悉连州某镇具体温姓自然村的宗亲通过本地表单直接拆条补充。",
+    "summary": "查访范围已从连州镇扩展到西岸、丰阳。西岸镇公开表列有自然村名，丰阳镇有普查工作记录。尚缺能把温姓与具体村落相连的村志或谱页。",
+    "introduction": "查访范围已从连州镇扩展到西岸、丰阳。西岸镇公开表列有自然村名，丰阳镇有普查工作记录。尚缺能把温姓与具体村落相连的村志或谱页。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "连州市各镇（具体祠堂/村落待线下查阅《连州市自然村落历史人文调查》补充）"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "连州散居各支温氏入迁先祖（待核实）",
-      "generationNumber": null,
-      "generationBase": "多与南雄珠玑巷、湘南或赣闽粤北支脉相关，待核实纸质族谱",
-      "branchId": "branch-lianyang-survey",
-      "branchName": "连阳粤北温氏分布与普查线索",
-      "generationPoem": [],
-      "generationPoemNote": "暂无连州本支公开电子字辈，欢迎通过本地编辑表单补充。"
+      "branchId": "",
+      "branchName": "待考",
+      "founder": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东南雄珠玑巷 / 江西 / 湖南边区",
-          "dynastyOrPeriod": "宋元—明清时期",
-          "detail": "沿粤湘古道及连江流域迁入连州各镇散居。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "2026年12月",
-        "title": "完成第一阶段公开网络普查排雷",
-        "detail": "排除商业/企业同名干扰项，确认连州无公开登记独姓“温村”行政村，保留散居普查入口待本地宗亲深化。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/lianyang-mountain-guofeng.jpg",
-        "caption": "连州市温氏散居普查档案（待补充具体自然村） · 连阳粤北峡谷山村与古道风貌示意",
+        "caption": "粤北山地风貌 · AI 示意",
         "kind": "ai_guofeng",
         "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "连州市现行10镇2民族乡行政区划与历代《连州志》检核说明",
+        "title": "连州镇自然村落历史人文普查工作方案",
+        "publisher": "www.lianzhou.gov.cn",
+        "summary": "连州镇方案明确采集姓氏源流和宗祠。优先查该镇普查成果，不将镇级范围外推全市。",
+        "url": "https://www.lianzhou.gov.cn/bmxz/zx/lzslzz/bmwj/content/post_319360.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "清远市史志办公室 · 清远卷出版进度",
+        "publisher": "www.qyjj.gov.cn",
+        "summary": "《全粤村情》清远卷共42册。出版记录仅作查书指引，不证明某村有温姓。",
+        "url": "https://www.qyjj.gov.cn/qyjj/file/2024-06-20/17188551785552c9c3e8b8a407829256019033c0993b1b8e.pdf#page=3",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "旧档待核 · 连州市现行10镇2民族乡行政区划与历代《连州志》检核说明",
         "publisher": "公开行政区划 / 识典古籍文献检核",
-        "summary": "确认官方行政村名录中无“温屋/温村”行政村，线下可进一步查阅连州市志办《连州市自然村落历史人文调查》。",
+        "summary": "旧档来源，尚未核对该链接能否支持原结论。",
         "grade": "C",
-        "url": "https://www.shidianguji.com/book/NA02707"
+        "url": "https://www.shidianguji.com/book/NA02707",
+        "originalExcerpt": "确认官方行政村名录中无“温屋/温村”行政村，线下可进一步查阅连州市志办《连州市自然村落历史人文调查》。"
+      },
+      {
+        "title": "连州市西岸镇 · 村情概述表（2017）",
+        "publisher": "连州市政府门户网站",
+        "summary": "西岸镇2017年公布的表格列出164个自然村。核查旧地名时，须同时核对行政村与自然村，例如奎池下的榕树坪、上三多、下三多。该表未列姓氏。",
+        "grade": "A",
+        "url": "https://www.lianzhou.gov.cn/bmxz/zx/lzsxazrmzf/bmwj/content/post_326094.html"
+      },
+      {
+        "title": "连州市丰阳镇 · 自然村落历史人文普查通知",
+        "publisher": "连州市政府门户网站",
+        "summary": "丰阳镇曾成立自然村落历史人文普查工作领导小组。待查该镇普查成果中的姓氏、开基与祠堂条目。",
+        "grade": "A",
+        "url": "https://www.lianzhou.gov.cn/bmxz/zx/lzsfyz/bmwj/content/post_322306.html"
+      },
+      {
+        "title": "清远史志 · 第七批次终审验收会议",
+        "publisher": "清远史志",
+        "summary": "连州卷的龙坪镇、西江镇文稿曾进入第七批终审。查访时可按两镇索取姓氏与宗祠条目，未取得分卷原文。",
+        "url": "https://pc.nfnews.com/4048/1138334.html",
+        "grade": "A"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-16",
+    "findings": [
+      {
+        "item": "地名与归属",
+        "detail": "请查县域自然村名录和村志。",
+        "source": "本轮公开检索未定位",
+        "status": "待核"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "尚未定位具体村组。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "祠名",
+        "detail": "待补祠额、祠碑或文物登记原件。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查迁出地、迁入时间及始迁祖。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核世次起算祖及连续谱页。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "《全粤村情》清远卷共42册。出版记录仅作查书指引，不证明某村有温姓。",
+        "source": "清远市史志办公室 · 清远卷出版进度",
+        "url": "https://www.qyjj.gov.cn/qyjj/file/2024-06-20/17188551785552c9c3e8b8a407829256019033c0993b1b8e.pdf#page=3",
+        "status": "已核出版信息"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "连州镇方案明确采集姓氏源流和宗祠。优先查该镇普查成果，不将镇级范围外推全市。",
+        "source": "连州镇自然村落历史人文普查工作方案",
+        "url": "https://www.lianzhou.gov.cn/bmxz/zx/lzslzz/bmwj/content/post_319360.html",
+        "status": "已核普查范围"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "西岸镇2017年公布的表格列出164个自然村。核查旧地名时，须同时核对行政村与自然村，例如奎池下的榕树坪、上三多、下三多。该表未列姓氏。",
+        "source": "连州市西岸镇 · 村情概述表（2017）",
+        "url": "https://www.lianzhou.gov.cn/bmxz/zx/lzsxazrmzf/bmwj/content/post_326094.html",
+        "status": "已核村名表"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "丰阳镇曾成立自然村落历史人文普查工作领导小组。待查该镇普查成果中的姓氏、开基与祠堂条目。",
+        "source": "连州市丰阳镇 · 自然村落历史人文普查通知",
+        "url": "https://www.lianzhou.gov.cn/bmxz/zx/lzsfyz/bmwj/content/post_322306.html",
+        "status": "已核普查安排"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "连州卷的龙坪镇、西江镇文稿曾进入第七批终审。查访时可按两镇索取姓氏与宗祠条目，未取得分卷原文。",
+        "source": "清远史志 · 第七批次终审验收会议",
+        "url": "https://pc.nfnews.com/4048/1138334.html",
+        "status": "已核终审范围"
+      }
+    ],
+    "auditGroup": "普查入口"
   }
 ]

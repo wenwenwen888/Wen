@@ -77,10 +77,11 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
     chartRef.current = instance;
 
     const handleResize = () => instance.resize();
-    window.addEventListener('resize', handleResize);
+    const observer = new ResizeObserver(handleResize);
+    observer.observe(chartContainerRef.current);
 
     return () => {
-      window.removeEventListener('resize', handleResize);
+      observer.disconnect();
       instance.dispose();
       chartRef.current = null;
     };
@@ -94,7 +95,8 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
     const isSmallScreen = typeof window !== 'undefined' && window.innerWidth < 640;
     const districtCountMap: Record<string, number> = {};
     for (const d of ALL_QINGYUAN_DISTRICTS) districtCountMap[d] = 0;
-    for (const v of villages) {
+    const mapped = villages.filter(v=>v.auditGroup!=='普查入口' && v.auditGroup!=='文物线索');
+    for (const v of mapped) {
       districtCountMap[v.district] = (districtCountMap[v.district] || 0) + 1;
     }
 
@@ -104,10 +106,10 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
       selected: selectedDistrict === name,
     }));
 
-    const groupNames = Array.from(new Set(villages.map((v) => v.clusterGroup)));
+    const groupNames = Array.from(new Set(mapped.map((v) => v.clusterGroup)));
     const scatterSeries = groupNames.map((group) => {
       const color = branchColorMap[group] || (isMuseum ? '#1d5456' : '#9a3328');
-      const items = villages
+      const items = mapped
         .filter((v) => v.clusterGroup === group)
         .map((v) => {
           const isHighlighted = highlightVillageId === v.id;
@@ -139,7 +141,7 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
     });
 
     const highlightVillage = highlightVillageId
-      ? villages.find((v) => v.id === highlightVillageId)
+      ? mapped.find((v) => v.id === highlightVillageId)
       : null;
 
     const extraSeries: echarts.SeriesOption[] = [];
@@ -322,9 +324,9 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
     });
 
     const zr = instance.getZr();
-    zr.off('click');
+    // Keep ECharts' own click dispatcher registered on the renderer.
     if (pickCoordinateMode && onPickCoordinate) {
-      zr.on('click', (event: { offsetX: number; offsetY: number }) => {
+      const pick = (event: { offsetX: number; offsetY: number }) => {
         const geoCoord = instance.convertFromPixel('geo', [event.offsetX, event.offsetY]);
         if (Array.isArray(geoCoord) && geoCoord.length === 2 && !Number.isNaN(geoCoord[0])) {
           onPickCoordinate({
@@ -332,7 +334,9 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
             lat: Number(geoCoord[1].toFixed(4)),
           });
         }
-      });
+      };
+      zr.on('click', pick);
+      return () => { zr.off('click', pick); };
     }
   }, [
     villages,

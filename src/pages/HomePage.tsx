@@ -130,6 +130,7 @@ export const HomePage: React.FC = () => {
           </span>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
+              { href: '#gallery-film', label: '看短片 · 03:00' },
               { href: '#gallery-origins', label: '01 姓氏源流' },
               { href: '#gallery-timeline', label: '02 历史演变' },
               { href: '#gallery-figures', label: '03 先贤风范' },
@@ -152,6 +153,29 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
       </div>
+
+      <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-8 sm:px-6">
+        <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3 sm:gap-6 sm:p-6 lg:grid-cols-5">
+          <div className="px-1 lg:col-span-2">
+            <p className="text-xs font-medium tracking-wider text-accent-secondary">清远篇 · 文化短片　03:00</p>
+            <h2 className="mt-2 font-serif text-2xl font-bold text-ink">一字乡关</h2>
+            <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+              井头寮的三十二字派行，从“大”念到“庆”。排在名字最前面的“温”，又是从哪里来的？
+            </p>
+          </div>
+          <video className="aspect-video w-full rounded-xl bg-black lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1"
+            controls playsInline preload="none" poster="/film/poster.jpg" aria-label="一字乡关，温氏源流清远篇，含中文字幕">
+            <source src="/film/wen.mp4" type="video/mp4" />
+            <track kind="captions" src="/film/wen.vtt" srcLang="zh-CN" label="中文（画面已含字幕）" />
+            <a href="/film/wen.mp4">打开影片</a>
+          </video>
+          <details className="px-1 text-xs leading-relaxed text-ink-muted lg:col-span-2">
+            <summary className="cursor-pointer font-medium text-accent">史料、画面与声音来源</summary>
+            <p className="mt-2">姓源取自邓名世 <a className="underline" href="https://www.shidianguji.com/book/SK1964/chapter/1m1ei4crj3v9l">《古今姓氏书辩证》温条</a>，温峤籍贯见《晋书》卷六十七。井头寮字辈与祠名据宗亲口述。姓源有多种说法，片中未认定本村与古人的直系关系。</p>
+            <p className="mt-2">黄河实景由 <a className="underline" href="https://commons.wikimedia.org/wiki/File:20260810_Yellow_River_in_Zhengzhou_and_Jiaozuo.jpg">Windmemories 摄影</a>，裁切、运镜后的实景片段沿用 <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。其余画面为 AI 示意，非村落实拍。普通话合成旁白，原创五声调式配乐。</p>
+          </details>
+        </div>
+      </section>
 
       {/* 展厅一：温姓的来源（白话读懂） */}
       <section id="gallery-origins" className="anchor-section mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-14">

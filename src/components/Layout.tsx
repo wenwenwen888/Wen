@@ -25,11 +25,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     { to: '/lineage', label: '迁徙脉络与字辈', icon: GitBranch, end: false },
     {
       to: '/editor',
-      label: isLocalEditable ? '本地录入编辑' : '数据录入预览',
+      label: '本地录入编辑',
       icon: FileEdit,
       end: false,
     },
-  ];
+  ].filter(item => item.to !== '/editor' || isLocalEditable);
 
   return (
     <div className="flex min-h-screen flex-col bg-canvas text-ink">
@@ -171,6 +171,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
                 以通俗、严谨、可视化的方式整理全国（含港澳台）温姓村落与迁徙脉络。当前为第一阶段（广东省清远市试点），后续将逐步扩展至广东省全域与全国。
               </p>
+              {import.meta.env.PROD && (
+                <a href="/qingyuan-review.html" className="mt-3 inline-flex text-sm font-medium text-accent hover:underline">
+                  清远卷 · 资料验收 →
+                </a>
+              )}
             </div>
             <div>
               <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">

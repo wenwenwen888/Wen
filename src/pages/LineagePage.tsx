@@ -1,7 +1,9 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { FamilyTree } from '../components/FamilyTree';
+import { normalizeText, poemIndex } from '../search.js';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import * as echarts from 'echarts';
-import { BookOpen, GitBranch, Lock, Move, Search, Sparkles } from 'lucide-react';
+import { BookOpen, GitBranch, Lock, Move, Search, Sparkles, ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 export const LineagePage: React.FC = () => {
@@ -11,10 +13,22 @@ export const LineagePage: React.FC = () => {
   const [poemQuery, setPoemQuery] = useState('');
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [graphRoamEnabled, setGraphRoamEnabled] = useState(false);
+  const graph = useRef<echarts.ECharts | null>(null);
+  const [zoom, setZoom] = useState(100);
+  const changeZoom = (factor?: number) => {
+    const chart = graph.current;
+    if (!chart) return;
+    const current = (chart.getOption().series as echarts.GraphSeriesOption[])[0].zoom ?? 1;
+    const next = factor ? Math.max(0.5, Math.min(4, current * factor)) : 1;
+    chart.setOption({ series: [{ zoom: next, ...(!factor && { center: null }) }] });
+    setZoom(Math.round(next * 100));
+  };
 
   useEffect(() => {
     if (!chartContainerRef.current) return;
     const chart = echarts.init(chartContainerRef.current);
+    graph.current = chart;
+    setZoom(100);
     const isMuseum = theme === 'museum';
     const isSmall = typeof window !== 'undefined' && window.innerWidth < 640;
 
@@ -76,8 +90,9 @@ export const LineagePage: React.FC = () => {
         {
           type: 'graph',
           layout: 'force',
-          roam: graphRoamEnabled,
-          draggable: graphRoamEnabled,
+          roam: false,
+          draggable: false,
+          scaleLimit: { min: 0.5, max: 4 },
           categories,
           force: {
             repulsion: isSmall ? 260 : 440,
@@ -134,7 +149,8 @@ export const LineagePage: React.FC = () => {
           links: lineageData.graphEdges.map((e) => ({
             source: e.source,
             target: e.target,
-            labelText: e.label,
+            labelText: e.label + ' · ' + (e.status || '待核'),
+            lineStyle: { type: e.status === '已核原文' ? 'solid' : 'dashed', opacity: e.status ? 0.95 : 0.5 },
             era: e.era,
           })),
         },
@@ -142,6 +158,10 @@ export const LineagePage: React.FC = () => {
     };
 
     chart.setOption(option);
+    chart.on('graphroam', () => {
+      const series = chart.getOption().series as echarts.GraphSeriesOption[];
+      setZoom(Math.round((series[0].zoom ?? 1) * 100));
+    });
 
     chart.on('click', (params: unknown) => {
       const p = params as {
@@ -156,35 +176,27 @@ export const LineagePage: React.FC = () => {
       }
     });
 
-    const handleResize = () => chart.resize();
-    window.addEventListener('resize', handleResize);
+    const observer = new ResizeObserver(() => chart.resize());
+    observer.observe(chartContainerRef.current);
     return () => {
-      window.removeEventListener('resize', handleResize);
+      observer.disconnect();
+      graph.current = null;
       chart.dispose();
     };
+  }, [lineageData, theme, navigate]);
+
+  useEffect(() => {
+    graph.current?.setOption({ series: [{ roam: graphRoamEnabled, draggable: graphRoamEnabled }] });
   }, [lineageData, theme, graphRoamEnabled, navigate]);
 
-  const cleanedQueryChars = useMemo(
-    () =>
-      Array.from(
-        new Set(
-          poemQuery
-            .replace(/\s+/g, '')
-            .split('')
-            .filter(Boolean)
-        )
-      ),
-    [poemQuery]
+  const query = normalizeText(poemQuery);
+  const matchedBranches = lineageData.branches.filter(b =>
+    !query || poemIndex(b.generationPoem, query) >= 0 ||
+    villages.some(v => v.lineage.branchId === b.id && poemIndex(v.lineage.generationPoem, query) >= 0)
   );
 
-  const matchedBranches = useMemo(() => {
-    if (cleanedQueryChars.length === 0) return lineageData.branches;
-    return lineageData.branches.filter((b) => {
-      const joined = b.generationPoem.join('');
-      return cleanedQueryChars.some((ch) => joined.includes(ch));
-    });
-  }, [lineageData.branches, cleanedQueryChars]);
-
+  const routeNodes = new Map(lineageData.graphNodes.map(n => [n.id,n]));
+  const routes = lineageData.graphEdges.filter(edge => edge.reference);
   const selectedNode = lineageData.graphNodes.find((n) => n.id === selectedNodeId);
 
   return (
@@ -199,6 +211,8 @@ export const LineagePage: React.FC = () => {
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
             {[
               { href: '#lineage-graph', label: '迁徙图谱' },
+              { href: '#routes', label: '迁徙出处' },
+              { href: '#family', label: '人物世系' },
               { href: '#lineage-poem', label: '字辈反查' },
               { href: '#lineage-glossary', label: '白话词典' },
             ].map((item) => (
@@ -219,7 +233,7 @@ export const LineagePage: React.FC = () => {
           温氏迁徙脉络图谱与辈分字辈反查
         </h1>
         <p className="mt-1.5 text-xs text-ink-muted sm:text-sm">
-          直观理清“河南温县 → 山西太原 → 闽赣中转 → 广东新丰/嘉应州/珠玑巷 → 清远诸村”的血缘联系，并可按家族字辈反查所属支脉。
+          图谱保留旧档迁徙假说，连线和字辈匹配仅供寻根比对。各项核实范围见村落详情。
         </p>
 
         {/* 1. ECharts 迁徙关系网络图 */}
@@ -233,17 +247,24 @@ export const LineagePage: React.FC = () => {
                 温氏南迁入清远脉络关系图
               </h2>
               <p className="text-[11px] text-ink-muted">
-                点击清远村落节点直达档案；默认“滑页优先”防手机滑动冲突，点右侧可解锁拖拽缩放
+                点村落节点查看档案。可直接用按钮缩放，解锁后可拖动和双指缩放。
               </p>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {selectedNode && (
                 <span className="hidden rounded-full bg-accent-soft px-3 py-1 text-xs font-medium text-accent sm:inline-flex">
                   {selectedNode.name}（{selectedNode.era}）
                 </span>
               )}
+              <div className="inline-flex items-center rounded-lg border border-borderc bg-surface text-accent">
+                <button type="button" className="p-2.5 disabled:opacity-40" aria-label="缩小关系图" disabled={zoom <= 50} onClick={() => changeZoom(0.8)}><ZoomOut size={17} /></button>
+                <output className="w-12 text-center text-xs tabular-nums">{zoom}%</output>
+                <button type="button" className="p-2.5 disabled:opacity-40" aria-label="放大关系图" disabled={zoom >= 400} onClick={() => changeZoom(1.25)}><ZoomIn size={17} /></button>
+                <button type="button" className="border-l border-borderc p-2.5" aria-label="重置关系图" onClick={() => changeZoom()}><RotateCcw size={16} /></button>
+              </div>
               <button
                 type="button"
+                aria-pressed={graphRoamEnabled}
                 onClick={() => setGraphRoamEnabled((v) => !v)}
                 className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-medium transition ${
                   graphRoamEnabled
@@ -252,7 +273,7 @@ export const LineagePage: React.FC = () => {
                 }`}
               >
                 {graphRoamEnabled ? <Move className="h-3 w-3" /> : <Lock className="h-3 w-3" />}
-                <span>{graphRoamEnabled ? '图谱拖动中' : '滑页优先'}</span>
+                <span>{graphRoamEnabled ? '锁定手势' : '解锁手势'}</span>
               </button>
             </div>
           </div>
@@ -263,6 +284,25 @@ export const LineagePage: React.FC = () => {
           />
         </section>
 
+        <section id="routes" className="anchor-section exhibit-card mt-5 rounded-2xl p-4 sm:p-6">
+          <h2 className="font-serif text-xl font-bold">迁徙记录与出处</h2>
+          <p className="my-2 text-sm text-ink-muted">图中实线表示公开村情有明确记载，虚线为二手资料、口述或待核路线。箭头仅表示迁徙方向，不推定亲属关系。</p>
+          {routes.map(edge=>{
+            const from=routeNodes.get(edge.source)!
+            const to=routeNodes.get(edge.target)!
+            const place=(n:typeof from)=>n.villageId ? <Link className="text-accent underline" to={'/villages/'+n.villageId}>{n.name}</Link> : n.name
+            return <details key={edge.source+'/'+edge.target} className="border-t border-borderc py-3 text-sm">
+              <summary className="cursor-pointer leading-relaxed">
+                <span className="text-accent-secondary">{edge.era} · {edge.status}</span>
+                <span className="mt-1 block font-medium">{from.name} → {to.name}</span>
+              </summary>
+              <p className="my-2 text-ink-muted">{edge.detail || edge.label}</p>
+              <p className="my-2">{place(from)} → {place(to)}</p>
+              {edge.url ? <a className="text-accent underline" href={edge.url} target="_blank" rel="noreferrer">{edge.reference} ↗</a> : edge.reference}
+            </details>
+          })}
+        </section>
+        <FamilyTree />
         {/* 2. 字辈反查工具 */}
         <section
           id="lineage-poem"
@@ -275,7 +315,7 @@ export const LineagePage: React.FC = () => {
                 <span>辈分排序（字辈）对照与反查工具</span>
               </h2>
               <p className="mt-1 text-xs text-ink-muted">
-                输入自家记住的 2~4 个辈分字（如“必福景”、“清远长安”、“超光奕世”），系统自动高亮匹配支脉与清远村落
+                输入连续字辈，如“秉观能”或“必福景”。按原顺序查找，单字命中仅供参考，不能据此认定同宗。
               </p>
             </div>
 
@@ -294,11 +334,13 @@ export const LineagePage: React.FC = () => {
           <div className="mt-5 space-y-4 sm:mt-6 sm:space-y-5">
             {matchedBranches.length === 0 ? (
               <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
-                暂未在清远首批字辈库中匹配到「{poemQuery}」。你可以前往“本地录入编辑”补充自家字辈。
+                暂未在清远首批字辈库中匹配到「{poemQuery}」。可缩短字数后重试。
               </div>
             ) : (
               matchedBranches.map((branch) => {
-                const relatedVillages = villages.filter((v) => v.lineage.branchId === branch.id);
+                const start = poemIndex(branch.generationPoem, query);
+              const relatedVillages = villages.filter(v => v.lineage.branchId === branch.id &&
+                (!query || poemIndex(v.lineage.generationPoem, query) >= 0));
                 return (
                   <div
                     key={branch.id}
@@ -311,7 +353,7 @@ export const LineagePage: React.FC = () => {
                           style={{ backgroundColor: branch.color }}
                         />
                         <h3 className="font-serif text-base font-bold text-ink sm:text-lg">
-                          {branch.name}
+                          {branch.name}{query && (start >= 0 ? ' · 派行第' + (start + 1) + '字起' : ' · 仅村档匹配')}
                         </h3>
                       </div>
                       <span className="rounded bg-surface px-2.5 py-0.5 text-xs font-medium text-accent">
@@ -332,7 +374,7 @@ export const LineagePage: React.FC = () => {
                       <div className="mt-4">
                         <div className="flex flex-wrap gap-1.5">
                           {branch.generationPoem.map((ch, idx) => {
-                            const hit = cleanedQueryChars.includes(ch);
+                            const hit = start >= 0 && idx >= start && idx < start + query.length;
                             return (
                               <span
                                 key={`${branch.id}-${ch}-${idx}`}

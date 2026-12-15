@@ -1,17 +1,16 @@
 [
   {
     "id": "gd-qy-ys-qg-tc",
-    "name": "潭村村（清代文物 · 温惠廖墓）",
+    "name": "潭埠村（温惠廖墓）",
     "aliases": [
-      "七拱潭村",
-      "温惠廖墓所在地"
+      "温惠廖墓"
     ],
     "regionPath": [
       "广东省",
       "清远市",
       "阳山县",
       "七拱镇",
-      "潭村村"
+      "潭埠村"
     ],
     "district": "阳山县",
     "town": "七拱镇",
@@ -19,77 +18,123 @@
       "lng": 112.568,
       "lat": 24.302,
       "precision": "town",
-      "note": "阳山县七拱镇潭村村参考坐标"
+      "note": "仅为七拱镇片区参考，非文物定位"
     },
-    "clusterGroup": "连阳粤北温氏分布与普查线索",
+    "clusterGroup": "待考",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
       "不可移动文物",
       "温惠廖墓",
       "七拱镇",
       "历史遗存"
     ],
-    "summary": "阳山县七拱镇古建筑密集的传统名村，县不可移动文物名录明确收录该村清代古墓葬“温惠廖墓”，见证清代温氏在阳山的历史活动。",
-    "introduction": "潭村村位于阳山县南部七拱镇，历史底蕴极其深厚，村内保存有省级文物保护单位学发公祠及多处明清古建筑。在《阳山县不可移动文物名录》中，明确登记有位于七拱镇潭村村的清代古墓葬“温惠廖墓”，为目前公开政务文物档案中可确认的阳山县境内温氏清代历史遗存之一。",
+    "summary": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。",
+    "introduction": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "阳山县七拱镇潭村村（存清代温惠廖墓不可移动文物）"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "清代阳山七拱温氏先人（具体世系待结合县文物普查档案与族谱考证）",
-      "generationNumber": null,
-      "generationBase": "阳山县明清移民多自粤东、粤北与珠三角迁入，具体支脉待考",
-      "branchId": "branch-lianyang-survey",
-      "branchName": "连阳粤北温氏分布与普查线索",
-      "generationPoem": [],
-      "generationPoemNote": "暂缺阳山七拱温氏公开字辈，欢迎当地宗亲补充。"
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤北 / 粤东客家与广府南迁移民潮",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "《阳山县志》载明清时期阳山多由梅州、惠州、龙川、英德及珠三角迁入汉族移民。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
         "period": "清代",
-        "title": "七拱潭村留存温氏历史墓葬遗存",
-        "detail": "建有清代古墓葬“温惠廖墓”，流传至今。"
-      },
-      {
-        "period": "当代",
-        "title": "列入《阳山县不可移动文物名录》",
-        "detail": "获官方文物普查登记保护。"
+        "title": "温惠廖墓",
+        "detail": "年代见县文物清单。"
       }
     ],
     "images": [
       {
         "url": "/images/ai/villages/lianyang-mountain-guofeng.jpg",
-        "caption": "潭村村（清代文物 · 温惠廖墓） · 连阳粤北峡谷山村与古道风貌示意",
+        "caption": "阳山山地风貌 · AI 示意",
         "kind": "ai_guofeng",
         "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "《阳山县不可移动文物名录》（七拱镇潭村村 · 温惠廖墓）",
-        "publisher": "阳山县人民政府网 / 文物普查公开名录",
-        "summary": "官方不可移动文物清单明确收录位于七拱镇潭村村的清代古墓葬“温惠廖墓”。",
+        "title": "阳山县史志办 · 《全粤村情》阳山县卷",
+        "publisher": "www.yangshan.gov.cn",
+        "summary": "共六册，普查涉及2223个自然村，含已消失村落。查验旧地名还需区分历史居住与现居。",
+        "url": "https://www.yangshan.gov.cn/zxzx/bmdt/content/post_1658043.html",
         "grade": "A",
-        "url": "http://www.yangshan.gov.cn/zfxxgk/content/post_766967.html"
+        "reviewed": true
+      },
+      {
+        "title": "阳山县不可移动文物名录 · 第3页第8项",
+        "publisher": "www.yangshan.gov.cn",
+        "summary": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。",
+        "url": "https://www.yangshan.gov.cn/qyyswgdlt/attachment/0/171/171844/1987332.pdf#page=3",
+        "grade": "A",
+        "reviewed": true
       }
     ],
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-15",
+    "findings": [
+      {
+        "item": "文物与地名",
+        "detail": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。",
+        "source": "阳山县不可移动文物名录 · 第3页第8项",
+        "url": "https://www.yangshan.gov.cn/qyyswgdlt/attachment/0/171/171844/1987332.pdf#page=3",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "需村志姓氏表、房谱或访谈印证，不以地名或单户记录推算聚居。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "祠名",
+        "detail": "待补祠额、祠碑或文物登记原件。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查迁出地、迁入时间及始迁祖。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核世次起算祖及连续谱页。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "共六册，普查涉及2223个自然村，含已消失村落。查验旧地名还需区分历史居住与现居。",
+        "source": "阳山县史志办 · 《全粤村情》阳山县卷",
+        "url": "https://www.yangshan.gov.cn/zxzx/bmdt/content/post_1658043.html",
+        "status": "已核出版信息"
+      }
+    ],
+    "auditGroup": "文物线索"
   },
   {
     "id": "gd-qy-ys-yc-mc",
-    "name": "麦冲村（阳城镇温姓聚居点）",
+    "name": "麦冲村",
     "aliases": [
       "阳城麦冲村"
     ],
@@ -108,16 +153,15 @@
       "precision": "town",
       "note": "阳山县阳城镇西北面麦冲村参考坐标"
     },
-    "clusterGroup": "连阳粤北温氏分布与普查线索",
+    "clusterGroup": "待考",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "政务公开核实",
       "阳城镇",
       "多姓合居"
     ],
-    "summary": "位于阳山县阳城镇西北面的行政村，阳山县政务公开档案核实该村有温姓村民长期聚居。",
-    "introduction": "麦冲村地处阳山县城阳城镇西北面，下辖多个自然村与村民小组。根据阳山县人民政府公开村务与民政公示记录，麦冲村委会确有温姓村民分布。此外，清代万光谦修《阳山县志》亦零星记有县城东门陆路古道经过含“温”字古地名的记载，反映出阳城一带自古便有温氏踪迹。",
+    "summary": "阳城镇麦冲村委会有区划记录，温氏聚居范围尚未证实。",
+    "introduction": "阳城镇麦冲村委会有区划记录，温氏聚居范围尚未证实。 原档摘记（以下尚待复核）　麦冲村地处阳山县城阳城镇西北面，下辖多个自然村与村民小组。根据阳山县人民政府公开村务与民政公示记录，麦冲村委会确有温姓村民分布。此外，清代万光谦修《阳山县志》亦零星记有县城东门陆路古道经过含“温”字古地名的记载，反映出阳城一带自古便有温氏踪迹。",
     "ancestralHall": {
       "hallName": "太原堂",
       "locationNote": "阳山县阳城镇麦冲村委会"
@@ -126,8 +170,8 @@
       "founder": "麦冲村温氏入迁先祖（待实地核补）",
       "generationNumber": null,
       "generationBase": "具体世次与迁入源流待联系麦冲村委或本村族老补充",
-      "branchId": "branch-lianyang-survey",
-      "branchName": "连阳粤北温氏分布与普查线索",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
       "generationPoemNote": "暂无公开字辈记录。"
     },
@@ -163,19 +207,89 @@
     ],
     "newsAndSources": [
       {
-        "title": "阳山县阳城镇麦冲村委会温姓村民分布公开信息",
-        "publisher": "阳山县人民政府门户网站",
-        "summary": "官方政务公开名单核实阳城镇麦冲村存在温姓村民居住。",
+        "title": "阳山县史志办 · 《全粤村情》阳山县卷",
+        "publisher": "www.yangshan.gov.cn",
+        "summary": "共六册，普查涉及2223个自然村，含已消失村落。查验旧地名还需区分历史居住与现居。",
+        "url": "https://www.yangshan.gov.cn/zxzx/bmdt/content/post_1658043.html",
         "grade": "A",
-        "url": "http://www.yangshan.gov.cn/xxgk/zdly/mzxx/shjzxx/content/post_1675243.html"
+        "reviewed": true
+      },
+      {
+        "title": "阳山县政府 · 2021年行政区划",
+        "publisher": "www.yangshan.gov.cn",
+        "summary": "行政区划表可核对阳城镇麦冲村，未列各姓户数。",
+        "url": "https://www.yangshan.gov.cn/zjys/ljys/xqgk/content/post_399863.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "旧档待核 · 阳山县阳城镇麦冲村委会温姓村民分布公开信息",
+        "publisher": "阳山县人民政府门户网站",
+        "summary": "旧档来源，尚未核对该链接能否支持原结论。",
+        "grade": "A",
+        "url": "http://www.yangshan.gov.cn/xxgk/zdly/mzxx/shjzxx/content/post_1675243.html",
+        "originalExcerpt": "官方政务公开名单核实阳城镇麦冲村存在温姓村民居住。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "findings": [
+      {
+        "item": "行政区划",
+        "detail": "行政区划表可核对阳城镇麦冲村，未列各姓户数。",
+        "source": "阳山县政府 · 2021年行政区划",
+        "url": "https://www.yangshan.gov.cn/zjys/ljys/xqgk/content/post_399863.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "需村志姓氏表、房谱或访谈印证，不以地名或单户记录推算聚居。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "祠名",
+        "detail": "待补祠额、祠碑或文物登记原件。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查迁出地、迁入时间及始迁祖。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核世次起算祖及连续谱页。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "共六册，普查涉及2223个自然村，含已消失村落。查验旧地名还需区分历史居住与现居。",
+        "source": "阳山县史志办 · 《全粤村情》阳山县卷",
+        "url": "https://www.yangshan.gov.cn/zxzx/bmdt/content/post_1658043.html",
+        "status": "已核出版信息"
+      }
+    ],
+    "auditGroup": "地名已核"
   },
   {
     "id": "gd-qy-ys-ym-dd",
-    "name": "大氹村（杨梅镇温姓聚居点）",
+    "name": "大氹村",
     "aliases": [
       "杨梅大氹村"
     ],
@@ -194,17 +308,16 @@
       "precision": "town",
       "note": "阳山县杨梅镇大氹村参考坐标"
     },
-    "clusterGroup": "连阳粤北温氏分布与普查线索",
+    "clusterGroup": "待考",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "政务公开核实",
       "杨梅镇",
       "乡村振兴",
       "多姓合居"
     ],
-    "summary": "阳山县东南部杨梅镇下辖行政村（紧邻英德与清新交界），政务公开核实村内有温姓居民世居，并积极推进基层党建联建与乡村振兴。",
-    "introduction": "大氹村位于阳山县东南部杨梅镇，地理上邻近英德西部与清新北部山区。阳山县政府公开政务记录核实杨梅镇大氹村委会有温姓村民居住。近年来，大氹村围绕基层党建联建与乡村人居环境整治推进乡村振兴工作。",
+    "summary": "杨梅镇大氹村委会有区划记录，温姓世居情况待查。",
+    "introduction": "杨梅镇大氹村委会有区划记录，温姓世居情况待查。 原档摘记（以下尚待复核）　大氹村位于阳山县东南部杨梅镇，地理上邻近英德西部与清新北部山区。阳山县政府公开政务记录核实杨梅镇大氹村委会有温姓村民居住。近年来，大氹村围绕基层党建联建与乡村人居环境整治推进乡村振兴工作。",
     "ancestralHall": {
       "hallName": "太原堂",
       "locationNote": "阳山县杨梅镇大氹村"
@@ -213,8 +326,8 @@
       "founder": "杨梅大氹温氏先祖（待核补）",
       "generationNumber": null,
       "generationBase": "具体世次与字辈待补",
-      "branchId": "branch-lianyang-survey",
-      "branchName": "连阳粤北温氏分布与普查线索",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
       "generationPoemNote": "暂无公开字辈。"
     },
@@ -239,14 +352,84 @@
     ],
     "newsAndSources": [
       {
-        "title": "阳山县杨梅镇大氹村乡村振兴与政务公开信息",
-        "publisher": "阳山县人民政府门户网站",
-        "summary": "核实大氹村位于杨梅镇、推进党建联建乡村振兴且有温姓居民分布。",
+        "title": "阳山县史志办 · 《全粤村情》阳山县卷",
+        "publisher": "www.yangshan.gov.cn",
+        "summary": "共六册，普查涉及2223个自然村，含已消失村落。查验旧地名还需区分历史居住与现居。",
+        "url": "https://www.yangshan.gov.cn/zxzx/bmdt/content/post_1658043.html",
         "grade": "A",
-        "url": "http://www.yangshan.gov.cn/xxgk/zfxxgkml/zfbmxxgkml/zwdt1/content/post_2038324.html"
+        "reviewed": true
+      },
+      {
+        "title": "阳山县政府 · 2021年行政区划",
+        "publisher": "www.yangshan.gov.cn",
+        "summary": "行政区划表可核对杨梅镇大氹村，未列各姓户数。",
+        "url": "https://www.yangshan.gov.cn/zjys/ljys/xqgk/content/post_399863.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "旧档待核 · 阳山县杨梅镇大氹村乡村振兴与政务公开信息",
+        "publisher": "阳山县人民政府门户网站",
+        "summary": "旧档来源，尚未核对该链接能否支持原结论。",
+        "grade": "A",
+        "url": "http://www.yangshan.gov.cn/xxgk/zfxxgkml/zfbmxxgkml/zwdt1/content/post_2038324.html",
+        "originalExcerpt": "核实大氹村位于杨梅镇、推进党建联建乡村振兴且有温姓居民分布。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "findings": [
+      {
+        "item": "行政区划",
+        "detail": "行政区划表可核对杨梅镇大氹村，未列各姓户数。",
+        "source": "阳山县政府 · 2021年行政区划",
+        "url": "https://www.yangshan.gov.cn/zjys/ljys/xqgk/content/post_399863.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "需村志姓氏表、房谱或访谈印证，不以地名或单户记录推算聚居。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "祠名",
+        "detail": "待补祠额、祠碑或文物登记原件。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查迁出地、迁入时间及始迁祖。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核世次起算祖及连续谱页。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "原档线索，缺直接凭证",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      },
+      {
+        "item": "查阅线索",
+        "detail": "共六册，普查涉及2223个自然村，含已消失村落。查验旧地名还需区分历史居住与现居。",
+        "source": "阳山县史志办 · 《全粤村情》阳山县卷",
+        "url": "https://www.yangshan.gov.cn/zxzx/bmdt/content/post_1658043.html",
+        "status": "已核出版信息"
+      }
+    ],
+    "auditGroup": "地名已核"
   }
 ]

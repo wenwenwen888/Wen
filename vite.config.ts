@@ -1,3 +1,5 @@
+import { validateFamily, projectArchive } from './src/kinship.js';
+import { storePhoto } from './scripts/photo.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { IncomingMessage, ServerResponse } from 'node:http';
@@ -67,6 +69,12 @@ function resolveTargetVillageFile(regionPath: string[]): string {
   return path.join(VILLAGES_ROOT, prov, city, `${dist}.json`);
 }
 
+function saveList(file: string, rows: unknown) {
+  const temp = file + '.tmp';
+  fs.writeFileSync(temp, JSON.stringify(rows, null, 2) + '\n', 'utf-8');
+  fs.renameSync(temp, file);
+}
+
 function localDataApiPlugin(): Plugin {
   return {
     name: 'wen-local-data-api',
@@ -78,7 +86,36 @@ function localDataApiPlugin(): Plugin {
           return next();
         }
 
+        const local = ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress || '')
+          && /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(req.headers.host || '');
+        if (!local || (req.method !== 'GET' && req.headers.origin !== 'http://' + req.headers.host)) {
+          return sendJson(res, 403, { ok: false, error: '仅允许本机同源编辑' });
+        }
         try {
+          if (req.method === 'POST' && url === '/api/local-data/photo') {
+            const parts: Buffer[] = [];
+            let size = 0;
+            for await (const chunk of req) {
+              size += chunk.length;
+              if (size > 8*1024*1024) return sendJson(res,413,{ok:false,error:'单图超过 8 MB'});
+              parts.push(chunk);
+            }
+            const photo = storePhoto(path.join(__dirname,'public'),Buffer.concat(parts));
+            return sendJson(res,200,{ok:true,url:photo});
+          }
+          if (req.method === 'POST' && url === '/api/local-data/family') {
+            const file = path.join(DATA_ROOT,'people','people.json');
+            const { previous, family } = (await readJsonBody(req)) as {
+              previous: unknown; family: Parameters<typeof validateFamily>[0]
+            };
+            const rows = walkJsonFiles(VILLAGES_ROOT).flatMap(f => JSON.parse(fs.readFileSync(f,'utf8')));
+            validateFamily(family, new Set(rows.map(v=>v.id)));
+            if (JSON.stringify(previous) !== JSON.stringify(JSON.parse(fs.readFileSync(file,'utf8')))) {
+              return sendJson(res,409,{ok:false,error:'档案已更新，请刷新后重试'});
+            }
+            saveList(file,family);
+            return sendJson(res,200,{ok:true});
+          }
           // 1. 获取本地所有村落 JSON 聚合
           if (req.method === 'GET' && url === '/api/local-data/villages') {
             const files = walkJsonFiles(VILLAGES_ROOT);
@@ -115,19 +152,28 @@ function localDataApiPlugin(): Plugin {
               });
             }
 
+            const coords = body.coordinates as {lng?:number;lat?:number};
+            if (!/^[a-z0-9_-]+$/i.test(id) || id !== body.id ||
+                regionPath[0] !== '广东省' || regionPath[1] !== '清远市' ||
+                !Object.prototype.hasOwnProperty.call(QINGYUAN_DISTRICT_FILE_MAP, regionPath[2]) ||
+                regionPath[2] !== body.district || !regionPath[3] || !body.town ||
+                !coords || !Number.isFinite(coords.lng) || !Number.isFinite(coords.lat) ||
+                !(Number(coords.lng)>110 && Number(coords.lng)<115 && Number(coords.lat)>22 && Number(coords.lat)<26)) {
+              return sendJson(res, 400, {ok:false, error:'请检查村落 ID、清远区划与坐标'});
+            }
             const targetFile = resolveTargetVillageFile(regionPath);
             if (!targetFile.startsWith(VILLAGES_ROOT)) {
               return sendJson(res, 403, { ok: false, error: '非法文件路径' });
             }
 
-            // 如果旧数据存在于其它区县文件，先清理避免重复 ID
+            const oldFiles: [string, unknown[]][] = [];
             for (const file of walkJsonFiles(VILLAGES_ROOT)) {
               if (file === targetFile) continue;
               const arr = JSON.parse(fs.readFileSync(file, 'utf-8'));
               if (Array.isArray(arr)) {
                 const filtered = arr.filter((item: Record<string, unknown>) => item.id !== id);
                 if (filtered.length !== arr.length) {
-                  fs.writeFileSync(file, JSON.stringify(filtered, null, 2) + '\n', 'utf-8');
+                  oldFiles.push([file, filtered]);
                 }
               }
             }
@@ -150,7 +196,11 @@ function localDataApiPlugin(): Plugin {
               list.push(updatedItem);
             }
 
-            fs.writeFileSync(targetFile, JSON.stringify(list, null, 2) + '\n', 'utf-8');
+            const current = walkJsonFiles(VILLAGES_ROOT).flatMap(f => JSON.parse(fs.readFileSync(f,'utf8')));
+            const base = JSON.parse(fs.readFileSync(path.join(DATA_ROOT,'lineages','qingyuan-lineages.json'),'utf8'));
+            projectArchive([...current.filter(v=>v.id!==id),updatedItem],base);
+            saveList(targetFile, list);
+            for (const [file, rows] of oldFiles) saveList(file, rows);
             return sendJson(res, 200, {
               ok: true,
               file: path.relative(DATA_ROOT, targetFile),
@@ -161,13 +211,18 @@ function localDataApiPlugin(): Plugin {
           // 3. 删除村落
           if (req.method === 'DELETE' && url.startsWith('/api/local-data/village/')) {
             const id = decodeURIComponent(url.replace('/api/local-data/village/', '').split('?')[0]);
+            const linked = walkJsonFiles(DATA_ROOT).some(file =>
+              file.includes('regions' + path.sep) ? false :
+              fs.readFileSync(file, 'utf8').match(/"villageId"\s*:\s*"[^"]+"/g)?.some(ref => ref.split('"')[3] === id)
+            );
+            if (linked) return sendJson(res, 409, {ok:false,error:'此村仍有关联图谱或迁徙记录，请先核对并解除引用'});
             let deletedFrom: string | null = null;
             for (const file of walkJsonFiles(VILLAGES_ROOT)) {
               const arr = JSON.parse(fs.readFileSync(file, 'utf-8'));
               if (Array.isArray(arr)) {
                 const filtered = arr.filter((item: Record<string, unknown>) => item.id !== id);
                 if (filtered.length !== arr.length) {
-                  fs.writeFileSync(file, JSON.stringify(filtered, null, 2) + '\n', 'utf-8');
+                  saveList(file, filtered);
                   deletedFrom = path.relative(DATA_ROOT, file);
                 }
               }
@@ -199,7 +254,7 @@ export default defineConfig({
     },
   },
   server: {
-    host: true,
+    host: '127.0.0.1',
     port: 5173,
     open: false,
   },

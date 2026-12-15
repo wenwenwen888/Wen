@@ -8,6 +8,7 @@ import type {
   Village,
   WenHistoryData,
 } from '../types/wen';
+import { projectArchive } from '../kinship.js';
 import historyJson from '../../data/history/wen-history.json';
 import lineagesJson from '../../data/lineages/qingyuan-lineages.json';
 import regionsJson from '../../data/regions/regions-index.json';
@@ -28,6 +29,7 @@ interface AppContextValue {
   toggleTheme: () => void;
   fontScale: FontScaleMode;
   toggleFontScale: () => void;
+  rawVillages: Village[];
   villages: Village[];
   loadingVillages: boolean;
   isLocalEditable: boolean;
@@ -56,7 +58,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return saved === 'large' ? 'large' : 'normal';
   });
 
-  const [villages, setVillages] = useState<Village[]>(INITIAL_STATIC_VILLAGES);
+  const [rawVillages, setVillages] = useState<Village[]>(INITIAL_STATIC_VILLAGES);
   const [loadingVillages, setLoadingVillages] = useState(false);
   const [isLocalEditable, setIsLocalEditable] = useState(false);
 
@@ -64,7 +66,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [activeGlossaryTerm, setActiveGlossaryTerm] = useState<GlossaryItem | null>(null);
 
   const historyData = historyJson as WenHistoryData;
-  const lineageData = lineagesJson as LineageDataset;
+  const {villages, graph:lineageData} = useMemo(() =>
+    projectArchive(rawVillages, lineagesJson as LineageDataset), [rawVillages]);
   const regionIndex = regionsJson as RegionIndex;
 
   useEffect(() => {
@@ -78,7 +81,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, [fontScale]);
 
   const refreshVillages = useCallback(async () => {
-    if (!import.meta.env.DEV) {
+    if (!import.meta.env.DEV || !['127.0.0.1','localhost','[::1]'].includes(location.hostname)) {
       setIsLocalEditable(false);
       return;
     }
@@ -110,12 +113,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const saveVillageLocal = useCallback(
     async (village: Village) => {
       if (!isLocalEditable) {
-        // 静态模式降级为内存更新并提示可导出 JSON
-        setVillages((prev) => {
-          const exists = prev.some((v) => v.id === village.id);
-          return exists ? prev.map((v) => (v.id === village.id ? village : v)) : [...prev, village];
-        });
-        return { ok: true, file: '仅当前浏览器会话生效（请导出 JSON 备份）' };
+        return { ok: false, error: '当前为只读预览' };
       }
       try {
         const resp = await fetch('/api/local-data/village', {
@@ -139,8 +137,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const deleteVillageLocal = useCallback(
     async (id: string) => {
       if (!isLocalEditable) {
-        setVillages((prev) => prev.filter((v) => v.id !== id));
-        return { ok: true };
+        return { ok: false, error: '当前为只读预览' };
       }
       try {
         const resp = await fetch(`/api/local-data/village/${encodeURIComponent(id)}`, {
@@ -199,6 +196,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       fontScale,
       toggleFontScale,
       villages,
+      rawVillages,
       loadingVillages,
       isLocalEditable,
       historyData,
@@ -219,6 +217,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       fontScale,
       toggleFontScale,
       villages,
+      rawVillages,
       loadingVillages,
       isLocalEditable,
       historyData,
