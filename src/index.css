@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='museum'] {
+  --bg-canvas: #f3f1ec;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eae6de;
+  --text-ink: #1a2326;
+  --text-muted: #5a6468;
+  --accent: #1d5456;
+  --accent-soft: #e3efef;
+  --accent-secondary: #9c7938;
+  --border-color: #dcd6ca;
+}
+
+[data-theme='chronicle'] {
+  --bg-canvas: #f7f2e7;
+  --bg-surface: #fffdf7;
+  --bg-surface-muted: #efe6d4;
+  --text-ink: #231d17;
+  --text-muted: #665a4c;
+  --accent: #9a3328;
+  --accent-soft: #f7e6e3;
+  --accent-secondary: #2e506b;
+  --border-color: #dfd3bc;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+html[data-font-scale='large'] {
+  font-size: 18.5px;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-ink);
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.exhibit-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 30px -12px rgba(24, 34, 38, 0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.exhibit-plaque {
+  border-left: 3px solid var(--accent);
+  background-color: var(--bg-surface-muted);
+}
+
+.seal-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid currentColor;
+  font-family: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  line-height: 1;
+}
+
+/* 词典可点击术语样式 */
+.glossary-trigger {
+  border-bottom: 1.5px dashed var(--accent);
+  color: var(--accent);
+  cursor: pointer;
+  padding-bottom: 1px;
+  transition: opacity 0.15s ease;
+}
+
+.glossary-trigger:hover {
+  opacity: 0.8;
+}

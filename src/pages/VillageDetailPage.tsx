@@ -1,0 +1,567 @@
+import React, { useState } from 'react';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Building2,
+  Calendar,
+  ExternalLink,
+  FileEdit,
+  GitCommitHorizontal,
+  Image as ImageIcon,
+  MapPin,
+  Newspaper,
+  ScrollText,
+  X,
+} from 'lucide-react';
+import { useApp } from '../context/AppContext';
+import { QingyuanClusterMap } from '../components/QingyuanClusterMap';
+import {
+  ImageKindBadge,
+  SourceGradeBadge,
+  VerificationBadge,
+} from '../components/StatusBadges';
+import type { MediaAsset } from '../types/wen';
+
+export const VillageDetailPage: React.FC = () => {
+  const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
+  const { villages, lineageData, openGlossary } = useApp();
+  const [lightboxImage, setLightboxImage] = useState<MediaAsset | null>(null);
+
+  const village = villages.find((v) => v.id === id);
+
+  if (!village) {
+    return (
+      <div className="mx-auto max-w-4xl px-4 py-16 text-center">
+        <h1 className="font-serif text-2xl font-bold text-ink">未找到该村落档案</h1>
+        <p className="mt-2 text-sm text-ink-muted">该村落可能尚未收录或链接编号有误。</p>
+        <Link
+          to="/villages"
+          className="mt-6 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-white"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          <span>返回清远村落名录</span>
+        </Link>
+      </div>
+    );
+  }
+
+  const nearbyVillages = villages
+    .filter((v) => v.id !== village.id && v.district === village.district)
+    .slice(0, 4);
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      {/* 顶部面包屑与编辑入口 */}
+      <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <Link to="/" className="hover:text-accent">
+            首页
+          </Link>
+          <span>/</span>
+          <Link to="/villages" className="hover:text-accent">
+            村落检索
+          </Link>
+          <span>/</span>
+          <Link
+            to={`/villages?district=${encodeURIComponent(village.district)}`}
+            className="hover:text-accent"
+          >
+            {village.district}
+          </Link>
+          <span>/</span>
+          <span className="font-medium text-ink">{village.name}</span>
+        </div>
+
+        <Link
+          to={`/editor?id=${encodeURIComponent(village.id)}`}
+          className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-3 py-1.5 font-medium text-ink transition hover:border-accent hover:text-accent"
+        >
+          <FileEdit className="h-3.5 w-3.5" />
+          <span>补充 / 编辑本村资料</span>
+        </Link>
+      </div>
+
+      {/* 1. 基础名片 + 迷你区位群落图 */}
+      <section className="exhibit-card mt-5 overflow-hidden rounded-2xl">
+        <div className="grid gap-6 p-6 lg:grid-cols-12 lg:p-8">
+          <div className="lg:col-span-7">
+            <div className="flex flex-wrap items-center gap-2">
+              <VerificationBadge status={village.verificationStatus} />
+              <span className="rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
+                {village.dialectGroup}
+              </span>
+              <span className="rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
+                {village.settlementType}
+              </span>
+            </div>
+
+            <h1 className="mt-4 font-serif text-3xl font-bold text-ink sm:text-4xl">
+              {village.name}
+            </h1>
+
+            {village.aliases && village.aliases.length > 0 && (
+              <p className="mt-1.5 text-xs text-ink-muted">
+                别名 / 俗称：{village.aliases.join('、')}
+              </p>
+            )}
+
+            <div className="mt-4 flex items-start gap-2 text-sm text-ink">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+              <span className="font-medium">{village.regionPath.join(' / ')}</span>
+            </div>
+
+            <p className="mt-4 text-sm leading-relaxed text-ink-muted">{village.summary}</p>
+
+            {/* 堂号与宗祠速览卡片 */}
+            <div className="mt-5 grid gap-3 sm:grid-cols-2">
+              <div className="rounded-xl border border-borderc bg-canvas/80 p-3.5">
+                <div className="flex items-center gap-1.5 text-xs text-ink-muted">
+                  <Building2 className="h-3.5 w-3.5 text-accent" />
+                  <span>
+                    所属
+                    <button
+                      type="button"
+                      onClick={() => openGlossary('堂号')}
+                      className="glossary-trigger ml-1"
+                    >
+                      堂号
+                    </button>
+                    与宗祠
+                  </span>
+                </div>
+                <div className="mt-1 font-serif text-base font-bold text-ink">
+                  {village.ancestralHall.hallName}
+                </div>
+                {village.ancestralHall.shrineName && (
+                  <div className="mt-0.5 text-xs font-medium text-accent">
+                    {village.ancestralHall.shrineName}
+                  </div>
+                )}
+                {village.ancestralHall.locationNote && (
+                  <div className="mt-1 text-[11px] text-ink-muted">
+                    {village.ancestralHall.locationNote}
+                  </div>
+                )}
+              </div>
+
+              <div className="rounded-xl border border-borderc bg-canvas/80 p-3.5">
+                <div className="flex items-center gap-1.5 text-xs text-ink-muted">
+                  <ScrollText className="h-3.5 w-3.5 text-accent" />
+                  <span>所属温氏支脉群落</span>
+                </div>
+                <div className="mt-1 text-sm font-bold text-ink">{village.lineage.branchName}</div>
+                <div className="mt-1 text-[11px] text-ink-muted">
+                  参考坐标：{village.coordinates.lng.toFixed(3)}°E,{' '}
+                  {village.coordinates.lat.toFixed(3)}°N
+                </div>
+                <div className="mt-1 text-[11px] text-accent-secondary">
+                  {village.coordinates.note || '清远离线区位标注'}
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-4 flex flex-wrap gap-1.5">
+              {village.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-md border border-borderc bg-surface-muted px-2.5 py-0.5 text-xs text-ink-muted"
+                >
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* 右侧迷你清远群落区位图 */}
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-xl border border-borderc bg-canvas">
+              <div className="flex items-center justify-between border-b border-borderc bg-surface-muted px-3.5 py-2 text-xs">
+                <span className="font-semibold text-ink">清远空间位置与周边温姓群落</span>
+                <span className="text-[11px] text-ink-muted">红点为本村</span>
+              </div>
+              <QingyuanClusterMap
+                villages={villages}
+                branches={lineageData.branches}
+                highlightVillageId={village.id}
+                compact
+                height={300}
+                onSelectVillage={(target) => {
+                  if (target.id !== village.id) navigate(`/villages/${target.id}`);
+                }}
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 主体两栏布局 */}
+      <div className="mt-8 grid gap-8 lg:grid-cols-12">
+        <div className="space-y-8 lg:col-span-8">
+          {/* 2. 村落详细介绍 */}
+          <section className="exhibit-card rounded-2xl p-6 sm:p-7">
+            <h2 className="font-serif text-xl font-bold text-ink">一、村落概况与风物介绍</h2>
+            <p className="mt-4 whitespace-pre-line text-sm leading-loose text-ink">
+              {village.introduction}
+            </p>
+            {village.ancestralHall.description && (
+              <div className="exhibit-plaque mt-5 rounded-r-lg p-4 text-xs leading-relaxed text-ink">
+                <span className="font-semibold text-accent">祠堂与人文说明：</span>
+                {village.ancestralHall.description}
+              </div>
+            )}
+          </section>
+
+          {/* 3. 祖辈迁徙与世系（重点） */}
+          <section className="exhibit-card rounded-2xl p-6 sm:p-7">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-serif text-xl font-bold text-ink">
+                二、祖辈迁徙脉络、世次与辈分排序
+              </h2>
+              <Link to="/lineage" className="text-xs font-medium text-accent hover:underline">
+                查看全局迁徙图谱 →
+              </Link>
+            </div>
+
+            {/* 开基始祖与世次起算基准 */}
+            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
+                <div className="text-xs text-ink-muted">
+                  <button
+                    type="button"
+                    onClick={() => openGlossary('开基祖')}
+                    className="glossary-trigger"
+                  >
+                    开基祖 / 始迁祖
+                  </button>
+                </div>
+                <div className="mt-1.5 font-serif text-base font-bold text-ink">
+                  {village.lineage.founder}
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
+                <div className="text-xs text-ink-muted">
+                  <button
+                    type="button"
+                    onClick={() => openGlossary('世次')}
+                    className="glossary-trigger"
+                  >
+                    隶属世次与起算基准祖
+                  </button>
+                </div>
+                <div className="mt-1.5 text-sm font-bold text-accent">
+                  {village.lineage.generationNumber
+                    ? `关键世次：第 ${village.lineage.generationNumber} 世`
+                    : '具体世次待核实族谱'}
+                </div>
+                <p className="mt-1 text-xs leading-relaxed text-ink-muted">
+                  {village.lineage.generationBase || '请以本村现存纸质族谱核对起算基准祖。'}
+                </p>
+              </div>
+            </div>
+
+            {/* 迁徙上下游链路 */}
+            <div className="mt-6">
+              <h3 className="flex items-center gap-1.5 text-sm font-semibold text-ink">
+                <GitCommitHorizontal className="h-4 w-4 text-accent" />
+                <span>祖辈迁徙联系（从何处迁来 → 本村 → 分迁何处）</span>
+              </h3>
+
+              <div className="mt-3 grid gap-4 md:grid-cols-2">
+                <div className="rounded-xl border border-borderc bg-canvas/60 p-4">
+                  <div className="text-xs font-semibold text-accent">上游祖源（迁出地）</div>
+                  {village.migrations.from.length === 0 ? (
+                    <p className="mt-2 text-xs text-ink-muted">暂无明确公开上游迁徙记载。</p>
+                  ) : (
+                    <div className="mt-3 space-y-3">
+                      {village.migrations.from.map((m, idx) => (
+                        <div
+                          key={`${m.place}-${idx}`}
+                          className="rounded-lg border border-borderc bg-surface p-3 text-xs"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold text-ink">{m.place}</span>
+                            {m.dynastyOrPeriod && (
+                              <span className="text-[11px] text-accent-secondary">
+                                {m.dynastyOrPeriod}
+                              </span>
+                            )}
+                          </div>
+                          {m.ancestor && (
+                            <div className="mt-1 text-[11px] text-accent">
+                              相关先祖：{m.ancestor}
+                            </div>
+                          )}
+                          <p className="mt-1 leading-relaxed text-ink-muted">{m.detail}</p>
+                          {m.villageId && (
+                            <Link
+                              to={`/villages/${m.villageId}`}
+                              className="mt-1.5 inline-flex items-center gap-1 font-medium text-accent hover:underline"
+                            >
+                              <span>查看关联村落档案</span>
+                              <ArrowRight className="h-3 w-3" />
+                            </Link>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <div className="rounded-xl border border-borderc bg-canvas/60 p-4">
+                  <div className="text-xs font-semibold text-accent-secondary">
+                    下游分支 / 关联村落（外迁去向）
+                  </div>
+                  {village.migrations.to.length === 0 ? (
+                    <p className="mt-2 text-xs text-ink-muted">
+                      暂未记录公开下游分支，欢迎宗亲通过本地表单补充外迁支脉。
+                    </p>
+                  ) : (
+                    <div className="mt-3 space-y-3">
+                      {village.migrations.to.map((m, idx) => (
+                        <div
+                          key={`${m.place}-${idx}`}
+                          className="rounded-lg border border-borderc bg-surface p-3 text-xs"
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold text-ink">{m.place}</span>
+                            {m.dynastyOrPeriod && (
+                              <span className="text-[11px] text-accent-secondary">
+                                {m.dynastyOrPeriod}
+                              </span>
+                            )}
+                          </div>
+                          <p className="mt-1 leading-relaxed text-ink-muted">{m.detail}</p>
+                          {m.villageId && (
+                            <Link
+                              to={`/villages/${m.villageId}`}
+                              className="mt-1.5 inline-flex items-center gap-1 font-medium text-accent hover:underline"
+                            >
+                              <span>跳转查看分支村落</span>
+                              <ArrowRight className="h-3 w-3" />
+                            </Link>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* 辈分排序（字辈诗） */}
+            <div className="mt-6 rounded-xl border border-borderc bg-canvas/80 p-5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-sm font-semibold text-ink">
+                  <button
+                    type="button"
+                    onClick={() => openGlossary('字辈')}
+                    className="glossary-trigger"
+                  >
+                    辈分排序（字辈 / 派行）
+                  </button>
+                </h3>
+                <span className="text-[11px] text-ink-muted">按顺序逐代排列</span>
+              </div>
+
+              {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {village.lineage.generationPoem.map((char, i) => (
+                    <div
+                      key={`${char}-${i}`}
+                      className="flex flex-col items-center rounded-lg border border-borderc bg-surface px-2.5 py-1.5 shadow-sm"
+                    >
+                      <span className="text-[10px] text-ink-muted">{i + 1}</span>
+                      <span className="font-serif text-base font-bold text-ink">{char}</span>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p className="mt-2 text-xs text-ink-muted">
+                  当前暂缺公开网络核实的本村字辈诗，欢迎本村宗亲点击右上方“补充/编辑本村资料”录入。
+                </p>
+              )}
+
+              {village.lineage.generationPoemNote && (
+                <p className="mt-3 text-xs leading-relaxed text-ink-muted">
+                  <span className="font-medium text-ink">说明：</span>
+                  {village.lineage.generationPoemNote}
+                </p>
+              )}
+            </div>
+          </section>
+
+          {/* 4. 村落历史进程时间轴 */}
+          <section className="exhibit-card rounded-2xl p-6 sm:p-7">
+            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
+              <Calendar className="h-5 w-5 text-accent" />
+              <span>三、村落历史进程</span>
+            </h2>
+
+            {village.timeline.length === 0 ? (
+              <p className="mt-3 text-sm text-ink-muted">暂无时间轴节点记录。</p>
+            ) : (
+              <ol className="mt-5 space-y-5 border-l-2 border-borderc pl-5">
+                {village.timeline.map((ev, idx) => (
+                  <li key={`${ev.period}-${idx}`} className="relative">
+                    <span className="absolute -left-[27px] top-1.5 h-3 w-3 rounded-full border-2 border-surface bg-accent" />
+                    <div className="text-xs font-semibold text-accent">{ev.period}</div>
+                    <h3 className="mt-0.5 font-serif text-base font-bold text-ink">{ev.title}</h3>
+                    <p className="mt-1 text-xs leading-relaxed text-ink-muted">{ev.detail}</p>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </section>
+
+          {/* 5. 村落公开图片库 */}
+          <section className="exhibit-card rounded-2xl p-6 sm:p-7">
+            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
+              <ImageIcon className="h-5 w-5 text-accent" />
+              <span>四、村落公开图片资料</span>
+            </h2>
+
+            {village.images.length === 0 ? (
+              <div className="mt-4 rounded-xl border border-dashed border-borderc bg-canvas/70 p-6 text-center">
+                <p className="text-sm font-medium text-ink">暂无已核实的公开实景图片</p>
+                <p className="mt-1.5 text-xs text-ink-muted">
+                  为避免误用不相关网图，本平台坚持仅收录确属本村的公开实拍图或宗祠资料图。如果你手头有本村村貌、宗祠或碑刻照片，可在本地编辑表单添加图片路径或链接。
+                </p>
+                <Link
+                  to={`/editor?id=${encodeURIComponent(village.id)}`}
+                  className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-4 py-2 text-xs font-medium text-accent hover:border-accent"
+                >
+                  <FileEdit className="h-3.5 w-3.5" />
+                  <span>前往为本村补充图片</span>
+                </Link>
+              </div>
+            ) : (
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                {village.images.map((img, idx) => (
+                  <button
+                    key={`${img.url}-${idx}`}
+                    type="button"
+                    onClick={() => setLightboxImage(img)}
+                    className="group overflow-hidden rounded-xl border border-borderc bg-canvas text-left"
+                  >
+                    <div className="relative overflow-hidden">
+                      <img
+                        src={img.url}
+                        alt={img.caption}
+                        className="aspect-[16/10] w-full object-cover transition group-hover:scale-105"
+                      />
+                      <div className="absolute right-2 top-2">
+                        <ImageKindBadge kind={img.kind} />
+                      </div>
+                    </div>
+                    <div className="p-3">
+                      <div className="text-xs font-medium text-ink">{img.caption}</div>
+                      <div className="mt-0.5 text-[11px] text-ink-muted">来源：{img.source}</div>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            )}
+          </section>
+        </div>
+
+        {/* 右侧边栏：相关新闻、参考文献与同区县村落 */}
+        <aside className="space-y-6 lg:col-span-4">
+          <section className="exhibit-card rounded-2xl p-5">
+            <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink">
+              <Newspaper className="h-4 w-4 text-accent" />
+              <span>相关新闻与资料来源</span>
+            </h2>
+            <p className="mt-1 text-[11px] text-ink-muted">
+              标明 A/B/C 可信度分级，确保每条村史有据可查
+            </p>
+
+            <div className="mt-4 space-y-3">
+              {village.newsAndSources.map((src, idx) => (
+                <div
+                  key={`${src.title}-${idx}`}
+                  className="rounded-xl border border-borderc bg-canvas/70 p-3.5 text-xs"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-1.5">
+                    <SourceGradeBadge grade={src.grade} />
+                    {src.date && <span className="text-[11px] text-ink-muted">{src.date}</span>}
+                  </div>
+                  <h3 className="mt-2 font-semibold text-ink">{src.title}</h3>
+                  <div className="mt-0.5 text-[11px] text-accent-secondary">{src.publisher}</div>
+                  <p className="mt-1.5 leading-relaxed text-ink-muted">{src.summary}</p>
+                  {src.url && (
+                    <a
+                      href={src.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-2 inline-flex items-center gap-1 font-medium text-accent hover:underline"
+                    >
+                      <span>查看原始链接</span>
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {nearbyVillages.length > 0 && (
+            <section className="exhibit-card rounded-2xl p-5">
+              <h2 className="font-serif text-lg font-bold text-ink">
+                同属「{village.district}」的其他温姓村落
+              </h2>
+              <div className="mt-3 space-y-2.5">
+                {nearbyVillages.map((nv) => (
+                  <Link
+                    key={nv.id}
+                    to={`/villages/${nv.id}`}
+                    className="block rounded-xl border border-borderc bg-canvas/70 p-3 transition hover:border-accent"
+                  >
+                    <div className="flex items-center justify-between">
+                      <span className="font-serif text-sm font-bold text-ink">{nv.name}</span>
+                      <span className="text-[11px] text-ink-muted">{nv.town}</span>
+                    </div>
+                    <p className="mt-1 line-clamp-2 text-[11px] text-ink-muted">{nv.summary}</p>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+        </aside>
+      </div>
+
+      {/* 图片灯箱 */}
+      {lightboxImage && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+          onClick={() => setLightboxImage(null)}
+        >
+          <div
+            className="relative max-w-4xl overflow-hidden rounded-xl bg-surface p-3"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setLightboxImage(null)}
+              className="absolute right-4 top-4 rounded-full bg-black/60 p-1.5 text-white"
+              aria-label="关闭大图"
+            >
+              <X className="h-5 w-5" />
+            </button>
+            <img
+              src={lightboxImage.url}
+              alt={lightboxImage.caption}
+              className="max-h-[75vh] w-full rounded-lg object-contain"
+            />
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs">
+              <span className="font-medium text-ink">{lightboxImage.caption}</span>
+              <span className="text-ink-muted">来源：{lightboxImage.source}</span>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};

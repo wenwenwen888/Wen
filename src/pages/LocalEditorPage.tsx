@@ -1,0 +1,1034 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import {
+  CheckCircle2,
+  Download,
+  ExternalLink,
+  FileEdit,
+  MapPin,
+  Plus,
+  Save,
+  Trash2,
+} from 'lucide-react';
+import { useApp } from '../context/AppContext';
+import { QingyuanClusterMap } from '../components/QingyuanClusterMap';
+import type { ImageKind, SourceGrade, VerificationStatus, Village } from '../types/wen';
+
+const QINGYUAN_DISTRICTS = [
+  '清城区',
+  '清新区',
+  '英德市',
+  '佛冈县',
+  '阳山县',
+  '连州市',
+  '连山壮族瑶族自治县',
+  '连南瑶族自治县',
+];
+
+function createEmptyVillage(defaultDistrict = '清城区'): Village {
+  const suffix = Math.random().toString(36).slice(2, 6);
+  return {
+    id: `gd-qy-custom-${suffix}`,
+    name: '',
+    aliases: [],
+    regionPath: ['广东省', '清远市', defaultDistrict, '', ''],
+    district: defaultDistrict,
+    town: '',
+    coordinates: {
+      lng: 113.05,
+      lat: 23.7,
+      precision: 'town',
+      note: '在下方离线地图点击可自动拾取坐标',
+    },
+    clusterGroup: '温九郎—长宁（新丰）南迁支脉',
+    dialectGroup: '广府与客家交融',
+    settlementType: '温姓聚居村',
+    tags: ['清远温氏'],
+    summary: '',
+    introduction: '',
+    ancestralHall: {
+      hallName: '太原堂',
+      shrineName: '',
+      locationNote: '',
+      description: '',
+    },
+    lineage: {
+      founder: '',
+      generationNumber: null,
+      generationBase: '',
+      branchId: 'branch-jiulang-changning',
+      branchName: '温九郎—长宁（新丰）南迁支脉',
+      generationPoem: [],
+      generationPoemNote: '',
+    },
+    migrations: {
+      from: [],
+      to: [],
+    },
+    timeline: [],
+    images: [],
+    newsAndSources: [
+      {
+        title: '宗亲/本地调研补充记录',
+        publisher: '本地录入',
+        date: new Date().toISOString().slice(0, 10),
+        summary: '',
+        grade: 'B',
+      },
+    ],
+    verificationStatus: 'partial',
+    updatedAt: new Date().toISOString().slice(0, 10),
+  };
+}
+
+export const LocalEditorPage: React.FC = () => {
+  const { villages, lineageData, isLocalEditable, saveVillageLocal, deleteVillageLocal } =
+    useApp();
+  const [searchParams, setSearchParams] = useSearchParams();
+
+  const initialId = searchParams.get('id');
+  const initialDistrict = searchParams.get('district') || '清城区';
+
+  const [selectedId, setSelectedId] = useState<string>(initialId || villages[0]?.id || 'NEW');
+  const [form, setForm] = useState<Village>(() => {
+    if (initialId) {
+      const found = villages.find((v) => v.id === initialId);
+      if (found) return structuredClone(found);
+    }
+    if (searchParams.get('district')) {
+      return createEmptyVillage(initialDistrict);
+    }
+    return villages[0] ? structuredClone(villages[0]) : createEmptyVillage(initialDistrict);
+  });
+
+  const [aliasesInput, setAliasesInput] = useState((form.aliases || []).join('、'));
+  const [tagsInput, setTagsInput] = useState((form.tags || []).join('、'));
+  const [poemInput, setPoemInput] = useState((form.lineage.generationPoem || []).join(''));
+  const [statusMessage, setStatusMessage] = useState<{
+    type: 'success' | 'error';
+    text: string;
+  } | null>(null);
+  const [saving, setSaving] = useState(false);
+
+  const syncAuxiliaryInputs = (v: Village) => {
+    setAliasesInput((v.aliases || []).join('、'));
+    setTagsInput((v.tags || []).join('、'));
+    setPoemInput((v.lineage.generationPoem || []).join(''));
+  };
+
+  useEffect(() => {
+    if (initialId) {
+      const found = villages.find((v) => v.id === initialId);
+      if (found) {
+        setSelectedId(found.id);
+        const cloned = structuredClone(found);
+        setForm(cloned);
+        syncAuxiliaryInputs(cloned);
+      }
+    }
+  }, [initialId, villages]);
+
+  const handleSelectExisting = (v: Village) => {
+    setSelectedId(v.id);
+    const cloned = structuredClone(v);
+    setForm(cloned);
+    syncAuxiliaryInputs(cloned);
+    setStatusMessage(null);
+    setSearchParams({ id: v.id }, { replace: true });
+  };
+
+  const handleStartNew = () => {
+    const fresh = createEmptyVillage(form.district || '清城区');
+    setSelectedId('NEW');
+    setForm(fresh);
+    syncAuxiliaryInputs(fresh);
+    setStatusMessage(null);
+    setSearchParams({}, { replace: true });
+  };
+
+  const handleSave = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setStatusMessage(null);
+
+    if (!form.name.trim() || !form.town.trim()) {
+      setStatusMessage({ type: 'error', text: '请至少填写“村落名称”和“所在镇/街道”。' });
+      return;
+    }
+
+    const aliases = aliasesInput
+      .split(/[、,，\s]+/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const tags = tagsInput
+      .split(/[、,，\s]+/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const generationPoem = poemInput
+      .replace(/[\s，。、,.;；]+/g, '')
+      .split('')
+      .filter(Boolean);
+
+    const matchedBranch = lineageData.branches.find((b) => b.id === form.lineage.branchId);
+    const finalVillage: Village = {
+      ...form,
+      id: form.id.trim() || `gd-qy-custom-${Date.now().toString(36)}`,
+      name: form.name.trim(),
+      town: form.town.trim(),
+      aliases,
+      tags,
+      clusterGroup: matchedBranch ? matchedBranch.name : form.clusterGroup,
+      regionPath: [
+        form.regionPath[0] || '广东省',
+        form.regionPath[1] || '清远市',
+        form.district,
+        form.town.trim(),
+        form.regionPath[4]?.trim() || form.name.trim(),
+      ],
+      lineage: {
+        ...form.lineage,
+        branchName: matchedBranch ? matchedBranch.name : form.lineage.branchName,
+        generationPoem,
+      },
+      updatedAt: new Date().toISOString().slice(0, 10),
+    };
+
+    setSaving(true);
+    const result = await saveVillageLocal(finalVillage);
+    setSaving(false);
+
+    if (result.ok) {
+      setSelectedId(finalVillage.id);
+      setForm(finalVillage);
+      setStatusMessage({
+        type: 'success',
+        text: `已保存「${finalVillage.name}」→ ${result.file || '本地 JSON 文件'}`,
+      });
+    } else {
+      setStatusMessage({ type: 'error', text: result.error || '保存失败，请检查输入。' });
+    }
+  };
+
+  const handleDelete = async () => {
+    if (selectedId === 'NEW') return;
+    if (!window.confirm(`确定要删除村落「${form.name}」吗？此操作将直接修改本地 JSON 文件。`)) {
+      return;
+    }
+    const result = await deleteVillageLocal(form.id);
+    if (result.ok) {
+      setStatusMessage({ type: 'success', text: `已删除「${form.name}」。` });
+      handleStartNew();
+    } else {
+      setStatusMessage({ type: 'error', text: result.error || '删除失败' });
+    }
+  };
+
+  const downloadJson = (payload: unknown, filename: string) => {
+    const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], {
+      type: 'application/json;charset=utf-8',
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const groupedByDistrict = useMemo(() => {
+    const map: Record<string, Village[]> = {};
+    for (const d of QINGYUAN_DISTRICTS) map[d] = [];
+    for (const v of villages) {
+      if (!map[v.district]) map[v.district] = [];
+      map[v.district].push(v);
+    }
+    return map;
+  }, [villages]);
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+            <FileEdit className="h-3.5 w-3.5" />
+            <span>Local JSON Data Studio</span>
+          </div>
+          <h1 className="mt-1 font-serif text-2xl font-bold text-ink sm:text-3xl">
+            本地温姓村落数据录入与编辑表单
+          </h1>
+          <p className="mt-1 text-sm text-ink-muted">
+            {isLocalEditable
+              ? '当前已连接本地 JSON 读写服务：点击保存后自动回写 data/villages/guangdong/qingyuan/*.json，刷新即刻生效。'
+              : '当前为纯静态构建预览：支持填写预览并一键导出标准 JSON 文件。本地运行 npm run dev 可直写磁盘。'}
+          </p>
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={handleStartNew}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-medium text-white shadow-sm hover:opacity-95"
+          >
+            <Plus className="h-4 w-4" />
+            <span>新增村落</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => downloadJson(villages, 'qingyuan-wen-villages-backup.json')}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-3.5 py-2 text-xs font-medium text-ink hover:border-accent"
+          >
+            <Download className="h-3.5 w-3.5 text-accent" />
+            <span>导出全库 JSON 备份</span>
+          </button>
+        </div>
+      </div>
+
+      {statusMessage && (
+        <div
+          className={`mt-4 flex items-center gap-2 rounded-xl border px-4 py-3 text-sm ${
+            statusMessage.type === 'success'
+              ? 'border-emerald-300 bg-emerald-50 text-emerald-900'
+              : 'border-red-300 bg-red-50 text-red-900'
+          }`}
+        >
+          <CheckCircle2 className="h-4 w-4 shrink-0" />
+          <span>{statusMessage.text}</span>
+          {statusMessage.type === 'success' && selectedId !== 'NEW' && (
+            <Link
+              to={`/villages/${form.id}`}
+              className="ml-auto inline-flex items-center gap-1 font-semibold underline"
+            >
+              <span>查看详情页</span>
+              <ExternalLink className="h-3.5 w-3.5" />
+            </Link>
+          )}
+        </div>
+      )}
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-12">
+        {/* 左侧村落切换列表 */}
+        <aside className="exhibit-card max-h-[820px] overflow-y-auto rounded-2xl p-4 lg:col-span-3">
+          <div className="mb-3 flex items-center justify-between text-xs font-semibold text-ink">
+            <span>已收录村落（{villages.length}）</span>
+            <span className="text-ink-muted">点击编辑</span>
+          </div>
+          <div className="space-y-4">
+            {QINGYUAN_DISTRICTS.map((dist) => {
+              const items = groupedByDistrict[dist] || [];
+              return (
+                <div key={dist}>
+                  <div className="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-accent-secondary">
+                    <span>{dist}</span>
+                    <span>{items.length}</span>
+                  </div>
+                  {items.length === 0 ? (
+                    <div className="rounded-lg border border-dashed border-borderc px-2.5 py-1.5 text-[11px] text-ink-muted">
+                      暂无记录
+                    </div>
+                  ) : (
+                    <div className="space-y-1">
+                      {items.map((v) => (
+                        <button
+                          key={v.id}
+                          type="button"
+                          onClick={() => handleSelectExisting(v)}
+                          className={`w-full rounded-lg px-2.5 py-2 text-left text-xs transition ${
+                            selectedId === v.id
+                              ? 'bg-accent font-semibold text-white'
+                              : 'bg-canvas text-ink hover:bg-surface-muted'
+                          }`}
+                        >
+                          <div className="truncate">{v.name}</div>
+                          <div
+                            className={`text-[10px] ${selectedId === v.id ? 'text-white/80' : 'text-ink-muted'}`}
+                          >
+                            {v.town}
+                          </div>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </aside>
+
+        {/* 右侧可视化结构化表单 */}
+        <form onSubmit={handleSave} className="space-y-6 lg:col-span-9">
+          {/* 区块 1：基本信息与行政区划 */}
+          <div className="exhibit-card rounded-2xl p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc pb-3">
+              <h2 className="font-serif text-lg font-bold text-ink">
+                1. 基础名片与五级行政区划
+              </h2>
+              <span className="font-mono text-xs text-ink-muted">ID: {form.id}</span>
+            </div>
+
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">村落名称 *</label>
+                <input
+                  required
+                  value={form.name}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })}
+                  placeholder="如：井头寮村"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  区 / 县 / 县级市 *
+                </label>
+                <select
+                  value={form.district}
+                  onChange={(e) => setForm({ ...form, district: e.target.value })}
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                >
+                  {QINGYUAN_DISTRICTS.map((d) => (
+                    <option key={d} value={d}>
+                      {d}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">镇 / 街道 *</label>
+                <input
+                  required
+                  value={form.town}
+                  onChange={(e) => setForm({ ...form, town: e.target.value })}
+                  placeholder="如：龙塘镇"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  具体行政村 / 自然村全称
+                </label>
+                <input
+                  value={form.regionPath[4] || ''}
+                  onChange={(e) => {
+                    const nextPath = [...form.regionPath];
+                    nextPath[4] = e.target.value;
+                    setForm({ ...form, regionPath: nextPath });
+                  }}
+                  placeholder="如：定安村委会 · 井头寮村"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">民系 / 方言归属</label>
+                <select
+                  value={form.dialectGroup}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      dialectGroup: e.target.value as Village['dialectGroup'],
+                    })
+                  }
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                >
+                  <option value="客家民系">客家民系</option>
+                  <option value="广府民系">广府民系</option>
+                  <option value="广府与客家交融">广府与客家交融</option>
+                  <option value="待考">待考</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">资料核验状态</label>
+                <select
+                  value={form.verificationStatus}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      verificationStatus: e.target.value as VerificationStatus,
+                    })
+                  }
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                >
+                  <option value="verified">已核实（志书/权威公开）</option>
+                  <option value="partial">已收录 · 部分世系待补</option>
+                  <option value="clue">地方线索 · 待进一步考证</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  别名 / 俗称（顿号分隔）
+                </label>
+                <input
+                  value={aliasesInput}
+                  onChange={(e) => setAliasesInput(e.target.value)}
+                  placeholder="如：定安井头寮、井头寮自然村"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+
+              <div className="sm:col-span-2">
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  特征标签（顿号分隔）
+                </label>
+                <input
+                  value={tagsInput}
+                  onChange={(e) => setTagsInput(e.target.value)}
+                  placeholder="如：有宗祠、传统村落、龙塘镇"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div className="mt-4 space-y-3">
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">一句话摘要</label>
+                <input
+                  value={form.summary}
+                  onChange={(e) => setForm({ ...form, summary: e.target.value })}
+                  placeholder="简要概括该村落的位置与温氏渊源..."
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">村落详细介绍</label>
+                <textarea
+                  rows={4}
+                  value={form.introduction}
+                  onChange={(e) => setForm({ ...form, introduction: e.target.value })}
+                  placeholder="介绍村落的地理环境、建村历史、宗祠建筑、民俗习惯等..."
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* 区块 2：离线地图坐标拾取 */}
+          <div className="exhibit-card rounded-2xl p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc pb-3">
+              <h2 className="flex items-center gap-1.5 font-serif text-lg font-bold text-ink">
+                <MapPin className="h-4 w-4 text-accent" />
+                <span>2. 地图位置标注（直接点击清远地图拾取坐标）</span>
+              </h2>
+              <span className="text-xs text-ink-muted">
+                当前：{form.coordinates.lng}, {form.coordinates.lat}
+              </span>
+            </div>
+
+            <div className="mt-4 grid gap-4 lg:grid-cols-12">
+              <div className="space-y-3 lg:col-span-4">
+                <div>
+                  <label className="mb-1 block text-xs font-medium text-ink">经度 (lng)</label>
+                  <input
+                    type="number"
+                    step="0.0001"
+                    value={form.coordinates.lng}
+                    onChange={(e) =>
+                      setForm({
+                        ...form,
+                        coordinates: { ...form.coordinates, lng: Number(e.target.value) },
+                      })
+                    }
+                    className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-medium text-ink">纬度 (lat)</label>
+                  <input
+                    type="number"
+                    step="0.0001"
+                    value={form.coordinates.lat}
+                    onChange={(e) =>
+                      setForm({
+                        ...form,
+                        coordinates: { ...form.coordinates, lat: Number(e.target.value) },
+                      })
+                    }
+                    className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                  />
+                </div>
+                <div>
+                  <label className="mb-1 block text-xs font-medium text-ink">坐标说明</label>
+                  <input
+                    value={form.coordinates.note || ''}
+                    onChange={(e) =>
+                      setForm({
+                        ...form,
+                        coordinates: { ...form.coordinates, note: e.target.value },
+                      })
+                    }
+                    placeholder="如：龙塘镇定安村口实测坐标"
+                    className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                  />
+                </div>
+              </div>
+              <div className="overflow-hidden rounded-xl border border-borderc bg-canvas lg:col-span-8">
+                <QingyuanClusterMap
+                  villages={villages}
+                  branches={lineageData.branches}
+                  compact
+                  height={280}
+                  pickCoordinateMode
+                  pickedCoordinate={{ lng: form.coordinates.lng, lat: form.coordinates.lat }}
+                  onPickCoordinate={(coord) =>
+                    setForm((prev) => ({
+                      ...prev,
+                      coordinates: { ...prev.coordinates, lng: coord.lng, lat: coord.lat },
+                    }))
+                  }
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* 区块 3：世系、迁徙与字辈 */}
+          <div className="exhibit-card rounded-2xl p-6">
+            <h2 className="border-b border-borderc pb-3 font-serif text-lg font-bold text-ink">
+              3. 祖辈世系、宗祠与辈分排序
+            </h2>
+
+            <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">所属温氏支脉</label>
+                <select
+                  value={form.lineage.branchId}
+                  onChange={(e) => {
+                    const br = lineageData.branches.find((b) => b.id === e.target.value);
+                    setForm({
+                      ...form,
+                      clusterGroup: br ? br.name : form.clusterGroup,
+                      lineage: {
+                        ...form.lineage,
+                        branchId: e.target.value,
+                        branchName: br ? br.name : form.lineage.branchName,
+                      },
+                    });
+                  }}
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                >
+                  {lineageData.branches.map((b) => (
+                    <option key={b.id} value={b.id}>
+                      {b.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">堂号</label>
+                <input
+                  value={form.ancestralHall.hallName}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      ancestralHall: { ...form.ancestralHall, hallName: e.target.value },
+                    })
+                  }
+                  placeholder="如：太原堂"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">宗祠名称</label>
+                <input
+                  value={form.ancestralHall.shrineName || ''}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      ancestralHall: { ...form.ancestralHall, shrineName: e.target.value },
+                    })
+                  }
+                  placeholder="如：回龙村温氏宗祠"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">开基始祖 / 始迁祖</label>
+                <input
+                  value={form.lineage.founder}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      lineage: { ...form.lineage, founder: e.target.value },
+                    })
+                  }
+                  placeholder="如：温瑀公 / 温奇峰"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  隶属第几世（数字，不详可留空）
+                </label>
+                <input
+                  type="number"
+                  value={form.lineage.generationNumber ?? ''}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      lineage: {
+                        ...form.lineage,
+                        generationNumber: e.target.value ? Number(e.target.value) : null,
+                      },
+                    })
+                  }
+                  placeholder="如：8"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  世次起算基准祖（重要）
+                </label>
+                <input
+                  value={form.lineage.generationBase || ''}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      lineage: { ...form.lineage, generationBase: e.target.value },
+                    })
+                  }
+                  placeholder="如：以温九郎公为一世起算"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+            </div>
+
+            <div className="mt-4 space-y-3">
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  辈分排序 / 字辈诗（直接输入汉字，自动逐字拆分）
+                </label>
+                <input
+                  value={poemInput}
+                  onChange={(e) => setPoemInput(e.target.value)}
+                  placeholder="如：科缉清远长安邦定国会明亮日月新时照五方"
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">字辈说明</label>
+                <input
+                  value={form.lineage.generationPoemNote || ''}
+                  onChange={(e) =>
+                    setForm({
+                      ...form,
+                      lineage: { ...form.lineage, generationPoemNote: e.target.value },
+                    })
+                  }
+                  placeholder="注明字辈来源或当前在世大致辈分范围..."
+                  className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* 区块 4：历史时间轴、图片与新闻来源 */}
+          <div className="exhibit-card rounded-2xl p-6">
+            <div className="flex items-center justify-between border-b border-borderc pb-3">
+              <h2 className="font-serif text-lg font-bold text-ink">4. 历史进程、图片与新闻来源</h2>
+            </div>
+
+            {/* 历史时间轴 */}
+            <div className="mt-4">
+              <div className="flex items-center justify-between">
+                <h3 className="text-xs font-semibold text-ink">历史进程节点</h3>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setForm({
+                      ...form,
+                      timeline: [...form.timeline, { period: '', title: '', detail: '' }],
+                    })
+                  }
+                  className="text-xs font-medium text-accent hover:underline"
+                >
+                  + 添加历史节点
+                </button>
+              </div>
+              <div className="mt-2 space-y-2.5">
+                {form.timeline.map((ev, idx) => (
+                  <div
+                    key={idx}
+                    className="grid gap-2 rounded-xl border border-borderc bg-canvas p-3 sm:grid-cols-12"
+                  >
+                    <input
+                      value={ev.period}
+                      onChange={(e) => {
+                        const next = [...form.timeline];
+                        next[idx] = { ...next[idx], period: e.target.value };
+                        setForm({ ...form, timeline: next });
+                      }}
+                      placeholder="年代（如清末）"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-3"
+                    />
+                    <input
+                      value={ev.title}
+                      onChange={(e) => {
+                        const next = [...form.timeline];
+                        next[idx] = { ...next[idx], title: e.target.value };
+                        setForm({ ...form, timeline: next });
+                      }}
+                      placeholder="事件标题"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-4"
+                    />
+                    <input
+                      value={ev.detail}
+                      onChange={(e) => {
+                        const next = [...form.timeline];
+                        next[idx] = { ...next[idx], detail: e.target.value };
+                        setForm({ ...form, timeline: next });
+                      }}
+                      placeholder="详细说明"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-4"
+                    />
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setForm({
+                          ...form,
+                          timeline: form.timeline.filter((_, i) => i !== idx),
+                        })
+                      }
+                      className="text-xs text-red-600 hover:underline sm:col-span-1"
+                    >
+                      删除
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* 村落图片 */}
+            <div className="mt-5 border-t border-borderc pt-4">
+              <div className="flex items-center justify-between">
+                <h3 className="text-xs font-semibold text-ink">公开图片 / 实景照片</h3>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setForm({
+                      ...form,
+                      images: [
+                        ...form.images,
+                        { url: '', caption: '', kind: 'public_photo', source: '' },
+                      ],
+                    })
+                  }
+                  className="text-xs font-medium text-accent hover:underline"
+                >
+                  + 添加图片
+                </button>
+              </div>
+              <div className="mt-2 space-y-2.5">
+                {form.images.map((img, idx) => (
+                  <div
+                    key={idx}
+                    className="grid gap-2 rounded-xl border border-borderc bg-canvas p-3 sm:grid-cols-12"
+                  >
+                    <input
+                      value={img.url}
+                      onChange={(e) => {
+                        const next = [...form.images];
+                        next[idx] = { ...next[idx], url: e.target.value };
+                        setForm({ ...form, images: next });
+                      }}
+                      placeholder="图片 URL 或 /images/..."
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-4"
+                    />
+                    <input
+                      value={img.caption}
+                      onChange={(e) => {
+                        const next = [...form.images];
+                        next[idx] = { ...next[idx], caption: e.target.value };
+                        setForm({ ...form, images: next });
+                      }}
+                      placeholder="图片说明"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-3"
+                    />
+                    <select
+                      value={img.kind}
+                      onChange={(e) => {
+                        const next = [...form.images];
+                        next[idx] = { ...next[idx], kind: e.target.value as ImageKind };
+                        setForm({ ...form, images: next });
+                      }}
+                      className="rounded border border-borderc bg-surface px-2 py-1.5 text-xs sm:col-span-2"
+                    >
+                      <option value="public_photo">公开实景</option>
+                      <option value="historical_doc">历史文献</option>
+                      <option value="ai_guofeng">AI国风示意</option>
+                      <option value="ai_realistic">AI写实示意</option>
+                    </select>
+                    <input
+                      value={img.source}
+                      onChange={(e) => {
+                        const next = [...form.images];
+                        next[idx] = { ...next[idx], source: e.target.value };
+                        setForm({ ...form, images: next });
+                      }}
+                      placeholder="出处"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-2"
+                    />
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setForm({
+                          ...form,
+                          images: form.images.filter((_, i) => i !== idx),
+                        })
+                      }
+                      className="text-xs text-red-600 hover:underline sm:col-span-1"
+                    >
+                      删除
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* 新闻与文献来源 */}
+            <div className="mt-5 border-t border-borderc pt-4">
+              <div className="flex items-center justify-between">
+                <h3 className="text-xs font-semibold text-ink">相关新闻与参考文献（A/B/C 分级）</h3>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setForm({
+                      ...form,
+                      newsAndSources: [
+                        ...form.newsAndSources,
+                        { title: '', publisher: '', summary: '', grade: 'B', url: '' },
+                      ],
+                    })
+                  }
+                  className="text-xs font-medium text-accent hover:underline"
+                >
+                  + 添加资料来源
+                </button>
+              </div>
+              <div className="mt-2 space-y-2.5">
+                {form.newsAndSources.map((src, idx) => (
+                  <div
+                    key={idx}
+                    className="grid gap-2 rounded-xl border border-borderc bg-canvas p-3 sm:grid-cols-12"
+                  >
+                    <input
+                      value={src.title}
+                      onChange={(e) => {
+                        const next = [...form.newsAndSources];
+                        next[idx] = { ...next[idx], title: e.target.value };
+                        setForm({ ...form, newsAndSources: next });
+                      }}
+                      placeholder="新闻/文献标题"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-4"
+                    />
+                    <input
+                      value={src.publisher}
+                      onChange={(e) => {
+                        const next = [...form.newsAndSources];
+                        next[idx] = { ...next[idx], publisher: e.target.value };
+                        setForm({ ...form, newsAndSources: next });
+                      }}
+                      placeholder="发布机构/族谱名"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-3"
+                    />
+                    <select
+                      value={src.grade}
+                      onChange={(e) => {
+                        const next = [...form.newsAndSources];
+                        next[idx] = { ...next[idx], grade: e.target.value as SourceGrade };
+                        setForm({ ...form, newsAndSources: next });
+                      }}
+                      className="rounded border border-borderc bg-surface px-2 py-1.5 text-xs sm:col-span-2"
+                    >
+                      <option value="A">A 权威志书</option>
+                      <option value="B">B 宗亲族谱</option>
+                      <option value="C">C 民间线索</option>
+                    </select>
+                    <input
+                      value={src.url || ''}
+                      onChange={(e) => {
+                        const next = [...form.newsAndSources];
+                        next[idx] = { ...next[idx], url: e.target.value };
+                        setForm({ ...form, newsAndSources: next });
+                      }}
+                      placeholder="原文链接（可选）"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-2"
+                    />
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setForm({
+                          ...form,
+                          newsAndSources: form.newsAndSources.filter((_, i) => i !== idx),
+                        })
+                      }
+                      className="text-xs text-red-600 hover:underline sm:col-span-1"
+                    >
+                      删除
+                    </button>
+                    <input
+                      value={src.summary}
+                      onChange={(e) => {
+                        const next = [...form.newsAndSources];
+                        next[idx] = { ...next[idx], summary: e.target.value };
+                        setForm({ ...form, newsAndSources: next });
+                      }}
+                      placeholder="资料内容摘要"
+                      className="rounded border border-borderc bg-surface px-2.5 py-1.5 text-xs sm:col-span-12"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* 底部提交操作栏 */}
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borderc bg-surface p-4 shadow-sm">
+            <div className="flex items-center gap-2">
+              {selectedId !== 'NEW' && (
+                <button
+                  type="button"
+                  onClick={handleDelete}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-red-200 bg-red-50 px-3.5 py-2 text-xs font-medium text-red-700 hover:bg-red-100"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                  <span>删除此村落</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => downloadJson(form, `${form.id || 'village'}.json`)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-canvas px-3.5 py-2 text-xs font-medium text-ink hover:border-accent"
+              >
+                <Download className="h-3.5 w-3.5" />
+                <span>导出单村 JSON</span>
+              </button>
+            </div>
+
+            <button
+              type="submit"
+              disabled={saving}
+              className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-2.5 text-sm font-medium text-white shadow-sm transition hover:opacity-95 disabled:opacity-60"
+            >
+              <Save className="h-4 w-4" />
+              <span>
+                {saving
+                  ? '正在写入本地 JSON...'
+                  : isLocalEditable
+                    ? '保存并回写本地 JSON 文件'
+                    : '应用修改（静态模式请同时导出）'}
+              </span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  );
+};

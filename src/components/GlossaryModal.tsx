@@ -1,0 +1,101 @@
+import React from 'react';
+import { BookOpen, X } from 'lucide-react';
+import { useApp } from '../context/AppContext';
+
+export const GlossaryModal: React.FC = () => {
+  const { glossaryOpen, closeGlossary, activeGlossaryTerm, historyData, openGlossary } = useApp();
+
+  if (!glossaryOpen) return null;
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
+      onClick={closeGlossary}
+    >
+      <div
+        className="exhibit-card max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-xl"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="flex items-center justify-between border-b border-borderc bg-surface-muted px-6 py-4">
+          <div className="flex items-center gap-2.5">
+            <BookOpen className="h-5 w-5 text-accent" />
+            <div>
+              <h3 className="font-serif text-lg font-semibold text-ink">宗族文化白话小词典</h3>
+              <p className="text-xs text-ink-muted">读懂族谱与村志里的传统名词，人人看得懂</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={closeGlossary}
+            className="rounded-lg p-1.5 text-ink-muted hover:bg-surface hover:text-ink"
+            aria-label="关闭词典"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
+
+        <div className="max-h-[70vh] overflow-y-auto p-6">
+          {activeGlossaryTerm ? (
+            <div className="space-y-4">
+              <div className="exhibit-plaque rounded-r-lg p-4">
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="font-serif text-xl font-bold text-ink">
+                    {activeGlossaryTerm.term}
+                  </span>
+                  {activeGlossaryTerm.pinyin && (
+                    <span className="text-sm text-ink-muted">[{activeGlossaryTerm.pinyin}]</span>
+                  )}
+                </div>
+                <p className="mt-2 font-medium text-accent">{activeGlossaryTerm.shortDef}</p>
+              </div>
+              <p className="text-sm leading-relaxed text-ink">{activeGlossaryTerm.plainDetail}</p>
+              {activeGlossaryTerm.example && (
+                <div className="rounded-lg border border-borderc bg-canvas p-3.5 text-sm text-ink-muted">
+                  <span className="font-medium text-ink">举个例子：</span>
+                  {activeGlossaryTerm.example}
+                </div>
+              )}
+              <div className="pt-2">
+                <button
+                  type="button"
+                  onClick={() => openGlossary()}
+                  className="text-sm font-medium text-accent hover:underline"
+                >
+                  ← 查看全部 {historyData.glossary.length} 个词条
+                </button>
+              </div>
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {historyData.glossary.map((item) => (
+                <div
+                  key={item.term}
+                  className="rounded-lg border border-borderc bg-canvas/70 p-4 transition hover:border-accent"
+                >
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h4 className="font-serif text-base font-semibold text-ink">
+                      {item.term}{' '}
+                      {item.pinyin && (
+                        <span className="font-sans text-xs font-normal text-ink-muted">
+                          {item.pinyin}
+                        </span>
+                      )}
+                    </h4>
+                    <span className="text-xs font-medium text-accent">{item.shortDef}</span>
+                  </div>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-muted">{item.plainDetail}</p>
+                  {item.example && (
+                    <p className="mt-1.5 text-xs text-ink">
+                      <span className="text-ink-muted">示例：</span>
+                      {item.example}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
