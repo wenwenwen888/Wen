@@ -488,17 +488,30 @@ export const VillageDetailPage: React.FC = () => {
                     <SourceGradeBadge grade={src.grade} />
                     {src.date && <span className="text-[11px] text-ink-muted">{src.date}</span>}
                   </div>
-                  <h3 className="mt-2 font-semibold text-ink">{src.title}</h3>
+                  <h3 className="mt-2 font-semibold text-ink">
+                    {src.url ? (
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-accent hover:underline"
+                      >
+                        {src.title}
+                      </a>
+                    ) : (
+                      src.title
+                    )}
+                  </h3>
                   <div className="mt-0.5 text-[11px] text-accent-secondary">{src.publisher}</div>
                   <p className="mt-1.5 leading-relaxed text-ink-muted">{src.summary}</p>
                   {src.url && (
                     <a
                       href={src.url}
                       target="_blank"
-                      rel="noreferrer"
-                      className="mt-2 inline-flex items-center gap-1 font-medium text-accent hover:underline"
+                      rel="noopener noreferrer"
+                      className="mt-2.5 inline-flex items-center gap-1.5 rounded-md border border-borderc bg-surface px-2.5 py-1 text-[11px] font-medium text-accent transition hover:border-accent hover:bg-accent hover:text-white"
                     >
-                      <span>查看原始链接</span>
+                      <span>跳转阅读公开原文</span>
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   )}

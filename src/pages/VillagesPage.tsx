@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { QingyuanClusterMap } from '../components/QingyuanClusterMap';
-import { VerificationBadge } from '../components/StatusBadges';
+import { ImageKindBadge, VerificationBadge } from '../components/StatusBadges';
 import type { Village } from '../types/wen';
 
 type ViewMode = 'split' | 'map' | 'list';
@@ -490,36 +490,51 @@ export const VillagesPage: React.FC = () => {
                   <Link
                     key={v.id}
                     to={`/villages/${v.id}`}
-                    className="exhibit-card group block rounded-xl p-4 hover:border-accent"
+                    className="exhibit-card group block overflow-hidden rounded-xl hover:border-accent"
                   >
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1 text-[11px] font-medium text-ink-muted">
-                        <MapPin className="h-3 w-3 text-accent" />
-                        {v.district} · {v.town}
-                      </span>
-                      <VerificationBadge status={v.verificationStatus} />
-                    </div>
-
-                    <h3 className="mt-2 font-serif text-lg font-bold text-ink group-hover:text-accent">
-                      {v.name}
-                    </h3>
-
-                    <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-ink-muted">
-                      {v.summary}
-                    </p>
-
-                    <div className="mt-3 flex flex-wrap gap-1.5">
-                      <span className="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
-                        {v.dialectGroup}
-                      </span>
-                      {v.tags.slice(0, 3).map((tag) => (
-                        <span
-                          key={tag}
-                          className="rounded border border-borderc bg-canvas px-2 py-0.5 text-[11px] text-ink-muted"
-                        >
-                          {tag}
+                    {v.images[0] && (
+                      <div className="relative h-36 w-full overflow-hidden bg-surface-muted">
+                        <img
+                          src={v.images[0].url}
+                          alt={v.images[0].caption}
+                          loading="lazy"
+                          className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                        />
+                        <div className="absolute right-2 top-2">
+                          <ImageKindBadge kind={v.images[0].kind} />
+                        </div>
+                      </div>
+                    )}
+                    <div className="p-4">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="inline-flex items-center gap-1 text-[11px] font-medium text-ink-muted">
+                          <MapPin className="h-3 w-3 text-accent" />
+                          {v.district} · {v.town}
                         </span>
-                      ))}
+                        <VerificationBadge status={v.verificationStatus} />
+                      </div>
+
+                      <h3 className="mt-2 font-serif text-lg font-bold text-ink group-hover:text-accent">
+                        {v.name}
+                      </h3>
+
+                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-ink-muted">
+                        {v.summary}
+                      </p>
+
+                      <div className="mt-3 flex flex-wrap gap-1.5">
+                        <span className="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                          {v.dialectGroup}
+                        </span>
+                        {v.tags.slice(0, 3).map((tag) => (
+                          <span
+                            key={tag}
+                            className="rounded border border-borderc bg-canvas px-2 py-0.5 text-[11px] text-ink-muted"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </Link>
                 ))}
