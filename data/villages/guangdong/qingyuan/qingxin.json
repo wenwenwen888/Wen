@@ -1,0 +1,299 @@
+[
+  {
+    "id": "gd-qy-qx-tp-hnt",
+    "name": "旧黄坭塘村",
+    "aliases": ["黄坭塘温氏", "太平旧黄坭塘"],
+    "regionPath": ["广东省", "清远市", "清新区", "太平镇", "黄坭塘村委会 · 旧黄坭塘村"],
+    "district": "清新区",
+    "town": "太平镇",
+    "coordinates": {
+      "lng": 112.905,
+      "lat": 23.776,
+      "precision": "town",
+      "note": "清新区太平镇黄坭塘村片区参考坐标"
+    },
+    "clusterGroup": "清新太平 · 高田支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["《清远县志》有载", "太平镇", "字辈明确", "32字派行"],
+    "summary": "清新区太平镇黄坭塘村委下辖历史自然村，《清远县志》明确载有温姓，太平片区传承 40 字完整温氏字辈。",
+    "introduction": "旧黄坭塘村位于清新区南部太平镇黄坭塘村委会，地处平原与低丘交错地带，居民通行清远白话及部分客家话（当地称“硬话”）。《清远县志》太平镇自然村姓氏表清晰记载旧黄坭塘村有莫、朱、温姓聚居。据公开宗谱资料，清远清新太平及高田一带温氏使用工整大气的 40 字派行诗（“德若斯云大超光奕世连朝廷立过仕定必安邦先贤良君子志英雄佐国家勤中能俭事乐业定荣华”）。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清新区太平镇黄坭塘村"
+    },
+    "lineage": {
+      "founder": "太平黄坭塘入迁先祖（具体名讳待核实）",
+      "generationNumber": null,
+      "generationBase": "本支按“德”字辈起排（具体接续大宗世次待补）",
+      "branchId": "branch-qingxin-taiping",
+      "branchName": "清新太平 · 高田支脉",
+      "generationPoem": [
+        "德", "若", "斯", "云", "大", "超", "光", "奕",
+        "世", "连", "朝", "廷", "立", "过", "仕", "定",
+        "必", "安", "邦", "先", "贤", "良", "君", "子",
+        "志", "英", "雄", "佐", "国", "家", "勤", "中",
+        "能", "俭", "事", "乐", "业", "定", "荣", "华"
+      ],
+      "generationPoemNote": "据公开家谱网站收录之“清远清新、高田、太平镇一带温氏字辈”整理，极富诗书劝学色彩。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "岭南南雄珠玑巷 / 粤北迁入",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "清新区太平镇在原清远县时期即有广府与客家先民相继迁入开垦。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清新区太平镇 · 高田片区（同支脉联宗）",
+          "dynastyOrPeriod": "清代—现代",
+          "detail": "同属太平—高田温氏派行圈。",
+          "villageId": "gd-qy-qx-tp-gt"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "定居太平黄坭塘",
+        "detail": "温姓与莫、朱等姓共同居于旧黄坭塘自然村，开田凿塘。"
+      },
+      {
+        "period": "1990年代",
+        "title": "入载《清远县志》太平镇姓氏表",
+        "detail": "官修地方志明确留存旧黄坭塘温姓聚居记录。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "《清远县志》太平镇自然村名姓氏表（黄坭塘村委）",
+        "publisher": "清远地方志文献",
+        "summary": "明确记载旧黄坭塘村有莫、朱、温姓。",
+        "grade": "A"
+      },
+      {
+        "title": "清远清新、高田、太平镇温氏字辈资料",
+        "publisher": "家谱网公开字辈录",
+        "summary": "完整收录“德若斯云大超光奕世连……”40 字辈分诗。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qx-tp-gt",
+    "name": "高田片区温氏聚落",
+    "aliases": ["清新高田温氏"],
+    "regionPath": ["广东省", "清远市", "清新区", "太平镇", "高田片区"],
+    "district": "清新区",
+    "town": "太平镇",
+    "coordinates": {
+      "lng": 112.922,
+      "lat": 23.798,
+      "precision": "town",
+      "note": "清新区太平镇北部高田方向参考坐标"
+    },
+    "clusterGroup": "清新太平 · 高田支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["字辈明确", "清新太平高田", "太原堂"],
+    "summary": "公开家谱资料重点标注的清新高田—太平温氏支脉聚居片区，与旧黄坭塘共用 40 字温氏派行。",
+    "introduction": "高田片区位于清新区太平镇一带，与旧黄坭塘同处清新南部传统农业片区。多家公开家谱寻根平台均将“清远清新、高田、太平镇一带温氏”列为清远最具代表性的温氏字辈传承区域之一，其 40 字派行朗朗上口，便于跨代寻根对接。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清新区太平镇高田片区"
+    },
+    "lineage": {
+      "founder": "高田温氏入迁始祖（待核补具体自然村与名讳）",
+      "generationNumber": null,
+      "generationBase": "清新太平—高田支脉",
+      "branchId": "branch-qingxin-taiping",
+      "branchName": "清新太平 · 高田支脉",
+      "generationPoem": [
+        "德", "若", "斯", "云", "大", "超", "光", "奕",
+        "世", "连", "朝", "廷", "立", "过", "仕", "定",
+        "必", "安", "邦", "先", "贤", "良", "君", "子",
+        "志", "英", "雄", "佐", "国", "家", "勤", "中",
+        "能", "俭", "事", "乐", "业", "定", "荣", "华"
+      ],
+      "generationPoemNote": "欢迎熟悉高田具体自然村名及开基祖信息的宗亲在本地表单直接细化完善。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清新区太平镇 · 旧黄坭塘及周边片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "同属清新太平镇温氏派行体系。",
+          "villageId": "gd-qy-qx-tp-hnt"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温氏扎根清新太平高田一带",
+        "detail": "确立 40 字辈分诗并沿用至今。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "清远清新、高田、太平镇温氏字辈排行录",
+        "publisher": "公开宗谱平台",
+        "summary": "记载该片区温氏完整字辈诗。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qx-lj-bj",
+    "name": "滨江 · 井塘片区温氏",
+    "aliases": ["清远滨江温氏", "井塘温氏"],
+    "regionPath": ["广东省", "清远市", "清新区", "龙颈镇", "滨江流域 · 井塘片区"],
+    "district": "清新区",
+    "town": "龙颈镇",
+    "coordinates": {
+      "lng": 112.968,
+      "lat": 23.918,
+      "precision": "town",
+      "note": "清新区龙颈镇滨江流域参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["明代开基", "嘉应州迁入", "始祖名讳明确", "滨江流域"],
+    "summary": "族谱与基因溯源记载清晰的明代清远温氏支脉：始祖温南纲、始迁祖温奇峰由嘉应州经英德迁入清远滨江与井塘一带。",
+    "introduction": "滨江流域贯穿清远市清新区龙颈、禾云、浸潭等北部乡镇，历史上水陆交汇、群山环抱。根据温氏族谱与现代姓氏基因溯源公开记录，清远滨江及井塘一带的温氏源出粤东嘉应州（今广东梅州），明代始祖温南纲、始迁祖温奇峰一脉先由嘉应州迁至英德，后进一步西迁入清远滨江、井塘定居繁衍，成为联系梅州—英德—清远三地的重要血脉见证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清新区滨江流域井塘一带"
+    },
+    "lineage": {
+      "founder": "始祖温南纲 / 始迁祖温奇峰",
+      "generationNumber": 1,
+      "generationBase": "以入清远滨江始迁祖温奇峰计一世（上承嘉应州温南纲一脉）",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [
+        "魁", "子", "贞", "信", "国", "作", "述", "诒",
+        "谋", "善", "光", "华", "衍", "庆", "长"
+      ],
+      "generationPoemNote": "暂附粤北清远温氏公开参考字辈；温奇峰公派下滨江本支确切派行欢迎宗亲补充核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清远 · 英德市（东华 / 望埠方向）",
+          "dynastyOrPeriod": "明代",
+          "ancestor": "温南纲 / 温奇峰",
+          "detail": "自嘉应州先迁英德，复由英德迁入清远滨江、井塘一带。",
+          "villageId": "gd-qy-yd-dh-zc"
+        },
+        {
+          "place": "广东嘉应州（今梅州市）",
+          "dynastyOrPeriod": "明代以前",
+          "ancestor": "温南纲公支脉",
+          "detail": "客家温氏粤东祖源地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "嘉应州经英德迁入清远滨江、井塘",
+        "detail": "始祖温南纲、始迁祖温奇峰一脉完成粤东至粤北滨江流域的关键迁徙。"
+      },
+      {
+        "period": "清代至近现代",
+        "title": "沿滨江流域繁衍分居",
+        "detail": "后裔在龙颈、石马、井塘等滨江沿岸村落开枝散叶。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "广东清远滨江、井塘温氏源流（温南纲、温奇峰支脉）溯源记录",
+        "publisher": "23魔方姓氏族谱与基因公开档案",
+        "summary": "明确记载明代由嘉应州迁英德、再迁清远滨江及井塘的始祖温南纲与始迁祖温奇峰。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qx-lj-wlp",
+    "name": "温罗陂 · 温安庆围（原石马龙颈片区）",
+    "aliases": ["温上营下", "温下新", "温屋（石马片区）"],
+    "regionPath": ["广东省", "清远市", "清新区", "龙颈镇", "原石马片区 · 温罗陂 / 温安庆围"],
+    "district": "清新区",
+    "town": "龙颈镇",
+    "coordinates": {
+      "lng": 112.942,
+      "lat": 23.862,
+      "precision": "town",
+      "note": "清新区龙颈镇原石马片区参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["旧志自然村名", "含温字地名", "原石马镇", "待补充详史"],
+    "summary": "原清远县/清新县地方志村落名录收录的传统含“温”字自然村地名群（温罗陂、温安庆围、温上营下、温下新、温屋等）。",
+    "introduction": "在原清远县及清新县石马、龙颈、禾云周边的地方志自然村名录中，留存有一组直接以“温”冠名的传统村落与围屋地名，如“温罗陂”、“温安庆围”、“温上营下”、“温下新”、“温屋”等。因历经撤并乡镇（如原石马镇并入龙颈镇）与村庄重组，部分老地名如今归入不同村委会管辖，特予以归档保留，以便后续实地核对具体门牌与世系。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清新区龙颈镇（原石马片区）"
+    },
+    "lineage": {
+      "founder": "各围村开基先祖（待核查《广东省自然村落历史人文普查》分卷）",
+      "generationNumber": null,
+      "generationBase": "待核实（疑与滨江温氏或粤北珠玑巷温氏同源）",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [],
+      "generationPoemNote": "暂无公开字辈资料。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清新区龙颈 · 滨江流域温氏聚落带",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "同处清新区龙颈/原石马丘陵水系片区。",
+          "villageId": "gd-qy-qx-lj-bj"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清—民国",
+        "title": "以姓氏冠名建围立村",
+        "detail": "形成温罗陂、温安庆围、温上营下、温下新等传统聚居村落。"
+      },
+      {
+        "period": "2004年",
+        "title": "行政区划调整（原石马镇并入龙颈镇）",
+        "detail": "原石马片区行政村划归龙颈镇管辖，老地名留存于地方志档案。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "原清远县/清新县自然村落与姓氏地名名录（石马、龙颈周边）",
+        "publisher": "地方地名志公开摘录",
+        "summary": "收录温罗陂、温安庆围、温上营下、温下新、温屋等历史地名。",
+        "grade": "C"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-15"
+  }
+]

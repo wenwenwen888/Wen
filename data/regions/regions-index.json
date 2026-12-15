@@ -1,0 +1,73 @@
+{
+  "currentStage": "第一阶段 · 广东省清远市试点（MVP）",
+  "levelLabels": {
+    "mainland": ["省 / 直辖市 / 自治区", "地级市", "区 / 县 / 县级市", "镇 / 街道", "行政村 / 自然村"],
+    "hk": ["特别行政区", "地区（如元朗区、北区）", "乡 / 村 / 围村"],
+    "mo": ["特别行政区", "堂区", "历史街区 / 聚落"],
+    "tw": ["省", "县 / 市", "乡 / 镇 / 市 / 区", "村 / 里 / 庄"]
+  },
+  "provinces": [
+    {
+      "name": "广东省",
+      "regionType": "mainland",
+      "status": "active",
+      "cities": [
+        {
+          "name": "清远市",
+          "status": "active",
+          "districts": [
+            { "name": "清城区", "adcode": "441802", "center": [113.048698, 23.688976], "stageNote": "首批重点收录：龙塘、源潭、东城等片区" },
+            { "name": "清新区", "adcode": "441803", "center": [113.015203, 23.736949], "stageNote": "首批收录：太平、高田、龙颈滨江等片区" },
+            { "name": "英德市", "adcode": "441881", "center": [113.405404, 24.18612], "stageNote": "首批收录：东华宗祠、望埠温屋、西牛温屋" },
+            { "name": "佛冈县", "adcode": "441821", "center": [113.534094, 23.866739], "stageNote": "首批收录：水头镇仓边村九郎公系" },
+            { "name": "阳山县", "adcode": "441823", "center": [112.634019, 24.470286], "stageNote": "公开独姓温村线索待补充，支持本地表单录入" },
+            { "name": "连州市", "adcode": "441882", "center": [112.379271, 24.783966], "stageNote": "公开独姓温村线索待补充，支持本地表单录入" },
+            { "name": "连山壮族瑶族自治县", "adcode": "441825", "center": [112.086555, 24.567271], "stageNote": "公开独姓温村线索待补充，支持本地表单录入" },
+            { "name": "连南瑶族自治县", "adcode": "441826", "center": [112.290808, 24.719097], "stageNote": "公开独姓温村线索待补充，支持本地表单录入" }
+          ]
+        },
+        { "name": "梅州市（P2 规划）", "status": "planned_p2", "districts": [] },
+        { "name": "韶关市（P2 规划）", "status": "planned_p2", "districts": [] },
+        { "name": "河源市（P2 规划）", "status": "planned_p2", "districts": [] },
+        { "name": "惠州市（P2 规划）", "status": "planned_p2", "districts": [] },
+        { "name": "广州市（P2 规划）", "status": "planned_p2", "districts": [] }
+      ]
+    },
+    {
+      "name": "山西省（P3 规划 · 太原郡望发祥地）",
+      "regionType": "mainland",
+      "status": "planned_p3",
+      "cities": []
+    },
+    {
+      "name": "福建省（P3 规划 · 宁化石壁/上杭中转地）",
+      "regionType": "mainland",
+      "status": "planned_p3",
+      "cities": []
+    },
+    {
+      "name": "江西省（P3 规划 · 石城/赣州中转地）",
+      "regionType": "mainland",
+      "status": "planned_p3",
+      "cities": []
+    },
+    {
+      "name": "香港特别行政区（P3 规划）",
+      "regionType": "hk",
+      "status": "planned_p3",
+      "cities": []
+    },
+    {
+      "name": "澳门特别行政区（P3 规划）",
+      "regionType": "mo",
+      "status": "planned_p3",
+      "cities": []
+    },
+    {
+      "name": "台湾省（P3 规划）",
+      "regionType": "tw",
+      "status": "planned_p3",
+      "cities": []
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "gd-qy-yd-dh-zc",
+    "name": "东华镇 · 温氏宗祠片区",
+    "aliases": ["英德东华温氏宗祠", "东华温屋"],
+    "regionPath": ["广东省", "清远市", "英德市", "东华镇", "温氏宗祠片区"],
+    "district": "英德市",
+    "town": "东华镇",
+    "coordinates": {
+      "lng": 113.628,
+      "lat": 24.168,
+      "precision": "town",
+      "note": "英德市东华镇参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["有宗祠", "英德东华镇", "客家民系", "太原堂"],
+    "summary": "英德市东华镇境内现存公开地理名录标注的“温氏宗祠”，是英德东部客家温氏宗亲祭祖与联谊地标。",
+    "introduction": "东华镇位于英德市东南部，毗邻翁源、新丰与佛冈，历史上正是粤东嘉应州（梅州）与闽赣客家先民进入英德及清远腹地的咽喉走廊。公开地理与文旅档案明确记载东华镇境内建有“温氏宗祠”，承载着当地温氏宗亲每逢佳节祭祖、修谱与凝聚乡情的重要功能。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "东华镇温氏宗祠",
+      "locationNote": "广东省清远市英德市东华镇境内",
+      "description": "英德市公开地图及文旅资料收录的温氏宗祠地标，周围联系着望埠、桥头、东华等多镇温氏族人。"
+    },
+    "lineage": {
+      "founder": "东华温氏开基先祖（具体名讳与世次待结合当地族谱核补）",
+      "generationNumber": null,
+      "generationBase": "粤东嘉应州 / 闽赣入英德支脉（世次待核实）",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [
+        "魁", "子", "贞", "信", "国", "作", "述", "诒",
+        "谋", "善", "光", "华", "衍", "庆", "长"
+      ],
+      "generationPoemNote": "暂附粤北温氏参考字辈，欢迎英德东华宗亲通过本地表单补录本祠堂确切派行与碑记。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东嘉应州（梅州）/ 闽赣边区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "客家温氏由粤东经翁源、新丰一带西迁英德东华与望埠。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清新区龙颈 · 滨江井塘片区",
+          "dynastyOrPeriod": "明代",
+          "ancestor": "温南纲 / 温奇峰支脉",
+          "detail": "部分迁英德的嘉应州温氏后裔继续西迁清远滨江流域。",
+          "villageId": "gd-qy-qx-lj-bj"
+        },
+        {
+          "place": "英德市望埠镇 · 温屋群落",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "与毗邻的望埠镇崩岗、桥新、鹤坪温屋同处英德东北部温氏分布带。",
+          "villageId": "gd-qy-yd-wb-bg"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "客家温氏迁居东华并兴建宗祠",
+        "detail": "温氏族人扎根东华镇，建立太原堂温氏宗祠。"
+      },
+      {
+        "period": "当代",
+        "title": "温氏宗祠持续维系英德宗亲联谊",
+        "detail": "宗祠作为地方历史建筑与人文地标见载于公开地理信息平台。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "英德市东华镇温氏宗祠地理与文旅公开信息",
+        "publisher": "携程 / 公开地理信息名录",
+        "summary": "明确标注英德市东华镇存在“温氏宗祠”。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-yd-wb-bg",
+    "name": "崩岗村 · 温屋",
+    "aliases": ["崩岗温屋组", "崩岗村温屋经济合作社"],
+    "regionPath": ["广东省", "清远市", "英德市", "望埠镇", "崩岗村委会 · 温屋组"],
+    "district": "英德市",
+    "town": "望埠镇",
+    "coordinates": {
+      "lng": 113.535,
+      "lat": 24.274,
+      "precision": "town",
+      "note": "英德市望埠镇崩岗村参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["望埠温屋群落", "有温屋文化室", "经济合作社", "含温字村名"],
+    "summary": "英德市望埠镇崩岗村下辖温姓自然村，建有“崩岗村温屋文化室”，并依法登记温屋经济合作社。",
+    "introduction": "望埠镇位于英德市北江东岸、素以英石文化闻名，境内汇聚了英德最成规模的“温屋”村落群。其中崩岗村委会下辖的温屋自然村（温屋组）建制清晰，不仅正式登记有“英德市望埠镇崩岗村温屋经济合作社”，村内还建有“崩岗村温屋文化室”，与同镇桥新村温屋、鹤坪村温屋遥相呼应，构成典型的粤北温氏聚居群落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "崩岗村温屋文化室 / 宗亲活动中心",
+      "locationNote": "英德市望埠镇崩岗村温屋组"
+    },
+    "lineage": {
+      "founder": "望埠崩岗温屋开基始祖（具体名讳待核实）",
+      "generationNumber": null,
+      "generationBase": "英德望埠温氏支脉（世次与字辈待补充）",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [],
+      "generationPoemNote": "欢迎望埠崩岗温屋宗亲通过本地编辑表单补充字辈与开基年代。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "英德东华 / 粤东客家温氏入迁通道",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "与望埠桥新温屋、鹤坪温屋构成连片温氏村组。",
+          "villageId": "gd-qy-yd-dh-zc"
+        }
+      ],
+      "to": [
+        {
+          "place": "英德市望埠镇 · 桥新村温屋 / 鹤坪村温屋（同镇聚落群）",
+          "dynastyOrPeriod": "历史时期",
+          "detail": "望埠镇三大公开登记温屋自然村互为邻里。",
+          "villageId": "gd-qy-yd-wb-qx"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温氏聚族形成崩岗温屋自然村",
+        "detail": "因温姓聚居得名“温屋”，世代务农并传承客家风俗。"
+      },
+      {
+        "period": "当代",
+        "title": "建成温屋文化室并完成集体经济赋码登记",
+        "detail": "设立崩岗村温屋经济合作社及村民文化室，乡村文化设施日益完善。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "英德市望埠镇崩岗村温屋经济合作社与温屋文化室公开信息",
+        "publisher": "农村集体经济公开登记 / 地图地标信息",
+        "summary": "明确记载崩岗村温屋组、温屋经济合作社及崩岗村温屋文化室。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-yd-wb-qx",
+    "name": "桥新村 · 温屋",
+    "aliases": ["桥新温屋组", "桥新村温屋经济合作社"],
+    "regionPath": ["广东省", "清远市", "英德市", "望埠镇", "桥新村委会 · 温屋组"],
+    "district": "英德市",
+    "town": "望埠镇",
+    "coordinates": {
+      "lng": 113.508,
+      "lat": 24.252,
+      "precision": "town",
+      "note": "英德市望埠镇桥新村参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["望埠温屋群落", "经济合作社", "含温字村名"],
+    "summary": "英德市望埠镇桥新村委会下辖温姓自然村，正式登记有“英德市望埠镇桥新村温屋经济合作社”。",
+    "introduction": "桥新村温屋位于英德市望埠镇桥新村委会，与崩岗温屋、鹤坪温屋同处望埠镇北江支流沿岸。作为农村集体经济登记在册的温屋自然村小组，清晰反映了温姓在英德望埠镇的多点聚居态势。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "英德市望埠镇桥新村温屋组"
+    },
+    "lineage": {
+      "founder": "桥新温屋开基先祖（待核补）",
+      "generationNumber": null,
+      "generationBase": "英德望埠温氏支脉",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [],
+      "generationPoemNote": "字辈与世次暂缺公开资料。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "英德市望埠镇温氏聚居片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "与崩岗温屋、鹤坪温屋同镇相邻。",
+          "villageId": "gd-qy-yd-wb-bg"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "建村立寨定名温屋",
+        "detail": "温姓族人于桥新片区聚居成村。"
+      },
+      {
+        "period": "当代",
+        "title": "登记桥新村温屋经济合作社",
+        "detail": "依法完成农村集体经济组织登记赋码。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "英德市望埠镇桥新村温屋经济合作社公开登记信息",
+        "publisher": "企业与集体经济信用公示",
+        "summary": "核实望埠镇桥新村下辖温屋自然村及集体经济组织。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-yd-wb-hp",
+    "name": "鹤坪村 · 温屋",
+    "aliases": ["鹤坪温屋组", "鹤坪村温屋经济合作社"],
+    "regionPath": ["广东省", "清远市", "英德市", "望埠镇", "鹤坪村委会 · 温屋组"],
+    "district": "英德市",
+    "town": "望埠镇",
+    "coordinates": {
+      "lng": 113.556,
+      "lat": 24.291,
+      "precision": "town",
+      "note": "英德市望埠镇鹤坪村参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["望埠温屋群落", "经济合作社", "含温字村名"],
+    "summary": "英德市望埠镇鹤坪村委会下辖温姓自然村，正式登记有“英德市望埠镇鹤坪村温屋经济合作社”。",
+    "introduction": "鹤坪村温屋地处英德市望埠镇鹤坪村委会，与崩岗温屋、桥新温屋共同构成望埠镇“三村温屋”的醒目姓氏群落图景。村庄依托粤北丘陵农耕与英石特色生态发展至今。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "英德市望埠镇鹤坪村温屋组"
+    },
+    "lineage": {
+      "founder": "鹤坪温屋开基先祖（待核补）",
+      "generationNumber": null,
+      "generationBase": "英德望埠温氏支脉",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [],
+      "generationPoemNote": "字辈与世次暂缺公开资料。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "英德市望埠镇温氏聚居片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "与同镇崩岗、桥新温屋同属望埠温氏聚落带。",
+          "villageId": "gd-qy-yd-wb-bg"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "温氏落籍鹤坪成村",
+        "detail": "以温姓聚居定名为鹤坪温屋。"
+      },
+      {
+        "period": "当代",
+        "title": "登记鹤坪村温屋经济合作社",
+        "detail": "正式纳入英德市农村集体产权经济组织名录。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "英德市望埠镇鹤坪村温屋经济合作社公开登记信息",
+        "publisher": "公开农村集体经济公示",
+        "summary": "核实望埠镇鹤坪村下辖温屋自然村建制。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-yd-xn-ht",
+    "name": "花田村 · 温屋",
+    "aliases": ["西牛花田温屋", "花田村温屋组"],
+    "regionPath": ["广东省", "清远市", "英德市", "西牛镇", "花田村委会 · 温屋组"],
+    "district": "英德市",
+    "town": "西牛镇",
+    "coordinates": {
+      "lng": 113.098,
+      "lat": 24.068,
+      "precision": "town",
+      "note": "英德市西牛镇花田村参考坐标"
+    },
+    "clusterGroup": "嘉应州—英德—清远滨江支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["西牛镇", "政务公示核实", "含温字村名", "英西峰林片区"],
+    "summary": "英德市西牛镇花田村委会下辖温姓自然村，地处英西喀斯特山水带，见载于英德市政府政务公开记录。",
+    "introduction": "花田村温屋坐落于英德市西部著名的麻竹笋之乡——西牛镇花田村委会，邻近清新区滨江与英西峰林走廊。英德市人民政府政务公开文件多次载及“西牛镇花田村温屋组”，表明该村在英德西部保持着稳定的温姓聚落与农耕生活传统。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "英德市西牛镇花田村温屋组"
+    },
+    "lineage": {
+      "founder": "西牛花田温屋开基先祖（待核补）",
+      "generationNumber": null,
+      "generationBase": "英德西部温氏支脉（地理上毗邻清远滨江温氏，源流联系待考）",
+      "branchId": "branch-jiaying-yingde-binjiang",
+      "branchName": "嘉应州—英德—清远滨江支脉",
+      "generationPoem": [],
+      "generationPoemNote": "字辈信息暂缺公开文献。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "英德中东部 / 粤北温氏支脉",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "沿北江及连江支流西迁落户西牛花田片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "温氏建村于西牛花田",
+        "detail": "依托喀斯特谷地沃土耕作竹笋、稻谷，形成花田温屋小组。"
+      },
+      {
+        "period": "当代",
+        "title": "政务公开确认村组建制",
+        "detail": "英德市政府公开宅基地与农业政务公告中明确记有西牛镇花田村温屋组。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "英德市西牛镇花田村温屋组农村政务公开记录",
+        "publisher": "英德市人民政府门户网站",
+        "summary": "官方政务公告核实西牛镇花田村委会下辖温屋自然村小组。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  }
+]

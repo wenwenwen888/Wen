@@ -1,0 +1,622 @@
+[
+  {
+    "id": "gd-qy-qc-lt-jtl",
+    "name": "井头寮村",
+    "aliases": ["定安井头寮", "井头寮自然村"],
+    "regionPath": ["广东省", "清远市", "清城区", "龙塘镇", "定安村委会 · 井头寮村"],
+    "district": "清城区",
+    "town": "龙塘镇",
+    "coordinates": {
+      "lng": 113.095,
+      "lat": 23.562,
+      "precision": "town",
+      "note": "龙塘镇定安村片区参考坐标（后续接入高德地图可精确至村口）"
+    },
+    "clusterGroup": "温九郎—长宁（新丰）南迁支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["龙塘镇", "新丰迁入支脉", "清末建村", "定安村委"],
+    "summary": "清远市清城区龙塘镇定安村委会下辖温姓自然村，清末由龙塘合胜村温氏分支衍生，溯源广东新丰县。",
+    "introduction": "井头寮村地处清城区南部龙塘镇定安村委会辖区，紧邻广清经济走廊核心腹地。据当地地情与姓氏源流资料记载，清代末期温姓先人自韶关新丰县（古长宁县）迁居龙塘合胜村后，枝叶繁茂，部分族人进而分迁至定安片区开基，衍生出井头寮村温氏与花街巷村温氏等自然村落。村落长期保留传统岭南农耕风貌与尊祖敬宗习俗，清明及重阳时节族人多回乡祭祖联谊。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "井头寮温氏祖屋 / 宗亲议事堂（具体堂名待本地宗亲补充）",
+      "locationNote": "清城区龙塘镇定安村委会井头寮村内",
+      "description": "尊奉温氏总郡望“太原堂”，与龙塘合胜村、花街巷村温氏同脉相承。"
+    },
+    "lineage": {
+      "founder": "清末自龙塘合胜村分迁先祖（具体名讳待结合本村纸质族谱核补）",
+      "generationNumber": null,
+      "generationBase": "溯源福建宁化温铜宝—温九郎—明成化迁长宁（新丰）温十四郎支脉（本村具体起算世次待核实）",
+      "branchId": "branch-jiulang-changning",
+      "branchName": "温九郎—长宁（新丰）南迁支脉",
+      "generationPoem": [
+        "叔", "虞", "始", "封", "唐", "太", "原", "始", "发", "祥",
+        "有", "晋", "乃", "南", "渡", "忠", "武", "著", "建", "康",
+        "江", "石", "再", "迁", "播", "岭", "表", "显", "荣", "光"
+      ],
+      "generationPoemNote": "当前暂列粤东/入粤温氏大宗通谱参考派行；井头寮村本房实际使用的字辈排序可通过右上角“本地数据录入”直接更新补充。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清城区龙塘镇 · 合胜村",
+          "dynastyOrPeriod": "清末—民国初年",
+          "ancestor": "合胜村温氏分支先人",
+          "detail": "合胜村温姓先人于清代末期自新丰县迁入龙塘后，后裔分迁定安村衍生出井头寮村与花街巷村温氏。",
+          "villageId": "gd-qy-qc-lt-hs"
+        },
+        {
+          "place": "广东韶关 · 新丰县（古长宁县）",
+          "dynastyOrPeriod": "明成化年间—清末",
+          "ancestor": "温九郎系下长宁（新丰）温氏",
+          "detail": "本支脉上游祖源地，亦与清远佛冈县水头镇仓边村温氏同源长宁（新丰）一脉。",
+          "villageId": "gd-qy-fg-st-cb"
+        }
+      ],
+      "to": [
+        {
+          "place": "清远市区、广州花都及珠三角各地",
+          "dynastyOrPeriod": "近现代",
+          "detail": "改革开放以来部分族人因求学、经商移居清远城区及珠三角，仍与祖村保持祭祖联系。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代末期",
+        "title": "先人由新丰迁龙塘并分脉定安",
+        "detail": "温姓先祖自广东新丰县迁入清城龙塘合胜村，随后后裔拓展至定安村片区，逐步形成井头寮自然村。"
+      },
+      {
+        "period": "民国至建国初期",
+        "title": "村落聚居格局成型",
+        "detail": "井头寮村以农耕为主，与邻近花街巷、合胜村温氏宗亲保持紧密往来。"
+      },
+      {
+        "period": "2010年代至今",
+        "title": "融入广清一体化与乡村振兴",
+        "detail": "依托龙塘镇交通与区位优势，村居环境持续改善，并纳入定安村委会乡村治理与文化保护体系。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "广东省清远市清城区龙塘镇定安村行政区划与自然村信息",
+        "publisher": "地方地名信息公开资料 / 南方新闻网相关报道",
+        "date": "公开存档",
+        "summary": "明确井头寮村为清远市清城区龙塘镇定安村委会下辖自然村。",
+        "grade": "A"
+      },
+      {
+        "title": "清远龙塘定安、合胜、井头寮及花街巷温氏源流记载",
+        "publisher": "地方志与公开姓氏源流摘录",
+        "date": "公开存档",
+        "summary": "记载龙塘合胜村温姓先人清末自新丰县迁入，并衍生井头寮村温氏及花街巷村温氏分支。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-lt-hs",
+    "name": "合胜村",
+    "aliases": ["陂坑合胜村", "龙塘合胜温屋"],
+    "regionPath": ["广东省", "清远市", "清城区", "龙塘镇", "陂坑村委会 · 合胜村"],
+    "district": "清城区",
+    "town": "龙塘镇",
+    "coordinates": {
+      "lng": 113.106,
+      "lat": 23.575,
+      "precision": "town",
+      "note": "龙塘镇陂坑—定安片区参考坐标"
+    },
+    "clusterGroup": "温九郎—长宁（新丰）南迁支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["传统村落", "龙塘母村", "新丰迁入", "龙塘镇"],
+    "summary": "清城区龙塘镇传统村落，清末自新丰迁入的温氏落脚点，亦是井头寮村与花街巷村温氏的直接母村。",
+    "introduction": "合胜村位于清城区龙塘镇（清城区政务公开材料记为陂坑行政村下辖传统村落，与定安片区毗邻）。在清城龙塘温氏迁徙史中，合胜村具有承上启下的关键地位：清代末期温姓先人自新丰县辗转迁至此处开荒定居，后人渐众，进一步向周边定安片区扩展，衍生出井头寮村和花街巷村温氏聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "合胜村温氏宗亲祖厅（待实地核补）",
+      "locationNote": "清城区龙塘镇合胜村",
+      "description": "承袭新丰长宁客家温氏太原堂传统。"
+    },
+    "lineage": {
+      "founder": "清末自新丰县入迁龙塘始祖（名讳待查纸质族谱）",
+      "generationNumber": null,
+      "generationBase": "温九郎—新丰（长宁）支脉（入清城龙塘第一世起算）",
+      "branchId": "branch-jiulang-changning",
+      "branchName": "温九郎—长宁（新丰）南迁支脉",
+      "generationPoem": [],
+      "generationPoemNote": "本村详细字辈诗暂缺公开文献，欢迎当地宗亲通过本地表单补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东韶关 · 新丰县",
+          "dynastyOrPeriod": "清代末期",
+          "ancestor": "新丰外迁温氏先人",
+          "detail": "清代末期自新丰县南迁至清远龙塘落籍合胜村。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清城区龙塘镇 · 井头寮村",
+          "dynastyOrPeriod": "清末—民国",
+          "detail": "由合胜村温氏分支衍生出定安村井头寮温氏。",
+          "villageId": "gd-qy-qc-lt-jtl"
+        },
+        {
+          "place": "清城区龙塘镇 · 花街巷村",
+          "dynastyOrPeriod": "清末—民国",
+          "detail": "由合胜村温氏分支衍生出定安村花街巷温氏。",
+          "villageId": "gd-qy-qc-lt-hjx"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代末期",
+        "title": "自新丰迁入龙塘立村",
+        "detail": "温姓先民从新丰县迁居合胜，奠定龙塘温氏支脉根基。"
+      },
+      {
+        "period": "清末至民国",
+        "title": "向定安片区开枝散叶",
+        "detail": "族人分迁至井头寮、花街巷，形成龙塘南部温氏聚落群。"
+      },
+      {
+        "period": "当代",
+        "title": "列为清城区传统村落关注对象",
+        "detail": "清城区政务资料将其作为陂坑行政村传统村落之一加以记录。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "清城区龙塘镇陂坑行政村合胜村传统村落公开信息",
+        "publisher": "清远市清城区人民政府网",
+        "summary": "官方政务公开资料提及龙塘镇陂坑村下辖传统村落合胜村。",
+        "grade": "A"
+      },
+      {
+        "title": "龙塘镇温氏自新丰迁入合胜并分支井头寮、花街巷记载",
+        "publisher": "公开姓氏志及地方文史整理",
+        "summary": "记录合胜村作为龙塘温氏上游落脚点的迁徙脉络。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-lt-hjx",
+    "name": "花街巷村",
+    "aliases": ["定安花街巷", "花街巷村民小组"],
+    "regionPath": ["广东省", "清远市", "清城区", "龙塘镇", "定安村委会 · 花街巷村"],
+    "district": "清城区",
+    "town": "龙塘镇",
+    "coordinates": {
+      "lng": 113.088,
+      "lat": 23.556,
+      "precision": "town",
+      "note": "龙塘镇定安村委会花街巷参考坐标"
+    },
+    "clusterGroup": "温九郎—长宁（新丰）南迁支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["龙塘镇", "定安村委", "股份经济合作社", "合胜分支"],
+    "summary": "龙塘镇定安村委会下辖自然村，与井头寮村同属合胜村温氏分支繁衍而来，现建有村级股份经济合作社。",
+    "introduction": "花街巷村隶属清远市清城区龙塘镇定安村委会，设有“清远市清城区龙塘镇定安村花街巷村民小组”及相应股份经济合作社。据地方姓氏源流记载，本村温氏与相邻的井头寮村同出一源，均由清末自新丰迁入龙塘合胜村的温姓先人分支发展而成。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清城区龙塘镇定安村花街巷"
+    },
+    "lineage": {
+      "founder": "合胜村温氏分支先祖（名讳待补）",
+      "generationNumber": null,
+      "generationBase": "同龙塘合胜—新丰长宁温氏支脉",
+      "branchId": "branch-jiulang-changning",
+      "branchName": "温九郎—长宁（新丰）南迁支脉",
+      "generationPoem": [],
+      "generationPoemNote": "待结合本村族谱补充具体字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清城区龙塘镇 · 合胜村",
+          "dynastyOrPeriod": "清末—民国",
+          "detail": "与井头寮村一并由合胜村温氏分支迁出定居定安片区。",
+          "villageId": "gd-qy-qc-lt-hs"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末—民国",
+        "title": "自合胜村分迁形成花街巷温氏",
+        "detail": "温姓族人落户定安花街巷，逐渐形成稳定自然村小组。"
+      },
+      {
+        "period": "当代",
+        "title": "成立村级股份经济合作社",
+        "detail": "纳入农村集体产权制度改革，成立花街巷村级股份经济合作社。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "清远市清城区龙塘镇定安村花街巷股份经济合作社登记信息",
+        "publisher": "农村集体经济公开公示",
+        "summary": "核实花街巷作为龙塘镇定安村下辖正式自然村小组的建制。",
+        "grade": "A"
+      },
+      {
+        "title": "龙塘镇温氏分支源流记录",
+        "publisher": "公开地方人文检索",
+        "summary": "记载花街巷温氏与井头寮温氏同由合胜村分支。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-yt-hl",
+    "name": "回龙村（金星村 · 温氏宗祠）",
+    "aliases": ["金星回龙村", "源潭回龙温氏宗祠"],
+    "regionPath": ["广东省", "清远市", "清城区", "源潭镇", "金星村委会 · 回龙村"],
+    "district": "清城区",
+    "town": "源潭镇",
+    "coordinates": {
+      "lng": 113.194,
+      "lat": 23.671,
+      "precision": "town",
+      "note": "源潭镇金星村委会回龙村参考坐标"
+    },
+    "clusterGroup": "清城源潭（联塘 / 联安 / 回龙）支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["有宗祠", "源潭镇", "太原堂", "字辈有载"],
+    "summary": "清城区源潭镇金星村委会下辖自然村，村内建有公开登记的“温氏宗祠”（回龙村29号），是源潭温氏祭祖联谊核心。",
+    "introduction": "回龙村位于清远市清城区东部的源潭镇金星村委会。公开地方名录明确登记该村回龙村 29 号建有“温氏宗祠”，作为当地温氏族人祭祀先祖、举办宗亲议事与节庆联谊的重要文化地标。源潭镇同时在连塘、连安等行政村聚居温氏族人，共同构成清城区东部显著的温姓文化群落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "回龙村温氏宗祠",
+      "locationNote": "广东省清远市清城区源潭镇金星村委会回龙村29号",
+      "description": "源潭片区公开留存地址记录的温氏宗祠，见证当地温氏数百年聚居与宗族凝聚力。"
+    },
+    "lineage": {
+      "founder": "源潭回龙温氏入迁始祖（名讳待实地抄录碑记核补）",
+      "generationNumber": null,
+      "generationBase": "源潭温氏支脉（参照连塘/连安派行，起算世次待核实）",
+      "branchId": "branch-yuantan-liantang",
+      "branchName": "清城源潭（联塘 / 联安 / 回龙）支脉",
+      "generationPoem": [
+        "科", "缉", "清", "远", "长", "安", "邦", "定", "国", "会",
+        "明", "亮", "日", "月", "新", "时", "照", "五", "方"
+      ],
+      "generationPoemNote": "引用源潭镇公开流传之“科缉清远长安邦定国会明亮日月新时照五方”字辈，供回龙与周边宗亲对照核验。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东粤北 / 南雄珠玑巷及闽赣源流",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "岭南温氏在明清时期沿北江支流迁入清远源潭一带聚族而居。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清城区源潭镇 · 连塘村 / 连安村（同镇联宗片区）",
+          "dynastyOrPeriod": "明清—现代",
+          "detail": "同属源潭镇温氏宗亲圈，彼此联谊密切。",
+          "villageId": "gd-qy-qc-yt-lt"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温氏聚居回龙并筹建宗祠",
+        "detail": "温姓族人于源潭金星回龙村定居繁衍，兴建温氏宗祠维系宗族。"
+      },
+      {
+        "period": "当代",
+        "title": "宗祠持续作为祭祖联谊场所",
+        "detail": "回龙村 29 号温氏宗祠见载于公开宗祠名录，保存良好。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "清远市清城区源潭镇金星村委会回龙村温氏宗祠名录记录",
+        "publisher": "公开宗祠地名检索（家谱网等）",
+        "summary": "明确记载温氏宗祠坐落于源潭镇金星村委会回龙村29号。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-yt-lt",
+    "name": "连塘村 · 连安村温氏聚落",
+    "aliases": ["联塘村", "联安村", "源潭连塘温氏"],
+    "regionPath": ["广东省", "清远市", "清城区", "源潭镇", "连塘村 / 连安村"],
+    "district": "清城区",
+    "town": "源潭镇",
+    "coordinates": {
+      "lng": 113.218,
+      "lat": 23.688,
+      "precision": "town",
+      "note": "源潭镇连塘村、连安村片区参考坐标"
+    },
+    "clusterGroup": "清城源潭（联塘 / 联安 / 回龙）支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["源潭镇", "字辈明确", "太原堂"],
+    "summary": "源潭镇下辖连塘村与连安村温氏聚落，留存带有“清远长安”地名意象的 19 字温氏派行字辈。",
+    "introduction": "连塘村与连安村（旧谱常记作“联塘”、“联安”）均为清远市清城区源潭镇下辖正式行政村。在公开温氏家谱字辈数据库中，源潭镇联塘、联安一带温氏保留了极具地方特色的字辈诗：“科缉清远长安邦定国会明亮日月新时照五方……”，其中直接嵌有“清远长安”四字，体现先祖扎根清远、祈愿家国安宁的深厚情怀。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清城区源潭镇连塘村、连安村"
+    },
+    "lineage": {
+      "founder": "源潭联塘/联安开基先祖（名讳待核查族谱）",
+      "generationNumber": null,
+      "generationBase": "本支按“科”字辈起排（上接太原大宗世次待核实）",
+      "branchId": "branch-yuantan-liantang",
+      "branchName": "清城源潭（联塘 / 联安 / 回龙）支脉",
+      "generationPoem": [
+        "科", "缉", "清", "远", "长", "安", "邦", "定", "国", "会",
+        "明", "亮", "日", "月", "新", "时", "照", "五", "方"
+      ],
+      "generationPoemNote": "字辈中直接出现“清远长安”，辨识度极高，极便于清远及外迁源潭籍宗亲寻根核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清城区源潭镇 · 金星回龙片区 / 粤北迁入",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "与同镇回龙村温氏宗祠同属源潭温氏分布圈。",
+          "villageId": "gd-qy-qc-yt-hl"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "定居源潭连塘、连安并定立字辈",
+        "detail": "编修族谱并确立嵌有“清远长安”的派行字辈，世代相传。"
+      },
+      {
+        "period": "现代",
+        "title": "保留清晰行政村建制与字辈传承",
+        "detail": "连塘村、连安村为源潭镇现行行政村，其温氏字辈广泛收录于国内家谱数据库。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "清远市清城区源潭镇行政区划（连塘村、连安村）",
+        "publisher": "公开行政区划资料",
+        "summary": "确认源潭镇现辖连塘村与连安村。",
+        "grade": "A"
+      },
+      {
+        "title": "广东清远源潭镇联塘、联安温氏字辈记录",
+        "publisher": "家谱网公开字辈库",
+        "summary": "收录字辈“科缉清远长安邦定国会明亮日月新时照五方……”。",
+        "grade": "B"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-dc-mtg",
+    "name": "马头岗村（黄坑片区）",
+    "aliases": ["黄坑马头岗", "案前村温氏"],
+    "regionPath": ["广东省", "清远市", "清城区", "东城街道", "黄坑村委会 · 马头岗村"],
+    "district": "清城区",
+    "town": "东城街道",
+    "coordinates": {
+      "lng": 113.095,
+      "lat": 23.726,
+      "precision": "town",
+      "note": "清城区东城街道黄坑片区参考坐标"
+    },
+    "clusterGroup": "清城近郊旧志散居支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["《清远县志》有载", "东城街道", "广府片区"],
+    "summary": "载于《清远县志》自然村姓氏名录的清城东郊传统村落，黄坑村委马头岗及相邻案前村均有温姓聚居。",
+    "introduction": "马头岗村位于清城区东城街道黄坑村委会辖区，紧邻北江与大学城片区。根据《清远县志》自然村名与姓氏分布记载，黄坑村委会下辖的马头岗村有温姓居住，相邻的案前村亦记有王、廖、温三姓合居，是清远旧县城近郊较早见诸官修县志的温姓分布点之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清城区东城街道黄坑村委"
+    },
+    "lineage": {
+      "founder": "入迁黄坑马头岗先祖（待查本村族谱）",
+      "generationNumber": null,
+      "generationBase": "《清远县志》登记村落，具体世次与字辈待补",
+      "branchId": "branch-qingcheng-oldcounty",
+      "branchName": "清城近郊旧志散居支脉",
+      "generationPoem": [],
+      "generationPoemNote": "县志未载具体字辈，欢迎黄坑片区温氏宗亲补充。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清远旧县城及粤北南迁温氏",
+          "dynastyOrPeriod": "清代—民国以前",
+          "detail": "早年随人口繁衍落居清远县城东郊黄坑一带。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "形成黄坑马头岗、案前温姓聚居点",
+        "detail": "温姓族人与周边姓氏比邻而居，耕读传家。"
+      },
+      {
+        "period": "1990年代",
+        "title": "载入《清远县志》自然村姓氏表",
+        "detail": "官修县志明确记载黄坑村委马头岗（温姓）与案前村（王、廖、温姓）。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "《清远县志》自然村名与姓氏分布表（黄坑村委）",
+        "publisher": "清远地方志编纂文献",
+        "summary": "明确记载黄坑村委会马头岗有温姓、案前村有王、廖、温姓。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-dc-nww",
+    "name": "南屋围村（田龙片区）",
+    "aliases": ["田龙南屋围"],
+    "regionPath": ["广东省", "清远市", "清城区", "东城街道", "田龙村委会 · 南屋围村"],
+    "district": "清城区",
+    "town": "东城街道",
+    "coordinates": {
+      "lng": 113.112,
+      "lat": 23.715,
+      "precision": "town",
+      "note": "清城区东城街道田龙村委参考坐标"
+    },
+    "clusterGroup": "清城近郊旧志散居支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["《清远县志》有载", "东城街道", "围村地名"],
+    "summary": "《清远县志》明确记载的清城东郊田龙片区传统围村，由谢、黄、刘、温四姓共同聚居。",
+    "introduction": "南屋围村地处清城区东城街道田龙村委会，村名带有典型岭南传统“围村”建筑格局印记。据《清远县志》清城镇及清郊自然村姓氏表记载，南屋围为谢、黄、刘、温四姓合居之传统村落，见证清远近郊多姓互助共荣的乡村历史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清城区东城街道田龙村委南屋围"
+    },
+    "lineage": {
+      "founder": "南屋围温氏开基先祖（待补）",
+      "generationNumber": null,
+      "generationBase": "具体世次与字辈待田龙宗亲核补",
+      "branchId": "branch-qingcheng-oldcounty",
+      "branchName": "清城近郊旧志散居支脉",
+      "generationPoem": [],
+      "generationPoemNote": "暂无公开字辈记录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清远近郊温氏支系",
+          "dynastyOrPeriod": "历史时期",
+          "detail": "与邻近黄坑、乐园片区同处东城街道北江沿线聚落带。",
+          "villageId": "gd-qy-qc-dc-mtg"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代—建国前",
+        "title": "形成四姓共居的南屋围传统村落",
+        "detail": "温姓与谢、黄、刘等姓共同建围定居。"
+      },
+      {
+        "period": "1990年代",
+        "title": "载入《清远县志》",
+        "detail": "官方志书确认田龙村委南屋围的温姓分布。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "《清远县志》自然村名与姓氏分布表（田龙村委）",
+        "publisher": "清远地方志编纂文献",
+        "summary": "记载田龙村委会南屋围有谢、黄、刘、温姓。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "gd-qy-qc-dc-zzy",
+    "name": "竹仔园村 · 梅花坑村（乐园片区）",
+    "aliases": ["乐园竹仔园", "乐园梅花坑"],
+    "regionPath": ["广东省", "清远市", "清城区", "东城街道", "乐园村委会 · 竹仔园 / 梅花坑"],
+    "district": "清城区",
+    "town": "东城街道",
+    "coordinates": {
+      "lng": 113.079,
+      "lat": 23.738,
+      "precision": "town",
+      "note": "清城区东城街道乐园片区参考坐标"
+    },
+    "clusterGroup": "清城近郊旧志散居支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["《清远县志》有载", "东城街道", "广府片区"],
+    "summary": "载于《清远县志》的乐园村委自然村落，竹仔园（温、刘、麦、梁姓）与梅花坑（刘、温、许姓）均有温姓世居。",
+    "introduction": "竹仔园与梅花坑位于清城区东城街道乐园村委会辖区，依山傍水、风光宜人。《清远县志》明确记录乐园村委会下辖的竹仔园村为温、刘、麦、梁四姓聚居，且温姓位列记载首位；同村委的梅花坑亦有刘、温、许姓聚居。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清城区东城街道乐园村委"
+    },
+    "lineage": {
+      "founder": "乐园竹仔园温氏先祖（待核补）",
+      "generationNumber": null,
+      "generationBase": "具体世次与字辈待补",
+      "branchId": "branch-qingcheng-oldcounty",
+      "branchName": "清城近郊旧志散居支脉",
+      "generationPoem": [],
+      "generationPoemNote": "待本村宗亲补充字辈诗。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "清远县城东郊温氏聚居带",
+          "dynastyOrPeriod": "明清—民国",
+          "detail": "与同属东城街道的黄坑、田龙片区温氏隔山相望。",
+          "villageId": "gd-qy-qc-dc-mtg"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "温姓落居乐园竹仔园与梅花坑",
+        "detail": "与刘、麦、梁、许等姓共同开发乐园山林农田。"
+      },
+      {
+        "period": "1990年代",
+        "title": "载入《清远县志》",
+        "detail": "《清远县志》清晰登记两村温姓分布情况。"
+      }
+    ],
+    "images": [],
+    "newsAndSources": [
+      {
+        "title": "《清远县志》自然村名与姓氏分布表（乐园村委）",
+        "publisher": "清远地方志编纂文献",
+        "summary": "明确记载竹仔园有温、刘、麦、梁姓，梅花坑有刘、温、许姓。",
+        "grade": "A"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-15"
+  }
+]
