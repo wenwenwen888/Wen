@@ -77,3 +77,19 @@
 - **公开新闻与文献超链接**：解析并补齐全部 **48 条**新闻、政务公开、地方志与族谱文献的真实可跳转原始 URL（覆盖南方日报电子报井头寮文化活动中心报道、清城/清新/英德/佛冈/阳山/连山/连南政府官网、搜狐乡村振兴报道、23魔方、家谱网、王族家谱、识典古籍、ctext 古籍网等）；在 [VillageDetailPage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/VillageDetailPage.tsx) 中将新闻标题与按钮均升级为新标签页直达跳转。
 - **全村落 AI 风貌配图**：针对 31 处暂无公开实拍图的清远村落，按地域风貌生成 6 组 16:9 高清 AI 示意插图保存至 `public/images/ai/villages/`（龙塘定安、源潭古榕宗祠、清新滨江井塘、英德喀斯特温屋、佛冈水头古围屋、连阳粤北山村），全部显式标注“AI 示意”并在 [VillagesPage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/VillagesPage.tsx) 村落列表卡片新增缩略图预览。
 - **验证**：`npm run typecheck && npm run build` 0 报错通过，局域网接口实测确认 `31/31` 村落有配图、`48/48` 条新闻文献有真实可点击超链接，图片静态资源 `200 OK`。
+
+### 7. 迭代 1.3：移动端布局重构、消除嵌套滑动冲突、路由自动置顶与二级吸顶标题栏
+- **路由切换自动置顶**：新增 [ScrollToTop.tsx](/Volumes/1TB-Lam/workspace/Wen/src/components/ScrollToTop.tsx) 并在 [App.tsx](/Volumes/1TB-Lam/workspace/Wen/src/App.tsx) 挂载，切换至任意二级页面立即将窗口重置至顶部（同时保留 `#hash` 锚点定位能力）。
+- **彻底解决移动端滑动冲突**：
+  - [QingyuanClusterMap.tsx](/Volumes/1TB-Lam/workspace/Wen/src/components/QingyuanClusterMap.tsx) 与 [LineagePage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/LineagePage.tsx) 的 ECharts 画布默认关闭手势拦截（`roam: false` + `touch-action: pan-y`），优先保障手机单指纵滑顺滑；画布提供「滑页优先 / 拖动地图（图谱）」切换按钮及 `+` / `-` / `复位` 缩放键。
+  - 移动端移除 [VillagesPage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/VillagesPage.tsx) 村落列表的内部嵌套滚动（仅桌面 `lg:` 保留分栏滚动），并在 [LocalEditorPage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/LocalEditorPage.tsx) 用紧凑下拉切换器替代手机端超长侧边栏；[GlossaryModal.tsx](/Volumes/1TB-Lam/workspace/Wen/src/components/GlossaryModal.tsx) 增加 `overscroll-contain`。
+- **移动端 UI 布局优化**：
+  - [Layout.tsx](/Volumes/1TB-Lam/workspace/Wen/src/components/Layout.tsx) 统一固定主导航高度（`--header-h: 56px / 62px`）；[index.css](/Volumes/1TB-Lam/workspace/Wen/src/index.css) 采用 `overflow-x: clip` 防止横向抖动同时不破坏 `position: sticky`。
+  - [VillagesPage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/VillagesPage.tsx) 在手机端常驻搜索框 + 区县横向胶囊条，五级级联筛选默认折叠为顶部「筛选」抽屉；[HomePage.tsx](/Volumes/1TB-Lam/workspace/Wen/src/pages/HomePage.tsx) 等全站微调手机端间距、字号与按钮排布。
+- **核心二级标题栏下滑吸顶（`.sticky-subbar`）**：
+  - 首页：展厅导览吸顶条（`01 姓氏源流` · `02 历史演变` · `03 先贤风范` · `04 清远试点`）。
+  - 地区筛选页：当前区县统计 + 筛选抽屉 + `综合 / 地图 / 列表` 视图切换吸顶条。
+  - 村落详情页：返回按钮 + 当前村名/镇街 + `概况 / 迁徙世系 / 字辈 / 历史 / 图库 / 新闻来源` 锚点速达 + 编辑按钮吸顶条。
+  - 迁徙与字辈页：`迁徙图谱 / 字辈反查 / 白话词典` 锚点吸顶条。
+  - 本地编辑页：当前编辑村名 + `新增 / 备份 / 保存` 操作吸顶条。
+- **验证与推送**：`npm run typecheck`、`npm run build`（2.18s）与 5 个页面局域网 `200 OK` 及本地 JSON 接口（31 处）全通过，已推送至 `git@github.com:wenwenwen888/Wen.git` `main` 分支。

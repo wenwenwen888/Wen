@@ -13,6 +13,15 @@
   --accent-soft: #e3efef;
   --accent-secondary: #9c7938;
   --border-color: #dcd6ca;
+  --header-h: 56px;
+}
+
+@media (min-width: 640px) {
+  :root,
+  [data-theme='museum'],
+  [data-theme='chronicle'] {
+    --header-h: 62px;
+  }
 }
 
 [data-theme='chronicle'] {
@@ -25,23 +34,27 @@
   --accent-soft: #f7e6e3;
   --accent-secondary: #2e506b;
   --border-color: #dfd3bc;
+  --header-h: 56px;
 }
 
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 html[data-font-scale='large'] {
-  font-size: 18.5px;
+  font-size: 18px;
 }
 
 body {
   background-color: var(--bg-canvas);
   color: var(--text-ink);
   font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-  line-height: 1.7;
+  line-height: 1.65;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  -webkit-overflow-scrolling: touch;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -77,4 +90,29 @@ body {
 
 .glossary-trigger:hover {
   opacity: 0.8;
+}
+
+/* 二级吸顶标题栏（紧贴主导航栏下方） */
+.sticky-subbar {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 30;
+  background-color: color-mix(in srgb, var(--bg-surface) 94%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* 隐藏横向锚点条滚动条但保留顺滑横向滑动 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 锚点跳转时避开吸顶主导航 + 二级吸顶标题栏 */
+.anchor-section {
+  scroll-margin-top: calc(var(--header-h) + 64px);
 }

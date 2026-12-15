@@ -34,7 +34,7 @@ export const GlossaryModal: React.FC = () => {
           </button>
         </div>
 
-        <div className="max-h-[70vh] overflow-y-auto p-6">
+        <div className="max-h-[70vh] overflow-y-auto overscroll-contain p-4 sm:p-6">
           {activeGlossaryTerm ? (
             <div className="space-y-4">
               <div className="exhibit-plaque rounded-r-lg p-4">

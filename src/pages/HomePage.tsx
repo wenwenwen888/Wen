@@ -31,30 +31,30 @@ export const HomePage: React.FC = () => {
     <div className="pb-12">
       {/* 博物馆展厅英雄区 */}
       <section className="border-b border-borderc bg-surface">
-        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:py-16">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
+        <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10 lg:py-14">
+          <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-borderc bg-canvas px-3.5 py-1 text-xs font-medium text-accent">
-                <Landmark className="h-3.5 w-3.5" />
+              <div className="inline-flex items-center gap-2 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent sm:text-xs">
+                <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>{historyData.hero.badge}</span>
               </div>
 
-              <h1 className="mt-5 font-serif text-3xl font-bold leading-tight tracking-wide text-ink sm:text-5xl">
+              <h1 className="mt-4 font-serif text-2xl font-bold leading-snug tracking-wide text-ink sm:text-4xl lg:text-5xl">
                 {historyData.hero.title}
               </h1>
 
-              <p className="mt-4 font-serif text-lg text-accent-secondary">
+              <p className="mt-3 font-serif text-base text-accent-secondary sm:text-lg">
                 {historyData.hero.subtitle}
               </p>
 
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
                 {historyData.hero.lead}
               </p>
 
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-3">
                 <Link
                   to="/villages"
-                  className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-medium text-white shadow-sm transition hover:opacity-95"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-medium text-white shadow-sm transition hover:opacity-95 sm:w-auto"
                 >
                   <Compass className="h-4 w-4" />
                   <span>探索清远温姓村落与群落地图</span>
@@ -62,7 +62,7 @@ export const HomePage: React.FC = () => {
                 </Link>
                 <Link
                   to="/lineage"
-                  className="inline-flex items-center gap-2 rounded-lg border border-borderc bg-canvas px-5 py-3 text-sm font-medium text-ink transition hover:border-accent"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-borderc bg-canvas px-5 py-3 text-sm font-medium text-ink transition hover:border-accent sm:w-auto"
                 >
                   <GitBranch className="h-4 w-4 text-accent" />
                   <span>迁徙脉络与字辈反查</span>
@@ -122,8 +122,39 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* 下滑吸顶：首页展厅导览栏 */}
+      <div className="sticky-subbar">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+          <span className="hidden shrink-0 font-serif text-xs font-bold text-ink sm:inline">
+            温姓文化展厅导览
+          </span>
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
+            {[
+              { href: '#gallery-origins', label: '01 姓氏源流' },
+              { href: '#gallery-timeline', label: '02 历史演变' },
+              { href: '#gallery-figures', label: '03 先贤风范' },
+              { href: '#gallery-qingyuan', label: '04 清远试点' },
+            ].map((tab) => (
+              <a
+                key={tab.href}
+                href={tab.href}
+                className="shrink-0 rounded-full border border-borderc bg-canvas px-3 py-1 font-medium text-ink transition hover:border-accent hover:text-accent"
+              >
+                {tab.label}
+              </a>
+            ))}
+          </div>
+          <Link
+            to="/villages"
+            className="hidden shrink-0 text-xs font-medium text-accent hover:underline md:inline-flex"
+          >
+            直达清远群落图 →
+          </Link>
+        </div>
+      </div>
+
       {/* 展厅一：温姓的来源（白话读懂） */}
-      <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6">
+      <section id="gallery-origins" className="anchor-section mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-14">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
@@ -214,7 +245,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 展厅二：历史演变时间轴（带 AI 国风插画） */}
-      <section className="mx-auto max-w-7xl px-4 pt-16 sm:px-6">
+      <section id="gallery-timeline" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
         <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
           Gallery 02 · 历史演变
         </div>
@@ -277,7 +308,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 展厅三：历史代表人物 */}
-      <section className="mx-auto max-w-7xl px-4 pt-16 sm:px-6">
+      <section id="gallery-figures" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
         <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
           Gallery 03 · 先贤风范
         </div>
@@ -306,7 +337,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 展厅四：第一阶段清远精选村落样板 */}
-      <section className="mx-auto max-w-7xl px-4 pt-16 sm:px-6">
+      <section id="gallery-qingyuan" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">

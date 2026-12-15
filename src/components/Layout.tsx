@@ -33,15 +33,17 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
   return (
     <div className="flex min-h-screen flex-col bg-canvas text-ink">
-      <header className="sticky top-0 z-40 border-b border-borderc bg-surface/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-          <Link to="/" className="flex items-center gap-3">
-            <span className="seal-mark h-9 w-9 rounded text-lg font-bold text-accent">温</span>
-            <div>
-              <div className="font-serif text-base font-bold tracking-wide text-ink sm:text-lg">
+      <header className="sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc bg-surface/95 backdrop-blur-md">
+        <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6">
+          <Link to="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+            <span className="seal-mark h-8 w-8 shrink-0 rounded text-base font-bold text-accent sm:h-9 sm:w-9 sm:text-lg">
+              温
+            </span>
+            <div className="min-w-0">
+              <div className="truncate font-serif text-sm font-bold tracking-wide text-ink sm:text-lg">
                 中华温氏村落志
               </div>
-              <div className="text-[11px] tracking-wider text-ink-muted">
+              <div className="truncate text-[10px] tracking-wider text-ink-muted sm:text-[11px]">
                 第一阶段 · 广东清远试点
               </div>
             </div>

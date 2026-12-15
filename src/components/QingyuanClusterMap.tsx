@@ -1,5 +1,6 @@
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import * as echarts from 'echarts';
+import { Lock, Move, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';
 import qingyuanGeo from '../../data/regions/qingyuan.geo.json';
 import type { LineageBranch, Village } from '../types/wen';
 import { useApp } from '../context/AppContext';
@@ -56,6 +57,10 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
   const chartRef = useRef<echarts.ECharts | null>(null);
   const { theme } = useApp();
 
+  // 默认关闭地图手势拖拽，优先保证移动端单指上下滑页面不卡顿；需要拖拽缩放时点击按钮解锁
+  const [roamEnabled, setRoamEnabled] = useState(false);
+  const [zoomLevel, setZoomLevel] = useState(compact ? 1.15 : 1.08);
+
   const branchColorMap = useMemo(() => {
     const map: Record<string, string> = {};
     for (const b of branches) {
@@ -86,6 +91,7 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
     if (!instance) return;
 
     const isMuseum = theme === 'museum';
+    const isSmallScreen = typeof window !== 'undefined' && window.innerWidth < 640;
     const districtCountMap: Record<string, number> = {};
     for (const d of ALL_QINGYUAN_DISTRICTS) districtCountMap[d] = 0;
     for (const v of villages) {
@@ -98,7 +104,6 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
       selected: selectedDistrict === name,
     }));
 
-    // 按群落/支脉分组生成散点系列，形成清晰“姓氏群落图示”
     const groupNames = Array.from(new Set(villages.map((v) => v.clusterGroup)));
     const scatterSeries = groupNames.map((group) => {
       const color = branchColorMap[group] || (isMuseum ? '#1d5456' : '#9a3328');
@@ -110,7 +115,7 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
             name: v.name,
             value: [v.coordinates.lng, v.coordinates.lat, 1],
             village: v,
-            symbolSize: isHighlighted ? 18 : compact ? 10 : 13,
+            symbolSize: isHighlighted ? 18 : compact ? 10 : isSmallScreen ? 11 : 13,
             itemStyle: {
               color: isHighlighted ? '#C84B31' : color,
               borderColor: '#FFFFFF',
@@ -130,22 +135,9 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
         emphasis: {
           scale: 1.35,
         },
-        label: compact
-          ? undefined
-          : {
-              show: false,
-              formatter: '{b}',
-              position: 'right' as const,
-              fontSize: 11,
-              color: isMuseum ? '#1a2326' : '#231d17',
-              backgroundColor: 'rgba(255,255,255,0.88)',
-              padding: [2, 5],
-              borderRadius: 4,
-            },
       };
     });
 
-    // 如高亮单村，叠加涟漪强调标点
     const highlightVillage = highlightVillageId
       ? villages.find((v) => v.id === highlightVillageId)
       : null;
@@ -164,11 +156,11 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
           show: true,
           formatter: highlightVillage.name,
           position: 'top',
-          fontSize: 12,
+          fontSize: 11,
           fontWeight: 600,
           color: '#FFFFFF',
           backgroundColor: '#C84B31',
-          padding: [3, 8],
+          padding: [3, 7],
           borderRadius: 6,
         },
         data: [
@@ -192,7 +184,7 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
         itemStyle: { color: '#D97706', borderColor: '#fff', borderWidth: 2 },
         label: {
           show: true,
-          formatter: `已选点 (${pickedCoordinate.lng.toFixed(3)}, ${pickedCoordinate.lat.toFixed(3)})`,
+          formatter: `(${pickedCoordinate.lng.toFixed(3)}, ${pickedCoordinate.lat.toFixed(3)})`,
           position: 'top',
           fontSize: 11,
           color: '#FFFFFF',
@@ -208,10 +200,11 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
       backgroundColor: 'transparent',
       tooltip: {
         trigger: 'item',
+        confine: true,
         backgroundColor: isMuseum ? 'rgba(26, 35, 38, 0.94)' : 'rgba(35, 29, 23, 0.94)',
         borderColor: isMuseum ? '#395c5e' : '#8a5a44',
         borderWidth: 1,
-        padding: [10, 14],
+        padding: [8, 12],
         textStyle: { color: '#F9F8F4', fontSize: 12 },
         formatter: (params: unknown) => {
           const p = params as {
@@ -223,11 +216,11 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
           if (p.data?.village) {
             const v = p.data.village;
             return `
-              <div style="min-width:190px">
-                <div style="font-weight:700;font-size:14px;margin-bottom:4px">${v.name}</div>
-                <div style="opacity:0.85;font-size:12px">${v.regionPath.slice(2).join(' · ')}</div>
-                <div style="margin-top:6px;font-size:11px;color:#E7D3A3">支脉：${v.clusterGroup}</div>
-                <div style="font-size:11px;opacity:0.8;margin-top:2px">点击查看村落完整档案 →</div>
+              <div style="max-width:210px;white-space:normal">
+                <div style="font-weight:700;font-size:13px;margin-bottom:3px">${v.name}</div>
+                <div style="opacity:0.85;font-size:11px">${v.district} · ${v.town}</div>
+                <div style="margin-top:4px;font-size:11px;color:#E7D3A3">${v.clusterGroup}</div>
+                <div style="font-size:11px;opacity:0.8;margin-top:2px">点击查看完整档案 →</div>
               </div>
             `;
           }
@@ -235,51 +228,50 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
           return `
             <div>
               <div style="font-weight:700;font-size:13px">${p.name}</div>
-              <div style="margin-top:3px;font-size:12px">已收录温姓村落/聚落：<b>${count}</b> 处</div>
-              <div style="font-size:11px;opacity:0.75;margin-top:2px">${
-                count > 0 ? '点击区县筛选列表' : '公开独姓村线索待考，可在本地表单补充'
-              }</div>
+              <div style="margin-top:3px;font-size:12px">已收录温姓档案：<b>${count}</b> 处</div>
+              <div style="font-size:11px;opacity:0.75;margin-top:2px">点击区县筛选列表</div>
             </div>
           `;
         },
       },
-      visualMap: compact
-        ? undefined
-        : {
-            show: true,
-            min: 0,
-            max: Math.max(8, ...Object.values(districtCountMap)),
-            left: 14,
-            bottom: 14,
-            text: ['村落密集', '待补充'],
-            seriesIndex: [0],
-            inRange: {
-              color: isMuseum
-                ? ['#EAE6DE', '#D5E3E2', '#9EC1C0', '#589091']
-                : ['#F2EADA', '#EDD5C2', '#D89E82', '#B55E48'],
+      visualMap:
+        compact || isSmallScreen
+          ? undefined
+          : {
+              show: true,
+              min: 0,
+              max: Math.max(8, ...Object.values(districtCountMap)),
+              left: 12,
+              bottom: 12,
+              text: ['村落密集', '待深化'],
+              seriesIndex: [0],
+              inRange: {
+                color: isMuseum
+                  ? ['#EAE6DE', '#D5E3E2', '#9EC1C0', '#589091']
+                  : ['#F2EADA', '#EDD5C2', '#D89E82', '#B55E48'],
+              },
+              textStyle: { color: isMuseum ? '#5a6468' : '#665a4c', fontSize: 11 },
+              itemWidth: 11,
+              itemHeight: 64,
             },
-            textStyle: { color: isMuseum ? '#5a6468' : '#665a4c', fontSize: 11 },
-            itemWidth: 12,
-            itemHeight: 72,
-          },
       legend: compact
         ? undefined
         : {
             type: 'scroll',
-            top: 8,
-            left: 12,
-            right: 12,
+            top: 4,
+            left: 8,
+            right: 8,
             textStyle: { color: isMuseum ? '#39464a' : '#4a3d31', fontSize: 11 },
             data: groupNames,
           },
       geo: {
         map: 'qingyuan',
-        roam: !compact,
-        zoom: compact ? 1.15 : 1.08,
+        roam: !compact && roamEnabled,
+        zoom: zoomLevel,
         center: [112.95, 24.22],
         label: {
           show: true,
-          fontSize: compact ? 10 : 11,
+          fontSize: compact || isSmallScreen ? 9 : 11,
           color: isMuseum ? '#2f3d40' : '#3d3024',
           formatter: (p: { name: string }) =>
             p.name.replace('壮族瑶族自治县', '').replace('瑶族自治县', ''),
@@ -351,6 +343,8 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
     compact,
     pickCoordinateMode,
     pickedCoordinate,
+    roamEnabled,
+    zoomLevel,
     theme,
     onSelectDistrict,
     onSelectVillage,
@@ -358,10 +352,61 @@ export const QingyuanClusterMap: React.FC<QingyuanClusterMapProps> = ({
   ]);
 
   return (
-    <div
-      ref={chartContainerRef}
-      style={{ height: typeof height === 'number' ? `${height}px` : height }}
-      className={`w-full select-none ${pickCoordinateMode ? 'cursor-crosshair' : ''}`}
-    />
+    <div className="relative w-full">
+      <div
+        ref={chartContainerRef}
+        style={{
+          height: typeof height === 'number' ? `${height}px` : height,
+          touchAction: !compact && roamEnabled ? 'none' : 'pan-y',
+        }}
+        className={`w-full select-none ${pickCoordinateMode ? 'cursor-crosshair' : ''}`}
+      />
+
+      {/* 防滑动冲突手势开关 + 便捷缩放按钮 */}
+      {!compact && (
+        <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+          <button
+            type="button"
+            onClick={() => setRoamEnabled((v) => !v)}
+            className={`inline-flex items-center gap-1 rounded px-2 py-1 font-medium transition ${
+              roamEnabled
+                ? 'bg-accent text-white'
+                : 'bg-canvas text-ink hover:bg-surface-muted'
+            }`}
+            title={roamEnabled ? '锁定地图，恢复页面顺滑上下滚动' : '解锁单指拖动与缩放地图'}
+          >
+            {roamEnabled ? <Move className="h-3 w-3" /> : <Lock className="h-3 w-3" />}
+            <span>{roamEnabled ? '地图拖动中' : '滑页优先'}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setZoomLevel((z) => Math.min(2.6, Number((z + 0.25).toFixed(2))))}
+            className="rounded p-1 text-ink hover:bg-surface-muted"
+            aria-label="放大地图"
+          >
+            <ZoomIn className="h-3.5 w-3.5" />
+          </button>
+          <button
+            type="button"
+            onClick={() => setZoomLevel((z) => Math.max(0.85, Number((z - 0.25).toFixed(2))))}
+            className="rounded p-1 text-ink hover:bg-surface-muted"
+            aria-label="缩小地图"
+          >
+            <ZoomOut className="h-3.5 w-3.5" />
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setZoomLevel(1.08);
+              setRoamEnabled(false);
+            }}
+            className="rounded p-1 text-ink hover:bg-surface-muted"
+            aria-label="重置地图视图"
+          >
+            <RotateCcw className="h-3.5 w-3.5" />
+          </button>
+        </div>
+      )}
+    </div>
   );
 };

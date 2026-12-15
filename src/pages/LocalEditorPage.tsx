@@ -245,42 +245,97 @@ export const LocalEditorPage: React.FC = () => {
   }, [villages]);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-accent">
-            <FileEdit className="h-3.5 w-3.5" />
-            <span>Local JSON Data Studio</span>
+    <div className="pb-10">
+      {/* 下滑吸顶：本地录入与编辑操作标题栏 */}
+      <div className="sticky-subbar">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-2.5 sm:px-6">
+          <div className="flex min-w-0 items-center gap-2">
+            <FileEdit className="h-4 w-4 shrink-0 text-accent" />
+            <div className="truncate text-xs sm:text-sm">
+              <span className="font-serif font-bold text-ink">
+                {selectedId === 'NEW' ? '新建清远村落档案' : `编辑：${form.name || '未命名'}`}
+              </span>
+              <span className="ml-1.5 hidden text-xs text-ink-muted sm:inline">
+                （{form.district}）
+              </span>
+            </div>
           </div>
-          <h1 className="mt-1 font-serif text-2xl font-bold text-ink sm:text-3xl">
+
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={handleStartNew}
+              className="inline-flex items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs font-medium text-ink hover:border-accent"
+            >
+              <Plus className="h-3.5 w-3.5 text-accent" />
+              <span>新增</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => downloadJson(villages, 'qingyuan-wen-villages-backup.json')}
+              className="hidden items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs font-medium text-ink hover:border-accent sm:inline-flex"
+            >
+              <Download className="h-3.5 w-3.5 text-accent" />
+              <span>备份全库</span>
+            </button>
+            <button
+              type="submit"
+              form="village-editor-form"
+              disabled={saving}
+              className="inline-flex items-center gap-1 rounded-lg bg-accent px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:opacity-95 disabled:opacity-60"
+            >
+              <Save className="h-3.5 w-3.5" />
+              <span>{saving ? '保存中...' : '保存'}</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-7xl px-3 pt-5 sm:px-6 sm:pt-7">
+        <div>
+          <h1 className="font-serif text-xl font-bold text-ink sm:text-3xl">
             本地温姓村落数据录入与编辑表单
           </h1>
-          <p className="mt-1 text-sm text-ink-muted">
+          <p className="mt-1 text-xs text-ink-muted sm:text-sm">
             {isLocalEditable
-              ? '当前已连接本地 JSON 读写服务：点击保存后自动回写 data/villages/guangdong/qingyuan/*.json，刷新即刻生效。'
+              ? '当前已连接本地 JSON 读写服务：点击保存自动回写 data/villages/guangdong/qingyuan/*.json，刷新即生效。'
               : '当前为纯静态构建预览：支持填写预览并一键导出标准 JSON 文件。本地运行 npm run dev 可直写磁盘。'}
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={handleStartNew}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-medium text-white shadow-sm hover:opacity-95"
+        {/* 移动端专用紧凑村落切换器（避免手机端出现超长嵌套侧边栏） */}
+        <div className="exhibit-card mt-4 rounded-xl p-3.5 lg:hidden">
+          <label className="mb-1.5 block text-xs font-semibold text-ink">
+            切换要编辑的已收录村落（共 {villages.length} 处）
+          </label>
+          <select
+            value={selectedId}
+            onChange={(e) => {
+              if (e.target.value === 'NEW') {
+                handleStartNew();
+                return;
+              }
+              const target = villages.find((v) => v.id === e.target.value);
+              if (target) handleSelectExisting(target);
+            }}
+            className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
           >
-            <Plus className="h-4 w-4" />
-            <span>新增村落</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => downloadJson(villages, 'qingyuan-wen-villages-backup.json')}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-3.5 py-2 text-xs font-medium text-ink hover:border-accent"
-          >
-            <Download className="h-3.5 w-3.5 text-accent" />
-            <span>导出全库 JSON 备份</span>
-          </button>
+            <option value="NEW">+ 新建一条清远村落档案</option>
+            {QINGYUAN_DISTRICTS.map((dist) => {
+              const items = groupedByDistrict[dist] || [];
+              if (items.length === 0) return null;
+              return (
+                <optgroup key={dist} label={`${dist}（${items.length}）`}>
+                  {items.map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.name} · {v.town}
+                    </option>
+                  ))}
+                </optgroup>
+              );
+            })}
+          </select>
         </div>
-      </div>
 
       {statusMessage && (
         <div
@@ -304,9 +359,9 @@ export const LocalEditorPage: React.FC = () => {
         </div>
       )}
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-12">
-        {/* 左侧村落切换列表 */}
-        <aside className="exhibit-card max-h-[820px] overflow-y-auto rounded-2xl p-4 lg:col-span-3">
+      <div className="mt-5 grid gap-6 sm:mt-6 lg:grid-cols-12">
+        {/* 桌面端左侧村落切换列表 */}
+        <aside className="exhibit-card hidden max-h-[820px] overflow-y-auto overscroll-contain rounded-2xl p-4 lg:col-span-3 lg:block">
           <div className="mb-3 flex items-center justify-between text-xs font-semibold text-ink">
             <span>已收录村落（{villages.length}）</span>
             <span className="text-ink-muted">点击编辑</span>
@@ -354,7 +409,7 @@ export const LocalEditorPage: React.FC = () => {
         </aside>
 
         {/* 右侧可视化结构化表单 */}
-        <form onSubmit={handleSave} className="space-y-6 lg:col-span-9">
+        <form id="village-editor-form" onSubmit={handleSave} className="space-y-6 lg:col-span-9">
           {/* 区块 1：基本信息与行政区划 */}
           <div className="exhibit-card rounded-2xl p-6">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc pb-3">
@@ -1028,6 +1083,7 @@ export const LocalEditorPage: React.FC = () => {
             </button>
           </div>
         </form>
+      </div>
       </div>
     </div>
   );
