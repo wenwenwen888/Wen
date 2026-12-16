@@ -130,7 +130,7 @@ export const HomePage: React.FC = () => {
           </span>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
-              { href: '#gallery-film', label: '看短片 · 03:00' },
+              { href: '#gallery-film', label: '看短片 · 03:10' },
               { href: '#gallery-origins', label: '01 姓氏源流' },
               { href: '#gallery-timeline', label: '02 历史演变' },
               { href: '#gallery-figures', label: '03 先贤风范' },
@@ -154,25 +154,51 @@ export const HomePage: React.FC = () => {
         </div>
       </div>
 
-      <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-8 sm:px-6">
-        <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3 sm:gap-6 sm:p-6 lg:grid-cols-5">
+      <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8">
+        <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3.5 sm:gap-6 sm:p-6 lg:grid-cols-5">
           <div className="px-1 lg:col-span-2">
-            <p className="text-xs font-medium tracking-wider text-accent-secondary">清远篇 · 文化短片　03:00</p>
-            <h2 className="mt-2 font-serif text-2xl font-bold text-ink">一字乡关</h2>
+            <p className="text-xs font-medium tracking-wider text-accent-secondary">
+              中华温氏源流 · 文化短片　03:10
+            </p>
+            <h2 className="mt-1.5 font-serif text-xl font-bold text-ink sm:text-2xl">一字乡关</h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-              井头寮的三十二字派行，从“大”念到“庆”。排在名字最前面的“温”，又是从哪里来的？
+              从黄河之滨的古温邑，到山西太原郡望，再到东晋南渡、盛唐“一门三公”、唐宋入闽入粤与明清播迁全国及港澳台——三分钟读懂中华温氏三千年源流与发展。
             </p>
           </div>
-          <video className="aspect-video w-full rounded-xl bg-black lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1"
-            controls playsInline preload="none" poster="/film/poster.jpg" aria-label="一字乡关，温氏源流清远篇，含中文字幕">
-            <source src="/film/wen.mp4" type="video/mp4" />
-            <track kind="captions" src="/film/wen.vtt" srcLang="zh-CN" label="中文（画面已含字幕）" />
-            <a href="/film/wen.mp4">打开影片</a>
-          </video>
+          <div className="overflow-hidden rounded-xl bg-black shadow-sm lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1">
+            <video
+              className="aspect-video w-full bg-black object-cover"
+              controls
+              playsInline
+              preload="metadata"
+              controlsList="nodownload"
+              poster="/film/poster.jpg"
+              aria-label="一字乡关，中华温氏三千年源流与发展，含中文字幕"
+            >
+              <source src="/film/wen.mp4" type="video/mp4" />
+              <track kind="captions" src="/film/wen.vtt" srcLang="zh-CN" label="中文字幕（画面已内嵌字幕）" />
+              <a href="/film/wen.mp4">打开影片</a>
+            </video>
+          </div>
           <details className="px-1 text-xs leading-relaxed text-ink-muted lg:col-span-2">
-            <summary className="cursor-pointer font-medium text-accent">史料、画面与声音来源</summary>
-            <p className="mt-2">姓源取自邓名世 <a className="underline" href="https://www.shidianguji.com/book/SK1964/chapter/1m1ei4crj3v9l">《古今姓氏书辩证》温条</a>，温峤籍贯见《晋书》卷六十七。井头寮字辈与祠名据宗亲口述。姓源有多种说法，片中未认定本村与古人的直系关系。</p>
-            <p className="mt-2">黄河实景由 <a className="underline" href="https://commons.wikimedia.org/wiki/File:20260810_Yellow_River_in_Zhengzhou_and_Jiaozuo.jpg">Windmemories 摄影</a>，裁切、运镜后的实景片段沿用 <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。其余画面为 AI 示意，非村落实拍。普通话合成旁白，原创五声调式配乐。</p>
+            <summary className="cursor-pointer py-1 font-medium text-accent">
+              史料、画面与声音来源
+            </summary>
+            <p className="mt-2">
+              姓源脉络参考宋代邓名世{' '}
+              <a
+                className="underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.shidianguji.com/book/SK1964/chapter/1m1ei4crj3v9l"
+              >
+                《古今姓氏书辩证》温条
+              </a>
+              ，太原祁县温峤事迹见《晋书》，唐初温大雅、温彦博、温大有“一门三公”与温庭筠传记见《旧唐书》《新唐书》。
+            </p>
+            <p className="mt-2">
+              全片 13 组独立历史与地域风貌镜头均为 AI 示意插图（无重复画面，非实景文献拍摄），配普通话合成旁白与原创五声调式古筝配乐。
+            </p>
           </details>
         </div>
       </section>

@@ -32,7 +32,7 @@ Windows 的 `Start-Wen.cmd` 和 `Start-Wen-Full.cmd` 均启动正式版。如有
 
 ## 首页短片
 
-《一字乡关》时长 3 分钟，含普通话合成旁白、原创五声调式配乐及中文字幕。黄河实景由 [Windmemories](https://commons.wikimedia.org/wiki/File:20260810_Yellow_River_in_Zhengzhou_and_Jiaozuo.jpg) 摄影，裁切及运镜后的实景片段沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。其余历史与村落画面为 AI 示意。
+《一字乡关》时长约 3 分钟，从宏观视角叙说中华温氏三千年源流、太原郡望、东晋南渡、盛唐“一门三公”、唐宋入闽入粤与明清播迁全国及港澳台的发展历程。全片采用 13 组互不重复的 AI 历史与地域风貌示意画面，含普通话合成旁白、原创五声调式古筝配乐及中文字幕。
 
 ## 文档与开发留痕
 - 需求规格书：[REQUIREMENTS.md](REQUIREMENTS.md)

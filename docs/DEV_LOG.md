@@ -153,3 +153,17 @@
 
 - 开启 `WEN_BASELINE=1` 执行 `npm test`，7 项测试及定安基线校验通过。已验证类型检查、静态构建和验收页导出。
 - 使用手机尺寸浏览器复测视频跳转、地图点击、图谱缩放、迁徙出处和人物检索。真实手机及史料完整性仍待验收。
+
+### 8. 迭代 1.4：宏观温氏源流短片重制、35 村一村一图与真机加载/触控优化（2026-12-16）
+- **宏观版 3 分钟短片《一字乡关》重制**：
+  - 改为纯宏观中华温氏源流与发展叙事（不局限清远）：覆盖黄河古温邑、周初苏忿生封温国、春秋晋族食邑、太原祁县郡望崛起、东晋温峤南渡、盛唐“一门三公”与三公堂/六龙堂、晚唐温庭筠花间词派、南北朝民族融合、唐宋赣闽石壁/石城中转、南雄珠玑巷入粤、粤东客家围龙屋、明清播迁全国/港澳台/海外及当代传承。
+  - 新生成 10 组历史分镜（`public/images/ai/film/film-01~10.jpg`）结合 3 组已有宏观画卷，共 **13 组互不重复镜头**，配平缓 Ken Burns 运镜、淡入淡出转场、内嵌展厅级章节展签与底部高对比度字幕、普通话旁白（Tingting）及原创 D 大调五声古筝配乐。
+  - 输出 `public/film/wen.mp4`（1280×720，03:10，H.264 High@4.0 + `faststart`，体积由 48.2MB 优化至 **21.65MB**）、同步 [wen.vtt](../public/film/wen.vtt) 及新封面 [poster.jpg](../public/film/poster.jpg)；同步更新 [HomePage.tsx](../src/pages/HomePage.tsx) 与 [README.md](../README.md) 简介与出处。
+- **清远 35 条档案实现 100% 一村一图 & 移动端图片体积大瘦身**：
+  - 新生成 21 张贴合各村自然地貌的专属 AI 示意图，全库 **35/35 条村落配图零重复**。
+  - 将 8 张原 3.2–4.1MB 未压缩 PNG 与早期大图统一转为 1280px 渐进式高清 JPG，村落图库总大小从 **40.41MB 降至 9.19MB（缩减 77%）**，显著改善手机列表滑动与加载流畅度。
+- **移动端真机细节优化**：
+  - 首页 `<video>` 升级为 `preload="metadata"` + `playsInline` + `controlsList="nodownload"`，兼顾零流量浪费与秒开播放；
+  - [FamilyTree.tsx](../src/components/FamilyTree.tsx) 人物切换按钮与亲属关系卡片统一放大触控热区（`min-h-[40px/44px]`）并优化窄屏换行排版；
+  - [index.css](../src/index.css) 增加 `-webkit-tap-highlight-color: transparent` 消除手机点击闪烁。
+- **验证与正式版启动**：`WEN_BASELINE=1 npm test`（7/7 测试 + 35 条档案校验通过）、`npm run build`（含清远验收页）、`node scripts/offline.mjs` 全通过，已启动 `node scripts/serve.mjs`（5189 端口只读正式版）供手机局域网真机验收。

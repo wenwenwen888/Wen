@@ -42,11 +42,13 @@ export function FamilyTree({villageId}: {villageId?:string}) {
     {!villageId && <input className={field} placeholder="查姓名或别称，如秉习、念五" value={query}
       onChange={e=>{setQuery(e.target.value);setSelected('')}}/>}
     <div className="my-3 flex flex-wrap gap-2">{matches.map(p=><button key={p.id} aria-pressed={focus?.id===p.id}
-      className={focus?.id===p.id?action:'rounded-lg border border-borderc px-3 py-2'} onClick={()=>setSelected(p.id)}>{p.name}</button>)}</div>
+      className={focus?.id===p.id?action:'min-h-[40px] rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink transition hover:border-accent'} onClick={()=>setSelected(p.id)}>{p.name}</button>)}</div>
     {focus ? <>
       <div className="rounded-xl bg-canvas p-4">
-        <b className="font-serif text-xl">{focus.name}</b>
-        <Link to={'/villages/'+focus.villageId} className="ml-3 text-sm text-accent underline">{villages.find(v=>v.id===focus.villageId)?.name}</Link>
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <b className="font-serif text-xl text-ink">{focus.name}</b>
+          <Link to={'/villages/'+focus.villageId} className="text-sm text-accent underline">{villages.find(v=>v.id===focus.villageId)?.name}</Link>
+        </div>
         {focus.role && <p className="mt-2 text-sm font-medium text-accent">{focus.role}</p>}
         <p className="my-1">{focus.note}</p>
         <small>{focus.url ? <a className="text-accent underline" href={focus.url} target="_blank" rel="noreferrer">{focus.source} ↗</a> : focus.source} · {focus.status}</small>
@@ -56,7 +58,7 @@ export function FamilyTree({villageId}: {villageId?:string}) {
       <div className="ml-4 border-l-2 border-borderc pl-4">
       {links.map(r=><div key={r.person.id} className="py-3">
         {Math.abs(r.gap)===3 && <div className="mb-2 text-sm text-ink-muted">{r.gap>0?'下一代 → 下两代':'上一代 → 上两代'} · 两代名讳待核</div>}
-        <button type="button" className="rounded-xl border border-borderc p-3 text-left text-accent" onClick={()=>setSelected(r.person.id)}>
+        <button type="button" className="min-h-[44px] w-full rounded-xl border border-borderc bg-canvas px-3.5 py-2.5 text-left text-sm text-accent transition hover:border-accent sm:w-auto" onClick={()=>setSelected(r.person.id)}>
           {r.role}　<b>{r.person.name}</b> ›</button>
         <p className="mt-1 text-xs text-ink-muted">{r.source} · {r.status}</p>
       </div>)}
