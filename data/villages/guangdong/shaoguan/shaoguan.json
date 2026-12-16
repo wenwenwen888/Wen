@@ -309,5 +309,92 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-sx-ww",
+    "name": "始兴司前镇温屋村（温屋温泉古村）",
+    "aliases": ["司前温屋村", "始兴温屋温泉"],
+    "regionPath": ["广东省", "韶关市", "始兴县", "司前镇", "温屋村"],
+    "city": "韶关市",
+    "district": "始兴县",
+    "town": "司前镇",
+    "coordinates": {
+      "lng": 114.1852,
+      "lat": 24.7924,
+      "precision": "exact",
+      "note": "韶关市始兴县司前镇温屋村（以天然温屋温泉与客家围屋群落闻名）"
+    },
+    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["实名温屋村", "天然温屋温泉", "中国围楼文化之乡", "韶关始兴"],
+    "summary": "坐落于“中国围楼文化之乡”韶关始兴县司前镇的实名“温屋村”，南邻翁源与新丰、北望南雄珠玑巷，以山谷客家民居与热气氤氲的天然“温屋温泉”闻名粤北。",
+    "introduction": "温屋村位于广东省韶关市始兴县司前镇，地处南岭南麓深山河谷之中。始兴县素有“粤北粮仓”与“中国围楼文化之乡”美誉，历史悠久、客家围楼星罗棋布。司前镇境内不仅保留着实名以温姓命名的“温屋村”，还因村旁涌出清澈温热的天然地下温泉（俗称“温屋温泉”）而远近闻名。\n\n在地理格局上，始兴司前温屋村恰好位于南雄珠玑巷（北）与翁源、新丰古长宁（南）的交通连线中段，是粤北韶关温氏村落版图中极具辨识度的实名温屋古村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "司前温屋村温氏宗祠（具体祠名待实地核补）",
+      "locationNote": "韶关市始兴县司前镇温屋村",
+      "description": "粤北始兴深山客家青砖围屋民居与热泉溪谷相伴的传统村落。"
+    },
+    "lineage": {
+      "founder": "始兴司前温屋开基先祖（待核本村族谱）",
+      "generationNumber": null,
+      "generationBase": "粤北韶关始兴司前温屋村支脉",
+      "branchId": "branch-gd-shaoguan-zhuji",
+      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+      "generationPoem": [],
+      "poemSourceNote": "始兴司前温屋村具体字辈诗欢迎韶关当地宗亲补充核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西赣南 / 南雄珠玑巷方向",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "自粤赣边界迁入始兴司前山谷温泉溪畔定居，形成实名温屋村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "客家温氏择居司前温泉溪谷立温屋村",
+        "detail": "依托粤北山谷农田与天然热泉形成世代相传的“温屋村”。"
+      },
+      {
+        "period": "近年",
+        "title": "地方媒体推介司前温屋村天然温泉风貌",
+        "detail": "公开文旅报道详述始兴司前温屋村自然环境与粤北乡村风情。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd2-sg-shixing.jpg",
+        "caption": "韶关始兴司前镇青砖客家温屋与晨雾缭绕的天然温泉溪谷（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据始兴司前温屋村与温泉溪谷风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "粤北寻幽：韶关始兴司前镇温屋村与天然温屋温泉记实",
+        "publisher": "搜狐号公开文旅与地方报道",
+        "summary": "记录韶关市始兴县司前镇实名“温屋村”及当地温屋温泉自然人文风貌。",
+        "url": "https://www.sohu.com/a/430888328_692287",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "始兴司前实名温屋村确证",
+        "source": "搜狐号地方报道",
+        "status": "已核原文",
+        "url": "https://www.sohu.com/a/430888328_692287",
+        "detail": "公开资料确证韶关市始兴县司前镇存有实名“温屋村”及温屋温泉，具体始祖碑记与字辈待补原谱。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
   }
 ]

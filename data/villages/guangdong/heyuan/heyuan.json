@@ -94,5 +94,98 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-hy-zj-jd",
+    "name": "紫金上义吉洞村（七十二段温氏老屋 · 文物）",
+    "aliases": ["七十二段温氏老屋", "下楼温氏老屋", "上义吉洞温屋"],
+    "regionPath": ["广东省", "河源市", "紫金县", "上义镇", "吉洞村 · 七十二段温氏老屋"],
+    "city": "河源市",
+    "district": "紫金县",
+    "town": "上义镇",
+    "coordinates": {
+      "lng": 115.0528,
+      "lat": 23.2985,
+      "precision": "exact",
+      "note": "河源市紫金县上义镇吉洞村（紫金县登记不可移动古建筑文物）"
+    },
+    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["清代不可移动文物", "七十二段温氏老屋", "下楼温氏老屋", "河源紫金"],
+    "summary": "坐落于河源紫金县上义镇吉洞村的清代大型客家建筑群“七十二段温氏老屋”与“下楼温氏老屋”，已正式登记列入紫金县不可移动文物保护名录。",
+    "introduction": "吉洞村位于广东省河源市紫金县南端上义镇，南接惠州惠东与汕尾陆河，群山叠翠、竹林梯田绵延。根据《关于公布紫金县不可移动文物名录的通知》政务公开文件，吉洞村内保存有建于清代的“七十二段温氏老屋”与“下楼温氏老屋”两处登记在册的不可移动古建筑。\n\n“七十二段”之称生动展现出清代东江客家温氏聚族而居、多进多横连片合院的庞大规制，以夯土与青砖共筑、依山势层层递进，是河源紫金极具代表性的温氏实体建筑遗产。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "七十二段温氏老屋 / 下楼温氏老屋（紫金县不可移动文物）",
+      "locationNote": "河源市紫金县上义镇吉洞村",
+      "description": "清代大型连片客家夯土青砖合院老屋群，已列入紫金县不可移动文物保护名录。"
+    },
+    "lineage": {
+      "founder": "吉洞温氏开基先祖（与紫金明代温世聪支脉同属东江紫金客家温氏）",
+      "generationNumber": null,
+      "generationBase": "河源紫金县上义镇吉洞村清代温氏老屋支脉",
+      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
+      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "欢迎河源紫金上义吉洞村温氏宗亲补充完整字辈诗。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州五华 / 紫金县城方向",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "客家温氏先民沿西枝江上游山谷定居紫金上义吉洞，清代建成大规模温氏老屋群。"
+        }
+      ],
+      "to": [
+        {
+          "place": "惠州市惠东县 / 汕尾陆河方向",
+          "dynastyOrPeriod": "清代",
+          "detail": "上义镇南邻惠东、陆河，处于东江客家温氏向惠州扩散的咽喉通道上。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "建成吉洞“七十二段温氏老屋”与“下楼温氏老屋”",
+        "detail": "彰显清代紫金上义温氏人丁兴旺与传统客家营造技艺。"
+      },
+      {
+        "period": "现代",
+        "title": "列入紫金县不可移动文物保护名录",
+        "detail": "紫金县人民政府正式公布两处温氏老屋为登记不可移动古建筑。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd2-hy-zijin-72.jpg",
+        "caption": "河源紫金上义吉洞清代多排夯土青砖客家老屋群与翠竹梯田（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据河源紫金清代客家老屋群风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "关于公布紫金县不可移动文物名录的通知（含上义镇吉洞村七十二段温氏老屋、下楼温氏老屋）",
+        "publisher": "维基文库收录紫金县人民政府公文",
+        "summary": "官方文物公文确证清代“七十二段温氏老屋”与“下楼温氏老屋”位于紫金县上义镇吉洞村。",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%B4%AB%E9%87%91%E5%8E%BF%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%90%8D%E5%BD%95%E7%9A%84%E9%80%9A%E7%9F%A5",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "紫金县政府不可移动文物名录确证",
+        "source": "紫金县人民政府公文",
+        "status": "已核原文",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%B4%AB%E9%87%91%E5%8E%BF%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%90%8D%E5%BD%95%E7%9A%84%E9%80%9A%E7%9F%A5",
+        "detail": "政务公文确证上义镇吉洞村清代“七十二段温氏老屋”与“下楼温氏老屋”为登记不可移动古建筑。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
   }
 ]

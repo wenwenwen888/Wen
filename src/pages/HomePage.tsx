@@ -20,11 +20,11 @@ export const HomePage: React.FC = () => {
   const coveredCities = Array.from(new Set(villages.map((v) => getVillageCity(v))));
   const featuredIds = [
     'gd-qy-qc-lt-jtl',
+    'gd-mz-mx-rh',
+    'gd-jy-pn-gp',
+    'gd-jm-hs-xn',
+    'gd-sw-hf-wc',
     'gd-sg-nx-zj',
-    'gd-mz-xn-sd',
-    'gd-jy-jx-ml',
-    'gd-sw-lf-xy',
-    'gd-fs-sd-ls',
   ];
   const featuredVillages = featuredIds
     .map((id) => villages.find((v) => v.id === id))

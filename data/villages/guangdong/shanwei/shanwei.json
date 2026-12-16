@@ -180,5 +180,97 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sw-hf-wc",
+    "name": "海丰莲花山温厝村",
+    "aliases": ["莲花山温厝村", "海城温厝茶乡古村"],
+    "regionPath": ["广东省", "汕尾市", "海丰县", "海城镇", "莲花村委会 · 温厝村"],
+    "city": "汕尾市",
+    "district": "海丰县",
+    "town": "海城镇",
+    "coordinates": {
+      "lng": 115.2768,
+      "lat": 23.0485,
+      "precision": "exact",
+      "note": "汕尾市海丰县海城镇莲花山麓温厝村（知名红色革命旧址与茶乡示范村）"
+    },
+    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["莲花山温厝村", "1928红色旧址", "高山禅茶村", "汕尾海丰"],
+    "summary": "坐落于粤东第一高峰莲花山麓的著名“温厝村”，既是历史悠久的客家种茶温姓古村，也是1928年海丰红军驻地与地下党祠堂秘密培训班革命旧址，如今成为远近闻名的生态茶旅名村。",
+    "introduction": "温厝村隶属广东省汕尾市海丰县海城镇莲花村委会，背枕云雾缭绕的莲花山脉，世代以垦山种植高山茶闻名。历史上，明代闽西温氏先民迁入海丰吉康都及莲花山区择地建村，形成以温姓聚居得名的“温厝村”。\n\n温厝村在海陆丰革命史上亦留有光辉一页：1928年9月，工农革命军海丰独立师第一、二大队曾驻扎于莲花山温厝村一带开展武装斗争，中共海丰县委并曾在温厝村祠堂秘密举办地下工作人员训练班。近年来，在乡村振兴战略推动下，温厝村依托“红+绿”茶旅资源，蜕变为全国闻名的美丽乡村示范名片。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温厝村温氏祠堂（1928年海丰地下党秘密培训旧址）",
+      "locationNote": "汕尾市海丰县海城镇莲花村委会温厝村",
+      "description": "群山茶园环抱中的客家山村古祠，曾在大革命低潮期秘密承办中共海丰地下工作人员训练班。"
+    },
+    "lineage": {
+      "founder": "海丰莲花山温厝村开基先祖（与海丰吉康都明代上杭温氏一脉相承）",
+      "generationNumber": null,
+      "generationBase": "明清海丰吉康—莲花山客家温氏支脉，具体世次待核本村原谱",
+      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
+      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "温厝村具体字辈诗欢迎海丰当地宗亲补充录入。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建上杭 / 海丰吉康都",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "客家温氏先民自海丰吉康及周边迁入莲花山麓搭寮垦荒种茶立温厝村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "客家温氏于莲花山麓开辟温厝茶村",
+        "detail": "因温姓先民聚族建屋得名“温厝村”，世代种植莲花山高山茶。"
+      },
+      {
+        "period": "1928年9月",
+        "title": "工农革命军驻扎温厝村并设地下党祠堂训练班",
+        "detail": "成为海陆丰苏维埃革命根据地重要的山区支点。"
+      },
+      {
+        "period": "近年",
+        "title": "入选粤东乡村振兴茶旅示范名村",
+        "detail": "海丰县人民政府官网多次报道温厝村红绿融合蝶变成果。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd2-sw-haifeng-wencuo.jpg",
+        "caption": "汕尾海丰莲花山云雾梯田茶海与温厝客家山村风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据海丰莲花山温厝村茶山风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "海丰莲花山温厝村乡村振兴与农文旅融合发展报道",
+        "publisher": "海丰县人民政府门户网站",
+        "summary": "官方报道海丰县海城镇莲花山温厝村历史茶乡蜕变与生态旅游建设成果。",
+        "url": "http://www.gdhf.gov.cn/gdhf/jjhf/zcdt/content/post_1204133.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "海丰县海城镇温厝村政务报道确证",
+        "source": "海丰县人民政府官网",
+        "status": "已核政务",
+        "url": "http://www.gdhf.gov.cn/gdhf/jjhf/zcdt/content/post_1204133.html",
+        "detail": "政府官网确证汕尾市海丰县海城镇莲花村委会温厝村实名聚落及茶乡振兴成果。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
   }
 ]

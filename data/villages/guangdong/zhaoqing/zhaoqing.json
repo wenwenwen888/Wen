@@ -1,0 +1,197 @@
+[
+  {
+    "id": "gd-zq-dh-nl",
+    "name": "鼎湖凤凰南寮温氏宗祠",
+    "aliases": ["南寮温氏宗祠", "南塘村温氏宗祠"],
+    "regionPath": ["广东省", "肇庆市", "鼎湖区", "凤凰镇", "南寮行政村南塘村 · 温氏宗祠"],
+    "city": "肇庆市",
+    "district": "鼎湖区",
+    "town": "凤凰镇",
+    "coordinates": {
+      "lng": 112.6085,
+      "lat": 23.2248,
+      "precision": "exact",
+      "note": "肇庆市鼎湖区凤凰镇南寮行政村南塘村（三普不可移动文物）"
+    },
+    "clusterGroup": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["清代不可移动文物", "鼎湖山麓", "温氏宗祠", "肇庆鼎湖"],
+    "summary": "坐落于肇庆市鼎湖区凤凰镇南寮行政村南塘村的清代古建筑“南寮温氏宗祠”，已正式列入鼎湖区第三次全国文物普查不可移动文物名录。",
+    "introduction": "南寮行政村南塘村位于肇庆市鼎湖区凤凰镇，背倚鼎湖山余脉翠林，环境清幽。据鼎湖区不可移动文物名录公开资料记载，村内保存有建于清代的“南寮温氏宗祠”，作为登记在册的未定级不可移动古建筑受依法保护。\n\n凤凰镇地处鼎湖山区与西江平原过渡地带，历史上广府与客家先民在此交融立村，南寮温氏宗祠青砖素瓦、麻石门框，是肇庆地区有明确文物普查档案确证的温姓历史宗祠。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "南寮温氏宗祠",
+      "locationNote": "肇庆市鼎湖区凤凰镇南寮行政村南塘村（三普不可移动文物）",
+      "description": "清代青砖木构宗祠古建筑，保留传统岭南硬山顶与花岗岩门框石基。"
+    },
+    "lineage": {
+      "founder": "南寮南塘温氏开基先祖（待核本村纸质原谱）",
+      "generationNumber": null,
+      "generationBase": "肇庆鼎湖凤凰镇温氏支脉，具体世次待补原谱",
+      "branchId": "branch-gd-wuyi-jiangmen-zhaoqing",
+      "branchName": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "南寮温氏宗祠具体字辈待本地宗亲补充核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "南雄珠玑巷 / 西江流域",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "顺西江走廊定居鼎湖凤凰镇山区立村，清代营建南寮温氏宗祠。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "建成南寮温氏宗祠",
+        "detail": "在鼎湖区凤凰镇南寮南塘村兴建青砖温氏宗祠。"
+      },
+      {
+        "period": "第三次全国文物普查",
+        "title": "登记列入鼎湖区不可移动文物名录",
+        "detail": "确认为清代古建筑类不可移动文物。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd2-zq-nanliao.jpg",
+        "caption": "肇庆鼎湖凤凰镇清代青砖麻石门宗祠与鼎湖山翠麓风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据肇庆鼎湖清代岭南宗祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "肇庆市鼎湖区不可移动文物列表（含凤凰镇南寮温氏宗祠）",
+        "publisher": "维基百科整理政务三普文物名录",
+        "summary": "明确登记清代“南寮温氏宗祠”位于肇庆市鼎湖区凤凰镇南寮行政村南塘村。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%BC%8E%E6%B9%96%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%88%97%E8%A1%A8",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "三普不可移动文物名录确证",
+        "source": "鼎湖区不可移动文物列表",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%BC%8E%E6%B9%96%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%88%97%E8%A1%A8",
+        "detail": "名录确证清代“南寮温氏宗祠”位于鼎湖区凤凰镇南寮行政村南塘村，为三普登记不可移动古建筑。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-zq-gn-zz",
+    "name": "广宁洲仔镇温氏（附德庆潭泉里）",
+    "aliases": ["广宁洲仔温氏", "德庆潭泉里温中美派"],
+    "regionPath": ["广东省", "肇庆市", "广宁县", "洲仔镇", "洲仔片区 · 温氏聚落（附德庆潭泉里线索）"],
+    "city": "肇庆市",
+    "district": "广宁县",
+    "town": "洲仔镇",
+    "coordinates": {
+      "lng": 112.5368,
+      "lat": 23.5162,
+      "precision": "town",
+      "note": "肇庆市广宁县洲仔镇绥江沿岸片区（竹海之乡）"
+    },
+    "clusterGroup": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["绥江竹乡", "二十字辈", "德庆潭泉里元初谱", "肇庆广宁"],
+    "summary": "位于绥江竹乡肇庆广宁县洲仔镇的温氏聚落，完整留存“苍福昆山桂，英华大可观，文章传奕世，勋业建朝端”二十字辈；同市德庆县城潭泉里亦有元初温中美开基族谱记载。",
+    "introduction": "广宁县洲仔镇坐落于绥江中下游，翠竹连绵、溪流蜿蜒，与清远清新区、肇庆四会毗邻。据公开家谱平台收录的广东各地温氏字辈资料，广宁县洲仔镇温氏一支明确传承二十字辈诗“苍福昆山桂，英华大可观，文章传奕世，勋业建朝端”，文雅典重。\n\n此外，同属肇庆市的德庆县亦保存有珍贵的《德庆县城潭泉里温氏家谱》书目记载，载始迁祖温中美于元代初期在德庆县城潭泉里开基立业，展现了温氏在肇庆西江—绥江流域逾七百年的历史扎根。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "洲仔镇温氏宗祠（具体自然村祠名待补）",
+      "locationNote": "肇庆市广宁县洲仔镇（另附德庆县城潭泉里支脉线索）",
+      "description": "绥江竹海传统广府青砖合院村落风貌，承太原堂耕读传统。"
+    },
+    "lineage": {
+      "founder": "洲仔镇温氏开基先祖（附德庆潭泉里元初始迁祖温中美公）",
+      "generationNumber": null,
+      "generationBase": "广宁洲仔镇支脉（二十字辈）；德庆潭泉里以元初温中美为一世起算",
+      "branchId": "branch-gd-wuyi-jiangmen-zhaoqing",
+      "branchName": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
+      "generationPoem": [
+        "苍", "福", "昆", "山", "桂",
+        "英", "华", "大", "可", "观",
+        "文", "章", "传", "奕", "世",
+        "勋", "业", "建", "朝", "端"
+      ],
+      "poemSourceNote": "据家谱网收录的广东肇庆广宁县洲仔镇温氏一支二十字辈整理（B级宗亲资料）。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "南雄珠玑巷 / 西江古广信走廊",
+          "dynastyOrPeriod": "元明时期",
+          "ancestor": "温中美公（德庆支）等",
+          "detail": "温氏先民沿西江、绥江水路进入德庆与广宁定居繁衍。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "元初",
+        "title": "温中美开基德庆县城潭泉里",
+        "detail": "《德庆县城潭泉里温氏家谱》谱目载始迁祖温中美于元初落籍德庆。"
+      },
+      {
+        "period": "明清至现代",
+        "title": "广宁洲仔温氏传承二十字辈",
+        "detail": "广宁县洲仔镇温氏沿绥江竹乡聚居，完整保留二十字辈派行。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd2-zq-guangning.jpg",
+        "caption": "肇庆广宁绥江晨雾、翠绿竹海与岭南青砖村落风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据肇庆广宁竹海乡村风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东各地温氏字辈汇编（含广宁洲仔镇20字辈）",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2018-08-27",
+        "summary": "收录肇庆广宁县洲仔镇温氏“苍福昆山桂，英华大可观，文章传奕世，勋业建朝端”二十字辈。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
+      },
+      {
+        "title": "《德庆县城潭泉里温氏家谱》（元初始迁祖温中美）谱目",
+        "publisher": "家谱馆（jiapulib）",
+        "summary": "收录肇庆德庆县城潭泉里温氏家谱目录，载元初温中美公在德庆开基史略。",
+        "url": "https://jiapulib.com/tag/wenshi-2/page/2",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "广宁洲仔镇二十字辈",
+        "source": "家谱网温氏字辈汇编",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "明确记载肇庆广宁县洲仔镇温氏二十字辈“苍福昆山桂，英华大可观，文章传奕世，勋业建朝端”。"
+      },
+      {
+        "item": "德庆潭泉里温氏家谱谱目",
+        "source": "家谱馆公开目录",
+        "status": "已核原文",
+        "url": "https://jiapulib.com/tag/wenshi-2/page/2",
+        "detail": "公开谱目收录《德庆县城潭泉里温氏家谱》，记录元初始迁祖温中美公线索。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "id": "gd-zh-xz-jc",
+    "name": "珠海香洲界涌片区（早期客家温姓线索）",
+    "aliases": ["珠海香洲水雍坑线索", "珠海温氏普查档案"],
+    "regionPath": ["广东省", "珠海市", "香洲区", "前山街道", "界涌片区 · 早期客家温姓普查档案"],
+    "city": "珠海市",
+    "district": "香洲区",
+    "town": "前山街道",
+    "coordinates": {
+      "lng": 113.5125,
+      "lat": 22.2986,
+      "precision": "county",
+      "note": "珠海市香洲区前山/界涌片区（全市三区温姓普查建档入口）"
+    },
+    "clusterGroup": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["香洲界涌线索", "珠江口滨海", "全粤村情待核", "珠海香洲"],
+    "summary": "珠海传统古村多以杨、赵、黄、莫、陈等姓为主，公开客家文化论坛线索记录香洲界涌片区早期多姓客家杂居村落（如水雍坑一带）曾有温姓居民痕迹，现作为珠海市温姓村落普查建档入口。",
+    "introduction": "珠海市历史上隶属古香山县与新会县交界，香洲、斗门、金湾三区传统大型宗祠多属杨、赵、黄、莫、梁、邝等姓氏。据公开客家文化研究讨论线索提及，在珠海香洲区北部的界涌片区及早期客家多姓杂居山村（如水雍坑等旧地名）中，曾留存温姓居民聚居或混居的历史痕迹。\n\n本档案坚持“有一分证据说一分话”的原则，诚实记录当前网络可查到的珠海温姓早期散居线索，并预留珠海三区（香洲、斗门、金湾）对接《全粤村情·珠海市卷》与本地宗亲口述补录的专属入口。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "暂未见列入文保的大型独立温氏宗祠（待核各村祖屋线索）",
+      "locationNote": "珠海市香洲区界涌片区及斗门、金湾散居点",
+      "description": "珠江口滨海岭南青砖古巷与老榕树风貌。"
+    },
+    "lineage": {
+      "founder": "珠海早期入迁温氏先人待考（待核《全粤村情·珠海市卷》与宗亲家谱）",
+      "generationNumber": null,
+      "generationBase": "珠海市温姓散居与早期客家杂居线索档案",
+      "branchId": "branch-gd-prd-cantonese",
+      "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "珠海本地温氏分支字辈欢迎珠海及港澳宗亲补充录入。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东客家地区 / 珠三角古香山周边",
+          "dynastyOrPeriod": "清代至近代",
+          "detail": "部分客家与广府温氏先民迁居珠江口西岸香洲北部及周边乡落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至近代",
+        "title": "香洲北部客家杂居片区见温姓定居线索",
+        "detail": "民间客家文史讨论提及界涌、水雍坑等早期多姓村落有温姓居民历史痕迹。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd2-zh-xiangzhou.jpg",
+        "caption": "珠海香洲滨海岭南青砖古巷、垂挂老榕与珠江口远山风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据珠海传统岭南滨海古村风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "珠海香洲界涌及早期客家村落姓氏分布讨论线索",
+        "publisher": "客家在线（hakkaonline.com）",
+        "summary": "民间地方文化讨论提及珠海香洲北部界涌片区早期客家多姓村落含温姓居民痕迹。",
+        "url": "https://www.hakkaonline.com/thread-91855-1-1.html",
+        "grade": "C"
+      },
+      {
+        "title": "《全粤村情》广东省自然村落历史人文普查权威报道",
+        "publisher": "南方网（southcn.com）",
+        "summary": "可作为后续核查《全粤村情·珠海市卷》各自然村姓氏源流的权威索引。",
+        "url": "https://news.southcn.com/node_54a44f01a2/b661220932.shtml",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 普查线索",
+    "findings": [
+      {
+        "item": "香洲界涌片区早期客家温姓线索",
+        "source": "客家在线民间文史讨论",
+        "status": "待核线索",
+        "url": "https://www.hakkaonline.com/thread-91855-1-1.html",
+        "detail": "论坛讨论提及香洲界涌片区早期客家杂居村落有温姓痕迹，尚未查得公开文保级温氏宗祠，待对照《全粤村情·珠海市卷》深化。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-16"
+  }
+]
