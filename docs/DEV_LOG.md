@@ -167,3 +167,10 @@
   - [FamilyTree.tsx](../src/components/FamilyTree.tsx) 人物切换按钮与亲属关系卡片统一放大触控热区（`min-h-[40px/44px]`）并优化窄屏换行排版；
   - [index.css](../src/index.css) 增加 `-webkit-tap-highlight-color: transparent` 消除手机点击闪烁。
 - **验证与正式版启动**：`WEN_BASELINE=1 npm test`（7/7 测试 + 35 条档案校验通过）、`npm run build`（含清远验收页）、`node scripts/offline.mjs` 全通过，已启动 `node scripts/serve.mjs`（5189 端口只读正式版）供手机局域网真机验收。
+
+### 9. 迭代 1.5：短片《一字乡关》央视播音腔 + 真实古典器乐 + 零抖动 30fps 重制（2026-12-16）
+- **配音升级**：弃用机械本地合成音，改用微软神经网络央视沉稳男声播音腔 **`zh-CN-YunyangNeural`**（`-12%` 语速、`-4Hz` 沉稳声调 + 广播级暖声 EQ 润色）。
+- **古典背景声贴合叙事**：引入两首真实 CC-BY 3.0 古典中国风录音并按剧情双幕自然交融——前半段《Shenyang》（Kevin MacLeod，古筝/二胡/笛箫宏阔合奏，契合黄河源流、太原崛起与盛唐气象）平滑过渡至后半段《Guzheng Morning》（Antti Luode，温润古筝独奏，契合南迁怀乡与四海传承），并接入 **`sidechaincompress` 旁白自动压低**，说话清晰、停顿处琴声自然浮起。
+- **彻底消除画面抖动**：弃用 FFmpeg 像素取整抖动的 `zoompan`，改用 Python Pillow **64 位浮点亚像素双三次仿射变换（30fps）** 直出原始视频流编码，搭配 `smoothstep` 缓动曲线与 0.85 秒平滑叠化转场，画面如电影滑轨般顺滑零抖动。
+- **实景摄影 + AI 文案插画混剪**：精选 4 组 Wikimedia Commons CC BY-SA 4.0 真实历史地标实景（河南黄河段、福建客家土楼、广东梅州兴宁围龙屋、广州陈家祠）配 9 组不重复 AI 历史画卷，全片 13 组镜头零重复并在右上角清晰区分“实景 / AI 示意”；输出 1280×720 30fps `public/film/wen.mp4`（04:16，`faststart`）、新封面 `poster.jpg` 与同步 `wen.vtt`。
+- **验证**：抽帧验片通过，`WEN_BASELINE=1 npm test` 与 `npm run build` 全通过，5189 正式版手机预览已重启加载最新成品。

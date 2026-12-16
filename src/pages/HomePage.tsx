@@ -130,7 +130,7 @@ export const HomePage: React.FC = () => {
           </span>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
-              { href: '#gallery-film', label: '看短片 · 03:10' },
+              { href: '#gallery-film', label: '看短片 · 04:16' },
               { href: '#gallery-origins', label: '01 姓氏源流' },
               { href: '#gallery-timeline', label: '02 历史演变' },
               { href: '#gallery-figures', label: '03 先贤风范' },
@@ -158,11 +158,11 @@ export const HomePage: React.FC = () => {
         <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3.5 sm:gap-6 sm:p-6 lg:grid-cols-5">
           <div className="px-1 lg:col-span-2">
             <p className="text-xs font-medium tracking-wider text-accent-secondary">
-              中华温氏源流 · 文化短片　03:10
+              中华温氏源流 · 历史纪录短片　04:16
             </p>
             <h2 className="mt-1.5 font-serif text-xl font-bold text-ink sm:text-2xl">一字乡关</h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-              从黄河之滨的古温邑，到山西太原郡望，再到东晋南渡、盛唐“一门三公”、唐宋入闽入粤与明清播迁全国及港澳台——三分钟读懂中华温氏三千年源流与发展。
+              从黄河之滨的古温邑，到山西太原郡望，再到东晋南渡、盛唐“一门三公”、唐宋入闽入粤与明清播迁全国及港澳台——四分钟宏观读懂中华温氏三千年源流与发展。
             </p>
           </div>
           <div className="overflow-hidden rounded-xl bg-black shadow-sm lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1">
@@ -197,7 +197,7 @@ export const HomePage: React.FC = () => {
               ，太原祁县温峤事迹见《晋书》，唐初温大雅、温彦博、温大有“一门三公”与温庭筠传记见《旧唐书》《新唐书》。
             </p>
             <p className="mt-2">
-              全片 13 组独立历史与地域风貌镜头均为 AI 示意插图（无重复画面，非实景文献拍摄），配普通话合成旁白与原创五声调式古筝配乐。
+              实景素材来自 Wikimedia Commons 公版/CC 摄影（河南黄河段、福建客家土楼、广东梅州兴宁围龙屋、广州陈家祠，遵循 CC BY-SA 4.0），其余历史场景为 AI 文案插画示意（画面右上角均已清晰标注）。旁白采用神经网络央视播音男声，配乐选用古典中国风曲目《Shenyang》（Kevin MacLeod, CC BY 3.0）与《Guzheng Morning》（Antti Luode, CC BY 3.0）。
             </p>
           </details>
         </div>
