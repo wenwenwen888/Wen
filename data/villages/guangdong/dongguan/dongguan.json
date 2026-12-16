@@ -1,0 +1,96 @@
+[
+  {
+    "id": "gd-dg-qx-bl",
+    "name": "清溪柏朗村（温姓围）",
+    "aliases": ["柏朗温氏宗祠", "清溪温姓围"],
+    "regionPath": ["广东省", "东莞市", "清溪镇", "清溪镇", "柏朗村（温姓围）"],
+    "city": "东莞市",
+    "district": "清溪镇",
+    "town": "清溪镇",
+    "coordinates": {
+      "lng": 114.1725,
+      "lat": 22.8482,
+      "precision": "exact",
+      "note": "东莞市清溪镇清厦/柏朗村温姓围（东莞不设区，地级市直辖镇）"
+    },
+    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["清同治宗祠", "客家围村", "侨乡重修2009", "东莞清溪"],
+    "summary": "坐落于东莞市客家重镇清溪的柏朗村温姓围，保留始建于清同治年间的柏朗温氏宗祠，2009年在海内外宗亲捐资下修葺一新。",
+    "introduction": "柏朗村温姓围位于广东省东莞市清溪镇（东莞为直筒子市，由市直辖镇街）。清溪镇是东莞著名的客家古镇，林木葱郁、荔枝成片。据中国侨网2009年公开报道，柏朗村温氏宗祠始建于清同治年间，是当地客家温氏世代聚族敬祖的核心建筑。\n\n2009年，在海内外柏朗温氏宗亲与旅外侨胞的共同支持下，清同治柏朗温氏宗祠完成修缮重光，成为串联东莞本地宗亲与港澳海外乡亲的重要精神纽带。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "柏朗温氏宗祠",
+      "locationNote": "东莞市清溪镇柏朗村温姓围内",
+      "description": "始建于清同治年间，青砖灰瓦客家宗祠建筑，2009年按传统工艺重修。"
+    },
+    "lineage": {
+      "founder": "柏朗村温姓围开基先祖（名讳待核本村族谱）",
+      "generationNumber": null,
+      "generationBase": "清代迁入东莞清溪柏朗围，上源与惠州梅州客家温氏相通",
+      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
+      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "柏朗温氏宗祠字辈待补充录入。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东梅州 / 惠州客家地区",
+          "dynastyOrPeriod": "清代",
+          "detail": "客家温氏先民由惠州方向迁入东莞清溪柏朗定居建围。"
+        }
+      ],
+      "to": [
+        {
+          "place": "香港及海外侨居地",
+          "dynastyOrPeriod": "清末至现代",
+          "detail": "清溪为著名侨乡，柏朗温氏宗亲多有旅居香港及海外者，2009年踊跃捐资重修祖祠。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清同治年间（1862—1874年）",
+        "title": "建成柏朗温氏宗祠",
+        "detail": "清溪柏朗村温氏合族兴建宗祠，立为全围祭祖议事中心。"
+      },
+      {
+        "period": "2009年8月",
+        "title": "海内外宗亲集资重修温氏宗祠",
+        "detail": "中国侨网专题报道清溪柏朗村清同治温氏宗祠重修落成庆典。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-dg-bailang.jpg",
+        "caption": "东莞清溪柏朗村重修青砖宗祠与古荔枝树村巷（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据东莞清溪客家宗祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东莞清溪柏朗村清同治年间温氏宗祠重修落成",
+        "publisher": "中国侨网（chinaqw.com）",
+        "date": "2009-08-17",
+        "summary": "权威侨务媒体报道清溪柏朗村温姓围清同治柏朗温氏宗祠于2009年修缮重光。",
+        "url": "https://www.chinaqw.com/zgqj/qxcz/200908/17/176211.shtml",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "清同治宗祠与2009年重修",
+        "source": "中国侨网报道",
+        "status": "已核原文",
+        "url": "https://www.chinaqw.com/zgqj/qxcz/200908/17/176211.shtml",
+        "detail": "中国侨网明确记载东莞清溪柏朗村温姓围建有清同治年间温氏宗祠，并于2009年完成重修。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  }
+]

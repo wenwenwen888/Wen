@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gd-hy-zj-sc",
+    "name": "紫金温世聪支脉聚落",
+    "aliases": ["古永安县温氏", "紫金温屋"],
+    "regionPath": ["广东省", "河源市", "紫金县", "紫城镇", "紫金片区 · 温世聪支脉聚落"],
+    "city": "河源市",
+    "district": "紫金县",
+    "town": "紫城镇",
+    "coordinates": {
+      "lng": 115.1835,
+      "lat": 23.6336,
+      "precision": "town",
+      "note": "河源市紫金县紫城镇（古永安县治）及周边片区"
+    },
+    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["古永安县", "温世聪", "温氏源流谱1991", "河源紫金"],
+    "summary": "河源紫金（古称永安县）地处梅州五华与东江惠州之间，1991年重修《温氏源流谱》载明代始迁祖温世聪一脉开基繁衍于此。",
+    "introduction": "紫金县位于广东省河源市东南部，明隆庆三年（1569年）析归善、长乐（今五华）两县地置永安县，民国三年改名紫金县。正因毗邻五华与惠州，紫金历来是梅州客家温氏西出东江流域的必经枢纽。\n\n据公开家谱书目收录的1991年修《温氏源流谱》（河源紫金）记载，明代始迁祖温世聪一脉在此繁衍生息，形成多处客家丘陵梯田与夯土青砖合院村落，并与东江下游惠州、东莞温氏源流相通。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "紫金温氏宗祠（片区统称）",
+      "locationNote": "河源市紫金县紫城、蓝塘、柏埔等镇均有温氏分布",
+      "description": "典型东江客家山地村落宗祠风貌，背山面水，崇文重教。"
+    },
+    "lineage": {
+      "founder": "明代始迁祖温世聪公",
+      "generationNumber": 1,
+      "generationBase": "以明代迁入紫金始祖温世聪公起算（据1991年《温氏源流谱》谱目）",
+      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
+      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "1991年紫金《温氏源流谱》具体字辈全文待调阅原谱补充。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州五华（古长乐）/ 闽赣边",
+          "dynastyOrPeriod": "明代",
+          "ancestor": "温世聪公",
+          "detail": "自粤东客家腹地迁入古永安（今河源紫金）开基。",
+          "villageId": "gd-mz-wh-cl"
+        }
+      ],
+      "to": [
+        {
+          "place": "惠州市惠东县 / 东莞市清溪镇方向",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "顺东江支流秋香江、西枝江南下播迁惠州、东莞等地。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "始迁祖温世聪定居紫金",
+        "detail": "明代温世聪一脉入迁古永安（今紫金）立村垦殖。"
+      },
+      {
+        "period": "1991年",
+        "title": "修纂河源紫金《温氏源流谱》",
+        "detail": "当地温氏宗亲汇编《温氏源流谱》，系统整理明代以来世系脉络。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-hy-zijin.jpg",
+        "caption": "河源紫金客家丘陵夯土青砖山村与翠竹梯田（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据河源紫金客家山村风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "河源紫金《温氏源流谱》（1991年修·始迁祖温世聪）谱目检索",
+        "publisher": "云家谱（yunjiapu.com）",
+        "date": "1991",
+        "summary": "收录1991年修纂的广东河源紫金《温氏源流谱》书目及明代始迁祖温世聪信息。",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "1991年紫金温氏谱目线索",
+        "source": "云家谱公开书目",
+        "status": "已核原文",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
+        "detail": "公开家谱目录收录1991年河源紫金《温氏源流谱》，提及明代始迁祖温世聪，具体村名与原谱影印待补。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  }
+]

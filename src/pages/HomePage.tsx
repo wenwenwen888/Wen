@@ -12,16 +12,19 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { ImageKindBadge, VerificationBadge } from '../components/StatusBadges';
+import { getVillageCity } from '../utils/region';
 
 export const HomePage: React.FC = () => {
   const { historyData, villages, lineageData, openGlossary } = useApp();
 
-  const coveredDistricts = Array.from(new Set(villages.map((v) => v.district)));
+  const coveredCities = Array.from(new Set(villages.map((v) => getVillageCity(v))));
   const featuredIds = [
     'gd-qy-qc-lt-jtl',
-    'gd-qy-fg-st-cb',
-    'gd-qy-qc-yt-hl',
-    'gd-qy-yd-wb-bg',
+    'gd-sg-nx-zj',
+    'gd-mz-xn-sd',
+    'gd-jy-jx-ml',
+    'gd-sw-lf-xy',
+    'gd-fs-sd-ls',
   ];
   const featuredVillages = featuredIds
     .map((id) => villages.find((v) => v.id === id))
@@ -57,7 +60,7 @@ export const HomePage: React.FC = () => {
                   className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-medium text-white shadow-sm transition hover:opacity-95 sm:w-auto"
                 >
                   <Compass className="h-4 w-4" />
-                  <span>探索清远温姓村落与群落地图</span>
+                  <span>探索广东省温姓村落与高德村口图</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
@@ -99,10 +102,10 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
             <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
-              <div className="text-xs text-ink-muted">清远已建档区县</div>
+              <div className="text-xs text-ink-muted">广东已建档地级市</div>
               <div className="mt-1 font-serif text-2xl font-bold text-ink">
-                {coveredDistricts.length}{' '}
-                <span className="text-sm font-normal text-ink-muted">/ 8 县市区</span>
+                {coveredCities.length}{' '}
+                <span className="text-sm font-normal text-ink-muted">/ 21 地市</span>
               </div>
             </div>
             <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
@@ -113,9 +116,9 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
             <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
-              <div className="text-xs text-ink-muted">建设路线进度</div>
+              <div className="text-xs text-ink-muted">当前建设阶段</div>
               <div className="mt-1 text-sm font-semibold text-accent-secondary">
-                清远试点 → 广东 → 全国(含港澳台)
+                P2 广东全域 + 高德村口图
               </div>
             </div>
           </div>
@@ -134,7 +137,7 @@ export const HomePage: React.FC = () => {
               { href: '#gallery-origins', label: '01 姓氏源流' },
               { href: '#gallery-timeline', label: '02 历史演变' },
               { href: '#gallery-figures', label: '03 先贤风范' },
-              { href: '#gallery-qingyuan', label: '04 清远试点' },
+              { href: '#gallery-qingyuan', label: '04 广东精选' },
             ].map((tab) => (
               <a
                 key={tab.href}
@@ -149,7 +152,7 @@ export const HomePage: React.FC = () => {
             to="/villages"
             className="hidden shrink-0 text-xs font-medium text-accent hover:underline md:inline-flex"
           >
-            直达清远群落图 →
+            直达广东群落图 →
           </Link>
         </div>
       </div>
@@ -386,22 +389,22 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 展厅四：第一阶段清远精选村落样板 */}
+      {/* 展厅四：广东省全域代表村落精选 */}
       <section id="gallery-qingyuan" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-              Gallery 04 · 第一阶段试点精选
+              Gallery 04 · 第二阶段广东省全域精选
             </div>
             <h2 className="mt-1.5 font-serif text-2xl font-bold text-ink sm:text-3xl">
-              广东省清远市 · 温姓代表村落速览
+              广东省温姓代表村落与宗祠速览（覆盖 {coveredCities.length} 地市）
             </h2>
           </div>
           <Link
             to="/villages"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
           >
-            <span>查看全部 {villages.length} 处清远村落与群落地图</span>
+            <span>查看全部 {villages.length} 处广东档案与双模地图</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

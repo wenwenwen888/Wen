@@ -37,12 +37,14 @@ export const LineagePage: React.FC = () => {
       { name: '中转祖地', itemStyle: { color: '#B37A2D' } },
       { name: '广东枢纽', itemStyle: { color: '#385B7C' } },
       { name: '清远支脉/村落', itemStyle: { color: isMuseum ? '#1D5456' : '#2F6F5E' } },
+      { name: '广东其他地市村落', itemStyle: { color: '#C86D3B' } },
     ];
     const catIndexMap: Record<string, number> = {
       发源地: 0,
       中转祖地: 1,
       广东枢纽: 2,
       '清远支脉/村落': 3,
+      广东其他地市村落: 4,
     };
 
     const option: echarts.EChartsOption = {
@@ -244,7 +246,7 @@ export const LineagePage: React.FC = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-4 py-3 sm:px-5">
             <div>
               <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
-                温氏南迁入清远脉络关系图
+                温氏南迁入粤（广东省全域与清远）脉络关系图
               </h2>
               <p className="text-[11px] text-ink-muted">
                 点村落节点查看档案。可直接用按钮缩放，解锁后可拖动和双指缩放。
@@ -325,7 +327,7 @@ export const LineagePage: React.FC = () => {
                 type="text"
                 value={poemQuery}
                 onChange={(e) => setPoemQuery(e.target.value)}
-                placeholder="输入辈分字，如：必福景 / 清远长安"
+                placeholder="输入辈分字，如：必福景 / 世运登熙 / 永定登科"
                 className="w-full rounded-lg border border-borderc bg-canvas py-2 pl-9 pr-3 text-sm text-ink focus:border-accent focus:outline-none"
               />
             </div>
@@ -334,7 +336,7 @@ export const LineagePage: React.FC = () => {
           <div className="mt-5 space-y-4 sm:mt-6 sm:space-y-5">
             {matchedBranches.length === 0 ? (
               <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
-                暂未在清远首批字辈库中匹配到「{poemQuery}」。可缩短字数后重试。
+                暂未在广东温氏字辈库中匹配到「{poemQuery}」。可缩短字数后重试。
               </div>
             ) : (
               matchedBranches.map((branch) => {
@@ -398,7 +400,7 @@ export const LineagePage: React.FC = () => {
                     {relatedVillages.length > 0 && (
                       <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-borderc pt-3 text-xs">
                         <span className="text-ink-muted">
-                          关联清远村落（{relatedVillages.length}）：
+                          关联广东村落（{relatedVillages.length}）：
                         </span>
                         {relatedVillages.map((v) => (
                           <Link

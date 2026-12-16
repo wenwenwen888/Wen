@@ -1,0 +1,89 @@
+[
+  {
+    "id": "gd-gz-hd-wd",
+    "name": "花东望顶村（温氏大宗祠）",
+    "aliases": ["望顶温氏大宗祠", "花都望顶温屋"],
+    "regionPath": ["广东省", "广州市", "花都区", "花东镇", "望顶村 · 温氏大宗祠"],
+    "city": "广州市",
+    "district": "花都区",
+    "town": "花东镇",
+    "coordinates": {
+      "lng": 113.3812,
+      "lat": 23.4795,
+      "precision": "exact",
+      "note": "广州市花都区花东镇望顶村（北邻清远清城区与佛冈）"
+    },
+    "clusterGroup": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": ["不可移动文物", "温氏大宗祠", "毗邻清远龙塘", "广州花都"],
+    "summary": "位于广州市花都区花东镇望顶村，村内“温氏大宗祠”被正式登记列入花都区一般不可移动文物安全保护公示名录，北面紧邻清远清城区龙塘镇。",
+    "introduction": "望顶村位于广州市花都区花东镇流溪河畔，北与清远市清城区、佛冈县一山之隔，是广府文化与客家文化交融的岭南古村。根据广州市花都区文化广电旅游体育局发布的区不可移动文物安全直接责任人公示名单，花东镇望顶村“温氏大宗祠”作为正式在册的一般不可移动文物受依法保护。\n\n宗祠呈现典型岭南广府与客家交融规制，青砖镬耳山墙、花岗岩石柱与门前大榕树石板广场相得益彰，是广州北部最具代表性的温姓古村地标之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "望顶村温氏大宗祠",
+      "locationNote": "广州市花都区花东镇望顶村（花都区不可移动文物）",
+      "description": "列入花都区文物保护公示名录的传统岭南宗祠，保留青砖山墙、石柱廊檐等历史建筑形制。"
+    },
+    "lineage": {
+      "founder": "望顶村温氏开基先祖（待核本村族谱与祠碑）",
+      "generationNumber": null,
+      "generationBase": "广州花都花东温氏支脉，世次待核谱补录",
+      "branchId": "branch-gd-prd-cantonese",
+      "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "望顶村温氏大宗祠字辈诗待当地宗亲提供原谱补充。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "南雄珠玑巷 / 粤北北江走廊",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "自粤北顺流溪河、北江平原南下定居广州花都花东望顶一带。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "兴建望顶村温氏大宗祠",
+        "detail": "望顶村温氏聚族兴建大宗祠，传承太原堂家风。"
+      },
+      {
+        "period": "近年",
+        "title": "列入花都区不可移动文物安全责任公示名录",
+        "detail": "广州市花都区文旅局正式公示望顶村温氏大宗祠为区一般不可移动文物。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-gz-wangding.jpg",
+        "caption": "广州花都望顶村青砖镬耳山墙宗祠与榕荫石板广场（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据广州花都岭南宗祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广州市花都区文化广电旅游体育局关于区不可移动文物安全直接责任人的公示（含花东镇望顶村温氏大宗祠）",
+        "publisher": "维基文库收录政府公开公示档案",
+        "summary": "政务公示名录明确将花东镇望顶村温氏大宗祠登记为花都区一般不可移动文物。",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%8A%B1%E9%83%BD%E5%8C%BA%E6%96%87%E5%8C%96%E5%B9%BF%E7%94%B5%E6%97%85%E6%B8%B8%E4%BD%93%E8%82%B2%E5%B1%80%E5%85%B3%E4%BA%8E%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%B4%E6%8E%A5%E8%B4%A3%E4%BB%BB%E4%BA%BA%E7%9A%84%E5%85%AC%E7%A4%BA",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "区不可移动文物政务公示",
+        "source": "广州市花都区文旅局公示档案",
+        "status": "已核原文",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%8A%B1%E9%83%BD%E5%8C%BA%E6%96%87%E5%8C%96%E5%B9%BF%E7%94%B5%E6%97%85%E6%B8%B8%E4%BD%93%E8%82%B2%E5%B1%80%E5%85%B3%E4%BA%8E%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%B4%E6%8E%A5%E8%B4%A3%E4%BB%BB%E4%BA%BA%E7%9A%84%E5%85%AC%E7%A4%BA",
+        "detail": "政务文件明确登记花东镇望顶村温氏大宗祠为花都区一般不可移动文物，确证该村温氏历史聚落地位。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  }
+]

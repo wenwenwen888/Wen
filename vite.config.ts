@@ -20,6 +20,30 @@ const QINGYUAN_DISTRICT_FILE_MAP: Record<string, string> = {
   连南瑶族自治县: 'guangdong/qingyuan/liannan.json',
 };
 
+const GUANGDONG_CITY_SLUG_MAP: Record<string, string> = {
+  清远市: 'qingyuan',
+  韶关市: 'shaoguan',
+  梅州市: 'meizhou',
+  揭阳市: 'jieyang',
+  汕尾市: 'shanwei',
+  河源市: 'heyuan',
+  惠州市: 'huizhou',
+  东莞市: 'dongguan',
+  广州市: 'guangzhou',
+  深圳市: 'shenzhen',
+  佛山市: 'foshan',
+  云浮市: 'yunfu',
+  湛江市: 'zhanjiang',
+  肇庆市: 'zhaoqing',
+  江门市: 'jiangmen',
+  珠海市: 'zhuhai',
+  中山市: 'zhongshan',
+  茂名市: 'maoming',
+  阳江市: 'yangjiang',
+  汕头市: 'shantou',
+  潮州市: 'chaozhou',
+};
+
 function walkJsonFiles(dir: string): string[] {
   if (!fs.existsSync(dir)) return [];
   const results: string[] = [];
@@ -57,16 +81,21 @@ function sendJson(res: ServerResponse, status: number, payload: unknown) {
 }
 
 function resolveTargetVillageFile(regionPath: string[]): string {
+  const city = regionPath[1] || '';
   const district = regionPath[2] || '';
-  if (QINGYUAN_DISTRICT_FILE_MAP[district]) {
+  if (city === '清远市' && QINGYUAN_DISTRICT_FILE_MAP[district]) {
     return path.join(VILLAGES_ROOT, QINGYUAN_DISTRICT_FILE_MAP[district]);
+  }
+  const citySlug = GUANGDONG_CITY_SLUG_MAP[city];
+  if (regionPath[0] === '广东省' && citySlug) {
+    return path.join(VILLAGES_ROOT, 'guangdong', citySlug, `${citySlug}.json`);
   }
   const safeSlug = (s: string, fallback: string) =>
     (s || fallback).replace(/[^a-zA-Z0-9\u4e00-\u9fa5_-]/g, '_') || fallback;
   const prov = safeSlug(regionPath[0], 'custom');
-  const city = safeSlug(regionPath[1], 'city');
-  const dist = safeSlug(regionPath[2], 'district');
-  return path.join(VILLAGES_ROOT, prov, city, `${dist}.json`);
+  const safeCity = safeSlug(city, 'city');
+  const dist = safeSlug(district, 'district');
+  return path.join(VILLAGES_ROOT, prov, safeCity, `${dist}.json`);
 }
 
 function saveList(file: string, rows: unknown) {
@@ -153,13 +182,17 @@ function localDataApiPlugin(): Plugin {
             }
 
             const coords = body.coordinates as {lng?:number;lat?:number};
+            const validCity = Object.prototype.hasOwnProperty.call(GUANGDONG_CITY_SLUG_MAP, regionPath[1]);
+            const validDistrict =
+              regionPath[1] === '清远市'
+                ? Object.prototype.hasOwnProperty.call(QINGYUAN_DISTRICT_FILE_MAP, regionPath[2])
+                : Boolean(regionPath[2]);
             if (!/^[a-z0-9_-]+$/i.test(id) || id !== body.id ||
-                regionPath[0] !== '广东省' || regionPath[1] !== '清远市' ||
-                !Object.prototype.hasOwnProperty.call(QINGYUAN_DISTRICT_FILE_MAP, regionPath[2]) ||
+                regionPath[0] !== '广东省' || !validCity || !validDistrict ||
                 regionPath[2] !== body.district || !regionPath[3] || !body.town ||
                 !coords || !Number.isFinite(coords.lng) || !Number.isFinite(coords.lat) ||
-                !(Number(coords.lng)>110 && Number(coords.lng)<115 && Number(coords.lat)>22 && Number(coords.lat)<26)) {
-              return sendJson(res, 400, {ok:false, error:'请检查村落 ID、清远区划与坐标'});
+                !(Number(coords.lng)>109 && Number(coords.lng)<118 && Number(coords.lat)>20 && Number(coords.lat)<26)) {
+              return sendJson(res, 400, {ok:false, error:'请检查村落 ID、广东省地市区划与有效广东坐标'});
             }
             const targetFile = resolveTargetVillageFile(regionPath);
             if (!targetFile.startsWith(VILLAGES_ROOT)) {

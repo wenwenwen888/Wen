@@ -12,18 +12,23 @@ import {
   FileEdit,
   GitCommitHorizontal,
   Image as ImageIcon,
+  Map as MapIcon,
   MapPin,
+  Navigation,
   Newspaper,
+  Satellite,
   ScrollText,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { QingyuanClusterMap } from '../components/QingyuanClusterMap';
+import { RegionClusterMap } from '../components/RegionClusterMap';
+import { AmapVillageMap } from '../components/AmapVillageMap';
 import {
   ImageKindBadge,
   SourceGradeBadge,
   VerificationBadge,
 } from '../components/StatusBadges';
+import { buildAmapNavigationUrl, getVillageCity, shortCityName } from '../utils/region';
 import type { MediaAsset } from '../types/wen';
 
 export const VillageDetailPage: React.FC = () => {
@@ -31,6 +36,7 @@ export const VillageDetailPage: React.FC = () => {
   const navigate = useNavigate();
   const { isLocalEditable, villages, lineageData, openGlossary } = useApp();
   const [lightboxImage, setLightboxImage] = useState<MediaAsset | null>(null);
+  const [detailMapTab, setDetailMapTab] = useState<'offline' | 'amap'>('offline');
 
   const village = villages.find((v) => v.id === id);
 
@@ -50,9 +56,12 @@ export const VillageDetailPage: React.FC = () => {
     );
   }
 
-  const materials = coverage(village)
+  const villageCity = getVillageCity(village);
+  const isQingyuanVillage = villageCity === '清远市';
+  const materials = coverage(village);
   const nearbyVillages = villages
-    .filter((v) => v.id !== village.id && v.district === village.district)
+    .filter((v) => v.id !== village.id && (v.district === village.district || getVillageCity(v) === villageCity))
+    .sort((a, b) => (a.district === village.district ? -1 : 1) - (b.district === village.district ? -1 : 1))
     .slice(0, 4);
 
   return (
@@ -63,7 +72,7 @@ export const VillageDetailPage: React.FC = () => {
           <div className="flex items-center justify-between gap-2">
             <div className="flex min-w-0 items-center gap-2">
               <Link
-                to={`/villages?district=${encodeURIComponent(village.district)}`}
+                to={`/villages?city=${encodeURIComponent(villageCity)}${isQingyuanVillage ? `&district=${encodeURIComponent(village.district)}` : ''}`}
                 className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink hover:border-accent hover:text-accent"
                 aria-label="返回村落列表"
               >
@@ -74,7 +83,7 @@ export const VillageDetailPage: React.FC = () => {
                   {village.name}
                 </div>
                 <div className="truncate text-[10px] text-ink-muted sm:text-[11px]">
-                  {village.district} · {village.town}
+                  {shortCityName(villageCity)} · {village.district} · {village.town}
                 </div>
               </div>
             </div>
@@ -128,7 +137,14 @@ export const VillageDetailPage: React.FC = () => {
           </Link>
           <span>/</span>
           <Link
-            to={`/villages?district=${encodeURIComponent(village.district)}`}
+            to={`/villages?city=${encodeURIComponent(villageCity)}`}
+            className="hover:text-accent"
+          >
+            {villageCity}
+          </Link>
+          <span>/</span>
+          <Link
+            to={`/villages?city=${encodeURIComponent(villageCity)}&district=${encodeURIComponent(village.district)}`}
             className="hover:text-accent"
           >
             {village.district}
@@ -228,23 +244,73 @@ export const VillageDetailPage: React.FC = () => {
             </div>
           </div>
 
-          {/* 右侧迷你清远群落区位图 */}
+          {/* 右侧双模区位图：离线行政群落图 ↔ 高德精准村口导航 */}
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-xl border border-borderc bg-canvas">
-              <div className="flex items-center justify-between border-b border-borderc bg-surface-muted px-3.5 py-2 text-xs">
-                <span className="font-semibold text-ink">清远空间位置与周边温姓群落</span>
-                <span className="text-[11px] text-ink-muted">红点为本村</span>
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted px-3 py-2 text-xs">
+                <div className="inline-flex items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-[11px]">
+                  <button
+                    type="button"
+                    onClick={() => setDetailMapTab('offline')}
+                    className={`inline-flex items-center gap-1 rounded px-2 py-0.5 font-medium transition ${
+                      detailMapTab === 'offline'
+                        ? 'bg-accent text-white'
+                        : 'text-ink-muted hover:text-ink'
+                    }`}
+                  >
+                    <MapIcon className="h-3 w-3" />
+                    <span>{isQingyuanVillage ? '清远区位图' : '广东区位图'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setDetailMapTab('amap')}
+                    className={`inline-flex items-center gap-1 rounded px-2 py-0.5 font-medium transition ${
+                      detailMapTab === 'amap'
+                        ? 'bg-accent text-white'
+                        : 'text-ink-muted hover:text-ink'
+                    }`}
+                  >
+                    <Satellite className="h-3 w-3" />
+                    <span>高德精准村口</span>
+                  </button>
+                </div>
+
+                <a
+                  href={buildAmapNavigationUrl(
+                    village.coordinates.lng,
+                    village.coordinates.lat,
+                    village.name
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
+                >
+                  <Navigation className="h-3 w-3" />
+                  <span>高德导航去村口 ↗</span>
+                </a>
               </div>
-              <QingyuanClusterMap
-                villages={villages}
-                branches={lineageData.branches}
-                highlightVillageId={village.id}
-                compact
-                height={260}
-                onSelectVillage={(target) => {
-                  if (target.id !== village.id) navigate(`/villages/${target.id}`);
-                }}
-              />
+
+              {detailMapTab === 'offline' ? (
+                <RegionClusterMap
+                  mapScope={isQingyuanVillage ? 'qingyuan' : 'guangdong'}
+                  villages={villages}
+                  branches={lineageData.branches}
+                  highlightVillageId={village.id}
+                  compact
+                  height={265}
+                  onSelectVillage={(target) => {
+                    if (target.id !== village.id) navigate(`/villages/${target.id}`);
+                  }}
+                />
+              ) : (
+                <AmapVillageMap
+                  villages={villages}
+                  branches={lineageData.branches}
+                  focusVillage={village}
+                  compact
+                  height={265}
+                />
+              )}
             </div>
           </div>
         </div>
@@ -600,7 +666,7 @@ export const VillageDetailPage: React.FC = () => {
           {nearbyVillages.length > 0 && (
             <section className="exhibit-card rounded-2xl p-5">
               <h2 className="font-serif text-lg font-bold text-ink">
-                同属「{village.district}」的其他温姓村落
+                同属「{shortCityName(villageCity)}」的其他温姓村落
               </h2>
               <div className="mt-3 space-y-2.5">
                 {nearbyVillages.map((nv) => (

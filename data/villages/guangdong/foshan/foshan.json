@@ -1,0 +1,95 @@
+[
+  {
+    "id": "gd-fs-sd-ls",
+    "name": "顺德龙江龙山社区（温氏大宗祠）",
+    "aliases": ["龙山温氏大宗祠", "顺德龙山温族"],
+    "regionPath": ["广东省", "佛山市", "顺德区", "龙江镇", "龙山社区 · 温氏大宗祠"],
+    "city": "佛山市",
+    "district": "顺德区",
+    "town": "龙江镇",
+    "coordinates": {
+      "lng": 113.1496,
+      "lat": 22.8712,
+      "precision": "exact",
+      "note": "佛山市顺德区龙江镇龙山社区（广府水乡古镇）"
+    },
+    "clusterGroup": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["顺德水乡", "温氏大宗祠", "桑基鱼塘", "佛山顺德"],
+    "summary": "坐落于顺德著名历史名乡龙江龙山社区的广府温氏大宗祠，河涌石桥环绕、镬耳青砖古雅，是珠三角腹地广府温氏的代表性宗族地标。",
+    "introduction": "龙山社区地处佛山市顺德区龙江镇，素为珠江三角洲鱼米水乡与岭南文风鼎盛之乡。据佛山官方媒体《佛山+》（佛山传媒集团）公开报道，龙山社区内留存历史悠久的“温氏大宗祠”，建筑呈现典型顺德广府水乡宗祠工艺，水磨青砖墙体、砖雕照壁与镬耳山墙尽显匠心。\n\n顺德龙山温氏扎根西江下游水乡数百年，依托桑基鱼塘与商贸文化兴盛，并与珠玑巷南迁广府宗族网络紧密相连。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "龙山温氏大宗祠",
+      "locationNote": "佛山市顺德区龙江镇龙山社区",
+      "description": "典型广府水乡祠堂建筑，临河涌而立，注重砖雕、灰塑与木刻工艺。"
+    },
+    "lineage": {
+      "founder": "龙山温氏开基先祖（待核顺德龙山温氏族谱）",
+      "generationNumber": null,
+      "generationBase": "广府珠玑巷南迁顺德龙山支脉，世次待补充原谱",
+      "branchId": "branch-gd-prd-cantonese",
+      "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "龙山温氏大宗祠字辈诗待当地宗亲提供原谱录全。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "南雄珠玑巷 / 珠三角北江水路",
+          "dynastyOrPeriod": "宋元—明代",
+          "detail": "顺北江、西江水系南下入顺德龙江龙山水乡开基。"
+        }
+      ],
+      "to": [
+        {
+          "place": "珠三角周边及港澳海外",
+          "dynastyOrPeriod": "清末至现代",
+          "detail": "顺德为著名侨乡，龙山温氏多有宗亲旅居港澳及东南亚。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "定居顺德龙山并营建温氏大宗祠",
+        "detail": "在桑基鱼塘水乡格局中建成广府大宗祠，成为龙山社区温氏族人聚会中心。"
+      },
+      {
+        "period": "近年",
+        "title": "佛山主流媒体报道龙山温氏大宗祠文化",
+        "detail": "佛山+新闻客户端专题报道龙江镇龙山社区温氏大宗祠历史与保育现状。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-fs-longshan.jpg",
+        "caption": "佛山顺德龙山广府水乡镬耳山墙宗祠与石拱桥河涌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据顺德水乡广府宗祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "探寻顺德龙江龙山社区历史印记与温氏大宗祠",
+        "publisher": "佛山+（佛山传媒集团官方客户端）",
+        "summary": "官媒报道顺德区龙江镇龙山社区温氏大宗祠历史沿革与水乡宗祠文化价值。",
+        "url": "https://content.foshanplus.com/newsDetails.html?newsId=300060346",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "龙山社区温氏大宗祠官媒报道",
+        "source": "佛山+官方新闻",
+        "status": "已核原文",
+        "url": "https://content.foshanplus.com/newsDetails.html?newsId=300060346",
+        "detail": "佛山+公开报道明确记录顺德龙江龙山社区温氏大宗祠，具体开基始祖及字辈待核地方原谱。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  }
+]

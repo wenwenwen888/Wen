@@ -1,0 +1,178 @@
+[
+  {
+    "id": "gd-hz-hd-yll",
+    "name": "稔山白云村温屋（彦龙楼）",
+    "aliases": ["白云村彦龙楼", "稔山温氏围屋"],
+    "regionPath": ["广东省", "惠州市", "惠东县", "稔山镇", "白云村 · 温屋彦龙楼"],
+    "city": "惠州市",
+    "district": "惠东县",
+    "town": "稔山镇",
+    "coordinates": {
+      "lng": 114.7985,
+      "lat": 22.8754,
+      "precision": "exact",
+      "note": "惠州市惠东县稔山镇白云村温屋彦龙楼"
+    },
+    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["清嘉庆围屋", "彦龙楼", "三进温氏宗祠", "惠州惠东"],
+    "summary": "坐落于惠东县稔山镇白云村的清嘉庆年间客家方形大围屋“彦龙楼”，围屋中轴核心内置三进式温氏宗祠，是惠州地区最具代表性的温氏围屋遗产。",
+    "introduction": "惠东县稔山镇白云村温屋历史底蕴深厚，其中始建于清代嘉庆年间的“彦龙楼”尤为著名。据《南方日报》（南方+）公开文化专题报道，彦龙楼为宏伟的客家四角楼方形围屋，高墙青砖、四角设望楼防御，外埕铺以宽阔石板。\n\n彦龙楼中轴线上建有完整的三进式温氏宗祠，集居住、防卫、祭祖与宗族议事功能于一体，历经两百余年风雨依然轮廓分明，是研究东江及稔平半岛客家温氏建筑艺术的鲜活标本。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "白云村彦龙楼温氏宗祠（三进）",
+      "locationNote": "惠东县稔山镇白云村温屋彦龙楼中轴核心",
+      "description": "清嘉庆年间所建四角防御围屋与三进式温氏宗祠合一，格局严整宏大。"
+    },
+    "lineage": {
+      "founder": "白云村温屋彦龙楼肇建先祖",
+      "generationNumber": null,
+      "generationBase": "清嘉庆年间定居稔山白云村建彦龙楼，上源与梅州东江客家温氏相关",
+      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
+      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "白云村温屋具体字辈待当地宗亲补充核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州五华 / 粤东客家腹地",
+          "dynastyOrPeriod": "清代前期",
+          "detail": "客家温氏先民沿东江支流迁入稔山半岛白云村聚族而居。",
+          "villageId": "gd-mz-wh-cl"
+        }
+      ],
+      "to": [
+        {
+          "place": "东莞清溪 / 深港地区",
+          "dynastyOrPeriod": "清末至近代",
+          "detail": "惠东、惠阳与东莞清溪客家温氏山水相望，宗亲往来密切。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆年间（1796—1820年）",
+        "title": "建成白云村温屋彦龙楼",
+        "detail": "族人合力筑成四角防御围屋彦龙楼，内设三进温氏宗祠。"
+      },
+      {
+        "period": "近年",
+        "title": "主流媒体专题报道古围屋保护",
+        "detail": "南方+等省级媒体深入寻访报道惠东稔山白云村彦龙楼温屋历史风貌。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-hz-yanlonglou.jpg",
+        "caption": "惠东稔山白云村清代客家四角围屋（彦龙楼风格）与石板大埕（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据惠东客家四角围屋风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "探访惠东稔山白云村清嘉庆古围屋“彦龙楼”与温氏宗祠",
+        "publisher": "南方+（南方日报客户端）",
+        "summary": "详细报道惠东稔山镇白云村温屋彦龙楼始建于清嘉庆年间、内含三进温氏宗祠的历史建筑特色。",
+        "url": "https://pc.nfnews.com/76/4571910.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "清嘉庆彦龙楼与三进温氏宗祠",
+        "source": "南方+公开报道",
+        "status": "已核原文",
+        "url": "https://pc.nfnews.com/76/4571910.html",
+        "detail": "南方+报道明确记录惠东县稔山镇白云村温屋清嘉庆“彦龙楼”及内部三进温氏宗祠格局。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-hz-hy-xj",
+    "name": "大亚湾晓径村（径西温屋）",
+    "aliases": ["澳头晓径温氏宗祠", "径西村温屋"],
+    "regionPath": ["广东省", "惠州市", "惠阳区", "澳头街道", "晓径村（径西）· 温氏宗祠"],
+    "city": "惠州市",
+    "district": "惠阳区",
+    "town": "澳头街道",
+    "coordinates": {
+      "lng": 114.5342,
+      "lat": 22.7488,
+      "precision": "town",
+      "note": "惠州市惠阳区（大亚湾经济技术开发区）澳头街道晓径/径西片区"
+    },
+    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["大亚湾滨海", "温氏宗祠", "客家侨村", "惠州惠阳"],
+    "summary": "位于惠州大亚湾滨海地带的晓径（径西）温氏聚落，留存传统客家温氏宗祠，与临近深圳大鹏、东莞清溪滨海客家温氏渊源相近。",
+    "introduction": "晓径（径西）村地处广东省惠州市大亚湾澳头一带（行政区划属惠阳区），背倚沿海丘陵、面朝大亚湾海域。公开地方文史文章记录当地建有晓径/径西村温氏宗祠，为惠阳—大亚湾滨海客家温氏的重要聚落之一。\n\n村落周围遍布荔枝与芭蕉果林，虽经历大亚湾现代化城镇建设，宗祠广场与岁时祭祖仪轨仍承载着当地温氏族人的乡土记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "晓径（径西）村温氏宗祠",
+      "locationNote": "惠州大亚湾澳头晓径/径西片区",
+      "description": "滨海客家青瓦檐廊宗祠，前庭为宽敞石板广场，周围古树环抱。"
+    },
+    "lineage": {
+      "founder": "晓径/径西温氏开基先祖（待核原谱）",
+      "generationNumber": null,
+      "generationBase": "大亚湾滨海客家温氏支脉，世次待补",
+      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
+      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+      "generationPoem": [],
+      "poemSourceNote": "晓径/径西村字辈待当地宗亲补充核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东梅州 / 惠州内陆客家区",
+          "dynastyOrPeriod": "清代",
+          "detail": "清代迁海复界后，客家温氏沿惠东、惠阳迁入大亚湾沿海垦殖立村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代复界以后",
+        "title": "客家温氏落户大亚湾晓径一带",
+        "detail": "形成晓径、径西沿海客家温氏聚落并修建宗祠。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-hz-xiaojing.jpg",
+        "caption": "惠州大亚湾晓径滨海客家宗祠庭院与荔枝翠岭风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据惠州滨海客家宗祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "惠州大亚湾晓径 / 径西村温氏宗祠与古村寻访记",
+        "publisher": "新浪看点地方文史",
+        "summary": "记录惠州大亚湾晓径（径西）村温氏宗祠所在位置与传统客家民俗。",
+        "url": "https://k.sina.cn/article_6444102825_1801934a9001004h39.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "晓径/径西温氏宗祠线索",
+        "source": "新浪看点地方文史",
+        "status": "已核原文",
+        "url": "https://k.sina.cn/article_6444102825_1801934a9001004h39.html",
+        "detail": "公开地方文史记录惠州大亚湾晓径（径西）村温氏宗祠，开基始祖名讳与字辈待补原谱。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  }
+]

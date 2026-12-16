@@ -67,11 +67,12 @@ export interface Village {
   name: string;
   aliases?: string[];
   regionPath: string[]; // [省/特别行政区, 市/地区, 区/县, 镇/街道, 行政村/自然村]
+  city?: string; // 地级市（默认回退 regionPath[1]）
   district: string; // 冗余存区县，便于快速地图分组
   town: string;
   coordinates: Coordinates;
   clusterGroup: string; // 群落/支脉归类（地图着色）
-  dialectGroup: '广府民系' | '客家民系' | '广府与客家交融' | '待考';
+  dialectGroup: '广府民系' | '客家民系' | '潮汕民系' | '广府与客家交融' | '潮汕与客家交融' | '待考';
   settlementType: '待考' | '温姓聚居村' | '多姓合居含温姓' | '宗祠/片区聚落';
   tags: string[];
   summary: string;
@@ -162,7 +163,7 @@ export interface LineageBranch {
 export interface MigrationGraphNode {
   id: string;
   name: string;
-  category: '发源地' | '中转祖地' | '广东枢纽' | '清远支脉/村落';
+  category: '发源地' | '中转祖地' | '广东枢纽' | '清远支脉/村落' | '广东其他地市村落';
   era: string;
   description: string;
   villageId?: string;
@@ -206,6 +207,10 @@ export interface RegionIndex {
     status: 'active' | 'planned_p2' | 'planned_p3';
     cities: {
       name: string;
+      slug?: string;
+      adcode?: string;
+      center?: [number, number];
+      stageNote?: string;
       status: 'active' | 'planned_p2' | 'planned_p3';
       districts: RegionDistrictMeta[];
     }[];

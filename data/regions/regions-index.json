@@ -1,5 +1,5 @@
 {
-  "currentStage": "第一阶段 · 广东省清远市试点（MVP）",
+  "currentStage": "第二阶段 · 广东省全域 + 高德精准村口地图（P2）",
   "levelLabels": {
     "mainland": ["省 / 直辖市 / 自治区", "地级市", "区 / 县 / 县级市", "镇 / 街道", "行政村 / 自然村"],
     "hk": ["特别行政区", "地区（如元朗区、北区）", "乡 / 村 / 围村"],
@@ -14,23 +14,233 @@
       "cities": [
         {
           "name": "清远市",
+          "slug": "qingyuan",
+          "adcode": "441800",
+          "center": [113.051227, 23.685022],
           "status": "active",
+          "stageNote": "第一阶段精编卷：已全覆盖 8 县市区 35 处档案",
           "districts": [
-            { "name": "清城区", "adcode": "441802", "center": [113.048698, 23.688976], "stageNote": "首批重点收录：龙塘、源潭、东城等片区" },
-            { "name": "清新区", "adcode": "441803", "center": [113.015203, 23.736949], "stageNote": "首批收录：太平、高田、龙颈滨江等片区" },
-            { "name": "英德市", "adcode": "441881", "center": [113.405404, 24.18612], "stageNote": "首批收录：东华宗祠、望埠温屋、西牛温屋" },
-            { "name": "佛冈县", "adcode": "441821", "center": [113.534094, 23.866739], "stageNote": "首批收录：水头镇仓边村九郎公系" },
-            { "name": "阳山县", "adcode": "441823", "center": [112.634019, 24.470286], "stageNote": "收录七拱潭村温惠廖墓、阳城麦冲、杨梅大氹" },
-            { "name": "连州市", "adcode": "441882", "center": [112.379271, 24.783966], "stageNote": "已建散居普查档案（无公开独姓温村，待深化）" },
-            { "name": "连山壮族瑶族自治县", "adcode": "441825", "center": [112.086555, 24.567271], "stageNote": "已建散居普查档案（多民族山区，待深化）" },
+            { "name": "清城区", "adcode": "441802", "center": [113.048698, 23.688976], "stageNote": "重点收录：龙塘、源潭、东城、洲心等片区" },
+            { "name": "清新区", "adcode": "441803", "center": [113.015203, 23.736949], "stageNote": "收录：太和井塘、太平、高田、龙颈滨江等片区" },
+            { "name": "英德市", "adcode": "441881", "center": [113.405404, 24.18612], "stageNote": "收录：东华宗祠、望埠温屋、西牛温屋、沙口等" },
+            { "name": "佛冈县", "adcode": "441821", "center": [113.534094, 23.866739], "stageNote": "收录：水头镇仓边村九郎公系" },
+            { "name": "阳山县", "adcode": "441823", "center": [112.634019, 24.470286], "stageNote": "收录：七拱潭村温惠廖墓、阳城麦冲、杨梅大氹" },
+            { "name": "连州市", "adcode": "441882", "center": [112.379271, 24.783966], "stageNote": "已建散居普查档案（待深化）" },
+            { "name": "连山壮族瑶族自治县", "adcode": "441825", "center": [112.086555, 24.567271], "stageNote": "已建散居普查档案（待深化）" },
             { "name": "连南瑶族自治县", "adcode": "441826", "center": [112.290808, 24.719097], "stageNote": "已建散居普查档案（附排瑶“温不”辨析）" }
           ]
         },
-        { "name": "梅州市（P2 规划）", "status": "planned_p2", "districts": [] },
-        { "name": "韶关市（P2 规划）", "status": "planned_p2", "districts": [] },
-        { "name": "河源市（P2 规划）", "status": "planned_p2", "districts": [] },
-        { "name": "惠州市（P2 规划）", "status": "planned_p2", "districts": [] },
-        { "name": "广州市（P2 规划）", "status": "planned_p2", "districts": [] }
+        {
+          "name": "韶关市",
+          "slug": "shaoguan",
+          "adcode": "440200",
+          "center": [113.591544, 24.801322],
+          "status": "active",
+          "stageNote": "入粤北大门：南雄珠玑巷温氏宗祠、新丰（古长宁）、翁源",
+          "districts": [
+            { "name": "南雄市", "adcode": "440282", "center": [114.311593, 25.114575], "stageNote": "珠玑巷温氏宗祠" },
+            { "name": "新丰县", "adcode": "440233", "center": [114.206324, 24.05586], "stageNote": "古长宁温十四郎系" },
+            { "name": "翁源县", "adcode": "440229", "center": [114.131257, 24.353645], "stageNote": "翁城温氏群落" }
+          ]
+        },
+        {
+          "name": "梅州市",
+          "slug": "meizhou",
+          "adcode": "441400",
+          "center": [116.117582, 24.299112],
+          "status": "active",
+          "stageNote": "客家温氏重镇：梅县松口、五华（长乐）、兴宁四大派",
+          "districts": [
+            { "name": "梅县区", "adcode": "441403", "center": [116.08256, 24.26835], "stageNote": "松口镇温氏古聚落" },
+            { "name": "五华县", "adcode": "441424", "center": [115.774098, 23.924258], "stageNote": "长乐温贵和·温大一郎派" },
+            { "name": "兴宁市", "adcode": "441481", "center": [115.731458, 24.136972], "stageNote": "叶南、径南、黄槐、石马四大派" }
+          ]
+        },
+        {
+          "name": "揭阳市",
+          "slug": "jieyang",
+          "adcode": "445200",
+          "center": [116.355733, 23.543778],
+          "status": "active",
+          "stageNote": "潮客交融：揭西灰寨马辂村明代良政公温氏宗祠",
+          "districts": [
+            { "name": "揭西县", "adcode": "445222", "center": [115.838477, 23.428027], "stageNote": "灰寨镇马辂村永亨寨" }
+          ]
+        },
+        {
+          "name": "汕尾市",
+          "slug": "shanwei",
+          "adcode": "441500",
+          "center": [115.364238, 22.774485],
+          "status": "active",
+          "stageNote": "陆丰碣石新酉村在思堂（明正统八年）、陆河水唇横岭阁",
+          "districts": [
+            { "name": "陆丰市", "adcode": "441581", "center": [115.64351, 22.941398], "stageNote": "碣石镇新酉村在思堂" },
+            { "name": "陆河县", "adcode": "441523", "center": [115.656241, 23.302555], "stageNote": "水唇镇横岭阁村" }
+          ]
+        },
+        {
+          "name": "河源市",
+          "slug": "heyuan",
+          "adcode": "441600",
+          "center": [114.697802, 23.746266],
+          "status": "active",
+          "stageNote": "东江客家枢纽：紫金县温世聪支脉",
+          "districts": [
+            { "name": "紫金县", "adcode": "441621", "center": [115.18352, 23.633575], "stageNote": "紫金《温氏源流谱》" }
+          ]
+        },
+        {
+          "name": "惠州市",
+          "slug": "huizhou",
+          "adcode": "441300",
+          "center": [114.412599, 23.079404],
+          "status": "active",
+          "stageNote": "惠东稔山白云村彦龙楼温屋、大亚湾晓径温氏宗祠",
+          "districts": [
+            { "name": "惠东县", "adcode": "441323", "center": [114.72301, 22.983015], "stageNote": "稔山镇白云村彦龙楼" },
+            { "name": "惠阳区", "adcode": "441303", "center": [114.456436, 22.789738], "stageNote": "大亚湾澳头晓径/径西村" }
+          ]
+        },
+        {
+          "name": "东莞市",
+          "slug": "dongguan",
+          "adcode": "441900",
+          "center": [113.746262, 23.046237],
+          "status": "active",
+          "stageNote": "清溪镇柏朗村温姓围（清同治温氏宗祠）",
+          "districts": [
+            { "name": "清溪镇", "adcode": "441900", "center": [114.163646, 22.845315], "stageNote": "柏朗村温姓围" }
+          ]
+        },
+        {
+          "name": "广州市",
+          "slug": "guangzhou",
+          "adcode": "440100",
+          "center": [113.280637, 23.125178],
+          "status": "active",
+          "stageNote": "花都区花东镇望顶村温氏大宗祠（不可移动文物）",
+          "districts": [
+            { "name": "花都区", "adcode": "440114", "center": [113.22033, 23.40358], "stageNote": "花东镇望顶村" }
+          ]
+        },
+        {
+          "name": "深圳市",
+          "slug": "shenzhen",
+          "adcode": "440300",
+          "center": [114.085947, 22.547],
+          "status": "active",
+          "stageNote": "福田沙尾村温氏宗祠、大鹏所城温氏民宅",
+          "districts": [
+            { "name": "福田区", "adcode": "440304", "center": [114.05571, 22.52245], "stageNote": "沙头街道沙尾村" },
+            { "name": "龙岗区", "adcode": "440307", "center": [114.5023, 22.5964], "stageNote": "大鹏新区大鹏所城" }
+          ]
+        },
+        {
+          "name": "佛山市",
+          "slug": "foshan",
+          "adcode": "440600",
+          "center": [113.122717, 23.028762],
+          "status": "active",
+          "stageNote": "顺德区龙江镇龙山社区温氏大宗祠",
+          "districts": [
+            { "name": "顺德区", "adcode": "440606", "center": [113.29394, 22.80452], "stageNote": "龙江镇龙山社区" }
+          ]
+        },
+        {
+          "name": "云浮市",
+          "slug": "yunfu",
+          "adcode": "445300",
+          "center": [112.044439, 22.929801],
+          "status": "active",
+          "stageNote": "新兴县簕竹镇良洞村、天堂镇区村五止堂温氏宗祠",
+          "districts": [
+            { "name": "新兴县", "adcode": "445321", "center": [112.23052, 22.69527], "stageNote": "簕竹良洞村与天堂五止堂" }
+          ]
+        },
+        {
+          "name": "湛江市",
+          "slug": "zhanjiang",
+          "adcode": "440800",
+          "center": [110.364977, 21.274898],
+          "status": "active",
+          "stageNote": "廉江市长山/塘蓬温念三郎派聚落",
+          "districts": [
+            { "name": "廉江市", "adcode": "440881", "center": [110.28522, 21.60955], "stageNote": "长山镇·塘蓬镇温氏" }
+          ]
+        },
+        {
+          "name": "肇庆市",
+          "slug": "zhaoqing",
+          "adcode": "441200",
+          "center": [112.472529, 23.051546],
+          "status": "active",
+          "stageNote": "待本地表单补充村档（高要、四会、广宁等）",
+          "districts": []
+        },
+        {
+          "name": "江门市",
+          "slug": "jiangmen",
+          "adcode": "440700",
+          "center": [113.094942, 22.590431],
+          "status": "active",
+          "stageNote": "待本地表单补充村档（鹤山、开平、台山等）",
+          "districts": []
+        },
+        {
+          "name": "珠海市",
+          "slug": "zhuhai",
+          "adcode": "440400",
+          "center": [113.553986, 22.224979],
+          "status": "active",
+          "stageNote": "待本地表单补充村档",
+          "districts": []
+        },
+        {
+          "name": "中山市",
+          "slug": "zhongshan",
+          "adcode": "442000",
+          "center": [113.382391, 22.521113],
+          "status": "active",
+          "stageNote": "待本地表单补充村档",
+          "districts": []
+        },
+        {
+          "name": "茂名市",
+          "slug": "maoming",
+          "adcode": "440900",
+          "center": [110.919229, 21.659751],
+          "status": "active",
+          "stageNote": "待本地表单补充村档（信宜、高州、化州等）",
+          "districts": []
+        },
+        {
+          "name": "阳江市",
+          "slug": "yangjiang",
+          "adcode": "441700",
+          "center": [111.975107, 21.859222],
+          "status": "active",
+          "stageNote": "待本地表单补充村档（阳春等）",
+          "districts": []
+        },
+        {
+          "name": "汕头市",
+          "slug": "shantou",
+          "adcode": "440500",
+          "center": [116.708463, 23.37102],
+          "status": "active",
+          "stageNote": "待本地表单补充村档",
+          "districts": []
+        },
+        {
+          "name": "潮州市",
+          "slug": "chaozhou",
+          "adcode": "445100",
+          "center": [116.632301, 23.661701],
+          "status": "active",
+          "stageNote": "待本地表单补充村档（饶平、潮安等）",
+          "districts": []
+        }
       ]
     },
     {

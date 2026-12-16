@@ -12,7 +12,8 @@ import {
   Trash2,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { QingyuanClusterMap } from '../components/QingyuanClusterMap';
+import { RegionClusterMap } from '../components/RegionClusterMap';
+import { GUANGDONG_21_CITIES, GUANGDONG_CITY_SLUG_MAP, getVillageCity } from '../utils/region';
 import type { ImageKind, SourceGrade, VerificationStatus, Village } from '../types/wen';
 
 const QINGYUAN_DISTRICTS = [
@@ -26,14 +27,17 @@ const QINGYUAN_DISTRICTS = [
   '连南瑶族自治县',
 ];
 
-function createEmptyVillage(defaultDistrict = '清城区'): Village {
-  const suffix = crypto.randomUUID();
+function createEmptyVillage(defaultCity = '清远市', defaultDistrict = '清城区'): Village {
+  const suffix = crypto.randomUUID().slice(0, 8);
+  const citySlug = GUANGDONG_CITY_SLUG_MAP[defaultCity] || 'gd';
+  const dist = defaultCity === '清远市' ? defaultDistrict : defaultDistrict || '';
   return {
-    id: `gd-qy-custom-${suffix}`,
+    id: `gd-${citySlug}-custom-${suffix}`,
     name: '',
     aliases: [],
-    regionPath: ['广东省', '清远市', defaultDistrict, '', ''],
-    district: defaultDistrict,
+    regionPath: ['广东省', defaultCity, dist, '', ''],
+    city: defaultCity,
+    district: dist,
     town: '',
     coordinates: {
       lng: 0,
@@ -44,7 +48,7 @@ function createEmptyVillage(defaultDistrict = '清城区'): Village {
     clusterGroup: '待考',
     dialectGroup: '待考',
     settlementType: '待考',
-    tags: ['清远温氏'],
+    tags: [`${defaultCity.replace(/市$/, '')}温氏`],
     summary: '',
     introduction: '',
     ancestralHall: {
@@ -77,6 +81,15 @@ function createEmptyVillage(defaultDistrict = '清城区'): Village {
         grade: 'C',
       },
     ],
+    auditGroup: '广东全域 · P2收录',
+    findings: [
+      {
+        item: '本地调研录入',
+        source: '本地录入',
+        status: '待核',
+        detail: '通过本地可视化表单补充录入，待后续核对谱牒或实景。',
+      },
+    ],
     verificationStatus: 'clue',
     updatedAt: new Date().toISOString().slice(0, 10),
   };
@@ -88,7 +101,9 @@ export const LocalEditorPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
 
   const initialId = searchParams.get('id');
-  const initialDistrict = searchParams.get('district') || '清城区';
+  const initialCity = searchParams.get('city') || '清远市';
+  const initialDistrict =
+    searchParams.get('district') || (initialCity === '清远市' ? '清城区' : '');
 
   const [selectedId, setSelectedId] = useState<string>(initialId || villages[0]?.id || 'NEW');
   const [form, setForm] = useState<Village>(() => {
@@ -96,10 +111,10 @@ export const LocalEditorPage: React.FC = () => {
       const found = villages.find((v) => v.id === initialId);
       if (found) return structuredClone(found);
     }
-    if (searchParams.get('district')) {
-      return createEmptyVillage(initialDistrict);
+    if (searchParams.get('city') || searchParams.get('district')) {
+      return createEmptyVillage(initialCity, initialDistrict);
     }
-    return villages[0] ? structuredClone(villages[0]) : createEmptyVillage(initialDistrict);
+    return villages[0] ? structuredClone(villages[0]) : createEmptyVillage(initialCity, initialDistrict);
   });
 
   const [aliasesInput, setAliasesInput] = useState((form.aliases || []).join('、'));
@@ -139,7 +154,11 @@ export const LocalEditorPage: React.FC = () => {
   };
 
   const handleStartNew = () => {
-    const fresh = createEmptyVillage(form.district || '清城区');
+    const currentCity = getVillageCity(form);
+    const fresh = createEmptyVillage(
+      currentCity,
+      currentCity === '清远市' ? form.district || '清城区' : ''
+    );
     setSelectedId('NEW');
     setForm(fresh);
     syncAuxiliaryInputs(fresh);
@@ -180,14 +199,14 @@ export const LocalEditorPage: React.FC = () => {
       setStatusMessage({type:'error',text:'请为上传的图片补充说明和出处。'});
       return;
     }
-    if (!form.name.trim() || !form.town.trim()) {
-      setStatusMessage({ type: 'error', text: '请至少填写“村落名称”和“所在镇/街道”。' });
+    if (!form.name.trim() || !form.district.trim() || !form.town.trim()) {
+      setStatusMessage({ type: 'error', text: '请至少填写“村落名称”、“区/县”和“所在镇/街道”。' });
       return;
     }
 
     const { lng, lat } = form.coordinates;
-    if (!(lng > 110 && lng < 115 && lat > 22 && lat < 26)) {
-      setStatusMessage({ type: 'error', text: '请在清远地图选点或填写有效坐标，并核对精度。' });
+    if (!(lng > 109 && lng < 118 && lat > 20 && lat < 26)) {
+      setStatusMessage({ type: 'error', text: '请在广东地图选点或填写有效的广东经纬度坐标，并核对精度。' });
       return;
     }
     if (form.migrations.to.some(m=>m.graphLabel!==undefined && (!m.graphLabel.trim() || !m.detail.trim() || !m.villageId))) {
@@ -212,18 +231,21 @@ export const LocalEditorPage: React.FC = () => {
       .filter(Boolean);
 
     const matchedBranch = lineageData.branches.find((b) => b.id === form.lineage.branchId);
+    const activeCity = getVillageCity(form);
     const finalVillage: Village = {
       ...form,
-      id: form.id.trim() || `gd-qy-custom-${Date.now().toString(36)}`,
+      id: form.id.trim() || `gd-custom-${Date.now().toString(36)}`,
       name: form.name.trim(),
+      city: activeCity,
+      district: form.district.trim(),
       town: form.town.trim(),
       aliases,
       tags,
       clusterGroup: matchedBranch ? matchedBranch.name : form.clusterGroup,
       regionPath: [
         form.regionPath[0] || '广东省',
-        form.regionPath[1] || '清远市',
-        form.district,
+        activeCity,
+        form.district.trim(),
         villages.find(v=>v.id===form.id && v.town===form.town && v.district===form.district)?.regionPath[3] || form.town.trim(),
         form.regionPath[4]?.trim() || form.name.trim(),
       ],
@@ -277,15 +299,18 @@ export const LocalEditorPage: React.FC = () => {
     URL.revokeObjectURL(url);
   };
 
-  const groupedByDistrict = useMemo(() => {
+  const groupedByCity = useMemo(() => {
     const map: Record<string, Village[]> = {};
-    for (const d of QINGYUAN_DISTRICTS) map[d] = [];
+    for (const c of GUANGDONG_21_CITIES) map[c] = [];
     for (const v of villages) {
-      if (!map[v.district]) map[v.district] = [];
-      map[v.district].push(v);
+      const c = getVillageCity(v);
+      if (!map[c]) map[c] = [];
+      map[c].push(v);
     }
     return map;
   }, [villages]);
+
+  const currentFormCity = getVillageCity(form);
 
   if (!isLocalEditable) return <p className="p-6">当前为只读预览。请在本机开发服务通过 localhost 打开编辑器。</p>;
   return (
@@ -297,10 +322,10 @@ export const LocalEditorPage: React.FC = () => {
             <FileEdit className="h-4 w-4 shrink-0 text-accent" />
             <div className="truncate text-xs sm:text-sm">
               <span className="font-serif font-bold text-ink">
-                {selectedId === 'NEW' ? '新建清远村落档案' : `编辑：${form.name || '未命名'}`}
+                {selectedId === 'NEW' ? '新建广东村落档案' : `编辑：${form.name || '未命名'}`}
               </span>
               <span className="ml-1.5 hidden text-xs text-ink-muted sm:inline">
-                （{form.district}）
+                （{currentFormCity} · {form.district || '待填区县'}）
               </span>
             </div>
           </div>
@@ -362,15 +387,15 @@ export const LocalEditorPage: React.FC = () => {
             }}
             className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
           >
-            <option value="NEW">+ 新建一条清远村落档案</option>
-            {QINGYUAN_DISTRICTS.map((dist) => {
-              const items = groupedByDistrict[dist] || [];
+            <option value="NEW">+ 新建一条广东村落档案</option>
+            {GUANGDONG_21_CITIES.map((city) => {
+              const items = groupedByCity[city] || [];
               if (items.length === 0) return null;
               return (
-                <optgroup key={dist} label={`${dist}（${items.length}）`}>
+                <optgroup key={city} label={`${city}（${items.length}）`}>
                   {items.map((v) => (
                     <option key={v.id} value={v.id}>
-                      {v.name} · {v.town}
+                      {v.name} · {v.district} · {v.town}
                     </option>
                   ))}
                 </optgroup>
@@ -409,41 +434,35 @@ export const LocalEditorPage: React.FC = () => {
             <span className="text-ink-muted">点击编辑</span>
           </div>
           <div className="space-y-4">
-            {QINGYUAN_DISTRICTS.map((dist) => {
-              const items = groupedByDistrict[dist] || [];
+            {GUANGDONG_21_CITIES.filter((city) => (groupedByCity[city] || []).length > 0).map((city) => {
+              const items = groupedByCity[city] || [];
               return (
-                <div key={dist}>
+                <div key={city}>
                   <div className="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-accent-secondary">
-                    <span>{dist}</span>
+                    <span>{city}</span>
                     <span>{items.length}</span>
                   </div>
-                  {items.length === 0 ? (
-                    <div className="rounded-lg border border-dashed border-borderc px-2.5 py-1.5 text-[11px] text-ink-muted">
-                      暂无记录
-                    </div>
-                  ) : (
-                    <div className="space-y-1">
-                      {items.map((v) => (
-                        <button
-                          key={v.id}
-                          type="button"
-                          onClick={() => handleSelectExisting(v)}
-                          className={`w-full rounded-lg px-2.5 py-2 text-left text-xs transition ${
-                            selectedId === v.id
-                              ? 'bg-accent font-semibold text-white'
-                              : 'bg-canvas text-ink hover:bg-surface-muted'
-                          }`}
+                  <div className="space-y-1">
+                    {items.map((v) => (
+                      <button
+                        key={v.id}
+                        type="button"
+                        onClick={() => handleSelectExisting(v)}
+                        className={`w-full rounded-lg px-2.5 py-2 text-left text-xs transition ${
+                          selectedId === v.id
+                            ? 'bg-accent font-semibold text-white'
+                            : 'bg-canvas text-ink hover:bg-surface-muted'
+                        }`}
+                      >
+                        <div className="truncate">{v.name}</div>
+                        <div
+                          className={`text-[10px] ${selectedId === v.id ? 'text-white/80' : 'text-ink-muted'}`}
                         >
-                          <div className="truncate">{v.name}</div>
-                          <div
-                            className={`text-[10px] ${selectedId === v.id ? 'text-white/80' : 'text-ink-muted'}`}
-                          >
-                            {v.town}
-                          </div>
-                        </button>
-                      ))}
-                    </div>
-                  )}
+                          {v.district} · {v.town}
+                        </div>
+                      </button>
+                    ))}
+                  </div>
                 </div>
               );
             })}
@@ -474,20 +493,53 @@ export const LocalEditorPage: React.FC = () => {
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-medium text-ink">
-                  区 / 县 / 县级市 *
-                </label>
+                <label className="mb-1 block text-xs font-medium text-ink">所属地级市（广东 21 市） *</label>
                 <select
-                  value={form.district}
-                  onChange={(e) => setForm({ ...form, district: e.target.value })}
+                  value={currentFormCity}
+                  onChange={(e) => {
+                    const nextCity = e.target.value;
+                    const nextDist = nextCity === '清远市' ? '清城区' : '';
+                    const nextPath = [...form.regionPath];
+                    nextPath[0] = '广东省';
+                    nextPath[1] = nextCity;
+                    nextPath[2] = nextDist;
+                    setForm({ ...form, city: nextCity, district: nextDist, regionPath: nextPath });
+                  }}
                   className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
                 >
-                  {QINGYUAN_DISTRICTS.map((d) => (
-                    <option key={d} value={d}>
-                      {d}
+                  {GUANGDONG_21_CITIES.map((c) => (
+                    <option key={c} value={c}>
+                      {c}
                     </option>
                   ))}
                 </select>
+              </div>
+
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink">
+                  区 / 县 / 县级市 *
+                </label>
+                {currentFormCity === '清远市' ? (
+                  <select
+                    value={form.district}
+                    onChange={(e) => setForm({ ...form, district: e.target.value })}
+                    className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                  >
+                    {QINGYUAN_DISTRICTS.map((d) => (
+                      <option key={d} value={d}>
+                        {d}
+                      </option>
+                    ))}
+                  </select>
+                ) : (
+                  <input
+                    required
+                    value={form.district}
+                    onChange={(e) => setForm({ ...form, district: e.target.value })}
+                    placeholder="如：梅县区 / 顺德区 / 揭西县"
+                    className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+                  />
+                )}
               </div>
 
               <div>
@@ -531,7 +583,9 @@ export const LocalEditorPage: React.FC = () => {
                 >
                   <option value="客家民系">客家民系</option>
                   <option value="广府民系">广府民系</option>
+                  <option value="潮汕民系">潮汕民系</option>
                   <option value="广府与客家交融">广府与客家交融</option>
+                  <option value="潮汕与客家交融">潮汕与客家交融</option>
                   <option value="待考">待考</option>
                 </select>
               </div>
@@ -607,7 +661,7 @@ export const LocalEditorPage: React.FC = () => {
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc pb-3">
               <h2 className="flex items-center gap-1.5 font-serif text-lg font-bold text-ink">
                 <MapPin className="h-4 w-4 text-accent" />
-                <span>2. 地图位置标注（直接点击清远地图拾取坐标）</span>
+                <span>2. 地图位置标注（直接点击{currentFormCity === '清远市' ? '清远' : '广东'}地图拾取坐标）</span>
               </h2>
               <span className="text-xs text-ink-muted">
                 <select aria-label="坐标精度" value={form.coordinates.precision} onChange={e => setForm({...form, coordinates: {...form.coordinates, precision: e.target.value as Village['coordinates']['precision']}})}>
@@ -664,7 +718,8 @@ export const LocalEditorPage: React.FC = () => {
                 </div>
               </div>
               <div className="overflow-hidden rounded-xl border border-borderc bg-canvas lg:col-span-8">
-                <QingyuanClusterMap
+                <RegionClusterMap
+                  mapScope={currentFormCity === '清远市' ? 'qingyuan' : 'guangdong'}
                   villages={villages}
                   branches={lineageData.branches}
                   compact

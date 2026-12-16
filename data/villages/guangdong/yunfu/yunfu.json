@@ -1,0 +1,177 @@
+[
+  {
+    "id": "gd-yf-xx-lz",
+    "name": "簕竹镇良洞村",
+    "aliases": ["新兴良洞村", "簕竹温氏故里"],
+    "regionPath": ["广东省", "云浮市", "新兴县", "簕竹镇", "良洞村"],
+    "city": "云浮市",
+    "district": "新兴县",
+    "town": "簕竹镇",
+    "coordinates": {
+      "lng": 112.1482,
+      "lat": 22.7124,
+      "precision": "exact",
+      "note": "云浮市新兴县簕竹镇良洞村"
+    },
+    "clusterGroup": "粤西（云浮新兴 / 湛江廉江）温氏支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["新兴簕竹", "生态古村", "现代农业名村", "云浮新兴"],
+    "summary": "位于云浮市新兴县簕竹镇的著名温氏乡村，青砖民居与清澈池塘掩映在青山竹影之中，是当代岭南乡村振兴与温氏乡土创业精神的重要名片。",
+    "introduction": "良洞村隶属广东省云浮市新兴县簕竹镇，地处粤西丘陵生态走廊，四周群山青翠、竹林环绕。该村是云浮新兴极具知名度的温姓聚居古村落，村内既保留传统广府青砖民居与风水池塘，又因改革开放以来从当地起步的现代农牧产业带动而成为远近闻名的乡村振兴示范村。\n\n南方网等省级主流媒体多次报道簕竹镇良洞村人居环境提升、宗族乡贤反哺桑梓及传统村落风貌保护成果。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "良洞村温氏宗祠",
+      "locationNote": "云浮市新兴县簕竹镇良洞村",
+      "description": "青砖镬耳民居与宗祠建筑相映，门前碧水池塘与整洁石板步道展现岭南新农村雅致风貌。"
+    },
+    "lineage": {
+      "founder": "新兴簕竹良洞温氏先祖（世系细节待补原谱）",
+      "generationNumber": null,
+      "generationBase": "云浮新兴粤西广府温氏聚落",
+      "branchId": "branch-gd-west-yunfu-zhanjiang",
+      "branchName": "粤西（云浮新兴 / 湛江廉江）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "良洞村完整字辈待当地宗亲补充录入。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "珠玑巷 / 西江流域方向",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "顺西江支流新兴江入迁云浮新兴簕竹山谷定居。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "定居新兴簕竹良洞立村",
+        "detail": "温氏先民于簕竹良洞开辟农田鱼塘，形成典型粤西青砖村落。"
+      },
+      {
+        "period": "改革开放以来",
+        "title": "乡贤带动农业产业振兴与美丽乡村建设",
+        "detail": "南方网多次报道新兴县簕竹镇良洞村以生态农牧与乡贤文化助力乡村振兴。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-yf-lezhu.jpg",
+        "caption": "云浮新兴簕竹良洞村青砖镬耳民居、倒影池塘与翠绿生态山谷（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据云浮新兴簕竹乡村风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "云浮新兴簕竹镇良洞村乡村建设与乡风文明纪实",
+        "publisher": "南方网（southcn.com）",
+        "summary": "省级官方媒体报道新兴县簕竹镇良洞村传统村落风貌与现代乡村发展。",
+        "url": "https://news.southcn.com/node_6a4048ba91/b0c0274efd.shtml",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "簕竹良洞村官媒报道",
+        "source": "南方网公开报道",
+        "status": "已核原文",
+        "url": "https://news.southcn.com/node_6a4048ba91/b0c0274efd.shtml",
+        "detail": "南方网明确报道云浮市新兴县簕竹镇良洞村风貌与人文建设，传统世系字辈待补充原谱。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-yf-xx-tt",
+    "name": "天堂镇区村（五止堂温氏宗祠）",
+    "aliases": ["区村五止堂", "天堂温氏宗祠"],
+    "regionPath": ["广东省", "云浮市", "新兴县", "天堂镇", "区村 · 清代五止堂温氏宗祠"],
+    "city": "云浮市",
+    "district": "新兴县",
+    "town": "天堂镇",
+    "coordinates": {
+      "lng": 112.0628,
+      "lat": 22.6625,
+      "precision": "exact",
+      "note": "云浮市新兴县天堂镇区村清代五止堂温氏宗祠"
+    },
+    "clusterGroup": "粤西（云浮新兴 / 湛江廉江）温氏支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "温姓聚居村",
+    "tags": ["清代五止堂", "温氏宗祠", "古石院落", "云浮新兴"],
+    "summary": "位于云浮市新兴县天堂镇区村，保存着历史底蕴深厚的清代“五止堂”温氏宗祠，石砌院落清幽古朴，独具粤西宗祠人文气质。",
+    "introduction": "天堂镇位于云浮市新兴县西南部，山川秀美、人文荟萃。据公开地方人文探访报道，天堂镇区村保留着清代修建的“五止堂”温氏宗祠，“五止”堂号蕴含古人知止修身、崇礼守正的儒家家训精神。\n\n宗祠以青砖花岗岩砌筑，拱门古拙、青苔石阶静谧安详，与同县簕竹良洞村互为呼应，共同勾勒出云浮新兴深厚的温氏宗族历史画卷。",
+    "ancestralHall": {
+      "hallName": "五止堂 / 太原堂",
+      "shrineName": "区村五止堂温氏宗祠",
+      "locationNote": "云浮市新兴县天堂镇区村",
+      "description": "清代所建石砖结构宗祠，堂号“五止堂”别具儒家修身意蕴，庭院古朴清雅。"
+    },
+    "lineage": {
+      "founder": "天堂镇区村五止堂温氏先祖（名讳待核本村族谱）",
+      "generationNumber": null,
+      "generationBase": "清代新兴天堂镇区村温氏支脉",
+      "branchId": "branch-gd-west-yunfu-zhanjiang",
+      "branchName": "粤西（云浮新兴 / 湛江廉江）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "天堂镇区村五止堂字辈待本地宗亲补充核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "珠玑巷 / 粤中肇庆西江方向",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "经西江支流迁入新兴天堂盆地定居，清代兴建五止堂温氏宗祠。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "建成区村“五止堂”温氏宗祠",
+        "detail": "立“五止堂”堂号，以砖石古建传承温氏家风。"
+      },
+      {
+        "period": "2017年",
+        "title": "地方文史探访记录五止堂遗韵",
+        "detail": "公开人文报道介绍新兴天堂镇区村清代五止堂温氏宗祠建筑与历史故事。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-yf-tiantang.jpg",
+        "caption": "云浮新兴天堂镇区村清代砖石宗祠拱门、青苔石院与烟雨远山（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据新兴天堂镇清代古祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "寻访云浮新兴天堂镇区村清代“五止堂”温氏宗祠",
+        "publisher": "搜狐号地方文史纪行",
+        "date": "2017-06",
+        "summary": "记录新兴县天堂镇区村清代五止堂温氏宗祠的历史建筑格局与堂号意涵。",
+        "url": "https://www.sohu.com/a/145794642_174529",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "清代五止堂温氏宗祠记载",
+        "source": "搜狐号地方文史",
+        "status": "已核原文",
+        "url": "https://www.sohu.com/a/145794642_174529",
+        "detail": "公开探访文章详细记述云浮新兴天堂镇区村清代“五止堂”温氏宗祠。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  }
+]

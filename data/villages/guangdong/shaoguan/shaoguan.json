@@ -1,0 +1,313 @@
+[
+  {
+    "id": "gd-sg-nx-zj",
+    "name": "珠玑巷温氏宗祠",
+    "aliases": ["南雄珠玑古巷温氏大宗祠"],
+    "regionPath": ["广东省", "韶关市", "南雄市", "珠玑镇", "珠玑古巷 · 温氏宗祠"],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "珠玑镇",
+    "coordinates": {
+      "lng": 114.3782,
+      "lat": 25.1586,
+      "precision": "exact",
+      "note": "韶关市南雄市珠玑镇珠玑古巷景区内"
+    },
+    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["珠玑巷", "岭南寻根枢纽", "温氏大宗祠", "韶关南雄"],
+    "summary": "坐落于梅关古道南麓的南雄珠玑古巷，是岭南广府与粤北多支温氏南迁记忆的核心寻根纪念宗祠，2017年筹建、2019年初正式落成。",
+    "introduction": "珠玑巷位于广东省韶关市南雄市珠玑镇，自唐代张九龄开凿大庾岭梅关古道以来，便是中原汉民翻越南岭入粤的第一站。宋元之际，大批中原与赣南温氏先民经珠玑巷南下，分迁珠江三角洲、粤北清远、粤西云浮及海外各地。\n\n为凝聚海内外温氏宗亲寻根问祖记忆，南雄珠玑巷温氏宗祠于2017年启动筹建，2019年初落成并举行隆重庆典，成为展示太原堂温氏南迁岭南历史脉络的重要文化地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "珠玑巷温氏宗祠",
+      "locationNote": "南雄市珠玑镇珠玑古巷百家姓祠堂群",
+      "description": "仿古岭南青砖灰瓦祠堂建筑，面向海内外温氏宗亲开放，集中展示温氏太原郡望与经珠玑巷南迁珠三角、清远、粤西的历史脉络。"
+    },
+    "lineage": {
+      "founder": "南迁珠玑巷温氏诸支先祖",
+      "generationNumber": null,
+      "generationBase": "属海内外温氏联建寻根纪念宗祠，涵盖多支南迁房派",
+      "branchId": "branch-gd-shaoguan-zhuji",
+      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+      "generationPoem": [],
+      "generationPoemNote": "珠玑巷为多支温氏共同南迁中转地，各支分迁后各自订立派行。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西太原 / 江西赣南",
+          "dynastyOrPeriod": "宋末元初",
+          "ancestor": "中原南迁诸支先祖",
+          "detail": "自大庾岭梅关古道南下驻足南雄珠玑巷，再分流岭南各地。"
+        }
+      ],
+      "to": [
+        {
+          "place": "珠三角、清远、云浮及港澳海外",
+          "dynastyOrPeriod": "南宋末—明清",
+          "detail": "经北江、西江水系南迁至广州花都、佛山顺德、清远源潭与太平、云浮新兴等地。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "宋末元初",
+        "title": "温氏先民经梅关驻足珠玑巷",
+        "detail": "中原与赣地温氏先民借道大庾岭南下，珠玑巷成为广府及粤北多支温氏族谱共同记载的南迁发祥地。"
+      },
+      {
+        "period": "2017年—2019年初",
+        "title": "筹建并落成珠玑巷温氏宗祠",
+        "detail": "在海内外温氏宗亲倡议与捐建下，珠玑巷温氏宗祠于2017年动工筹建，2019年初落成揭牌。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-zhuji.jpg",
+        "caption": "南雄珠玑古巷青砖宗祠与鹅卵石古街风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据南雄珠玑巷建筑特征生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东南雄珠玑巷温氏宗祠筹建与落成纪实",
+        "publisher": "美篇公开宗亲纪实",
+        "date": "2019-01",
+        "summary": "记录南雄珠玑巷温氏宗祠2017年筹建至2019年初落成的过程及岭南温氏南迁文化渊源。",
+        "url": "https://www.meipian.cn/2xne4xm1",
+        "grade": "B"
+      },
+      {
+        "title": "南雄珠玑巷温氏宗祠档案条目",
+        "publisher": "家谱网（jiaopuwang）宗祠名录",
+        "summary": "收录南雄珠玑巷温氏宗祠区位、联建背景及海内外温氏宗亲祭祖寻根信息。",
+        "url": "https://www.jiaopuwang.com/hall/d4f1a3aa-886e-4d10-b53f-aa6cdcc2fe03",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "宗祠落成与寻根定位",
+        "source": "美篇公开宗亲纪实",
+        "status": "已核原文",
+        "url": "https://www.meipian.cn/2xne4xm1",
+        "detail": "公开资料载南雄珠玑巷温氏宗祠于2017年筹建、2019年初落成，是岭南多支温氏寻根纪念地。"
+      },
+      {
+        "item": "宗祠名录登记",
+        "source": "家谱网宗祠名录",
+        "status": "已核原文",
+        "url": "https://www.jiaopuwang.com/hall/d4f1a3aa-886e-4d10-b53f-aa6cdcc2fe03",
+        "detail": "家谱网宗祠馆收录珠玑巷温氏宗祠基本信息，具体各支入粤世次仍须按各自纸质族谱核对。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-xf-xf",
+    "name": "新丰古长宁温氏聚落",
+    "aliases": ["长宁县温氏", "新丰丰城温屋"],
+    "regionPath": ["广东省", "韶关市", "新丰县", "丰城街道", "古长宁片区 · 温氏聚落"],
+    "city": "韶关市",
+    "district": "新丰县",
+    "town": "丰城街道",
+    "coordinates": {
+      "lng": 114.2063,
+      "lat": 24.0559,
+      "precision": "town",
+      "note": "韶关市新丰县丰城街道（古长宁县治）区域"
+    },
+    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["古长宁", "温九郎十四郎系", "清远温氏上游祖地", "韶关新丰"],
+    "summary": "新丰县古称长宁县，为温九郎派下温十四郎由闽迁粤的重要落脚点，也是清远佛冈水头仓边与清城龙塘定安多支温氏的直接上游祖地。",
+    "introduction": "韶关市新丰县在明隆庆三年（1569年）建置长宁县，民国三年（1914年）复名新丰县，地处东江与北江分水岭之间，山谷肥沃。据闽粤温氏族谱及清远佛冈、龙塘多支旧档记载，温九郎公派下后裔（如温十四郎等）自福建上杭、宁化一带迁入长宁开基繁衍。\n\n明末清初，新丰（长宁）温氏又沿水路与山道西迁毗邻的佛冈县水头镇仓边村及清城区龙塘镇定安一带，形成了紧密相连的粤北客家温氏迁徙廊道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "新丰（古长宁）温氏宗祠（片区统称）",
+      "locationNote": "韶关市新丰县丰城、马头、梅坑等镇街均有温氏分布",
+      "description": "新丰温氏多承太原堂号，保留客家山谷合院与宗祠传统，与清远佛冈、龙塘宗亲往来频密。"
+    },
+    "lineage": {
+      "founder": "温十四郎公（温九郎系下，各房始迁祖分列）",
+      "generationNumber": 8,
+      "generationBase": "据旧档以温九郎公为一世起算（温十四郎为八世，各村细支待核原谱）",
+      "branchId": "branch-gd-shaoguan-zhuji",
+      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+      "generationPoem": [
+        "永", "定", "登", "科", "贤", "才", "昌",
+        "生", "全", "用", "世", "积", "厚", "荣", "光",
+        "家", "声", "远", "振", "国", "泰", "民", "安",
+        "学", "业", "蔚", "起", "经", "济", "其", "祥"
+      ],
+      "poemSourceNote": "家谱网收录韶关新丰、翁源部分温氏通派三十二字辈，分迁佛冈、清城后另有支派字序，须逐房核谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建宁化石壁 / 上杭",
+          "dynastyOrPeriod": "明成化年间起",
+          "ancestor": "温十四郎公等",
+          "detail": "自闽西客家祖地迁入粤北古长宁（今新丰县）定居。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清远市佛冈县水头镇仓边村",
+          "dynastyOrPeriod": "明崇祯年间起",
+          "detail": "温九郎—温十四郎派下分迁佛冈水头仓边，为佛冈温氏核心聚居地。",
+          "villageId": "gd-qy-fg-st-cb"
+        },
+        {
+          "place": "清远市清城区龙塘镇定安片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "旧档线索提及龙塘定安坳仔等村渊源自长宁（新丰），具体代距待谱证。",
+          "villageId": "gd-qy-qc-lt-az"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明成化至隆庆年间",
+        "title": "温氏先祖迁入古长宁开基",
+        "detail": "温九郎派下后裔自闽入粤，扎根今新丰一带山谷农耕。"
+      },
+      {
+        "period": "明末清初",
+        "title": "向佛冈与清远西迁衍脉",
+        "detail": "随着人丁兴旺，长宁温氏向西翻越山岭进入清远佛冈水头与清城龙塘。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-xinfeng.jpg",
+        "caption": "韶关新丰（古长宁）客家山谷村落与梯田溪流风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据新丰客家山谷风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东各地（含韶关新丰、翁城及湛江廉江）温氏字辈汇总",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2018-08-27",
+        "summary": "收录韶关新丰、翁城及廉江等地温氏三十二字辈派行，可供粤北温氏寻根比对。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "字辈与新丰分布",
+        "source": "家谱网温氏字辈汇编",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "公开家谱资料记载韶关新丰与翁城温氏流传“永定登科贤才昌…”三十二字辈，具体自然村名与始祖碑记待进一步实地补录。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-wy-wc",
+    "name": "翁源翁城温氏聚落",
+    "aliases": ["翁城温屋", "翁源温氏"],
+    "regionPath": ["广东省", "韶关市", "翁源县", "翁城镇", "翁城片区 · 温氏聚落"],
+    "city": "韶关市",
+    "district": "翁源县",
+    "town": "翁城镇",
+    "coordinates": {
+      "lng": 113.8615,
+      "lat": 24.3026,
+      "precision": "town",
+      "note": "韶关市翁源县翁城镇区域，西邻清远英德东华镇"
+    },
+    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["客家围楼", "毗邻英德东华", "粤北枢纽", "韶关翁源"],
+    "summary": "位于翁江流域的韶关翁源县翁城镇，紧邻清远英德东华镇与新丰县，是客家温氏由粤东向清远英德扩散的重要过渡聚落。",
+    "introduction": "翁源县是广东历史悠久的客家古县，翁城镇地处翁源西南部，与清远英德市东华镇山水相连，自古商旅与宗族迁徙往来密切。公开家谱资料将翁城与新丰温氏并列收录，保留粤北客家围楼、夯土青砖民居与太原堂祭祖习俗。\n\n由于翁源与英德同属翁江—北江走廊，当地温氏在方言习俗和宗亲联络上与英德东华、望埠温屋多有交集，具体各自然村宗祠与原谱世系欢迎宗亲通过本地编辑表单补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "翁城温氏宗祠（具体自然村祠名待补）",
+      "locationNote": "韶关市翁源县翁城镇一带",
+      "description": "承袭粤北客家太原堂宗祠规制，与周边围楼村落相映成趣。"
+    },
+    "lineage": {
+      "founder": "翁源入迁始祖（各村分祖待核原谱）",
+      "generationNumber": null,
+      "generationBase": "粤北新丰—翁源客家温氏群落，具体世次待补原谱",
+      "branchId": "branch-gd-shaoguan-zhuji",
+      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+      "generationPoem": [
+        "永", "定", "登", "科", "贤", "才", "昌",
+        "生", "全", "用", "世", "积", "厚", "荣", "光",
+        "家", "声", "远", "振", "国", "泰", "民", "安",
+        "学", "业", "蔚", "起", "经", "济", "其", "祥"
+      ],
+      "poemSourceNote": "据公开家谱平台所录韶关翁城温氏字辈整理，仅作寻根比对参考。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东梅州 / 韶关新丰",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "沿翁江河谷及山间古道迁入翁源翁城一带定居。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清远市英德市东华镇",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "翁城与英德东华相邻，形成跨市的翁江流域客家温氏交流带。",
+          "villageId": "gd-qy-yd-dh-zc"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "客家温氏聚居翁江流域",
+        "detail": "在翁源翁城一带筑围立村、垦田耕读，延续太原堂家风。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-wengyuan.jpg",
+        "caption": "韶关翁源客家围楼与翠竹峰林风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据翁源客家围楼风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东各地（含韶关新丰、翁城及湛江廉江）温氏字辈汇总",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2018-08-27",
+        "summary": "记载翁城与新丰温氏共用三十二字辈，印证两地温氏的地域与宗族联系。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "翁城温氏字辈线索",
+        "source": "家谱网温氏字辈汇编",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "公开字辈汇编将韶关翁城温氏与新丰并列收录，具体村名与祠堂实景待本地核补。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  }
+]

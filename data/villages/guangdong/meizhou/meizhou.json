@@ -1,0 +1,289 @@
+[
+  {
+    "id": "gd-mz-mx-sk",
+    "name": "梅县松口温氏古聚落",
+    "aliases": ["嘉应州松口温氏", "梅县松口古镇温屋"],
+    "regionPath": ["广东省", "梅州市", "梅县区", "松口镇", "松口古镇 · 温氏聚落"],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "松口镇",
+    "coordinates": {
+      "lng": 116.4026,
+      "lat": 24.4628,
+      "precision": "town",
+      "note": "梅州市梅县区松口镇梅江沿岸古镇片区"
+    },
+    "clusterGroup": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["嘉应州祖地", "梅江古渡", "客家侨乡", "梅州梅县"],
+    "summary": "位于梅江黄金水道的松口古镇，是古嘉应州客家温氏自闽入粤的重要水运落脚点与清远英德、清新井塘温氏记忆中的上游祖地片区。",
+    "introduction": "梅州市梅县区松口镇依傍梅江，历史上是闽西客家人经汀江—韩江水系进入嘉应州（今梅州）的首站码头，也是明清客家先民下南洋与西迁珠三角、粤北清远的重要出发地。\n\n包括清远清新太和镇井塘村（肇基堂）在内的多支岭南温氏族谱，均将明代迁出地追溯至“广东嘉应州（梅县）”。松口及周边古镇保留深厚的客家耕读传统与侨乡骑楼风貌，是串联粤东与粤北温氏迁徙记忆的关键节点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "梅县松口温氏宗祠（片区统称）",
+      "locationNote": "梅州市梅县区松口镇及周边村落",
+      "description": "承太原堂传统，融合梅江水运商贸与客家围龙耕读风貌。"
+    },
+    "lineage": {
+      "founder": "嘉应州梅县温氏开基先祖（各房分列，待补原谱）",
+      "generationNumber": null,
+      "generationBase": "古嘉应州（梅县）客家温氏大宗支脉",
+      "branchId": "branch-gd-meizhou-hakka",
+      "branchName": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
+      "generationPoem": [
+        "元", "裔", "润", "和", "魁", "子", "贞", "信", "国",
+        "作", "述", "诒", "谋", "善", "光", "华", "衍", "庆", "长"
+      ],
+      "poemSourceNote": "参考清远井塘肇基堂等自嘉应州迁出支脉所传字辈，梅县本地各房实际字辈以各房谱牒为准。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建宁化石壁 / 上杭",
+          "dynastyOrPeriod": "宋元—明初",
+          "detail": "顺汀江—梅江水路南下入嘉应州松口及梅县各地。"
+        }
+      ],
+      "to": [
+        {
+          "place": "清远市英德市花园墩 / 清新区井塘村",
+          "dynastyOrPeriod": "明代",
+          "ancestor": "温南纲公",
+          "detail": "据二手族志线索，明代温南纲由嘉应州迁英德花园墩，再迁清远井塘。",
+          "villageId": "gd-qy-qx-th-jt"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "宋末元初",
+        "title": "闽西温氏沿梅江入松口",
+        "detail": "客家人经汀江入梅江，在松口及嘉应州各乡立村开基。"
+      },
+      {
+        "period": "明清时期",
+        "title": "向粤北与海外播迁",
+        "detail": "部分支脉西迁清远英德、清新，近代亦有宗亲由松口火船码头远赴南洋。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-mz-songkou.jpg",
+        "caption": "梅州梅县松口古镇梅江石码头与骑楼晨景（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据梅县松口古镇风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东清远温氏（溯源嘉应州梅县）家族迁徙条目",
+        "publisher": "23魔方家族数据库",
+        "summary": "记录清远部分温氏支脉溯源古嘉应州（今梅州梅县一带）的历史线索。",
+        "url": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "嘉应州上游祖地线索",
+        "source": "23魔方家族数据库",
+        "status": "已核原文",
+        "url": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309",
+        "detail": "公开家族资料记录清远温氏重要支脉上游出自嘉应州（梅县），松口具体各房宗祠名讳待进一步核补原谱。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-mz-wh-cl",
+    "name": "五华古长乐温氏聚落",
+    "aliases": ["长乐温贵和派", "五华华城温屋"],
+    "regionPath": ["广东省", "梅州市", "五华县", "华城镇", "古长乐片区 · 温氏聚落"],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "华城镇",
+    "coordinates": {
+      "lng": 115.6378,
+      "lat": 24.0872,
+      "precision": "town",
+      "note": "梅州市五华县华城镇（古长乐县治）区域"
+    },
+    "clusterGroup": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["古长乐", "温贵和温大一郎", "客家围龙屋", "梅州五华"],
+    "summary": "五华县古称长乐县，据公开温氏家谱记载，温贵和公长子温大一郎（讳葱）开基长乐，发展为梅州与东江流域极具影响力的客家温氏大宗。",
+    "introduction": "五华县旧名长乐县，北宋熙宁四年（1071年）建县，民国三年（1914年）更名五华，长期以华城镇为古县治。据公开温氏宗谱条目记载，宋元之际温贵和公后裔繁衍兴旺，其长子温大一郎（讳葱）扎根长乐（今五华），后世子孙遍布五华各镇，并经琴江、东江走廊播迁至河源紫金、惠州惠东、东莞清溪以及广西、四川、台湾等地。\n\n当地保留半月形围龙屋与半月塘传统格局，耕读传家与宗祠祭祀风气绵延数百年。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "五华（长乐）温氏大宗祠",
+      "locationNote": "梅州市五华县华城、水寨、岐岭等镇分布密集",
+      "description": "典型梅州客家半月形围龙祠堂布局，前临半月风水塘，后枕松林山坡。"
+    },
+    "lineage": {
+      "founder": "温贵和公 / 长子温大一郎（讳葱）",
+      "generationNumber": 1,
+      "generationBase": "以入长乐（五华）开基祖温大一郎公起算",
+      "branchId": "branch-gd-meizhou-hakka",
+      "branchName": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "五华温氏房派众多，各乡分支字辈略有差异，须按各房修谱原件补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建宁化 / 江西石城",
+          "dynastyOrPeriod": "宋末元初",
+          "ancestor": "温贵和公",
+          "detail": "自闽赣客家祖地南迁粤东梅州长乐（今五华）。"
+        }
+      ],
+      "to": [
+        {
+          "place": "惠州市惠东县稔山镇白云村",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "粤东梅州客家温氏经河源、紫金向东江下游惠东、清溪等地迁徙。",
+          "villageId": "gd-hz-hd-yll"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "元末明初",
+        "title": "温大一郎公定居长乐（五华）",
+        "detail": "据《长乐温氏族谱》公开摘要，温贵和长子温大一郎（讳葱）在五华立基繁衍。"
+      },
+      {
+        "period": "明清时期",
+        "title": "向外播迁东江、珠三角与巴蜀",
+        "detail": "五华温氏成为广东向东江惠州、东莞及清代湖广填四川输出温姓宗亲的重要祖地之一。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-mz-wuhua.jpg",
+        "caption": "梅州五华客家半月围龙屋与山坡梯田俯瞰（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据五华客家围龙屋风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "五华（长乐）温贵和公与温大一郎（讳葱）世系谱目",
+        "publisher": "族谱录（gensbook）",
+        "summary": "记载广东五华（古长乐）温氏温贵和及长子温大一郎（讳葱）的开基与分支播迁概况。",
+        "url": "https://pu.gensbook.com/tags-506_5.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "长乐开基始祖记载",
+        "source": "族谱录公开谱目",
+        "status": "已核原文",
+        "url": "https://pu.gensbook.com/tags-506_5.html",
+        "detail": "公开谱目记录五华（长乐）温贵和公及长子温大一郎（讳葱）世系，具体单村宗祠碑刻待进一步实地补充。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-mz-xn-sd",
+    "name": "兴宁四大派温氏聚落",
+    "aliases": ["兴宁叶南富祝温氏", "兴宁径南下坪温氏", "兴宁黄槐西埔温氏"],
+    "regionPath": ["广东省", "梅州市", "兴宁市", "叶塘镇", "叶南富祝 · 兴宁四大派温氏"],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "叶塘镇",
+    "coordinates": {
+      "lng": 115.6512,
+      "lat": 24.2135,
+      "precision": "town",
+      "note": "梅州市兴宁市叶塘镇（原叶南）富祝一带，统筹收录兴宁四大派"
+    },
+    "clusterGroup": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": ["兴宁四大派", "客家围龙屋", "宗亲大县", "梅州兴宁"],
+    "summary": "梅州兴宁温氏历史悠久、人口稠密，形成叶南富祝、径南下坪、黄槐西埔、石马刁田四大派系，保存大量典型客家围龙屋群落。",
+    "introduction": "兴宁市地处梅州西部盆地，素有“中国围龙屋之乡”美誉，亦是广东温氏重要聚居大市。据公开地方宗亲文献梳理，兴宁温氏主要分为叶南富祝（今属叶塘镇）、径南下坪、黄槐西埔与石马刁田四大支派，各派均建有太原堂宗祠与层叠式客家围龙屋。\n\n明清以来，兴宁温氏支派不仅在本地枝繁叶茂，还持续向河源、惠州、广州、清远英德以及台湾、东南亚等地分迁，是研究广东客家温氏网络绕不开的核心坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "兴宁叶南 / 径南 / 黄槐 / 石马温氏宗祠群",
+      "locationNote": "分布于兴宁市叶塘镇富祝、径南镇下坪、黄槐镇西埔、石马镇刁田",
+      "description": "保留规整的客家三堂两横围龙屋宗祠格局，门前设有禾坪与半月池塘。"
+    },
+    "lineage": {
+      "founder": "叶南富祝、径南下坪、黄槐西埔、石马刁田四大派始迁祖",
+      "generationNumber": null,
+      "generationBase": "兴宁温氏分四大房派，各派独立记世",
+      "branchId": "branch-gd-meizhou-hakka",
+      "branchName": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "兴宁四大派各有分谱字辈，后续可拆分为单村档案逐一录全。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建宁化 / 上杭 / 江西赣南",
+          "dynastyOrPeriod": "元明时期",
+          "detail": "客家温氏先祖迁入兴宁盆地，逐步形成叶南、径南、黄槐、石马四大派。"
+        }
+      ],
+      "to": [
+        {
+          "place": "粤北清远、东江惠州及台湾地区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "清代兴宁客家人外迁频密，多支温氏后裔散居珠三角、粤北与海峡两岸。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "兴宁温氏四大派逐步定型",
+        "detail": "叶南富祝、径南下坪、黄槐西埔、石马刁田四处形成稳定温氏聚落。"
+      },
+      {
+        "period": "清代至现代",
+        "title": "围龙屋群落修缮与宗亲联谊",
+        "detail": "兴宁各派宗祠在改革开放后陆续重修，并与海内外分迁宗亲保持联谱交流。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-mz-xingning.jpg",
+        "caption": "梅州兴宁晨曦中的多层客家围龙屋与半月塘（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据兴宁围龙屋建筑特征生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁温氏叶南富祝、径南下坪、黄槐西埔、石马刁田四大派源流考",
+        "publisher": "搜狐号公开地方文史",
+        "date": "2019-10",
+        "summary": "系统介绍兴宁温氏四大主要支派的地理分布与迁徙脉络。",
+        "url": "https://www.sohu.com/a/344100559_697915",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "兴宁四大派分布",
+        "source": "搜狐号地方文史",
+        "status": "已核原文",
+        "url": "https://www.sohu.com/a/344100559_697915",
+        "detail": "公开资料载兴宁温氏分为叶南富祝、径南下坪、黄槐西埔、石马刁田四大派系。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  }
+]

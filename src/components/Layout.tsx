@@ -44,7 +44,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 中华温氏村落志
               </div>
               <div className="truncate text-[10px] tracking-wider text-ink-muted sm:text-[11px]">
-                第一阶段 · 广东清远试点
+                第二阶段 · 广东省全域（含清远精编卷）
               </div>
             </div>
           </Link>
@@ -169,7 +169,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <span>中华温氏村落志</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                以通俗、严谨、可视化的方式整理全国（含港澳台）温姓村落与迁徙脉络。当前为第一阶段（广东省清远市试点），后续将逐步扩展至广东省全域与全国。
+                以通俗、严谨、可视化的方式整理全国（含港澳台）温姓村落与迁徙脉络。当前已进入第二阶段（广东省 21 市全域 + 高德精准村口地图），后续将扩展至全国与港澳台。
               </p>
               {import.meta.env.PROD && (
                 <a href="/qingyuan-review.html" className="mt-3 inline-flex text-sm font-medium text-accent hover:underline">
@@ -192,7 +192,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               </h4>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
                 {isLocalEditable
-                  ? '当前运行于本地开发模式：可在“本地录入编辑”页直接补充或修改清远村落，保存后自动回写本地 JSON 文件。'
+                  ? '当前运行于本地开发模式：可在“本地录入编辑”页直接补充或修改广东省 21 市温姓村落，保存后自动回写本地 JSON 文件。'
                   : '当前为静态浏览模式：本地开发运行 npm run dev 即可开启可视化 JSON 录入编辑能力。'}
               </p>
             </div>

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "gd-sz-ft-sw",
+    "name": "福田沙尾村（温氏宗祠）",
+    "aliases": ["沙尾温氏宗祠", "沙头沙尾古村"],
+    "regionPath": ["广东省", "深圳市", "福田区", "沙头街道", "沙尾村 · 温氏宗祠"],
+    "city": "深圳市",
+    "district": "福田区",
+    "town": "沙头街道",
+    "coordinates": {
+      "lng": 114.0468,
+      "lat": 22.5176,
+      "precision": "exact",
+      "note": "深圳市福田区沙头街道沙尾村内（福田区不可移动文物）"
+    },
+    "clusterGroup": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+    "dialectGroup": "广府民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["六百年多姓古村", "福田区不可移动文物", "深港滨海", "深圳福田"],
+    "summary": "位于深圳河畔的福田沙尾古村，拥有六百余年建村史，温氏为沙尾传统大姓之一，村内“温氏宗祠”已登记为福田区不可移动文物。",
+    "introduction": "沙尾村坐落于深圳市福田区沙头街道，南临深圳河与香港新界隔水相望，距今已有六百余年历史。沙尾自明代起便是滨海多姓合居古村，温姓与莫、欧、王等姓氏共同垦海筑围、薪火相传。\n\n在繁华的深圳中心城区高楼环绕之中，沙尾村至今完好保留了青砖灰瓦的“温氏宗祠”，已被列入福田区不可移动文物保护名录，见证了深港滨海广府村落从渔农古村到现代化都市的沧桑巨变。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "沙尾村温氏宗祠",
+      "locationNote": "深圳市福田区沙头街道沙尾村（福田区不可移动文物）",
+      "description": "传统广府青砖硬山顶祠堂，镶嵌于现代化都市村落广场之中，保存完好。"
+    },
+    "lineage": {
+      "founder": "沙尾村温氏开基先祖（待核深港本地原谱）",
+      "generationNumber": null,
+      "generationBase": "明清时期迁居新安县沙尾村，与香港新界围村温氏隔河呼应",
+      "branchId": "branch-gd-prd-cantonese",
+      "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "沙尾村温氏字辈待当地宗亲补充核对。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "珠玑巷 / 原宝安新安县方向",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "先民迁居深圳河畔沙尾围垦海立村，共建宗祠。"
+        }
+      ],
+      "to": [
+        {
+          "place": "香港新界及海外",
+          "dynastyOrPeriod": "近代",
+          "detail": "沙尾与香港一河之隔，近代多有沙尾温氏宗亲赴港及海外谋生，仍常回祖祠祭扫。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明代起",
+        "title": "沙尾多姓古村兴建于深圳河畔",
+        "detail": "温氏先民与他姓共同定居沙尾，形成六百余年滨海古村格局。"
+      },
+      {
+        "period": "现代",
+        "title": "沙尾温氏宗祠列入福田区不可移动文物",
+        "detail": "在城市更新中获得原址保护，成为深圳中心区珍贵的宗族文化地标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sz-shawei.jpg",
+        "caption": "深圳福田沙尾村青砖古宗祠与都市棕榈楼宇同框风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据深圳福田沙尾村城中古祠风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "深圳福田沙尾村：六百年多姓古村与深圳河畔的岁月故事（含温氏宗祠）",
+        "publisher": "地方文史专题档案",
+        "summary": "记述沙尾古村六百余年历史及福田区不可移动文物沙尾村温氏宗祠现状。",
+        "url": "https://backend.ih.hk/shenzhenfutianshaweicunliubainianduoxinggucunshenzhenhepandesuiyuegushi",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "沙尾古村与温氏宗祠文物登记",
+        "source": "深圳地方文史专题",
+        "status": "已核原文",
+        "url": "https://backend.ih.hk/shenzhenfutianshaweicunliubainianduoxinggucunshenzhenhepandesuiyuegushi",
+        "detail": "公开资料载福田沙尾为六百年多姓古村，村内建有温氏宗祠并登记为福田区不可移动文物。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sz-dp-sc",
+    "name": "大鹏所城正街42号温氏民宅",
+    "aliases": ["大鹏所城温氏民宅", "深圳大鹏温屋"],
+    "regionPath": ["广东省", "深圳市", "龙岗区", "大鹏街道", "大鹏所城正街42号 · 温氏民宅"],
+    "city": "深圳市",
+    "district": "龙岗区",
+    "town": "大鹏街道",
+    "coordinates": {
+      "lng": 114.5028,
+      "lat": 22.5961,
+      "precision": "exact",
+      "note": "深圳市大鹏新区（行政区划属龙岗区）大鹏所城正街42号"
+    },
+    "clusterGroup": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": ["大鹏所城", "晚清文物民宅", "海防古城", "深圳大鹏"],
+    "summary": "坐落于全国重点文物保护单位大鹏所城古城内的正街42号温氏民宅，建于晚清时期，已正式登记为大鹏新区未定级不可移动文物。",
+    "introduction": "大鹏所城始建于明洪武二十七年（1394年），是明清两代中国南部沿海最重要的海防军事要塞，也是深圳简称“鹏城”的由来。在所城青石板古巷纵横的历史街区内，正街42号留存着建于晚清时期的“温氏民宅”。\n\n根据大鹏新区不可移动文物名录公开档案，正街42号温氏民宅被正式列为未定级不可移动文物加以保护，青砖黛瓦、花岗岩门框与木雕门扇浓缩了晚清滨海古城温姓人家的生活风貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "大鹏所城正街42号温氏民宅（文物保护建筑）",
+      "locationNote": "深圳市大鹏新区大鹏街道鹏城社区大鹏所城正街42号",
+      "description": "晚清广府海防古城青砖庭院民宅，麻石门框配传统灰瓦挑檐，列为不可移动文物。"
+    },
+    "lineage": {
+      "founder": "大鹏所城温氏先人（具体世系待核古城家谱）",
+      "generationNumber": null,
+      "generationBase": "晚清居于大鹏所城正街，具体军户或商居渊源待考",
+      "branchId": "branch-gd-prd-cantonese",
+      "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
+      "generationPoem": [],
+      "poemSourceNote": "大鹏所城温氏字辈待补充查证。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "惠州大亚湾 / 粤东及广府沿海",
+          "dynastyOrPeriod": "清代",
+          "detail": "大鹏所城历史上官兵商民荟萃，温氏族人于清代在所城正街置业建宅。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "晚清时期",
+        "title": "大鹏所城正街42号建成温氏民宅",
+        "detail": "在古城核心正街落成青砖石门温氏传统院落。"
+      },
+      {
+        "period": "现代",
+        "title": "列入大鹏新区不可移动文物保护名录",
+        "detail": "作为大鹏所城历史建筑群组成部分正式登记录入不可移动文物清单。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sz-dapeng.jpg",
+        "caption": "深圳大鹏所城青石板古巷与晚清青砖石门温氏民宅风貌（AI 写实示意）",
+        "kind": "ai_realistic",
+        "source": "AI 根据大鹏所城晚清民宅风貌生成示意，非现场实拍"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大鹏新区不可移动文物列表（含大鹏所城正街42号温氏民宅）",
+        "publisher": "维基百科汇总政务文物名录",
+        "summary": "列出大鹏新区登记在册的不可移动文物，明确收录晚清“大鹏所城正街42号温氏民宅”。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%88%97%E8%A1%A8",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · P2收录",
+    "findings": [
+      {
+        "item": "大鹏新区不可移动文物登记",
+        "source": "大鹏新区不可移动文物列表",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%88%97%E8%A1%A8",
+        "detail": "公开名录确证大鹏所城正街42号温氏民宅建于晚清，为登记在册不可移动文物。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-16"
+  }
+]

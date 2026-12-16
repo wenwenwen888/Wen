@@ -174,3 +174,26 @@
 - **彻底消除画面抖动**：弃用 FFmpeg 像素取整抖动的 `zoompan`，改用 Python Pillow **64 位浮点亚像素双三次仿射变换（30fps）** 直出原始视频流编码，搭配 `smoothstep` 缓动曲线与 0.85 秒平滑叠化转场，画面如电影滑轨般顺滑零抖动。
 - **实景摄影 + AI 文案插画混剪**：精选 4 组 Wikimedia Commons CC BY-SA 4.0 真实历史地标实景（河南黄河段、福建客家土楼、广东梅州兴宁围龙屋、广州陈家祠）配 9 组不重复 AI 历史画卷，全片 13 组镜头零重复并在右上角清晰区分“实景 / AI 示意”；输出 1280×720 30fps `public/film/wen.mp4`（04:16，`faststart`）、新封面 `poster.jpg` 与同步 `wen.vtt`。
 - **验证**：抽帧验片通过，`WEN_BASELINE=1 npm test` 与 `npm run build` 全通过，5189 正式版手机预览已重启加载最新成品。
+
+
+### 2026-12-16 · P2 第二阶段交付：广东省 21 市全域扩展 + 高德精准村口双模地图
+
+- **需求文档**：起草 [docs/P2_REQUIREMENTS.md](./P2_REQUIREMENTS.md)，明确广东省 21 市离线钻取图、高德精准村口图（含免 Key 兜底与站内卫星图双模式）、全省村落扩充与跨市迁徙图谱验收标准。
+- **广东省 21 市离线底图与省域钻取**：
+  - 下载并本地化广东省 21 地级市真实官方行政区划 GeoJSON（`data/regions/guangdong.geo.json`，188KB）。
+  - 新建 `src/components/RegionClusterMap.tsx`（并保留 `QingyuanClusterMap.tsx` 兼容导出），支持在 **广东省 21 市全景** 与 **清远市 8 县市区下钻图** 间一键切换，保留移动端“滑页优先”防滑动冲突机制与 `+/-` 缩放控制。
+- **高德精准村口双模地图**：
+  - 新建 `src/components/AmapVillageMap.tsx` 与 `src/utils/region.ts`：
+    - **免 Key 即用模式**：无需配置 API Key 即可一键唤起高德地图（手机直达 App / 电脑直达网页）精准定位村口与规划路线（`uri.amap.com/marker` 与 `navigation`）。
+    - **站内交互卫星图模式**：支持通过 `.env.local`（见 `.env.example`）或页面内置弹窗配置高德 Web JS Key 与 `securityJsCode`，实时加载高德 JS API v2 卫星影像 + 路网双图层与防滑动冲突控制条。
+  - 在 `VillagesPage.tsx` 与 `VillageDetailPage.tsx` 全量上线 `离线行政群落图 ↔ 高德精准村口` 实时切换。
+- **广东省 12 新地市 20 处新档案 + 一村一图 AI 视觉**：
+  - 经网络检索并核验公开政务公示、官方媒体、地方文献与家谱平台原链接，新增 12 个广东地市 JSON（`data/villages/guangdong/<city>/<city>.json`），含韶关（南雄珠玑巷温氏宗祠、新丰古长宁、翁源翁城）、梅州（梅县松口、五华古长乐、兴宁四大派）、揭阳（揭西灰寨马辂村良政公宗祠 28 字辈）、汕尾（陆丰碣石新酉村明正统八年在思堂、陆河横岭阁）、河源（紫金温世聪支脉）、惠州（惠东稔山白云村清嘉庆彦龙楼、大亚湾晓径）、东莞（清溪柏朗村清同治温氏宗祠）、广州（花都花东望顶村温氏大宗祠文物）、深圳（福田沙尾村温氏宗祠文物、大鹏所城正街 42 号温氏民宅文物）、佛山（顺德龙江龙山温氏大宗祠）、云浮（新兴簕竹良洞村、天堂区村清代五止堂）、湛江（廉江长山/塘蓬温念三郎派 32 字辈）。
+  - 为全部 20 处新村落独立生成并优化 1280×720 渐进式 JPG 写实风貌示意（`public/images/ai/villages/gd-*.jpg`，共 4.76MB）。
+  - 扩充 `data/lineages/qingyuan-lineages.json`：新增 6 条省域支脉、11 个跨市节点、11 条跨市迁徙连线（全库共 55 处档案、12 条支脉、35 个节点、29 条连线、311 项考证记录）。
+- **全站与本地录入编辑器适配**：
+  - 更新 `HomePage.tsx`、`Layout.tsx`、`LineagePage.tsx`、`VillagesPage.tsx`、`VillageDetailPage.tsx`、`LocalEditorPage.tsx` 与 `vite.config.ts`，全面启用广东省 21 市级联筛选、跨市字辈反查、以及覆盖全省 21 市坐标拾取与自动分市回写 JSON 的本地编辑能力。
+- **验证与本地真机预览**：
+  - `npm run typecheck` 通过（0 报错）。
+  - `WEN_BASELINE=1 npm test` 通过（7/7 单测通过，55 条档案、35 节点、29 连线全校验通过）。
+  - `npm run build` 与 `node scripts/offline.mjs` 全通过，已重启 5189 正式版手机预览服务。
