@@ -299,7 +299,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
               min: 0,
               max: isQingyuan
                 ? Math.max(8, ...Object.values(areaCountMap))
-                : Math.max(5, ...Object.values(areaCountMap).filter((n) => n < 20), 6),
+                : Math.max(12, ...Object.values(areaCountMap).filter((n) => n < 30), 20),
               left: 12,
               bottom: 12,
               text: ['收录密集', '待补录'],
