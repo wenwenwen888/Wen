@@ -46,6 +46,8 @@ export interface TimelineEvent {
 }
 
 export interface MediaAsset {
+  regionalFallback?: boolean;
+  promptSubject?: string;
   subject?: string;
   url: string;
   caption: string;

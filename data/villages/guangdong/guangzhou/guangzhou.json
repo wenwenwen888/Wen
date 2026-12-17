@@ -105,7 +105,9 @@
     "name": "白云太和穗丰村（悦享温公祠 · 区文保）",
     "aliases": [
       "悦享温公祠",
-      "东纵第四支队指挥部旧址"
+      "东纵第四支队指挥部旧址",
+      "高坟村",
+      "穗丰高坟"
     ],
     "regionPath": [
       "广东省",
@@ -133,7 +135,7 @@
       "广州白云"
     ],
     "summary": "坐落于广州白云区帽峰山麓太和镇穗丰村的清代“悦享温公祠”，2011年公布为广州市白云区登记保护文物，抗日战争时期曾作为东江抗日游击纵队第四支队指挥部与秘密根据地。",
-    "introduction": "悦享温公祠位于广州市白云区太和镇穗丰村高坟路，背倚翠绿苍茫的帽峰山。该祠始建于清代，为典型广府青砖镬耳山墙与麻石廊柱古祠，见证了广州东北部山区温氏族人的世代聚居史。\n\n抗日战争时期，穗丰村悦享温公祠成为东江抗日游击纵队第四支队在广州近郊开展游击抗战的重要指挥部与秘密根据地。2011年5月，悦享温公祠入选广州市白云区第四批区登记保护文物单位，并纳入白云区重点红色历史文化旅游线路。",
+    "introduction": "悦享温公祠位于广州市白云区太和镇穗丰村高坟路，背倚翠绿苍茫的帽峰山。该祠始建于清代，为典型广府青砖镬耳山墙与麻石廊柱古祠，见证了广州东北部山区温氏族人的世代聚居史。\n\n抗日战争时期，穗丰村悦享温公祠成为东江抗日游击纵队第四支队在广州近郊开展游击抗战的重要指挥部与秘密根据地。2011年5月，悦享温公祠入选广州市白云区第四批区登记保护文物单位，并纳入白云区重点红色历史文化旅游线路。\n\n南方+报道记载，高坟村温姓族人为纪念开基始祖温悦享而建祠，祠址在穗丰村高坟路三巷9号。",
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "悦享温公祠（白云区登记保护文物）",
@@ -141,7 +143,7 @@
       "description": "清代青砖镬耳古祠，抗战时期东江抗日游击纵队第四支队指挥部旧址，保存完好。"
     },
     "lineage": {
-      "founder": "穗丰悦享公支脉先祖（具体世次待核本地原谱）",
+      "founder": "温悦享（据高坟村祠堂报道，世次待核）",
       "generationNumber": null,
       "generationBase": "广州白云太和穗丰温氏支脉",
       "branchId": "branch-gd-prd-cantonese",
@@ -157,7 +159,16 @@
           "detail": "迁居帽峰山麓太和穗丰一带立村，清代建成悦享温公祠。"
         }
       ],
-      "to": []
+      "to": [
+        {
+          "place": "广州市天河区新塘街道凌塘村",
+          "villageId": "gd-gz-th-lt",
+          "graphLabel": "穗丰温姓工人赴凌塘农场务工，后落户",
+          "findingItem": "穗丰至凌塘的招工迁移",
+          "dynastyOrPeriod": "民国时期",
+          "detail": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。"
+        }
+      ]
     },
     "timeline": [
       {
@@ -186,25 +197,53 @@
     ],
     "newsAndSources": [
       {
+        "title": "“理响白云”优秀百姓宣讲员决赛结果出炉",
+        "publisher": "南方+",
+        "url": "https://pc.nfnews.com/13707/7870599.html",
+        "summary": "南方+报道记载，高坟村温姓族人为纪念开基始祖温悦享而建祠，祠址在穗丰村高坟路三巷9号。",
+        "grade": "B"
+      },
+      {
         "title": "广州市白云区文物保护公示：太和镇穗丰村悦享温公祠（区登记保护文物）",
         "publisher": "广州市白云区人民政府门户网站",
         "summary": "政务公开目录明确登记清代“悦享温公祠”位于太和镇穗丰村，并记述其东纵抗战指挥部旧址历史。",
         "url": "https://www.by.gov.cn/zwgk/byqzwgksxbzml/ggwhfw/gkxx/content/post_6970609.html",
+        "grade": "A"
+      },
+      {
+        "title": "天河年鉴 · 新塘街道凌塘村条",
+        "publisher": "广州市天河区人民政府",
+        "summary": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。",
+        "url": "https://www.thnet.gov.cn/attachment/7/7825/7825985/10291286.pdf#page=260",
         "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · P2收录",
     "findings": [
       {
+        "item": "穗丰村高坟路 · 悦享温公祠 · “理响白云”优秀百姓宣讲员决赛结果出炉",
+        "source": "南方+",
+        "status": "公开资料有据",
+        "url": "https://pc.nfnews.com/13707/7870599.html",
+        "detail": "南方+报道记载，高坟村温姓族人为纪念开基始祖温悦享而建祠，祠址在穗丰村高坟路三巷9号。"
+      },
+      {
         "item": "白云区登记保护文物悦享温公祠",
         "source": "广州市白云区人民政府官网",
         "status": "已核原文",
         "url": "https://www.by.gov.cn/zwgk/byqzwgksxbzml/ggwhfw/gkxx/content/post_6970609.html",
         "detail": "政务官网确证清代悦享温公祠位于太和镇穗丰村，系白云区第四批登记保护文物及东纵第四支队抗战旧址。"
+      },
+      {
+        "item": "穗丰至凌塘的招工迁移",
+        "source": "天河年鉴 · 新塘街道凌塘村条",
+        "status": "公开资料有据",
+        "url": "https://www.thnet.gov.cn/attachment/7/7825/7825985/10291286.pdf#page=260",
+        "detail": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-17"
   },
   {
     "id": "gd-gz-zc-ww",
@@ -232,7 +271,7 @@
     },
     "clusterGroup": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "实名温屋社",
       "荔枝之乡",
@@ -1713,9 +1752,10 @@
   },
   {
     "id": "gd-gz-zc-yn-hd",
-    "name": "增城永宁湖东村温屋经济合作社",
+    "name": "增城宁西湖东村温屋社",
     "aliases": [
       "湖东村温屋社",
+      "永宁街湖东村温屋经济合作社",
       "宁西湖东温屋",
       "温屋山塘片区"
     ],
@@ -1723,78 +1763,68 @@
       "广东省",
       "广州市",
       "增城区",
-      "永宁街道",
+      "宁西街道",
       "湖东村 · 温屋经济合作社"
     ],
     "city": "广州市",
     "district": "增城区",
-    "town": "永宁街道",
+    "town": "宁西街道",
     "coordinates": {
-      "lng": 113.568,
-      "lat": 23.172,
-      "precision": "town",
-      "note": "广州市增城区永宁街道（原宁西/大新塘片区）湖东村温屋经济合作社（温屋社河涌、温屋山塘一带）"
+      "lng": 113.81096,
+      "lat": 23.26144,
+      "precision": "county",
+      "note": "增城区参考点，非温屋社村址。"
     },
     "clusterGroup": "广州东北翼（增城派潭 / 新塘 / 白云帽峰山 / 黄埔油麻山）温氏支脉",
     "dialectGroup": "广府与客家交融",
     "settlementType": "温姓聚居村",
     "tags": [
       "实名温屋社",
-      "增城永宁",
+      "增城宁西",
       "河长制实证",
       "温屋山塘"
     ],
-    "summary": "位于广州市增城区西南部永宁街道（原属大新塘/宁西片区）湖东村，增城区人民政府河长制小微水体名录及广州市政府政务文件明确载明“湖东村温屋经济合作社”“湖东村温屋社河涌”“温屋山塘”及“温屋社”公交站点，为增城西南部实名温姓自然村。",
-    "introduction": "永宁街道位于广州市增城区西南部，北邻中新镇、南接新塘镇、西连黄埔区油麻山与长岭片区，历史上归属大新塘与原永和、宁西区域，是广府与客家村落交错过渡的丘陵水网地带。\n\n据广州市增城区人民政府网公布的地方小微水体及河长制信息表、公交站点调整公告及广州市政府网政务文件，湖东村下辖实名“温屋经济合作社”（通称温屋社），周边地标包括“湖东村温屋社河涌”“温屋山塘”及“温屋社”公交站。该聚落西接黄埔油麻山温屋村、南邻新塘群星村温屋街，构成广州东部广深廊道北缘清晰的温姓村落带。",
+    "summary": "增城区宁西街的小微水体信息表将温屋社河涌湖东村段和温屋山塘都列在湖东村。",
+    "introduction": "查老地图时，湖东村温屋社可能出现在永宁街名下。2018 年征地示意图就是这样标注的。宁西街后来的小微水体名录把温屋社河涌湖东村段、温屋山塘都列在宁西街湖东村。两份材料按年代合读，不另建第二处档案。\n\n这些记录可以核对地名和集体经济组织，但不能证明温姓户数或宗族关系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "湖东村温屋社祖厅（具体祠堂名称待实地核补）",
-      "locationNote": "广州市增城区永宁街道湖东村温屋经济合作社",
-      "description": "增城西南部丘陵山塘与河涌环抱的传统温姓自然村落。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "湖东村温屋开基先祖（待核本村族谱）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "广州增城永宁—新塘温氏支脉，世次待查",
-      "branchId": "branch-gd-gz-zengcheng-maofeng",
-      "branchName": "广州东北翼（增城派潭 / 新塘 / 白云帽峰山 / 黄埔油麻山）温氏支脉",
+      "branchId": "",
+      "branchName": "支系待考",
       "generationPoem": [],
-      "poemSourceNote": "永宁街湖东村温屋社字辈暂缺公开资料，欢迎本村宗亲提供原谱补充。"
+      "poemSourceNote": "宁西街湖东村温屋社字辈暂缺公开资料，欢迎本村宗亲提供原谱补充。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "增城新塘—东江北岸走廊或粤东客家迁徙带",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "迁居原大新塘/永宁湖东山塘水畔立社，形成实名温屋自然村。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "明清至现代",
-        "title": "湖东村形成实名“温屋社”及温屋山塘地名",
-        "detail": "温姓族人依山塘河涌开垦聚居，沿用至今为“湖东村温屋经济合作社”。"
+        "period": "2018年",
+        "title": "征地图使用永宁街旧称",
+        "detail": "永宁ZG2018021号征地示意图列出湖东村温屋经济合作社。"
       },
       {
-        "period": "近年",
-        "title": "纳入增城区河长制小微水体与公交地名体系",
-        "detail": "增城区政府官网正式列管“湖东村温屋社河涌”“温屋山塘”及“温屋社”站点。"
+        "period": "政务公示",
+        "title": "温屋地名见于河长制名录",
+        "detail": "增城区宁西街的小微水体信息表将温屋社河涌湖东村段和温屋山塘都列在湖东村。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "广州市增城区小微水体河长制公示表（含湖东村温屋社河涌、温屋山塘）及公交站点公告",
-        "publisher": "广州市增城区人民政府门户网站（zc.gov.cn）",
-        "summary": "官方河长制及交通政务文件明确列载“湖东村温屋社河涌”“温屋山塘”及“温屋社”地名。",
-        "url": "http://www.zc.gov.cn/gzzcnxj/attachment/7/7844/7844191/10351552.pdf",
+        "title": "宁西街“小微水体”信息表 · 第18、19项",
+        "publisher": "广州市增城区人民政府",
+        "url": "https://www.zc.gov.cn/gzzcnxj/attachment/7/7844/7844191/10351552.pdf#page=2",
+        "summary": "增城区宁西街的小微水体信息表将温屋社河涌湖东村段和温屋山塘都列在湖东村。",
         "grade": "A"
       },
       {
-        "title": "广州市人民政府政务公开信息（确证湖东村温屋经济合作社建制）",
-        "publisher": "广州市人民政府门户网站（gz.gov.cn）",
-        "summary": "官方政务文件确证永宁/宁西片区湖东村下辖“温屋经济合作社”。",
+        "title": "永宁ZG2018021号广州市增城区土地开发储备中心征地示意图",
+        "publisher": "广州市规划和自然资源局",
+        "summary": "图上土地坐落栏按当时区划将湖东村温屋经济合作社列在永宁街。",
         "url": "https://ghzyj.gz.gov.cn/gzlpc/ywpd_tdgl_zdxx_zdgk/201811/c51872f928d6486a902500abae80e87b/files/031f1b06c8aa40bba8f49985d1336ce8.pdf",
         "grade": "A"
       }
@@ -1802,19 +1832,19 @@
     "auditGroup": "广东全域 · P2深挖",
     "findings": [
       {
-        "item": "官方河长制及政务档案确证湖东村温屋社",
-        "source": "增城区人民政府官网 / 广州市政府官网",
-        "status": "公开网页核证",
-        "url": "http://www.zc.gov.cn/gzzcnxj/attachment/7/7844/7844191/10351552.pdf",
-        "detail": "确证增城永宁街湖东村温屋经济合作社、温屋社河涌及温屋山塘为正式地理实体。"
+        "item": "湖东村所属街道",
+        "source": "宁西街“小微水体”信息表 · 第18、19项",
+        "status": "公开资料有据",
+        "url": "https://www.zc.gov.cn/gzzcnxj/attachment/7/7844/7844191/10351552.pdf#page=2",
+        "detail": "增城区宁西街的小微水体信息表将温屋社河涌湖东村段和温屋山塘都列在湖东村。"
       }
     ],
-    "verificationStatus": "verified",
+    "verificationStatus": "clue",
     "updatedAt": "2026-12-16",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-zc-yn-hd.jpg",
-        "caption": "广州增城永宁街湖东村温屋社山塘河涌与荔荫农居风貌（AI 写实示意）",
+        "caption": "广州增城宁西街湖东村温屋社山塘河涌与荔荫农居风貌（AI 写实示意）",
         "kind": "ai_realistic",
         "source": "AI 根据广州市增城区传统村落风貌生成示意，非现场实拍"
       }
@@ -2092,7 +2122,7 @@
         {
           "place": "增城 / 萝岗周边客家与广府交界丘陵带",
           "dynastyOrPeriod": "明清时期",
-          "detail": "温氏先民择居油麻山谷开垦山林立村，与增城永宁湖东温屋、白云帽峰山穗丰温氏地理相连。"
+          "detail": "温氏先民择居油麻山谷开垦山林立村，与增城宁西湖东温屋、白云帽峰山穗丰温氏地理相连。"
         }
       ],
       "to": []
@@ -2241,5 +2271,315 @@
         "source": "AI 根据广州市从化区传统村落风貌生成示意，非现场实拍"
       }
     ]
+  },
+  {
+    "id": "gd-gz-th-lt",
+    "name": "凌塘村",
+    "aliases": [
+      "凌塘村温氏",
+      "新塘街道凌塘村"
+    ],
+    "regionPath": [
+      "广东省",
+      "广州市",
+      "天河区",
+      "新塘街道",
+      "凌塘村"
+    ],
+    "city": "广州市",
+    "district": "天河区",
+    "town": "新塘街道",
+    "coordinates": {
+      "lng": 113.335367,
+      "lat": 23.13559,
+      "precision": "county",
+      "note": "天河区区划参考点，非村址，不能用于村口导航。"
+    },
+    "clusterGroup": "天河区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "天河区",
+      "新塘街道",
+      "温姓分布"
+    ],
+    "summary": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。",
+    "introduction": "凌塘开村时的居民以梁、韦两姓为先。后来农场招工，来自不同地方的务工者在这里定居，温姓也在其中。年鉴区分了白云的穗丰村和韶关的新丰县，两地不能混作一处。现有资料没有把这批人归为同一房支。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广州市白云区太和镇穗丰村",
+          "villageId": "gd-gz-by-yx",
+          "dynastyOrPeriod": "民国时期",
+          "detail": "年鉴记载的温姓工人来源地之一，指向村落，不代表已核定宗祠房支。"
+        },
+        {
+          "place": "韶关市新丰县",
+          "dynastyOrPeriod": "民国时期",
+          "detail": "年鉴只记到县，未注明原村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国时期",
+        "title": "农场招工",
+        "detail": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。"
+      },
+      {
+        "period": "1949年后",
+        "title": "在凌塘落户",
+        "detail": "记载该批务工者在新中国成立后于凌塘落户。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-gz-th-lt.jpg",
+        "caption": "凌塘村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "天河年鉴 · 新塘街道凌塘村条",
+        "publisher": "广州市天河区人民政府",
+        "summary": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。",
+        "url": "https://www.thnet.gov.cn/attachment/7/7825/7825985/10291286.pdf#page=260",
+        "grade": "A"
+      },
+      {
+        "title": "天河年鉴 · 凌塘村落户记载",
+        "publisher": "广州市天河区人民政府",
+        "summary": "记载该批务工者在新中国成立后于凌塘落户。",
+        "url": "https://www.thnet.gov.cn/thxxw/thnjj/201706/505b28b43ddc4cc696e16f6c1efda92d/files/b3cb678a2a604b438677b6b0f3000e6f.pdf#page=391",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 姓氏分布补查",
+    "findings": [
+      {
+        "item": "凌塘村温姓记载",
+        "source": "天河年鉴 · 新塘街道凌塘村条",
+        "status": "公开资料有据",
+        "url": "https://www.thnet.gov.cn/attachment/7/7825/7825985/10291286.pdf#page=260",
+        "detail": "民国时期凌塘农场招工，温姓务工者多来自白云太和穗丰和韶关新丰。"
+      },
+      {
+        "item": "落户时期",
+        "source": "天河年鉴 · 凌塘村落户记载",
+        "status": "公开资料有据",
+        "url": "https://www.thnet.gov.cn/thxxw/thnjj/201706/505b28b43ddc4cc696e16f6c1efda92d/files/b3cb678a2a604b438677b6b0f3000e6f.pdf#page=391",
+        "detail": "记载该批务工者在新中国成立后于凌塘落户。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-gz-by-th-dp",
+    "name": "白云区太和镇穗丰村大坪自然村",
+    "aliases": [
+      "穗丰村大坪自然村",
+      "青草窿",
+      "大坪村",
+      "穗丰大坪"
+    ],
+    "regionPath": [
+      "广东省",
+      "广州市",
+      "白云区",
+      "太和镇",
+      "穗丰村大坪自然村"
+    ],
+    "city": "广州市",
+    "district": "白云区",
+    "town": "太和镇",
+    "coordinates": {
+      "lng": 113.27324,
+      "lat": 23.15792,
+      "precision": "county",
+      "note": "白云区区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "白云区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "白云区",
+      "太和镇",
+      "村史报道"
+    ],
+    "summary": "据《广州日报》报道，清康熙三十七年（1698年），温姓先祖从紫金大片田迁入穗丰大坪，逐渐形成村落。",
+    "introduction": "据《广州日报》报道，清康熙三十七年（1698年），温姓先祖从紫金大片田迁入穗丰大坪，逐渐形成村落。\n\n大坪因村址平坦得名，进山一带草泽茂密，又叫青草窿。此条专记大坪，不将同属穗丰的排辣自然村及其他祠堂的世系套用于此。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "紫金大片田",
+          "dynastyOrPeriod": "清康熙三十七年（1698年）",
+          "detail": "据《广州日报》报道，清康熙三十七年（1698年），温姓先祖从紫金大片田迁入穗丰大坪，逐渐形成村落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙三十七年（1698年）",
+        "title": "迁入记载",
+        "detail": "据《广州日报》报道，清康熙三十七年（1698年），温姓先祖从紫金大片田迁入穗丰大坪，逐渐形成村落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-gz-by-th-dp.jpg",
+        "caption": "白云区太和镇穗丰村大坪自然村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "“探秘广州脊”第三辑：帽峰山中寻客家故事",
+        "publisher": "广州日报（新浪转载，2017-11-13）",
+        "url": "https://news.sina.cn/gn/2017-11-13/detail-ifynrsrf4259554.d.html",
+        "summary": "报道记述大坪、青草窿两个地名及紫金大片田迁入的时间。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "穗丰村大坪自然村 · “探秘广州脊”第三辑：帽峰山中寻客家故事",
+        "source": "广州日报（新浪转载，2017-11-13）",
+        "status": "公开资料有据",
+        "url": "https://news.sina.cn/gn/2017-11-13/detail-ifynrsrf4259554.d.html",
+        "detail": "报道记述大坪、青草窿两个地名及紫金大片田迁入的时间。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-gz-by-th-xjz",
+    "name": "白云区太和镇谢家庄村东片",
+    "aliases": [
+      "谢家庄村东片",
+      "毓文温公祠",
+      "谢家庄温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "广州市",
+      "白云区",
+      "太和镇",
+      "谢家庄村东片"
+    ],
+    "city": "广州市",
+    "district": "白云区",
+    "town": "太和镇",
+    "coordinates": {
+      "lng": 113.27324,
+      "lat": 23.15792,
+      "precision": "county",
+      "note": "白云区区划参考点，不指示村址或旧址，不用于导航。"
+    },
+    "clusterGroup": "白云区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "白云区",
+      "太和镇",
+      "文物调查"
+    ],
+    "summary": "谢家庄村东片有毓文温公祠。考古调查报告记载，该祠于1864年重修、1996年重建，2011年列入白云区第四批登记保护文物单位。",
+    "introduction": "谢家庄村东片有毓文温公祠。考古调查报告记载，该祠于1864年重修、1996年重建，2011年列入白云区第四批登记保护文物单位。\n\n报告以传闻口吻记述，毓文公于1692年从五华县周潭约迁来，后人建祠纪念。此年不是建祠年份。报告提到族人在祠内举办喜宴，老人也在此活动。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "毓文温公祠"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "五华县周潭约",
+          "ancestor": "毓文公（传）",
+          "dynastyOrPeriod": "清康熙三十一年（1692年，传）",
+          "detail": "报告以“据云”引述迁入说法，仍需原谱核对。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1864年",
+        "title": "重修",
+        "detail": "毓文温公祠重修。"
+      },
+      {
+        "period": "1996年",
+        "title": "重建",
+        "detail": "毓文温公祠重建。"
+      },
+      {
+        "period": "2011年",
+        "title": "登记保护",
+        "detail": "列入白云区第四批登记保护文物单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/gd-gz-by-th-xjz.jpg",
+        "caption": "谢家庄村东片毓文温公祠正面",
+        "kind": "public_photo",
+        "source": "广州市文物考古研究院《白云区沙亭岗增补项目考古调查工作报告》图10"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "白云区沙亭岗增补项目考古调查工作报告 · 正文第6页，图10",
+        "publisher": "广州市文物考古研究院",
+        "url": "https://wglj.gz.gov.cn/attachment/7/7995/7995098/10747303.pdf",
+        "grade": "A",
+        "summary": "谢家庄村东片有毓文温公祠。考古调查报告记载，该祠于1864年重修、1996年重建，2011年列入白云区第四批登记保护文物单位。"
+      }
+    ],
+    "auditGroup": "广东全域 · 村史与地名复核",
+    "findings": [
+      {
+        "item": "谢家庄村东片 · 白云区沙亭岗增补项目考古调查工作报告 · 正文第6页，图10",
+        "source": "广州市文物考古研究院",
+        "status": "公开资料有据",
+        "url": "https://wglj.gz.gov.cn/attachment/7/7995/7995098/10747303.pdf",
+        "detail": "谢家庄村东片有毓文温公祠。考古调查报告记载，该祠于1864年重修、1996年重建，2011年列入白云区第四批登记保护文物单位。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
   }
 ]

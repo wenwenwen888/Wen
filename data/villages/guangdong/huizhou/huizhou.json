@@ -1040,5 +1040,88 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-hz-lm-pl-az",
+    "name": "龙门县平陵街道隘子村",
+    "aliases": [
+      "隘子村"
+    ],
+    "regionPath": [
+      "广东省",
+      "惠州市",
+      "龙门县",
+      "平陵街道",
+      "隘子村"
+    ],
+    "city": "惠州市",
+    "district": "龙门县",
+    "town": "平陵街道",
+    "coordinates": {
+      "lng": 114.0585,
+      "lat": 23.4792,
+      "precision": "county",
+      "note": "龙门县区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "龙门县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "龙门县",
+      "平陵街道",
+      "姓氏记载"
+    ],
+    "summary": "2021 年《龙门乡村》报道列出隘子村的李、陈、温、刘等姓，村中以李姓为主。",
+    "introduction": "2021 年《龙门乡村》报道列出隘子村的李、陈、温、刘等姓，村中以李姓为主。\n\n隘子在龙门县东面，与博罗县公庄镇鹊楼村相邻。报道列出全村 26 个村民小组，未说明温姓具体住在哪个小组，也未列出温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2021 年",
+        "title": "村中姓氏记录",
+        "detail": "2021 年《龙门乡村》报道列出隘子村的李、陈、温、刘等姓，村中以李姓为主。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-hz-lm-pl-az.jpg",
+        "caption": "龙门县平陵街道隘子村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平陵隘子：龙门东大门 红色客家村",
+        "publisher": "南方+",
+        "url": "https://static.nfnews.com/content/202105/04/c5210033.html?enterColumnId=38",
+        "summary": "2021 年《龙门乡村》报道列出隘子村的李、陈、温、刘等姓，村中以李姓为主。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "隘子村 · 平陵隘子：龙门东大门 红色客家村",
+        "source": "南方+",
+        "status": "公开资料有据",
+        "url": "https://static.nfnews.com/content/202105/04/c5210033.html?enterColumnId=38",
+        "detail": "2021 年《龙门乡村》报道列出隘子村的李、陈、温、刘等姓，村中以李姓为主。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
   }
 ]

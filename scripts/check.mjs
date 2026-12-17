@@ -20,7 +20,13 @@ const ids = rows => {
   return set
 }
 const villagesById = ids(villages), branches = ids(graph.branches), nodes = ids(graph.graphNodes)
+const dedicatedCovers = new Set()
 for (const v of villages) {
+  const cover = v.images[0]
+  if (cover?.url.startsWith('/images/ai/villages/') && !cover.regionalFallback) {
+    assert(!dedicatedCovers.has(cover.url),v.name+' 共用区域图须标明 regionalFallback')
+    dedicatedCovers.add(cover.url)
+  }
   assert(v.district === v.regionPath[2] && (v.regionPath[3].includes(v.town) || v.regionPath[3].includes('普查待考')),v.name+' 区划不符')
   assert(!v.lineage.branchId || branches.has(v.lineage.branchId),v.name+' 支脉未找到')
   for (const ref of [...v.migrations.from,...v.migrations.to])

@@ -820,7 +820,7 @@ export const VillagesPage: React.FC = () => {
                           <div className="relative h-36 w-full overflow-hidden bg-surface-muted">
                             <img
                               src={v.images[0].url}
-                              alt={v.images[0].caption}
+                              alt={v.images[0].regionalFallback ? `${city}区域风貌 AI 示意，非本村实景` : v.images[0].caption}
                               loading="lazy"
                               className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                             />
@@ -828,7 +828,9 @@ export const VillagesPage: React.FC = () => {
                               {shortCityName(city)}
                             </div>
                             <div className="absolute right-2 top-2">
-                              <ImageKindBadge kind={v.images[0].kind} />
+                              {v.images[0].regionalFallback ? (
+                                <span className="rounded bg-black/70 px-2 py-1 text-[11px] text-white">区域 AI 示意</span>
+                              ) : <ImageKindBadge kind={v.images[0].kind} />}
                             </div>
                           </div>
                         )}

@@ -436,5 +436,96 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-dg-dk-lbt",
+    "name": "东坑镇寮边头村",
+    "aliases": [
+      "寮边头村",
+      "寮边头"
+    ],
+    "regionPath": [
+      "广东省",
+      "东莞市",
+      "东坑镇",
+      "东坑镇",
+      "寮边头村"
+    ],
+    "city": "东莞市",
+    "district": "东坑镇",
+    "town": "东坑镇",
+    "coordinates": {
+      "lng": 113.746262,
+      "lat": 23.046237,
+      "precision": "county",
+      "note": "东莞市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "东坑镇温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "东坑镇",
+      "建村传说"
+    ],
+    "summary": "两份村情资料都提到温姓在寮边头早期定居，对具体年代有不同说法。",
+    "introduction": "两份村情资料都提到温姓在寮边头早期定居，对具体年代有不同说法。\n\n《东坑通》讲述水边草寮的地名传说，把温姓在草寮北面建屋的故事放在南宋孝宗时期。另一份村情简介则称北宋仁宗时温姓已立村。两说相隔百余年，暂不指定开基年份。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-dg-dk-lbt.jpg",
+        "caption": "东坑镇寮边头村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东坑为什么叫东坑？",
+        "publisher": "东坑通（搜狐转载）",
+        "url": "https://www.sohu.com/a/133989325_480301",
+        "summary": "寮边头村段记载草寮北面温姓建屋的传说。",
+        "grade": "C"
+      },
+      {
+        "title": "寮边头村简介",
+        "publisher": "深圳都市圈",
+        "url": "https://sz.dushiquan.net/xzqh/4888/",
+        "summary": "列有温、卢等姓，立村年代与东坑通所述不同。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "寮边头村 · 东坑为什么叫东坑？",
+        "source": "东坑通（搜狐转载）",
+        "status": "二手资料待核",
+        "url": "https://www.sohu.com/a/133989325_480301",
+        "detail": "寮边头村段记载草寮北面温姓建屋的传说。"
+      },
+      {
+        "item": "寮边头村 · 寮边头村简介",
+        "source": "深圳都市圈",
+        "status": "二手资料待核",
+        "url": "https://sz.dushiquan.net/xzqh/4888/",
+        "detail": "列有温、卢等姓，立村年代与东坑通所述不同。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
   }
 ]

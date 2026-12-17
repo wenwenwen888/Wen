@@ -601,6 +601,13 @@
         "summary": "核清原云乡镇已于2011年并入鹤山市址山镇，木坑村隶属址山镇云中村委会，纠正民间习惯仍称鹤城镇云乡的行政表述误差。",
         "url": "http://xzqh.org/html/show/gd/32507.html",
         "grade": "B"
+      },
+      {
+        "title": "客家姓氏的历史渊源 · 鹤山客家姓氏列表第23行",
+        "publisher": "鹤山市人民政府",
+        "summary": "2004年调查列出温姓居住地和来源地，未逐村配对。",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184908.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · P3深化",
@@ -618,6 +625,13 @@
         "status": "已核政务",
         "url": "http://xzqh.org/html/show/gd/32507.html",
         "detail": "核清原云乡镇已于2011年并入鹤山市址山镇，木坑村隶属址山镇云中村委会，纠正民间习惯仍称鹤城镇云乡的行政表述误差。"
+      },
+      {
+        "item": "云乡温姓分布",
+        "source": "客家姓氏的历史渊源 · 鹤山客家姓氏列表第23行",
+        "status": "公开资料有据",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184908.html",
+        "detail": "调查将云乡列为温姓居住地，未细分自然村或世系。"
       }
     ],
     "verificationStatus": "verified",
@@ -1550,5 +1564,1396 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-jm-hs-hc-cx",
+    "name": "城西村",
+    "aliases": [
+      "城西村温氏",
+      "鹤城镇城西村"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "鹤山市",
+      "鹤城镇",
+      "城西村"
+    ],
+    "city": "江门市",
+    "district": "鹤山市",
+    "town": "鹤城镇",
+    "coordinates": {
+      "lng": 112.96429,
+      "lat": 22.76523,
+      "precision": "county",
+      "note": "鹤山市区划参考点，非村址，不能用于村口导航。"
+    },
+    "clusterGroup": "鹤山市温姓分布",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "鹤山市",
+      "鹤城镇",
+      "温姓分布"
+    ],
+    "summary": "鹤山2004年客家姓氏调查将城西列为温姓居住地。",
+    "introduction": "城西下辖合底、黎村、里更等村社，不能把片区的温姓记录套到任何一个村社。调查表把惠州、紫金、陆丰、新丰和五华合列为鹤山客家温姓的来源地，并未给出各村与原籍的对应关系。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2004年",
+        "title": "列入鹤山客家姓氏调查",
+        "detail": "鹤山2004年客家姓氏调查将城西列为温姓居住地。这是调查时间，不是迁入年份。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-hs-hc-cx.jpg",
+        "caption": "城西村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家姓氏的历史渊源 · 鹤山客家姓氏列表第23行",
+        "publisher": "鹤山市人民政府",
+        "summary": "2004年调查列出温姓居住地和来源地，未逐村配对。",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184908.html",
+        "grade": "A"
+      },
+      {
+        "title": "国道G325线鹤城镇征地补偿安置方案公告",
+        "publisher": "鹤山市人民政府",
+        "summary": "用于核对城西、禾谷现属鹤城镇，不作姓氏依据。",
+        "url": "https://www.heshan.gov.cn/jmhszrj/gkmlpt/content/3/3303/post_3303366.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 姓氏分布补查",
+    "findings": [
+      {
+        "item": "城西村温姓记载",
+        "source": "客家姓氏的历史渊源 · 鹤山客家姓氏列表第23行",
+        "status": "公开资料有据",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184908.html",
+        "detail": "鹤山2004年客家姓氏调查将城西列为温姓居住地。"
+      },
+      {
+        "item": "行政归属",
+        "source": "国道G325线鹤城镇征地补偿安置方案公告",
+        "status": "公开资料有据",
+        "url": "https://www.heshan.gov.cn/jmhszrj/gkmlpt/content/3/3303/post_3303366.html",
+        "detail": "用于核对城西、禾谷现属鹤城镇，不作姓氏依据。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-jm-hs-hc-hg",
+    "name": "禾谷村",
+    "aliases": [
+      "禾谷村温氏",
+      "鹤城镇禾谷村"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "鹤山市",
+      "鹤城镇",
+      "禾谷村"
+    ],
+    "city": "江门市",
+    "district": "鹤山市",
+    "town": "鹤城镇",
+    "coordinates": {
+      "lng": 112.96429,
+      "lat": 22.76523,
+      "precision": "county",
+      "note": "鹤山市区划参考点，非村址，不能用于村口导航。"
+    },
+    "clusterGroup": "鹤山市温姓分布",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "鹤山市",
+      "鹤城镇",
+      "温姓分布"
+    ],
+    "summary": "鹤山2004年客家姓氏调查将禾谷列为温姓居住地。",
+    "introduction": "禾谷村下有南塘、田段、新屋等村社，温姓具体居住在哪一处，还需村志或户籍史料佐证。调查表把惠州、紫金、陆丰、新丰和五华合列为鹤山客家温姓的来源地，并未给出各村与原籍的对应关系。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2004年",
+        "title": "列入鹤山客家姓氏调查",
+        "detail": "鹤山2004年客家姓氏调查将禾谷列为温姓居住地。这是调查时间，不是迁入年份。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-hs-hc-hg.jpg",
+        "caption": "禾谷村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家姓氏的历史渊源 · 鹤山客家姓氏列表第23行",
+        "publisher": "鹤山市人民政府",
+        "summary": "2004年调查列出温姓居住地和来源地，未逐村配对。",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184908.html",
+        "grade": "A"
+      },
+      {
+        "title": "国道G325线鹤城镇征地补偿安置方案公告",
+        "publisher": "鹤山市人民政府",
+        "summary": "用于核对城西、禾谷现属鹤城镇，不作姓氏依据。",
+        "url": "https://www.heshan.gov.cn/jmhszrj/gkmlpt/content/3/3303/post_3303366.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 姓氏分布补查",
+    "findings": [
+      {
+        "item": "禾谷村温姓记载",
+        "source": "客家姓氏的历史渊源 · 鹤山客家姓氏列表第23行",
+        "status": "公开资料有据",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184908.html",
+        "detail": "鹤山2004年客家姓氏调查将禾谷列为温姓居住地。"
+      },
+      {
+        "item": "行政归属",
+        "source": "国道G325线鹤城镇征地补偿安置方案公告",
+        "status": "公开资料有据",
+        "url": "https://www.heshan.gov.cn/jmhszrj/gkmlpt/content/3/3303/post_3303366.html",
+        "detail": "用于核对城西、禾谷现属鹤城镇，不作姓氏依据。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-jm-ts-wb",
+    "name": "台山市台城街道长岭村温边",
+    "aliases": [
+      "长岭村温边",
+      "温边",
+      "溫邊、松盛",
+      "松盛"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "长岭村温边"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区企岭乡长岭乡的「溫邊、松盛」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区企岭乡长岭乡的「溫邊、松盛」条下列有温姓。\n\n温边和松盛在原索引合列，不能把五个姓氏逐一分配到两个地名。街道名录另有松梅、松柏，暂不与松盛合并。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区企岭乡长岭乡的「溫邊、松盛」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-wb.jpg",
+        "caption": "台山市台城街道长岭村温边风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "溫邊、松盛 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/4404",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区企岭乡长岭乡的「溫邊、松盛」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "温边 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/141",
+        "summary": "将旧名对应到台城街道长岭村温边。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "长岭村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3418332.html",
+        "summary": "小组名单列有温边，仅核地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "长岭村温边 · 溫邊、松盛 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/4404",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区企岭乡长岭乡的「溫邊、松盛」条下列有温姓。"
+      },
+      {
+        "item": "长岭村温边 · 温边 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/141",
+        "detail": "将旧名对应到台城街道长岭村温边。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "长岭村温边 · 长岭村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3418332.html",
+        "detail": "小组名单列有温边，仅核地名。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-yy",
+    "name": "台山市台城街道白水村游鱼",
+    "aliases": [
+      "白水村游鱼",
+      "游鱼",
+      "游魚"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "白水村游鱼"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「游魚」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「游魚」条下列有温姓。\n\n台城街道的白水村和罗洞村分别有游鱼、尤鱼。族谱网把这条旧记录归入白水，仍需旧地图或族谱排除同音异地。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「游魚」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-yy.jpg",
+        "caption": "台山市台城街道白水村游鱼风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "游魚 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/707",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「游魚」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "游鱼 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/333",
+        "summary": "将旧名对应到台城街道白水村游鱼。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "白水村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417020.html",
+        "summary": "小组名单列有游鱼，仅核地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "白水村游鱼 · 游魚 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/707",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「游魚」条下列有温姓。"
+      },
+      {
+        "item": "白水村游鱼 · 游鱼 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/333",
+        "detail": "将旧名对应到台城街道白水村游鱼。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "白水村游鱼 · 白水村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417020.html",
+        "detail": "小组名单列有游鱼，仅核地名。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-zb",
+    "name": "台山市台城街道安步村张边",
+    "aliases": [
+      "安步村张边",
+      "张边",
+      "張邊"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "安步村张边"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区企岭乡安步乡的「張邊」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区企岭乡安步乡的「張邊」条下列有温姓。\n\n张边在安步村下辖的八个小组之中。旧表同列张、伍、林、温、谭五姓。安步另有沙步，不能据读音将旧沙浦归入张边。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区企岭乡安步乡的「張邊」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-zb.jpg",
+        "caption": "台山市台城街道安步村张边风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "張邊 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/4436",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区企岭乡安步乡的「張邊」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "张边 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/121",
+        "summary": "将旧名对应到台城街道安步村张边。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "安步村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417017.html",
+        "summary": "小组名单列有张边，仅核地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "安步村张边 · 張邊 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/4436",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区企岭乡安步乡的「張邊」条下列有温姓。"
+      },
+      {
+        "item": "安步村张边 · 张边 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/121",
+        "detail": "将旧名对应到台城街道安步村张边。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "安步村张边 · 安步村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417017.html",
+        "detail": "小组名单列有张边，仅核地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-km",
+    "name": "台山市台城街道罗洞村坑美",
+    "aliases": [
+      "罗洞村坑美",
+      "坑美"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "罗洞村坑美"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑美」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑美」条下列有温姓。\n\n台城街道资料将坑美与坑一、坑二分别列出。罗洞一带种植水稻、蔬菜和柑橘，也有水面养殖。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑美」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-km.jpg",
+        "caption": "台山市台城街道罗洞村坑美风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "坑美 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/723",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑美」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "坑美 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/302",
+        "summary": "将旧名对应到台城街道罗洞村坑美。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "罗洞村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "summary": "小组名单列有坑美，仅核地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "罗洞村坑美 · 坑美 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/723",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑美」条下列有温姓。"
+      },
+      {
+        "item": "罗洞村坑美 · 坑美 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/302",
+        "detail": "将旧名对应到台城街道罗洞村坑美。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "罗洞村坑美 · 罗洞村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "detail": "小组名单列有坑美，仅核地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-dbk",
+    "name": "台山市台城街道罗洞村东边坑",
+    "aliases": [
+      "罗洞村东边坑",
+      "东边坑",
+      "東邊坑"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "罗洞村东边坑"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「東邊坑」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「東邊坑」条下列有温姓。\n\n东边坑与永安、坑美同属台城西北部的罗洞村。三处在名录中分列，房支关系仍需查谱。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「東邊坑」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-dbk.jpg",
+        "caption": "台山市台城街道罗洞村东边坑风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "東邊坑 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/709",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「東邊坑」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "东边坑 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/305",
+        "summary": "将旧名对应到台城街道罗洞村东边坑。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "罗洞村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "summary": "小组名单列有东边坑，仅核地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "罗洞村东边坑 · 東邊坑 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/709",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「東邊坑」条下列有温姓。"
+      },
+      {
+        "item": "罗洞村东边坑 · 东边坑 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/305",
+        "detail": "将旧名对应到台城街道罗洞村东边坑。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "罗洞村东边坑 · 罗洞村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "detail": "小组名单列有东边坑，仅核地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-jr",
+    "name": "台山市台城街道三社村九如",
+    "aliases": [
+      "三社村九如",
+      "九如"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "三社村九如"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「九如」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「九如」条下列有温姓。\n\n三社位于台城北部，与水步镇相邻。街道名录中九如、坑口是两个小组，九如不与罗洞一带的同乡旧村合并。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「九如」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-jr.jpg",
+        "caption": "台山市台城街道三社村九如风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "九如 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/725",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「九如」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "九如 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/401",
+        "summary": "将旧名对应到台城街道三社村九如。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "三社村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3418228.html",
+        "summary": "小组名单列有九如，仅核地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "三社村九如 · 九如 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/725",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「九如」条下列有温姓。"
+      },
+      {
+        "item": "三社村九如 · 九如 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/401",
+        "detail": "将旧名对应到台城街道三社村九如。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "三社村九如 · 三社村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3418228.html",
+        "detail": "小组名单列有九如，仅核地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-kk",
+    "name": "台山市台城街道罗洞村坑口",
+    "aliases": [
+      "罗洞村坑口",
+      "坑口"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "罗洞村坑口"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑口」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑口」条下列有温姓。\n\n族谱网将坑口归在罗洞。罗洞现行小组表有坑一、坑二，却没有直接列坑口。三社村也有坑口，历史村界和今址均待核。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑口」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-kk.jpg",
+        "caption": "台山市台城街道罗洞村坑口风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "坑口 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/721",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑口」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "坑口 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/9724",
+        "summary": "将旧名对应到台城街道罗洞村坑口。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "罗洞村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "summary": "现有小组名单未单列坑口。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "罗洞村坑口 · 坑口 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/721",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「坑口」条下列有温姓。"
+      },
+      {
+        "item": "罗洞村坑口 · 坑口 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/9724",
+        "detail": "将旧名对应到台城街道罗洞村坑口。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "罗洞村坑口 · 罗洞村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "detail": "现有小组名单未单列坑口。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-ss",
+    "name": "台山市台城街道罗洞村蛇山",
+    "aliases": [
+      "罗洞村蛇山",
+      "蛇山"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "台城街道",
+      "罗洞村蛇山"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "台城街道",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "台城街道",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「蛇山」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「蛇山」条下列有温姓。\n\n族谱网把蛇山列为罗洞下的自然村。街道公布的罗洞十个小组里没有同名小组，暂按历史地名检索。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「蛇山」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-ss.jpg",
+        "caption": "台山市台城街道罗洞村蛇山风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "蛇山 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/717",
+        "summary": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「蛇山」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "蛇山 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/10895",
+        "summary": "将旧名对应到台城街道罗洞村蛇山。姓氏沿用同一版索引。",
+        "grade": "C"
+      },
+      {
+        "title": "罗洞村委会",
+        "publisher": "台山市台城街道办事处",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "summary": "现有小组名单未单列蛇山。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "罗洞村蛇山 · 蛇山 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/717",
+        "detail": "1963 年《台山县各村氏姓索引》在第一区平岭洞乡岭背乡的「蛇山」条下列有温姓。"
+      },
+      {
+        "item": "罗洞村蛇山 · 蛇山 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/10895",
+        "detail": "将旧名对应到台城街道罗洞村蛇山。姓氏沿用同一版索引。"
+      },
+      {
+        "item": "罗洞村蛇山 · 罗洞村委会",
+        "source": "台山市台城街道办事处",
+        "status": "公开资料有据",
+        "url": "https://www.cnts.gov.cn/zjzc/tcjdbsc/zwgk/zfxxgkml/zzjg/xxcsq/content/post_3417521.html",
+        "detail": "现有小组名单未单列蛇山。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-ys",
+    "name": "台山市冲蒌镇西海村园山",
+    "aliases": [
+      "西海村园山",
+      "园山",
+      "圓山",
+      "圆山"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "冲蒌镇",
+      "西海村园山"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "冲蒌镇",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "冲蒌镇",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「圓山」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「圓山」条下列有温姓。\n\n旧索引写作圓山，与黎、伍两姓同列。族谱网将其对应到冲蒌镇西海村园山，台城街道的圆山村另属一地。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「圓山」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-ys.jpg",
+        "caption": "台山市冲蒌镇西海村园山风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "圓山 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/1114",
+        "summary": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「圓山」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "园山 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/10428",
+        "summary": "将旧名对应到冲蒌镇西海村园山。姓氏沿用同一版索引。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "西海村园山 · 圓山 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/1114",
+        "detail": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「圓山」条下列有温姓。"
+      },
+      {
+        "item": "西海村园山 · 园山 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/10428",
+        "detail": "将旧名对应到冲蒌镇西海村园山。姓氏沿用同一版索引。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-fcy",
+    "name": "台山市冲蒌镇甫草洋",
+    "aliases": [
+      "甫草洋"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "冲蒌镇",
+      "甫草洋"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "冲蒌镇",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "冲蒌镇",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「甫草洋」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「甫草洋」条下列有温姓。\n\n索引并列廖、温、林三姓。族谱网只对应到冲蒌镇，所属村委会仍待核实。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「甫草洋」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-fcy.jpg",
+        "caption": "台山市冲蒌镇甫草洋风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "甫草洋 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/1097",
+        "summary": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「甫草洋」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "甫草洋 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/10335",
+        "summary": "将旧名对应到冲蒌镇甫草洋。姓氏沿用同一版索引。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "甫草洋 · 甫草洋 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/1097",
+        "detail": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「甫草洋」条下列有温姓。"
+      },
+      {
+        "item": "甫草洋 · 甫草洋 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/10335",
+        "detail": "将旧名对应到冲蒌镇甫草洋。姓氏沿用同一版索引。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-jm-ts-xhs",
+    "name": "台山市冲蒌镇西海市",
+    "aliases": [
+      "西海市"
+    ],
+    "regionPath": [
+      "广东省",
+      "江门市",
+      "台山市",
+      "冲蒌镇",
+      "西海市"
+    ],
+    "city": "江门市",
+    "district": "台山市",
+    "town": "冲蒌镇",
+    "coordinates": {
+      "lng": 112.7654,
+      "lat": 22.2738,
+      "precision": "county",
+      "note": "台山市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "台山市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台山市",
+      "冲蒌镇",
+      "历史姓氏索引"
+    ],
+    "summary": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「西海市」条下列有温姓。",
+    "introduction": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「西海市」条下列有温姓。\n\n西海市是索引中的地名，表内另有程、蒋、廖、黎和伍姓。现仅按冲蒌镇检索，暂不按名称推定隶属西海村。 索引没有提供今天的温姓户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1963 年",
+        "title": "姓氏索引收录",
+        "detail": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「西海市」条下列有温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-jm-ts-xhs.jpg",
+        "caption": "台山市冲蒌镇西海市风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西海市 · 姓氏栏",
+        "publisher": "Friends of Roots · VillageDB",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/1130",
+        "summary": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「西海市」条下列有温姓。",
+        "grade": "B"
+      },
+      {
+        "title": "西海市 · 地名对照",
+        "publisher": "台山族谱网",
+        "url": "https://taishanzupu.com/villages/10410",
+        "summary": "将旧名对应到冲蒌镇西海市。姓氏沿用同一版索引。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "西海市 · 西海市 · 姓氏栏",
+        "source": "Friends of Roots · VillageDB",
+        "status": "公开资料有据",
+        "url": "https://villagedb.friendsofroots.org/display.cgi/village/1130",
+        "detail": "1963 年《台山县各村氏姓索引》在第三区蒌南乡的「西海市」条下列有温姓。"
+      },
+      {
+        "item": "西海市 · 西海市 · 地名对照",
+        "source": "台山族谱网",
+        "status": "二手资料待核",
+        "url": "https://taishanzupu.com/villages/10410",
+        "detail": "将旧名对应到冲蒌镇西海市。姓氏沿用同一版索引。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
   }
 ]

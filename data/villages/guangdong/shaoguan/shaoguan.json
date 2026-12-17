@@ -1349,6 +1349,11 @@
         "period": "农村集体产权改革期",
         "title": "赋码登记黄田村温屋经济合作社",
         "detail": "官方登记“南雄市油山镇黄田村温屋第二经济合作社”等集体经济组织，确证自然村规模。"
+      },
+      {
+        "period": "2004年",
+        "title": "村落温姓户数调查",
+        "detail": "《南雄市志》表6-11载黄田温屋有温姓76户，为调查时户数。"
       }
     ],
     "images": [
@@ -1366,6 +1371,13 @@
         "summary": "确证南雄市油山镇黄田村下辖“温屋”自然村及集体经济合作社建制。",
         "url": "https://m.tianyancha.com/company/4463841780",
         "grade": "B"
+      },
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "2004年史志办调查列油山黄田温屋温姓76户。",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · P3韶关深挖",
@@ -1464,7 +1476,7 @@
       {
         "title": "始兴县罗坝镇燎原村自然村落（含长围、温屋等）村情与围楼报道",
         "publisher": "南方网（SouthCN）",
-        "summary": "记载始兴县罗坝镇燎原村下辖何屋、长围、陈屋、温屋等自然村组及清化河谷围楼文化。",
+        "summary": "村史列举燎原村十个主要姓氏，包括温姓。文化设施一节还列有温屋文化广场。未提供温屋单独的分姓户数。",
         "url": "https://news.southcn.com/m/node_c199a59526/89f5b68831.shtml",
         "grade": "A"
       },
@@ -1487,7 +1499,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-17"
   },
   {
     "id": "gd-sg-qj-xk-hd",
@@ -1663,10 +1675,10 @@
     ],
     "images": [
       {
-        "url": "/images/ai/villages/gd3-sg-qj-mb-lcp.jpg",
-        "caption": "韶关曲江沙溪镇中心村老温屋传统村落与曹溪田园新貌（AI 写实示意）",
-        "kind": "ai_realistic",
-        "source": "同地市区域风貌 AI 示意（待图像生成配额重置后可替换单村专属图），非现场实拍"
+        "url": "/images/ai/villages/gd-sg-qj-sx-zx.jpg",
+        "caption": "中心村 · 老温屋自然村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
       }
     ],
     "newsAndSources": [
@@ -1966,10 +1978,10 @@
     ],
     "images": [
       {
-        "url": "/images/ai/villages/gd3-sg-qj-dt-zy.jpg",
-        "caption": "韶关浈江新韶镇黄浪水村温屋溪畔传统民居与近郊丘陵风貌（AI 写实示意）",
-        "kind": "ai_realistic",
-        "source": "同地市区域风貌 AI 示意（待图像生成配额重置后可替换单村专属图），非现场实拍"
+        "url": "/images/ai/villages/gd-sg-zj-xs-hls.jpg",
+        "caption": "黄浪水村 · 温屋自然村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
       }
     ],
     "newsAndSources": [
@@ -2102,5 +2114,2308 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-hk-lt",
+    "name": "南雄市湖口镇新湖村罗田",
+    "aliases": [
+      "新湖村罗田",
+      "湖口罗田",
+      "新湖罗田"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "湖口镇",
+      "新湖村罗田"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "湖口镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "南雄市",
+      "湖口镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》引族谱记载，温业源在湖口罗田开基。",
+    "introduction": "《南雄市志》引族谱记载，温业源在湖口罗田开基。\n\n2004 年史志办调查将新湖罗田列为温姓聚居点，记录 237 户。这个数字是当年温姓户数，不是现有人口。村落表另见“下罗田”，旧称的具体范围有待核对。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "温业源",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "南宋末年",
+        "title": "迁居记载",
+        "detail": "《南雄市志》引族谱记载，温业源在湖口罗田开基。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-hk-lt.jpg",
+        "caption": "湖口镇新湖村罗田风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "温氏条记温业源；表6-11列新湖罗田温姓237户。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "旧湖口区新湖乡有温姓分布。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "新湖村罗田 · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "温氏条记温业源；表6-11列新湖罗田温姓237户。"
+      },
+      {
+        "item": "新湖村罗田 · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "旧湖口区新湖乡有温姓分布。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-sk-xl",
+    "name": "南雄市水口镇下楼村",
+    "aliases": [
+      "下楼村"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "水口镇",
+      "下楼村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "水口镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "水口镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》引族谱记载，温德仁从江西信丰铁石堡迁到水口下楼。",
+    "introduction": "《南雄市志》引族谱记载，温德仁从江西信丰铁石堡迁到水口下楼。\n\n县志还记有水口下湖、大部的温姓居民。三个地方分列，不能只凭同镇同姓就把另外两处并入下楼这一房。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "温德仁",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省信丰县铁石堡",
+          "dynastyOrPeriod": "明初",
+          "ancestor": "温德仁",
+          "detail": "《南雄市志》引族谱记载，温德仁从江西信丰铁石堡迁到水口下楼。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初",
+        "title": "迁居记载",
+        "detail": "《南雄市志》引族谱记载，温德仁从江西信丰铁石堡迁到水口下楼。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-sk-xl.jpg",
+        "caption": "水口镇下楼村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "下楼一支的迁出地、人物和年代见温氏条。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "水口区下楼乡列在温姓分布地中。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "下楼村 · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "下楼一支的迁出地、人物和年代见温氏条。"
+      },
+      {
+        "item": "下楼村 · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "水口区下楼乡列在温姓分布地中。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-zt-yh",
+    "name": "南雄市主田镇窑合村老村",
+    "aliases": [
+      "窑合村老村"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "主田镇",
+      "窑合村老村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "主田镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "主田镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》引族谱记载，温良政由铁石堡迁到主田窑合老村。",
+    "introduction": "《南雄市志》引族谱记载，温良政由铁石堡迁到主田窑合老村。\n\n后人又迁往江头、潭尾、里峰山。谱文没有细分江头的具体落脚点，暂不与江头村温屋直接连线。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "温良政",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省信丰县铁石堡",
+          "dynastyOrPeriod": "明永乐年间",
+          "ancestor": "温良政",
+          "detail": "《南雄市志》引族谱记载，温良政由铁石堡迁到主田窑合老村。"
+        }
+      ],
+      "to": [
+        {
+          "place": "江头",
+          "detail": "后人又迁往江头、潭尾、里峰山。谱文没有细分江头的具体落脚点，暂不与江头村温屋直接连线。"
+        },
+        {
+          "place": "潭尾",
+          "detail": "后人又迁往江头、潭尾、里峰山。谱文没有细分江头的具体落脚点，暂不与江头村温屋直接连线。"
+        },
+        {
+          "place": "里峰山",
+          "detail": "后人又迁往江头、潭尾、里峰山。谱文没有细分江头的具体落脚点，暂不与江头村温屋直接连线。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明永乐年间",
+        "title": "迁居记载",
+        "detail": "《南雄市志》引族谱记载，温良政由铁石堡迁到主田窑合老村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-zt-yh.jpg",
+        "caption": "主田镇窑合村老村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "温氏条列窑合老村开基及后裔的三处迁居地。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "主田区窑合乡有温姓分布。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "窑合村老村 · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "温氏条列窑合老村开基及后裔的三处迁居地。"
+      },
+      {
+        "item": "窑合村老村 · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "主田区窑合乡有温姓分布。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-hk-sx",
+    "name": "南雄市黄坑镇水西村温屋",
+    "aliases": [
+      "水西村温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "黄坑镇",
+      "水西村温屋"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "黄坑镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "南雄市",
+      "黄坑镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》引族谱记载，温经达由铁石堡迁入黄坑水西。",
+    "introduction": "《南雄市志》引族谱记载，温经达由铁石堡迁入黄坑水西。\n\n后裔分迁大塘茹村、鱼鲜罗里坑。2004 年调查记录水西温屋有温姓 83 户，不代表今天的户数。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "温经达",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省信丰县铁石堡",
+          "dynastyOrPeriod": "明弘治年间",
+          "ancestor": "温经达",
+          "detail": "《南雄市志》引族谱记载，温经达由铁石堡迁入黄坑水西。"
+        }
+      ],
+      "to": [
+        {
+          "place": "大塘茹村",
+          "detail": "后裔分迁大塘茹村、鱼鲜罗里坑。2004 年调查记录水西温屋有温姓 83 户，不代表今天的户数。"
+        },
+        {
+          "place": "鱼鲜罗里坑",
+          "detail": "后裔分迁大塘茹村、鱼鲜罗里坑。2004 年调查记录水西温屋有温姓 83 户，不代表今天的户数。",
+          "villageId": "gd-sg-nx-nm-llk"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明弘治年间",
+        "title": "迁居记载",
+        "detail": "《南雄市志》引族谱记载，温经达由铁石堡迁入黄坑水西。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-hk-sx.jpg",
+        "caption": "黄坑镇水西村温屋风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "温氏条记温经达，表6-11记录水西温屋温姓83户。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "水西村村落表列有水西温屋。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "水西村温屋 · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "温氏条记温经达，表6-11记录水西温屋温姓83户。"
+      },
+      {
+        "item": "水西村温屋 · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "水西村村落表列有水西温屋。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-pt-ck",
+    "name": "南雄市坪田镇长坑村",
+    "aliases": [
+      "长坑村",
+      "新龙长坑"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "坪田镇",
+      "长坑村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "坪田镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "南雄市",
+      "坪田镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》引族谱记载，温经远从铁石堡迁居坪田长坑。",
+    "introduction": "《南雄市志》引族谱记载，温经远从铁石堡迁居坪田长坑。\n\n旧县志将长坑列在新龙区，市志按坪田长坑统计，2004 年有温姓 100 户。谱文没有为温经远单独注明迁居年份。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "温经远",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省信丰县铁石堡",
+          "dynastyOrPeriod": "年代待考",
+          "ancestor": "温经远",
+          "detail": "《南雄市志》引族谱记载，温经远从铁石堡迁居坪田长坑。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "年代待考",
+        "title": "迁居记载",
+        "detail": "《南雄市志》引族谱记载，温经远从铁石堡迁居坪田长坑。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-pt-ck.jpg",
+        "caption": "坪田镇长坑村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "表6-11列坪田长坑温姓100户；温氏条另记迁居者。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓分布表列新龙区长坑乡。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "长坑村 · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "表6-11列坪田长坑温姓100户；温氏条另记迁居者。"
+      },
+      {
+        "item": "长坑村 · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓分布表列新龙区长坑乡。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-wj-zy",
+    "name": "南雄市乌迳镇竹园（历史地名）",
+    "aliases": [
+      "竹园（历史地名）"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "乌迳镇",
+      "竹园（历史地名）"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "乌迳镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "乌迳镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》引族谱记载，温庭华迁至乌迳竹园开基。",
+    "introduction": "《南雄市志》引族谱记载，温庭华迁至乌迳竹园开基。\n\n市志村落表在鱼塘村下列有“竹园俚”，县志也在鱼塘记有温姓，但尚不能断定这就是谱中的竹园。因此只定位到乌迳镇。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "温庭华",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省信丰县铁石堡",
+          "dynastyOrPeriod": "明嘉靖年间",
+          "ancestor": "温庭华",
+          "detail": "《南雄市志》引族谱记载，温庭华迁至乌迳竹园开基。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明嘉靖年间",
+        "title": "迁居记载",
+        "detail": "《南雄市志》引族谱记载，温庭华迁至乌迳竹园开基。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-wj-zy.jpg",
+        "caption": "乌迳镇竹园（历史地名）风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "温氏条称乌迳竹园；村落表另有竹园俚。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "乌迳区鱼塘乡列在温姓分布地中。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "竹园（历史地名） · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "温氏条称乌迳竹园；村落表另有竹园俚。"
+      },
+      {
+        "item": "竹园（历史地名） · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "乌迳区鱼塘乡列在温姓分布地中。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-jt-ww",
+    "name": "南雄市江头镇江头村温屋",
+    "aliases": [
+      "江头村温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "江头镇",
+      "江头村温屋"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "江头镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "江头镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》记载，江头村下有温屋，村落名录中与桥头、王屋分别列出。",
+    "introduction": "《南雄市志》记载，江头村下有温屋，村落名录中与桥头、王屋分别列出。\n\n县志也在江头记有温姓。窑合温良政后人外迁地中虽有江头，但目前不能确认温屋居民均来自窑合。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "地方志所载时期",
+        "title": "村落载录",
+        "detail": "《南雄市志》记载，江头村下有温屋，村落名录中与桥头、王屋分别列出。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-jt-ww.jpg",
+        "caption": "江头镇江头村温屋风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄市志》· 姓氏分布表6-11及温氏条",
+        "publisher": "广东省情网·南方网",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "江头村所属自然村中有温屋。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄县志》· 圩镇村落、姓氏分布",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "圩镇村落和姓氏分布两节分别可查温屋、江头乡温姓。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "江头村温屋 · 《南雄市志》· 姓氏分布表6-11及温氏条",
+        "source": "广东省情网·南方网",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "江头村所属自然村中有温屋。"
+      },
+      {
+        "item": "江头村温屋 · 《南雄县志》· 圩镇村落、姓氏分布",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "圩镇村落和姓氏分布两节分别可查温屋、江头乡温姓。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-rh-fx-zl",
+    "name": "仁化县扶溪镇左龙村温屋村小组",
+    "aliases": [
+      "左龙村温屋村小组"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "仁化县",
+      "扶溪镇",
+      "左龙村温屋村小组"
+    ],
+    "city": "韶关市",
+    "district": "仁化县",
+    "town": "扶溪镇",
+    "coordinates": {
+      "lng": 113.748627,
+      "lat": 25.088226,
+      "precision": "county",
+      "note": "仁化县区划参考点，非村址，不用于村口导航。"
+    },
+    "clusterGroup": "仁化县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "仁化县",
+      "扶溪镇",
+      "村组名录"
+    ],
+    "summary": "东莞市乡村振兴项目表在仁化县扶溪镇左龙村下列出温屋村小组，并记有温姓居民。",
+    "introduction": "东莞市乡村振兴项目表在仁化县扶溪镇左龙村下列出温屋村小组，并记有温姓居民。\n\n这是帮扶项目的村组记录，可确认地名及温姓居住线索，不能据此推算全村户数或确定开基年代。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2024年",
+        "title": "村组见于项目表",
+        "detail": "东莞市乡村振兴项目表在仁化县扶溪镇左龙村下列出温屋村小组，并记有温姓居民。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-rh-fx-zl.jpg",
+        "caption": "扶溪镇左龙村温屋村小组风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东莞市2024年“6·30”乡村振兴项目需求统计表 · 第445项",
+        "publisher": "东莞市农业农村局",
+        "url": "https://nyncj.dg.gov.cn/attachment/0/308/308504/4226735.pdf#page=47",
+        "summary": "第47页列左龙村温屋村小组。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 村级补查",
+    "findings": [
+      {
+        "item": "左龙村温屋村小组 · 东莞市2024年“6·30”乡村振兴项目需求统计表 · 第445项",
+        "source": "东莞市农业农村局",
+        "status": "公开资料有据",
+        "url": "https://nyncj.dg.gov.cn/attachment/0/308/308504/4226735.pdf#page=47",
+        "detail": "第47页列左龙村温屋村小组。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-hk-hk",
+    "name": "南雄市湖口镇湖口村",
+    "aliases": [
+      "湖口村",
+      "湖口区湖口乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "湖口镇",
+      "湖口村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "湖口镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "湖口镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括湖口区湖口乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括湖口区湖口乡。\n\n《南雄市志》在湖口村名下列有湖口圩、社官下、杨屋田心等地名。本条不指湖口社区，也不同于新湖村罗田。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-hk-hk.jpg",
+        "caption": "南雄市湖口镇湖口村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有湖口区湖口乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在湖口村名下列有湖口圩、社官下、杨屋田心等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "湖口村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有湖口区湖口乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "湖口村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在湖口村名下列有湖口圩、社官下、杨屋田心等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-ys-dt",
+    "name": "南雄市油山镇大塘村",
+    "aliases": [
+      "大塘村",
+      "大塘区大塘乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "油山镇",
+      "大塘村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "油山镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "油山镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括大塘区大塘乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括大塘区大塘乡。\n\n《南雄市志》在大塘村名下列有大塘圩、糠头岭等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-ys-dt.jpg",
+        "caption": "南雄市油山镇大塘村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有大塘区大塘乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在大塘村名下列有大塘圩、糠头岭等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "大塘村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有大塘区大塘乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "大塘村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在大塘村名下列有大塘圩、糠头岭等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-hk-xc",
+    "name": "南雄市黄坑镇许村",
+    "aliases": [
+      "许村村",
+      "黄坑区许村乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "黄坑镇",
+      "许村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "黄坑镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "黄坑镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括黄坑区许村乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括黄坑区许村乡。\n\n《南雄市志》在许村村名下列有塔岭、新店、围背、杜坑等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-hk-xc.jpg",
+        "caption": "南雄市黄坑镇许村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有黄坑区许村乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在许村村名下列有塔岭、新店、围背、杜坑等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "许村村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有黄坑区许村乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "许村村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在许村村名下列有塔岭、新店、围背、杜坑等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-jt-yp",
+    "name": "南雄市江头镇园圃村（历史地名）",
+    "aliases": [
+      "园圃村（历史地名）",
+      "江头区园圃乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "江头镇",
+      "园圃村（历史地名）"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "江头镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "江头镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括江头区园圃乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括江头区园圃乡。\n\n《南雄市志》在园圃村名下列有白花潭、吐珠岭、李峰山、西林水等地名。区划表作元甫，沿革待查。李峰山与温良政后裔迁居的里峰山也暂不等同。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-jt-yp.jpg",
+        "caption": "南雄市江头镇园圃村（历史地名）风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有江头区园圃乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在园圃村名下列有白花潭、吐珠岭、李峰山、西林水等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "园圃村（历史地名） · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有江头区园圃乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "园圃村（历史地名） · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在园圃村名下列有白花潭、吐珠岭、李峰山、西林水等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-jt-wl",
+    "name": "南雄市江头镇武岭村",
+    "aliases": [
+      "武岭村",
+      "江头区武岭乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "江头镇",
+      "武岭村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "江头镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "江头镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括江头区武岭乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括江头区武岭乡。\n\n《南雄市志》在武岭村名下列有马头寨、欧洞、新柒木岭等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-jt-wl.jpg",
+        "caption": "南雄市江头镇武岭村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有江头区武岭乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在武岭村名下列有马头寨、欧洞、新柒木岭等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "武岭村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有江头区武岭乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "武岭村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在武岭村名下列有马头寨、欧洞、新柒木岭等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-nm-llk",
+    "name": "南雄市南亩镇鱼鲜村罗里坑",
+    "aliases": [
+      "鱼鲜村罗里坑",
+      "南亩区鱼鲜乡",
+      "鱼鲜村",
+      "鱼鲜罗里坑"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "南亩镇",
+      "鱼鲜村罗里坑"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "南亩镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "南亩镇",
+      "地方志"
+    ],
+    "summary": "《南雄市志》记载，在黄坑水西开基的温经达，其后裔有一支迁往鱼鲜罗里坑。",
+    "introduction": "《南雄市志》记载，在黄坑水西开基的温经达，其后裔有一支迁往鱼鲜罗里坑。\n\n《南雄市志》在鱼鲜村名下列有迳俚、樟树下、罗里坑等地名。明弘治年间是温经达迁入水西的时间，后裔迁往罗里坑的年代未详。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "黄坑镇水西",
+          "dynastyOrPeriod": "年代待考",
+          "detail": "《南雄市志》记载，在黄坑水西开基的温经达，其后裔有一支迁往鱼鲜罗里坑。",
+          "villageId": "gd-sg-nx-hk-sx"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-nm-llk.jpg",
+        "caption": "南雄市南亩镇鱼鲜村罗里坑风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有南亩区鱼鲜乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录及温氏条",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在鱼鲜村名下列有迳俚、樟树下、罗里坑等地名。《南雄市志》记载，在黄坑水西开基的温经达，其后裔有一支迁往鱼鲜罗里坑。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "鱼鲜村罗里坑 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有南亩区鱼鲜乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "鱼鲜村罗里坑 · 《南雄市志》· 村落名录及温氏条",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在鱼鲜村名下列有迳俚、樟树下、罗里坑等地名。《南雄市志》记载，在黄坑水西开基的温经达，其后裔有一支迁往鱼鲜罗里坑。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-nm-lx",
+    "name": "南雄市南亩镇岭下村",
+    "aliases": [
+      "岭下村",
+      "南亩区岭下乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "南亩镇",
+      "岭下村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "南亩镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "南亩镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括南亩区岭下乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括南亩区岭下乡。\n\n《南雄市志》在岭下村名下列有江子头、新围、岭下坝等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-nm-lx.jpg",
+        "caption": "南雄市南亩镇岭下村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有南亩区岭下乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在岭下村名下列有江子头、新围、岭下坝等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "岭下村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有南亩区岭下乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "岭下村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在岭下村名下列有江子头、新围、岭下坝等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-sk-xh",
+    "name": "南雄市水口镇下湖村",
+    "aliases": [
+      "下湖村",
+      "水口区下湖乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "水口镇",
+      "下湖村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "水口镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "水口镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括水口区下湖乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括水口区下湖乡。\n\n《南雄市志》在下湖村名下列有下门、松树岭、龙凤塘曾屋等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-sk-xh.jpg",
+        "caption": "南雄市水口镇下湖村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有水口区下湖乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在下湖村名下列有下门、松树岭、龙凤塘曾屋等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "下湖村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有水口区下湖乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "下湖村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在下湖村名下列有下门、松树岭、龙凤塘曾屋等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-sk-db",
+    "name": "南雄市水口镇大部村",
+    "aliases": [
+      "大部村",
+      "水口区大部乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "水口镇",
+      "大部村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "水口镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "水口镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括水口区大部乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括水口区大部乡。\n\n《南雄市志》在大部村名下列有当面岭、大水洞、老大坑等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-sk-db.jpg",
+        "caption": "南雄市水口镇大部村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有水口区大部乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在大部村名下列有当面岭、大水洞、老大坑等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "大部村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有水口区大部乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "大部村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在大部村名下列有当面岭、大水洞、老大坑等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-xz-wz",
+    "name": "南雄市雄州街道五洲村",
+    "aliases": [
+      "五洲村",
+      "黎口区五洲乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "雄州街道",
+      "五洲村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "雄州街道",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "雄州街道",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括黎口区五洲乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括黎口区五洲乡。\n\n《南雄市志》在五洲村名下列有小水、上三洲、下三洲等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-xz-wz.jpg",
+        "caption": "南雄市雄州街道五洲村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有黎口区五洲乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在五洲村名下列有小水、上三洲、下三洲等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "五洲村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有黎口区五洲乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "五洲村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在五洲村名下列有小水、上三洲、下三洲等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-xz-hn",
+    "name": "南雄市雄州街道河南村",
+    "aliases": [
+      "河南村",
+      "雄州镇河南管理区"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "雄州街道",
+      "河南村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "雄州街道",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "雄州街道",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括雄州镇河南管理区。",
+    "introduction": "《南雄县志》的温姓分布记录包括雄州镇河南管理区。\n\n《南雄市志》在河南村名下列有河南街、丰门坳、畔塘水等地名。按旧管理区归档，并不特指河南街。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-xz-hn.jpg",
+        "caption": "南雄市雄州街道河南村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有雄州镇河南管理区，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在河南村名下列有河南街、丰门坳、畔塘水等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "河南村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有雄州镇河南管理区，未给出本村温姓户数。"
+      },
+      {
+        "item": "河南村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在河南村名下列有河南街、丰门坳、畔塘水等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-zj-cj",
+    "name": "南雄市珠玑镇长迳村",
+    "aliases": [
+      "长迳村",
+      "珠玑区长迳乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "珠玑镇",
+      "长迳村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "珠玑镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "珠玑镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括珠玑区长迳乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括珠玑区长迳乡。\n\n《南雄市志》在长迳村名下列有长迳桥、三驳桥、米王亭等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-zj-cj.jpg",
+        "caption": "南雄市珠玑镇长迳村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有珠玑区长迳乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在长迳村名下列有长迳桥、三驳桥、米王亭等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "长迳村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有珠玑区长迳乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "长迳村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在长迳村名下列有长迳桥、三驳桥、米王亭等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-wj-dz",
+    "name": "南雄市乌迳镇大竹村",
+    "aliases": [
+      "大竹村",
+      "孔江区大竹乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "乌迳镇",
+      "大竹村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "乌迳镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "乌迳镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括孔江区大竹乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括孔江区大竹乡。\n\n《南雄市志》在大竹村名下列有先汤、老屋下、荷树排等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-wj-dz.jpg",
+        "caption": "南雄市乌迳镇大竹村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有孔江区大竹乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在大竹村名下列有先汤、老屋下、荷树排等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "大竹村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有孔江区大竹乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "大竹村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在大竹村名下列有先汤、老屋下、荷树排等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-wj-kj",
+    "name": "南雄市乌迳镇孔江村",
+    "aliases": [
+      "孔江村",
+      "孔江区孔江乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "乌迳镇",
+      "孔江村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "乌迳镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "乌迳镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括孔江区孔江乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括孔江区孔江乡。\n\n《南雄市志》在孔江村名下列有下赵岭、铜锣湾、鹧鸪水等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-wj-kj.jpg",
+        "caption": "南雄市乌迳镇孔江村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有孔江区孔江乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在孔江村名下列有下赵岭、铜锣湾、鹧鸪水等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "孔江村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有孔江区孔江乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "孔江村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在孔江村名下列有下赵岭、铜锣湾、鹧鸪水等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-zj-mg",
+    "name": "南雄市珠玑镇梅关村",
+    "aliases": [
+      "梅关村",
+      "梅岭区梅关乡"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "珠玑镇",
+      "梅关村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "珠玑镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "南雄市",
+      "珠玑镇",
+      "历史姓氏分布"
+    ],
+    "summary": "《南雄县志》的温姓分布记录包括梅岭区梅关乡。",
+    "introduction": "《南雄县志》的温姓分布记录包括梅岭区梅关乡。\n\n《南雄市志》在梅关村名下列有坳上、狐狸丘、岭脚下等地名。县志没有逐一列明温姓住在哪个自然村。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-zj-mg.jpg",
+        "caption": "南雄市珠玑镇梅关村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南雄县志》· 姓氏分布（温姓）",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "summary": "温姓条列有梅岭区梅关乡，未给出本村温姓户数。",
+        "grade": "A"
+      },
+      {
+        "title": "《南雄市志》· 村落名录",
+        "publisher": "南方网·南雄地方志",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "summary": "《南雄市志》在梅关村名下列有坳上、狐狸丘、岭脚下等地名。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "梅关村 · 《南雄县志》· 姓氏分布（温姓）",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_617805.html",
+        "detail": "温姓条列有梅岭区梅关乡，未给出本村温姓户数。"
+      },
+      {
+        "item": "梅关村 · 《南雄市志》· 村落名录",
+        "source": "南方网·南雄地方志",
+        "status": "公开资料有据",
+        "url": "https://gdxk.southcn.com/sg/nxs/zsnj/content/post_618017.html",
+        "detail": "《南雄市志》在梅关村名下列有坳上、狐狸丘、岭脚下等地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sg-nx-ys-ss",
+    "name": "南雄市油山镇上朔村",
+    "aliases": [
+      "上朔村",
+      "朔溪",
+      "大塘镇上朔村"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "南雄市",
+      "油山镇",
+      "上朔村"
+    ],
+    "city": "韶关市",
+    "district": "南雄市",
+    "town": "油山镇",
+    "coordinates": {
+      "lng": 114.311593,
+      "lat": 25.114575,
+      "precision": "county",
+      "note": "南雄市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "南雄市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "南雄市",
+      "油山镇",
+      "清代迁入"
+    ],
+    "summary": "上朔村史记载，温姓在清代从新龙长坑俚迁到上朔。2023 年村内仍有温姓人家。",
+    "introduction": "上朔村史记载，温姓在清代从新龙长坑俚迁到上朔。2023 年村内仍有温姓人家。\n\n上朔旧称朔溪，曾属大塘镇。2001 年大塘镇与油山乡合并后，上朔归油山镇。村中以彭、徐两姓为大姓。迁出地沿用村史写法，尚未核实与坪田长坑温经远一支的关系。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "新龙长坑俚",
+          "dynastyOrPeriod": "清代",
+          "detail": "上朔村史记载，温姓在清代从新龙长坑俚迁到上朔。2023 年村内仍有温姓人家。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "从新龙长坑俚迁入",
+        "detail": "上朔村史记载，温姓在清代从新龙长坑俚迁到上朔。2023 年村内仍有温姓人家。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sg-nx-ys-ss.jpg",
+        "caption": "南雄市油山镇上朔村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "上朔村史馆",
+        "publisher": "南方网",
+        "url": "https://news.southcn.com/node_c199a59526/d106805a56.shtml",
+        "summary": "上朔村史记载，温姓在清代从新龙长坑俚迁到上朔。2023 年村内仍有温姓人家。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "上朔村 · 上朔村史馆",
+        "source": "南方网",
+        "status": "公开资料有据",
+        "url": "https://news.southcn.com/node_c199a59526/d106805a56.shtml",
+        "detail": "上朔村史记载，温姓在清代从新龙长坑俚迁到上朔。2023 年村内仍有温姓人家。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
   }
 ]

@@ -847,10 +847,10 @@
     ],
     "images": [
       {
-        "url": "/images/ai/villages/gd2-mm-xinyi.jpg",
-        "caption": "茂名信宜镇隆镇北畔村温屋河尾碧江平畴与岭南古镇水乡风貌（AI 写实示意）",
-        "kind": "ai_realistic",
-        "source": "同地市区域风貌 AI 示意（待图像生成配额重置后可替换单村专属图），非现场实拍"
+        "url": "/images/ai/villages/gd-mm-xy-zl.jpg",
+        "caption": "北畔村委会温屋河尾风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
       }
     ],
     "newsAndSources": [
@@ -874,5 +874,82 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-mm-gz-gz-bq",
+    "name": "高州市根子镇柏桥村",
+    "aliases": [
+      "柏桥村"
+    ],
+    "regionPath": [
+      "广东省",
+      "茂名市",
+      "高州市",
+      "根子镇",
+      "柏桥村"
+    ],
+    "city": "茂名市",
+    "district": "高州市",
+    "town": "根子镇",
+    "coordinates": {
+      "lng": 110.8695,
+      "lat": 21.9362,
+      "precision": "county",
+      "note": "高州市区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "高州市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "高州市",
+      "根子镇",
+      "姓氏记载"
+    ],
+    "summary": "柏桥村史把温姓列为村中主要姓氏之一。当地以何姓人口最多。",
+    "introduction": "柏桥村史把温姓列为村中主要姓氏之一。当地以何姓人口最多。\n\n柏桥位于根子镇南部，以种植荔枝闻名。村名相传来自福田河（今小东江）上的一座柏木桥。村史所记乾隆十八年从南雄迁来的是何氏先祖，温姓的迁入时间仍待查证。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-mm-gz-gz-bq.jpg",
+        "caption": "高州市根子镇柏桥村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "柏桥村史馆",
+        "publisher": "南方网",
+        "url": "https://news.southcn.com/node_c2932f0ace/f3bb7233ac.shtml",
+        "summary": "柏桥村史把温姓列为村中主要姓氏之一。当地以何姓人口最多。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "柏桥村 · 柏桥村史馆",
+        "source": "南方网",
+        "status": "公开资料有据",
+        "url": "https://news.southcn.com/node_c2932f0ace/f3bb7233ac.shtml",
+        "detail": "柏桥村史把温姓列为村中主要姓氏之一。当地以何姓人口最多。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
   }
 ]

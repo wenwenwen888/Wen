@@ -565,5 +565,90 @@
         "source": "AI 根据佛山市高明区传统村落风貌生成示意，非现场实拍"
       }
     ]
+  },
+  {
+    "id": "gd-fs-sd-ll-hl",
+    "name": "顺德区勒流街道黄连社区",
+    "aliases": [
+      "黄连社区",
+      "黄连村",
+      "勒流黄连"
+    ],
+    "regionPath": [
+      "广东省",
+      "佛山市",
+      "顺德区",
+      "勒流街道",
+      "黄连社区"
+    ],
+    "city": "佛山市",
+    "district": "顺德区",
+    "town": "勒流街道",
+    "coordinates": {
+      "lng": 113.29394,
+      "lat": 22.80452,
+      "precision": "county",
+      "note": "顺德区区划参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "顺德区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "顺德区",
+      "勒流街道",
+      "姓氏记载"
+    ],
+    "summary": "黄连村史列出截至 20 世纪 90 年代当地的 92 个姓氏，其中包括温姓。",
+    "introduction": "黄连村史列出截至 20 世纪 90 年代当地的 92 个姓氏，其中包括温姓。\n\n清代至民国时期，黄连是水陆交通要地，曾有不少香云纱作坊，也以手制陶风炉闻名。姓氏表反映当时的社区构成，未提供温姓现有人数、聚居街巷或祖籍。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "20 世纪 90 年代",
+        "title": "村中姓氏记录",
+        "detail": "黄连村史列出截至 20 世纪 90 年代当地的 92 个姓氏，其中包括温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-fs-sd-ll-hl.jpg",
+        "caption": "顺德区勒流街道黄连社区风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "黄连村史馆",
+        "publisher": "南方网",
+        "url": "https://news.southcn.com/node_b3bc5d2454/f97f7b2c39.shtml",
+        "summary": "黄连村史列出截至 20 世纪 90 年代当地的 92 个姓氏，其中包括温姓。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "黄连社区 · 黄连村史馆",
+        "source": "南方网",
+        "status": "公开资料有据",
+        "url": "https://news.southcn.com/node_b3bc5d2454/f97f7b2c39.shtml",
+        "detail": "黄连村史列出截至 20 世纪 90 年代当地的 92 个姓氏，其中包括温姓。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
   }
 ]

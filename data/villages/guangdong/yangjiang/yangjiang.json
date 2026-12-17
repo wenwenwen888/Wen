@@ -198,10 +198,10 @@
     ],
     "images": [
       {
-        "url": "/images/ai/villages/gd3-yj-yx-zg.jpg",
-        "caption": "阳江阳西程村镇西一温屋村近海红树林湾畔的广府青砖村舍（AI 写实示意）",
-        "kind": "ai_realistic",
-        "source": "同地市区域风貌 AI 示意（待图像生成配额重置后可替换单村专属图），非现场实拍"
+        "url": "/images/ai/villages/gd-yj-yx-cc.jpg",
+        "caption": "西一村委会温屋村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
       }
     ],
     "newsAndSources": [
@@ -557,5 +557,100 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-yj-yc-tg",
+    "name": "阳春市春湾镇那星村潭葛村",
+    "aliases": [
+      "那星村潭葛村",
+      "潭葛村",
+      "潭葛石"
+    ],
+    "regionPath": [
+      "广东省",
+      "阳江市",
+      "阳春市",
+      "春湾镇",
+      "那星村潭葛村"
+    ],
+    "city": "阳江市",
+    "district": "阳春市",
+    "town": "春湾镇",
+    "coordinates": {
+      "lng": 111.5528,
+      "lat": 22.4185,
+      "precision": "county",
+      "note": "阳春市参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "阳春市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "阳春市",
+      "春湾镇",
+      "宗祠记录"
+    ],
+    "summary": "《游潭葛石记》记述了那星村潭葛石一带的温氏宗祠及门联。",
+    "introduction": "《游潭葛石记》记述了那星村潭葛石一带的温氏宗祠及门联。\n\n潭葛村临漠阳江，周围石峰相连。地名资料称温姓在明永乐年间建村，报文所引康熙《阳春县志》只描述山石地貌，建村年代仍待查证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "温氏宗祠",
+      "locationNote": "那星村潭葛村，具体位置待核"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-yj-yc-tg.jpg",
+        "caption": "阳春市春湾镇那星村潭葛村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "游潭葛石记",
+        "publisher": "阳江新闻网",
+        "url": "https://www.yjrb.com.cn/content/c106168.html",
+        "summary": "记载潭葛石地望、潭葛村及温氏宗祠门联。",
+        "grade": "B"
+      },
+      {
+        "title": "春湾镇各村社区历史沿革",
+        "publisher": "拓天达梦说地名",
+        "url": "https://wap.dm.ttdm.cn/list/4/chunwanzhengecunshequlishiyange.html",
+        "summary": "那星村条提到明永乐年间温姓建潭葛村，原始依据待查。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "那星村潭葛村 · 游潭葛石记",
+        "source": "阳江新闻网",
+        "status": "公开资料有据",
+        "url": "https://www.yjrb.com.cn/content/c106168.html",
+        "detail": "记载潭葛石地望、潭葛村及温氏宗祠门联。"
+      },
+      {
+        "item": "那星村潭葛村 · 春湾镇各村社区历史沿革",
+        "source": "拓天达梦说地名",
+        "status": "二手资料待核",
+        "url": "https://wap.dm.ttdm.cn/list/4/chunwanzhengecunshequlishiyange.html",
+        "detail": "那星村条提到明永乐年间温姓建潭葛村，原始依据待查。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
   }
 ]

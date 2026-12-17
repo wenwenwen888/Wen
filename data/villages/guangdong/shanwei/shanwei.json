@@ -397,10 +397,10 @@
     ],
     "images": [
       {
-        "url": "/images/ai/villages/gd-sw-xinyou.jpg",
-        "caption": "陆丰大安镇外黄塘古村田野与明清岭南传统民居（AI 写实示意）",
-        "kind": "ai_realistic",
-        "source": "同地市区域风貌 AI 示意（待图像生成配额重置后可替换单村专属图），非现场实拍"
+        "url": "/images/ai/villages/gd-sw-lf-dawht.jpg",
+        "caption": "外黄塘村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据当地地貌与民居特征创作，不作村址或建筑形制的考证依据。"
       }
     ],
     "newsAndSources": [
@@ -779,6 +779,168 @@
       }
     ],
     "verificationStatus": "partial",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sw-lh-xt-hk",
+    "name": "陆河县新田镇湖坑村",
+    "aliases": [
+      "湖坑村",
+      "激石溪乡湖坑"
+    ],
+    "regionPath": [
+      "广东省",
+      "汕尾市",
+      "陆河县",
+      "新田镇",
+      "湖坑村"
+    ],
+    "city": "汕尾市",
+    "district": "陆河县",
+    "town": "新田镇",
+    "coordinates": {
+      "lng": 115.656241,
+      "lat": 23.302555,
+      "precision": "county",
+      "note": "陆河县区划参考点，不指示村址或旧址，不用于导航。"
+    },
+    "clusterGroup": "陆河县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "陆河县",
+      "新田镇",
+      "地名线索"
+    ],
+    "summary": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。",
+    "introduction": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。\n\n该年仅是温姓定居线索，并非全村始建年。汇编称湖坑原属激石溪乡，1962年分设大队。尚未见始迁者姓名、迁出地或房谱。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1816年（待核）",
+        "title": "温姓定居线索",
+        "detail": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sw-lh-xt-hk.jpg",
+        "caption": "陆河县新田镇湖坑村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "新田镇各村社区历史沿革",
+        "publisher": "拓天达梦说地名（地名资料汇编）",
+        "url": "https://wap.dm.ttdm.cn/list/3/xintianzhengecunshequlishiyange.html",
+        "grade": "C",
+        "summary": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。"
+      }
+    ],
+    "auditGroup": "广东全域 · 村史与地名复核",
+    "findings": [
+      {
+        "item": "湖坑村 · 新田镇各村社区历史沿革",
+        "source": "拓天达梦说地名（地名资料汇编）",
+        "status": "地名汇编待核",
+        "url": "https://wap.dm.ttdm.cn/list/3/xintianzhengecunshequlishiyange.html",
+        "detail": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-sw-lh-xt-lx",
+    "name": "陆河县新田镇联新村",
+    "aliases": [
+      "联新村",
+      "联安大队联新"
+    ],
+    "regionPath": [
+      "广东省",
+      "汕尾市",
+      "陆河县",
+      "新田镇",
+      "联新村"
+    ],
+    "city": "汕尾市",
+    "district": "陆河县",
+    "town": "新田镇",
+    "coordinates": {
+      "lng": 115.656241,
+      "lat": 23.302555,
+      "precision": "county",
+      "note": "陆河县区划参考点，不指示村址或旧址，不用于导航。"
+    },
+    "clusterGroup": "陆河县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "陆河县",
+      "新田镇",
+      "地名线索"
+    ],
+    "summary": "新田镇地名汇编把温姓列为联新后迁入的姓氏之一，未注明温姓迁入的具体年代。",
+    "introduction": "新田镇地名汇编把温姓列为联新后迁入的姓氏之一，未注明温姓迁入的具体年代。\n\n明万历年间的纪年指蓝姓，不是温姓。联新于1974年从联安大队划出。此处与梅州五华的同名村无关。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-sw-lh-xt-lx.jpg",
+        "caption": "陆河县新田镇联新村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "新田镇各村社区历史沿革",
+        "publisher": "拓天达梦说地名（地名资料汇编）",
+        "url": "https://wap.dm.ttdm.cn/list/3/xintianzhengecunshequlishiyange.html",
+        "grade": "C",
+        "summary": "新田镇地名汇编把温姓列为联新后迁入的姓氏之一，未注明温姓迁入的具体年代。"
+      }
+    ],
+    "auditGroup": "广东全域 · 村史与地名复核",
+    "findings": [
+      {
+        "item": "联新村 · 新田镇各村社区历史沿革",
+        "source": "拓天达梦说地名（地名资料汇编）",
+        "status": "地名汇编待核",
+        "url": "https://wap.dm.ttdm.cn/list/3/xintianzhengecunshequlishiyange.html",
+        "detail": "新田镇地名汇编把温姓列为联新后迁入的姓氏之一，未注明温姓迁入的具体年代。"
+      }
+    ],
+    "verificationStatus": "clue",
     "updatedAt": "2026-12-16"
   }
 ]

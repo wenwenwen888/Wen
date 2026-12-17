@@ -888,5 +888,178 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-zq-hj-lb",
+    "name": "怀集县坳仔镇璃玻村",
+    "aliases": [
+      "璃玻村",
+      "璃玻三队温氏厅堂",
+      "璃玻四队温氏厅堂"
+    ],
+    "regionPath": [
+      "广东省",
+      "肇庆市",
+      "怀集县",
+      "坳仔镇",
+      "璃玻村"
+    ],
+    "city": "肇庆市",
+    "district": "怀集县",
+    "town": "坳仔镇",
+    "coordinates": {
+      "lng": 112.1825,
+      "lat": 23.9132,
+      "precision": "county",
+      "note": "怀集县参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "怀集县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "怀集县",
+      "坳仔镇",
+      "宗祠记录"
+    ],
+    "summary": "怀集县第二批不可移动文物名录第 55、76 号将璃玻村的璃玻三队温氏厅堂、璃玻四队温氏厅堂列为清代建筑。",
+    "introduction": "怀集县第二批不可移动文物名录第 55、76 号将璃玻村的璃玻三队温氏厅堂、璃玻四队温氏厅堂列为清代建筑。\n\n三队和四队各有一座厅堂，两座均列为未定级不可移动文物。两队的世系关系尚无谱牒印证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "璃玻三队温氏厅堂、璃玻四队温氏厅堂",
+      "locationNote": "璃玻村，具体位置待核"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "文物名录所列建筑年代",
+        "detail": "怀集县第二批不可移动文物名录第 55、76 号将璃玻村的璃玻三队温氏厅堂、璃玻四队温氏厅堂列为清代建筑。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-zq-hj-lb.jpg",
+        "caption": "怀集县坳仔镇璃玻村风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "不可移动文物名录（第二批）第 55、76 号",
+        "publisher": "怀集县文化广电旅游体育局",
+        "url": "https://www.huaiji.gov.cn/zqhjtyj/gkmlpt/content/3/3120/post_3120889.html",
+        "summary": "怀集县第二批不可移动文物名录第 55、76 号将璃玻村的璃玻三队温氏厅堂、璃玻四队温氏厅堂列为清代建筑。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "璃玻村 · 不可移动文物名录（第二批）第 55、76 号",
+        "source": "怀集县文化广电旅游体育局",
+        "status": "公开资料有据",
+        "url": "https://www.huaiji.gov.cn/zqhjtyj/gkmlpt/content/3/3120/post_3120889.html",
+        "detail": "怀集县第二批不可移动文物名录第 55、76 号将璃玻村的璃玻三队温氏厅堂、璃玻四队温氏厅堂列为清代建筑。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gd-zq-hj-ya",
+    "name": "怀集县怀城街道永红社区",
+    "aliases": [
+      "永红社区",
+      "永安温屋厅堂"
+    ],
+    "regionPath": [
+      "广东省",
+      "肇庆市",
+      "怀集县",
+      "怀城街道",
+      "永红社区"
+    ],
+    "city": "肇庆市",
+    "district": "怀集县",
+    "town": "怀城街道",
+    "coordinates": {
+      "lng": 112.1825,
+      "lat": 23.9132,
+      "precision": "county",
+      "note": "怀集县参考点，非村址，不可用于导航。"
+    },
+    "clusterGroup": "怀集县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "怀集县",
+      "怀城街道",
+      "宗祠记录"
+    ],
+    "summary": "怀集县第二批不可移动文物名录第 82 号将永红社区的永安温屋厅堂列为明代建筑。",
+    "introduction": "怀集县第二批不可移动文物名录第 82 号将永红社区的永安温屋厅堂列为明代建筑。\n\n永安是厅堂名称的一部分。县政府将它列在永红社区，邻近条目的永安社区另有其地。建筑年代不能直接当作温姓迁入年代。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "永安温屋厅堂",
+      "locationNote": "永红社区，具体位置待核"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "文物名录所列建筑年代",
+        "detail": "怀集县第二批不可移动文物名录第 82 号将永红社区的永安温屋厅堂列为明代建筑。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-zq-hj-ya.jpg",
+        "caption": "怀集县怀城街道永红社区风貌（AI 水墨示意，非实景）",
+        "kind": "ai_guofeng",
+        "source": "AI 根据区域风貌创作，不作村址或建筑形制的考证依据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "不可移动文物名录（第二批）第 82 号",
+        "publisher": "怀集县文化广电旅游体育局",
+        "url": "https://www.huaiji.gov.cn/zqhjtyj/gkmlpt/content/3/3120/post_3120889.html",
+        "summary": "怀集县第二批不可移动文物名录第 82 号将永红社区的永安温屋厅堂列为明代建筑。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "广东全域 · 逐县补查",
+    "findings": [
+      {
+        "item": "永红社区 · 不可移动文物名录（第二批）第 82 号",
+        "source": "怀集县文化广电旅游体育局",
+        "status": "公开资料有据",
+        "url": "https://www.huaiji.gov.cn/zqhjtyj/gkmlpt/content/3/3120/post_3120889.html",
+        "detail": "怀集县第二批不可移动文物名录第 82 号将永红社区的永安温屋厅堂列为明代建筑。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
   }
 ]

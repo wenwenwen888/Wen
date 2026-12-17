@@ -271,11 +271,11 @@ export const VillageDetailPage: React.FC = () => {
                     }`}
                   >
                     <Satellite className="h-3 w-3" />
-                    <span>高德精准村口</span>
+                    <span>{village.coordinates.precision === 'exact' ? '高德精准村口' : '高德参考位置'}</span>
                   </button>
                 </div>
 
-                <a
+                {village.coordinates.precision === 'exact' && <a
                   href={buildAmapNavigationUrl(
                     village.coordinates.lng,
                     village.coordinates.lat,
@@ -287,7 +287,7 @@ export const VillageDetailPage: React.FC = () => {
                 >
                   <Navigation className="h-3 w-3" />
                   <span>高德导航去村口 ↗</span>
-                </a>
+                </a>}
               </div>
 
               {detailMapTab === 'offline' ? (
