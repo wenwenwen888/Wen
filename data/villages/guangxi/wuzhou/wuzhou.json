@@ -1,0 +1,177 @@
+[
+  {
+    "id": "gx-wz-tx-sx",
+    "name": "藤县藤州镇胜西村",
+    "aliases": [
+      "胜西村"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "梧州市",
+      "藤县",
+      "藤州镇",
+      "胜西村"
+    ],
+    "city": "梧州市",
+    "district": "藤县",
+    "town": "藤州镇",
+    "coordinates": {
+      "lng": 110.931826,
+      "lat": 23.373963,
+      "precision": "county",
+      "note": "藤县区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "藤县温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "藤县",
+      "民俗待核"
+    ],
+    "summary": "《广西民族报》将龙母诞生传说中的孝通坊对应到今天的胜西村。关于龙母的姓氏，文中并列了温、蒲两种说法。",
+    "introduction": "《广西民族报》将龙母诞生传说中的孝通坊对应到今天的胜西村。关于龙母的姓氏，文中并列了温、蒲两种说法。\n\n当地龙母庙与传说地望有关。碑文中的温姓说法不足以确认村内曾有温氏聚落，暂存为民俗线索，不编入世系。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/gx-wz-tx-sx.jpg",
+        "kind": "location_map",
+        "caption": "藤县在梧州市的位置，未标村址",
+        "source": "据阿里云 DataV 梧州市区划数据绘制"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "藤县龙母庙和龙母文化",
+        "publisher": "广西民族报",
+        "url": "https://www.guangximinzubao.cn/szb/html/2020-05/01/content_35379.htm",
+        "summary": "报道引述碑记，也说明姓氏说法不一。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国普查 · 闽赣桂第三批",
+    "findings": [
+      {
+        "item": "民俗传说",
+        "source": "广西民族报",
+        "url": "https://www.guangximinzubao.cn/szb/html/2020-05/01/content_35379.htm",
+        "status": "二手资料待核",
+        "detail": "报道引述碑记，也说明姓氏说法不一。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gx-p3-wz-cx-jinpo-wenjin",
+    "name": "金坡村温金自然村",
+    "province": "广西壮族自治区",
+    "city": "梧州市",
+    "district": "岑溪市",
+    "town": "归义镇",
+    "regionPath": [
+      "广西壮族自治区",
+      "梧州市",
+      "岑溪市",
+      "归义镇",
+      "金坡村温金自然村"
+    ],
+    "coordinates": {
+      "lng": 111.086,
+      "lat": 22.905,
+      "precision": "town",
+      "note": "采用梧州市岑溪市归义镇中心（WGS-84）参考坐标，严格避开已入库的藤县藤州胜西村"
+    },
+    "clusterGroup": "桂东南玉梧贵客广温氏群落",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "待考",
+    "tags": [
+      "岑溪补强",
+      "博雅地名网核证",
+      "归义镇金坡村",
+      "带温字自然村线索"
+    ],
+    "summary": "梧州市岑溪市归义镇金坡村下辖实名自然村“温金”（见博雅地名网与亿个村双源核证），毗邻粤西罗定与玉林容县，是否因温姓开村尚待实地核查族谱，如实列为线索。",
+    "introduction": "温金自然村隶属梧州市岑溪市归义镇金坡村委会（邻近大寨村），据博雅地名网（tcmap.com.cn）明确载录，金坡村下辖金坡、筋竹埌、温金、座石、文思塘、鸡儿坡等自然村。岑溪归义镇历史悠久（古义昌县治附近），地处粤桂交界，历史上受广东罗定、信宜及容县温氏移民辐射影响。鉴于“温金”之得名究竟源于温姓先祖名讳/姓氏还是地形谐音尚无公开方志明证，本档案严守考据准则列为待核线索（clue），供后续赴岑溪实地踏查。",
+    "ancestralHall": {
+      "hallName": "金坡村温金自然村宗祠（待实地核查姓氏归属）",
+      "locationNote": "梧州市岑溪市归义镇金坡村温金自然村",
+      "description": "博雅地名网实录自然村，村内现居姓氏比例及是否存温姓祖堂尚待实地核验。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "需实地核验“温金”村民姓氏构成以确认是否属温姓聚落。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤西罗定・信宜或桂东南迁入古岑溪归义片区（待考）",
+          "detail": "岑溪归义镇为粤桂交界农耕与历史重镇，人口多与邻省罗定、信宜互通。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清至当代",
+        "title": "金坡村温金自然村载入地名名录",
+        "detail": "作为岑溪市归义镇金坡村下辖自然村被博雅地名网与亿个村双源收录。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广西梧州市岑溪市归义镇金坡村下辖自然村（含温金）",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "summary": "明确载明归义镇金坡村下辖“金坡、筋竹埌、温金、座石、文思塘、鸡儿坡”等自然村。",
+        "url": "http://www.tcmap.com.cn/quhua/jinpocun.html",
+        "grade": "B"
+      },
+      {
+        "title": "岑溪市归义镇大寨村周边地点（含温金）",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "互证岑溪市归义镇辖内存在“温金”自然聚落地名。",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=84634BCA8B0DAFC8",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "归义镇金坡村温金自然村双源地名核证",
+        "source": "博雅地名网 / 亿个村",
+        "status": "待核线索",
+        "url": "http://www.tcmap.com.cn/quhua/jinpocun.html",
+        "detail": "确认岑溪市归义镇金坡村确有“温金”自然村，但该地名是否因温姓立村及村民温姓占比尚须实地复核。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/gx-p3-wz-cx-jinpo-wenjin.jpg",
+        "caption": "广西壮族自治区 梧州市 岑溪市 归义镇 金坡村温金自然村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  }
+]

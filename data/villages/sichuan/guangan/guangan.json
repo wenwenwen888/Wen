@@ -1,0 +1,322 @@
+[
+  {
+    "id": "sc-p3-ga-yc-wjb",
+    "name": "石垭镇温家堡社区",
+    "aliases": [
+      "温家堡村",
+      "温家堡社区居委会"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "岳池县",
+      "石垭镇",
+      "温家堡社区"
+    ],
+    "city": "广安市",
+    "district": "岳池县",
+    "town": "石垭镇",
+    "coordinates": {
+      "lng": 106.512,
+      "lat": 30.506,
+      "precision": "town",
+      "note": "广安市岳池县石垭镇温家堡社区（镇政府驻地）区域示意点，请勿用于导航。"
+    },
+    "clusterGroup": "广安岳池实名温姓社区聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "四川省",
+      "广安市",
+      "岳池县",
+      "镇政府驻地",
+      "实名温家堡"
+    ],
+    "summary": "四川省广安市岳池县石垭镇下辖法定社区（原温家堡村改制），系石垭镇人民政府驻地及核心聚落。",
+    "introduction": "温家堡社区位于四川省广安市岳池县东南部石垭镇，距岳池县城约8公里、广安市区约12公里，原为温家堡村，后随场镇发展改制为温家堡社区，同时也是石垭镇人民政府驻地所在。\n\n川东丘陵地带“堡”字地名多源于明清时期大姓族人依托坡岭营建围堡、庄院聚居之传统，“温家堡”作为镇驻地核心社区实名延续至今，印证岳池石垭一带历史上温氏聚族而居之规模。具体始迁祖与老谱世系尚待查阅岳池县地名志与当地温氏家谱核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考（原温家堡村寨聚落核心）",
+      "locationNote": "广安市岳池县石垭镇温家堡社区"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广安岳池温氏支系（待考）",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "由温家堡村改制为温家堡社区",
+        "detail": "温家堡设为石垭镇核心社区及镇人民政府驻地，见载于岳池县人民政府网公告与区划名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p3-ga-yc-wjb.jpg",
+        "kind": "ai_realistic",
+        "caption": "广安市岳池县石垭镇温家堡社区川东丘陵场镇风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "岳池县人民政府网政务公开（涉及石垭镇温家堡社区/村）",
+        "publisher": "岳池县人民政府网",
+        "summary": "政府官方网站公文明确载明广安市岳池县石垭镇温家堡社区（原温家堡村）建制与居民组。",
+        "url": "https://www.scyc.gov.cn/ycxrmzfw/c100152/pc/content/content_2004446716872282112.html",
+        "grade": "A"
+      },
+      {
+        "title": "石垭镇（岳池县）行政区划",
+        "publisher": "维基百科",
+        "summary": "核实岳池县石垭镇地理区位及温家堡社区隶属关系。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%9F%B3%E5%9E%AD%E9%95%87",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 四川",
+    "findings": [
+      {
+        "item": "法定社区与政府官网核证",
+        "source": "岳池县人民政府网",
+        "url": "https://www.scyc.gov.cn/ycxrmzfw/c100152/pc/content/content_2004446716872282112.html",
+        "status": "已核原文",
+        "detail": "确认广安市岳池县石垭镇下辖温家堡社区/村及居民组。"
+      },
+      {
+        "item": "行政区划核对",
+        "source": "维基百科 · 石垭镇",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%9F%B3%E5%9E%AD%E9%95%87",
+        "status": "已核原文",
+        "detail": "确认石垭镇隶属广安市岳池县。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p3-ga-ls-wjw",
+    "name": "坛同镇五洞桥村温家湾",
+    "aliases": [
+      "坛同温家湾",
+      "坛子坝社区温家湾"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "邻水县",
+      "坛同镇",
+      "五洞桥村温家湾"
+    ],
+    "city": "广安市",
+    "district": "邻水县",
+    "town": "坛同镇",
+    "coordinates": {
+      "lng": 106.875,
+      "lat": 30.238,
+      "precision": "town",
+      "note": "广安市邻水县坛同镇区域示意点，请勿用于导航。"
+    },
+    "clusterGroup": "广安邻水温姓自然村湾",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "四川省",
+      "广安市",
+      "邻水县",
+      "实名温家湾",
+      "川东丘陵"
+    ],
+    "summary": "广安市邻水县坛同镇五洞桥村与坛子坝社区交界处实名自然村湾“温家湾”，留存温家湾路及温家湾片区地标。",
+    "introduction": "温家湾位于四川省广安市邻水县坛同镇五洞桥村及坛子坝社区交界片区，地处川东华蓥山与明月山之间的槽谷地带。\n\n邻水县历史上为清初湖广、广东移民入川要冲，坛同镇乃邻水南部门户重镇。据村级地名数据库及地方政务新闻报道，五洞桥村周边存在实名自然聚落“温家湾”，当地道路及基层地标亦沿用“温家湾”称谓。具体温氏迁入年代与谱系尚待实地查谱。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "广安市邻水县坛同镇五洞桥村温家湾"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广安邻水温氏支系（待考）",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "沿用温家湾地片与路名",
+        "detail": "邻水县坛同镇五洞桥村、坛子坝社区一带持续沿用温家湾地片及温家湾路地标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sc-p3-ga-ls-wjw.jpg",
+        "kind": "location_map",
+        "caption": "四川省 · 邻水县坛同镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "邻水县坛同镇温家湾基层活动与路段记录",
+        "publisher": "搜狐网地方资讯",
+        "summary": "载明邻水县坛同镇坛子坝社区与温家湾一带基层地名及路段。",
+        "url": "https://www.sohu.com/a/929439376_100190900?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
+        "grade": "C"
+      },
+      {
+        "title": "坛同镇五洞桥村及周边温家湾地名录",
+        "publisher": "亿个村网",
+        "summary": "收录广安市邻水县坛同镇五洞桥村周边自然聚落“温家湾”。",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=478365082BFD598A",
+        "grade": "C"
+      },
+      {
+        "title": "邻水县坛同镇温家湾路段基层新闻",
+        "publisher": "中国网国情频道",
+        "date": "2024-11-26",
+        "summary": "提及邻水县坛同镇温家湾路段地标信息。",
+        "url": "http://guoqing.china.com.cn/2024-11/26/content_117569968.shtml",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 四川",
+    "findings": [
+      {
+        "item": "镇域地名与路段佐证",
+        "source": "搜狐网地方资讯",
+        "url": "https://www.sohu.com/a/929439376_100190900?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
+        "status": "已核原文",
+        "detail": "确认邻水县坛同镇存温家湾地片及路段。"
+      },
+      {
+        "item": "行政村周边地名",
+        "source": "亿个村网",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=478365082BFD598A",
+        "status": "公开网页核证",
+        "detail": "确认五洞桥村周边存“温家湾”自然地名。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p3-ga-gaq-wjx",
+    "name": "白马乡温家溪",
+    "aliases": [
+      "白马镇温家溪",
+      "温家溪古渡口",
+      "温家溪大桥片区"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "白马乡",
+      "白马村温家溪"
+    ],
+    "city": "广安市",
+    "district": "广安区",
+    "town": "白马乡",
+    "coordinates": {
+      "lng": 106.718,
+      "lat": 30.532,
+      "precision": "town",
+      "note": "广安市广安区白马乡渠江畔区域示意点，请勿用于导航。"
+    },
+    "clusterGroup": "广安渠江渡口温姓历史地名",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "渠江古渡口",
+      "实名温家溪"
+    ],
+    "summary": "广安市广安区白马乡（旧称白马镇）渠江畔历史渡口与溪谷地名“温家溪”，紧邻清代广安知州陆良瑜曲水流觞遗迹“流杯滩”，今建有温家溪大桥。",
+    "introduction": "温家溪位于四川省广安市广安区白马乡（民间亦称白马镇，辖白马村、石河村、民兴社区等）渠江岸畔。\n\n据广安地方文史资料与文物普查线索记载，温家溪昔日为渠江岸边重要古渡口码头，其下游不远处即清代乾隆年间广安知州陆良瑜等文人墨客“流觞曲水”之历史遗迹流杯滩。当代虽古渡已废，但“温家溪”地名延续并建有温家溪大桥，是广安渠江水运沿线温姓聚落的历史地理见证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考（渠江温家溪古渡口旧址）",
+      "locationNote": "广安市广安区白马乡渠江畔温家溪"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广安渠江温氏支系（待考）",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "渠江温家溪古渡与流杯滩并传",
+        "detail": "温家溪作为渠江岸畔古渡口与下游清代“流杯滩”人文遗迹同见地方文史记载。"
+      },
+      {
+        "period": "当代",
+        "title": "修建温家溪大桥",
+        "detail": "沿用传统地名在白马乡建成温家溪大桥。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sc-p3-ga-gaq-wjx.jpg",
+        "kind": "location_map",
+        "caption": "四川省 · 广安区白马乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广安区白马镇温家溪古渡口与流杯滩人文遗迹考述",
+        "publisher": "搜狐网广安地方文史专栏",
+        "summary": "详记广安区白马乡渠江畔温家溪古渡口码头、流杯滩遗迹及当代温家溪大桥。",
+        "url": "https://www.sohu.com/a/364759962_483111",
+        "grade": "B"
+      },
+      {
+        "title": "白马乡（广安市）行政区划",
+        "publisher": "维基百科",
+        "summary": "核实广安市广安区白马乡行政区划及白马村等建制。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BD%E9%A9%AC%E4%B9%A1_(%E5%B9%BF%E5%AE%89%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 四川",
+    "findings": [
+      {
+        "item": "古渡口与历史地名",
+        "source": "搜狐网广安地方文史专栏",
+        "url": "https://www.sohu.com/a/364759962_483111",
+        "status": "已核原文",
+        "detail": "核实白马乡渠江畔存在温家溪古渡口、流杯滩遗迹及温家溪大桥。"
+      },
+      {
+        "item": "行政区划核对",
+        "source": "维基百科 · 白马乡（广安市）",
+        "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BD%E9%A9%AC%E4%B9%A1_(%E5%B9%BF%E5%AE%89%E5%B8%82)",
+        "status": "已核原文",
+        "detail": "确认白马乡隶属广安市广安区。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  }
+]

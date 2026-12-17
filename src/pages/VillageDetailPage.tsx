@@ -50,12 +50,13 @@ export const VillageDetailPage: React.FC = () => {
           className="mt-6 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-white"
         >
           <ArrowLeft className="h-4 w-4" />
-          <span>返回清远村落名录</span>
+          <span>返回全国村落名录</span>
         </Link>
       </div>
     );
   }
 
+  const inGuangdong = village.regionPath[0] === '广东省';
   const villageCity = getVillageCity(village);
   const isQingyuanVillage = villageCity === '清远市';
   const materials = coverage(village);
@@ -72,7 +73,7 @@ export const VillageDetailPage: React.FC = () => {
           <div className="flex items-center justify-between gap-2">
             <div className="flex min-w-0 items-center gap-2">
               <Link
-                to={`/villages?city=${encodeURIComponent(villageCity)}${isQingyuanVillage ? `&district=${encodeURIComponent(village.district)}` : ''}`}
+                to={`/villages?province=${encodeURIComponent(village.regionPath[0])}&city=${encodeURIComponent(villageCity)}${isQingyuanVillage ? `&district=${encodeURIComponent(village.district)}` : ''}`}
                 className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink hover:border-accent hover:text-accent"
                 aria-label="返回村落列表"
               >
@@ -83,12 +84,12 @@ export const VillageDetailPage: React.FC = () => {
                   {village.name}
                 </div>
                 <div className="truncate text-[10px] text-ink-muted sm:text-[11px]">
-                  {shortCityName(villageCity)} · {village.district} · {village.town}
+                  {[shortCityName(villageCity),village.district,village.town].filter((s,i,a) => s !== a[i-1]).join(' · ')}
                 </div>
               </div>
             </div>
 
-            {isLocalEditable && (<Link
+            {isLocalEditable && inGuangdong && (<Link
               to={`/editor?id=${encodeURIComponent(village.id)}`}
               className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink hover:border-accent hover:text-accent sm:hidden"
             >
@@ -114,7 +115,7 @@ export const VillageDetailPage: React.FC = () => {
                 {item.label}
               </a>
             ))}
-            {isLocalEditable && (<Link
+            {isLocalEditable && inGuangdong && (<Link
               to={`/editor?id=${encodeURIComponent(village.id)}`}
               className="hidden shrink-0 items-center gap-1 rounded-full bg-accent px-3 py-1 font-medium text-white hover:opacity-95 sm:inline-flex"
             >
@@ -137,14 +138,14 @@ export const VillageDetailPage: React.FC = () => {
           </Link>
           <span>/</span>
           <Link
-            to={`/villages?city=${encodeURIComponent(villageCity)}`}
+            to={`/villages?province=${encodeURIComponent(village.regionPath[0])}&city=${encodeURIComponent(villageCity)}`}
             className="hover:text-accent"
           >
             {villageCity}
           </Link>
           <span>/</span>
           <Link
-            to={`/villages?city=${encodeURIComponent(villageCity)}&district=${encodeURIComponent(village.district)}`}
+            to={`/villages?province=${encodeURIComponent(village.regionPath[0])}&city=${encodeURIComponent(villageCity)}&district=${encodeURIComponent(village.district)}`}
             className="hover:text-accent"
           >
             {village.district}
@@ -179,7 +180,7 @@ export const VillageDetailPage: React.FC = () => {
 
             <div className="mt-4 flex items-start gap-2 text-sm text-ink">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-              <span className="font-medium">{village.regionPath.join(' / ')}</span>
+              <span className="font-medium">{village.regionPath.filter((s,i,a) => s !== a[i-1]).join(' / ')}</span>
             </div>
 
             <p className="mt-4 text-sm leading-relaxed text-ink-muted">{village.summary}</p>
@@ -259,7 +260,11 @@ export const VillageDetailPage: React.FC = () => {
                     }`}
                   >
                     <MapIcon className="h-3 w-3" />
-                    <span>{isQingyuanVillage ? '清远区位图' : '广东区位图'}</span>
+                    <span>
+                      {isQingyuanVillage
+                        ? '清远区位图'
+                        : `${village.regionPath[0].replace(/特别行政区$|维吾尔自治区$|壮族自治区$|回族自治区$|自治区$|[省市]$/, '')}区位图`}
+                    </span>
                   </button>
                   <button
                     type="button"
@@ -292,8 +297,9 @@ export const VillageDetailPage: React.FC = () => {
 
               {detailMapTab === 'offline' ? (
                 <RegionClusterMap
-                  mapScope={isQingyuanVillage ? 'qingyuan' : 'guangdong'}
-                  villages={villages}
+                  mapScope={isQingyuanVillage ? 'qingyuan' : inGuangdong ? 'guangdong' : 'province'}
+                  provinceName={village.regionPath[0]}
+                  villages={villages.filter((v) => v.regionPath[0] === village.regionPath[0])}
                   branches={lineageData.branches}
                   highlightVillageId={village.id}
                   compact
@@ -516,7 +522,11 @@ export const VillageDetailPage: React.FC = () => {
                       key={`${char}-${i}`}
                       className="flex flex-col items-center rounded-lg border border-borderc bg-surface px-2.5 py-1.5 shadow-sm"
                     >
-                      <span className="text-[10px] text-ink-muted">{i + 1}</span>
+                      <span className="text-[10px] text-ink-muted">
+                        {village.lineage.poemStartGeneration
+                          ? `${village.lineage.poemStartGeneration + i}世`
+                          : `第${i + 1}字`}
+                      </span>
                       <span className="font-serif text-base font-bold text-ink">{char}</span>
                     </div>
                   ))}
@@ -572,7 +582,7 @@ export const VillageDetailPage: React.FC = () => {
                 <p className="mt-1.5 text-xs text-ink-muted">
                   为避免误用不相关网图，本平台坚持仅收录确属本村的公开实拍图或宗祠资料图。如果你手头有本村村貌、宗祠或碑刻照片，可在本地编辑表单添加图片路径或链接。
                 </p>
-                {isLocalEditable && (<Link
+                {isLocalEditable && inGuangdong && (<Link
                   to={`/editor?id=${encodeURIComponent(village.id)}`}
                   className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-4 py-2 text-xs font-medium text-accent hover:border-accent"
                 >

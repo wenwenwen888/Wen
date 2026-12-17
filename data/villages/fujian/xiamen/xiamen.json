@@ -1,0 +1,96 @@
+[
+  {
+    "id": "fj-xm-wc",
+    "name": "海沧区海沧街道温厝社区",
+    "aliases": [
+      "温厝社区",
+      "温厝村",
+      "溫厝"
+    ],
+    "regionPath": [
+      "福建省",
+      "厦门市",
+      "海沧区",
+      "海沧街道",
+      "温厝社区"
+    ],
+    "city": "厦门市",
+    "district": "海沧区",
+    "town": "海沧街道",
+    "coordinates": {
+      "lng": 118.03,
+      "lat": 24.49,
+      "precision": "county",
+      "note": "海沧区区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "海沧区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "福建省",
+      "海沧区",
+      "建筑记录"
+    ],
+    "summary": "侨务报道记载，16 名印尼温氏宗亲通过谱牒和碑文比对，寻根到海沧温厝村，并在宗祠祭祖。",
+    "introduction": "侨务报道记载，16 名印尼温氏宗亲通过谱牒和碑文比对，寻根到海沧温厝村，并在宗祠祭祖。\n\n报道用温厝村，福建省司法厅公布的社区名录用温厝社区。暂未查到这支族人出洋的具体年份。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "温氏宗祠"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/fj-xm-wc.jpg",
+        "kind": "ai_realistic",
+        "caption": "海沧区海沧街道温厝社区（AI 写实示意，非实景）",
+        "source": "按区域景观创作，未复原具体建筑或历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "侨乡多措并举助侨胞寻亲",
+        "publisher": "广东省侨务办公室",
+        "url": "https://www.qb.gd.gov.cn/qwdt/content/post_1273166.html",
+        "summary": "温厝寻亲个案提到温氏宗祠和印尼宗亲。",
+        "grade": "B"
+      },
+      {
+        "title": "示范村（社区）复核公示 · 第123项",
+        "publisher": "福建省司法厅",
+        "url": "https://sft.fujian.gov.cn/zwgk/gggs/202012/t20201223_5499951.htm",
+        "summary": "核对社区及街道名称。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国普查 · 首批",
+    "findings": [
+      {
+        "item": "宗祠",
+        "source": "广东省侨务办公室",
+        "url": "https://www.qb.gd.gov.cn/qwdt/content/post_1273166.html",
+        "status": "二手转引待核",
+        "detail": "温厝寻亲个案提到温氏宗祠和印尼宗亲。"
+      },
+      {
+        "item": "行政区划",
+        "source": "福建省司法厅",
+        "url": "https://sft.fujian.gov.cn/zwgk/gggs/202012/t20201223_5499951.htm",
+        "status": "已核原文",
+        "detail": "核对社区及街道名称。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  }
+]

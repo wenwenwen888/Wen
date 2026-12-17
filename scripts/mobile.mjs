@@ -53,7 +53,7 @@ function detail(v,q){
  section('宗祠与世系',line(v.ancestralHall.shrineName||'祠名待考',v.ancestralHall.description)+line('开基祖',v.lineage.founder)+line('支脉记录',v.lineage.branchName))+
  section('迁入线索',refs(v.migrations.from))+section('迁出线索',refs(v.migrations.to))+
  '<div id="poem" style="scroll-margin-top:72px"></div>'+section('字辈对照',poem(v,q)+esc(v.lineage.generationPoemNote))+
- section('实景和文献',list(v.images.filter(img=>img.url.startsWith('/images/archive/')),img=>
+ section('实景、文献和地图',list(v.images.filter(img=>img.url.startsWith('/images/archive/')),img=>
    '<article><a href="'+esc(img.url)+'"><img style="width:100%" loading="lazy" alt="'+esc(img.caption)+'" src="'+esc(img.url)+'"></a>'+esc(img.caption)+'<div>'+esc([img.source,img.subject].filter(Boolean).join(' · '))+'</div></article>'))+
  section('村史',list(v.timeline,x=>line(x.period+' · '+x.title,x.detail)))+
  '<div id="sources" style="scroll-margin-top:72px"></div>'+section('资料来源',list(v.newsAndSources,s=>'<article><small>'+esc(s.grade+' · '+s.publisher)+'</small><br>'+(/^https?:\/\//.test(s.url)?link(s.url,s.title):esc(s.title))+'<div>'+esc(s.summary)+'</div></article>')))

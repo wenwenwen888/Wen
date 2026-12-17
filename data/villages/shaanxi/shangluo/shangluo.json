@@ -1,0 +1,97 @@
+[
+  {
+    "id": "sn-p3-sl-ln-yulong-wenshi",
+    "name": "鱼龙村温氏聚居组（保安镇）",
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "洛南县",
+      "保安镇",
+      "鱼龙村温氏聚居组"
+    ],
+    "city": "商洛市",
+    "district": "洛南县",
+    "town": "保安镇",
+    "coordinates": {
+      "lng": 110.024,
+      "lat": 34.118,
+      "precision": "town",
+      "note": "位于商洛市洛南县保安镇鱼龙村一组，按保安镇鱼龙村方位标定"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "商洛零的突破",
+      "农耕民俗传承",
+      "洛南保安镇",
+      "秦岭洛河源"
+    ],
+    "summary": "商洛市洛南县保安镇鱼龙村一组实证存在温姓农耕聚居家族（含农耕展演代表温套、民间农耕器具收藏及非遗传承人温学辉等），是商洛七区县经逐县排查后确证可核的温姓聚居村组。",
+    "introduction": "鱼龙村隶属陕西省商洛市洛南县保安镇，地处秦岭东段南麓、洛河上游谷地。经对商洛市商州、洛南、丹凤、商南、山阳、镇安、柞水七区县行政村名录彻底排查，全市现行建制村中确无直接以“温家”命名的独立行政村；但公开地方官媒与民俗报道实证，洛南县保安镇鱼龙村一组世代居住有温姓村民家族，其中鱼龙村一组村民温套多次主持春节传统扶犁赶牛农耕展演，同村温学辉为当地知名的民间农耕器具收藏家与非遗传承人。该村组如实填补了商洛市温姓聚落地图空白（另查商洛镇安县亦有温氏宗亲零星字辈线索，待进一步核实村落）。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "商洛市洛南县保安镇鱼龙村一组"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "近年",
+        "title": "鱼龙村温氏族人传承秦岭农耕非遗民俗",
+        "detail": "鱼龙村一组温套、温学辉等温姓村民持续开展农耕器具收藏与春节传统农耕文化展演，获陕西及商洛媒体报道。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "洛南县保安镇鱼龙村行政区划名录",
+        "publisher": "维基百科",
+        "summary": "洛南县保安镇鱼龙村行政区划名录",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BF%9D%E5%AE%89%E9%95%87_(%E6%B4%9B%E5%8D%97%E5%8E%BF)"
+      },
+      {
+        "title": "保安镇鱼龙村一组村民温套春节传统农耕文化展演报道",
+        "publisher": "腾讯网",
+        "summary": "保安镇鱼龙村一组村民温套春节传统农耕文化展演报道",
+        "grade": "B",
+        "url": "https://news.qq.com/rain/a/20260224A0219500"
+      },
+      {
+        "title": "洛南鱼龙村温学辉民间农耕器具收藏与非遗传承事迹",
+        "publisher": "商洛融媒（newaircloud.com）",
+        "summary": "洛南鱼龙村温学辉民间农耕器具收藏与非遗传承事迹",
+        "grade": "B",
+        "url": "https://h5.newaircloud.com/detailArticle?sid=shangluorb&newsId=4486349_27664_shangluorb"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核商洛融媒与腾讯网报道确认洛南保安镇鱼龙村一组",
+        "source": "商洛融媒（newaircloud.com）",
+        "status": "已核原文",
+        "detail": "已核商洛融媒与腾讯网报道确认洛南保安镇鱼龙村一组有温姓世居村民及非遗传承人；同时核明商洛七区县无独立“温家”行政村，不凑数杜撰。",
+        "url": "https://h5.newaircloud.com/detailArticle?sid=shangluorb&newsId=4486349_27664_shangluorb"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-sl-ln-yulong-wenshi.jpg",
+        "caption": "陕西省 商洛市 洛南县 保安镇 鱼龙村温氏聚居组（保安镇） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

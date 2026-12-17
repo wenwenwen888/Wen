@@ -1,0 +1,391 @@
+[
+  {
+    "id": "ha-p3-pds-bf-dawenzhuang",
+    "name": "文峰街道大温庄村",
+    "aliases": [
+      "大温庄村",
+      "杨庄镇大温庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "宝丰县",
+      "文峰街道",
+      "大温庄村"
+    ],
+    "city": "平顶山市",
+    "district": "宝丰县",
+    "town": "文峰街道",
+    "coordinates": {
+      "lng": 113.065,
+      "lat": 33.835,
+      "precision": "town",
+      "note": "定位至平顶山市宝丰县文峰街道大温庄村片区街道级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河南平顶山温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "宝丰县",
+      "文峰街道",
+      "温字村名线索"
+    ],
+    "summary": "大温庄村隶属河南省平顶山市宝丰县文峰街道（原杨庄镇，2021年撤镇设街道），宝丰县及平顶山市政务官网多次公示该村建制与基层治理动态，属豫中宝丰典型温字冠名行政村线索，具体温姓支脉与谱牒待实地核查。",
+    "introduction": "大温庄村位于河南省平顶山市宝丰县城南部文峰街道境内，历史上原隶属于宝丰县杨庄镇，2021年杨庄镇撤镇设文峰街道后随之划归文峰街道办事处管辖。平顶山市人民政府网、宝丰县人民政府网及河南省政务服务网均明确登记大温庄村村民委员会建制，近年该村依托紧邻县城及郑尧高速、平顶山西站的区位优势发展村级微加工与居家养老服务。村名「大温庄」体现鲜明的温姓聚落命名特征，然村内温姓具体迁徙始祖及宗祠遗存尚未见公开谱牒文献，列作待实地考证档案。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "宝丰县文峰街道大温庄村（待实地排查）",
+      "description": "未见公开宗祠建制文献，待实地走访排查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "豫中平顶山宝丰待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2021年",
+        "title": "原杨庄镇改设文峰街道",
+        "detail": "宝丰县撤销杨庄镇设立文峰街道，大温庄村随之隶属文峰街道办事处管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/ha-p3-pds-bf-dawenzhuang.jpg",
+        "kind": "location_map",
+        "caption": "河南省 · 宝丰县文峰街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宝丰县人民政府网关于文峰街道大温庄村产业发展与养老服务报道",
+        "publisher": "宝丰县人民政府网（baofeng.gov.cn）",
+        "date": "待考",
+        "summary": "官方政务网确认大温庄村隶属平顶山市宝丰县文峰街道并记载村级民生与集体经济发展动态。",
+        "url": "https://www.baofeng.gov.cn/contents/16433/51728.html",
+        "grade": "A"
+      },
+      {
+        "title": "平顶山市人民政府网关于文峰街道大温庄村河长制及基层政务公示",
+        "publisher": "平顶山市人民政府网（pds.gov.cn）",
+        "date": "待考",
+        "summary": "平顶山市政府网公示文峰街道大温庄村基层治理及水利河长制信息。",
+        "url": "https://pds.gov.cn/channel1/45636_24.html",
+        "grade": "A"
+      },
+      {
+        "title": "宝丰县文峰街道建制沿革与辖村名录",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "说明2021年宝丰县撤杨庄镇设文峰街道，下辖大温庄村等行政村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%96%87%E5%B3%B0%E8%A1%97%E9%81%93_(%E5%AE%9D%E4%B8%B0%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "2021年撤镇设街道后五级行政区划核实",
+        "source": "宝丰县人民政府网（baofeng.gov.cn）",
+        "status": "已核原文",
+        "url": "https://www.baofeng.gov.cn/contents/16433/51728.html",
+        "detail": "确认大温庄村现隶属河南省平顶山市宝丰县文峰街道（原杨庄镇），具体温姓宗族渊源待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "ha-p3-pds-xh-wenji",
+    "name": "西高皇街道温集村",
+    "aliases": [
+      "温集村"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "新华区",
+      "西高皇街道",
+      "温集村"
+    ],
+    "city": "平顶山市",
+    "district": "新华区",
+    "town": "西高皇街道",
+    "coordinates": {
+      "lng": 113.268,
+      "lat": 33.762,
+      "precision": "town",
+      "note": "定位至平顶山市新华区西高皇街道温集村片区街道级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河南平顶山温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "新华区",
+      "西高皇街道",
+      "温字村名线索"
+    ],
+    "summary": "温集村隶属河南省平顶山市新华区西高皇街道办事处，为平顶山中心城区西侧下辖现行行政村（村委会），村名具传统「温姓集落」地名特征，具体温姓建村史与族谱待结合《新华区地名志》实地考证。",
+    "introduction": "温集村位于河南省平顶山市新华区西高皇街道境内，与西高皇村、高庄村、郝堂村等同属西高皇街道办事处管辖的行政村。随着平顶山城市空间拓展，该村正由传统城郊农耕村落向现代化城区过渡。村名「温集」保留了中原地区以姓氏与集市形态命名的历史痕迹，现阶段公开文献仅核实其行政村建制，温姓人口与始迁祖世系尚待实地查谱补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "新华区西高皇街道温集村（待实地排查）",
+      "description": "未见公开宗祠建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "豫中平顶山新华区待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "西高皇街道下辖行政村建制",
+        "detail": "确认隶属平顶山市新华区西高皇街道办事处，随城郊城市化持续演进。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/ha-p3-pds-xh-wenji.jpg",
+        "kind": "location_map",
+        "caption": "河南省 · 新华区西高皇街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平顶山市新华区西高皇街道行政区划辖村名录",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "明确记载温集村隶属河南省平顶山市新华区西高皇街道办事处。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E9%AB%98%E7%9A%87%E8%A1%97%E9%81%93",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "现行行政村区划归属核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E9%AB%98%E7%9A%87%E8%A1%97%E9%81%93",
+        "detail": "确认温集村为平顶山市新华区西高皇街道现行行政村，温姓史实待实地查核。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "ha-p3-pds-rz-wenlou",
+    "name": "寄料镇温楼村",
+    "aliases": [
+      "温楼村"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "汝州市",
+      "寄料镇",
+      "温楼村"
+    ],
+    "city": "平顶山市",
+    "district": "汝州市",
+    "town": "寄料镇",
+    "coordinates": {
+      "lng": 112.712,
+      "lat": 33.972,
+      "precision": "town",
+      "note": "定位至平顶山市汝州市寄料镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河南平顶山温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "汝州市",
+      "寄料镇",
+      "温字村名线索"
+    ],
+    "summary": "温楼村隶属河南省平顶山市代管汝州市西南部寄料镇，地名名录确认为寄料镇下辖行政村（温楼村委会），属豫西山地丘陵过渡带典型的「温姓+楼」地名线索，具体建村史与温姓世系待实地核查。",
+    "introduction": "温楼村位于河南省平顶山市汝州市西南部寄料镇境内。寄料镇历史悠久、丘陵沟壑纵横，下辖温楼村、平王宋村、郭沟村等行政村。按照中原农村以姓氏加标志性楼宅命名的习俗，「温楼」具有明确的温姓聚落指向，但目前网络公开地方志尚未披露该村具体建村年代及温氏谱牒内容，暂列为线索档待实地田野补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "汝州市寄料镇温楼村（待实地排查）",
+      "description": "未见公开宗祠建制文献，待实地排查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "豫中平顶山汝州待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "寄料镇建制行政村",
+        "detail": "博雅地名网确认温楼村为汝州市寄料镇下辖行政村（村委会）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/ha-p3-pds-rz-wenlou.jpg",
+        "kind": "location_map",
+        "caption": "河南省 · 汝州市寄料镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "汝州市寄料镇温楼村行政区划与乡镇概况",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "确认温楼村隶属河南省平顶山市汝州市寄料镇，并介绍寄料镇历史与下辖村庄概况。",
+        "url": "http://www.tcmap.com.cn/henan/ruzhou_jiliaozhen.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "行政村区划核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://www.tcmap.com.cn/henan/ruzhou_jiliaozhen.html",
+        "detail": "确认河南省平顶山市汝州市寄料镇温楼村为现行建制行政村，具体温姓开基年代待实地查核。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "ha-p3-pds-wg-wenlou",
+    "name": "尚店镇温楼村",
+    "aliases": [
+      "温楼村"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "舞钢市",
+      "尚店镇",
+      "温楼村"
+    ],
+    "city": "平顶山市",
+    "district": "舞钢市",
+    "town": "尚店镇",
+    "coordinates": {
+      "lng": 113.532,
+      "lat": 33.308,
+      "precision": "town",
+      "note": "定位至平顶山市舞钢市尚店镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河南平顶山温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "舞钢市",
+      "尚店镇",
+      "温字村名线索"
+    ],
+    "summary": "温楼村隶属河南省平顶山市代管舞钢市尚店镇，舞钢市人民政府网明确登记为尚店镇32个村（社区）之一的建制行政村，并建有村集体农业发展组织，具体温姓宗族源流与族谱待实地核查。",
+    "introduction": "温楼村位于河南省平顶山市舞钢市尚店镇境内。舞钢市人民政府网官方行政区划资料明确记载尚店镇下辖32个行政村和社区，温楼村（温楼村村民委员会）名列其中，且设有村级集体经济与农业发展组织。村名「温楼」为豫中南典型的姓氏冠名村落线索，其温姓占比、迁徙渊源及是否存有老谱待后续结合《舞钢市地名志》及实地访谈核证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "舞钢市尚店镇温楼村（待实地排查）",
+      "description": "未见公开宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "豫中平顶山舞钢待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "尚店镇建制行政村与村集体经济组织",
+        "detail": "舞钢市政府网明确登记为尚店镇下辖行政村，并成立村级农业发展集体组织。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/ha-p3-pds-wg-wenlou.jpg",
+        "kind": "location_map",
+        "caption": "河南省 · 舞钢市尚店镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "舞钢市人民政府网尚店镇行政区划与温楼村公示",
+        "publisher": "舞钢市人民政府网（zgwg.gov.cn）",
+        "date": "待考",
+        "summary": "官方政务网确认温楼村为舞钢市尚店镇下辖32个村（社区）之一的行政村。",
+        "url": "https://www.zgwg.gov.cn/contents/14719/309227.html",
+        "grade": "A"
+      },
+      {
+        "title": "舞钢市尚店镇温楼村集体经济与工商登记信息",
+        "publisher": "天眼查（tianyancha.com）",
+        "date": "待考",
+        "summary": "佐证尚店镇温楼村设有村集体农业发展相关组织机构。",
+        "url": "https://www.tianyancha.com/company/3197951297",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "舞钢市官方政务网五级区划核实",
+        "source": "舞钢市人民政府网（zgwg.gov.cn）",
+        "status": "已核原文",
+        "url": "https://www.zgwg.gov.cn/contents/14719/309227.html",
+        "detail": "确认温楼村为平顶山市舞钢市尚店镇现行行政村，温姓史实待实地补证。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

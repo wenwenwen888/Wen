@@ -96,8 +96,9 @@ function createEmptyVillage(defaultCity = '清远市', defaultDistrict = '清城
 }
 
 export const LocalEditorPage: React.FC = () => {
-  const { rawVillages: villages, lineageData, isLocalEditable, saveVillageLocal, deleteVillageLocal } =
+  const { rawVillages, lineageData, isLocalEditable, saveVillageLocal, deleteVillageLocal } =
     useApp();
+  const villages = useMemo(() => rawVillages.filter(v => v.regionPath[0] === '广东省'), [rawVillages]);
   const [searchParams, setSearchParams] = useSearchParams();
 
   const initialId = searchParams.get('id');
@@ -180,7 +181,7 @@ export const LocalEditorPage: React.FC = () => {
       const result=await res.json();
       if(!result.ok) throw Error(result.error);
       setForm(prev=>prev.images[index]!==record ? prev : {...prev, images:prev.images.map((x,i)=>i===index?
-        {...x,url:result.url,kind:x.kind==='historical_doc'?'historical_doc':'public_photo'}:x)});
+        {...x,url:result.url,kind:x.kind.startsWith('ai_')?'public_photo':x.kind}:x)});
       setStatusMessage({type:'success',text:'图片已存入本地，请填写说明与来源后保存村档。'});
     } catch(e) {
       setStatusMessage({type:'error',text:e instanceof Error?e.message:'无法读取图片'});
@@ -867,6 +868,18 @@ export const LocalEditorPage: React.FC = () => {
                   className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
                 />
               </div>
+              <label className="block text-xs font-medium text-ink">
+                首字世次（原谱未注明时留空）
+                <input
+                  type="number" min={1} step={1}
+                  value={form.lineage.poemStartGeneration ?? ''}
+                  onChange={(e) => setForm({
+                    ...form,
+                    lineage: { ...form.lineage, poemStartGeneration: e.target.validity.valid && e.target.value ? e.target.valueAsNumber : undefined },
+                  })}
+                  className="mt-1 w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink"
+                />
+              </label>
               <div>
                 <label className="mb-1 block text-xs font-medium text-ink">字辈说明</label>
                 <input
@@ -1060,6 +1073,7 @@ export const LocalEditorPage: React.FC = () => {
                       className="rounded border border-borderc bg-surface px-2 py-1.5 text-xs sm:col-span-2"
                     >
                       <option value="public_photo">公开实景</option>
+                      <option value="location_map">区位与规划图</option>
                       <option value="historical_doc">历史文献</option>
                       <option value="ai_guofeng">AI国风示意</option>
                       <option value="ai_realistic">AI写实示意</option>

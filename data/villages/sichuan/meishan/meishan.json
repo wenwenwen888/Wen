@@ -1,0 +1,118 @@
+[
+  {
+    "id": "sc-p3-ms-rs-gh",
+    "name": "仁寿县粤籍贵和公派温氏聚落（村址待考）",
+    "aliases": [
+      "仁寿温氏",
+      "仁寿五华登輋贵和公支脉"
+    ],
+    "regionPath": [
+      "四川省",
+      "眉山市",
+      "仁寿县",
+      "普查待考",
+      "仁寿粤籍温氏聚落（村址待考）"
+    ],
+    "city": "眉山市",
+    "district": "仁寿县",
+    "town": "普查待考",
+    "coordinates": {
+      "lng": 104.147,
+      "lat": 29.996,
+      "precision": "county",
+      "note": "眉山市仁寿县区域示意点，具体落籍乡镇村址待查县谱细化，请勿用于导航。"
+    },
+    "clusterGroup": "眉山仁寿粤东五华贵和公支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "四川省",
+      "眉山市",
+      "仁寿县",
+      "客家入川",
+      "咸丰族谱",
+      "村址待考"
+    ],
+    "summary": "清咸丰九年（1859年）《内江温氏族谱》与河婆侨史文献明确记载，广东五华登輋贵和公五世孙志聪公及各房后裔元明清三代入川，落籍地涵盖眉山市仁寿县。",
+    "introduction": "仁寿县隶属四川省眉山市，东接内江资中、威远，为川西与川南交界的客家移民重镇。\n\n据清咸丰九年（1859年）资中谷田坝温德基主修之《温氏族谱》及河婆文史考证文献记载，福建上杭迁粤东五华（古长乐）登輋乡开基祖温贵和公派下（含五世孙志聪公等后裔），在元、明、清三代“湖广/广东填四川”浪潮中大批迁入川南及川中丘陵，明确记载分居“内江、威远、隆昌、资中、仁寿、犍为等地”。目前该支仁寿温氏确切聚居乡镇、自然村名及宗祠现状尚待赴仁寿县档案馆及当地温氏宗亲会实地核谱补录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考（仁寿粤籍贵和公入川支脉）",
+      "locationNote": "眉山市仁寿县（具体村镇待核谱）"
+    },
+    "lineage": {
+      "founder": "温贵和公派下入川先祖（具体迁仁寿始祖名讳待核）",
+      "generationNumber": null,
+      "generationBase": "源自广东五华登輋开基祖温贵和公（五世志聪公等派下入川）",
+      "branchId": "branch-sc-wuhua-guihe",
+      "branchName": "广东五华登輋贵和公入川支脉",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅州市五华县（古长乐县）登輋乡",
+          "dynastyOrPeriod": "元、明、清（湖广/广东填四川）",
+          "ancestor": "温贵和公派下（含五世志聪公后裔）",
+          "detail": "清咸丰九年《温氏族谱》明载贵和公后裔由粤入川，播迁内江、威远、隆昌、资中、仁寿、犍为等地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清之际",
+        "title": "粤东五华贵和公后裔入川迁仁寿",
+        "detail": "广东五华登輋贵和公派下温氏随填川浪潮迁入仁寿与内江、资中毗邻丘陵区。"
+      },
+      {
+        "period": "清咸丰九年（1859年）",
+        "title": "载入内江资中《温氏族谱》",
+        "detail": "资中温德基等编修《温氏族谱》，录存粤籍贵和公派下分居仁寿之记载。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sc-p3-ms-rs-gh.jpg",
+        "kind": "location_map",
+        "caption": "四川省 · 仁寿县普查待考区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清代内江《温氏族谱》与粤东揭西、五华温氏同宗考",
+        "publisher": "河婆之窗文史文献库",
+        "summary": "明确记载五华登輋贵和公后裔在元明清三代迁入四川内江、威远、隆昌、资中、仁寿、犍为等地。",
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm",
+        "grade": "B"
+      },
+      {
+        "title": "仁寿县行政区划概况",
+        "publisher": "维基百科",
+        "summary": "核实眉山市仁寿县行政区划建制。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BB%81%E5%AF%BF%E5%8E%BF",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 四川",
+    "findings": [
+      {
+        "item": "咸丰族谱仁寿播迁实录",
+        "source": "河婆之窗文史文献库",
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm",
+        "status": "已核原文",
+        "detail": "确认清代谱牒明载五华贵和公后裔迁居眉山仁寿等地。"
+      },
+      {
+        "item": "县域区划核对",
+        "source": "维基百科 · 仁寿县",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BB%81%E5%AF%BF%E5%8E%BF",
+        "status": "已核原文",
+        "detail": "确认仁寿县隶属四川省眉山市。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

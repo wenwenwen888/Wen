@@ -1,6 +1,7 @@
+import { NingduGenealogy } from '../components/NingduGenealogy';
 import { FamilyTree } from '../components/FamilyTree';
 import { normalizeText, poemIndex } from '../search.js';
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import * as echarts from 'echarts';
 import { BookOpen, GitBranch, Lock, Move, Search, Sparkles, ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
@@ -11,10 +12,42 @@ export const LineagePage: React.FC = () => {
   const navigate = useNavigate();
   const chartContainerRef = useRef<HTMLDivElement | null>(null);
   const [poemQuery, setPoemQuery] = useState('');
+  const [onlyWithPoem, setOnlyWithPoem] = useState(true);
+  const [showAllBranches, setShowAllBranches] = useState(false);
+  const [graphScope, setGraphScope] = useState<'national' | 'guangdong' | 'all'>('national');
+  const [nodeSearch, setNodeSearch] = useState('');
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [graphRoamEnabled, setGraphRoamEnabled] = useState(false);
   const graph = useRef<echarts.ECharts | null>(null);
   const [zoom, setZoom] = useState(100);
+
+  const { visibleNodes, visibleEdges } = useMemo(() => {
+    const keepCategories =
+      graphScope === 'national'
+        ? new Set(['发源地', '中转祖地', '广东枢纽', '全国迁徙记录'])
+        : graphScope === 'guangdong'
+          ? new Set(['发源地', '中转祖地', '广东枢纽', '清远支脉/村落', '广东其他地市村落'])
+          : null;
+    const nodes = keepCategories
+      ? lineageData.graphNodes.filter((n) => keepCategories.has(n.category))
+      : lineageData.graphNodes;
+    const nodeIds = new Set(nodes.map((n) => n.id));
+    const edges = lineageData.graphEdges.filter((e) => nodeIds.has(e.source) && nodeIds.has(e.target));
+    return { visibleNodes: nodes, visibleEdges: edges };
+  }, [lineageData, graphScope]);
+
+  const matchedGraphNodes = useMemo(() => {
+    const q = normalizeText(nodeSearch);
+    if (!q) return [];
+    return lineageData.graphNodes
+      .filter(
+        (n) =>
+          normalizeText(n.name).includes(q) ||
+          normalizeText(n.description || '').includes(q) ||
+          normalizeText(n.era || '').includes(q)
+      )
+      .slice(0, 12);
+  }, [lineageData.graphNodes, nodeSearch]);
   const changeZoom = (factor?: number) => {
     const chart = graph.current;
     if (!chart) return;
@@ -37,6 +70,7 @@ export const LineagePage: React.FC = () => {
       { name: '中转祖地', itemStyle: { color: '#B37A2D' } },
       { name: '广东枢纽', itemStyle: { color: '#385B7C' } },
       { name: '清远支脉/村落', itemStyle: { color: isMuseum ? '#1D5456' : '#2F6F5E' } },
+      { name: '全国迁徙记录', itemStyle: { color: '#685593' } },
       { name: '广东其他地市村落', itemStyle: { color: '#C86D3B' } },
     ];
     const catIndexMap: Record<string, number> = {
@@ -44,7 +78,8 @@ export const LineagePage: React.FC = () => {
       中转祖地: 1,
       广东枢纽: 2,
       '清远支脉/村落': 3,
-      广东其他地市村落: 4,
+      全国迁徙记录: 4,
+      广东其他地市村落: 5,
     };
 
     const option: echarts.EChartsOption = {
@@ -97,14 +132,14 @@ export const LineagePage: React.FC = () => {
           scaleLimit: { min: 0.5, max: 4 },
           categories,
           force: {
-            repulsion: isSmall ? 260 : 440,
-            edgeLength: isSmall ? [65, 115] : [95, 165],
-            gravity: 0.1,
+            repulsion: isSmall ? 260 : visibleNodes.length > 180 ? 340 : 460,
+            edgeLength: isSmall ? [60, 110] : visibleNodes.length > 180 ? [80, 145] : [95, 165],
+            gravity: visibleNodes.length > 180 ? 0.14 : 0.1,
           },
           edgeSymbol: ['circle', 'arrow'],
           edgeSymbolSize: [4, 9],
           edgeLabel: {
-            show: !isSmall,
+            show: !isSmall && visibleEdges.length <= 55,
             fontSize: 10,
             color: isMuseum ? '#5a6468' : '#665a4c',
             formatter: (params: unknown) => {
@@ -113,22 +148,23 @@ export const LineagePage: React.FC = () => {
             },
           },
           label: {
-            show: true,
+            show: !(isSmall && visibleNodes.length > 150),
             position: 'bottom',
-            fontSize: isSmall ? 10 : 11,
+            fontSize: isSmall ? 9.5 : 10.5,
             fontWeight: 600,
             color: isMuseum ? '#1a2326' : '#231d17',
           },
           lineStyle: {
             color: isMuseum ? '#8CA2A4' : '#B59B7C',
-            width: 1.6,
+            width: 1.5,
             curveness: 0.14,
           },
           emphasis: {
             focus: 'adjacency',
             lineStyle: { width: 3 },
+            label: { show: true },
           },
-          data: lineageData.graphNodes.map((n) => ({
+          data: visibleNodes.map((n) => ({
             id: n.id,
             name: n.name,
             category: catIndexMap[n.category],
@@ -139,20 +175,20 @@ export const LineagePage: React.FC = () => {
                   : 34
                 : n.category === '清远支脉/村落'
                   ? isSmall
-                    ? 18
-                    : 24
+                    ? 16
+                    : 22
                   : isSmall
-                    ? 22
-                    : 28,
+                    ? 19
+                    : 24,
             era: n.era,
             description: n.description,
             villageId: n.villageId,
           })),
-          links: lineageData.graphEdges.map((e) => ({
+          links: visibleEdges.map((e) => ({
             source: e.source,
             target: e.target,
-            labelText: e.label + ' · ' + (e.status || '待核'),
-            lineStyle: { type: e.status === '已核原文' ? 'solid' : 'dashed', opacity: e.status ? 0.95 : 0.5 },
+            labelText: e.label + (e.status ? ' · ' + e.status : ''),
+            lineStyle: { type: e.status === '已核原文' ? 'solid' : 'dashed', opacity: e.status ? 0.95 : 0.55 },
             era: e.era,
           })),
         },
@@ -185,17 +221,31 @@ export const LineagePage: React.FC = () => {
       graph.current = null;
       chart.dispose();
     };
-  }, [lineageData, theme, navigate]);
+  }, [visibleNodes, visibleEdges, theme, navigate]);
 
   useEffect(() => {
     graph.current?.setOption({ series: [{ roam: graphRoamEnabled, draggable: graphRoamEnabled }] });
-  }, [lineageData, theme, graphRoamEnabled, navigate]);
+  }, [visibleNodes, visibleEdges, theme, graphRoamEnabled, navigate]);
 
   const query = normalizeText(poemQuery);
-  const matchedBranches = lineageData.branches.filter(b =>
-    !query || poemIndex(b.generationPoem, query) >= 0 ||
-    villages.some(v => v.lineage.branchId === b.id && poemIndex(v.lineage.generationPoem, query) >= 0)
+  const totalBranchesWithPoem = useMemo(
+    () => lineageData.branches.filter((b) => b.generationPoem.length > 0).length,
+    [lineageData.branches]
   );
+  const villagePoems = villages.filter(v =>
+    !v.lineage.branchId && v.lineage.generationPoem?.length &&
+    (!query || poemIndex(v.lineage.generationPoem, query) >= 0)
+  );
+  const matchedBranches = lineageData.branches.filter(b => {
+    if (query) {
+      return (
+        poemIndex(b.generationPoem, query) >= 0 ||
+        villages.some(v => v.lineage.branchId === b.id && poemIndex(v.lineage.generationPoem, query) >= 0)
+      );
+    }
+    return onlyWithPoem ? b.generationPoem.length > 0 : true;
+  });
+  const displayedBranches = query || showAllBranches ? matchedBranches : matchedBranches.slice(0, 18);
 
   const routeNodes = new Map(lineageData.graphNodes.map(n => [n.id,n]));
   const routes = lineageData.graphEdges.filter(edge => edge.reference);
@@ -215,6 +265,7 @@ export const LineagePage: React.FC = () => {
               { href: '#lineage-graph', label: '迁徙图谱' },
               { href: '#routes', label: '迁徙出处' },
               { href: '#family', label: '人物世系' },
+              { href: '#ningdu', label: '宁都四房' },
               { href: '#lineage-poem', label: '字辈反查' },
               { href: '#lineage-glossary', label: '白话词典' },
             ].map((item) => (
@@ -246,10 +297,10 @@ export const LineagePage: React.FC = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-4 py-3 sm:px-5">
             <div>
               <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
-                温氏南迁入粤（广东省全域与清远）脉络关系图
+                温氏全国迁徙与村落关系图
               </h2>
               <p className="text-[11px] text-ink-muted">
-                点村落节点查看档案。可直接用按钮缩放，解锁后可拖动和双指缩放。
+                当前展示 {visibleNodes.length} 个节点 / {visibleEdges.length} 条连线（全库共 {lineageData.graphNodes.length} 节点）。点村落节点直达档案，悬停连线查看朝代与出处。
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
@@ -279,10 +330,67 @@ export const LineagePage: React.FC = () => {
               </button>
             </div>
           </div>
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-canvas/60 px-4 py-2.5 sm:px-5">
+            <div className="flex flex-wrap items-center gap-1.5 text-xs">
+              {(
+                [
+                  { id: 'national', label: '全国主干与跨省脉络' },
+                  { id: 'guangdong', label: '广东与清远详图' },
+                  { id: 'all', label: `全部节点（${lineageData.graphNodes.length}）` },
+                ] as const
+              ).map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setGraphScope(tab.id)}
+                  className={`rounded-full border px-3 py-1 font-medium transition ${
+                    graphScope === tab.id
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-borderc bg-surface text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+            <div className="relative w-full sm:w-64">
+              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted" />
+              <input
+                type="text"
+                value={nodeSearch}
+                onChange={(e) => setNodeSearch(e.target.value)}
+                placeholder="速查图谱节点（如：温峤/宁都/台湾）"
+                className="w-full rounded-lg border border-borderc bg-surface py-1.5 pl-8 pr-3 text-xs text-ink focus:border-accent focus:outline-none"
+              />
+            </div>
+          </div>
+          {matchedGraphNodes.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 border-b border-borderc bg-accent-soft/40 px-4 py-2 text-xs sm:px-5">
+              <span className="text-ink-muted">命中节点：</span>
+              {matchedGraphNodes.map((n) =>
+                n.villageId ? (
+                  <Link
+                    key={n.id}
+                    to={`/villages/${n.villageId}`}
+                    className="rounded-full border border-accent/30 bg-surface px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                  >
+                    {n.name} →
+                  </Link>
+                ) : (
+                  <span
+                    key={n.id}
+                    className="rounded-full border border-borderc bg-surface px-2.5 py-0.5 text-ink"
+                  >
+                    {n.name}（{n.era}）
+                  </span>
+                )
+              )}
+            </div>
+          )}
           <div
             ref={chartContainerRef}
             style={{ touchAction: graphRoamEnabled ? 'none' : 'pan-y' }}
-            className="h-[360px] w-full sm:h-[480px]"
+            className="h-[380px] w-full sm:h-[520px]"
           />
         </section>
 
@@ -305,6 +413,7 @@ export const LineagePage: React.FC = () => {
           })}
         </section>
         <FamilyTree />
+        <NingduGenealogy />
         {/* 2. 字辈反查工具 */}
         <section
           id="lineage-poem"
@@ -314,10 +423,10 @@ export const LineagePage: React.FC = () => {
             <div>
               <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink sm:text-xl">
                 <Sparkles className="h-5 w-5 text-accent" />
-                <span>辈分排序（字辈）对照与反查工具</span>
+                <span>全国跨省辈分排序（字辈）对照与反查库</span>
               </h2>
               <p className="mt-1 text-xs text-ink-muted">
-                输入连续字辈，如“秉观能”或“必福景”。按原顺序查找，单字命中仅供参考，不能据此认定同宗。
+                全库已整理 {lineageData.branches.length} 条支脉（含 {totalBranchesWithPoem} 套公开支脉字辈及 {villagePoems.length} 处独立村档派行）。输入连续字辈按原顺序查找，单字命中仅供参考。
               </p>
             </div>
 
@@ -333,13 +442,88 @@ export const LineagePage: React.FC = () => {
             </div>
           </div>
 
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-ink-muted">跨省常用派语速查：</span>
+              {['必福景', '世运登熙', '永定登科', '崇仁承祖训', '文明开景运', '玉秀文凤冠'].map((sample) => (
+                <button
+                  key={sample}
+                  type="button"
+                  onClick={() => setPoemQuery(poemQuery === sample ? '' : sample)}
+                  className={`rounded-full border px-2.5 py-0.5 transition ${
+                    poemQuery === sample
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  {sample}
+                </button>
+              ))}
+              {poemQuery && (
+                <button
+                  type="button"
+                  onClick={() => setPoemQuery('')}
+                  className="rounded-full px-2 py-0.5 text-accent underline"
+                >
+                  清空
+                </button>
+              )}
+            </div>
+            {!query && (
+              <div className="inline-flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOnlyWithPoem(true);
+                    setShowAllBranches(false);
+                  }}
+                  className={`rounded-full border px-2.5 py-0.5 font-medium transition ${
+                    onlyWithPoem
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent'
+                  }`}
+                >
+                  仅看有字辈（{totalBranchesWithPoem}）
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOnlyWithPoem(false);
+                    setShowAllBranches(false);
+                  }}
+                  className={`rounded-full border px-2.5 py-0.5 font-medium transition ${
+                    !onlyWithPoem
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent'
+                  }`}
+                >
+                  全部支脉（{lineageData.branches.length}）
+                </button>
+              </div>
+            )}
+          </div>
+
           <div className="mt-5 space-y-4 sm:mt-6 sm:space-y-5">
-            {matchedBranches.length === 0 ? (
+            {villagePoems.map(v => {
+              const chars = v.lineage.generationPoem!;
+              const start = poemIndex(chars, query);
+              return (
+                <article key={v.id} className="rounded-xl border border-borderc bg-canvas p-4">
+                  <Link className="font-medium text-accent hover:underline" to={`/villages/${v.id}#sec-poem`}>{v.name} · 村档派行</Link>
+                  <p className="my-2 font-serif text-lg tracking-widest">
+                    {chars.map((ch, i) => start >= 0 && i >= start && i < start + query.length
+                      ? <mark key={i} className="bg-amber-200 text-stone-900">{ch}</mark> : ch)}
+                  </p>
+                  <small className="text-ink-muted">{v.lineage.generationPoemNote}</small>
+                </article>
+              );
+            })}
+            {matchedBranches.length === 0 && villagePoems.length === 0 ? (
               <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
-                暂未在广东温氏字辈库中匹配到「{poemQuery}」。可缩短字数后重试。
+                暂未在温氏字辈库中匹配到「{poemQuery}」。可缩短字数后重试。
               </div>
             ) : (
-              matchedBranches.map((branch) => {
+              displayedBranches.map((branch) => {
                 const start = poemIndex(branch.generationPoem, query);
               const relatedVillages = villages.filter(v => v.lineage.branchId === branch.id &&
                 (!query || poemIndex(v.lineage.generationPoem, query) >= 0));
@@ -400,7 +584,7 @@ export const LineagePage: React.FC = () => {
                     {relatedVillages.length > 0 && (
                       <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-borderc pt-3 text-xs">
                         <span className="text-ink-muted">
-                          关联广东村落（{relatedVillages.length}）：
+                          关联村落（{relatedVillages.length}）：
                         </span>
                         {relatedVillages.map((v) => (
                           <Link
@@ -416,6 +600,19 @@ export const LineagePage: React.FC = () => {
                   </div>
                 );
               })
+            )}
+            {!query && matchedBranches.length > 18 && (
+              <div className="pt-2 text-center">
+                <button
+                  type="button"
+                  onClick={() => setShowAllBranches((v) => !v)}
+                  className="rounded-full border border-accent bg-surface px-5 py-2 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
+                >
+                  {showAllBranches
+                    ? '收起至前 18 条支脉'
+                    : `展开查看其余 ${matchedBranches.length - 18} 条支脉（共 ${matchedBranches.length} 条）`}
+                </button>
+              </div>
             )}
           </div>
         </section>

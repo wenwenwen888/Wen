@@ -114,8 +114,8 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
       (v) =>
         v.auditGroup !== '普查入口' &&
         v.auditGroup !== '文物线索' &&
-        v.coordinates.lng > 100 &&
-        v.coordinates.lat > 18
+        v.coordinates.lng > 73 &&
+        v.coordinates.lat > 3
     );
   }, [villages, focusVillage]);
 

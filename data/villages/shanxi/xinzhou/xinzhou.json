@@ -1,0 +1,702 @@
+[
+  {
+    "id": "sx-xz-dx-huifeng",
+    "name": "受禄乡回凤村",
+    "aliases": [
+      "回凤村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "定襄县",
+      "受禄乡",
+      "回凤村"
+    ],
+    "city": "忻州市",
+    "district": "定襄县",
+    "town": "受禄乡",
+    "coordinates": {
+      "lng": 112.995,
+      "lat": 38.498,
+      "precision": "town",
+      "note": "定位至忻州市定襄县受禄乡回凤村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西忻州定襄原平温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "定襄县",
+      "元代迁出祖地",
+      "《东社温氏族谱》"
+    ],
+    "summary": "定襄县受禄乡回凤村为《东社温氏族谱》《原平城头温氏家谱》明确记载的晋北温氏祖居村，元代中叶一世祖温仲自回凤村迁崞州城头村，再衍生原平温东社村等支脉。",
+    "introduction": "回凤村隶属山西省忻州市定襄县受禄乡，地处忻定盆地东缘。据《东社温氏族谱》与《原平城头温氏家谱》明确记载，一世祖温仲原居定襄县回凤村，于元代中叶迁居崞州（今原平市）同川城头村；其三世孙温子柔于元延祐年间定居城头，四子温世隆于明洪武年间再迁原平东社繁衍成温东社村与王东社村。回凤村因此成为忻州定襄—原平一线温氏宗族在元代以前的重要祖源发祥村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考",
+      "locationNote": "忻州市定襄县受禄乡回凤村",
+      "description": "村内现存温氏遗迹及宗祠情况待实地走访核实。"
+    },
+    "lineage": {
+      "founder": "温仲（元代中叶一世祖）",
+      "generationNumber": 1,
+      "generationBase": "以元代原居定襄回凤村之一世祖温仲起算",
+      "branchId": "shanxi-dingxiang-yuanping-wenzhong",
+      "branchName": "晋北定襄回凤—原平东社温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "现存谱目确认一世温仲世系，字辈全文待阅原谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": [
+        {
+          "findingItem": "元代一世祖温仲原居回凤村谱载核实",
+          "graphLabel": "定襄回凤村→原平城头村→温东社村",
+          "place": "山西省忻州市原平市同川镇温东社村（经城头村）",
+          "dynastyOrPeriod": "元代中叶至明洪武年间",
+          "ancestor": "温仲（一世）、温子柔（三世）、温世隆（四世）",
+          "detail": "温仲自回凤村迁城头村，延祐间三世温子柔定居，洪武间四子温世隆迁东社立温东社村。",
+          "villageId": "sx-xz-yp-wendongshe"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "元代中叶",
+        "title": "一世祖温仲自回凤村迁崞州城头村",
+        "detail": "原居定襄回凤村的温仲北迁崞州（今原平）城头村，开启原平城头与东社温氏支脉。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《东社温氏族谱》定襄回凤村温仲世系目录",
+        "publisher": "中华家谱图书馆（jiapulib.com）",
+        "date": "待考",
+        "summary": "明确著录一世祖温仲原居定襄县回凤村，元中叶迁崞州城头村，后裔洪武间迁东社。",
+        "url": "https://jiapulib.com/jiapu/42281",
+        "grade": "B"
+      },
+      {
+        "title": "定襄县受禄乡行政区划名录（含回凤村）",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "确认回凤村隶属山西省忻州市定襄县受禄乡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfhr8gAEr60Klo3oVlxr2txKCrBDsHWxvDKHkExlJWkWguk4CJC7SEG17N47MuCLXDSDl87MFpNRDIm5be1Cfaby4KL2iILL-EMYuLCXUqUY1ocdgM7LwyMqQdmPFssYlwjgQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "元代一世祖温仲原居回凤村谱载核实",
+        "source": "中华家谱图书馆（jiapulib.com）",
+        "status": "已核原文",
+        "url": "https://jiapulib.com/jiapu/42281",
+        "detail": "证实定襄县回凤村为元代温仲原居祖村。"
+      },
+      {
+        "item": "受禄乡回凤村行政归属核实",
+        "source": "行政区划网（xzqh.org）",
+        "status": "已核原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfhr8gAEr60Klo3oVlxr2txKCrBDsHWxvDKHkExlJWkWguk4CJC7SEG17N47MuCLXDSDl87MFpNRDIm5be1Cfaby4KL2iILL-EMYuLCXUqUY1ocdgM7LwyMqQdmPFssYlwjgQ==",
+        "detail": "确认回凤村隶属忻州市定襄县受禄乡。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sx-xz-dx-huifeng.jpg",
+        "kind": "location_map",
+        "caption": "山西省 · 定襄县受禄乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ]
+  },
+  {
+    "id": "sx-xz-yp-wendongshe",
+    "name": "同川镇温东社村（原东社镇）",
+    "aliases": [
+      "温东社村",
+      "东社温氏"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川镇",
+      "温东社村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "同川镇",
+    "coordinates": {
+      "lng": 112.825,
+      "lat": 38.758,
+      "precision": "town",
+      "note": "定位至忻州市原平市同川镇（原东社镇）温东社村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西忻州定襄原平温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "《东社温氏族谱》",
+      "明洪武立村"
+    ],
+    "summary": "原平市同川镇（原东社镇）温东社村为晋北著名温姓聚居村，据《东社温氏族谱》记载，明洪武年间温世隆由同镇城头村（其祖温仲元中叶自定襄回凤迁入）分迁东社繁衍成族，2017年续修新谱。",
+    "introduction": "温东社村隶属山西省忻州市原平市同川镇（原属东社镇，现随乡镇区划调整并入同川镇）。据《东社温氏族谱》（2017年温峰等纂修）及《原平城头温氏家谱》记载，其一世祖温仲原居定襄县受禄乡回凤村，元代中叶北迁崞州城头村；三世始迁祖温子柔（原名温柔）于元延祐年间定居城头村；温子柔第四子温世隆于明洪武年间由城头村东迁至东社一带开基立业，子孙繁衍形成今温东社村与王东社村，合称「东社温氏」，世系源流清晰绵延六百余年。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考",
+      "locationNote": "忻州市原平市同川镇（原东社镇）温东社村",
+      "description": "2017年宗亲续修《东社温氏族谱》，村内现存宗祠建筑实体待实地核查。"
+    },
+    "lineage": {
+      "founder": "温世隆（明洪武迁东社祖，温子柔第四子）",
+      "generationNumber": 4,
+      "generationBase": "以元代定襄回凤村迁崞州城头一世祖温仲起算",
+      "branchId": "shanxi-dingxiang-yuanping-wenzhong",
+      "branchName": "晋北定襄回凤—原平东社温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "2017年温峰等续修《东社温氏族谱》，完整字辈待阅原谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "元末明初自定襄回凤经城头迁入东社",
+          "graphLabel": "定襄回凤村→原平城头村→温东社村",
+          "place": "山西省忻州市定襄县受禄乡回凤村（经原平城头村）",
+          "dynastyOrPeriod": "元代中叶至明洪武年间",
+          "ancestor": "温仲、温子柔、温世隆",
+          "detail": "元中叶温仲由定襄回凤迁崞州城头，延祐间三世温子柔定居，明洪武间四子温世隆迁东社建村。",
+          "villageId": "sx-xz-dx-huifeng"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "元延祐年间（1314—1320）",
+        "title": "三世温子柔定居崞县城头村",
+        "detail": "温仲后裔温子柔（温柔）定居城头村，筑牢原平温氏根基。"
+      },
+      {
+        "period": "明洪武年间",
+        "title": "四子温世隆分迁东社开基",
+        "detail": "温子柔第四子温世隆自城头迁东社，形成今温东社村、王东社村聚落。"
+      },
+      {
+        "period": "2017年",
+        "title": "续修《东社温氏族谱》",
+        "detail": "由温峰等人主持纂修新版《东社温氏族谱》，收入云家谱等家谱库。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《东社温氏族谱》（2017年温峰等续修）及世系摘要",
+        "publisher": "云家谱（yunjiapu.com）",
+        "date": "2017",
+        "summary": "著录2017年续修《东社温氏族谱》，记载定襄回凤—城头—东社温氏迁徙脉络。",
+        "url": "https://www.yunjiapu.com/book/624014",
+        "grade": "B"
+      },
+      {
+        "title": "《原平城头温氏家谱》与温子柔、温世隆迁东社记载",
+        "publisher": "族谱库（lulugu.com）",
+        "date": "待考",
+        "summary": "详载一世温仲、三世温子柔元延祐定居城头，及四子温世隆明洪武迁东社史实。",
+        "url": "https://www.lulugu.com/wen-2/93535.html",
+        "grade": "B"
+      },
+      {
+        "title": "原平市东社镇并入同川镇及温东社村行政区划",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "确认原平市原东社镇下辖城头村、温东社村、王东社村，现已并入同川镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E7%A4%BE%E9%95%87_(%E5%8E%9F%E5%B9%B3%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "元明世系与2017年续修族谱核实",
+        "source": "云家谱 / 族谱库（lulugu.com）",
+        "status": "已核原文",
+        "url": "https://www.lulugu.com/wen-2/93535.html",
+        "detail": "确认温子柔元延祐定居城头、四子温世隆明洪武迁东社立温东社村。"
+      },
+      {
+        "item": "原东社镇并入同川镇现行区划核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E7%A4%BE%E9%95%87_(%E5%8E%9F%E5%B9%B3%E5%B8%82)",
+        "detail": "核实温东社村现隶属忻州市原平市同川镇。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sx-xz-yp-wendongshe.jpg",
+        "kind": "location_map",
+        "caption": "山西省 · 原平市同川镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ]
+  },
+  {
+    "id": "sx-p3-xz-yp-chengtou",
+    "name": "同川镇城头村（原平城头温氏·温仲/温子柔支）",
+    "aliases": [
+      "城头村",
+      "古城头村",
+      "崞州城头村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川镇",
+      "城头村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "同川镇",
+    "coordinates": {
+      "lng": 112.788,
+      "lat": 38.742,
+      "precision": "town",
+      "note": "定位至忻州市原平市同川镇城头村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西忻州定襄原平温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "《原平城头温氏家谱》",
+      "太原堂",
+      "元代迁入枢纽"
+    ],
+    "summary": "忻州市原平市同川镇城头村传世有1984年《原平城头温氏家谱》，与《东社温氏族谱》互证元代中叶一世祖温仲携子温子柔自定襄回凤迁此开基、明洪武再分迁原平东社的完整世系链。",
+    "introduction": "城头村隶属山西省忻州市原平市同川镇（隋代曾于此置铜川县，古称崞州同川古城头村）。据1984年温富昌、温世杰纂修《原平城头温氏家谱》（一册）及2017年温峰主编《东社温氏族谱》（太原堂）记载：一世祖温仲于元代中叶自定襄县回凤村（sx-xz-dx-huifeng）迁居崞州同川城头村，其子温子柔（原名温柔，元延祐年间）为始迁祖，生五子；其中第四子温世隆于明洪武年间再自城头村分迁至原平东社（今温东社村，sx-xz-yp-wendongshe）。城头村系补齐晋北「定襄回凤→原平城头→原平东社」三级迁徙闭环的核心枢纽古村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考",
+      "locationNote": "忻州市原平市同川镇城头村",
+      "description": "《东社温氏族谱》与同宗谱系明标堂号「太原堂」，城头村本村宗祠实体保存现状待实地核查。"
+    },
+    "lineage": {
+      "founder": "温仲（一世祖，元代中叶）；温子柔（温柔，始迁祖）",
+      "generationNumber": 1,
+      "generationBase": "以元代中叶自定襄回凤迁崞州城头村之一世祖温仲起算",
+      "branchId": "shanxi-dingxiang-yuanping-wenzhong",
+      "branchName": "晋北定襄回凤—原平城头—东社温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "1984年《原平城头温氏家谱》与2017年《东社温氏族谱》馆藏目录未公开全文派语字辈，待阅原书补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省忻州市定襄县受禄乡回凤村",
+          "dynastyOrPeriod": "元代中叶",
+          "ancestor": "温仲、温子柔（温柔）",
+          "detail": "据《原平城头温氏家谱》与《东社温氏族谱》，一世祖温仲于元代中叶携子温子柔（元延祐年间）由定襄县回凤村迁居崞州同川古城头村。",
+          "villageId": "sx-xz-dx-huifeng"
+        }
+      ],
+      "to": [
+        {
+          "place": "山西省忻州市原平市同川镇温东社村（原东社镇）",
+          "dynastyOrPeriod": "明洪武年间",
+          "ancestor": "温世隆",
+          "detail": "温子柔第四子温世隆于明洪武年间自城头村分迁至本县东社（今温东社村），开基繁衍成东社温氏一脉。",
+          "villageId": "sx-xz-yp-wendongshe"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "元代中叶（延祐年间）",
+        "title": "温仲、温子柔由定襄回凤迁居城头村",
+        "detail": "自定襄回凤村迁至崞州同川古城头村开基，温子柔生五子，支脉渐盛。"
+      },
+      {
+        "period": "明洪武年间",
+        "title": "四子温世隆由城头村分迁原平东社",
+        "detail": "温世隆迁居原平东社（今温东社村），形成原平东社温氏大支。"
+      },
+      {
+        "period": "1984年",
+        "title": "纂修《原平城头温氏家谱》",
+        "detail": "温富昌、温世杰等纂修《原平城头温氏家谱》（一册），系统记录温仲、温子柔世系与支派分布。"
+      },
+      {
+        "period": "2017年",
+        "title": "《东社温氏族谱》再续同源世系",
+        "detail": "温峰等主编《东社温氏族谱》（太原堂），再次明载定襄回凤→城头村→东社迁徙源流。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p3-xz-yp-chengtou.jpg",
+        "kind": "ai_realistic",
+        "caption": "山西省忻州市原平市同川镇城头村同川古村落意象（待实拍替换）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《东社温氏族谱》（2017年温峰编，太原堂，载温仲迁城头村源流）",
+        "publisher": "中华家谱图书馆（jiapulib.com）",
+        "date": "2017",
+        "summary": "载明始祖温仲于元代中叶由定襄县回凤村迁居崞州同川城头村，三世温世隆明洪武迁居东社。",
+        "url": "https://jiapulib.com/jiapu/42281",
+        "grade": "A"
+      },
+      {
+        "title": "《原平城头温氏家谱》（1984年温富昌、温世杰纂修）书目提要",
+        "publisher": "谱牒目录（lulugu.com）",
+        "date": "1984",
+        "summary": "详述城头村始迁祖温子柔（温柔）元代延祐年间迁崞县城头村，生五子，四子温世隆迁东社。",
+        "url": "https://www.lulugu.com/wen-2/93523.html",
+        "grade": "B"
+      },
+      {
+        "title": "原平温氏家谱与东社温氏族谱馆藏目录",
+        "publisher": "云家谱（yunjiapu.com）",
+        "date": "2017",
+        "summary": "交叉著录1984年原平城头温氏家谱与2017年东社温氏族谱。",
+        "url": "https://www.yunjiapu.com/book/624014",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 山西",
+    "findings": [
+      {
+        "item": "元明「定襄回凤→原平城头→原平东社」温仲世系核证",
+        "source": "中华家谱图书馆 / 谱牒目录",
+        "status": "已核原文",
+        "url": "https://jiapulib.com/jiapu/42281",
+        "detail": "多谱互证元代温仲、温子柔由定襄回凤迁原平城头村，四子温世隆明洪武分迁原平东社。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p3-xz-xf-wencun",
+    "name": "合索镇温村（唐崇明寺古村）",
+    "aliases": [
+      "温村",
+      "原合索乡温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "忻府区",
+      "合索镇",
+      "温村"
+    ],
+    "city": "忻州市",
+    "district": "忻府区",
+    "town": "合索镇",
+    "coordinates": {
+      "lng": 112.502,
+      "lat": 38.442,
+      "precision": "town",
+      "note": "定位至忻州市忻府区城西约 20 公里合索镇温村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西忻州忻定盆地温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "忻府区",
+      "明前温姓立村",
+      "唐代崇明寺"
+    ],
+    "summary": "忻州市忻府区合索镇（2021年5月合索乡撤乡设镇）法定行政村，位于忻州城西九龙冈西端，据地方史料载明代以前因早期温姓聚居得名，村内存始建于唐初的崇明寺古建与明清碑刻。",
+    "introduction": "温村隶属山西省忻州市忻府区合索镇（原合索乡于2021年5月撤乡设镇），位于忻州城区西约 20 公里九龙冈西端、陀罗山脚下。据地方史料与村史记载，该村历史悠久，明代以前即因早期温姓聚居而得名「温村」（曾分下村与石窑等部，后统称温村），明洪武年间亦有乔姓等外地移民迁入共居。村内保存有始建于唐初、清代多次重修的崇明寺（现存正殿、戏台及明清石碑、经幢等文物），系忻定盆地兼具早年温姓开村记忆与深厚古建遗存的代表村落。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考（村内存唐初崇明寺及明清碑刻）",
+      "locationNote": "忻州市忻府区合索镇温村",
+      "description": "村内古庙崇明寺保存多通明清石碑，温氏宗祠与堂号待结合村碑及老谱核查。"
+    },
+    "lineage": {
+      "founder": "待考（明代以前早期温姓先祖）",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "晋北忻府合索温村温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开家谱及派语字辈资料。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "唐初至明代以前",
+        "title": "建崇明寺与早期温姓聚居定名「温村」",
+        "detail": "相传村中崇明寺始建于唐初，明代以前因早期温姓聚居而得名温村。"
+      },
+      {
+        "period": "明洪武年间",
+        "title": "多姓移民迁入形成合居格局",
+        "detail": "明洪武年间乔姓等外地移民迁入，与原住温姓等共同繁衍。"
+      },
+      {
+        "period": "2021年5月",
+        "title": "合索乡撤乡设镇",
+        "detail": "原合索乡改设合索镇，温村延续法定行政村建制。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p3-xz-xf-wencun.jpg",
+        "kind": "ai_realistic",
+        "caption": "山西省忻州市忻府区合索镇温村陀罗山麓古寺村落意象（待实拍替换）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2021年5月忻府区合索乡撤乡设合索镇及温村行政区划条目",
+        "publisher": "维基百科",
+        "date": "2021-05",
+        "summary": "确认2021年5月合索乡撤乡设镇，温村为合索镇下辖法定行政村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%88%E7%B4%A2%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "忻府区合索温村因早期温姓聚居得名及唐代崇明寺古建记述",
+        "publisher": "地方文史图文（baidu.com）",
+        "date": "待考",
+        "summary": "记载温村位于忻州城西约20公里，明代以前因温姓聚居得名，村内存唐初崇明寺、戏台及明清碑刻。",
+        "url": "https://kuku.baidu.com/landing/tscp_doc/7184cdbb76e820af014ca89aaa861d95",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 山西",
+    "findings": [
+      {
+        "item": "忻府区合索镇温村2021年区划及早年温姓得名与崇明寺核实",
+        "source": "维基百科 / 地方文史图文",
+        "status": "已核原文",
+        "url": "https://kuku.baidu.com/landing/tscp_doc/7184cdbb76e820af014ca89aaa861d95",
+        "detail": "确认温村明代以前因温姓聚居得名，现归忻府区合索镇，村内存唐崇明寺古建。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p3-xz-jl-wenjiaping",
+    "name": "神峪沟乡温家坪村",
+    "aliases": [
+      "温家坪村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "静乐县",
+      "神峪沟乡",
+      "温家坪村"
+    ],
+    "city": "忻州市",
+    "district": "静乐县",
+    "town": "神峪沟乡",
+    "coordinates": {
+      "lng": 111.832,
+      "lat": 38.316,
+      "precision": "town",
+      "note": "定位至忻州市静乐县神峪沟乡温家坪村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西忻州晋西北温姓线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "静乐县",
+      "汾河上游",
+      "温姓村名线索"
+    ],
+    "summary": "忻州市静乐县神峪沟乡法定行政村，地处晋西北管涔山南麓汾河上游丘陵区，填补静乐县温姓村落空白。",
+    "introduction": "温家坪村隶属山西省忻州市静乐县神峪沟乡，为神峪沟乡下辖行政村，地处汾河上游黄土丘陵旱作林果区（近年村民依托旱坡地发展苹果、核桃等林果经济）。该村以温姓结合北方山地坪台地貌命名，填补了忻州西翼静乐县的温姓村落空白，村内温氏人口占比与谱牒源流待实地考察。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "忻州市静乐县神峪沟乡温家坪村",
+      "description": "未见公开宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开家谱及派语字辈资料。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "现代",
+        "title": "静乐县神峪沟乡温家坪村建制及林果农业发展",
+        "detail": "作为神峪沟乡建制村，近年依托丘陵旱地发展经济林果产业。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sx-p3-xz-jl-wenjiaping.jpg",
+        "kind": "location_map",
+        "caption": "山西省 · 静乐县神峪沟乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "静乐县神峪沟乡行政区划与温家坪村目录",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "确认温家坪村隶属山西省忻州市静乐县神峪沟乡。",
+        "url": "http://www.xzqh.org/html/show/sx/27915.html",
+        "grade": "A"
+      },
+      {
+        "title": "静乐县温家坪村丘陵林果产业发展报道",
+        "publisher": "新浪新闻（sina.com.cn）",
+        "date": "待考",
+        "summary": "报道静乐县温家坪村农户因地制宜发展苹果、核桃等特色林果经济。",
+        "url": "http://slide.news.sina.com.cn/slide_1_86058_212552.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 山西",
+    "findings": [
+      {
+        "item": "静乐县神峪沟乡温家坪村建制核实",
+        "source": "行政区划网 / 新浪新闻",
+        "status": "公开网页核证",
+        "url": "http://www.xzqh.org/html/show/sx/27915.html",
+        "detail": "确认温家坪村隶属忻州市静乐县神峪沟乡，填补静乐县空白。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p3-xz-sc-wenjiashan",
+    "name": "八角镇温家山村",
+    "aliases": [
+      "温家山村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "神池县",
+      "八角镇",
+      "温家山村"
+    ],
+    "city": "忻州市",
+    "district": "神池县",
+    "town": "八角镇",
+    "coordinates": {
+      "lng": 112.142,
+      "lat": 39.218,
+      "precision": "town",
+      "note": "定位至忻州市神池县八角镇温家山村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西忻州晋西北温姓线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "神池县",
+      "八角古堡镇",
+      "温姓村名线索"
+    ],
+    "summary": "忻州市神池县八角镇 31 个法定行政村之一，地处管涔山北麓明长城八角堡一带，填补神池县温姓村落空白。",
+    "introduction": "温家山村隶属山西省忻州市神池县八角镇，为该镇所辖 31 个建制行政村之一（同市忻府区兰村乡另有一同名温家山村）。八角镇因明代长城重镇八角堡得名，地处管涔山北麓与朔州宁武交界高寒山地，温家山村作为明清以来塞北边堡周边以温姓冠名的山地建制村，填补神池县空白，具体温氏开基年代与族谱待实地核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "忻州市神池县八角镇温家山村",
+      "description": "未见公开宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开家谱及派语字辈资料。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "现代",
+        "title": "神池县八角镇温家山村建制",
+        "detail": "列入忻州市神池县八角镇 31 个法定行政村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sx-p3-xz-sc-wenjiashan.jpg",
+        "kind": "location_map",
+        "caption": "山西省 · 神池县八角镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "神池县八角镇行政区划与温家山村条目",
+        "publisher": "维基百科（据国家统计局区划代码）",
+        "date": "待考",
+        "summary": "确认温家山村为忻州市神池县八角镇下辖 31 个行政村之一。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E8%A7%92%E9%95%87_(%E7%A5%9E%E6%B1%A0%E5%8E%BF)",
+        "grade": "B"
+      },
+      {
+        "title": "神池县八角镇温家山村地名概况",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "交叉收录忻州市神池县八角镇温家山村建制信息。",
+        "url": "http://www.tcmap.com.cn/quhua/wenjiashancun.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 山西",
+    "findings": [
+      {
+        "item": "神池县八角镇温家山村行政建制双源核实",
+        "source": "维基百科 / 博雅地名网",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E8%A7%92%E9%95%87_(%E7%A5%9E%E6%B1%A0%E5%8E%BF)",
+        "detail": "确认温家山村为神池县八角镇法定行政村，填补神池县空白。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  }
+]

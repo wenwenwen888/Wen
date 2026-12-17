@@ -1,0 +1,483 @@
+[
+  {
+    "id": "hn-cs-ly-zhangfang-jinguishan",
+    "name": "浏阳市张坊镇金龟山温氏宗祠",
+    "aliases": [
+      "张坊温氏祠",
+      "金龟山温氏祠堂",
+      "张家坊金龟山房"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "浏阳市",
+      "张坊镇",
+      "金龟山温氏宗祠"
+    ],
+    "city": "长沙市",
+    "district": "浏阳市",
+    "town": "张坊镇",
+    "coordinates": {
+      "lng": 114.085,
+      "lat": 28.208,
+      "precision": "town",
+      "note": "张坊镇中心示意坐标，金龟山宗祠精确经纬度待实地测绘。"
+    },
+    "clusterGroup": "湘东浏阳客家温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "浏阳市",
+      "客家民系",
+      "温氏宗祠",
+      "忠武堂"
+    ],
+    "summary": "浏阳张坊古称洞溪市，为湘东客家文化重镇；据宗亲与族谱资料，当地金龟山房温氏由广东梅县古塘坪迁来，温景玉子温振彩开基并设金龟山温氏祠堂。",
+    "introduction": "张坊镇地处湖南浏阳东部大围山麓，古称洞溪市，是浏阳客家人口最集中、客家方言与民俗保存最完整的乡镇之一。\n\n据湘粤客家文化田野调研报道及温氏宗亲寻根文献记载，张坊金龟山房温氏源自广东梅县西门古塘坪马子巷，先祖经播迁后由温景玉之子温振彩来到浏阳张坊创建金龟山基业，并建有温氏宗祠（金龟山祠）。当地温氏宗亲代表温正桥长期致力于考证张坊金龟山房世系与联络湘粤赣宗亲。金龟山祠的精确建祠年份、现存建筑格局及与清光绪二十八年《浏阳温氏祠族谱》（忠武堂）的世系对接，仍有待进一步核验原谱与碑刻。",
+    "ancestralHall": {
+      "hallName": "忠武堂 / 太原堂",
+      "shrineName": "金龟山温氏宗祠（张坊温氏祠）",
+      "locationNote": "位于长沙市浏阳市张坊镇金龟山一带，精确门牌待核。",
+      "description": "系张坊镇客家温氏金龟山房宗祠，承载自广东梅县北迁湘东的客家宗族记忆。"
+    },
+    "lineage": {
+      "founder": "温振彩（景玉公之子，据宗亲谱述）",
+      "generationNumber": null,
+      "generationBase": "谱尊唐虔化令温誗为远祖；金龟山房世次起算待核原谱",
+      "branchId": "branch-hn-liuyang-zhongwu",
+      "branchName": "浏阳温氏（忠武堂 · 张坊金龟山房）",
+      "generationPoem": [
+        "白",
+        "秉",
+        "良",
+        "宇",
+        "祖",
+        "必",
+        "绍",
+        "有",
+        "朝",
+        "守",
+        "应",
+        "世",
+        "逢",
+        "其",
+        "贤",
+        "立",
+        "志",
+        "腾",
+        "三",
+        "楚",
+        "敬",
+        "修",
+        "本",
+        "孝",
+        "忠",
+        "俊",
+        "秀",
+        "登",
+        "庠",
+        "序",
+        "文",
+        "运",
+        "起",
+        "昌",
+        "隆",
+        "才",
+        "能",
+        "庭",
+        "选",
+        "主"
+      ],
+      "generationPoemNote": "系公开整理的浏阳温氏派语，金龟山房是否完全同用需以当地原谱为准。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅州市梅县区（原梅县西门古塘坪马子巷）",
+          "dynastyOrPeriod": "明清时期（具体年份待核）",
+          "ancestor": "温振彩（景玉公之子）",
+          "detail": "据张坊温氏宗亲及族谱寻根资料，金龟山房先祖自广东梅县西门古塘坪马子巷迁入湖南浏阳张坊开基。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "梅县客家温氏迁居浏阳张坊",
+        "detail": "温景玉之子温振彩自广东梅县迁至浏阳东乡张家坊创建金龟山基业并设立祠堂。"
+      },
+      {
+        "period": "清光绪二十八年（1902年）",
+        "title": "纂修《浏阳温氏祠族谱》",
+        "detail": "浏阳温氏忠武堂由温达赓、温恒兴等主修《浏阳温氏祠族谱》（十三卷首一卷，木活字本），收录源流、祠图与各房世系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hn-cs-ly-zhangfang-jinguishan.jpg",
+        "kind": "ai_realistic",
+        "caption": "浏阳张坊镇山地客家村落与传统祠堂风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湘东客家文化与浏阳张坊温氏宗祠田野报道",
+        "publisher": "梅州网",
+        "summary": "报道湘东罗霄山脉客家文化走廊，提及浏阳张坊镇温氏宗祠及当地温氏宗亲代表温正桥。",
+        "url": "https://mzrb.meizhou.cn/html/2023-08/03/content_337776.htm",
+        "grade": "B"
+      },
+      {
+        "title": "浏阳张坊金龟山房温氏源流考证资料",
+        "publisher": "族谱录",
+        "summary": "记载张坊金龟山房温氏源自广东梅县西门古塘坪马子巷，由景玉公子振彩公来张坊创金龟山基业并建祠。",
+        "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=22507",
+        "grade": "C"
+      },
+      {
+        "title": "浏阳张坊镇客家文化概况报道",
+        "publisher": "华声在线",
+        "summary": "介绍张坊古称洞溪市，是浏阳客家人最集中、保留客家话与传统宗祠文化的代表乡镇。",
+        "url": "https://m.voc.com.cn/xhn/news/202505/29335952.html",
+        "grade": "B"
+      },
+      {
+        "title": "浏阳温氏字辈派语公开整理",
+        "publisher": "搜狐网",
+        "summary": "整理流传于湖南浏阳的温氏40字派语（白秉良宇祖……才能庭选主）。",
+        "url": "https://www.sohu.com/a/1107907371_121150485",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "张坊客家温氏宗祠与宗亲考证",
+        "source": "梅州网",
+        "url": "https://mzrb.meizhou.cn/html/2023-08/03/content_337776.htm",
+        "status": "媒体调研线索待核原谱",
+        "detail": "提及浏阳张坊镇存在温氏宗祠及当地宗亲代表温正桥，属湘东客家聚落。"
+      },
+      {
+        "item": "梅县迁张坊金龟山房始祖线索",
+        "source": "族谱录",
+        "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=22507",
+        "status": "二手谱述待核",
+        "detail": "记张坊金龟山房源自广东梅县西门古塘坪马子巷，景玉公子振彩公开基。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-cs-ly-liudong-bangang",
+    "name": "浏阳市浏东板冈（谱载地名）",
+    "aliases": [
+      "浏东板冈体星公房",
+      "板冈温氏"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "浏阳市",
+      "乡镇待考",
+      "浏东板冈（谱载地名）"
+    ],
+    "city": "长沙市",
+    "district": "浏阳市",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 113.643,
+      "lat": 28.163,
+      "precision": "county",
+      "note": "浏阳市域示意点，谱载“浏东板冈”对应的今具体乡镇村组待核。"
+    },
+    "clusterGroup": "湘东浏阳客家温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "湖南省",
+      "浏阳市",
+      "清代木活字谱",
+      "忠武堂",
+      "谱载地名"
+    ],
+    "summary": "清光绪二十八年（1902年）木活字本《浏阳温氏族谱》（忠武堂）目录载有“法优公支下、浏东板冈体星公房”世系，今对应乡镇待考。",
+    "introduction": "《浏阳温氏族谱》与《浏阳温氏祠族谱》（清光绪二十八年即1902年木活字本，堂号忠武堂，温达赓、温恒兴主修）均被多家家谱书目收录。\n\n谱目明载远祖为唐代开元虔化县令温誗（落籍江西石城县溪南双井温坊檀树下），清初及明清之际后裔由粤、闽、赣迁入浏阳；存卷特别标出“法优公支下，浏东板冈体星公房，欲字派起世系”。“浏东板冈”位于浏阳东部客家与湘赣边走廊，具体对应今浏阳东乡何镇何村仍有待核查原谱屋图与地方地名志。",
+    "ancestralHall": {
+      "hallName": "忠武堂",
+      "shrineName": "浏阳温氏宗祠（谱载祠图）",
+      "locationNote": "谱载浏东板冈，今确切村址待考。",
+      "description": "《浏阳温氏祠族谱》卷首收有祠堂记、尝产记与祠图。"
+    },
+    "lineage": {
+      "founder": "温法优（支祖）；体星公房",
+      "generationNumber": null,
+      "generationBase": "谱尊唐虔化令温誗为七十四世远祖；体星公房欲字派起世次待核原谱",
+      "branchId": "branch-hn-liuyang-zhongwu",
+      "branchName": "浏阳温氏（忠武堂 · 浏东板冈体星公房）",
+      "generationPoem": [],
+      "generationPoemNote": "谱目提及“欲”字派，完整房派字序待查原谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省赣州市石城县溪南双井温坊檀树下（谱载远祖地）及粤闽赣边区",
+          "dynastyOrPeriod": "清初（据《浏阳温氏祠族谱》谱目）",
+          "ancestor": "温誗后裔 / 温法优支",
+          "detail": "《浏阳温氏祠族谱》记族人自江西石城源流，清初相继由粤、闽、赣迁入浏阳。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪二十八年（1902年）",
+        "title": "木活字印行《浏阳温氏族谱》《浏阳温氏祠族谱》",
+        "detail": "忠武堂温达赓、温恒兴主修，温和礼、温盛瑶纂修，存卷记浏东板冈体星公房世系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-cs-ly-liudong-bangang.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 浏阳市乡镇待考区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《浏阳温氏族谱》《浏阳温氏祠族谱》（光绪二十八年忠武堂）书目",
+        "publisher": "家谱网/古籍谱目（best198）",
+        "summary": "载《浏阳温氏祠族谱》十三卷首一卷及《浏阳温氏族谱》法优公支下浏东板冈体星公房欲字派起世系。",
+        "url": "http://www.jiapu.tv.best198.com/z/2013/17026.html",
+        "grade": "C"
+      },
+      {
+        "title": "浏阳温氏族谱藏目摘要",
+        "publisher": "华人寻根网",
+        "summary": "收录清光绪二十八年木活字本《浏阳温氏族谱》忠武堂藏本及法优公支下、浏东板冈、体星公房信息。",
+        "url": "https://jiapulib.com/jiapu/22493",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "忠武堂浏东板冈体星公房谱目",
+        "source": "家谱网/古籍谱目（best198）",
+        "url": "http://www.jiapu.tv.best198.com/z/2013/17026.html",
+        "status": "谱目二手线索待核",
+        "detail": "清光绪二十八年木活字本记忠武堂温法优支下浏东板冈体星公房，今对应行政村待核。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p3-cs-wc-bairuopu-wenjiatang",
+    "name": "望城区白箬铺镇排子山村温家塘组",
+    "aliases": [
+      "排子山村温家塘组",
+      "白箬铺温家塘"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "望城区",
+      "白箬铺镇",
+      "排子山村温家塘组"
+    ],
+    "city": "长沙市",
+    "district": "望城区",
+    "town": "白箬铺镇",
+    "coordinates": {
+      "lng": 112.768,
+      "lat": 28.248,
+      "precision": "town",
+      "note": "长沙市望城区白箬铺镇中心示意坐标，排子山村温家塘组精确点位待核。"
+    },
+    "clusterGroup": "湘中长株潭温姓聚落与宗祠",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "湖南省",
+      "长沙市",
+      "望城区",
+      "村民小组",
+      "湘江西岸"
+    ],
+    "summary": "位于长沙市望城区白箬铺镇排子山村的现行村民小组，填补长沙市区（非浏阳片区）温姓基层村组档案空白。",
+    "introduction": "温家塘组隶属湖南省长沙市望城区西南部白箬铺镇排子山村，地处长沙河西湘江支流丘陵生态农业带，西临宁乡市。\n\n公开基层服务网点及行政区划地址信息明确载有“湖南省长沙市望城区白箬铺镇排子山村温家塘组”。该地名体现湘中农村典型的“姓氏+水塘”聚落命名格局，证明长沙西部河西片区亦存实名温姓村组，其温姓迁入年代、与长沙府旧志及周边浏阳/宁乡温氏的支脉关系待实地核考。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于长沙市望城区白箬铺镇排子山村温家塘组，宗祠存否待核。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（长沙望城温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开排子山村温氏族谱与字辈，待实地访查。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "实名列入白箬铺镇排子山村基层地址",
+        "detail": "公开服务网点地址信息明确标注“长沙市望城区白箬铺镇排子山村温家塘组”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-p3-cs-wc-bairuopu-wenjiatang.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 望城区白箬铺镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "长沙市望城区白箬铺镇排子山村温家塘组基层网点地址记录",
+        "publisher": "长沙社区通（cssqt.com）",
+        "summary": "明确载有湖南省长沙市望城区白箬铺镇排子山村温家塘组标准基层地址。",
+        "url": "http://m.cssqt.com/a/397/",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 湖南",
+    "findings": [
+      {
+        "item": "白箬铺镇排子山村温家塘组实名地址核证",
+        "source": "长沙社区通（cssqt.com）",
+        "url": "http://m.cssqt.com/a/397/",
+        "status": "公开网页核证",
+        "detail": "证实长沙市望城区白箬铺镇排子山村辖有温家塘组。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p3-cs-ly-yonghe-wenjiachong",
+    "name": "浏阳市永和镇七宝山村（原七宝山乡蒋埠江村）温家冲",
+    "aliases": [
+      "七宝山乡蒋埠江村温家冲",
+      "永和镇七宝山村温家冲"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "浏阳市",
+      "永和镇",
+      "七宝山村温家冲"
+    ],
+    "city": "长沙市",
+    "district": "浏阳市",
+    "town": "永和镇",
+    "coordinates": {
+      "lng": 113.895,
+      "lat": 28.258,
+      "precision": "town",
+      "note": "浏阳市永和镇（原七宝山乡片区）示意坐标，原蒋埠江村温家冲精确点位待测。"
+    },
+    "clusterGroup": "湘东浏阳客家温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "湖南省",
+      "长沙市",
+      "浏阳市",
+      "自然冲塅",
+      "湘东丘陵"
+    ],
+    "summary": "原属浏阳市七宝山乡蒋埠江村的自然村落“温家冲”，2015年后随乡镇与村级合并归属永和镇七宝山村，系浏阳除张坊、板冈之外的新增实名温姓地名。",
+    "introduction": "温家冲原位于湖南省长沙市浏阳市东部原七宝山乡蒋埠江村境内，地处浏阳东乡丘陵山区，与竹园冲、樟木冲、江家大屋等自然屋场相邻。\n\n2015年11月浏阳市乡镇区划调整，原七宝山乡并入永和镇；随后的村级区划调整中，原蒋埠江村与宝山村合并设立七宝山村。该地紧邻浏阳张坊镇等客家温氏集中区域，但是否直隶《浏阳温氏祠族谱》（忠武堂）下辖房支及当地具体方言归属，尚待核对原谱确认。",
+    "ancestralHall": {
+      "hallName": "待考（邻近浏阳忠武堂片区）",
+      "shrineName": "待考",
+      "locationNote": "位于浏阳市永和镇七宝山村（原蒋埠江村）温家冲，是否建有支祠待核。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（浏阳东乡温氏线索，与忠武堂支脉关系待核）",
+      "generationPoem": [],
+      "generationPoemNote": "是否同用浏阳温氏“白秉良宇祖……”派语需核原谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2015年11月及随后合村",
+        "title": "原七宝山乡蒋埠江村并入永和镇七宝山村",
+        "detail": "浏阳市区划调整将原七宝山乡并入永和镇，原蒋埠江村（含温家冲）与宝山村合并为七宝山村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-p3-cs-ly-yonghe-wenjiachong.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 浏阳市永和镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浏阳市七宝山乡蒋埠江村周边地点“温家冲”收录",
+        "publisher": "亿个村",
+        "summary": "载明原浏阳市七宝山乡蒋埠江村下辖自然地点包含温家冲。",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=A401846CF7D0F483",
+        "grade": "C"
+      },
+      {
+        "title": "浏阳市2015年七宝山乡并入永和镇行政区划调整记录",
+        "publisher": "维基百科",
+        "summary": "记载2015年11月湖南省民政厅批复原七宝山乡与永和镇合并设立新永和镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%83%E5%AE%9D%E5%B1%B1%E4%B9%A1",
+        "grade": "B"
+      },
+      {
+        "title": "原蒋埠江村与宝山村合并设立七宝山村报道",
+        "publisher": "华声在线",
+        "summary": "证实原七宝山乡蒋埠江村经村级区划调整已并入永和镇七宝山村。",
+        "url": "https://hunan.voc.com.cn/news/201604/26715807.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 湖南",
+    "findings": [
+      {
+        "item": "原蒋埠江村温家冲地名收录",
+        "source": "亿个村",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=A401846CF7D0F483",
+        "status": "地图与地名库核证",
+        "detail": "确认原浏阳市七宝山乡蒋埠江村存在自然地名温家冲。"
+      },
+      {
+        "item": "区划合并至永和镇七宝山村核证",
+        "source": "华声在线",
+        "url": "https://hunan.voc.com.cn/news/201604/26715807.html",
+        "status": "公开网页核证",
+        "detail": "确认原七宝山乡蒋埠江村今归属浏阳市永和镇七宝山村。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  }
+]

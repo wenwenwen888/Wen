@@ -1,0 +1,331 @@
+[
+  {
+    "id": "hi-dz-ly",
+    "name": "儋州市南丰镇鹿雅村（温氏宗祠）",
+    "aliases": [
+      "鹿雅村",
+      "南丰鹿雅村",
+      "儋州温氏宗祠",
+      "太原堂温氏宗祠"
+    ],
+    "regionPath": [
+      "海南省",
+      "儋州市",
+      "儋州市",
+      "南丰镇",
+      "鹿雅村"
+    ],
+    "city": "儋州市",
+    "district": "儋州市",
+    "town": "南丰镇",
+    "coordinates": {
+      "lng": 109.591,
+      "lat": 19.442,
+      "precision": "town",
+      "note": "海南省儋州市南丰镇鹿雅村片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "海南儋州客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "海南省",
+      "儋州市",
+      "南丰镇",
+      "客家镇",
+      "温氏宗祠",
+      "太原堂",
+      "宗祠堂联"
+    ],
+    "summary": "海南“客家镇”儋州南丰镇实名温氏宗祠所在村落，存太原堂长联“溯太原堂之旧泽……”与嵌村名联“鹿门堪隐逸；雅室尽安居”。",
+    "introduction": "鹿雅村位于海南省儋州市南丰镇，南丰镇客家人口约占全镇七成，素有海南“客家镇”之誉，是海南岛客家方言与宗祠文化保存最为浓郁的聚居区之一。\n\n据海南客家文化学者古小彬田野调查及客家宗祠楹联文献记载，鹿雅村建有太原堂温氏宗祠，历史上曾因松涛水库兴建等原因经历村址搬迁，抗战时期亦曾是冯白驹等琼崖纵队领导机关驻扎过的红色地标。宗祠内完整保留两副极具代表性的温氏楹联：其一长联云“溯太原堂之旧泽，宋封都督，元晋侍郎，从国朝定鼎，武伟文经，百世衣冠长济美；向寺前凸而来朝，右列蓬山，左环琴水，自官庙告成，报功崇德，千秋俎豆永馨香”；其二巧嵌村名云“鹿门堪隐逸；雅室尽安居”，生动刻画了客家温氏经赣闽粤渡琼后于儋州山水间安居立业的宗族记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "鹿雅村温氏宗祠",
+      "locationNote": "海南省儋州市南丰镇鹿雅村，存“溯太原堂之旧泽……”及“鹿门堪隐逸；雅室尽安居”楹联。"
+    },
+    "lineage": {
+      "founder": "待考（清代客家渡琼温氏支系）",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "branch-hi-dz-hakka",
+      "branchName": "海南儋州（南丰·那大）客家太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客家祖地（梅州、惠州、河源一带）",
+          "dynastyOrPeriod": "清代（嘉庆、咸丰移民潮前后）",
+          "detail": "海南儋州客家温氏多于清代随粤客移民潮渡琼，落籍南丰镇、那大镇一带开垦聚居。",
+          "graphLabel": "清代客家渡琼",
+          "findingItem": "儋州南丰鹿雅村温氏宗祠与楹联记录"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "客家温氏渡琼定居儋州南丰",
+        "detail": "太原堂客家温氏先民渡琼落籍南丰鹿雅一带并兴建温氏宗祠。"
+      },
+      {
+        "period": "20世纪中叶（松涛水库建设前后）",
+        "title": "红色史迹与水库移民迁变",
+        "detail": "鹿雅村曾为琼崖纵队驻扎地，后随松涛水库建设经历村落变迁，但温氏宗祠与堂联文脉延续至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hi-dz-ly.jpg",
+        "kind": "ai_realistic",
+        "caption": "海南儋州市南丰镇鹿雅村客家温氏宗祠风貌（AI 写实示意，非实景）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温氏宗祠通用对联与各地实录（收录海南儋州南丰镇鹿雅村温氏宗祠堂联）",
+        "publisher": "客家通（转引海南客家祠堂田野资料）",
+        "date": "2021-12-31",
+        "url": "https://www.kejiatong.com/funny/2021-12-31/11429.html",
+        "summary": "完整收录儋州市南丰镇鹿雅村温氏宗祠“溯太原堂之旧泽……”长联，证实当地太原堂客家温氏宗祠实存。",
+        "grade": "B"
+      },
+      {
+        "title": "古小彬海南客家祠堂与楹联田野调查（鹿雅村温氏宗祠联）",
+        "publisher": "中华古家网（海南客家研究专栏）",
+        "url": "http://www.china-gujia.com/Business/3093.html",
+        "summary": "收录学者古小彬记录之儋州南丰镇鹿雅村温氏宗祠嵌名联“鹿门堪隐逸；雅室尽安居”。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "儋州南丰鹿雅村温氏宗祠与楹联记录",
+        "source": "客家通（转引海南客家祠堂田野资料）",
+        "url": "https://www.kejiatong.com/funny/2021-12-31/11429.html",
+        "status": "已核原文",
+        "detail": "确认儋州市南丰镇鹿雅村建有太原堂温氏宗祠，保留完整追述郡望与地理形胜的宗祠长联。"
+      },
+      {
+        "item": "鹿雅村温氏宗祠嵌名联印证",
+        "source": "中华古家网（海南客家研究专栏）",
+        "url": "http://www.china-gujia.com/Business/3093.html",
+        "status": "二手转引待核",
+        "detail": "收录学者古小彬田野所记鹿雅村温氏宗祠联“鹿门堪隐逸；雅室尽安居”。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hi-dz-xl",
+    "name": "儋州市那大镇新联村（太原堂温氏宗祠）",
+    "aliases": [
+      "新联村",
+      "那大新联村",
+      "新联村太原堂",
+      "儋州那大温氏宗祠"
+    ],
+    "regionPath": [
+      "海南省",
+      "儋州市",
+      "儋州市",
+      "那大镇",
+      "新联村"
+    ],
+    "city": "儋州市",
+    "district": "儋州市",
+    "town": "那大镇",
+    "coordinates": {
+      "lng": 109.578,
+      "lat": 19.521,
+      "precision": "town",
+      "note": "海南省儋州市那大镇新联村片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "海南儋州客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "海南省",
+      "儋州市",
+      "那大镇",
+      "客家宗祠",
+      "太原堂",
+      "古小彬田野调查"
+    ],
+    "summary": "海南客家学者古小彬田野调查收录之儋州那大镇新联村“太原堂”温氏宗祠，存堂联“太开祖德源流远；原发孙枝世泽长”。",
+    "introduction": "新联村位于海南省儋州市政府驻地那大镇辖区，那大镇与邻近南丰镇同为海南西部客家话及客家民俗的重要分布带。\n\n据海南客家文化研究者古小彬对海南各地客家祠堂楹联的田野普查记录，儋州市那大镇新联村建有奉“太原堂”堂号的温氏宗祠，祠门悬冠顶堂联云：“太开祖德源流远；原发孙枝世泽长”，将郡望“太原”二字嵌于联首。该实证与邻镇南丰鹿雅村温氏宗祠、那大菜园村客属温琅史迹共同勾勒出儋州客家温氏的片区聚居网络。具体开基始祖与族谱世系待进一步实地访核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "新联村温氏宗祠（太原堂）",
+      "locationNote": "位于海南省儋州市那大镇新联村，存冠顶堂联“太开祖德源流远；原发孙枝世泽长”。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "branch-hi-dz-hakka",
+      "branchName": "海南儋州（南丰·那大）客家太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客家地区（具体原乡县村待考）",
+          "dynastyOrPeriod": "清代",
+          "detail": "与儋州南丰、那大周边客家移民同源渡琼定居。",
+          "graphLabel": "清代渡琼聚居那大",
+          "findingItem": "那大镇新联村太原堂温氏宗祠田野记录"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代田野普查记录",
+        "title": "学者古小彬收录新联村太原堂温氏宗祠楹联",
+        "detail": "海南客家祠堂田野研究收录儋州那大镇新联村太原堂温氏宗祠及“太开祖德源流远；原发孙枝世泽长”联语。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hi-dz-xl.jpg",
+        "kind": "ai_realistic",
+        "caption": "海南儋州市那大镇新联村客家太原堂温氏宗祠风貌（AI 写实示意，非实景）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "海南客家祠堂楹联田野调查（儋州那大镇新联村太原堂温氏宗祠）",
+        "publisher": "中华古家网（引自古小彬海南客家田野研究）",
+        "url": "http://www.china-gujia.com/Business/3093.html",
+        "summary": "明确记录儋州市那大镇新联村建有太原堂温氏宗祠，载录冠顶堂联“太开祖德源流远；原发孙枝世泽长”。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "那大镇新联村太原堂温氏宗祠田野记录",
+        "source": "中华古家网（引自古小彬海南客家田野研究）",
+        "url": "http://www.china-gujia.com/Business/3093.html",
+        "status": "二手转引待核",
+        "detail": "记录儋州那大镇新联村温氏宗祠奉太原堂及完整堂联，具体建祠年代与族谱世系待实地核查。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hi-dz-cy",
+    "name": "儋州市那大镇菜园村（客家温氏与温琅史迹）",
+    "aliases": [
+      "菜园村",
+      "那大菜园村",
+      "温琅",
+      "南殷县",
+      "儋州客家温氏"
+    ],
+    "regionPath": [
+      "海南省",
+      "儋州市",
+      "儋州市",
+      "那大镇",
+      "菜园村"
+    ],
+    "city": "儋州市",
+    "district": "儋州市",
+    "town": "那大镇",
+    "coordinates": {
+      "lng": 109.569,
+      "lat": 19.535,
+      "precision": "town",
+      "note": "海南省儋州市那大镇片区示意点（历史村落名“那大菜园村”，今村界待核），请勿用于精确导航。"
+    },
+    "clusterGroup": "海南儋州客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "海南省",
+      "儋州市",
+      "那大镇",
+      "客家温氏",
+      "民国南殷县",
+      "温琅"
+    ],
+    "summary": "海南客家近代史重要人物地标：民国十三至十四年（1924—1925年）儋县、临高客家人短暂设立客属“南殷县”，由那大菜园村客家人温琅出任县长。",
+    "introduction": "那大菜园村位于今海南省儋州市那大镇一带，是民国时期儋州客家人活跃聚居的乡村节点之一。\n\n据海南客家文化研究者古小彬的田野调查及地方文史文献记载，民国十三年至十四年（1924—1925年）间，儋县与临高一带的客家人曾发起组建短暂的客属行政自治建置——“南殷县”（维持不足一年而停废），其中出自儋县那大菜园村的客家人温琅曾出任“南殷县”县长。该段鲜为人知的民国地方史实，与同镇新联村、毗邻南丰镇鹿雅村的太原堂温氏宗祠相互印证，反映出温氏在海南儋州客家族群中的深厚根基与社会影响力。",
+    "ancestralHall": {
+      "hallName": "太原堂（待核本村具体宗祠）",
+      "shrineName": "待考",
+      "locationNote": "那大菜园村今行政村界演变及温琅家族旧居遗存待实地田野复核。"
+    },
+    "lineage": {
+      "founder": "待考（民国代表人物：温琅）",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "branch-hi-dz-hakka",
+      "branchName": "海南儋州（南丰·那大）客家太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客家祖地（具体县村待考）",
+          "dynastyOrPeriod": "清代",
+          "detail": "属儋州那大—南丰清代渡琼客家温氏支系。",
+          "graphLabel": "清代渡琼聚居那大",
+          "findingItem": "民国客属南殷县县长温琅史迹"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1924年—1925年（民国十三至十四年）",
+        "title": "那大菜园村客家人温琅任“南殷县”县长",
+        "detail": "儋县、临高客家人短暂组建客属“南殷县”，那大菜园村客家人温琅出任县长，不到一年后建置撤销。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hi-dz-cy.jpg",
+        "kind": "location_map",
+        "caption": "海南省 · 儋州市那大镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "海南客家史研究：民国儋县临高客属“南殷县”与那大菜园村温琅",
+        "publisher": "中华古家网（引自古小彬海南客家研究）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHktwqHekLt_PYhv-oFmddrDVWbtwYhawIF61Gd4uordVh4uGdZlQWxUF6WraHp6T71aHQjSfZWy-qU_egGd9k_9BxP5trIcBtqBzKjghwWTIgwY31pYRDs0TeEvvLg59W7ATY==",
+        "summary": "记述1924—1925年儋州、临高客家人短暂建立“南殷县”及那大菜园村客家人温琅出任县长的史实。",
+        "grade": "B"
+      },
+      {
+        "title": "海南儋州南丰及那大客家源流与人物记略",
+        "publisher": "南海方志文史资料网（nhfjw.org）",
+        "url": "http://www.nhfjw.org/clqy/nhws/2013/1368.html",
+        "summary": "交叉印证儋州那大菜园村客家人温琅曾任客属“南殷县”县长。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "民国客属南殷县县长温琅史迹",
+        "source": "中华古家网（引自古小彬海南客家研究）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHktwqHekLt_PYhv-oFmddrDVWbtwYhawIF61Gd4uordVh4uGdZlQWxUF6WraHp6T71aHQjSfZWy-qU_egGd9k_9BxP5trIcBtqBzKjghwWTIgwY31pYRDs0TeEvvLg59W7ATY==",
+        "status": "二手转引待核",
+        "detail": "记录1924-1925年儋州那大菜园村客家人温琅任短暂客属“南殷县”县长，现今村址归属及族谱待核。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  }
+]

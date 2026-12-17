@@ -1,0 +1,689 @@
+[
+  {
+    "id": "tw-pt-ys",
+    "name": "高树乡盐树村",
+    "aliases": [
+      "盐树村",
+      "鹽樹村",
+      "高樹鄉",
+      "讚寶公",
+      "赞宝公"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "高树乡",
+      "高树乡",
+      "盐树村"
+    ],
+    "city": "屏东县",
+    "district": "高树乡",
+    "town": "高树乡",
+    "coordinates": {
+      "lng": 120.6,
+      "lat": 22.83,
+      "precision": "county",
+      "note": "高树乡区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "高树乡温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台湾省",
+      "高树乡",
+      "迁徙记载"
+    ],
+    "summary": "据客家文化研究者转述温氏祖谱，赞宝公原籍广东梅县，清末渡海后先居今屏东县高树乡盐树村。",
+    "introduction": "据客家文化研究者转述温氏祖谱，赞宝公原籍广东梅县，清末渡海后先居今屏东县高树乡盐树村。\n\n这支温家后来迁往美浓九芎林。记录只涉及受访家族，不能据此推断全村温姓同出一支。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东梅县",
+          "dynastyOrPeriod": "清末",
+          "detail": "据客家文化研究者转述温氏祖谱，赞宝公原籍广东梅县，清末渡海后先居今屏东县高树乡盐树村。",
+          "graphLabel": "清末渡海",
+          "findingItem": "温姓与迁徙"
+        }
+      ],
+      "to": [
+        {
+          "place": "美浓九芎林",
+          "villageId": "tw-kh-jql",
+          "detail": "这支温家后来迁往美浓九芎林。记录只涉及受访家族，不能据此推断全村温姓同出一支。",
+          "graphLabel": "再迁美浓",
+          "findingItem": "温姓与迁徙"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清末",
+        "title": "从梅县渡海",
+        "detail": "据客家文化研究者转述温氏祖谱，赞宝公原籍广东梅县，清末渡海后先居今屏东县高树乡盐树村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-pt-ys.jpg",
+        "kind": "ai_realistic",
+        "caption": "高树乡盐树村（AI 写实示意，非实景）",
+        "source": "按区域景观创作，未复原具体建筑或历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "李瑞英《美濃九芎林藍染產業鏈之研究》（2015）",
+        "publisher": "高雄师范大学客家文化研究所",
+        "url": "https://sign.hakka.gov.tw/File/Attach/39692/File_75634.pdf#page=85",
+        "summary": "研究者借阅温氏祖谱，记录赞宝公从广东梅县经盐树迁往美浓九芎林。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国普查 · 首批",
+    "findings": [
+      {
+        "item": "温姓与迁徙",
+        "source": "高雄师范大学客家文化研究所",
+        "url": "https://sign.hakka.gov.tw/File/Attach/39692/File_75634.pdf#page=85",
+        "status": "二手转引待核",
+        "detail": "研究者借阅温氏祖谱，记录赞宝公从广东梅县经盐树迁往美浓九芎林。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-pt-xn",
+    "name": "屏东县内埔乡兴南村（温明梧派下太原堂）",
+    "aliases": [
+      "内埔兴南村",
+      "內埔興南村",
+      "番仔埔",
+      "早仔角",
+      "溫明梧",
+      "太原堂",
+      "大原堂"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "内埔乡",
+      "内埔乡",
+      "兴南村"
+    ],
+    "city": "屏东县",
+    "district": "内埔乡",
+    "town": "内埔乡",
+    "coordinates": {
+      "lng": 120.585,
+      "lat": 22.596,
+      "precision": "town",
+      "note": "屏东县内埔乡兴南村片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "屏东六堆与东迁台东温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "台湾省",
+      "屏东县",
+      "内埔乡",
+      "六堆后堆",
+      "太原堂",
+      "温明梧",
+      "清雍正入垦"
+    ],
+    "summary": "屏东六堆“后堆”核心客庄兴南村（旧称番仔埔、早仔角），清雍正年间广东梅县/镇平温念九郎—温响派下温明梧渡台入垦，奉太原堂堂号。",
+    "introduction": "兴南村位于台湾屏东县内埔乡东南部，辖番仔埔与早仔角两大聚落，东南隔东港溪与万峦乡相望，属南台湾客家“六堆”组织中的“后堆”核心防区。\n\n据国家文化记忆库六堆空间档案与地方客家田野调查记录，清雍正年间，源自广东梅县/嘉应州镇平县、属温念九郎及温响派下的先祖温明梧渡海来台，入垦今内埔乡兴南村一带，为当地早期重要的客家垦户之一。内埔温氏传统伙房正厅与祖牌多奉山西“太原堂”（田野记录中曾发现该村部分温宅门额因匠师书写习惯少刻一点而作“大原堂”之趣闻）。清末光绪年间，内埔客家温氏族人温泰坤更自此片区东迁台东成广澳创立“广恒发商号”，将六堆太原堂温氏血脉延伸至花东海岸。",
+    "ancestralHall": {
+      "hallName": "太原堂（地方田野偶见刻作“大原堂”）",
+      "shrineName": "内埔兴南温家传统伙房公厅",
+      "locationNote": "位于屏东县内埔乡兴南村（番仔埔、早仔角一带）。"
+    },
+    "lineage": {
+      "founder": "温明梧（清雍正年间入垦内埔）",
+      "generationNumber": null,
+      "generationBase": "广东温念九郎—温响派下",
+      "branchId": "branch-tw-ld-east",
+      "branchName": "台湾屏东六堆（内埔）及东迁台东成广澳太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东嘉应州梅县/镇平县",
+          "dynastyOrPeriod": "清雍正年间（1723—1735年）",
+          "detail": "温念九郎—温响派下先祖温明梧于雍正年间渡海入垦屏东六堆内埔兴南村一带。",
+          "graphLabel": "清雍正入垦六堆",
+          "findingItem": "内埔兴南村温明梧与太原堂记录"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾台东县成功镇忠孝里成广澳",
+          "dynastyOrPeriod": "清光绪二十年（约1894年）",
+          "villageId": "tw-tt-cga",
+          "detail": "清末屏东内埔客家温氏族人温泰坤东迁台东成广澳经商开基，创立广恒发商号。",
+          "graphLabel": "清末东迁台东成广澳",
+          "findingItem": "内埔兴南村温明梧与太原堂记录"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清雍正年间（1723—1735年）",
+        "title": "温明梧入垦屏东内埔兴南",
+        "detail": "广东嘉应州温氏先祖温明梧渡台入垦六堆后堆内埔兴南村，传续太原堂客家伙房文化。"
+      },
+      {
+        "period": "约1894年（清光绪二十年）",
+        "title": "内埔温氏分支东迁后山",
+        "detail": "内埔客家温氏温泰坤移居台东成广澳，成为东海岸知名汉人商号创始家族。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/tw-pt-xn.jpg",
+        "kind": "location_map",
+        "caption": "台湾省 · 内埔乡内埔乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化记忆库（南方视野）：屏东内埔乡兴南村聚落与六堆空间档案",
+        "publisher": "台湾文化部国家文化记忆库",
+        "url": "https://southland.culture.tw/pingtung/zh-tw/LDspace/558517",
+        "summary": "记录屏东内埔乡兴南村（番仔埔、早仔角）之六堆后堆聚落地理与历史沿革。",
+        "grade": "A"
+      },
+      {
+        "title": "六堆内埔兴南村温家“大原堂（太原堂）”与温明梧田野考记",
+        "publisher": "屏东六堆客庄田野文史札记",
+        "url": "https://liu226688.pixnet.net/blog/posts/9556761988",
+        "summary": "记录清雍正年间温念九郎—温响派下温明梧入垦内埔兴南村，以及当地温宅门额“太原堂/大原堂”田野实录。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "兴南村六堆后堆聚落地理",
+        "source": "台湾文化部国家文化记忆库",
+        "url": "https://southland.culture.tw/pingtung/zh-tw/LDspace/558517",
+        "status": "已核原文",
+        "detail": "确认兴南村由番仔埔与早仔角构成，属屏东六堆后堆传统客庄。"
+      },
+      {
+        "item": "内埔兴南村温明梧与太原堂记录",
+        "source": "屏东六堆客庄田野文史札记",
+        "url": "https://liu226688.pixnet.net/blog/posts/9556761988",
+        "status": "二手转引待核",
+        "detail": "记载雍正年间温明梧入垦兴南村及“太原堂（偶刻作大原堂）”田野实例。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-p3-pt-wl-wl",
+    "name": "万峦乡万峦村（二沟水/温半庄）温氏开基聚落（屏東萬巒溫半庄）",
+    "province": "台湾省",
+    "city": "屏东县",
+    "district": "万峦乡",
+    "town": "万峦乡",
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "万峦乡",
+      "万峦乡",
+      "万峦村"
+    ],
+    "coordinates": {
+      "lng": 120.5672,
+      "lat": 22.5735,
+      "precision": "town",
+      "note": "定位于屏东县万峦乡核心开基庄万峦村与二沟水一带"
+    },
+    "clusterGroup": "高屏六堆温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "温半庄",
+      "六堆先锋堆",
+      "康熙三十七年开庄",
+      "温日建派下",
+      "温日操义民总理"
+    ],
+    "summary": "屏东县万峦乡为六堆「先锋堆」核心，清康熙三十七年（1698年）温姓先民率先与张、林、钟诸姓沿河入垦二沟水与万峦庄，因早期温姓户数最盛而享「温半庄」之称，亦为来台祖温日建子孙初期落脚地。",
+    "introduction": "万峦乡位于屏东平原东侧东港溪流域，在清代六堆义勇组织中列为「先锋堆」。据台湾客家委员会文献、六堆地方志及《广东温氏发展史》记载，康熙三十七年（1698年）左右，粤东嘉应州镇平、梅县等地温姓先民与张、林、钟等青年结伴，自滥滥庄沿东港溪上溯至二沟水与万峦庄开垦，因温姓入垦最早、人口最众、拓地最广，万峦庄早期素有「温半庄」之誉（后来温、张两姓垦成后将部分土地转让给后续迁入的林、钟、黄、李等姓）。同时，与《凤山县采访册》所载康熙六十一年（1722年）渡台、雍正十年（1732年）抗击吴福生之粤籍义民温日操同辈的来台祖温日建，其第二代子孙栢成、光成、及成、美成、敏成亦早期落脚万峦，后世第三代再向南分垦佳冬半径仔（半见）。",
+    "ancestralHall": {
+      "hallName": "万峦太原堂温氏伙房群（古称「温半庄」）",
+      "shrineName": "太原堂",
+      "locationNote": "屏东县万峦乡万峦村及二沟水（泗沟村）一带",
+      "description": "六堆先锋堆早期温姓聚居大庄，传统合院门楣悬「太原堂」，见证康熙年间客民首垦万峦史诗。"
+    },
+    "lineage": {
+      "founder": "温日建及康熙三十七年入垦万峦温氏先民（同辈见下淡水港粤籍义民温日操）",
+      "generationNumber": 1,
+      "generationBase": "清康熙雍正间入垦六堆万峦来台第一代",
+      "branchId": "branch-tw-ld-east",
+      "branchName": "高屏六堆客属温氏与东迁支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州镇平县（今蕉岭县）/梅县",
+          "detail": "自滥滥庄沿东港溪上溯开垦二沟水与万峦庄，形成「温半庄」。",
+          "dynastyOrPeriod": "清康熙三十七年（1698年）至雍正年间",
+          "ancestor": "万峦开庄温氏先民、温日建（同辈温日操）"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省屏东县佳冬乡万建村（半径仔/半见）",
+          "detail": "自万峦向南移垦六堆左堆佳冬半径仔（今万建村）。",
+          "dynastyOrPeriod": "清乾隆至嘉庆年间",
+          "ancestor": "温富元、温贵元等（温日建第三代）"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "1698年（清康熙三十七年）",
+        "title": "温姓先民首垦二沟水与万峦庄",
+        "detail": "温、张、林、钟诸姓自滥滥庄沿河入垦，万峦早期以温姓最盛称「温半庄」。"
+      },
+      {
+        "period": "1722–1732年（清康熙六十一年至雍正十年）",
+        "title": "温日操与温日建同辈立足六堆",
+        "detail": "《凤山县采访册》载粤籍义民温日操居下淡水港；同辈温日建子孙落脚万峦并传栢成、光成等五房。"
+      },
+      {
+        "period": "清乾隆至嘉庆年间",
+        "title": "万峦温日建三代分垦佳冬",
+        "detail": "第三代富元、贵元等南移佳冬半径仔开枝散叶。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家委员会文史资料：屏东万峦庄「温半庄」开庄历史",
+        "publisher": "客家委员会（hakka.gov.tw）",
+        "summary": "载明万峦最早开垦先民以温、张两姓为主，尤以温姓户口最盛，早期有「温半庄」之称。",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/852103471.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "万峦乡开庄沿革（康熙三十七年温、张、林、钟开垦二沟水）",
+        "publisher": "维基百科",
+        "summary": "记录康熙三十七年（1698年）温姓先民与张、林、钟等由滥滥庄沿河开垦万峦二沟水。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%90%AC%E5%B7%92%E9%84%89",
+        "grade": "B"
+      },
+      {
+        "title": "《凤山县采访册》清代下淡水港粤籍义民温日操史料",
+        "publisher": "国学导航古籍库（guoxue123.com）",
+        "summary": "载录清代下淡水港（屏东六堆）粤籍义民温日操历史功绩。",
+        "url": "http://www.guoxue123.com/tw/02/073/012.htm",
+        "grade": "A"
+      },
+      {
+        "title": "六堆温日建来台祖与万峦、佳冬半见世系考",
+        "publisher": "台湾客家宗族源流笔记",
+        "summary": "记载来台祖温日建第二代落脚万峦、第三代移垦佳冬半径仔（半见）。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "万峦庄「温半庄」开庄与温日建、温日操六堆史料核证",
+        "source": "客家委员会网站、《凤山县采访册》及维基百科",
+        "status": "公开网页核证",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/852103471.pdf",
+        "detail": "确证万峦乡为六堆温氏最早且最具声势的「温半庄」开基据点，填补万峦乡空白。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-p3-pt-wl-wl.jpg",
+        "caption": "屏东县万峦乡万峦村（六堆先锋堆「温半庄」）大武山下客庄风貌（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.5 配图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-pt-jd-wj",
+    "name": "佳冬乡万建村（半径仔/半见）温日建派下聚落（佳冬半徑仔溫氏）",
+    "province": "台湾省",
+    "city": "屏东县",
+    "district": "佳冬乡",
+    "town": "佳冬乡",
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "佳冬乡",
+      "佳冬乡",
+      "万建村"
+    ],
+    "coordinates": {
+      "lng": 120.5488,
+      "lat": 22.4332,
+      "precision": "town",
+      "note": "定位于屏东县佳冬乡万建村（旧称半径仔/半见）"
+    },
+    "clusterGroup": "高屏六堆温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "六堆左堆",
+      "佳冬半径仔",
+      "万建村",
+      "温日建第三代",
+      "太原堂"
+    ],
+    "summary": "屏东县佳冬乡万建村旧名「半径仔」（又作「半见」），属六堆左堆传统客庄，清乾隆至嘉庆年间由万峦温日建第三代温富元、温贵元、温拔元等南移拓垦定居。",
+    "introduction": "佳冬乡位于屏东平原西南沿海，为六堆「左堆」核心重镇，保存有全台湾最密集的客家传统伙房与敬字亭文化景观。万建村位于佳冬乡中北部，旧名「半径仔」（族谱亦记作「半见」），村内保有北首门伯公、半径仔敬字亭等客庄文化资产。据《广东温氏发展史》及六堆宗族文献记载，清康熙雍正年间来台祖温日建第二代（栢成、光成等）初居万峦，至第三代温富元、温贵元、温拔元、温河元、温龙元、温凤元等人于乾隆及嘉庆年间向南移垦佳冬半径仔（今万建村），成为六堆左堆客庄温氏重要聚落。",
+    "ancestralHall": {
+      "hallName": "半径仔（万建村）温日建派下家厅",
+      "shrineName": "太原堂",
+      "locationNote": "屏东县佳冬乡万建村（传统地名半径仔/半见）",
+      "description": "六堆左堆万建村客属温日建第三代南移垦居地，与半径仔敬字亭、北首门伯公同构传统客庄空间。"
+    },
+    "lineage": {
+      "founder": "温富元、温贵元、温拔元等（温日建第3世）",
+      "generationNumber": 3,
+      "generationBase": "来台祖温日建第3代自万峦南迁佳冬半径仔",
+      "branchId": "branch-tw-ld-east",
+      "branchName": "高屏六堆客属温氏与东迁支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "台湾省屏东县万峦乡（原籍广东嘉应州）",
+          "detail": "自万峦向南拓垦至六堆左堆佳冬半径仔（半见，今万建村）。",
+          "dynastyOrPeriod": "清乾隆至嘉庆年间",
+          "ancestor": "温富元、温贵元、温拔元、温河元、温龙元、温凤元"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆至嘉庆年间",
+        "title": "温日建三代移垦佳冬半径仔",
+        "detail": "温富元、温贵元等兄弟由万峦南迁佳冬半径仔（今万建村）定居。"
+      },
+      {
+        "period": "当代",
+        "title": "半径仔客庄文化资产登录记忆库",
+        "detail": "万建村半径仔敬字亭与北首门伯公等客庄文史获国家文化记忆库完整建档。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化记忆库：屏东佳冬乡万建村「半径仔」客庄聚落",
+        "publisher": "文化部国家文化记忆库（tcmb.culture.tw）",
+        "summary": "记录佳冬乡万建村传统旧地名「半径仔」，属六堆左堆历史客庄，留存敬字亭与北首门伯公。",
+        "url": "https://southland.culture.tw/pingtung/zh-tw/LDspace/557834",
+        "grade": "A"
+      },
+      {
+        "title": "温日建来台祖派下万峦移垦佳冬半径仔（半见）世系考",
+        "publisher": "台湾客家宗族源流笔记",
+        "summary": "详载温日建第三代富元、贵元等六房于乾隆嘉庆年间由万峦南移佳冬半径仔（半见）。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "佳冬乡万建村（半径仔/半见）温日建派下迁徙闭环核证",
+        "source": "国家文化记忆库及《广东温氏发展史》援引世系",
+        "status": "公开网页核证",
+        "url": "https://southland.culture.tw/pingtung/zh-tw/LDspace/557834",
+        "detail": "将族谱「佳冬半见」精确对应国家文化记忆库佳冬乡万建村「半径仔」，填补佳冬乡空白。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-pt-jd-wj.jpg",
+        "caption": "台湾省 屏东县 佳冬乡 佳冬乡 佳冬乡万建村（半径仔/半见）温日建派下聚落（佳冬半徑仔溫氏） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-pt-gs-gx",
+    "name": "高树乡广兴村（新大路关）太原堂温家祖堂（新大路關太原堂溫家）",
+    "province": "台湾省",
+    "city": "屏东县",
+    "district": "高树乡",
+    "town": "高树乡",
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "高树乡",
+      "高树乡",
+      "广兴村"
+    ],
+    "coordinates": {
+      "lng": 120.6295,
+      "lat": 22.7712,
+      "precision": "town",
+      "note": "定位于屏东县高树乡广兴村（新大路关/坪顶），严格独立于已入库盐树村"
+    },
+    "clusterGroup": "高屏六堆温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "新大路关",
+      "六堆右堆",
+      "太原堂祖堂栋对",
+      "三彦家声远",
+      "广兴村"
+    ],
+    "summary": "屏东县高树乡广兴村（清咸丰七年分庄形成之「新大路关」）属六堆右堆核心客庄，客委会田野调查详录当地太原堂温氏祖堂及「三彦家声远，六龙世泽长」栋对，亦以在地温世和家族传承闻名。",
+    "introduction": "大路关涵括今屏东县高树乡广福村（旧大路关/河坝）与广兴村（新大路关/坪顶），地处大武山西北麓隘寮溪畔，为六堆「右堆」重要客庄。清咸丰七年（1857年）因口社溪（沙卡兰溪）洪水泛滥，古大路关分庄，溪南高地形成「新大路关」（今广兴村），与已入库之高树乡盐树村分属不同聚落片区。据客家委员会六堆客庄田野调查记录，新大路关温氏家族完整保留原乡堂号「太原堂」及传统堂联栋对「三彦家声远，六龙世泽长」（与日后自屏东东迁台东成广澳的温泰坤祖厝门联同源），虽部分民居改建楼房，室内仍延续传统客家公厅祭祖仪轨；在地由温世和家族世代经营的「大路关老面店」亦成为当地人文地标。",
+    "ancestralHall": {
+      "hallName": "新大路关太原堂温氏祖堂",
+      "shrineName": "太原堂",
+      "locationNote": "屏东县高树乡广兴村（新大路关）",
+      "description": "保留「太原堂」堂号及「三彦家声远，六龙世泽长」室内栋对与传统客庄公厅祭祖礼俗。"
+    },
+    "lineage": {
+      "founder": "清代大路关入垦粤籍温氏先民",
+      "generationNumber": null,
+      "generationBase": "六堆右堆大路关（广兴村新大路关）太原堂派下",
+      "branchId": "branch-tw-ld-east",
+      "branchName": "高屏六堆客属温氏与东迁支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州镇平/梅县经六堆平原",
+          "detail": "先入垦古大路关，咸丰七年因水患分庄迁定溪南「新大路关」（今广兴村）。",
+          "dynastyOrPeriod": "清乾隆至咸丰七年（1857年）",
+          "ancestor": "大路关温氏先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1857年（清咸丰七年）",
+        "title": "洪水引发分庄，形成新大路关（广兴村）",
+        "detail": "口社溪泛滥后，大路关客民于溪南坪顶另辟新大路关，温氏太原堂在村内延绵祭祀。"
+      },
+      {
+        "period": "当代",
+        "title": "太原堂祖堂栋对录入客委会田野档案",
+        "detail": "客家委员会调查记录新大路关温氏「太原堂」及「三彦家声远，六龙世泽长」传统门风。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家委员会田野调查：六堆新大路关太原堂温氏祖堂与栋对",
+        "publisher": "客家委员会（hakka.gov.tw）",
+        "summary": "详细记录屏东新大路关温氏祖堂「太原堂」及「三彦家声远，六龙世泽长」栋对与祭祖文化。",
+        "url": "https://www.hakka.gov.tw/File/Attach/42319/File_78996.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "大路关（屏东县高树乡广福村与广兴村新大路关分庄史）",
+        "publisher": "维基百科",
+        "summary": "载明咸丰七年（1857年）口社溪水患致古大路关分庄，溪南即今广兴村新大路关。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E8%B7%AF%E9%97%9C",
+        "grade": "B"
+      },
+      {
+        "title": "屏东新大路关在地人文与温世和家族传承",
+        "publisher": "屏东观光与地方文史志（i-pingtung.com）",
+        "summary": "记录新大路关温世和家族深耕客庄传统饮食与社区记忆。",
+        "url": "https://www.i-pingtung.com/Pingtungfood/%E5%A4%A7%E8%B7%AF%E9%97%9C%E8%80%81%E9%BA%B5%E5%BA%97/%E9%AB%98%E6%A8%B9%E9%84%89",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "高树乡广兴村（新大路关）太原堂温氏祖堂核证",
+        "source": "客家委员会田野档案及维基百科",
+        "status": "公开网页核证",
+        "url": "https://www.hakka.gov.tw/File/Attach/42319/File_78996.pdf",
+        "detail": "确证高树乡广兴村新大路关太原堂温氏祖堂与栋对，与已入库高树乡盐树村完全独立。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-pt-gs-gx.jpg",
+        "caption": "台湾省 屏东县 高树乡 高树乡 高树乡广兴村（新大路关）太原堂温家祖堂（新大路關太原堂溫家） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-pt-gs-cr",
+    "name": "高树乡长荣村温家伙房（高樹長榮村溫家夥房）",
+    "province": "台湾省",
+    "city": "屏东县",
+    "district": "高树乡",
+    "town": "高树乡",
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "高树乡",
+      "高树乡",
+      "长荣村"
+    ],
+    "coordinates": {
+      "lng": 120.5982,
+      "lat": 22.8265,
+      "precision": "town",
+      "note": "定位于屏东县高树乡长荣村（台22线旁），独立于已入库盐树村与广兴村"
+    },
+    "clusterGroup": "高屏六堆温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "高树长荣村",
+      "温家伙房",
+      "六堆右堆",
+      "台22线客庄"
+    ],
+    "summary": "屏东县高树乡长荣村（台22线旁）为六堆右堆高树核心客庄，地方客庄生活环境调查记录村内保存传统温家伙房及除夕祭祖礼俗。",
+    "introduction": "长荣村位于屏东县高树乡中部，涵盖大车路、南郡庄、私埤等传统客庄聚落，先民多由高树老庄（今东振村、东兴村一带）分迁而来，紧邻台22线公路。据屏东地方客家聚落生活环境与文化资产调查记录，长荣村台22线旁建有传统客家「温家伙房」（三合院合院建筑），至今延续除夕祭祖等家族公厅仪轨，并与已入库的盐树村及广兴村新大路关共同构成高树乡右堆温氏多点聚居格局。",
+    "ancestralHall": {
+      "hallName": "长荣村温家伙房",
+      "shrineName": "太原堂",
+      "locationNote": "屏东县高树乡长荣村（台22线旁）",
+      "description": "六堆右堆传统客家合院温家伙房，延续除夕祭祖等家族传统。"
+    },
+    "lineage": {
+      "founder": "清代高树老庄迁长荣村温氏先民",
+      "generationNumber": null,
+      "generationBase": "六堆右堆高树乡长荣村派下",
+      "branchId": "branch-tw-ld-east",
+      "branchName": "高屏六堆客属温氏与东迁支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "台湾省屏东县高树乡老庄（原籍广东嘉应州）",
+          "detail": "由高树老庄（东振、东兴一带）向长荣村大车路、南郡庄一带拓居建伙房。",
+          "dynastyOrPeriod": "清代中后期",
+          "ancestor": "高树长荣村温氏先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "温氏由高树老庄迁居长荣村",
+        "detail": "在台22线沿线长荣村建立客家三合院温家伙房。"
+      },
+      {
+        "period": "当代",
+        "title": "录入地方客庄生活环境调查",
+        "detail": "长荣村温家伙房见于屏东高树客庄聚落调查档案。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "屏东高树乡长荣村台22线旁温家伙房客庄聚落调查资料",
+        "publisher": "屏东地方客庄文史数据库（hicloud.net.tw）",
+        "summary": "记录屏东县高树乡长荣村（台22线旁）传统客家温家伙房聚落空间。",
+        "url": "https://dcm.s3.hicloud.net.tw/h_upload/excel/object/2019-12-06/07068dfb-0a83-46c8-add0-eb8c28fc1c34/file/%E3%80%88%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%AB%98%E6%A8%B9%E9%84%89%E5%AE%A2%E5%AE%B6%E8%81%9A%E8%90%BD%E7%94%9F%E6%B4%BB%E7%92%B0%E5%A2%83%E8%B3%87%E6%BA%90%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E8%A8%88%E7%95%AB%E3%80%89.pdf",
+        "grade": "B"
+      },
+      {
+        "title": "高树乡长荣村沿革（维基百科）",
+        "publisher": "维基百科",
+        "summary": "说明长荣村系高树核心客庄，涵盖大车路、南郡庄、私埤，先民多由老庄迁入。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%AB%98%E6%A8%B9%E9%84%89",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "高树乡长荣村温家伙房独立村落核证",
+        "source": "高树客庄调查档案及维基百科",
+        "status": "公开网页核证",
+        "url": "https://dcm.s3.hicloud.net.tw/h_upload/excel/object/2019-12-06/07068dfb-0a83-46c8-add0-eb8c28fc1c34/file/%E3%80%88%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%AB%98%E6%A8%B9%E9%84%89%E5%AE%A2%E5%AE%B6%E8%81%9A%E8%90%BD%E7%94%9F%E6%B4%BB%E7%92%B0%E5%A2%83%E8%B3%87%E6%BA%90%E8%AA%BF%E6%9F%A5%E7%A0%94%E7%A9%B6%E8%A8%88%E7%95%AB%E3%80%89.pdf",
+        "detail": "确认长荣村台22线旁温家伙房独立于已入库盐树村；具体来台祖名讳尚待补核，定级 partial。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-pt-gs-cr.jpg",
+        "caption": "台湾省 屏东县 高树乡 高树乡 高树乡长荣村温家伙房（高樹長榮村溫家夥房） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  }
+]

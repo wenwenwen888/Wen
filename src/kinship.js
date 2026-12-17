@@ -78,11 +78,14 @@ export function projectArchive(raw, base) {
     node.name = v.town + ' · ' + v.name
     node.description = v.summary
   }
+  function categoryFor(v) {
+    return v.regionPath?.[0] && v.regionPath[0] !== '广东省' ? '全国迁徙记录' : '清远支脉/村落'
+  }
   function ensure(v) {
     if (!nodes.has(v.id)) {
       const id = 'village-'+v.id
-      graph.graphNodes.push({id,villageId:v.id,name:v.town+' · '+v.name,
-        description:v.summary,category:'清远支脉/村落',era:'年代待考'})
+      graph.graphNodes.push({id,villageId:v.id,name:v.name.includes(v.town) ? v.name : v.town+' · '+v.name,
+        description:v.summary,category:categoryFor(v),era:'年代待考'})
       nodes.set(v.id,id)
     }
     return nodes.get(v.id)
@@ -101,7 +104,7 @@ export function projectArchive(raw, base) {
     const source='origin-'+v.id+'-'+m.place
     if (graph.graphNodes.some(n=>n.id===source)) throw Error(v.name+' 迁入记录重复')
     const era=m.dynastyOrPeriod||'年代待考'
-    graph.graphNodes.push({id:source,name:m.place,description:m.detail,category:'清远支脉/村落',era})
+    graph.graphNodes.push({id:source,name:m.place,description:m.detail,category:categoryFor(v),era})
     graph.graphEdges.push({source,target:ensure(v),label:m.graphLabel,era,...evidence})
   }
   for (const v of villages) for (const m of v.migrations.to) {
@@ -112,7 +115,7 @@ export function projectArchive(raw, base) {
     if (graph.graphEdges.some(e=>(e.source===source && e.target===target)||(e.source===target && e.target===source)))
       throw Error(v.name+' 迁徙连线重复或方向冲突')
     graph.graphEdges.push({source,target,label:m.graphLabel,era:m.dynastyOrPeriod||'年代待考',...citation(v,m)})
-    m.place = other.town+' · '+other.name
+    m.place = other.name.includes(other.town) ? other.name : other.town+' · '+other.name
     if (!other.migrations.from.some(x=>x.villageId===v.id)) {
       other.migrations.from.push({place:v.town+' · '+v.name,villageId:v.id,
         detail:m.detail,dynastyOrPeriod:m.dynastyOrPeriod,derived:true})

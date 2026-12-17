@@ -1,0 +1,520 @@
+[
+  {
+    "id": "sd-p3-hz-cx-sunlaojia-wenlou",
+    "name": "孙老家镇温楼村",
+    "aliases": [
+      "温楼村",
+      "温楼"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "曹县",
+      "孙老家镇",
+      "温楼村"
+    ],
+    "city": "菏泽市",
+    "district": "曹县",
+    "town": "孙老家镇",
+    "coordinates": {
+      "lng": 115.654,
+      "lat": 34.725,
+      "precision": "town",
+      "note": "定位至菏泽市曹县孙老家镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东菏泽温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "曹县",
+      "孙老家镇",
+      "原空白市新填",
+      "鲁西南历史名村"
+    ],
+    "summary": "温楼村隶属山东省菏泽市曹县孙老家镇，为鲁西南知名历史行政村，传统以温姓立村建楼得名，近现代呈多姓合居格局（含曾姓等）；1915年曾礼堂曾于此创办著名柳子戏/四平调科班「长兴班」，抗战时期亦为冀鲁豫边区重要战地坐标。",
+    "introduction": "温楼村位于山东省菏泽市曹县东部孙老家镇境内，地处黄河冲积平原鲁西南腹地。按照鲁西南以「姓氏+楼」命名村落的传统，温楼村早年因温姓建村筑楼而得名，历经数百年迁徙繁衍，近现代村内兼居曾姓等多姓大户。该村在近代鲁西南戏曲史与抗战史上颇具知名度：1915年曾礼堂在温楼村创办著名戏曲科班（长兴班/曾家班），推动柳子戏与四平调传承；抗日战争时期八路军第344旅亦曾在此一带经历激战。另本县青菏街道亦建有温庄村（371721003201），共同印证曹县温姓历史遗存，温楼村温氏始迁祖与现存族谱待实地补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "曹县孙老家镇温楼村（待实地排查）",
+      "description": "本次公开检索未见独立温氏宗祠遗存记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西南菏泽曹县温楼待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待查阅《曹县姓氏志》及实地补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1915年",
+        "title": "温楼村创办传统戏曲科班",
+        "detail": "曾礼堂于曹县孙老家镇温楼村创办柳子戏/四平调科班（长兴班/曾家班），使温楼村在鲁西南戏曲史上留名。"
+      },
+      {
+        "period": "抗日战争时期",
+        "title": "鲁西南抗战历史节点",
+        "detail": "八路军第344旅曾在曹县温楼村一带与地方武装发生激战，留下近代革命与战史印记。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p3-hz-cx-sunlaojia-wenlou.jpg",
+        "caption": "山东菏泽曹县孙老家镇温楼村鲁西南平原传统村落风貌示意（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.2 配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "曹县孙老家镇温楼村戏曲科班与村史条目",
+        "publisher": "百科（baike.com）",
+        "date": "待考",
+        "summary": "记载菏泽市曹县孙老家镇温楼村为行政村，并详述1915年当地戏曲科班创办及多姓居住背景。",
+        "url": "https://m.baike.com/wikiid/1744468965705664281",
+        "grade": "B"
+      },
+      {
+        "title": "曹县孙老家镇温楼村抗战史实条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "记录抗战时期八路军第344旅在曹县温楼村一带的军事历史事件。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%8E%E7%B6%93%E9%87%8E",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "行政村建制与多姓人文史实核证",
+        "source": "百科（baike.com）",
+        "status": "已核原文",
+        "url": "https://m.baike.com/wikiid/1744468965705664281",
+        "detail": "确认山东省菏泽市曹县孙老家镇温楼村为历史名村，兼有温姓得名渊源与曾姓等多姓合居史实。"
+      },
+      {
+        "item": "抗战历史坐标复核",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%8E%E7%B6%93%E9%87%8E",
+        "detail": "复核抗战时期曹县温楼村在鲁西南历史事件中的地理坐标。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-hz-yc-yangzhuangji-wenzhuang",
+    "name": "杨庄集镇温庄村",
+    "aliases": [
+      "温庄村",
+      "温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "郓城县",
+      "杨庄集镇",
+      "温庄村"
+    ],
+    "city": "菏泽市",
+    "district": "郓城县",
+    "town": "杨庄集镇",
+    "coordinates": {
+      "lng": 115.968,
+      "lat": 35.512,
+      "precision": "town",
+      "note": "定位至菏泽市郓城县杨庄集镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东菏泽温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "郓城县",
+      "杨庄集镇",
+      "温字村名线索",
+      "原空白市新填"
+    ],
+    "summary": "温庄村隶属山东省菏泽市郓城县杨庄集镇，系鲁西南黄河冲积平原现行建制行政村，与前刘庄、后刘庄等传统姓氏村落毗邻，具有典型温姓立村地名线索，具体始迁祖与族谱待实地查证。",
+    "introduction": "温庄村位于山东省菏泽市郓城县东南部杨庄集镇境内。杨庄集镇辖有杨庄集村、温庄村、前刘庄村、后刘庄村等数十个传统行政村，多以立村姓氏冠名。温庄村作为其中现行建制行政村，保留了明显的温姓聚落命名痕迹，然其温姓居民占比、明清迁徙源流与宗谱保存状况尚未见公开数字化文献，有待后续结合《郓城县地名志》与实地走访核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "郓城县杨庄集镇温庄村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西南菏泽郓城温庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "郓城县杨庄集镇建制行政村",
+        "detail": "登记为山东省菏泽市郓城县杨庄集镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-hz-yc-yangzhuangji-wenzhuang.jpg",
+        "caption": "山东省 菏泽市 郓城县 杨庄集镇 杨庄集镇温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "郓城县杨庄集镇行政区划及温庄村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温庄村隶属山东省菏泽市郓城县杨庄集镇下辖行政村名录。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%A8%E5%BA%84%E9%9B%86%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "郓城县杨庄集镇温庄村邮编区划复核",
+        "publisher": "IP138区划查询（ip138.com）",
+        "date": "待考",
+        "summary": "交叉复核杨庄集镇温庄村行政隶属关系。",
+        "url": "https://www.ip138.com/post/shandong/heze/yuncheng/49.htm",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%A8%E5%BA%84%E9%9B%86%E9%95%87",
+        "detail": "确认山东省菏泽市郓城县杨庄集镇温庄村为现行建制行政村，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-hz-sx-zhongxing-wenzhuang",
+    "name": "终兴镇温庄村",
+    "aliases": [
+      "温庄村",
+      "温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "单县",
+      "终兴镇",
+      "温庄村"
+    ],
+    "city": "菏泽市",
+    "district": "单县",
+    "town": "终兴镇",
+    "coordinates": {
+      "lng": 116.178,
+      "lat": 34.723,
+      "precision": "town",
+      "note": "定位至菏泽市单县终兴镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东菏泽温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "单县",
+      "终兴镇",
+      "温字村名线索",
+      "原空白市新填"
+    ],
+    "summary": "温庄村隶属山东省菏泽市单县终兴镇，地处鲁苏豫皖四省交界之黄河故道冲积平原，经行政区划名录核实为现行建制行政村，具温姓立村地名线索，具体宗族源流与族谱待实地核查。",
+    "introduction": "温庄村位于山东省菏泽市单县东南部终兴镇境内，临近鲁苏交界黄河故道农业区。经维基百科区划表与村落信息平台交叉核实，该村为终兴镇下辖法定行政村，体现单县农村以姓氏加「庄」命名的典型地名规律。目前公开文献尚未详载该村温姓始祖、建村纪年及人口结构，留作鲁西南边际地带温姓村落重要排查线索。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "单县终兴镇温庄村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西南菏泽单县温庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "单县终兴镇建制行政村",
+        "detail": "登记为山东省菏泽市单县终兴镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-hz-sx-zhongxing-wenzhuang.jpg",
+        "caption": "山东省 菏泽市 单县 终兴镇 终兴镇温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "单县终兴镇行政区划及温庄村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温庄村隶属山东省菏泽市单县终兴镇现行行政村名录。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%BB%88%E5%85%B4%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "单县终兴镇温庄村村情名录",
+        "publisher": "一个村网（yigecun.com）",
+        "date": "待考",
+        "summary": "复核山东省菏泽市单县终兴镇下辖温庄村建制。",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=99CC999B1F9A8B98",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%BB%88%E5%85%B4%E9%95%87",
+        "detail": "确认山东省菏泽市单县终兴镇温庄村为现行建制行政村，具体温姓源流待实地查谱。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-hz-jy-qilin-wenzhuang",
+    "name": "麒麟镇温庄村",
+    "aliases": [
+      "温庄村",
+      "温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "巨野县",
+      "麒麟镇",
+      "温庄村"
+    ],
+    "city": "菏泽市",
+    "district": "巨野县",
+    "town": "麒麟镇",
+    "coordinates": {
+      "lng": 116.185,
+      "lat": 35.425,
+      "precision": "town",
+      "note": "定位至菏泽市巨野县麒麟镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东菏泽温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "巨野县",
+      "麒麟镇",
+      "温字村名线索",
+      "原空白市新填"
+    ],
+    "summary": "温庄村隶属山东省菏泽市巨野县麒麟镇，地处菏泽与济宁交界之鲁西南平原，经维基百科与博雅地名网复核为现行建制行政村，具温姓聚落地名线索，温姓始迁世系待实地核查。",
+    "introduction": "温庄村位于山东省菏泽市巨野县东北部麒麟镇境内（部分非官方网页偶误标为济宁市巨野县，实属菏泽市管辖）。麒麟镇地处大野泽古水系平原，历史村落密布。温庄村作为麒麟镇现行建制行政村，保留了典型的「温庄」单姓村名特征，其温姓人口占比、迁徙路线及家谱遗存尚待结合《巨野县地名志》与实地走访进一步核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "巨野县麒麟镇温庄村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西南菏泽巨野温庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "巨野县麒麟镇建制行政村",
+        "detail": "登记为山东省菏泽市巨野县麒麟镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-hz-jy-qilin-wenzhuang.jpg",
+        "caption": "山东省 菏泽市 巨野县 麒麟镇 麒麟镇温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "巨野县麒麟镇行政区划及温庄村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温庄村隶属山东省菏泽市巨野县麒麟镇下辖行政村名录。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BA%92%E9%BA%9F%E9%95%87_(%E5%B7%A8%E9%87%8E%E5%8E%BF)",
+        "grade": "B"
+      },
+      {
+        "title": "巨野县麒麟镇温庄村博雅地名网条目",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "复核巨野县麒麟镇温庄村为现行建制行政村。",
+        "url": "http://wap.tcmap.com.cn/SHANDONG/juyexian_zhen_wenzhuangcun.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实与市级纠偏",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BA%92%E9%BA%9F%E9%95%87_(%E5%B7%A8%E9%87%8E%E5%8E%BF)",
+        "detail": "确认温庄村准确隶属山东省菏泽市巨野县麒麟镇，具体温姓源流待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-hz-dm-jiaoyuan-wenzhai",
+    "name": "焦园乡温寨村",
+    "aliases": [
+      "温寨村",
+      "温寨"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "东明县",
+      "焦园乡",
+      "温寨村"
+    ],
+    "city": "菏泽市",
+    "district": "东明县",
+    "town": "焦园乡",
+    "coordinates": {
+      "lng": 115.058,
+      "lat": 35.448,
+      "precision": "town",
+      "note": "定位至菏泽市东明县焦园乡温寨村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东菏泽温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "东明县",
+      "焦园乡",
+      "黄河滩区",
+      "温字村名线索",
+      "原空白市新填"
+    ],
+    "summary": "温寨村隶属山东省菏泽市东明县焦园乡，地处黄河入鲁首县之东明滩区沿岸，经行政区划网与维基百科复核为现行建制行政村，具温姓筑寨聚居地名线索，具体建村史与族谱待实地补证。",
+    "introduction": "温寨村位于山东省菏泽市东明县北部黄河沿岸焦园乡境内。东明县为黄河入鲁第一县，沿黄滩区历史上因防汛与自卫多筑土寨聚居，形成一批以姓氏加「寨」命名的传统村落。焦园乡温寨村经官方区划数据库核实为现行行政村，与毗邻河南濮阳、长垣黄河故道温姓聚落带遥相衔接，其温姓开基年代与家族迁徙路径尚待实地查谱补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "东明县焦园乡温寨村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西南菏泽东明温寨待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "东明县焦园乡建制行政村",
+        "detail": "登记为山东省菏泽市东明县焦园乡下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-hz-dm-jiaoyuan-wenzhai.jpg",
+        "caption": "山东省 菏泽市 东明县 焦园乡 焦园乡温寨村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东明县焦园乡行政区划及温寨村名录",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "确认温寨村隶属山东省菏泽市东明县焦园乡下辖现行行政村。",
+        "url": "https://www.xzqh.org/html/show/sd/11678.html",
+        "grade": "B"
+      },
+      {
+        "title": "东明县焦园乡行政村清单（温寨村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "复核山东省菏泽市东明县焦园乡下辖温寨村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%84%A6%E5%9B%AD%E4%B9%A1",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "行政区划网（xzqh.org）",
+        "status": "已核原文",
+        "url": "https://www.xzqh.org/html/show/sd/11678.html",
+        "detail": "确认山东省菏泽市东明县焦园乡温寨村为现行建制行政村，温姓开基史待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

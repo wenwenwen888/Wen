@@ -1,0 +1,222 @@
+[
+  {
+    "id": "js-wx-lx-wenshi",
+    "name": "无锡市温氏谱籍片区（《无锡温氏家乘》）",
+    "aliases": [
+      "无锡温氏",
+      "无锡温氏家乘谱籍地"
+    ],
+    "regionPath": [
+      "江苏省",
+      "无锡市",
+      "梁溪区",
+      "普查待考（原无锡县境）",
+      "无锡温氏谱籍片区"
+    ],
+    "city": "无锡市",
+    "district": "梁溪区",
+    "town": "普查待考",
+    "coordinates": {
+      "lng": 120.302,
+      "lat": 31.575,
+      "precision": "county",
+      "note": "无锡市老城区（梁溪区，原无锡县城）区域示意坐标，具体村镇待调阅《无锡温氏家乘》原谱。"
+    },
+    "clusterGroup": "太湖乌程温氏望族",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江苏省",
+      "无锡市",
+      "《无锡温氏家乘》",
+      "谱牒文献"
+    ],
+    "summary": "清末民国温企殷、温晋贤等辑《无锡温氏家乘》（四卷），为江苏省公私谱目中最具代表性的苏南温氏专谱，谱目提示其与浙江湖州七里（辑里）存在地缘源流关联。",
+    "introduction": "据国内多家家谱目录数据库著录，原江苏省无锡县（今无锡市梁溪区及周边）留存有清末至民国年间由温企殷、温晋贤等编纂的《无锡温氏家乘》（四卷）。谱目提要指出，该支无锡温氏源流或与太湖南岸浙江湖州七里镇（今湖州南浔辑里一带）温氏存在迁徙或流寓关联。\n\n苏南地区宗谱修纂传统深厚，无锡温氏家乘连同江苏盐城2000年修《温氏宗谱·必显支谱》（一册），共同构成江苏温氏有明确著录的近现代谱牒坐标；无锡温氏具体落籍镇村与祠堂旧址待进一步调阅原谱核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "原无锡县温氏祠堂或故宅具体旧址待调阅《无锡温氏家乘》四卷原书核查。"
+    },
+    "lineage": {
+      "founder": "待考（清末民国辑谱人温企殷、温晋贤等）",
+      "generationNumber": null,
+      "branchId": "branch-zj-huzhou-wucheng",
+      "branchName": "无锡温氏（疑涉湖州七里支）",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江省湖州市南浔区南浔镇辑里村（古称七里）",
+          "dynastyOrPeriod": "明清时期（待核原谱）",
+          "detail": "家谱目录提示《无锡温氏家乘》所载支系与湖州七里镇存在关联线索。",
+          "villageId": "zj-hz-nx-jili"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末至民国",
+        "title": "辑修《无锡温氏家乘》（四卷）",
+        "detail": "温企殷、温晋贤等辑纂《无锡温氏家乘》四卷，著录于华东家谱目录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/js-wx-lx-wenshi.jpg",
+        "kind": "location_map",
+        "caption": "江苏省 · 梁溪区普查待考区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《无锡温氏家乘》（四卷，温企殷、温晋贤等辑）谱目条目",
+        "publisher": "云家谱（yunjiapu.com）",
+        "summary": "著录《无锡温氏家乘》（四卷），记载辑者温企殷、温晋贤及与湖州七里镇之源流线索。",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
+        "grade": "B"
+      },
+      {
+        "title": "江苏《无锡温氏家乘》与盐城《温氏宗谱·必显支谱》目录",
+        "publisher": "云家谱（yunjiapu.com）",
+        "summary": "同期著录江苏无锡《无锡温氏家乘》与盐城2000年修《温氏宗谱·必显支谱》（一册）。",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 浙苏皖沪",
+    "findings": [
+      {
+        "item": "《无锡温氏家乘》谱目核验",
+        "source": "云家谱（yunjiapu.com）",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
+        "status": "已核摘要",
+        "detail": "确认《无锡温氏家乘》四卷由温企殷、温晋贤等辑，提示与湖州七里镇有关。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "js-p3-wx-hs-xiyangshan",
+    "name": "阳山·无锡温氏始迁祖地（西阳山）",
+    "province": "江苏省",
+    "city": "无锡市",
+    "district": "惠山区",
+    "town": "阳山镇",
+    "regionPath": [
+      "江苏省",
+      "无锡市",
+      "惠山区",
+      "阳山镇",
+      "西阳山·无锡温氏始迁祖地"
+    ],
+    "coordinates": {
+      "lng": 120.095,
+      "lat": 31.608,
+      "precision": "town",
+      "note": "定位于无锡市惠山区阳山镇（古称西阳山/安阳山一带），为《无锡温氏家乘》明正德始迁祖温凤落籍地，独立于已入库的梁溪区温氏谱籍片区。"
+    },
+    "clusterGroup": "苏南江南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "无锡温氏家乘",
+      "明正德湖州迁锡",
+      "始迁祖温凤",
+      "平原郡望",
+      "吴语太湖片"
+    ],
+    "summary": "无锡市惠山区阳山镇（古称西阳山），据民国十八年（1929年）四卷本《无锡温氏家乘》明确记载，明正德年间始迁祖温凤（字鸣竹）自浙江湖州七里镇迁居无锡西阳山开基立业，独立于已入库的梁溪区城居谱籍片区。",
+    "introduction": "阳山·无锡温氏始迁祖地位于江苏省无锡市西郊惠山区阳山镇（古称西阳山、安阳山，毗邻太湖与常州武进界）。据云家谱、谱书网等家谱馆藏目录著录之民国十八年（1929年）温其玉、温企殷、温晋贤、温汝峤等纂修的《无锡温氏家乘》（4卷，平原郡）记载，无锡温氏始迁祖为温凤（字鸣竹），于明代正德年间（1506—1521年）自浙江湖州七里镇迁居无锡西阳山，此后在阳山及无锡城乡绵延繁衍。本档案聚焦明代始迁祖落籍地惠山区阳山镇西阳山，与已入库的中心城区 `js-wx-lx-wenshi`（无锡市梁溪区温氏谱籍片区）形成城乡源流互补。",
+    "ancestralHall": {
+      "hallName": "平原郡无锡温氏宗支（《无锡温氏家乘》4卷）",
+      "locationNote": "无锡市惠山区阳山镇（古西阳山）一带",
+      "description": "《无锡温氏家乘》4卷详载明正德始迁祖温凤自湖州七里镇迁居无锡西阳山之世系，实体祠宅遗迹尚待阳山镇地方志进一步核查。"
+    },
+    "lineage": {
+      "founder": "温凤（字鸣竹）",
+      "generationNumber": null,
+      "generationBase": "明正德年间自浙江湖州七里镇迁居无锡西阳山",
+      "branchId": "branch-js-p3-wuxi-xiyangshan",
+      "branchName": "无锡西阳山温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "宗谱标举平原郡望，民国十八年（1929年）温其玉、温企殷、温晋贤、温汝峤等纂修《无锡温氏家乘》4卷。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江省湖州市七里镇",
+          "detail": "据《无锡温氏家乘》记载，始迁祖温凤自浙江湖州七里镇迁居无锡西阳山（今惠山区阳山镇）。",
+          "dynastyOrPeriod": "明代正德年间（1506—1521年）",
+          "ancestor": "温凤（字鸣竹）"
+        }
+      ],
+      "to": [
+        {
+          "place": "无锡城区（今梁溪区等地）",
+          "detail": "后裔自西阳山向无锡县城及周边播迁，至民国十八年温企殷、温晋贤、温汝峤等合修《无锡温氏家乘》。",
+          "dynastyOrPeriod": "清代至民国"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明代正德年间（1506—1521年）",
+        "title": "温凤自湖州七里镇迁居无锡西阳山",
+        "detail": "始迁祖温凤（字鸣竹）迁居无锡西阳山，开启无锡西阳山温氏世系。"
+      },
+      {
+        "period": "民国十八年（1929年）",
+        "title": "纂修四卷本《无锡温氏家乘》",
+        "detail": "温其玉、温企殷、温晋贤、温汝峤等整理编修《无锡温氏家乘》4卷传世。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "云家谱目录·《无锡温氏家乘》[4卷]（明正德温凤自湖州七里镇迁无锡西阳山）",
+        "publisher": "云家谱",
+        "date": "1929",
+        "summary": "载明民国十八年温其玉、温企殷、温晋贤等修《无锡温氏家乘》4卷，始迁祖温凤字鸣竹明正德间自湖州七里镇迁无锡西阳山。",
+        "url": "https://www.yunjiapu.com/book/928447",
+        "grade": "B"
+      },
+      {
+        "title": "谱书网·《无锡温氏家乘》4卷提要与纂修人物录",
+        "publisher": "谱书网（Gensbook）",
+        "summary": "交叉核证《无锡温氏家乘》编纂者温企殷、温晋贤、温汝峤及西阳山迁徙史实。",
+        "url": "https://www.gensbook.com/query/read-266371.html",
+        "grade": "B"
+      },
+      {
+        "title": "鲁鲁古家谱网·无锡西阳山温氏始迁祖温凤记载",
+        "publisher": "鲁鲁古家谱网",
+        "summary": "佐证明正德间温凤字鸣竹自浙江湖州七里镇迁入无锡西阳山。",
+        "url": "https://www.lulugu.com/wen-2/93477.html",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "《无锡温氏家乘》西阳山始迁祖温凤多库核证",
+        "source": "云家谱",
+        "status": "公开网页核证",
+        "url": "https://www.yunjiapu.com/book/928447",
+        "detail": "多家家谱目录一致载明无锡温氏始迁祖温凤明正德间自浙江湖州七里镇迁居无锡西阳山（今惠山区阳山镇）。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-wx-hs-xiyangshan.jpg",
+        "caption": "江苏省 无锡市 惠山区 阳山镇 阳山·无锡温氏始迁祖地（西阳山） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

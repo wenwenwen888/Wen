@@ -1,0 +1,451 @@
+[
+  {
+    "id": "sn-p3-hz-xx-sidu-wenjiawan",
+    "name": "温家湾（私渡镇四柏村）",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "私渡镇",
+      "温家湾（四柏村）"
+    ],
+    "city": "汉中市",
+    "district": "西乡县",
+    "town": "私渡镇",
+    "coordinates": {
+      "lng": 107.826,
+      "lat": 32.875,
+      "precision": "town",
+      "note": "位于汉中市西乡县私渡镇四柏村境内温家湾崖墓群所在片区，按私渡镇区域标定"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "文物普查实证",
+      "温家湾崖墓",
+      "私渡镇四柏村",
+      "陕南巴山自然村"
+    ],
+    "summary": "位于汉中市西乡县私渡镇四柏村境内的巴山自然村落，全国文物普查明确登录此地“温家湾崖墓”遗址，为汉中市证据确凿的温家地名实体。",
+    "introduction": "温家湾自然村位于陕西省汉中市西乡县东南部私渡镇四柏村境内，地处牧马河上游大巴山北麓丘陵河谷。在汉中市及陕西省文物普查与陕南崖墓群考古报道中，明确收录西乡县私渡镇四柏村“温家湾崖墓”遗址，以自然聚落“温家湾”定名（毗邻的镇巴县境内亦见自然村级“温家湾”地名，但崖墓群主坐标实属西乡私渡）。该地系明清“湖广填陕”秦巴走廊重要通道，温姓早年依河湾垦殖成村，填补了汉中市此前温姓村落空白。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "汉中市西乡县私渡镇四柏村温家湾"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "古代",
+        "title": "私渡温家湾崖墓群遗存",
+        "detail": "四柏村温家湾崖壁留存古代崖墓群，后纳入汉中文物普查序列。"
+      },
+      {
+        "year": "当代",
+        "title": "文物普查与媒体公开登载",
+        "detail": "《华商报》等陕西官媒报道崖墓调查时明确标注西乡县私渡镇四柏村温家湾坐标。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西乡县私渡镇四柏村温家湾崖墓群文物普查报道",
+        "publisher": "华商新闻网（hspress.net）",
+        "summary": "西乡县私渡镇四柏村温家湾崖墓群文物普查报道",
+        "grade": "B",
+        "url": "http://hsb.hspress.net/system/2025/0724/232900.shtml"
+      },
+      {
+        "title": "陕南汉中温家湾崖墓与自然村落考述",
+        "publisher": "华商网（hsw.cn）",
+        "summary": "陕南汉中温家湾崖墓与自然村落考述",
+        "grade": "B",
+        "url": "https://news.hsw.cn/system/2025/0724/1860095.shtml"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核华商新闻网及华商网文物普查报道，精准核实温家",
+        "source": "华商新闻网（hspress.net）",
+        "status": "公开网页核证",
+        "detail": "已核华商新闻网及华商网文物普查报道，精准核实温家湾崖墓位于汉中西乡县私渡镇四柏村（同时排查镇巴县并无独立“温家湾”行政村）。",
+        "url": "http://hsb.hspress.net/system/2025/0724/232900.shtml"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-hz-xx-sidu-wenjiawan.jpg",
+        "caption": "陕西省 汉中市 西乡县 私渡镇 温家湾（私渡镇四柏村） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-hz-xx-shahe-wenjiabang",
+    "name": "温家塝（沙河镇）",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "沙河镇",
+      "温家塝"
+    ],
+    "city": "汉中市",
+    "district": "西乡县",
+    "town": "沙河镇",
+    "coordinates": {
+      "lng": 107.628,
+      "lat": 33.035,
+      "precision": "town",
+      "note": "位于汉中市西乡县沙河镇境内，按沙河镇及同心村周边地片标定"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "自然村",
+      "陕南茶乡",
+      "巴山塝坡地名",
+      "西乡沙河"
+    ],
+    "summary": "位于汉中市西乡县沙河镇的自然村地片，与罗家坎、石家塝、李家塝等毗邻，“塝”系陕南川渝典型山坡聚落通名。",
+    "introduction": "温家塝位于陕西省汉中市西乡县西北部沙河镇辖区内，收录于全国乡镇村落GIS地名普查数据库，周边伴生同心村、罗家坎、石家塝、李家塝、何家湾等典型陕南秦巴移民地名。“塝”在陕南与两湖川渝方言中指山坡台地或水田坎畔，带有鲜明的明清“湖广填陕”移民文化烙印。该村与私渡镇温家湾遥相呼应，构成西乡县温姓山村分布实证，村内现存温姓族谱有待实地走访核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "汉中市西乡县沙河镇温家塝"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "现代",
+        "title": "录入西乡县沙河镇村落地理名录",
+        "detail": "沙河镇乡村地名普查数据库收录温家塝自然村地片。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "汉中市西乡县沙河镇温家塝村落地理名录数据",
+        "publisher": "资环数据网（maps4gis.com）",
+        "summary": "汉中市西乡县沙河镇温家塝村落地理名录数据",
+        "grade": "B",
+        "url": "http://www.maps4gis.com/xiangzhen/cun/31866.html"
+      },
+      {
+        "title": "西乡县沙河镇行政区划建制概况",
+        "publisher": "维基百科",
+        "summary": "西乡县沙河镇行政区划建制概况",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B2%99%E6%B2%B3%E9%95%87_(%E8%A5%BF%E4%B9%A1%E5%8E%BF)"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核资环数据网西乡县沙河镇村落名录确认“温家塝”",
+        "source": "资环数据网（maps4gis.com）",
+        "status": "公开网页核证",
+        "detail": "已核资环数据网西乡县沙河镇村落名录确认“温家塝”地名存在，具体温姓家谱及迁徙年代待实地核补。",
+        "url": "http://www.maps4gis.com/xiangzhen/cun/31866.html"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-hz-xx-shahe-wenjiabang.jpg",
+        "caption": "陕西省 汉中市 西乡县 沙河镇 温家塝（沙河镇） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-hz-nq-wenjiawan",
+    "name": "温家塆（安乐河镇）",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "宁强县",
+      "安乐河镇",
+      "温家塆"
+    ],
+    "city": "汉中市",
+    "district": "宁强县",
+    "town": "安乐河镇",
+    "coordinates": {
+      "lng": 106.425,
+      "lat": 32.872,
+      "precision": "town",
+      "note": "位于汉中市宁强县安乐河镇境内，按安乐河镇坐标标定"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "自然村",
+      "汉江源头片区",
+      "陕川甘交界",
+      "秦巴塆落"
+    ],
+    "summary": "位于汉中市宁强县安乐河镇的巴山自然村落，地处陕川甘三省交界与汉江上游走廊，“塆”字保留鲜明南方及巴蜀移民聚落特色。",
+    "introduction": "温家塆位于陕西省汉中市宁强县安乐河镇境内，见载于全国乡镇村落GIS地名普查名录。宁强县古为羌地与入蜀咽喉（金牛道经行处），明清时期湖广、四川与关中移民交汇于此，“塆”字在鄂川陕交界山区常见，指山环水绕的小块谷地村落。温家塆是汉中西南端宁强县明确可查的温姓自然村落，其建村始祖及家族字辈待深入田野考察。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "汉中市宁强县安乐河镇温家塆"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "现代",
+        "title": "录入宁强县安乐河镇村落名录",
+        "detail": "全国地名普查GIS数据库明确收录安乐河镇温家塆自然村。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "汉中市宁强县安乐河镇温家塆村落名录",
+        "publisher": "资环数据网（maps4gis.com）",
+        "summary": "汉中市宁强县安乐河镇温家塆村落名录",
+        "grade": "B",
+        "url": "http://www.maps4gis.com/xiangzhen/cun/31837.html"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核资环数据网汉中市宁强县安乐河镇村名录确认存在",
+        "source": "资环数据网（maps4gis.com）",
+        "status": "公开网页核证",
+        "detail": "已核资环数据网汉中市宁强县安乐河镇村名录确认存在“温家塆”自然村，源流待进一步走访核实。",
+        "url": "http://www.maps4gis.com/xiangzhen/cun/31837.html"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-hz-nq-wenjiawan.jpg",
+        "caption": "陕西省 汉中市 宁强县 安乐河镇 温家塆（安乐河镇） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-hz-nq-wenjiayuanzi",
+    "name": "温家院子（大安镇原庙坝）",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "宁强县",
+      "大安镇",
+      "温家院子（原庙坝）"
+    ],
+    "city": "汉中市",
+    "district": "宁强县",
+    "town": "大安镇",
+    "coordinates": {
+      "lng": 106.262,
+      "lat": 33.038,
+      "precision": "town",
+      "note": "位于汉中市宁强县大安镇（原庙坝镇并入，1953年自略阳县庙坝乡划入宁强），按大安原庙坝片区标定"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "1953年区划沿革实证",
+      "略阳划归宁强",
+      "汉江源古镇片区",
+      "巴山大院聚落"
+    ],
+    "summary": "见载于宁强县与略阳县行政区划沿革志的历史聚落，1953年自略阳县庙坝乡划归宁强县，2015年随庙坝镇撤销并入宁强县大安镇。",
+    "introduction": "温家院子是陕西汉中宁强、略阳两县交界处历史沿革明晰的自然村落。据宁强县地方沿革史料记载，1953年区划调整时，原属略阳县庙坝乡管辖的“温家院子”正式划归宁强县管辖（同期划入的还有沔县金堆铺村等）。此后庙坝乡改设庙坝镇，2015年宁强县撤并乡镇，撤销庙坝镇将其辖区整体并入汉江源头名镇大安镇。“院子”系陕南川北同宗大族围合建宅形成的典型地名，温家院子印证了明清至民国时期宁略边界曾有成规模的温姓宗族宅院聚落。",
+    "ancestralHall": {
+      "hallName": "待考（温家院子旧宅地名）",
+      "locationNote": "汉中市宁强县大安镇（原庙坝镇境内）"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "1953年",
+        "title": "自略阳县庙坝乡划归宁强县",
+        "detail": "行政区划调整将略阳县庙坝乡温家院子正式划入宁强县管辖。"
+      },
+      {
+        "year": "2015年",
+        "title": "庙坝镇撤并归入大安镇",
+        "detail": "宁强县撤销庙坝镇，原庙坝辖区并入大安镇。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "1953年略阳县庙坝乡温家院子划归宁强县历史沿革记载",
+        "publisher": "百科地方沿革（baike.com）",
+        "summary": "1953年略阳县庙坝乡温家院子划归宁强县历史沿革记载",
+        "grade": "B",
+        "url": "https://m.baike.com/wikiid/7253427405846036532"
+      },
+      {
+        "title": "宁强县大安镇及2015年撤销庙坝镇并入大安镇区划沿革",
+        "publisher": "维基百科",
+        "summary": "宁强县大安镇及2015年撤销庙坝镇并入大安镇区划沿革",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%BA%99%E5%9D%9D%E9%95%87_(%E5%AE%81%E5%BC%BA%E5%8E%BF)"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核宁强县1953年划界沿革及2015年庙坝镇并",
+        "source": "百科地方沿革（baike.com）",
+        "status": "已核原文",
+        "detail": "已核宁强县1953年划界沿革及2015年庙坝镇并入大安镇建制，温家院子作为历史自然村证据明确，今存院落遗存待实地复查。",
+        "url": "https://m.baike.com/wikiid/7253427405846036532"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-hz-nq-wenjiayuanzi.jpg",
+        "caption": "陕西省 汉中市 宁强县 大安镇 温家院子（大安镇原庙坝） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-hz-cg-chenggu-wenshi",
+    "name": "城固温氏支脉聚落",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "城固县",
+      "博望街道",
+      "城固温氏支脉聚落"
+    ],
+    "city": "汉中市",
+    "district": "城固县",
+    "town": "博望街道",
+    "coordinates": {
+      "lng": 107.334,
+      "lat": 33.156,
+      "precision": "county",
+      "note": "宗谱字辈载明属汉中城固县温氏支系，未详具体自然村，暂定位至县治博望街道"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "城固温氏二十字辈",
+      "大光荣智国",
+      "汉中盆地",
+      "湖广填陕支脉"
+    ],
+    "summary": "见于西北温氏宗谱字辈资料的汉中城固温氏支脉，保存严谨二十字辈“大光荣智国，世尚文崇启，道学维宗正，家邦以定礼”，系汉中盆地重要温姓移民支系。",
+    "introduction": "汉中市城固县地处汉中盆地腹地，古称博望，明清时期接纳了大批湖广、江西与中原移民。据公开温氏宗谱及西北温姓字辈汇编记载，城固县繁衍有一支世系清晰的温氏家族，其传世二十字派语为：“大光荣智国，世尚文崇启，道学维宗正，家邦以定礼”，字句工稳、崇尚理学礼教，反映出明清时期湖广填陕或中原士族南迁汉中盆地的文化传承。因公开资料尚未具名具体自然村落，现定位至县治博望街道并列为线索级档案，待与城固温氏宗亲实地对接谱书。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "汉中市城固县（具体村落待核）"
+    },
+    "lineage": {
+      "founder": "待考（明清移民迁入城固）",
+      "generationNumber": null,
+      "branchId": "shaanxi-shannan-chenggu-daguang",
+      "branchName": "陕南汉中城固“大光荣智国”温氏支",
+      "generationPoem": [
+        "大光荣智国",
+        "世尚文崇启",
+        "道学维宗正",
+        "家邦以定礼"
+      ],
+      "generationPoemNote": "见于西北温氏宗谱字辈汇编，共二十字，属陕西汉中城固温氏通行字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "湖广、江西或中原地区",
+          "detail": "宗亲字辈文献述其系明清移民浪潮迁入汉中城固落地生根之支系。",
+          "dynastyOrPeriod": "明清时期（湖广填陕）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "明清时期",
+        "title": "迁籍城固并定二十字派语",
+        "detail": "温氏先祖迁居汉中盆地城固县，定立二十字家训派语代代相传。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "汉中城固温氏“大光荣智国，世尚文崇启，道学维宗正，家邦以定礼”字辈记载",
+        "publisher": "搜狐网",
+        "summary": "汉中城固温氏“大光荣智国，世尚文崇启，道学维宗正，家邦以定礼”字辈记载",
+        "grade": "B",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核汉中城固温氏二十字辈文献原文，具体落籍乡镇村",
+        "source": "搜狐网",
+        "status": "已核原文",
+        "detail": "已核汉中城固温氏二十字辈文献原文，具体落籍乡镇村落及宗祠遗存待与城固当地宗亲对接核实。",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-hz-cg-chenggu-wenshi.jpg",
+        "caption": "陕西省 汉中市 城固县 博望街道 城固温氏支脉聚落 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

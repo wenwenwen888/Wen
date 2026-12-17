@@ -1,0 +1,307 @@
+[
+  {
+    "id": "ah-p3-xc-gd-wencundang",
+    "name": "温村（温村垱）",
+    "province": "安徽省",
+    "city": "宣城市",
+    "district": "广德市",
+    "town": "誓节镇",
+    "regionPath": [
+      "安徽省",
+      "宣城市",
+      "广德市",
+      "誓节镇",
+      "温村（温村垱）"
+    ],
+    "coordinates": {
+      "lng": 119.2255,
+      "lat": 30.9386,
+      "precision": "town",
+      "note": "誓节镇中心参考坐标（苏村村位于誓节镇西南方、张家湾水库南岸，誓七线穿村而过）"
+    },
+    "clusterGroup": "皖南徽宣温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "宣城空白市突破",
+      "广德政务核证",
+      "水垱聚落",
+      "自然村"
+    ],
+    "summary": "隶属宣城市广德市誓节镇苏村村的自然村（亦称温村垱、温村档），为广德市人民政府多项民生政务公开名录直接载录的现存温姓地名聚落。",
+    "introduction": "温村（又作温村垱、温村档）位于安徽省宣城市广德市誓节镇西南部的苏村村境内，地处张家湾水库南岸丘陵水网地带，“誓七”线公路横穿苏村村。苏村村由原苏村、溪口、八家、腰山四村合并组建，面积约 23.1 平方公里。广德市人民政府 2024 年农村危房改造明细表、家庭经济困难学生生活费补助明细及烟草零售户经营地址变动表等多份官方文件均明确登记有“誓节镇苏村村温村”及“誓节镇苏村村温村垱”居民户籍与居住地址，“垱”为皖南及苏浙交界水田埂坝特征地名，反映早期温姓先民依山塘水垱垦殖定居的聚落形态。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "宣城市广德市誓节镇苏村村温村垱一带",
+      "description": "公开政务及文保名录暂未见独立温氏宗祠登记，需结合当地田野调查核实祖屋与宗族碑刻。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "branch-ah-guangde-wannan",
+      "branchName": "皖东南广德山丘温氏宗支",
+      "generationPoem": [],
+      "generationPoemNote": "字辈与迁入年代待实地查阅苏村村温氏家谱核补。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "皖浙赣丘陵移民通道（具体祖籍待考）",
+          "detail": "广德地处皖浙苏交界，明清以来客民入山垦殖频繁，温村垱具体迁入脉络待谱牒核证。",
+          "dynastyOrPeriod": "明清时期（推测）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近代—现代",
+        "title": "并入苏村村行政建制",
+        "detail": "随誓节镇基层合村并组，原苏村、溪口、八家、腰山四村合并为苏村村，温村/温村垱作为自然村组沿用至今。"
+      },
+      {
+        "period": "2024年",
+        "title": "载入广德市政务民生明细",
+        "detail": "广德市人民政府公开的《誓节镇2024年农村危房改造明细表》及学生资助明细明确记录“苏村村温村”“苏村村温村垱”住址。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广德市誓节镇2024年农村危房改造明细表（含苏村村温村）",
+        "publisher": "广德市人民政府网",
+        "date": "2024",
+        "summary": "官方政务公开明细表登记有誓节镇苏村村温村低保户农村危房改造记录。",
+        "url": "https://www.guangde.gov.cn/OpennessContent/show/3305284.html",
+        "grade": "A"
+      },
+      {
+        "title": "广德市誓节镇苏村村温村垱学生资助与基层政务公开信息",
+        "publisher": "广德市人民政府网",
+        "summary": "官方助学明细与行政公示中明确载录“广德市誓节镇苏村村温村垱”自然村组地址。",
+        "url": "https://www.guangde.gov.cn/OpennessContent/show/3635137.html",
+        "grade": "A"
+      },
+      {
+        "title": "誓节镇苏村村基本概况",
+        "publisher": "广德市人民政府网",
+        "summary": "介绍苏村村位于誓节镇西南方、张家湾水库南岸，由原苏村、溪口、八家、腰山四村合并而成，面积23.1平方公里。",
+        "url": "https://www.guangde.gov.cn/OpennessContent/show/486437.html",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "誓节镇苏村村温村（温村垱）建制与地址核实",
+        "source": "广德市人民政府网",
+        "status": "已核原文",
+        "url": "https://www.guangde.gov.cn/OpennessContent/show/3305284.html",
+        "detail": "多份广德市政府公开政务明细证实“苏村村温村”“苏村村温村垱”为誓节镇现存自然村组，属宣城市重要温姓地名实证。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 安徽",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ah-p3-xc-gd-wencundang.jpg",
+        "caption": "安徽省 宣城市 广德市 誓节镇 温村（温村垱） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  },
+  {
+    "id": "ah-p3-xc-gd-wenjiawan",
+    "name": "温家湾",
+    "province": "安徽省",
+    "city": "宣城市",
+    "district": "广德市",
+    "town": "杨滩镇",
+    "regionPath": [
+      "安徽省",
+      "宣城市",
+      "广德市",
+      "杨滩镇",
+      "温家湾"
+    ],
+    "coordinates": {
+      "lng": 119.1693,
+      "lat": 30.7063,
+      "precision": "town",
+      "note": "广德市杨滩镇镇区中心参考坐标（温家湾为杨滩镇村道李温路 C6N6341822 终点自然村组）"
+    },
+    "clusterGroup": "皖南徽宣温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "宣城空白市突破",
+      "李温路",
+      "竹海山湾聚落",
+      "自然村"
+    ],
+    "summary": "位于宣城市广德市西南部杨滩镇的山湾自然村落，为四级村道“李温路”（起于李家湾，终于温家湾，编号 C6N6341822）的终点聚落。",
+    "introduction": "温家湾坐落于安徽省宣城市广德市杨滩镇境内。杨滩镇地处宣州、宁国、广德三县市交界处，素有广德“南大门”之称，境内山林茂密、竹海连片，属桐河源头山区。据宣城市人民政府网发布的农村公路养护及交通基础设施招标项目资料，杨滩镇建有四级水泥混凝土村道“李温路”（公路编号 C6N6341822），线路起于李家湾（李村）、终于温家湾，直接证实了温家湾作为当地常住自然村组的空间存在。村落依山湾河谷布局，具有典型皖南山地“某家湾”血缘聚落特征。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "广德市杨滩镇温家湾自然村",
+      "description": "暂无公开宗祠档案记录，待实地走访核实。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "branch-ah-guangde-wannan",
+      "branchName": "皖东南广德山丘温氏宗支",
+      "generationPoem": [],
+      "generationPoemNote": "待实地访问村中长者或调阅地方谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "皖南—赣浙山地移民带（具体祖籍待考）",
+          "detail": "杨滩镇位于天目山余脉与皖南丘陵交汇处，历史上多有客籍农人沿山谷迁入拓荒。",
+          "dynastyOrPeriod": "清代及以前（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "建成四级村道李温路",
+        "detail": "杨滩镇修筑并纳入日常养护体系的 C6N6341822 李温路连接李家湾与温家湾，显著改善山湾聚落对外交通。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宣城市广德市杨滩镇农村公路（李温路李家湾—温家湾）建设与养护项目公示",
+        "publisher": "宣城市人民政府网",
+        "summary": "公示杨滩镇四级村道李温路（编号 C6N6341822）起止点为李家湾至温家湾，确认温家湾为杨滩镇辖区内自然村/村民组。",
+        "url": "https://ggzyjy.xuancheng.gov.cn/TPBidder_xcnew/epointtemp/editor/uploadfile/20261211112614835.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "杨滩镇镇情概况与乡村建设介绍",
+        "publisher": "广德市人民政府网",
+        "summary": "介绍杨滩镇地处宣、宁、广三县市交界，生态竹海与桐河源乡村面貌。",
+        "url": "https://www.guangde.gov.cn/OpennessContent/show/482455.html",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "杨滩镇温家湾自然村及李温路编号核证",
+        "source": "宣城市人民政府网",
+        "status": "已核原文",
+        "url": "https://ggzyjy.xuancheng.gov.cn/TPBidder_xcnew/epointtemp/editor/uploadfile/20261211112614835.pdf",
+        "detail": "宣城市政府网农村公路档案直接列出杨滩镇 C6N6341822 李温路连通李家湾与温家湾，确证该山湾自然村存在。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 安徽",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ah-p3-xc-gd-wenjiawan.jpg",
+        "caption": "安徽省 宣城市 广德市 杨滩镇 温家湾 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  },
+  {
+    "id": "ah-p3-xc-gd-wenjiachong",
+    "name": "温家冲",
+    "province": "安徽省",
+    "city": "宣城市",
+    "district": "广德市",
+    "town": "杨滩镇",
+    "regionPath": [
+      "安徽省",
+      "宣城市",
+      "广德市",
+      "杨滩镇",
+      "温家冲"
+    ],
+    "coordinates": {
+      "lng": 119.1725,
+      "lat": 30.7091,
+      "precision": "town",
+      "note": "杨滩镇辖区参考坐标（邻近杨滩镇温家湾片区，公开工程文件亦见“温家冲-黄家洼”路段记载）"
+    },
+    "clusterGroup": "皖南徽宣温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "宣城空白市突破",
+      "山冲小地名",
+      "待田野核查"
+    ],
+    "summary": "位于宣城市广德市杨滩镇一带的山谷小地名/村民组，公开政府采购交通路段资料亦载有“温家冲—黄家洼”路段记录，与温家湾同属广德西南山区温姓地名线索。",
+    "introduction": "温家冲见于宣城市人民政府网公开交通建设工程文件（“温家冲—黄家洼”路段）及地方地名索引关于广德市杨滩镇周边村民组的记载。“冲”在皖南山地多指两山夹峙的狭长谷地，常以早期开垦定居的姓氏冠名。因温家冲与同镇温家湾地缘相近，二者极可能属同一广德山丘温氏支脉在相邻山谷的分支点或连片小地名，具体归属行政村及现居温姓户数尚待实地走访确证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "广德市杨滩镇温家冲一带",
+      "description": "暂未见宗祠文献记载，列为田野调查核查点。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "branch-ah-guangde-wannan",
+      "branchName": "皖东南广德山丘温氏宗支",
+      "generationPoem": [],
+      "generationPoemNote": "待结合同镇温家湾温氏族人一并核查。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "待考",
+          "detail": "迁徙脉络及与相邻温家湾的亲缘关系待田野调查确认。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "见载于宣城交通工程及地方村组检索",
+        "detail": "宣城市政府网工程招标路段“温家冲—黄家洼”及杨滩镇地名线索均提及温家冲。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宣城市农村道路与交通建设项目（温家冲—黄家洼路段）公告",
+        "publisher": "宣城市人民政府网",
+        "summary": "工程招标公告中出现宣城境内“温家冲—黄家洼”路段地名。",
+        "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=145b9062-0833-41bd-a89f-342903653fec&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a",
+        "grade": "A"
+      },
+      {
+        "title": "广德市杨滩镇温家冲地名线索记录",
+        "publisher": "地方地名资讯网",
+        "summary": "记载广德市杨滩镇一带存在温家冲小地名/村民组。",
+        "url": "https://www.sttcq.com/td/16/165553.html",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "宣城广德杨滩温家冲地名线索核录",
+        "source": "宣城市人民政府网",
+        "status": "待核线索",
+        "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=145b9062-0833-41bd-a89f-342903653fec&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a",
+        "detail": "政务工程公告出现“温家冲—黄家洼”地名，地方线索指向广德杨滩，精确归属行政村及现住温姓人口待实地复核。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 安徽",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ah-p3-xc-gd-wenjiachong.jpg",
+        "caption": "安徽省 宣城市 广德市 杨滩镇 温家冲 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

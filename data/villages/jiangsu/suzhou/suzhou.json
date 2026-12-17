@@ -1,0 +1,438 @@
+[
+  {
+    "id": "js-sz-cs-wenjiabang",
+    "name": "苏州市常熟市莫城街道湖村·温家浜",
+    "aliases": [
+      "温家浜",
+      "莫城湖村温家浜"
+    ],
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "常熟市",
+      "莫城街道",
+      "温家浜"
+    ],
+    "city": "苏州市",
+    "district": "常熟市",
+    "town": "莫城街道",
+    "coordinates": {
+      "lng": 120.742,
+      "lat": 31.608,
+      "precision": "town",
+      "note": "苏州市常熟市莫城街道原湖村温家浜片区示意坐标，请勿用于精确导航。"
+    },
+    "clusterGroup": "苏南吴地水乡温姓聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "苏州市",
+      "常熟市",
+      "江南水乡自然村",
+      "政府规划公告"
+    ],
+    "summary": "常熟市自然资源和规划局官方征收及不动产公告实载“莫城镇湖村六组温家浜”，系昆承湖西侧江南水乡沿浜聚居之传统温姓自然村落，近年因城市道路与农宅归并逐步转型。",
+    "introduction": "温家浜位于江苏省苏州市常熟市莫城街道（原莫城镇）原湖村六组，紧邻昆承湖西侧水网片区。江南吴语区称小河沟为“浜”，“温家浜”即早期温姓人家临水浜聚居而成的传统自然村落。\n\n常熟市人民政府及自然资源和规划局公开的土地征收、不动产登记与农宅归并移位公告中，均明确载有“莫城镇湖村六组温家浜”之标准自然村称谓。伴随昆承湖西路建设与城乡一体化推进，原自然村宅基地已陆续实施规划归并；另苏州温氏宗亲流传“文明开世泽，孝友振家声”派语，与常熟温家浜的具体支派对应待实地考证。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苏南常熟温氏支脉待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "昆承湖西路建设与农宅归并",
+        "detail": "常熟市政府官网多次公告原莫城镇湖村六组温家浜土地及农宅规划归并事项。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/js-sz-cs-wenjiabang.jpg",
+        "kind": "location_map",
+        "caption": "江苏省 · 常熟市莫城街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "常熟市莫城镇湖村六组温家浜不动产/征收公开公告",
+        "publisher": "常熟市人民政府网（changshu.gov.cn）",
+        "summary": "官方政府公告明确记载“莫城镇湖村六组温家浜”自然村落地址。",
+        "url": "https://www.changshu.gov.cn/zgcs/c100303/202607/fb1958b5e40b4c64a7fcdb0f3acb6bb2.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "昆承湖西路及温家浜农宅归并移位规划公示",
+        "publisher": "常熟市人民政府网（changshu.gov.cn）",
+        "summary": "记录温家浜片区道路建设与农宅规划归并变迁。",
+        "url": "https://www.changshu.gov.cn/zgcs/gongshi/202504/efeffd618c97485b8873a365f65aa156/files/a29e931760094fd3ad5d2db7013aa563.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 浙苏皖沪",
+    "findings": [
+      {
+        "item": "官方政务公告核验温家浜",
+        "source": "常熟市人民政府网（changshu.gov.cn）",
+        "url": "https://www.changshu.gov.cn/zgcs/c100303/202607/fb1958b5e40b4c64a7fcdb0f3acb6bb2.shtml",
+        "status": "已核原文",
+        "detail": "常熟市政府官网证实莫城街道（原莫城镇）湖村六组温家浜自然村建制。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "js-sz-cs-wenjianong",
+    "name": "苏州市常熟市虞山街道温家弄",
+    "aliases": [
+      "温家弄",
+      "常熟古城温家弄"
+    ],
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "常熟市",
+      "虞山街道",
+      "温家弄"
+    ],
+    "city": "苏州市",
+    "district": "常熟市",
+    "town": "虞山街道",
+    "coordinates": {
+      "lng": 120.746,
+      "lat": 31.653,
+      "precision": "town",
+      "note": "苏州市常熟市虞山街道老城南门大街/阁老坊周边温家弄历史街巷示意坐标。"
+    },
+    "clusterGroup": "苏南吴地水乡温姓聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江苏省",
+      "苏州市",
+      "常熟市",
+      "明万历县志载",
+      "古城传统街巷"
+    ],
+    "summary": "常熟古城传统街巷“温家弄”早在明万历《常熟县私志》即有记载，民国《重修常昭合志》更载“自阁老坊以南、温家弄以东为昭文境”，系明清常熟、昭文两县分界地标之一。",
+    "introduction": "温家弄位于江苏省苏州市常熟市虞山街道古城内，毗邻南门大街与阁老坊等历史地标。据识典古籍所录明代万历年间《常熟县私志》，古城街巷中即已出现“温家弄”之名，说明至迟在明代中后期已有温氏家族聚居此巷。\n\n清雍正年间常熟析置昭文县，两县同城而治；民国《重修常昭合志》明确记载：“自阁老坊以南、温家弄以东为昭文境，余皆为常熟境”，温家弄成为明清时期常熟古城内极具辨识度的地理界标与姓氏街巷遗存。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苏南常熟古城温氏支脉待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明万历年间",
+        "title": "《常熟县私志》首载温家弄",
+        "detail": "明万历《常熟县私志》著录古城传统街巷“温家弄”。"
+      },
+      {
+        "period": "清至民国",
+        "title": "常熟、昭文两县城内界标",
+        "detail": "民国《重修常昭合志》载温家弄以东为昭文县境，以西为常熟县境。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/js-sz-cs-wenjianong.jpg",
+        "kind": "location_map",
+        "caption": "江苏省 · 常熟市虞山街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明万历《常熟县私志》古籍文献（含温家弄条目）",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "明代地方志原文证实“温家弄”为明万历年间常熟古城已有之传统街巷。",
+        "url": "https://www.shidianguji.com/zh/book/HY4706/chapter/1kt8xzqlhaiai",
+        "grade": "A"
+      },
+      {
+        "title": "民国《重修常昭合志》常熟、昭文分界记载（引温家弄）",
+        "publisher": "网易号地方文史（163.com）",
+        "summary": "援引民国《重修常昭合志》“自阁老坊以南、温家弄以东为昭文境”记载。",
+        "url": "https://www.163.com/dy/article/E6F040QO0524TT00.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 浙苏皖沪",
+    "findings": [
+      {
+        "item": "明清古籍街巷名核验",
+        "source": "识典古籍（shidianguji.com）",
+        "url": "https://www.shidianguji.com/zh/book/HY4706/chapter/1kt8xzqlhaiai",
+        "status": "已核原文",
+        "detail": "确认明万历《常熟县私志》及民国《重修常昭合志》均实载常熟古城温家弄。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "js-p3-sz-gs-wenjiaan",
+    "name": "平江临顿路·温家岸",
+    "province": "江苏省",
+    "city": "苏州市",
+    "district": "姑苏区",
+    "town": "平江街道",
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "姑苏区",
+      "平江街道",
+      "临顿路·温家岸"
+    ],
+    "coordinates": {
+      "lng": 120.631,
+      "lat": 31.318,
+      "precision": "exact",
+      "note": "定位于苏州市姑苏区平江街道临顿路东侧温家岸历史街巷（含温家岸17号、18号苏州市控保建筑）。"
+    },
+    "clusterGroup": "苏南江南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "吴文化保护地名",
+      "苏州市政府名录",
+      "控保建筑",
+      "姑苏老巷",
+      "吴语太湖片"
+    ],
+    "summary": "苏州市姑苏区平江历史文化街区临顿路旁传统老巷，已正式入选《苏州市区第一批吴文化地名保护名录》，巷内温家岸17号、18号列为苏州市控制保护建筑，系苏州古城因早期温姓枕河建宅设岸而得名的核心历史地标。",
+    "introduction": "平江临顿路·温家岸位于江苏省苏州市姑苏区平江街道、临顿路与平江历史街区之间，毗邻观前商圈，是一条承载深厚姑苏水巷记忆的传统街巷。据苏州市人民政府《关于公布苏州市区第一批吴文化地名保护名录的通知》，「温家岸」获官方列为首批吴文化重点保护地名。按苏州古城「人家尽枕河」的姓氏里弄命名传统，温家岸系早期温姓族人依水建宅、临河设岸而得名。巷内保存完好的温家岸17号、18号被列为苏州市控制保护建筑，民国时期著名南社及「星社」作家范烟桥曾置居于温家岸17号（称「邻雅旧宅」），施蛰存、郑逸梅等江南文人雅集于此，至今仍是烟火气与人文气息并存的姑苏古巷。",
+    "ancestralHall": {
+      "hallName": "温家岸历史街巷（含17号、18号控保古宅）",
+      "locationNote": "苏州市姑苏区平江街道临顿路东侧温家岸",
+      "description": "街巷入选苏州市第一批吴文化地名保护名录，巷内保留17号、18号清末民国控保建筑群，与不远处的白塔西路温宅构成姑苏古城温氏历史空间双标。"
+    },
+    "lineage": {
+      "founder": "待考（苏州古城枕河温姓旧居聚落）",
+      "generationNumber": null,
+      "generationBase": "明清时期姑苏古城已有温姓枕河成岸",
+      "branchId": "branch-js-p3-suzhou-gusu",
+      "branchName": "苏州姑苏吴中温氏支脉",
+      "generationPoem": [
+        "文",
+        "明",
+        "开",
+        "世",
+        "泽",
+        "孝",
+        "友",
+        "振",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "据搜狐文史与宗亲文献收录之苏州温氏十字派语「文明开世泽，孝友振家声」。"
+    },
+    "migrations": {
+      "from": [],
+      "to": [
+        {
+          "place": "江苏省盐城市（盐城必显支）",
+          "detail": "据《温氏宗谱·必显支谱》载，明初有温联缙自苏州北迁盐城，印证苏州府城温氏源流早于明初。",
+          "dynastyOrPeriod": "明代初年",
+          "ancestor": "温联缙"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "临顿路旁形成温家岸水巷",
+        "detail": "温姓人家临河建宅成岸，在苏州古城平江片区留下「温家岸」传统地名。"
+      },
+      {
+        "period": "民国时期",
+        "title": "范烟桥寓居温家岸17号「邻雅旧宅」",
+        "detail": "著名文人范烟桥居此并与星社名家雅集，留下丰富姑苏近现代文脉记忆。"
+      },
+      {
+        "period": "当代",
+        "title": "入选苏州市第一批吴文化地名保护名录",
+        "detail": "苏州市政府公布温家岸为首批吴文化保护地名，温家岸17、18号列为控保建筑。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "苏州市人民政府·关于公布苏州市区第一批吴文化地名保护名录的通知（含温家岸）",
+        "publisher": "苏州市人民政府网",
+        "summary": "官方地名保护名录正式收录姑苏古城历史地名「温家岸」。",
+        "url": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201402/0X8LAL1IX6CDDY5UW1RTN0D2DWBI0XE8.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "苏州市控制保护建筑名录（温家岸17号、18号）",
+        "publisher": "维基百科",
+        "summary": "载明温家岸17号、18号列入苏州市控制保护建筑。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%8B%8F%E5%B7%9E%E5%B8%82%E6%8E%A7%E5%88%B6%E4%BF%9D%E6%8A%A4%E5%BB%BA%E7%AD%91",
+        "grade": "B"
+      },
+      {
+        "title": "吴江区政协网·温家岸范烟桥邻雅旧宅与星社文人史话",
+        "publisher": "苏州市吴江区政协网",
+        "summary": "记述温家岸旧宅与民国江南文人雅集历史。",
+        "url": "https://www.wjzx.gov.cn/2020/1/16/142356.html",
+        "grade": "A"
+      },
+      {
+        "title": "苏州温氏十字字辈「文明开世泽，孝友振家声」记载",
+        "publisher": "搜狐网",
+        "summary": "收录苏州温氏宗族派语「文明开世泽，孝友振家声」。",
+        "url": "https://www.sohu.com/a/1107907371_121150485",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "吴文化地名保护名录官方核证",
+        "source": "苏州市人民政府网",
+        "status": "已核原文",
+        "url": "https://www.suzhou.gov.cn/szsrmzf/zfwj/201402/0X8LAL1IX6CDDY5UW1RTN0D2DWBI0XE8.shtml",
+        "detail": "苏州市政府官方文件明确将姑苏区温家岸列为首批吴文化保护地名。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-sz-gs-wenjiaan.jpg",
+        "caption": "江苏省 苏州市 姑苏区 平江街道 平江临顿路·温家岸 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  },
+  {
+    "id": "js-p3-sz-gs-baitaxiluwenzhai",
+    "name": "平江·白塔西路温宅",
+    "province": "江苏省",
+    "city": "苏州市",
+    "district": "姑苏区",
+    "town": "平江街道",
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "姑苏区",
+      "平江街道",
+      "白塔西路100号·温宅"
+    ],
+    "coordinates": {
+      "lng": 120.625,
+      "lat": 31.322,
+      "precision": "exact",
+      "note": "精确位于苏州市姑苏区白塔西路100号（东至财神里弄、南至白塔西路、西至人民路、北至装驾桥巷）。"
+    },
+    "clusterGroup": "苏南江南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "市级文保单位",
+      "清代温宅",
+      "姑苏古城",
+      "吴语太湖片"
+    ],
+    "summary": "位于苏州市姑苏区白塔西路100号的清代传统古宅，已列入第八批苏州市文物保护单位，并见于姑苏区人民政府保护与征收公示，是苏州古城现存等级最高的温姓古宅建筑遗存。",
+    "introduction": "平江·白塔西路温宅坐落于江苏省苏州市姑苏区白塔西路100号，四至范围为东至财神里弄、南至白塔西路、西至人民路、北至装驾桥巷。白塔西路历史上由西白塔子巷与古市巷组成，沿线名宅云集（毗邻清翰林潘遵祁西圃、嘉庆状元吴廷琛故居）。白塔西路温宅始建于清代，呈粉墙黛瓦传统苏式深宅格局，已正式入选苏州市第八批文物保护单位。其与临顿路温家岸同处姑苏古城中北部核心区，实证清代苏州府城内温氏士绅家族的置宅聚居史。",
+    "ancestralHall": {
+      "hallName": "白塔西路温宅（清代，苏州市第八批文物保护单位）",
+      "locationNote": "苏州市姑苏区白塔西路100号",
+      "description": "清代苏式传统民居深宅，现列为市级文物保护单位，姑苏区政府已明确划定四至保护与修缮范围。"
+    },
+    "lineage": {
+      "founder": "待考（清代姑苏城内温氏宅主）",
+      "generationNumber": null,
+      "generationBase": "清代建宅",
+      "branchId": "branch-js-p3-suzhou-gusu",
+      "branchName": "苏州姑苏吴中温氏支脉",
+      "generationPoem": [
+        "文",
+        "明",
+        "开",
+        "世",
+        "泽",
+        "孝",
+        "友",
+        "振",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "附苏州温氏通用派语，具体白塔西路温宅世系尚待查阅苏州市文保档案。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "建白塔西路温宅",
+        "detail": "于苏州古城西白塔子巷/古市巷（今白塔西路100号）建成苏式清代温宅。"
+      },
+      {
+        "period": "当代",
+        "title": "列入苏州市第八批文物保护单位",
+        "detail": "获苏州市公布为市级文保单位，姑苏区人民政府公示该宅片区保护与征收评估范围。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "苏州市第八批文物保护单位名录·白塔西路温宅（清代，白塔西路100号）",
+        "publisher": "维基百科",
+        "summary": "明确著录白塔西路温宅位于姑苏区白塔西路100号，建于清代，为苏州市第八批文物保护单位。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%8B%8F%E5%B7%9E%E5%B8%82%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D",
+        "grade": "B"
+      },
+      {
+        "title": "苏州市姑苏区人民政府·白塔西路「温宅」保护与房屋征收评估公告",
+        "publisher": "苏州市姑苏区人民政府网",
+        "summary": "官方公示白塔西路温宅片区四至范围（东至财神里弄，南至白塔西路，西至人民路，北至装驾桥巷）。",
+        "url": "https://www.gusu.gov.cn/gsq/gsgg/202503/5ee418886baa4fc39aecd70acd836414.shtml",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清代白塔西路温宅市级文保身份与四至范围核证",
+        "source": "苏州市姑苏区人民政府网",
+        "status": "已核原文",
+        "url": "https://www.gusu.gov.cn/gsq/gsgg/202503/5ee418886baa4fc39aecd70acd836414.shtml",
+        "detail": "姑苏区政府官网公告与苏州市第八批文保名录共同确认白塔西路100号清代温宅实体存在。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-sz-gs-baitaxiluwenzhai.jpg",
+        "caption": "江苏省 苏州市 姑苏区 平江街道 平江·白塔西路温宅 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

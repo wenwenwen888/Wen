@@ -1,0 +1,201 @@
+[
+  {
+    "id": "zj-qz-cs-shanming",
+    "name": "衢州市常山县同弓乡山明村",
+    "aliases": [
+      "山明村",
+      "常山同弓乡温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "衢州市",
+      "常山县",
+      "同弓乡",
+      "山明村"
+    ],
+    "city": "衢州市",
+    "district": "常山县",
+    "town": "同弓乡",
+    "coordinates": {
+      "lng": 118.458,
+      "lat": 28.865,
+      "precision": "town",
+      "note": "衢州市常山县同弓乡山明村片区示意坐标，请勿用于精确导航。"
+    },
+    "clusterGroup": "浙西三衢温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "浙江省",
+      "衢州市",
+      "常山县",
+      "明万历修谱",
+      "《浙江常山温氏宗谱》"
+    ],
+    "summary": "衢州市常山县同弓乡山明村藏有《浙江常山温氏宗谱》（三卷，明万历二十年/1592年陈辅始修），为浙西地区有确切明代修谱纪年的温氏村落档案。",
+    "introduction": "山明村隶属浙江省衢州市常山县同弓乡（明清分属君子乡、博望乡）。据国家图书馆及谱牒目录文献著录，该村存有《浙江常山温氏宗谱》（三卷），最早由明代陈辅于明万历二十年（1592年）始修，后世流传清代木活字印本及残卷。\n\n该宗谱将常山温氏的修谱历史明确上推至十六世纪末叶，为研究浙西三衢道中（连结浙江、江西、福建之交通咽喉）温氏家族的播迁与存续提供了关键民间文献依据。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考（明万历二十年陈辅始修宗谱）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "浙西常山温氏支脉待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明万历二十年（1592年）",
+        "title": "始修《浙江常山温氏宗谱》",
+        "detail": "谱目载明万历二十年陈辅始修三卷本《浙江常山温氏宗谱》，清代续有木活字印本藏于常山同弓乡山明村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/zj-qz-cs-shanming.jpg",
+        "kind": "location_map",
+        "caption": "浙江省 · 常山县同弓乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《浙江常山温氏宗谱》谱目著录（常山县同弓乡山明村藏）",
+        "publisher": "谱牒文献索引（ysa-hk.com）",
+        "summary": "记录三卷本《浙江常山温氏宗谱》明万历二十年（1592年）陈辅始修，藏于常山县同弓乡山明村。",
+        "url": "https://www.ysa-hk.com/chapter7",
+        "grade": "B"
+      },
+      {
+        "title": "常山县同弓乡行政村区划（含山明村）",
+        "publisher": "行政区划查询（ip138.com）",
+        "summary": "核验山明村为衢州市常山县同弓乡现行下辖行政村。",
+        "url": "https://www.ip138.com/post/zhejiang/quzhou/83.htm",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 浙苏皖沪",
+    "findings": [
+      {
+        "item": "明万历宗谱与村藏核验",
+        "source": "谱牒文献索引（ysa-hk.com）",
+        "url": "https://www.ysa-hk.com/chapter7",
+        "status": "已核摘要",
+        "detail": "确认《浙江常山温氏宗谱》明万历二十年始修、藏于常山县同弓乡山明村。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "zj-p3-qz-cs-zhaoxian",
+    "name": "招贤镇古县片区（常山温氏沿江商贸与析居带）",
+    "province": "浙江省",
+    "city": "衢州市",
+    "district": "常山县",
+    "town": "招贤镇",
+    "regionPath": [
+      "浙江省",
+      "衢州市",
+      "常山县",
+      "招贤镇",
+      "古县片区（古县村、溪上村一带）"
+    ],
+    "coordinates": {
+      "lng": 118.613,
+      "lat": 28.932,
+      "precision": "town",
+      "note": "定位至衢州市常山县招贤镇古县村与常山江古渡片区。"
+    },
+    "clusterGroup": "浙中浙西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "衢州常山补强",
+      "明万历常山温氏宗谱",
+      "招贤古县渡",
+      "常山江水运"
+    ],
+    "summary": "衢州市常山县招贤镇（唐咸亨五年常山古县治所在地）毗邻已入库的同弓乡山明村，系明万历二十年《常山温氏宗谱》宗支沿常山江古渡经商与析居的主要辐射片区。",
+    "introduction": "招贤镇位于浙江省衢州市常山县中东部常山江畔，唐代曾为常山县治，境内辖古县村、古县畈、溪上村等传统古村落，水陆交通发达，是赣浙古道常山港水运重镇。衢州全市温姓常住人口在千人以上，其中常山县修谱历史最古（明万历二十年即1592年陈辅始修《浙江常山温氏宗谱》三卷，清代木活字印本藏于同弓乡山明村）。除山明村核心祖地外，地方文史与常山温氏分布线索指向常山温氏部分支系随常山江水运商贸与分房析居，向相邻招贤镇古县渡周边村落辐射。当地通行衢州常山吴语，招贤镇具体温氏房祖与现存户数待对照《常山温氏宗谱》三卷原件进一步核证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考（常山招贤镇沿江支脉线索）",
+      "locationNote": "衢州市常山县招贤镇古县村、溪上村一带",
+      "description": "邻近同弓乡山明村明万历《常山温氏宗谱》祖地，属常山温氏沿常山江商贸析居片区，具体分祠待访。"
+    },
+    "lineage": {
+      "founder": "待考（明万历《常山温氏宗谱》招贤析居支系）",
+      "generationNumber": null,
+      "generationBase": "常山同弓山明辐射支系",
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "待核明万历二十年（1592）陈辅始修、清木活字本《浙江常山温氏宗谱》三卷所载字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "衢州市常山县同弓乡山明村（远溯江西广信、铅山等地）",
+          "detail": "由常山同弓乡山明村祖地沿常山江水运向招贤古渡一带经商析居。",
+          "dynastyOrPeriod": "明清",
+          "ancestor": "常山温氏支脉"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明万历二十年（1592）",
+        "title": "常山始修《浙江常山温氏宗谱》",
+        "detail": "陈辅于常山同弓山明始修《常山温氏宗谱》三卷，奠定衢州常山温氏文献根基。"
+      },
+      {
+        "period": "清至民国",
+        "title": "常山温氏沿常山江招贤古渡辐射发展",
+        "detail": "常山温氏支系在招贤镇古县片区及县城天马街道周边繁衍从业。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明万历二十年《浙江常山温氏宗谱》三卷著录及常山温氏分布线索",
+        "publisher": "谱牒检索网（ysa-hk.com）",
+        "summary": "著录1592年陈辅始修《浙江常山温氏宗谱》，并关联常山同弓、招贤一带温氏分布。",
+        "url": "https://www.ysa-hk.com/zh/chapter7",
+        "grade": "A"
+      },
+      {
+        "title": "衢州市常山县招贤镇（唐古县治）建置与古县村名录",
+        "publisher": "维基百科",
+        "summary": "核实招贤镇古县治沿革及下辖古县村、溪上村等行政区划。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%8B%9B%E8%B4%A4%E9%95%87_(%E5%B8%B8%E5%B1%B1%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "常山温氏宗谱基础文献及招贤镇古县片区析居线索登记",
+        "source": "谱牒检索网与维基百科",
+        "status": "待核线索",
+        "url": "https://www.ysa-hk.com/zh/chapter7",
+        "detail": "确认明万历《常山温氏宗谱》为衢州温氏核心谱牒，招贤镇古县片区温氏具体支房与户数待实地补核。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 浙江",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/zj-p3-qz-cs-zhaoxian.jpg",
+        "caption": "浙江省 衢州市 常山县 招贤镇 招贤镇古县片区（常山温氏沿江商贸与析居带） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

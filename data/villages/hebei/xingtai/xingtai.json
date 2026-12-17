@@ -1,0 +1,826 @@
+[
+  {
+    "id": "he-xt-shwjg",
+    "name": "沙河市蝉房乡温家沟村",
+    "aliases": [
+      "温家沟村",
+      "蒿干川（古称）"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "沙河市",
+      "蝉房乡",
+      "温家沟村"
+    ],
+    "city": "邢台市",
+    "district": "沙河市",
+    "town": "蝉房乡",
+    "coordinates": {
+      "lng": 114.11,
+      "lat": 36.86,
+      "precision": "town",
+      "note": "邢台市沙河市蝉房乡区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "河北太行山明初大槐树温氏古村",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "沙河市",
+      "第六批中国传统村落",
+      "明洪武三年大槐树移民",
+      "太行山古民居"
+    ],
+    "summary": "第六批中国传统村落（2023 年）。古称蒿干川，明洪武三年（1371 年）山西大槐树移民中温氏迁此定居而名温家沟，村中存千年古槐、宋元墓葬遗存及百余座晚清民初太行山四合院。",
+    "introduction": "温家沟村位于河北省邢台市沙河市西部太行山深山区蝉房乡，2023 年 3 月经住建部、文旅部、国家文物局等六部委联合公布入选第六批中国传统村落名录。该村古称“蒿干川”，1974 年冬前枣园出土过宋代土葬石墓与元代火葬罐，村中心古槐下亦存刻有“宋太祖庚申”字样古石碑，说明宋元时期已有人类定居。\n\n据地方史料考证，明洪武三年（1371 年）明初山西洪洞大槐树移民潮中，温氏家族自山西迁此定居，成为核心建村大姓，遂结合沟谷地貌定名为“温家沟”；其后牛、石、郭、崔、张、吴、李、王等多姓陆续迁入合居。村落北依山势、东西溪流南汇，中心矗立三人合抱的千年古槐配古井石碾，现存百余座晚清至民国初年青砖灰瓦太行山传统四合院，风貌保存完整。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "村中心存千年古槐、古井、石碾与古碑，以及百余座晚清至民初传统四合院。"
+    },
+    "lineage": {
+      "founder": "明洪武三年（1371 年）山西迁入温氏始祖（名讳待考）",
+      "generationNumber": null,
+      "generationBase": "明洪武三年（1371 年）自山西迁入沙河起算（世次待考）",
+      "branchId": "branch-hb-dahuaishu",
+      "branchName": "冀鲁明初山西迁入温氏（大槐树通系）",
+      "generationPoem": [],
+      "generationPoemNote": "原谱字辈尚未检索到公开文本，待实地访录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西（明初大槐树移民）",
+          "dynastyOrPeriod": "明洪武三年（1371 年）",
+          "detail": "地方考证载明洪武三年温氏随山西大槐树移民迁入古蒿干川定居，村落成型并得名温家沟。",
+          "graphLabel": "洪武三年迁入",
+          "findingItem": "建村史与大槐树迁入"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "宋元时期",
+        "title": "早期人类活动与石碑墓葬遗存",
+        "detail": "村域出土宋代石墓、元代火葬罐，村心古槐下存“宋太祖庚申”石碑。"
+      },
+      {
+        "period": "明洪武三年（1371 年）",
+        "title": "温氏自山西迁此定居",
+        "detail": "山西大槐树移民中温氏迁入原蒿干川定居，形成温家沟村，后多姓陆续迁入。"
+      },
+      {
+        "period": "晚清至民国初年",
+        "title": "营建太行山传统民居群",
+        "detail": "形成现存百余座独门独院青砖灰瓦四合院古民居格局。"
+      },
+      {
+        "period": "2023 年 3 月",
+        "title": "入选第六批中国传统村落",
+        "detail": "经住建部等六部委联合公布纳入国家级传统村落保护名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-xt-shwjg.jpg",
+        "kind": "ai_realistic",
+        "caption": "河北邢台沙河市蝉房乡温家沟村中国传统村落与太行山古民居风貌（写实纪实风格示意）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太行深处古村落：沙河蝉房乡温家沟建村史、千年古槐与明清民居",
+        "publisher": "北京旅游网（京津冀文旅专题）",
+        "summary": "详细记载温家沟古称蒿干川、明洪武三年（1371 年）山西大槐树温氏迁入、多姓合居及百余座传统四合院风貌。",
+        "url": "https://www.visitbeijing.com.cn/article/4E8ejl15I99",
+        "grade": "B"
+      },
+      {
+        "title": "第六批中国传统村落名录公布：河北沙河市蝉房乡温家沟村入选",
+        "publisher": "新京报",
+        "summary": "核实 2023 年 3 月住建部等六部委公布第六批中国传统村落名录包含沙河市蝉房乡温家沟村。",
+        "url": "https://m.bjnews.com.cn/detail/167940170414025.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "建村史与大槐树迁入",
+        "source": "北京旅游网（京津冀文旅专题）",
+        "url": "https://www.visitbeijing.com.cn/article/4E8ejl15I99",
+        "status": "已核原文",
+        "detail": "确认明洪武三年（1371 年）温氏随山西大槐树移民迁入原蒿干川建村，存千年古槐与百余座清末民初四合院。"
+      },
+      {
+        "item": "中国传统村落身份",
+        "source": "新京报",
+        "url": "https://m.bjnews.com.cn/detail/167940170414025.html",
+        "status": "已核原文",
+        "detail": "确认 2023 年 3 月入选第六批中国传统村落。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-xt-ngwjt",
+    "name": "南宫市北胡街道温家屯村",
+    "aliases": [
+      "北胡温家屯",
+      "温家屯村"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "南宫市",
+      "北胡街道",
+      "温家屯村"
+    ],
+    "city": "邢台市",
+    "district": "南宫市",
+    "town": "北胡街道",
+    "coordinates": {
+      "lng": 115.39,
+      "lat": 37.39,
+      "precision": "town",
+      "note": "邢台市南宫市北胡街道区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "冀南邢台南宫温姓聚落群",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "南宫市",
+      "冀南温姓聚落群"
+    ],
+    "summary": "邢台市南宫市北胡街道下辖行政村，同市西丁街道并辖温家庄村、温张庄村，反映冀南南宫平原一带温姓村落较为集中的分布线索。",
+    "introduction": "温家屯村位于河北省邢台市南宫市北胡街道境内。南宫西汉置县，地处冀南古清河与冀州平原交汇地带，市内温姓地名较为密集，除北胡街道温家屯村外，西丁街道亦辖有温家庄村与温张庄村。\n\n“温家屯”地名具有冀南明清移民屯垦或宗族聚居特征，具体建村年份、始迁祖及是否与明初山西大槐树移民相关，尚待查阅《南宫市地名志》及村内温氏族谱核实。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史沿革",
+        "title": "南宫北胡街道法定行政村",
+        "detail": "现行行政区划核实属邢台市南宫市北胡街道，建村年代与族谱待考。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-xt-ngwjt.jpg",
+        "kind": "location_map",
+        "caption": "河北省 · 南宫市北胡街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南宫市北胡街道行政区划名录（温家屯村）",
+        "publisher": "维基百科",
+        "summary": "核实温家屯村隶属河北省邢台市南宫市北胡街道。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8C%97%E8%83%A1%E8%A1%97%E9%81%93",
+        "grade": "B"
+      },
+      {
+        "title": "南宫市历史建制沿革",
+        "publisher": "南宫市人民政府官网",
+        "summary": "核实南宫西汉置县及市域政区沿革背景。",
+        "url": "https://www.nangong.gov.cn/article/view/5056.htm",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "行政区划",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8C%97%E8%83%A1%E8%A1%97%E9%81%93",
+        "status": "已核原文",
+        "detail": "确认温家屯村隶属邢台市南宫市北胡街道，族谱始祖待考。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-xt-rz-wenjiazhuang",
+    "name": "大屯乡温家庄村",
+    "aliases": [
+      "温家庄村",
+      "温庄",
+      "温庄社区"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "任泽区",
+      "大屯乡",
+      "温家庄村"
+    ],
+    "city": "邢台市",
+    "district": "任泽区",
+    "town": "大屯乡",
+    "coordinates": {
+      "lng": 114.628,
+      "lat": 37.162,
+      "precision": "town",
+      "note": "定位至邢台市任泽区大屯乡温家庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邢台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "任泽区",
+      "大屯乡",
+      "原任县",
+      "温字村名线索"
+    ],
+    "summary": "温家庄村隶属河北省邢台市任泽区（原任县）大屯乡，周边环绕吴庄、郑庄、前安庄、后安庄等姓氏村落，为大陆泽畔现行建制行政村，具体温姓建村年代与谱系待实地核查。",
+    "introduction": "温家庄村（地方地名录亦简称温庄）位于河北省邢台市任泽区（原任县，2020年撤县设区）大屯乡境内，地处太行山东麓冲积扇前缘及古大陆泽流域平原。大屯乡周边密集分布着吴庄、郑庄、前安庄、后安庄等以姓氏冠名的传统村庄，温家庄村设有村民委员会，具有典型的冀南平原温姓立村命名特征。具体温姓人口占比、是否系明初洪洞迁民后裔及家谱保存状况尚待查阅《任县地名志》并实地走访核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "任泽区大屯乡温家庄村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "冀南邢台任泽待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "任泽区大屯乡建制行政村确认",
+        "detail": "原属任县大屯乡，2020年随任县撤县设任泽区归属邢台市任泽区大屯乡温家庄村民委员会。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-xt-rz-wenjiazhuang.jpg",
+        "caption": "河北省 邢台市 任泽区 大屯乡 大屯乡温家庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "邢台市任泽区大屯乡行政区划条目（含温家庄村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温家庄村隶属河北省邢台市任泽区大屯乡。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E5%B1%AF%E4%B9%A1_(%E9%82%A2%E5%8F%B0%E5%B8%82)",
+        "grade": "B"
+      },
+      {
+        "title": "任泽区大屯乡温家庄村村民委员会及周边村落志",
+        "publisher": "一个村网（yigecun.com）",
+        "date": "待考",
+        "summary": "核实大屯乡温家庄村委会建制，邻近前颜懈、后颜懈、吴庄、郑庄、前安庄等村。",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=C500457369AB2A7C",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "现行五级行政区划核证",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E5%B1%AF%E4%B9%A1_(%E9%82%A2%E5%8F%B0%E5%B8%82)",
+        "detail": "确认邢台市任泽区大屯乡下辖温家庄村民委员会。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-xt-sh-wenzhuang",
+    "name": "白塔镇温庄村",
+    "aliases": [
+      "温庄村",
+      "温庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "沙河市",
+      "白塔镇",
+      "温庄村"
+    ],
+    "city": "邢台市",
+    "district": "沙河市",
+    "town": "白塔镇",
+    "coordinates": {
+      "lng": 114.378,
+      "lat": 36.892,
+      "precision": "town",
+      "note": "定位至邢台市沙河市白塔镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邢台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "沙河市",
+      "白塔镇",
+      "太行浅山丘陵",
+      "温字村名线索"
+    ],
+    "summary": "温庄村隶属河北省邢台市沙河市白塔镇，地处沙河中部浅山丘陵区，与既有蝉房乡温家沟、新掘柴关乡温家园共同构成沙河境内由太行深山向丘陵延伸的温姓村落链。",
+    "introduction": "温庄村位于河北省邢台市沙河市白塔镇境内，系国家现行建制行政村（设有白塔镇温庄村村民委员会）。白塔镇地处沙河市中部丘陵向平原过渡地带，历史悠久、工农商贸发达。该村与沙河西部太行深山的蝉房乡温家沟（已有档案）、柴关乡温家园（本轮新掘）分属不同乡镇，共同揭示了沙河流域自晋冀太行古道东出平原的温姓聚落梯度分布。具体温姓立村年代、是否与温家沟同宗及族谱存留情况待查阅《沙河市地名志》并实地走访确认。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "沙河市白塔镇温庄村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "太行东麓沙河待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "白塔镇建制行政村确认",
+        "detail": "登记为邢台市沙河市白塔镇下辖温庄村村民委员会。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-xt-sh-wenzhuang.jpg",
+        "caption": "河北省 邢台市 沙河市 白塔镇 白塔镇温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "沙河市白塔镇行政区划条目（含温庄村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温庄村隶属河北省邢台市沙河市白塔镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BD%E5%A1%94%E9%95%87_(%E6%B2%99%E6%B2%B3%E5%B8%82)",
+        "grade": "B"
+      },
+      {
+        "title": "沙河市白塔镇温庄村村民委员会地名条目",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "核实河北省邢台市沙河市白塔镇温庄村村民委员会建制。",
+        "url": "http://wap.tcmap.com.cn/hebei/shaheshi_baitazhen_wenzhuangcun.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "现行五级行政区划核证",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://wap.tcmap.com.cn/hebei/shaheshi_baitazhen_wenzhuangcun.html",
+        "detail": "确认邢台市沙河市白塔镇下辖温庄村村民委员会，与蝉房乡温家沟分属不同乡镇。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-xt-sh-wenjiayuan",
+    "name": "柴关乡温家园村",
+    "aliases": [
+      "温家园村",
+      "温家园"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "沙河市",
+      "柴关乡",
+      "温家园村"
+    ],
+    "city": "邢台市",
+    "district": "沙河市",
+    "town": "柴关乡",
+    "coordinates": {
+      "lng": 114.122,
+      "lat": 36.858,
+      "precision": "town",
+      "note": "定位至邢台市沙河市柴关乡温家园村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邢台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "沙河市",
+      "柴关乡",
+      "太行古村落带",
+      "温字村名线索"
+    ],
+    "summary": "温家园村隶属河北省邢台市沙河市西部太行山区柴关乡，毗邻全国知名太行石楼古村王硇村，为现行建制行政村，与既有蝉房乡温家沟遥相呼应，具体建村史与温氏源流待实地核证。",
+    "introduction": "温家园村位于河北省邢台市沙河市西部太行深山区柴关乡境内，系国家现行建制行政村（设有柴关乡温家园村民委员会）。柴关乡地处太行山东麓晋冀咽喉，素以传统石砌山地古村落闻名（乡内分布王硇村等中国传统村落），并与邻近蝉房乡温家沟地脉相连。温家园村名中「温家」加「园」字，呈现太行山区温姓先民筑室垦园、聚族成村的山地命名特征。具体温姓建村年代、始迁祖及是否与晋东南温姓迁徙走廊相连，待查阅《沙河市地名志》并实地核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "沙河市柴关乡温家园村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "太行山区沙河待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "柴关乡建制行政村确认",
+        "detail": "登记为邢台市沙河市柴关乡下辖温家园村民委员会。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-xt-sh-wenjiayuan.jpg",
+        "caption": "河北省 邢台市 沙河市 柴关乡 柴关乡温家园村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "沙河市柴关乡行政区划名录（含温家园村民委员会）",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "确认温家园村村民委员会隶属河北省邢台市沙河市柴关乡。",
+        "url": "http://www.xzqh.org/show/china/2023/13/130582.html",
+        "grade": "B"
+      },
+      {
+        "title": "沙河市柴关乡行政区划条目（含温家园村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "证实温家园村位于沙河市西部太行山区柴关乡辖区内。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%B4%E5%85%B3%E4%B9%A1",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "现行五级行政区划核证",
+        "source": "行政区划网（xzqh.org）",
+        "status": "公开网页核证",
+        "url": "http://www.xzqh.org/show/china/2023/13/130582.html",
+        "detail": "确认邢台市沙河市柴关乡下辖温家园村村民委员会。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-xt-ng-wenjiazhuang",
+    "name": "西丁街道温家庄村",
+    "aliases": [
+      "温家庄村",
+      "西丁温家庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "南宫市",
+      "西丁街道",
+      "温家庄村"
+    ],
+    "city": "邢台市",
+    "district": "南宫市",
+    "town": "西丁街道",
+    "coordinates": {
+      "lng": 115.325,
+      "lat": 37.368,
+      "precision": "town",
+      "note": "定位至邢台市南宫市西丁街道温家庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邢台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "南宫市",
+      "西丁街道",
+      "温字村名线索"
+    ],
+    "summary": "温家庄村隶属河北省邢台市南宫市西丁街道办事处（原西丁乡），同街道紧邻并设温张庄村，与既有北胡街道温家屯分属不同片区，共同显现南宫市密集的温姓地名分布。",
+    "introduction": "温家庄村位于河北省邢台市代管县级市南宫市西丁街道办事处（原西丁乡）辖区内，为西丁街道所辖19个现行村民委员会之一。值得关注的是，西丁街道除温家庄村外，还相邻设有「温张庄村」村民委员会，且与南宫市既有档案北胡街道温家屯村分处不同方位，反映出冀南南宫平原存在连片的温姓聚落线索。具体温家庄与温张庄、北胡温家屯三村之间的族源渊源、始迁祖及家谱存留状况，待查阅《南宫市地名志》并实地核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "南宫市西丁街道温家庄村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "冀南南宫西丁待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "南宫市西丁街道建制行政村核证",
+        "detail": "列入南宫市西丁街道办事处下辖19个行政村名录，同街道毗邻另设温张庄村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-xt-ng-wenjiazhuang.jpg",
+        "caption": "河北省 邢台市 南宫市 西丁街道 西丁街道温家庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南宫市西丁街道办事处下辖19个村民委员会名录",
+        "publisher": "区划数据（huiruisoft.com）",
+        "date": "待考",
+        "summary": "确认南宫市西丁街道办事处下辖温家庄村与温张庄村两个独立村民委员会。",
+        "url": "https://www.huiruisoft.com/district/13/130581004.html",
+        "grade": "B"
+      },
+      {
+        "title": "南宫市西丁街道行政区划条目（含温家庄村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温家庄村隶属河北省邢台市南宫市西丁街道办事处。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E4%B8%81%E8%A1%97%E9%81%93",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "西丁街道现行行政村名录核证",
+        "source": "区划数据（huiruisoft.com）",
+        "status": "已核原文",
+        "url": "https://www.huiruisoft.com/district/13/130581004.html",
+        "detail": "确认南宫市西丁街道下辖温家庄村（并邻设温张庄村），与北胡街道温家屯分属不同街道。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-xt-lx-dongwencun",
+    "name": "河西镇东温村",
+    "aliases": [
+      "东温村"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "临西县",
+      "河西镇",
+      "东温村"
+    ],
+    "city": "邢台市",
+    "district": "临西县",
+    "town": "河西镇",
+    "coordinates": {
+      "lng": 115.612,
+      "lat": 36.855,
+      "precision": "town",
+      "note": "定位至邢台市临西县河西镇东温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邢台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "临西县",
+      "河西镇",
+      "运河卫西",
+      "东西温村"
+    ],
+    "summary": "东温村隶属河北省邢台市临西县河西镇，地处古卫运河（京杭大运河）西岸、古清河郡域边缘，与同镇西温村成对分立，属现行建制行政村，具体立村始祖与族谱待实地核证。",
+    "introduction": "东温村位于河北省邢台市东南临西县河西镇辖区内，地处卫运河西岸冀鲁交界平原，历史地理上紧邻温氏著名古郡望清河郡核心地带（今邢台清河县至山东临清一带）。河西镇境内成对分布东温村与西温村两个独立村民委员会，呈现典型华北宗族聚落因人丁繁衍按东西方位析分立村的格局。具体东、西温村建村年代、温姓人口占比及是否保留清河温氏或明初移民家谱，尚待查阅《临西县地名志》并实地走访核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "临西县河西镇东温村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "卫运河西临西待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "临西县河西镇建制行政村核证",
+        "detail": "登记为邢台市临西县河西镇下辖东温村村民委员会，与西温村成对并立。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-xt-lx-dongwencun.jpg",
+        "caption": "河北省 邢台市 临西县 河西镇 河西镇东温村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "临西县河西镇行政区划条目（含东温村、西温村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认东温村、西温村隶属河北省邢台市临西县河西镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B2%B3%E8%A5%BF%E9%95%87_(%E4%B8%B4%E8%A5%BF%E5%8E%BF)",
+        "grade": "B"
+      },
+      {
+        "title": "临西县河西镇东温村、西温村村民委员会名录",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "核实临西县河西镇下设东温村、西温村村民委员会。",
+        "url": "http://www.xzqh.org/html/show/he/3452_2.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "现行五级行政区划核证",
+        "source": "行政区划网（xzqh.org）",
+        "status": "公开网页核证",
+        "url": "http://www.xzqh.org/html/show/he/3452_2.html",
+        "detail": "确认邢台市临西县河西镇下辖东温村村民委员会，与西温村成对分布。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-xt-lx-xiwencun",
+    "name": "河西镇西温村",
+    "aliases": [
+      "西温村"
+    ],
+    "regionPath": [
+      "河北省",
+      "邢台市",
+      "临西县",
+      "河西镇",
+      "西温村"
+    ],
+    "city": "邢台市",
+    "district": "临西县",
+    "town": "河西镇",
+    "coordinates": {
+      "lng": 115.602,
+      "lat": 36.854,
+      "precision": "town",
+      "note": "定位至邢台市临西县河西镇西温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邢台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邢台市",
+      "临西县",
+      "河西镇",
+      "运河卫西",
+      "东西温村"
+    ],
+    "summary": "西温村隶属河北省邢台市临西县河西镇，与同镇东温村东西相邻、地脉同源，位处卫运河西岸与古清河郡域交界平原，具体温姓建村年代与家谱传承待实地核查。",
+    "introduction": "西温村位于河北省邢台市临西县河西镇辖区内，与东温村紧邻并立，均属河西镇现行建制村民委员会。两村坐落于卫运河西侧冀鲁交界平原，紧邻温氏古郡望清河郡故地。按冀南平原聚落演变通例，东西温村多由同一早期温姓聚落随人口繁衍析分而成，具体立村年代、两村宗族联属与族谱保存现状尚待查阅《临西县地名志》并实地走访核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "临西县河西镇西温村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "卫运河西临西待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "临西县河西镇建制行政村核证",
+        "detail": "登记为邢台市临西县河西镇下辖西温村村民委员会，与东温村东西并立。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-xt-lx-xiwencun.jpg",
+        "caption": "河北省 邢台市 临西县 河西镇 河西镇西温村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "临西县河西镇行政区划条目（含东温村、西温村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认西温村隶属河北省邢台市临西县河西镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B2%B3%E8%A5%BF%E9%95%87_(%E4%B8%B4%E8%A5%BF%E5%8E%BF)",
+        "grade": "B"
+      },
+      {
+        "title": "临西县河西镇东温村、西温村村民委员会名录",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "核实临西县河西镇下设西温村村民委员会。",
+        "url": "http://www.xzqh.org/html/show/he/3452_2.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "现行五级行政区划核证",
+        "source": "行政区划网（xzqh.org）",
+        "status": "公开网页核证",
+        "url": "http://www.xzqh.org/html/show/he/3452_2.html",
+        "detail": "确认邢台市临西县河西镇下辖西温村村民委员会。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

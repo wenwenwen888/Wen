@@ -1,0 +1,220 @@
+[
+  {
+    "id": "js-p3-yc-xs-wenzhuang",
+    "name": "运河·温庄",
+    "province": "江苏省",
+    "city": "盐城市",
+    "district": "响水县",
+    "town": "运河镇",
+    "regionPath": [
+      "江苏省",
+      "盐城市",
+      "响水县",
+      "运河镇",
+      "温庄"
+    ],
+    "coordinates": {
+      "lng": 119.708,
+      "lat": 34.142,
+      "precision": "town",
+      "note": "定位于盐城市响水县运河镇（含原六套片区、废黄河故道沿线）温庄自然村范围。"
+    },
+    "clusterGroup": "苏北黄淮温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "盐城首录",
+      "清武进士温儒玉",
+      "响水运河",
+      "江淮官话洪巢片"
+    ],
+    "summary": "盐城市响水县运河镇境内历史自然村落，地方科举史料明确记载清乾隆四十九年（1784年）武进士温儒玉籍贯为「今响水运河温庄人」，为盐城北部可考清代温氏科第故里。",
+    "introduction": "运河·温庄位于江苏省盐城市最北部的响水县运河镇（地处灌河以南、废黄河故道片区，历史上曾先后隶属涟水、灌云、滨海及盐城专区管辖，原六套乡等后并入运河镇）。据盐城地方科举进士名录与文史资料记载，清乾隆四十九年（1784年）甲辰科进士/武进士温儒玉即为「今响水运河温庄人」。因现行乡镇行政村撤并后「温庄」已未单列行政村，且具体归属今运河镇哪一行政村村民小组尚待核对《响水县地名志》，本档案据实定级为partial。",
+    "ancestralHall": {
+      "hallName": "待核（未见实体宗祠著录）",
+      "locationNote": "盐城市响水县运河镇温庄片区",
+      "description": "暂未见温儒玉故宅或温氏宗祠公开文保记载，待结合《响水县志》核查。"
+    },
+    "lineage": {
+      "founder": "待考（清乾隆间出武进士温儒玉）",
+      "generationNumber": null,
+      "generationBase": "清乾隆时期已有温姓聚居成庄",
+      "branchId": "",
+      "branchName": "盐城响水运河温氏",
+      "generationPoem": [],
+      "generationPoemNote": "暂未检索到响水运河温氏公开字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "苏北淮海及周边地区（具体源流待考）",
+          "detail": "最迟于清乾隆四十九年（1784年）前已在今响水运河片区形成「温庄」聚落。",
+          "dynastyOrPeriod": "清乾隆以前"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆四十九年（1784年）",
+        "title": "运河温庄温儒玉登科进士",
+        "detail": "盐城地方古代进士名录记载温儒玉于乾隆四十九年登第，籍贯折合今盐城市响水县运河镇温庄。"
+      },
+      {
+        "period": "当代",
+        "title": "响水县运河镇区划整合",
+        "detail": "原六套乡等并入运河镇，温庄作为废黄河故道沿线自然村地名留存于地方文史记忆中。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "盐城历代进士名录（清乾隆四十九年温儒玉·响水运河温庄人）",
+        "publisher": "今日头条（盐城地方文史专栏）",
+        "summary": "明确记载清乾隆四十九年（1784年）进士温儒玉系今江苏盐城响水运河温庄人。",
+        "url": "https://www.toutiao.com/article/6971013691265384993/",
+        "grade": "C"
+      },
+      {
+        "title": "响水县概况与行政区划信息",
+        "publisher": "响水县人民政府网",
+        "summary": "核证响水县位于盐城市最北部及运河镇隶属关系。",
+        "url": "https://www.xiangshui.gov.cn/col/col9594/index.html",
+        "grade": "A"
+      },
+      {
+        "title": "响水县运河镇行政区划沿革",
+        "publisher": "维基百科",
+        "summary": "载明运河镇现行建制及原六套乡并入沿革。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%BF%90%E6%B2%B3%E9%95%87_(%E5%93%8D%E6%B0%B4%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清乾隆武进士温儒玉籍贯线索",
+        "source": "今日头条（盐城地方文史专栏）",
+        "status": "公开网页核证",
+        "url": "https://www.toutiao.com/article/6971013691265384993/",
+        "detail": "记载乾隆四十九年温儒玉为响水运河温庄人，今村组归属尚待《响水县地名志》进一步核实原文。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-yc-xs-wenzhuang.jpg",
+        "caption": "江苏省 盐城市 响水县 运河镇 运河·温庄 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  },
+  {
+    "id": "js-p3-yc-th-bixianzhipu",
+    "name": "盐城温氏·必显支谱聚落片区",
+    "province": "江苏省",
+    "city": "盐城市",
+    "district": "亭湖区",
+    "town": "毓龙街道",
+    "regionPath": [
+      "江苏省",
+      "盐城市",
+      "亭湖区",
+      "毓龙街道",
+      "盐城老城·必显支谱片区"
+    ],
+    "coordinates": {
+      "lng": 120.145,
+      "lat": 33.383,
+      "precision": "county",
+      "note": "按旧盐城县治（今盐城市亭湖区毓龙街道老城片区）作县级定位；《温氏宗谱·必显支谱》始迁祖温联缙具体落业乡镇尚待查核原谱。"
+    },
+    "clusterGroup": "苏中江淮温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "必显支谱",
+      "明初苏州迁盐",
+      "洪武赶散",
+      "谱籍片区",
+      "江淮官话洪巢片"
+    ],
+    "summary": "盐城温氏明确著录于专业家谱目录的宗族片区。据2000年编印《温氏宗谱·必显支谱》载，始迁祖温联缙于明初自苏州迁居盐城，十一世「必」字辈起分派繁衍，是明初苏南移民苏北（洪武赶散）的珍贵谱牒实证。",
+    "introduction": "盐城温氏必显支谱片区对应明代以来定居于原盐城县（今盐城市亭湖区、盐都区一带）的温氏宗族。云家谱与谱书网（gensbook）等家谱馆藏目录均明确著录《温氏宗谱·必显支谱》（2000年续修编印，1册），其提要载明：始迁祖温联缙于明代初年自江苏苏州迁居盐城，本支谱系专记十一世「必」字辈（必显支）以下后裔世系。该支迁徙路径高度契合明洪武年间苏松杭嘉湖民众北迁盐城、兴化一带垦殖（「洪武赶散」）的历史大潮。因公开目录未披露其具体落籍村镇，本档案以旧盐城县治为县级坐标并如实定级为partial。",
+    "ancestralHall": {
+      "hallName": "待核（谱载必显支系）",
+      "locationNote": "江苏省盐城市（旧盐城县境，具体村镇待核原谱）",
+      "description": "2000年曾合修《温氏宗谱·必显支谱》1册，实体宗祠存废尚待查阅原谱与地方档案。"
+    },
+    "lineage": {
+      "founder": "温联缙",
+      "generationNumber": 11,
+      "generationBase": "十一世「必」字辈（必显支）起分谱",
+      "branchId": "branch-js-p3-yancheng-bixian",
+      "branchName": "盐城必显支温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "已知十一世为「必」字辈，完整字辈尚待查核《温氏宗谱·必显支谱》（2000年版）原件。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江苏省苏州市（明代苏州府）",
+          "detail": "据《温氏宗谱·必显支谱》目录提要记载，始迁祖温联缙于明初自苏州迁居盐城。",
+          "dynastyOrPeriod": "明代初年",
+          "ancestor": "温联缙"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代初年",
+        "title": "温联缙自苏州迁居盐城",
+        "detail": "始迁祖温联缙自苏州北迁盐城落籍繁衍，呼应明初苏南迁苏北移民潮。"
+      },
+      {
+        "period": "2000年",
+        "title": "编印《温氏宗谱·必显支谱》",
+        "detail": "后裔整理编印《温氏宗谱·必显支谱》1册，系统梳理十一世「必」字辈以下世系，被多家家谱目录数据库著录。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "云家谱目录·《温氏宗谱·必显支谱》（江苏盐城，2000年1册）",
+        "publisher": "云家谱",
+        "date": "2000",
+        "summary": "著录江苏盐城《温氏宗谱·必显支谱》（2000年编印，1册）。",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
+        "grade": "B"
+      },
+      {
+        "title": "谱书网目录·江苏盐城《温氏宗谱·必显支谱》始迁祖温联缙提要",
+        "publisher": "谱书网（Gensbook）",
+        "summary": "明确记载始迁祖温联缙于明初自江苏苏州迁居盐城，本谱为十一世「必」字辈起支谱。",
+        "url": "https://pu.gensbook.com/category-1_4479.html",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "《温氏宗谱·必显支谱》始迁祖与迁徙路径核证",
+        "source": "谱书网（Gensbook）",
+        "status": "公开网页核证",
+        "url": "https://pu.gensbook.com/category-1_4479.html",
+        "detail": "确认始迁祖温联缙明初由苏州迁盐城，2000年修成必显支谱，具体落居村镇尚待原谱核定。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-yc-th-bixianzhipu.jpg",
+        "caption": "江苏省 盐城市 亭湖区 毓龙街道 盐城温氏·必显支谱聚落片区 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

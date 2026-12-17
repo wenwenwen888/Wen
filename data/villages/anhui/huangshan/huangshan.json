@@ -1,0 +1,93 @@
+[
+  {
+    "id": "ah-p3-hs-sx-yuganwen",
+    "name": "徽州·歙县余干温氏迁徙支脉线索",
+    "province": "安徽省",
+    "city": "黄山市",
+    "district": "歙县",
+    "town": "歙县古境片",
+    "regionPath": [
+      "安徽省",
+      "黄山市",
+      "歙县",
+      "歙县古境片",
+      "余干温氏迁徙支脉线索"
+    ],
+    "coordinates": {
+      "lng": 118.434,
+      "lat": 29.867,
+      "precision": "county",
+      "note": "黄山市歙县县城参考坐标（云家谱载江西余干温氏有分支迁至安徽歙县，具体落籍村坞待查徽州谱牒）"
+    },
+    "clusterGroup": "皖南徽宣温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "黄山空白市谱牒线索",
+      "古徽州歙县",
+      "江西余干迁皖",
+      "待核具体村址"
+    ],
+    "summary": "见载于云家谱网谱牒索引的江西余干温氏东迁古徽州歙县分支线索；黄山全市逐县排查未见以温姓命名的现存行政村或自然村，故严格按 clue 级宗支线索立档。",
+    "introduction": "歙县为古徽州府治所在，与江西饶州府（余干、鄱阳、浮梁等地）一山之隔、商道相连。经对黄山市屯溪、黄山、徽州、歙县、休宁、黟县、祁门 7 区县逐县检索（严格排除黄山温泉及顺治河南吏员温庄等无关条目），公开地名库与文保名录未见黄山境内以温姓命名的现存村落或温氏宗祠；但在谱牒数据库中，云家谱网（yunjiapu.com）明确记载“江西余干温氏有分支迁至安徽歙县、六安、霍山等地”。此外明清徽州大姓宗谱（如《新安黄氏横槎重修大宗谱》）虽偶见涉“温”字人名或迁徙转记，仍不足以立村。本条仅依实录云家谱“江西余干温氏迁歙县”支脉线索，留待后续查核徽州文书与歙县档案馆藏谱定位具体乡里。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "黄山市歙县古境（具体乡镇村坞待查徽州谱牒目录）",
+      "description": "古徽州以汪、胡、吴、程、许、黄等大姓宗祠闻名，歙县温氏宗祠或支祠线索尚待档案馆查证。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "江西余干迁徽州歙县支脉（待考）",
+      "generationPoem": [],
+      "generationPoemNote": "源出江西余干温氏，入徽州歙县后的具体字辈与世系待查。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省饶州府余干县",
+          "detail": "饶州与徽州经饶徽古道商贸与移民往来频密，云家谱网载余干温氏有支脉迁入歙县。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "江西余干温氏分支迁入古徽州歙县",
+        "detail": "据云家谱网宗支源流索引，余干温氏曾有分支经饶徽通道迁居歙县。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "云家谱网温氏源流索引（载江西余干温氏分支迁至安徽歙县等地）",
+        "publisher": "云家谱网（yunjiapu.com）",
+        "summary": "明确提及江西余干温氏有分支迁至安徽歙县、六安、霍山等地。",
+        "url": "https://www.yunjiapu.com/search?q=%E4%BD%99%E5%B9%B2&page=2",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "江西余干温氏分支迁入安徽歙县谱牒线索核录",
+        "source": "云家谱网（yunjiapu.com）",
+        "status": "待核线索",
+        "url": "https://www.yunjiapu.com/search?q=%E4%BD%99%E5%B9%B2&page=2",
+        "detail": "黄山市全境逐县排查未见温姓命名自然村，唯云家谱载有江西余干温氏迁歙县支脉线索，诚实列为 clue 级片区档案。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 安徽",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ah-p3-hs-sx-yuganwen.jpg",
+        "caption": "安徽省 黄山市 歙县 歙县古境片 徽州·歙县余干温氏迁徙支脉线索 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

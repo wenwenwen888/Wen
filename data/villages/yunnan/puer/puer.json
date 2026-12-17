@@ -1,0 +1,394 @@
+[
+  {
+    "id": "yn-p3-pe-mj-wjmd",
+    "name": "墨江哈尼族自治县通关镇温家马店",
+    "aliases": [
+      "通关温家马店",
+      "温家马店古民居"
+    ],
+    "regionPath": [
+      "云南省",
+      "普洱市",
+      "墨江哈尼族自治县",
+      "通关镇",
+      "通关镇温家马店"
+    ],
+    "city": "普洱市",
+    "district": "墨江哈尼族自治县",
+    "town": "通关镇",
+    "coordinates": {
+      "lng": 101.51,
+      "lat": 23.38,
+      "precision": "town",
+      "note": "墨江县通关镇古驿道集镇示意坐标，未核温家马店精确门牌经纬度，请勿用于导航。"
+    },
+    "clusterGroup": "滇南滇西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "云南省",
+      "普洱市",
+      "墨江县",
+      "茶马古道",
+      "古民居马店",
+      "填补空白市"
+    ],
+    "summary": "云南普洱市墨江哈尼族自治县通关镇（茶马古道“第一关”古通关哨）保存有历史商贸民居遗存“温家马店”，直观见证清代至民国温姓马帮商号扎根滇南普洱古道的历史脉络。",
+    "introduction": "通关镇位于云南省普洱市墨江哈尼族自治县西部，古称“通关哨”，扼守明清普洱—昆明—京师官马大道咽喉，素有“茶马古道第一关”之誉。清代至民国年间，茶商马帮日夜穿梭，通关镇街肆林立，专为马帮停歇、喂料、住宿的传统马店曾多达十余家。\n\n据普洱新闻网及地方文旅报道，通关镇茶马古道沿线留存有石板古街、拴马石、饮水槽及包括“温家马店”在内的马帮传统古民居商铺遗存。结合清代方志关于墨江（旧他郎厅）温氏的记载，温家马店不仅是一座滇南驿道传统木构商住建筑，更是温姓族人借普洱茶马贸易扎根普洱地区的鲜活实物见证。该马店创立年代与温姓店主后裔世系待进一步实地访谈补充。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "通关镇温家马店（茶马古道传统商住古民居）",
+      "locationNote": "位于普洱市墨江哈尼族自治县通关镇茶马古道古街沿线。",
+      "description": "保留茶马古道马帮驿站风貌的温姓传统马店民居遗存，具体建成年份待实地考证。"
+    },
+    "lineage": {
+      "founder": "待考（墨江通关镇温家马店温姓先人）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "滇中—滇南茶马古道商旅廊道",
+          "detail": "随普洱茶马古道商贸兴盛，温姓商旅家族于墨江通关哨置业开设温家马店。",
+          "dynastyOrPeriod": "清代至民国"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清至民国",
+        "title": "通关哨茶马商道兴盛与温家马店营建",
+        "detail": "通关镇作为官马大道重镇，形成包括温家马店在内的十余家传统马店与古街民居。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "普洱墨江通关镇茶马古道古民居与马店遗存报道（含温家马店）",
+        "publisher": "普洱新闻网（puerw.cn）",
+        "summary": "介绍墨江县通关镇保留茶马古道石板路、马店旧址及温家马店等传统古民居文化遗存。",
+        "grade": "B",
+        "url": "https://www.puerw.cn/content/202607/20/c502073.html"
+      },
+      {
+        "title": "墨江通关镇茶马古道第一关历史与马店文化记述",
+        "publisher": "搜狐网（sohu.com）",
+        "summary": "详述通关镇古称通关哨、明清民国马店林立与古街道保护开发概况。",
+        "grade": "B",
+        "url": "https://m.sohu.com/a/1111099252_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      }
+    ],
+    "findings": [
+      {
+        "item": "通关镇温家马店古民居核证",
+        "source": "普洱新闻网（puerw.cn）",
+        "status": "已核原文摘要",
+        "detail": "确认普洱市墨江县通关镇留存茶马古道传统民居“温家马店”，店主家族谱系待实地访查。",
+        "url": "https://www.puerw.cn/content/202607/20/c502073.html"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 云南",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/yn-p3-pe-mj-wjmd.jpg",
+        "caption": "云南省 普洱市 墨江哈尼族自治县 通关镇 墨江哈尼族自治县通关镇温家马店 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "yn-p3-pe-mj-tlws",
+    "name": "墨江哈尼族自治县联珠镇片区（清他郎厅温氏方志聚落）",
+    "aliases": [
+      "清他郎厅温氏",
+      "墨江他郎温氏"
+    ],
+    "regionPath": [
+      "云南省",
+      "普洱市",
+      "墨江哈尼族自治县",
+      "联珠镇",
+      "古他郎厅城温氏片区"
+    ],
+    "city": "普洱市",
+    "district": "墨江哈尼族自治县",
+    "town": "联珠镇",
+    "coordinates": {
+      "lng": 101.69,
+      "lat": 23.43,
+      "precision": "county",
+      "note": "墨江县城联珠镇（清他郎厅治）示意坐标，具体温氏村落待查，请勿用于导航。"
+    },
+    "clusterGroup": "滇南滇西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "云南省",
+      "普洱市",
+      "墨江县",
+      "清他郎厅",
+      "通志实证"
+    ],
+    "summary": "清道光《云南通志稿》卷一百六十六及民国《新纂云南通志》卷二百五十二原文实载他郎厅（今墨江县联珠镇）“张天章妻温氏”节孝事迹，与通关镇温家马店两相印证清代墨江温氏扎根历史。",
+    "introduction": "联珠镇为云南省普洱市墨江哈尼族自治县人民政府驻地，清代设他郎厅（今墨江县前身，含碧溪古镇与联珠城关），系清代滇南茶马古道及金矿开发重镇，汉族移民与哈尼族等世居民族长期交融。\n\n据清道光《云南通志稿》卷一百六十六及民国《新纂云南通志》卷二百五十二《列女传》原文记载：“张天章妻温氏，他郎人，年二十八夫卒，孝事翁姑，抚子文星成立。文星早亡，复抚孙凤书，年八十一卒。”此则源自《他郎厅志》采入通志的一级文献，明确记录清代他郎厅治本土已有温氏家族长期定居并延绵数代，与同县通关镇“温家马店”遥相呼应，共同构建起墨江温氏的清代历史坐标。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "description": "清代他郎厅方志实录，未见温氏宗祠公开记载。"
+    },
+    "lineage": {
+      "founder": "待考（清他郎厅温氏家族）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光以前",
+        "title": "他郎厅温氏载入《云南通志稿》",
+        "detail": "《云南通志稿》卷一百六十六与《新纂云南通志》卷二百五十二实载他郎人张天章妻温氏节孝事迹。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《新纂云南通志》卷二百五十二《列女传》他郎人张天章妻温氏原文",
+        "publisher": "维基共享资源古籍扫描档（wikimedia.org）",
+        "summary": "原文实载：“张天章妻温氏，他郎人，年二十八夫卒，孝事翁姑，抚子文星成立。文星早亡，复抚孙凤书，年八十一卒。”",
+        "grade": "A",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-12313873_%E6%96%B0%E7%BA%82%E9%9B%B2%E5%8D%97%E9%80%9A%E5%BF%97_%E5%8D%B7252.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "title": "《云南通志稿》卷一百六十六列女传条目",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "互证清代道光志已采录他郎厅张天章妻温氏事迹。",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001084576/chapter/1lihjwk4zv5f7"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清代他郎厅温氏方志原文核证",
+        "source": "维基共享资源古籍扫描档（wikimedia.org）",
+        "status": "已核原文",
+        "detail": "确认《云南通志稿》与《新纂云南通志》实载他郎（今墨江联珠）张天章妻温氏，证实清代墨江温氏存在。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-12313873_%E6%96%B0%E7%BA%82%E9%9B%B2%E5%8D%97%E9%80%9A%E5%BF%97_%E5%8D%B7252.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 云南",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/yn-p3-pe-mj-tlws.jpg",
+        "caption": "云南省 普洱市 墨江哈尼族自治县 联珠镇 墨江哈尼族自治县联珠镇片区（清他郎厅温氏方志聚落） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "yn-p3-pe-jg-wyws",
+    "name": "景谷傣族彝族自治县威远镇片区（清威远厅温氏方志聚落）",
+    "aliases": [
+      "清威远厅温氏",
+      "景谷威远温氏"
+    ],
+    "regionPath": [
+      "云南省",
+      "普洱市",
+      "景谷傣族彝族自治县",
+      "威远镇",
+      "古威远厅城温氏片区"
+    ],
+    "city": "普洱市",
+    "district": "景谷傣族彝族自治县",
+    "town": "威远镇",
+    "coordinates": {
+      "lng": 100.7,
+      "lat": 23.5,
+      "precision": "county",
+      "note": "景谷县城威远镇（清普洱府威远厅治）示意坐标，具体村落待考，请勿用于导航。"
+    },
+    "clusterGroup": "滇南滇西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "云南省",
+      "普洱市",
+      "景谷县",
+      "清威远厅",
+      "通志实证"
+    ],
+    "summary": "清道光《云南通志稿》及《新纂云南通志·普洱府列女》原文实载威远厅（今普洱市景谷县威远镇）“杨松林妻温氏”及其“亲族”劝止悔婚、长子入庠事迹，实证清代道光以前威远厅已有温氏亲族扎根。",
+    "introduction": "威远镇为云南省普洱市景谷傣族彝族自治县人民政府驻地，清雍正年间设威远抚夷同知（威远厅），隶属普洱府，境内因威远盐井、茶马古道与肥沃威远坝子而吸引大批内地汉族商民、盐工迁入定居。\n\n据清道光《云南通志稿》及民国《新纂云南通志·普洱府列女》原文记载：“杨松林妻温氏，威远人。甫五岁，许字松林。继因松林家贫，寄食叔家，母因改许倪姓氏。闻哀泣不欲生，亲族因劝其母却倪聘，仍归松林。生四子，长入庠。”文中不仅明载温氏为“威远人”，更提及“亲族”共同干预婚议，直接证实清代道光以前景谷威远坝子已存在具备一定人丁规模的温氏宗亲群体。需特别注意：该处与景谷县半坡乡傣语地名“芒温村”及甘肃康乐县景古镇“温家河村”均无关联。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "description": "清代普洱府威远厅方志实录，温氏宗祠或古墓遗存待实地调查。"
+    },
+    "lineage": {
+      "founder": "待考（清道光以前威远厅温氏亲族）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光以前",
+        "title": "威远温氏亲族载入《云南通志稿》",
+        "detail": "清道光《云南通志稿》与《新纂云南通志》普洱府列女实载威远人杨松林妻温氏及温氏亲族事迹。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《云南通志稿》/《新纂云南通志》普洱府威远人杨松林妻温氏原文",
+        "publisher": "维基共享资源古籍扫描档（wikimedia.org）",
+        "summary": "原文实载：“杨松林妻温氏，威远人……亲族因劝其母却倪聘，仍归松林。生四子，长入庠。”",
+        "grade": "A",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-12313873_%E6%96%B0%E7%BA%82%E9%9B%B2%E5%8D%97%E9%80%9A%E5%BF%97_%E5%8D%B7252.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "title": "《云南通志稿》卷一百六十六威远人杨松林妻温氏条目",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "识典古籍电子校本互证威远厅杨松林妻温氏及亲族记载。",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001086377/chapter/1lihjgq5y72u2"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清代威远厅温氏亲族原文核证",
+        "source": "维基共享资源古籍扫描档（wikimedia.org）",
+        "status": "已核原文",
+        "detail": "确认清代普洱府威远厅（今景谷县威远镇）已有温氏亲族聚居定居，具体自然村待实地考证。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SSID-12313873_%E6%96%B0%E7%BA%82%E9%9B%B2%E5%8D%97%E9%80%9A%E5%BF%97_%E5%8D%B7252.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 云南",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/yn-p3-pe-jg-wyws.jpg",
+        "caption": "云南省 普洱市 景谷傣族彝族自治县 威远镇 景谷傣族彝族自治县威远镇片区（清威远厅温氏方志聚落） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "yn-p3-pe-jd-ws",
+    "name": "景东彝族自治县锦屏镇片区（清景东直隶厅温以纯、温初阳家族）",
+    "aliases": [
+      "清景东厅温氏家族",
+      "景东温以纯温初阳家族"
+    ],
+    "regionPath": [
+      "云南省",
+      "普洱市",
+      "景东彝族自治县",
+      "锦屏镇",
+      "古景东厅城温氏片区"
+    ],
+    "city": "普洱市",
+    "district": "景东彝族自治县",
+    "town": "锦屏镇",
+    "coordinates": {
+      "lng": 100.84,
+      "lat": 24.45,
+      "precision": "county",
+      "note": "景东县城锦屏镇（清景东直隶厅治）示意坐标，具体村落待查《景东县志》，请勿用于导航。"
+    },
+    "clusterGroup": "滇南滇西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "云南省",
+      "普洱市",
+      "景东县",
+      "清续云南通志稿",
+      "多代温氏家族"
+    ],
+    "summary": "清光绪二十七年《续云南通志稿》卷一百五十三紧接景东名贤罗名模妻李氏之后，原文实载“温以纯妾徐氏，子妇陶氏，温初阳妻陶氏”，为清代景东直隶厅（今景东县锦屏镇片区）多代同堂温氏大家族的直接一级方志实证。",
+    "introduction": "锦屏镇位于云南省普洱市景东彝族自治县川河坝子中央，明设景东卫与景东府，清乾隆改设景东直隶厅，地处无量山与哀牢山之间，为滇中南下普洱与大理南下临沧的交通咽喉，明初卫所军屯与清代儒学文教均极兴盛。\n\n据清光绪二十七年王文韶纂修《续云南通志稿》卷一百五十三《人物志·列女》及《滇南山水纲目》相关卷帙记载，在景东直隶厅儒林名贤罗名模妻李氏条目之后，紧接实录一门多代温氏家眷：“温以纯妾徐氏，子妇陶氏，温初阳妻陶氏”。该文献清晰呈现了清代景东温以纯、温初阳一门两代以上且与当地陶氏（景东大姓陶土司与汉族陶氏）联姻的大家族图景。其后裔在景东川河坝子各乡镇的现代聚居点尚待实地核谱。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "description": "清代景东直隶厅多代温氏大家族方志实录，旧宅与祠宇待实地访查。"
+    },
+    "lineage": {
+      "founder": "温以纯、温初阳（清代景东直隶厅见载温氏先人）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "明清景东卫/景东直隶厅移民带",
+          "detail": "见载清光绪《续云南通志稿》卷一百五十三，与景东当地陶氏累世联姻。",
+          "dynastyOrPeriod": "清光绪以前",
+          "ancestor": "温以纯、温初阳"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪二十七年（1901年）",
+        "title": "景东温以纯、温初阳家族载入《续云南通志稿》",
+        "detail": "《续云南通志稿》卷一百五十三实载景东厅温以纯妾徐氏、子妇陶氏、温初阳妻陶氏一门节烈事迹。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清光绪《续云南通志稿》卷一百五十三（温以纯、温初阳家族原文）",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "原文实载景东厅罗名模妻李氏之后接录“温以纯妾徐氏，子妇陶氏，温初阳妻陶氏”。",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001091915/chapter/1liip212nnsq1"
+      },
+      {
+        "title": "《续云南通志稿》卷一百四十八景东直隶厅罗名模传记（方位互证）",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "确认紧邻温以纯条目之罗名模系清景东直隶厅（今普洱市景东县）名贤。",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/book/NLG312001084576/chapter/1lihjumd8ukne"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清《续云南通志稿》景东温氏大家族原文核证",
+        "source": "识典古籍（shidianguji.com）",
+        "status": "已核原文",
+        "detail": "确认《续云南通志稿》卷一百五十三实载景东厅温以纯、温初阳多代家族成员。",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001091915/chapter/1liip212nnsq1"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 云南",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/yn-p3-pe-jd-ws.jpg",
+        "caption": "云南省 普洱市 景东彝族自治县 锦屏镇 景东彝族自治县锦屏镇片区（清景东直隶厅温以纯、温初阳家族） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

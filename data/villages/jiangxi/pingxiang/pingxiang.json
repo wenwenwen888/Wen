@@ -1,0 +1,279 @@
+[
+  {
+    "id": "jx-p3-px-ay-wenpan",
+    "name": "青山镇温盘村",
+    "regionPath": [
+      "江西省",
+      "萍乡市",
+      "安源区",
+      "青山镇",
+      "温盘村"
+    ],
+    "city": "萍乡市",
+    "district": "安源区",
+    "town": "青山镇",
+    "coordinates": {
+      "lng": 113.802,
+      "lat": 27.614,
+      "precision": "town",
+      "note": "定位至萍乡市安源区青山镇温盘村片区"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "赣语区",
+      "行政村",
+      "赣湘边界"
+    ],
+    "summary": "萍乡市安源区青山镇下辖法定行政村温盘村，列入江西省政府征地区片综合地价官方名录，系湘赣边界温姓早期聚居留名村落。",
+    "introduction": "温盘村隶属江西省萍乡市安源区青山镇（与高坑镇毗邻），是萍乡市域内极少数以“温”字命名的法定建制行政村，见载于江西省征地区片综合地价官方文件及村级行政区划名录。湘赣边界乡村惯以姓氏结合盆地、坪盘地形命名为“某家盘”“某盘”，温盘村之名承袭温姓家族聚居记忆，今发展为安源城郊多姓融合的乡村社区。",
+    "ancestralHall": {
+      "hallName": "温盘村温氏宗祠（待考）",
+      "locationNote": "萍乡市安源区青山镇温盘村",
+      "description": "传统宗族祭祀遗存待入村田野普查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "",
+      "branchId": "",
+      "branchName": "萍乡安源温盘温氏",
+      "generationPoem": [],
+      "generationPoemNote": "赣西萍乡赣语区聚落，族谱派语待考。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "赣西及湘东边界地区",
+          "detail": "温姓族人于安源青山一带丘陵盆地立村，形成温盘村。",
+          "dynastyOrPeriod": "明清时期（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入江西省征地区片综合地价行政村名录",
+        "detail": "省市政府官方文件明确将温盘村列为萍乡市安源区青山镇下辖行政村。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "江西省征地区片综合地价官方文件（安源区青山镇温盘村）",
+        "publisher": "江西省地方政府政务网",
+        "summary": "官方区片地价文件明确列明安源区青山镇下辖温盘村。",
+        "url": "http://www.quannan.gov.cn/qnxxxgk/zrzyv/202408/5a69e4d580994fde94e0c79747c7b80b/files/3ddef30a38fa4cc3aa9d4829522a7425.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "一个村网：萍乡市安源区青山镇温盘村概况",
+        "publisher": "一个村网",
+        "summary": "核实温盘村隶属安源区青山镇，与青山村、葡萄村、大城村、高枧村等相邻。",
+        "url": "http://m.yigecun.com/lelist/listcun.aspx?id=A1A5347ED2C55BA2",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "青山镇温盘村法定行政村身份核证",
+        "source": "江西省地方政府政务网",
+        "status": "公开网页核证",
+        "url": "http://www.quannan.gov.cn/qnxxxgk/zrzyv/202408/5a69e4d580994fde94e0c79747c7b80b/files/3ddef30a38fa4cc3aa9d4829522a7425.pdf",
+        "detail": "官方区片地价文件中准确列明安源区青山镇温盘村（注意区别于毗邻高坑镇）。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/jx-p3-px-ay-wenpan.jpg",
+        "caption": "萍乡市安源区青山镇温盘村丘陵乡村风貌（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.4 配图）"
+      }
+    ]
+  },
+  {
+    "id": "jx-p3-px-sl-zaomu-wenjiadawu",
+    "name": "桐木镇枣木村温家大屋",
+    "regionPath": [
+      "江西省",
+      "萍乡市",
+      "上栗县",
+      "桐木镇",
+      "枣木村温家大屋"
+    ],
+    "city": "萍乡市",
+    "district": "上栗县",
+    "town": "桐木镇",
+    "coordinates": {
+      "lng": 113.758,
+      "lat": 27.826,
+      "precision": "town",
+      "note": "定位至上栗县桐木镇枣木村片区"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湘赣合院大屋",
+      "客赣交融",
+      "自然村"
+    ],
+    "summary": "萍乡市上栗县桐木镇枣木村下辖“温家大屋”自然村落，保留湘赣边界以宗族合院大屋命名的典型温姓聚居遗痕。",
+    "introduction": "温家大屋位于江西省萍乡市上栗县桐木镇枣木村境内，地处赣湘省界丘陵地带，邻近湖南浏阳。上栗县北部乡镇历史上受闽粤赣客属北迁及湘东移民交融影响，同姓宗族往往兴建大型合院式土木砖木民居聚族而居，称作“某家大屋”。枣木村温家大屋在萍乡地方地质灾害隐患排查与乡村基层名录中确有登记，是湘赣边温姓宗族大屋聚落的实体见证。",
+    "ancestralHall": {
+      "hallName": "温家大屋祖厅",
+      "locationNote": "上栗县桐木镇枣木村温家大屋",
+      "description": "传统湘赣合院式宗族大屋聚落形态，兼具居住与祭祀堂屋功能。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "",
+      "branchId": "",
+      "branchName": "上栗桐木枣木温氏",
+      "generationPoem": [],
+      "generationPoemNote": "毗邻湘东浏阳客属区，具体开基世系待查族谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "赣南或闽粤赣边（待考）",
+          "detail": "温姓宗族迁居上栗桐木山区，建温家大屋聚族而居。",
+          "dynastyOrPeriod": "清代（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入上栗县桐木镇枣木村基层地名记录",
+        "detail": "地方公开隐患排查与村落信息明载桐木镇枣木村“温家大屋”自然村落。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "萍乡地方信息网：上栗县桐木镇枣木村温家大屋记录",
+        "publisher": "萍乡地方信息网",
+        "summary": "记载上栗县桐木镇枣木村辖内自然村落“温家大屋”。",
+        "url": "http://www.pxsxsy.com/m/article.php?id=14606",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "桐木镇枣木村温家大屋自然村核证",
+        "source": "萍乡地方信息网",
+        "status": "公开网页核证",
+        "url": "http://www.pxsxsy.com/m/article.php?id=14606",
+        "detail": "确认枣木村内存在“温家大屋”自然聚落名称。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/jx-p3-px-sl-zaomu-wenjiadawu.jpg",
+        "caption": "江西省 萍乡市 上栗县 桐木镇 桐木镇枣木村温家大屋 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  },
+  {
+    "id": "jx-p3-px-xd-tanzi-wenjiafang",
+    "name": "老关镇檀梓村温家坊组",
+    "regionPath": [
+      "江西省",
+      "萍乡市",
+      "湘东区",
+      "老关镇",
+      "檀梓村温家坊组"
+    ],
+    "city": "萍乡市",
+    "district": "湘东区",
+    "town": "老关镇",
+    "coordinates": {
+      "lng": 113.658,
+      "lat": 27.628,
+      "precision": "town",
+      "note": "定位至萍乡市湘东区老关镇檀梓村片区"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "赣语区",
+      "村民小组",
+      "湘赣门户"
+    ],
+    "summary": "萍乡市湘东区老关镇檀梓村下辖“温家坊组”，为赣西门户老关一带实存的温姓血缘村民小组。",
+    "introduction": "温家坊组隶属江西省萍乡市湘东区老关镇檀梓村，地处萍水河西岸、江西最西端紧邻湖南醴陵的“赣西门户”。在赣西农村命名传统中，“某家坊”多指单一姓氏聚居形成的坊巷片区。檀梓村温家坊组在湘东区分布式乡村能源及基层建设公开备案信息中均有确切记载，与安源温盘、上栗温家大屋共同勾勒出萍乡三县区温姓村落分布网络。",
+    "ancestralHall": {
+      "hallName": "温家坊温氏祖堂（待考）",
+      "locationNote": "湘东区老关镇檀梓村温家坊组",
+      "description": "基层村组聚落，宗祠现状待实地查勘。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "",
+      "branchId": "",
+      "branchName": "萍乡湘东老关温氏",
+      "generationPoem": [],
+      "generationPoemNote": "赣语区边缘聚落，族谱派语待采集。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "赣西及湘赣边一带",
+          "detail": "温姓族人迁居老关镇檀梓片区立坊成组。",
+          "dynastyOrPeriod": "明清时期（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "檀梓村温家坊组载入乡村项目备案公示",
+        "detail": "湘东区老关镇檀梓村温家坊组见于地方乡村建设与分布式光伏公开备案信息。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国招投标网：萍乡市湘东区老关镇檀梓村温家坊组项目备案",
+        "publisher": "中国招投标网",
+        "summary": "实证老关镇檀梓村下辖村民小组“温家坊组”。",
+        "url": "https://jiangxi.bidchance.com/tsp_360300_90_10_130009_20.html",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "老关镇檀梓村温家坊组实存核证",
+        "source": "中国招投标网",
+        "status": "公开网页核证",
+        "url": "https://jiangxi.bidchance.com/tsp_360300_90_10_130009_20.html",
+        "detail": "公开备案信息明确列明湘东区老关镇檀梓村温家坊组。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/jx-p3-px-xd-tanzi-wenjiafang.jpg",
+        "caption": "江西省 萍乡市 湘东区 老关镇 老关镇檀梓村温家坊组 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  }
+]

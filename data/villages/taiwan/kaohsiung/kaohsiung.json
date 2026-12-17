@@ -1,0 +1,89 @@
+[
+  {
+    "id": "tw-kh-jql",
+    "name": "美浓区九芎林",
+    "aliases": [
+      "九芎林",
+      "美濃九芎林",
+      "讚寶公",
+      "赞宝公"
+    ],
+    "regionPath": [
+      "台湾省",
+      "高雄市",
+      "美浓区",
+      "美浓区",
+      "九芎林"
+    ],
+    "city": "高雄市",
+    "district": "美浓区",
+    "town": "美浓区",
+    "coordinates": {
+      "lng": 120.54,
+      "lat": 22.9,
+      "precision": "county",
+      "note": "美浓区区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "美浓区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "台湾省",
+      "美浓区",
+      "迁徙记载"
+    ],
+    "summary": "温氏祖谱研究记录了赞宝公一支从屏东盐树村再迁美浓九芎林的经历。",
+    "introduction": "温氏祖谱研究记录了赞宝公一支从屏东盐树村再迁美浓九芎林的经历。\n\n这支人家曾经营染布生意。资料没有写明第二次搬迁的确切年份，九芎林沿用研究中的聚落名。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "屏东县高树乡盐树村",
+          "detail": "温氏祖谱研究记录了赞宝公一支从屏东盐树村再迁美浓九芎林的经历。",
+          "villageId": "tw-pt-ys",
+          "dynastyOrPeriod": "年代待考"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-kh-jql.jpg",
+        "kind": "ai_realistic",
+        "caption": "美浓区九芎林（AI 写实示意，非实景）",
+        "source": "按区域景观创作，未复原具体建筑或历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "李瑞英《美濃九芎林藍染產業鏈之研究》（2015）",
+        "publisher": "高雄师范大学客家文化研究所",
+        "url": "https://sign.hakka.gov.tw/File/Attach/39692/File_75634.pdf#page=85",
+        "summary": "研究者借阅温氏祖谱，记录赞宝公从广东梅县经盐树迁往美浓九芎林。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国普查 · 首批",
+    "findings": [
+      {
+        "item": "温姓与迁徙",
+        "source": "高雄师范大学客家文化研究所",
+        "url": "https://sign.hakka.gov.tw/File/Attach/39692/File_75634.pdf#page=85",
+        "status": "二手转引待核",
+        "detail": "研究者借阅温氏祖谱，记录赞宝公从广东梅县经盐树迁往美浓九芎林。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  }
+]

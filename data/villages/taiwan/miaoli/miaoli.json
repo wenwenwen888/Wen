@@ -1,0 +1,946 @@
+[
+  {
+    "id": "tw-ml-tl",
+    "name": "苗栗县头份市田寮里（温殿玉尝·兆旺公派下）",
+    "aliases": [
+      "头份田寮庄",
+      "頭份田寮庄",
+      "田寮里",
+      "民族里",
+      "四份",
+      "溫殿玉嘗",
+      "溫兆旺"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "头份市",
+      "田寮里"
+    ],
+    "city": "苗栗县",
+    "district": "头份市",
+    "town": "头份市",
+    "coordinates": {
+      "lng": 120.896,
+      "lat": 24.682,
+      "precision": "town",
+      "note": "苗栗县头份市田寮里片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "中港溪流域温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "中研院史料",
+      "头份开庄五姓",
+      "温殿玉尝",
+      "温兆旺"
+    ],
+    "summary": "清乾隆十六年（1751年）广东嘉应州平远/梅县五姓（林、吴、温殿玉、黄、罗）共垦田寮庄拈阄分地而诞生“头份”地名；温殿玉尝与温兆旺、温荣吉诸派皆于此建公厅与祖塔。",
+    "introduction": "田寮里（古称田寮庄）位于台湾苗栗县头份市西南部，是中港溪流域客家开垦史上具有里程碑意义的核心聚落。\n\n据台湾中央研究院人文社会科学研究中心专题论文及《太原堂温氏族谱》考证：清乾隆十六年（1751年），广东嘉应州（梅县松口堡界溪乡及平远等地）林洪、吴永忠、温殿玉、黄日新、罗德达五大姓裔孙共同拓垦完成田寮庄，并拈阄分地，拈得第一号股份区域即得名“头份”（并有二份、三份、四份之称）。经学术界考辨，“温殿玉”为梅县始祖温肇基一系之公号尝会名，实际渡台开垦者为其十六世裔孙温启信及十七世仲山、寿山、端山、瑞山、建山等会孙辈。同年乾隆十六年，同宗温兆旺（生于康熙46年，谥英厚）亦与兄温兆千自梅县渡台落脚头份田寮，与温荣吉等齐力拓垦中港溪。今头份田寮庄、四份与民族里一带分布有殿玉公宗祠、兆旺公派下公厅、荣吉公派下公厅及祖塔佳城。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "殿玉公宗祠 / 兆旺公派下公厅 / 荣吉公派下公厅",
+      "locationNote": "分布于苗栗县头份市田寮里（田寮庄）、四份与民族里一带，并建有派下佳城。"
+    },
+    "lineage": {
+      "founder": "温殿玉尝（十六世温启信等实际渡台）；温兆旺、温兆千兄弟",
+      "generationNumber": 16,
+      "generationBase": "广东梅县松口始祖温肇基世系（十六世温启信、十七世山字辈）",
+      "branchId": "branch-tw-zgx-ml",
+      "branchName": "台湾中港溪流域（头份·三湾·峨眉）太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东嘉应州梅县（松口堡界溪乡）/平远县",
+          "dynastyOrPeriod": "清乾隆十六年（1751年）",
+          "detail": "温殿玉尝裔孙温启信等与林、吴、黄、罗共垦田寮庄，同年温兆旺与兄温兆千渡台落脚头份田寮。",
+          "graphLabel": "乾隆十六年垦头份",
+          "findingItem": "中研院头份田寮庄温殿玉尝考证"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾苗栗县三湾乡铜镜村（大铜锣圈）",
+          "dynastyOrPeriod": "清道光十一年—二十七年（1831—1847年）",
+          "villageId": "tw-ml-tj",
+          "detail": "温兆旺家族后代温克让等自头份田寮深入内山，拓垦三湾大铜锣圈成为庞大温姓聚落。",
+          "graphLabel": "入垦三湾大铜锣圈",
+          "findingItem": "中研院头份田寮庄温殿玉尝考证"
+        },
+        {
+          "place": "台湾新竹县峨眉乡湖光村赤柯坪",
+          "dynastyOrPeriod": "清中后期",
+          "villageId": "tw-hsq-ckp",
+          "detail": "中港溪温氏支系延伸至峨眉赤柯坪置产并留存阄分契约。",
+          "graphLabel": "延伸峨眉赤柯坪",
+          "findingItem": "中研院头份田寮庄温殿玉尝考证"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "1751年（清乾隆十六年）",
+        "title": "温殿玉尝五姓共垦田寮庄、温兆旺兄弟渡台",
+        "detail": "林、吴、温殿玉、黄、罗五姓裔孙完成头份田寮庄开垦并拈阄分地，温兆旺与兄温兆千同年渡台入垦。"
+      },
+      {
+        "period": "清中后期至现代",
+        "title": "设立多座派下公厅与尝会",
+        "detail": "头份田寮庄、四份与民族里陆续建置殿玉公宗祠、兆旺公及荣吉公派下公厅与佳城。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/tw-ml-tl.jpg",
+        "kind": "location_map",
+        "caption": "台湾省 · 头份市头份市区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清代头份的宗族与社会发展史研究（温殿玉尝与田寮庄开垦考）",
+        "publisher": "台湾中央研究院人文社会科学研究中心",
+        "url": "https://www.rchss.sinica.edu.tw/NewWeb/files/archive/386_0bcfadfd.pdf",
+        "summary": "一级学术论文考证乾隆16年五姓共垦田寮庄、梅县始祖温肇基—温殿玉尝与十六世温启信、十七世山字辈实际渡台史实。",
+        "grade": "A"
+      },
+      {
+        "title": "《温姓大族谱》头份田寮庄兆旺公、殿玉公、荣吉公派下公厅索引",
+        "publisher": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "summary": "著录头份殿玉公宗祠及田寮庄兆旺公、荣吉公派下公厅与佳城。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "中研院头份田寮庄温殿玉尝考证",
+        "source": "台湾中央研究院人文社会科学研究中心",
+        "url": "https://www.rchss.sinica.edu.tw/NewWeb/files/archive/386_0bcfadfd.pdf",
+        "status": "已核原文",
+        "detail": "学术考证确认乾隆16年温殿玉尝参与头份田寮庄五姓合垦及梅县松口世系脉络。"
+      },
+      {
+        "item": "头份各派温氏公厅著录",
+        "source": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "status": "已核原文",
+        "detail": "确认头份田寮庄、四份、民族里设有殿玉公宗祠与兆旺公、荣吉公派下公厅。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-ml-tj",
+    "name": "苗栗县三湾乡铜镜村（大铜锣圈温兆旺家族）",
+    "aliases": [
+      "铜镜村",
+      "銅鏡村",
+      "大铜锣圈",
+      "大銅鑼圈",
+      "溫克讓",
+      "溫兆旺家族",
+      "溫復明"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "三湾乡",
+      "三湾乡",
+      "铜镜村"
+    ],
+    "city": "苗栗县",
+    "district": "三湾乡",
+    "town": "三湾乡",
+    "coordinates": {
+      "lng": 120.967,
+      "lat": 24.668,
+      "precision": "town",
+      "note": "苗栗县三湾乡铜镜村（大铜锣圈）片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "中港溪流域温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "三湾乡",
+      "国史馆文献",
+      "大铜锣圈",
+      "隘垦温氏聚落",
+      "温克让"
+    ],
+    "summary": "国史馆台湾文献馆专论经典个案：清道光年间温兆旺家族后代温克让自头份率族入垦三湾大铜锣圈（今铜镜村），并于1844—1847年顶充垦户确立垦分，奠定温姓大聚落基础。",
+    "introduction": "铜镜村位于台湾苗栗县三湾乡北部、峨眉溪流域，旧称“铜锣圈”，其中峨眉溪南岸面积广阔之区域古称“大铜锣圈”，是清代中港溪内山隘垦史上著名的温姓客家聚落。\n\n据“国史馆台湾文献馆”专题研究（廖经庭等学者考论）与国家文化记忆库记载：源自广东梅县、先居头份田寮的温兆旺家族，在道光六年（1826年）中港溪闽粤大械斗（黄斗乃事件）中成员温复明受牵连发配边疆。道光十一年（1831年），温复明之子温克让率领家族及梅县同乡突破困境，挺进大铜锣圈展开实质隘垦；道光二十四年（1844年）温兆旺家族顺利顶充大铜锣圈垦户缺额，并于道光二十七年（1847年）与地方势力陈惠和签订合约确立垦成分配，同时赢得官府与地方承认，使大铜锣圈（今铜镜村）发展为中港溪内山极具规模的温氏客家聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "大铜锣圈温兆旺家族垦户公厅",
+      "locationNote": "苗栗县三湾乡铜镜村（旧大铜锣圈），与头份田寮庄兆旺公派下同脉相连。"
+    },
+    "lineage": {
+      "founder": "温克让（道光十一年入垦大铜锣圈，系温兆旺家族后裔、温复明之子）",
+      "generationNumber": null,
+      "generationBase": "头份渡台祖温兆旺一脉",
+      "branchId": "branch-tw-zgx-ml",
+      "branchName": "台湾中港溪流域（头份·三湾·峨眉）太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "台湾苗栗县头份市田寮里（原籍广东梅县）",
+          "dynastyOrPeriod": "清道光十一年（1831年）",
+          "villageId": "tw-ml-tl",
+          "detail": "黄斗乃事件后，温复明之子温克让于道光11年率温兆旺家族族人自头份入垦三湾大铜锣圈。",
+          "graphLabel": "道光十一年入垦三湾",
+          "findingItem": "国史馆大铜锣圈温兆旺家族隘垦史"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1826年（清道光六年）",
+        "title": "黄斗乃事件波及温复明",
+        "detail": "中港溪流域发生闽粤大械斗，温兆旺家族成员温复明受牵连发配边疆。"
+      },
+      {
+        "period": "1831年（清道光十一年）",
+        "title": "温克让率族入垦大铜锣圈",
+        "detail": "温复明之子温克让带领家族与梅县同乡进入三湾峨眉溪南岸大铜锣圈（今铜镜村）展开实质拓垦。"
+      },
+      {
+        "period": "1844年—1847年（道光二十四年至二十七年）",
+        "title": "顶充垦户缺额并立约确立垦分",
+        "detail": "温兆旺家族顶充大铜锣圈垦户缺额，1847年与陈惠和签立垦约，奠定铜镜村温姓聚落格局。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/tw-ml-tj.jpg",
+        "kind": "location_map",
+        "caption": "台湾省 · 三湾乡三湾乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清代中港溪大铜锣圈温兆旺家族隘垦研究专题",
+        "publisher": "台湾国史馆台湾文献馆",
+        "url": "https://www.th.gov.tw/News_Content/128/4086/",
+        "summary": "官方史馆文献详述1826年黄斗乃事件、1831年温克让入垦大铜锣圈、1844年顶充垦户与1847年陈惠和立约全过程。",
+        "grade": "A"
+      },
+      {
+        "title": "国家文化记忆库：铜锣圈（大铜锣圈）传统地名与聚落沿革",
+        "publisher": "台湾文化部国家文化记忆库",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=234554",
+        "summary": "说明三湾铜镜村旧称大铜锣圈之地形得名与客家内山拓垦地理格局。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "国史馆大铜锣圈温兆旺家族隘垦史",
+        "source": "台湾国史馆台湾文献馆",
+        "url": "https://www.th.gov.tw/News_Content/128/4086/",
+        "status": "已核原文",
+        "detail": "精确记录1831年温克让入垦、1844年顶充垦户及1847年确立垦分，使大铜锣圈形成温姓大聚落。"
+      },
+      {
+        "item": "大铜锣圈地名地理印证",
+        "source": "台湾文化部国家文化记忆库",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=234554",
+        "status": "已核原文",
+        "detail": "确认大铜锣圈对应今苗栗县三湾乡铜镜村峨眉溪南岸。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-p3-ml-tf-mz",
+    "name": "头份市民族里（中肚/五份）殿玉公宗祠（頭份民族里殿玉公宗祠）",
+    "province": "台湾省",
+    "city": "苗栗县",
+    "district": "头份市",
+    "town": "头份市",
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "头份市",
+      "民族里"
+    ],
+    "coordinates": {
+      "lng": 120.9098,
+      "lat": 24.6852,
+      "precision": "town",
+      "note": "定位于苗栗县头份市民族里中肚一带，与已入库田寮里分属不同行政里"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "殿玉公宗祠",
+      "温殿玉公尝",
+      "头份抓鬮分地",
+      "四份五份",
+      "广东嘉应州松口界溪"
+    ],
+    "summary": "清乾隆十六年（1751年）头份抓鬮开垦分地时，粤籍温殿玉派下分得四份、五份，并于今头份市民族里中肚建「殿玉公宗祠」，设立「祭祀公业温殿玉公尝」，为苗栗中港溪流域最具标志性的温氏宗祠。",
+    "introduction": "头份地名源自清乾隆十六年（1751年）广东西北部嘉应州先民林洪、吴永忠、温殿玉派下、黄日新、罗德达等人入垦中港溪流域后「拈鬮分地」，其中林姓分得头份、二份，黄姓分得三份，温姓分得「四份、五份」（今头份市和平里、民族里一带）。据中研院台史所、阳明交大客家研究及《温姓大族谱》考证，温殿玉原籍广东省嘉应州松口堡界溪乡（亦记镇平），为梅县始祖温肇基第十四世孙，由其裔孙温仲山、寿山、瑞山、建山等渡台开垦并共立「温殿玉尝」（祭祀公业温殿玉公尝），于头份民族里中肚兴建「殿玉公宗祠」。该公尝曾见于最高行政法院89年度判字第2944号等司法判例，与已入库头份田寮里兆旺公派下同为头份温氏两大重镇。",
+    "ancestralHall": {
+      "hallName": "温氏殿玉公宗祠",
+      "shrineName": "太原堂",
+      "locationNote": "苗栗县头份市民族里中肚",
+      "description": "奉祀嘉应州松口界溪14世温殿玉及渡台裔孙，由「祭祀公业温殿玉公尝」维系春秋祭祀与派下大会。"
+    },
+    "lineage": {
+      "founder": "温殿玉（梅县温肇基14世；裔孙温仲山、寿山、瑞山、建山等17世渡台）",
+      "generationNumber": 14,
+      "generationBase": "广东嘉应州松口堡界溪乡14世温殿玉公尝",
+      "branchId": "branch-tw-zgx-ml",
+      "branchName": "中港溪客属温氏（苗栗头份、三湾、造桥）"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州松口堡界溪乡（梅县/镇平一带）",
+          "detail": "渡海入垦中港溪头份，拈鬮分得四份、五份并建殿玉公宗祠。",
+          "dynastyOrPeriod": "清乾隆十六年（1751年）",
+          "ancestor": "温殿玉派下裔孙（仲山、寿山等）"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省苗栗县造桥乡大西村（西坑）",
+          "detail": "与林洪、吴永忠、黄日新诸尝合股买进并分垦造桥庄西坑田埔。",
+          "dynastyOrPeriod": "清嘉庆十一年（1806年）至道光十五年（1835年）",
+          "ancestor": "温殿玉尝派下"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "1751年（清乾隆十六年）",
+        "title": "头份抓鬮分得四份、五份",
+        "detail": "温殿玉派下与林、吴、黄、罗诸姓合垦头份，分得四份、五份并在民族里中肚设殿玉公宗祠。"
+      },
+      {
+        "period": "1806–1835年（清嘉庆至道光年间）",
+        "title": "温殿玉尝扩展垦区至造桥西坑",
+        "detail": "合股津银买进造桥庄西坑田埔并立鬮书分管。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "《温姓大族谱》详载头份民族里殿玉公宗祠。"
+      },
+      {
+        "period": "2000年",
+        "title": "祭祀公业温殿玉公尝行政判例",
+        "detail": "最高行政法院89年度判字第2944号见证该公尝管理委员会与派下员组织延续。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中研院台史所古文书研究：嘉应州松口界溪14世温殿玉及温殿玉尝开垦史",
+        "publisher": "中央研究院台湾史研究所（sinica.edu.tw）",
+        "summary": "考证温殿玉原籍嘉应州松口堡界溪乡、为梅县始祖温肇基14世孙，其裔孙渡台立温殿玉尝开垦头份与造桥西坑。",
+        "url": "https://www.rchss.sinica.edu.tw/NewWeb/files/archive/386_0bcfadfd.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "阳明交大客家研究：头份民族里中肚殿玉公祖祠与温氏三支",
+        "publisher": "国立阳明交通大学（nycu.edu.tw）",
+        "summary": "记载头份温氏于民族里中肚设殿玉公祖祠，并详析温殿玉、温得玉、温积玉支系。",
+        "url": "https://thesis.lib.nycu.edu.tw/bitstreams/ac6ab9fe-ff1c-4b5d-a361-3b4424503169/download",
+        "grade": "A"
+      },
+      {
+        "title": "最高行政法院89年度判字第2944号（祭祀公业温殿玉公尝）",
+        "publisher": "法律资料库（lawplayer.com）",
+        "summary": "记录头份祭祀公业温殿玉公尝管理委员会与派下员大会运作判例。",
+        "url": "https://lawplayer.com/valuable-judgment/646b3a65c3e2a9cc78b2b7f7",
+        "grade": "A"
+      },
+      {
+        "title": "《温姓大族谱》头份民族里殿玉公宗祠记录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "将头份民族里殿玉公宗祠列为苗栗头份核心温氏宗祠。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "头份市民族里殿玉公宗祠与松口界溪世系多重学术核证",
+        "source": "中研院台史所、阳明交大研究及《温姓大族谱》",
+        "status": "公开网页核证",
+        "url": "https://www.rchss.sinica.edu.tw/NewWeb/files/archive/386_0bcfadfd.pdf",
+        "detail": "确证头份民族里中肚殿玉公宗祠与已入库田寮里分属不同里与不同尝会核心，史料等级极高。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-p3-ml-tf-mz.jpg",
+        "caption": "苗栗县头份市民族里殿玉公宗祠与中港溪客庄历史建筑意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.5 配图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-ml-tf-hp",
+    "name": "头份市和平里（四份）兆旺公派下佳城（頭份四份溫氏佳城）",
+    "province": "台湾省",
+    "city": "苗栗县",
+    "district": "头份市",
+    "town": "头份市",
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "头份市",
+      "和平里"
+    ],
+    "coordinates": {
+      "lng": 120.9135,
+      "lat": 24.6892,
+      "precision": "town",
+      "note": "定位于苗栗县头份市和平里（古四份地段），独立于已入库田寮里"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "头份四份",
+      "兆旺公派下佳城",
+      "抓鬮分地",
+      "温姓大族谱"
+    ],
+    "summary": "头份市和平里即清乾隆十六年抓鬮分地中温姓分得之「四份」核心区，据《温姓大族谱》建有兆旺公派下佳城，与田寮里公厅遥相对应。",
+    "introduction": "清乾隆十六年（1751年）粤籍先民开垦头份拈鬮分地时，温姓分得「四份」与「五份」，其中四份一带即今苗栗县头份市和平里核心街区与周边台地。据《温姓大族谱》及国史馆台湾文献馆关于温兆旺家族隘垦拓荒之文献记载，温氏兆旺公派下除在田寮庄设有公厅外，于头份「四份」（和平里）亦建有「兆旺公派下佳城」，并与温得玉（温兆望一派）等头份中港溪温氏房支共同见证清代头份市街与客庄的形成。",
+    "ancestralHall": {
+      "hallName": "头份四份兆旺公派下佳城",
+      "shrineName": "太原堂",
+      "locationNote": "苗栗县头份市和平里（传统地名四份）",
+      "description": "清代头份四份温氏兆旺公派下祖墓佳城，对应乾隆抓鬮分地之四份核心区。"
+    },
+    "lineage": {
+      "founder": "温兆旺（兆旺公）",
+      "generationNumber": null,
+      "generationBase": "苗栗头份四份兆旺公派下",
+      "branchId": "branch-tw-zgx-ml",
+      "branchName": "中港溪客属温氏（苗栗头份、三湾、造桥）"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州客属原乡",
+          "detail": "入垦中港溪头份四份（和平里）一带，形成头份早期核心温氏聚落。",
+          "dynastyOrPeriod": "清乾隆年间",
+          "ancestor": "温兆旺派下先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1751年（清乾隆十六年）",
+        "title": "温姓拈鬮分得四份",
+        "detail": "头份开庄分地，温姓取得四份、五份（今和平里、民族里）。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "《温姓大族谱》单列四份地区兆旺公派下佳城。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》头份四份兆旺公派下佳城目录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "明确区分头份田寮庄与四份地区之兆旺公派下佳城。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "头份开庄抓鬮分地与四份五份历史（维基百科）",
+        "publisher": "维基百科",
+        "summary": "载明清乾隆十六年头份抓鬮分地，温姓分得四份、五份（今和平里、民族里）。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%A0%AD%E4%BB%BD%E5%B8%82",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "头份和平里（四份）兆旺公派下佳城独立定位核证",
+        "source": "《温姓大族谱》及维基百科头份开庄沿革",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认四份（和平里）佳城与已入库田寮里分属不同行政里与历史地段。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-ml-tf-hp.jpg",
+        "caption": "台湾省 苗栗县 头份市 头份市 头份市和平里（四份）兆旺公派下佳城（頭份四份溫氏佳城） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-ml-zq-dx",
+    "name": "造桥乡大西村（西坑）温殿玉尝垦区（造橋西坑溫氏墾區）",
+    "province": "台湾省",
+    "city": "苗栗县",
+    "district": "造桥乡",
+    "town": "造桥乡",
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "造桥乡",
+      "造桥乡",
+      "大西村"
+    ],
+    "coordinates": {
+      "lng": 120.8712,
+      "lat": 24.6435,
+      "precision": "town",
+      "note": "定位于苗栗县造桥乡大西村（清代造桥庄西坑田埔）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "温殿玉尝",
+      "造桥西坑",
+      "清代古文书",
+      "中研院台史所",
+      "苗栗县温姓宗亲会"
+    ],
+    "summary": "清嘉庆十一年（1806年）至道光十五年（1835年），温殿玉尝与林洪、吴永忠、黄日新等尝会合股买进并分垦造桥庄西坑田埔（今造桥乡大西村西坑），见中研院台史所清代契字文书。",
+    "introduction": "造桥乡位于苗栗县北部，与头份、竹南接壤，中港溪与南港溪穿流而过。据中央研究院台湾史研究所清代台湾古文书考证，清嘉庆十一年（1806年）起，「温殿玉尝」联手林洪、吴永忠、黄日新等头份客属尝会凑伙津银，向造桥庄西坑一带购地拓垦田埔（今造桥乡大西村西坑一带），并于道光十五年（1835年）立有鬮书契字明定管业分配。时至当代，造桥与头份温氏宗亲仍为苗栗县温姓宗亲会核心骨干力量，深度参与地方公共事务。",
+    "ancestralHall": {
+      "hallName": "温殿玉尝西坑垦区（公厅归宗头份民族里殿玉公宗祠）",
+      "shrineName": "太原堂",
+      "locationNote": "苗栗县造桥乡大西村（清代造桥庄西坑）",
+      "description": "清代温殿玉尝合股拓垦之南港溪客庄田埔，宗族大祭仍联结头份殿玉公宗祠与苗栗温姓宗亲会。"
+    },
+    "lineage": {
+      "founder": "温殿玉尝派下垦户",
+      "generationNumber": null,
+      "generationBase": "头份温殿玉尝延伸造桥西坑垦区",
+      "branchId": "branch-tw-zgx-ml",
+      "branchName": "中港溪客属温氏（苗栗头份、三湾、造桥）"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "台湾省苗栗县头份市（四份、五份）",
+          "detail": "自头份南拓至造桥庄西坑（今大西村），与林、吴、黄诸尝合股买进田埔分垦。",
+          "dynastyOrPeriod": "清嘉庆十一年（1806年）至道光十五年（1835年）",
+          "ancestor": "温殿玉尝派下"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1806年（清嘉庆十一年）",
+        "title": "合股拓垦造桥西坑",
+        "detail": "温殿玉尝与林洪、吴永忠、黄日新等尝会凑伙买进造桥庄西坑田埔。"
+      },
+      {
+        "period": "1835年（清道光十五年）",
+        "title": "立鬮书分管西坑田产",
+        "detail": "见于中研院台史所典藏清代契字，奠定造桥大西村客庄土地与宗族格局。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中研院台史所契字考证：嘉庆十一年至道光十五年温殿玉尝垦辟造桥庄西坑",
+        "publisher": "中央研究院台湾史研究所（sinica.edu.tw）",
+        "summary": "详细考证温殿玉尝与林洪、吴永忠、黄日新等尝会合股开垦造桥庄西坑田埔（今造桥乡大西村西坑）。",
+        "url": "https://www.rchss.sinica.edu.tw/NewWeb/files/archive/386_0bcfadfd.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "苗栗县造桥与头份温姓宗亲会地方公共参与记录",
+        "publisher": "中央选举委员会公开公报（cec.gov.tw）",
+        "summary": "反映当代苗栗县温姓宗亲会及造桥、头份温氏宗长之组织网络。",
+        "url": "https://eebulletin.cec.gov.tw/111/09%E8%8B%97%E6%A0%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%A0%AD%E4%BB%BD%E5%B8%82/%E9%A0%AD%E4%BB%BD%E5%B8%82%E9%87%8C%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "造桥乡大西村（西坑）温殿玉尝清代古文书核证",
+        "source": "中央研究院台湾史研究所（sinica.edu.tw）",
+        "status": "公开网页核证",
+        "url": "https://www.rchss.sinica.edu.tw/NewWeb/files/archive/386_0bcfadfd.pdf",
+        "detail": "古文书明确载录温殿玉尝在造桥庄西坑（今大西村）买地分垦史实，填补造桥乡空白。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-ml-zq-dx.jpg",
+        "caption": "台湾省 苗栗县 造桥乡 造桥乡 造桥乡大西村（西坑）温殿玉尝垦区（造橋西坑溫氏墾區） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-ml-nz-yl",
+    "name": "南庄乡员林村（南埔）温氏聚落（苗栗南庄員林村溫家）",
+    "province": "台湾省",
+    "city": "苗栗县",
+    "district": "南庄乡",
+    "town": "南庄乡",
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "南庄乡",
+      "南庄乡",
+      "员林村"
+    ],
+    "coordinates": {
+      "lng": 120.9858,
+      "lat": 24.6275,
+      "precision": "town",
+      "note": "定位于苗栗县南庄乡北部员林村（南埔地区）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "南庄员林村",
+      "温送珍故乡",
+      "峨眉迁南庄",
+      "客家终身贡献奖",
+      "中港溪上游"
+    ],
+    "summary": "苗栗县南庄乡员林村（南埔片区）聚居自新竹峨眉南迁的客属温氏，为著名客家慈善家、客委会客家终身贡献奖得主温送珍（1925–2021）出生地，亦见温荣坤等在地温家深耕记录。",
+    "introduction": "员林村位于苗栗县南庄乡北部，毗邻三湾乡与新竹峨眉乡，中港溪支流南港溪穿行谷地，与邻近南埔村同属南庄开发较早的客庄平原。清末至日治初期，部分新竹县峨眉乡温氏族人越岭南迁至南庄员林村定居务农。1925年出生于员林村、成长于南埔地区的温送珍（1925–2021）是该支系最具声望的代表人物，早年赴台北南昌路创办「大源商号」经商有成，毕生回馈南庄、三湾乡里捐资兴学并兴建老人文康中心，荣获行政院客家委员会「客家终身贡献奖」。此外，《台湾光华杂志》亦记录南庄在地温荣坤等温家宗亲开垦山林、守望相助的客庄家史。",
+    "ancestralHall": {
+      "hallName": "南庄员林村温氏家厅（源承新竹峨眉太原堂）",
+      "shrineName": "太原堂",
+      "locationNote": "苗栗县南庄乡员林村（南埔片区）",
+      "description": "自新竹峨眉迁入之客属温氏家族居所，家族代表温送珍多次回馈故里兴学建馆。"
+    },
+    "lineage": {
+      "founder": "温送珍父执辈（自新竹峨眉迁居南庄员林村）",
+      "generationNumber": null,
+      "generationBase": "新竹峨眉分迁苗栗南庄员林村支系",
+      "branchId": "branch-tw-p3-ml-coastal",
+      "branchName": "苗栗通霄铜锣南庄温氏支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "台湾省新竹县峨眉乡",
+          "detail": "自新竹峨眉翻越山丘南迁至苗栗县南庄乡员林村定居。",
+          "dynastyOrPeriod": "清末至日治初期",
+          "ancestor": "温送珍父执辈"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省台北市中正区（南昌路）",
+          "detail": "15岁北上台北打拼并创立大源商号，成为台北客家社群与慈善领袖。",
+          "dynastyOrPeriod": "1940年（日治后期）",
+          "ancestor": "温送珍"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清末至日治初期",
+        "title": "峨眉温氏迁居南庄员林村",
+        "detail": "温送珍父执辈自新竹峨眉迁入苗栗南庄员林村务农定居。"
+      },
+      {
+        "period": "1925年",
+        "title": "客家慈善家温送珍出生于员林村",
+        "detail": "就读南埔公校，后北上台北经商并长期捐助南庄、三湾教育与长照公益。"
+      },
+      {
+        "period": "2021年",
+        "title": "温送珍辞世，享耆寿97岁",
+        "detail": "生前荣获客委会「客家终身贡献奖」，事迹载入台湾客家人物志。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温送珍生平（出身苗栗县南庄乡员林村，父辈自峨眉迁入）",
+        "publisher": "维基百科",
+        "summary": "详载温送珍1925年生于苗栗南庄员林村、父执辈自新竹峨眉迁居、赴台北创大源商号及回馈南庄事迹。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%BA%AB%E9%80%81%E7%8F%8D",
+        "grade": "B"
+      },
+      {
+        "title": "客家终身贡献奖得主温送珍与故乡南庄员林村报道",
+        "publisher": "客家电视台（hakkatv.org.tw）",
+        "date": "2021",
+        "summary": "报道温送珍生平与对苗栗南庄及台湾客家社群的深远贡献。",
+        "url": "https://www.hakkatv.org.tw/news-detail/1624275186275847",
+        "grade": "A"
+      },
+      {
+        "title": "苗栗南庄客庄人物与在地温家深耕纪事",
+        "publisher": "台湾光华杂志（taiwan-panorama.com）",
+        "summary": "记录南庄客庄温家（如温荣坤等）在地耕耘与地方事务风貌。",
+        "url": "https://www.taiwan-panorama.com/Articles/Details?Guid=bba82509-a2ff-483d-b7eb-a5c0977958a1&CatId=11&postname=%E5%8D%97%E5%BA%84%E9%84%89%E3%80%8C%E5%9C%B0%E4%B8%8B%E9%84%89%E9%95%B7%E3%80%8D%E2%80%94%E2%80%94%E6%BA%AB%E6%A6%AE%E5%9D%A4%E5%92%8C%E4%BB%96%E7%9A%84%E5%90%8D%E5%96%AE",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "南庄乡员林村温氏迁徙源流与代表人物核证",
+        "source": "客家电视台、维基百科及《台湾光华杂志》",
+        "status": "公开网页核证",
+        "url": "https://www.hakkatv.org.tw/news-detail/1624275186275847",
+        "detail": "确认南庄员林村温家自新竹峨眉迁入之清晰世系与当代公益史实，填补南庄乡空白。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-ml-nz-yl.jpg",
+        "caption": "台湾省 苗栗县 南庄乡 南庄乡 南庄乡员林村（南埔）温氏聚落（苗栗南庄員林村溫家） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-ml-tx-tx",
+    "name": "通霄镇（苗栗二堡通霄庄）清代温氏垦区（苗栗通霄溫氏墾區）",
+    "province": "台湾省",
+    "city": "苗栗县",
+    "district": "通霄镇",
+    "town": "通霄镇",
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "通霄镇",
+      "通霄镇",
+      "通东里"
+    ],
+    "coordinates": {
+      "lng": 120.6805,
+      "lat": 24.4892,
+      "precision": "town",
+      "note": "定位于苗栗县通霄镇传统通霄庄核心区（通东、通西里一带）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "乾隆八年开垦",
+      "苗栗二堡通霄庄",
+      "祭祀公业法人苗栗县温合和",
+      "海线客庄"
+    ],
+    "summary": "清乾隆八年（1743年）粤籍温、曾、赖、曹四姓与闽籍田、庄二姓合垦苗栗二堡通霄庄；当代苗栗县登记有「祭祀公业法人苗栗县温合和」（统编61000891），资产亦涉通霄、苗栗一带。",
+    "introduction": "通霄镇位于苗栗县西南海线，清代称「吞霄」或「苗栗二堡通霄庄」，地处丘陵与滨海平原交界，素为苗栗闽客交错开垦之重镇。据台湾姓氏源流文献与客家垦拓史记载，清乾隆八年（1743年），广东粤籍温、曾、赖、曹四姓先民与福建闽籍田、庄二姓人士联手入垦通霄庄，建立早期农垦聚落，年代早于头份抓鬮开庄八年。此外，苗栗县依法完成法人登记之「祭祀公业法人苗栗县温合和」（统一编号61000891），其派下不动产清册与宗族活动亦涉及通霄及周边苗栗乡镇。",
+    "ancestralHall": {
+      "hallName": "祭祀公业法人苗栗县温合和（关联祀产组织）",
+      "shrineName": "太原堂",
+      "locationNote": "苗栗县通霄镇（传统通霄庄片区）",
+      "description": "清乾隆八年粤籍温氏合垦通霄庄，当代苗栗地区登记有祭祀公业法人苗栗县温合和（统编61000891）。"
+    },
+    "lineage": {
+      "founder": "清乾隆八年入垦通霄粤籍温氏先民",
+      "generationNumber": null,
+      "generationBase": "清乾隆八年（1743年）通霄庄垦民支系",
+      "branchId": "branch-tw-p3-ml-coastal",
+      "branchName": "苗栗通霄铜锣南庄温氏支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省客属原乡",
+          "detail": "与曾、赖、曹三粤姓及田、庄二闽姓联手入垦苗栗二堡通霄庄。",
+          "dynastyOrPeriod": "清乾隆八年（1743年）",
+          "ancestor": "粤籍温氏垦民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1743年（清乾隆八年）",
+        "title": "六姓联手入垦通霄庄",
+        "detail": "粤籍温、曾、赖、曹与闽籍田、庄二姓共垦苗栗二堡通霄庄。"
+      },
+      {
+        "period": "现代",
+        "title": "祭祀公业法人苗栗县温合和登记立案",
+        "detail": "依法登记为祭祀公业法人（统编61000891），维系苗栗温氏宗族祀产。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清乾隆八年粤籍温曾赖曹与闽籍田庄入垦通霄庄史料",
+        "publisher": "台湾客家源流与姓氏考证笔记",
+        "summary": "载明清乾隆八年（1743年）温、曾、赖、曹四粤姓与田、庄二闽姓合垦苗栗通霄镇。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      },
+      {
+        "title": "祭祀公业法人苗栗县温合和登记资料（统编 61000891）",
+        "publisher": "台湾非营利组织公开名录（findtw.com）",
+        "summary": "载明「祭祀公业法人苗栗县温合和」统一编号 61000891，为苗栗县合法登记之温氏祭祀公业法人。",
+        "url": "https://findtw.com/company/61000891",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "通霄镇乾隆八年温氏开垦史与苗栗县温合和法人核证",
+        "source": "姓氏源流考证及台湾法人名录（统编61000891）",
+        "status": "公开网页核证",
+        "url": "https://findtw.com/company/61000891",
+        "detail": "确证通霄乾隆八年粤籍温氏合垦史及苗栗温合和祭祀公业法人，具体存世古厝村里待田野核查，暂定 partial。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-ml-tx-tx.jpg",
+        "caption": "台湾省 苗栗县 通霄镇 通霄镇 通霄镇（苗栗二堡通霄庄）清代温氏垦区（苗栗通霄溫氏墾區） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-ml-tl-cl",
+    "name": "铜锣乡温氏聚落与十六世新贤公支（苗栗銅鑼溫氏）",
+    "province": "台湾省",
+    "city": "苗栗县",
+    "district": "铜锣乡",
+    "town": "铜锣乡",
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "铜锣乡",
+      "铜锣乡",
+      "铜锣村"
+    ],
+    "coordinates": {
+      "lng": 120.7865,
+      "lat": 24.4868,
+      "precision": "town",
+      "note": "定位于苗栗县铜锣乡核心客庄铜锣村一带"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "铜锣客庄",
+      "十六世温新贤",
+      "太原堂",
+      "清光绪渡台"
+    ],
+    "summary": "苗栗县铜锣乡为苗栗四县客语重镇，族谱与开放博物馆文史资料记录清光绪年间广东渡台十六世温新贤公等温氏支脉落脚铜锣，参与当地客庄伙房农垦。",
+    "introduction": "铜锣乡位于苗栗县西南部后龙溪上游盆地，旧称「铜锣湾」，清乾隆以后即为纯正客属农业聚落。据宗谱文献记载，除头份、三湾外，清光绪年间亦有自广东渡海转折来台的十六世温新贤公等先祖分支落脚于苗栗铜锣乡一带；同时台湾开放博物馆客庄田野资料亦记录铜锣早期温氏参与开垦与传统伙房生活脉络，与苗栗县温姓宗亲会网络紧密相连。",
+    "ancestralHall": {
+      "hallName": "铜锣温氏家厅（太原堂支脉）",
+      "shrineName": "太原堂",
+      "locationNote": "苗栗县铜锣乡",
+      "description": "清光绪年间十六世新贤公支脉落脚铜锣乡，承袭太原堂客属祭祖传统。"
+    },
+    "lineage": {
+      "founder": "温新贤（16世）",
+      "generationNumber": 16,
+      "generationBase": "广东渡台16世温新贤公铜锣支",
+      "branchId": "branch-tw-p3-ml-coastal",
+      "branchName": "苗栗通霄铜锣南庄温氏支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东粤东客属原乡",
+          "detail": "清末自广东渡台转折落脚苗栗铜锣乡一带。",
+          "dynastyOrPeriod": "清光绪年间",
+          "ancestor": "温新贤（16世）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪年间",
+        "title": "十六世温新贤公落脚铜锣",
+        "detail": "自广东渡台移居苗栗铜锣客庄定居繁衍。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宗谱记载：清光绪年间十六世温新贤公落脚苗栗铜锣",
+        "publisher": "华人宗谱资料库（luos.org）",
+        "summary": "记录清光绪年间由广东渡台的十六世温新贤公分支至苗栗铜锣一带。",
+        "url": "https://www.luos.org/list.asp?unid=2357",
+        "grade": "C"
+      },
+      {
+        "title": "开放博物馆：苗栗铜锣早期客庄温姓开垦与伙房脉络",
+        "publisher": "中央研究院数位文化中心开放博物馆（openmuseum.tw）",
+        "summary": "展示苗栗铜锣一带动辄百年的客家传统伙房与温氏开垦记忆。",
+        "url": "https://rural.openmuseum.tw/muse/digi_object/c294c544d1ca39510499efe5b8fcbbbc",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "铜锣乡十六世温新贤公落脚与客庄伙房文献核证",
+        "source": "开放博物馆及宗谱资料",
+        "status": "公开网页核证",
+        "url": "https://rural.openmuseum.tw/muse/digi_object/c294c544d1ca39510499efe5b8fcbbbc",
+        "detail": "确证清末铜锣温氏支脉及客庄开垦记录，具体现存伙房门牌尚待田野补录，定级 partial。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-ml-tl-cl.jpg",
+        "caption": "台湾省 苗栗县 铜锣乡 铜锣乡 铜锣乡温氏聚落与十六世新贤公支（苗栗銅鑼溫氏） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  }
+]

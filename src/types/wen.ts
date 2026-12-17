@@ -2,7 +2,7 @@ export type ThemeMode = 'museum' | 'chronicle';
 export type FontScaleMode = 'normal' | 'large';
 export type SourceGrade = 'A' | 'B' | 'C';
 export type VerificationStatus = 'verified' | 'partial' | 'clue';
-export type ImageKind = 'public_photo' | 'historical_doc' | 'ai_guofeng' | 'ai_realistic';
+export type ImageKind = 'public_photo' | 'historical_doc' | 'location_map' | 'ai_guofeng' | 'ai_realistic';
 export type CoordinatePrecision = 'exact' | 'town' | 'county';
 
 export interface Coordinates {
@@ -25,6 +25,7 @@ export interface LineageInfo {
   generationBase?: string; // 世次起算基准祖（极重要，如“入粤始祖九郎公起算”）
   branchId: string; // 关联支脉 ID
   branchName: string; // 支脉简称
+  poemStartGeneration?: number; // 原谱明确的首字世次
   generationPoem?: string[]; // 字辈/派行数组
   generationPoemNote?: string; // 字辈说明与当前在世辈分参考
 }
@@ -165,7 +166,7 @@ export interface LineageBranch {
 export interface MigrationGraphNode {
   id: string;
   name: string;
-  category: '发源地' | '中转祖地' | '广东枢纽' | '清远支脉/村落' | '广东其他地市村落';
+  category: '发源地' | '中转祖地' | '广东枢纽' | '清远支脉/村落' | '广东其他地市村落' | '全国迁徙记录';
   era: string;
   description: string;
   villageId?: string;
@@ -190,9 +191,9 @@ export interface LineageDataset {
 
 export interface RegionDistrictMeta {
   name: string;
-  adcode: string;
+  adcode?: string;
   center: [number, number];
-  stageNote: string;
+  stageNote?: string;
 }
 
 export interface RegionIndex {

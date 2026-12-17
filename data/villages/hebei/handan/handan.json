@@ -1,0 +1,811 @@
+[
+  {
+    "id": "he-hd-ynwy",
+    "name": "邯郸市永年区界河店乡温窑村",
+    "aliases": [
+      "温窑村",
+      "温窑"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "永年区",
+      "界河店乡",
+      "温窑村"
+    ],
+    "city": "邯郸市",
+    "district": "永年区",
+    "town": "界河店乡",
+    "coordinates": {
+      "lng": 114.35,
+      "lat": 36.73,
+      "precision": "town",
+      "note": "邯郸市永年区界河店乡温窑（赵王陵北片）示意点，请勿用于导航。"
+    },
+    "clusterGroup": "河北太行山明初大槐树温氏古村",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "永年区",
+      "明初温氏立村",
+      "全国重点文物保护单位赵王陵"
+    ],
+    "summary": "邯郸市永年区界河店乡行政村，明初温氏奉诏迁此置田立村、初居窑洞因名“温窑”；村西与村北紧邻全国重点文保单位战国赵王陵（第 4 号陵俗称温窑陵台）。",
+    "introduction": "温窑村位于河北省邯郸市永年区（原永年县）西部紫山东麓界河店乡境内。据永年地方史料与邯郸文化志记载，明朝初年温氏家族奉诏迁此置田产、立村庄，因初抵此地时聚居窑洞度过垦荒初期，故定村名为“温窑”，沿用至今。\n\n该村在文物地理上极具知名度：战国赵国国君陵墓群（赵王陵）北部的第 4 号陵、第 5 号陵正位于温窑村西侧及村北分水岭一带，其中第 4 号陵因紧邻本村俗称“温窑陵台”，1982 年公布为河北省重点文物保护单位，2000 年随赵王陵升格为第五批全国重点文物保护单位。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "村西与村北为全国重点文物保护单位赵王陵（温窑陵台），村内温氏宗祠存废待考。"
+    },
+    "lineage": {
+      "founder": "明初奉诏迁入永年温氏先祖（名讳待考）",
+      "generationNumber": null,
+      "generationBase": "明初温氏奉诏迁居永年立村起算（世次待考）",
+      "branchId": "branch-hb-dahuaishu",
+      "branchName": "冀鲁明初山西迁入温氏（大槐树通系）",
+      "generationPoem": [],
+      "generationPoemNote": "字辈原文待查当地温氏族谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "明初官迁来源地（多传山西一带，待核村谱）",
+          "dynastyOrPeriod": "明朝初年",
+          "detail": "地方史料载明初温氏奉诏迁至永年紫山东麓置田立村，初居窑洞而名温窑。",
+          "graphLabel": "明初奉诏置田立村",
+          "findingItem": "明初温氏建村由来"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "战国时期",
+        "title": "紫山东麓营建赵王陵",
+        "detail": "战国赵王陵 4 号陵（后世俗称温窑陵台）与 5 号陵坐落于村西及村北分水岭。"
+      },
+      {
+        "period": "明朝初年",
+        "title": "温氏奉诏置田居窑立村",
+        "detail": "温氏家族奉诏迁此置田产、初居窑洞成村，定名温窑村。"
+      },
+      {
+        "period": "1982 年与 2000 年",
+        "title": "温窑陵台列省保、赵王陵升国保",
+        "detail": "1982 年温窑陵台列为河北省重点文物保护单位，2000 年归入赵王陵晋升第五批全国重点文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-hd-ynwy.jpg",
+        "kind": "ai_realistic",
+        "caption": "河北邯郸永年区界河店乡温窑村与战国赵王陵（温窑陵台）风貌（写实纪实风格示意）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "邯郸永年界河店乡温窑村明初温氏居窑立村考",
+        "publisher": "邯郸文化网",
+        "summary": "记载明初温氏奉诏迁此置田立村、因初居窑洞命名温窑村。",
+        "url": "http://wap.handanwenhua.net/liuxiby/2021-07-15/4438.html",
+        "grade": "B"
+      },
+      {
+        "title": "全国重点文物保护单位赵王陵（永年温窑陵台）保护与地理档案",
+        "publisher": "邯郸市人民政府官网",
+        "summary": "核实永年区界河店乡温窑村行政隶属及赵王陵核心保护区位置。",
+        "url": "https://www.hd.gov.cn/jact/front/mailpubdetail.do?transactId=31154&sysid=1",
+        "grade": "A"
+      },
+      {
+        "title": "赵王陵与温窑陵台文物级别沿革",
+        "publisher": "维基百科",
+        "summary": "核实 1982 年省保温窑陵台及 2000 年第五批国保赵王陵编目。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%B5%E7%8E%8B%E9%99%B5",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "明初温氏建村由来",
+        "source": "邯郸文化网",
+        "url": "http://wap.handanwenhua.net/liuxiby/2021-07-15/4438.html",
+        "status": "公开网页核证",
+        "detail": "确认明初温氏奉诏迁此置田立村、初居窑洞而名温窑。"
+      },
+      {
+        "item": "行政区划与国保赵王陵",
+        "source": "邯郸市人民政府官网",
+        "url": "https://www.hd.gov.cn/jact/front/mailpubdetail.do?transactId=31154&sysid=1",
+        "status": "已核原文",
+        "detail": "政府官网核实永年区界河店乡温窑村及赵王陵核心保护区位置。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-hd-cawjz",
+    "name": "成安县辛义乡温家庄村",
+    "aliases": [
+      "辛义温家庄",
+      "徐村温家庄（旧属）"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "成安县",
+      "辛义乡",
+      "温家庄村"
+    ],
+    "city": "邯郸市",
+    "district": "成安县",
+    "town": "辛义乡",
+    "coordinates": {
+      "lng": 114.62,
+      "lat": 36.44,
+      "precision": "town",
+      "note": "邯郸市成安县辛义乡区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "冀南邯郸平原温姓线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "成安县",
+      "毗邻温西村"
+    ],
+    "summary": "邯郸市成安县辛义乡下辖行政村，明清属直隶广平府成安县，1996 年并乡扩镇由原徐村乡划归辛义乡，与温西村相邻，属冀南温姓聚落线索。",
+    "introduction": "温家庄村位于河北省邯郸市成安县辛义乡境内，周边毗邻温西村。该片区明清时期长期隶属直隶广平府成安县，1953 年设乡后曾隶属徐村乡；1996 年河北省实施并乡扩镇，原徐村乡所辖温家庄村、温西村、东徐村、北徐村等成建制划归辛义乡管辖至今。\n\n温家庄与温西村相邻分布，具备传统冀南温姓村落分化特征，但具体建村年代、始迁祖及温氏家谱尚待查考《成安县地名志》与村内谱牒。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1996 年",
+        "title": "由原徐村乡划归辛义乡",
+        "detail": "并乡扩镇中温家庄村与温西村等自原徐村乡划入辛义乡。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-hd-cawjz.jpg",
+        "kind": "location_map",
+        "caption": "河北省 · 成安县辛义乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "成安县辛义乡行政区划名录（温家庄村）",
+        "publisher": "区划地名网",
+        "summary": "核实温家庄村隶属河北省邯郸市成安县辛义乡。",
+        "url": "https://cn.quhua.net/13/130424200217.htm",
+        "grade": "B"
+      },
+      {
+        "title": "成安县辛义乡 1996 年并乡扩镇沿革（含温家庄、温西村）",
+        "publisher": "百科地名志料",
+        "summary": "记载 1996 年原徐村乡温家庄、温西村划归辛义乡的历史沿革。",
+        "url": "https://m.baike.com/wikiid/2958292463987195373",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "行政区划与沿革",
+        "source": "区划地名网",
+        "url": "https://cn.quhua.net/13/130424200217.htm",
+        "status": "已核原文",
+        "detail": "确认隶属邯郸市成安县辛义乡。"
+      },
+      {
+        "item": "1996年并乡沿革",
+        "source": "百科地名志料",
+        "url": "https://m.baike.com/wikiid/2958292463987195373",
+        "status": "已核原文",
+        "detail": "确认 1996 年由原徐村乡划归辛义乡并毗邻温西村，温氏族谱待考。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-hd-sx-shangwencun",
+    "name": "索堡镇上温村（玉泉寺大殿·温村会议旧址）",
+    "aliases": [
+      "上温村",
+      "涉县温村",
+      "温村"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "涉县",
+      "索堡镇",
+      "上温村"
+    ],
+    "city": "邯郸市",
+    "district": "涉县",
+    "town": "索堡镇",
+    "coordinates": {
+      "lng": 113.668,
+      "lat": 36.652,
+      "precision": "town",
+      "note": "定位至邯郸市涉县索堡镇上温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邯郸温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "涉县",
+      "索堡镇",
+      "全国重点文物保护单位",
+      "1943温村会议旧址"
+    ],
+    "summary": "上温村隶属河北省邯郸市涉县索堡镇，与下温村历史上合称「涉县温村」，地名志兼载早年温姓择居立村说与山谷温润说；村内存第七批国保金元木构「玉泉寺大殿」，系1943年中共中央北方局太行分局「温村会议」核心旧址。",
+    "introduction": "上温村位于河北省邯郸市涉县索堡镇清漳河谷山区，历史上与相邻下温村合称「温村」（清代以前地处晋冀太行交界涉县古道，今属河北省涉县）。据博雅地名网及涉县地方地名志记载，温村得名兼有「早年温姓族人择居立村」与「群山环抱向阳温暖」两说，后随外姓陆续迁入、村落扩展而析分为上温村与下温村。上温村历史文化与红色底蕴极为深厚：村内保存始建于金元时期（元至元二十六年即1289年曾重修）的「玉泉寺大殿」（单檐歇山顶古木构，2013年列为第七批全国重点文物保护单位）；抗日战争时期，1943年1月25日至2月21日中共中央北方局太行分局在温村召开历时28天的著名「温村会议」，邓小平作长篇报告推动整风与根据地大生产运动。具体温村早期温姓谱系存留状况待实地进一步核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考（村存第七批国保玉泉寺大殿与1943年温村会议旧址）",
+      "locationNote": "涉县索堡镇上温村（待实地排查温姓族谱与祠遗）",
+      "description": "村内现存金元古建玉泉寺大殿（国保）及1943年温村会议旧址，未见独立温氏宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考（待核对涉县地方志与村中老碑）",
+      "branchId": "",
+      "branchName": "太行涉县古温村待考支",
+      "generationPoem": [],
+      "generationPoemNote": "地名志并记温姓立村与山谷向阳两说，未见公开温氏字辈诗，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "金元时期（1289年重修）",
+        "title": "玉泉寺大殿营建与重修",
+        "detail": "上温村玉泉寺始建于金元时期，据记载元至元二十六年（1289年）重修，现存金元木构大殿一座。"
+      },
+      {
+        "period": "1943年1月25日—2月21日",
+        "title": "中共中央北方局太行分局「温村会议」召开",
+        "detail": "中共中央北方局太行分局在涉县温村召开历时28天高级干部会议，邓小平作重要报告与总结，成为晋冀鲁豫根据地整风与经济建设转折点。"
+      },
+      {
+        "period": "2013年5月",
+        "title": "玉泉寺大殿列为全国重点文物保护单位",
+        "detail": "涉县上温村玉泉寺大殿被国务院公布为第七批全国重点文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-hd-sx-shangwencun.jpg",
+        "caption": "河北省 邯郸市 涉县 索堡镇 索堡镇上温村（玉泉寺大殿·温村会议旧址） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "涉县索堡镇上温村、下温村（原温村）建村由来地名志",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "记载上温村、下温村原合称温村，并记录早年温姓择居立村与向阳气候温润两说。",
+        "url": "http://www.tcmap.com.cn/hebei/shexian_suobaozhen.html",
+        "grade": "B"
+      },
+      {
+        "title": "1943年涉县温村会议史料文献（邓小平报告）",
+        "publisher": "中共中央党史和文献研究院（dswxyjy.org.cn）",
+        "date": "待考",
+        "summary": "详述1943年1月中共中央北方局太行分局在涉县温村召开高级干部会议及邓小平报告的历史意义。",
+        "url": "https://www.dswxyjy.org.cn/n1/2022/0816/c423730-32503564.html",
+        "grade": "A"
+      },
+      {
+        "title": "涉县上温村玉泉寺大殿（第七批全国重点文物保护单位）条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认涉县索堡镇上温村存金元古建筑玉泉寺大殿，2013年列为第七批全国重点文物保护单位。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%89%E6%B3%89%E5%AF%BA_(%E6%B6%89%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "古温村建村由来（温姓说并存）核证",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://www.tcmap.com.cn/hebei/shexian_suobaozhen.html",
+        "detail": "核实涉县索堡镇上温、下温原合称温村，地名志记录早期温姓居住说与向阳温暖说两说并存。"
+      },
+      {
+        "item": "1943年温村会议权威党史实证",
+        "source": "中共中央党史和文献研究院（dswxyjy.org.cn）",
+        "status": "已核原文",
+        "url": "https://www.dswxyjy.org.cn/n1/2022/0816/c423730-32503564.html",
+        "detail": "确认1943年太行分局温村会议历史坐标及邓小平长篇报告史实。"
+      },
+      {
+        "item": "国保文物玉泉寺大殿坐标核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%89%E6%B3%89%E5%AF%BA_(%E6%B6%89%E5%8E%BF)",
+        "detail": "确认上温村存第七批国保金元木构玉泉寺大殿。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-hd-sx-xiawencun",
+    "name": "索堡镇下温村",
+    "aliases": [
+      "下温村",
+      "涉县下温村"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "涉县",
+      "索堡镇",
+      "下温村"
+    ],
+    "city": "邯郸市",
+    "district": "涉县",
+    "town": "索堡镇",
+    "coordinates": {
+      "lng": 113.674,
+      "lat": 36.645,
+      "precision": "town",
+      "note": "定位至邯郸市涉县索堡镇下温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邯郸温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "涉县",
+      "索堡镇",
+      "涉县古温村",
+      "清漳河谷"
+    ],
+    "summary": "下温村隶属河北省邯郸市涉县索堡镇（统计用区划代码130426102214），与上温村本为同源之「涉县温村」，沿清漳河支谷地势析分上下两村，具体温姓支系与家谱待实地核查。",
+    "introduction": "下温村位于河北省邯郸市涉县索堡镇境内，系国家统计局标准行政村（区划代码130426102214），紧邻同镇上温村。据涉县地方志与博雅地名网记载，下温村与上温村原本合称「温村」，建村由来兼载早期温姓择居立村说与河谷向阳温润说，后因人烟繁盛沿山地河谷地势高低析分为上温村与下温村，并共同构成1943年抗战时期晋冀鲁豫边区「温村会议」及太行行署红色老区核心片区。现村中具体温姓户数及老碑谱牒情况尚待实地田野复核。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "涉县索堡镇下温村（待实地排查）",
+      "description": "本次公开检索未见独立温氏宗祠建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "太行涉县古温村待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史沿革",
+        "title": "由涉县古温村析分立下温村",
+        "detail": "原与上温村合称温村，后沿河谷地势分为上温村与下温村。"
+      },
+      {
+        "period": "当代",
+        "title": "索堡镇下温村标准区划代码核证",
+        "detail": "登记为邯郸市涉县索堡镇下温村民委员会，统计用区划代码130426102214。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-hd-sx-xiawencun.jpg",
+        "caption": "河北省 邯郸市 涉县 索堡镇 索堡镇下温村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "涉县索堡镇下温村民委员会区划代码（130426102214）",
+        "publisher": "便民查询网（bmcx.com）",
+        "date": "待考",
+        "summary": "确认下温村民委员会隶属河北省邯郸市涉县索堡镇，统计用区划代码130426102214。",
+        "url": "https://xingzhengquhua.bmcx.com/130426102214__xingzhengquhua/",
+        "grade": "B"
+      },
+      {
+        "title": "涉县索堡镇温村（上温村、下温村）建村由来与历史沿革",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "记载上温村与下温村原合称温村，兼记早年温姓居住说与气候温润说。",
+        "url": "http://www.tcmap.com.cn/hebei/shexian_suobaozhen.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "现行五级区划与12位统计代码核证",
+        "source": "便民查询网（bmcx.com）",
+        "status": "已核原文",
+        "url": "https://xingzhengquhua.bmcx.com/130426102214__xingzhengquhua/",
+        "detail": "确认涉县索堡镇下温村民委员会区划代码为130426102214。"
+      },
+      {
+        "item": "与上温村同源温村由来核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://www.tcmap.com.cn/hebei/shexian_suobaozhen.html",
+        "detail": "核实下温村与上温村原合称温村，兼具温姓择居说与地理温润说线索。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-hd-wx-dongnanwencun",
+    "name": "魏城镇东南温村",
+    "aliases": [
+      "东南温村",
+      "宋南温",
+      "南温",
+      "南温店"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "魏县",
+      "魏城镇",
+      "东南温村"
+    ],
+    "city": "邯郸市",
+    "district": "魏县",
+    "town": "魏城镇",
+    "coordinates": {
+      "lng": 114.888,
+      "lat": 36.352,
+      "precision": "town",
+      "note": "定位至邯郸市魏县魏城镇东南温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邯郸温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "魏县",
+      "魏城镇",
+      "明初温姓建村",
+      "国家森林乡村"
+    ],
+    "summary": "东南温村隶属河北省邯郸市魏县魏城镇（县城西约4.5公里），地名志明确记载明初温姓首居建村名「南温」（后称南温店），明末清初分立东侧（曾称宋南温），今为黄河故道国家森林乡村与鸭梨名村。",
+    "introduction": "东南温村（现亦称东南温社区）位于河北省邯郸市魏县魏城镇西约4.5公里处，地处黄河故道沙壤平原。据博雅地名网地方地名志实证记载：明朝初年，有温姓人家迁居此地首居立村，初名「南温」；此后大名府通往磁州（今磁县）的古大路穿村而过，村民沿道设旅店供过往行商歇脚，遂又称「南温店」；明末清初之际，原村落东西析分，西侧称「西南温」，东侧因宋姓迁居增多初称「宋南温」，后定名「东南温村」。当代该村依托黄河故道沙地大力种植魏县鸭梨，入选国家森林乡村，成为冀南温姓开基名村的鲜活样本。具体明初温姓始祖名讳与家谱字辈待实地补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "魏县魏城镇东南温村（待实地排查）",
+      "description": "本次公开检索未见独立温氏宗祠建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考（明初首居南温之温姓先祖）",
+      "generationNumber": null,
+      "generationBase": "明初（约14世纪末）温姓首居立村",
+      "branchId": "hebei-weixian-nanwen",
+      "branchName": "冀南魏县南温温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "地名志已实证明初温姓首居建「南温」及分立脉络，完整字辈诗未见公开原文，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明朝初年",
+        "title": "温姓首居立村名「南温」",
+        "detail": "温姓先民迁居今魏县城西4.5公里处首居建村，取村名「南温」，后因大名府至磁州古道设旅店称「南温店」。"
+      },
+      {
+        "period": "明末清初",
+        "title": "析分为东南温村（宋南温）与西南温村",
+        "detail": "原南温村东西析分，东侧因宋姓分居初称「宋南温」，后定名东南温村。"
+      },
+      {
+        "period": "当代",
+        "title": "入选国家森林乡村与梨果专业村",
+        "detail": "依托黄河故道特色林果业发展魏县鸭梨产业，获评国家森林乡村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p3-hd-wx-dongnanwencun.jpg",
+        "caption": "河北邯郸魏县魏城镇东南温村黄河故道梨乡古村风貌示意（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.2 配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "魏县魏城镇东南温村、西南温村建村由来地名志（明初温姓立南温）",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "详载明初温姓首居建村名「南温」、大名府至磁州古道设「南温店」及明末清初析分东南温（宋南温）、西南温史实。",
+        "url": "http://tcmap.com.cn/hebei/handanweixian_weichengzhen_dongnanwencun.html",
+        "grade": "B"
+      },
+      {
+        "title": "魏县魏城镇东南温村国家森林乡村与梨果产业报道",
+        "publisher": "国家林业和草原局网（forestry.gov.cn）",
+        "date": "待考",
+        "summary": "证实魏县魏城镇东南温村获评国家森林乡村并发展特色鸭梨种植。",
+        "url": "https://www.forestry.gov.cn/c/www/dzbhdt/673063.jhtml",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "明初温姓首居建村「南温」地名志实证",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://tcmap.com.cn/hebei/handanweixian_weichengzhen_dongnanwencun.html",
+        "detail": "确认明初温姓首居建「南温」村、后称南温店，明末清初析分为东南温村（曾称宋南温）与西南温村。"
+      },
+      {
+        "item": "国家森林乡村政务权威复核",
+        "source": "国家林业和草原局网（forestry.gov.cn）",
+        "status": "已核原文",
+        "url": "https://www.forestry.gov.cn/c/www/dzbhdt/673063.jhtml",
+        "detail": "官方核实邯郸市魏县魏城镇东南温村现行建制及梨果生态村风貌。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-hd-wx-xinanwencun",
+    "name": "魏城镇西南温村",
+    "aliases": [
+      "西南温村",
+      "南温",
+      "南温店"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "魏县",
+      "魏城镇",
+      "西南温村"
+    ],
+    "city": "邯郸市",
+    "district": "魏县",
+    "town": "魏城镇",
+    "coordinates": {
+      "lng": 114.879,
+      "lat": 36.351,
+      "precision": "town",
+      "note": "定位至邯郸市魏县魏城镇西南温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邯郸温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "魏县",
+      "魏城镇",
+      "明初温姓建村",
+      "黄河故道"
+    ],
+    "summary": "西南温村隶属河北省邯郸市魏县魏城镇，与东南温村同源于明初温姓首居所立「南温」村（南温店），明末清初西部独立成村定名「西南温」，属实证温姓开基聚落。",
+    "introduction": "西南温村位于河北省邯郸市魏县魏城镇西部，与东南温村紧邻相望。据博雅地名网地方地名志实证记载：明朝初年温姓人家迁居此地立村名「南温」，因大名府至磁州古道穿村开设旅店又称「南温店」；明末清初时期，原南温村西部独立成村，按方位定名为「西南温村」，现设西南温村村民委员会。两村共守黄河故道梨果农耕传统，是冀南邯郸魏县明初温姓迁徙立村的实证双星。具体温姓现存户数与家谱世系待实地核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "魏县魏城镇西南温村（待实地排查）",
+      "description": "本次公开检索未见独立温氏宗祠建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考（明初首居南温之温姓先祖）",
+      "generationNumber": null,
+      "generationBase": "明初温姓首居「南温」，明末清初析分西南温",
+      "branchId": "hebei-weixian-nanwen",
+      "branchName": "冀南魏县南温温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "地名志已实证明初温姓首居立「南温」及明末清初分立西南温史实，具体字辈诗未见公开原文，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明朝初年",
+        "title": "温姓首居建村「南温」",
+        "detail": "温姓人家迁居魏县城西首居立村，初名「南温」，后因古道设旅店称「南温店」。"
+      },
+      {
+        "period": "明末清初",
+        "title": "西部独立成村定名西南温村",
+        "detail": "原南温村西部独立建村，按方位称「西南温村」，沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-hd-wx-xinanwencun.jpg",
+        "caption": "河北省 邯郸市 魏县 魏城镇 魏城镇西南温村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "魏县魏城镇西南温村、东南温村建村由来地名志",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "记载明初温姓首居建村名「南温」，明末清初西部独立成村得名「西南温村」。",
+        "url": "http://tcmap.com.cn/hebei/handanweixian_weichengzhen_dongnanwencun.html",
+        "grade": "B"
+      },
+      {
+        "title": "魏县魏城镇西南温村基层村务与梨果乡村报道",
+        "publisher": "搜狐网（sohu.com）",
+        "date": "待考",
+        "summary": "证实河北省邯郸市魏县魏城镇西南温村村民委员会建制及黄河故道乡村现状。",
+        "url": "https://www.sohu.com/a/1043766694_121106842?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "明初温姓建村与明末清初析分实证",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://tcmap.com.cn/hebei/handanweixian_weichengzhen_dongnanwencun.html",
+        "detail": "确认西南温村源于明初温姓首居立「南温」村，明末清初析分为西南温村。"
+      },
+      {
+        "item": "现行五级行政村复核",
+        "source": "搜狐网（sohu.com）",
+        "status": "已核原文",
+        "url": "https://www.sohu.com/a/1043766694_121106842?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
+        "detail": "确认邯郸市魏县魏城镇西南温村村民委员会为现行行政村。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p3-hd-fx-wenzhuang",
+    "name": "北高镇温庄村",
+    "aliases": [
+      "温庄村",
+      "旧店乡温庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "邯郸市",
+      "肥乡区",
+      "北高镇",
+      "温庄村"
+    ],
+    "city": "邯郸市",
+    "district": "肥乡区",
+    "town": "北高镇",
+    "coordinates": {
+      "lng": 114.875,
+      "lat": 36.612,
+      "precision": "town",
+      "note": "定位至邯郸市肥乡区北高镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河北邯郸温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "邯郸市",
+      "肥乡区",
+      "北高镇",
+      "原旧店乡",
+      "温字村名线索"
+    ],
+    "summary": "温庄村隶属河北省邯郸市肥乡区北高镇（原旧店乡，2022年撤乡设北高镇），与邻县既有档案成安辛义温家庄、永年界河店温窑构成邯郸平原温姓聚落集群，具体建村始祖待实地核查。",
+    "introduction": "温庄村位于河北省邯郸市肥乡区东北部北高镇辖区内（原属旧店乡，2022年行政区划调整撤乡设北高镇），系现行建制行政村（设有北高镇温庄村村民委员会）。肥乡区地处邯郸东部冀南平原腹地，南接成安、北连永年、东南邻魏县，温庄村恰好处于成安辛义温家庄、永年界河店温窑与魏县东南/西南温村之间的核心腹地。该村以「温庄」命名，具有显著温姓聚居立庄线索，具体温姓开基年代与族谱保存现状待查阅《肥乡县地名志》并实地核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "肥乡区北高镇温庄村（待实地排查）",
+      "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "冀南邯郸肥乡待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2022年",
+        "title": "随原旧店乡撤乡设镇归属北高镇",
+        "detail": "原旧店乡改设北高镇，温庄村调整隶属邯郸市肥乡区北高镇村民委员会序列。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/he-p3-hd-fx-wenzhuang.jpg",
+        "caption": "河北省 邯郸市 肥乡区 北高镇 北高镇温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "邯郸市肥乡区北高镇行政区划条目（含温庄村）",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认肥乡区北高镇（原旧店乡，2022年设镇）下辖温庄村村民委员会。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8C%97%E9%AB%98%E9%8E%AE_(%E8%82%A5%E9%84%89%E5%8D%80)",
+        "grade": "B"
+      },
+      {
+        "title": "肥乡区北高镇温庄村地名条目",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "收录邯郸市肥乡区北高镇温庄村现行行政村信息。",
+        "url": "http://wap.tcmap.com.cn/hebei/feixiangxian_jiudianxiang_wenzhuangcun.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 河北",
+    "findings": [
+      {
+        "item": "最新五级行政区划（北高镇）核证",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8C%97%E9%AB%98%E9%8E%AE_(%E8%82%A5%E9%84%89%E5%8D%80)",
+        "detail": "确认温庄村现隶属邯郸市肥乡区北高镇（原旧店乡2022年改设）。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

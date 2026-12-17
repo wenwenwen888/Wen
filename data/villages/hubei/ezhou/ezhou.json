@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hb-p3-ez-echeng-huahu-bamiao-wenjiawan",
+    "name": "鄂州市鄂城区花湖镇八庙村温家湾",
+    "aliases": [
+      "八庙村温家湾",
+      "花湖温家湾"
+    ],
+    "regionPath": [
+      "湖北省",
+      "鄂州市",
+      "鄂城区",
+      "花湖镇",
+      "八庙村温家湾"
+    ],
+    "city": "鄂州市",
+    "district": "鄂城区",
+    "town": "花湖镇",
+    "coordinates": {
+      "lng": 115.052,
+      "lat": 30.267,
+      "precision": "town",
+      "note": "鄂州市鄂城区东南部花湖镇八庙村区域示意坐标，紧邻黄石市。"
+    },
+    "clusterGroup": "鄂东江南鄂州—黄石温家湾聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "鄂州市",
+      "鄂城区",
+      "自然湾线索",
+      "鄂东江南"
+    ],
+    "summary": "填补鄂州市空白。鄂城区东南部花湖镇八庙村下辖自然湾“温家湾”（八庙村9组一带），见于公开企业税务注册地址，与黄石大冶温家湾地理毗邻。",
+    "introduction": "温家湾位于湖北省鄂州市鄂城区东南部花湖镇八庙村（如八庙村9组一带）。花湖镇因花马湖得名，东临长江、南接黄石市，地处江南水网与低丘交错带。\n\n公开工商税务档案（天眼查）明确记录该村注册地址包含“鄂州市鄂城区花湖镇八庙村温家湾”，博雅地名网亦确认八庙村为花湖镇下辖行政村。该湾与黄石市大冶市罗家桥街道民爱村温家湾相距不远，二者是否同属鄂东南赣籍移民温氏分支，尚待实地核查宗谱。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于鄂城区花湖镇八庙村温家湾，暂未见公开宗祠报道。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（鄂州鄂城温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-ez-echeng-huahu-bamiao-wenjiawan.jpg",
+        "caption": "湖北省 鄂州市 鄂城区 花湖镇 鄂州市鄂城区花湖镇八庙村温家湾 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "鄂州市鄂城区花湖镇八庙村温家湾企业税务登记地址记录",
+        "publisher": "天眼查（tianyancha.com）",
+        "summary": "公开工商税务信息实名记载“鄂州市鄂城区花湖镇八庙村温家湾”自然湾地址。",
+        "url": "https://m.tianyancha.com/tax/2337253273",
+        "grade": "B"
+      },
+      {
+        "title": "鄂州市鄂城区花湖镇行政区划（含八庙村）",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "summary": "确认八庙村隶属湖北省鄂州市鄂城区花湖镇。",
+        "url": "http://www.tcmap.com.cn/hubei/echengqu_huahuzhen.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "八庙村下辖“温家湾”实名登记地址核证",
+        "source": "天眼查（tianyancha.com）",
+        "url": "https://m.tianyancha.com/tax/2337253273",
+        "status": "已核原文线索",
+        "detail": "确认鄂城区花湖镇八庙村下辖自然湾“温家湾”，填补鄂州市空白。"
+      },
+      {
+        "item": "花湖镇八庙村区划核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "url": "http://www.tcmap.com.cn/hubei/echengqu_huahuzhen.html",
+        "status": "公开网页核证",
+        "detail": "确认八庙村为鄂州市鄂城区花湖镇正式行政村。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

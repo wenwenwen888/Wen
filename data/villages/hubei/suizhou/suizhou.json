@@ -1,0 +1,108 @@
+[
+  {
+    "id": "hb-p3-sz-suixian-wushan-hexi-wenjiawan",
+    "name": "随县吴山镇河西村温家湾",
+    "aliases": [
+      "河西村温家湾",
+      "吴山温家湾"
+    ],
+    "regionPath": [
+      "湖北省",
+      "随州市",
+      "随县",
+      "吴山镇",
+      "河西村温家湾"
+    ],
+    "city": "随州市",
+    "district": "随县",
+    "town": "吴山镇",
+    "coordinates": {
+      "lng": 113.149,
+      "lat": 32.022,
+      "precision": "town",
+      "note": "随州市随县西北部吴山镇河西村区域示意坐标。"
+    },
+    "clusterGroup": "鄂北随州随县桐柏山南麓温家湾线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "随州市",
+      "随县",
+      "自然湾线索",
+      "桐柏山南麓"
+    ],
+    "summary": "填补随州市空白。随县西北部吴山镇河西村（由原联工、联勇、联乡三大队合并）下辖自然湾明确包含“温家湾”，地处鄂豫交界桐柏山南麓。",
+    "introduction": "温家湾位于湖北省随州市随县西北部吴山镇河西村，地处大洪山与桐柏山之间的鄂北丘陵地带。吴山镇历史文化底蕴深厚，河西村境内亦以汪家湾等传统古民居建筑群闻名。\n\n据乡村地名库（亿个村）河西村条目及地方乡土报道，河西村由原联工、联勇、联乡三个大队合并而成，下辖棺材岭、鸭子河、温家湾、老街等自然湾组。该自然湾目前温姓居民户数与迁入时代尚无公开宗谱可考，列为随州市首条待核地名线索。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于随县吴山镇河西村温家湾，未见公开温氏宗祠记录。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（随州随县温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-sz-suixian-wushan-hexi-wenjiawan.jpg",
+        "caption": "湖北省 随州市 随县 吴山镇 随县吴山镇河西村温家湾 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "随县吴山镇河西村自然湾名录（含温家湾）",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "记载随县吴山镇河西村由原三大队合并而成，下辖包含“温家湾”自然湾。",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=3922601B47DBAB11",
+        "grade": "C"
+      },
+      {
+        "title": "随县吴山镇河西村古民居与乡土风貌报道",
+        "publisher": "搜狐网",
+        "summary": "介绍随县吴山镇河西村历史格局与古民居文化。",
+        "url": "https://www.sohu.com/a/465329882_590697",
+        "grade": "C"
+      },
+      {
+        "title": "随县吴山镇行政区划条目（含河西村）",
+        "publisher": "维基百科",
+        "summary": "确认河西村隶属湖北省随州市随县吴山镇。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B4%E5%B1%B1%E9%95%87_(%E9%9A%8F%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "河西村下辖自然湾“温家湾”地名核证",
+        "source": "亿个村（yigecun.com）",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=3922601B47DBAB11",
+        "status": "公开网页核证",
+        "detail": "确认随县吴山镇河西村下辖自然湾包含温家湾，温姓族谱待实地查证。"
+      },
+      {
+        "item": "吴山镇河西村行政区划核实",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B4%E5%B1%B1%E9%95%87_(%E9%9A%8F%E5%8E%BF)",
+        "status": "已核原文",
+        "detail": "确认河西村系随州市随县吴山镇下辖正式行政村。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

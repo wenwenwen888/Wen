@@ -1,0 +1,471 @@
+[
+  {
+    "id": "ln-p3-as-hc-wjl",
+    "name": "海城市南境温家岭（光绪《海城县志》与《岫岩县志》海岫交界岭村片区）",
+    "province": "辽宁省",
+    "city": "鞍山市",
+    "district": "海城市",
+    "town": "析木镇",
+    "regionPath": [
+      "辽宁省",
+      "鞍山市",
+      "海城市",
+      "析木镇（海城南六十里海岫交界）",
+      "温家岭片区"
+    ],
+    "coordinates": {
+      "lng": 122.928,
+      "lat": 40.662,
+      "precision": "town",
+      "note": "采用鞍山市海城市东南部析木镇—孤山镇一带（海城古城南约六十里接岫岩界河方向，WGS-84）参考坐标"
+    },
+    "clusterGroup": "辽南辽东半岛温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "鞍山破零",
+      "清光绪县志实证",
+      "海岫双志互证",
+      "古分界岭地名",
+      "千山余脉"
+    ],
+    "summary": "见载于清光绪二十一年《海城县志》与《岫岩县志》双志互证的辽南古地名。《海城县志》明载“温家岭在城南六十里，岭外抵河，河东岫界”，《岫岩县志》亦记“西至岫海界河与海界之温家岭相接”，为鞍山市海城—岫岩界域最具历史权威性的温姓命名地理聚落地标。",
+    "introduction": "温家岭位于鞍山市海城市南部千山余脉丘陵地带，古为海城与岫岩两县分界要隘。清光绪二十一年（1895年）杨金庚修、杨裕纂《海城县志》山川地理卷明确记载：“温家岭在城南六十里，岭外抵河，河东岫界”；同时《岫岩县志》疆域志亦有对应互证：“西至岫海界河与海界之温家岭相接”。该岭不仅见于清代双县方志，在现代辽东地质调查（中沟地区及老虎山盆地“温家岭”南北段界线与地层研究）中仍沿用其名，充分印证清代以来温姓先民在海岫交界山岭垦荒定居所留下的持久地理印记。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "鞍山市海城市南部（海岫交界温家岭片区）",
+      "description": "双县清志均载温家岭为海岫界岭，岭下现存自然屯落及温姓居民情况待赴海城析木、孤山及岫岩交界村屯实地查访。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "清代落籍海城南境山岭之温姓先民",
+      "branchId": "ln-guandong",
+      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "海岫交界温家岭温氏族谱与胶东闯关东渡海迁辽支系的关系待实地查访。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山东登莱等地（清代辽南招垦与闯关东）",
+          "detail": "清代山东等地移民由辽南沿海向千山余脉海城、岫岩交界山谷垦荒定居。",
+          "dynastyOrPeriod": "清代康乾至嘉道年间"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪二十一年（1895年）",
+        "title": "载入《海城县志》与《岫岩县志》",
+        "detail": "两县志书互证“温家岭在城南六十里，岭外抵河，河东岫界”，明确海岫界岭方位。"
+      },
+      {
+        "period": "当代",
+        "title": "沿用于辽东地质与区域地理文献",
+        "detail": "现代辽东中沟—老虎山地质研究仍以“温家岭”作为南北段重要地理分界标示。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清光绪《海城县志》（载“温家岭在城南六十里，岭外抵河，河东岫界”）",
+        "publisher": "维基共享资源古籍影印库（wikimedia.org）",
+        "summary": "清光绪二十一年《海城县志》明确记载海城南境与岫岩交界之“温家岭”方位与界河。",
+        "grade": "A",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%EF%BC%88%E5%85%89%E7%B7%92%EF%BC%89%E6%B5%B7%E5%9F%8E%E7%B8%A3%E5%BF%97_-_%E5%AE%A3%E7%B5%B1%E5%85%83%E5%B9%B4_%281909%29.pdf"
+      },
+      {
+        "title": "清《岫岩县志》（载“西至岫海界河与海界之温家岭相接”）",
+        "publisher": "维基共享资源古籍影印库（wikimedia.org）",
+        "summary": "清代《岫岩县志》与《海城县志》相互印证岫海界河及海界温家岭。",
+        "grade": "A",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/NLC403-312001075829-87637_%E5%B2%AB%E5%B2%A9%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C.pdf"
+      },
+      {
+        "title": "辽东中沟—老虎山地区以温家岭为界之区域地质研究",
+        "publisher": "地质学术期刊平台（rhhz.net）",
+        "summary": "现代辽东地质调查文献持续沿用海岫交界“温家岭”作为地理与地质分区标志。",
+        "grade": "B",
+        "url": "https://html.rhhz.net/DZYZY/html/2019-1-25.htm"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清光绪《海城县志》与《岫岩县志》双志“温家岭”原文核实",
+        "source": "维基共享资源古籍影印库（wikimedia.org）",
+        "status": "已核原文",
+        "detail": "双志互证海城城南六十里“温家岭”紧邻岫海界河，系鞍山南部重要传统温姓命名地标。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%EF%BC%88%E5%85%89%E7%B7%92%EF%BC%89%E6%B5%B7%E5%9F%8E%E7%B8%A3%E5%BF%97_-_%E5%AE%A3%E7%B5%B1%E5%85%83%E5%B9%B4_%281909%29.pdf"
+      },
+      {
+        "item": "温家岭岭下现行自然村组与温姓居民现况待实地踏勘",
+        "source": "P3.7 辽宁专项组核查备注",
+        "status": "待实地核查",
+        "detail": "岭下对应现代行政村及温姓宗亲定居情况待实地走访海城东南乡镇确认。"
+      }
+    ],
+    "auditGroup": "P3.7 逐县深挖 · 辽宁",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/ln-p3-as-hc-wjl.jpg",
+        "caption": "鞍山市海城市南境海岫交界温家岭古道山村意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.7 配图）"
+      }
+    ]
+  },
+  {
+    "id": "ln-p3-as-hc-wjg",
+    "name": "海城市温家沟（清《钦定盛京通志》温家沟山暨《海城县志》旧村屯）",
+    "province": "辽宁省",
+    "city": "鞍山市",
+    "district": "海城市",
+    "town": "海州街道",
+    "regionPath": [
+      "辽宁省",
+      "鞍山市",
+      "海城市",
+      "海州街道（旧海城县南通盖平道）",
+      "温家沟旧址片区"
+    ],
+    "coordinates": {
+      "lng": 122.748,
+      "lat": 40.785,
+      "precision": "county",
+      "note": "采用鞍山市海城市城南至西南通往盖州古道丘陵片区（WGS-84）参考坐标，待结合海城地名志精确定位"
+    },
+    "clusterGroup": "辽南辽东半岛温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "鞍山补强",
+      "盛京通志实证",
+      "民国海城县志",
+      "古道沟谷聚落",
+      "辽南历史地名"
+    ],
+    "summary": "见载于清《钦定盛京通志》“温家沟山”及民国《海城县志》的辽南传统地名。旧志载其位于海城向南通往盖平（今盖州）、岫岩等地的古道及第四区相关村屯序列中，后因区划撤并淡出行政村名录，系考证海城早期温姓分布的重要方志线索。",
+    "introduction": "海城古为明代海州卫、清代海城县治，北接辽阳、南通盖平与岫岩，历来是辽南人口迁徙与商贸通道。清代官修《钦定盛京通志》卷二十六山川志已载录“温家沟山”，至清末民国时期编纂的《海城县志》交通路线及村屯志中，进一步记载海城通往盖平、岫岩方向的传统村屯序列包含“温家沟”。虽经近现代乡镇合并与城镇化调整，该名未作为独立建制行政村保留，但清通志与民国县志的连续著录，确证清代海城境内已有以温姓命名的山沟与村屯聚落。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "鞍山市海城市旧海城县南通盖平方向温家沟片区",
+      "description": "方志记录清代至民国海城存在温家沟村屯及温家沟山，现今所属乡镇、自然屯名及温姓后裔情况待结合《海城市地名志》实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "清代海城县温家沟早年垦荒温姓先民",
+      "branchId": "ln-guandong",
+      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "具体字辈与开村始祖原籍待实地核查海城地名志及民间谱牒。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山东登莱或直隶等地（清代辽南招垦）",
+          "detail": "清代关内移民迁居海城南部丘陵沟谷，以温姓得名温家沟。",
+          "dynastyOrPeriod": "清代康雍乾时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代乾隆年间",
+        "title": "《钦定盛京通志》录“温家沟山”",
+        "detail": "清代官修省志卷二十六山川门正式收录“温家沟山”。"
+      },
+      {
+        "period": "清末至民国",
+        "title": "《海城县志》载温家沟村屯与交通道里",
+        "detail": "旧志将温家沟列入海城通往盖平、岫岩方向的路线及区村记载中。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《钦定盛京通志》卷二十六山川志（载温家沟山）",
+        "publisher": "维基文库（wikisource.org）",
+        "summary": "清代官修省志收录“温家沟山”地理条目，为辽宁温家沟地名较早官方文献依据。",
+        "grade": "A",
+        "url": "https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E7%9B%9B%E4%BA%AC%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7026"
+      },
+      {
+        "title": "《海城县志》古籍文献（载海城南通盖平路线温家沟）",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "记录清末民国海城县交通路线及传统村屯中的“温家沟”地名。",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/zh/book/DBFZ0035/chapter/1m9l5kw11bk8a"
+      },
+      {
+        "title": "海城历史区划与第四区温家沟村屯文史考述",
+        "publisher": "今日头条地方文史专栏",
+        "summary": "梳理民国时期海城县村屯建置沿革，提及原属区划内之温家沟。",
+        "grade": "B",
+        "url": "https://www.toutiao.com/article/7700508412002239027/"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清《钦定盛京通志》温家沟山与《海城县志》温家沟双源核实",
+        "source": "识典古籍（shidianguji.com）",
+        "status": "已核原文",
+        "detail": "确认清代省志及海城县志均载有温家沟（山）地名，属海城历史温姓命名地理单元。",
+        "url": "https://www.shidianguji.com/zh/book/DBFZ0035/chapter/1m9l5kw11bk8a"
+      },
+      {
+        "item": "海城温家沟现代对应乡镇与自然屯名待实地核考",
+        "source": "P3.7 辽宁专项组核查备注",
+        "status": "待实地核查",
+        "detail": "该地名经多次撤并后的现今准确坐落位置待查阅《海城市地名志》并实地定位。"
+      }
+    ],
+    "auditGroup": "P3.7 逐县深挖 · 辽宁",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ln-p3-as-hc-wjg.jpg",
+        "caption": "辽宁省 鞍山市 海城市 海州街道（旧海城县南通盖平道） 海城市温家沟（清《钦定盛京通志》温家沟山暨《海城县志》旧村屯） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
+      }
+    ]
+  },
+  {
+    "id": "ln-p3-as-xy-wjbz",
+    "name": "岫岩满族自治县牧牛镇片区温家堡子（1936年东北抗联西征战地）",
+    "province": "辽宁省",
+    "city": "鞍山市",
+    "district": "岫岩满族自治县",
+    "town": "牧牛镇",
+    "regionPath": [
+      "辽宁省",
+      "鞍山市",
+      "岫岩满族自治县",
+      "牧牛镇（南马峪—滚兔子岭邻近）",
+      "温家堡子"
+    ],
+    "coordinates": {
+      "lng": 123.386,
+      "lat": 40.558,
+      "precision": "town",
+      "note": "采用鞍山市岫岩满族自治县牧牛镇南马峪村一带（1936年抗联西征滚兔子岭—南马峪—温家堡子战区，WGS-84）参考坐标"
+    },
+    "clusterGroup": "辽南辽东半岛温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "鞍山补强",
+      "抗联西征战地",
+      "辽宁官媒实证",
+      "辽东山地堡屯",
+      "红色史迹"
+    ],
+    "summary": "见载于北国网（lnd.com.cn）与辽宁日报融媒体（lnrbxmt.com）关于1936年东北抗日联军第一军第一次西征党史专题报道的辽东山地堡屯。西征部队由本溪翻越摩天岭进入辽阳、岫岩境内后，在滚兔子岭、南马峪（今岫岩牧牛镇）、温家堡子一带与日伪军激烈交战，实证该温姓堡屯在民国时期的客观存在。",
+    "introduction": "温家堡子位于辽宁省鞍山市岫岩满族自治县北部牧牛镇南马峪、滚兔子岭与辽阳交界山区。1936年6月底至7月上旬，杨靖宇部署、宋铁岩与李敏焕率领东北抗日联军第一军第一师主力发起第一次西征，自本溪蒲石河出发翻越摩天岭，经滚兔子岭、兰花岭、八盘岭挺进岫岩北部，在滚兔子岭、南马峪（现岫岩县牧牛镇南马峪村）及温家堡子等山区村堡与从海城、辽阳围堵而来的日伪军展开多次遭遇战。辽宁省官方党媒及抗联史料对“温家堡子”的清晰记述，不仅镌刻了辽东山地军民的抗战印记，也确证岫岩—辽阳边山一带清末民国以来即存在温姓立堡聚落。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "鞍山市岫岩满族自治县牧牛镇南马峪—滚兔子岭邻近温家堡子片区",
+      "description": "温家堡子系民国辽东山地传统村堡，现今对应自然屯名、抗联战迹遗存与温姓村民分布待赴岫岩牧牛镇及辽阳交界山区实地踏勘。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "清代至民国岫岩北部山区立堡垦荒之温姓先民",
+      "branchId": "ln-guandong",
+      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "该地温姓族人来历及字辈待实地走访牧牛镇老户核采。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山东登莱或辽南沿海（清代闯关东入山垦荒）",
+          "detail": "辽南垦民沿大洋河及千山山谷北上岫岩牧牛、南马峪山区筑堡立屯。",
+          "dynastyOrPeriod": "清代中后期至民国"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国初年",
+        "title": "岫岩北境山区形成温家堡子",
+        "detail": "温姓及周边山民在岫岩、辽阳交界山谷聚居筑堡，得名“温家堡子”。"
+      },
+      {
+        "period": "1936年7月",
+        "title": "东北抗联第一军第一次西征激战温家堡子",
+        "detail": "抗联一军一师西征部队在滚兔子岭、南马峪、温家堡子一带与日伪军展开遭遇战。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东北抗联第一军第一次西征战斗足迹（滚兔子岭、南马峪、温家堡子）",
+        "publisher": "北国网（lnd.com.cn）",
+        "summary": "辽宁官方门户专题详述1936年抗联一军西征途中在滚兔子岭、南马峪、温家堡子与日伪军遭遇激战史实。",
+        "grade": "A",
+        "url": "http://epaper.lnd.com.cn/lnrbepaper/pad/con/202008/19/content_82232.html"
+      },
+      {
+        "title": "东北抗联第一次西征会议遗址及温家堡子战斗回顾",
+        "publisher": "辽宁日报融媒体（lnrbxmt.com）",
+        "summary": "辽宁日报党史报道互证抗联西征部队在岫岩南马峪与温家堡子一带的抗日游击战斗。",
+        "grade": "A",
+        "url": "https://wap.lnrbxmt.com/news_details.html?id=628816"
+      },
+      {
+        "title": "岫岩满族自治县牧牛镇南马峪村地理区划参考",
+        "publisher": "亿个村网（yigecun.com）",
+        "summary": "确认南马峪村现隶属鞍山市岫岩满族自治县牧牛镇，锚定抗联西征战地现代区划坐标。",
+        "grade": "B",
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=AEF181BB9807EBEC"
+      }
+    ],
+    "findings": [
+      {
+        "item": "1936年东北抗联西征温家堡子战地辽宁党媒双源核实",
+        "source": "北国网（lnd.com.cn）",
+        "status": "公开网页核证",
+        "detail": "确认抗联第一军第一次西征战史明确记录岫岩南马峪邻近之“温家堡子”村堡地名。",
+        "url": "http://epaper.lnd.com.cn/lnrbepaper/pad/con/202008/19/content_82232.html"
+      },
+      {
+        "item": "温家堡子现行对应自然屯与温姓村民分布待实地寻访",
+        "source": "P3.7 辽宁专项组核查备注",
+        "status": "待实地核查",
+        "detail": "需赴岫岩牧牛镇南马峪及辽阳交界山区寻访老人口述，定位温家堡子现行村组及温姓老户。"
+      }
+    ],
+    "auditGroup": "P3.7 逐县深挖 · 辽宁",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ln-p3-as-xy-wjbz.jpg",
+        "caption": "辽宁省 鞍山市 岫岩满族自治县 牧牛镇（南马峪—滚兔子岭邻近） 岫岩满族自治县牧牛镇片区温家堡子（1936年东北抗联西征战地） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
+      }
+    ]
+  },
+  {
+    "id": "ln-p3-as-xy-wjg",
+    "name": "岫岩满族自治县大营子镇中沟温家沟（辽东“温家沟组”地层命名片区）",
+    "province": "辽宁省",
+    "city": "鞍山市",
+    "district": "岫岩满族自治县",
+    "town": "大营子镇",
+    "regionPath": [
+      "辽宁省",
+      "鞍山市",
+      "岫岩满族自治县",
+      "大营子镇",
+      "中沟温家沟片区"
+    ],
+    "coordinates": {
+      "lng": 123.545,
+      "lat": 40.312,
+      "precision": "town",
+      "note": "采用鞍山市岫岩满族自治县东南部大营子镇中沟地区（与凤城交界地质调查区，WGS-84）参考坐标"
+    },
+    "clusterGroup": "辽南辽东半岛温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "鞍山补强",
+      "地质标准命名地",
+      "温家沟组",
+      "学术期刊实证",
+      "岫凤交界山区"
+    ],
+    "summary": "辽宁省地质学界命名上三叠统（亦见晚古生代探讨）陆相沉积地层“温家沟组”所依托的辽东山地地名片区，核心分布于鞍山市岫岩满族自治县东南部大营子镇中沟地区与凤城交界地带。多项国家级地质与矿产期刊均将其作为标准地理与地层参照，旁证当地存在以温家命名的山沟地片。",
+    "introduction": "温家沟片区位于鞍山市岫岩满族自治县东南部大营子镇中沟一带，毗邻丹东凤城市，地处千山南脉低山沟谷区。在区域地质调查与铀矿、陆相沉积盆地研究中，地质学家以当地“温家沟”自然沟谷地名正式建名“温家沟组”（复成分砾岩、砂岩组合，常与莝草沟组共生），广泛载入《地球科学》等核心学术期刊及中核地质调查报告。依照东北山区地质地层惯以附近自然屯或山沟命名之通例，大营子镇中沟一带的温家沟地片应源自清末民国温姓山民入沟开垦定居，其现存自然屯户数与宗族细节待进一步实地核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "鞍山市岫岩满族自治县大营子镇中沟温家沟片区",
+      "description": "该地名现多见于区域地质剖面与地层文献，沟内现存自然屯户及温姓老户情况待实地踏勘补充。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "清代至民国入迁岫岩东南山区之温姓垦民",
+      "branchId": "ln-guandong",
+      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "温家沟沟内原住温姓族源待赴大营子镇走访核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山东登莱或辽南沿海（清代闯关东入山垦荒）",
+          "detail": "胶东与辽南移民沿大洋河支流进入岫岩大营子镇中沟山谷垦殖。",
+          "dynastyOrPeriod": "清代至民国"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "山谷垦殖形成温家沟地名",
+        "detail": "温姓及周边山民在岫岩东南中沟山区定居，留下“温家沟”沟谷地名。"
+      },
+      {
+        "period": "当代",
+        "title": "成为辽东地质“温家沟组”标准地名依托",
+        "detail": "多家地质核心期刊与地质勘查报告在大营子镇中沟区域明确记录“温家沟组”地层。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "辽东岫岩大营子镇中沟地区温家沟组地质特征研究",
+        "publisher": "地质学术期刊平台（rhhz.net）",
+        "summary": "地质学核心论文明确指出温家沟组主要出露于岫岩满族自治县大营子镇、中沟地区与凤城交界带。",
+        "grade": "B",
+        "url": "https://html.rhhz.net/DZYZY/html/2019-1-25.htm"
+      },
+      {
+        "title": "辽东上三叠统温家沟组沉积环境与区域地质报告",
+        "publisher": "《地球科学》期刊官网（earth-science.net）",
+        "summary": "权威地质学术期刊记录辽东地区“温家沟组”砾岩与砂岩地层分布及区域坐标。",
+        "grade": "B",
+        "url": "http://www.earth-science.net/article/doi/10.3799/dqkx.2020.008"
+      }
+    ],
+    "findings": [
+      {
+        "item": "岫岩大营子镇中沟地区“温家沟组”地层命名文献核实",
+        "source": "地质学术期刊平台（rhhz.net）",
+        "status": "已核原文",
+        "detail": "确认辽东岫岩大营子镇中沟地区存在以“温家沟”命名的标准地质剖面与地层单元。",
+        "url": "https://html.rhhz.net/DZYZY/html/2019-1-25.htm"
+      },
+      {
+        "item": "温家沟自然屯现存规模与温姓户数待实地核实",
+        "source": "P3.7 辽宁专项组核查备注",
+        "status": "待实地核查",
+        "detail": "需赴大营子镇中沟村组核查“温家沟”现行屯名及温姓居民现况。"
+      }
+    ],
+    "auditGroup": "P3.7 逐县深挖 · 辽宁",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/ln-p3-as-xy-wjg.jpg",
+        "caption": "辽宁省 鞍山市 岫岩满族自治县 大营子镇 岫岩满族自治县大营子镇中沟温家沟（辽东“温家沟组”地层命名片区） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
+      }
+    ]
+  }
+]

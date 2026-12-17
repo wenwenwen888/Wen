@@ -78,3 +78,50 @@ test('姓名支持字、繁体检索，不推断同名关系',()=>{
   assert(matchesPerson(p,'念五'))
   assert(!matchesPerson(p,'温肇基'))
 })
+
+import { normalizeText } from '../src/search.js'
+import { readFileSync, readdirSync } from 'node:fs'
+
+test('港澳台地名和温姓繁简检索',()=>{
+  for(const [a,b] of [['臺灣高樹鄉鹽樹村','台湾高树乡盐树村'],['樟樹灘溫氏','樟树滩温氏'],['美濃九芎林','美浓九芎林']]){
+    assert.equal(normalizeText(a),b)
+  }
+})
+
+test('全国地区索引可逐级定位档案，待补地区没有误计档案',()=>{
+  const read = file => JSON.parse(readFileSync(file,'utf8'))
+  const {provinces}=read('data/regions/regions-index.json')
+  assert.equal(new Set(provinces.map(p=>p.name)).size,34)
+  const all=readdirSync('data/villages',{recursive:true}).filter(f=>f.endsWith('.json')).flatMap(f=>read('data/villages/'+f))
+  for(const v of all){
+    const [province,city,district]=v.regionPath
+    const p=provinces.find(p=>p.name===province)
+    assert.equal(p?.status,'active',v.id)
+    assert(p.cities.find(c=>c.name===city)?.districts.some(d=>d.name===district),v.id)
+  }
+  const {graph}=projectArchive(all,read('data/lineages/qingyuan-lineages.json'))
+  const node=id=>graph.graphNodes.find(n=>n.villageId===id)
+  const origin=node('tw-pt-ys'),dest=node('tw-kh-jql')
+  assert.equal(origin.category,'全国迁徙记录')
+  assert(graph.graphEdges.some(e=>e.source===origin.id && e.target===dest.id && e.url))
+})
+
+test('宁都四房的对读链接均指向本县村档，虎井迁出两段各有独立依据',()=>{
+  const read = file => JSON.parse(readFileSync(file,'utf8'))
+  const research=read('data/lineages/ningdu-research.json')
+  const records=read('data/villages/jiangxi/ganzhou/ganzhou.json')
+  assert.deepEqual(research.branches.map(b=>b.name),['如璋','如珪','如玉','如金'])
+  for(const b of research.branches) for(const [id,label] of b.villages){
+    const v=records.find(r=>r.id===id)
+    assert.equal(v?.district,'宁都县')
+    assert.equal(v.town+v.regionPath[4],label)
+  }
+  for(const book of research.books) assert(book.refs.length && book.refs.every(([,url])=>url.startsWith('https://')))
+  const chain=['jx-gz-nd-104006','jx-ganzhou-r6-1','jx-ganzhou-r6-2']
+  for(const [i,era] of ['清初','清中期'].entries()){
+    const v=records.find(r=>r.id===chain[i])
+    const route=v.migrations.to.find(e=>e.villageId===chain[i+1])
+    assert.equal(route?.dynastyOrPeriod,era)
+    assert(v.findings.some(f=>f.item===route.findingItem && f.url))
+  }
+})

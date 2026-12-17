@@ -1,13 +1,28 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { Layout } from './components/Layout';
 import { ScrollToTop } from './components/ScrollToTop';
 import { HomePage } from './pages/HomePage';
-import { VillagesPage } from './pages/VillagesPage';
-import { VillageDetailPage } from './pages/VillageDetailPage';
-import { LineagePage } from './pages/LineagePage';
-import { LocalEditorPage } from './pages/LocalEditorPage';
+
+const VillagesPage = lazy(() =>
+  import('./pages/VillagesPage').then((m) => ({ default: m.VillagesPage }))
+);
+const VillageDetailPage = lazy(() =>
+  import('./pages/VillageDetailPage').then((m) => ({ default: m.VillageDetailPage }))
+);
+const LineagePage = lazy(() =>
+  import('./pages/LineagePage').then((m) => ({ default: m.LineagePage }))
+);
+const LocalEditorPage = lazy(() =>
+  import('./pages/LocalEditorPage').then((m) => ({ default: m.LocalEditorPage }))
+);
+
+const RouteFallback: React.FC = () => (
+  <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-ink-muted">
+    正在加载展厅页面…
+  </div>
+);
 
 export const App: React.FC = () => {
   return (
@@ -15,13 +30,15 @@ export const App: React.FC = () => {
       <BrowserRouter>
         <ScrollToTop />
         <Layout>
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/villages" element={<VillagesPage />} />
-            <Route path="/villages/:id" element={<VillageDetailPage />} />
-            <Route path="/lineage" element={<LineagePage />} />
-            <Route path="/editor" element={<LocalEditorPage />} />
-          </Routes>
+          <Suspense fallback={<RouteFallback />}>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/villages" element={<VillagesPage />} />
+              <Route path="/villages/:id" element={<VillageDetailPage />} />
+              <Route path="/lineage" element={<LineagePage />} />
+              <Route path="/editor" element={<LocalEditorPage />} />
+            </Routes>
+          </Suspense>
         </Layout>
       </BrowserRouter>
     </AppProvider>

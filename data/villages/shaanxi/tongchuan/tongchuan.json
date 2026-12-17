@@ -1,0 +1,89 @@
+[
+  {
+    "id": "sn-p3-tc-yz-huayuan-wenshi",
+    "name": "古华原温氏方志聚落（耀州）",
+    "regionPath": [
+      "陕西省",
+      "铜川市",
+      "耀州区",
+      "永安路街道",
+      "古华原温氏方志聚落"
+    ],
+    "city": "铜川市",
+    "district": "耀州区",
+    "town": "永安路街道",
+    "coordinates": {
+      "lng": 108.985,
+      "lat": 34.909,
+      "precision": "county",
+      "note": "按古华原县治即今铜川市耀州区永安路街道标定，为史志人物籍贯级历史线索"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "古京兆华原",
+      "唐末五代史志线索",
+      "铜川温氏溯源"
+    ],
+    "summary": "据正史记载唐末五代节度使温韬为京兆华原（今铜川市耀州区）人，印证唐五代时期温姓已在耀州扎根；经排查铜川四区县现行村名录暂无“温家”标准行政村。",
+    "introduction": "铜川市耀州区古称京兆华原、耀州。据《旧五代史》《新五代史》等正史及地方史志记载，唐末五代著名割据将领、曾任耀州及静胜军节度使的温韬（后梁赐名温昭图）即为京兆华原人，说明早在晚唐五代，华原（今耀州）即有温姓家族繁衍活跃。经对铜川市耀州区、王益区、印台区、宜君县全部乡镇村名录进行地毯式检索，目前公开政务及地名普查中未见以“温家”命名的独立行政村或大型单一温氏宗祠（并排除了因隋置“铜川县”而易混淆的山西省原平市同川镇王东社村），故诚实以史志人物籍贯线索建档，留待后续调阅《耀州区志》姓氏普查原档补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "铜川市耀州区（古京兆华原境内）"
+    },
+    "lineage": {
+      "founder": "待考（唐末五代华原温韬见诸正史）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "唐末五代（10世纪初）",
+        "title": "京兆华原温韬见载史籍",
+        "detail": "华原人温韬活跃于关中耀州、富平一带，印证唐五代温姓已在今铜川耀州生息。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "京兆华原人温韬（温昭图）生平及耀州历史沿革",
+        "publisher": "维基百科",
+        "summary": "京兆华原人温韬（温昭图）生平及耀州历史沿革",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%A0%86%E7%BE%A9%E8%BB%8D%E7%AF%80%E5%BA%A6%E4%BD%BF"
+      },
+      {
+        "title": "铜川耀州（古华原）历史人物温韬考述",
+        "publisher": "凤凰网",
+        "summary": "铜川耀州（古华原）历史人物温韬考述",
+        "grade": "B",
+        "url": "https://history.ifeng.com/c/8g8CfGaqWzv"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核正史载温韬为京兆华原（今铜川耀州）人；同步彻",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "已核正史载温韬为京兆华原（今铜川耀州）人；同步彻底排查铜川四区县行政村名录，确认无公开可核“温家”村并排除山西原平古铜川县王东社村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%A0%86%E7%BE%A9%E8%BB%8D%E7%AF%80%E5%BA%A6%E4%BD%BF"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-tc-yz-huayuan-wenshi.jpg",
+        "caption": "陕西省 铜川市 耀州区 永安路街道 古华原温氏方志聚落（耀州） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

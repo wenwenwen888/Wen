@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 
-const root = 'data/villages/guangdong'
+const root = 'data/villages'
 const files = fs.readdirSync(root, {recursive:true}).filter(file => file.endsWith('.json')).sort()
 for (const file of files) {
   const rows = JSON.parse(fs.readFileSync(`${root}/${file}`, 'utf8'))

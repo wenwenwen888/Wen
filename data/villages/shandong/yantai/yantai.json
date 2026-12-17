@@ -1,0 +1,587 @@
+[
+  {
+    "id": "sd-yt-jq",
+    "name": "招远市阜山镇九曲蒋家村",
+    "aliases": [
+      "九曲蒋家村"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "阜山镇",
+      "九曲蒋家村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "阜山镇",
+    "coordinates": {
+      "lng": 120.4,
+      "lat": 37.36,
+      "precision": "county",
+      "note": "招远市区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "招远市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "招远市",
+      "迁徙记载"
+    ],
+    "summary": "《九曲蒋家村志》记载，2010 年有一户温姓家庭从玲珑镇寨子村落户九曲蒋家。",
+    "introduction": "《九曲蒋家村志》记载，2010 年有一户温姓家庭从玲珑镇寨子村落户九曲蒋家。\n\n村庄位于玲珑山东麓。村志将这次落户与长期在当地企业工作联系起来，反映近年的就业迁移。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "玲珑镇寨子村",
+          "dynastyOrPeriod": "2010 年",
+          "detail": "《九曲蒋家村志》记载，2010 年有一户温姓家庭从玲珑镇寨子村落户九曲蒋家。",
+          "graphLabel": "就业迁居",
+          "findingItem": "温姓与迁徙"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2010 年",
+        "title": "因工作落户",
+        "detail": "《九曲蒋家村志》记载，2010 年有一户温姓家庭从玲珑镇寨子村落户九曲蒋家。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-yt-jq.jpg",
+        "kind": "ai_realistic",
+        "caption": "招远市阜山镇九曲蒋家村（AI 写实示意，非实景）",
+        "source": "按区域景观创作，未复原具体建筑或历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "九曲蒋家村志 · 第八节",
+        "publisher": "山东地情档案",
+        "url": "https://shandong-chorography.org/database/c6b/section/10/article/36/",
+        "summary": "记录原籍和落户年份。",
+        "grade": "A"
+      },
+      {
+        "title": "招远年鉴2011",
+        "publisher": "山东地情档案",
+        "url": "https://shandong-chorography.org/database/c6b/section/3/article/20/",
+        "summary": "核对镇属与位置。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国普查 · 首批",
+    "findings": [
+      {
+        "item": "温姓与迁徙",
+        "source": "山东地情档案",
+        "url": "https://shandong-chorography.org/database/c6b/section/10/article/36/",
+        "status": "已核原文",
+        "detail": "记录原籍和落户年份。"
+      },
+      {
+        "item": "行政区划",
+        "source": "山东地情档案",
+        "url": "https://shandong-chorography.org/database/c6b/section/3/article/20/",
+        "status": "已核原文",
+        "detail": "核对镇属与位置。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-yt-hzwj",
+    "name": "招远市温泉街道横掌温家村",
+    "aliases": [
+      "横掌温家村",
+      "横掌温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "温泉街道",
+      "横掌温家村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "温泉街道",
+    "coordinates": {
+      "lng": 120.43,
+      "lat": 37.36,
+      "precision": "town",
+      "note": "招远市温泉街道区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "胶东招远温氏母村群",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "温姓母村",
+      "全国文明村镇"
+    ],
+    "summary": "胶东招远温姓两大母村之一，据村志载元代至正年间迁入，明代招远首位进士温濡出自招远温氏望族，近现代中将温念忠生于本村，今为全国文明村镇。",
+    "introduction": "横掌温家村位于山东省烟台市招远市温泉街道（“温泉街道”系因招邑汤泉得名，本村属“横掌”地理片区内温姓聚落）。据招远当地温氏村志记载，招远温姓先祖大都于元代至正年间迁入，祖籍流传“青州说”“四川说”等；横掌温家村与梦芝街道山口温家村并称招远温姓两大发源地（母村），招远境内多处温姓村庄由此析出。\n\n招远温氏为当地望族，据《招远县志》载明代正统年间招远首位进士温濡（历任御史、官至山西参政）即出自温氏；近现代军事参议院参议、中将温念忠（字诚伯）生于横掌温家村。当代该村获评“全国文明村镇”，村党总支书记温洪福家庭获评全国文明家庭。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "横掌温家村现存温氏宗祠及碑刻情况尚待实地核查。"
+    },
+    "lineage": {
+      "founder": "元至正年间招远温氏始迁祖（名讳待考）",
+      "generationNumber": null,
+      "generationBase": "元至正年间迁居招远起算（世次待考）",
+      "branchId": "branch-sd-zy-zhizheng",
+      "branchName": "招远元末温氏（横掌·山口双母村系）",
+      "generationPoem": [],
+      "generationPoemNote": "原谱字辈尚未在公开文献中核得完整原文，待查《横掌温家村志》及温氏宗谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "青州或四川（谱传待考）",
+          "dynastyOrPeriod": "元至正年间",
+          "detail": "据招远当地温氏村志记载，先祖于元代至正年间自外地迁入招远定居，祖籍有“青州说”“四川说”等传闻。",
+          "graphLabel": "元末迁入招远",
+          "findingItem": "建村与母村地位"
+        }
+      ],
+      "to": [
+        {
+          "place": "招远境内其他温姓村庄",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "横掌温家村与山口温家村作为招远温姓两大母村，后世招远境内多处温姓村落由此分迁析出。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "元至正年间",
+        "title": "温姓先祖迁入建村",
+        "detail": "招远温氏先祖迁入定居，形成横掌温家等母村聚落。"
+      },
+      {
+        "period": "明正统年间",
+        "title": "招远温氏出明代首名进士",
+        "detail": "据招远地方志记载，温濡中进士，历任御史，官至山西参政。"
+      },
+      {
+        "period": "近现代",
+        "title": "名人辈出与全国文明村",
+        "detail": "中将温念忠生于本村；当代横掌温家村获评“全国文明村镇”，温洪福家庭获全国文明家庭荣誉。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-yt-hzwj.jpg",
+        "kind": "ai_realistic",
+        "caption": "山东招远温泉街道横掌温家村胶东丘陵村落风貌（写实纪实风格示意）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "招远温姓源流与横掌温家、山口温家母村考述",
+        "publisher": "新浪网地方文史",
+        "summary": "记载招远温姓元代至正年间迁入，横掌温家与山口温家为两大母村，以及明代进士温濡等望族史实。",
+        "url": "https://k.sina.cn/article_7453036043_1bc3c4e0b00102b09u.html",
+        "grade": "B"
+      },
+      {
+        "title": "全国文明家庭温洪福及招远横掌温家村事迹",
+        "publisher": "中国文明网",
+        "summary": "核实招远市温泉街道横掌温家村温姓主村特征及党总支书记温洪福事迹。",
+        "url": "http://www.wenming.cn/wmjt/wmjtpx1/bzdh/hjmd/sd/201612/t20161209_3938480.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "招远市温泉街道行政区划名录",
+        "publisher": "维基百科",
+        "summary": "核实横掌温家村隶属山东省烟台市招远市温泉街道。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "建村与母村地位",
+        "source": "新浪网地方文史",
+        "url": "https://k.sina.cn/article_7453036043_1bc3c4e0b00102b09u.html",
+        "status": "已核原文",
+        "detail": "确认元代至正年间温姓迁入招远，横掌温家与山口温家并称招远温姓两大母村，出明代进士温濡。"
+      },
+      {
+        "item": "当代温姓主村与荣誉",
+        "source": "中国文明网",
+        "url": "http://www.wenming.cn/wmjt/wmjtpx1/bzdh/hjmd/sd/201612/t20161209_3938480.shtml",
+        "status": "公开网页核证",
+        "detail": "官方报道核实横掌温家村温姓聚居背景与全国文明村镇、文明家庭荣誉。"
+      },
+      {
+        "item": "行政区划",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)",
+        "status": "已核原文",
+        "detail": "确认属山东省烟台市招远市温泉街道。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-yt-skwj",
+    "name": "招远市梦芝街道山口温家村",
+    "aliases": [
+      "山口温家村",
+      "山口温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "梦芝街道",
+      "山口温家村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "梦芝街道",
+    "coordinates": {
+      "lng": 120.38,
+      "lat": 37.36,
+      "precision": "town",
+      "note": "招远市梦芝街道区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "胶东招远温氏母村群",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "温姓母村",
+      "明初析迁"
+    ],
+    "summary": "招远市梦芝街道行政村，与横掌温家并称招远温姓两大发源地（母村），据村志载元至正年间迁入，明永乐年间即有族人分迁招远北关东等地。",
+    "introduction": "山口温家村隶属山东省烟台市招远市梦芝街道，周边以山口温家水库等地标闻名。据招远温氏村志及地方姓氏文化研究记载，该村与横掌温家村同为元代至正年间温姓先祖迁入招远后最早形成的核心聚落（祖籍传说有“青州说”“四川说”），并称招远温姓两大母村。\n\n明代永乐年间，山口温家即有温姓族人析出，迁居招远城关北关东等胡同与周边乡村，是研究胶东半岛温氏繁衍与播迁的关键节点村落。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "村内温氏祠堂及老碑现存状况待田野核查。"
+    },
+    "lineage": {
+      "founder": "元至正年间招远温氏始迁祖（名讳待考）",
+      "generationNumber": null,
+      "generationBase": "元至正年间迁居招远起算（世次待考）",
+      "branchId": "branch-sd-zy-zhizheng",
+      "branchName": "招远元末温氏（横掌·山口双母村系）",
+      "generationPoem": [],
+      "generationPoemNote": "字辈原文待查当地《温氏族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "青州或四川（谱传待考）",
+          "dynastyOrPeriod": "元至正年间",
+          "detail": "据招远温姓村志记载，温姓先祖于元代至正年间迁入招远山口温家等地定居。",
+          "graphLabel": "元末迁入招远",
+          "findingItem": "母村与分迁记录"
+        }
+      ],
+      "to": [
+        {
+          "place": "招远北关东等地",
+          "dynastyOrPeriod": "明永乐年间",
+          "detail": "地方文史记载明永乐年间有温姓族人自山口温家迁出，入居招远北关东一带。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "元至正年间",
+        "title": "山口温家成村",
+        "detail": "温姓先祖迁入招远定居，与横掌温家同为招远温氏母村。"
+      },
+      {
+        "period": "明永乐年间",
+        "title": "族人分迁城关",
+        "detail": "山口温家温姓族人向外分迁至招远北关东等地。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-yt-skwj.jpg",
+        "kind": "ai_realistic",
+        "caption": "山东招远梦芝街道山口温家村山水村落风貌（写实纪实风格示意）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "招远温氏源流：山口温家与横掌温家两大发源地",
+        "publisher": "网易地方文史",
+        "summary": "记载元代至正年间温姓迁入招远，山口温家与横掌温家为主要母村及明代进士温濡。",
+        "url": "https://www.163.com/dy/article/GAOTHV810541BN3F.html",
+        "grade": "B"
+      },
+      {
+        "title": "明永乐年间山口温家分迁招远北关东考述",
+        "publisher": "搜狐网地方史话",
+        "summary": "记录明永乐年间温姓族人由山口温家迁居招远北关东的支脉分迁史料。",
+        "url": "https://www.sohu.com/a/213813839_671522",
+        "grade": "B"
+      },
+      {
+        "title": "烟台招远梦芝街道山口温家村及山口温家水库报道",
+        "publisher": "水母网（烟台日报传媒）",
+        "summary": "核实山口温家村隶属招远市梦芝街道。",
+        "url": "https://www.shm.com.cn/szb/ytwb/paper/pc/attachment/202602/06/550f0737-0ae5-4e03-8585-563597a69834.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "母村与分迁记录",
+        "source": "网易地方文史",
+        "url": "https://www.163.com/dy/article/GAOTHV810541BN3F.html",
+        "status": "已核原文",
+        "detail": "确认山口温家为元至正年间招远温姓两大母村之一。"
+      },
+      {
+        "item": "明代析迁记载",
+        "source": "搜狐网地方史话",
+        "url": "https://www.sohu.com/a/213813839_671522",
+        "status": "已核原文",
+        "detail": "核实明永乐年间山口温家分迁招远北关东的记载。"
+      },
+      {
+        "item": "行政区划",
+        "source": "水母网（烟台日报传媒）",
+        "url": "https://www.shm.com.cn/szb/ytwb/paper/pc/attachment/202602/06/550f0737-0ae5-4e03-8585-563597a69834.pdf",
+        "status": "已核原文",
+        "detail": "核实隶属烟台市招远市梦芝街道。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-yt-zy-qishan-wenjia",
+    "name": "齐山镇温家村",
+    "aliases": [
+      "温家村",
+      "齐山镇温家",
+      "原道头镇温家村"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "齐山镇",
+      "温家村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "齐山镇",
+    "coordinates": {
+      "lng": 120.468,
+      "lat": 37.245,
+      "precision": "town",
+      "note": "定位至烟台市招远市齐山镇温家村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东烟台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "齐山镇",
+      "胶东温姓核心区"
+    ],
+    "summary": "温家村隶属山东省烟台市招远市齐山镇（统计用区划代码370685110231，原属道头镇片区），招远市人民政府标准地名公告载有横贯全村之「正行路」，系招远继横掌温家、山口温家之外另一重要温姓建制村。",
+    "introduction": "温家村位于山东省烟台市招远市南部齐山镇境内（历史上曾属道头镇片区，后划归齐山镇），国家统计用区划代码为370685110231。招远市人民政府官方地名公告记载该村主干道路「正行路」东起温家村东、西至温家村西。招远作为山东胶东温姓高度集中的核心县市，除已建档的温泉街道横掌温家村、梦芝街道山口温家村及阜山镇九曲蒋家村外，齐山镇温家村亦为独立成村的温姓聚落，其是否分衍自元末招远横掌/山口双母村系尚待查阅村中族谱进一步核对。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "招远市齐山镇温家村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考（与招远横掌/山口温氏支系关系待核谱）",
+      "branchId": "",
+      "branchName": "胶东烟台招远齐山温家待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见齐山镇温家村独立公开字辈原文，待核对招远温氏宗谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "招远市齐山镇现行建制行政村",
+        "detail": "登记为招远市齐山镇温家村（代码370685110231），招远市政府地名公告收录村内「正行路」。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-yt-zy-qishan-wenjia.jpg",
+        "caption": "山东省 烟台市 招远市 齐山镇 齐山镇温家村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "招远市人民政府关于齐山镇温家村道路地名公告",
+        "publisher": "招远市人民政府网（zhaoyuan.gov.cn）",
+        "date": "待考",
+        "summary": "官方地名文件证实招远市齐山镇温家村建制及「正行路」（东起温家村东、西至温家村西）。",
+        "url": "https://www.zhaoyuan.gov.cn/col/col100080/art/2026/art_4c7f68b52cd14721881fbdfe27c5a3ef.html?type=4JnkXemNbirDhO2Om8bBC",
+        "grade": "A"
+      },
+      {
+        "title": "招远市齐山镇温家村行政村代码（370685110231）名录",
+        "publisher": "中国生物多样性及地名库（ibiodiversity.cn）",
+        "date": "待考",
+        "summary": "核实招远市齐山镇温家村标准行政区划代码为370685110231。",
+        "url": "https://duocet.ibiodiversity.cn/index.php?title=%E6%8B%9B%E8%BF%9C%E5%B8%82",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "市政府官网及村级区划代码双重核证",
+        "source": "招远市人民政府网（zhaoyuan.gov.cn）",
+        "status": "已核原文",
+        "url": "https://www.zhaoyuan.gov.cn/col/col100080/art/2026/art_4c7f68b52cd14721881fbdfe27c5a3ef.html?type=4JnkXemNbirDhO2Om8bBC",
+        "detail": "确认山东省烟台市招远市齐山镇温家村（370685110231）为现行建制行政村，区别于已有横掌温家、山口温家。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-yt-zy-fushan-dongwenjiazhuang",
+    "name": "阜山镇东温家庄村",
+    "aliases": [
+      "东温家庄村",
+      "东温家庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "阜山镇",
+      "东温家庄村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "阜山镇",
+    "coordinates": {
+      "lng": 120.538,
+      "lat": 37.392,
+      "precision": "town",
+      "note": "定位至烟台市招远市阜山镇东温家庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东烟台温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "阜山镇",
+      "温字村名线索"
+    ],
+    "summary": "东温家庄村隶属山东省烟台市招远市阜山镇（统计用区划代码370685109240），因早年温姓立村名温家庄、为与招远温泉街道温家庄村相区隔而冠以「东」字，与同镇已建档之九曲蒋家村同处招远东北片区。",
+    "introduction": "东温家庄村位于山东省烟台市招远市东北部阜山镇境内，国家统计用区划代码370685109240。据招远地方地名记录，该村早年因温姓立村称温家庄，因招远境内温泉街道另设有温家庄村（代码370685004228，紧邻横掌温家村370685004227），本村以地处方位冠名「东温家庄村」以示区分。其与元末招远温氏母村的支系渊源及现存族谱尚待实地走访核对。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "招远市阜山镇东温家庄村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "胶东烟台招远东温家庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "招远市阜山镇建制行政村",
+        "detail": "登记为山东省烟台市招远市阜山镇东温家庄村（代码370685109240）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-yt-zy-fushan-dongwenjiazhuang.jpg",
+        "caption": "山东省 烟台市 招远市 阜山镇 阜山镇东温家庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "招远市阜山镇东温家庄村行政村代码（370685109240）名录",
+        "publisher": "中国生物多样性及地名库（ibiodiversity.cn）",
+        "date": "待考",
+        "summary": "核实山东省烟台市招远市阜山镇东温家庄村统计用区划代码370685109240。",
+        "url": "https://duocet.ibiodiversity.cn/index.php?title=%E6%8B%9B%E8%BF%9C%E5%B8%82",
+        "grade": "B"
+      },
+      {
+        "title": "招远市阜山镇东温家庄村村情名录",
+        "publisher": "一个村网（yigecun.com）",
+        "date": "待考",
+        "summary": "复核东温家庄村隶属烟台市招远市阜山镇。",
+        "url": "https://www.yigecun.com/lelist/listcun.aspx?id=96A07946F6D2D1D7",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划及代码核实",
+        "source": "中国生物多样性及地名库（ibiodiversity.cn）",
+        "status": "已核原文",
+        "url": "https://duocet.ibiodiversity.cn/index.php?title=%E6%8B%9B%E8%BF%9C%E5%B8%82",
+        "detail": "确认山东省烟台市招远市阜山镇东温家庄村（370685109240）为独立建制行政村，区别于已有招远三村。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

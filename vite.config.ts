@@ -292,11 +292,28 @@ export default defineConfig({
     open: false,
   },
   build: {
+    chunkSizeWarningLimit: 1800,
     rollupOptions: {
       output: {
-        manualChunks: {
-          echarts: ['echarts'],
-          'react-vendor': ['react', 'react-dom', 'react-router-dom'],
+        manualChunks(id) {
+          if (id.includes('node_modules')) {
+            if (id.includes('echarts') || id.includes('zrender')) return 'echarts';
+            if (id.includes('react-dom') || id.includes('react-router') || id.includes('/react/')) {
+              return 'react-vendor';
+            }
+            if (id.includes('lucide-react') || id.includes('fuse.js')) return 'ui-vendor';
+          }
+          if (id.includes('/data/villages/guangdong/')) return 'villages-guangdong';
+          if (
+            id.includes('/data/villages/jiangxi/') ||
+            id.includes('/data/villages/fujian/') ||
+            id.includes('/data/villages/guangxi/')
+          ) {
+            return 'villages-hakka-core';
+          }
+          if (id.includes('/data/villages/')) return 'villages-national';
+          if (id.includes('/data/lineages/') || id.includes('/data/regions/')) return 'lineage-regions';
+          return undefined;
         },
       },
     },

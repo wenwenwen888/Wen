@@ -1,0 +1,394 @@
+[
+  {
+    "id": "hb-yc-zj-bailizhou-wenzhang",
+    "name": "枝江市百里洲镇（《温张族谱》温肇之迁居地）",
+    "aliases": [
+      "百里洲温张氏",
+      "枝江百里洲温氏"
+    ],
+    "regionPath": [
+      "湖北省",
+      "宜昌市",
+      "枝江市",
+      "百里洲镇",
+      "百里洲（谱载温肇之支）"
+    ],
+    "city": "宜昌市",
+    "district": "枝江市",
+    "town": "百里洲镇",
+    "coordinates": {
+      "lng": 111.785,
+      "lat": 30.358,
+      "precision": "town",
+      "note": "宜昌枝江市百里洲镇（长江江心洲）区域示意坐标，具体自然村落待核。"
+    },
+    "clusterGroup": "江汉平原监利—枝江高邮堂温张氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "湖北省",
+      "宜昌市",
+      "枝江市",
+      "高邮堂",
+      "学术论文引用"
+    ],
+    "summary": "厦门大学双姓谱学术研究与《温张族谱》均记载，由江西船工温良弼收养改姓温的张士诚四子伏七（改名温肇之）沿江落籍湖北枝江百里洲繁衍。",
+    "introduction": "百里洲镇位于湖北省宜昌市枝江市南部的长江第一大江心洲“百里洲”上。在厦门大学收录的江汉平原双姓宗谱学术文献及《温张族谱》（高邮堂）地方史料考证中，明确记载元末明初由江西吉安船工温良弼收养并改姓温的两兄弟中，四子伏七（字肇之，改名温肇之）沿长江逆流而上落籍于湖北枝江百里洲，与迁居监利走马岗的五弟温宗武遥相呼应。\n\n该支在江汉平原垸田开发史与双姓谱文化研究中具有典型学术价值，但温肇之后裔在百里洲镇内现今具体分布的行政村组及宗祠遗存，仍待实地补查。",
+    "ancestralHall": {
+      "hallName": "高邮堂"
+    },
+    "lineage": {
+      "founder": "温肇之（原名张伏七；恩祖江西船工温良弼）",
+      "generationNumber": 1,
+      "generationBase": "以迁枝江百里洲始祖温肇之为一世起算",
+      "branchId": "branch-hb-wenzhang-gaoyou",
+      "branchName": "江汉温张氏（高邮堂 · 枝江温肇之支）",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省吉安府（温良弼收养地；前自江苏苏州避难）",
+          "dynastyOrPeriod": "明初",
+          "ancestor": "温肇之（张伏七）",
+          "detail": "据《温张族谱》，四子伏七随恩祖温良弼改姓温名肇之，后沿长江迁居湖北枝江百里洲。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初",
+        "title": "温肇之落籍枝江百里洲",
+        "detail": "改姓温的四子温肇之沿长江迁至枝江百里洲定居繁衍。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hb-yc-zj-bailizhou-wenzhang.jpg",
+        "kind": "location_map",
+        "caption": "湖北省 · 枝江市百里洲镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "江汉平原双姓谱与《温张谱序》学术研究资料",
+        "publisher": "厦门大学（xmu.edu.cn）",
+        "summary": "讨论江汉平原垸田社会与《温张谱序》所反映的双姓谱文化现象。",
+        "url": "https://crlhd.xmu.edu.cn/info/1037/4958.htm",
+        "grade": "A"
+      },
+      {
+        "title": "《温张族谱》记述四子温肇之落籍枝江百里洲考证",
+        "publisher": "今日高邮（高邮市融媒体/地方文史）",
+        "summary": "考证《温张族谱》载张士诚四子伏七（肇之）由温良弼收养改姓温，后代落籍湖北枝江百里洲。",
+        "url": "https://www.gytoday.cn/tb/2025-11-30/98252.html",
+        "grade": "B"
+      },
+      {
+        "title": "枝江市百里洲镇行政区划条目",
+        "publisher": "维基百科",
+        "summary": "说明百里洲镇隶属湖北省宜昌市枝江市，系长江江心洲重镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BE%E9%87%8C%E6%B4%B2%E9%95%87",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "高校学术文献与温肇之迁枝江百里洲考证",
+        "source": "厦门大学（xmu.edu.cn）",
+        "url": "https://crlhd.xmu.edu.cn/info/1037/4958.htm",
+        "status": "学术与地方文史印证待查今村",
+        "detail": "确认《温张谱序》及高邮文史记载温肇之后裔落籍枝江百里洲，现今具体村组待实地核实。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p3-yc-yiling-yaqueling-haiyun-wenjiawan",
+    "name": "夷陵区鸦鹊岭镇海云村温家湾",
+    "aliases": [
+      "海云村温家湾",
+      "海云村温家湾桥"
+    ],
+    "regionPath": [
+      "湖北省",
+      "宜昌市",
+      "夷陵区",
+      "鸦鹊岭镇",
+      "海云村温家湾"
+    ],
+    "city": "宜昌市",
+    "district": "夷陵区",
+    "town": "鸦鹊岭镇",
+    "coordinates": {
+      "lng": 111.585,
+      "lat": 30.696,
+      "precision": "town",
+      "note": "宜昌市夷陵区东部鸦鹊岭镇海云村区域示意坐标。"
+    },
+    "clusterGroup": "鄂西宜昌夷陵—远安—兴山温姓聚落线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "宜昌市",
+      "夷陵区",
+      "自然湾线索",
+      "东部岗地"
+    ],
+    "summary": "宜昌市夷陵区东部岗地重镇鸦鹊岭镇海云村辖域地名库收录“温家湾桥”及周边温家湾片区，填补夷陵区温姓自然湾线索。",
+    "introduction": "温家湾（周边建有温家湾桥）位于湖北省宜昌市夷陵区东部鸦鹊岭镇海云村。鸦鹊岭镇为夷陵区东部岗地商贸重镇，焦柳铁路与鸦宜铁路交汇于此。\n\n据维基百科行政区划名录确认海云村为鸦鹊岭镇下辖正式行政村，乡村地名库（亿个村）进一步收录海云村境内包含“温家湾桥”自然点位。该湾温姓户数及与宜昌地区流传字辈之关联尚待查证《夷陵区地名志》。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于夷陵区鸦鹊岭镇海云村温家湾一带，未见公开宗祠记录。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（鄂西宜昌夷陵温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-yc-yiling-yaqueling-haiyun-wenjiawan.jpg",
+        "caption": "湖北省 宜昌市 夷陵区 鸦鹊岭镇 夷陵区鸦鹊岭镇海云村温家湾 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宜昌市夷陵区鸦鹊岭镇海云村（含温家湾桥地名）",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "收录夷陵区鸦鹊岭镇海云村辖域自然地名“温家湾桥”。",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=6B2006E06F730F95",
+        "grade": "C"
+      },
+      {
+        "title": "宜昌市夷陵区鸦鹊岭镇行政区划（含海云村）",
+        "publisher": "维基百科",
+        "summary": "确认海云村隶属湖北省宜昌市夷陵区鸦鹊岭镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%B8%A6%E9%B9%8A%E5%B2%AD%E9%95%87",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "海云村辖域“温家湾桥”地名线索",
+        "source": "亿个村（yigecun.com）",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=6B2006E06F730F95",
+        "status": "公开网页核证",
+        "detail": "收录鸦鹊岭镇海云村温家湾桥地名，具体温姓聚居情况待实地核实。"
+      },
+      {
+        "item": "鸦鹊岭镇海云村建制核实",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%B8%A6%E9%B9%8A%E5%B2%AD%E9%95%87",
+        "status": "已核原文",
+        "detail": "确认海云村为宜昌市夷陵区鸦鹊岭镇正式行政村。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p3-yc-yuanan-maopingchang-baiyun-wenjiahe",
+    "name": "远安县茅坪场镇白云村温家河",
+    "aliases": [
+      "白云村温家河",
+      "远安温家河"
+    ],
+    "regionPath": [
+      "湖北省",
+      "宜昌市",
+      "远安县",
+      "茅坪场镇",
+      "白云村温家河"
+    ],
+    "city": "宜昌市",
+    "district": "远安县",
+    "town": "茅坪场镇",
+    "coordinates": {
+      "lng": 111.735,
+      "lat": 31.236,
+      "precision": "town",
+      "note": "宜昌市远安县东北部茅坪场镇白云村区域示意坐标。"
+    },
+    "clusterGroup": "鄂西宜昌夷陵—远安—兴山温姓聚落线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "宜昌市",
+      "远安县",
+      "自然河湾线索",
+      "姓氏渊源待核"
+    ],
+    "summary": "宜昌市远安县茅坪场镇白云村辖域实名自然地名“温家河”，见于中新网湖北频道报道与亿个村地名库；构词属“温家+河”姓氏地名而非温泉水名，但温姓现住户数仍待查县地名志。",
+    "introduction": "温家河位于湖北省宜昌市远安县茅坪场镇白云村境内，地处沮河支流山区河谷地带。\n\n据中新网湖北频道（2023年3月）及乡村地名库（亿个村）记载，茅坪场镇白云村辖域内实有“温家河”地名。经辨析，该地名结构为“温家+河”，不同于温泉或温水河类自然水文命名，指向早期温姓人家沿河定居之河谷聚落；但公开网络尚未查见白云村温氏家谱与现存温姓户数一手材料，故审慎标注为待核线索（clue），待核《远安县地名志》。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于远安县茅坪场镇白云村温家河一带，未见公开宗祠记录。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（鄂西远安茅坪场温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-yc-yuanan-maopingchang-baiyun-wenjiahe.jpg",
+        "caption": "湖北省 宜昌市 远安县 茅坪场镇 远安县茅坪场镇白云村温家河 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中新网湖北：远安县茅坪场镇白云村温家河相关报道",
+        "publisher": "中国新闻网湖北频道（hb.chinanews.com.cn）",
+        "date": "2023-03-31",
+        "summary": "权威新闻报道提及宜昌市远安县茅坪场镇白云村“温家河”地名。",
+        "url": "https://www.hb.chinanews.com.cn/news/2023/0331/389759.html",
+        "grade": "A"
+      },
+      {
+        "title": "远安县茅坪场镇白云村（含自然地名温家河）",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "收录远安县茅坪场镇白云村辖域包含“温家河”。",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=591F73D8A76B85C0",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "白云村“温家河”实名报道核证",
+        "source": "中国新闻网湖北频道（hb.chinanews.com.cn）",
+        "url": "https://www.hb.chinanews.com.cn/news/2023/0331/389759.html",
+        "status": "已核原文线索",
+        "detail": "确认远安县茅坪场镇白云村存在“温家河”地名，其温姓户数与族谱待查《远安县地名志》。"
+      },
+      {
+        "item": "地名库交叉印证",
+        "source": "亿个村（yigecun.com）",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=591F73D8A76B85C0",
+        "status": "公开网页核证",
+        "detail": "亿个村白云村条目同步收录“温家河”地名。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p3-yc-xingshan-zhenzi-wenjiawuchang",
+    "name": "兴山县榛子乡温家屋场",
+    "aliases": [
+      "榛子乡温家屋场",
+      "兴山温家屋场"
+    ],
+    "regionPath": [
+      "湖北省",
+      "宜昌市",
+      "兴山县",
+      "榛子乡",
+      "温家屋场"
+    ],
+    "city": "宜昌市",
+    "district": "兴山县",
+    "town": "榛子乡",
+    "coordinates": {
+      "lng": 110.954,
+      "lat": 31.428,
+      "precision": "town",
+      "note": "宜昌市兴山县东北部高海拔乡镇榛子乡（邻近梅坪村一带）区域示意坐标。"
+    },
+    "clusterGroup": "鄂西宜昌夷陵—远安—兴山温姓聚落线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "宜昌市",
+      "兴山县",
+      "鄂西屋场地名",
+      "高山村落线索"
+    ],
+    "summary": "宜昌市兴山县高海拔乡镇榛子乡（邻近梅坪村一带）地名索引收录“温家屋场”，“屋场”系鄂西山区典型家族聚居老屋聚落称谓，温姓渊源待核。",
+    "introduction": "温家屋场位于湖北省宜昌市兴山县东北部榛子乡（邻近梅坪村一带），地处大巴山余脉高寒山区。在鄂西山区民俗地理中，“屋场”特指宗族先祖聚居营建之成片老屋院落。\n\n据中国街道地名网（openalfa.com）兴山县地名索引收录，榛子乡辖域存在“温家屋场”居民点地名。该屋场现行所属村民小组、温姓户数及清代川鄂移民渊源尚待结合《兴山县地名志》实地查证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于兴山县榛子乡温家屋场一带，暂未见公开宗祠记录。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（鄂西兴山榛子乡温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-yc-xingshan-zhenzi-wenjiawuchang.jpg",
+        "caption": "湖北省 宜昌市 兴山县 榛子乡 兴山县榛子乡温家屋场 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国街道地名索引：湖北省宜昌市兴山县（含榛子乡温家屋场）",
+        "publisher": "OpenAlfa 中国街道地名库",
+        "summary": "收录宜昌市兴山县榛子乡（邻近梅坪村一带）居民点地名“温家屋场”。",
+        "url": "https://zhongguojiedao.openalfa.com/%E5%85%B4%E5%B1%B1%E5%8E%BF",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "兴山县榛子乡“温家屋场”地名索引线索",
+        "source": "OpenAlfa 中国街道地名库",
+        "url": "https://zhongguojiedao.openalfa.com/%E5%85%B4%E5%B1%B1%E5%8E%BF",
+        "status": "已核原文线索",
+        "detail": "记录兴山县榛子乡温家屋场地名，精确村组与温姓迁入史待核县志。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

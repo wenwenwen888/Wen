@@ -1,0 +1,104 @@
+[
+  {
+    "id": "sc-p3-gy-cx-wjh",
+    "name": "高坡镇茯苓村温家河",
+    "aliases": [
+      "茯苓村温家沟",
+      "苍溪高坡温家河"
+    ],
+    "regionPath": [
+      "四川省",
+      "广元市",
+      "苍溪县",
+      "高坡镇",
+      "茯苓村温家河"
+    ],
+    "city": "广元市",
+    "district": "苍溪县",
+    "town": "高坡镇",
+    "coordinates": {
+      "lng": 106.265,
+      "lat": 31.812,
+      "precision": "town",
+      "note": "广元市苍溪县高坡镇区域示意点，请勿用于导航。"
+    },
+    "clusterGroup": "广元苍溪川北温姓自然聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "四川省",
+      "广元市",
+      "苍溪县",
+      "实名温家河",
+      "实名温家沟"
+    ],
+    "summary": "广元市苍溪县高坡镇茯苓村境内实名自然溪谷与聚落地名“温家河”（兼载“温家沟”），填补广元市档案空白。",
+    "introduction": "温家河（周边兼称温家沟）位于四川省广元市苍溪县高坡镇茯苓村，地处川北嘉陵江东岸深丘山地。\n\n高坡镇现辖茯苓村等二十余个行政村与社区，据村级地名数据库（亿个村网）收录，茯苓村周边同时存在“温家河”与“温家沟”两处相联的实名温姓自然地理与村落称谓，为广元市首处明确落位至五级村组的温姓地名聚落。该支温氏入川渊源与家谱字辈尚待实地田野复核。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "广元市苍溪县高坡镇茯苓村温家河"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广元苍溪温氏支系（待考）",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "茯苓村温家河/温家沟地名录存",
+        "detail": "行政区划与村级地名数据库确认苍溪县高坡镇茯苓村留存温家河、温家沟自然地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sc-p3-gy-cx-wjh.jpg",
+        "kind": "location_map",
+        "caption": "四川省 · 苍溪县高坡镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "高坡镇茯苓村及周边温家河、温家沟地名录",
+        "publisher": "亿个村网",
+        "summary": "收录广元市苍溪县高坡镇茯苓村周边“温家河”“温家沟”实名自然地点。",
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=E4D320C65C26D0A9",
+        "grade": "C"
+      },
+      {
+        "title": "高坡镇（苍溪县）行政区划名录",
+        "publisher": "维基百科",
+        "summary": "核实广元市苍溪县高坡镇现辖茯苓村。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%AB%98%E5%9D%A1%E9%95%87",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 四川",
+    "findings": [
+      {
+        "item": "自然村谷地名",
+        "source": "亿个村网",
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=E4D320C65C26D0A9",
+        "status": "已核原文",
+        "detail": "核实广元市苍溪县高坡镇茯苓村周边存“温家河”“温家沟”。"
+      },
+      {
+        "item": "行政区划核对",
+        "source": "维基百科 · 高坡镇",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%AB%98%E5%9D%A1%E9%95%87",
+        "status": "已核原文",
+        "detail": "确认茯苓村隶属广元市苍溪县高坡镇。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

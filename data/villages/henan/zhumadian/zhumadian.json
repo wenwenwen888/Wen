@@ -1,0 +1,634 @@
+[
+  {
+    "id": "ha-zmd-xp-laowencun",
+    "name": "权寨镇老温村",
+    "aliases": [
+      "老温庄",
+      "老温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "权寨镇",
+      "老温村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "权寨镇",
+    "coordinates": {
+      "lng": 113.978,
+      "lat": 33.485,
+      "precision": "town",
+      "note": "定位至驻马店市西平县权寨镇老温村片区乡镇级坐标。"
+    },
+    "clusterGroup": "河南驻马店西平温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "明洪武移民",
+      "《西平县温氏族谱》",
+      "山东昌邑迁入"
+    ],
+    "summary": "西平县权寨镇老温村为豫中南极具代表性的温姓祖居聚落，明洪武年间始祖温希珏自山东莱州府昌邑县仁固村迁此开基，繁衍600余年24代，并外迁形成小温庄、芦庙温庄、宋营村及漯河万金温王村等支脉。",
+    "introduction": "老温村（亦称老温庄）隶属河南省驻马店市西平县权寨镇。据《河南省西平县温氏族谱》第一部《西平县权寨镇老温村温氏家谱》（主编温耀海）及相关地方文献记载，明洪武年间（公元1370—1376年间），始祖温希珏、温希知兄弟自山东莱州府昌邑县仁固村迁入河南。其中兄长温希珏定居西平权寨镇老温村，历经600余年繁衍24代，民国《西平县志》曾载村口人丁兴旺（达1400余人）。明末顺治元年（1644年）六世祖温朝相因避战乱南迁五华里淤泥河畔建小温庄，此后又有后裔续迁芦庙乡温庄、宋营村、人和乡温庄及漯河召陵万金镇温王村等地，老温村遂为西平及周边多村温氏共尊之发祥祖村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "西平老温村温氏先祖墓园与宗族祭祀场所",
+      "locationNote": "驻马店市西平县权寨镇老温村",
+      "description": "近年西平温氏宗亲系统合编出版《河南省西平县温氏族谱》（含老温村、小温庄、芦庙温庄三部子谱），并开展宗族联谊与清明祭祖活动。"
+    },
+    "lineage": {
+      "founder": "温希珏（明洪武年间迁豫始祖）",
+      "generationNumber": 1,
+      "generationBase": "以明洪武间自山东昌邑迁西平始祖温希珏起算一世",
+      "branchId": "henan-xiping-yuzhou-xijue",
+      "branchName": "豫中昌邑迁徙支（温希珏·温希知支）",
+      "generationPoem": [],
+      "generationPoemNote": "据族谱介绍已繁衍24代，公开检索未见完整字辈原文，待核对《西平县权寨镇老温村温氏家谱》原书补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "始祖温希珏与600年24代世系核实",
+          "graphLabel": "山东昌邑仁固村迁西平",
+          "place": "山东省潍坊市昌邑市（明山东莱州府昌邑县仁固村）",
+          "dynastyOrPeriod": "明洪武年间（1370—1376）",
+          "ancestor": "温希珏",
+          "detail": "与弟温希知同自山东莱州府昌邑县仁固村迁河南，兄温希珏开基西平权寨老温村，弟温希知迁禹州神垕温堂村。"
+        }
+      ],
+      "to": [
+        {
+          "findingItem": "始祖温希珏与600年24代世系核实",
+          "graphLabel": "权寨老温村→小温庄→芦庙温庄",
+          "place": "河南省驻马店市西平县芦庙乡温庄村",
+          "dynastyOrPeriod": "明末顺治元年（1644）至清康熙年间",
+          "ancestor": "温朝相（六世）、温克文与温守祖（七世）",
+          "detail": "六世祖温朝相于1644年南迁建小温庄，清康熙间温克文、温守祖再由小温庄迁芦庙温庄及宋营村。",
+          "villageId": "ha-zmd-xp-lumiao-wenzhuang"
+        },
+        {
+          "findingItem": "始祖温希珏与600年24代世系核实",
+          "graphLabel": "外迁漯河万金温王村",
+          "place": "河南省漯河市召陵区万金镇温王村",
+          "dynastyOrPeriod": "明清时期",
+          "ancestor": "温希珏后裔支脉",
+          "detail": "《西平县温氏族谱》记载老温村温氏后裔陆续向周边漯河万金温王村等村落播迁。",
+          "villageId": "ha-lh-zl-wenwang"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间（1370—1376）",
+        "title": "温希珏自山东昌邑迁居开基",
+        "detail": "温希珏由山东莱州府昌邑县仁固村迁至西平县权寨镇老温村落籍。"
+      },
+      {
+        "period": "清顺治元年（1644）",
+        "title": "六世祖温朝相避乱分迁小温庄",
+        "detail": "因明末清初战乱，六世祖温朝相自老温村南迁至淤泥河畔创立小温庄。"
+      },
+      {
+        "period": "清康熙年间",
+        "title": "再分支迁往芦庙温庄与宋营村",
+        "detail": "七世温克文、温守祖等由小温庄续迁芦庙乡温庄及宋营村东半部。"
+      },
+      {
+        "period": "2016—2017年",
+        "title": "合编《河南省西平县温氏族谱》",
+        "detail": "西平各支宗亲合编老温村、小温庄、芦庙温庄三部子谱并开展大型祭祖活动。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》编修及三部子谱概况",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "详细记载《西平县权寨镇老温村温氏家谱》（温耀海主编）、《小温庄温氏家谱》及《芦庙乡温庄温氏家谱》编纂成果。",
+        "url": "https://www.jiapu.tv/x/iskl/213716.html",
+        "grade": "B"
+      },
+      {
+        "title": "西平县权寨镇老温村温希珏、温希知明洪武迁徙源流考",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "记载明洪武年间温希珏、温希知自山东莱州府昌邑县仁固村迁豫，分别开基西平权寨老温村与禹州神垕温堂村，以及顺治元年温朝相迁小温庄、外迁漯河万金温王村等世系。",
+        "url": "https://www.jiapu.tv/xingshi/213725.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "始祖温希珏与600年24代世系核实",
+        "source": "家谱网（《河南省西平县温氏族谱》报道）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/213725.html",
+        "detail": "确认老温村为明洪武间山东昌邑迁入之温希珏开基村，衍生小温庄、芦庙温庄、宋营、万金温王村等支脉。"
+      },
+      {
+        "item": "新修族谱三部子谱编目",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/x/iskl/213716.html",
+        "detail": "核实《西平县权寨镇老温村温氏家谱》作为总谱第一部由温耀海主编。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-zmd-xp-laowencun.jpg",
+        "kind": "ai_realistic",
+        "caption": "河南驻马店西平县权寨镇老温村中原平原村落风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ]
+  },
+  {
+    "id": "ha-zmd-xp-lumiao-wenzhuang",
+    "name": "芦庙乡温庄村（合水温庄）",
+    "aliases": [
+      "合水温庄",
+      "芦庙温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "芦庙乡",
+      "温庄村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "芦庙乡",
+    "coordinates": {
+      "lng": 114.122,
+      "lat": 33.412,
+      "precision": "town",
+      "note": "定位至驻马店市西平县芦庙乡温庄村片区乡镇级坐标。"
+    },
+    "clusterGroup": "河南驻马店西平温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "合水温庄",
+      "《芦庙乡温庄温氏家谱》",
+      "先祖三百年祭典"
+    ],
+    "summary": "西平县芦庙乡温庄村（古称合水温庄）由权寨老温村支脉七世祖温克文与弟温守祖于清康熙年间迁建，并与同乡宋营村东半部同宗共祖；2016年成谱、2017年举行先祖三百年祭祖大典并重修老三门祖碑。",
+    "introduction": "芦庙乡温庄村（又名合水温庄）隶属河南省驻马店市西平县芦庙乡，系权寨镇老温村始祖温希珏后裔之重要分支。据《西平县芦庙乡温庄温氏家谱》（主编温新华、温志业）记载，清康熙年间，权寨小温庄七世祖温克文（又名可畏）携弟温守祖迁至芦庙温庄开基立村；约在康熙十三年至二十三年（1674—1684年）间，温克文长门长子又随叔父温守祖自温庄分迁邻近的芦庙乡宋营村东半部，故两村同宗共祖。村内曾存康熙年间开庄始祖墓（俗称「大老坟」）及古碑。2016年前后宗亲编印《芦庙乡温庄温氏家谱》，并于2017年清明举行先祖三百年拜祖大典，修缮老三门先祖墓碑。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "芦庙温庄开庄始祖墓（大老坟）与老三门先祖墓碑",
+      "locationNote": "驻马店市西平县芦庙乡温庄村",
+      "description": "曾存清康熙年间开庄始祖墓（俗称大老坟）及古碑，历史上有损毁，2017年清明宗亲集资修缮老三门先祖墓碑并举行三百年祭祖大典。"
+    },
+    "lineage": {
+      "founder": "温克文（又名可畏）、温守祖（清康熙间开庄祖）",
+      "generationNumber": 7,
+      "generationBase": "以明洪武间迁西平权寨老温村始祖温希珏为一世起算",
+      "branchId": "henan-xiping-yuzhou-xijue",
+      "branchName": "豫中昌邑迁徙支（西平芦庙温庄房）",
+      "generationPoem": [],
+      "generationPoemNote": "2016年已编成《西平县芦庙乡温庄温氏家谱》并收录宋营温氏世系，公开检索未列字辈全文。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "清康熙间自权寨小温庄迁入",
+          "graphLabel": "西平权寨小温庄迁芦庙温庄",
+          "place": "河南省驻马店市西平县权寨镇老温村（经小温庄）",
+          "dynastyOrPeriod": "清康熙年间",
+          "ancestor": "温克文、温守祖",
+          "detail": "系权寨老温村温希珏七世孙，由小温庄再迁至芦庙乡温庄（合水温庄）立村。",
+          "villageId": "ha-zmd-xp-laowencun"
+        }
+      ],
+      "to": [
+        {
+          "place": "河南省驻马店市西平县芦庙乡宋营村",
+          "dynastyOrPeriod": "清康熙年间（约1674—1684）",
+          "ancestor": "温克文长门长子、温守祖",
+          "detail": "从温庄迁居同乡宋营村东半部，与温庄村同宗共祖并同载入谱。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清康熙年间",
+        "title": "温克文、温守祖开基芦庙温庄",
+        "detail": "自西平权寨小温庄迁居芦庙乡温庄（合水温庄），随后于约1674—1684年间分支迁入同乡宋营村。"
+      },
+      {
+        "period": "2016年",
+        "title": "编成《西平县芦庙乡温庄温氏家谱》",
+        "detail": "由温新华、温志业等主编，系统梳理芦庙温庄与宋营村同宗世系。"
+      },
+      {
+        "period": "2017年清明",
+        "title": "举行先祖三百年祭祖大典并重修墓碑",
+        "detail": "合族举行芦庙温庄温氏拜祖大典，修缮老三门先祖墓碑。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西平芦庙乡温庄温氏家谱与2017年祭祖修碑纪实",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "2017",
+        "summary": "记载芦庙温庄（合水温庄）由七世祖温克文、温守祖于康熙年间自小温庄迁建，及2017年清明祭祖修坟立碑活动。",
+        "url": "https://www.jiapu.tv/xingshi/213775.html",
+        "grade": "B"
+      },
+      {
+        "title": "芦庙乡温庄与宋营村温氏同宗迁徙考",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "详述约1674—1684年间温克文长门长子随叔父温守祖由温庄迁宋营村东半部之渊源。",
+        "url": "https://www.jiapu.tv/xingshi/213765.html",
+        "grade": "B"
+      },
+      {
+        "title": "《西平县芦庙乡温庄温氏家谱》编纂与老三门祭扫报道",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "2017",
+        "summary": "记录温新华、温志业主编家谱及2017年三百年祭扫修缮老三门祖碑详情。",
+        "url": "https://www.jiapu.tv/xingshi/213775.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "康熙间迁建与2017年祭祖修碑核实",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/213775.html",
+        "detail": "确认芦庙乡温庄村（合水温庄）系温克文、温守祖自小温庄迁建，2017年举行修碑祭祖大典。"
+      },
+      {
+        "item": "温庄与宋营村同宗共祖核实",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/213765.html",
+        "detail": "确认约1674—1684年间由温庄分迁宋营村东半部，两村同宗合谱。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-zmd-xp-lumiao-wenzhuang.jpg",
+        "kind": "ai_realistic",
+        "caption": "河南驻马店西平县芦庙乡温庄村（合水温庄）田园聚落示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ]
+  },
+  {
+    "id": "ha-p3-zmd-xp-xiaowenzhuang",
+    "name": "权寨镇小温庄",
+    "aliases": [
+      "小温庄",
+      "权寨小温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "权寨镇",
+      "小温庄"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "权寨镇",
+    "coordinates": {
+      "lng": 114.122,
+      "lat": 33.368,
+      "precision": "town",
+      "note": "定位至驻马店市西平县权寨镇小温庄（老温村南约6华里淤泥河畔）乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "豫中昌邑迁徙温氏支脉",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "权寨镇",
+      "温氏族谱实证",
+      "温朝相开基"
+    ],
+    "summary": "小温庄位于河南省驻马店市西平县权寨镇淤泥河畔（老温村南约6华里），据《河南省西平县温氏族谱》实证，清顺治元年（约1644年）明洪武昌邑迁豫始祖温希珏支六世祖温朝相自老温村南迁立村，并修有《小温庄温氏子谱》，世系清晰。",
+    "introduction": "小温庄位于河南省驻马店市西平县权寨镇老温村以南约6华里淤泥河畔，属豫中「山东昌邑迁豫温氏支脉」（温希珏·温希知支）核心原生分支自然村。据《河南省西平县温氏族谱》及《老温村温氏渊源》记载，明洪武年间（1370—1376年）始祖温希珏自山东莱州府昌邑县仁固村迁居西平老温村后，至明末清初顺治元年（约1644年），六世祖温朝相为避兵乱与水涝自老温村南迁6华里至淤泥河畔另立新村，遂名「小温庄」。该支后人不仅在当地繁衍生息并独立修有《小温庄温氏族谱》子谱，亦进一步向外播迁至西平芦庙乡温庄、人和乡温庄、宋营村及周边地区，与老温村共守太原堂祖脉。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "老温村—小温庄温氏共宗体系（小温庄分谱）",
+      "locationNote": "西平县权寨镇小温庄（宗祠主脉依附权寨老温村）",
+      "description": "与权寨镇老温村同宗共祖，修有《西平县温氏族谱》小温庄子谱，具体独立小祠现状待实地踏勘。"
+    },
+    "lineage": {
+      "founder": "温朝相（老温村温希珏支六世祖，顺治元年约1644年立村）",
+      "generationNumber": 6,
+      "generationBase": "西平权寨老温村明洪武始迁祖温希珏起算第6世",
+      "branchId": "henan-xiping-yuzhou-xijue",
+      "branchName": "豫中昌邑迁徙支（温希珏·温希知支）",
+      "generationPoem": [],
+      "generationPoemNote": "族谱实证始迁祖温希珏至六世温朝相迁小温庄世系，完整字辈诗原文未见本次公开网页全文披露，暂留空待阅谱本补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "六世祖温朝相自老温村南迁立村",
+          "graphLabel": "清顺治元年（约1644年）自老温村南迁6华里",
+          "place": "河南省驻马店市西平县权寨镇老温村",
+          "dynastyOrPeriod": "明末清初（顺治元年，约1644年）",
+          "ancestor": "温朝相（六世祖）",
+          "detail": "据《西平县温氏族谱》，明末清初老温村六世祖温朝相南迁6华里至淤泥河畔建立小温庄。",
+          "villageId": "ha-zmd-xp-laowencun"
+        }
+      ],
+      "to": [
+        {
+          "findingItem": "六世祖温朝相顺治元年立小温庄谱牒核实",
+          "graphLabel": "清代分迁西平芦庙温庄及周边村落",
+          "place": "河南省驻马店市西平县芦庙乡温庄村",
+          "dynastyOrPeriod": "明末清初至康熙年间",
+          "ancestor": "温希珏后裔支脉",
+          "detail": "老温村与小温庄后裔陆续向芦庙乡温庄、宋营村及人和乡温庄等地分迁繁衍。",
+          "villageId": "ha-zmd-xp-lumiao-wenzhuang"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间（1370—1376年）",
+        "title": "始祖温希珏自山东昌邑迁居西平老温村",
+        "detail": "温希珏、温希知兄弟自山东莱州府昌邑县仁固村迁入河南，温希珏落籍西平老温村。"
+      },
+      {
+        "period": "清顺治元年（约1644年）",
+        "title": "六世祖温朝相南迁立小温庄",
+        "detail": "老温村六世祖温朝相向南迁徙6华里至淤泥河畔建立新村，即小温庄。"
+      },
+      {
+        "period": "近现代",
+        "title": "编修《西平县温氏族谱》小温庄子谱",
+        "detail": "与老温村、芦庙温庄共构西平温氏三部子谱体系，维系600余年宗亲联谊。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-p3-zmd-xp-xiaowenzhuang.jpg",
+        "kind": "ai_realistic",
+        "caption": "河南驻马店西平县权寨镇小温庄淤泥河畔传统聚落风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南西平老温村温氏渊源》关于六世祖温朝相南迁小温庄记载",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "明确记载温希珏明洪武八年迁老温村，六世祖温朝相南迁6华里至淤泥河畔立小温庄，九世祖师光迁人和乡温庄。",
+        "url": "https://www.jiapu.tv/xingshi/213725.html",
+        "grade": "B"
+      },
+      {
+        "title": "西平县温氏族谱小温庄迁徙与顺治元年立村记述",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "进一步佐证顺治元年（约1644年）六世祖温朝相南迁淤泥河畔建立小温庄并派生周边支脉。",
+        "url": "https://www.jiapu.tv/xingshi/213759.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "六世祖温朝相顺治元年立小温庄谱牒核实",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/213725.html",
+        "detail": "确认小温庄由老温村温希珏支六世祖温朝相南迁6华里立村，归属权寨镇片区。"
+      },
+      {
+        "item": "淤泥河畔立村年份（约1644年）复核",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/213759.html",
+        "detail": "复核小温庄建村时间为明末清初顺治元年，与老温村、芦庙温庄构成西平核心宗支链。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "ha-p3-zmd-zy-dawencun",
+    "name": "汝南埠镇大温村",
+    "aliases": [
+      "大温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "正阳县",
+      "汝南埠镇",
+      "大温村"
+    ],
+    "city": "驻马店市",
+    "district": "正阳县",
+    "town": "汝南埠镇",
+    "coordinates": {
+      "lng": 114.285,
+      "lat": 32.512,
+      "precision": "town",
+      "note": "定位至驻马店市正阳县汝南埠镇大温村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河南驻马店温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "正阳县",
+      "汝南埠镇",
+      "温姓合作社实证"
+    ],
+    "summary": "大温村隶属河南省驻马店市正阳县汝南埠镇，为现行建制行政村（大温村村民委员会），村内建有大温村小学与集体股份经济合作社，且河南广播网报道实证当地村民创办温氏果蔬专业合作社带动增收，具体温氏族谱待实地核查。",
+    "introduction": "大温村位于河南省驻马店市正阳县汝南埠镇境内，地处淮河以北豫南平原。行政区划网与企业信用信息确认大温村设有大温村村民委员会、大温村股份经济合作社及大温村小学；河南广播网（hnr.cn）公开报道该村通过成立温氏专业合作社引进明月梨等特色果业带动村民脱贫增收，印证了村内温姓居民的存续与活跃。该村具体温姓开基年代及是否与驻马店西平温氏存在迁徙联系待实地查谱考证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "正阳县汝南埠镇大温村（待实地排查）",
+      "description": "未见公开宗祠建制文献，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "豫南驻马店正阳温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "公开媒体已实证村内有温姓合作社及大温村建制，具体始祖与字辈待查谱补录。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "汝南埠镇大温村行政建制与温氏特色果业合作社",
+        "detail": "确认大温村委会建制，河南广播网报道村内成立温氏专业合作社发展明月梨等特色种植。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/ha-p3-zmd-zy-dawencun.jpg",
+        "kind": "location_map",
+        "caption": "河南省 · 正阳县汝南埠镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "正阳县汝南埠镇行政区划辖村名录（大温村）",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "确认大温村隶属河南省驻马店市正阳县汝南埠镇。",
+        "url": "http://www.xzqh.org/html/show/ha/13589.html",
+        "grade": "B"
+      },
+      {
+        "title": "河南广播网关于正阳县汝南埠镇大温村温氏专业合作社与果树产业报道",
+        "publisher": "河南广播网（hnr.cn）",
+        "date": "待考",
+        "summary": "省级官媒报道正阳县汝南埠镇大温村通过温氏专业合作社发展特色明月梨果业，佐证温姓居民与村落实况。",
+        "url": "http://zmd.hnr.cn/jpyc/20171226/351200/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "正阳县汝南埠镇大温村行政建制与官媒温姓佐证",
+        "source": "河南广播网（hnr.cn）",
+        "status": "公开网页核证",
+        "url": "http://zmd.hnr.cn/jpyc/20171226/351200/",
+        "detail": "确认河南省驻马店市正阳县汝南埠镇大温村建制及当地温氏专业合作社经营实况。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "ha-p3-zmd-yc-wenzhuang",
+    "name": "沙河店镇温庄村",
+    "aliases": [
+      "温庄村",
+      "泌阳沙河店温庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "驿城区",
+      "沙河店镇",
+      "温庄村"
+    ],
+    "city": "驻马店市",
+    "district": "驿城区",
+    "town": "沙河店镇",
+    "coordinates": {
+      "lng": 113.595,
+      "lat": 32.982,
+      "precision": "town",
+      "note": "定位至驻马店市驿城区沙河店镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "河南驻马店温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "驿城区",
+      "沙河店镇",
+      "原属泌阳县",
+      "温字村名线索"
+    ],
+    "summary": "温庄村隶属河南省驻马店市驿城区沙河店镇（历史上原属泌阳县东部、板桥水库下游，后划归驿城区管辖），政务与区划名录确认其现行行政村建制，具体温姓开基历史与族谱待实地核查。",
+    "introduction": "温庄村位于河南省驻马店市驿城区西部沙河店镇境内，地处板桥水库下游、北部山岗丘陵向南部平原过渡地带。沙河店镇始建于1912年，历史上原隶属泌阳县东部，后因行政区划调整划归驻马店市驿城区管辖（部分旧资料仍沿称泌阳县沙河店镇）。维基百科、行政区划网及政务报道确认温庄村为该镇下辖行政村，其温姓具体迁徙年代及宗族渊源待实地查证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "驿城区沙河店镇温庄村（待实地排查）",
+      "description": "未见公开宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "豫南驻马店驿城待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，留空待考。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1912年及以后",
+        "title": "沙河店集镇建置与区划由泌阳划归驿城区",
+        "detail": "沙河店镇原属泌阳县东部，后划归驻马店市驿城区，温庄村随之隶属驿城区沙河店镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/ha-p3-zmd-yc-wenzhuang.jpg",
+        "kind": "location_map",
+        "caption": "河南省 · 驿城区沙河店镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "驻马店市驿城区沙河店镇行政区划辖村名录（温庄村）",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "确认温庄村隶属河南省驻马店市驿城区沙河店镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B2%99%E6%B2%B3%E5%BA%97%E9%95%87_(%E6%B3%8C%E9%98%B3%E5%8E%BF)",
+        "grade": "B"
+      },
+      {
+        "title": "沙河店镇建置沿革（原属泌阳县划归驿城区）",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "核实沙河店镇1912年建镇及由泌阳县划归驻马店市驿城区的行政区划沿革。",
+        "url": "https://www.xzqh.org/html/show/ha/13570.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 河南",
+    "findings": [
+      {
+        "item": "沙河店镇温庄村归属驿城区（原属泌阳县）纠偏核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B2%99%E6%B2%B3%E5%BA%97%E9%95%87_(%E6%B3%8C%E9%98%B3%E5%8E%BF)",
+        "detail": "确认现行五级区划为河南省驻马店市驿城区沙河店镇温庄村，避免沿用旧泌阳县归属。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

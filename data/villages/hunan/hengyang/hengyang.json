@@ -1,0 +1,695 @@
+[
+  {
+    "id": "hn-hy-hd-sanzhang-wenjiachong",
+    "name": "衡东县三樟镇温家冲村",
+    "aliases": [
+      "温家冲村",
+      "三樟温家冲"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "衡东县",
+      "三樟镇",
+      "温家冲村"
+    ],
+    "city": "衡阳市",
+    "district": "衡东县",
+    "town": "三樟镇",
+    "coordinates": {
+      "lng": 112.952,
+      "lat": 27.272,
+      "precision": "town",
+      "note": "三樟镇区域示意坐标，村委会精确位置待测绘核验。"
+    },
+    "clusterGroup": "湘中衡山—衡东温姓片区",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖南省",
+      "衡东县",
+      "实名行政村",
+      "政务公路名录"
+    ],
+    "summary": "湖南省衡阳市衡东县三樟镇实名村级地名（区划代码 430424208210），衡阳市交通局 2022 年农村公路汇总表明确载有“贺长线至温家冲十三组”。",
+    "introduction": "温家冲村位于湖南省衡阳市衡东县北部三樟镇（原三樟乡于 2015 年与大桥镇合并为三樟镇），地处湘江冲积平原与低丘过渡带，区划代码 430424208210，邮编 421431。\n\n衡阳市交通运输局发布的《2022年衡阳市农村公路提质改造目标完成汇总表》记录了路线编码 C230430424 的“贺长线至温家冲十三组”农村公路项目。历史上衡东县于 1966 年自衡山县湘江以东析置，本村与明洪武年间温嗣良迁居“衡山前山湘东”的传统分布区相邻，但村内现今温姓户数、开基始祖及是否隶属衡山太原堂支脉，尚需实地查访或核对家谱。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2015年",
+        "title": "原三樟乡并入三樟镇",
+        "detail": "原三樟乡与大桥镇成建制合并设立三樟镇，温家冲归属三樟镇辖区。"
+      },
+      {
+        "period": "2022年",
+        "title": "农村公路提质改造公示",
+        "detail": "衡阳市交通运输局公布“贺长线至温家冲十三组”（C230430424）完成农村公路提质改造。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hn-hy-hd-sanzhang-wenjiachong.jpg",
+        "kind": "ai_realistic",
+        "caption": "衡东县三樟镇湘江河谷乡村风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2022年衡阳市农村公路提质改造目标完成汇总表（含衡东县贺长线至温家冲十三组）",
+        "publisher": "衡阳市交通运输局",
+        "date": "2022",
+        "summary": "衡阳市政府网政务公开表记录衡东县三樟镇区域“贺长线至温家冲十三组”（路线编码 C230430424，约0.47公里）。",
+        "url": "https://www.hengyang.gov.cn/DFS//file/2022/12/14/202212140955005276iadce.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "三樟镇（原三樟乡）行政区划与温家冲村条目",
+        "publisher": "维基百科",
+        "summary": "载明衡东县原三樟乡（2015年并入三樟镇）下辖温家冲村，行政区划代码 430424208210。",
+        "url": "https://zh.wikipedia.org/wiki/Template:PRC_admin/data/43/04/24/208/210",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "行政村名与村组政务核验",
+        "source": "衡阳市交通运输局",
+        "url": "https://www.hengyang.gov.cn/DFS//file/2022/12/14/202212140955005276iadce.pdf",
+        "status": "政府公开文件确认地名",
+        "detail": "确认衡东县三樟镇存在温家冲及温家冲十三组，村内现今温姓户数及宗谱支系待实地补查。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-hy-hs-qianshan-xiangdong",
+    "name": "衡山县前山湘东（谱载地名）",
+    "aliases": [
+      "衡山前山湘东温氏",
+      "衡山长江镇高桥温家冲片区"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "衡山县",
+      "乡镇待考",
+      "前山湘东（谱载地名）"
+    ],
+    "city": "衡阳市",
+    "district": "衡山县",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 112.868,
+      "lat": 27.232,
+      "precision": "county",
+      "note": "衡山县区域示意点；1966年原衡山湘江以东析置衡东县，谱载“前山湘东”今具体乡镇待考。"
+    },
+    "clusterGroup": "湘中衡山—衡东温姓片区",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "衡山县",
+      "太原堂",
+      "明洪武入湘",
+      "四修族谱"
+    ],
+    "summary": "清乾隆、同治、宣统历次《衡山温氏族谱》（太原堂）记载，北宋温可久十二世孙温嗣良（字昌后）于明洪武年间自江西泰和武溪迁居衡山前山湘东。",
+    "introduction": "衡山温氏是湖南省存世族谱版本最连续、文献记载最清晰的明初“江西填湖广”温姓支脉之一。\n\n据《衡山温氏续修族谱》（清乾隆四十年即 1775 年温典常主修、同治六年即 1867 年温遵陆主修，太原堂）及《衡山温氏四修族谱》（清宣统二年即 1910 年温涧吾主修）谱目记载：其一世祖为北宋初人温可久（字富有）；五世孙温礼（字孟嘉）于北宋天圣九年迁居江西泰和县西昌武溪；十二世孙温嗣良（字昌后）于明洪武年间自江西徙居湖南衡山前山湘东。另据现代地方村名与交通资料，衡山县北部长江镇高桥村一带亦有“温家冲”地片。因 1966 年原衡山县湘江以东析置衡东县，“前山湘东”对应的今确切自然村落及宗祠遗址仍需核对原谱图说。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "衡山温氏宗祠（谱载祠祭与祠堂图）",
+      "locationNote": "旧谱载衡山前山湘东，今址待查。",
+      "description": "《衡山温氏族谱》载有祠祭仪注、享堂主文及祠堂图。"
+    },
+    "lineage": {
+      "founder": "温嗣良（字昌后）",
+      "generationNumber": 12,
+      "generationBase": "以北宋初年温可久（字富有）为一世起算，温嗣良为十二世孙、迁衡山始祖",
+      "branchId": "branch-hn-hengshan-taiyuan",
+      "branchName": "衡山温氏（太原堂 · 明洪武温嗣良支）",
+      "generationPoem": [],
+      "generationPoemNote": "清同治、宣统谱卷二载有“班行诗句”，公开目录未录全文，待核原谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省吉安市泰和县西昌武溪（旧属庐陵/吉安府）",
+          "dynastyOrPeriod": "明洪武年间（1368—1398）",
+          "ancestor": "温嗣良（字昌后）",
+          "detail": "北宋天圣九年五世孙温礼迁泰和武溪，明洪武间十二世孙温嗣良由江西徙居湖南衡山前山湘东。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间",
+        "title": "温嗣良迁居衡山前山湘东",
+        "detail": "十二世孙温嗣良（字昌后）自江西泰和西昌武溪迁入湖南衡山开基。"
+      },
+      {
+        "period": "清乾隆四十年（1775年）",
+        "title": "续修《衡山温氏族谱》",
+        "detail": "温典常主修、温赤岩纂修《温氏续修族谱》二卷。"
+      },
+      {
+        "period": "清同治六年（1867年）至宣统二年（1910年）",
+        "title": "再修、四修太原堂温氏族谱",
+        "detail": "温遵陆主修同治六年六卷本、温涧吾主修宣统二年六卷本《温氏四修族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-hy-hs-qianshan-xiangdong.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 衡山县乡镇待考区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《衡山温氏续修族谱》（乾隆/同治）与《温氏四修族谱》（宣统）谱目",
+        "publisher": "云家谱（yunjiapu.com）",
+        "summary": "载始祖温可久、五世温礼迁江西泰和西昌武溪、十二世温嗣良明洪武间迁衡山前山湘东，堂号太原堂。",
+        "url": "https://www.yunjiapu.com/c/pdf?orderway=desc&page=4",
+        "grade": "C"
+      },
+      {
+        "title": "衡山温氏历次修谱书目汇编",
+        "publisher": "家谱网（jiapu.tv）",
+        "summary": "列出清乾隆四十年、同治六年、宣统二年三部衡山温氏族谱编纂者、卷数及太原堂堂号。",
+        "url": "https://www.jiapu.tv/x/268/",
+        "grade": "C"
+      },
+      {
+        "title": "衡山县交通与长江镇温家冲周边规划信息",
+        "publisher": "衡阳市人民政府网",
+        "summary": "涉及衡山县交通规划中的温家冲路段/组别记录。",
+        "url": "https://www.hengyang.gov.cn/DFS//file/2022/12/14/202212140955005276iadce.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "明洪武温嗣良入衡山谱目",
+        "source": "云家谱（yunjiapu.com）",
+        "url": "https://www.yunjiapu.com/c/pdf?orderway=desc&page=4",
+        "status": "谱目多源交叉印证待核原谱",
+        "detail": "明确记载温嗣良明洪武间由江西泰和西昌武溪迁衡山前山湘东，今确切村落与班行诗全文待查原谱。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-hy-zx-zhengxiang-wenjiatai",
+    "name": "蒸湘区蒸湘街道温家台社区",
+    "aliases": [
+      "温家台",
+      "温家台社区"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "蒸湘区",
+      "蒸湘街道",
+      "温家台社区"
+    ],
+    "city": "衡阳市",
+    "district": "蒸湘区",
+    "town": "蒸湘街道",
+    "coordinates": {
+      "lng": 112.583,
+      "lat": 26.898,
+      "precision": "town",
+      "note": "衡阳市蒸湘区蒸湘街道区域示意点。"
+    },
+    "clusterGroup": "湘中衡阳城区老地名片区",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖南省",
+      "衡阳市",
+      "实名社区",
+      "老地名线索"
+    ],
+    "summary": "湖南省衡阳市蒸湘区蒸湘街道下辖标准社区，见于湖南省政府政务公开页面；地名循衡阳“姓氏+家+台”传统命名，早期温姓聚居史待查衡阳地名志。",
+    "introduction": "温家台社区隶属湖南省衡阳市蒸湘区蒸湘街道，系衡阳城区保留下来的传统老地名之一，多次见于湖南省人民政府政务网站及行政区划名录。\n\n衡阳城郊历史上多以“姓氏+家+台/坪/巷”命名村落与高地聚落（如左家台、廖家台、温家台）。随着城市化扩张，原城郊温家台已转为城市社区。本处暂按实名社区地名线索建档，其早年温姓开基人、旧祠遗址及是否存留宗谱，需进一步核查《衡阳市地名志》。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hn-hy-zx-zhengxiang-wenjiatai.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 蒸湘区蒸湘街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖南省人民政府门户网站涉及衡阳蒸湘街道温家台社区政务信息",
+        "publisher": "湖南省人民政府网",
+        "summary": "官方政务页面明确列出衡阳市蒸湘区蒸湘街道温家台社区。",
+        "url": "http://www.hunan.gov.cn/hnyw/szdt/202208/t20220819_27595686.html",
+        "grade": "A"
+      },
+      {
+        "title": "蒸湘街道行政区划（含温家台社区）",
+        "publisher": "维基百科",
+        "summary": "载明温家台社区隶属衡阳市蒸湘区蒸湘街道。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%92%B8%E6%B9%98%E8%A1%97%E9%81%93",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "标准社区地名确认",
+        "source": "湖南省人民政府网",
+        "url": "http://www.hunan.gov.cn/hnyw/szdt/202208/t20220819_27595686.html",
+        "status": "政府公开文件确认地名",
+        "detail": "确认蒸湘街道温家台社区地名存在，早年温姓开基与宗谱情况尚待查《衡阳市地名志》。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p3-hy-hs-jiangdong-wenjiazu",
+    "name": "衡山县江东乡江东村温家组",
+    "aliases": [
+      "江东村温家组",
+      "衡山江东温家"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "衡山县",
+      "江东乡",
+      "江东村温家组"
+    ],
+    "city": "衡阳市",
+    "district": "衡山县",
+    "town": "江东乡",
+    "coordinates": {
+      "lng": 112.908,
+      "lat": 27.272,
+      "precision": "town",
+      "note": "衡山县江东乡中心示意坐标，江东村温家组精确点位待测。"
+    },
+    "clusterGroup": "湘南衡山—衡阳太原堂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "湖南省",
+      "衡阳市",
+      "衡山县",
+      "村民小组",
+      "湘江流域"
+    ],
+    "summary": "衡阳市衡山县江东乡江东村下辖现行村民小组，系明初温嗣良入衡山后在衡山本地首次落实到的具体村组级实名聚落之一。",
+    "introduction": "温家组隶属湖南省衡阳市衡山县江东乡江东村，位于湘江沿岸平原丘陵区，行政建制至今保持完整。\n\n前序档案仅收录《衡山温氏族谱》所载历史片区“前山湘东”，本轮深挖在邮编库及行政区划资料中落实到衡山县江东乡江东村温家组这一现行实名村组。该村地处衡山核心地域，与明洪武年间自江西庐陵迁衡山的太原堂温嗣良支脉地理高度重合，但是否直系同支仍须核对村藏老谱确认。",
+    "ancestralHall": {
+      "hallName": "待考（衡山温氏多尊太原堂）",
+      "shrineName": "待考",
+      "locationNote": "位于衡阳市衡山县江东乡江东村温家组，宗祠存否待核。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（衡山江东温氏，与太原堂温嗣良支关系待核）",
+      "generationPoem": [],
+      "generationPoemNote": "待实地比对《衡山温氏族谱》班行诗句确认。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "实名列入江东乡江东村村民小组",
+        "detail": "公开邮编与村级地址库收录衡山县江东乡江东村温家组，江东乡现行建制延续至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-p3-hy-hs-jiangdong-wenjiazu.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 衡山县江东乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖南省衡阳市衡山县江东乡江东村温家组邮编地址条目",
+        "publisher": "邮编库（youbianku.com）",
+        "summary": "明确收录湖南省衡阳市衡山县江东乡江东村温家组地址。",
+        "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:421341",
+        "grade": "B"
+      },
+      {
+        "title": "衡山县江东乡现行行政区划与江东村建制条目",
+        "publisher": "维基百科",
+        "summary": "核实江东乡及下辖江东村为衡山县现行标准行政建制。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B1%9F%E4%B8%9C%E4%B9%A1_(%E8%A1%A1%E5%B1%B1%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 湖南",
+    "findings": [
+      {
+        "item": "江东乡江东村温家组实名村组核实",
+        "source": "邮编库（youbianku.com）",
+        "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:421341",
+        "status": "地图与地名库核证",
+        "detail": "确认衡阳市衡山县江东乡江东村下辖温家组。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p3-hy-hs-changjiang-wenjiachong",
+    "name": "衡山县长江镇高桥村温家冲（含上、下温家冲）",
+    "aliases": [
+      "高桥村温家冲",
+      "上温家冲",
+      "下温家冲"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "衡山县",
+      "长江镇",
+      "高桥村温家冲"
+    ],
+    "city": "衡阳市",
+    "district": "衡山县",
+    "town": "长江镇",
+    "coordinates": {
+      "lng": 112.952,
+      "lat": 27.326,
+      "precision": "town",
+      "note": "衡山县长江镇中心示意坐标，高桥村上/下温家冲精确点位待测。"
+    },
+    "clusterGroup": "湘南衡山—衡阳太原堂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "湖南省",
+      "衡阳市",
+      "衡山县",
+      "自然冲塅",
+      "上下村落群"
+    ],
+    "summary": "位于衡山县长江镇高桥村境内的成片温姓地名群，包含温家冲、上温家冲、下温家冲三处相连自然聚落，系衡山本地重要实名温姓聚落线索。",
+    "introduction": "温家冲位于湖南省衡阳市衡山县北部长江镇高桥村境内，地处湘江东岸至丘陵过渡带（与衡东县隔江或毗邻相望）。\n\n据村落地理数据库（亿个村）高桥村周边地点记录，该处同时存有“温家冲”“上温家冲”“下温家冲”三处递进式自然聚落名称，显示历史上温姓家族在此山冲内曾有一定规模的繁衍与分房聚居。该处与明初迁入衡山的太原堂温嗣良支脉（前山湘东）地缘极为接近，具体世系归属有待实地对接原谱。",
+    "ancestralHall": {
+      "hallName": "待考（衡山温氏多尊太原堂）",
+      "shrineName": "待考",
+      "locationNote": "位于衡山县长江镇高桥村上、下温家冲一带，宗祠存否待实地勘查。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（衡山长江高桥温氏，与太原堂支关系待核）",
+      "generationPoem": [],
+      "generationPoemNote": "待核衡山原谱确认。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "保留上、下温家冲连片聚落地名",
+        "detail": "公开村落名录收录衡山县长江镇高桥村周边存有温家冲、上温家冲、下温家冲三处关联地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-p3-hy-hs-changjiang-wenjiachong.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 衡山县长江镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "衡山县长江镇高桥村周边地点“温家冲/上温家冲/下温家冲”条目",
+        "publisher": "亿个村",
+        "summary": "收录衡阳市衡山县长江镇高桥村周边包含温家冲、上温家冲、下温家冲三处自然地名。",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=00FE1A27221AF066",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 湖南",
+    "findings": [
+      {
+        "item": "连片温家冲聚落地名核实",
+        "source": "亿个村",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=00FE1A27221AF066",
+        "status": "地图与地名库核证",
+        "detail": "确认衡山县长江镇高桥村存有温家冲、上温家冲、下温家冲连片聚落名称。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p3-hy-cn-guanling-wenjiatang",
+    "name": "常宁市官岭镇七龙村温家塘",
+    "aliases": [
+      "七龙村温家塘",
+      "官岭温家塘"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "常宁市",
+      "官岭镇",
+      "七龙村温家塘"
+    ],
+    "city": "衡阳市",
+    "district": "常宁市",
+    "town": "官岭镇",
+    "coordinates": {
+      "lng": 112.468,
+      "lat": 26.548,
+      "precision": "town",
+      "note": "衡阳市常宁市官岭镇中心示意坐标，七龙村温家塘精确点位待测。"
+    },
+    "clusterGroup": "湘南衡山—衡阳太原堂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖南省",
+      "衡阳市",
+      "常宁市",
+      "自然村组",
+      "湘南丘陵"
+    ],
+    "summary": "位于衡阳市常宁市官岭镇七龙村境内的自然聚落地名“温家塘”，填补衡阳南部常宁市温姓聚落线索空白。",
+    "introduction": "温家塘位于湖南省衡阳市常宁市官岭镇七龙村境内，地处湘南丘陵农耕区，邻近舂陵水与湘江支流地带。\n\n据村落地理数据库（亿个村）七龙村周边地点名录，当地实名收录有“温家塘”自然村落或村民小组地名。其属“姓氏+水塘”标准湘南村落命名形态，惟具体温姓聚居人口规模、入常迁徙源流与宗祠族谱状况尚待进一步实地调查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于常宁市官岭镇七龙村温家塘，宗祠存否待核。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（衡阳常宁温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱记载，待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "见录于官岭镇七龙村周边地点名录",
+        "detail": "公开村落名录收录常宁市官岭镇七龙村境内自然地名“温家塘”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-p3-hy-cn-guanling-wenjiatang.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 常宁市官岭镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "衡阳市常宁市官岭镇七龙村周边地点“温家塘”条目",
+        "publisher": "亿个村",
+        "summary": "收录湖南省衡阳市常宁市官岭镇七龙村周边自然地点包含“温家塘”。",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=F6C9164DB64E1D55",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 湖南",
+    "findings": [
+      {
+        "item": "常宁官岭镇七龙村温家塘自然地名收录",
+        "source": "亿个村",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=F6C9164DB64E1D55",
+        "status": "地图与地名库核证",
+        "detail": "确认常宁市官岭镇七龙村存在“温家塘”自然村落线索。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p3-hy-ly-leiyang-wenshi",
+    "name": "耒阳市温氏（《沁县唐村温氏家谱》谱载祖源地）",
+    "aliases": [
+      "耒阳温氏",
+      "衡阳耒阳外迁温氏祖地"
+    ],
+    "regionPath": [
+      "湖南省",
+      "衡阳市",
+      "耒阳市",
+      "乡镇待考",
+      "耒阳市温氏（谱载祖源地）"
+    ],
+    "city": "衡阳市",
+    "district": "耒阳市",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 112.859,
+      "lat": 26.422,
+      "precision": "county",
+      "note": "衡阳市耒阳市城区示意坐标，谱载外迁具体老籍乡镇村名待核原谱。"
+    },
+    "clusterGroup": "湘南衡山—衡阳太原堂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "衡阳市",
+      "耒阳市",
+      "谱载祖源",
+      "跨省迁徙"
+    ],
+    "summary": "据1963年续修《沁县唐村温氏家谱》谱目记载，山西长治沁县唐村温氏先祖系由湖南省衡阳市耒阳市迁出，为耒阳历史上存在温氏聚居的重要谱牒旁证。",
+    "introduction": "耒阳市位于湖南省衡阳市南部、耒水中下游，历史悠久，为湘南交通与农耕重镇。\n\n据家谱馆与谱书网收录的1963年（民国五十二年）温圣如、温守德等续修《沁县唐村温氏家谱》提要记载，该支山西省长治市沁县唐村温氏源流明确标注其先祖迁自“湖南省衡阳市耒阳市”（谱载沁县唐村始祖失讳，下分长门八世祖温复业、二门六世祖温楠、三门六世祖温枢等）。该跨省谱牒记录为衡阳耒阳早期存在温氏宗族提供了直接文献线索，惟耒阳本地具体落籍乡镇、留守房支与宗祠遗存，尚待查阅耒阳地方志及民间藏谱补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "具体所属耒阳市乡镇村落与宗祠待核原谱及地方档案。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考（外迁山西支见《沁县唐村温氏家谱》）",
+      "generationNumber": null,
+      "generationBase": "外迁支谱载长门八世祖温复业、二门六世祖温楠、三门六世祖温枢（耒阳老籍世次待核）",
+      "branchId": "",
+      "branchName": "待考（衡阳耒阳温氏祖源线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开谱目未录字辈，待查阅《沁县唐村温氏家谱》原文及耒阳本地谱牒。"
+    },
+    "migrations": {
+      "from": [],
+      "to": [
+        {
+          "place": "山西省长治市沁县南里镇唐村",
+          "dynastyOrPeriod": "具体年代待核（1963年续修谱载）",
+          "ancestor": "温公（祖讳失考，下传温复业、温楠、温枢等支）",
+          "detail": "据《沁县唐村温氏家谱》（1963年温圣如、温守德等编修）谱目提要，该支先祖由湖南省衡阳市耒阳市迁徙至山西沁县南里镇唐村。",
+          "villageId": "sx-cz-qx-tangcun"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "1963年",
+        "title": "外迁支《沁县唐村温氏家谱》载明耒阳祖源",
+        "detail": "温圣如、温守德等续修《沁县唐村温氏家谱》，载明该支温氏源自湖南省衡阳市耒阳市。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hn-p3-hy-ly-leiyang-wenshi.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 耒阳市乡镇待考区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《沁县唐村温氏家谱》谱目提要（载先祖源自湖南衡阳耒阳市）",
+        "publisher": "中华家谱馆（jiapulib.com）",
+        "summary": "记载山西长治沁县唐村温氏先祖由湖南省衡阳市耒阳市迁出之渊源线索。",
+        "url": "https://jiapulib.com/jiapu/41109",
+        "grade": "B"
+      },
+      {
+        "title": "《沁县唐村温氏家谱》（1963年温圣如、温守德等编）著录信息",
+        "publisher": "谱书网（gensbook.com）",
+        "summary": "著录该谱编修者及长门八世祖温复业、二门六世祖温楠、三门六世祖温枢等派系分支。",
+        "url": "https://pu.gensbook.com/post/244680.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 湖南",
+    "findings": [
+      {
+        "item": "外迁家谱谱目证实耒阳温氏渊源",
+        "source": "中华家谱馆（jiapulib.com）",
+        "url": "https://jiapulib.com/jiapu/41109",
+        "status": "谱目文献线索",
+        "detail": "《沁县唐村温氏家谱》明确记录其先祖迁自湖南省衡阳市耒阳市。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

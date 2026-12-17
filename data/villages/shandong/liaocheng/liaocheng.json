@@ -1,0 +1,634 @@
+[
+  {
+    "id": "sd-lc-sxwz",
+    "name": "莘县古云镇温庄村",
+    "aliases": [
+      "古云温庄",
+      "温庄村"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "莘县",
+      "古云镇",
+      "温庄村"
+    ],
+    "city": "聊城市",
+    "district": "莘县",
+    "town": "古云镇",
+    "coordinates": {
+      "lng": 115.49,
+      "lat": 35.87,
+      "precision": "town",
+      "note": "聊城市莘县古云镇区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "鲁西聊城温姓聚落群",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "莘县",
+      "莘县志载录",
+      "革命老区"
+    ],
+    "summary": "聊城市莘县古云镇行政村，《莘县志》（山东地情档案）明确记载温庄革命烈士温希才及土地革命与抗战时期金堤河两岸古云温庄中共支部活动。",
+    "introduction": "温庄村位于山东省聊城市莘县西南部鲁豫交界的古云镇境内，毗邻金堤河流域，地处著名鲁西革命老区（古云镇为鲁西第一党支部旧址所在地）。\n\n据山东省地方史志办公室《山东地情档案》所收《莘县志》明确记载：其“革命烈士英名录”录有温庄籍烈士温希才等人；“创建及活动”章节记载土地革命与抗日战争时期，金堤河两岸古云一带曾建立温庄中共基层支部并开展游击队活动。上述官修方志确证该村近代即有温姓族人聚居，其明清建村始祖及族谱世系待查《莘县地名志》与村谱。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "土地革命及抗日战争时期",
+        "title": "金堤河温庄支部与温希才烈士",
+        "detail": "《莘县志》记载古云一带建立温庄中共基层支部，并录有温庄革命烈士温希才。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-lc-sxwz.jpg",
+        "kind": "location_map",
+        "caption": "山东省 · 莘县古云镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《莘县志·革命烈士英名录》（温庄温希才等条目）",
+        "publisher": "山东地情档案（山东省地方史志办公室）",
+        "summary": "官修方志记载莘县温庄籍革命烈士温希才，证实温庄村存在温姓定居者。",
+        "url": "https://shandong-chorography.org/database/cf4/section/1/article/511/",
+        "grade": "A"
+      },
+      {
+        "title": "《莘县志·创建及活动》（古云温庄中共支部记载）",
+        "publisher": "山东地情档案（山东省地方史志办公室）",
+        "summary": "记载金堤河两岸古云一带建立温庄支部与游击队革命历史。",
+        "url": "https://shandong-chorography.org/database/cf4/section/1/article/275/",
+        "grade": "A"
+      },
+      {
+        "title": "莘县古云镇温庄村行政归属与革命老区概况",
+        "publisher": "莘县人民政府官网",
+        "summary": "核实古云镇鲁西革命老区背景与行政区划。",
+        "url": "https://www.sdxc.gov.cn/jzyl/agzyjyjd/201910/t20191031_11517650.htm",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "方志温姓人物确证",
+        "source": "山东地情档案（山东省地方史志办公室）",
+        "url": "https://shandong-chorography.org/database/cf4/section/1/article/511/",
+        "status": "已核原文",
+        "detail": "《莘县志》明确记载温庄籍革命烈士温希才。"
+      },
+      {
+        "item": "古云温庄红色历史",
+        "source": "山东地情档案（山东省地方史志办公室）",
+        "url": "https://shandong-chorography.org/database/cf4/section/1/article/275/",
+        "status": "已核原文",
+        "detail": "《莘县志》确认金堤河两岸古云一带温庄基层支部历史。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-lc-gxwjz",
+    "name": "冠县东古城镇温家庄村",
+    "aliases": [
+      "东古城温家庄",
+      "温家庄村"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "东古城镇",
+      "温家庄村"
+    ],
+    "city": "聊城市",
+    "district": "冠县",
+    "town": "东古城镇",
+    "coordinates": {
+      "lng": 115.32,
+      "lat": 36.46,
+      "precision": "town",
+      "note": "聊城市冠县东古城镇区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "鲁西聊城温姓聚落群",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "卫运河沿线"
+    ],
+    "summary": "聊城市冠县东古城镇行政村，紧邻卫运河东岸（该镇 1965 年由河北馆陶划归山东冠县），属鲁西运河沿线实名温家庄线索。",
+    "introduction": "温家庄村位于山东省聊城市冠县西部东古城镇境内，紧邻卫运河东岸。历史上东古城镇一带长期属河北馆陶县管辖，1965 年因卫运河界线调整划归山东省冠县，温家庄村一贯隶属东古城镇；同镇另有西木堤村亦存在活跃的冠县温氏宗亲支系。\n\n该村位于冀鲁交界卫运河农耕区，因早期温姓聚居立村而得名。其确切建村年代、始迁祖及字辈尚未在公开档案中核得，待查《冠县地名志》及当地温氏家谱补充。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1965 年",
+        "title": "随东古城镇由河北馆陶划归山东冠县",
+        "detail": "因冀鲁卫运河边界调整，东古城镇（含温家庄村）由河北馆陶县划归山东冠县管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-lc-gxwjz.jpg",
+        "kind": "location_map",
+        "caption": "山东省 · 冠县东古城镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "冠县东古城镇行政区划与 1965 年馆陶划归沿革",
+        "publisher": "维基百科",
+        "summary": "核实温家庄村隶属山东省聊城市冠县东古城镇及 1965 年由河北馆陶划归冠县史实。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%9C%E5%8F%A4%E5%9F%8E%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "冠县东古城镇区划变更简录",
+        "publisher": "行政区划网",
+        "summary": "核实东古城镇温家庄村现行行政村编目。",
+        "url": "http://www.xzqh.org/html/show/sd/29101.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "行政区划与冀鲁划界沿革",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%9C%E5%8F%A4%E5%9F%8E%E9%95%87",
+        "status": "已核原文",
+        "detail": "确认隶属冠县东古城镇及 1965 年自河北馆陶划入山东的沿革。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-lc-gx-donggucheng-ximudi",
+    "name": "东古城镇西木堤村",
+    "aliases": [
+      "西木堤村",
+      "西木堤"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "东古城镇",
+      "西木堤村"
+    ],
+    "city": "聊城市",
+    "district": "冠县",
+    "town": "东古城镇",
+    "coordinates": {
+      "lng": 115.325,
+      "lat": 36.472,
+      "precision": "town",
+      "note": "定位至聊城市冠县东古城镇西木堤村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东聊城温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "东古城镇",
+      "西木堤温氏家族",
+      "字辈实证"
+    ],
+    "summary": "西木堤村隶属山东省聊城市冠县东古城镇（原属馆陶地界、临卫运河东岸），系鲁西知名「山东冠县西木堤温氏家族」重要聚居地，保留传统八字派语「金、玉、魁、贵、传、家、之、宝」，现代以金银花特色种植产业闻名。",
+    "introduction": "西木堤村位于山东省聊城市冠县西部东古城镇境内，毗邻卫运河东岸（历史上曾属馆陶县地界，与东木堤村相邻）。该村虽不以「温」字冠村名，但系鲁西谱牒文献与宗亲网络中广为人知的「山东冠县西木堤温氏家族」核心聚居村，家族世代传承朴实鲜明的八字派语「金、玉、魁、贵、传、家、之、宝」。该村与同镇已建档之东古城镇温家庄村（sd-lc-gxwjz）及本县范寨镇温庄村地理毗邻、互为呼应，构成卫运河畔重要温姓宗族片区；近年该村因发展金银花特色种植获人民网报道，具体一世始迁祖名讳待核对村中族谱原件。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "冠县东古城镇西木堤村（待实地排查）",
+      "description": "本次公开检索已核实西木堤温氏家族及八字派语，村内宗祠建筑遗存待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考（待核对西木堤温氏纸质族谱一世祖）",
+      "branchId": "shandong-guanxian-ximudi",
+      "branchName": "鲁西冠县西木堤温氏支",
+      "generationPoem": [
+        "金",
+        "玉",
+        "魁",
+        "贵",
+        "传",
+        "家",
+        "之",
+        "宝"
+      ],
+      "generationPoemNote": "据公开家谱字辈数据库（jiapuweb.com）及族谱录（zupulu.com）双重核实冠县西木堤温氏传统八字字辈。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清以来",
+        "title": "卫运河畔西木堤温氏家族聚居传辈",
+        "detail": "温氏族人于冠县东古城镇西木堤村聚族繁衍，沿用「金玉魁贵传家之宝」八字辈分。"
+      },
+      {
+        "period": "当代",
+        "title": "东古城镇西木堤村特色农业发展",
+        "detail": "作为冠县东古城镇现行行政村，以金银花特色种植获人民网等主流官媒报道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p3-lc-gx-donggucheng-ximudi.jpg",
+        "caption": "山东聊城冠县东古城镇西木堤村卫运河畔温氏聚落风貌示意（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.2 配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "冠县东古城镇西木堤村行政区划及原属馆陶沿革条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认西木堤村隶属山东省聊城市冠县东古城镇，毗邻卫运河与东木堤村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E5%8F%A4%E5%9F%8E%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "山东冠县西木堤温氏家族谱牒线索",
+        "publisher": "族谱录（zupulu.com）",
+        "date": "待考",
+        "summary": "明确记载「山东冠县西木堤温氏家族」宗族聚居与字辈信息。",
+        "url": "https://wiki.zupulu.com/topic.php?action=viewtopic&docid=557&pagenow=2",
+        "grade": "B"
+      },
+      {
+        "title": "山东冠县温氏字辈「金玉魁贵传家之宝」文献收录",
+        "publisher": "家谱网字辈库（jiapuweb.com）",
+        "date": "待考",
+        "summary": "核实冠县西木堤温氏传统字辈「金玉魁贵传家之宝」。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
+      },
+      {
+        "title": "冠县东古城镇西木堤村金银花特色产业报道",
+        "publisher": "人民网（people.com.cn）",
+        "date": "待考",
+        "summary": "主流官媒证实冠县东古城镇西木堤村现行建制及乡村产业面貌。",
+        "url": "http://dangshi.people.com.cn/n1/2021/0528/c436975-32116322.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "西木堤温氏家族与八字派语双重核证",
+        "source": "族谱录（zupulu.com）",
+        "status": "已核原文",
+        "url": "https://wiki.zupulu.com/topic.php?action=viewtopic&docid=557&pagenow=2",
+        "detail": "确认聊城冠县东古城镇西木堤村为温氏家族重要聚居地，区别于同镇已有温家庄村。"
+      },
+      {
+        "item": "「金玉魁贵传家之宝」字辈核证",
+        "source": "家谱网字辈库（jiapuweb.com）",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "核实冠县西木堤温氏传统八字派语。"
+      },
+      {
+        "item": "官媒现行行政村复核",
+        "source": "人民网（people.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://dangshi.people.com.cn/n1/2021/0528/c436975-32116322.html",
+        "detail": "主流官媒复核东古城镇西木堤村现行建制与乡村风貌。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-lc-cp-wenchen-wenzhuang",
+    "name": "温陈街道温庄村",
+    "aliases": [
+      "温庄村",
+      "原温陈乡温庄村"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "茌平区",
+      "温陈街道",
+      "温庄村"
+    ],
+    "city": "聊城市",
+    "district": "茌平区",
+    "town": "温陈街道",
+    "coordinates": {
+      "lng": 116.298,
+      "lat": 36.615,
+      "precision": "town",
+      "note": "定位至聊城市茌平区温陈街道温庄村片区街道级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东聊城温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "茌平区",
+      "温陈街道",
+      "2019年撤县设区",
+      "温字村名线索"
+    ],
+    "summary": "温庄村隶属山东省聊城市茌平区温陈街道（2019年茌平撤县设区，原温陈乡改设温陈街道），乡镇级政区名「温陈」与村名「温庄」皆带有鲁西温姓地名印记，具体温姓开基年代与族谱待实地核证。",
+    "introduction": "温庄村位于山东省聊城市茌平区东北部温陈街道境内。茌平于2019年撤县设区，原温陈乡经行政区划调整改设为温陈街道办事处，温庄村一直位列其下辖建制行政村名录。街道驻地「温陈」及本村「温庄」均显示当地历史上存在温姓聚居背景，具体温姓始迁祖、人口占比及与聊城其他支系（如字辈「魁金宗玉维」）之渊源待实地查谱补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "茌平区温陈街道温庄村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西聊城茌平温庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2019年",
+        "title": "茌平撤县设区与温陈街道建制",
+        "detail": "原茌平县温陈乡改设聊城市茌平区温陈街道，温庄村继续作为下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-lc-cp-wenchen-wenzhuang.jpg",
+        "caption": "山东省 聊城市 茌平区 温陈街道 温陈街道温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "聊城市茌平区温陈街道行政区划（温庄村）条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温庄村隶属聊城市茌平区温陈街道（原温陈乡）现行行政村序列。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E9%99%88%E8%A1%97%E9%81%93",
+        "grade": "B"
+      },
+      {
+        "title": "茌平撤县设区沿革及原温陈乡温庄村记录",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "核实2019年茌平撤县设区及原温陈乡温庄村区划沿革。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E9%99%88%E4%B9%A1",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级区划及撤县设区沿革核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E9%99%88%E8%A1%97%E9%81%93",
+        "detail": "确认山东省聊城市茌平区温陈街道温庄村已按最新区划准确建档。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-lc-dcf-zhengjia-wenji",
+    "name": "郑家镇温集村",
+    "aliases": [
+      "温集村",
+      "温集"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "东昌府区",
+      "郑家镇",
+      "温集村"
+    ],
+    "city": "聊城市",
+    "district": "东昌府区",
+    "town": "郑家镇",
+    "coordinates": {
+      "lng": 115.815,
+      "lat": 36.495,
+      "precision": "town",
+      "note": "定位至聊城市东昌府区郑家镇温集村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东聊城温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "东昌府区",
+      "郑家镇",
+      "温字村名线索"
+    ],
+    "summary": "温集村隶属山东省聊城市东昌府区郑家镇，为鲁西平原集市型「姓氏+集」传统村名建制行政村，经维基百科区划表核实，具体温姓兴集年代与族谱待实地考证。",
+    "introduction": "温集村位于山东省聊城市东昌府区西部郑家镇境内，毗邻徒骇河支流农耕平原。村名「温集」体现鲁西地区以姓氏兴办集市、聚落成村的典型地名特征。经行政区划资料复核，该村为郑家镇下辖现行行政村，补齐东昌府区温姓村落空白，其温姓居民占比及族谱传承尚待结合《东昌府区地名志》实地走访补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "东昌府区郑家镇温集村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西聊城东昌府温集待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "东昌府区郑家镇建制行政村",
+        "detail": "登记为山东省聊城市东昌府区郑家镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-lc-dcf-zhengjia-wenji.jpg",
+        "caption": "山东省 聊城市 东昌府区 郑家镇 郑家镇温集村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "聊城市东昌府区郑家镇行政区划（温集村）条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温集村隶属山东省聊城市东昌府区郑家镇下辖现行行政村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%83%91%E5%AE%B6%E9%95%87_(%E8%81%8A%E5%9F%8E%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%83%91%E5%AE%B6%E9%95%87_(%E8%81%8A%E5%9F%8E%E5%B8%82)",
+        "detail": "确认山东省聊城市东昌府区郑家镇温集村为现行建制行政村，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-lc-lq-daiwan-wenzhuangdong",
+    "name": "戴湾镇温庄东村（附温庄西村）",
+    "aliases": [
+      "温庄东村",
+      "温庄西村",
+      "温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "临清市",
+      "戴湾镇",
+      "温庄东村"
+    ],
+    "city": "聊城市",
+    "district": "临清市",
+    "town": "戴湾镇",
+    "coordinates": {
+      "lng": 115.878,
+      "lat": 36.798,
+      "precision": "town",
+      "note": "定位至聊城市临清市戴湾镇温庄东村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东聊城温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "临清市",
+      "戴湾镇",
+      "东西双村",
+      "区划纠偏",
+      "温字村名线索"
+    ],
+    "summary": "温庄东村与毗邻温庄西村均隶属山东省聊城市临清市戴湾镇（已纠偏部分网页误配高唐县北陶镇之错），地处古运河名城临清东部平原，具温姓立村并析分东西两村之地名特征。",
+    "introduction": "温庄东村与相邻之温庄西村同属山东省聊城市临清市东部戴湾镇下辖现行行政村。经行政区划网（xzqh.org）交叉核验，纠正了个别检索摘要将两村误配至高唐县北陶镇的区划错误。临清为明清京杭大运河漕运重镇，戴湾镇温庄东、西两村由同一「温庄」聚落析分而成，衔接聊城冠县、东昌府与德州武城运河沿线温姓分布带，具体温姓开基年代与族谱待实地补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "临清市戴湾镇温庄东村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁西聊城临清温庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "临清市戴湾镇温庄东、西双村建制",
+        "detail": "经行政区划网核实，温庄东村与温庄西村均准确隶属山东省聊城市临清市戴湾镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-lc-lq-daiwan-wenzhuangdong.jpg",
+        "caption": "山东省 聊城市 临清市 戴湾镇 戴湾镇温庄东村（附温庄西村） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "临清市戴湾镇行政区划及温庄东村、温庄西村名录",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "明确确认温庄东村与温庄西村均隶属山东省聊城市临清市戴湾镇，纠正高唐县北陶镇误配。",
+        "url": "https://www.xzqh.org/html/show/sd/29064.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级区划核实与跨县误配纠偏",
+        "source": "行政区划网（xzqh.org）",
+        "status": "已核原文",
+        "url": "https://www.xzqh.org/html/show/sd/29064.html",
+        "detail": "确认温庄东村与温庄西村准确隶属聊城市临清市戴湾镇，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

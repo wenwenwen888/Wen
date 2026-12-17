@@ -1,0 +1,217 @@
+[
+  {
+    "id": "sd-p3-ta-ts-wenjiaxinzhuang",
+    "name": "邱家店镇温家辛庄村",
+    "aliases": [
+      "温家辛庄村",
+      "温辛庄村",
+      "温辛庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "泰安市",
+      "泰山区",
+      "邱家店镇",
+      "温家辛庄村"
+    ],
+    "city": "泰安市",
+    "district": "泰山区",
+    "town": "邱家店镇",
+    "coordinates": {
+      "lng": 117.248,
+      "lat": 36.134,
+      "precision": "town",
+      "note": "定位至泰安市泰山区邱家店镇温家辛庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东泰安温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "泰安市",
+      "泰山区",
+      "邱家店镇",
+      "古村落",
+      "原空白市新填"
+    ],
+    "summary": "温家辛庄村（简称温辛庄村）隶属山东省泰安市泰山区邱家店镇，地处泰山南麓汶河之滨，系泰安当地见载于古村落普查资料的传统村落，因早年温姓家族开荒建立新庄而得名，为本轮填补泰安市空白的首批核心温姓村落档案。",
+    "introduction": "温家辛庄村（地图及基层政务简称温辛庄村）位于山东省泰安市泰山区东南部邱家店镇境内，毗邻汶河流域。邱家店镇地处泰山脚下，村落历史悠久，温家辛庄村在当地乡村历史文化梳理中被列为代表性古村落之一。依照华北及鲁中地区地名命名惯例，「辛庄」多指明清时期移民开荒草创的新聚落，而冠以「温家」则明示该村系由温姓家族率先垦荒立村、世代繁衍而成。村内设有基层村民委员会与党组织，具体始迁祖名讳、迁入确切年份及现存温氏族谱待结合《泰山区地名志》与实地田野补证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "泰山区邱家店镇温家辛庄村（待实地排查）",
+      "description": "本次公开检索未见独立温氏宗祠建筑记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁中泰安泰山温家辛庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期（待考）",
+        "title": "温姓立村形成温家辛庄",
+        "detail": "据鲁中地名惯例与当地古村落资料，早年温姓族人于泰山南麓汶河片区开荒建新庄，定名温家辛庄。"
+      },
+      {
+        "period": "当代",
+        "title": "泰山区邱家店镇现行建制行政村",
+        "detail": "作为泰山区邱家店镇下辖建制行政村延续至今，简称温辛庄村，见录于当地古村落文化宣传与区划名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p3-ta-ts-wenjiaxinzhuang.jpg",
+        "caption": "山东泰安泰山区邱家店镇温家辛庄村泰山南麓传统村落风貌示意（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.2 配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "泰安市泰山区邱家店镇行政区划及温家辛庄村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温家辛庄村为山东省泰安市泰山区邱家店镇下辖现行行政村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%82%B1%E5%AE%B6%E5%BA%97%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "泰安邱家店镇温家辛庄古村落文化记录",
+        "publisher": "山东教育文化网（sdschool.cn）",
+        "date": "待考",
+        "summary": "提及泰山区邱家店镇温家辛庄村为当地代表性传统古村落之一。",
+        "url": "https://www.sdschool.cn/wjxinfo.aspx?CID=370900",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%82%B1%E5%AE%B6%E5%BA%97%E9%95%87",
+        "detail": "确认山东省泰安市泰山区邱家店镇温家辛庄村（简称温辛庄村）为建制行政村，填补泰安市空白。"
+      },
+      {
+        "item": "传统古村落线索核证",
+        "source": "山东教育文化网（sdschool.cn）",
+        "status": "已核原文",
+        "url": "https://www.sdschool.cn/wjxinfo.aspx?CID=370900",
+        "detail": "确认温家辛庄村列入当地古村落人文介绍，温姓开基细节待实地查阅族谱。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-ta-dy-wenjialing",
+    "name": "夏张镇温家岭村",
+    "aliases": [
+      "温家岭村",
+      "温家岭"
+    ],
+    "regionPath": [
+      "山东省",
+      "泰安市",
+      "岱岳区",
+      "夏张镇",
+      "温家岭村"
+    ],
+    "city": "泰安市",
+    "district": "岱岳区",
+    "town": "夏张镇",
+    "coordinates": {
+      "lng": 116.955,
+      "lat": 36.135,
+      "precision": "town",
+      "note": "定位至泰安市岱岳区夏张镇温家岭村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东泰安温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "泰安市",
+      "岱岳区",
+      "夏张镇",
+      "温字村名线索",
+      "原空白市新填"
+    ],
+    "summary": "温家岭村隶属山东省泰安市岱岳区夏张镇，地处泰山西南丘陵起伏地带，系国家现行建制行政村，村名兼具温姓冠名与山岭地貌特征，具体温姓开基年代与族谱待查阅《岱岳区地名志》及实地补证。",
+    "introduction": "温家岭村位于山东省泰安市岱岳区西部夏张镇境内。夏张镇三面环绕丘陵、岗岭起伏，温家岭村依傍当地岗岭地形而建，村名遵循鲁中山区「姓氏+地形」的传统聚落命名规则，显示早年与温姓先民开垦聚居存在密切关联。经多处行政区划名录核实，该村为夏张镇现行建制行政村，与泰山区温家辛庄村共同填补了泰安市的温姓村落档案空白，其温姓人口比例与迁徙源流尚待实地查谱。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "岱岳区夏张镇温家岭村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁中泰安岱岳温家岭待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "岱岳区夏张镇建制行政村",
+        "detail": "登记为山东省泰安市岱岳区夏张镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-ta-dy-wenjialing.jpg",
+        "caption": "山东省 泰安市 岱岳区 夏张镇 夏张镇温家岭村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "泰安市岱岳区夏张镇行政区划及温家岭村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温家岭村隶属山东省泰安市岱岳区夏张镇行政村序列。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E5%BC%A0%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "岱岳区夏张镇温家岭村地名及位置检索记录",
+        "publisher": "33地图网（33map.net）",
+        "date": "待考",
+        "summary": "复核温家岭村归属泰安市岱岳区夏张镇。",
+        "url": "http://www.33map.net/Article/shandong/taian/18404.html",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E5%BC%A0%E9%95%87",
+        "detail": "确认山东省泰安市岱岳区夏张镇温家岭村为现行建制行政村，温姓族谱及人口占比待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

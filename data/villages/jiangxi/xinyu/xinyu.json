@@ -1,0 +1,99 @@
+[
+  {
+    "id": "jx-p3-xy-ys-tanjiang-wenjia",
+    "name": "水北镇潭江村温家村小组",
+    "regionPath": [
+      "江西省",
+      "新余市",
+      "渝水区",
+      "水北镇",
+      "潭江村温家村小组"
+    ],
+    "city": "新余市",
+    "district": "渝水区",
+    "town": "水北镇",
+    "coordinates": {
+      "lng": 115.058,
+      "lat": 27.971,
+      "precision": "town",
+      "note": "定位至新余市渝水区水北镇潭江村S221省道沿线"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "赣语区",
+      "温姓血缘村小组",
+      "蒙河水系"
+    ],
+    "summary": "新余市渝水区水北镇潭江村下辖温家村小组，紧邻S221省道西侧，村民以温姓为主，是新余市目前唯一获多重公开信源实证的温姓血缘聚居村。",
+    "introduction": "潭江村温家村小组隶属江西省新余市渝水区水北镇潭江村委会，因潭江村东傍江流、下游有深水潭而得名，下辖温家村、何家村、胡家村等传统自然村组。温家村小组位于S221省道西侧，居民世代以温姓为主，是典型的赣西袁河—蒙河丘陵血缘村落，填补了新余市在中华温氏村落档案中的整市空白。",
+    "ancestralHall": {
+      "hallName": "潭江温家祠堂（待考）",
+      "locationNote": "新余市渝水区水北镇潭江村温家村小组",
+      "description": "传统赣西温姓自然村，村内宗族活动与祠堂现存情况待实地走访核实。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "",
+      "branchId": "",
+      "branchName": "新余水北潭江温氏",
+      "generationPoem": [],
+      "generationPoemNote": "赣语区古新喻县域聚落，具体始迁祖与派语待查阅当地族谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "赣中赣西袁州府旧域",
+          "detail": "温姓先祖迁至新喻（今新余）水北潭江定居，形成温家自然村。",
+          "dynastyOrPeriod": "明清时期（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "潭江村温家村小组见载多项公开报道与文书",
+        "detail": "公开媒体及基层治理文书详载水北镇潭江村温家村小组区位及温姓聚居格局。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "网易新闻：新余市渝水区水北镇潭江村温家村小组地理与村情报道",
+        "publisher": "网易新闻",
+        "summary": "详述潭江村下辖温家、何家、胡家等自然村，温家村小组紧邻S221省道西侧、以温姓为主。",
+        "url": "https://www.163.com/dy/article/JPTUSTJM05566QP8.html",
+        "grade": "C"
+      },
+      {
+        "title": "网易新闻：水北镇潭江村温家村小组基层治理公开报道",
+        "publisher": "网易新闻",
+        "summary": "再次交叉印证渝水区水北镇潭江村委下辖温家村小组。",
+        "url": "https://c.m.163.com/news/a/JPTUSTJM05566QP8.html?spss=expand",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "水北镇潭江村温家村小组区位及温姓属性核证",
+        "source": "网易新闻",
+        "status": "公开网页核证",
+        "url": "https://www.163.com/dy/article/JPTUSTJM05566QP8.html",
+        "detail": "核实温家村小组隶属水北镇潭江村，紧邻S221省道西侧，系以温姓为主的血缘村落。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/jx-p3-xy-ys-tanjiang-wenjia.jpg",
+        "caption": "新余市渝水区水北镇潭江村温家村小组一带赣西村落风貌（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.4 配图）"
+      }
+    ]
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "gz-gy-xwwjp",
+    "name": "修文县龙场街道中山居委会温家坡",
+    "aliases": [
+      "修文温家坡",
+      "龙场温家坡片区"
+    ],
+    "regionPath": [
+      "贵州省",
+      "贵阳市",
+      "修文县",
+      "龙场街道",
+      "中山居委会温家坡"
+    ],
+    "city": "贵阳市",
+    "district": "修文县",
+    "town": "龙场街道",
+    "coordinates": {
+      "lng": 106.59,
+      "lat": 26.84,
+      "precision": "town",
+      "note": "修文县龙场街道温家坡片区示意坐标，未核具体院落，请勿用于导航。"
+    },
+    "clusterGroup": "贵州黔中温氏",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "贵州省",
+      "贵阳市",
+      "修文县",
+      "老地名片区",
+      "待核线索"
+    ],
+    "summary": "贵阳市修文县龙场街道中山居委会四组老地名“温家坡”，现为县城城郊片区及修文县烈士陵园所在地，其姓氏地名源流待核修文县志。",
+    "introduction": "温家坡位于贵州省贵阳市修文县龙场街道（原龙场镇）中山居委会四组，系修文县城周边传统片区地名，修文县烈士陵园即坐落于温家坡88号；近年亦屡见于人民网及修文县“一圈两场三改”棚户区改造政务报道中。\n\n龙场驿历史悠久（明代王阳明龙场悟道之地），为贵阳北出遵义之川黔驿道要冲。温家坡原系城郊坡地村落遗称，其得名是否源于明清温姓老户聚居，尚待查阅《修文县志》与地名志进一步查证。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/gz-gy-xwwjp.jpg",
+        "kind": "location_map",
+        "caption": "贵州省 · 修文县龙场街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "修文县龙场街道温家坡片区城市更新与基础设施建设报道",
+        "publisher": "人民网（people.com.cn）",
+        "summary": "官媒报道修文县温家坡片区基础设施改造与民生项目。",
+        "url": "http://gz.people.com.cn/n2/2022/0130/c381251-35119706.html",
+        "grade": "A"
+      },
+      {
+        "title": "修文县烈士陵园（龙场街道中山居委会四组温家坡88号）地址核验",
+        "publisher": "腾讯新闻政务地标汇编",
+        "summary": "明确记载温家坡隶属修文县龙场镇（街道）中山居委会四组。",
+        "url": "https://news.qq.com/rain/a/20240402A09ERI00",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 云贵西北",
+    "findings": [
+      {
+        "item": "片区地名官媒核验",
+        "source": "人民网（people.com.cn）",
+        "url": "http://gz.people.com.cn/n2/2022/0130/c381251-35119706.html",
+        "status": "公开网页核证",
+        "detail": "确认修文县龙场街道存在温家坡片区，早期温姓聚居史待核县志。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gz-p3-gy-xw-longchang-wentao",
+    "name": "修文县龙场街道古城片区（清康熙戊子科举人温滔故里暨阳明故城温氏文脉）",
+    "province": "贵州省",
+    "city": "贵阳市",
+    "district": "修文县",
+    "town": "龙场街道",
+    "regionPath": [
+      "贵州省",
+      "贵阳市",
+      "修文县",
+      "龙场街道",
+      "龙场古城片区"
+    ],
+    "coordinates": {
+      "lng": 106.592,
+      "lat": 26.839,
+      "precision": "town",
+      "note": "采用贵阳市修文县龙场街道古城核心区（WGS-84）参考坐标，侧重清康熙举人温滔故里方志文脉档案（已与既有 gz-gy-xwwjp 中山居委会温家坡棚改片区作主题与史料区分）"
+    },
+    "clusterGroup": "黔中贵安温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "贵阳补强",
+      "康熙举人温滔",
+      "贵州通志实录",
+      "贵阳府志",
+      "阳明故城"
+    ],
+    "summary": "据清《四库全书本贵州通志》卷二十七《选举志》与《贵阳府志》双源实录，修文人温滔于清康熙四十七年（1708年）中戊子科举人；今龙场古城中山路片区仍留存温家巷、温家坡等连片老地名，互证清初以来贵阳修文温氏耕读传家的深厚根脉。",
+    "introduction": "修文县龙场街道古为龙场驿，因明代大儒王阳明谪居“龙场悟道”而蜚声海内，清康熙二十六年（1687年）由敷勇卫改置修文县，文教昌盛。据清《四库全书本贵州通志》卷二十七《选举志》与清《贵阳府志》记载，修文人温滔（或作温韬）于清康熙四十七年（1708年）登戊子科乡试举人榜，为清代贵阳府域有确切科分可考的温姓乡贤。今修文县龙场街道老城区除已入库的“中山居委会温家坡”（gz-gy-xwwjp）外，周边学区与邮政目录亦保留“温家巷”（隶属中山居委会，与温家坡连片而未重复立档）等老地名，与清康熙举人温滔之方志记载交相印证，凸显修文龙场作为贵阳市历史最确凿的温氏文化聚落中心地位。",
+    "ancestralHall": {
+      "hallName": "待考（清代修文举人温滔故里）",
+      "shrineName": "待考",
+      "locationNote": "贵阳市修文县龙场街道古城片区",
+      "description": "清代官修省志与府志确证康熙戊子科举人温滔系修文人，故居遗址、祠堂与家族墓碑待结合《修文县志》实地寻访。"
+    },
+    "lineage": {
+      "founder": "温滔（清康熙四十七年戊子科举人）",
+      "generationNumber": null,
+      "generationBase": "清康熙年间修文县温氏科举先贤",
+      "branchId": "gz-p3-br-xiuwen-wentao",
+      "branchName": "清代贵阳修文龙场康熙举人温滔宗支",
+      "generationPoem": [],
+      "generationPoemNote": "《贵州通志》《贵阳府志》仅录康熙戊子科举人温滔名讳，其入黔始祖、堂号及完整字辈诗待查修文地方谱牒。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "内地军民随明清卫所与敷勇卫改置修文迁入（待考）",
+          "detail": "明清之际外省士民迁入贵阳府修文龙场落籍，至康熙四十七年已兴学登科。",
+          "dynastyOrPeriod": "明末清初（17世纪）",
+          "ancestor": "温滔先祖"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙二十六年（1687年）",
+        "title": "敷勇卫改置修文县",
+        "detail": "清廷改卫设县，修文龙场文风日盛，温氏家族已在县域落籍耕读。"
+      },
+      {
+        "period": "清康熙四十七年（1708年）",
+        "title": "修文人温滔中戊子科举人",
+        "detail": "《贵州通志》《贵阳府志》实录修文人温滔于康熙戊子科乡试中式举人。"
+      },
+      {
+        "period": "当代",
+        "title": "龙场老城连片温姓街巷地名存续",
+        "detail": "龙场街道老城区至今延续温家坡、温家巷等街巷地名，与清代方志温氏文脉遥相呼应。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《钦定四库全书·贵州通志》卷二十七《选举志》：修文人温滔康熙戊子科举人",
+        "publisher": "中文维基文库（zh.wikisource.org）",
+        "summary": "明确载录“温滔，修文人”，中清康熙四十七年（1708年）戊子科乡试举人。",
+        "grade": "A",
+        "url": "https://zh.wikisource.org/wiki/%E8%B2%B4%E5%B7%9E%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B727"
+      },
+      {
+        "title": "清《贵阳府志》选举志：康熙戊子科修文举人温滔",
+        "publisher": "识典古籍（shidianguji.com）",
+        "summary": "清代周作楫等纂修《贵阳府志》复核记载修文县康熙戊子科举人温滔科名。",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/zh/book/NLG47100402100901001784/chapter/1lxtx9kusnrpl"
+      },
+      {
+        "title": "修文县实验小学学区划分（含龙场老城中山路、温家巷）",
+        "publisher": "贵阳本地宝（bendibao.com）",
+        "summary": "旁证修文县龙场老城中山片区至今仍保留“温家巷”街巷地名（已于exclusions注明与温家坡连片不重复立档）。",
+        "grade": "B",
+        "url": "http://wenda.bendibao.com/live/2019716/37513.shtm"
+      }
+    ],
+    "findings": [
+      {
+        "item": "《贵州通志》《贵阳府志》康熙戊子科修文举人温滔原文核实",
+        "source": "中文维基文库与识典古籍（shidianguji.com）",
+        "status": "已核原文",
+        "detail": "确认修文人温滔于清康熙四十七年（1708年）中戊子科举人，为贵阳府域确凿的清代温氏科举先贤。",
+        "url": "https://zh.wikisource.org/wiki/%E8%B2%B4%E5%B7%9E%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B727"
+      },
+      {
+        "item": "温滔后裔及与龙场温家坡/温家巷宗亲关联待实地访谱",
+        "source": "P3.6 贵州专项组核查备注",
+        "status": "待实地核查",
+        "detail": "清代修文举人温滔之故宅旧址及与近代龙场温家坡、温家巷温姓居民之世系承接关系待实地核补。"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 贵州",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/gz-p3-gy-xw-longchang-wentao.jpg",
+        "caption": "贵州省 贵阳市 修文县 龙场街道 修文县龙场街道古城片区（清康熙戊子科举人温滔故里暨阳明故城温氏文脉） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

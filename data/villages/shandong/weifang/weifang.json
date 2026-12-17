@@ -1,0 +1,641 @@
+[
+  {
+    "id": "sd-wf-gmwjc",
+    "name": "高密市密水街道温家村",
+    "aliases": [
+      "密水温家村",
+      "拒城河温家村"
+    ],
+    "regionPath": [
+      "山东省",
+      "潍坊市",
+      "高密市",
+      "密水街道",
+      "温家村"
+    ],
+    "city": "潍坊市",
+    "district": "高密市",
+    "town": "密水街道",
+    "coordinates": {
+      "lng": 119.78,
+      "lat": 36.38,
+      "precision": "town",
+      "note": "高密市密水街道区域示意点，未核精确村址坐标，请勿用于导航。"
+    },
+    "clusterGroup": "潍坊胶莱温姓聚落群",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "潍坊市",
+      "高密市",
+      "明代温姓立村"
+    ],
+    "summary": "潍坊市高密市密水街道（原拒城河镇）行政村，据高密地方村庄建制史记载，明代温姓先人最先在此立村定居，因姓得名温家村。",
+    "introduction": "温家村位于山东省潍坊市高密市密水街道，历史上曾属拒城河镇，撤镇并街后划归密水街道管辖。据高密地方村庄历史记载与地名溯源，该村于明代建村，由温姓先人最先择地立村定居，故以姓氏命名为“温家村”，与同街道管家村、索家村等明代成村聚落共同构成胶莱河平原典型姓氏村落群。\n\n高密明清属莱州府高密县，与邻县昌邑仁固村/白塔庄温氏同属胶莱古莱州府人文圈，具体始迁祖名讳与老谱字辈待查《高密市地名志》及村中族谱。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "明代温姓立村先祖（名讳待考）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "温姓先人立村",
+        "detail": "地方村史载明代温姓先人最先在此定居立村，命名温家村。"
+      },
+      {
+        "period": "现代区划调整",
+        "title": "原拒城河镇并入密水街道",
+        "detail": "撤并后温家村隶属高密市密水街道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-wf-gmwjc.jpg",
+        "kind": "location_map",
+        "caption": "山东省 · 高密市密水街道区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "高密市密水街道各村建村史与地名溯源（温家村条目）",
+        "publisher": "网易地方文史",
+        "summary": "明确记载高密市密水街道（原拒城河镇）温家村系明代温姓立村而得名。",
+        "url": "https://www.163.com/dy/article/BUGVEP7O05259VN3.html",
+        "grade": "B"
+      },
+      {
+        "title": "高密市密水街道行政区划名录",
+        "publisher": "行政区划网",
+        "summary": "核实原拒城河镇并入密水街道及温家村现行隶属。",
+        "url": "http://www.xzqh.org/html/show/sd/11935.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 鲁冀",
+    "findings": [
+      {
+        "item": "明代温姓建村记录",
+        "source": "网易地方文史",
+        "url": "https://www.163.com/dy/article/BUGVEP7O05259VN3.html",
+        "status": "已核原文",
+        "detail": "确认高密密水街道温家村为明代温姓立村。"
+      },
+      {
+        "item": "行政区划",
+        "source": "行政区划网",
+        "url": "http://www.xzqh.org/html/show/sd/11935.html",
+        "status": "公开网页核证",
+        "detail": "核实由原拒城河镇划归密水街道管辖。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-wf-cy-beimeng-wenhu",
+    "name": "北孟镇温胡村（昌邑温氏源流坐标）",
+    "aliases": [
+      "温胡村",
+      "昌邑仁固村祖地考证坐标",
+      "昌邑白塔庄祖地考证坐标"
+    ],
+    "regionPath": [
+      "山东省",
+      "潍坊市",
+      "昌邑市",
+      "北孟镇",
+      "温胡村"
+    ],
+    "city": "潍坊市",
+    "district": "昌邑市",
+    "town": "北孟镇",
+    "coordinates": {
+      "lng": 119.442,
+      "lat": 36.688,
+      "precision": "town",
+      "note": "定位至潍坊市昌邑市北孟镇温胡村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东潍坊温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "山东省",
+      "潍坊市",
+      "昌邑市",
+      "北孟镇",
+      "明洪武迁豫祖籍县",
+      "仁固村考证"
+    ],
+    "summary": "温胡村隶属山东省潍坊市昌邑市北孟镇（朱家庄子社区片区），为昌邑市现存带「温」字之双姓联名行政村；昌邑县亦为明洪武年间温希珏、温希知兄弟外迁河南西平与禹州之重要历史祖籍地（旧谱载原籍莱州府昌邑县仁固村/白塔庄，今昌邑区划已无仁固村名）。",
+    "introduction": "温胡村位于山东省潍坊市昌邑市南部北孟镇境内，属朱家庄子社区网格片区现行行政村，村名由「温」「胡」两姓联合构成，反映鲁东胶莱平原多姓合居立村的传统格局。更为重要的是，据河南西平《温氏家谱》《西平县志》及禹州神垕温氏谱牒共同记载，明洪武三年至八年（1370—1376年前后），始祖温希珏、温希知兄弟自「山东莱州府昌邑县仁固村（部分支谱亦载白塔庄）」外迁河南，分别开基西平县老温村与禹州市神垕镇温堂村，繁衍逾二十世并衍播漯河等地。经本次逐镇排查，现行昌邑市行政区划已无「仁固村」名，或因六百余年谐音演变、合村或县界微调所致；北孟镇温胡村作为昌邑境内确证现存的温姓联名行政村，承担着连接山东昌邑祖籍县与中原昌邑支迁徙链条的重要地理锚点角色。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考",
+      "locationNote": "昌邑市北孟镇温胡村（待实地排查）",
+      "description": "昌邑外迁河南各支宗谱多承太原堂渊源；北孟镇温胡村本土宗祠遗存待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考（同县外迁河南始祖：温希珏、温希知）",
+      "generationNumber": null,
+      "generationBase": "待考（明洪武三年至八年昌邑县仁固村/白塔庄外迁西平、禹州）",
+      "branchId": "shandong-changyi-rengu",
+      "branchName": "莱州府昌邑温氏祖源支（豫中西平·禹州温希珏兄弟原籍）",
+      "generationPoem": [],
+      "generationPoemNote": "留居昌邑本土之温氏完整字辈未见公开原文，待查阅《昌邑县志》与当地族谱补证。"
+    },
+    "migrations": {
+      "from": [],
+      "to": [
+        {
+          "place": "河南省驻马店市西平县权寨镇老温村",
+          "detail": "温希珏自山东莱州府昌邑县仁固村/白塔庄迁河南西平立基，后衍及小温庄、芦庙温庄及漯河温王村等。",
+          "dynastyOrPeriod": "明洪武三年至八年（1370—1376年前后）",
+          "villageId": "ha-zmd-xp-laowencun"
+        },
+        {
+          "place": "河南省许昌市禹州市神垕镇温堂村",
+          "detail": "温希知随兄温希珏自山东莱州府昌邑县仁固村迁豫，落籍禹州神垕温堂村。",
+          "dynastyOrPeriod": "明洪武年间",
+          "villageId": "ha-xc-yz-wentang"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "明洪武三年至八年（1370—1376年前后）",
+        "title": "昌邑县仁固村/白塔庄温希珏兄弟迁豫",
+        "detail": "据河南西平、禹州温氏族谱记载，温希珏、温希知兄弟自山东莱州府昌邑县仁固村（亦作白塔庄）外迁河南西平与禹州开基。"
+      },
+      {
+        "period": "当代",
+        "title": "昌邑市北孟镇温胡村建制延续",
+        "detail": "北孟镇温胡村登记为昌邑市现行行政村，属朱家庄子社区片区，保留昌邑境内温姓联名村落坐标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p3-wf-cy-beimeng-wenhu.jpg",
+        "caption": "山东潍坊昌邑市北孟镇温胡村胶莱平原聚落风貌示意（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.2 配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "昌邑市北孟镇行政区划及温胡村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温胡村为山东省潍坊市昌邑市北孟镇下辖现行行政村。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E5%AD%9F%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "昌邑市北孟镇朱家庄子社区及温胡村网格记录",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "复核温胡村隶属昌邑市北孟镇朱家庄子社区片区。",
+        "url": "http://wap.tcmap.com.cn/SHANDONG/changyi_beimengzhen_zhujiazhuangzishequ.html",
+        "grade": "B"
+      },
+      {
+        "title": "明洪武年间山东莱州府昌邑县仁固村温希珏、温希知迁豫谱牒摘录",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "详载始祖温希珏、温希知兄弟于明洪武年间自山东莱州府昌邑县仁固村外迁河南西平、禹州之迁徙脉络。",
+        "url": "https://www.jiapu.tv/xingshi/268/",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "昌邑北孟镇温胡村现行行政建制核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E5%AD%9F%E9%95%87",
+        "detail": "确认山东省潍坊市昌邑市北孟镇温胡村为现行行政村。"
+      },
+      {
+        "item": "明洪武昌邑仁固村温希珏兄弟迁豫史料核证",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/268/",
+        "detail": "核实山东莱州府昌邑县仁固村/白塔庄为明洪武迁河南西平、禹州温希珏、温希知兄弟祖地，今昌邑无仁固村名，特以现存温胡村锚定昌邑源流。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-wf-qz-shaozhuang-wenzhuang",
+    "name": "邵庄镇温庄村",
+    "aliases": [
+      "温庄村",
+      "温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "潍坊市",
+      "青州市",
+      "邵庄镇",
+      "温庄村"
+    ],
+    "city": "潍坊市",
+    "district": "青州市",
+    "town": "邵庄镇",
+    "coordinates": {
+      "lng": 118.374,
+      "lat": 36.695,
+      "precision": "town",
+      "note": "定位至潍坊市青州市邵庄镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东潍坊温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "潍坊市",
+      "青州市",
+      "邵庄镇",
+      "温字村名线索"
+    ],
+    "summary": "温庄村隶属山东省潍坊市青州市邵庄镇，毗邻临淄齐故城丘陵带，经博雅地名网与维基百科核实为现行建制行政村，与已有临淄凤凰镇温家村地理邻近，具体温姓源流待实地考证。",
+    "introduction": "温庄村位于山东省潍坊市青州市西北部邵庄镇境内，地处古青州与临淄交界之丘陵农耕与石材工艺带。经博雅地名网与行政区划表复核，该村为邵庄镇下辖现行行政村。需要注意的是，青州古城内另有一处以近代温庭兰兄弟宅邸改建之「青州民俗馆（温家大院）」，属城市宅院展馆而不入村档；邵庄镇温庄村则属青州乡村确证带「温」字行政村，其温姓居民占比及与毗邻临淄温氏之渊源待实地核查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "青州市邵庄镇温庄村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁中潍坊青州温庄待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "青州市邵庄镇建制行政村",
+        "detail": "登记为山东省潍坊市青州市邵庄镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-wf-qz-shaozhuang-wenzhuang.jpg",
+        "caption": "山东省 潍坊市 青州市 邵庄镇 邵庄镇温庄村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "青州市邵庄镇温庄村博雅地名网条目",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "确认温庄村隶属山东省潍坊市青州市邵庄镇现行行政村。",
+        "url": "http://www.tcmap.com.cn/shandong/qingzhou_shaozhuangzhen.html",
+        "grade": "B"
+      },
+      {
+        "title": "青州市邵庄镇行政区划（温庄村）条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "复核山东省潍坊市青州市邵庄镇下辖温庄村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%82%B5%E5%BA%84%E9%95%87_(%E9%9D%92%E5%B7%9E%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://www.tcmap.com.cn/shandong/qingzhou_shaozhuangzhen.html",
+        "detail": "确认山东省潍坊市青州市邵庄镇温庄村为现行建制行政村，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-wf-sg-houzhen-wenjia",
+    "name": "侯镇温家村",
+    "aliases": [
+      "温家村",
+      "侯镇温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "潍坊市",
+      "寿光市",
+      "侯镇",
+      "温家村"
+    ],
+    "city": "潍坊市",
+    "district": "寿光市",
+    "town": "侯镇",
+    "coordinates": {
+      "lng": 118.965,
+      "lat": 37.042,
+      "precision": "town",
+      "note": "定位至潍坊市寿光市侯镇温家村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东潍坊温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "潍坊市",
+      "寿光市",
+      "侯镇",
+      "温字村名线索"
+    ],
+    "summary": "温家村隶属山东省潍坊市寿光市东北部历史名镇侯镇，经博雅地名网与维基百科复核为现行建制行政村，具温姓立村命名特征，具体温姓建村史与族谱待实地核证。",
+    "introduction": "温家村位于山东省潍坊市寿光市东北部侯镇境内。侯镇历史悠久，素有「寿光第一大庄」之誉，地处弥河与丹河下游冲积平原，毗邻渤海莱州湾南岸。经博雅地名网及维基百科行政区划表核实，温家村为侯镇下辖法定行政村，沿袭鲁北平原单姓立村之命名传统，其温姓人口占比、始迁祖及宗族源流待结合《寿光县志》与实地走访进一步考证。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "寿光市侯镇温家村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁北潍坊寿光温家待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "寿光市侯镇建制行政村",
+        "detail": "登记为山东省潍坊市寿光市侯镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-wf-sg-houzhen-wenjia.jpg",
+        "caption": "山东省 潍坊市 寿光市 侯镇 侯镇温家村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "寿光市侯镇温家村博雅地名网条目",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "确认温家村隶属山东省潍坊市寿光市侯镇现行行政村。",
+        "url": "http://www.tcmap.com.cn/shandong/shouguang_houzhen_xichaizhuangcun.html",
+        "grade": "B"
+      },
+      {
+        "title": "寿光市侯镇行政区划（温家村）条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "复核山东省潍坊市寿光市侯镇下辖温家村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BE%AF%E9%95%87",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://www.tcmap.com.cn/shandong/shouguang_houzhen_xichaizhuangcun.html",
+        "detail": "确认山东省潍坊市寿光市侯镇温家村为现行建制行政村，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-wf-aq-xinan-wenjiapozi",
+    "name": "新安街道温家坡子村",
+    "aliases": [
+      "温家坡子村",
+      "温家坡子"
+    ],
+    "regionPath": [
+      "山东省",
+      "潍坊市",
+      "安丘市",
+      "新安街道",
+      "温家坡子村"
+    ],
+    "city": "潍坊市",
+    "district": "安丘市",
+    "town": "新安街道",
+    "coordinates": {
+      "lng": 119.225,
+      "lat": 36.445,
+      "precision": "town",
+      "note": "定位至潍坊市安丘市新安街道温家坡子村片区街道级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东潍坊温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "潍坊市",
+      "安丘市",
+      "新安街道",
+      "温字村名线索"
+    ],
+    "summary": "温家坡子村隶属山东省潍坊市安丘市新安街道，经博雅地名网核实为现行建制行政村，村名结合温姓与鲁中丘陵高坡地形特征，具体温姓立村年代与族谱尚待实地核证。",
+    "introduction": "温家坡子村位于山东省潍坊市安丘市新安街道境内，地处潍河中游丘陵缓坡地带。按当地「姓氏+坡子」的村落命名习惯，村名体现早年温姓家族择居高坡立村的地理与宗族印记。经博雅地名网及行政区划资料复核，该村现属新安街道办事处管辖，其温姓人口构成、始迁祖及家谱留存状况待结合《安丘市地名志》与实地走访进一步补充。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "安丘市新安街道温家坡子村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁中潍坊安丘温家坡子待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "安丘市新安街道建制行政村",
+        "detail": "登记为山东省潍坊市安丘市新安街道下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-wf-aq-xinan-wenjiapozi.jpg",
+        "caption": "山东省 潍坊市 安丘市 新安街道 新安街道温家坡子村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安丘市新安街道温家坡子村博雅地名网条目",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "确认温家坡子村隶属山东省潍坊市安丘市新安街道现行行政村。",
+        "url": "http://wap.tcmap.com.cn/SHANDONG/anqiu_xinanjiedao_qiujiazhuangshequ.html",
+        "grade": "B"
+      },
+      {
+        "title": "安丘市新安街道村级区划（温家坡子村）记录",
+        "publisher": "区划信息库（wxno.com）",
+        "date": "待考",
+        "summary": "复核温家坡子村隶属安丘市新安街道办事处。",
+        "url": "http://www.wxno.com/shandong/anqiu-xinan",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://wap.tcmap.com.cn/SHANDONG/anqiu_xinanjiedao_qiujiazhuangshequ.html",
+        "detail": "确认山东省潍坊市安丘市新安街道温家坡子村为现行建制行政村，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p3-wf-zc-xinxing-wenjiatun",
+    "name": "辛兴镇温家屯村",
+    "aliases": [
+      "温家屯村",
+      "温家屯"
+    ],
+    "regionPath": [
+      "山东省",
+      "潍坊市",
+      "诸城市",
+      "辛兴镇",
+      "温家屯村"
+    ],
+    "city": "潍坊市",
+    "district": "诸城市",
+    "town": "辛兴镇",
+    "coordinates": {
+      "lng": 119.512,
+      "lat": 36.026,
+      "precision": "town",
+      "note": "定位至潍坊市诸城市辛兴镇温家屯村片区乡镇级坐标，精确村址待实地采集。"
+    },
+    "clusterGroup": "山东潍坊温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "潍坊市",
+      "诸城市",
+      "辛兴镇",
+      "温字村名线索"
+    ],
+    "summary": "温家屯村隶属山东省潍坊市诸城市辛兴镇，与同镇蒋家屯、贺家屯等传统「姓氏+屯」村落并列，经核实辛兴镇建制未撤并，温家屯村现仍归辛兴镇管辖，具体温姓开基史与族谱待实地考证。",
+    "introduction": "温家屯村位于山东省潍坊市诸城市东部辛兴镇境内，地处鲁东南丘陵与胶莱盆地过渡地带。辛兴镇辖内分布着温家屯、蒋家屯、贺家屯等一批以「姓氏+屯」命名的传统村落，往往与明清屯垦移民或宗族聚居历史密切相关。经维基百科与行政区划网复核，诸城市推行农村社区化改革后，温家屯村在行政地域上仍隶属辛兴镇，其温姓人口占比与宗族迁徙脉络尚待结合《诸城市地名志》与实地走访补充。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "诸城市辛兴镇温家屯村（待实地排查）",
+      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "鲁东南潍坊诸城温家屯待考支",
+      "generationPoem": [],
+      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "诸城市辛兴镇建制行政村",
+        "detail": "登记为山东省潍坊市诸城市辛兴镇下辖现行行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sd-p3-wf-zc-xinxing-wenjiatun.jpg",
+        "caption": "山东省 潍坊市 诸城市 辛兴镇 辛兴镇温家屯村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "诸城市辛兴镇行政区划及温家屯村条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "待考",
+        "summary": "确认温家屯村现仍隶属山东省潍坊市诸城市辛兴镇行政村序列。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%BE%9B%E5%85%B4%E9%95%87_(%E8%AF%B8%E5%9F%8E%E5%B8%82)",
+        "grade": "B"
+      },
+      {
+        "title": "诸城市辛兴镇行政区划（温家屯村）复核",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "复核温家屯村归属诸城市辛兴镇管辖。",
+        "url": "http://www.xzqh.org/html/show/sd/11886.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 山东",
+    "findings": [
+      {
+        "item": "现行五级行政区划核实",
+        "source": "维基百科（wikipedia.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%BE%9B%E5%85%B4%E9%95%87_(%E8%AF%B8%E5%9F%8E%E5%B8%82)",
+        "detail": "确认山东省潍坊市诸城市辛兴镇温家屯村为现行建制行政村，温姓族谱待实地核查。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

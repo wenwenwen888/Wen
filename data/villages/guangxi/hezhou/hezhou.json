@@ -1,0 +1,305 @@
+[
+  {
+    "id": "gx-p3-hz-bb-meiyi-wenwu",
+    "name": "美仪村温屋",
+    "province": "广西壮族自治区",
+    "city": "贺州市",
+    "district": "八步区",
+    "town": "莲塘镇",
+    "regionPath": [
+      "广西壮族自治区",
+      "贺州市",
+      "八步区",
+      "莲塘镇",
+      "美仪村温屋"
+    ],
+    "coordinates": {
+      "lng": 111.6215,
+      "lat": 24.4105,
+      "precision": "town",
+      "note": "采用贺州市八步区莲塘镇中心（WGS-84）参考坐标"
+    },
+    "clusterGroup": "桂北桂东贺桂柳温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "贺州破零",
+      "实名温屋",
+      "湘粤桂客家走廊",
+      "八步莲塘"
+    ],
+    "summary": "贺州市八步区莲塘镇美仪村下辖实名自然村“温屋”，地处湘粤桂客家围屋核心走廊，是此前空白的贺州市罕见可核实到行政村的实名温屋聚落。",
+    "introduction": "美仪村温屋隶属贺州市八步区莲塘镇美仪村委会，位于贺州市区东侧、贺江流域客家文化腹地（毗邻全国重点文保单位贺州江氏客家围屋所在的莲塘镇区）。莲塘镇是贺州客家民系聚居最集中的乡镇之一，美仪村下辖明确以温姓命名的“温屋”自然村，直接印证了温氏客家先民沿湘粤桂古道进入原贺县莲塘盆地筑屋聚居的真实历史。",
+    "ancestralHall": {
+      "hallName": "美仪村温屋祖屋/围屋（待实地核查）",
+      "locationNote": "贺州市八步区莲塘镇美仪村温屋",
+      "description": "位于贺州客家围屋核心乡镇莲塘镇内，具体传统民居形制与宗祠堂号待实地踏查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "同处原贺县（今八步区），是否与同区桂岭温氏或广东揭西马辂迁贺县温氏同源待查村谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东（梅州・揭西）或闽赣经湘粤桂走廊迁入贺县",
+          "detail": "明清时期大批客家移民入垦贺县莲塘盆地，温姓于美仪村一带建屋聚居得名“温屋”。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "客家温氏落籍莲塘美仪",
+        "detail": "温姓先民择居原贺县莲塘盆地，聚族建屋形成“温屋”自然村。"
+      },
+      {
+        "period": "当代",
+        "title": "载入八步区莲塘镇美仪村乡村地名库",
+        "detail": "以“八步区莲塘镇美仪村温屋”明确收录于亿个村数据库。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "贺州市八步区莲塘镇美仪村（含温屋）村落名录",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "明确记载广西贺州市八步区莲塘镇美仪村下辖自然村或村民小组中包含“温屋”。",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=BFD1926DDE65B7A5",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "八步区莲塘镇美仪村温屋实名自然村核证",
+        "source": "亿个村（yigecun.com）",
+        "status": "公开网页核证",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=BFD1926DDE65B7A5",
+        "detail": "确认贺州市八步区莲塘镇美仪村存在实名“温屋”自然聚落，实现贺州市精确至行政村的温屋破零。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/gx-p3-hz-bb-meiyi-wenwu.jpg",
+        "caption": "贺州市八步区莲塘镇美仪村温屋客家聚落风貌意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.4 配图）"
+      }
+    ]
+  },
+  {
+    "id": "gx-p3-hz-bb-guiling",
+    "name": "桂岭镇温氏聚落（启迪维家世支脉）",
+    "province": "广西壮族自治区",
+    "city": "贺州市",
+    "district": "八步区",
+    "town": "桂岭镇",
+    "regionPath": [
+      "广西壮族自治区",
+      "贺州市",
+      "八步区",
+      "桂岭镇",
+      "桂岭温氏聚落"
+    ],
+    "coordinates": {
+      "lng": 111.8051,
+      "lat": 24.6734,
+      "precision": "town",
+      "note": "采用贺州市八步区桂岭镇中心（WGS-84）参考坐标"
+    },
+    "clusterGroup": "桂北桂东贺桂柳温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "贺州破零",
+      "40字完整字辈",
+      "古桂岭县",
+      "粤桂边客家"
+    ],
+    "summary": "贺州市八步区桂岭镇温氏是广西公开谱牒中字辈保存最完整、传布最广的代表性支脉之一，拥有完整40字派语“启迪维家世，克诚祖有光……”。",
+    "introduction": "桂岭镇位于贺州市八步区东北部、桂粤交界前沿（紧邻广东连山、怀集），历史上曾置桂岭县，明清以来客家人与粤语族群交汇繁衍。据家谱网、搜狐及中华温氏字辈大全多方收录，贺州市八步区桂岭镇温氏传承有一套严整典雅的40字字辈诗：“启迪维家世，克诚祖有光，鸿猷并（兵）骏业，善念起麟祥，忠信宜为主，才能尚自强，仁和维（微）寿永，亦盛庆荣昌”。该镇下辖25个村（社区），具体温氏核心行政村及宗祠堂号有待赴桂岭镇实地核查老谱。",
+    "ancestralHall": {
+      "hallName": "桂岭温氏宗祠（待实地核查具体村址）",
+      "shrineName": "太原堂",
+      "locationNote": "贺州市八步区桂岭镇境内",
+      "description": "传承完整40字派行诗的桂东重要温氏聚落，宗祠原址与核心行政村尚待实地田野核定。"
+    },
+    "lineage": {
+      "founder": "桂岭温氏入桂始祖（名讳待核旧谱）",
+      "generationNumber": null,
+      "branchId": "gx-p3-br-hezhou-guiling-qidi",
+      "branchName": "广西贺州八步桂岭“启迪维家世”温氏支脉",
+      "generationPoem": [
+        "启迪维家世",
+        "克诚祖有光",
+        "鸿猷并骏业",
+        "善念起麟祥",
+        "忠信宜为主",
+        "才能尚自强",
+        "仁和维寿永",
+        "亦盛庆荣昌"
+      ],
+      "generationPoemNote": "公开网文偶作“鸿猷兵骏业”、“仁和微寿永”，疑系“并”、“维”形近误录，存异备考。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东・湘粤桂交界客家通道",
+          "detail": "桂岭地处粤桂通道咽喉，温氏先祖迁入定居并制定40字完整派语。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "桂岭温氏定居与立字辈",
+        "detail": "在原贺县桂岭镇一带聚居繁衍，确立40字“启迪维家世”派行诗。"
+      },
+      {
+        "period": "当代",
+        "title": "完整字辈广为全国温氏谱牒收录",
+        "detail": "家谱网、搜狐网等多家宗谱平台将贺州八步桂岭列为广西温氏典型字辈代表。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广西贺州市八步区桂岭镇温氏完整40字字辈收录",
+        "publisher": "家谱网（jiapuweb.com）",
+        "summary": "全文载录贺州市八步区桂岭镇温氏字辈“启迪维家世，克诚祖有光，鸿猷兵骏业，善念起麟祥，忠信宜为主，才能尚自强，仁和微寿永，亦盛庆荣昌”。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
+      },
+      {
+        "title": "广西贺州八步桂岭温氏字辈与粤桂渊源汇编",
+        "publisher": "搜狐网（sohu.com）",
+        "summary": "互证广西贺州八步区桂岭镇温氏聚居与字辈传承。",
+        "url": "https://www.sohu.com/a/1107907371_121150485",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "八步区桂岭镇温氏40字完整派语核证",
+        "source": "家谱网 / 搜狐网",
+        "status": "公开网页核证",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "确认贺州市八步区桂岭镇确有稳定聚居的温氏宗族及40字字辈诗，具体归属自然村待田野补核。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/gx-p3-hz-bb-guiling.jpg",
+        "caption": "广西壮族自治区 贺州市 八步区 桂岭镇 桂岭镇温氏聚落（启迪维家世支脉） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  },
+  {
+    "id": "gx-p3-hz-bb-malu-hexian",
+    "name": "古贺县揭西马辂温氏迁桂支脉",
+    "province": "广西壮族自治区",
+    "city": "贺州市",
+    "district": "八步区",
+    "town": "八步街道",
+    "regionPath": [
+      "广西壮族自治区",
+      "贺州市",
+      "八步区",
+      "八步街道",
+      "古贺县马辂温氏迁桂片区"
+    ],
+    "coordinates": {
+      "lng": 111.547,
+      "lat": 24.415,
+      "precision": "county",
+      "note": "采用贺州市八步区（原贺县中心）WGS-84县域代表坐标，因广东揭西马辂温氏谱仅记“迁往广西贺县”"
+    },
+    "clusterGroup": "桂北桂东贺桂柳温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "揭西马辂温氏",
+      "粤东迁桂实证",
+      "古贺县",
+      "族谱外迁记录"
+    ],
+    "summary": "据广东揭西河婆网《探访揭西县马辂温氏发展史》原文记载，粤东揭西马辂温氏在明清繁衍外迁浪潮中，明确有裔孙迁往“广西贺县”（今贺州市八步区/平桂区）开基立业。",
+    "introduction": "广东省揭阳市揭西县马辂村是粤东颇具声望的客家温氏古村。据河婆网发表的《立行诚为本传承五百年——探访揭西县马辂温氏发展史》详录，马辂温氏自明弘治三年（1490）、嘉靖二十六年（1547）直至清康熙廿四年（1685）、乾隆癸亥（1743）、戊辰（1748）年间支派繁盛，屡次向外开基创业，族史原文明确写明：“还有裔孙迁往广西贺县、海阳、惠来、五华等地，亦有过南洋谋生”。该记录为粤东客家温氏西迁广西贺州提供了极其珍贵的祖籍地一级文献互证。",
+    "ancestralHall": {
+      "hallName": "古贺县马辂温氏迁桂支祠（待对照谱系核查）",
+      "shrineName": "太原堂",
+      "locationNote": "贺州市八步区・平桂区（原贺县辖域）",
+      "description": "祖源明确指向广东揭西马辂村，在原贺县境内的具体落籍村落（如是否与莲塘美仪温屋或桂岭温氏衔接）待两地联谱核实。"
+    },
+    "lineage": {
+      "founder": "揭西马辂温氏迁贺县裔孙（名讳待查原谱）",
+      "generationNumber": null,
+      "generationBase": "广东揭西马辂温氏外迁广西贺县支脉",
+      "branchId": "gx-p3-br-jiexi-malu-hexian",
+      "branchName": "广东揭西河婆马辂温氏迁桂古贺县支脉",
+      "generationPoem": [],
+      "generationPoemNote": "原谱系出揭西马辂温氏，待与贺州本地温氏老谱对接核实世次。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省揭阳市揭西县马辂村",
+          "detail": "《探访揭西县马辂温氏发展史》明确记载马辂温氏有裔孙迁往广西贺县创业繁衍。",
+          "dynastyOrPeriod": "明清时期（约康熙—乾隆前后）",
+          "ancestor": "马辂温氏外迁裔孙"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明弘治至清乾隆年间",
+        "title": "揭西马辂温氏鼎盛外迁",
+        "detail": "马辂温氏多房分迁五经富、普宁、灰寨、京溪园等地，并有裔孙西迁广西贺县。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《立行诚为本传承五百年——探访揭西县马辂温氏发展史》",
+        "publisher": "河婆网（hepo.org）",
+        "summary": "原文详述广东揭西马辂温氏明清外迁史，明确记载“还有裔孙迁往广西贺县、海阳、惠来、五华等地”。",
+        "url": "https://www.hepo.org/hpfc/hzq/HZHQ46/HZHQ46-10.htm",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "粤东揭西马辂温氏外迁广西贺县原文核证",
+        "source": "河婆网《探访揭西县马辂温氏发展史》",
+        "status": "已核原文",
+        "url": "https://www.hepo.org/hpfc/hzq/HZHQ46/HZHQ46-10.htm",
+        "detail": "确凿核实粤东祖籍地文献载明马辂温氏裔孙迁入广西贺县，具体落籍村庄待赴贺州实地联谱确认。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/gx-p3-hz-bb-malu-hexian.jpg",
+        "caption": "广西壮族自治区 贺州市 八步区 八步街道 古贺县揭西马辂温氏迁桂支脉 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  }
+]

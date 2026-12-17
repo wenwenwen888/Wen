@@ -1,0 +1,133 @@
+[
+  {
+    "id": "ha-xc-yz-wentang",
+    "name": "神垕镇温堂村（神垕温家大院）",
+    "aliases": [
+      "温堂村",
+      "温家村",
+      "温家庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "许昌市",
+      "禹州市",
+      "神垕镇",
+      "温堂村"
+    ],
+    "city": "许昌市",
+    "district": "禹州市",
+    "town": "神垕镇",
+    "coordinates": {
+      "lng": 113.225,
+      "lat": 34.108,
+      "precision": "town",
+      "note": "定位至许昌市禹州市神垕镇温堂村片区乡镇级坐标。"
+    },
+    "clusterGroup": "河南许昌禹州温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "许昌市",
+      "禹州市",
+      "神垕古镇",
+      "明洪武移民",
+      "温家大院"
+    ],
+    "summary": "禹州市神垕镇温堂村（明清亦称温家村）系明洪武八年（1376）自山东昌邑迁入之温希知开基聚落，与西平老温村同宗同源；中国历史文化名镇神垕老街亦保留明清传统合院建筑「温家大院」。",
+    "introduction": "温堂村隶属河南省许昌市禹州市神垕镇（中国历史文化名镇、中国钧瓷之都）。据豫中温氏族谱记载，明洪武八年（1376年，或洪武年间），温希知与其兄温希珏同由山东莱州府昌邑县仁固村迁入河南；兄长温希珏落籍西平县权寨镇老温村，弟弟温希知则迁居禹州西南神垕店（神垕镇）一带，开基形成温堂村（明清史料亦作温家村或温家庄）。与此同时，神垕古镇老街保留有包括「温家大院」在内的多座明清传统合院古民居，多呈现「前店、中居、后作坊」的钧瓷商镇民居格局，见证了温氏家族在神垕数百年的扎根与兴盛。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "神垕老街温家大院（明清合院民居）",
+      "locationNote": "禹州市神垕镇老街及温堂村片区",
+      "description": "神垕古镇老街留存「温家大院」明清传统合院民居，呈前店中居后作坊格局；温堂村内是否另建宗祠待实地补查。"
+    },
+    "lineage": {
+      "founder": "温希知（明洪武八年迁禹州始祖）",
+      "generationNumber": 1,
+      "generationBase": "以明洪武八年（1376）迁神垕始祖温希知起算一世",
+      "branchId": "henan-xiping-yuzhou-xijue",
+      "branchName": "豫中昌邑迁徙支（禹州神垕温希知支）",
+      "generationPoem": [],
+      "generationPoemNote": "与西平老温村温希珏为同胞兄弟，具体神垕支字辈原文待核谱本。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "明洪武八年温希知迁神垕温堂村核实",
+          "graphLabel": "山东昌邑仁固村迁禹州神垕",
+          "place": "山东省潍坊市昌邑市（明山东莱州府昌邑县仁固村）",
+          "dynastyOrPeriod": "明洪武八年（1376）",
+          "ancestor": "温希知",
+          "detail": "与兄温希珏同迁河南，温希知定居禹州神垕镇温堂村开基，与西平权寨老温村同宗。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明洪武八年（1376）",
+        "title": "温希知迁居神垕温堂村开基",
+        "detail": "自山东莱州府昌邑县仁固村南迁河南禹州神垕，形成温堂村温氏聚落。"
+      },
+      {
+        "period": "明清时期",
+        "title": "神垕老街营建温家大院",
+        "detail": "随着神垕钧瓷商镇兴盛，老街形成温家大院等前店中居后作坊式传统合院建筑群。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "禹州市神垕镇行政区划名录（含温堂村）",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "确认温堂村隶属河南省许昌市禹州市神垕镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%A5%9E%E5%9E%95%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "温希知明洪武八年迁禹州神垕温堂村源流记载",
+        "publisher": "家谱网（jiapu.tv）",
+        "date": "待考",
+        "summary": "记载温希知与兄温希珏于明洪武八年（1376）由山东莱州府昌邑县仁固村迁河南，温希知迁居禹州市神垕镇温堂村。",
+        "url": "https://www.jiapu.tv/xingshi/213725.html",
+        "grade": "B"
+      },
+      {
+        "title": "神垕古镇明清合院民居与温家大院介绍",
+        "publisher": "全国农业展览馆/行业文旅资料（naioc.org.cn）",
+        "date": "待考",
+        "summary": "记录神垕老街留存温家大院等明清传统合院民居，具前店、中居、后作坊格局。",
+        "url": "https://www.naioc.org.cn/Article/detail/id/517.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "明洪武八年温希知迁神垕温堂村核实",
+        "source": "家谱网（jiapu.tv）",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/xingshi/213725.html",
+        "detail": "确认禹州神垕温堂村与西平权寨老温村系明洪武间同源兄弟支脉。"
+      },
+      {
+        "item": "神垕老街温家大院古民居遗存核实",
+        "source": "naioc.org.cn",
+        "status": "已核原文",
+        "url": "https://www.naioc.org.cn/Article/detail/id/517.html",
+        "detail": "确认神垕古镇现存温家大院明清合院民居。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-xc-yz-wentang.jpg",
+        "kind": "ai_realistic",
+        "caption": "河南许昌禹州市神垕镇温堂村及古镇明清合院民居风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ]
+  }
+]

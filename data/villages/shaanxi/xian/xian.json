@@ -1,0 +1,493 @@
+[
+  {
+    "id": "sn-p3-xa-ca-wenjiashan",
+    "name": "温家山（东堡村）",
+    "regionPath": [
+      "陕西省",
+      "西安市",
+      "长安区",
+      "太乙宫街道",
+      "温家山（东堡村）"
+    ],
+    "city": "西安市",
+    "district": "长安区",
+    "town": "太乙宫街道",
+    "coordinates": {
+      "lng": 108.998,
+      "lat": 34.045,
+      "precision": "town",
+      "note": "位于西安市长安区太乙宫街道秦岭北麓终南山下蛟峪河畔、东堡村范围内，据镇域及传统村落方位标定"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "西安市首批市级传统村落",
+      "终南山古村",
+      "温国堡分支",
+      "秦岭北麓"
+    ],
+    "summary": "坐落于西安市长安区太乙宫街道终南山北麓的传统古村，行政上与吴家沟合并为东堡村，当地至今习称温家山，村民口传先祖由长安温国堡迁入。",
+    "introduction": "温家山位于西安市长安区太乙宫街道境内，背倚秦岭终南山，东靠骆驼岭，西临小河梁，蛟峪河穿流其畔。历史上因温姓族人依山建村聚居而得名，行政区划调整中与相邻的吴家沟合并为东堡村，入选西安市首批市级传统村落，但当地与周边群众至今仍沿袭“温家山”旧称。据地方文史资料与村人追述，温家山先祖多由长安潏河畔的古堡“温国堡”迁徙而来，留存秦岭山麓关中民居风貌，亦见于作家贾平凹终南山行记。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "西安市长安区太乙宫街道东堡村（温家山自然村）",
+      "description": "公开资料暂未见独立温氏宗祠挂牌记载，村落传统风貌及二龙塔周边古迹保存较好。"
+    },
+    "lineage": {
+      "founder": "待考（口传源自长安温国堡温氏）",
+      "generationNumber": null,
+      "branchId": "shaanxi-guanzhong-taiyuan-tang",
+      "branchName": "关中太原堂温氏唐源与温国堡脉系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "陕西西安长安温国堡",
+          "detail": "长安温家山村民与地方文史记载，其先人系自潏河畔温国堡迁入终南山麓建村。",
+          "dynastyOrPeriod": "明清以前（口传）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "明清时期",
+        "title": "温氏依终南山麓立村",
+        "detail": "自长安温国堡迁出之温氏后人在太乙宫蛟峪河畔形成温家山自然村。"
+      },
+      {
+        "year": "现代",
+        "title": "合村为东堡村并入选市级传统村落",
+        "detail": "与吴家沟自然村合并为东堡村，入选西安市首批市级传统村落，俗称温家山沿用至今。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "终南山下温家山与东堡村传统村落记述",
+        "publisher": "新浪网（手机新浪）",
+        "summary": "终南山下温家山与东堡村传统村落记述",
+        "grade": "B",
+        "url": "https://k.sina.cn/article_3757167087_dff1d1ef019014ckl.html"
+      },
+      {
+        "title": "长安温国堡与温家山渊源考述",
+        "publisher": "新浪网",
+        "summary": "长安温国堡与温家山渊源考述",
+        "grade": "B",
+        "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_3.shtml"
+      },
+      {
+        "title": "东堡村由温家山和吴家沟合并而成及市级传统村落资料",
+        "publisher": "搜狐网",
+        "summary": "东堡村由温家山和吴家沟合并而成及市级传统村落资料",
+        "grade": "B",
+        "url": "https://www.sohu.com/a/615489976_121124528"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核太乙宫街道东堡村（含温家山、吴家沟两自然村）",
+        "source": "新浪网",
+        "status": "公开网页核证",
+        "detail": "已核太乙宫街道东堡村（含温家山、吴家沟两自然村）为西安市首批市级传统村落，且地方文史明确记载其先祖源自长安温国堡。",
+        "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_3.shtml"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/sn-p3-xa-ca-wenjiashan.jpg",
+        "caption": "西安长安太乙宫街道温家山（东堡村）秦岭北麓风貌意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.6 配图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xa-ca-wenguobao",
+    "name": "温国堡（温国堡社区）",
+    "regionPath": [
+      "陕西省",
+      "西安市",
+      "长安区",
+      "郭杜街道",
+      "温国堡（温国堡社区）"
+    ],
+    "city": "西安市",
+    "district": "长安区",
+    "town": "郭杜街道",
+    "coordinates": {
+      "lng": 108.875,
+      "lat": 34.142,
+      "precision": "exact",
+      "note": "位于西安市长安区郭杜街道南部潏河北岸、香积寺周边温国堡社区位置"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "关中古堡",
+      "温国桥",
+      "唐温大雅后裔传说",
+      "千年古槐",
+      "潏河"
+    ],
+    "summary": "西安市长安区郭杜街道潏河北岸历史古堡村落，相传唐初名臣温大雅后人曾居于此，亦为太乙宫温家山先祖迁出地，遗存清雍正十年温国桥与古堡记忆。",
+    "introduction": "温国堡位于西安市长安区郭杜街道境内、潏河北岸。古堡依托东侧高崖、西侧深沟与南面潏河天堑构筑防御格局，以村中千年古槐为界分老堡子、新堡子，北门楼昔刻“温国堡”，南门青石匾刻“国安堡”。村南潏河上遗存始建于清雍正十年（1732年）的五洞青石古桥“温国桥”。据村史记载，近代村中已以明代山西大槐树迁入的刘、崔、周三大姓为主而罕见温姓，但世代传说唐初开国功臣温大雅后裔曾居此地，且太乙宫温家山温氏村民亦自认先祖迁自温国堡，是关中唐宋温氏历史地理的重要地标。",
+    "ancestralHall": {
+      "hallName": "待考（古堡门楼及温国桥遗存）",
+      "locationNote": "西安市长安区郭杜街道温国堡社区及潏河温国桥遗址",
+      "description": "原村内有千年古槐、北南古堡门楼及清雍正十年五洞青石温国桥，近代随城市改造转为温国堡社区。"
+    },
+    "lineage": {
+      "founder": "相传唐初礼部尚书温大雅后裔（待考）",
+      "generationNumber": null,
+      "branchId": "shaanxi-guanzhong-taiyuan-tang",
+      "branchName": "关中太原堂温氏唐源与温国堡脉系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西太原祁县（唐初仕宦入京兆）",
+          "detail": "村史口传唐初名臣温大雅后人曾居此古堡，遂留“温国堡”地名。",
+          "dynastyOrPeriod": "唐代（民间传说）",
+          "ancestor": "温大雅后裔"
+        }
+      ],
+      "to": [
+        {
+          "place": "陕西西安长安太乙宫温家山",
+          "detail": "长安太乙宫温家山村民自称先祖自温国堡迁出。",
+          "dynastyOrPeriod": "明清以前"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "year": "唐代（传说）",
+        "title": "温氏古堡渊源",
+        "detail": "相传唐初功臣温大雅后裔居此筑堡，留下“温国堡”旧称。"
+      },
+      {
+        "year": "1732年（清雍正十年）",
+        "title": "兴建潏河温国桥",
+        "detail": "村南潏河修筑五洞青石古桥温国桥，后经温国堡等四村募资重修。"
+      },
+      {
+        "year": "2013年以后",
+        "title": "城中村改造为温国堡社区",
+        "detail": "随西安城南发展改为温国堡社区，古堡与青狮铜乐社记忆仍存于地方文脉。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "长安温国堡古堡格局与温国桥考述",
+        "publisher": "新浪网",
+        "summary": "长安温国堡古堡格局与温国桥考述",
+        "grade": "B",
+        "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_2.shtml?from=wap"
+      },
+      {
+        "title": "温国堡姓氏变迁、唐温大雅后人传说与温家山迁出记录",
+        "publisher": "新浪网",
+        "summary": "温国堡姓氏变迁、唐温大雅后人传说与温家山迁出记录",
+        "grade": "B",
+        "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_3.shtml"
+      },
+      {
+        "title": "长安区郭杜街道温国堡社区区划条目",
+        "publisher": "寻根网（MyChinaRoots）",
+        "summary": "长安区郭杜街道温国堡社区区划条目",
+        "grade": "B",
+        "url": "https://www.mychinaroots.com/places/592664/wenguobao"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核郭杜街道温国堡社区历史格局、清雍正十年温国桥",
+        "source": "新浪网",
+        "status": "公开网页核证",
+        "detail": "已核郭杜街道温国堡社区历史格局、清雍正十年温国桥及唐温大雅后裔曾居传说，虽近代村内温姓外迁，但作为关中温氏迁徙枢纽与温家山祖源地证据确凿。",
+        "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_3.shtml"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-xa-ca-wenguobao.jpg",
+        "caption": "陕西省 西安市 长安区 郭杜街道 温国堡（温国堡社区） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xa-lt-wenjiazhai",
+    "name": "温家寨（斜口窑村片区）",
+    "regionPath": [
+      "陕西省",
+      "西安市",
+      "临潼区",
+      "斜口街道",
+      "温家寨"
+    ],
+    "city": "西安市",
+    "district": "临潼区",
+    "town": "斜口街道",
+    "coordinates": {
+      "lng": 109.168,
+      "lat": 34.371,
+      "precision": "town",
+      "note": "位于西安市临潼区斜口街道窑村北侧汉成帝昌陵邑遗址考古区，按斜口窑村方位标定"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "考古坐标地名",
+      "昌陵邑遗址",
+      "骊山北麓",
+      "关中寨堡"
+    ],
+    "summary": "见于西安市临潼区斜口街道窑村北侧汉成帝昌陵邑遗址考古调查的传统地名聚落，东侧遗存大型汉代封土墓冢。",
+    "introduction": "温家寨位于西安市临潼区斜口街道窑村北侧一带。在汉成帝昌陵邑遗址田野考古调查报告与报道中，明确以“温家寨”作为区域核心地标，记述“温家寨东现存有一高约5米、直径约22米的圆形封土大墓冢”。该地名属于关中东郊骊山北麓常见的姓氏寨堡类自然聚落称谓，行政建制上已融入斜口街道窑村片区，其村中温姓立寨年代与今存户数尚待进一步田野查核。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "西安市临潼区斜口街道窑村北侧温家寨"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "汉代",
+        "title": "昌陵邑遗址周边封土墓冢留存",
+        "detail": "温家寨东侧留存高约5米、直径22米之圆形封土大墓冢。"
+      },
+      {
+        "year": "现代",
+        "title": "考古调查录为区域坐标地名",
+        "detail": "汉成帝昌陵邑遗址考古报道收录斜口窑村北侧“温家寨”地名。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "临潼区斜口街道窑村北侧昌陵邑遗址与温家寨东墓冢考古记述",
+        "publisher": "凤凰网",
+        "summary": "临潼区斜口街道窑村北侧昌陵邑遗址与温家寨东墓冢考古记述",
+        "grade": "B",
+        "url": "https://news.ifeng.com/history/3/kaogu/200812/1204_2668_907104.shtml"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核凤凰网转载的临潼昌陵邑遗址考古调查文献，确认",
+        "source": "凤凰网",
+        "status": "已核原文",
+        "detail": "已核凤凰网转载的临潼昌陵邑遗址考古调查文献，确认斜口街道窑村北侧存在“温家寨”地名；村内温氏源流待补查。",
+        "url": "https://news.ifeng.com/history/3/kaogu/200812/1204_2668_907104.shtml"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-xa-lt-wenjiazhai.jpg",
+        "caption": "陕西省 西安市 临潼区 斜口街道 温家寨（斜口窑村片区） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xa-hy-jiangcun-wenshi",
+    "name": "蒋村温氏片区",
+    "regionPath": [
+      "陕西省",
+      "西安市",
+      "鄠邑区",
+      "蒋村街道",
+      "蒋村温氏片区"
+    ],
+    "city": "西安市",
+    "district": "鄠邑区",
+    "town": "蒋村街道",
+    "coordinates": {
+      "lng": 108.532,
+      "lat": 34.088,
+      "precision": "town",
+      "note": "位于西安市鄠邑区蒋村街道蒋村一带，按镇街驻地坐标标定"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "关中西郊",
+      "鄠邑旧户县",
+      "温氏聚居线索"
+    ],
+    "summary": "位于西安市鄠邑区（原户县）蒋村街道的温姓聚居片区，公开地方记述与工商民生记录均可见蒋村温姓居民长期生息。",
+    "introduction": "蒋村街道地处西安市鄠邑区西南部秦岭北麓山前平原（原户县蒋村镇，2021年撤镇设街道）。地方宗族网络综述提及鄠邑蒋村一带明清以来繁衍有温氏分支，且当地基层工商名录与纪实记录中亦可见蒋村温姓村民长期从事乡土经营与农耕生活。目前尚缺该支谱牒原文及祠堂实地影像，暂定为线索级档案供后续田野对接。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "西安市鄠邑区蒋村街道蒋村"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "2016年—2021年",
+        "title": "户县改鄠邑区并设蒋村街道",
+        "detail": "原户县蒋村镇随撤县设区改为西安市鄠邑区蒋村街道，辖蒋村等42村，温姓居民续居于此。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西安市鄠邑区蒋村街道行政区划沿革",
+        "publisher": "维基百科",
+        "summary": "西安市鄠邑区蒋村街道行政区划沿革",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%92%8B%E6%9D%91%E8%A1%97%E9%81%93_(%E8%A5%BF%E5%AE%89%E5%B8%82)"
+      },
+      {
+        "title": "户县蒋村温姓基层商户及村民实录线索",
+        "publisher": "天眼查公开工商信息",
+        "summary": "户县蒋村温姓基层商户及村民实录线索",
+        "grade": "B",
+        "url": "https://www.tianyancha.com/company/2353274462"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核鄠邑区蒋村街道区划建制及当地温姓居民商户记录",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "已核鄠邑区蒋村街道区划建制及当地温姓居民商户记录，宗族迁徙及旧祠细节待实地核谱。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%92%8B%E6%9D%91%E8%A1%97%E9%81%93_(%E8%A5%BF%E5%AE%89%E5%B8%82)"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-xa-hy-jiangcun-wenshi.jpg",
+        "caption": "陕西省 西安市 鄠邑区 蒋村街道 蒋村温氏片区 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xa-lt-lantian-wenshi",
+    "name": "蓝田温氏支脉聚落",
+    "regionPath": [
+      "陕西省",
+      "西安市",
+      "蓝田县",
+      "蓝关街道",
+      "蓝田温氏支脉聚落"
+    ],
+    "city": "西安市",
+    "district": "蓝田县",
+    "town": "蓝关街道",
+    "coordinates": {
+      "lng": 109.323,
+      "lat": 34.152,
+      "precision": "county",
+      "note": "宗谱字辈载明属西安蓝田县温氏支系，未详具体自然村名，暂定位至蓝田县治蓝关街道"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "蓝田温氏字辈",
+      "崇忠兴祖业",
+      "关中东南支系"
+    ],
+    "summary": "见于西北温氏宗谱字辈汇编的西安蓝田温氏支系，以“崇忠兴祖业，守孝振家声”十字派语传家，具体落籍自然村待实地核实。",
+    "introduction": "西安市蓝田县地处秦岭北麓与白鹿原之间，为关中通往商洛、中原之古道要冲。据公开温氏宗谱及全国温姓字辈资料汇编记载，陕西西安蓝田温氏属西北温氏明确支系之一，传世十字派语为“崇忠兴祖业，守孝振家声”，融儒家忠孝传家理念于字辈体系中，多系明清时期自山西或关中腹地迁入繁衍。因公开谱目暂未列明具体聚居自然村名，现定位至县治蓝关街道并标为线索级档案（严格排除蓝田汤峪地热温泉片区）。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "陕西省西安市蓝田县（具体村落待考）"
+    },
+    "lineage": {
+      "founder": "待考（明清迁入蓝田）",
+      "generationNumber": null,
+      "branchId": "shaanxi-guanzhong-lantian-zhongxiao",
+      "branchName": "西安蓝田温氏“崇忠兴祖业”支",
+      "generationPoem": [
+        "崇忠兴祖业",
+        "守孝振家声"
+      ],
+      "generationPoemNote": "见于公开西北温氏字辈文献汇编，共十字，属陕西西安蓝田温氏通行派语。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西或关中腹地",
+          "detail": "西北温氏字辈资料述其多系明清移民迁入蓝田落地生根。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "明清时期",
+        "title": "蓝田温氏定派立谱",
+        "detail": "流传“崇忠兴祖业，守孝振家声”十字字辈于西安蓝田境内。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温姓西北支系字辈考录（含西安蓝田、汉中城固、榆林米脂三支）",
+        "publisher": "搜狐网",
+        "summary": "温姓西北支系字辈考录（含西安蓝田、汉中城固、榆林米脂三支）",
+        "grade": "B",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核西北温氏字辈资料中西安蓝田支系“崇忠兴祖业，",
+        "source": "搜狐网",
+        "status": "已核原文",
+        "detail": "已核西北温氏字辈资料中西安蓝田支系“崇忠兴祖业，守孝振家声”十字派语，具体行政村落需线下对接蓝田宗亲。",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-xa-lt-lantian-wenshi.jpg",
+        "caption": "陕西省 西安市 蓝田县 蓝关街道 蓝田温氏支脉聚落 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

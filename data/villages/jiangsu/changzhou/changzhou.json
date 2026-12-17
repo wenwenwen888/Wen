@@ -1,0 +1,326 @@
+[
+  {
+    "id": "js-p3-cz-xb-wenjiacun",
+    "name": "南兰陵·温家村",
+    "province": "江苏省",
+    "city": "常州市",
+    "district": "新北区",
+    "town": "孟河镇",
+    "regionPath": [
+      "江苏省",
+      "常州市",
+      "新北区",
+      "孟河镇",
+      "南兰陵村·温家村"
+    ],
+    "coordinates": {
+      "lng": 119.839,
+      "lat": 31.964,
+      "precision": "town",
+      "note": "定位于常州市新北区孟河镇南兰陵村（原严桥片区）温家村范围，精确门牌见常州市政务采购公示「孟河镇南兰陵严桥村委温家村58号」。"
+    },
+    "clusterGroup": "苏南江南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "常州首录",
+      "孟河镇",
+      "齐梁故里",
+      "自然村",
+      "吴语太湖片"
+    ],
+    "summary": "常州市新北区孟河镇南兰陵村（原严桥村委）下辖自然村，地处齐梁故里、孟河医派发源地，为常州市政务公开明确核证的「温家村」实体聚落，打破常州温氏村落档案空白。",
+    "introduction": "南兰陵·温家村位于江苏省常州市新北区孟河镇境内，历史上属武进北部古万绥（南兰陵）片区，今隶属南兰陵村（由原郑良村、蔡家庄村、严桥村优化合并而成）。常州市人民政府官网政府采购及工程公示文件与市场主体登记均多次载明「常州市新北区孟河镇南兰陵严桥村委温家村」精确地名与门牌地址，印证该处为现存稳定的温姓冠名自然村落。孟河镇素称「齐梁故里」与「孟河医派」发源地，通行吴语太湖片毗陵小片，村落周围水网与低丘相接，承续苏南传统农耕与乡镇工商业风貌。",
+    "ancestralHall": {
+      "hallName": "待核（未见独立宗祠公开著录）",
+      "locationNote": "常州市新北区孟河镇南兰陵村温家村自然村片区",
+      "description": "公开政务及地名资料暂未见温家村独立温氏宗祠建筑著录，其宗族堂号与支谱源流待结合武进、常州地方志与田野访谈补核。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "常州孟河温氏（待考支系）",
+      "generationPoem": [],
+      "generationPoemNote": "暂未检索到孟河镇温家村公开字辈与私家宗谱文献。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "常州府武进北乡片区（具体源流待考）",
+          "detail": "原属武进县古万绥/南兰陵地域，后随区划调整归常州市新北区孟河镇管辖，温姓开基迁入年代尚待核查家谱。",
+          "dynastyOrPeriod": "明清时期（推估）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史沿革",
+        "title": "南兰陵片区设温家自然村",
+        "detail": "孟河镇南兰陵一带古为东晋南朝侨置南兰陵郡故地，后世形成严桥村委下辖温家村自然聚落。"
+      },
+      {
+        "period": "当代区划",
+        "title": "并入南兰陵行政村",
+        "detail": "原郑良、蔡家庄、严桥等村优化合并为南兰陵村，温家村继续作为自然村与门牌地名沿用，并见于常州市政府官网公示。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "常州市人民政府网站·孟河镇南兰陵严桥村委温家村相关政务公示",
+        "publisher": "常州市人民政府网",
+        "summary": "明确载录「常州市新北区孟河镇南兰陵严桥村委温家村58号」实体地名与门牌信息。",
+        "url": "https://zfcg.changzhou.gov.cn/html/ns/class_fscg_htgg/957928000185082.html",
+        "grade": "A"
+      },
+      {
+        "title": "常州市新北区孟河镇南兰陵村村情简介",
+        "publisher": "江苏政务服务网",
+        "summary": "载明南兰陵村由原郑良村、蔡家庄村、严桥村优化合并而成。",
+        "url": "https://xbqmhz.jszwfw.gov.cn/art/2018/7/16/art_157638_13128.html",
+        "grade": "A"
+      },
+      {
+        "title": "常州市新北区孟河镇南兰陵严桥村委温家村企业登记信息",
+        "publisher": "天眼查",
+        "summary": "交叉佐证温家村作为现行自然村与地址名称的日常使用。",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "官方门牌与自然村建制核证",
+        "source": "常州市人民政府网",
+        "status": "已核原文",
+        "url": "https://zfcg.changzhou.gov.cn/html/ns/class_fscg_htgg/957928000185082.html",
+        "detail": "政府公开文件直接出现「常州市新北区孟河镇南兰陵严桥村委温家村58号」，确证该自然村存续。"
+      },
+      {
+        "item": "行政村合并沿革核证",
+        "source": "江苏政务服务网",
+        "status": "已核原文",
+        "url": "https://xbqmhz.jszwfw.gov.cn/art/2018/7/16/art_157638_13128.html",
+        "detail": "核实原严桥村委现已优化并入孟河镇南兰陵村。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/js-p3-cz-xb-wenjiacun.jpg",
+        "caption": "常州市新北区孟河镇南兰陵片区江南水乡乡村风貌（温家村所在地域示意）（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.3 配图）"
+      }
+    ]
+  },
+  {
+    "id": "js-p3-cz-xb-wensicun",
+    "name": "罗溪·温寺村",
+    "province": "江苏省",
+    "city": "常州市",
+    "district": "新北区",
+    "town": "罗溪镇",
+    "regionPath": [
+      "江苏省",
+      "常州市",
+      "新北区",
+      "罗溪镇",
+      "温寺村"
+    ],
+    "coordinates": {
+      "lng": 119.873,
+      "lat": 31.868,
+      "precision": "town",
+      "note": "定位于常州市新北区罗溪镇东部温寺村区域，紧邻常州航空产业园，邮编213136。"
+    },
+    "clusterGroup": "苏南江南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "行政村",
+      "全国文明村",
+      "地名待考",
+      "常州新北",
+      "吴语太湖片"
+    ],
+    "summary": "常州市新北区罗溪镇下辖行政村，2013年由原温寺村与南站村合并而成，2015年获评全国文明村；因「温寺」地名是否源于温姓开基建寺尚待查证《罗溪镇志》，暂按partial分级收录。",
+    "introduction": "温寺村地处江苏省常州市新北区罗溪镇东部，总面积约3.43平方公里，2013年由原温寺村与南站村合并组建，现下辖东谢村、西谢村、后莫村、金家塘等15个自然村、26个村民小组，邮政编码213136。该村2015年获评「全国文明村」，并先后入选常州市土地管理示范村及全域旅游「温寺—龙珠山」特色板块。在江南乡村地名传统中，「温寺」多与早期温姓捐建或毗邻温姓聚落的古寺相关，亦存在单纯古寺名衍化可能，目前行政建制与规划档案均已核实，其温姓得名渊源列为后续方志核查重点。",
+    "ancestralHall": {
+      "hallName": "待核（未见温氏宗祠记录）",
+      "locationNote": "常州市新北区罗溪镇温寺村",
+      "description": "暂未见温氏宗祠公开文献记载，需查阅《罗溪镇志》核实「温寺」古寺与温姓家族的历史关系。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "暂未检索到温寺村温姓宗谱或字辈记载。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2013年",
+        "title": "合村并组设立新温寺村",
+        "detail": "原温寺村与南站村合并为罗溪镇温寺村，下辖15个自然村、26个村民小组。"
+      },
+      {
+        "period": "2015年",
+        "title": "获评全国文明村",
+        "detail": "罗溪镇温寺村获评全国文明村，并纳入常州「温寺—龙珠山」乡村旅游示范板块。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "常州市新北区罗溪镇温寺村村情公开信息",
+        "publisher": "江苏政务服务网",
+        "summary": "载明温寺村于2013年由原温寺、南站两村合并，总面积3.43平方公里，下辖15个自然村、26个村民小组，2015年获评全国文明村。",
+        "url": "https://xbqlxz.jszwfw.gov.cn/art/2018/7/12/art_157644_11523.html",
+        "grade": "A"
+      },
+      {
+        "title": "常州市新北区罗溪镇鸦鹊村等6村村庄规划（2021-2035年）动态优化批前公示",
+        "publisher": "常州高新区（新北区）人民政府网",
+        "summary": "官方村庄规划公示涵盖温寺村村委会及国土空间管控信息。",
+        "url": "https://www.cznd.gov.cn/html/cznd/2026/FDCBILKO_1030/580042.html",
+        "grade": "A"
+      },
+      {
+        "title": "常州市新北区罗溪镇温寺村邮编信息",
+        "publisher": "邮编库",
+        "summary": "核证行政村「温寺村村委会」邮政编码213136。",
+        "url": "https://www.youbianku.com/%E6%B1%9F%E8%8B%8F%E7%9C%81%E5%B8%B8%E5%B7%9E%E5%B8%82%E6%96%B0%E5%8C%97%E5%8C%BA%E7%BD%97%E6%BA%AA%E9%95%87%E6%B8%A9%E5%AF%BA%E6%9D%91%E6%9D%91%E5%A7%94%E4%BC%9A",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "行政村建制与合村沿革核证",
+        "source": "江苏政务服务网",
+        "status": "已核原文",
+        "url": "https://xbqlxz.jszwfw.gov.cn/art/2018/7/12/art_157644_11523.html",
+        "detail": "确认温寺村系常州市新北区罗溪镇现行行政村，但「温寺」是否与温姓家族直接相关仍待《罗溪镇志》进一步核实。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-cz-xb-wensicun.jpg",
+        "caption": "江苏省 常州市 新北区 罗溪镇 罗溪·温寺村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  },
+  {
+    "id": "js-p3-cz-jt-wenluoxiang",
+    "name": "涑渎韦家·温洛巷",
+    "province": "江苏省",
+    "city": "常州市",
+    "district": "金坛区",
+    "town": "金城镇",
+    "regionPath": [
+      "江苏省",
+      "常州市",
+      "金坛区",
+      "金城镇",
+      "涑渎韦家村·温洛巷"
+    ],
+    "coordinates": {
+      "lng": 119.555,
+      "lat": 31.689,
+      "precision": "town",
+      "note": "定位于常州市金坛区金城镇（原洮西镇）涑渎及长荡湖温洛港片区，邮编213232。"
+    },
+    "clusterGroup": "苏南江南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "金坛区",
+      "长荡湖水网",
+      "地名线索",
+      "吴语太湖片"
+    ],
+    "summary": "常州市金坛区金城镇（原洮西镇）涑渎韦家村委下辖自然村巷，毗邻长荡湖入湖支浜「温洛港」，邮编213232；实体地名已获核证，但「温洛」词源是否属温姓聚居尚待《金坛地名志》查核，按clue分级。",
+    "introduction": "温洛巷位于江苏省常州市金坛区金城镇南部、长荡湖北岸水网地带，原属金坛市洮西镇涑渎韦家村委管辖（洮西镇2000年由原洮西乡与涑渎乡合并设立，2007年3月撤并入金城镇，2015年4月金坛撤市设区）。邮编库明确收录「洮西镇涑渎韦家村委温洛巷」（邮编213232），附近水系亦有官方河道与桥梁地名「温洛港」「温洛港桥」。因「温洛」究竟源自早期温姓定居河浜抑或古水名雅化尚无明文方志定论，本档案忠实列为待核线索（clue），供后续常州金坛田野普查对接。",
+    "ancestralHall": {
+      "hallName": "待核（未见公开著录）",
+      "locationNote": "常州市金坛区金城镇涑渎片区温洛巷及温洛港沿岸",
+      "description": "暂未见宗祠文献记载，待查阅《金坛地名志》与长荡湖沿岸族谱核实。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "尚无公开家谱或字辈记载。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2000年—2007年",
+        "title": "涑渎乡并入洮西镇再并入金城镇",
+        "detail": "原涑渎乡与洮西乡合并为洮西镇，2007年3月洮西镇成建制并入金城镇，温洛巷地名保留于邮编与水系档案中。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "江苏省常州市金坛区原洮西镇涑渎韦家村委温洛巷邮编记录",
+        "publisher": "邮编库",
+        "summary": "明确著录「洮西镇涑渎韦家村委温洛巷」，邮政编码213232。",
+        "url": "https://tw.youbianku.com/%E6%B1%9F%E8%8B%8F%E7%9C%81%E5%B8%B8%E5%B7%9E%E5%B8%82%E9%87%91%E5%9D%9B%E5%B8%82%E6%B4%AE%E8%A5%BF%E9%95%87%E6%B6%91%E6%B8%8E%E9%9F%A6%E5%AE%B6%E6%9D%91%E5%A7%94%E6%B8%A9%E6%B4%9B%E5%B7%B7",
+        "grade": "B"
+      },
+      {
+        "title": "常州市金坛区长荡湖片区温洛港水系与桥梁建设报道",
+        "publisher": "新华网",
+        "summary": "报道长荡湖周边及河海大学常州新校区区域涉及的温洛港、温洛港桥等水利地名。",
+        "url": "http://js.news.cn/20230831/23abaa8d259d4318bd4d9cedab4b4659/c.html",
+        "grade": "A"
+      },
+      {
+        "title": "金坛区洮西镇与金城镇行政区划沿革",
+        "publisher": "维基百科",
+        "summary": "载明2007年洮西镇并入金城镇、2015年金坛撤市设区沿革。",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B4%AE%E8%A5%BF%E9%95%87",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "地名与邮编线索核查",
+        "source": "邮编库",
+        "status": "待核线索",
+        "url": "https://tw.youbianku.com/%E6%B1%9F%E8%8B%8F%E7%9C%81%E5%B8%B8%E5%B7%9E%E5%B8%82%E9%87%91%E5%9D%9B%E5%B8%82%E6%B4%AE%E8%A5%BF%E9%95%87%E6%B6%91%E6%B8%8E%E9%9F%A6%E5%AE%B6%E6%9D%91%E5%A7%94%E6%B8%A9%E6%B4%9B%E5%B7%B7",
+        "detail": "确认存在「涑渎韦家村委温洛巷」及毗邻「温洛港」，但温洛是否系温姓得名仍待核查《金坛地名志》。"
+      }
+    ],
+    "auditGroup": "P3.3 逐县深挖 · 江苏",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/js-p3-cz-jt-wenluoxiang.jpg",
+        "caption": "江苏省 常州市 金坛区 金城镇 涑渎韦家·温洛巷 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      }
+    ]
+  }
+]

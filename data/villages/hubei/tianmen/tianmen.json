@@ -1,0 +1,108 @@
+[
+  {
+    "id": "hb-p3-tm-tianmen-zaoshi-wenling",
+    "name": "天门市皂市镇温岭村",
+    "aliases": [
+      "原李场镇温岭村",
+      "皂市温岭村"
+    ],
+    "regionPath": [
+      "湖北省",
+      "天门市",
+      "天门市",
+      "皂市镇",
+      "温岭村"
+    ],
+    "city": "天门市",
+    "district": "天门市",
+    "town": "皂市镇",
+    "coordinates": {
+      "lng": 113.318,
+      "lat": 30.778,
+      "precision": "town",
+      "note": "湖北省直管市天门市东北部皂市镇（原李场镇片区）温岭村示意坐标。"
+    },
+    "clusterGroup": "江汉平原北缘天门温字行政村线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "天门市",
+      "省直管市",
+      "实名行政村",
+      "地名渊源待核"
+    ],
+    "summary": "填补天门市（省直管市）空白。皂市镇温岭村原属李场镇（2001年并入皂市镇），为政府官网实名列载之行政村，邻近何岭村；村名是否源于温姓或丘岗地形待查地方志。",
+    "introduction": "温岭村位于湖北省直管县级市天门市东北部皂市镇（2001年原李场镇整体并入皂市镇），地处大洪山余脉向江汉平原过渡的低山丘岗地带，邻近何岭村、月堰村等。\n\n据天门市人民政府官网政务公开信息、行政区划网及维基百科证实，温岭村系皂市镇现行建制行政村，当地发展林果与生态农业。因周边亦有“何岭村”等以姓氏加“岭”命名的岗地村落，“温岭”系温姓开基得名抑或纯地理命名尚缺乏公开一手地名志定论，故严格标注为待核线索（clue），留待调阅《天门市地名志》查实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "位于天门市皂市镇温岭村，未见公开温氏宗祠资料。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（天门皂市温岭村地名线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2001年",
+        "title": "随原李场镇并入皂市镇",
+        "detail": "天门市乡镇区划调整，原李场镇并入皂市镇，温岭村归属皂市镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-tm-tianmen-zaoshi-wenling.jpg",
+        "caption": "湖北省 天门市 天门市 皂市镇 天门市皂市镇温岭村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "天门市皂市镇人民政府政务公开简介（含温岭村）",
+        "publisher": "天门市人民政府网（tianmen.gov.cn）",
+        "date": "2025-02-25",
+        "summary": "官方政务信息确认温岭村为天门市皂市镇下辖行政村。",
+        "url": "https://www.tianmen.gov.cn/zwgk/bmhxzxxgkml/xzbcy/zsz/zfxxgk/fdzdgknr/jgzn/bdgk/202502/t20250225_5554240.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "行政区划网天门市皂市镇行政村名录（含温岭村）",
+        "publisher": "行政区划网（xzqh.org）",
+        "summary": "记载原李场镇并入皂市镇沿革及温岭村建制。",
+        "url": "https://www.xzqh.org/html/show/hb/37336.html",
+        "grade": "B"
+      },
+      {
+        "title": "天门市皂市镇行政区划条目（含温岭村、何岭村）",
+        "publisher": "维基百科",
+        "summary": "确认温岭村与何岭村等同属天门市皂市镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%9A%82%E5%B8%82%E9%95%87_(%E5%A4%A9%E9%97%A8%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "皂市镇温岭村官方建制村核实",
+        "source": "天门市人民政府网（tianmen.gov.cn）",
+        "url": "https://www.tianmen.gov.cn/zwgk/bmhxzxxgkml/xzbcy/zsz/zfxxgk/fdzdgknr/jgzn/bdgk/202502/t20250225_5554240.shtml",
+        "status": "已核原文",
+        "detail": "天门市政府官网确认温岭村隶属皂市镇，是否源于温姓待查《天门市地名志》。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

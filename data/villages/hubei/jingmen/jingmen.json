@@ -1,0 +1,219 @@
+[
+  {
+    "id": "hb-p3-jm-zhongxiang-yangzi-wenxiakou-wenjiadian",
+    "name": "钟祥市洋梓镇温峡口（原温家店/温家畈）",
+    "aliases": [
+      "温家店",
+      "温家畈",
+      "温峡口古村原址"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "洋梓镇",
+      "温峡口（原温家店/温家畈）"
+    ],
+    "city": "荆门市",
+    "district": "钟祥市",
+    "town": "洋梓镇",
+    "coordinates": {
+      "lng": 112.838,
+      "lat": 31.268,
+      "precision": "town",
+      "note": "荆门市钟祥市东北部温峡口水库（邻近洋梓镇核心灌区）区域示意坐标。"
+    },
+    "clusterGroup": "鄂中荆门钟祥汉江—滶水温姓聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "清乾隆县志记载",
+      "水库淹没古村"
+    ],
+    "summary": "填补荆门市空白。清乾隆六十年《钟祥县志》载“温峡口”，原址系温姓聚居繁华村落“温家店”（又名温家畈），1966年兴建温峡口水库后淹没，周边与灌区主涉洋梓镇。",
+    "introduction": "温峡口（原温家店、温家畈）位于湖北省荆门市钟祥市东北部滶水流域，地处洋梓镇、张集镇、客店镇交界地带，左倚太平岩、右靠莲花山，为山水汇流峡口。\n\n据清乾隆六十年《钟祥县志》及地方文史考证，此处原为温姓居民聚居繁衍的繁华自然村落，旧称“温家店”或“温家畈”，因温姓居多且扼守山峡咽喉而衍生古地名“温峡口”。1966年当地兴建大（二）型温峡口水库（今称温峡湖），原温家店与温家畈大部淹没于库底，周边库区与核心灌区与洋梓镇联系最为紧密。另据公开资料，钟祥温氏流传有“大文天德广兴后勇传加”等字辈线索，但库区移民后各房去向尚待实地追访。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "原温家店/温家畈古村已于1966年建温峡口水库淹没，周边移民后裔村落待实地踏勘。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（鄂中钟祥温家店支系）",
+      "generationPoem": [],
+      "generationPoemNote": "百科资料提及钟祥温氏流传字辈“大文天德广兴后勇传加”，尚未核实是否专指温家店支，故留作参考不强行绑定。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆六十年（1795年）",
+        "title": "见载于清代《钟祥县志》",
+        "detail": "《钟祥县志》记“温峡口，县东七十里”，系以温姓聚居村落温家店（温家畈）得名之古地名。"
+      },
+      {
+        "period": "1966年",
+        "title": "兴建温峡口水库，原温家店村淹没",
+        "detail": "兴建大（二）型温峡口水库，原址温家店、温家畈大部沉入库底，水库沿用“温峡口”之名至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hb-p3-jm-zhongxiang-yangzi-wenxiakou-wenjiadian.jpg",
+        "caption": "钟祥市洋梓镇温峡口水库（原温家店古村库区）山水风貌示意（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.2 配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温峡口地名沿革与原址“温家店/温家畈”文史考证",
+        "publisher": "搜狐网",
+        "summary": "引述清乾隆六十年《钟祥县志》，详述温峡口得名于温姓聚居繁华村落“温家店/温家畈”及1966年建库淹没史。",
+        "url": "https://www.sohu.com/a/416291620_427665",
+        "grade": "B"
+      },
+      {
+        "title": "温峡口水库条目（1966年兴建、位于钟祥市东北部）",
+        "publisher": "维基百科",
+        "summary": "核实温峡口水库位于钟祥市东北部，始建于1966年。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E5%B3%A1%E5%8F%A3%E6%B0%B4%E5%BA%93",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "清《钟祥县志》温峡口与温姓聚居“温家店”渊源核证",
+        "source": "搜狐网",
+        "url": "https://www.sohu.com/a/416291620_427665",
+        "status": "已核原文线索",
+        "detail": "确认温峡口得名于温姓聚居村“温家店/温家畈”，1966年因建温峡口水库淹没。"
+      },
+      {
+        "item": "温峡口水库建库年代与地理区位核实",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E5%B3%A1%E5%8F%A3%E6%B0%B4%E5%BA%93",
+        "status": "已核原文",
+        "detail": "确认大（二）型温峡口水库位于荆门市钟祥市东北部。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p3-jm-zhongxiang-shuanghe-minsheng-wenjiadamiao",
+    "name": "钟祥市双河镇民生村温家大庙—温家坡",
+    "aliases": [
+      "民生村温家大庙",
+      "民生村温家坡"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "双河镇",
+      "民生村温家大庙—温家坡"
+    ],
+    "city": "荆门市",
+    "district": "钟祥市",
+    "town": "双河镇",
+    "coordinates": {
+      "lng": 112.339,
+      "lat": 31.348,
+      "precision": "town",
+      "note": "荆门市钟祥市西部双河镇民生村区域示意坐标。"
+    },
+    "clusterGroup": "鄂中荆门钟祥汉江—滶水温姓聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "自然湾线索",
+      "大庙地名"
+    ],
+    "summary": "荆门市钟祥市双河镇民生村辖域及周边地名库收录有“温家大庙”“温家坡”两处紧密相邻的自然地名，疑似早期温姓家庙与岗坡聚落遗痕。",
+    "introduction": "温家大庙与温家坡位于湖北省荆门市钟祥市西部双河镇民生村一带。双河镇地处汉江平原与鄂中丘陵交界，因骡蹄沟河与象河汇入汉江而名；民生村因1956年组建“民生高级农业生产合作社”沿用至今。\n\n据乡村地名库（亿个村）民生村条目记载，该村周边自然地名清晰收录“温家大庙”与“温家坡”两处含温姓称谓聚落点。“大庙”在鄂中乡村常与宗族祠庙或地方公庙相关，其历史实情与现今温姓户数尚待查证《钟祥市地名志》。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "双河镇民生村“温家大庙”地名所指古庙或家庙遗存状况待实地查证。",
+      "description": "待考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考（钟祥双河温氏线索）",
+      "generationPoem": [],
+      "generationPoemNote": "公开文献未见本村独修字辈记载，待核地方藏谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hb-p3-jm-zhongxiang-shuanghe-minsheng-wenjiadamiao.jpg",
+        "caption": "湖北省 荆门市 钟祥市 双河镇 钟祥市双河镇民生村温家大庙—温家坡 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "钟祥市双河镇民生村（含周边地点温家大庙、温家坡）",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "收录钟祥市双河镇民生村周边自然地名包含“温家大庙”“温家坡”。",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=EF99D71DB22BA392",
+        "grade": "C"
+      },
+      {
+        "title": "钟祥市双河镇行政区划（含民生村）",
+        "publisher": "维基百科",
+        "summary": "确认民生村隶属湖北省荆门市钟祥市双河镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8F%8C%E6%B2%B3%E9%95%87_(%E9%92%9F%E7%A5%A5%E5%B8%82)",
+        "grade": "B"
+      },
+      {
+        "title": "钟祥市双河镇及民生村地名沿革简介",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "summary": "记录双河镇及民生村1956年合作社得名沿革。",
+        "url": "http://www.tcmap.com.cn/hubei/zhongxiang_shuanghezhen.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P3.2 逐县深挖 · 湖北",
+    "findings": [
+      {
+        "item": "民生村周边“温家大庙”“温家坡”地名线索",
+        "source": "亿个村（yigecun.com）",
+        "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=EF99D71DB22BA392",
+        "status": "公开网页核证",
+        "detail": "收录钟祥市双河镇民生村周边自然地名温家大庙、温家坡，温姓聚居情况待实地核查。"
+      },
+      {
+        "item": "双河镇民生村行政隶属核实",
+        "source": "维基百科",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8F%8C%E6%B2%B3%E9%95%87_(%E9%92%9F%E7%A5%A5%E5%B8%82)",
+        "status": "已核原文",
+        "detail": "确认民生村系钟祥市双河镇下辖正式行政村。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

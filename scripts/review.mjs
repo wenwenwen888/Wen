@@ -40,7 +40,7 @@ function card(v){
  ${matches.map(p=>'<p>同名提示　'+esc(p.name)+'与祠名有相同用字，身份待核。</p>').join('')}
  ${related.map(x=>'<a href="#'+esc(x.id)+'">关联村档 · '+esc(x.name)+' ↗</a>').join('')}
  </div>
- <div class="body"><img loading="lazy" src="../public${esc(v.images[0].url)}" alt="${esc(v.images[0].caption)}"><small>${v.images[0].kind === 'public_photo' ? esc(v.images[0].caption + ' · ' + v.images[0].source) : 'AI 风貌示意 · 非现场照片，不作考证依据'}</small>
+ <div class="body"><img loading="lazy" src="../public${esc(v.images[0].url)}" alt="${esc(v.images[0].caption)}"><small>${!v.images[0].kind.startsWith('ai_') ? esc(v.images[0].caption + ' · ' + v.images[0].source) : 'AI 风貌示意 · 非现场照片，不作考证依据'}</small>
  ${v.findings.map(f=>`<article><b>${esc(f.item)}</b>　<small>${esc(f.status)}</small><p>${esc(f.detail)}</p>
  ${f.url?.startsWith('https://')?`<a target="_blank" rel="noreferrer" href="${esc(f.url)}">${esc(f.source)} ↗</a>`:`<small>${esc(f.source)}</small>`}</article>`).join('')}</div></details>`
 }

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "jx-p3-nc-jx-wenzhen",
+    "name": "温圳镇温家圳古聚落",
+    "regionPath": [
+      "江西省",
+      "南昌市",
+      "进贤县",
+      "温圳镇",
+      "温家圳古镇区"
+    ],
+    "city": "南昌市",
+    "district": "进贤县",
+    "town": "温圳镇",
+    "coordinates": {
+      "lng": 116.121,
+      "lat": 28.258,
+      "precision": "town",
+      "note": "定位至进贤县温圳镇（古温家圳）中心镇区"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "赣语区",
+      "温姓立名古镇",
+      "明清商埠",
+      "京九沪昆节点"
+    ],
+    "summary": "南昌市进贤县温圳镇古称“温家圳”，地名志实证因温姓族人迁此建村开店、东临排灌水圳而得名，明清属临川与东乡旧域，1969年划归进贤县。",
+    "introduction": "温圳镇位于南昌市进贤县西南部，古名“温家圳”，是赣中北罕见以温姓立名且发展为区域重镇的历史聚落。据地方行政区划与地名志记载，历史上温氏族人自外地迁至此地建村定居，初来时沿驿道开店谋生，因店铺东侧有一条农田排灌水圳，遂得名“温家圳”。该地历史上长期隶属抚州府临川县五十三都，明正德七年（1512）划归东乡县，1969年4月划入南昌市进贤县，1984年撤社建温圳镇。今镇内仍保留“温家圳站”等铁路与交通古称，为赣抚平原温姓早期落地开埠的标志性地名遗存。",
+    "ancestralHall": {
+      "hallName": "温家圳温氏旧祠（待考）",
+      "locationNote": "进贤县温圳镇老街片区",
+      "description": "历史上因温姓迁此建村开店得名，现已演变为多姓共居的现代集镇，旧祠遗存待田野踏勘。"
+    },
+    "lineage": {
+      "founder": "温氏初迁开店先祖（谱讳待考）",
+      "generationNumber": null,
+      "generationBase": "温家圳开基",
+      "branchId": "",
+      "branchName": "进贤温家圳温氏",
+      "generationPoem": [],
+      "generationPoemNote": "属赣语区传统集镇聚落，具体房支派语待考。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西赣抚周边地区",
+          "detail": "温氏族人迁至原临川县五十三都境水圳旁建村开店，形成“温家圳”聚落。",
+          "dynastyOrPeriod": "明代以前",
+          "ancestor": "温氏先祖"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代及以前",
+        "title": "温姓建村开店得名温家圳",
+        "detail": "温姓族人迁此沿排灌水圳开店立村，原属临川县五十三都，明正德七年改隶东乡县。"
+      },
+      {
+        "period": "1969年",
+        "title": "划归进贤县管辖",
+        "detail": "1969年4月由临川/抚州体系划归南昌市进贤县，1984年设温圳镇，铁路车站沿用“温家圳站”古名。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "行政区划网：进贤县温圳镇历史沿革与地名由来",
+        "publisher": "行政区划网",
+        "summary": "记载温氏族人迁此建村开店、因店东有圳沟得名“温家圳”，1969年划归进贤县。",
+        "url": "https://www.xzqh.org/html/show/jx/9849.html",
+        "grade": "B"
+      },
+      {
+        "title": "维基百科：温圳镇及温家圳站条目",
+        "publisher": "维基百科",
+        "summary": "收录温圳镇现行区划、交通与历史古名温家圳。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E5%9C%B3%E9%95%87",
+        "grade": "C"
+      },
+      {
+        "title": "人民网：进贤县温圳镇概况报道",
+        "publisher": "人民网",
+        "summary": "介绍温圳镇（原温家圳）作为赣东赣中交通节点的发展脉络。",
+        "url": "http://jx.people.com.cn/BIG5/n2/2022/1103/c186330-40179691.html",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "“温家圳”因温姓建村开店得名核证",
+        "source": "行政区划网",
+        "status": "公开网页核证",
+        "url": "https://www.xzqh.org/html/show/jx/9849.html",
+        "detail": "明确记载温氏族人由外地迁此建村开店，因店东有排灌水圳故名温家圳，非温泉地名。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/jx-p3-nc-jx-wenzhen.jpg",
+        "caption": "南昌市进贤县温圳镇（古称温家圳）赣派水圳街巷风貌（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.4 配图）"
+      }
+    ]
+  },
+  {
+    "id": "jx-p3-nc-ncx-liangxi-wenjia",
+    "name": "向塘镇梁西村温家自然村",
+    "regionPath": [
+      "江西省",
+      "南昌市",
+      "南昌县",
+      "向塘镇",
+      "梁西村温家自然村"
+    ],
+    "city": "南昌市",
+    "district": "南昌县",
+    "town": "向塘镇",
+    "coordinates": {
+      "lng": 115.951,
+      "lat": 28.436,
+      "precision": "town",
+      "note": "定位至南昌县向塘镇梁西村片区"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "赣语区",
+      "自然村",
+      "鄱阳湖平原"
+    ],
+    "summary": "位于南昌市南昌县向塘镇梁西村下辖的温家自然村，为赣语区鄱阳湖平原南缘实存的温姓血缘自然村。",
+    "introduction": "梁西村温家自然村隶属南昌市南昌县向塘镇梁西村委会，地处赣抚平原腹地、向塘铁路枢纽周边农业片区。据地方行政区划及乡村经营主体地理登记资料显示，梁西村下辖包括温家自然村在内的多个传统血缘自然村落，保留赣中北农村“以姓立庄”的聚落格局，邻近进贤温圳镇，共同构成南昌南部赣语区温姓村落带。",
+    "ancestralHall": {
+      "hallName": "温家自然村宗祠（待考）",
+      "locationNote": "南昌县向塘镇梁西村温家自然村",
+      "description": "乡村基层宗族礼仪空间，具体堂号与存续状况待田野核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "",
+      "branchId": "",
+      "branchName": "南昌向塘梁西温氏",
+      "generationPoem": [],
+      "generationPoemNote": "赣语区自然村落，宗谱世系待入村采集。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "赣中北鄱阳湖平原一带",
+          "detail": "温姓支脉迁居向塘镇梁西片区，形成温家自然村。",
+          "dynastyOrPeriod": "明清时期（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "梁西村温家自然村地名登记",
+        "detail": "公开地理与乡村农业主体注册资料实证南昌县向塘镇梁西村下辖温家自然村。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南昌县向塘镇梁西村温家自然村地理主体登记",
+        "publisher": "顺企网企业名录",
+        "summary": "公开地址信息实证南昌县向塘镇梁西村下辖温家自然村。",
+        "url": "https://www.11467.com/qiye/257108470.htm",
+        "grade": "C"
+      },
+      {
+        "title": "行政区划网：南昌县向塘镇行政村区划",
+        "publisher": "行政区划网",
+        "summary": "确认向塘镇下辖梁西村等行政村建制。",
+        "url": "https://www.xzqh.org/html/show/jx/9793.html",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "向塘镇梁西村温家自然村实体核证",
+        "source": "顺企网企业名录",
+        "status": "公开网页核证",
+        "url": "https://www.11467.com/qiye/257108470.htm",
+        "detail": "核实梁西村确有下辖“温家自然村”地址登记。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/jx-p3-nc-ncx-liangxi-wenjia.jpg",
+        "caption": "江西省 南昌市 南昌县 向塘镇 向塘镇梁西村温家自然村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  },
+  {
+    "id": "jx-p3-nc-ay-dongzhuang-wenjia",
+    "name": "石鼻镇东庄村温家自然村",
+    "regionPath": [
+      "江西省",
+      "南昌市",
+      "安义县",
+      "石鼻镇",
+      "东庄村温家自然村"
+    ],
+    "city": "南昌市",
+    "district": "安义县",
+    "town": "石鼻镇",
+    "coordinates": {
+      "lng": 115.612,
+      "lat": 28.803,
+      "precision": "town",
+      "note": "定位至安义县石鼻镇东庄村片区"
+    },
+    "clusterGroup": "赣北赣东赣西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "赣语区",
+      "自然村",
+      "安义古村带"
+    ],
+    "summary": "位于南昌市安义县石鼻镇东庄村下辖的温家自然村，毗邻著名的安义古村群，为赣北潦河流域温姓自然村落。",
+    "introduction": "东庄村温家自然村坐落于南昌市安义县石鼻镇东庄村委会辖区内。石鼻镇地处西山梅岭西麓，以罗田、水南、京台等千年赣派古村群闻名，村落宗族血缘格局完整。据邮政地名库及行政区划资料显示，石鼻镇东庄村下辖温家自然村，反映了温姓在赣北安义—奉新潦河走廊的基层扎根。",
+    "ancestralHall": {
+      "hallName": "东庄温家祖屋（待考）",
+      "locationNote": "安义县石鼻镇东庄村温家自然村",
+      "description": "传统赣北村落格局，宗祠或祖厅现存情况待实地查访。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "",
+      "branchId": "",
+      "branchName": "安义石鼻东庄温氏",
+      "generationPoem": [],
+      "generationPoemNote": "毗邻奉新太原堂温氏分布区，是否同源待考。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "赣北潦河流域",
+          "detail": "温姓族人在石鼻镇东庄一带垦殖定居，形成温家自然村。",
+          "dynastyOrPeriod": "明清时期（待考）"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "东庄村温家自然村入录地名邮编库",
+        "detail": "安义县石鼻镇东庄村下辖温家自然村见载于邮政与地名登记数据。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "邮编库：江西省南昌市安义县石鼻镇东庄村温家自然村",
+        "publisher": "邮编库",
+        "summary": "记录安义县石鼻镇东庄村下辖温家自然村地名与邮编。",
+        "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:330506",
+        "grade": "B"
+      },
+      {
+        "title": "维基百科：安义县石鼻镇行政区划",
+        "publisher": "维基百科",
+        "summary": "核实石鼻镇辖东庄村及安义古村群地理背景。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E7%9F%B3%E9%BC%BB%E9%95%87",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "石鼻镇东庄村温家自然村地名核证",
+        "source": "邮编库",
+        "status": "公开网页核证",
+        "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:330506",
+        "detail": "明确列有南昌市安义县石鼻镇东庄村温家自然村。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 江西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/jx-p3-nc-ay-dongzhuang-wenjia.jpg",
+        "caption": "江西省 南昌市 安义县 石鼻镇 石鼻镇东庄村温家自然村 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "sn-ak-hy-hanyin-wenshi",
+    "name": "城关镇（汉阴西坛温氏支脉片区）",
+    "aliases": [
+      "汉阴温氏",
+      "陕西汉阴支"
+    ],
+    "regionPath": [
+      "陕西省",
+      "安康市",
+      "汉阴县",
+      "城关镇",
+      "城关镇温氏片区（具体村待考）"
+    ],
+    "city": "安康市",
+    "district": "汉阴县",
+    "town": "城关镇",
+    "coordinates": {
+      "lng": 108.51,
+      "lat": 32.891,
+      "precision": "town",
+      "note": "定位至安康市汉阴县城关镇（古西坛一带）镇级坐标，具体村社待核谱补充。"
+    },
+    "clusterGroup": "陕西安康秦巴山区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "陕西省",
+      "安康市",
+      "汉阴县",
+      "《关中温氏族谱》汉阴支",
+      "明成化三原迁入",
+      "汉阴炕炕馍温母传说"
+    ],
+    "summary": "安康市汉阴县为1938年《关中温氏族谱》明载之「陕西汉阴支」聚居地，明成化年间三原温氏族人温闰越秦岭迁居汉阴（西坛一带），《陕西通志》《兴安府志》皆载汉阴温氏人物，当地非遗「汉阴炕炕馍」亦传源于三原迁汉阴之温母。",
+    "introduction": "汉阴县城关镇及周边盆地（古称西坛一带）隶属陕西省安康市汉阴县，位于秦岭南麓月河川道。据民国二十七年《关中温氏族谱》记载，明代成化年间，关中三原兴斋公温氏族人温闰南迁陕南汉阴，遂成该谱所兼载之「陕西汉阴支」。明清官修《陕西通志》与《兴安府志》中均收录有汉阴温氏家族（如温以恭妻温氏等）传记史料；当地著名的陕西非物质文化遗产特色小吃「汉阴炕炕馍」（通行于城关、蒲溪等镇），民间史传亦源于明成化间自三原迁居汉阴西坛的温氏温母为赴考之子焙制干粮的典故。因古西坛及具体现行村组边界历次调整，暂以城关镇片区建档待实地细核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待考",
+      "locationNote": "安康市汉阴县城关镇（古西坛一带）",
+      "description": "承袭关中三原太原堂温氏宗脉，现存祠堂或碑刻遗址待实地查考。"
+    },
+    "lineage": {
+      "founder": "温闰（明成化年间自三原迁汉阴始祖）",
+      "generationNumber": null,
+      "generationBase": "溯源宋末迁三原之温兴斋支（《关中温氏族谱》汉阴支）",
+      "branchId": "shaanxi-guanzhong-sanyuan-xingzhai",
+      "branchName": "关中三原兴斋公温氏支（陕西汉阴支）",
+      "generationPoem": [],
+      "generationPoemNote": "具体汉阴支行辈字派见于《关中温氏族谱》原书，待调阅补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "明成化间自关中三原迁入汉阴",
+          "graphLabel": "陕西三原县迁安康汉阴县",
+          "place": "陕西省咸阳市三原县",
+          "dynastyOrPeriod": "明成化年间（1465—1487）",
+          "ancestor": "温闰",
+          "detail": "《关中温氏族谱》载三原温氏族人温闰于明成化年间南迁汉阴，开创陕西汉阴支。",
+          "villageId": "sn-xy-sy-sanyuan-wenshi"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明成化年间（1465—1487）",
+        "title": "温闰由三原迁居汉阴西坛",
+        "detail": "三原温氏族人温闰南迁汉阴开基，当地民间亦流传三原迁汉阴温母创制「炕炕馍」之典故。"
+      },
+      {
+        "period": "明清时期",
+        "title": "载入《陕西通志》与《兴安府志》",
+        "detail": "汉阴温氏家族人物事迹被收录于省府官修方志。"
+      },
+      {
+        "period": "民国二十七年（1938）",
+        "title": "并录《关中温氏族谱》陕西汉阴支",
+        "detail": "温良儒编修《关中温氏族谱》明确将陕西汉阴支与三原总脉合谱刊印。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《关中温氏族谱》明成化间温闰自三原迁汉阴记载",
+        "publisher": "族谱库（lulugu.com）",
+        "date": "1938",
+        "summary": "明确著录三原温氏温闰于明成化年间迁居汉阴，形成《关中温氏族谱》所载陕西汉阴支。",
+        "url": "https://www.lulugu.com/wen-2",
+        "grade": "B"
+      },
+      {
+        "title": "《陕西通志》汉阴温氏人物方志原文",
+        "publisher": "维基文库（wikisource.org）",
+        "date": "待考",
+        "summary": "官修方志收录汉阴当地温氏（如温以恭妻温氏等）历史人物记载。",
+        "url": "https://zh.wikisource.org/zh-hans/%E9%99%9C%E8%A5%BF%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7067",
+        "grade": "A"
+      },
+      {
+        "title": "汉阴县城关镇行政区划信息",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "核实城关镇为陕西安康市汉阴县人民政府驻地及核心建制镇。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B1%89%E9%98%B4?oldformat=true",
+        "grade": "B"
+      },
+      {
+        "title": "三原迁汉阴西坛温氏与汉阴炕炕馍民俗渊源",
+        "publisher": "搜狐网（sohu.com）",
+        "date": "待考",
+        "summary": "记载明成化间关中三原迁居汉阴西坛温氏温母创制汉阴传统非遗小吃炕炕馍的民俗传说。",
+        "url": "https://m.sohu.com/n/488687404/",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "明成化间三原温闰迁汉阴谱载核实",
+        "source": "族谱库（lulugu.com）",
+        "status": "已核原文",
+        "url": "https://www.lulugu.com/wen-2",
+        "detail": "确认《关中温氏族谱》载明成化间温闰由三原迁汉阴。"
+      },
+      {
+        "item": "《陕西通志》汉阴温氏方志互证",
+        "source": "维基文库（wikisource.org）",
+        "status": "已核原文",
+        "url": "https://zh.wikisource.org/zh-hans/%E9%99%9C%E8%A5%BF%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7067",
+        "detail": "官修方志印证汉阴温氏在明清地方社会的实存脉络。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/sn-ak-hy-hanyin-wenshi.jpg",
+        "kind": "ai_realistic",
+        "caption": "陕西安康汉阴县月河川道与传统陕南村镇风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ]
+  },
+  {
+    "id": "sn-ak-zy-wenjiaping",
+    "name": "毛坝镇温家坪村",
+    "aliases": [
+      "温家坪村"
+    ],
+    "regionPath": [
+      "陕西省",
+      "安康市",
+      "紫阳县",
+      "毛坝镇",
+      "温家坪村"
+    ],
+    "city": "安康市",
+    "district": "紫阳县",
+    "town": "毛坝镇",
+    "coordinates": {
+      "lng": 108.436,
+      "lat": 32.392,
+      "precision": "town",
+      "note": "定位至安康市紫阳县毛坝镇温家坪村片区乡镇级坐标。"
+    },
+    "clusterGroup": "陕西安康秦巴山区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "陕西省",
+      "安康市",
+      "紫阳县",
+      "秦巴山区台地村落",
+      "富硒茶乡"
+    ],
+    "summary": "安康市紫阳县毛坝镇温家坪村坐落于任河中游大巴山北麓台地，系多姓合居含温姓的陕南传统山区村落，安康市政府网及央广网有该村富硒茶特色农业与新民风建设公开报道。",
+    "introduction": "温家坪村隶属陕西省安康市紫阳县毛坝镇（古称毛坝关，位于紫阳西南部、任河中游），为毛坝镇下辖行政村之一。陕南秦巴山区中以「某家坪」命名之地多为山间平缓可耕台地，温家坪村内聚居多个本地宗族，温姓亦为其中重要姓氏构成。据安康市人民政府网、央广网及法治日报等权威渠道报道，该村近年依托秦巴山地优势发展花椒、天麻、大黄、富硒茶等特色种植业，并因新民风建设多次获地方表彰；该村温姓具体入迁源流与谱牒待实地访查。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "安康市紫阳县毛坝镇温家坪村",
+      "description": "尚未检索到公开温氏宗祠记录，待入村查考。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "陕南紫阳温家坪温氏支（待考）",
+      "generationPoem": [],
+      "generationPoemNote": "待查紫阳县地名志及温家坪村温氏家谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "newsAndSources": [
+      {
+        "title": "紫阳县毛坝镇温家坪村特色产业与乡村振兴政务报道",
+        "publisher": "安康市人民政府网（ankang.gov.cn）",
+        "date": "待考",
+        "summary": "官方政务网报道紫阳县毛坝镇温家坪村发展花椒、天麻、富硒茶产业及新民风建设实况。",
+        "url": "https://zx.ankang.gov.cn/Content-2538708.html",
+        "grade": "A"
+      },
+      {
+        "title": "安康紫阳毛坝镇温家坪村特色农业发展报道",
+        "publisher": "央广网（cnr.cn）",
+        "date": "待考",
+        "summary": "中央官媒报道紫阳县毛坝镇温家坪村立足秦巴山区推进乡村振兴与专业合作社发展。",
+        "url": "http://www.cnr.cn/sxpd/pp/20180321/t20180321_524172231.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "紫阳县毛坝镇行政区划名录（含温家坪村）",
+        "publisher": "维基百科",
+        "date": "待考",
+        "summary": "确认温家坪村隶属陕西省安康市紫阳县毛坝镇。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%AF%9B%E5%9D%9D%E9%95%87_(%E7%B4%AB%E9%98%B3%E5%8E%BF)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "行政归属与官方政务/央媒核实",
+        "source": "安康市人民政府网 / 央广网",
+        "status": "已核原文",
+        "url": "https://zx.ankang.gov.cn/Content-2538708.html",
+        "detail": "确认安康市紫阳县毛坝镇温家坪村实体建制及村情，属秦巴山区多姓合居含温姓村落。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-ak-zy-wenjiaping.jpg",
+        "kind": "location_map",
+        "caption": "陕西省 · 紫阳县毛坝镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-ak-zy-shuanghetang",
+    "name": "双河塘温氏客家移民聚落（洞河镇旧汝河保）",
+    "regionPath": [
+      "陕西省",
+      "安康市",
+      "紫阳县",
+      "洞河镇",
+      "双河塘（旧汝河保）"
+    ],
+    "city": "安康市",
+    "district": "紫阳县",
+    "town": "洞河镇",
+    "coordinates": {
+      "lng": 108.665,
+      "lat": 32.556,
+      "precision": "town",
+      "note": "位于安康市紫阳县东部洞河镇汝河流域（清代兴安府紫阳县东乡汝河保双河塘土木垭），按洞河镇汝河汇流带标定，区别于已入库毛坝镇温家坪村"
+    },
+    "clusterGroup": "陕南秦巴温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "陕南客家温氏",
+      "清代川东迁陕",
+      "紫阳县志汝河保",
+      "秦巴山区客家人",
+      "汉江洞河流域"
+    ],
+    "summary": "据《紫阳县志》、清代碑刻及客家移民史料，清初至乾隆年间川东/渝东客家温氏等先民自四川绥定府达县温家口等处迁入兴安府紫阳县汝河保双河塘土木垭，今属紫阳县洞河镇流域，是陕西实证可标“客家民系”的珍贵温氏移民坐标。",
+    "introduction": "双河塘位于陕西省安康市紫阳县东部汉江支流汝河流域，古属清代兴安府紫阳县东乡“汝河保”，今并入紫阳县洞河镇辖区（汉江、洞河、汝河交汇一带），与已入库的紫阳西南部毛坝镇温家坪村分处县域东西两翼。《紫阳县志》明确载汝河发源于川陕界岭，经六道河并于双河塘汇流北注汉江；而据《秦巴山区客家人》史料及清代碑刻档案，清初至乾隆年间，川东、渝东一带的客家温氏及同迁客民（有碑刻录自四川绥定府达县温家口等处北迁）顺应陕南招垦浪潮迁入紫阳县汝河保双河塘土木垭搭棚开荒、立碑繁衍，成为陕南秦巴山区客家温氏二次迁徙的鲜活历史坐标。",
+    "ancestralHall": {
+      "hallName": "待考（存清代移民碑刻记载）",
+      "locationNote": "安康市紫阳县洞河镇汝河流域双河塘（旧汝河保双河塘土木垭）",
+      "description": "清代碑刻及客家迁徙史料保留了双河塘土木垭客家温氏与川东移民开基记录。"
+    },
+    "lineage": {
+      "founder": "待考（清初及乾隆间川东客家温氏入紫阳汝河保）",
+      "generationNumber": null,
+      "branchId": "shaanxi-shannan-ziyang-hakka",
+      "branchName": "陕南安康紫阳洞河双河塘川东客家温氏支"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤赣闽客家祖地经川东渝东（含四川绥定府达县温家口）",
+          "detail": "据客家在线《秦巴山区客家人》梳理及清代碑刻，川东、渝东客家温氏及流民北越大巴山迁入兴安府紫阳县汝河保双河塘土木垭。",
+          "dynastyOrPeriod": "清初至乾隆年间"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "清初至乾隆年间（17—18世纪）",
+        "title": "川东客家温氏北迁紫阳双河塘",
+        "detail": "川东、渝东客家温氏等先民顺应招垦入陕，落籍紫阳县东乡汝河保双河塘土木垭。"
+      },
+      {
+        "year": "现代",
+        "title": "归属紫阳县洞河镇辖区",
+        "detail": "旧汝河保双河塘一带随乡镇调整并入紫阳县东部洞河镇流域。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《秦巴山区客家人》史料：清初川东渝东客家温氏迁入紫阳县双河塘记载",
+        "publisher": "客家在线（hakkaonline.com）",
+        "summary": "《秦巴山区客家人》史料：清初川东渝东客家温氏迁入紫阳县双河塘记载",
+        "grade": "B",
+        "url": "https://www.hakkaonline.com/thread-61815-1-1.html"
+      },
+      {
+        "title": "《紫阳县志》古籍原文：汝河于双河塘汇流注入汉江考",
+        "publisher": "识典古籍",
+        "summary": "《紫阳县志》古籍原文：汝河于双河塘汇流注入汉江考",
+        "grade": "A",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001068330/chapter/1leu4qv63jfgg"
+      },
+      {
+        "title": "清代碑刻：迁陕西省兴安府紫阳县汝河保双河塘土木垭历史档案",
+        "publisher": "民间碑刻与移民文献（moszq.com）",
+        "summary": "清代碑刻：迁陕西省兴安府紫阳县汝河保双河塘土木垭历史档案",
+        "grade": "B",
+        "url": "http://eww.moszq.com/forum.php?mod=viewthread&tid=675&extra=&page=8&mobile=1"
+      },
+      {
+        "title": "紫阳县洞河镇汉江、洞河、汝河交汇地理区划报道",
+        "publisher": "西部网（cnwest.com）",
+        "summary": "紫阳县洞河镇汉江、洞河、汝河交汇地理区划报道",
+        "grade": "B",
+        "url": "http://m.cnwest.com/ankang/a/2022/07/21/20768339.html"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核《紫阳县志》、清代双河塘土木垭碑刻、客家在线",
+        "source": "客家在线（hakkaonline.com）",
+        "status": "已核原文",
+        "detail": "已核《紫阳县志》、清代双河塘土木垭碑刻、客家在线史料及西部网洞河镇区划报道，证实紫阳东部双河塘存在清代川东客家温氏移民聚落，且绝不与已入库之毛坝镇温家坪重复。",
+        "url": "https://www.hakkaonline.com/thread-61815-1-1.html"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-ak-zy-shuanghetang.jpg",
+        "caption": "陕西省 安康市 紫阳县 洞河镇 双河塘温氏客家移民聚落（洞河镇旧汝河保） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

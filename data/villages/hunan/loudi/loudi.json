@@ -1,0 +1,81 @@
+[
+  {
+    "id": "hn-ld-ly-zhenshang-wenjiachong",
+    "name": "新化县圳上镇东风村温家冲组",
+    "aliases": [
+      "圳上温家冲",
+      "温家冲组"
+    ],
+    "regionPath": [
+      "湖南省",
+      "娄底市",
+      "新化县",
+      "圳上镇",
+      "东风村温家冲组"
+    ],
+    "city": "娄底市",
+    "district": "新化县",
+    "town": "圳上镇",
+    "coordinates": {
+      "lng": 111.785,
+      "lat": 27.942,
+      "precision": "town",
+      "note": "湖南省娄底市新化县圳上镇东风村温家冲组（P3.1 勘误：原归涟源市，经公开公路工程招标核实属新化县圳上镇）"
+    },
+    "clusterGroup": "湘中娄底涟源自然村组线索",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "湖南省",
+      "娄底市",
+      "涟源市",
+      "村民小组线索"
+    ],
+    "summary": "地方地名及邮政索引显示娄底市涟源市圳上镇设有“温家冲组”，具体行政村隶属及温姓家谱源流待查。",
+    "introduction": "温家冲组位于湖南省娄底市涟源市东北部圳上镇境内（旧属湘中安化、新化、湘乡交界丘陵带）。\n\n公开地方邮政与村组索引收录有涟源市圳上镇温家冲组地名。湘中娄底一带温姓多系明清由江西或衡山、浏阳周边播迁而来，本处具体隶属哪一行政村及现今温姓户数、族谱字辈，尚待实地核查。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/hn-ld-ly-zhenshang-wenjiachong.jpg",
+        "kind": "location_map",
+        "caption": "湖南省 · 涟源市圳上镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "涟源市圳上镇温家冲组地方村组地名索引",
+        "publisher": "地方地名查询（417614.com）",
+        "summary": "收录湖南省娄底市涟源市圳上镇下辖“温家冲组”村民小组级地名。",
+        "url": "http://www.417614.com/Item/6501.aspx",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 湘鄂",
+    "findings": [
+      {
+        "item": "村民小组地名线索",
+        "source": "地方地名查询（417614.com）",
+        "url": "http://www.417614.com/Item/6501.aspx",
+        "status": "二手地名线索待核",
+        "detail": "记录涟源市圳上镇温家冲组，具体行政村归属与温姓族谱待核。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17"
+  }
+]

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "sn-xy-sy-sanyuan-wenshi",
+    "name": "渠岸镇温家村（三原关中温氏祖居片区）",
+    "aliases": [
+      "三原温氏",
+      "渠岸镇温家村",
+      "关中温氏"
+    ],
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "三原县",
+      "渠岸镇",
+      "温家村"
+    ],
+    "city": "咸阳市",
+    "district": "三原县",
+    "town": "渠岸镇",
+    "coordinates": {
+      "lng": 108.952,
+      "lat": 34.615,
+      "precision": "town",
+      "note": "定位至咸阳市三原县城关及渠岸镇温家村片区县镇级坐标。"
+    },
+    "clusterGroup": "陕西咸阳三原关中温氏核心",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "陕西省",
+      "咸阳市",
+      "三原县",
+      "《关中温氏族谱》",
+      "明名臣温纯故里",
+      "宋末山西洪洞迁入"
+    ],
+    "summary": "三原县为明清著名「关中温氏」望族发祥中心，据1938年《关中温氏族谱》记载，太原堂始迁祖温兴斋于宋末元初自山西洪洞迁居三原，明代出工部尚书、左都御史温纯（谥恭毅），倡建陂西中王堡文峰木塔（省保）与县城古龙桥，支脉分迁陕南汉阴、四川保宁与河北邯郸。",
+    "introduction": "陕西咸阳市三原县（辖渠岸镇温家村及明代北城、陂西镇中王堡村等关联故地）是明清关中声名最盛的温氏望族中心。据民国二十七年（1938年）温良儒编修《关中温氏族谱》（《温氏丛书》第三集，国内外家谱图书馆皆有藏录）及明沈鲤撰温纯墓志铭记载，三原温氏为太原堂后裔，一世始迁祖温兴斋于宋末元初避兵乱自山西洪洞县迁居陕西三原，由商入仕渐成关中理学与官宦巨族。七世孙温纯（1539—1607，字希文，号亦斋）于明嘉靖甲子中陕西解元、乙丑进士，官至工部尚书、左都御史，刚直敢谏、赠少保谥「恭毅」；晚年在乡捐俸倡建今三原陂西镇中王堡村文峰木塔（万历二十二年，陕西现存唯一明代纯木塔，省保单位）及横跨清峪河之崇仁桥（古龙桥）。清代方志载温纯墓位于三原县西北三里，县内渠岸镇亦留存温家村地名，其族脉先后播迁安康汉阴、四川保宁、河北邯郸等地。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "三原温氏祠堂故址及温纯倡建文峰木塔、古龙桥遗迹",
+      "locationNote": "咸阳市三原县北城、渠岸镇温家村及陂西镇中王堡村片区",
+      "description": "明清三原温氏兴建有宗祠、宅第及墓葬群（温纯墓位于县西北三里），其捐俸倡建之陂西镇中王堡村文峰木塔现为陕西省重点文物保护单位。"
+    },
+    "lineage": {
+      "founder": "温兴斋（宋末元初迁三原始祖）",
+      "generationNumber": 1,
+      "generationBase": "以宋末元初自山西洪洞迁陕西三原一世祖温兴斋起算（温纯为其七世孙）",
+      "branchId": "shaanxi-guanzhong-sanyuan-xingzhai",
+      "branchName": "关中三原兴斋公温氏支（含汉阴支）",
+      "generationPoem": [],
+      "generationPoemNote": "1938年铅印本《关中温氏族谱》存藏多家图书馆与海外犹他家谱目录，完整派语待阅原谱补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "findingItem": "《关中温氏族谱》温兴斋宋末迁三原史实核实",
+          "graphLabel": "山西洪洞县迁陕西三原县",
+          "place": "山西省临汾市洪洞县",
+          "dynastyOrPeriod": "宋末元初",
+          "ancestor": "温兴斋",
+          "detail": "《关中温氏族谱》载一世祖温兴斋于宋末避兵乱自山西洪洞迁居陕西三原县开基。"
+        }
+      ],
+      "to": [
+        {
+          "place": "陕西省安康市汉阴县城关镇",
+          "dynastyOrPeriod": "明成化年间",
+          "ancestor": "温闰",
+          "detail": "《关中温氏族谱》兼载陕西汉阴支，明成化间族人温闰由三原迁居安康汉阴西坛一带。",
+          "villageId": "sn-ak-hy-hanyin-wenshi"
+        },
+        {
+          "place": "四川省阆中市（旧保宁府）/ 河北省邯郸市",
+          "dynastyOrPeriod": "明清时期",
+          "ancestor": "关中温氏外迁后裔",
+          "detail": "1938年《关中温氏族谱》兼载四川保宁支、河北邯郸支及浙江乌城等外迁分支。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "宋末元初",
+        "title": "温兴斋避乱自山西洪洞迁三原",
+        "detail": "太原堂后裔温兴斋迁居陕西三原县，开启关中温氏数百年世系。"
+      },
+      {
+        "period": "明成化年间（1465—1487）",
+        "title": "族人温闰分迁安康汉阴",
+        "detail": "三原温氏分支南越秦岭迁居汉阴，形成《关中温氏族谱》所载陕西汉阴支。"
+      },
+      {
+        "period": "明万历二十二年（1594）",
+        "title": "三原籍名臣温纯捐俸倡建文峰木塔与古龙桥",
+        "detail": "工部尚书、左都御史温纯（谥恭毅）在家乡倡建陂西镇中王堡村文峰木塔及县城清峪河古龙桥。"
+      },
+      {
+        "period": "民国二十七年（1938）",
+        "title": "温良儒编修铅印《关中温氏族谱》",
+        "detail": "收入《温氏丛书》第三集，详载三原总脉及汉阴、保宁、邯郸等支派。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明代三原名臣温纯传略及龙桥兴修史实",
+        "publisher": "维基百科 / 陕西师范大学学术史料（snnu.edu.cn）",
+        "date": "待考",
+        "summary": "详载陕西三原人温纯（1539—1607）官至工部尚书、左都御史，卒赠少保谥恭毅，并倡修清峪河龙桥。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94",
+        "grade": "A"
+      },
+      {
+        "title": "《关中温氏族谱》（1938年温良儒修）始迁祖温兴斋及汉阴/保宁/邯郸支目录",
+        "publisher": "族谱库（lulugu.com）",
+        "date": "1938",
+        "summary": "明确著录宋末元初温兴斋自山西洪洞迁陕西三原，兼载陕西汉阴支、四川保宁支、河北邯郸支。",
+        "url": "https://www.lulugu.com/wen-2/93500.html",
+        "grade": "B"
+      },
+      {
+        "title": "《四库全书》明清方志关于三原西北三里温纯墓记载",
+        "publisher": "维基文库（wikisource.org）",
+        "date": "待考",
+        "summary": "明清地方志典籍记载明工部尚书温纯墓位于三原县西北三里处。",
+        "url": "https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0478%E5%86%8A.djvu/83",
+        "grade": "A"
+      },
+      {
+        "title": "三原县渠岸镇温家村地名记录",
+        "publisher": "邮编区划网（hao86.com）",
+        "date": "待考",
+        "summary": "记录陕西省咸阳市三原县渠岸镇温家村地名实体。",
+        "url": "https://youbian.hao86.com/1095917/",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 豫晋陕",
+    "findings": [
+      {
+        "item": "《关中温氏族谱》温兴斋宋末迁三原史实核实",
+        "source": "族谱库（lulugu.com）",
+        "status": "已核原文",
+        "url": "https://www.lulugu.com/wen-2/93500.html",
+        "detail": "证实1938年温良儒编修《关中温氏族谱》载温兴斋自山西洪洞迁三原及外迁汉阴等支。"
+      },
+      {
+        "item": "明左都御史温纯史实与方志墓址核实",
+        "source": "维基百科 / 维基文库",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94",
+        "detail": "确认温纯为明三原名臣，留有文峰木塔、古龙桥及县西北三里温纯墓方志记载。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/sn-xy-sy-sanyuan-wenshi.jpg",
+        "kind": "ai_realistic",
+        "caption": "陕西咸阳三原县关中温氏祖居片区与明代古建筑风貌示意",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xy-sy-xianma-wenchun",
+    "name": "线马村温纯墓及三原北城温氏故里片区",
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "三原县",
+      "城关街道",
+      "线马村（温纯墓及三原北城温氏故里）"
+    ],
+    "city": "咸阳市",
+    "district": "三原县",
+    "town": "城关街道",
+    "coordinates": {
+      "lng": 108.938,
+      "lat": 34.621,
+      "precision": "town",
+      "note": "位于咸阳市三原县城关街道线马村及三原北城清峪河龙桥一带，与已入库渠岸镇温家村分属不同镇街"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "明名臣温纯墓",
+      "关中温氏族谱",
+      "三原龙桥",
+      "太原堂望族",
+      "南宋迁陕"
+    ],
+    "summary": "明代嘉靖、隆庆、万历三朝直臣、左都御史兼尚书温纯（谥恭毅）赐葬墓地与三原北城故里片区，系《关中温氏族谱》核心望族发祥地，与渠岸镇温家村互为呼应。",
+    "introduction": "三原县城关街道线马村及三原北城清峪河两岸，是明清关中著名官宦望族三原温氏的发祥核心与祖茔所在（区别于已入库的渠岸镇温家村）。据民国二十七年（1938年）温良儒纂修、现藏国家图书馆等机构的《关中温氏族谱》及碑刻记载，三原温氏奉太原堂，始祖兴斋公于南宋末年避乱由山西洪洞迁居三原，耕读传家。明代嘉靖四十三年解元、四十四年进士温纯（1539—1607）与其兄温编并膺显秩，温纯官至工部尚书、南京吏部尚书、左都御史，致仕归里后捐资倡建横跨清峪河的著名三原古龙桥（群众欲称温公桥，纯辞之）。万历三十五年温纯卒，赠少保，谥恭毅，赐葬于三原城关线马村，明礼部尚书沈鲤撰墓志铭；其宗族支脉后亦于明成化年间由温闰等外迁安康汉阴。",
+    "ancestralHall": {
+      "hallName": "三原温氏宗祠（太原堂）及温恭毅公墓园",
+      "shrineName": "太原堂",
+      "locationNote": "咸阳市三原县城关街道线马村及三原北城清峪河龙桥畔",
+      "description": "《关中温氏族谱》记载三原温氏建有宗祠与家藏文献，城关线马村存明尚书温纯赐葬墓及明代碑刻，清峪河上存其倡建之古龙桥。"
+    },
+    "lineage": {
+      "founder": "温兴斋（南宋末迁三原始祖）",
+      "generationNumber": null,
+      "branchId": "shaanxi-guanzhong-sanyuan-xingzhai",
+      "branchName": "陕西关中三原兴斋公支",
+      "generationPoemNote": "1938年温良儒纂修《关中温氏族谱》铅印本现藏国家图书馆、中国社科院历史所图书馆等公藏机构。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西平阳府洪洞县",
+          "detail": "《关中温氏族谱》载始祖兴斋公于宋末避乱自山西洪洞迁居陕西三原。",
+          "dynastyOrPeriod": "南宋末年",
+          "ancestor": "兴斋公"
+        }
+      ],
+      "to": [
+        {
+          "place": "陕西安康汉阴县",
+          "detail": "方志及族谱载明成化年间三原温氏温闰等迁居陕南汉阴，繁衍成族。",
+          "dynastyOrPeriod": "明成化年间",
+          "ancestor": "温闰"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "year": "南宋末年",
+        "title": "兴斋公迁居三原",
+        "detail": "由山西洪洞避乱入陕定居三原，开创关中三原温氏。"
+      },
+      {
+        "year": "1564年—1607年（明嘉靖至万历）",
+        "title": "温纯显贵并倡建龙桥、赐葬线马村",
+        "detail": "温纯中解元进士，官至左都御史，倡修清峪河龙桥，卒谥恭毅，赐葬城关镇线马村。"
+      },
+      {
+        "year": "1938年（民国二十七年）",
+        "title": "刊印《关中温氏族谱》",
+        "detail": "温良儒等纂修铅印本《关中温氏族谱》，系统收录关中各支世系碑传。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明三朝名臣温纯传略及城关镇线马村温纯墓记述",
+        "publisher": "百科史料（baike.com）",
+        "summary": "明三朝名臣温纯传略及城关镇线马村温纯墓记述",
+        "grade": "B",
+        "url": "https://m.baike.com/wikiid/521191059101246410"
+      },
+      {
+        "title": "温纯生平、谥恭毅及沈鲤墓志铭",
+        "publisher": "维基百科",
+        "summary": "温纯生平、谥恭毅及沈鲤墓志铭",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94"
+      },
+      {
+        "title": "《关中温氏族谱》民国二十七年温良儒纂修本公藏目录",
+        "publisher": "家谱公藏目录（ysa-hk.com）",
+        "summary": "《关中温氏族谱》民国二十七年温良儒纂修本公藏目录",
+        "grade": "B",
+        "url": "https://www.ysa-hk.com/zh/chapter7"
+      },
+      {
+        "title": "三原温纯倡建清峪河龙桥（温公桥）史考",
+        "publisher": "陕西师范大学学术文献",
+        "summary": "三原温纯倡建清峪河龙桥（温公桥）史考",
+        "grade": "B",
+        "url": "https://lishiwenhua.snnu.edu.cn/info/1391/5642.htm"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核温纯赐葬城关镇线马村、倡建三原古龙桥及193",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "已核温纯赐葬城关镇线马村、倡建三原古龙桥及1938年铅印本《关中温氏族谱》公藏信息，完整区分于已入库之渠岸镇温家村。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/sn-p3-xy-sy-xianma-wenchun.jpg",
+        "caption": "咸阳三原城关温纯故里与清峪河古龙桥遗风意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.6 配图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xy-lq-yanyu-wenyanbo",
+    "name": "岩峪村唐昭陵温彦博墓遗存",
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "礼泉县",
+      "烟霞镇",
+      "岩峪村（唐昭陵温彦博墓）"
+    ],
+    "city": "咸阳市",
+    "district": "礼泉县",
+    "town": "烟霞镇",
+    "coordinates": {
+      "lng": 108.526,
+      "lat": 34.606,
+      "precision": "exact",
+      "note": "位于咸阳市礼泉县烟霞镇岩峪村一带唐昭陵南部功臣陪葬墓区，邻近昭陵博物馆"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "唐昭陵陪葬墓",
+      "温彦博墓",
+      "欧阳询温彦博碑",
+      "太原祁县温氏",
+      "国宝碑刻"
+    ],
+    "summary": "唐初宰相、尚书右仆射虞恭公温彦博陪葬墓位于礼泉县烟霞镇岩峪村昭陵南区，墓前欧阳询81岁书《温彦博碑》现藏昭陵博物馆，为陕西温氏最高规格唐代实物遗存。",
+    "introduction": "温彦博（574—637），太原祁县人，唐初名相、尚书右仆射、虞国公，与其兄礼部尚书温大雅、弟温大有并称“太原三温”。贞观十一年（637年）温彦博逝世，唐太宗赐谥“恭”，诏陪葬于九嵕山唐昭陵，墓葬位于今咸阳市礼泉县烟霞镇岩峪村一带的昭陵南部功臣陪葬墓群集中区（与房玄龄墓、李靖墓相邻）。墓前原立《唐故特进尚书右仆射上柱国虞恭公温公碑》（简称《温彦博碑》），由中书侍郎岑文本撰文、初唐楷书大家欧阳询81岁高龄书丹，原石今珍藏于礼泉昭陵博物馆，是中华温氏唐代显赫世系与关中历史遗存的殿堂级实物坐标。",
+    "ancestralHall": {
+      "hallName": "唐虞恭公温彦博陪葬墓及《温彦博碑》",
+      "shrineName": "太原郡温氏",
+      "locationNote": "咸阳市礼泉县烟霞镇岩峪村昭陵南区（碑原石藏烟霞镇昭陵博物馆）",
+      "description": "为唐太宗昭陵重要功臣陪葬墓，欧阳询楷书《温彦博碑》享誉中国书法史。"
+    },
+    "lineage": {
+      "founder": "温彦博（太原祁县人，唐初入京兆仕宦）",
+      "generationNumber": null,
+      "branchId": "shaanxi-guanzhong-taiyuan-tang",
+      "branchName": "关中太原堂温氏唐源与温国堡脉系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西太原祁县",
+          "detail": "随李渊太原起兵入关，定居唐京兆长安并获赐陪葬昭陵。",
+          "dynastyOrPeriod": "隋末唐初",
+          "ancestor": "温大雅、温彦博兄弟"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "637年（唐贞观十一年）",
+        "title": "温彦博陪葬昭陵并立欧阳询书碑",
+        "detail": "温彦博卒，陪葬礼泉九嵕山昭陵南麓岩峪村一带，岑文本撰文、欧阳询书《温彦博碑》。"
+      },
+      {
+        "year": "现代",
+        "title": "原碑入藏昭陵博物馆保护",
+        "detail": "《温彦博碑》移存礼泉县烟霞镇昭陵博物馆碑林，墓冢列为昭陵全国重点文物保护单位组成部分。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "唐昭陵温彦博墓及《温彦博碑》故宫博物院典藏考介",
+        "publisher": "故宫博物院官网",
+        "summary": "唐昭陵温彦博墓及《温彦博碑》故宫博物院典藏考介",
+        "grade": "B",
+        "url": "https://www.dpm.org.cn/collection/impres/234129.html"
+      },
+      {
+        "title": "礼泉县烟霞镇岩峪村昭陵南部温彦博陪葬墓位置踏查",
+        "publisher": "搜狐网",
+        "summary": "礼泉县烟霞镇岩峪村昭陵南部温彦博陪葬墓位置踏查",
+        "grade": "B",
+        "url": "https://www.sohu.com/a/473790493_428863"
+      },
+      {
+        "title": "温彦博生平及昭陵陪葬记载",
+        "publisher": "维基百科",
+        "summary": "温彦博生平及昭陵陪葬记载",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%94%90%E6%98%AD%E9%99%B5"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核故宫博物院及昭陵实地踏查资料，确认温彦博墓位",
+        "source": "故宫博物院官网",
+        "status": "已核原文",
+        "detail": "已核故宫博物院及昭陵实地踏查资料，确认温彦博墓位于礼泉县烟霞镇岩峪村一带，碑石藏昭陵博物馆，严格区分于毗邻之“袁家村”。",
+        "url": "https://www.dpm.org.cn/collection/impres/234129.html"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-xy-lq-yanyu-wenyanbo.jpg",
+        "caption": "陕西省 咸阳市 礼泉县 烟霞镇 岩峪村唐昭陵温彦博墓遗存 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  },
+  {
+    "id": "sn-p3-xy-jy-wenjiaxiang",
+    "name": "温家巷（泾干老城）",
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "泾阳县",
+      "泾干街道",
+      "温家巷"
+    ],
+    "city": "咸阳市",
+    "district": "泾阳县",
+    "town": "泾干街道",
+    "coordinates": {
+      "lng": 108.839,
+      "lat": 34.528,
+      "precision": "town",
+      "note": "位于咸阳市泾阳县泾干街道老城片区，按泾干街道中心方位标定"
+    },
+    "clusterGroup": "关中平原温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "关中老城街巷",
+      "泾阳泾干",
+      "邮编地名实证"
+    ],
+    "summary": "位于咸阳市泾阳县泾干街道（原泾干镇）县城片区的传统温姓巷道地名，与邻县三原温氏、民国泾阳警察局长扶风温玉珊均有地域历史交集。",
+    "introduction": "温家巷位于陕西省咸阳市泾阳县泾干街道（2015年由泾干镇撤镇设街道）县城传统片区，收录于国家邮政邮编库与县城标准地名名录中。泾阳县与三原县一水相隔，同处关中渭北核心腹地，历史上商业繁荣、大族聚巷而居；近代扶风温家大院主人温玉珊亦曾任泾阳县警察局长与商务会长。温家巷印证了温姓在泾阳城关的传统聚居足迹，其立巷年代及温氏旧宅存毁情况尚待实地补充。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "locationNote": "咸阳市泾阳县泾干街道温家巷"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": ""
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "year": "2015年",
+        "title": "泾干撤镇设街道",
+        "detail": "原泾阳县泾干镇改设为泾干街道办事处，温家巷沿袭为县城标准地名。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "陕西省咸阳市泾阳县温家巷标准邮编及地名收录",
+        "publisher": "邮编库（youbianku.com）",
+        "summary": "陕西省咸阳市泾阳县温家巷标准邮编及地名收录",
+        "grade": "B",
+        "url": "https://tw.youbianku.com/%E9%99%95%E8%A5%BF%E7%9C%81%E5%92%B8%E9%98%B3%E5%B8%82%E6%B3%BE%E9%98%B3%E5%8E%BF%E6%B8%A9%E5%AE%B6%E5%B7%B7"
+      },
+      {
+        "title": "咸阳市泾阳县泾干街道建制沿革",
+        "publisher": "维基百科",
+        "summary": "咸阳市泾阳县泾干街道建制沿革",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B3%BE%E5%B9%B2%E8%A1%97%E9%81%93"
+      }
+    ],
+    "findings": [
+      {
+        "item": "已核邮编库与区划资料确认咸阳泾阳县泾干街道存在“",
+        "source": "邮编库（youbianku.com）",
+        "status": "已核原文",
+        "detail": "已核邮编库与区划资料确认咸阳泾阳县泾干街道存在“温家巷”标准地名，具体温氏族谱与宅院遗存待实地访查。",
+        "url": "https://tw.youbianku.com/%E9%99%95%E8%A5%BF%E7%9C%81%E5%92%B8%E9%98%B3%E5%B8%82%E6%B3%BE%E9%98%B3%E5%8E%BF%E6%B8%A9%E5%AE%B6%E5%B7%B7"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 陕西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/sn-p3-xy-jy-wenjiaxiang.jpg",
+        "caption": "陕西省 咸阳市 泾阳县 泾干街道 温家巷（泾干老城） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

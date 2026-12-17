@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sx-p3-yq-yx-wenjiashan",
+    "name": "东梁乡温家山村",
+    "aliases": [
+      "温家山村",
+      "张家山（古称）"
+    ],
+    "regionPath": [
+      "山西省",
+      "阳泉市",
+      "盂县",
+      "东梁乡",
+      "温家山村"
+    ],
+    "city": "阳泉市",
+    "district": "盂县",
+    "town": "东梁乡",
+    "coordinates": {
+      "lng": 113.268,
+      "lat": 38.074,
+      "precision": "town",
+      "note": "定位至阳泉市盂县东梁乡政府驻地西约 3 公里温家山村片区乡镇级坐标。"
+    },
+    "clusterGroup": "山西阳泉太行温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "阳泉市",
+      "盂县",
+      "明清县志有载",
+      "温氏更名立村"
+    ],
+    "summary": "阳泉市盂县东梁乡法定行政村（区划代码 140322205204），原名张家山，后因温氏族人迁入繁衍渐成大户而改名「温家山」，明清《盂县志》均有记载。",
+    "introduction": "温家山村隶属山西省阳泉市盂县东梁乡（部分资料作东粱乡），统计用区划代码 140322205204，位于盂县城西部、距东梁乡政府驻地约 3 公里，南接寿阳县、西邻阳曲县。据地方地名志与史志资料记载，该村早年因张姓居于玉泉山西侧而名「张家山」，后因温氏家族迁入此地繁衍生息并逐渐发展为村中大户，村名遂更名为「温家山」，明、清两代《盂县志》皆已正式载录此名。该村是阳泉市境内史志脉络最为确凿的温姓聚居古村落，填补阳泉市空白。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "阳泉市盂县东梁乡温家山村",
+      "description": "明清县志载温氏迁入成大户而更村名，村内宗祠遗存及堂号待实地查证。"
+    },
+    "lineage": {
+      "founder": "待考（明代以前或明代迁入温氏先祖）",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "晋东盂县东梁温家山温氏支",
+      "generationPoem": [],
+      "generationPoemNote": "未检索到公开传世字辈，待查阅盂县当地民间老谱与碑刻。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代以前至明清",
+        "title": "温氏迁入成大户，由「张家山」更名「温家山」",
+        "detail": "原名张家山，后因温氏族人迁入繁衍成为村中大户遂改村名为温家山，明、清《盂县志》均有载录。"
+      },
+      {
+        "period": "现代",
+        "title": "延续盂县东梁乡温家山村委会建制",
+        "detail": "国家统计用区划代码编列为 140322205204，为东梁乡法定行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/sx-p3-yq-yx-wenjiashan.jpg",
+        "kind": "location_map",
+        "caption": "山西省 · 盂县东梁乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "盂县东梁乡温家山村地名由来（明清县志载由张家山因温氏改名）",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "待考",
+        "summary": "明确记载温家山村原名张家山，后因温氏迁入渐成大户改名温家山，明清县志均有载。",
+        "url": "http://www.tcmap.com.cn/shanxisheng/yuxian_dongliangxiang_wenjiashancun.html",
+        "grade": "B"
+      },
+      {
+        "title": "盂县东梁乡统计用区划代码表（温家山村委会 140322205204）",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "待考",
+        "summary": "核定阳泉市盂县东梁乡温家山村委会区划代码为 140322205204（城乡分类代码 220）。",
+        "url": "http://www.xzqh.org/html/show/sx/25004.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P3.1 逐县深挖 · 山西",
+    "findings": [
+      {
+        "item": "明清《盂县志》载温氏大户更名「温家山」核证",
+        "source": "博雅地名网（引地方地名志）",
+        "status": "公开网页核证",
+        "url": "http://www.tcmap.com.cn/shanxisheng/yuxian_dongliangxiang_wenjiashancun.html",
+        "detail": "确认该村原名张家山，因温氏家族迁入成大户改名温家山，并见载明清县志。"
+      },
+      {
+        "item": "统计用区划代码 140322205204 核实",
+        "source": "行政区划网（xzqh.org）",
+        "status": "公开网页核证",
+        "url": "http://www.xzqh.org/html/show/sx/25004.html",
+        "detail": "确认温家山村委会隶属阳泉市盂县东梁乡，填补阳泉市空白。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  }
+]

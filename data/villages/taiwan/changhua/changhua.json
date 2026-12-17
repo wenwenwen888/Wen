@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tw-p3-ch-ch-ch",
+    "name": "彰化县（彰化平原）温活派下垦区（彰化南靖溫活支）",
+    "province": "台湾省",
+    "city": "彰化县",
+    "district": "彰化市",
+    "town": "彰化市",
+    "regionPath": [
+      "台湾省",
+      "彰化县",
+      "彰化市",
+      "彰化市",
+      "光复里"
+    ],
+    "coordinates": {
+      "lng": 120.5418,
+      "lat": 24.0785,
+      "precision": "county",
+      "note": "县域级定位于彰化县彰化市及彰化平原（清雍正彰化县治片区）"
+    },
+    "clusterGroup": "中彰投云嘉南温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "彰化空白破冰",
+      "福建南靖温活",
+      "清雍正开垦",
+      "闽南福佬系",
+      "彰化温氏"
+    ],
+    "summary": "清雍正年间（约1730年代），福建漳州府南靖籍先祖温活渡台入垦彰化，成为彰化县最早可考的温氏开基文献记录，其后裔复向南投内陆移垦。",
+    "introduction": "彰化县于清雍正元年（1723年）设县，八堡圳修成后迅速成为中台湾稻作精华与漳泉移民核心聚居地。据台湾温氏族谱及姓氏源流考证文献记载，清雍正年间即有来自福建省漳州府南靖县之温姓先祖温活渡海入垦彰化平原，后代除定居彰化外，部分支脉进一步东移南投开垦。至现当代，彰化市仍活跃着具地方影响力的温姓宗亲家族（如前彰化市长温国铭家族等）。唯彰化平原尚未查获获指定古迹之独立温氏大宗祠，故如实定级为 partial 并采用县级坐标精度。",
+    "ancestralHall": {
+      "hallName": "彰化温活派下家厅（待核实确切祖厝门牌）",
+      "shrineName": "太原堂",
+      "locationNote": "彰化县彰化平原（彰化市及周边乡庄）",
+      "description": "清雍正南靖温活渡台入垦彰化之历史源流，属闽南福佬/漳州南靖系（dialectGroup 标待考）。"
+    },
+    "lineage": {
+      "founder": "温活",
+      "generationNumber": null,
+      "generationBase": "清雍正年间福建漳州南靖渡台入垦彰化",
+      "branchId": "branch-tw-p3-fj-nanjing-mid",
+      "branchName": "福建漳泉闽南温氏入台诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省漳州府南靖县",
+          "detail": "自漳州南靖渡海入垦彰化平原。",
+          "dynastyOrPeriod": "清雍正年间（1723–1735年）",
+          "ancestor": "温活"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省南投县",
+          "detail": "部分后代自彰化平原向东沿乌溪/猫罗溪移垦南投内陆。",
+          "dynastyOrPeriod": "清乾隆至嘉庆年间",
+          "ancestor": "温活后裔"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清雍正年间（1723–1735年）",
+        "title": "南靖温活渡台入垦彰化",
+        "detail": "福建漳州南靖县温活渡海来台开垦彰化，成为彰投温氏先声。"
+      },
+      {
+        "period": "清中叶以后",
+        "title": "后裔东移南投并深耕彰化",
+        "detail": "家族于彰化平原定居并分迁南投，近代彰化市形成活跃温姓家族。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾温姓渡台源流考：雍正年间南靖温活入垦彰化、后裔移垦南投",
+        "publisher": "台湾姓氏源流文史笔记",
+        "summary": "载明清雍正年间源自福建漳州府南靖县之温活渡台入垦彰化，后裔再移垦南投。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      },
+      {
+        "title": "彰化县地方人物志：彰化市温氏家族（温国铭等）",
+        "publisher": "维基百科",
+        "summary": "记录当代活跃于彰化市地方政经与公职领域的彰化温氏家族脉络。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E5%9C%8B%E9%8A%98",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "彰化县清雍正南靖温活入垦文献核证",
+        "source": "台湾温姓渡台源流考及维基百科彰化人物志",
+        "status": "公开网页核证",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "detail": "破冰彰化县空白，同时经排查剔除彰化福兴乡「粘厝庄」（女真完颜氏后裔，非温姓）。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-ch-ch-ch.jpg",
+        "caption": "台湾省 彰化县 彰化市 彰化市 彰化县（彰化平原）温活派下垦区（彰化南靖溫活支） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  }
+]

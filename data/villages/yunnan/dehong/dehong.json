@@ -1,0 +1,89 @@
+[
+  {
+    "id": "yn-p3-dh-lc-ws",
+    "name": "陇川县章凤镇片区（温姓分布线索）",
+    "aliases": [
+      "云南陇川温姓片区"
+    ],
+    "regionPath": [
+      "云南省",
+      "德宏傣族景颇族自治州",
+      "陇川县",
+      "章凤镇",
+      "陇川温姓分布片区"
+    ],
+    "city": "德宏傣族景颇族自治州",
+    "district": "陇川县",
+    "town": "章凤镇",
+    "coordinates": {
+      "lng": 97.79,
+      "lat": 24.18,
+      "precision": "county",
+      "note": "德宏州陇川县城章凤镇示意坐标，具体温姓村寨待实地核查，请勿用于导航。"
+    },
+    "clusterGroup": "滇南滇西温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "云南省",
+      "德宏州",
+      "陇川县",
+      "滇西边疆",
+      "填补空白州"
+    ],
+    "summary": "当代姓氏地理库《百家姓·温姓的来源和历史》明确将云南德宏州陇川县列为温姓分布地之一，地处滇西陇川江坝子与历史永昌—德宏边地廊道，具体村落与谱系待实地访查。",
+    "introduction": "陇川县位于云南省西部、德宏傣族景颇族自治州西南部，县城驻章凤镇，西与缅甸接壤，明代设陇川宣抚司，清代以来亦因边防屯垦与滇西商贸汇入汉族移民。\n\n据姓氏地理数据库（hao86.com）《百家姓·温姓的来源和历史》明确收录，云南省“陇川等地”为当代温姓分布地之一。经逐县核查德宏全州五县市（芒市、瑞丽、陇川、盈江、梁河），其行政村名多源自傣语、景颇语音译，未见以“温家”命名的建制村，但陇川县作为姓氏资料实名提及的滇西温姓分布县份，具有明确填补滇西边疆片区线索的价值，具体聚居村社与迁入年代尚待查阅《陇川县志》及实地访谱。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "description": "未见宗祠文献记载，待实地核查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "newsAndSources": [
+      {
+        "title": "《百家姓·温姓的来源和历史》（收录云南陇川分布）",
+        "publisher": "好查姓氏网（hao86.com）",
+        "summary": "在当代温姓全国分布概述中实名列举云南省陇川等地有温姓居民繁衍生息。",
+        "grade": "C",
+        "url": "https://baijiaxing.hao86.com/%E6%B8%A9/"
+      },
+      {
+        "title": "陇川县行政区划与地理概况",
+        "publisher": "维基百科",
+        "summary": "确认陇川县隶属云南省德宏傣族景颇族自治州，驻章凤镇。",
+        "grade": "B",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%99%87%E5%B7%9D%E5%8E%BF"
+      }
+    ],
+    "findings": [
+      {
+        "item": "云南陇川温姓分布线索",
+        "source": "好查姓氏网（hao86.com）",
+        "status": "二手资料待核",
+        "detail": "姓氏资料库实名提及云南陇川为温姓分布地，具体村寨与迁入支系待实地查访。",
+        "url": "https://baijiaxing.hao86.com/%E6%B8%A9/"
+      }
+    ],
+    "auditGroup": "P3.6 逐县深挖 · 云南",
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/yn-p3-dh-lc-ws.jpg",
+        "caption": "云南省 德宏傣族景颇族自治州 陇川县 章凤镇 陇川县章凤镇片区（温姓分布线索） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
+      }
+    ]
+  }
+]

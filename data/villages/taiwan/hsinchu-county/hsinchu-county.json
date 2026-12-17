@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "tw-hsq-hht",
+    "name": "新竹县新丰乡后湖村与崁头温屋（太原堂）",
+    "aliases": [
+      "后湖村",
+      "後湖村",
+      "崁头温屋",
+      "崁頭溫屋",
+      "瑞兴村崁头",
+      "文騰公",
+      "得祿公"
+    ],
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "新丰乡",
+      "新丰乡",
+      "后湖村"
+    ],
+    "city": "新竹县",
+    "district": "新丰乡",
+    "town": "新丰乡",
+    "coordinates": {
+      "lng": 120.996,
+      "lat": 24.904,
+      "precision": "town",
+      "note": "新竹县新丰乡后湖—瑞兴崁头片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "桃竹苗太原堂温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "新竹县",
+      "新丰乡",
+      "太原堂",
+      "客委会档案",
+      "陆丰渡台",
+      "崁头温屋"
+    ],
+    "summary": "客委会客家文化资产数位网专文建档之新丰温氏家族聚落：十二世文腾公自广东陆丰渡台，十五世元番公于后湖建“太原堂”伙房，十六世得禄公再拓崁头兴建“崁头温屋”。",
+    "introduction": "新竹县新丰乡后湖村与邻近瑞兴村崁头（3、4邻一带）保存着一脉脉络清晰、史料详实的陆丰客家温氏聚落。\n\n据台湾客家委员会《客家文化资产数位网》专文《新丰乡志未列入的家族——后湖崁头温氏》（林芊合，2022年12月）详细记录：该支第十二世渡台祖文腾公自广东惠州府陆丰县渡海来台（原文记作清嘉庆十三年/1748年，年号与公元纪年存有干支偏差待核原谱）。至第十五世元番公，先迁新丰青埔子，后因六股溪水源充沛移居后湖定居，创建“太原堂”伙房公厅。大正十年（1921年），元番公三子、十六世得禄公向新庄子徐家购入崁头荒地，先广植相思树改良土质并开挖三座逾二甲蓄水池塘，大正十四年（1925年）携妻叶氏与六子迁居崁头，于1930年代建成“崁头温屋”，家藏昭和年间农事竞技赏钟、防弊公秤等珍贵客家农垦文物。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "后湖太原堂温氏公厅 / 崁头温屋",
+      "locationNote": "新丰乡后湖村存十五世元番公所建太原堂伙房；瑞兴村崁头3、4邻存十六世得禄公所建崁头温屋。"
+    },
+    "lineage": {
+      "founder": "温文腾（十二世渡台祖）；后湖开基祖十五世温元番、崁头开基祖十六世温得禄",
+      "generationNumber": 12,
+      "generationBase": "广东陆丰本支原谱世次（十二世渡台祖文腾公起算）",
+      "branchId": "branch-tw-tyh-lf",
+      "branchName": "台湾桃竹（陆丰·梅县系）太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东惠州府陆丰县",
+          "dynastyOrPeriod": "清代（原文记作嘉庆十三年/1748年，确切年份待核校）",
+          "detail": "十二世渡台祖文腾公自广东惠州府陆丰县渡台，后裔十五世元番公经青埔子定居新丰后湖建太原堂伙房。",
+          "graphLabel": "陆丰渡台定居后湖",
+          "findingItem": "后湖崁头温氏专文田野调查"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾新竹县新丰乡瑞兴村崁头",
+          "dynastyOrPeriod": "1921年购地，1925年迁居",
+          "detail": "十六世得禄公向新庄子徐家购得崁头荒地，植树凿塘养地后携六子迁居，1930年代建崁头温屋。"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代（原文作嘉庆十三年/1748年，纪年待核校）",
+        "title": "十二世文腾公自广东陆丰渡台",
+        "detail": "文腾公渡海来台开基，后裔于新丰一带繁衍。"
+      },
+      {
+        "period": "清末至日治初期",
+        "title": "十五世元番公迁居后湖建太原堂",
+        "detail": "元番公由青埔子迁往六股溪畔后湖，创建太原堂伙房公厅。"
+      },
+      {
+        "period": "1921年—1930年代",
+        "title": "十六世得禄公开垦崁头并建崁头温屋",
+        "detail": "大正十年购入崁头荒地种相思树并开凿三座池塘蓄水，1925年举家迁入，1930年代兴建崁头温屋。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-hsq-hht.jpg",
+        "kind": "ai_realistic",
+        "caption": "新竹县新丰乡后湖与崁头传统客家温屋风貌（AI 写实示意，非实景）",
+        "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "新丰乡志未列入的家族——后湖崁头温氏（林芊合撰）",
+        "publisher": "台湾客家委员会客家文化资产数位网",
+        "date": "2022-12",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?MenuID=1&SubID=28&ArID=1382&pageNums=4",
+        "summary": "官方客委会田野专文详录陆丰十二世文腾公、十五世元番公创后湖太原堂、十六世得禄公开垦崁头与建崁头温屋及昭和文物。",
+        "grade": "A"
+      },
+      {
+        "title": "《温姓大族谱》文腾公派下公厅与佳城书目著录",
+        "publisher": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "summary": "著录文腾公派下公厅与佳城位置，与客委会田野专文相互印证。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "后湖崁头温氏专文田野调查",
+        "source": "台湾客家委员会客家文化资产数位网",
+        "url": "https://hch.hakka.gov.tw/reportdetail.asp?MenuID=1&SubID=28&ArID=1382&pageNums=4",
+        "status": "已核原文",
+        "detail": "详载陆丰十二世文腾公渡台、十五世元番公建后湖太原堂、十六世得禄公1921-1930年代拓垦崁头并建崁头温屋。"
+      },
+      {
+        "item": "文腾公派下公厅印证",
+        "source": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "status": "已核原文",
+        "detail": "家谱索引同步收录文腾公派下公厅记录。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-hsq-ckp",
+    "name": "新竹县峨眉乡湖光村赤柯坪（温氏道开公纪念宗祠）",
+    "aliases": [
+      "湖光村",
+      "赤柯坪",
+      "赤柯山",
+      "溫氏道開公紀念宗祠",
+      "峨眉溫氏宗祠"
+    ],
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "峨眉乡",
+      "峨眉乡",
+      "湖光村"
+    ],
+    "city": "新竹县",
+    "district": "峨眉乡",
+    "town": "峨眉乡",
+    "coordinates": {
+      "lng": 120.986,
+      "lat": 24.677,
+      "precision": "town",
+      "note": "新竹县峨眉乡湖光村赤柯坪片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "中港溪流域温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "新竹县",
+      "峨眉乡",
+      "温氏道开公纪念宗祠",
+      "赤柯坪",
+      "中港溪上游"
+    ],
+    "summary": "位于新竹峨眉湖畔湖光村赤柯坪（赤柯山），建有温氏道开公纪念宗祠，客委会档案亦收录中港溪温氏家族于赤柯坪庄留存之阄分书等垦拓文书。",
+    "introduction": "湖光村（传统地名赤柯坪、赤柯山）位于台湾新竹县峨眉乡西南部，地处峨眉溪与中港溪水系交汇丘陵，毗邻苗栗头份与三湾。\n\n清代中叶以降，广东梅县、平远等地的温氏客家人沿中港溪深入内山拓垦。据台湾客委会文史附件与《温姓大族谱》记载，头份、三湾一带温兆旺家族及相关温氏支系亦在赤柯坪庄置产繁衍，留有清代赤柯坪庄阄分书等家族古文书；当地并建有“温氏道开公纪念宗祠”（道开公派下公厅），为峨眉乡湖光村温氏宗亲祭祖议事的核心场所。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温氏道开公纪念宗祠",
+      "locationNote": "位于新竹县峨眉乡湖光村赤柯山（赤柯坪）一带。"
+    },
+    "lineage": {
+      "founder": "温道开公（道开公派下）；另见温兆旺家族赤柯坪庄垦拓文书",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "branch-tw-zgx-ml",
+      "branchName": "台湾中港溪流域（头份·三湾·峨眉）太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "台湾苗栗县头份市与三湾乡（原籍广东梅县）",
+          "dynastyOrPeriod": "清中后期",
+          "villageId": "tw-ml-tl",
+          "detail": "随中港溪流域客家温氏内山拓垦，支系延入峨眉赤柯坪庄置产并留存阄分书，建有道开公纪念宗祠。",
+          "graphLabel": "中港溪内山拓垦",
+          "findingItem": "峨眉赤柯坪温氏文书与宗祠"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "温氏支系入垦峨眉赤柯坪",
+        "detail": "中港溪流域客家温氏家族于赤柯坪庄拓垦置产，留存阄分书等家族契约文书。"
+      },
+      {
+        "period": "现代",
+        "title": "温氏道开公纪念宗祠维系宗亲祭祀",
+        "detail": "位于峨眉乡湖光村赤柯山的温氏道开公纪念宗祠见载于《温姓大族谱》及地方文化踏查记录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/tw-hsq-ckp.jpg",
+        "kind": "location_map",
+        "caption": "台湾省 · 峨眉乡峨眉乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家文史研究报告（收录赤柯坪庄温氏阄分书等史料）",
+        "publisher": "台湾客家委员会",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/921216275271.pdf",
+        "summary": "官方客委会研究档案提及新竹峨眉赤柯坪庄温氏家族阄分契约与内山拓垦脉络。",
+        "grade": "A"
+      },
+      {
+        "title": "《温姓大族谱》道开公派下宗祠著录",
+        "publisher": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "summary": "著录新竹县峨眉乡温氏道开公纪念宗祠及相关派下资料。",
+        "grade": "B"
+      },
+      {
+        "title": "峨眉赤柯山温氏道开公纪念宗祠踏查笔记",
+        "publisher": "台湾地方文史踏查（TaiwanBasic）",
+        "url": "https://www.taiwanbasic.com/annie1/anotes/wen-temple.htm",
+        "summary": "实地记述新竹峨眉湖光村赤柯山温氏道开公纪念宗祠位置与周边风貌。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "峨眉赤柯坪温氏文书与宗祠",
+        "source": "台湾客家委员会",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/921216275271.pdf",
+        "status": "已核原文",
+        "detail": "客委会文史附件记录赤柯坪庄温氏家族阄分文书与拓垦活动。"
+      },
+      {
+        "item": "温氏道开公纪念宗祠著录",
+        "source": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "status": "已核原文",
+        "detail": "《温姓大族谱》索引明确收录峨眉乡道开公纪念宗祠。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-hsq-np",
+    "name": "新竹县新埔镇南平里（展参公派下公厅）",
+    "aliases": [
+      "南平里",
+      "新埔南平",
+      "溫展參",
+      "展參公派下公廳"
+    ],
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "新埔镇",
+      "新埔镇",
+      "南平里"
+    ],
+    "city": "新竹县",
+    "district": "新埔镇",
+    "town": "新埔镇",
+    "coordinates": {
+      "lng": 121.055,
+      "lat": 24.847,
+      "precision": "town",
+      "note": "新竹县新埔镇南平里片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "桃竹苗太原堂温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "新竹县",
+      "新埔镇",
+      "展参公派下公厅",
+      "太原堂",
+      "客家丘陵"
+    ],
+    "summary": "据台湾馆藏《温姓大族谱》著录，新竹县新埔镇南平里建有温展参（展参公）派下公厅及佳城，是新埔客庄太原堂温氏支派据点。",
+    "introduction": "南平里位于台湾新竹县新埔镇西北丘陵地带，邻近杨梅与湖口，是竹北至桃园南缘的传统客家农垦区。\n\n据台湾公共图书馆家谱系统著录之《温姓大族谱》（庄吴图编）记载，温展参（展参公）一脉在新埔镇南平里建有“展参公派下公厅”及派下佳城（祖塔/墓园），世代奉行太原堂温氏春秋祭祀传统。由于该条目前主要依据全台大族谱目录及派下公厅索引建档，其具体渡台年代、原乡县村与公厅现存建筑形制有待进一步实地核访。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "展参公派下公厅",
+      "locationNote": "位于新竹县新埔镇南平里，附设有展参公派下佳城。"
+    },
+    "lineage": {
+      "founder": "温展参（展参公）",
+      "generationNumber": null,
+      "generationBase": "待考",
+      "branchId": "branch-tw-tyh-lf",
+      "branchName": "台湾桃竹（陆丰·梅县系）太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客家原乡（具体县村待核原谱）",
+          "dynastyOrPeriod": "清代（具体年代待考）",
+          "detail": "《温姓大族谱》记载展参公派下在新埔南平里设立公厅与佳城。",
+          "graphLabel": "清代渡台垦新埔",
+          "findingItem": "新埔南平里展参公派下公厅著录"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1995年著录（建置年代待考）",
+        "title": "展参公派下公厅载入《温姓大族谱》",
+        "detail": "台湾合编《温姓大族谱》明确著录新竹县新埔镇南平里展参公派下公厅及佳城。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/tw-hsq-np.jpg",
+        "kind": "location_map",
+        "caption": "台湾省 · 新埔镇新埔镇区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》新埔镇南平里展参公派下公厅与佳城索引",
+        "publisher": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "summary": "官方公共图书馆家谱索引记录新竹县新埔镇南平里展参公派下公厅及佳城。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "新埔南平里展参公派下公厅著录",
+        "source": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "status": "已核原文",
+        "detail": "书目索引明确列出新竹县新埔镇南平里展参公派下公厅与佳城。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-hsq-fx",
+    "name": "新竹县横山乡福兴村（恭信公派下公厅）",
+    "aliases": [
+      "福兴村",
+      "福興村",
+      "横山福兴",
+      "溫恭信",
+      "恭信公派下公廳"
+    ],
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "横山乡",
+      "横山乡",
+      "福兴村"
+    ],
+    "city": "新竹县",
+    "district": "横山乡",
+    "town": "横山乡",
+    "coordinates": {
+      "lng": 121.175,
+      "lat": 24.748,
+      "precision": "town",
+      "note": "新竹县横山乡福兴村片区示意点，请勿用于精确导航。"
+    },
+    "clusterGroup": "桃竹苗太原堂温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "新竹县",
+      "横山乡",
+      "恭信公派下公厅",
+      "太原堂",
+      "梅县渡台"
+    ],
+    "summary": "据台湾馆藏《温姓大族谱》著录，新竹县横山乡福兴村建有清嘉庆年间自广东梅县渡台之十七世祖温恭信（恭信公）派下公厅。",
+    "introduction": "福兴村位于台湾新竹县横山乡东北部山谷地带（旧称八十分一带），是头前溪支流油罗溪流域传统客家浅山客庄。\n\n据《温姓大族谱》馆藏索引及地方文史记载，源自广东梅县的十七世祖温恭信（恭信公）约于清嘉庆年间（约1800年前后）渡海来台开垦，除新竹市树林头一带留有支系古厝外，其派下宗亲并在横山乡福兴村设立“恭信公派下公厅”，作为族人凝聚祭祀之所。公厅具体现存风貌及内部牌位世系待进一步实地核校。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "恭信公派下公厅",
+      "locationNote": "位于新竹县横山乡福兴村。"
+    },
+    "lineage": {
+      "founder": "温恭信（十七世恭信公）",
+      "generationNumber": 17,
+      "generationBase": "广东梅县本支原谱十七世祖",
+      "branchId": "branch-tw-tyh-lf",
+      "branchName": "台湾桃竹（陆丰·梅县系）太原堂温氏",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东梅县（经新竹平原入浅山）",
+          "dynastyOrPeriod": "清嘉庆年间（约1800年前后）",
+          "villageId": "tw-hsz-slt",
+          "detail": "十七世祖温恭信自广东梅县渡台，后裔分布于新竹树林头与横山福兴村，并在福兴村设派下公厅。",
+          "graphLabel": "梅县渡台入垦横山",
+          "findingItem": "横山福兴村恭信公派下公厅著录"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "约1800年（清嘉庆年间）",
+        "title": "十七世祖温恭信渡台",
+        "detail": "温恭信公自广东梅县来台拓垦，后裔深入新竹横山乡福兴村建置公厅。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/archive/tw-hsq-fx.jpg",
+        "kind": "location_map",
+        "caption": "台湾省 · 横山乡横山乡区位示意图（阿里云 DataV 底图）",
+        "source": "底图边界据阿里云 DataV 行政区划数据绘制，仅作地理区位参考，非现场实景。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》横山乡福兴村恭信公派下公厅索引",
+        "publisher": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "summary": "官方公共图书馆家谱系统著录新竹县横山乡福兴村恭信公派下公厅。",
+        "grade": "B"
+      },
+      {
+        "title": "温恭信公（十七世）渡台与新竹支系记述",
+        "publisher": "台湾古厝踏查志（ApexTraveller）",
+        "url": "https://apextraveller.com/xuite-375755877/",
+        "summary": "记录十七世祖恭信公约1800年自广东梅县渡台及新竹后裔分布。",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "全国深挖 · 港澳台琼",
+    "findings": [
+      {
+        "item": "横山福兴村恭信公派下公厅著录",
+        "source": "台湾公共图书馆家谱典藏（澎湖县文化局图书馆）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "status": "已核原文",
+        "detail": "家谱索引明确记载新竹县横山乡福兴村恭信公派下公厅。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "tw-p3-hsq-zd-sgl",
+    "name": "竹东镇上馆里殿尊公派下公厅（上舘里溫氏公廳）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "竹东镇",
+    "town": "竹东镇",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "竹东镇",
+      "竹东镇",
+      "上馆里"
+    ],
+    "coordinates": {
+      "lng": 121.0878,
+      "lat": 24.7285,
+      "precision": "town",
+      "note": "定位于新竹县竹东镇上馆里传统聚落核心区"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "客家公厅",
+      "殿尊公派下",
+      "竹东客庄",
+      "太原堂",
+      "温姓大族谱"
+    ],
+    "summary": "新竹县竹东镇上馆里为清代头前溪中游客属垦区，据台湾《温姓大族谱》记载设有温氏殿尊公派下公厅与祖墓佳城，是竹东地区温氏宗亲祭祖与议事核心。",
+    "introduction": "竹东旧称树杞林，为新竹头前溪中游与内山丘陵交汇的客家重镇。上馆里（繁体作上舘里）位于竹东镇中南部台地，清代中后期粤籍客民沿头前溪入垦定居。据民国六十四年（1975年）台湾温氏宗亲会编印、国家图书馆典藏的《温姓大族谱·宗祠、祖堂、佳城篇》记载，竹东镇上馆里建有温氏「殿尊公派下公厅」及派下佳城，凝聚头前溪流域殿尊公房裔，与新竹县新埔、横山、关西、峨眉诸派温氏公厅共同构成竹东丘陵客属温氏祭祀网络。",
+    "ancestralHall": {
+      "hallName": "温氏殿尊公派下公厅",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县竹东镇上馆里（旧作上舘里）",
+      "description": "供奉殿尊公派下历代先祖神位，并配套家族佳城（祖墓），为竹东温氏清明祭扫与春秋祭祖场所。"
+    },
+    "lineage": {
+      "founder": "温殿尊（殿尊公）",
+      "generationNumber": null,
+      "generationBase": "台湾竹东镇上馆里开基派下",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州/惠州府原乡",
+          "detail": "粤东客籍温氏先民渡台后沿头前溪流域入垦新竹竹东上馆里一带。",
+          "dynastyOrPeriod": "清代中后期",
+          "ancestor": "温殿尊派下先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "入垦竹东树杞林上馆里",
+        "detail": "温氏殿尊公派下客民进入头前溪中游竹东上馆台地农垦定居。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "台湾《温姓大族谱·宗祠、祖堂、佳城篇》正式收录竹东镇上馆里殿尊公派下公厅与佳城。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》宗祠、祖堂、佳城目录（国家图书馆/澎湖记忆典藏）",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "明确记录新竹县竹东镇上馆里设有殿尊公派下公厅与佳城。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "《温姓大族谱》新竹各乡镇温氏公厅与佳城检索记录",
+        "publisher": "中华民国政府公开文献库（nat.gov.tw）",
+        "summary": "核实殿尊公派下公厅及佳城坐落于新竹县竹东镇上馆里。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "竹东镇上馆里殿尊公派下公厅与佳城名录核证",
+        "source": "《温姓大族谱》（nat.gov.tw 典藏目录）",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "族谱宗祠佳城篇明载新竹县竹东镇上馆里殿尊公派下公厅及佳城，填补此前竹东镇空白。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-p3-hsq-zd-sgl.jpg",
+        "caption": "新竹县竹东镇上馆里一带传统客属公厅与丘陵农垦地景意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.5 配图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-gx-gzg",
+    "name": "关西镇仁安里拱子沟曰千公派下公厅（關西拱子溝溫氏公廳）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "关西镇",
+    "town": "关西镇",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "关西镇",
+      "关西镇",
+      "仁安里"
+    ],
+    "coordinates": {
+      "lng": 121.1795,
+      "lat": 24.8192,
+      "precision": "town",
+      "note": "定位于新竹县关西镇北部仁安里拱子沟传统地域"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "客家公厅",
+      "曰千公派下",
+      "拱子沟",
+      "关西客庄",
+      "台东茶业原乡"
+    ],
+    "summary": "新竹县关西镇北部拱子沟（今仁安里）据《温姓大族谱》建有温氏曰千公派下公厅；关西亦为二十世纪台东鹿野茶业开拓者温增坤家族之原籍地。",
+    "introduction": "关西镇旧名咸菜硼，位于新竹县东北部凤山溪上游，与桃园龙潭接壤。拱子沟为关西镇北部传统大字聚落，约当今仁安里西大半部丘陵台地，清代嘉庆、道光以降客籍先民入垦植茶务农。据《温姓大族谱》记录，关西镇拱子沟建有温氏「曰千公派下公厅」，作为当地温氏宗族祭祀与宗亲集会议事之核心。此外，关西客庄温氏在战后亦形成向东部二次移民的茶业脉络，如原籍关西的温增坤于1966年迁居台东鹿野永安村创办元昌制茶厂，将新竹客庄制茶技艺远播花东纵谷。",
+    "ancestralHall": {
+      "hallName": "温氏曰千公派下公厅",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县关西镇拱子沟（今仁安里一带）",
+      "description": "关西北部丘陵客庄温氏曰千公派下公厅，承续原乡太原堂香火。"
+    },
+    "lineage": {
+      "founder": "温曰千（曰千公）",
+      "generationNumber": null,
+      "generationBase": "新竹关西拱子沟派下",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客属原乡经桃竹丘陵",
+          "detail": "客籍温氏进入咸菜硼（关西）北部拱子沟垦荒种茶。",
+          "dynastyOrPeriod": "清代嘉庆至道光年间",
+          "ancestor": "温曰千派下先民"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省台东县鹿野乡永安村",
+          "detail": "关西温氏宗亲将客庄种茶与制茶技艺带往台东鹿野，开创花东纵谷茶业。",
+          "dynastyOrPeriod": "1966年",
+          "ancestor": "温增坤（关西籍）"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "客民入垦拱子沟",
+        "detail": "粤籍温氏宗亲进入关西拱子沟丘陵建庄设公厅。"
+      },
+      {
+        "period": "1966年",
+        "title": "关西温氏东迁鹿野植茶",
+        "detail": "新竹关西籍温增坤迁往台东鹿野永安村创办台东首座制茶厂。"
+      },
+      {
+        "period": "1975年",
+        "title": "收录于《温姓大族谱》",
+        "detail": "《温姓大族谱》载明关西镇拱子沟曰千公派下公厅。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》宗祠、祖堂、佳城目录（关西拱子沟曰千公派下公厅）",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "记录新竹县关西镇拱子沟曰千公派下公厅。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "拱子沟（新竹县关西镇仁安里传统地域）",
+        "publisher": "维基百科",
+        "summary": "确认历史地名拱子沟位于新竹县关西镇北部今仁安里西大半部。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%8B%B1%E5%AD%90%E6%BA%9D",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "关西镇拱子沟曰千公派下公厅核证与现今行政区对应",
+        "source": "《温姓大族谱》及维基百科拱子沟条目",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认曰千公派下公厅位于关西镇拱子沟（今仁安里），填补关西镇空白。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-gx-gzg.jpg",
+        "caption": "台湾省 新竹县 关西镇 关西镇 关西镇仁安里拱子沟曰千公派下公厅（關西拱子溝溫氏公廳） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-np-ynl",
+    "name": "新埔镇云南里奕标公派下公厅（新埔雲南里溫氏公廳）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "新埔镇",
+    "town": "新埔镇",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "新埔镇",
+      "新埔镇",
+      "云南里"
+    ],
+    "coordinates": {
+      "lng": 121.0932,
+      "lat": 24.8286,
+      "precision": "town",
+      "note": "定位于新竹县新埔镇云南里一带，与已入库南平里展参公派下分属不同村里"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "客家公厅",
+      "奕标公派下",
+      "新埔宗祠聚落",
+      "太原堂",
+      "温姓大族谱"
+    ],
+    "summary": "新竹县新埔镇云南里建有温氏奕标公派下公厅，与南平里展参公派下同为新埔镇客属温氏重要支派公厅。",
+    "introduction": "新竹县新埔镇素以“宗祠博物馆”闻名全台，客属各姓氏在凤山溪谷与丘陵间广建公厅家庙。除已入库的南平里展参公派下外，据台湾《温姓大族谱》记载，新埔镇云南里另设有「奕标公派下公厅」，独立奉祀奕标公一房先祖，体现新埔地区温氏多房分立、各建公厅的传统客庄宗族格局。",
+    "ancestralHall": {
+      "hallName": "温氏奕标公派下公厅",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县新埔镇云南里",
+      "description": "新埔云南里温氏奕标公派下祭祀与宗族联谊公厅。"
+    },
+    "lineage": {
+      "founder": "温奕标（奕标公）",
+      "generationNumber": null,
+      "generationBase": "新竹新埔云南里派下",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客属原乡",
+          "detail": "客籍温氏移垦新竹凤山溪流域新埔云南里一带建居设厅。",
+          "dynastyOrPeriod": "清代乾隆至嘉庆年间",
+          "ancestor": "温奕标派下先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "奕标公派下定居新埔云南里",
+        "detail": "在新埔凤山溪畔建立派下公厅，延续宗族春秋祭典。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "与南平里展参公派下并列录入《温姓大族谱》新埔温氏公厅名录。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》新埔镇云南里奕标公派下公厅目录记录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "明确区分新埔镇南平里展参公派下与云南里奕标公派下两处独立公厅。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "新竹新埔奕标公派下公厅文史检索记录",
+        "publisher": "中华民国政府公开文献库（nat.gov.tw）",
+        "summary": "记录新埔镇云南里奕标公派下公厅作为当地温氏宗族史迹。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "新埔镇云南里奕标公派下公厅独立性核证",
+        "source": "《温姓大族谱》（nat.gov.tw）",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认云南里奕标公公厅与已入库南平里展参公公厅分属不同行政里与不同派下。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-np-ynl.jpg",
+        "caption": "台湾省 新竹县 新埔镇 新埔镇 新埔镇云南里奕标公派下公厅（新埔雲南里溫氏公廳） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-hs-zb",
+    "name": "横山乡横山村蔗廍和庆公派下佳城（橫山蔗廍溫氏佳城）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "横山乡",
+    "town": "横山乡",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "横山乡",
+      "横山乡",
+      "横山村"
+    ],
+    "coordinates": {
+      "lng": 121.1168,
+      "lat": 24.7234,
+      "precision": "town",
+      "note": "定位于新竹县横山乡西部横山村蔗廍聚落，独立于已入库福兴村"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "和庆公派下",
+      "横山蔗廍",
+      "客家祖塔佳城",
+      "温姓大族谱"
+    ],
+    "summary": "新竹县横山乡西部蔗廍（今横山村西北大半部）据《温姓大族谱》建有温氏和庆公派下佳城，独立于已入库的福兴村恭信公派下。",
+    "introduction": "蔗廍位于新竹县横山乡西部，约当今横山村西北大半部，因清代先民在此设糖廍压榨甘蔗熬糖而得名。横山乡为头前溪上游油罗溪、上坪溪交汇的客家山乡，温氏宗亲在此分房拓垦，除福兴村恭信公派下外，横山村蔗廍一带则为「和庆公派下」据点。据《温姓大族谱》记载，蔗廍设有和庆公派下佳城（祖墓），见证客属温氏在横山丘陵蔗糖农垦与宗族二次葬祭祖文化。",
+    "ancestralHall": {
+      "hallName": "温氏和庆公派下佳城",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县横山乡横山村蔗廍",
+      "description": "横山蔗廍和庆公派下家族祖墓佳城，为清明挂纸祭扫中心。"
+    },
+    "lineage": {
+      "founder": "温和庆（和庆公）",
+      "generationNumber": null,
+      "generationBase": "新竹横山蔗廍派下",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客属原乡经竹堑内山",
+          "detail": "客籍温氏进入横山蔗廍垦荒制糖并安厝家族佳城。",
+          "dynastyOrPeriod": "清代嘉庆至道光年间",
+          "ancestor": "温和庆派下先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "蔗廍垦荒与和庆公派下定居",
+        "detail": "温氏和庆公支脉落脚横山蔗廍，参与当地蔗糖农垦。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "《温姓大族谱》明列横山乡蔗廍和庆公派下佳城。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》横山乡蔗廍和庆公派下佳城记录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "记录横山乡蔗廍和庆公派下佳城，与福兴村恭信公派下并列。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "蔗廍（新竹县横山乡横山村传统地域）",
+        "publisher": "维基百科",
+        "summary": "确认蔗廍位于横山乡西部今横山村西北大半部，地名源自传统糖廍。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%A9%AB%E5%B1%B1_(%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%A4%A7%E5%AD%97)",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "横山乡横山村蔗廍和庆公派下佳城核证",
+        "source": "《温姓大族谱》及维基百科蔗廍条目",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认和庆公派下佳城位于横山村蔗廍，与已入库福兴村恭信公派下分属不同行政村。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-hs-zb.jpg",
+        "caption": "台湾省 新竹县 横山乡 横山乡 横山乡横山村蔗廍和庆公派下佳城（橫山蔗廍溫氏佳城） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-hk-blc",
+    "name": "湖口乡波罗村瑞临公派下佳城（湖口波羅村溫氏佳城）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "湖口乡",
+    "town": "湖口乡",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "湖口乡",
+      "湖口乡",
+      "波罗村"
+    ],
+    "coordinates": {
+      "lng": 121.0285,
+      "lat": 24.8882,
+      "precision": "town",
+      "note": "定位于新竹县湖口乡波罗村（旧称波罗汶）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "瑞临公派下",
+      "湖口波罗汶",
+      "客家佳城",
+      "花莲东迁原乡",
+      "太原堂"
+    ],
+    "summary": "新竹县湖口乡波罗村（波罗汶）据《温姓大族谱》设有温氏瑞临公派下佳城；湖口乡亦是1930年代花莲太原堂温贵长公派下东迁后山前的台湾西部祖居地。",
+    "introduction": "湖口乡旧名大湖口，位于新竹县北部红土台地，紧邻新丰乡与桃园杨梅区，为台湾海陆客语核心分布区。波罗村旧称「波罗汶」（菠萝汶），清代乾隆以来大批惠州陆丰、嘉应州粤籍客民入垦。据《温姓大族谱》记载，湖口乡波罗村建有温氏「瑞临公派下佳城」，是当地温姓家族慎终追远的祭祀地标。同时，据2023年出版的《太原堂温贵长公派下家族史》，湖口乡也是清末自广东五华、陆丰渡台的温贵长公派下落脚处，其子孙于1930年代背负神祖牌自湖口东迁花莲凤林、富里垦荒，后人至今仍组团回新竹湖口、新丰寻根祭祖。",
+    "ancestralHall": {
+      "hallName": "温氏瑞临公派下佳城",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县湖口乡波罗村（波罗汶）",
+      "description": "湖口波罗村温氏瑞临公派下祖墓佳城，维系湖口与邻近新丰温氏宗亲血缘祭祀。"
+    },
+    "lineage": {
+      "founder": "温瑞临（瑞临公）",
+      "generationNumber": null,
+      "generationBase": "新竹湖口波罗村派下",
+      "branchId": "branch-tw-tyh-lf",
+      "branchName": "桃竹海陆客属温氏支系"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省惠州府陆丰县/五华县",
+          "detail": "粤东海陆客民渡台入垦大湖口波罗汶一带。",
+          "dynastyOrPeriod": "清代中后期",
+          "ancestor": "温瑞临派下及湖口温氏先民"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省花莲县凤林镇、富里乡",
+          "detail": "日治时期湖口太原堂温氏先人背负神祖牌东迁花莲后山拓垦。",
+          "dynastyOrPeriod": "1930年代（日治时期）",
+          "ancestor": "温贵长公派下（湖口乡宗亲）"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代中后期",
+        "title": "温氏入垦湖口波罗汶",
+        "detail": "客属温氏定居湖口波罗村，建立瑞临公派下佳城。"
+      },
+      {
+        "period": "1930年代",
+        "title": "湖口温氏东迁花莲后山",
+        "detail": "湖口太原堂温贵长公派下子孙赴花莲纵谷垦荒。"
+      },
+      {
+        "period": "1975年",
+        "title": "收录于《温姓大族谱》",
+        "detail": "《温姓大族谱》正式登载湖口乡波罗村瑞临公派下佳城。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》湖口乡波罗村瑞临公派下佳城记录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "记载新竹县湖口乡波罗村瑞临公派下佳城。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "《太原堂温贵长公派下家族史》新竹湖口祖居地东迁花莲报道",
+        "publisher": "蕃薯藤新闻（yam.com）",
+        "date": "2023",
+        "summary": "记录太原堂温氏清末落脚新竹湖口、1930年代迁花莲后山并回湖口新丰寻根史实。",
+        "url": "https://n.yam.com/Article/20230122701210",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "湖口乡波罗村瑞临公派下佳城及湖口东迁脉络核证",
+        "source": "《温姓大族谱》及《太原堂温贵长公派下家族史》新闻报道",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认湖口乡波罗村瑞临公派下佳城，同时印证湖口为花莲纵谷温氏重要祖源中转地。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-hk-blc.jpg",
+        "caption": "台湾省 新竹县 湖口乡 湖口乡 湖口乡波罗村瑞临公派下佳城（湖口波羅村溫氏佳城） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-zb-dy",
+    "name": "竹北市大义里（猫儿锭后面庄）温明鼎垦区",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "竹北市",
+    "town": "竹北市",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "竹北市",
+      "竹北市",
+      "大义里"
+    ],
+    "coordinates": {
+      "lng": 120.9765,
+      "lat": 24.8638,
+      "precision": "town",
+      "note": "定位于新竹县竹北市西区大义里（古猫儿锭后面庄）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "闽南福佬系",
+      "泉州同安源流",
+      "温明鼎",
+      "雍正开垦",
+      "猫儿锭大义里"
+    ],
+    "summary": "清雍正十一年至十二年（1733–1734年），福建泉州同安籍温明鼎与许判生等合垦竹堑猫儿锭后面庄一带（今竹北市大义里），属台湾北部较早可考的闽南福佬系温氏垦区。",
+    "introduction": "竹北市西区滨海及凤山溪下游北岸古称「猫儿锭」（猫儿碇），紧邻新丰乡。据连横《台湾通史》及竹北地方文史文献记载，清雍正十一年至十二年（1733–1734年）间，福建泉州府同安县籍先贤温明鼎与许判生等人携手渡台，合垦后面庄、坡仔头、下崁仔脚、拔仔窟等地，其核心范围即今竹北市大义里（战后初称大义村）、尚义里、崇义里一带。该支温氏源自泉州同安闽南福佬民系，与竹北东侧及新埔、湖口之粤籍客家温氏形成鲜明民系互补。",
+    "ancestralHall": {
+      "hallName": "温明鼎垦区后裔家厅（待补查现存公厅）",
+      "locationNote": "新竹县竹北市大义里（古猫儿锭后面庄）",
+      "description": "清雍正年间由同安籍温明鼎合垦奠基之多姓滨海聚落，民系属泉州同安闽南福佬系。"
+    },
+    "lineage": {
+      "founder": "温明鼎",
+      "generationNumber": null,
+      "generationBase": "清雍正十二年（1734年）同安渡台入垦竹北大义里",
+      "branchId": "branch-tw-p3-fj-nanjing-mid",
+      "branchName": "福建漳泉闽南温氏入台诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省泉州府同安县",
+          "detail": "自泉州同安渡台，与许判生等合垦竹堑猫儿锭后面庄（今竹北市大义里）。",
+          "dynastyOrPeriod": "清雍正十一年至十二年（1733–1734年）",
+          "ancestor": "温明鼎"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1733–1734年（清雍正十一至十二年）",
+        "title": "温明鼎合垦后面庄",
+        "detail": "泉州同安人温明鼎与许判生等开垦猫儿锭后面庄、坡仔头等地，奠定今竹北大义里农垦基础。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "竹堑历史垦拓纪事：雍正年间温明鼎合垦后面庄（大义里）",
+        "publisher": "台湾地方文史资料汇编（twgov.info）",
+        "summary": "援引《台湾通史》与竹北地方文献，载明清雍正年间温明鼎与许判生合垦后面庄等今竹北大义里区域。",
+        "url": "http://demo4.twgov.info/iframcontent_edit.php?menu=2833&typeid=2913",
+        "grade": "B"
+      },
+      {
+        "title": "猫儿锭（新竹县竹北市大义里、尚义里、崇义里沿革）",
+        "publisher": "维基百科",
+        "summary": "说明猫儿锭及后面庄对应现今竹北市西区大义里一带之行政沿革与雍正开垦背景。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%9C%89",
+        "grade": "B"
+      },
+      {
+        "title": "清代温姓渡台源流考（雍正十二年温明鼎入垦大义村）",
+        "publisher": "台湾姓氏源流文史笔记",
+        "summary": "记录清雍正十二年（1734年）温明鼎入垦新竹大义村。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "清雍正年间温明鼎开垦竹北大义里史料核证",
+        "source": "竹堑垦拓文献（twgov.info）及维基百科猫儿锭条目",
+        "status": "公开网页核证",
+        "url": "http://demo4.twgov.info/iframcontent_edit.php?menu=2833&typeid=2913",
+        "detail": "确认温明鼎为泉州同安籍，雍正十一年至十二年入垦今竹北市大义里（后面庄），属闽南福佬系温氏早期垦区。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-zb-dy.jpg",
+        "caption": "台湾省 新竹县 竹北市 竹北市 竹北市大义里（猫儿锭后面庄）温明鼎垦区 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-zb-lj",
+    "name": "竹北市六家庄标华公派下佳城（竹北六家庄溫氏佳城）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "竹北市",
+    "town": "竹北市",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "竹北市",
+      "竹北市",
+      "六家里"
+    ],
+    "coordinates": {
+      "lng": 121.0365,
+      "lat": 24.8082,
+      "precision": "town",
+      "note": "定位于新竹县竹北市东区六家里（昔六家庄/六张犁）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "标华公派下",
+      "竹北六家庄",
+      "客家佳城",
+      "温姓大族谱"
+    ],
+    "summary": "新竹县竹北市六家庄（原名六张犁，今六家里一带）据《温姓大族谱》记载设有温氏标华公派下佳城，属头前溪北岸客属温氏宗族遗迹。",
+    "introduction": "竹北市六家庄原名「六张犁」，位于头前溪北岸平原，清代以饶平、陆丰等粤籍客家聚落著称（今竹北高铁特区与六家历史聚落核心）。据《温姓大族谱》「宗祠、祖堂、佳城篇」记载，昔竹北乡六家庄（今竹北市六家里一带）建有温氏「标华公派下佳城」，记录了客属温氏在头前溪北岸六家平原的拓居与祭祖脉络，与西区大义里的泉州同安闽南系温明鼎垦区一东一西，呈现竹北闽客并存的温氏分布格局。",
+    "ancestralHall": {
+      "hallName": "温氏标华公派下佳城",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县竹北市六家里（昔六家庄）",
+      "description": "六家庄温氏标华公派下家族佳城，见于《温姓大族谱》宗族祖墓录。"
+    },
+    "lineage": {
+      "founder": "温标华（标华公）",
+      "generationNumber": null,
+      "generationBase": "新竹竹北六家庄派下",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客属原乡",
+          "detail": "客籍温氏进入头前溪北岸六张犁（六家庄）定居。",
+          "dynastyOrPeriod": "清代中后期",
+          "ancestor": "温标华派下先民"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至日治时期",
+        "title": "标华公派下居于六家庄",
+        "detail": "温氏标华公支脉在竹北六家庄立业并营建派下佳城。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "《温姓大族谱》收录竹北六家庄标华公派下佳城。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》竹北六家庄标华公派下佳城记录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "明确载录新竹县竹北六家庄温氏标华公派下佳城。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "六家庄（新竹县竹北市六家传统地域沿革）",
+        "publisher": "维基百科",
+        "summary": "说明六家庄原名六张犁，涵盖今竹北市南部六家客家文化区。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%AE%B6%E5%BA%84",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "竹北六家庄标华公派下佳城核证",
+        "source": "《温姓大族谱》（nat.gov.tw）",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认竹北市六家庄标华公派下佳城独立于西区大义里温明鼎垦区。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-zb-lj.jpg",
+        "caption": "台湾省 新竹县 竹北市 竹北市 竹北市六家庄标华公派下佳城（竹北六家庄溫氏佳城） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-em-fxc",
+    "name": "峨眉乡富兴村接温公佳城（峨眉富興村溫氏佳城）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "峨眉乡",
+    "town": "峨眉乡",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "峨眉乡",
+      "峨眉乡",
+      "富兴村"
+    ],
+    "coordinates": {
+      "lng": 120.9852,
+      "lat": 24.6824,
+      "precision": "town",
+      "note": "定位于新竹县峨眉乡西北部富兴村，严格区隔已入库湖光村（赤柯坪）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "接温公佳城",
+      "峨眉富兴村",
+      "大隘客庄",
+      "温姓大族谱"
+    ],
+    "summary": "新竹县峨眉乡西北部富兴村（大埔水库与富兴老街片区）据《温姓大族谱》设有「显考讳接温公佳城」，与已入库的湖光村赤柯坪温氏分属不同行政村。",
+    "introduction": "富兴村位于新竹县峨眉乡西北部，毗邻苗栗头份与三湾，以富兴茶厂、东方美人茶产业与传统客庄老街闻名，清代属大隘垦区范围。峨眉乡温氏族人繁衍极盛，除湖光村（赤柯坪/赤柯山）的道开公宗祠与温五德祭祀公业外，据台湾《温姓大族谱》明确记载，峨眉乡富兴村建有「显考讳接温公佳城」。此外，清代文献亦载有福建汀州府武平籍温崇明入垦新竹峨眉之记录，印证峨眉山乡汇集粤东与闽西多支客属温氏。峨眉温氏后续亦有迁往苗栗南庄员林村（如温送珍父执辈）之二次迁徙。",
+    "ancestralHall": {
+      "hallName": "显考讳接温公佳城",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县峨眉乡富兴村",
+      "description": "富兴村温氏接温公派下祖墓佳城，与大埔溪畔客庄茶山相依。"
+    },
+    "lineage": {
+      "founder": "温接（接温公）",
+      "generationNumber": null,
+      "generationBase": "新竹峨眉富兴村派下（兼见汀州武平温崇明入垦峨眉记载）",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客属原乡及福建汀州府武平县",
+          "detail": "随大隘金广福垦号开发进入新竹峨眉富兴丘陵种茶垦殖。",
+          "dynastyOrPeriod": "清代道光年间",
+          "ancestor": "接温公、温崇明等先民"
+        }
+      ],
+      "to": [
+        {
+          "place": "台湾省苗栗县南庄乡员林村",
+          "detail": "部分峨眉温氏族人南翻丘陵迁居苗栗南庄员林村落户。",
+          "dynastyOrPeriod": "清末至日治初期",
+          "ancestor": "温送珍父执辈（峨眉迁南庄）"
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "period": "清代道光以后",
+        "title": "客属温氏入垦峨眉富兴",
+        "detail": "温氏先民进入峨眉富兴茶乡垦荒定居并设接温公佳城。"
+      },
+      {
+        "period": "1975年",
+        "title": "载入《温姓大族谱》",
+        "detail": "《温姓大族谱》明列峨眉乡富兴村显考讳接温公佳城。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》峨眉乡富兴村显考讳接温公佳城目录",
+        "publisher": "台湾温氏大族谱编辑部 / 国家图书馆",
+        "date": "1975",
+        "summary": "明确区分峨眉乡赤坪村道开公与富兴村显考讳接温公佳城。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "清代汀州武平温崇明入垦新竹峨眉源流考",
+        "publisher": "台湾姓氏源流文史笔记",
+        "summary": "记录福建汀州府武平县温崇明入垦新竹峨眉。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "峨眉乡富兴村接温公佳城独立行政村核证",
+        "source": "《温姓大族谱》（nat.gov.tw）",
+        "status": "公开网页核证",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "detail": "确认富兴村接温公佳城位于峨眉乡西北部富兴村，与已入库湖光村（赤柯坪）零重叠。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-em-fxc.jpg",
+        "caption": "台湾省 新竹县 峨眉乡 峨眉乡 峨眉乡富兴村接温公佳城（峨眉富興村溫氏佳城） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  },
+  {
+    "id": "tw-p3-hsq-bp-wwq",
+    "name": "北埔乡大隘温武庆派下垦区（北埔溫氏墾區）",
+    "province": "台湾省",
+    "city": "新竹县",
+    "district": "北埔乡",
+    "town": "北埔乡",
+    "regionPath": [
+      "台湾省",
+      "新竹县",
+      "北埔乡",
+      "北埔乡",
+      "北埔村"
+    ],
+    "coordinates": {
+      "lng": 121.0582,
+      "lat": 24.6995,
+      "precision": "town",
+      "note": "定位于新竹县北埔乡核心聚落北埔村一带（具体村落公厅待田野细核）"
+    },
+    "clusterGroup": "桃竹苗客家温氏群落",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "温武庆",
+      "北埔大隘",
+      "客委会文献",
+      "太原堂"
+    ],
+    "summary": "新竹县北埔乡为清代大隘开山打隘核心客庄，客家委员会文献与族谱载录二十三世祖温武庆及温忠祥等人先后来台入垦北埔。",
+    "introduction": "北埔乡位于新竹县中南部，清道光十四年（1834年）金广福垦号设立后，粤籍客民与闽籍垦户共同进拓北埔、峨眉、宝山“大隘”地区。据台湾客家委员会文史数据库及《温姓大族谱》系谱记载，温氏第二十三世祖温武庆及温忠祥等先民入垦北埔乡一带，与当地姜、彭、邓等客属宗族共同开山打隘、种茶营林，在北埔形成绵延至今的客属温姓宗亲支脉。",
+    "ancestralHall": {
+      "hallName": "北埔温武庆派下家厅（待核实具体厅名）",
+      "shrineName": "太原堂",
+      "locationNote": "新竹县北埔乡（大隘垦区）",
+      "description": "二十三世祖温武庆派下客属温氏在北埔乡聚居繁衍，具体存世公厅地址尚待地方田野核实。"
+    },
+    "lineage": {
+      "founder": "温武庆（23世祖）",
+      "generationNumber": 23,
+      "generationBase": "广东原乡世系23世入垦北埔",
+      "branchId": "branch-tw-p3-hsq-hakkahill",
+      "branchName": "新竹山麓客属温氏诸派"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东粤东客属原乡",
+          "detail": "渡台后参与新竹大隘北埔垦荒定居。",
+          "dynastyOrPeriod": "清代道光以后",
+          "ancestor": "温武庆（23世）、温忠祥"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代道光年间以后",
+        "title": "温武庆等入垦北埔大隘",
+        "detail": "温武庆（23世）、温忠祥等粤籍温氏先民进入北埔开山辟地。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家文化资产数位网：新竹北埔23世祖温武庆派下记载",
+        "publisher": "客家委员会（hakka.gov.tw）",
+        "summary": "记录温武庆为23世祖，属新竹北埔重要温姓渡台开垦先祖派下。",
+        "url": "https://cloud.hakka.gov.tw/site/hakka/public/attachment/422617575271.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "桃竹苗温氏入垦北埔大隘文史考（温武庆、温忠祥）",
+        "publisher": "台湾温氏族谱文史笔记",
+        "summary": "记载清代温武庆、温忠祥等先民先后入垦新竹北埔大隘。",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C"
+      }
+    ],
+    "findings": [
+      {
+        "item": "北埔乡温武庆（23世）派下入垦文献核证",
+        "source": "客家委员会网站（hakka.gov.tw）",
+        "status": "公开网页核证",
+        "url": "https://cloud.hakka.gov.tw/site/hakka/public/attachment/422617575271.pdf",
+        "detail": "确证北埔乡23世祖温武庆派下记载，待进一步田野查核具体老屋村址，暂定为 partial。"
+      }
+    ],
+    "auditGroup": "P3.5 逐县深挖 · 台湾",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/tw-p3-hsq-bp-wwq.jpg",
+        "caption": "台湾省 新竹县 北埔乡 北埔乡 北埔乡大隘温武庆派下垦区（北埔溫氏墾區） 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+      }
+    ]
+  }
+]

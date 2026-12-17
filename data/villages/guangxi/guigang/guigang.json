@@ -1,0 +1,573 @@
+[
+  {
+    "id": "gx-guigang-gp-dp",
+    "name": "桂平市紫荆镇大坪村",
+    "aliases": [
+      "大坪村"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "桂平市",
+      "紫荆镇",
+      "大坪村"
+    ],
+    "city": "贵港市",
+    "district": "桂平市",
+    "town": "紫荆镇",
+    "coordinates": {
+      "lng": 110.08,
+      "lat": 23.39,
+      "precision": "county",
+      "note": "桂平市区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "桂平市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "桂平市",
+      "迁徙记载"
+    ],
+    "summary": "《客家迁桂的历史回顾》记述，乾隆末年，温氏从广东嘉应州迁到桂平大坪村。",
+    "introduction": "《客家迁桂的历史回顾》记述，乾隆末年，温氏从广东嘉应州迁到桂平大坪村。\n\n书中将大坪列入紫荆山内外的客家聚居地。另页提到的贵县大坪永福村属于不同的县，不能把两地世系合并。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东嘉应州",
+          "dynastyOrPeriod": "清乾隆末年",
+          "detail": "《客家迁桂的历史回顾》记述，乾隆末年，温氏从广东嘉应州迁到桂平大坪村。",
+          "graphLabel": "迁桂记载",
+          "findingItem": "温姓与迁徙"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆末年",
+        "title": "温氏迁入桂平大坪",
+        "detail": "《客家迁桂的历史回顾》记述，乾隆末年，温氏从广东嘉应州迁到桂平大坪村。"
+      }
+    ],
+    "images": [
+      {
+        "kind": "historical_doc",
+        "caption": "桂平大坪村温氏迁徙记载",
+        "source": "北海市图书馆 · 客家迁桂的历史回顾第26页",
+        "url": "/images/archive/gx-guigang-gp-dp.jpg"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "客家迁桂的历史回顾 · PDF第26页",
+        "publisher": "北海市图书馆藏资料",
+        "url": "https://www.bhlib.cn/upload/files/2024/5/15/%E7%AC%AC%E4%BA%8C%E7%AB%A0__%E5%AE%A2%E5%AE%B6%E8%BF%81%E6%A1%82%E7%9A%84%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE.pdf#page=26",
+        "summary": "桂平大坪温氏与其他几支客家移民同段记述。",
+        "grade": "B"
+      },
+      {
+        "title": "桂平市紫荆镇大坪村相关裁判文书",
+        "publisher": "桂平市人民法院（存档）",
+        "url": "https://cn.govopendata.com/caipanwenshu/2013/08/19/6e398bbf-4552-48f1-82bc-9ba7453f121f/",
+        "summary": "文书可核紫荆镇大坪村这一地名。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国普查 · 闽赣桂第四批",
+    "findings": [
+      {
+        "item": "温姓与迁徙",
+        "source": "北海市图书馆藏资料",
+        "url": "https://www.bhlib.cn/upload/files/2024/5/15/%E7%AC%AC%E4%BA%8C%E7%AB%A0__%E5%AE%A2%E5%AE%B6%E8%BF%81%E6%A1%82%E7%9A%84%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE.pdf#page=26",
+        "status": "已核原文",
+        "detail": "桂平大坪温氏与其他几支客家移民同段记述。"
+      },
+      {
+        "item": "行政区划",
+        "source": "桂平市人民法院（存档）",
+        "url": "https://cn.govopendata.com/caipanwenshu/2013/08/19/6e398bbf-4552-48f1-82bc-9ba7453f121f/",
+        "status": "已核原文",
+        "detail": "文书可核紫荆镇大坪村这一地名。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gx-guigang-r5-2",
+    "name": "桂平市寻旺乡大为村",
+    "aliases": [
+      "大为村"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "桂平市",
+      "寻旺乡",
+      "大为村"
+    ],
+    "city": "贵港市",
+    "district": "桂平市",
+    "town": "寻旺乡",
+    "coordinates": {
+      "lng": 110.08,
+      "lat": 23.39,
+      "precision": "county",
+      "note": "桂平市区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "桂平市温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "桂平市",
+      "村情资料"
+    ],
+    "summary": "抗日战争纪念网收录的温伯仁访谈将其居住地登记为桂平市寻旺乡大为村。温伯仁自述早年曾在寻旺读书。",
+    "introduction": "抗日战争纪念网收录的温伯仁访谈将其居住地登记为桂平市寻旺乡大为村。温伯仁自述早年曾在寻旺读书。\n\n名录可作村内温姓居住的个案。现有记述未将出生地点细化到村，也未提供本地开基年代，不能据此认定与紫荆镇大坪村温氏同支。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/gx-guigang-r5-2.jpg",
+        "kind": "location_map",
+        "caption": "桂平市区位（未标村址）",
+        "source": "阿里云 DataV · 贵港市行政区划"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广西抗战老兵名录 · 温伯仁",
+        "publisher": "抗日战争纪念网",
+        "url": "https://m.krzzjn.com/show-616-97100.html",
+        "summary": "抗日战争纪念网收录的温伯仁访谈将其居住地登记为桂平市寻旺乡大为村。温伯仁自述早年曾在寻旺读书。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国普查 · 闽赣桂第五批",
+    "findings": [
+      {
+        "item": "温姓居住",
+        "source": "抗日战争纪念网",
+        "url": "https://m.krzzjn.com/show-616-97100.html",
+        "status": "已核原文",
+        "detail": "抗日战争纪念网收录的温伯仁访谈将其居住地登记为桂平市寻旺乡大为村。温伯仁自述早年曾在寻旺读书。"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gx-guigang-r6-1",
+    "name": "港北区大圩镇永福村上社屯",
+    "aliases": [
+      "永福村上社屯"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "港北区",
+      "大圩镇",
+      "永福村上社屯"
+    ],
+    "city": "贵港市",
+    "district": "港北区",
+    "town": "大圩镇",
+    "coordinates": {
+      "lng": 109.59481,
+      "lat": 23.107677,
+      "precision": "county",
+      "note": "港北区区域示意点，未核村址，请勿用于导航。"
+    },
+    "clusterGroup": "港北区温姓分布",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "港北区",
+      "村情资料"
+    ],
+    "summary": "《客家迁桂的历史回顾》记载，清乾隆年间赖氏先人到贵县永福村上社屯定居，早于同村温姓客家一代。",
+    "introduction": "《客家迁桂的历史回顾》记载，清乾隆年间赖氏先人到贵县永福村上社屯定居，早于同村温姓客家一代。\n\n资料原文将地点写作“大坪永福村上社屯”。今港北区大圩镇有永福村。这里记录的是两姓落户的相对先后，不能将赖氏祖籍、迁徙原因或具体年份套用于温氏。与桂平市紫荆镇大坪村分开记录。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/gx-guigang-r6-1.jpg",
+        "kind": "historical_doc",
+        "caption": "大坪永福村上社屯温姓客家记载",
+        "source": "北海市图书馆 · 客家迁桂的历史回顾第27页"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《客家迁桂的历史回顾》第27页及注94",
+        "publisher": "北海市图书馆藏资料",
+        "url": "https://www.bhlib.cn/upload/files/2024/5/15/%E7%AC%AC%E4%BA%8C%E7%AB%A0__%E5%AE%A2%E5%AE%B6%E8%BF%81%E6%A1%82%E7%9A%84%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE.pdf#page=27",
+        "summary": "《客家迁桂的历史回顾》记载，清乾隆年间赖氏先人到贵县永福村上社屯定居，早于同村温姓客家一代。",
+        "grade": "B"
+      },
+      {
+        "title": "港北区示范县建设报道",
+        "publisher": "贵港新闻网",
+        "url": "https://www.ggnews.com.cn/news/xianshiqu/gangbeiqu/2025-02-26/98855.html",
+        "summary": "今港北区大圩镇有永福村。上社屯旧界仍待地名志确认。",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "全国普查 · 闽赣桂第六批",
+    "findings": [
+      {
+        "item": "温姓与迁徙",
+        "source": "北海市图书馆藏资料",
+        "url": "https://www.bhlib.cn/upload/files/2024/5/15/%E7%AC%AC%E4%BA%8C%E7%AB%A0__%E5%AE%A2%E5%AE%B6%E8%BF%81%E6%A1%82%E7%9A%84%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE.pdf#page=27",
+        "status": "已核原文",
+        "detail": "《客家迁桂的历史回顾》记载，清乾隆年间赖氏先人到贵县永福村上社屯定居，早于同村温姓客家一代。"
+      },
+      {
+        "item": "行政区划",
+        "source": "贵港新闻网",
+        "url": "https://www.ggnews.com.cn/news/xianshiqu/gangbeiqu/2025-02-26/98855.html",
+        "detail": "今港北区大圩镇有永福村。上社屯旧界仍待地名志确认。",
+        "status": "已核原文"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "gx-p3-gg-gb-daren-wenwutun",
+    "name": "大仁村温屋屯",
+    "province": "广西壮族自治区",
+    "city": "贵港市",
+    "district": "港北区",
+    "town": "大圩镇",
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "港北区",
+      "大圩镇",
+      "大仁村温屋屯"
+    ],
+    "coordinates": {
+      "lng": 109.7582,
+      "lat": 23.1985,
+      "precision": "town",
+      "note": "采用贵港市港北区大圩镇中心（WGS-84）参考坐标，严格区别于已入库的大圩镇永福村上社屯"
+    },
+    "clusterGroup": "桂东南玉梧贵客广温氏群落",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "实名温屋屯",
+      "贵港港北大圩",
+      "政府采购工程实证",
+      "避重补强"
+    ],
+    "summary": "贵港市港北区大圩镇大仁村下辖实名自然屯“温屋屯”，有政府道路通畅工程招标及农业种植主体登记双重公开实证。",
+    "introduction": "大仁村温屋屯隶属贵港市港北区大圩镇大仁村委会，与此前已入库的同镇“永福村上社屯”分属不同行政村，互为犄角。2023年贵港市政府采购项目“温屋屯大武路-社坛水库道路通畅工程”（编号GGZC2023-C2-21281-GXZY）以及工商登记的大仁村温屋屯水稻种植场等多源记录，均确凿印证了该实名温姓自然屯的存续与农耕生活脉络。",
+    "ancestralHall": {
+      "hallName": "大仁村温屋屯温氏宗祠（待核）",
+      "locationNote": "贵港市港北区大圩镇大仁村温屋屯",
+      "description": "港北大圩镇实名温姓聚居自然屯，与邻村永福村上社屯温氏之渊源待田野比对族谱。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "原贵县大圩一带明清粤东客家与本地族群交融，具体始祖待核大仁村温屋屯老谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东或浔郁流域迁入古贵县大圩",
+          "detail": "明清时期大批粤东客家与广府移民入垦贵县大圩，温姓在大仁村一带聚居成“温屋屯”。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清至民国",
+        "title": "大仁村温屋屯立屯",
+        "detail": "温姓先民在古贵县大圩一带垦田建屯。"
+      },
+      {
+        "period": "2023年",
+        "title": "温屋屯道路通畅工程招标实施",
+        "detail": "贵港市政府采购立项实施“温屋屯大武路-社坛水库道路通畅工程”，改善村屯交通。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温屋屯大武路-社坛水库道路通畅工程招标及更正公告（GGZC2023-C2-21281-GXZY）",
+        "publisher": "剑鱼标讯（jianyu360.cn）",
+        "date": "2023",
+        "summary": "贵港市政府采购项目明确指向“温屋屯大武路-社坛水库道路通畅工程”，坐实温屋屯地理实体。",
+        "url": "https://www.jianyu360.cn/jycms/a_gs_450800/0201_0.html",
+        "grade": "A"
+      },
+      {
+        "title": "贵港市港北区大圩镇大仁村温屋屯农业经营主体登记信息",
+        "publisher": "天眼查（tianyancha.com）",
+        "summary": "工商登记地址明确载明“广西贵港市港北区大圩镇大仁村温屋屯”。",
+        "url": "https://www.tianyancha.com/company/3124440028",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "大圩镇大仁村温屋屯双源实锤核证",
+        "source": "剑鱼标讯政府采购公告 / 天眼查工商地址",
+        "status": "已核原文",
+        "url": "https://www.jianyu360.cn/jycms/a_gs_450800/0201_0.html",
+        "detail": "确认贵港市港北区大圩镇大仁村温屋屯为真实在册自然屯，且与已入库永福村上社屯分属不同村委。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/ai/villages/gx-p3-gg-gb-daren-wenwutun.jpg",
+        "caption": "贵港市港北区大圩镇大仁村温屋屯田园聚落意象（AI写实示意，非实景）",
+        "kind": "ai_realistic",
+        "source": "AI写实生成 · 非实景（中华温氏村落志 P3.4 配图）"
+      }
+    ]
+  },
+  {
+    "id": "gx-p3-gg-gn-dongpo-wenwu",
+    "name": "东坡村新刘队温屋",
+    "province": "广西壮族自治区",
+    "city": "贵港市",
+    "district": "港南区",
+    "town": "木格镇",
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "港南区",
+      "木格镇",
+      "东坡村温屋"
+    ],
+    "coordinates": {
+      "lng": 109.7198,
+      "lat": 22.8462,
+      "precision": "town",
+      "note": "采用贵港市港南区木格镇中心（WGS-84）参考坐标，紧邻兴业县沙塘/高峰两处温屋"
+    },
+    "clusterGroup": "桂东南玉梧贵客广温氏群落",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "实名温屋",
+      "贵港港南",
+      "木格镇东坡村",
+      "跨市温屋带"
+    ],
+    "summary": "贵港市港南区木格镇东坡村下辖实名自然村组“新刘队温屋”，南接玉林兴业高峰民安村温屋与沙塘村温屋，填补港南区空白。",
+    "introduction": "东坡村温屋（又称“新刘队温屋”）隶属贵港市港南区木格镇东坡村委会，地处贵港市南部、郁江南岸丘陵平原，南面与玉林市兴业县沙塘镇、高峰镇接壤。港南木格东坡村温屋与兴业沙塘温屋、高峰民安温屋直线距离相近，共同印证了郁江南岸至兴业北部的温氏连片聚居走廊。",
+    "ancestralHall": {
+      "hallName": "东坡村温屋祖堂（待核）",
+      "locationNote": "贵港市港南区木格镇东坡村新刘队温屋",
+      "description": "港南区木格镇实名温屋自然聚落，具体祠堂及谱系信息待实地走访核实。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "原贵县南部木格片区温氏分支，待查当地族谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古贵县南部与郁林交界客家・粤籍移民带",
+          "detail": "温姓先民在木格东坡一带定居形成温屋聚落。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清至当代",
+        "title": "东坡村温屋自然村延续",
+        "detail": "以“港南区木格镇东坡村新刘队温屋”载入全国乡村地理名录。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广西贵港市港南区木格镇东坡村（含新刘队温屋）村情档案",
+        "publisher": "亿个村（yigecun.com）",
+        "summary": "明确收录贵港市港南区木格镇东坡村辖内包含“新刘队温屋”自然地点。",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=956D21B3D3BF0072",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "木格镇东坡村温屋自然村核证",
+        "source": "亿个村（yigecun.com）",
+        "status": "公开网页核证",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=956D21B3D3BF0072",
+        "detail": "证实港南区木格镇东坡村内存在实名“新刘队温屋”，填补贵港港南区档案空白。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/gx-p3-gg-gn-dongpo-wenwu.jpg",
+        "caption": "广西壮族自治区 贵港市 港南区 木格镇 东坡村新刘队温屋 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  },
+  {
+    "id": "gx-p3-gg-pn-shangdu-wenwutun",
+    "name": "上渡村温屋屯",
+    "province": "广西壮族自治区",
+    "city": "贵港市",
+    "district": "平南县",
+    "town": "上渡街道",
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "上渡街道",
+      "上渡村温屋屯"
+    ],
+    "coordinates": {
+      "lng": 110.4018,
+      "lat": 23.5117,
+      "precision": "town",
+      "note": "采用平南县上渡街道（原上渡镇）中心（WGS-84）参考坐标"
+    },
+    "clusterGroup": "桂东南玉梧贵客广温氏群落",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "实名温屋屯",
+      "贵港平南破零",
+      "人民网核证",
+      "浔江沿岸"
+    ],
+    "summary": "贵港市平南县上渡街道上渡村下辖实名自然屯“温屋屯”，获人民网权威报道核证，填补平南县温氏村落空白。",
+    "introduction": "上渡村温屋屯隶属贵港市平南县上渡街道上渡村委会（上渡原为镇，2017年底撤镇设街道），地处浔江南岸、紧邻平南县城核心区与工业园。平南县自明清以来吸纳大量广东五华（长乐）、兴宁及福建移民，上渡村温屋屯以温姓聚居立屯，获人民网公开报道提及，是平南县极具代表性的实名温氏自然屯。",
+    "ancestralHall": {
+      "hallName": "平南上渡温屋屯祖堂（待实地核查）",
+      "locationNote": "贵港市平南县上渡街道上渡村温屋屯",
+      "description": "位于平南县城近郊上渡街道，因城镇化扩展较快，宗祠及老屋留存现状待实地踏查。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "平南温氏多于明清自广东、福建迁入，待对接当地《太原堂温氏族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东粤东或西江沿线迁入平南",
+          "detail": "沿西江—浔江水路迁入平南上渡渡口周边开基成“温屋屯”。",
+          "dynastyOrPeriod": "明清时期"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清至民国",
+        "title": "浔江南岸上渡温屋立屯",
+        "detail": "温姓先民择居浔江渡口上渡一带形成温屋屯。"
+      },
+      {
+        "period": "2017年底至今",
+        "title": "上渡撤镇设街道与城郊融合",
+        "detail": "上渡镇改为上渡街道，上渡村温屋屯见诸人民网公开报道。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "贵港市平南县上渡街道上渡村温屋屯相关公开报道",
+        "publisher": "人民网（people.com.cn）",
+        "summary": "人民网报道中明确提及“平南县上渡街道上渡村温屋屯”这一实名自然屯。",
+        "url": "http://gx.people.com.cn/BIG5/n2/2021/0331/c371614-34651857.html",
+        "grade": "A"
+      },
+      {
+        "title": "上渡街道 (平南县) 行政区划演变条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "summary": "核实上渡街道原为上渡镇，于2017年底撤镇设街道，隶属贵港市平南县。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%8A%E6%B8%A1%E9%8E%AE?oldformat=true",
+        "grade": "B"
+      }
+    ],
+    "findings": [
+      {
+        "item": "平南县上渡街道上渡村温屋屯官媒核证",
+        "source": "人民网（people.com.cn）",
+        "status": "公开网页核证",
+        "url": "http://gx.people.com.cn/BIG5/n2/2021/0331/c371614-34651857.html",
+        "detail": "人民网报道确凿记录平南县上渡街道上渡村温屋屯，实现贵港平南县温氏实名聚落破零。"
+      }
+    ],
+    "auditGroup": "P3.4 逐县深挖 · 广西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-17",
+    "images": [
+      {
+        "url": "/images/archive/gx-p3-gg-pn-shangdu-wenwutun.jpg",
+        "caption": "广西壮族自治区 贵港市 平南县 上渡街道 上渡村温屋屯 行政区位示意（非实景）",
+        "kind": "location_map",
+        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+      }
+    ]
+  }
+]

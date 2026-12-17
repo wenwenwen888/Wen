@@ -44,7 +44,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 中华温氏村落志
               </div>
               <div className="truncate text-[10px] tracking-wider text-ink-muted sm:text-[11px]">
-                第二阶段 · 广东省全域（含清远精编卷）
+                全国普查 · 村落与宗祠
               </div>
             </div>
           </Link>
@@ -169,7 +169,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <span>中华温氏村落志</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                以通俗、严谨、可视化的方式整理全国（含港澳台）温姓村落与迁徙脉络。当前已进入第二阶段（广东省 21 市全域 + 高德精准村口地图），后续将扩展至全国与港澳台。
+                以通俗、严谨、可视化的方式整理全国（含港澳台）温姓村落与迁徙脉络。目前重点补查福建、江西和广西。
               </p>
               {import.meta.env.PROD && (
                 <a href="/qingyuan-review.html" className="mt-3 inline-flex text-sm font-medium text-accent hover:underline">

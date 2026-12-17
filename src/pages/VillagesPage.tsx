@@ -30,14 +30,17 @@ type ViewMode = 'split' | 'map' | 'list';
 type MapEngine = 'offline' | 'amap';
 
 export const VillagesPage: React.FC = () => {
-  const { isLocalEditable, villages, lineageData, regionIndex } = useApp();
+  const { isLocalEditable, villages: allVillages, lineageData, regionIndex } = useApp();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const initialDistrict = searchParams.get('district') || '';
-  const initialCity = searchParams.get('city') || (initialDistrict ? '清远市' : '');
+  const initialCity = searchParams.get('city') || '';
 
-  const [selectedProvince, setSelectedProvince] = useState('广东省');
+  const [selectedProvince, setSelectedProvince] = useState(searchParams.get('province') || '');
+  const villages = useMemo(() => selectedProvince
+    ? allVillages.filter(v => v.regionPath[0] === selectedProvince)
+    : allVillages, [selectedProvince, allVillages]);
   const [selectedCity, setSelectedCity] = useState(initialCity);
   const [selectedDistrict, setSelectedDistrict] = useState(initialDistrict);
   const [selectedTown, setSelectedTown] = useState('');
@@ -50,14 +53,15 @@ export const VillagesPage: React.FC = () => {
   const [mapEngine, setMapEngine] = useState<MapEngine>('offline');
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
-  const guangdongCities = useMemo(() => {
-    const gd = regionIndex.provinces.find((p) => p.name === '广东省');
-    return gd?.cities || [];
-  }, [regionIndex]);
+  const availableCities = useMemo(() => {
+    return regionIndex.provinces
+      .filter(p => !selectedProvince || selectedProvince === p.name)
+      .flatMap(p => p.cities);
+  }, [regionIndex, selectedProvince]);
 
   const currentCityMeta = useMemo(
-    () => guangdongCities.find((c) => c.name === selectedCity),
-    [guangdongCities, selectedCity]
+    () => availableCities.find((c) => c.name === selectedCity),
+    [availableCities, selectedCity]
   );
 
   const cityCounts = useMemo(() => {
@@ -144,6 +148,8 @@ export const VillagesPage: React.FC = () => {
             (p) => (p.villageId === v.id || p.relatedVillageId === v.id) && matchesPerson(p, trimmed)
           ) ||
           poemIndex(v.lineage.generationPoem, trimmed) >= 0 ||
+          v.regionPath.some(s => normalizeText(s).includes(trimmed)) ||
+          v.aliases?.some(s => normalizeText(s).includes(trimmed)) ||
           normalizeText(v.ancestralHall.shrineName).includes(trimmed) ||
           v.findings?.some((f) => normalizeText(f.detail).includes(trimmed))
       );
@@ -179,6 +185,7 @@ export const VillagesPage: React.FC = () => {
   ]);
 
   const activeFilterCount = [
+    selectedProvince,
     selectedCity,
     selectedDistrict,
     selectedTown,
@@ -188,7 +195,20 @@ export const VillagesPage: React.FC = () => {
     query.trim(),
   ].filter(Boolean).length;
 
+  const handleProvinceChange = (province: string) => {
+    setSelectedProvince(province);
+    setSelectedCity('');
+    setSelectedDistrict('');
+    setSelectedTown('');
+    setSelectedVillageId('');
+    setAuditGroup('');
+    setSelectedBranch('');
+    setSelectedDialect('');
+    setSearchParams({ ...(province ? {province} : {}), ...(query ? {q: query} : {}) }, { replace: true });
+  };
+
   const handleCityChange = (city: string) => {
+    setAuditGroup('');
     setSelectedCity(city);
     setSelectedDistrict('');
     setSelectedTown('');
@@ -201,6 +221,7 @@ export const VillagesPage: React.FC = () => {
   };
 
   const handleDistrictChange = (district: string) => {
+    setAuditGroup('');
     setSelectedDistrict(district);
     setSelectedTown('');
     setSelectedVillageId('');
@@ -211,7 +232,7 @@ export const VillagesPage: React.FC = () => {
   };
 
   const resetAllFilters = () => {
-    setSelectedProvince('广东省');
+    setSelectedProvince('');
     setSelectedCity('');
     setSelectedDistrict('');
     setSelectedTown('');
@@ -223,11 +244,30 @@ export const VillagesPage: React.FC = () => {
     setSearchParams({}, { replace: true });
   };
 
+  const scope = selectedProvince || '全国';
+  const showGuangdong = selectedProvince === '广东省' ||
+    (!selectedProvince && regionIndex.provinces.find(p => p.name === '广东省')?.cities.some(c => c.name === selectedCity));
+  const resolvedMapProvince = selectedProvince || (showGuangdong ? '广东省' : '');
   const isQingyuanDrilldown = selectedCity === '清远市';
+  const currentMapScope: 'china' | 'province' | 'guangdong' | 'qingyuan' = isQingyuanDrilldown
+    ? 'qingyuan'
+    : resolvedMapProvince === '广东省'
+      ? 'guangdong'
+      : resolvedMapProvince
+        ? 'province'
+        : 'china';
   const activeCitiesWithData = useMemo(
-    () => guangdongCities.filter((c) => (cityCounts[c.name] || 0) > 0),
-    [guangdongCities, cityCounts]
+    () => availableCities.filter((c) => (cityCounts[c.name] || 0) > 0),
+    [availableCities, cityCounts]
   );
+  const provinceCounts = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const v of villages) {
+      const p = v.regionPath[0];
+      if (p) map[p] = (map[p] || 0) + 1;
+    }
+    return map;
+  }, [villages]);
 
   return (
     <div className="pb-10">
@@ -239,8 +279,8 @@ export const VillagesPage: React.FC = () => {
             <div className="truncate text-xs sm:text-sm">
               <span className="font-serif font-bold text-ink">
                 {selectedDistrict
-                  ? `${shortCityName(selectedCity || '清远市')} · ${selectedDistrict}`
-                  : selectedCity || '广东省 21 市全域'}
+                  ? `${shortCityName(selectedCity || scope)} · ${selectedDistrict}`
+                  : selectedCity || scope}
               </span>
               {selectedTown && <span className="text-ink-muted"> · {selectedTown}</span>}
               <span className="ml-1.5 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-semibold text-accent">
@@ -310,10 +350,10 @@ export const VillagesPage: React.FC = () => {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <h1 className="font-serif text-xl font-bold text-ink sm:text-3xl">
-              广东省温姓村落五级筛选与双模地图
+              全国温姓村落与宗祠
             </h1>
             <p className="mt-1 text-xs text-ink-muted sm:text-sm">
-              支持广东 21 市离线群落全景、清远 8 县市区下钻，以及高德地图精准村口定位与一键导航。
+              已收录 {new Set(allVillages.map(v => v.regionPath[0])).size} 个省级地区的 {allVillages.length} 条档案，含历史地名和待核线索。
             </p>
           </div>
           {activeFilterCount > 0 && (
@@ -350,7 +390,7 @@ export const VillagesPage: React.FC = () => {
                   className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/50 bg-accent-soft px-3 py-1 text-xs font-medium text-accent"
                 >
                   <ArrowLeft className="h-3 w-3" />
-                  <span>广东省</span>
+                  <span>返回{scope}</span>
                 </button>
                 <button
                   type="button"
@@ -393,7 +433,7 @@ export const VillagesPage: React.FC = () => {
                       : 'border-borderc bg-surface text-ink'
                   }`}
                 >
-                  广东全省 ({villages.length})
+                  {scope} ({villages.length})
                 </button>
                 {activeCitiesWithData.map((c) => {
                   const count = cityCounts[c.name] || 0;
@@ -427,7 +467,7 @@ export const VillagesPage: React.FC = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 text-xs text-ink-muted">
             <span className="inline-flex items-center gap-1.5 font-medium text-ink">
               <Filter className="h-3.5 w-3.5 text-accent" />
-              <span>五级行政区划筛选（已全面启用广东 21 地级市，并预留港澳台与全国层级）</span>
+              <span>按地区筛选 · 暂无档案的地区仍待普查</span>
             </span>
             <button
               type="button"
@@ -446,12 +486,13 @@ export const VillagesPage: React.FC = () => {
               </label>
               <select
                 value={selectedProvince}
-                onChange={(e) => setSelectedProvince(e.target.value)}
+                onChange={(e) => handleProvinceChange(e.target.value)}
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
+                <option value="">全国 ({allVillages.length})</option>
                 {regionIndex.provinces.map((p) => (
                   <option key={p.name} value={p.name} disabled={p.status !== 'active'}>
-                    {p.name}
+                    {p.name} · {allVillages.filter(v => v.regionPath[0] === p.name).length || '待补录'}
                   </option>
                 ))}
               </select>
@@ -459,15 +500,15 @@ export const VillagesPage: React.FC = () => {
 
             <div>
               <label className="mb-1 block text-[11px] font-medium text-ink-muted">
-                2. 地级市（21 市）
+                2. 市 / 地区
               </label>
               <select
                 value={selectedCity}
                 onChange={(e) => handleCityChange(e.target.value)}
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
-                <option value="">全部广东省 ({villages.length})</option>
-                {guangdongCities.map((c) => {
+                <option value="">全部{scope} ({villages.length})</option>
+                {availableCities.map((c) => {
                   const count = cityCounts[c.name] || 0;
                   return (
                     <option key={c.name} value={c.name}>
@@ -616,17 +657,23 @@ export const VillagesPage: React.FC = () => {
                   <div>
                     <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
                       {mapEngine === 'amap'
-                        ? '高德精准村口与卫星地图'
-                        : isQingyuanDrilldown
-                          ? '清远市 8 县市区下钻群落图'
-                          : '广东省 21 市温姓群落全景图'}
+                        ? '高德位置参考'
+                        : currentMapScope === 'china'
+                          ? '全国 34 省温姓群落全景标点图'
+                          : currentMapScope === 'qingyuan'
+                            ? '清远市 8 县市区下钻群落图'
+                            : `${resolvedMapProvince}温姓群落分布图`}
                     </h2>
                     <p className="text-[11px] text-ink-muted">
                       {mapEngine === 'amap'
-                        ? '支持零 Key 一键唤起高德看村口导航，或填入免费 Web JS Key 开启站内卫星图'
-                        : isQingyuanDrilldown
-                          ? '点击区县筛选或点击点位直达档案；左上角可一键返回广东 21 市全景'
-                          : '点击「清远市」自动下钻 8 县市区详情；点击其他地市筛选该市档案，默认滑页优先'}
+                        ? '区县参考点仅表示大致区域，不能用于村口导航。'
+                        : currentMapScope === 'china'
+                          ? '点击任意省份切换至该省地图，点击标点直达村落档案；默认滑页优先'
+                          : currentMapScope === 'qingyuan'
+                            ? '点击区县筛选或点击点位直达档案；左上角可一键返回广东或全国全景'
+                            : resolvedMapProvince === '广东省'
+                              ? '点击「清远市」下钻 8 县市区详情；点击其他地市筛选，左上角可返回全国全景'
+                              : '点击地市/区县筛选该地区档案，点击标点直达村落详情；左上角可返回全国全景'}
                     </p>
                   </div>
 
@@ -641,7 +688,7 @@ export const VillagesPage: React.FC = () => {
                       }`}
                     >
                       <MapIcon className="h-3 w-3" />
-                      <span>离线群落图</span>
+                      <span>{currentMapScope === 'china' ? '全国群落图' : '离线群落图'}</span>
                     </button>
                     <button
                       type="button"
@@ -653,7 +700,7 @@ export const VillagesPage: React.FC = () => {
                       }`}
                     >
                       <Satellite className="h-3 w-3" />
-                      <span>高德精准村口</span>
+                      <span>高德地图</span>
                     </button>
                   </div>
                 </div>
@@ -661,14 +708,18 @@ export const VillagesPage: React.FC = () => {
                 <div className="p-1.5 sm:p-2">
                   {mapEngine === 'offline' ? (
                     <RegionClusterMap
-                      mapScope={isQingyuanDrilldown ? 'qingyuan' : 'guangdong'}
+                      mapScope={currentMapScope}
+                      provinceName={resolvedMapProvince}
                       villages={filteredVillages}
                       branches={lineageData.branches}
+                      selectedProvince={selectedProvince}
                       selectedCity={selectedCity}
                       selectedDistrict={selectedDistrict}
-                      height={viewMode === 'map' ? 540 : 430}
+                      height={viewMode === 'map' ? 540 : 450}
+                      onSelectProvince={handleProvinceChange}
                       onSelectCity={handleCityChange}
                       onSelectDistrict={handleDistrictChange}
+                      onBackToNational={() => handleProvinceChange('')}
                       onBackToProvince={() => handleCityChange('')}
                       onSelectVillage={(v) => navigate(`/villages/${v.id}`)}
                     />
@@ -676,15 +727,42 @@ export const VillagesPage: React.FC = () => {
                     <AmapVillageMap
                       villages={filteredVillages}
                       branches={lineageData.branches}
-                      height={viewMode === 'map' ? 540 : 430}
+                      height={viewMode === 'map' ? 540 : 450}
                       onSelectVillage={(v) => navigate(`/villages/${v.id}`)}
                     />
                   )}
                 </div>
 
-                {/* 桌面端底部地市/区县快捷计数条 */}
+                {/* 桌面端底部省/市/区县快捷计数条 */}
                 <div className="hidden flex-wrap gap-1.5 border-t border-borderc bg-canvas/60 px-4 py-3 lg:flex">
-                  {isQingyuanDrilldown ? (
+                  {currentMapScope === 'china' ? (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => handleProvinceChange('')}
+                        className="rounded-full border border-accent bg-accent px-2.5 py-1 text-xs text-white"
+                      >
+                        全国 34 省 · {villages.length}
+                      </button>
+                      {[...regionIndex.provinces]
+                        .sort((a, b) => (provinceCounts[b.name] || 0) - (provinceCounts[a.name] || 0))
+                        .map((p) => {
+                          const count = provinceCounts[p.name] || 0;
+                          return (
+                            <button
+                              key={p.name}
+                              type="button"
+                              onClick={() => handleProvinceChange(p.name)}
+                              className="rounded-full border border-borderc bg-surface px-2.5 py-1 text-xs text-ink transition hover:border-accent hover:text-accent"
+                            >
+                              {p.name
+                                .replace(/特别行政区$|维吾尔自治区$|壮族自治区$|回族自治区$|自治区$|[省市]$/, '')}{' '}
+                              · {count}
+                            </button>
+                          );
+                        })}
+                    </>
+                  ) : isQingyuanDrilldown ? (
                     <>
                       <button
                         type="button"
@@ -692,7 +770,7 @@ export const VillagesPage: React.FC = () => {
                         className="inline-flex items-center gap-1 rounded-full border border-accent/50 bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent hover:bg-accent hover:text-white"
                       >
                         <ArrowLeft className="h-3 w-3" />
-                        <span>全省 21 市</span>
+                        <span>返回{scope}</span>
                       </button>
                       {availableDistricts.map((d) => {
                         const count = districtCounts[d] || 0;
@@ -719,6 +797,14 @@ export const VillagesPage: React.FC = () => {
                     <>
                       <button
                         type="button"
+                        onClick={() => handleProvinceChange('')}
+                        className="inline-flex items-center gap-1 rounded-full border border-accent/50 bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent hover:bg-accent hover:text-white"
+                      >
+                        <ArrowLeft className="h-3 w-3" />
+                        <span>全国全景</span>
+                      </button>
+                      <button
+                        type="button"
                         onClick={() => handleCityChange('')}
                         className={`rounded-full border px-2.5 py-1 text-xs transition ${
                           !selectedCity
@@ -726,9 +812,9 @@ export const VillagesPage: React.FC = () => {
                             : 'border-borderc bg-surface text-ink hover:border-accent'
                         }`}
                       >
-                        广东全省 · {villages.length}
+                        {scope} · {provinceCounts[resolvedMapProvince] || filteredVillages.length}
                       </button>
-                      {guangdongCities.map((c) => {
+                      {availableCities.map((c) => {
                         const count = cityCounts[c.name] || 0;
                         const active = selectedCity === c.name;
                         return (
@@ -761,7 +847,7 @@ export const VillagesPage: React.FC = () => {
                 <span className="font-medium text-ink">
                   共匹配 <strong className="text-accent">{filteredVillages.length}</strong> 处温姓村落/档案
                 </span>
-                {isLocalEditable && (
+                {isLocalEditable && showGuangdong && (
                   <Link
                     to={`/editor${selectedCity ? `?city=${encodeURIComponent(selectedCity)}` : ''}`}
                     className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
@@ -772,6 +858,25 @@ export const VillagesPage: React.FC = () => {
                 )}
               </div>
 
+              {selectedDistrict === '宁都县' && (
+                <aside className="mb-4 rounded-xl border border-borderc bg-surface p-4 text-sm leading-relaxed text-ink">
+                  <h3 className="font-semibold">宁都温姓村居核查</h3>
+                  <Link className="text-accent underline" to="/lineage#ningdu">查四房、谱局线索与卷册出处 →</Link>
+                  <p className="mt-1 text-ink-muted">
+                    <a className="text-accent underline" href="https://wen1.zupu.cn/yuanliu/343774.jhtml" target="_blank" rel="noreferrer">2009 年温氏概况</a>
+                    提到 169 个村居，未附名单。下列登记线索来自 2024、2025 年农业公示，可能涉及异地耕作，不能据此确认常住、祖籍或宗支。
+                  </p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {['', '宁都 · 村情或实地报道', '宁都 · 多组登记待核', '宁都 · 单组登记待核'].map(group => (
+                      <button key={group} type="button" aria-pressed={auditGroup === group}
+                        className="rounded-lg border border-borderc px-3 py-1 text-xs aria-pressed:bg-accent aria-pressed:text-white"
+                        onClick={() => setAuditGroup(group)}>
+                        {group.replace('宁都 · ', '') || '全部依据'}
+                      </button>
+                    ))}
+                  </div>
+                </aside>
+              )}
               {filteredVillages.length === 0 ? (
                 <div className="exhibit-card rounded-2xl p-6 text-center sm:p-8">
                   <p className="font-serif text-base font-semibold text-ink sm:text-lg">
@@ -780,7 +885,7 @@ export const VillagesPage: React.FC = () => {
                       : '暂无符合当前筛选条件的村落'}
                   </p>
                   <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                    广东省 21 市地图骨架已全部就绪！你可以切换查看其他已收录地市，或通过本地编辑表单一键补充「{selectedCity || '该地区'}」的温姓村落与宗祠资料。
+                    试试清除关键词或放宽地区筛选。部分村落仅有历史地名记录。
                   </p>
                   <div className="mt-5 flex flex-wrap justify-center gap-3">
                     <button
@@ -788,9 +893,9 @@ export const VillagesPage: React.FC = () => {
                       onClick={resetAllFilters}
                       className="rounded-lg border border-borderc bg-canvas px-4 py-2 text-xs font-medium text-ink hover:border-accent"
                     >
-                      查看全部广东省村落
+                      查看全国档案
                     </button>
-                    {isLocalEditable && (
+                    {isLocalEditable && showGuangdong && (
                       <Link
                         to={`/editor${selectedCity ? `?city=${encodeURIComponent(selectedCity)}` : ''}`}
                         className="rounded-lg bg-accent px-4 py-2 text-xs font-medium text-white"
@@ -838,7 +943,7 @@ export const VillagesPage: React.FC = () => {
                           <div className="flex flex-wrap items-center justify-between gap-1.5">
                             <span className="inline-flex items-center gap-1 text-[11px] font-medium text-ink-muted">
                               <MapPin className="h-3 w-3 text-accent" />
-                              {shortCityName(city)} · {v.district} · {v.town}
+                              {[v.regionPath[0], shortCityName(city), v.district, v.district === v.town ? '' : v.town].filter(Boolean).join(' · ')}
                             </span>
                             <div className="flex items-center gap-1.5">
                               <span className="text-[11px] font-medium text-accent">
