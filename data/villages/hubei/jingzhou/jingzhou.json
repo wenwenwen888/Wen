@@ -319,5 +319,108 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-jz-jl-wenjiabu",
+    "name": "荆州市江陵县温家埠",
+    "aliases": [
+      "江陵温家埠"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆州市",
+      "江陵县",
+      "乡镇待考",
+      "江陵县温家埠"
+    ],
+    "city": "荆州市",
+    "district": "江陵县",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 112.425,
+      "lat": 30.042,
+      "precision": "town",
+      "note": "江陵县参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "荆州市",
+      "江陵县",
+      "湖广温氏",
+      "湖北",
+      "荆州",
+      "江陵",
+      "长江水乡"
+    ],
+    "summary": "荆州市江陵县村庄级普通地名“温家埠”，收录于全国 POI 地理信息数据库，独立于明初谱载古驿“江陵温家铺”，体现江汉水乡水陆埠头聚落特征。",
+    "introduction": "温家埠位于湖北省荆州市江陵县境内，地处长江中游北岸荆江平原水网腹地。在 POI 数据网（poi86.com）收录的湖北省地理信息兴趣点中，“温家埠”被明确标注为荆州市江陵县下辖的村庄级普通地名。在长江中游水乡，“埠”指停泊舟楫、装卸货物的小型水陆码头聚落；历史文献中江陵另载明初“温家铺”古地名（已另档收录），而现行地理数据库中的“温家埠”则标示了当地存世的水乡自然村落坐标。结合中国家谱网收录的荆州温氏十五字字辈，其具体乡镇归属及温姓住户情况待实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "江陵县乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属荆州市江陵县现存村庄级水乡地名“温家埠”，具体乡镇与宗族世系待核。",
+      "generationPoem": [
+        "国正天星顺",
+        "官钦民治安",
+        "朝廷戟大用"
+      ],
+      "generationPoemNote": "系中国家谱网收录荆州市温氏通用字辈，温家埠具体房支是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "POI地理信息数据库收录湖北省荆州市江陵县村",
+        "detail": "POI地理信息数据库收录湖北省荆州市江陵县村庄级普通地名温家埠。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省荆州市江陵县温家埠（村庄级地名）POI数据",
+        "publisher": "POI数据网(poi86.com)",
+        "date": "2024",
+        "summary": "湖北省荆州市江陵县温家埠（村庄级地名）POI数据",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Vf1Yu5hiL3kb0DCBYYGkZ_8gkj2UqqTx5ogt93v4pTUP7AMlNuNE5XlTTa6ixAhK6SYmywGgSEQ7-psrou8Elq6J4hVsogyRrdW2ev4O1V4cgq_xc3cFyz4XHQ6_xMJ9",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省荆州市温氏字辈谱牒资料",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省荆州市温氏字辈谱牒资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "村庄级POI实证",
+        "source": "POI数据网",
+        "status": "已核原文",
+        "detail": "poi86.com 确证湖北省荆州市江陵县存在村庄级普通地名“温家埠”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Vf1Yu5hiL3kb0DCBYYGkZ_8gkj2UqqTx5ogt93v4pTUP7AMlNuNE5XlTTa6ixAhK6SYmywGgSEQ7-psrou8Elq6J4hVsogyRrdW2ev4O1V4cgq_xc3cFyz4XHQ6_xMJ9"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "三台县",
     "town": "建平镇",
     "coordinates": {
-      "lng": 105.058,
-      "lat": 30.892,
-      "precision": "town",
-      "note": "绵阳市三台县建平镇区域示意点，请勿用于导航。"
+      "lng": 104.888,
+      "lat": 31.0996,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家河 · ID 10162142）"
     },
     "clusterGroup": "绵阳三台实名温姓行政村",
     "dialectGroup": "待考",
@@ -106,7 +106,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-my-fc-wjgcg",
@@ -209,5 +209,185 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-my-fc-cx",
+    "name": "四川省绵阳市涪城区城厢街道（《同治直隶绵州志》温均、温增、温圻、温敦世家）",
+    "aliases": [
+      "古绵州温氏世家",
+      "涪城城厢温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "绵阳市",
+      "涪城区",
+      "城厢街道",
+      "城厢街道古绵州城（温均、温增、温圻、温敦世家）"
+    ],
+    "city": "绵阳市",
+    "district": "涪城区",
+    "town": "城厢街道",
+    "coordinates": {
+      "lng": 104.7418,
+      "lat": 31.4678,
+      "precision": "town",
+      "note": "绵阳市涪城区城厢街道古绵州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "绵阳市",
+      "涪城区",
+      "巴蜀温氏",
+      "古绵州",
+      "土字旁兄弟世家",
+      "科举贡举",
+      "P4扫村档案"
+    ],
+    "summary": "清《同治直隶绵州志》选举贡举考集中著录绵州温均、温增、温圻、温敦四人，清一色“土”字偏旁单名，显系清代绵州书香同宗望族，其中温均并出任洪雅县典史。",
+    "introduction": "城厢街道坐落于涪江与安昌江交汇处，系清代绵州直隶州古城所在。既有绵阳档案仅录三台建平温家河村与涪城新皂分水村温家干草沟；而识典古籍本清《同治直隶绵州志》选举与贡举考中，连续著录绵州温氏四位仕宦贡举名士——温均、温增、温圻、温敦，四人名讳俱从“土”旁（均、增、圻、敦），乃典型清代书香门第同辈排行规制，且温均复见于《大清缙绅全书》任洪雅县典史。此项跨志互证清晰勾勒出清代绵州老城温氏望族的真实面貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "涪城区城厢街道"
+    },
+    "lineage": {
+      "founder": "温均、温增、温圻、温敦（清代绵州同辈贡举世家）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《同治直隶绵州志》选举考录温均、温增、温圻、温敦“土”字旁同辈四人，系清代绵州城厢书香世家。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清同治年间及以前",
+        "title": "绵州温均、温增、温圻、温敦名登贡举仕籍，载入",
+        "detail": "绵州温均、温增、温圻、温敦名登贡举仕籍，载入《同治直隶绵州志》选举考。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《同治直隶绵州志》选举考（绵州温均、温增、温圻、温敦）",
+        "publisher": "识典古籍",
+        "date": "清同治",
+        "summary": "《同治直隶绵州志》选举考（绵州温均、温增、温圻、温敦）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGhhSgAtv7Fl6xCZsYSU1XCBK6GzUgCQtX4Jlt9dkVCDCVG2UkfMM6QJ4MlYGGudQ8qI8fO_VIBb4u0nRTjgSA4DREnzpwaW1vlkxdfFiwUxbZ74V-18WcwDrUQVHbK3NyRlqFrGM_I2MJXrqaj8QSwTIFK3nLtrsSbZcfeNep5w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "州志世家实证",
+        "source": "《同治直隶绵州志》选举考",
+        "status": "已核原文",
+        "detail": "集中记载绵州温均、温增、温圻、温敦四人，呈显明“土”字旁同辈命名序列。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGhhSgAtv7Fl6xCZsYSU1XCBK6GzUgCQtX4Jlt9dkVCDCVG2UkfMM6QJ4MlYGGudQ8qI8fO_VIBb4u0nRTjgSA4DREnzpwaW1vlkxdfFiwUxbZ74V-18WcwDrUQVHbK3NyRlqFrGM_I2MJXrqaj8QSwTIFK3nLtrsSbZcfeNep5w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-my-yt-fl",
+    "name": "四川省绵阳市盐亭县凤灵街道（《盐亭县志》温颖脉络）",
+    "aliases": [
+      "盐亭温颖线索"
+    ],
+    "regionPath": [
+      "四川省",
+      "绵阳市",
+      "盐亭县",
+      "凤灵街道",
+      "凤灵街道（《盐亭县志》温颖线索）"
+    ],
+    "city": "绵阳市",
+    "district": "盐亭县",
+    "town": "凤灵街道",
+    "coordinates": {
+      "lng": 105.3902,
+      "lat": 31.2232,
+      "precision": "town",
+      "note": "绵阳市盐亭县凤灵街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "绵阳市",
+      "盐亭县",
+      "巴蜀温氏",
+      "盐亭破零",
+      "梓江流域",
+      "P4扫村档案"
+    ],
+    "summary": "清代《盐亭县志》卷一著录温颖事迹，构成绵阳市东南部梓江流域盐亭县见于官修县志的首条温氏历史线索，填补盐亭县空白。",
+    "introduction": "凤灵街道为绵阳市盐亭县城所在，地处川北深丘梓江河畔，东邻南充南部、西充，西接三台。据识典古籍本《盐亭县志》卷一记载，盐亭方志文献中留有温颖名录。该记录在地理上衔接三台建平镇温家河村与南充南部温家堰、西充温氏，填补了绵阳盐亭县域的温氏方志空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "盐亭县凤灵街道"
+    },
+    "lineage": {
+      "founder": "温颖（《盐亭县志》卷一有载，世系待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《盐亭县志》卷一载温颖，实现盐亭县温氏文献破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《盐亭县志》卷一著录温颖",
+        "detail": "《盐亭县志》卷一著录温颖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《盐亭县志》卷一（温颖）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《盐亭县志》卷一（温颖）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxqUysT0hy2N-8oO76j91tJYbWK_yNN5pvXbpTZ4wOC7fsiPr2Xc0u7-RgUgPcdM-KWss7hf5sqFwjjArGLPrcuQp_jrC0HwP-S5rLsG0wRxZfflz84xr9VJFARHwKOQxX0ZvPoW0rNw3RtZe2FYQGLdX-Ag==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志人物线索",
+        "source": "《盐亭县志》卷一",
+        "status": "已核原文",
+        "detail": "卷一著录温颖，实现盐亭县破零。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxqUysT0hy2N-8oO76j91tJYbWK_yNN5pvXbpTZ4wOC7fsiPr2Xc0u7-RgUgPcdM-KWss7hf5sqFwjjArGLPrcuQp_jrC0HwP-S5rLsG0wRxZfflz84xr9VJFARHwKOQxX0ZvPoW0rNw3RtZe2FYQGLdX-Ag=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

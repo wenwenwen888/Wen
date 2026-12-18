@@ -447,5 +447,871 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "sn-p4-hz-yx-wenjiagou",
+    "name": "洋县马畅镇温家沟",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "洋县",
+      "马畅镇",
+      "温家沟"
+    ],
+    "city": "汉中市",
+    "district": "洋县",
+    "town": "马畅镇",
+    "coordinates": {
+      "lng": 107.454714,
+      "lat": 33.057509,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "洋县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "洋县破零",
+      "清顺治建村"
+    ],
+    "summary": "位于陕西省汉中市洋县马畅镇，据民政部国家地名信息库记载，温姓多居住于此，故名，为当地有据可查的温姓聚落。",
+    "introduction": "洋县马畅镇温家沟地处陕西省汉中市洋县马畅镇（东经107.4547°、北纬33.0575°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61072310813420000052，地名类别：山谷、谷地）。据地名库原文记载，温姓多居住于此，故名。历史沿革方面，清顺治年间得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "洋县马畅镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中洋县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "据国家地名信息库记载，清顺治年间得名，沿用至",
+        "detail": "据国家地名信息库记载，清顺治年间得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072310813420000052），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市洋县温家沟（代码61072310813420000052）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市洋县温家沟（代码61072310813420000052）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ab08287f7efe49cbf5f8393c1349973e&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温姓多居住于此，故名。；地名来历：以姓氏及地形地貌得名。；历史沿革：清顺治年间得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ab08287f7efe49cbf5f8393c1349973e&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-fp-wenjiayuanzi",
+    "name": "佛坪县石墩河镇温家院子",
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "佛坪县",
+      "石墩河镇",
+      "温家院子"
+    ],
+    "city": "汉中市",
+    "district": "佛坪县",
+    "town": "石墩河镇",
+    "coordinates": {
+      "lng": 108.048923,
+      "lat": 33.423239,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "佛坪县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "佛坪破零",
+      "秦岭南麓"
+    ],
+    "summary": "位于陕西省汉中市佛坪县石墩河镇，据民政部国家地名信息库记载，温姓始居于此，故名，为当地有据可查的温姓聚落。",
+    "introduction": "佛坪县石墩河镇温家院子地处陕西省汉中市佛坪县石墩河镇（东经108.0489°、北纬33.4232°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家院子”（地名代码61073010622200000029，地名类别：农村居民点）。据地名库原文记载，温姓始居于此，故名。历史沿革方面，历史形成，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "佛坪县石墩河镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中佛坪县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，历史形成，沿用至今",
+        "detail": "据国家地名信息库记载，历史形成，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61073010622200000029），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市佛坪县温家院子（代码61073010622200000029）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市佛坪县温家院子（代码61073010622200000029）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b309e1506edda220a0a2db1724c7457b&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温姓始居于此，故名。；地名来历：以原住户姓氏和建筑物得名。；历史沿革：历史形成，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b309e1506edda220a0a2db1724c7457b&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-zb-sanyuan-wjp",
+    "name": "镇巴县三元镇红鱼村温家坪（原温家坪村）",
+    "aliases": [
+      "原温家坪村",
+      "温家坪"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "三元镇",
+      "温家坪（红鱼村）"
+    ],
+    "city": "汉中市",
+    "district": "镇巴县",
+    "town": "三元镇",
+    "coordinates": {
+      "lng": 107.675284,
+      "lat": 32.558956,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "镇巴破零",
+      "原行政村并入"
+    ],
+    "summary": "位于陕西省汉中市镇巴县三元镇，据民政部国家地名信息库记载，原居民主要姓氏为温姓，故名，为当地有据可查的温姓聚落。",
+    "introduction": "镇巴县三元镇红鱼村温家坪（原温家坪村）地处陕西省汉中市镇巴县三元镇（东经107.6753°、北纬32.5590°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家坪”（地名代码61072810722200000031，地名类别：农村居民点）。据地名库原文记载，原居民主要姓氏为温姓，故名。历史沿革方面，1958年隶属先锋大队，1984年隶属先锋村，2002年隶属红鱼村。自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "镇巴县三元镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中镇巴县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属先锋大队",
+        "detail": "据国家地名信息库记载，1958年隶属先锋大队，1984年隶属先锋村，2002年隶属红鱼村。自得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072810722200000031），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市镇巴县温家坪（代码61072810722200000031）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市镇巴县温家坪（代码61072810722200000031）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ba038d176c517a13a1c1fd6a50b4e9d4&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：原居民主要姓氏为温姓，故名。；地名来历：以姓氏和地形得名。；历史沿革：1958年隶属先锋大队，1984年隶属先锋村，2002年隶属红鱼村。自得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ba038d176c517a13a1c1fd6a50b4e9d4&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-zb-yudu-wjyz",
+    "name": "镇巴县渔渡镇九家榜村温家院子",
+    "aliases": [
+      "西温家院子",
+      "温家院子"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "渔渡镇",
+      "温家院子（九家榜村）"
+    ],
+    "city": "汉中市",
+    "district": "镇巴县",
+    "town": "渔渡镇",
+    "coordinates": {
+      "lng": 107.998723,
+      "lat": 32.340083,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "镇巴破零",
+      "巴山院落"
+    ],
+    "summary": "位于陕西省汉中市镇巴县渔渡镇，据民政部国家地名信息库记载，温姓在此建房成院，故名，为当地有据可查的温姓聚落。",
+    "introduction": "镇巴县渔渡镇九家榜村温家院子地处陕西省汉中市镇巴县渔渡镇（东经107.9987°、北纬32.3401°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家院子”（地名代码61072810122200000179，地名类别：农村居民点）。据地名库原文记载，温姓在此建房成院，故名。历史沿革方面，1958年隶属九家榜大队，1984年隶属九家榜村。自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "镇巴县渔渡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中镇巴县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属九家榜大",
+        "detail": "据国家地名信息库记载，1958年隶属九家榜大队，1984年隶属九家榜村。自得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072810122200000179），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市镇巴县温家院子（代码61072810122200000179）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市镇巴县温家院子（代码61072810122200000179）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=362f1052f280c84055091eaebe696493&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温姓在此建房成院，故名。；地名来历：以姓氏和建筑物得名。；历史沿革：1958年隶属九家榜大队，1984年隶属九家榜村。自得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=362f1052f280c84055091eaebe696493&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-zb-bashan-wjyz",
+    "name": "镇巴县巴山镇梅坡村温家院子",
+    "aliases": [
+      "温家院子"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "巴山镇",
+      "温家院子（梅坡村）"
+    ],
+    "city": "汉中市",
+    "district": "镇巴县",
+    "town": "巴山镇",
+    "coordinates": {
+      "lng": 107.891473,
+      "lat": 32.28925,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "镇巴新点",
+      "巴山院落"
+    ],
+    "summary": "位于陕西省汉中市镇巴县巴山镇，据民政部国家地名信息库记载，原居民主要姓氏为温姓，在此建房成院，故名，为当地有据可查的温姓聚落。",
+    "introduction": "镇巴县巴山镇梅坡村温家院子地处陕西省汉中市镇巴县巴山镇（东经107.8915°、北纬32.2893°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家院子”（地名代码61072811522200000011，地名类别：农村居民点）。据地名库原文记载，原居民主要姓氏为温姓，在此建房成院，故名。历史沿革方面，1958年隶属经堂坪大队，1984年隶属梅坡村。自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "镇巴县巴山镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中镇巴县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属经堂坪大",
+        "detail": "据国家地名信息库记载，1958年隶属经堂坪大队，1984年隶属梅坡村。自得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072811522200000011），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市镇巴县温家院子（代码61072811522200000011）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市镇巴县温家院子（代码61072811522200000011）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=59382e92aca2e28683e2e68c34b59ce&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：原居民主要姓氏为温姓，在此建房成院，故名。；地名来历：以姓氏和建筑物得名。；历史沿革：1958年隶属经堂坪大队，1984年隶属梅坡村。自得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=59382e92aca2e28683e2e68c34b59ce&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-zb-nianzi-wjbs",
+    "name": "镇巴县碾子镇后河村温家榜上",
+    "aliases": [
+      "温家榜上安置点"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "碾子镇",
+      "温家榜上（后河村）"
+    ],
+    "city": "汉中市",
+    "district": "镇巴县",
+    "town": "碾子镇",
+    "coordinates": {
+      "lng": 108.130029,
+      "lat": 32.638333,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "镇巴县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "镇巴新点",
+      "灾后重建安置点"
+    ],
+    "summary": "位于陕西省汉中市镇巴县碾子镇，据民政部国家地名信息库记载，灾后重建，建于温家榜上，故名，为当地有据可查的温姓聚落。",
+    "introduction": "镇巴县碾子镇后河村温家榜上地处陕西省汉中市镇巴县碾子镇（东经108.1300°、北纬32.6383°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家榜上安置点”（地名代码61072810922200000076，地名类别：农村居民点）。据地名库原文记载，灾后重建，建于温家榜上，故名。历史沿革方面，2010年建成，隶属后河村。自2010年得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "镇巴县碾子镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中镇巴县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，2010年建成，隶属后",
+        "detail": "据国家地名信息库记载，2010年建成，隶属后河村。自2010年得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072810922200000076），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市镇巴县温家榜上安置点（代码61072810922200000076）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市镇巴县温家榜上安置点（代码61072810922200000076）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3d1507e3c6d733c4906e9a81024513d&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：灾后重建，建于温家榜上，故名。；地名来历：以地理位置得名。；历史沿革：2010年建成，隶属后河村。自2010年得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3d1507e3c6d733c4906e9a81024513d&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-xx-shahe-wjz",
+    "name": "西乡县沙河镇男儿坝村温家咀",
+    "aliases": [
+      "温家咀"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "沙河镇",
+      "温家咀（男儿坝村）"
+    ],
+    "city": "汉中市",
+    "district": "西乡县",
+    "town": "沙河镇",
+    "coordinates": {
+      "lng": 107.531342,
+      "lat": 32.949927,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "西乡新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于陕西省汉中市西乡县沙河镇，据民政部国家地名信息库记载，村位山嘴，当地居民的主要姓氏为温姓，结合地形，故名温家咀，为当地有据可查的温姓聚落。",
+    "introduction": "西乡县沙河镇男儿坝村温家咀地处陕西省汉中市西乡县沙河镇（东经107.5313°、北纬32.9499°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家咀”（地名代码61072410322200000095，地名类别：农村居民点）。据地名库原文记载，村位山嘴，当地居民的主要姓氏为温姓，结合地形，故名温家咀。历史沿革方面，1958年隶属男儿坝大队；1984年隶属男儿坝村村民委员会，名称沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西乡县沙河镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中西乡县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属男儿坝大",
+        "detail": "据国家地名信息库记载，1958年隶属男儿坝大队；1984年隶属男儿坝村村民委员会，名称沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072410322200000095），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市西乡县温家咀（代码61072410322200000095）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市西乡县温家咀（代码61072410322200000095）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ac1252de2071fcbcfa6edde72da8f6ba&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 地理实体记录：Wenjiazui（西乡温家咀，ID 7444465）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiazui（西乡温家咀，ID 7444465）",
+        "url": "https://www.geonames.org/7444465/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：村位山嘴，当地居民的主要姓氏为温姓，结合地形，故名温家咀。；地名来历：以居民主要姓氏和地形得名。；历史沿革：1958年隶属男儿坝大队；1984年隶属男儿坝村村民委员会，名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ac1252de2071fcbcfa6edde72da8f6ba&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "GeoNames 坐标互证",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 7444465 收录西乡县沙河镇温家咀（107.5309, 32.9506），与民政部地名库重合。",
+        "url": "https://www.geonames.org/7444465/"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-xx-sidu-wjb",
+    "name": "西乡县私渡镇潘坝村温家坝",
+    "aliases": [
+      "温家坝"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "私渡镇",
+      "温家坝（潘坝村）"
+    ],
+    "city": "汉中市",
+    "district": "西乡县",
+    "town": "私渡镇",
+    "coordinates": {
+      "lng": 107.370552,
+      "lat": 32.901719,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "西乡新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于陕西省汉中市西乡县私渡镇，据民政部国家地名信息库记载，因地处平坝，早年当地居民的主要姓氏为温姓，故名温家坝，为当地有据可查的温姓聚落。",
+    "introduction": "西乡县私渡镇潘坝村温家坝地处陕西省汉中市西乡县私渡镇（东经107.3706°、北纬32.9017°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家坝”（地名代码61072410422200000070，地名类别：农村居民点）。据地名库原文记载，因地处平坝，早年当地居民的主要姓氏为温姓，故名温家坝。历史沿革方面，1958年隶属潘坝大队，1984年隶属潘坝村村民委员会，名称沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西乡县私渡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中西乡县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属潘坝大队",
+        "detail": "据国家地名信息库记载，1958年隶属潘坝大队，1984年隶属潘坝村村民委员会，名称沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072410422200000070），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市西乡县温家坝（代码61072410422200000070）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市西乡县温家坝（代码61072410422200000070）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2c5e3b13f9ca772d2a55768d4977bfe&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因地处平坝，早年当地居民的主要姓氏为温姓，故名温家坝。；地名来历：以居民主要姓氏及地形得名。；历史沿革：1958年隶属潘坝大队，1984年隶属潘坝村村民委员会，名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2c5e3b13f9ca772d2a55768d4977bfe&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-hz-xx-luojiaba-wjg",
+    "name": "西乡县骆家坝镇松树村温家沟",
+    "aliases": [
+      "温家沟"
+    ],
+    "regionPath": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "骆家坝镇",
+      "温家沟（松树村）"
+    ],
+    "city": "汉中市",
+    "district": "西乡县",
+    "town": "骆家坝镇",
+    "coordinates": {
+      "lng": 107.439528,
+      "lat": 32.824161,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "汉中市",
+      "西乡县",
+      "秦陇温氏",
+      "陕西",
+      "汉中",
+      "西乡新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于陕西省汉中市西乡县骆家坝镇，据民政部国家地名信息库记载，村建山沟，居民的主要姓氏为温姓，故名温家沟，为当地有据可查的温姓聚落。",
+    "introduction": "西乡县骆家坝镇松树村温家沟地处陕西省汉中市西乡县骆家坝镇（东经107.4395°、北纬32.8242°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61072411622200000053，地名类别：农村居民点）。据地名库原文记载，村建山沟，居民的主要姓氏为温姓，故名温家沟。历史沿革方面，1958年隶属松树大队，1984年隶属松树村村民委员会，名称沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西乡县骆家坝镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西汉中西乡县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属松树大队",
+        "detail": "据国家地名信息库记载，1958年隶属松树大队，1984年隶属松树村村民委员会，名称沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072411622200000053），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省汉中市西乡县温家沟（代码61072411622200000053）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省汉中市西乡县温家沟（代码61072411622200000053）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=5da194316afbfcd7d4863e3cb0525c94&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：村建山沟，居民的主要姓氏为温姓，故名温家沟。；地名来历：以居民主要姓氏和地形得名。；历史沿革：1958年隶属松树大队，1984年隶属松树村村民委员会，名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=5da194316afbfcd7d4863e3cb0525c94&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

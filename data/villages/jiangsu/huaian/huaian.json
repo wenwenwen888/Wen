@@ -92,5 +92,106 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.3 配图）"
       }
     ]
+  },
+  {
+    "id": "js-p4-ha-ls-wenjiadun",
+    "name": "淮安市涟水县（古安东县境）温家墩",
+    "aliases": [
+      "安东温家墩",
+      "涟水温家墩"
+    ],
+    "regionPath": [
+      "江苏省",
+      "淮安市",
+      "涟水县",
+      "涟水古境片（古安东县）",
+      "温家墩"
+    ],
+    "city": "淮安市",
+    "district": "涟水县",
+    "town": "涟水古境片（古安东县）",
+    "coordinates": {
+      "lng": 119.266,
+      "lat": 33.779,
+      "precision": "town",
+      "note": "淮安市涟水县（清代安东县）参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "淮安市",
+      "涟水县",
+      "苏皖温氏",
+      "江苏",
+      "淮安",
+      "涟水",
+      "清末文献"
+    ],
+    "summary": "清光绪十九年（1893年）《申报》记载之苏北安东（今淮安涟水）与阜宁、海州交界处历史地名“温家墩”，系淮安市除盱眙温庄组外的重要历史村落线索。",
+    "introduction": "涟水（古安东）温家墩系见于清末权威报刊文献的苏北历史聚落地名。据维基文库所录清光绪十九年（1893年）《申报》关于苏北安东（今淮安市涟水县）、阜宁、海州、宿迁交界一带清军防务辑捕报道，明确记有“温家墩”一地，作为当时淮海与里下河交汇低洼平原上的乡间土墩聚落地标。淮安市此前仅建档盱眙马坝大众温庄组一处，该清末史料为涟水废黄河与盐河走廊温姓历史聚落补充了关键文献依据。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "涟水县涟水古境片（古安东县）",
+      "description": "待核；清末文献古地名，今村组对应及旧祠遗存待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末淮安府安东县（今涟水）境域文献记载之温姓土墩地名，邻近灌南新集温庄村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核涟水地名志及周边灌南新集温庄同源线索。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪十九年（1893年）",
+        "title": "《申报》记述苏北安东（今涟水）一带地方防务",
+        "detail": "《申报》记述苏北安东（今涟水）一带地方防务，明确著录“温家墩”地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清光绪十九年《申报》载苏北安东（涟水）温家墩史料",
+        "publisher": "维基文库",
+        "date": "1893",
+        "summary": "清光绪十九年《申报》载苏北安东（涟水）温家墩史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi_UsQkpenj60kvSLzTi4EPoD9keX_b8befwyCo9D2ZY5t4LbcscJlsSQAG23Dy45ssOG7pKz4eefIPLUTWHhnWzqJgzuCQZNcOagYG-WDuVLPuzMPW8cNQ9eVyevQqRIdj0czUNcrks1MCXUjwlbPQU6OT5w=",
+        "grade": "A"
+      },
+      {
+        "title": "清末苏北安东、海州交界温家墩文献记录（二）",
+        "publisher": "维基文库",
+        "date": "1893",
+        "summary": "清末苏北安东、海州交界温家墩文献记录（二）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELnk5XIDMFuvRoHzHxcMaX-ugk7Y4O_Rs_d6-1o3erjurJf-nH9Lolg1euYpMxd56Ll9bE69pWwEXmDhWBoWHS3TTFqouz167lrF2HQc5selCffX1pUlnhQJyTVxJqZBT7CJKzk-caNDPwWhpqgTyigTTlLBw=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "清末报刊古地名核实",
+        "source": "光绪《申报》/ 维基文库",
+        "status": "已核原文",
+        "detail": "1893年《申报》原文明确出现安东（今淮安涟水）一带“温家墩”地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi_UsQkpenj60kvSLzTi4EPoD9keX_b8befwyCo9D2ZY5t4LbcscJlsSQAG23Dy45ssOG7pKz4eefIPLUTWHhnWzqJgzuCQZNcOagYG-WDuVLPuzMPW8cNQ9eVyevQqRIdj0czUNcrks1MCXUjwlbPQU6OT5w="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -99,5 +99,312 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "nm-p4-xlgl-zl-wenjiagou",
+    "name": "锡林郭勒盟正蓝旗哈毕日嘎镇温家沟",
+    "aliases": [
+      "温家沟",
+      "正蓝旗温家沟"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "锡林郭勒盟",
+      "正蓝旗",
+      "哈毕日嘎镇",
+      "温家沟"
+    ],
+    "city": "锡林郭勒盟",
+    "district": "正蓝旗",
+    "town": "哈毕日嘎镇",
+    "coordinates": {
+      "lng": 115.618986,
+      "lat": 42.321106,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（锡林郭勒盟正蓝旗哈毕日嘎镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "锡林郭勒盟",
+      "正蓝旗",
+      "走西口温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区锡林郭勒盟正蓝旗南部哈毕日嘎镇，浑善达克沙地南缘农牧过渡带，实现正蓝旗温氏聚落档案破零。",
+    "introduction": "温家沟位于内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇境内，南接多伦县与太仆寺旗，地处元上都故城西南侧丘陵农牧交错区。哈毕日嘎镇历史上系清代察哈尔正蓝旗南部最早农垦的乡镇之一，吸引不少山西、河北口外移民定居。本聚落已由 OpenStreetMap 精确标绘（node/8448030204），填补锡林郭勒盟正蓝旗空白，与西南邻境太仆寺旗三处温家营子遥相呼应，具体世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "正蓝旗哈毕日嘎镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇管辖",
+        "detail": "属内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "哈毕日嘎镇政区概况（内蒙古自治区锡林郭勒盟正蓝旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "哈毕日嘎镇政区概况（内蒙古自治区锡林郭勒盟正蓝旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E6%AF%95%E6%97%A5%E5%98%8E%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：正蓝旗温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：正蓝旗温家沟",
+        "url": "https://www.openstreetmap.org/node/8448030204",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇一带，经纬度 (115.618986, 42.321106)。",
+        "url": "https://www.openstreetmap.org/node/8448030204"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-xlgl-tps-yongfeng",
+    "name": "锡林郭勒盟太仆寺旗永丰镇温家营子",
+    "aliases": [
+      "温家营子",
+      "永丰温家营子"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "锡林郭勒盟",
+      "太仆寺旗",
+      "永丰镇",
+      "温家营子"
+    ],
+    "city": "锡林郭勒盟",
+    "district": "太仆寺旗",
+    "town": "永丰镇",
+    "coordinates": {
+      "lng": 115.389598,
+      "lat": 42.123122,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（太仆寺旗永丰镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "锡林郭勒盟",
+      "太仆寺旗",
+      "走西口温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区锡林郭勒盟太仆寺旗东北部永丰镇，距既有骆驼山镇温家营子西北约十三公里，系独立自然村。",
+    "introduction": "温家营子坐落于内蒙古自治区锡林郭勒盟太仆寺旗永丰镇（2012年由宝昌镇析置）境内，地处坝上高原向锡林郭勒草原过渡的波状平川。太仆寺旗原为清代皇家太仆寺左翼牧群，清末民初放垦后河北张家口及山西移民大量迁入，旗内骆驼山镇、永丰镇、红旗镇三处均存“温家营子”。本村由 OpenStreetMap 精确标绘（node/8451903837），具体与骆驼山镇温家营子是否同支分衍待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太仆寺旗永丰镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家营子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区锡林郭勒盟太仆寺旗永丰镇管辖范",
+        "detail": "属内蒙古自治区锡林郭勒盟太仆寺旗永丰镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "永丰镇 (太仆寺旗)政区概况（内蒙古自治区锡林郭勒盟太仆寺旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "永丰镇 (太仆寺旗)政区概况（内蒙古自治区锡林郭勒盟太仆寺旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E4%B8%B0%E9%95%87_(%E5%A4%AA%E4%BB%86%E5%AF%BA%E6%97%97)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：太仆寺旗温家营子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：太仆寺旗温家营子",
+        "url": "https://www.openstreetmap.org/node/8451903837",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家营子”，位于内蒙古自治区锡林郭勒盟太仆寺旗永丰镇一带，经纬度 (115.389598, 42.123122)。",
+        "url": "https://www.openstreetmap.org/node/8451903837"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-xlgl-tps-hongqi",
+    "name": "锡林郭勒盟太仆寺旗红旗镇温家营子",
+    "aliases": [
+      "温家营子",
+      "红旗温家营子"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "锡林郭勒盟",
+      "太仆寺旗",
+      "红旗镇",
+      "温家营子"
+    ],
+    "city": "锡林郭勒盟",
+    "district": "太仆寺旗",
+    "town": "红旗镇",
+    "coordinates": {
+      "lng": 115.085452,
+      "lat": 42.09999,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（太仆寺旗红旗镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "锡林郭勒盟",
+      "太仆寺旗",
+      "走西口温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区锡林郭勒盟太仆寺旗西部红旗镇，距永丰镇温家营子西约二十五公里，系坝上草原农垦自然村。",
+    "introduction": "温家营子位于内蒙古自治区锡林郭勒盟太仆寺旗西部红旗镇，西南紧邻河北省沽源、康保坝上草原带，距离东侧永丰镇温家营子约二十五公里、距骆驼山镇温家营子逾三十六公里。本聚落已获 OpenStreetMap 独立标绘（node/8451903457），与永丰、骆驼山及正蓝旗哈毕日嘎温家沟共同勾勒出内蒙古察哈尔—坝上草原带温姓营子群的宏阔分布图景，具体族谱字辈待进一步查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太仆寺旗红旗镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家营子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区锡林郭勒盟太仆寺旗红旗镇管辖范",
+        "detail": "属内蒙古自治区锡林郭勒盟太仆寺旗红旗镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "红旗镇 (太仆寺旗)政区概况（内蒙古自治区锡林郭勒盟太仆寺旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "红旗镇 (太仆寺旗)政区概况（内蒙古自治区锡林郭勒盟太仆寺旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%97%97%E9%95%87_(%E5%A4%AA%E4%BB%86%E5%AF%BA%E6%97%97)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：太仆寺旗温家营子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：太仆寺旗温家营子",
+        "url": "https://www.openstreetmap.org/node/8451903457",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家营子”，位于内蒙古自治区锡林郭勒盟太仆寺旗红旗镇一带，经纬度 (115.085452, 42.09999)。",
+        "url": "https://www.openstreetmap.org/node/8451903457"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

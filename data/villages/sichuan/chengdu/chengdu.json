@@ -16,10 +16,10 @@
     "district": "青白江区",
     "town": "弥牟镇",
     "coordinates": {
-      "lng": 104.25,
-      "lat": 30.88,
-      "precision": "county",
-      "note": "青白江区区域示意点，未核村址，请勿用于导航。"
+      "lng": 104.20154,
+      "lat": 30.88436,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（弥牟 · ID 6959045）"
     },
     "clusterGroup": "青白江区温姓分布",
     "dialectGroup": "待考",
@@ -75,7 +75,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-cd-ql-qdz",
@@ -94,10 +94,10 @@
     "district": "邛崃市",
     "town": "文君街道",
     "coordinates": {
-      "lng": 103.464,
-      "lat": 30.415,
-      "precision": "town",
-      "note": "邛崃市文君街道区域示意点，精确文物坐标待实地复核，请勿用于导航。"
+      "lng": 103.462,
+      "lat": 30.358,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（邱店子 · ID 10195930）"
     },
     "clusterGroup": "成都邛崃温姓遗存",
     "dialectGroup": "待考",
@@ -177,7 +177,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-cd-jt-wjd",
@@ -299,10 +299,10 @@
     "district": "龙泉驿区",
     "town": "同安街道",
     "coordinates": {
-      "lng": 104.316,
-      "lat": 30.602,
-      "precision": "town",
-      "note": "成都市龙泉驿区同安街道阳光村区域示意点，请勿用于导航。"
+      "lng": 104.289,
+      "lat": 30.6163,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家桥 · ID 10197059）"
     },
     "clusterGroup": "成都东山客家温姓聚落线索",
     "dialectGroup": "客家民系",
@@ -381,7 +381,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-cd-sl-wjs",
@@ -936,5 +936,1048 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-cd-xd-gh",
+    "name": "四川省成都市新都区桂湖街道（《新都县志》举人温玉声世家暨《温氏馀庆祠族谱》脉络）",
+    "aliases": [
+      "新都温氏举人世家",
+      "新都温氏馀庆祠脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "新都区",
+      "桂湖街道",
+      "桂湖街道古新都城（温玉声等科第世家）"
+    ],
+    "city": "成都市",
+    "district": "新都区",
+    "town": "桂湖街道",
+    "coordinates": {
+      "lng": 104.1602,
+      "lat": 30.8245,
+      "precision": "town",
+      "note": "成都市新都区桂湖街道古县城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "成都市",
+      "新都区",
+      "巴蜀温氏",
+      "江西赣州入川",
+      "科举世家",
+      "民国石印族谱",
+      "P4重点村档"
+    ],
+    "summary": "清康熙年间温文英（字圣远）自江西赣州府长宁县迁居新都，形成川西显赫科举世家，《新都县志》载举人温玉声、温玉润等，民国十二年成都石印《温氏馀庆祠族谱》十卷传世。",
+    "introduction": "桂湖街道为古新都县城所在，清初移民大潮中，始迁祖温文英（字圣远）于清康熙年间自江西赣州府长宁县（今寻乌县）率族入川落籍新都，尊太原堂，后裔分居新都与弥牟镇（今划归青白江区）等地。据识典古籍《新都县志》记载，新都温氏书香鼎盛，清代至民国涌现举人温玉声、温玉润及温舜臣、温兴全、温緻等乡贤名士。民国十二年（1923年），温兴玉、温兴恕等延请成都天章石印社纂印《温氏馀庆祠族谱》十卷，今藏四川省图书馆等公藏机构，详录三十四字辈诗，堪称川西平原客赣温氏入川最具文献完整度的核心宗支。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "新都温氏馀庆祠（宗祠主址后因区划调整属青白江弥牟镇，新都桂湖为科举与修谱文教核心）",
+      "locationNote": "新都区桂湖街道",
+      "description": "清代建祠，民国十二年（1923年）石印十卷族谱；族谱传世，宗亲祭祖延续；民国十二年成都天章石印社印《温氏馀庆祠族谱》十卷，为川西温氏代表性宗谱文献。"
+    },
+    "lineage": {
+      "founder": "温文英（字圣远，清康熙入川始迁祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太原堂赣南客属温文英康熙入川新都支，科举人物众多，民国十二年石印《温氏馀庆祠族谱》十卷藏于川图。",
+      "generationPoem": [
+        "宗",
+        "克",
+        "尚",
+        "玉",
+        "温",
+        "思",
+        "庭",
+        "和",
+        "惟",
+        "春",
+        "圣",
+        "世",
+        "文",
+        "光",
+        "泰",
+        "德",
+        "永",
+        "兴",
+        "立",
+        "成",
+        "贤",
+        "佐",
+        "开",
+        "周",
+        "汉",
+        "诗",
+        "书",
+        "礼",
+        "信",
+        "仁",
+        "忠",
+        "孝",
+        "广",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "据新都温氏族谱及公开温氏字辈库实录，传三十五字派行。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省赣州府长宁县（今寻乌县）",
+          "dynastyOrPeriod": "清康熙年间",
+          "detail": "太原堂赣南客属温文英康熙入川新都支，科举人物众多，民国十二年石印《温氏馀庆祠族谱》十卷藏于川图。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙年间",
+        "title": "温文英（字圣远）自江西赣州府长宁县迁居四川新",
+        "detail": "温文英（字圣远）自江西赣州府长宁县迁居四川新都。"
+      },
+      {
+        "period": "清代",
+        "title": "《新都县志》记载新都温氏举人温玉声、温玉润及",
+        "detail": "《新都县志》记载新都温氏举人温玉声、温玉润及温舜臣、温兴全、温緻等名士。"
+      },
+      {
+        "period": "民国十二年（1923年）",
+        "title": "温兴玉、温兴恕等纂修《温氏馀庆祠族谱》十卷",
+        "detail": "温兴玉、温兴恕等纂修《温氏馀庆祠族谱》十卷，由成都天章石印社刊印。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-cd-xd-gh.jpg",
+        "caption": "四川省成都市新都区桂湖街道（《新都县志》举人温玉声世家暨《温氏馀庆祠族谱》脉络）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《新都县志》举人温玉声、温玉润等人物记载",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "《新都县志》举人温玉声、温玉润等人物记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeLDTXFr28--6nqD25kgJ2KPVBv9D4GWl_EfnntS6cMRiAt419TmQJuOcITe7KDk2HfOaIiDDqPKXp0ecFNdCaiGvmro3OXR-Kr4TDgjk5xZmiBt3Lsp1djYwHFNlMYI4N_TvAeIgbX-Q3HHm7jraQvvsLlnG4Uf2iPM7aW3Aj8e9rJA==",
+        "grade": "A"
+      },
+      {
+        "title": "民国十二年《温氏余庆祠族谱》十卷提要（温圣远自江西长宁迁新都）",
+        "publisher": "家谱图书馆 jiapulib.com",
+        "date": "1923",
+        "summary": "民国十二年《温氏余庆祠族谱》十卷提要（温圣远自江西长宁迁新都）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk5wXX9g8C-NkpU7uLb9OPKWKI0nsXalVX1tM9-x-v8_pDcxMRhz4dUnhkuDnbLg2socWAFjHnfLsjhhhl-3WTPHAk1LmLT-3G9bwjWu4rxE4Du8Mq",
+        "grade": "B"
+      },
+      {
+        "title": "新都温氏字辈“宗克尚玉温思庭和惟春圣世文光泰德永兴立成贤佐开周汉诗书礼信仁忠孝广家声”",
+        "publisher": "百度百科温氏字辈资料",
+        "date": "当代",
+        "summary": "新都温氏字辈“宗克尚玉温思庭和惟春圣世文光泰德永兴立成贤佐开周汉诗书礼信仁忠孝广家声”",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV3yxzMRpr5iIDriMUeENjVS0FWWpHX1nmtS_cFUavQ1LXMSCy_--f_SJFUdvK_ATi6utUXYJLJBKy5D09kZci-iS90JS1fJxA_FCLiaOmwtuLiM7OU7Y3MmpmtmguC81RniwnWZjv3bPMljSboSmR9KMsr5qB0Y8-EkwLbw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志科举世家实证",
+        "source": "《新都县志》",
+        "status": "已核原文",
+        "detail": "载清代至民国新都温玉声、温玉润、温舜臣、温兴全、温緻等科举与乡绅人物。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeLDTXFr28--6nqD25kgJ2KPVBv9D4GWl_EfnntS6cMRiAt419TmQJuOcITe7KDk2HfOaIiDDqPKXp0ecFNdCaiGvmro3OXR-Kr4TDgjk5xZmiBt3Lsp1djYwHFNlMYI4N_TvAeIgbX-Q3HHm7jraQvvsLlnG4Uf2iPM7aW3Aj8e9rJA=="
+      },
+      {
+        "item": "十卷石印族谱实证",
+        "source": "《温氏余庆祠族谱》",
+        "status": "已核目录",
+        "detail": "民国十二年十卷石印本明确记载始迁祖温文英（字圣远）康熙间自江西赣州府长宁县迁新都。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk5wXX9g8C-NkpU7uLb9OPKWKI0nsXalVX1tM9-x-v8_pDcxMRhz4dUnhkuDnbLg2socWAFjHnfLsjhhhl-3WTPHAk1LmLT-3G9bwjWu4rxE4Du8Mq"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-pz-wjxz",
+    "name": "四川省成都市彭州市丽春镇青光村温家巷子（温家院子）",
+    "aliases": [
+      "青光村温家巷子",
+      "丽春温家院子"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "彭州市",
+      "丽春镇",
+      "丽春镇青光村温家巷子"
+    ],
+    "city": "成都市",
+    "district": "彭州市",
+    "town": "丽春镇",
+    "coordinates": {
+      "lng": 103.8548,
+      "lat": 30.9862,
+      "precision": "town",
+      "note": "彭州市丽春镇青光村参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "彭州市",
+      "巴蜀温氏",
+      "川西林盘",
+      "彭州破零",
+      "自然村落",
+      "P4扫村档案"
+    ],
+    "summary": "地名库“亿个村”明确收录成都市彭州市丽春镇青光村下辖自然聚落“温家巷子”（又称温家院子），属成都平原西北部典型川西林盘温姓村落。",
+    "introduction": "丽春镇青光村位于彭州市西南部成都平原腹地，地势平坦、渠系纵横，历来以川西“林盘”院落聚居著称。根据中国乡村地名数据库“亿个村（yigecun.com）”村情条目收录，青光村下辖自然村落及周边地点明确包含“温家巷子”（又称“温家院子”），与兰家村、尹家院子、张家院子等姓氏林盘比邻而居。该村落的发现填补了成都市彭州市温姓自然聚落的空白，体现了川西平原农耕姓氏院落分布特征。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "彭州市丽春镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "彭州丽春镇青光村温姓林盘院落聚落，具体迁川原籍与族谱支系待田野核查。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "“亿个村”乡村地名库收录彭州市丽春镇青光村“",
+        "detail": "“亿个村”乡村地名库收录彭州市丽春镇青光村“温家巷子（温家院子）”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省成都市彭州市丽春镇青光村村情（含温家巷子）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省成都市彭州市丽春镇青光村村情（含温家巷子）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmxy9-UsBsOuSErPF8nx-F4Lu-G7NCJANgT9pKQU21McPc8cOqjkrZIMQ9n9u8XevvRHpnLi38Wix6iMoDEYCB8MphrIgl9ZfQIFwSfVvHxpGUhHUseXCp3uUJBFyvt4ZKEzypx3lq6qE_7w15QWfU051mFas=",
+        "grade": "A"
+      },
+      {
+        "title": "四川省成都市彭州市丽春镇青光村周边地点（温家院子）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省成都市彭州市丽春镇青光村周边地点（温家院子）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxbeVVQPG_8VJR3lW3EgnqdFtSCozgrgxe3MX4TADBjxcQI0AyYqT0o2vOvvQEQtpI_ZVJM1znMqh00gqw63ZwwFHrDoCrC3UhQP1Jxf4alA4DKVvfONr1Qfx3w7KqgIJG321AyIx53Q6mnw5P4RoJlaoiH3Q=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "自然村落建档",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录彭州市丽春镇青光村温家巷子（温家院子），填补彭州温姓村落空白。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmxy9-UsBsOuSErPF8nx-F4Lu-G7NCJANgT9pKQU21McPc8cOqjkrZIMQ9n9u8XevvRHpnLi38Wix6iMoDEYCB8MphrIgl9ZfQIFwSfVvHxpGUhHUseXCp3uUJBFyvt4ZKEzypx3lq6qE_7w15QWfU051mFas="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-wh-wjh",
+    "name": "四川省成都市武侯区桂溪街道温家河片区",
+    "aliases": [
+      "桂溪温家河",
+      "成都城南温家河"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "武侯区",
+      "桂溪街道",
+      "桂溪街道温家河片区"
+    ],
+    "city": "成都市",
+    "district": "武侯区",
+    "town": "桂溪街道",
+    "coordinates": {
+      "lng": 104.0679,
+      "lat": 30.5784,
+      "precision": "town",
+      "note": "成都市武侯区（高新区）桂溪街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "武侯区",
+      "巴蜀温氏",
+      "成都城南",
+      "老地名遗存",
+      "武侯破零",
+      "P4扫村档案"
+    ],
+    "summary": "成都市城南桂溪街道（高新区代管片区）保留传统地名“温家河”，当代以110千伏温家河变电站等市政设施沿用旧称，毗邻明代华阳温氏故里片区。",
+    "introduction": "温家河片区位于成都市武侯区南部（现由成都高新区桂溪街道管辖），历史上隶属古华阳县城南近郊农灌区，北望锦城，南接华阳明代温琮、温仁和故里。随着成都城南城市化进程推进，原河渠聚落多已改造为现代城区，但“温家河”传统姓氏地名仍被110千伏温家河变电站等官方公共基础设施规范沿用，并见诸四川在线等省级主流媒体报道，成为成都主城南部珍贵的温氏历史地名坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武侯区桂溪街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "紧邻华阳明代温氏故里，是否系华阳温氏支脉田庄河渠旧址尚待地方档案核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "成都市城南桂溪片区建设110千伏温家河变电站",
+        "detail": "成都市城南桂溪片区建设110千伏温家河变电站，延续“温家河”老地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "成都高新区桂溪街道110千伏温家河变电站及相关城南温家河地名报道",
+        "publisher": "四川在线 scol.com.cn",
+        "date": "当代",
+        "summary": "成都高新区桂溪街道110千伏温家河变电站及相关城南温家河地名报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDHvU1k-pfimc7N0D9A--oIHsoSfj5RPOGoMcfBMoCUrHkU7kSYs3Re9HTwoL6LdvvSZ_ow-4pZbP-Lx2cyvG7rL8P7No9gFoiawu6VqsZxjpsGL-1nDNxbN_gKDVfBRrzcv58aVQJFIJq",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "老地名沿用实证",
+        "source": "四川在线",
+        "status": "已核原文",
+        "detail": "报道明确载明成都城南桂溪片区温家河及110kV温家河变电站。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDHvU1k-pfimc7N0D9A--oIHsoSfj5RPOGoMcfBMoCUrHkU7kSYs3Re9HTwoL6LdvvSZ_ow-4pZbP-Lx2cyvG7rL8P7No9gFoiawu6VqsZxjpsGL-1nDNxbN_gKDVfBRrzcv58aVQJFIJq"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-pj-wg",
+    "name": "四川省成都市蒲江县鹤山街道西温沟（《蒲江县志》温沟水利古地名）",
+    "aliases": [
+      "蒲江温沟"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "蒲江县",
+      "鹤山街道",
+      "鹤山街道西三十里温沟片区"
+    ],
+    "city": "成都市",
+    "district": "蒲江县",
+    "town": "鹤山街道",
+    "coordinates": {
+      "lng": 103.4021,
+      "lat": 30.1945,
+      "precision": "town",
+      "note": "蒲江县城西三十里临溪河上游参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "蒲江县",
+      "巴蜀温氏",
+      "蒲江破零",
+      "方志水利",
+      "川西丘陵",
+      "P4扫村档案"
+    ],
+    "summary": "清代《蒲江县志》山川水利卷明载“温沟，县西三十里水，合倒本潭，东流入临溪大河”，系成都市西南蒲江县见于旧志的温字沟谷聚落线索。",
+    "introduction": "蒲江县位于成都平原西南缘，临溪河横贯县境。清代《蒲江县志》水系卷明确记述：“温沟，县西三十里水，合倒本潭，东流入临溪大河。”按方位推算，该沟谷位于古蒲江县城（今鹤山街道）以西三十里临溪河上游丘陵地带。作为蒲江县目前唯一见于清代官修县志的“温沟”地名，是否确因明清温氏开垦或居此得名，仍待结合当地田野地名普查与村社家谱作进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蒲江县鹤山街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《蒲江县志》载县西三十里“温沟”水系地名，姓氏得名渊源待田野复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《蒲江县志》著录县西三十里“温沟”汇入临溪大",
+        "detail": "《蒲江县志》著录县西三十里“温沟”汇入临溪大河。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《蒲江县志》水系卷（温沟合倒本潭东流入临溪大河）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《蒲江县志》水系卷（温沟合倒本潭东流入临溪大河）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQXGH8h9Zy0e5d44lDJPahlpgtDds4zcxQdWB8jIC5AjdwVuc7atyxKU38zALu_s5nttChbH071Uf2gBdqOcgL-o0E_X2AK6WL87GXG_SDC-i4x5DFBX5t_yZMnDXPAcn5KTJDLtH7au5vFR2yPrNlP-Cdvngq4-4ILpcZIqlW",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志地名线索",
+        "source": "《蒲江县志》",
+        "status": "已核原文",
+        "detail": "原文记载“温沟，县西三十里水，合倒本潭，东流入临溪大河”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQXGH8h9Zy0e5d44lDJPahlpgtDds4zcxQdWB8jIC5AjdwVuc7atyxKU38zALu_s5nttChbH071Uf2gBdqOcgL-o0E_X2AK6WL87GXG_SDC-i4x5DFBX5t_yZMnDXPAcn5KTJDLtH7au5vFR2yPrNlP-Cdvngq4-4ILpcZIqlW"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-lq-ld",
+    "name": "四川省成都市龙泉驿区洛带镇（川西客家温氏与清末广东长乐籍温氏脉络）",
+    "aliases": [
+      "洛带客家温氏",
+      "龙泉驿粤籍温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "龙泉驿区",
+      "洛带镇",
+      "洛带镇（川西客家温氏片区）"
+    ],
+    "city": "成都市",
+    "district": "龙泉驿区",
+    "town": "洛带镇",
+    "coordinates": {
+      "lng": 104.3249,
+      "lat": 30.6352,
+      "precision": "town",
+      "note": "成都市龙泉驿区洛带镇参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "龙泉驿区",
+      "巴蜀温氏",
+      "中国西部客家第一镇",
+      "广东长乐入川",
+      "非遗传承",
+      "P4扫村档案"
+    ],
+    "summary": "洛带镇系成都东山客家核心重镇，清初以来大批广东长乐（五华）、梅州、惠州客家人迁居于此，清末广东长乐籍温氏入川定居成都东山片区并孕育“温鸭子”等川西客家商号文脉。",
+    "introduction": "洛带镇坐落于成都市龙泉驿区龙泉山西麓，素有“中国西部客家第一镇”之称，境内广东会馆、江西会馆、湖广会馆林立。清康熙至乾隆年间“湖广填四川”浪潮中，大批广东长乐（今五华县）、兴宁、梅州客属温氏与同乡迁入东山洛带、西河、同安一带，与原有同安阳光村温家桥聚落连片呼应。据公开学术研究与媒体文史资料记载，清末更有广东长乐籍温氏族人落籍成都东山及周边，形成极具代表性的川西客家温氏族群与传统美食技艺（如温鸭子）传承脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙泉驿区洛带镇"
+    },
+    "lineage": {
+      "founder": "待核（清初至清末多支广东长乐等客属温氏迁入）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "成都东山客家片区重要温氏分布带，与龙泉驿同安阳光村温家桥共同构成龙泉驿客属温氏核心区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省长乐县（今五华县）等粤东客属地区",
+          "dynastyOrPeriod": "清代",
+          "detail": "成都东山客家片区重要温氏分布带，与龙泉驿同安阳光村温家桥共同构成龙泉驿客属温氏核心区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙至乾隆年间",
+        "title": "粤东客属移民大量迁居成都东山洛带片区，广东会",
+        "detail": "粤东客属移民大量迁居成都东山洛带片区，广东会馆落成。"
+      },
+      {
+        "period": "清末至民国",
+        "title": "广东长乐籍温氏后裔在成都东山及周边延续客家方",
+        "detail": "广东长乐籍温氏后裔在成都东山及周边延续客家方言与传统商号技艺。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "成都洛带客家移民与广东长乐籍温氏入川文脉记述",
+        "publisher": "腾讯网文史专题",
+        "date": "当代",
+        "summary": "成都洛带客家移民与广东长乐籍温氏入川文脉记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlelK4WfgU4j_25a9B96wnuwd2KAgDNk8GvUKH4rru6q22tgaHJO4tQtyMiXAoATEvXnlCnojIn5tU3QU_oLG4tIiBfA6bkm2SeRbCzj-NXP2RIYyDWYo0ocRTEIazC0ks",
+        "grade": "B"
+      },
+      {
+        "title": "四川客家方言与东山洛带客属姓氏迁徙研究论文",
+        "publisher": "南京晓庄学院学报/学术库",
+        "date": "当代",
+        "summary": "四川客家方言与东山洛带客属姓氏迁徙研究论文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAwL1ECsrFTXGLopcGT3kkJ9zYucRog7Iijb1O3giKNH2qE48h-6CDKpHMEx1yn47M0TDQaBjtwaqSTDSRMEDTmQFkDDsC7_s8gT4KegLsUdwVZOozalHBFUyvoqgcfsMm9kwsYP8KzY_0WdlxObHzY7ryEEcRq7ORqUTnQHxFpuy0gFsOK5tUZ0DDYf0c",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "粤籍客家入川实证",
+        "source": "文史报道与学术研究",
+        "status": "已核原文",
+        "detail": "印证清代广东长乐等粤东客属温氏迁入成都东山洛带客家核心片区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlelK4WfgU4j_25a9B96wnuwd2KAgDNk8GvUKH4rru6q22tgaHJO4tQtyMiXAoATEvXnlCnojIn5tU3QU_oLG4tIiBfA6bkm2SeRbCzj-NXP2RIYyDWYo0ocRTEIazC0ks"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-jt-qj",
+    "name": "四川省成都市金堂县清江镇古金堂县城（《同治续金堂县志》温良家族脉络）",
+    "aliases": [
+      "古金堂城厢温良家族"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "金堂县",
+      "清江镇",
+      "清江镇古金堂县城（《同治续金堂县志》温良家族）"
+    ],
+    "city": "成都市",
+    "district": "金堂县",
+    "town": "清江镇",
+    "coordinates": {
+      "lng": 104.3518,
+      "lat": 30.8614,
+      "precision": "town",
+      "note": "金堂县清江镇（清代老县城城厢）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "金堂县",
+      "巴蜀温氏",
+      "古金堂县",
+      "方志家族",
+      "P4扫村档案"
+    ],
+    "summary": "清《同治续金堂县志》列女传明确记载金堂县温良妻陈氏二十五岁守节事迹，与赵镇温家店、官仓温家槽互为补充，印证清代老金堂城厢温氏聚居。",
+    "introduction": "金堂县清代县治长期设于城厢镇（今属青白江区，紧邻金堂县清江镇及毗河流域），辖境涵盖川西平原东北缘与龙泉山北段。在已有赵镇街道温家店、官仓街道白马泉村温家槽两处地名聚落之外，清《同治续金堂县志》列女卷明确记载金堂县温良妻陈氏二十五岁夫故守节孝亲事迹，为金堂西部老县域温氏清代定居补上了方志人名实据。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "金堂县清江镇"
+    },
+    "lineage": {
+      "founder": "温良（清代金堂人，始迁祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《同治续金堂县志》载温良妻陈氏守节事迹，与金堂赵镇温家店、官仓温家槽同属金堂温氏网络。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清同治年间",
+        "title": "《同治续金堂县志》收录温良妻陈氏二十五岁守节",
+        "detail": "《同治续金堂县志》收录温良妻陈氏二十五岁守节传记。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《同治续金堂县志》列女传（陈氏温良妻）",
+        "publisher": "识典古籍",
+        "date": "清同治",
+        "summary": "《同治续金堂县志》列女传（陈氏温良妻）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0pBN_zuTLE6JxSWNGYHviCV3AP0XbjpcmEQzMZwo1v3qJVXqw6DfHbdJ81aC9g7L5X0GuSykb2abGmWruG_RGQEEKGcCvQSxWzVO-mx6mz20NHYVsOGtsJT3PoJlZtRtPL_fQJZ0vxf_FBoxfkV4r3BzQJD49P74PilSYf2Dz1pW_Hg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志家室实证",
+        "source": "《同治续金堂县志》",
+        "status": "已核原文",
+        "detail": "原文记载金堂县陈氏温良妻二十五岁守节。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0pBN_zuTLE6JxSWNGYHviCV3AP0XbjpcmEQzMZwo1v3qJVXqw6DfHbdJ81aC9g7L5X0GuSykb2abGmWruG_RGQEEKGcCvQSxWzVO-mx6mz20NHYVsOGtsJT3PoJlZtRtPL_fQJZ0vxf_FBoxfkV4r3BzQJD49P74PilSYf2Dz1pW_Hg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-jy-wjw",
+    "name": "四川省成都市简阳市平武镇高店村温家湾",
+    "aliases": [
+      "简阳平武温家湾",
+      "高店村温家湾"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "简阳市",
+      "平武镇",
+      "平武镇高店村温家湾"
+    ],
+    "city": "成都市",
+    "district": "简阳市",
+    "town": "平武镇",
+    "coordinates": {
+      "lng": 104.6425,
+      "lat": 30.3912,
+      "precision": "town",
+      "note": "简阳市平武镇高店村参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "简阳市",
+      "巴蜀温氏",
+      "沱江东岸",
+      "自然村落",
+      "P4扫村档案"
+    ],
+    "summary": "“亿个村”乡村地名库明确收录简阳市平武镇高店村下辖自然聚落“温家湾”，地处沱江东岸浅丘区，系简阳养马温家堰之外的又一确凿温姓自然村。",
+    "introduction": "平武镇高店村位于四川省简阳市东部沱江东岸丘陵地带（2016年前隶属资阳市简阳市，现由成都市代管）。根据“亿个村（yigecun.com）”行政村地名档案收录，高店村下辖及周边自然聚落明确载有“温家湾”，与独柏树、杨家店、会龙桥、枇杷湾等传统湾组相连。此前简阳仅收录养马街道先进村温家堰一处，平武镇高店村温家湾的发现进一步勾勒出沱江流域简阳温氏沿丘陵沟湾分布的空间图景。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "简阳市平武镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "简阳沱江东岸平武镇高店村自然湾组聚落，迁川原籍与字辈待田野访查。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "“亿个村”地名档案收录简阳市平武镇高店村温家",
+        "detail": "“亿个村”地名档案收录简阳市平武镇高店村温家湾。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省简阳市平武镇高店村周边地点（含温家湾）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省简阳市平武镇高店村周边地点（含温家湾）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESNFqvz23sSxdFftGv5a6lBI8Bmoa6p2GMjvNAqwShIvmF54gTqPQyej7EbaKL9XwEEd69tkB9OUrE6n-DoEjYztY3UEe6J5EXGZkSCVbCcyFMbsVqmZ15cMDDivhObfnefXzAF3HIuOLqd9ezoYDL7LJ5hQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "自然村落建档",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录原资阳市简阳市（今属成都代管）平武镇高店村温家湾。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESNFqvz23sSxdFftGv5a6lBI8Bmoa6p2GMjvNAqwShIvmF54gTqPQyej7EbaKL9XwEEd69tkB9OUrE6n-DoEjYztY3UEe6J5EXGZkSCVbCcyFMbsVqmZ15cMDDivhObfnefXzAF3HIuOLqd9ezoYDL7LJ5hQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-jy-jc",
+    "name": "四川省成都市简阳市简城街道（《简阳县志》温氏节孝脉络）",
+    "aliases": [
+      "古简州温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "简阳市",
+      "简城街道",
+      "简城街道（《简阳县志》温氏节孝脉络）"
+    ],
+    "city": "成都市",
+    "district": "简阳市",
+    "town": "简城街道",
+    "coordinates": {
+      "lng": 104.5488,
+      "lat": 30.3911,
+      "precision": "town",
+      "note": "简阳市简城街道古简州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "成都市",
+      "简阳市",
+      "巴蜀温氏",
+      "古简州",
+      "方志列女",
+      "P4扫村档案"
+    ],
+    "summary": "清代及民国《简州志》《简阳县志》列女传载有古简州本地温氏节孝事迹，与简阳平武温家湾、养马温家堰共同印证沱江中游简州温氏长期定居。",
+    "introduction": "简城街道为古简州城所在，跨沱江两岸，系成渝古驿道要冲。据识典古籍所收《简州志》及民国《简阳县志》列女传记，明清时期简州域内留有温氏女子守节孝亲并受乡里推重的方志记载。该记录补全了简阳老州城片区的温氏文献脉络，与平武镇高店村温家湾、养马街道先进村温家堰相互印证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "简阳市简城街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《简阳县志》载古简州温氏节孝脉络，与周边温家湾、温家堰宗支关联待查。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "《简阳县志》列女传收录简州温氏节孝事迹",
+        "detail": "《简阳县志》列女传收录简州温氏节孝事迹。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《简阳县志》列女传温氏节孝记载",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "《简阳县志》列女传温氏节孝记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS8dbqu87FKXgSLa4b_D3rkkD_LdZ2394hwpNS6fzk1mi5Wv8xEdUPUIlSd2Sl-c5ghNJ4y10_Y9IAkEBeOlwYAkVROMD_LM6N251uFZtDq6yAm0D6hNMCOQbC6lKPJ7gZX1AQ4jMQYmwKHOTfqoECnOBxZSbSU32M-C__H2Ui9VRGPg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志节孝实证",
+        "source": "《简阳县志》",
+        "status": "已核原文",
+        "detail": "载简州温氏节孝事迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS8dbqu87FKXgSLa4b_D3rkkD_LdZ2394hwpNS6fzk1mi5Wv8xEdUPUIlSd2Sl-c5ghNJ4y10_Y9IAkEBeOlwYAkVROMD_LM6N251uFZtDq6yAm0D6hNMCOQbC6lKPJ7gZX1AQ4jMQYmwKHOTfqoECnOBxZSbSU32M-C__H2Ui9VRGPg=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-xj-wj",
+    "name": "四川省成都市新津区五津街道（《道光新津县志》知县温清修六堰水利脉络）",
+    "aliases": [
+      "新津知县温清水利遗迹"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "新津区",
+      "五津街道",
+      "五津街道（《道光新津县志》知县温清脉络）"
+    ],
+    "city": "成都市",
+    "district": "新津区",
+    "town": "五津街道",
+    "coordinates": {
+      "lng": 103.8115,
+      "lat": 30.4099,
+      "precision": "town",
+      "note": "成都市新津区五津街道古县城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "成都市",
+      "新津区",
+      "巴蜀温氏",
+      "新津破零",
+      "水利德政",
+      "清代名宦",
+      "P4扫村档案"
+    ],
+    "summary": "清《道光新津县志》卷三十职官及水利志详载知县温清捐俸银三十二两疏浚灌口、定例阔八丈，使新津六堰永无乾渴之患，为成都市新津区温氏历史文献破零实证。",
+    "introduction": "新津区五津街道位于岷江五河汇流处，农耕水利命脉系于通济堰及六堰体系。据识典古籍所录《道光新津县志》卷三十《职官》及《水利》卷详载，清代知县温清主政新津期间，鉴于下游六堰岁旱缺水，乃“面禀制军，自捐俸银三十二两，解贮灌县水利同知衙门，为作堰费。淘决河口，定例阔八丈，六堰始无乾渴患”。该段原文真实记录了清代温氏循吏造福川西水乡的政绩，亦为新津区首条入档的温氏历史文献。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "新津区五津街道"
+    },
+    "lineage": {
+      "founder": "温清（清代新津知县，是否留裔待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《道光新津县志》载清代知县温清捐俸修浚六堰水利事迹，系新津温氏早期方志坐标。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "新津知县温清捐俸银三十二两淘决河口、疏浚六堰",
+        "detail": "新津知县温清捐俸银三十二两淘决河口、疏浚六堰，载入《道光新津县志》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《道光新津县志》水利卷（知县温清捐俸修六堰）",
+        "publisher": "识典古籍",
+        "date": "清道光",
+        "summary": "《道光新津县志》水利卷（知县温清捐俸修六堰）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKTK0JrewE21WH8fNgAkXPUN_haVTBYe2lJzi3coPHdZNeO18iY6Aa6n9XYNxXY23kXOjjS4OXXlfMkAojtfQrtAKpXDKPf8HAHAgJaZj4IWRpRL3HaMwAvxd-Dw4sL2Rv3TNKL97dTKz9QJFk6Sn-S8ai2qNlHkjLyFwdTnE9BKCm",
+        "grade": "A"
+      },
+      {
+        "title": "《道光新津县志》卷三十职官志（知县温清）",
+        "publisher": "识典古籍",
+        "date": "清道光",
+        "summary": "《道光新津县志》卷三十职官志（知县温清）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGCR3TgTs7BRao1HPp0-amFkt5pLiP73EyJUPNl5uKiasdzAzBJKwbJkqnxVXAUIKpjs0N-QgDTRJr4EZzVk4VgPlAveAaDlz749Rh9AX_pjYWQDKexv_R2NYIfbKgq1uQkV73NJooXmYv9Q0KfvpNewmvGwHvhmH41RSHAwXdrw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "水利德政实证",
+        "source": "《道光新津县志》水利卷、卷三十",
+        "status": "已核原文",
+        "detail": "原文记载知县温清自捐俸银三十二两淘决河口，使新津六堰免于乾渴。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKTK0JrewE21WH8fNgAkXPUN_haVTBYe2lJzi3coPHdZNeO18iY6Aa6n9XYNxXY23kXOjjS4OXXlfMkAojtfQrtAKpXDKPf8HAHAgJaZj4IWRpRL3HaMwAvxd-Dw4sL2Rv3TNKL97dTKz9QJFk6Sn-S8ai2qNlHkjLyFwdTnE9BKCm"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-cd-ql-lq",
+    "name": "四川省成都市邛崃市临邛街道（《嘉庆邛州直隶州志》名宦温廷橒修城碑记脉络）",
+    "aliases": [
+      "古邛州温廷橒德政碑",
+      "临邛名宦温公遗迹"
+    ],
+    "regionPath": [
+      "四川省",
+      "成都市",
+      "邛崃市",
+      "临邛街道",
+      "临邛街道古邛州城（温廷橒德政碑暨重修文庙脉络）"
+    ],
+    "city": "成都市",
+    "district": "邛崃市",
+    "town": "临邛街道",
+    "coordinates": {
+      "lng": 103.4648,
+      "lat": 30.4103,
+      "precision": "town",
+      "note": "邛崃市临邛街道古邛州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "成都市",
+      "邛崃市",
+      "巴蜀温氏",
+      "古临邛城",
+      "德政碑记",
+      "清初名宦",
+      "P4扫村档案"
+    ],
+    "summary": "清《嘉庆邛州直隶州志》多卷详载康熙四年州判署州篆温廷橒（河南选贡）自备工料修邛州南城三百余丈、重修文庙，州人立《温公修城德政碑记》并祀名宦。",
+    "introduction": "临邛街道系千年古城邛州治所。在邛崃市文君街道邱店子村温氏聚落之外，清《嘉庆邛州直隶州志》卷七《营建志》、卷三十三《政绩志》及《学校志》详记清初河南籍选贡温廷橒（字若华）于顺治末至康熙初任邛州州判署理知州事的突出建树。康熙四年（1665年），温廷橒见明末兵燹后邛州城垣坍毁三百余丈、文庙倾颓，遂自备工料、不扰民力，历三月修复南城并重建圣庙正殿两廊，右文重士，令邛州文风一振，州人叶一蕙撰《温公修城德政碑记》勒石纪功，后入祀名宦祠。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "邛崃市临邛街道"
+    },
+    "lineage": {
+      "founder": "温廷橒（字若华，清初河南选贡、邛州名宦）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清初名宦温廷橒重修临邛城池与文庙，碑刻与政绩载入《嘉庆邛州直隶州志》及《四川通志》。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "河南省",
+          "dynastyOrPeriod": "清顺治末至康熙初年",
+          "detail": "清初名宦温廷橒重修临邛城池与文庙，碑刻与政绩载入《嘉庆邛州直隶州志》及《四川通志》。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙四年（1665年）",
+        "title": "署邛州知州温廷橒自备工料修复邛州南城三百余丈",
+        "detail": "署邛州知州温廷橒自备工料修复邛州南城三百余丈，并重修圣庙正殿及两廊。"
+      },
+      {
+        "period": "清嘉庆年间",
+        "title": "《嘉庆邛州直隶州志》收录《温公修城德政碑记》",
+        "detail": "《嘉庆邛州直隶州志》收录《温公修城德政碑记》并将其列入名宦。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《嘉庆邛州直隶州志》卷七营建志（温公修城德政碑记）",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆邛州直隶州志》卷七营建志（温公修城德政碑记）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ5nKMSYMYfyQK_e3A-w_mZeKk3sqt9XHFSnG5t0QMFVBpajLS0HelZ04LKvSbf3FAHEkF5lNpjv3gXuBKDbDfHknhe9epcgWAzNbrj3D4mUvU2QySkNXh3IgAFRiiO3v_crjqCORQwe-UavL1BSF_TfndVGnHIQ==",
+        "grade": "A"
+      },
+      {
+        "title": "《嘉庆邛州直隶州志》学校志（康熙四年温廷橒重修圣庙）",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆邛州直隶州志》学校志（康熙四年温廷橒重修圣庙）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ6DhrtXfdAPIvMj7gzBtX2LJrPQfFkc-z9NaFETY1pjNxfCfpbwTe3QFC4RxL5qHzcRjVLe26Cqg_3wfFKsTV7ayvn2VghEggLoM0B18b9JqvHRqngfqhzrqthGeVX1R7BSY5sLvOlzkoLkip-vuZ8y0kAVBVLzwQqtuuy48Y9GuiNg==",
+        "grade": "A"
+      },
+      {
+        "title": "《嘉庆邛州直隶州志》卷三十三政绩志（名宦温廷橒）",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆邛州直隶州志》卷三十三政绩志（名宦温廷橒）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOc5qr6PvHDJOQwloI4xEhZ0kazj7jJ_zNyi1hrLXuoUlpbgciDIGnjxA17q4jbT9gCbqUYTMdRuJSjeZCCsgKg5DmLpPxlInepBqSt-RZ3fhV_upUjtrpxdZyVipf_1vh8Qq07elg7H6lelGkl4TCTYWeR2Zqufoo1avQ3usMzjrJZA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "修城碑记实证",
+        "source": "《嘉庆邛州直隶州志》卷七、卷三十三",
+        "status": "已核原文",
+        "detail": "完整记载康熙四年温廷橒自备工料修复邛州南城及文庙，《温公修城德政碑记》与名宦传俱在。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ5nKMSYMYfyQK_e3A-w_mZeKk3sqt9XHFSnG5t0QMFVBpajLS0HelZ04LKvSbf3FAHEkF5lNpjv3gXuBKDbDfHknhe9epcgWAzNbrj3D4mUvU2QySkNXh3IgAFRiiO3v_crjqCORQwe-UavL1BSF_TfndVGnHIQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

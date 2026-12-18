@@ -18,10 +18,10 @@
     "district": "海沧区",
     "town": "海沧街道",
     "coordinates": {
-      "lng": 118.03,
-      "lat": 24.49,
-      "precision": "county",
-      "note": "海沧区区域示意点，未核村址，请勿用于导航。"
+      "lng": 118.00206,
+      "lat": 24.47766,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温厝 · ID 8598099）"
     },
     "clusterGroup": "海沧区温姓分布",
     "dialectGroup": "待考",
@@ -91,6 +91,107 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-xm-xa-yuntouwenxi",
+    "name": "厦门市翔安区新圩镇云头村温溪自然村",
+    "aliases": [
+      "云头温溪",
+      "新圩温溪"
+    ],
+    "regionPath": [
+      "福建省",
+      "厦门市",
+      "翔安区",
+      "新圩镇",
+      "温溪自然村"
+    ],
+    "city": "厦门市",
+    "district": "翔安区",
+    "town": "新圩镇",
+    "coordinates": {
+      "lng": 118.27,
+      "lat": 24.72,
+      "precision": "town",
+      "note": "新圩镇云头村参考坐标"
+    },
+    "clusterGroup": "闽南厦漳泉温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "福建省",
+      "厦门市",
+      "翔安区",
+      "闽南温氏",
+      "厦门翔安",
+      "温溪自然村",
+      "革命老区村",
+      "P4下沉村组"
+    ],
+    "summary": "温溪自然村属厦门市翔安区新圩镇云头村四个自然村之一，云头村为省级美丽乡村示范点及革命老区基点村。",
+    "introduction": "温溪自然村位于福建省厦门市翔安区新圩镇云头村委会（古属泉州府同安县域），云头村共下辖云头、曾坝洋、同光、温溪四个自然村。云头村地处翔安北部丘陵生态带，既是革命老区基点村，也是福建省美丽乡村建设示范点，保留有良好的闽南传统乡村格局与乡土生态。温溪自然村为厦门岛外东部明确带「温」字建制的自然村落，其得名与早期温氏开基之关联以及现居姓氏构成尚待结合《同安县志》与新圩镇志进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "翔安区新圩镇",
+      "description": "待核；待核温溪自然村宗祠与姓氏构成。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "厦门市翔安区新圩镇云头村下辖温溪自然村，属闽南古同安地域待核温姓线索。",
+      "generationPoem": [],
+      "generationPoemNote": "待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "云头村（含温溪自然村）获评省级美丽乡村建设示",
+        "detail": "云头村（含温溪自然村）获评省级美丽乡村建设示范点及革命老区基点村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "厦门市翔安区新圩镇云头村下辖温溪等四个自然村村情介绍",
+        "publisher": "福建森林城市网（fjslch）",
+        "date": "2024",
+        "summary": "厦门市翔安区新圩镇云头村下辖温溪等四个自然村村情介绍",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkZZLERC9_0xe526Yj8VyKg3uDifKKYJRWAjMGIPhia14yfKpV3oT2cpIehboZx0fratE1hl9uxlcLh-Kf_BsTM8hcNmvrxVHKh2sQnPUBVifs88jwFA0I",
+        "grade": "B"
+      },
+      {
+        "title": "翔安新圩云头村（含温溪自然村）传统村落报道",
+        "publisher": "搜狐网",
+        "date": "2024",
+        "summary": "翔安新圩云头村（含温溪自然村）传统村落报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAWWenUFzkZGgtsB0y8A11PXMNh3k1TeIu58mRfCb8aVFU5cG_25hOZSF4n2_-bIJdK8rc59sYAgxGla33PmzDJvREjd2fsYjKmA9qWSmuNw6mFCxsTViiG3uixQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录双源核证",
+        "source": "福建森林城市网",
+        "status": "已核原文",
+        "detail": "核实翔安区新圩镇云头村下辖云头、曾坝洋、同光、温溪4个自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkZZLERC9_0xe526Yj8VyKg3uDifKKYJRWAjMGIPhia14yfKpV3oT2cpIehboZx0fratE1hl9uxlcLh-Kf_BsTM8hcNmvrxVHKh2sQnPUBVifs88jwFA0I"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

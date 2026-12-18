@@ -169,10 +169,10 @@
     "district": "北辰区",
     "town": "小淀镇",
     "coordinates": {
-      "lng": 117.272,
-      "lat": 39.216,
-      "precision": "town",
-      "note": "天津市北辰区小淀镇东南部新开河北岸区域示意点，请勿用于导航。"
+      "lng": 117.26813,
+      "lat": 39.22027,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家房子 · ID 8413231）"
     },
     "clusterGroup": "天津北辰宜兴埠温氏望族",
     "dialectGroup": "待考",
@@ -276,7 +276,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "tj-nk-dma",
@@ -519,10 +519,10 @@
     "district": "宁河区",
     "town": "造甲城镇",
     "coordinates": {
-      "lng": 117.405,
-      "lat": 39.252,
-      "precision": "town",
-      "note": "天津市宁河区造甲城镇赵温庄村片区参考坐标，请勿用于精确导航。"
+      "lng": 117.39572,
+      "lat": 39.25268,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（赵温庄 · ID 8413290）"
     },
     "clusterGroup": "天津宁河及北辰温氏古村",
     "dialectGroup": "待考",
@@ -622,7 +622,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 天津",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/tj-p3-nh-zwz.jpg",
@@ -651,10 +651,10 @@
     "district": "北辰区",
     "town": "西堤头镇",
     "coordinates": {
-      "lng": 117.3471,
-      "lat": 39.2532,
-      "precision": "town",
-      "note": "天津市北辰区西堤头镇刘快庄村片区参考坐标，请勿用于精确导航。"
+      "lng": 117.33941,
+      "lat": 39.24789,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（刘快庄 · ID 1803010）"
     },
     "clusterGroup": "天津北辰宜兴埠温氏望族",
     "dialectGroup": "待考",
@@ -762,7 +762,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 天津",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/tj-p3-bc-lkz.jpg",

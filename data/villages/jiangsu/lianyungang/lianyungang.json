@@ -17,10 +17,10 @@
     "district": "赣榆区",
     "town": "石桥镇",
     "coordinates": {
-      "lng": 119.168,
-      "lat": 34.978,
-      "precision": "town",
-      "note": "连云港市赣榆区石桥镇东温庄村与大温庄村片区示意坐标，请勿用于精确导航。"
+      "lng": 119.17609,
+      "lat": 35.02508,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东温庄村 · ID 11535496）"
     },
     "clusterGroup": "苏北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -109,7 +109,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "js-lyg-gn-wenzhuang",
@@ -129,10 +129,10 @@
     "district": "灌南县",
     "town": "原花园乡",
     "coordinates": {
-      "lng": 119.442,
-      "lat": 34.048,
-      "precision": "town",
-      "note": "连云港市灌南县百禄/原花园乡片区示意坐标，撤乡并镇后准确村属待实地核查。"
+      "lng": 119.44012,
+      "lat": 34.12707,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 11536222）"
     },
     "clusterGroup": "苏北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -201,7 +201,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "js-p3-lyg-gyun-shangwenzhuang",
@@ -406,5 +406,225 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "js-p4-lyg-gy-wendantou",
+    "name": "连云港市赣榆区黑林镇温旦头村",
+    "aliases": [
+      "温旦头",
+      "温家旦头",
+      "古探头村"
+    ],
+    "regionPath": [
+      "江苏省",
+      "连云港市",
+      "赣榆区",
+      "黑林镇",
+      "温旦头村"
+    ],
+    "city": "连云港市",
+    "district": "赣榆区",
+    "town": "黑林镇",
+    "coordinates": {
+      "lng": 118.926,
+      "lat": 35.028,
+      "precision": "town",
+      "note": "赣榆区黑林镇温旦头村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "连云港市",
+      "赣榆区",
+      "苏皖温氏",
+      "江苏",
+      "行政村",
+      "抗战老区",
+      "连云港"
+    ],
+    "summary": "江苏省连云港市赣榆区黑林镇下辖行政村，相传早年因邻村大树探头而称“探头”，后随温姓族人聚居演变为“温旦头村”，抗战时期为滨海军区重要红色老区村落。",
+    "introduction": "温旦头村地处江苏省连云港市赣榆区西北部黑林镇丘陵地带，为镇域内现行建制行政村。据地方风物资料记载，该村邻近大树村，相传早期因大树村巨树枝干伸向本村方位，初名“探头”；此后温姓村民聚族而居，村名逐步演变定型为“温旦头村”，与周边马旦头、陈旦头共同构成黑林镇独特的“旦头”姓氏聚落群。抗日战争时期，黑林镇温旦头、大树村、马旦头一带曾为八路军滨海军区机关驻地与休整区域，1942年11月符竹庭政委率部在此休整期间英勇殉国，留下厚重的苏北红色历史记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "赣榆区黑林镇",
+      "description": "待核；公开文献暂未见独立建制温氏宗祠记载，待田野补查。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "赣榆西北丘陵温姓聚居行政村，村名由地形旧称“探头”叠加温姓居民聚居演变而成，与赣榆石桥东温庄形成苏北沿海—丘陵温氏呼应。",
+      "generationPoem": [],
+      "generationPoemNote": "待核当地温氏支谱与世系资料。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "温姓族人聚居黑林山地片区，村名由旧称“探头”",
+        "detail": "温姓族人聚居黑林山地片区，村名由旧称“探头”演变定名为“温旦头村”。"
+      },
+      {
+        "period": "1942年",
+        "title": "抗战时期属滨海军区革命老区休整地域，八路军将",
+        "detail": "抗战时期属滨海军区革命老区休整地域，八路军将领符竹庭率部驻扎于温旦头、马旦头一带。"
+      },
+      {
+        "period": "当代",
+        "title": "现为连云港市赣榆区黑林镇建制行政村，录入邮政",
+        "detail": "现为连云港市赣榆区黑林镇建制行政村，录入邮政区划与地名档案。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/js-p4-lyg-gy-wendantou.jpg",
+        "caption": "连云港市赣榆区黑林镇温旦头村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "江苏省连云港市赣榆区黑林镇温旦头村邮编及区划信息",
+        "publisher": "IP138区划查询",
+        "date": "2024",
+        "summary": "江苏省连云港市赣榆区黑林镇温旦头村邮编及区划信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBkloBQqbDZBw4eswS-iFQgwVVYy-AEyAE3N6iy80j8v7b4xCApIifM4TQJnG5lg2HIwYnm84tz_eDcO_Vw81v-RviU_XmLX2rv2FFDNn793pjgQoMSyXwUkEargI-dhtOYyR-fK0aIJUlJg==",
+        "grade": "A"
+      },
+      {
+        "title": "赣榆黑林温旦头村名由来与滨海军区红色往事",
+        "publisher": "网易地方文史",
+        "date": "2023",
+        "summary": "赣榆黑林温旦头村名由来与滨海军区红色往事",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMyvPpjt76E5bgUTqZyOdXg1WOG3Vicz8ZggYD38snUFTsZIx5QZDxN7Rs6VkEUZ9ayD4xCL2II7J6GlgEKRr8s42aToE56vRqHkcJohrkUvrOpIJaDeuKQp6qGxvFZ5CVMx8oHrdIEVSF",
+        "grade": "B"
+      },
+      {
+        "title": "符竹庭将军与赣榆黑林温旦头、马旦头抗战老区纪实",
+        "publisher": "腾讯新闻地方史",
+        "date": "2023",
+        "summary": "符竹庭将军与赣榆黑林温旦头、马旦头抗战老区纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG_f5SaFICJVUYZ4Ik3_qLtbwLKszunKlFT2-9vfyQ500CnL0-slHjLBk7oZMHqiNSKebBwkEKlkD2W9VptVXHymC2dN98GsGIHiwunqDBv3cVIZ5V8DUd15C-GAXsrbQ=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "行政村建档",
+        "source": "IP138区划查询",
+        "status": "已核原文",
+        "detail": "确认江苏省连云港市赣榆区黑林镇下辖行政村“温旦头村”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBkloBQqbDZBw4eswS-iFQgwVVYy-AEyAE3N6iy80j8v7b4xCApIifM4TQJnG5lg2HIwYnm84tz_eDcO_Vw81v-RviU_XmLX2rv2FFDNn793pjgQoMSyXwUkEargI-dhtOYyR-fK0aIJUlJg=="
+      },
+      {
+        "item": "村名渊源与红色史迹",
+        "source": "网易地方文史 / 腾讯新闻",
+        "status": "已核原文",
+        "detail": "记载村名由“探头”叠加温姓聚居演变为“温旦头”，抗战期系滨海军区驻防老区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMyvPpjt76E5bgUTqZyOdXg1WOG3Vicz8ZggYD38snUFTsZIx5QZDxN7Rs6VkEUZ9ayD4xCL2II7J6GlgEKRr8s42aToE56vRqHkcJohrkUvrOpIJaDeuKQp6qGxvFZ5CVMx8oHrdIEVSF"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "js-p4-lyg-hz-wenqiao",
+    "name": "连云港市海州区通灌北路·温桥片区",
+    "aliases": [
+      "海州温桥",
+      "温桥绿苑片区"
+    ],
+    "regionPath": [
+      "江苏省",
+      "连云港市",
+      "海州区",
+      "新东街道（通灌北路片）",
+      "温桥"
+    ],
+    "city": "连云港市",
+    "district": "海州区",
+    "town": "新东街道（通灌北路片）",
+    "coordinates": {
+      "lng": 119.193,
+      "lat": 34.602,
+      "precision": "town",
+      "note": "连云港市海州区通灌北路温桥片区参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江苏省",
+      "连云港市",
+      "海州区",
+      "苏皖温氏",
+      "江苏",
+      "连云港",
+      "海州",
+      "城市老地名"
+    ],
+    "summary": "江苏省连云港市海州区（原新浦）通灌北路一带城市片区地名，现存温桥综合楼、温桥绿苑等城建地标，系海州城区温字桥落待核线索。",
+    "introduction": "温桥片区位于江苏省连云港市海州区（原新浦城区）通灌北路沿线，在连云港本地房产与城建信息平台中留存有“温桥综合楼”“温桥绿苑”等沿用老地名命名的现代楼宇与居住小区。连云港市域内的赣榆、灌云、灌南三县区均建档有多处成熟温姓行政村及自然村，海州老城区的“温桥”是否源自清末民国温姓捐建桥梁或原有郊村桥名，尚需查阅《海州志》《新浦区地名志》进一步考证，现暂作线索建档。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海州区新东街道（通灌北路片）",
+      "description": "待核；城区老地名片区，无公开宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "连云港海州城区通灌北路“温桥”老地名片区线索。",
+      "generationPoem": [],
+      "generationPoemNote": "待核海州区地名志确认“温桥”是否因温姓得名。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "连云港海州区通灌北路沿线留存“温桥绿苑”“温",
+        "detail": "连云港海州区通灌北路沿线留存“温桥绿苑”“温桥综合楼”等城建地名标识。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "连云港市海州区通灌北路温桥绿苑与温桥综合楼片区信息",
+        "publisher": "连云港房产网",
+        "date": "2024",
+        "summary": "连云港市海州区通灌北路温桥绿苑与温桥综合楼片区信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnIP309maAgQDqfxEJ9usOEFtEPMgHff20CTxkrS1jgA3QhZXlrxjesST1yia1JV7XEl3tDHwZJDawjfLwRfZefERo02fAkhm_WXJPKQ8d9oe3TbaZieZBenxK7WPuKkvBVrlsWDWbpsxotA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "城区地名标识核实",
+        "source": "连云港房产网（lygfc.com）",
+        "status": "已核原文",
+        "detail": "确认海州区通灌北路一带存在“温桥”地名衍生之“温桥绿苑”“温桥综合楼”，姓氏渊源待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnIP309maAgQDqfxEJ9usOEFtEPMgHff20CTxkrS1jgA3QhZXlrxjesST1yia1JV7XEl3tDHwZJDawjfLwRfZefERo02fAkhm_WXJPKQ8d9oe3TbaZieZBenxK7WPuKkvBVrlsWDWbpsxotA=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

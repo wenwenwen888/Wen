@@ -13,10 +13,10 @@
     "district": "顺昌县",
     "town": "元坑镇",
     "coordinates": {
-      "lng": 117.758,
-      "lat": 26.733,
-      "precision": "town",
-      "note": "南平市顺昌县元坑镇蛟溪村镇村级示意坐标。"
+      "lng": 117.71741,
+      "lat": 26.79267,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（蛟溪村 · ID 7469293）"
     },
     "clusterGroup": "闽东闽北温氏群落",
     "dialectGroup": "待考",
@@ -105,7 +105,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/fj-p3-np-sc-jiaoxi.jpg",
@@ -129,10 +129,10 @@
     "district": "武夷山市",
     "town": "星村镇",
     "coordinates": {
-      "lng": 117.68,
-      "lat": 27.742,
-      "precision": "town",
-      "note": "武夷山市星村镇桐木村（桐木关片区）示意坐标。"
+      "lng": 117.67544,
+      "lat": 27.75046,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（桐木村 · ID 6905542）"
     },
     "clusterGroup": "闽东闽北温氏群落",
     "dialectGroup": "待考",
@@ -215,7 +215,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/fj-p3-np-wys-tongmu.jpg",

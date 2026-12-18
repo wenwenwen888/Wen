@@ -18,10 +18,10 @@
     "district": "合浦县",
     "town": "白沙镇",
     "coordinates": {
-      "lng": 109.21,
-      "lat": 21.66,
-      "precision": "county",
-      "note": "合浦县区域示意点，未核村址，请勿用于导航。"
+      "lng": 109.37483,
+      "lat": 21.87135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（白沙 · ID 9901978）"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -90,7 +90,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-bh-xc-ww",
@@ -871,5 +871,123 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-bh-hp-dongtang",
+    "name": "北海市合浦县古东塘乡（明代四世温子寿迁合浦开基支脉）",
+    "aliases": [
+      "古合浦东塘乡温氏",
+      "温宗礼四世温子寿支脉"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "北海市",
+      "合浦县",
+      "常乐镇",
+      "古东塘乡"
+    ],
+    "city": "北海市",
+    "district": "合浦县",
+    "town": "常乐镇",
+    "coordinates": {
+      "lng": 109.32,
+      "lat": 21.74,
+      "precision": "town",
+      "note": "合浦县石康・常乐古东塘乡参考坐标"
+    },
+    "clusterGroup": "北部湾粤客温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "北海市",
+      "合浦县",
+      "北海合浦",
+      "清嘉庆写本族谱",
+      "明代梅县迁合浦",
+      "温宗礼支系",
+      "P4重点村档"
+    ],
+    "summary": "清嘉庆写本《温氏族谱（温宗礼支系）》详载，明洪武迁梅县始祖温宗礼之四世孙温子寿，于明代自程乡（梅县）迁居合浦县东塘乡开基。",
+    "introduction": "合浦县历史上长期隶属广东廉州府，是北部湾客家与粤语温氏最密集的滨海大县。清嘉庆年间写本《温氏族谱（温宗礼支系）》清晰记载：广东程乡（今梅州市梅县区）始祖温宗礼（字符兴，行念一郎，原籍福建省汀州府宁化县石壁乡葛田凹）于明洪武年间自宁化石壁迁梅县立业，传至第四世温子寿公，自程乡西迁至「合浦县东塘乡」（今广西北海市合浦县境内，属清代石康、常乐一带古乡制）。这份嘉庆古谱提供了从福建宁化石壁—广东梅县—广西合浦的明代早期完整世系迁徙实证，时间远早于清初迁桂潮。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核（古东塘乡温子寿公后裔村祠待对照合浦各温屋核实）",
+      "locationNote": "合浦县常乐镇",
+      "description": "明代中早期（四世祖迁入）；清嘉庆写本族谱明确记载，现存对应村屯待族谱对接；明洪武梅县始祖温宗礼第四世温子寿迁居合浦县东塘乡"
+    },
+    "lineage": {
+      "founder": "温子寿（宁化石壁迁梅始祖温宗礼第四世孙）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "福建宁化石壁—广东梅县温宗礼（念一郎）支系明代直迁广西合浦古东塘乡之早期客家温氏主支。",
+      "generationPoem": [],
+      "generationPoemNote": "待查阅清嘉庆写本《温氏族谱（温宗礼支系）》全本补充"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省汀州府宁化县石壁乡葛田凹→广东程乡（今梅县）",
+          "dynastyOrPeriod": "明代（约15世纪中后期，温宗礼洪武迁梅后第四世）",
+          "detail": "福建宁化石壁—广东梅县温宗礼（念一郎）支系明代直迁广西合浦古东塘乡之早期客家温氏主支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间",
+        "title": "一世祖温宗礼（念一郎）由福建宁化石壁乡葛田凹",
+        "detail": "一世祖温宗礼（念一郎）由福建宁化石壁乡葛田凹迁广东程乡（梅县）。"
+      },
+      {
+        "period": "明代（第四世）",
+        "title": "四世孙温子寿迁居合浦县东塘乡（今广西北海市合",
+        "detail": "四世孙温子寿迁居合浦县东塘乡（今广西北海市合浦县）。"
+      },
+      {
+        "period": "清嘉庆年间",
+        "title": "写本《温氏族谱（温宗礼支系）》详载温子寿迁居",
+        "detail": "写本《温氏族谱（温宗礼支系）》详载温子寿迁居合浦县东塘乡世系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-beibu.jpg",
+        "caption": "广西北部湾滨海平缓乡村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清嘉庆写本《温氏族谱（温宗礼支系）》提要（四世温子寿迁合浦东塘乡）",
+        "publisher": "云家谱（yunjiapu.com）",
+        "date": "2023",
+        "summary": "清嘉庆写本《温氏族谱（温宗礼支系）》提要（四世温子寿迁合浦东塘乡）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcK2TKyf0jEvek8OZ_82LJTvHuE0D82KKtSYxOVefb6VFy4TxqNQGlFOyJSQpUdRjAvCGU4u9BWATeegEdL1lJXeilbIIZj98Xxpz1c_rZ-7TCTVFb7fn0d8l_yXc=",
+        "grade": "B"
+      },
+      {
+        "title": "《温氏族谱（温宗礼支系）》书目及外迁合浦记载",
+        "publisher": "中华寻根网/谱牒库（gensbook.com）",
+        "date": "2023",
+        "summary": "《温氏族谱（温宗礼支系）》书目及外迁合浦记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG43RgNi0gKVA5lONNfiPHF5E_bS7jhnezJMFQEq26mfOFgZIsoAU1Mzec-l16FOwaqAV_P-Q0NEztXErr8SKwO_k3T4pGKdJLIf9T2j5vcYDlMJiGi2UF7fn8Rk2Df",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "清嘉庆古谱载明代四世温子寿迁合浦东塘乡",
+        "source": "清嘉庆写本《温氏族谱（温宗礼支系）》",
+        "status": "已核原文",
+        "detail": "确载宁化石壁迁梅始祖温宗礼（念一郎）第四世温子寿迁居合浦县东塘乡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcK2TKyf0jEvek8OZ_82LJTvHuE0D82KKtSYxOVefb6VFy4TxqNQGlFOyJSQpUdRjAvCGU4u9BWATeegEdL1lJXeilbIIZj98Xxpz1c_rZ-7TCTVFb7fn0d8l_yXc="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

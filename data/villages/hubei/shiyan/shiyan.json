@@ -473,5 +473,197 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-sy-djk-wudangshan-wenjiadong",
+    "name": "丹江口市武当山特区五龙景区温家洞",
+    "aliases": [
+      "武当山温家洞"
+    ],
+    "regionPath": [
+      "湖北省",
+      "十堰市",
+      "丹江口市",
+      "武当山旅游经济特区",
+      "五龙景区温家洞"
+    ],
+    "city": "十堰市",
+    "district": "丹江口市",
+    "town": "武当山旅游经济特区",
+    "coordinates": {
+      "lng": 111.005,
+      "lat": 32.435,
+      "precision": "town",
+      "note": "丹江口市武当山旅游经济特区参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "十堰市",
+      "丹江口市",
+      "湖广温氏",
+      "湖北",
+      "十堰",
+      "丹江口",
+      "武当山"
+    ],
+    "summary": "位于十堰市丹江口市武当山五龙宫遗址深山林海间的传统小地名“温家洞”，民间相传为古代温姓善人修道岩洞，京报网等公开报道偶有提及。",
+    "introduction": "温家洞坐落于湖北省十堰市丹江口市境内的武当山五龙景区（五龙宫遗址周边幽深林谷），地处鄂西北秦巴山脉东端。据京报网（bjd.com.cn）及户外探访资料记述，武当山深处流传着名为“温家洞”的传统山民口传小地名与自然岩洞，地形酷似水帘洞，民间相传系古代善人修道静修之所。丹江口市已建档有石鼓镇温坪村与蒿坪镇温家坪，武当山五龙景区温家洞虽非建制行政村，却为鄂西北汉水上游温姓人文地理增添了一处珍贵的民间古迹线索。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丹江口市武当山旅游经济特区"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属丹江口武当山五龙深山传统岩洞地名，民间传说与古代温姓隐士相关，具体史迹待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "武当山五龙宫一带流传“温家洞”民间山洞地名与",
+        "detail": "武当山五龙宫一带流传“温家洞”民间山洞地名与善人修道传说。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "武当山五龙景区深山古地名“温家洞”相关记述",
+        "publisher": "京报网",
+        "date": "2024",
+        "summary": "武当山五龙景区深山古地名“温家洞”相关记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4W9GLoxrg06aIBT0to2IuyBTFrznyvHA36OebZg_EhDZVEHyIAROnMdrnQvuV7Pl8hJUAqXW4c_tWp2HypiZyvvROWQKaiZ26a0MumqZHCBQgl_URaRhr_k-5Ub2ChZB3j8zWesJQKA8zBFFEyoofFLH3xCn5",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "山洞古地名线索",
+        "source": "京报网",
+        "status": "已核原文",
+        "detail": "确认十堰丹江口武当山五龙景区深山存在民间口传小地名“温家洞”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4W9GLoxrg06aIBT0to2IuyBTFrznyvHA36OebZg_EhDZVEHyIAROnMdrnQvuV7Pl8hJUAqXW4c_tWp2HypiZyvvROWQKaiZ26a0MumqZHCBQgl_URaRhr_k-5Ub2ChZB3j8zWesJQKA8zBFFEyoofFLH3xCn5"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-sy-sy-shiyan-wenshi",
+    "name": "十堰市秦巴山区温氏支脉（十字字辈支）",
+    "aliases": [
+      "十堰温氏支脉"
+    ],
+    "regionPath": [
+      "湖北省",
+      "十堰市",
+      "十堰市（含竹山、丹江口、房县片区）",
+      "乡镇待考",
+      "十堰市温氏字辈分布片区"
+    ],
+    "city": "十堰市",
+    "district": "十堰市（含竹山、丹江口、房县片区）",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 110.788,
+      "lat": 32.647,
+      "precision": "town",
+      "note": "十堰市（含竹山、丹江口、房县片区）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "十堰市",
+      "十堰市（含竹山、丹江口、房县片区）",
+      "湖广温氏",
+      "湖北",
+      "十堰",
+      "秦巴山区",
+      "温氏字辈"
+    ],
+    "summary": "中国家谱网收录的湖北省十堰市温氏宗族支脉，流传十字字辈“庭祥国家丁，鼎金象辉高”，与鄂西北竹山、丹江口及房县温姓聚居带相呼应。",
+    "introduction": "十堰市地处鄂西北秦巴山区、汉江中上游，历史上隶属郧阳府，明清时期为秦、豫、川、鄂流民垦荒与湖广填四川的重要走廊。目前十堰市域已建档竹山县宝丰镇与柳林乡温家沟、城关镇温家槽及丹江口市温坪村、温家坪等聚落。据中国家谱网收录的湖北省分市温氏字辈档案，十堰地区还保存有一支明确的十字字辈：“庭祥国家丁，鼎金象辉高”，分布于十堰市区及丹江口、房县、竹山、竹溪一带。该支脉对应的具体山沟村落及始迁祖姓名尚待查阅当地宗谱原件。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "十堰市（含竹山、丹江口、房县片区）乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属鄂西北旧郧阳府十堰山区温氏支脉，保存十字派语，具体落籍村沟待核。",
+      "generationPoem": [
+        "庭祥国家丁",
+        "鼎金象辉高"
+      ],
+      "generationPoemNote": "据中国家谱网收录湖北省十堰市温氏十字字辈原文"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "中国家谱网收录十堰市温氏“庭祥国家丁，鼎金象",
+        "detail": "中国家谱网收录十堰市温氏“庭祥国家丁，鼎金象辉高”字辈档案。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省十堰市温氏字辈资料",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省十堰市温氏字辈资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      },
+      {
+        "title": "十堰及鄂西北地区温氏字辈与分布概述",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "十堰及鄂西北地区温氏字辈与分布概述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmBSDq71kFXfmzvL1TfShfpBX5iNg6IdZazTL-BU4208I4EnHB1N6krTDq7tmYpmvuzpxo62_oAVRug55qMAW-roLmTXed30-r93YrvSWJ986pGKBT4Whysuy57ueAf2w=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "字辈档案实证",
+        "source": "中国家谱网",
+        "status": "已核原文",
+        "detail": "收录十堰市温氏字辈“庭祥国家丁，鼎金象辉高”，分布涉及丹江口、房县、竹山等地，具体村组待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

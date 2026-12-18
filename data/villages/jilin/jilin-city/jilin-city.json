@@ -359,5 +359,312 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.7 配图）"
       }
     ]
+  },
+  {
+    "id": "jl-p4-jl-sl-wenjiaxiang",
+    "name": "吉林市舒兰市吉舒街道温家乡",
+    "aliases": [
+      "温家乡",
+      "舒兰温家乡"
+    ],
+    "regionPath": [
+      "吉林省",
+      "吉林市",
+      "舒兰市",
+      "吉舒街道",
+      "温家乡"
+    ],
+    "city": "吉林市",
+    "district": "舒兰市",
+    "town": "吉舒街道",
+    "coordinates": {
+      "lng": 126.82967,
+      "lat": 44.28578,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然聚落精确坐标（舒兰市吉舒街道）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "吉林市",
+      "舒兰市",
+      "闯关东温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于吉林省吉林市舒兰市吉舒街道南部丘陵过渡带，以“温家乡”为传统聚落名见录于开源地图库，系舒兰市首次入志的温姓地名村屯。",
+    "introduction": "温家乡位于吉林省吉林市舒兰市吉舒街道片区、吉黑高速与舒大线附近，毗邻宏兴村与六家子一带。舒兰古属满洲皇室贡山打牲乌拉辖境，清末放荒开禁后形成大批以姓氏命名的农垦屯落。虽名为“温家乡”，实为基层传统自然屯落（hamlet）地名沿用，在 OpenStreetMap 中有清晰实体坐标记录，为吉林市北部舒兰县域补充了珍贵的温氏地名锚点，其具体开基祖籍与户族沿革待查《舒兰县志》复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "舒兰市吉舒街道",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家乡”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省吉林市舒兰市吉舒街道管辖范围，地理坐",
+        "detail": "属吉林省吉林市舒兰市吉舒街道管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "吉舒街道政区概况（吉林省吉林市舒兰市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "吉舒街道政区概况（吉林省吉林市舒兰市）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%90%89%E8%88%92%E8%A1%97%E9%81%93",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：舒兰市温家乡",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：舒兰市温家乡",
+        "url": "https://www.openstreetmap.org/node/3962855698",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家乡”，位于吉林省吉林市舒兰市吉舒街道一带，经纬度 (126.82967, 44.28578)。",
+        "url": "https://www.openstreetmap.org/node/3962855698"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "jl-p4-jl-cy-wenjiawobao",
+    "name": "吉林市昌邑区孤店子镇温家窝堡",
+    "aliases": [
+      "温家窝堡",
+      "温家窝棚"
+    ],
+    "regionPath": [
+      "吉林省",
+      "吉林市",
+      "昌邑区",
+      "孤店子镇",
+      "温家窝堡"
+    ],
+    "city": "吉林市",
+    "district": "昌邑区",
+    "town": "孤店子镇",
+    "coordinates": {
+      "lng": 126.34012,
+      "lat": 44.03913,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（吉林市昌邑区孤店子镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "吉林市",
+      "昌邑区",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于吉林省吉林市昌邑区孤店子镇松花江北岸平原，与已有左家镇温家沟村分处不同乡镇，是典型关东“窝堡”型拓荒屯落。",
+    "introduction": "温家窝堡地处吉林省吉林市昌邑区孤店子镇，邻近姜家窝棚、三道沟一带，距松花江北岸灌区不远。在东北清代拓垦史中，“窝堡”或“窝棚”原指早期闯关东垦户搭设的简易栖身草棚，后随家族繁衍演变为固定自然屯。本屯在 OpenStreetMap 中标绘清晰，与昌邑区西侧左家镇温家沟村相距逾二十公里，属于独立的温姓命名自然聚落，具体移民原籍与现存温姓户数待进一步核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "昌邑区孤店子镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家窝堡”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省吉林市昌邑区孤店子镇管辖范围，地理坐",
+        "detail": "属吉林省吉林市昌邑区孤店子镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "孤店子镇政区概况（吉林省吉林市昌邑区）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "孤店子镇政区概况（吉林省吉林市昌邑区）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%AD%A4%E5%BA%97%E5%AD%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：昌邑区温家窝堡",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：昌邑区温家窝堡",
+        "url": "https://www.openstreetmap.org/node/3962856858",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家窝堡”，位于吉林省吉林市昌邑区孤店子镇一带，经纬度 (126.34012, 44.03913)。",
+        "url": "https://www.openstreetmap.org/node/3962856858"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "jl-p4-jl-cy2-houwenjiagou",
+    "name": "吉林市船营区搜登站镇后温家沟",
+    "aliases": [
+      "后温家沟",
+      "温家沟"
+    ],
+    "regionPath": [
+      "吉林省",
+      "吉林市",
+      "船营区",
+      "搜登站镇",
+      "后温家沟"
+    ],
+    "city": "吉林市",
+    "district": "船营区",
+    "town": "搜登站镇",
+    "coordinates": {
+      "lng": 126.02941,
+      "lat": 43.96569,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（吉林市船营区搜登站镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "吉林市",
+      "船营区",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于吉林省吉林市船营区西部搜登站镇丘陵沟谷间，属原永吉县西境驿站古道片区自然屯，坐标已获开源地理库核实。",
+    "introduction": "后温家沟坐落于吉林省吉林市船营区搜登站镇境内。搜登站自清代即为吉林通往伊通、长春方向的驿站重镇，沿线山谷多有清代及民国迁入的汉满农垦屯落。本屯冠以“后”字，通常与同沟系“前/老温家沟”相呼应，反映温姓族户沿山沟分支拓居的典型东北山村格局。该屯经纬坐标已由 OpenStreetMap 核录，与船营区越北镇沙河子温家沟史迹点分属不同乡镇，具体支系渊源待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "船营区搜登站镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“后",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“后温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省吉林市船营区搜登站镇管辖范围，地理坐",
+        "detail": "属吉林省吉林市船营区搜登站镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "搜登站镇政区概况（吉林省吉林市船营区）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "搜登站镇政区概况（吉林省吉林市船营区）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%90%9C%E7%99%BB%E7%AB%99%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：船营区后温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：船营区后温家沟",
+        "url": "https://www.openstreetmap.org/node/3962860208",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“后温家沟”，位于吉林省吉林市船营区搜登站镇一带，经纬度 (126.02941, 43.96569)。",
+        "url": "https://www.openstreetmap.org/node/3962860208"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

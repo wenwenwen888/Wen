@@ -18,10 +18,10 @@
     "district": "原阳县",
     "town": "原兴街道",
     "coordinates": {
-      "lng": 113.972,
-      "lat": 35.061,
-      "precision": "town",
-      "note": "定位至新乡市原阳县原兴街道温庄村片区街道级坐标，精确村址待实地采集。"
+      "lng": 113.94616,
+      "lat": 35.07913,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13311301）"
     },
     "clusterGroup": "河南新乡温姓分布",
     "dialectGroup": "待考",
@@ -98,7 +98,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-xx-fq-wenzhuang",
@@ -117,10 +117,10 @@
     "district": "封丘县",
     "town": "冯村乡",
     "coordinates": {
-      "lng": 114.611,
-      "lat": 35.148,
-      "precision": "town",
-      "note": "定位至新乡市封丘县冯村乡温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.48337,
+      "lat": 35.08516,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 10633003）"
     },
     "clusterGroup": "河南新乡温姓分布",
     "dialectGroup": "待考",
@@ -197,6 +197,450 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xx-wh-wensimen",
+    "name": "卫辉市太公镇温寺门村",
+    "aliases": [
+      "温寺门村",
+      "寺门"
+    ],
+    "regionPath": [
+      "河南省",
+      "新乡市",
+      "卫辉市",
+      "太公镇",
+      "温寺门村"
+    ],
+    "city": "新乡市",
+    "district": "卫辉市",
+    "town": "太公镇",
+    "coordinates": {
+      "lng": 114.03394,
+      "lat": 35.46871,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温寺门村 · ID 13292902）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "新乡市",
+      "卫辉市",
+      "中原温氏",
+      "新乡卫辉",
+      "明代洪门寺",
+      "汲郡温氏故里",
+      "P4重点村档"
+    ],
+    "summary": "位于河南省新乡市卫辉市太公镇东南部。据地名志记载，明代该地建有洪门寺，寺设四门渐成四村总称“寺门”，因本村温姓居民较多而得名“温寺门村”。",
+    "introduction": "温寺门村隶属河南省新乡市卫辉市太公镇，坐落于太行山南麓古汲郡（卫辉）腹地，紧邻太公镇东南。据博雅地名网收录的卫辉市地名志详载：明代当地修建洪门寺，寺院开辟四座山门，日久环绕四门各成村落，统称“寺门”；其中本村因聚居温姓村民最多，遂正式定名为“温寺门村”。卫辉古称汲郡，为中华温氏历史上著名的“汲郡望族”所在，温寺门村正是卫辉乡土保存至今的典型温姓古村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "卫辉市太公镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代环洪门寺四门建村，因温姓族人居多得名温寺门村，地处古汲郡温氏望族文化圈。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "洪门寺建成后四门渐成村落，本村因温姓聚居较多",
+        "detail": "洪门寺建成后四门渐成村落，本村因温姓聚居较多定名“温寺门村”。"
+      },
+      {
+        "period": "当代",
+        "title": "现为新乡市卫辉市太公镇下辖行政村",
+        "detail": "现为新乡市卫辉市太公镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-p4-xx-wh-wensimen.jpg",
+        "caption": "卫辉市太公镇温寺门村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "卫辉市太公镇温寺门村地名由来（明代洪门寺四门，因温姓较多得名）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "卫辉市太公镇温寺门村地名由来（明代洪门寺四门，因温姓较多得名）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzMxAqnoi3nk2O8SL4_msI5wkn54GIAy-4t9PCYgiL7hYe8QzRZ-HYygbkRJE9rwMPH5QLwTXHMftwrT4v_8wUMSIuw1tX-fVszYQ0dpn3DfdT31nAhvES3SVp5xlMlYZbrAfpokUH7cO8PnOY5bO4yvgS-ftVKPmpQ_DqvQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温寺门村明代温姓得名考",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明载明代建洪门寺设四门成四村总称寺门，因该村温姓较多得名温寺门村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzMxAqnoi3nk2O8SL4_msI5wkn54GIAy-4t9PCYgiL7hYe8QzRZ-HYygbkRJE9rwMPH5QLwTXHMftwrT4v_8wUMSIuw1tX-fVszYQ0dpn3DfdT31nAhvES3SVp5xlMlYZbrAfpokUH7cO8PnOY5bO4yvgS-ftVKPmpQ_DqvQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xx-wh-jishui-jijun",
+    "name": "卫辉市汲水镇汲郡古城（古汲郡温氏望族故地）",
+    "aliases": [
+      "古汲郡",
+      "汲水镇古城",
+      "卫辉府城"
+    ],
+    "regionPath": [
+      "河南省",
+      "新乡市",
+      "卫辉市",
+      "汲水镇",
+      "汲郡古城片区"
+    ],
+    "city": "新乡市",
+    "district": "卫辉市",
+    "town": "汲水镇",
+    "coordinates": {
+      "lng": 114.07,
+      "lat": 35.4,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "新乡市",
+      "卫辉市",
+      "中原温氏",
+      "新乡卫辉",
+      "汲郡望族",
+      "古代郡望",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省新乡市卫辉市汲水镇，为西晋泰始二年（266年）以来古汲郡治所所在。历代谱牒与姓氏文献明确记载“汲郡”为中华温氏四大核心郡望之一（与太原、河内、清河并列）。",
+    "introduction": "汲水镇位于河南省新乡市卫辉市中心，即西晋泰始二年（266年）置汲郡以来的历代汲县、卫州、卫辉府城所在。据家谱网、姓氏百科及历代温氏宗谱文献记载，温氏在汉晋至隋唐时期除河内郡、太原郡、清河郡外，在河南汲郡（今卫辉一带）亦形成声望显赫的世家望族，后世多以“汲郡”为温氏郡望或堂号。卫辉现存太公镇温寺门村与古汲郡城遥相呼应，印证了汲郡温氏深厚的历史积淀。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "卫辉市汲水镇"
+    },
+    "lineage": {
+      "founder": "待核（汉晋汲郡温氏望族）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "中华温氏四大历史郡望之一“汲郡温氏”核心治所故地。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古汲郡（今卫辉市）",
+          "dynastyOrPeriod": "西晋泰始二年（266年）置郡以来",
+          "detail": "中华温氏四大历史郡望之一“汲郡温氏”核心治所故地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "西晋泰始二年（266年）",
+        "title": "置汲郡治汲县（今卫辉市汲水镇），渐成温氏著名",
+        "detail": "置汲郡治汲县（今卫辉市汲水镇），渐成温氏著名郡望之一。"
+      },
+      {
+        "period": "当代",
+        "title": "卫辉市汲水镇保留古城格局，为“汲郡温氏”寻根",
+        "detail": "卫辉市汲水镇保留古城格局，为“汲郡温氏”寻根文化地标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温氏郡望与汲郡温氏望族源流记载",
+        "publisher": "家谱网",
+        "date": "2024",
+        "summary": "温氏郡望与汲郡温氏望族源流记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETo4mR4xFhOjtWCwJBkTWQ0z76nC5Su0QYEKCH2KQ-H6FW8_JjuI35AgPn5mwx4V-BZ8f4j5zkaq1Dcpu7i-J5Y6oQFa3NBLXE5JYdzvHELYhisRwreyxXFM7CMME-",
+        "grade": "B"
+      },
+      {
+        "title": "汲郡历史沿革与卫辉市汲水镇考",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "汲郡历史沿革与卫辉市汲水镇考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLgGH0MtpWrZgZoilaJ5oQmWnF3KMRWrIADmSd5uYxd4MF5S2YWKXt5z-CF1LG36XlMuKCFC4bsTEkG-mt_9D9FGfjhS9DZgxXOhDkUY_OUTEWe3sSekEuz4tlHq4S5ZBnnQUKWsiV",
+        "grade": "A"
+      },
+      {
+        "title": "温姓郡望（河内郡、太原郡、清河郡、汲郡）百科文献",
+        "publisher": "百科文献",
+        "date": "2024",
+        "summary": "温姓郡望（河内郡、太原郡、清河郡、汲郡）百科文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgJhk-8GvGzULDlUdzkTGNdBqUtaxvYEctyEA0EZMsQxE6Kb_KwMth30x31nq_90scUKOnuQoiimUh3o0dyAAcbF3aH-YH5m_5bBK5RnvPwoOAORDbOpSlcBcA6EuQUJsVNYe7",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "汲郡温氏望族文献核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "谱牒文献明确列“汲郡”为温氏历史望族郡望。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETo4mR4xFhOjtWCwJBkTWQ0z76nC5Su0QYEKCH2KQ-H6FW8_JjuI35AgPn5mwx4V-BZ8f4j5zkaq1Dcpu7i-J5Y6oQFa3NBLXE5JYdzvHELYhisRwreyxXFM7CMME-"
+      },
+      {
+        "item": "古汲郡治所今卫辉市核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证西晋以来汲郡治所位于今新乡市卫辉市。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLgGH0MtpWrZgZoilaJ5oQmWnF3KMRWrIADmSd5uYxd4MF5S2YWKXt5z-CF1LG36XlMuKCFC4bsTEkG-mt_9D9FGfjhS9DZgxXOhDkUY_OUTEWe3sSekEuz4tlHq4S5ZBnnQUKWsiV"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xx-yy-wendi",
+    "name": "原阳县大宾镇温堤村",
+    "aliases": [
+      "温堤村"
+    ],
+    "regionPath": [
+      "河南省",
+      "新乡市",
+      "原阳县",
+      "大宾镇",
+      "温堤村"
+    ],
+    "city": "新乡市",
+    "district": "原阳县",
+    "town": "大宾镇",
+    "coordinates": {
+      "lng": 114.03137,
+      "lat": 34.97512,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温堤村 · ID 13311057）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "新乡市",
+      "原阳县",
+      "中原温氏",
+      "新乡原阳",
+      "黄河故道",
+      "行政村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省新乡市原阳县大宾镇（原大宾乡），邮编453518。村落沿黄河防洪故堤而建，与孙堤、李堤二村相邻，因温姓聚居堤畔而得名，系原阳县正式建制行政村。",
+    "introduction": "温堤村隶属河南省新乡市原阳县西南部大宾镇（原大宾乡），地处黄河大堤北侧冲积平原，邮政编码453518。据维基百科及亿个村地名库记载，该村与孙堤村、李堤村、梁山村、金马张村等相邻，沿古防洪大堤依次排布，分别以驻堤大姓温、孙、李命名，生动体现了豫北黄河滩区依堤避水、聚族而居的历史风貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原阳县大宾镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "原阳县大宾镇黄河故堤沿线温姓行政村，与原兴街道温庄村共构原阳温氏聚落。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为新乡市原阳县大宾镇下辖行政村，邮编453",
+        "detail": "现为新乡市原阳县大宾镇下辖行政村，邮编453518。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "原阳县大宾镇（原大宾乡）下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "原阳县大宾镇（原大宾乡）下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFocChlY8qzVghYcb9OlXBoIfvyPzl1uBIoYjF9QcVHNtItykw38KprCeOjdx_ZLTKVy1MuiiyODIv4wbs332EAAHbeZySPixK-pege2-AZ8f87yxvlbAzHsLGLhdUpMShHZJPtf2tSiyAfpPsYNKAA",
+        "grade": "A"
+      },
+      {
+        "title": "原阳县大宾镇温堤村邮编453518",
+        "publisher": "IP138邮编库",
+        "date": "2024",
+        "summary": "原阳县大宾镇温堤村邮编453518",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMbxfnIiuo4IFZAVyrrERTJcxgPxbacSsiB3KL_i7b-A5B8AhW50pgXWvshgXKUr0jHY5JEJLLJgsGbU4LBESt-JlWGJHSU0XbFpqkzkfng7KdNKWkVcnM5yOeoNiqdxlloqQusprH",
+        "grade": "A"
+      },
+      {
+        "title": "原阳县大宾镇温堤村及周边孙堤、李堤村地名档案",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "原阳县大宾镇温堤村及周边孙堤、李堤村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWYnaE5LyN5Hxg40HygAEJGZ4O6Wuz05QbVJuWhHMh67oS-OfSWqOTdFExP5sVopJ4qTgZv1dbMP-VzeQQib_YvuCoD7FR0AdOcOEFpQNfgC3H_zzAvZsVsdroNb4wNnMSipfLtnoOyqpN9eQnxD5jhdRHhxYH",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温堤村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认为新乡市原阳县大宾镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFocChlY8qzVghYcb9OlXBoIfvyPzl1uBIoYjF9QcVHNtItykw38KprCeOjdx_ZLTKVy1MuiiyODIv4wbs332EAAHbeZySPixK-pege2-AZ8f87yxvlbAzHsLGLhdUpMShHZJPtf2tSiyAfpPsYNKAA"
+      },
+      {
+        "item": "沿堤三村格局核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "明确载温堤村与孙堤村、李堤村相邻。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWYnaE5LyN5Hxg40HygAEJGZ4O6Wuz05QbVJuWhHMh67oS-OfSWqOTdFExP5sVopJ4qTgZv1dbMP-VzeQQib_YvuCoD7FR0AdOcOEFpQNfgC3H_zzAvZsVsdroNb4wNnMSipfLtnoOyqpN9eQnxD5jhdRHhxYH"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xx-yj-lien",
+    "name": "延津县魏邱乡李恩村（明初李温二姓泽州迁建村）",
+    "aliases": [
+      "李恩村"
+    ],
+    "regionPath": [
+      "河南省",
+      "新乡市",
+      "延津县",
+      "魏邱乡",
+      "李恩村"
+    ],
+    "city": "新乡市",
+    "district": "延津县",
+    "town": "魏邱乡",
+    "coordinates": {
+      "lng": 114.30705,
+      "lat": 35.28758,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（李恩村 · ID 10363002）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "新乡市",
+      "延津县",
+      "中原温氏",
+      "新乡延津",
+      "隐性温姓村",
+      "明初泽州移民",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省新乡市延津县魏邱乡。虽以“李恩”为村名，据博雅地名网详载，明代初期实由李、温两姓自山西泽州（今晋城）共同迁此建村，系典型的豫北隐性温姓移民村。",
+    "introduction": "李恩村隶属河南省新乡市延津县魏邱乡，位于黄河故道北岸豫北平原。该村虽未在村名中显露“温”字，但据博雅地名网收录的延津县魏邱乡及李恩村地名沿革档案明确记载：明代初期，李、温两姓先民自山西泽州（今山西晋城一带）长途迁徙至此垦荒定居、共建村庄。该记载为考证明初太行泽州温氏东下豫北延津提供了珍贵的隐性村落实证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "延津县魏邱乡"
+    },
+    "lineage": {
+      "founder": "待核（明初泽州李、温二姓共祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明初由山西泽州迁入延津，与李姓合力建村，属豫北珍贵隐性温姓移民村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省泽州（今晋城市）",
+          "dynastyOrPeriod": "明代初期",
+          "detail": "明初由山西泽州迁入延津，与李姓合力建村，属豫北珍贵隐性温姓移民村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初",
+        "title": "李、温两姓先民自山西泽州迁至延津魏邱一带共同",
+        "detail": "李、温两姓先民自山西泽州迁至延津魏邱一带共同建村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为新乡市延津县魏邱乡下辖行政村",
+        "detail": "现为新乡市延津县魏邱乡下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "延津县魏邱乡李恩村地名由来（明初李温两姓自山西泽州迁建）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "延津县魏邱乡李恩村地名由来（明初李温两姓自山西泽州迁建）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYcCWmbrgTvlff974WPerjW1a5NIBZ8bVUjePCFrtAaddPRWckZL22Vpv8e6cfcJOH7dw_Zuu5M7ntnSdOZErOGJr_mwPiYp0xQW6QYTLXVukid5U17uHk6OHzuLQCx3K4YARkhwu3rySNQA_PHp4=",
+        "grade": "A"
+      },
+      {
+        "title": "延津县魏邱乡行政村概况",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "延津县魏邱乡行政村概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQJUWrQQSsJn9AXCb-dzFLOoS2RxW5cbh807AUP6ZUi7jr5MT0g4yMDQDD7lvc91eaeWqkwwX1mAtdWJ7s2AuyJwC43z8044T_Py7fK2I6syZ8yOW-WojdoqPdE59tyKjYqsTWeSz9UU4qz2gaKjo=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "明初泽州温姓共建村史料",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明确记载明初李、温两姓自山西泽州迁此建村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYcCWmbrgTvlff974WPerjW1a5NIBZ8bVUjePCFrtAaddPRWckZL22Vpv8e6cfcJOH7dw_Zuu5M7ntnSdOZErOGJr_mwPiYp0xQW6QYTLXVukid5U17uHk6OHzuLQCx3K4YARkhwu3rySNQA_PHp4="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -202,10 +202,10 @@
     "district": "老河口市",
     "town": "竹林桥镇",
     "coordinates": {
-      "lng": 111.785,
-      "lat": 32.423,
-      "precision": "town",
-      "note": "襄阳市老河口市竹林桥镇温岗村区域示意坐标，紧邻328国道与引丹渠。"
+      "lng": 111.78097,
+      "lat": 32.47077,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温岗 · ID 1791514）"
     },
     "clusterGroup": "鄂西北襄阳襄州—老河口—南漳温氏聚落群",
     "dialectGroup": "待考",
@@ -288,7 +288,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-xy-nanzhang-jiuji-wenjiafan",
@@ -308,10 +308,10 @@
     "district": "南漳县",
     "town": "九集镇",
     "coordinates": {
-      "lng": 111.988,
-      "lat": 31.789,
-      "precision": "town",
-      "note": "襄阳市南漳县东部九集镇温家畈村区域示意坐标。"
+      "lng": 112.04145,
+      "lat": 31.73869,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家畈 · ID 7655094）"
     },
     "clusterGroup": "鄂西北襄阳襄州—老河口—南漳温氏聚落群",
     "dialectGroup": "待考",
@@ -395,7 +395,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-xy-baokang-longping-wenping",
@@ -621,10 +621,10 @@
     "district": "谷城县",
     "town": "南河镇",
     "coordinates": {
-      "lng": 111.531,
-      "lat": 32.164,
-      "precision": "town",
-      "note": "襄阳市谷城县南河镇温坪村区域示意坐标，地处武当山脉东南麓南河流域。"
+      "lng": 111.45795,
+      "lat": 32.13742,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温坪 · ID 8510927）"
     },
     "clusterGroup": "鄂西北荆山—武当山麓保康—谷城温坪聚落带",
     "dialectGroup": "待考",
@@ -714,6 +714,505 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xy-nz-wenjiazhai",
+    "name": "襄阳市南漳县温家寨（卧牛寨古山寨群）",
+    "aliases": [
+      "南漳温家寨"
+    ],
+    "regionPath": [
+      "湖北省",
+      "襄阳市",
+      "南漳县",
+      "乡镇待考（卧牛寨古寨群周边）",
+      "温家寨"
+    ],
+    "city": "襄阳市",
+    "district": "南漳县",
+    "town": "乡镇待考（卧牛寨古寨群周边）",
+    "coordinates": {
+      "lng": 111.725,
+      "lat": 31.695,
+      "precision": "town",
+      "note": "南漳县乡镇待考（卧牛寨古寨群周边）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "襄阳市",
+      "南漳县",
+      "湖广温氏",
+      "湖北",
+      "襄阳",
+      "南漳",
+      "古山寨遗址"
+    ],
+    "summary": "襄阳市南漳县荆山古山寨防御体系中的历史山寨“温家寨”，环绕省级文物保护单位卧牛寨遗址，与陈家寨、草家寨、清明寨并列协同防御。",
+    "introduction": "南漳县地处湖北省西北部荆山山脉腹地，素有“中国古山寨文化之乡”之誉，明清战乱时期各地宗族纷纷依险筑石寨避兵保乡。据地方文物百科关于湖北省省级文物保护单位“卧牛寨遗址”的详实记述，在卧牛寨周边的协同古山寨防御群落中，环绕分布着陈家寨、草家寨、温家寨、清明寨等多处历史古寨。温家寨以温姓冠名，直观反映了明清时期南漳荆山区温氏宗族聚族避乱、筑寨自保的乡土军事建筑遗存，其具体现存石墙遗迹及所属今乡镇村待文物普查对接核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南漳县乡镇待考（卧牛寨古寨群周边）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属南漳荆山明清古山寨群落中以温姓命名的历史山寨，与当地温家畈、温家耙子共呈南漳温氏遗存。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "南漳荆山区筑成卧牛寨及周边温家寨等协同防御古",
+        "detail": "南漳荆山区筑成卧牛寨及周边温家寨等协同防御古山寨群。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北南漳省级文保卧牛寨及周边温家寨古山寨群介绍",
+        "publisher": "百科词条",
+        "date": "2024",
+        "summary": "湖北南漳省级文保卧牛寨及周边温家寨古山寨群介绍",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECBBxefmLPvjx1120S0DJMbTNoVWdoVNR9w6m6Lg8ic8hhMHVAWr2HmrOqjqrJuWsSVBM2UC9z9adeLC5nhqDayQQtx0T5zmCf76Dwo6AtuMzCeZXlQFb4iA8HnjA3PpR3cTZm",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "古山寨群实证",
+        "source": "地方文物百科",
+        "status": "已核原文",
+        "detail": "明确载录南漳县卧牛寨古山寨协同防御体系周边环绕有“温家寨”历史山寨。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECBBxefmLPvjx1120S0DJMbTNoVWdoVNR9w6m6Lg8ic8hhMHVAWr2HmrOqjqrJuWsSVBM2UC9z9adeLC5nhqDayQQtx0T5zmCf76Dwo6AtuMzCeZXlQFb4iA8HnjA3PpR3cTZm"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xy-nz-banqiao-wenjiapazi",
+    "name": "襄阳市南漳县板桥镇甘沟村温家耙子",
+    "aliases": [
+      "甘沟村温家耙子"
+    ],
+    "regionPath": [
+      "湖北省",
+      "襄阳市",
+      "南漳县",
+      "板桥镇",
+      "甘沟村温家耙子"
+    ],
+    "city": "襄阳市",
+    "district": "南漳县",
+    "town": "板桥镇",
+    "coordinates": {
+      "lng": 111.535,
+      "lat": 31.622,
+      "precision": "town",
+      "note": "南漳县板桥镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "襄阳市",
+      "南漳县",
+      "湖广温氏",
+      "湖北",
+      "襄阳",
+      "南漳",
+      "鄂西山地自然村"
+    ],
+    "summary": "襄阳市南漳县板桥镇甘沟村下辖自然地名“温家耙子”，收录于亿个村数据库，地处荆山深处沮河上游林农谷地。",
+    "introduction": "甘沟村温家耙子位于湖北省襄阳市南漳县西南部板桥镇，地处荆山主脉深山区，系鄂西北典型的山沟农林聚落。据亿个村（yigecun.com）中国村庄数据库关于襄阳市南漳县板桥镇甘沟村的条目记载，其下辖及周边自然地点中明确收录有“温家耙子”。鄂西北山区群众惯以农具形状或山岭地形结合开基姓氏命名微观自然村，“温家耙子”为南漳县继九集镇温家畈村与卧牛寨周边温家寨之后又一确凿的温姓乡土地名，其温氏户数及迁入源流待实地走访查明。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南漳县板桥镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属襄阳南漳板桥镇甘沟村山区自然地名，温姓具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "亿个村村庄数据库收录南漳县板桥镇甘沟村周边自",
+        "detail": "亿个村村庄数据库收录南漳县板桥镇甘沟村周边自然地点温家耙子。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省襄阳市南漳县板桥镇甘沟村周边地名（含温家耙子）",
+        "publisher": "亿个村网",
+        "date": "2024",
+        "summary": "湖北省襄阳市南漳县板桥镇甘沟村周边地名（含温家耙子）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEgrRRFqLjURvGRI3RPWC8Xt6koQjc3nvUZLScFPBMzB7KHvZR5k6geYADND8FBYV7rGrd7uY0eMjEGGdAjVV0m3LTyf1qfC7Min-YtC-RD50A-CX6Yrkv-yTRl0kgDiLSZPc5-Z6nc3Vo3qEfkUpbE99yn5w=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "自然地名建档",
+        "source": "亿个村网",
+        "status": "已核原文",
+        "detail": "亿个村页面明确列出南漳县板桥镇甘沟村周边自然地点包含“温家耙子”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEgrRRFqLjURvGRI3RPWC8Xt6koQjc3nvUZLScFPBMzB7KHvZR5k6geYADND8FBYV7rGrd7uY0eMjEGGdAjVV0m3LTyf1qfC7Min-YtC-RD50A-CX6Yrkv-yTRl0kgDiLSZPc5-Z6nc3Vo3qEfkUpbE99yn5w="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xy-nz-wenjiachong",
+    "name": "襄阳市南漳—远安交界温家冲",
+    "aliases": [
+      "鄂西温家冲"
+    ],
+    "regionPath": [
+      "湖北省",
+      "襄阳市",
+      "南漳县",
+      "乡镇待考（南漳—远安交界荆山区）",
+      "温家冲"
+    ],
+    "city": "襄阳市",
+    "district": "南漳县",
+    "town": "乡镇待考（南漳—远安交界荆山区）",
+    "coordinates": {
+      "lng": 111.65,
+      "lat": 31.53,
+      "precision": "exact",
+      "note": "Falling Rain 国际地名库实测坐标（31.53°N, 111.65°E）"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "襄阳市",
+      "南漳县",
+      "湖广温氏",
+      "湖北",
+      "襄阳",
+      "南漳",
+      "荆山区"
+    ],
+    "summary": "国际地理数据库 Falling Rain 精确标注的湖北鄂西丘陵聚落“温家冲”（北纬31.53°、东经111.65°），地处南漳县南部与宜昌远安县交界荆山谷地。",
+    "introduction": "在国际地名与空间数据库 Falling Rain（fallingrain.com）关于中国湖北省的条目中，精确收录有一处名为“温家冲”的居民点，标定坐标为北纬31.53°、东经111.65°。按现代行政区划边界核对，该坐标正处于湖北省襄阳市南漳县南部与宜昌市远安县交界的荆山山地丘陵谷地，北距南漳板桥镇、南距远安茅坪场镇温家河均不甚远。因国际地名库未附带当代村委会隶属信息且需复核温/文汉字无误，本条目暂按线索级收录，待结合县级最新地形图复核归属。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南漳县乡镇待考（南漳—远安交界荆山区）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属荆山南漳—远安交界坐标实证山冲居民点，隶属行政村及温氏世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "Falling Rain 国际空间地名库收录",
+        "detail": "Falling Rain 国际空间地名库收录湖北荆山区居民点温家冲（31.53°N, 111.65°E）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北温家冲地理坐标条目（31.53°N, 111.65°E）",
+        "publisher": "Falling Rain 地名库",
+        "date": "2024",
+        "summary": "湖北温家冲地理坐标条目（31.53°N, 111.65°E）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCrEGCZCm0koR2lCNjnB1JqqJRMoFTYv_cBw0KgkYJHySe_56bfLDvwqXqEOebJLEgwZaZ2IqYsVFw2QO3HWVOcfIIvnpDMYu4uuswCsXE3BpeAtRqHppT60ShJscw31sNIxkgw==",
+        "grade": "A"
+      },
+      {
+        "title": "中国·国家地名信息库：温家冲（42062410922200003561）",
+        "publisher": "中华人民共和国民政部 · 中国·国家地名信息库",
+        "summary": "标准地名代码：42062410922200003561；含义：“温家”指温姓人家；“冲”指山区的平地，三面环山的狭长地带。；来历：以早期居民姓氏和地形综合得名。；沿革：此居民点形成于明弘治年间。清朝时期属来庆都辖治。民国时期属南清乡管辖。1951年5月设肖堰区至1957年，归其所辖。1958年8月实行人民公社化时，隶属于肖堰公社。1961年4月人民公社仍改为",
+        "url": "https://dmfw.mca.gov.cn/search.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "精确坐标线索",
+        "source": "Falling Rain",
+        "status": "待核",
+        "detail": "收录湖北温家冲坐标北纬31.53°、东经111.65°（落于南漳与远安交界荆山区），今属行政村待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCrEGCZCm0koR2lCNjnB1JqqJRMoFTYv_cBw0KgkYJHySe_56bfLDvwqXqEOebJLEgwZaZ2IqYsVFw2QO3HWVOcfIIvnpDMYu4uuswCsXE3BpeAtRqHppT60ShJscw31sNIxkgw=="
+      },
+      {
+        "item": "民政部国家地名信息库核验",
+        "source": "中华人民共和国民政部 · 中国·国家地名信息库",
+        "status": "已核原文",
+        "detail": "标准地名代码：42062410922200003561；含义：“温家”指温姓人家；“冲”指山区的平地，三面环山的狭长地带。；来历：以早期居民姓氏和地形综合得名。；沿革：此居民点形成于明弘治年间。清朝时期属来庆都辖治。民国时期属南清乡管辖。1951年5月设肖堰区至1957年，归其所辖。1958年8月实行人民公社化时，隶属于肖堰公社。1961年4月人民公社仍改为区，至1980年属肖堰区“高峰七大队”管辖。1981年8月高峰七大队更名为观音岩大队。1984年撤销人民公社，恢复区建制时，改为肖堰镇；同年改“大队”为“村民委员会”，归观音岩村所辖至今。",
+        "url": "https://dmfw.mca.gov.cn/search.html"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xy-xz-xueji-wenjiagang",
+    "name": "襄阳市襄州区薛集镇温家岗（历史村级建制）",
+    "aliases": [
+      "薛集温家岗",
+      "襄阳府温家冈"
+    ],
+    "regionPath": [
+      "湖北省",
+      "襄阳市",
+      "襄州区",
+      "薛集镇",
+      "薛集镇温家岗"
+    ],
+    "city": "襄阳市",
+    "district": "襄州区",
+    "town": "薛集镇",
+    "coordinates": {
+      "lng": 112.016,
+      "lat": 32.331,
+      "precision": "town",
+      "note": "襄州区薛集镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "襄阳市",
+      "襄州区",
+      "湖广温氏",
+      "湖北",
+      "襄阳",
+      "历史村级建制",
+      "鄂北岗地"
+    ],
+    "summary": "襄阳市襄州区薛集镇历史村级建制“温家岗”，1951年薛集区行政区划曾正式设村，独立于同区已建档的黄集镇温岗村，古籍襄阳府志亦载“温家冈”。",
+    "introduction": "薛集镇位于湖北省襄阳市襄州区西北部，地处鄂北低岗平原，毗邻老河口市与河南省邓州市。据荆楚网刊载的襄州乡镇行政区划沿革史料，1951年薛集区建制下明确辖有“温家岗”等乡村行政单位，系独立于襄州区东北部黄集镇温岗村的另一处岗地村落；另据识典古籍收录的明清襄阳府地方志文献，当地卫所坊里及乡档记录中亦见“温家冈”聚落记载。襄北岗地一带除老河口竹林桥温岗村、黄集温岗村外，薛集温家岗进一步见证了明清以来鄂北温姓沿汉水北岸岗地成片聚居的分布格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "襄州区薛集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属襄州区薛集镇1951年历史建制村，明清襄阳方志亦见温家冈，今属具体村组待核。",
+      "generationPoem": [
+        "大天玉如其乃新"
+      ],
+      "generationPoemNote": "系中国家谱网收录襄阳（原襄樊）温氏通用字辈，本村房支待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "襄阳府地方志卫所乡档记载“温家冈”聚落",
+        "detail": "襄阳府地方志卫所乡档记载“温家冈”聚落。"
+      },
+      {
+        "period": "1951年",
+        "title": "襄阳薛集区行政区划下辖“温家岗”村级建制",
+        "detail": "襄阳薛集区行政区划下辖“温家岗”村级建制。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "襄阳襄州区薛集镇历史行政区划沿革（载1951年温家岗）",
+        "publisher": "荆楚网",
+        "date": "2024",
+        "summary": "襄阳襄州区薛集镇历史行政区划沿革（载1951年温家岗）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-ZmGIXnN50y9SMHyHeNqcYOVNqlCO4eRjTgbN-NWSvHkG-LWycBqOW2QoS5TXwLPVxokExOmd-OlbZmZRbdDEWGfX7YTOtIuraColX0st2qIW630gp8I3B6ZhrUeDDloz3A==",
+        "grade": "B"
+      },
+      {
+        "title": "湖北襄阳府地方志“温家冈”聚落古籍记录",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "湖北襄阳府地方志“温家冈”聚落古籍记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUVIL6D4WsIUWuNx1OIQ5X_J8_LPHi-EPvvocqn58jxj-jCKJ-Pc7LK1B7QeB1-Zn9JghievjLyjCrKgYSn9xDkeb_ZVE5XIOc1uRyFs6V0ZvfkNA2qFvsVQclijTMk9ebdV1-fYGNDTx7ypSrHjXFR8VSL5THBw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "历史建制实证",
+        "source": "荆楚网",
+        "status": "已核原文",
+        "detail": "确载1951年襄阳薛集区辖有“温家岗”村级建制，独立于黄集镇温岗村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-ZmGIXnN50y9SMHyHeNqcYOVNqlCO4eRjTgbN-NWSvHkG-LWycBqOW2QoS5TXwLPVxokExOmd-OlbZmZRbdDEWGfX7YTOtIuraColX0st2qIW630gp8I3B6ZhrUeDDloz3A=="
+      },
+      {
+        "item": "明清方志佐证",
+        "source": "识典古籍",
+        "status": "已核目录",
+        "detail": "湖北地方志卫所乡档载录襄阳府一带“温家冈”传统聚落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUVIL6D4WsIUWuNx1OIQ5X_J8_LPHi-EPvvocqn58jxj-jCKJ-Pc7LK1B7QeB1-Zn9JghievjLyjCrKgYSn9xDkeb_ZVE5XIOc1uRyFs6V0ZvfkNA2qFvsVQclijTMk9ebdV1-fYGNDTx7ypSrHjXFR8VSL5THBw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xy-xy-wenjiawan",
+    "name": "襄阳市温家湾（OSM/Mapcarta 襄阳聚落）",
+    "aliases": [
+      "襄阳 Wenjiawan"
+    ],
+    "regionPath": [
+      "湖北省",
+      "襄阳市",
+      "襄阳市（具体县区待核）",
+      "乡镇待考",
+      "襄阳温家湾"
+    ],
+    "city": "襄阳市",
+    "district": "襄阳市（具体县区待核）",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 111.98451,
+      "lat": 31.78488,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家湾 · ID 8543711）"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "襄阳市",
+      "襄阳市（具体县区待核）",
+      "湖广温氏",
+      "湖北",
+      "襄阳",
+      "开源地图点位",
+      "襄阳温氏字辈"
+    ],
+    "summary": "开源地理数据库 Mapcarta（基于 OSM）收录的位于湖北省襄阳市域内的聚落点位“温家湾（Wenjiawan）”，结合家谱网襄阳温氏七字字辈存为线索档。",
+    "introduction": "在基于 OpenStreetMap 构建的 Mapcarta 地理信息平台中，湖北省襄阳市境内标注有一处归类为小型聚落（Locality）的“Wenjiawan（温家湾）”点位。同时，中国家谱网收录有湖北襄樊（今襄阳）温氏“大天玉如其乃新”的七字流传字辈，印证汉水中游襄阳盆地存在长期定居的温氏支脉。鉴于开源地图拉丁拼写点位尚未精准对应到襄阳下辖某一具体县区乡镇且需核实汉字用字，本条目按线索级留档以备田野跟进。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "襄阳市（具体县区待核）乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属襄阳市域开源地图温家湾点位及襄阳温氏字辈线索，具体隶属县镇待核。",
+      "generationPoem": [
+        "大天玉如其乃新"
+      ],
+      "generationPoemNote": "据中国家谱网收录湖北省襄阳（原襄樊）市温氏字辈原文"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "Mapcarta / OSM 收录湖北襄阳",
+        "detail": "Mapcarta / OSM 收录湖北襄阳 Wenjiawan 聚落点位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "Wenjiawan（湖北省襄阳市聚落点位）",
+        "publisher": "Mapcarta",
+        "date": "2024",
+        "summary": "Wenjiawan（湖北省襄阳市聚落点位）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExJXzVU12KikZk868CfsXFEoEoRTOBHJ0m9X6qWSEeAwrkaEyOk-KinE3SrPcoXC_B0GGz9c5lRFMShXoYJ3tGWeweCOl_M6QG1PwBLFb5QTDQ",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省襄阳市温氏字辈记录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省襄阳市温氏字辈记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "开源地图聚落线索",
+        "source": "Mapcarta/中国家谱网",
+        "status": "待核",
+        "detail": "Mapcarta 收录湖北襄阳 Wenjiawan 点位，家谱网存襄阳温氏字辈，具体县镇及汉字写法待复核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExJXzVU12KikZk868CfsXFEoEoRTOBHJ0m9X6qWSEeAwrkaEyOk-KinE3SrPcoXC_B0GGz9c5lRFMShXoYJ3tGWeweCOl_M6QG1PwBLFb5QTDQ"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

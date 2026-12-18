@@ -114,5 +114,404 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-ms-rs-wjq",
+    "name": "四川省眉山市仁寿县文林街道（《同治仁寿县志》温家桥）",
+    "aliases": [
+      "仁寿温家桥"
+    ],
+    "regionPath": [
+      "四川省",
+      "眉山市",
+      "仁寿县",
+      "文林街道",
+      "文林街道片区温家桥（《同治仁寿县志》津梁古地名）"
+    ],
+    "city": "眉山市",
+    "district": "仁寿县",
+    "town": "文林街道",
+    "coordinates": {
+      "lng": 104.1449,
+      "lat": 29.9956,
+      "precision": "town",
+      "note": "眉山市仁寿县文林街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "眉山市",
+      "仁寿县",
+      "巴蜀温氏",
+      "粤籍客属入川",
+      "古桥地名",
+      "方志津梁",
+      "P4扫村档案"
+    ],
+    "summary": "清《同治仁寿县志》津梁志明确著录“温家桥”，为眉山市仁寿县落到具体桥梁地标的首条官修方志温氏地名，与内江清代族谱所载粤籍贵和公迁仁寿支脉呼应。",
+    "introduction": "仁寿县地处川中浅丘腹地，清代曾吸纳大批广东五华、揭西等粤籍客属移民。既有档案虽已由清咸丰内江《温氏族谱》获知广东五华贵和公后裔迁入仁寿，但长期缺乏具体地名落点。据识典古籍所录清《同治仁寿县志》津梁门明确记载仁寿境内建有“温家桥”，印证清代仁寿温氏聚落已具相当规模并留名乡里交通要津，为仁寿县温氏田野定位提供了关键锚点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "仁寿县文林街道"
+    },
+    "lineage": {
+      "founder": "待核（与粤籍贵和公迁仁寿支脉之对应待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《同治仁寿县志》著录“温家桥”，与贵和公迁仁寿支脉同属仁寿温氏核心线索。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清同治年间",
+        "title": "《同治仁寿县志》津梁志著录“温家桥”",
+        "detail": "《同治仁寿县志》津梁志著录“温家桥”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《同治仁寿县志》津梁志（温家桥）",
+        "publisher": "识典古籍",
+        "date": "清同治",
+        "summary": "《同治仁寿县志》津梁志（温家桥）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvZU7WFAOYvoPYECSXF-0dDoTVWslaYHvijb2amhtYUY1zNnUoyIeJAOb6ABNxz6X14w8gpRcjMmNcjl2oR6qbo3HYM616G85rHBfv4f3ATKXWy68i9niLam535NjP86Sf3Hri20kWJVUrtzGp",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "津梁古桥实证",
+        "source": "《同治仁寿县志》",
+        "status": "已核原文",
+        "detail": "津梁门明确著录仁寿县“温家桥”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvZU7WFAOYvoPYECSXF-0dDoTVWslaYHvijb2amhtYUY1zNnUoyIeJAOb6ABNxz6X14w8gpRcjMmNcjl2oR6qbo3HYM616G85rHBfv4f3ATKXWy68i9niLam535NjP86Sf3Hri20kWJVUrtzGp"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ms-hy-hc",
+    "name": "四川省眉山市洪雅县洪川镇（《洪雅县志》李映奎妻温氏暨典史温均脉络）",
+    "aliases": [
+      "洪雅温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "眉山市",
+      "洪雅县",
+      "洪川镇",
+      "洪川镇（《洪雅县志》温氏暨绵州籍典史温均脉络）"
+    ],
+    "city": "眉山市",
+    "district": "洪雅县",
+    "town": "洪川镇",
+    "coordinates": {
+      "lng": 103.3731,
+      "lat": 29.9066,
+      "precision": "town",
+      "note": "眉山市洪雅县洪川镇参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "眉山市",
+      "洪雅县",
+      "巴蜀温氏",
+      "洪雅破零",
+      "青衣江流域",
+      "方志互证",
+      "P4扫村档案"
+    ],
+    "summary": "清代《洪雅县志》人物传详载洪雅李映奎妻温氏，另《大清缙绅全书》载四川绵州人温均出任洪雅县典史，双重古籍实证打破眉山市洪雅县温氏档案空白。",
+    "introduction": "洪川镇位于青衣江中游，历为洪雅县治所在。此前眉山市仅仁寿一县入档，洪雅、东坡、丹棱皆为空白。据识典古籍所录《洪雅县志》人物列女传载有洪雅县人李映奎妻温氏嘉行；同时清代《大清缙绅全书》明确记载四川绵州人温均任洪雅县典史（温均亦见于《同治直隶绵州志》选举考）。本地乡族联姻与川籍温氏宦迹互证，确立了洪雅县域清代温氏的可靠文献坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "洪雅县洪川镇"
+    },
+    "lineage": {
+      "founder": "待核（另见绵州人温均任洪雅县典史）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《洪雅县志》载李映奎妻温氏，《大清缙绅全书》载绵州籍典史温均，填补洪雅县空白。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《洪雅县志》人物传载李映奎妻温氏",
+        "detail": "《洪雅县志》人物传载李映奎妻温氏。"
+      },
+      {
+        "period": "清代",
+        "title": "《大清缙绅全书》载四川绵州人温均出任洪雅县典",
+        "detail": "《大清缙绅全书》载四川绵州人温均出任洪雅县典史。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《洪雅县志》人物列女传（李映奎妻温氏）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《洪雅县志》人物列女传（李映奎妻温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZeQjhzkrL5MP-gSFTOhaGnbp8kXvsF6fZOtxeNG36u9dL__kG5qfXkh8vGjElfvm82NLodzAkc3mdPY1WPOPzCMPMMDINjIDWBmZg-2XtAAl7PJgQHFAUFbIzZrzwB6HhsY4d6mZxNlhOYPX-g5mkkhK_PsAT9r3azSd61Yo0vw==",
+        "grade": "A"
+      },
+      {
+        "title": "《大清缙绅全书》绵州温均任洪雅县典史记载",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《大清缙绅全书》绵州温均任洪雅县典史记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwDdeI1GCCGpP-PBKNLq2nZRGsKonfPsG8r-as7Asld-5vknUKcer6rrHTzfz7u7SNyXyLrs9leIUvuK_xXViLlw1U_q9Qv7_Ezd0FpT8iqQWtT4QV5VFB4YhvxMZO7PSxtbcSKV01vfVGPxwaDs93zN7E",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志人物实证",
+        "source": "《洪雅县志》",
+        "status": "已核原文",
+        "detail": "载洪雅李映奎妻温氏事迹，实现洪雅县破零。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZeQjhzkrL5MP-gSFTOhaGnbp8kXvsF6fZOtxeNG36u9dL__kG5qfXkh8vGjElfvm82NLodzAkc3mdPY1WPOPzCMPMMDINjIDWBmZg-2XtAAl7PJgQHFAUFbIzZrzwB6HhsY4d6mZxNlhOYPX-g5mkkhK_PsAT9r3azSd61Yo0vw=="
+      },
+      {
+        "item": "职官籍贯佐证",
+        "source": "《大清缙绅全书》",
+        "status": "已核原文",
+        "detail": "载绵州温均任洪雅县典史。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwDdeI1GCCGpP-PBKNLq2nZRGsKonfPsG8r-as7Asld-5vknUKcer6rrHTzfz7u7SNyXyLrs9leIUvuK_xXViLlw1U_q9Qv7_Ezd0FpT8iqQWtT4QV5VFB4YhvxMZO7PSxtbcSKV01vfVGPxwaDs93zN7E"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ms-dp-th",
+    "name": "四川省眉山市东坡区通惠街道（《嘉庆眉州属志》眉州温氏暨宋代温氏墓志脉络）",
+    "aliases": [
+      "古眉州温氏",
+      "眉山东坡温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "眉山市",
+      "东坡区",
+      "通惠街道",
+      "通惠街道古眉州城（《嘉庆眉州属志》眉州温氏脉络）"
+    ],
+    "city": "眉山市",
+    "district": "东坡区",
+    "town": "通惠街道",
+    "coordinates": {
+      "lng": 103.8485,
+      "lat": 30.0754,
+      "precision": "town",
+      "note": "眉山市东坡区通惠街道古眉州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "眉山市",
+      "东坡区",
+      "巴蜀温氏",
+      "东坡破零",
+      "古眉州",
+      "宋清文脉",
+      "P4扫村档案"
+    ],
+    "summary": "清《嘉庆眉州属志》著录眉州温氏科第及人物，与宋代黄庭坚《山谷全书》所撰《宋故南阳黄府君夫人温氏墓志铭》相映，实证眉州主城东坡区温氏渊源悠久。",
+    "introduction": "东坡区通惠街道地处岷江中游古眉州城核心。眉州自宋代以科举文风鼎盛闻名巴蜀。据识典古籍收录《嘉庆眉州属志》载有眉州温氏科第与人物脉络；而早在北宋时期，黄庭坚《山谷全书》即撰有《宋故南阳黄府君夫人温氏墓志铭》，详述太原温氏望族家风。眉州旧志与宋人别集相印证，为眉山市主城区东坡区温氏补建了珍贵的历史纵深。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东坡区通惠街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《嘉庆眉州属志》载古眉州温氏人物，《山谷全书》存宋太原温氏墓志铭文脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡望（具体入眉始祖待核）",
+          "dynastyOrPeriod": "宋至清代",
+          "detail": "《嘉庆眉州属志》载古眉州温氏人物，《山谷全书》存宋太原温氏墓志铭文脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "宋代",
+        "title": "黄庭坚撰《宋故南阳黄府君夫人温氏墓志铭》收入",
+        "detail": "黄庭坚撰《宋故南阳黄府君夫人温氏墓志铭》收入《山谷全书》。"
+      },
+      {
+        "period": "清嘉庆年间",
+        "title": "《嘉庆眉州属志》著录古眉州温氏人物与科第记录",
+        "detail": "《嘉庆眉州属志》著录古眉州温氏人物与科第记录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《嘉庆眉州属志》眉州温氏人物科第记载",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆眉州属志》眉州温氏人物科第记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCrjuIGD_H4BE8xKgytcpDSoo3V7-Dfipylq_SnhjLFuIIlOLW3Vd_lg7Jt2hitWPs3-E0yIwxS79Ran3orfrwaFoy5zzywSHV1-9oVozTddlqBkE5eu8d3jG2oVsQnYhB4RaCtPaYvkjHz9wA7ApnBDYpu2Pm_k71yUlYryHA1ytrg==",
+        "grade": "A"
+      },
+      {
+        "title": "《山谷全书》宋故南阳黄府君夫人温氏墓志铭",
+        "publisher": "识典古籍",
+        "date": "北宋",
+        "summary": "《山谷全书》宋故南阳黄府君夫人温氏墓志铭",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkg8xKypmYCKqbsRQln8JuglddOzY0A8KtTflOBeEamDzVPU5LZsas_-7CFUm7m5sc5cz1C-SfnDHDAR1BDppWN0lp7RKHBXXPZuaQjCO499QXENhlGhh_oAX0xiU1pj1aKftqQVXSIkTK1og6yQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "州志人物实证",
+        "source": "《嘉庆眉州属志》",
+        "status": "已核原文",
+        "detail": "载眉州温氏人物与科第，实现眉山东坡区破零。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCrjuIGD_H4BE8xKgytcpDSoo3V7-Dfipylq_SnhjLFuIIlOLW3Vd_lg7Jt2hitWPs3-E0yIwxS79Ran3orfrwaFoy5zzywSHV1-9oVozTddlqBkE5eu8d3jG2oVsQnYhB4RaCtPaYvkjHz9wA7ApnBDYpu2Pm_k71yUlYryHA1ytrg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ms-dl-ql",
+    "name": "四川省眉山市丹棱县齐乐镇（《丹棱县志》训导温恭脉络）",
+    "aliases": [
+      "古丹棱县学温恭脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "眉山市",
+      "丹棱县",
+      "齐乐镇",
+      "齐乐镇古丹棱城（《丹棱县志》训导温恭脉络）"
+    ],
+    "city": "眉山市",
+    "district": "丹棱县",
+    "town": "齐乐镇",
+    "coordinates": {
+      "lng": 103.5134,
+      "lat": 30.0156,
+      "precision": "town",
+      "note": "眉山市丹棱县齐乐镇参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "眉山市",
+      "丹棱县",
+      "巴蜀温氏",
+      "丹棱破零",
+      "儒学训导",
+      "P4扫村档案"
+    ],
+    "summary": "清代《丹棱县志》卷五官师及学校志明确著录儒学训导温恭，与剑州廪生温恭、城口典史温恭名讳相近，构成眉山市丹棱县首条确凿方志温氏线索。",
+    "introduction": "齐乐镇为眉山市丹棱县治所，古称大雅之乡。据识典古籍收录《丹棱县志》卷五《官师/学校志》记载，清代儒学训导温恭曾主理丹棱县学教谕事务。值得注意的是，四川清代旧志中《同治剑州志》亦见廪生温恭、《大清搢绅全书》见城口厅典史温恭，显示巴蜀清代士林温氏在学宫与基层佐贰之间多有出仕。此条作为丹棱县首条方志依据入档。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丹棱县齐乐镇"
+    },
+    "lineage": {
+      "founder": "温恭（清代丹棱县儒学训导，是否留籍待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《丹棱县志》卷五载训导温恭，实现丹棱县温氏文献破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《丹棱县志》卷五官师学校志载儒学训导温恭",
+        "detail": "《丹棱县志》卷五官师学校志载儒学训导温恭。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《丹棱县志》卷五官师学校志（训导温恭）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《丹棱县志》卷五官师学校志（训导温恭）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_s8Rpq1X03BYa-a2oZG0JvaHmdhjpa9kkWCTD_YAh9xNanwuw6XyQeVEFiimLl6rVNi-Zk5l5P0DyUKxKjuTim9tXDVZORE_kBmsuJwqkAA9u_Ua48wsuARaL1NoZ9JIQnDEk_fWrErDZ6koYfEffYVsZ3_8FEvkYUqWkyA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志学官实证",
+        "source": "《丹棱县志》卷五",
+        "status": "已核原文",
+        "detail": "载丹棱儒学训导温恭，打破丹棱县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_s8Rpq1X03BYa-a2oZG0JvaHmdhjpa9kkWCTD_YAh9xNanwuw6XyQeVEFiimLl6rVNi-Zk5l5P0DyUKxKjuTim9tXDVZORE_kBmsuJwqkAA9u_Ua48wsuARaL1NoZ9JIQnDEk_fWrErDZ6koYfEffYVsZ3_8FEvkYUqWkyA=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

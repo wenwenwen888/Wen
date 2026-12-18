@@ -246,5 +246,106 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-lz-lz-wencun",
+    "name": "柳州市鹿寨县导江乡温村村（温村）",
+    "aliases": [
+      "温村",
+      "导江乡温村"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "柳州市",
+      "鹿寨县",
+      "导江乡",
+      "温村村"
+    ],
+    "city": "柳州市",
+    "district": "鹿寨县",
+    "town": "导江乡",
+    "coordinates": {
+      "lng": 109.77406,
+      "lat": 24.2501,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 9945925）"
+    },
+    "clusterGroup": "桂中桂西北温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "柳州市",
+      "鹿寨县",
+      "柳州鹿寨",
+      "以温姓得名行政村",
+      "柳州市政府网",
+      "P4重点村档"
+    ],
+    "summary": "柳州市鹿寨县导江乡下辖行政村「温村村」，官方地名志明确记载「因村内居民多数为温姓，以姓氏命名而得名温村」，系广西极少数以温姓命名的建制行政村。",
+    "introduction": "温村村位于柳州市鹿寨县西南部导江乡境内，地处洛清江与柳江汇流丘陵河谷地带。柳州市人民政府门户网站政务信息及博雅地名网均明确著录导江乡「温村村」，地名溯源确凿记载：「因村内居民多数为温姓，以姓氏命名而得名温村。」此前鹿寨县已建档四排镇木料村温氏勗谦祠堂，而导江乡温村村的发现不仅填补了鹿寨南部乡镇空白，更是整个广西壮族自治区内极为罕见的、以「温村」为法定行政村名且经地名志确证因温姓聚居得名的典型单姓大村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核（温村村温氏祠堂待实地踏勘）",
+      "locationNote": "鹿寨县导江乡",
+      "description": "明清聚居成村（待核）；现行法定行政村，居民多数为温姓；地名志明载因村内居民多数为温姓而得名「温村」"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "桂中柳州鹿寨县导江乡以温姓为主体并直接命名行政村的核心温氏大村。",
+      "generationPoem": [],
+      "generationPoemNote": "待实地查谱核实"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "柳州市政府网及地名志明确著录鹿寨县导江乡温村",
+        "detail": "柳州市政府网及地名志明确著录鹿寨县导江乡温村村，载其因居民多数为温姓得名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "柳州市鹿寨县导江乡温村村政务与村情信息",
+        "publisher": "柳州市人民政府网站（liuzhou.gov.cn）",
+        "date": "2023",
+        "summary": "柳州市鹿寨县导江乡温村村政务与村情信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSM0wazb8fZTLlCFyO7kFWl6NB7ME4CISftJuH1l9DESDnxYIdn56xCAQYzkXVPiHazn2ILW37EdErijBWssIei3DQd1993XrdtYvyAkJNVmY4egBJ_K0Jz7zrX8-tUOt1PlmXIFAxSoG--393R9JHsxqV",
+        "grade": "A"
+      },
+      {
+        "title": "鹿寨县导江乡温村村地名溯源（因居民多数为温姓得名）",
+        "publisher": "博雅地名网（tcmap.com.cn）",
+        "date": "2023",
+        "summary": "鹿寨县导江乡温村村地名溯源（因居民多数为温姓得名）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExQGefSYjDS-o_ZGrnJFDvs30_C_236cre4lRD4Lg1CGzEgjRTYvb-cNq_FNMSoJ07a17tmpJuWU4D1xTcquj7llfGzQK-anFy26ji4XYnM7oBAbE7eVCu8AzWDmOq8sHpt1rNoFhM5A==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "导江乡温村村因温姓聚居得名实证",
+        "source": "柳州市政府网及博雅地名网",
+        "status": "已核原文",
+        "detail": "确认温村村为鹿寨县导江乡下辖行政村，地名志明载「因村内居民多数为温姓，以姓氏命名而得名温村」。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExQGefSYjDS-o_ZGrnJFDvs30_C_236cre4lRD4Lg1CGzEgjRTYvb-cNq_FNMSoJ07a17tmpJuWU4D1xTcquj7llfGzQK-anFy26ji4XYnM7oBAbE7eVCu8AzWDmOq8sHpt1rNoFhM5A=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

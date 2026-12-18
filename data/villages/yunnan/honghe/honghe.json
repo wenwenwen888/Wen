@@ -110,10 +110,10 @@
     "district": "金平苗族瑶族傣族自治县",
     "town": "金河镇",
     "coordinates": {
-      "lng": 103.23,
-      "lat": 22.78,
-      "precision": "county",
-      "note": "红河州金平县城金河镇示意坐标，具体温姓村寨待实地核查，请勿用于导航。"
+      "lng": 103.25,
+      "lat": 22.76667,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（金河 · ID 1805435）"
     },
     "clusterGroup": "滇南滇西温氏群落",
     "dialectGroup": "待考",
@@ -170,7 +170,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/yn-p3-hh-jp-ws.jpg",

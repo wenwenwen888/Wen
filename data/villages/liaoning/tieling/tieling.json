@@ -250,10 +250,10 @@
       "温家屯"
     ],
     "coordinates": {
-      "lng": 124.365,
-      "lat": 42.548,
-      "precision": "county",
-      "note": "采用铁岭市开原市东部靠山镇至原开原六区（柴火沟—夏家堡子方向）丘陵片区（WGS-84）参考坐标，具体旧址待实地定位"
+      "lng": 124.00238,
+      "lat": 41.89462,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（靠山 · ID 2054195）"
     },
     "clusterGroup": "辽中辽北平原温氏群落",
     "dialectGroup": "待考",
@@ -349,7 +349,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-tl-ky-wjt.jpg",
@@ -476,5 +476,124 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-tl-ct-wenjiatun",
+    "name": "铁岭市昌图县大兴镇温家屯",
+    "aliases": [
+      "温家屯",
+      "昌图温家屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "铁岭市",
+      "昌图县",
+      "大兴镇",
+      "温家屯"
+    ],
+    "city": "铁岭市",
+    "district": "昌图县",
+    "town": "大兴镇",
+    "coordinates": {
+      "lng": 123.946165,
+      "lat": 43.320015,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（昌图县大兴镇招苏台河畔）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "铁岭市",
+      "昌图县",
+      "闯关东温氏",
+      "空白县破零",
+      "双库互证",
+      "P4重点村档"
+    ],
+    "summary": "位于辽宁省铁岭市昌图县北境大兴镇招苏台河畔，毗邻辽吉省界，获OSM与GeoNames双库互证，实现铁岭昌图县破零。",
+    "introduction": "温家屯位于辽宁省铁岭市昌图县大兴镇境内、招苏台河流域平原，紧邻大两家子并与吉林省梨树县隔界相望。昌图清嘉庆年间设昌图厅，系柳条边外蒙古科尔沁左翼后旗最早招民开垦的辽北粮仓，山东、直隶及辽南移民云集。本屯在 OpenStreetMap（node/6463822971，源引 GNS）与 GeoNames（7005382）中双重著录，坐标高度一致，填补了铁岭市昌图县温氏村落的档案空白，具体入迁世系待查《昌图县志》复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "昌图县大兴镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省铁岭市昌图县大兴镇管辖范围，地理坐标",
+        "detail": "属辽宁省铁岭市昌图县大兴镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大兴镇 (昌图县)政区概况（辽宁省铁岭市昌图县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "大兴镇 (昌图县)政区概况（辽宁省铁岭市昌图县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%85%B4%E9%95%87_(%E6%98%8C%E5%9B%BE%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：昌图县温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：昌图县温家屯",
+        "url": "https://www.openstreetmap.org/node/6463822971",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯",
+        "url": "https://www.geonames.org/7005382",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于辽宁省铁岭市昌图县大兴镇一带，经纬度 (123.946165, 43.320015)。",
+        "url": "https://www.openstreetmap.org/node/6463822971"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (123.946165, 43.320015)，与昌图县大兴镇空间方位吻合。",
+        "url": "https://www.geonames.org/7005382"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

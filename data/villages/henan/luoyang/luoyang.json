@@ -17,10 +17,10 @@
     "district": "伊川县",
     "town": "吕店镇",
     "coordinates": {
-      "lng": 112.536,
-      "lat": 34.431,
-      "precision": "town",
-      "note": "定位至洛阳市伊川县吕店镇温沟村片区乡镇级坐标。"
+      "lng": 112.60623,
+      "lat": 34.42666,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温沟村 · ID 10406847）"
     },
     "clusterGroup": "河南洛阳温姓分布",
     "dialectGroup": "待考",
@@ -115,7 +115,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ha-ly-yc-wengou.jpg",
@@ -142,10 +142,10 @@
     "district": "宜阳县",
     "town": "高村镇",
     "coordinates": {
-      "lng": 112.092,
-      "lat": 34.502,
-      "precision": "town",
-      "note": "定位至洛阳市宜阳县高村镇温村片区乡镇级坐标。"
+      "lng": 111.91622,
+      "lat": 34.57932,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 10407539）"
     },
     "clusterGroup": "河南洛阳温姓分布",
     "dialectGroup": "待考",
@@ -207,7 +207,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ha-ly-yy-wencun.jpg",
@@ -336,10 +336,10 @@
     "district": "伊川县",
     "town": "江左镇",
     "coordinates": {
-      "lng": 112.561,
-      "lat": 34.335,
-      "precision": "town",
-      "note": "定位至洛阳市伊川县江左镇温寨村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 112.69544,
+      "lat": 34.38605,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温寨村 · ID 10406649）"
     },
     "clusterGroup": "河南洛阳温姓分布",
     "dialectGroup": "待考",
@@ -436,7 +436,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-ly-yc-yaling-wenzhuang",
@@ -456,10 +456,10 @@
     "district": "伊川县",
     "town": "鸦岭镇",
     "coordinates": {
-      "lng": 112.315,
-      "lat": 34.425,
-      "precision": "town",
-      "note": "定位至洛阳市伊川县鸦岭镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 112.30027,
+      "lat": 34.47644,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13216591）"
     },
     "clusterGroup": "河南洛阳温姓分布",
     "dialectGroup": "待考",
@@ -536,7 +536,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-ly-ln-wenzhuang",
@@ -557,10 +557,10 @@
     "district": "洛宁县",
     "town": "城郊乡",
     "coordinates": {
-      "lng": 111.692,
-      "lat": 34.376,
-      "precision": "town",
-      "note": "定位至洛阳市洛宁县城郊乡温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 111.76347,
+      "lat": 34.42275,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13240157）"
     },
     "clusterGroup": "河南洛阳温姓分布",
     "dialectGroup": "待考",
@@ -658,7 +658,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-ly-ys-wencun",
@@ -677,10 +677,10 @@
     "district": "偃师区",
     "town": "大口镇",
     "coordinates": {
-      "lng": 112.825,
-      "lat": 34.618,
-      "precision": "town",
-      "note": "定位至洛阳市偃师区大口镇温村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 112.71607,
+      "lat": 34.58206,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 13178014）"
     },
     "clusterGroup": "河南洛阳温姓分布",
     "dialectGroup": "待考",
@@ -757,6 +757,319 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-ly-yy-hancheng-wenwan",
+    "name": "洛阳市宜阳县韩城镇温湾村",
+    "aliases": [
+      "温湾村",
+      "温湾",
+      "温湾后沟"
+    ],
+    "regionPath": [
+      "河南省",
+      "洛阳市",
+      "宜阳县",
+      "韩城镇",
+      "温湾村"
+    ],
+    "city": "洛阳市",
+    "district": "宜阳县",
+    "town": "韩城镇",
+    "coordinates": {
+      "lng": 111.98,
+      "lat": 34.48,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "洛阳市",
+      "宜阳县",
+      "中原温氏",
+      "洛阳宜阳",
+      "洛河谷地",
+      "民国史料",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省洛阳市宜阳县韩城镇袁庄村周边洛河谷地（含温湾、温湾后沟）。民国黄埔军校同学录籍贯档案明确载有“河南宜阳县韩城镇温湾村”，证实其为清末民国以来延续的温姓村落。",
+    "introduction": "温湾村地处河南省洛阳市宜阳县西部韩城镇洛河流域丘陵湾地，现隶属韩城镇袁庄村周边片区，留存有温湾、温湾后沟等自然地名。据黄埔军校同学录历史档案明确记载有籍贯“河南宜阳县韩城镇温湾村”的学员，而亿个村地名库韩城镇袁庄村条目亦明确列有“温湾”“温湾后沟”。该村与宜阳高村镇温村、赵保镇温庄村呈三足分布，丰富了洛阳宜阳温氏的地理版图。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宜阳县韩城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宜阳县韩城镇洛河谷地温姓传统村落，见载于民国黄埔同学录及现代地名库。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国时期",
+        "title": "黄埔军校第二十一期同学录明确载录“河南宜阳县",
+        "detail": "黄埔军校第二十一期同学录明确载录“河南宜阳县韩城镇温湾村”籍贯。"
+      },
+      {
+        "period": "当代",
+        "title": "今属洛阳市宜阳县韩城镇袁庄村周边温湾、温湾后",
+        "detail": "今属洛阳市宜阳县韩城镇袁庄村周边温湾、温湾后沟聚落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宜阳县韩城镇袁庄村周边地点（含温湾、温湾后沟）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "宜阳县韩城镇袁庄村周边地点（含温湾、温湾后沟）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7s8NFdzOcEBhZ9q3eHhaItHQmtB2dWxRXWdUmXAZddkElJFnXtkGz-t-_RphqJHIGUePWBaxV--7LwGm5NVkC6_v9TFE-NdQU4Q54xA1nV6Vv_Wi5PirRZRtXRgqBQ15vQW5sqceetn87g7bdoXwgACSV3TjO",
+        "grade": "A"
+      },
+      {
+        "title": "黄埔军校同学录载河南宜阳县韩城镇温湾村历史档案",
+        "publisher": "黄埔军校同学会网",
+        "date": "民国档案",
+        "summary": "黄埔军校同学录载河南宜阳县韩城镇温湾村历史档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpiMGW1APKl2N2RbVOsTgQIODXNvwkS0rC6wpl6XcWxdQxjLfqcAor2FFmgJ0hH9VHipmSVCOhucKhKEH5_Tq1L0IKmc-kEBtS6aOu9qZ_MsXfZzQKqQRm91ZjPXCwkFBFA4kXv6RXqZ0SWkQpBU0piz4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "民国籍贯档案核验",
+        "source": "黄埔军校同学会网",
+        "status": "已核原文",
+        "detail": "黄埔军校第二十一期同学录明确载有“河南宜阳县韩城镇温湾村”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpiMGW1APKl2N2RbVOsTgQIODXNvwkS0rC6wpl6XcWxdQxjLfqcAor2FFmgJ0hH9VHipmSVCOhucKhKEH5_Tq1L0IKmc-kEBtS6aOu9qZ_MsXfZzQKqQRm91ZjPXCwkFBFA4kXv6RXqZ0SWkQpBU0piz4="
+      },
+      {
+        "item": "现代自然村地名互证",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "韩城镇袁庄村周边地点收录温湾、温湾后沟。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7s8NFdzOcEBhZ9q3eHhaItHQmtB2dWxRXWdUmXAZddkElJFnXtkGz-t-_RphqJHIGUePWBaxV--7LwGm5NVkC6_v9TFE-NdQU4Q54xA1nV6Vv_Wi5PirRZRtXRgqBQ15vQW5sqceetn87g7bdoXwgACSV3TjO"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-ly-ry-jiaogou-wenzhuang",
+    "name": "汝阳县王坪乡椒沟村（温庄组）",
+    "aliases": [
+      "椒沟温庄组",
+      "温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "洛阳市",
+      "汝阳县",
+      "王坪乡",
+      "椒沟村温庄组"
+    ],
+    "city": "洛阳市",
+    "district": "汝阳县",
+    "town": "王坪乡",
+    "coordinates": {
+      "lng": 112.42889,
+      "lat": 33.87335,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 7069856）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "洛阳市",
+      "汝阳县",
+      "中原温氏",
+      "洛阳汝阳",
+      "伏牛山区",
+      "自然村组",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省洛阳市汝阳县南部深山区王坪乡椒沟村，系正式登记的“温庄组”自然村民小组，填补了洛阳南部汝阳县温姓自然村落记录空白。",
+    "introduction": "温庄组隶属河南省洛阳市汝阳县王坪乡椒沟村，地处伏牛山北麓汝河上游深山区。据国家企业信用及工商登记公开地址档案，该村设有明确的“汝阳县王坪乡椒沟村温庄组”基层自然村组，体现出温氏后裔沿洛阳伊川、汝阳向伏牛山深处播迁定居的山地聚落格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "汝阳县王坪乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "伏牛山北麓汝阳县王坪乡椒沟村下辖温庄村民小组。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为温庄村民小组归属洛阳市汝阳县王坪乡椒沟村",
+        "detail": "作为温庄村民小组归属洛阳市汝阳县王坪乡椒沟村管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "洛阳市汝阳县王坪乡椒沟村温庄组工商注册地址档案",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "洛阳市汝阳县王坪乡椒沟村温庄组工商注册地址档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLbNfVF07TPN2Tyxx9_RdPsq9Mrm79GT8Dzs5NDAr2B9FcZtl7kz4j1-Kn1HGo93VNxbk4a-n2MGf7rz4y4ZtDK5PHzHtz-T4sWaA6weSzQFq1mXc3xiBBlXK-iNjSIFVAdrs=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "王坪乡椒沟村温庄组核验",
+        "source": "天眼查",
+        "status": "已核原文",
+        "detail": "工商注册地址明确标明“河南省洛阳市汝阳县王坪乡椒沟村温庄组”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLbNfVF07TPN2Tyxx9_RdPsq9Mrm79GT8Dzs5NDAr2B9FcZtl7kz4j1-Kn1HGo93VNxbk4a-n2MGf7rz4y4ZtDK5PHzHtz-T4sWaA6weSzQFq1mXc3xiBBlXK-iNjSIFVAdrs="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-ly-ys-goushi-wenjiazui",
+    "name": "偃师区缑氏镇温家嘴（明清《偃师县志》翟家寨地方）",
+    "aliases": [
+      "温家嘴"
+    ],
+    "regionPath": [
+      "河南省",
+      "洛阳市",
+      "偃师区",
+      "缑氏镇",
+      "温家嘴"
+    ],
+    "city": "洛阳市",
+    "district": "偃师区",
+    "town": "缑氏镇",
+    "coordinates": {
+      "lng": 112.83,
+      "lat": 34.62,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "洛阳市",
+      "偃师区",
+      "中原温氏",
+      "洛阳偃师",
+      "明清县志",
+      "古村落",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省洛阳市偃师区缑氏镇（古缑氏县地）嵩山北麓丘陵地带。明清《偃师县志·卷三》明确记载翟家寨地方下辖温家嘴、单泉等村，系洛阳河洛盆地有方志实证的温姓古村。",
+    "introduction": "温家嘴地处河南省洛阳市偃师区南部缑氏镇嵩山北麓浅山坡嘴地带。据识典古籍收录的明清《偃师县志·卷三》村庄名录原文记载，当时偃师县翟家寨地方下辖温家嘴、单泉等村落；其中“嘴”为豫西丘陵山脊尽头凸出地形之惯称，温家嘴即因温姓先民择居山嘴定居得名。该村与偃师大口镇温村同处嵩山北麓，共同印证了偃师地区明清以来温氏宗族的乡土绵延。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "偃师区缑氏镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "见载于明清《偃师县志·卷三》翟家寨地方，今属洛阳市偃师区缑氏镇片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《偃师县志·卷三》明确收录翟家寨地方温家嘴村",
+        "detail": "《偃师县志·卷三》明确收录翟家寨地方温家嘴村。"
+      },
+      {
+        "period": "当代",
+        "title": "今属洛阳市偃师区缑氏镇辖域",
+        "detail": "今属洛阳市偃师区缑氏镇辖域。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明清《偃师县志·卷三》翟家寨地方温家嘴村原文",
+        "publisher": "识典古籍",
+        "date": "明清",
+        "summary": "明清《偃师县志·卷三》翟家寨地方温家嘴村原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_8u2McgFSpWDoDG3ti5v6DonD9dP-IjQ6tSZLZhCjRKlg2GD_MtKtTHM_cCKh11cpfwgiqMT_xQZRZpO9or7ttQsPIoT1sIe3QejHvD33NyZB3p4R1Lpu8EOitaTuwlnp1PV16LOrS0yQIp-QtY8y7ICRLZDSuFv4yjI2ZRxf",
+        "grade": "A"
+      },
+      {
+        "title": "洛阳市偃师区缑氏镇行政区划沿革",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "洛阳市偃师区缑氏镇行政区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFLMQDJZrHR9g8xnm1pBK04dxTd8NWw_PVdb9fV9NCclHUyIr4jYFJIRr-GyCyUQ4d7O3EhIFMoDiEeZ9EQGw9eROUWYx37-5m6mEGsnEBFFoUyA-TN83ImxnP7oSVCGa0XOKvkZTM62027O6xhlk=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "《偃师县志》温家嘴原文核验",
+        "source": "识典古籍",
+        "status": "已核原文",
+        "detail": "《偃师县志·卷三》明确载翟家寨地方辖温家嘴、单泉等村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_8u2McgFSpWDoDG3ti5v6DonD9dP-IjQ6tSZLZhCjRKlg2GD_MtKtTHM_cCKh11cpfwgiqMT_xQZRZpO9or7ttQsPIoT1sIe3QejHvD33NyZB3p4R1Lpu8EOitaTuwlnp1PV16LOrS0yQIp-QtY8y7ICRLZDSuFv4yjI2ZRxf"
+      },
+      {
+        "item": "缑氏镇现行区划核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认古缑氏及翟家寨片区现属偃师区缑氏镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFLMQDJZrHR9g8xnm1pBK04dxTd8NWw_PVdb9fV9NCclHUyIr4jYFJIRr-GyCyUQ4d7O3EhIFMoDiEeZ9EQGw9eROUWYx37-5m6mEGsnEBFFoUyA-TN83ImxnP7oSVCGa0XOKvkZTM62027O6xhlk="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

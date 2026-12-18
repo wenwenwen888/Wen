@@ -99,5 +99,101 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-nb-cx-gucheng",
+    "name": "宁波市慈溪市明代慈溪温氏联姻与流寓线索",
+    "aliases": [
+      "古慈溪温氏线索"
+    ],
+    "regionPath": [
+      "浙江省",
+      "宁波市",
+      "慈溪市",
+      "浒山街道",
+      "古慈溪片区"
+    ],
+    "city": "宁波市",
+    "district": "慈溪市",
+    "town": "浒山街道",
+    "coordinates": {
+      "lng": 121.265,
+      "lat": 30.168,
+      "precision": "town",
+      "note": "慈溪市浒山街道参考坐标"
+    },
+    "clusterGroup": "浙东宁绍吴越温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "宁波市",
+      "慈溪市",
+      "浙江温氏",
+      "宁波慈溪",
+      "明代文集",
+      "世姻线索",
+      "P4扫村档案"
+    ],
+    "summary": "明代《遵岩先生文集》及《宁波府志》载慈溪王、蔡望族与浙东温氏世姻及江南温氏流寓活动（已严格排除海曙石塘翁氏误报）。",
+    "introduction": "宁波慈溪（明清慈溪县含今江北慈城与慈溪市一带）素为浙东文献之邦。据识典古籍所收《遵岩先生文集》墓志文献，明代慈溪王氏、蔡氏望族与台州仙居温泗家族世为婚姻，留有详实墓志铭刻；另《宁波府志》等浙东旧志亦偶见乌程等江南温氏官员在宁绍一带活动与流寓记录。本条严格区分并排除了宁波海曙区高桥镇石塘村“翁文灏家族”（实为翁姓而非温姓）的检索同音误报，仅据实记录慈溪历史文献中的温氏交集线索。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "慈溪市浒山街道"
+    },
+    "lineage": {
+      "founder": "待核（明代浙东慈溪与仙居温氏世姻线索）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宁波慈溪明代地方文献所见与浙东温氏世姻及流寓活动线索，不含同音翁氏。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙东宁台地区",
+          "dynastyOrPeriod": "明代",
+          "detail": "宁波慈溪明代地方文献所见与浙东温氏世姻及流寓活动线索，不含同音翁氏。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "《遵岩先生文集》与《宁波府志》留存慈溪望族与",
+        "detail": "《遵岩先生文集》与《宁波府志》留存慈溪望族与温氏世姻及流寓史料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "遵岩先生文集（慈溪望族与温氏世姻墓志铭）",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "遵岩先生文集（慈溪望族与温氏世姻墓志铭）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrSNIMCYIOaIaAujAnm_wZuWCvn2o4n94Dnx2R6aCrTCiuO3X2V6nmkaXzGCV0jZLJdwC0jOCnmkgUX3FphvYswGHS7dhOVW151hsxFQIBOpNEQAKjzw73ZfBFlLds2Ej2mtsx4n_w_XqjA_Ii5OV5Zg5hfaBZivz6lx3pnNmXMoA8I4s=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "明代文献线索",
+        "source": "识典古籍《遵岩先生文集》",
+        "status": "已核原文",
+        "detail": "载慈溪王氏、蔡氏望族与台州仙居温氏世姻史实；同时已核实排除高桥石塘村翁氏误报。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrSNIMCYIOaIaAujAnm_wZuWCvn2o4n94Dnx2R6aCrTCiuO3X2V6nmkaXzGCV0jZLJdwC0jOCnmkgUX3FphvYswGHS7dhOVW151hsxFQIBOpNEQAKjzw73ZfBFlLds2Ej2mtsx4n_w_XqjA_Ii5OV5Zg5hfaBZivz6lx3pnNmXMoA8I4s="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

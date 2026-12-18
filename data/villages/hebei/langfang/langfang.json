@@ -17,10 +17,10 @@
     "district": "大城县",
     "town": "平舒镇",
     "coordinates": {
-      "lng": 116.652,
-      "lat": 38.712,
-      "precision": "town",
-      "note": "定位至廊坊市大城县平舒镇温村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.66498,
+      "lat": 38.71414,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 12562395）"
     },
     "clusterGroup": "河北廊坊温姓分布",
     "dialectGroup": "待考",
@@ -98,7 +98,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-lf-xh-wenzhuang",
@@ -118,10 +118,10 @@
     "district": "香河县",
     "town": "渠口镇",
     "coordinates": {
-      "lng": 117.075,
-      "lat": 39.812,
-      "precision": "town",
-      "note": "定位至廊坊市香河县渠口镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.09982,
+      "lat": 39.78313,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12537671）"
     },
     "clusterGroup": "河北廊坊温姓分布",
     "dialectGroup": "待考",
@@ -198,7 +198,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-lf-wa-wenzhuang",
@@ -300,5 +300,213 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p4-lf-wa-wenxinyang",
+    "name": "文安县孙氏镇温辛杨村",
+    "aliases": [
+      "温辛杨"
+    ],
+    "regionPath": [
+      "河北省",
+      "廊坊市",
+      "文安县",
+      "孙氏镇",
+      "温辛杨村"
+    ],
+    "city": "廊坊市",
+    "district": "文安县",
+    "town": "孙氏镇",
+    "coordinates": {
+      "lng": 116.52116,
+      "lat": 38.81012,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温辛杨村 · ID 12565045）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "廊坊市",
+      "文安县",
+      "燕赵温氏",
+      "廊坊文安",
+      "省级森林乡村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省廊坊市文安县孙氏镇东北的行政村，曾入选河北省省级森林乡村与卫生村，与同县兴隆宫镇温庄村、店子村共成文安温氏三村格局。",
+    "introduction": "温辛杨村隶属于河北省廊坊市文安县孙氏镇，坐落于孙氏镇东北方向、文安洼平原北侧。村名以温、辛、杨三姓或聚落要素合称，系典型的京南文安平原合姓建制村，历史上与同县兴隆宫镇温庄村、店子村（原温家店）以及毗邻大城县平舒镇温村同属冀中东缘大清河—子牙河流域温姓分布带。当代该村生态人居环境突出，先后获评河北省省级森林乡村及河北省卫生村称号。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "文安县孙氏镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "廊坊文安县孙氏镇温姓合名行政村，与兴隆宫镇温庄、店子村共构县域温氏聚落群。",
+      "generationPoem": [],
+      "generationPoemNote": "待核文安县志及当地温氏家谱"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为文安县孙氏镇下辖行政村，先后入选河北省省",
+        "detail": "作为文安县孙氏镇下辖行政村，先后入选河北省省级森林乡村与河北省卫生村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "文安县孙氏镇温辛杨村概况及荣誉信息",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "文安县孙氏镇温辛杨村概况及荣誉信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEojxXm3B69bd3RUTaWr0sdqU9kiVVhC4iKepLXz6gbWRcrX_Y-kyCm9SjhpFkH5P41RPqIWYSMb3vXx889xGuSg35Okqqctyxz22yr4zgfu_ByF829yehxhVY4-Ijl9OjkioendPpuATtrJQfdWldjx9I=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "行政村及省级荣誉核验",
+        "source": "博雅地名网·温辛杨村条目",
+        "status": "已核原文",
+        "detail": "确认温辛杨村隶属廊坊市文安县孙氏镇东北，曾入选河北省省级森林乡村及河北省卫生村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEojxXm3B69bd3RUTaWr0sdqU9kiVVhC4iKepLXz6gbWRcrX_Y-kyCm9SjhpFkH5P41RPqIWYSMb3vXx889xGuSg35Okqqctyxz22yr4zgfu_ByF829yehxhVY4-Ijl9OjkioendPpuATtrJQfdWldjx9I="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-lf-wa-dianzi",
+    "name": "文安县兴隆宫镇店子村（原温家店）",
+    "aliases": [
+      "温家店",
+      "店子村"
+    ],
+    "regionPath": [
+      "河北省",
+      "廊坊市",
+      "文安县",
+      "兴隆宫镇",
+      "店子村"
+    ],
+    "city": "廊坊市",
+    "district": "文安县",
+    "town": "兴隆宫镇",
+    "coordinates": {
+      "lng": 116.21396,
+      "lat": 38.89115,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（店子村 · ID 12565212）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "廊坊市",
+      "文安县",
+      "燕赵温氏",
+      "廊坊文安",
+      "北宋立村",
+      "P4重点村档"
+    ],
+    "summary": "位于河北省廊坊市文安县兴隆宫镇，据文安村名考证载，北宋皇佑年间（1049—1054年）温氏在此开设店房渐成村落，初名“温家店”，明代改称店子村，系河北罕见的北宋温氏立村实证。",
+    "introduction": "店子村隶属于河北省廊坊市文安县兴隆宫镇，与同镇温庄村相距不远。据文安县地方村名考证史料记载，早在北宋皇佑年间（公元1049—1054年），即有温氏先人在此地开设店房、招徕往来客商，随着商旅聚居与家族繁衍渐成村落，最初定名为“温家店”；至明代易名简称为“店子村”并沿用至今。同期北宋皇佑年间同镇温庄亦因温姓居此立村（初名温家庄），二村共同见证了北宋中期温氏在宋辽边境霸州—文安一带开基设店的珍贵历史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "文安县兴隆宫镇",
+      "description": "暂未见宗祠文献记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "北宋皇佑年间温氏开店立村，初名温家店，明代改称店子村，与同镇温庄同为河北少见的宋代温氏建村记录。",
+      "generationPoem": [],
+      "generationPoemNote": "毗邻大城温氏一支有“锦似如玉，学崇德守，世福永延，励泽家庆”字辈，文安支字辈待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "北宋皇佑年间（1049—1054年）",
+        "title": "温氏在此开设店房并渐成村落，初名“温家店”",
+        "detail": "温氏在此开设店房并渐成村落，初名“温家店”。"
+      },
+      {
+        "period": "明代",
+        "title": "村名由“温家店”改称“店子”，延续至今",
+        "detail": "村名由“温家店”改称“店子”，延续至今。"
+      },
+      {
+        "period": "当代",
+        "title": "列为河北省廊坊市文安县兴隆宫镇下辖行政村（店",
+        "detail": "列为河北省廊坊市文安县兴隆宫镇下辖行政村（店子村）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-lf-wa-dianzi.jpg",
+        "caption": "文安县兴隆宫镇店子村（原温家店）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "文安县各村村名考证（载皇佑年间温氏设温家店及温庄）",
+        "publisher": "百度地方文史",
+        "date": "2023",
+        "summary": "文安县各村村名考证（载皇佑年间温氏设温家店及温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9AGC1LWqziQsnc4JKB608Q4TrbYG2jJ6wp6rS2TtTbnBA6EcJ7uu0Em3NlNSoESSKvxuUB4yadwyfyUI01aSMPgIl7Va6bXQ9u9lAdvkbT8A2CbWKaqJUyfsfK0WvQXHe6_cQA2YSUjrw8cBK5pMIJoNAEni2owks9KMRAQ==",
+        "grade": "B"
+      },
+      {
+        "title": "兴隆宫镇（文安县）行政区划条目（含店子村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "兴隆宫镇（文安县）行政区划条目（含店子村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElH-cw-UgxA4bPncYk8d3PRcDDFJaGQmg3sgvTOdoaEyoYKdrrd_Diijbzh94CC-X3kKi-lGRAYVixLBaLi0jKpjQb84uilSkXB3HvVRkgQTRhxKSPiS7tNNCNPSYjb7JexV8zUSGTtbNvzPU4oEI3SQ_3Ee0wnCCD",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "北宋温家店立村核验",
+        "source": "文安县村名考证资料",
+        "status": "已核原文",
+        "detail": "确证北宋皇佑年间（1049—1054年）温氏在此开设店房成村，初名温家店，明代改称店子。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9AGC1LWqziQsnc4JKB608Q4TrbYG2jJ6wp6rS2TtTbnBA6EcJ7uu0Em3NlNSoESSKvxuUB4yadwyfyUI01aSMPgIl7Va6bXQ9u9lAdvkbT8A2CbWKaqJUyfsfK0WvQXHe6_cQA2YSUjrw8cBK5pMIJoNAEni2owks9KMRAQ=="
+      },
+      {
+        "item": "现行行政区划核验",
+        "source": "维基百科·兴隆宫镇行政区划",
+        "status": "已核原文",
+        "detail": "确认店子村现为廊坊市文安县兴隆宫镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElH-cw-UgxA4bPncYk8d3PRcDDFJaGQmg3sgvTOdoaEyoYKdrrd_Diijbzh94CC-X3kKi-lGRAYVixLBaLi0jKpjQb84uilSkXB3HvVRkgQTRhxKSPiS7tNNCNPSYjb7JexV8zUSGTtbNvzPU4oEI3SQ_3Ee0wnCCD"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

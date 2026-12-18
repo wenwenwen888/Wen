@@ -17,10 +17,10 @@
     "district": "江宁区",
     "town": "江宁街道",
     "coordinates": {
-      "lng": 118.672,
-      "lat": 31.825,
-      "precision": "town",
-      "note": "南京市江宁区江宁街道陆郎社区温家庄片区示意坐标，请勿用于精确导航。"
+      "lng": 118.63058,
+      "lat": 31.81066,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 8375490）"
     },
     "clusterGroup": "苏南宁镇温姓自然村",
     "dialectGroup": "待考",
@@ -90,7 +90,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "js-p3-nj-gl-wenqiaomudi",

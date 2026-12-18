@@ -17,10 +17,10 @@
     "district": "遵化市",
     "town": "堡子店镇",
     "coordinates": {
-      "lng": 117.81,
-      "lat": 40.14,
-      "precision": "town",
-      "note": "唐山市遵化市堡子店镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.84661,
+      "lat": 40.14223,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 2047872）"
     },
     "clusterGroup": "京东唐山燕山南麓温姓聚落",
     "dialectGroup": "待考",
@@ -101,7 +101,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-ts-yt-wenjiazhuang",
@@ -121,10 +121,10 @@
     "district": "玉田县",
     "town": "孤树镇",
     "coordinates": {
-      "lng": 117.795,
-      "lat": 39.812,
-      "precision": "town",
-      "note": "定位至唐山市玉田县孤树镇温家庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.61734,
+      "lat": 39.88524,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 13082041）"
     },
     "clusterGroup": "河北唐山温姓分布",
     "dialectGroup": "待考",
@@ -213,7 +213,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-ts-lt-jiuzhenwenzhuang",
@@ -346,10 +346,10 @@
     "district": "遵化市",
     "town": "东旧寨镇",
     "coordinates": {
-      "lng": 118.145,
-      "lat": 40.068,
-      "precision": "town",
-      "note": "定位至唐山市遵化市东旧寨镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 118.10843,
+      "lat": 40.11573,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13058496）"
     },
     "clusterGroup": "河北唐山温姓分布",
     "dialectGroup": "待考",
@@ -427,7 +427,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-ts-qa-wenzhuang",
@@ -447,10 +447,10 @@
     "district": "迁安市",
     "town": "建昌营镇",
     "coordinates": {
-      "lng": 118.805,
-      "lat": 40.172,
-      "precision": "town",
-      "note": "定位至唐山市迁安市建昌营镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 118.76666,
+      "lat": 40.13586,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12910883）"
     },
     "clusterGroup": "河北唐山温姓分布",
     "dialectGroup": "待考",
@@ -528,7 +528,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-ts-ln-wenzhuang",
@@ -548,10 +548,10 @@
     "district": "滦南县",
     "town": "长凝镇",
     "coordinates": {
-      "lng": 118.745,
-      "lat": 39.568,
-      "precision": "town",
-      "note": "定位至唐山市滦南县长凝镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 118.75785,
+      "lat": 39.57357,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 9937137）"
     },
     "clusterGroup": "河北唐山温姓分布",
     "dialectGroup": "待考",
@@ -629,6 +629,106 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-ts-lt-jianggezhuang-wenzhuang",
+    "name": "乐亭县姜各庄镇温庄村",
+    "aliases": [
+      "姜各庄温庄",
+      "温庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "唐山市",
+      "乐亭县",
+      "姜各庄镇",
+      "温庄村"
+    ],
+    "city": "唐山市",
+    "district": "乐亭县",
+    "town": "姜各庄镇",
+    "coordinates": {
+      "lng": 119.06122,
+      "lat": 39.45129,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13060062）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "唐山市",
+      "乐亭县",
+      "燕赵温氏",
+      "唐山乐亭",
+      "渤海滨海村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省唐山市乐亭县东部沿海姜各庄镇的行政村（邮编063608），区别于同县乐安街道救阵温庄村，为冀东渤海湾畔温姓建制村。",
+    "introduction": "姜各庄镇温庄村隶属于河北省唐山市乐亭县东部沿海的姜各庄镇（邮政编码063608），濒临渤海湾与滦河入海口平原，区别于乐亭县城西南乐安街道的救阵温庄村。该村在行政区划网、邮编库以及20世纪50年代末地方历史文献中均有清晰记载，与唐山辖境遵化堡子店镇温家庄、东旧寨镇温庄、迁安建昌营镇温庄、玉田孤树镇温家庄、滦南长凝镇温庄共同组成冀东唐山温氏沿海—平原聚落网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "乐亭县姜各庄镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "唐山市乐亭县姜各庄镇以温姓命名的滨海平原行政村，与乐安街道救阵温庄村分属两镇。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《乐亭县地名志》"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "20世纪50年代至当代",
+        "title": "列为唐山市乐亭县姜各庄镇下辖行政村（邮编06",
+        "detail": "列为唐山市乐亭县姜各庄镇下辖行政村（邮编063608）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "河北省唐山市乐亭县姜各庄镇温庄邮编及建制页面",
+        "publisher": "邮编库",
+        "date": "2024",
+        "summary": "河北省唐山市乐亭县姜各庄镇温庄邮编及建制页面",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJlOfUMdRH0wRRZCaA52EeHCx17P31zd_fdcih2QFAPo9eUAjTmtEB6sJEe8qSk_SxXQzjN069U4Xu-V-uVarZu3E5OVyuYt9SMZBS6wdvdVug_0J-WtFpDE8tHFtNYcP3qCUotcsxJ1dAm2DNZvquEJGwhL2b0bW4yaWESblNqCsFv3Y3yCihxrl_xDPL0K8mPPJuO59lzPxXW-c2xmPzKr_m_7UDdwHKveTVYC12QRQvfOmQZxX1-EB0sniHdPtQeuIAgGOM6i9uNB1f___ttGFBFvYq-vQ=",
+        "grade": "A"
+      },
+      {
+        "title": "乐亭县姜各庄镇行政区划列表",
+        "publisher": "行政区划网",
+        "date": "2023",
+        "summary": "乐亭县姜各庄镇行政区划列表",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvoh2d_jkUph4Lzrz53SPrwWQksGBo07T7kGo0ZZuppDUcg_FfY33EjnbRo-3zv_ZMcmx4G4ujAaFjsG4KTKiAUcqG_BSR3rKiSuzDZo3cCrvGB0_s6aKQmTt9QSA9aA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "行政村及邮编核验",
+        "source": "邮编库·乐亭县姜各庄镇温庄",
+        "status": "已核原文",
+        "detail": "确认温庄为河北省唐山市乐亭县姜各庄镇行政村，邮编063608，与乐安街道救阵温庄村并存不重。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJlOfUMdRH0wRRZCaA52EeHCx17P31zd_fdcih2QFAPo9eUAjTmtEB6sJEe8qSk_SxXQzjN069U4Xu-V-uVarZu3E5OVyuYt9SMZBS6wdvdVug_0J-WtFpDE8tHFtNYcP3qCUotcsxJ1dAm2DNZvquEJGwhL2b0bW4yaWESblNqCsFv3Y3yCihxrl_xDPL0K8mPPJuO59lzPxXW-c2xmPzKr_m_7UDdwHKveTVYC12QRQvfOmQZxX1-EB0sniHdPtQeuIAgGOM6i9uNB1f___ttGFBFvYq-vQ="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

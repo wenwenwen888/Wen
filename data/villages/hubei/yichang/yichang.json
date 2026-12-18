@@ -17,10 +17,10 @@
     "district": "枝江市",
     "town": "百里洲镇",
     "coordinates": {
-      "lng": 111.785,
-      "lat": 30.358,
-      "precision": "town",
-      "note": "宜昌枝江市百里洲镇（长江江心洲）区域示意坐标，具体自然村落待核。"
+      "lng": 111.80041,
+      "lat": 30.40522,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（百里洲 · ID 1817584）"
     },
     "clusterGroup": "江汉平原监利—枝江高邮堂温张氏",
     "dialectGroup": "待考",
@@ -105,7 +105,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-yc-yiling-yaqueling-haiyun-wenjiawan",
@@ -324,10 +324,10 @@
     "district": "兴山县",
     "town": "榛子乡",
     "coordinates": {
-      "lng": 110.954,
-      "lat": 31.428,
-      "precision": "town",
-      "note": "宜昌市兴山县东北部高海拔乡镇榛子乡（邻近梅坪村一带）区域示意坐标。"
+      "lng": 110.97486,
+      "lat": 31.1737,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屋场 · ID 8519218）"
     },
     "clusterGroup": "鄂西宜昌夷陵—远安—兴山温姓聚落线索",
     "dialectGroup": "待考",
@@ -389,6 +389,206 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-yc-xs-zhenzi-wenjiaya",
+    "name": "宜昌市兴山县温家垭（S252界温公路终点）",
+    "aliases": [
+      "兴山温家垭"
+    ],
+    "regionPath": [
+      "湖北省",
+      "宜昌市",
+      "兴山县",
+      "榛子乡/黄粮镇交界片区",
+      "兴山县温家垭"
+    ],
+    "city": "宜昌市",
+    "district": "兴山县",
+    "town": "榛子乡/黄粮镇交界片区",
+    "coordinates": {
+      "lng": 110.892,
+      "lat": 31.422,
+      "precision": "town",
+      "note": "兴山县榛子乡/黄粮镇交界片区参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "宜昌市",
+      "兴山县",
+      "湖广温氏",
+      "湖北",
+      "宜昌",
+      "兴山",
+      "鄂西高山"
+    ],
+    "summary": "宜昌市兴山县高山片区重要山垭聚落节点“温家垭”，系省道S252界牌垭至温家垭段（界温公路）终点，湖北省与宜昌市政府网均有工程实证。",
+    "introduction": "温家垭位于湖北省宜昌市兴山县东北部高山丘陵带（榛子乡与黄粮镇高山片区沿线），系兴山连接神农架南麓及高山乡村振兴试验区的关键山垭节点。据湖北省人民政府门户网站、宜昌市人民政府网站及地方交通新闻报道，湖北省重点修建的省道 S252 兴山县界牌垭至温家垭段改建工程（简称“界温公路”）即以“温家垭”为工程终点。结合同县榛子乡已建档的“温家屋场”，可见兴山高山带存在多个以温姓命名的传统山垭与屋场聚落，具体温姓迁入年代待实地查访。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴山县榛子乡/黄粮镇交界片区"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属宜昌兴山高山片区传统山垭地名，与榛子乡温家屋场同处兴山东北高山带，世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "省道S252兴山县界牌垭至温家垭段公路工程建",
+        "detail": "省道S252兴山县界牌垭至温家垭段公路工程建设并通车，打通高山片区交通动脉。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "省道S252兴山县界牌垭至温家垭段公路工程信息",
+        "publisher": "湖北省人民政府门户网站",
+        "date": "2024",
+        "summary": "省道S252兴山县界牌垭至温家垭段公路工程信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRo3NTS7sb6kMNVd68-aLayp1VdToAmyHgNIPPX4ILFLsQgFyNG_vc5uiKklnZtyweEDNn7XOXGTatKSo4So7avDU73cRLSyqnD7ZCUgYv-kjGuEPIkbrukSGx5qO9-q3FaEJn-qrZ7ffxRV-eIWDddvHQkPvJrOt9L9tQXF0-nbpsz_0=",
+        "grade": "A"
+      },
+      {
+        "title": "宜昌市兴山县界温公路（至温家垭）交通项目公告",
+        "publisher": "宜昌市人民政府网站",
+        "date": "2024",
+        "summary": "宜昌市兴山县界温公路（至温家垭）交通项目公告",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKRgwYMABVCHX-ks0oD2cSf1asW3G41qgr8ytu4w2Sa-2fpG9TBF1GZ-vEcsRWciWK-5JFQ8CeK55mPAM4sKg5-zQyLNbLQzOY3PIHqkH3Jo28nth07Yg96zmz4A-34iHQ6oReMUI-Xm39hzgtGacpYE_66bWgmzWz8jmdwKXFx_IkZzbHHdoXcACxg2ND-JrG4Xr9fuwXY36TXv9o",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "省级交通节点地名实证",
+        "source": "湖北省政府网/宜昌市政府网",
+        "status": "已核原文",
+        "detail": "省市两级政府网确证兴山县高山片区存在省道S252终点地名“温家垭”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRo3NTS7sb6kMNVd68-aLayp1VdToAmyHgNIPPX4ILFLsQgFyNG_vc5uiKklnZtyweEDNn7XOXGTatKSo4So7avDU73cRLSyqnD7ZCUgYv-kjGuEPIkbrukSGx5qO9-q3FaEJn-qrZ7ffxRV-eIWDddvHQkPvJrOt9L9tQXF0-nbpsz_0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-yc-yl-xiaoxita-wenjia",
+    "name": "宜昌市夷陵区小溪塔街道温家片区",
+    "aliases": [
+      "小溪塔温家"
+    ],
+    "regionPath": [
+      "湖北省",
+      "宜昌市",
+      "夷陵区",
+      "小溪塔街道",
+      "小溪塔街道温家片区"
+    ],
+    "city": "宜昌市",
+    "district": "夷陵区",
+    "town": "小溪塔街道",
+    "coordinates": {
+      "lng": 111.326,
+      "lat": 30.769,
+      "precision": "town",
+      "note": "夷陵区小溪塔街道参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "宜昌市",
+      "夷陵区",
+      "湖广温氏",
+      "湖北",
+      "宜昌",
+      "夷陵",
+      "鄂西字辈"
+    ],
+    "summary": "宜昌市夷陵区小溪塔街道涉温地名与居民线索，见载于湖北省政府网公开信息，并对应中国家谱网所载宜昌温氏十二字字辈“世永丁兴启，大明贤扬庆方灵”。",
+    "introduction": "小溪塔街道为湖北省宜昌市夷陵区政府驻地，地处长江三峡西陵峡口东侧、黄柏河下游。据湖北省人民政府网公开资料提及，夷陵区小溪塔街道辖区存在涉“温家”地名及相关本地居民记录；另据中国家谱网收录的湖北温氏字辈资料，宜昌地区流传十二字字辈：“世永丁兴启，大明贤扬庆方灵”。夷陵区鸦鹊岭镇海云村已建档有温家湾，小溪塔街道涉温记录进一步补充了宜昌城郊温姓分布线索，其具体对应社区/村组及宗族谱系待进一步核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "夷陵区小溪塔街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属宜昌市夷陵区小溪塔街道涉温地名线索，与宜昌温氏十二字派语同处一域。",
+      "generationPoem": [
+        "世永丁兴启",
+        "大明贤扬庆方灵"
+      ],
+      "generationPoemNote": "据中国家谱网收录宜昌市温氏支派字辈原文，小溪塔具体房支是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "湖北省政府网公开信息载录夷陵区小溪塔街道涉温",
+        "detail": "湖北省政府网公开信息载录夷陵区小溪塔街道涉温家线索，家谱网收录宜昌温氏字辈。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宜昌市夷陵区小溪塔街道涉温家相关政务公开信息",
+        "publisher": "湖北省人民政府门户网站",
+        "date": "2024",
+        "summary": "宜昌市夷陵区小溪塔街道涉温家相关政务公开信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc8lH2k_ZtAbf2IaqeEe9oAnxA677ixRxHW1anEAxhqqGoDnlG4X9K4RvDzUmcJSd5dCi-G6l6Woot3M3Cx_G1ZpyY3q-FCewYasJ7vbnDmvoHwplNP4c-3hgY30TXm4TXcUJ4tk2zkOXyOw==",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省宜昌市温氏字辈记录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省宜昌市温氏字辈记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "政务与字辈线索",
+        "source": "湖北省政府网/中国家谱网",
+        "status": "待核",
+        "detail": "省政府网信息提及夷陵区小溪塔街道温家相关线索，家谱网载宜昌温氏十二字字辈，具体村组待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc8lH2k_ZtAbf2IaqeEe9oAnxA677ixRxHW1anEAxhqqGoDnlG4X9K4RvDzUmcJSd5dCi-G6l6Woot3M3Cx_G1ZpyY3q-FCewYasJ7vbnDmvoHwplNP4c-3hgY30TXm4TXcUJ4tk2zkOXyOw=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

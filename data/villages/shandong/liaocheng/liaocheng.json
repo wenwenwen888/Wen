@@ -17,10 +17,10 @@
     "district": "莘县",
     "town": "古云镇",
     "coordinates": {
-      "lng": 115.49,
-      "lat": 35.87,
-      "precision": "town",
-      "note": "聊城市莘县古云镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 115.34626,
+      "lat": 35.61377,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13179700）"
     },
     "clusterGroup": "鲁西聊城温姓聚落群",
     "dialectGroup": "待考",
@@ -104,7 +104,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-lc-gxwjz",
@@ -124,10 +124,10 @@
     "district": "冠县",
     "town": "东古城镇",
     "coordinates": {
-      "lng": 115.32,
-      "lat": 36.46,
-      "precision": "town",
-      "note": "聊城市冠县东古城镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 115.34207,
+      "lat": 36.54562,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 12274392）"
     },
     "clusterGroup": "鲁西聊城温姓聚落群",
     "dialectGroup": "待考",
@@ -196,7 +196,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-lc-gx-donggucheng-ximudi",
@@ -216,10 +216,10 @@
     "district": "冠县",
     "town": "东古城镇",
     "coordinates": {
-      "lng": 115.325,
-      "lat": 36.472,
-      "precision": "town",
-      "note": "定位至聊城市冠县东古城镇西木堤村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.24191,
+      "lat": 36.22603,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（西木堤村 · ID 9116345）"
     },
     "clusterGroup": "山东聊城温姓分布",
     "dialectGroup": "待考",
@@ -341,7 +341,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-lc-cp-wenchen-wenzhuang",
@@ -555,10 +555,10 @@
     "district": "临清市",
     "town": "戴湾镇",
     "coordinates": {
-      "lng": 115.878,
-      "lat": 36.798,
-      "precision": "town",
-      "note": "定位至聊城市临清市戴湾镇温庄东村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.82892,
+      "lat": 36.80188,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄东村 · ID 12275390）"
     },
     "clusterGroup": "山东聊城温姓分布",
     "dialectGroup": "待考",
@@ -629,6 +629,975 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-sx-donglu-wenzhuang",
+    "name": "莘县东鲁街道温庄村",
+    "aliases": [
+      "东鲁温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "莘县",
+      "东鲁街道",
+      "温庄村"
+    ],
+    "city": "聊城市",
+    "district": "莘县",
+    "town": "东鲁街道",
+    "coordinates": {
+      "lng": 115.70892,
+      "lat": 36.19427,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12272660）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "莘县",
+      "鲁西温氏",
+      "聊城莘县",
+      "省级非遗",
+      "温庄火狮子",
+      "P4重点村档"
+    ],
+    "summary": "位于聊城市莘县东鲁街道，系山东省级非物质文化遗产“温庄火狮子”的发源与核心传承村，在鲁西民俗文化版图中极具代表性。",
+    "introduction": "温庄村隶属山东省聊城市莘县东鲁街道办事处，位于莘县城区东部平原地带（与县境西南古云镇温庄村分属不同镇街）。该村不仅是一座历史悠久的鲁西温姓命名行政村，更是闻名遐迩的山东省级非物质文化遗产“温庄火狮子”的发源与传承地。每逢传统节庆，村中艺人在铁架狮身缀满焰火筒，伴随锣鼓腾跃翻滚、火树银花，形成极具北方乡土张力的节庆民俗，多次获山东省人民政府网等官方媒体专题推介。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莘县东鲁街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "聊城莘县东鲁街道温姓聚落，以代际相传的省级非遗“温庄火狮子”闻名鲁西，始迁世系与字辈待核当地族谱。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居立村，逐渐孕育出独具特色的“火狮子”",
+        "detail": "温姓聚居立村，逐渐孕育出独具特色的“火狮子”社火技艺。"
+      },
+      {
+        "period": "当代",
+        "title": "“温庄火狮子”入选山东省级非物质文化遗产名录",
+        "detail": "“温庄火狮子”入选山东省级非物质文化遗产名录，成为莘县代表性民俗文化名片。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-lc-sx-donglu-wenzhuang.jpg",
+        "caption": "莘县东鲁街道温庄村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莘县东鲁街道行政区划与村居名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莘县东鲁街道行政区划与村居名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJazl_TiEugYr3MGc1hrgYzPlQWL-zock3n5DaaaRb7darM2lC_m_1VfMYEhuuCKh91W4uSTASahtfESWRQfVK8Yrpe7qb14zmbabi_Zzv99X2wEDMszvvgjYaUVsUIhxK1NYSepn97mNngcn8tj0ugLD3C1e0qXc9",
+        "grade": "A"
+      },
+      {
+        "title": "莘县东鲁街道温庄村非遗“温庄火狮子”文化报道",
+        "publisher": "山东省人民政府网",
+        "date": "2023",
+        "summary": "莘县东鲁街道温庄村非遗“温庄火狮子”文化报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJct-B0zELuM_BQrRCVaqUnrW1Hp0hz77GPKB1Al2edxkLOadFPIe2nNw9gZblpAj_K-QSe_y3d2AabylR6yz0apDxQI018nrr2hVxbQCmyb4Vvd1m8GR24-v04Fxp_8WHqyIdVd0bDNESurCxzx-4VgtM2uwKYO9zscrsa-eqYortLw5yVVJfvGYTcdEECFRZOrqoeAbh7iGjJGPwYZ4FVnH3",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "省级非遗与村落实证",
+        "source": "山东省人民政府网",
+        "status": "已核原文",
+        "detail": "官方报道明载莘县东鲁街道温庄村传承省级非遗项目“温庄火狮子”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJct-B0zELuM_BQrRCVaqUnrW1Hp0hz77GPKB1Al2edxkLOadFPIe2nNw9gZblpAj_K-QSe_y3d2AabylR6yz0apDxQI018nrr2hVxbQCmyb4Vvd1m8GR24-v04Fxp_8WHqyIdVd0bDNESurCxzx-4VgtM2uwKYO9zscrsa-eqYortLw5yVVJfvGYTcdEECFRZOrqoeAbh7iGjJGPwYZ4FVnH3"
+      },
+      {
+        "item": "行政区划核验",
+        "source": "维基百科东鲁街道条目",
+        "status": "已核原文",
+        "detail": "确认东鲁街道下辖温庄村，与古云镇温庄村分属不同镇街。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJazl_TiEugYr3MGc1hrgYzPlQWL-zock3n5DaaaRb7darM2lC_m_1VfMYEhuuCKh91W4uSTASahtfESWRQfVK8Yrpe7qb14zmbabi_Zzv99X2wEDMszvvgjYaUVsUIhxK1NYSepn97mNngcn8tj0ugLD3C1e0qXc9"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-sx-wenlu",
+    "name": "莘县妹冢镇温炉村",
+    "aliases": [
+      "温炉"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "莘县",
+      "妹冢镇",
+      "温炉村"
+    ],
+    "city": "聊城市",
+    "district": "莘县",
+    "town": "妹冢镇",
+    "coordinates": {
+      "lng": 115.5777,
+      "lat": 36.08673,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温炉村 · ID 12272261）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "莘县",
+      "鲁西温氏",
+      "聊城莘县",
+      "明初洪洞迁入",
+      "百盘红炉",
+      "P4重点村档"
+    ],
+    "summary": "位于聊城市莘县妹冢镇，明初温姓自山西洪洞县迁此定居，以打铁为业、村中号称百盘红炉而得名“温炉”，现有温、李、谢三姓。",
+    "introduction": "温炉村隶属山东省聊城市莘县妹冢镇，地处鲁西黄河冲积平原。据地方村志与地名资料记载，明代初年，温姓先祖自山西洪洞县迁徙至此定居开基；早期温氏族人世代以打铁铸造农具为业，鼎盛时村中红炉林立，号称“百盘红炉”，因而以姓氏加匠作特征命名为“温炉村”。全村现主要由温、李、谢三姓构成，完整保留了明初山西移民携传统手工业在鲁西落地立村的鲜活历史记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莘县妹冢镇"
+    },
+    "lineage": {
+      "founder": "待核（明初温姓铁匠先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明初温姓自山西洪洞迁居莘县妹冢镇，以打铁红炉立村得名温炉，现村中存温、李、谢三姓。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县",
+          "dynastyOrPeriod": "明代初年",
+          "detail": "明初温姓自山西洪洞迁居莘县妹冢镇，以打铁红炉立村得名温炉，现村中存温、李、谢三姓。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代初年",
+        "title": "温姓由山西洪洞县迁此定居，以百盘红炉打铁为业",
+        "detail": "温姓由山西洪洞县迁此定居，以百盘红炉打铁为业，得名“温炉”。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属聊城市莘县妹冢镇，全村由温、李、谢三姓聚",
+        "detail": "隶属聊城市莘县妹冢镇，全村由温、李、谢三姓聚居。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-lc-sx-wenlu.jpg",
+        "caption": "莘县妹冢镇温炉村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莘县妹冢镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莘县妹冢镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMBwftzh8N8ttdmRy2cby8y6h0Iezw6oTeb2CXwtbWLg0GqApnLx-xHtiD50pg_j61APtrFYS1gvsHmP29bbcF59WehpYKukQ68FASqZvoQbYAVKnNNc2Qvjshh6L64Aw4IT8sgFgkoiM31ienM8gn",
+        "grade": "A"
+      },
+      {
+        "title": "莘县妹冢镇温炉村明初洪洞迁入与“百盘红炉”村史记载",
+        "publisher": "网易号地方村志",
+        "date": "2023",
+        "summary": "莘县妹冢镇温炉村明初洪洞迁入与“百盘红炉”村史记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyBYDajXs351moznjNq_bCyI5uZYMPG3BuPmEd15zUSHLvmuYc-1vX8ql-TXxgxV0JvMpzPJkUL7b2SisWHCQmRCZR17KpbQPsPZ8wfY9bPoeqwGrK2qTw6NvrADUdmV8PHXTTqBMW47o9",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "明初洪洞迁入与匠作立村实证",
+        "source": "地方村志报道",
+        "status": "已核原文",
+        "detail": "载明初温姓自山西洪洞迁入，以打铁百盘红炉得名温炉，现有温、李、谢三姓。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyBYDajXs351moznjNq_bCyI5uZYMPG3BuPmEd15zUSHLvmuYc-1vX8ql-TXxgxV0JvMpzPJkUL7b2SisWHCQmRCZR17KpbQPsPZ8wfY9bPoeqwGrK2qTw6NvrADUdmV8PHXTTqBMW47o9"
+      },
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科妹冢镇条目",
+        "status": "已核原文",
+        "detail": "确认妹冢镇下辖温炉村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMBwftzh8N8ttdmRy2cby8y6h0Iezw6oTeb2CXwtbWLg0GqApnLx-xHtiD50pg_j61APtrFYS1gvsHmP29bbcF59WehpYKukQ68FASqZvoQbYAVKnNNc2Qvjshh6L64Aw4IT8sgFgkoiM31ienM8gn"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-cp-wenfang",
+    "name": "茌平区乐平铺镇温坊村",
+    "aliases": [
+      "温家坊"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "茌平区",
+      "乐平铺镇",
+      "温坊村"
+    ],
+    "city": "聊城市",
+    "district": "茌平区",
+    "town": "乐平铺镇",
+    "coordinates": {
+      "lng": 116.285,
+      "lat": 36.4916,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温坊 · ID 9129199）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "茌平区",
+      "鲁西温氏",
+      "聊城茌平",
+      "明初洪洞迁入",
+      "始祖温万田",
+      "P4重点村档"
+    ],
+    "summary": "位于聊城市茌平区乐平铺镇，相传明初始祖温万田自山西洪洞县迁此立村，临南北御路开设作坊得名“温家坊”，建国后简称温坊村。",
+    "introduction": "温坊村隶属山东省聊城市茌平区乐平铺镇，地处鲁西古驿道沿线平原地带。据地方姓氏源流与地名文献记载，明朝初年，温姓始祖温万田自山西省洪洞县迁徙至此定居立村；因村址紧邻古代南北御路交通干线，温氏先人在路旁开设作坊营生，故初称“温家坊”，建国后简称为“温坊村”。该村同时具备明确的始迁祖名讳（温万田）、迁出地（山西洪洞）与驿道作坊立村史料，是聊城茌平温氏除温陈街道之外又一核心宗族坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "茌平区乐平铺镇"
+    },
+    "lineage": {
+      "founder": "温万田",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "始祖温万田明初自山西洪洞迁入茌平乐平铺，临南北御路开设作坊得名温家坊，后简称温坊。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县",
+          "dynastyOrPeriod": "明代初年",
+          "detail": "始祖温万田明初自山西洪洞迁入茌平乐平铺，临南北御路开设作坊得名温家坊，后简称温坊。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代初年",
+        "title": "始祖温万田由山西洪洞县迁此立村，临南北御路开",
+        "detail": "始祖温万田由山西洪洞县迁此立村，临南北御路开作坊名“温家坊”。"
+      },
+      {
+        "period": "1949年后",
+        "title": "村名简化为“温坊村”，今属聊城市茌平区乐平铺",
+        "detail": "村名简化为“温坊村”，今属聊城市茌平区乐平铺镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-lc-cp-wenfang.jpg",
+        "caption": "茌平区乐平铺镇温坊村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "茌平区乐平铺镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "茌平区乐平铺镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4X98mT-HhfmGbpNXDDI_0qZiedW_05sgOwhRSQXx77GV9IqKR4vWCP9g8r9CvYnCRS92H_kPBUROpl1rkVBd8X6Fn39pNLbiCdo7FxMYjrr5enven8i1y0XsWk92QeoyZYyC8o8U0B9Q48mkcuCN17C8KBgqJHIjx",
+        "grade": "A"
+      },
+      {
+        "title": "茌平乐平铺镇温坊村温万田明初迁居与立村由来",
+        "publisher": "中华姓氏村史网",
+        "date": "2023",
+        "summary": "茌平乐平铺镇温坊村温万田明初迁居与立村由来",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMNmvdFNI8tASEwJmzOagT9uqfi-9ifHDrQf6ZC9F4BZljca6aov45yXYAXQfRfJnChmm7BcN-9AOHgDbPDOwX5pOh_a5EKRvOS__5gSxCaZa3ZjU7Sez0O7GqqBCYou24a90=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "始迁祖温万田与立村由来实证",
+        "source": "地方村史地名资料",
+        "status": "已核原文",
+        "detail": "载明初温万田自山西洪洞迁此，临南北御路开作坊得名温家坊，建国后简称温坊。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMNmvdFNI8tASEwJmzOagT9uqfi-9ifHDrQf6ZC9F4BZljca6aov45yXYAXQfRfJnChmm7BcN-9AOHgDbPDOwX5pOh_a5EKRvOS__5gSxCaZa3ZjU7Sez0O7GqqBCYou24a90="
+      },
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科乐平铺镇条目",
+        "status": "已核原文",
+        "detail": "确认乐平铺镇下辖温坊村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4X98mT-HhfmGbpNXDDI_0qZiedW_05sgOwhRSQXx77GV9IqKR4vWCP9g8r9CvYnCRS92H_kPBUROpl1rkVBd8X6Fn39pNLbiCdo7FxMYjrr5enven8i1y0XsWk92QeoyZYyC8o8U0B9Q48mkcuCN17C8KBgqJHIjx"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-gt-yinji-wenzhuang",
+    "name": "高唐县尹集镇温庄村",
+    "aliases": [
+      "尹集温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "高唐县",
+      "尹集镇",
+      "温庄村"
+    ],
+    "city": "聊城市",
+    "district": "高唐县",
+    "town": "尹集镇",
+    "coordinates": {
+      "lng": 116.112,
+      "lat": 36.892,
+      "precision": "town",
+      "note": "高唐县尹集镇温庄村参考坐标"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "高唐县",
+      "鲁西温氏",
+      "聊城高唐",
+      "抗战史迹",
+      "临东战役",
+      "P4扫村档案"
+    ],
+    "summary": "位于聊城市高唐县尹集镇（邮编252867），系官方建制村庄，1943年10月抗战“临东战役”中曾为八路军冀南军区部队出发阵地。",
+    "introduction": "温庄村隶属山东省聊城市高唐县尹集镇，邮政编码252867，地处高唐县北部与临清交界平原地带。高唐自汉晋以来即属温姓“平原郡”传统播迁辐射带，该村为当地温姓命名传统聚落，见载于生态环境部公开项目选址文件及全国邮编地名库。抗日战争时期，1943年10月冀南军区发动“临东战役”，八路军部队曾以温庄、张庄等地作为重要出发阵地展开作战，为该村增添了厚重的近现代红色历史记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "高唐县尹集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "高唐县尹集镇温姓命名村落，明清以来与周边临清、茌平温氏地理相近，始迁世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居成村，隶属高唐州辖境",
+        "detail": "温姓定居成村，隶属高唐州辖境。"
+      },
+      {
+        "period": "1943年10月",
+        "title": "抗日战争“临东战役”中，八路军冀南军区部队以",
+        "detail": "抗日战争“临东战役”中，八路军冀南军区部队以温庄等地为出发阵地。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属聊城市高唐县尹集镇管辖",
+        "detail": "隶属聊城市高唐县尹集镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "高唐县尹集镇温庄邮编档案（252867）",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "高唐县尹集镇温庄邮编档案（252867）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4ZYZcBVAzsljuRelKP_njYYoCyMgXPMX8dGE6GG3EAsDPhRTUjVJvdnqT6WZuk7TJ_KO4GOyu9gxLu7_AqRRX7vwNL_g5nC7FibffD0LE21S0l4PdahX8kud_kTFnbW0l6pT2ICa32LUzHCLd7EyO6_IOlFuBiZKqnTTULXxXZu2VvA32FTan1n0n0Wsy1NUbodYyOnfPQJvhCV7e4Ihe9o5pZgEeEknqWJfsVsSIhgll_cmV0-Pu0zVRjC66bx4qteZzbYM6NPa2mjyaGbM=",
+        "grade": "A"
+      },
+      {
+        "title": "高唐县尹集镇温庄村相关公开文件",
+        "publisher": "中华人民共和国生态环境部",
+        "date": "2022",
+        "summary": "高唐县尹集镇温庄村相关公开文件",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvkLXYyUtMiUIJqumoPu4g90zIZcIf-G6WNNqtiCCumL8VJ_HGL-FkDt2Z_pP2jPIf1OHOdjxRGlv5em5AWT5ulJ59ssg9r0HxZGc5I0yY8T7kzZeMl7irzFJ_JgR3r2KAIBjdhJk8Lkb8lpfQ90jJW2mzOUwTPNlQilZa7IxH3xM_NE2RlEW__WPUzPA2ryH0klSp_k2GesK0ggJZUMpf0bUVd3shZhnaQcEdMtrnBNNFT1aYNQulbAmi_O2mGvCr4bWQ5l1SrPNSLd08UgcnXlTuwcgKkgIZig2ZCIYZrr_LT0tqnW9xoq_Mjey16Rqf5x1s",
+        "grade": "A"
+      },
+      {
+        "title": "1943年10月临东战役战史记述",
+        "publisher": "抗日战争纪念网",
+        "date": "2021",
+        "summary": "1943年10月临东战役战史记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF-RN0fN5fg25BnddIdernMcXJAa8F9hQ9OkYEIkDn4V2CqGNsRk7w7HtcjlJgdh7UJimfozNGoXFT3fsbpVMdNndUIncro9ugLLt89BVFEopnHw9f_61UTn81c4OafA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村落地名与政务核验",
+        "source": "生态环境部与中国邮编库",
+        "status": "已核原文",
+        "detail": "互证聊城市高唐县尹集镇温庄村存在，邮编252867。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvkLXYyUtMiUIJqumoPu4g90zIZcIf-G6WNNqtiCCumL8VJ_HGL-FkDt2Z_pP2jPIf1OHOdjxRGlv5em5AWT5ulJ59ssg9r0HxZGc5I0yY8T7kzZeMl7irzFJ_JgR3r2KAIBjdhJk8Lkb8lpfQ90jJW2mzOUwTPNlQilZa7IxH3xM_NE2RlEW__WPUzPA2ryH0klSp_k2GesK0ggJZUMpf0bUVd3shZhnaQcEdMtrnBNNFT1aYNQulbAmi_O2mGvCr4bWQ5l1SrPNSLd08UgcnXlTuwcgKkgIZig2ZCIYZrr_LT0tqnW9xoq_Mjey16Rqf5x1s"
+      },
+      {
+        "item": "抗战临东战役史迹",
+        "source": "抗日战争纪念网",
+        "status": "已核原文",
+        "detail": "载1943年10月临东战役中八路军以温庄等地为出发阵地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF-RN0fN5fg25BnddIdernMcXJAa8F9hQ9OkYEIkDn4V2CqGNsRk7w7HtcjlJgdh7UJimfozNGoXFT3fsbpVMdNndUIncro9ugLLt89BVFEopnHw9f_61UTn81c4OafA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-gx-fanzhai-wenzhuang",
+    "name": "冠县范寨镇温庄村",
+    "aliases": [
+      "范寨温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "范寨镇",
+      "温庄村"
+    ],
+    "city": "聊城市",
+    "district": "冠县",
+    "town": "范寨镇",
+    "coordinates": {
+      "lng": 115.68188,
+      "lat": 36.60553,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12274708）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "鲁西温氏",
+      "聊城冠县",
+      "范寨镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于聊城市冠县范寨镇，系官方登记行政村（区划代码371525111233），与冠县东古城镇温姓村落群遥相呼应。",
+    "introduction": "温庄村隶属山东省聊城市冠县范寨镇，位于冠县城东平原农耕带，国家统计局行政区划代码371525111233（与县境西南东古城镇温家庄村分属不同乡镇）。冠县为鲁西温氏重要聚集县之一，公开谱牒资料记载冠县温氏流传字辈“金玉魁贵传家之宝”。范寨镇温庄村已获山东省人民政府网、维基百科及博雅地名网多重确认，具体始迁祖与分村支系尚待核查冠县温氏族谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "冠县范寨镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "聊城冠县范寨镇行政村，属鲁西冠县温氏分布带，具体支脉世系待核。",
+      "generationPoem": [
+        "金",
+        "玉",
+        "魁",
+        "贵",
+        "传",
+        "家",
+        "之",
+        "宝"
+      ],
+      "generationPoemNote": "此系公开家谱网收录之山东冠县温氏字辈，范寨镇温庄村是否合谱待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居成村，隶属冠县辖境",
+        "detail": "温姓聚居成村，隶属冠县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属聊城市冠县范寨镇管辖，代码3715251",
+        "detail": "隶属聊城市冠县范寨镇管辖，代码371525111233。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "冠县范寨镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "冠县范寨镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHULTtfAlY28cRaLQpdw4uww17EuTt43L4GBXaKg29xhvEIt7TXqh464RG4BuAC9T6faXOLRdef_xUmQhEadWNNSVf7FW3a6r8tT5ult0EQtrDIU7udop5sa-X9CtI7RVhUnItZdjrFGAQBHmAsMYk=",
+        "grade": "A"
+      },
+      {
+        "title": "冠县范寨镇温庄村政务信息",
+        "publisher": "山东省人民政府网",
+        "date": "2023",
+        "summary": "冠县范寨镇温庄村政务信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENRAknTbHFmYhrKQIcK64R6FdnOPP7sX6EPZCemJo749KXIU6Vp9Wv9j5mmzlWaz2ydJFkOWLpiXxB44T0mK9i_Dy8QEPibbqOFJC6Rff2OzgUYWyBq6bcm9A87ecRDJVxEtkBc0WT1IYyQTg2nvxuD7P_EA==",
+        "grade": "A"
+      },
+      {
+        "title": "冠县温氏字辈收录信息",
+        "publisher": "家谱网",
+        "date": "2023",
+        "summary": "冠县温氏字辈收录信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdWWYHL18w2HES6Quuv51A3r9O2zuvuuHfMPBeNUJQiFEGUDvag7JBQM_QXfSWjZvK_PS30XE2y3ONxcamjOH3QbpBp7fIECL0OpFV9vj-ZhZXcvMg9s8DzQmM8fSAn3yuS-_urL0oIbZqog==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科与山东省政府网",
+        "status": "已核原文",
+        "detail": "确认冠县范寨镇下辖温庄村（371525111233），与东古城镇温家庄村分属不同乡镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENRAknTbHFmYhrKQIcK64R6FdnOPP7sX6EPZCemJo749KXIU6Vp9Wv9j5mmzlWaz2ydJFkOWLpiXxB44T0mK9i_Dy8QEPibbqOFJC6Rff2OzgUYWyBq6bcm9A87ecRDJVxEtkBc0WT1IYyQTg2nvxuD7P_EA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-gx-wenmayuan",
+    "name": "冠县东古城镇温马园村",
+    "aliases": [
+      "温马园"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "东古城镇",
+      "温马园村"
+    ],
+    "city": "聊城市",
+    "district": "冠县",
+    "town": "东古城镇",
+    "coordinates": {
+      "lng": 115.33466,
+      "lat": 36.49279,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温马园村 · ID 12274105）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "冠县",
+      "鲁西温氏",
+      "聊城冠县",
+      "东古城镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于聊城市冠县东古城镇，系温、马两姓或姓氏园林合称的独立行政村，与同镇温家庄村、西木堤村共处冠县西南温氏核心区。",
+    "introduction": "温马园村隶属山东省聊城市冠县东古城镇，地处鲁冀交界冠县西南部平原。东古城镇是聊城冠县温姓最为集中的乡镇之一，除已有档案建档的温家庄村、西木堤村外，官方行政村名录中还独立设有温马园村。从华北平原双姓合名村落命名惯例看，“温马园”应为温、马二姓同居或因温氏园林庄基得名，目前行政村建制已核实，具体迁徙始祖及与东古城温家庄的宗支渊源尚待查阅当地家谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "冠县东古城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "紧邻冠县东古城镇温家庄村与西木堤村，属冠县西南温氏聚落群成员，具体谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓与邻姓聚居成村，名温马园",
+        "detail": "温姓与邻姓聚居成村，名温马园。"
+      },
+      {
+        "period": "当代",
+        "title": "属聊城市冠县东古城镇下辖独立行政村",
+        "detail": "属聊城市冠县东古城镇下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "冠县东古城镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "冠县东古城镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzKskUd1XeFmT9LO6_-bjDxP9DrKj6y3wgsNpd3wRik3h9cwdGbnomoNq9Xpa-eC6fLr77dnKv26fr9GtDdNfjR88Wu0MKALKRZR1X1t8OPnX9kqoN4QRaA4wkfo0j22hfYC2sqQD4TqfmeS7eNkjuct6tsXaqgmX6",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科东古城镇条目",
+        "status": "已核原文",
+        "detail": "东古城镇下辖行政村名录明确列有温马园村，与温家庄村、西木堤村并列。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzKskUd1XeFmT9LO6_-bjDxP9DrKj6y3wgsNpd3wRik3h9cwdGbnomoNq9Xpa-eC6fLr77dnKv26fr9GtDdNfjR88Wu0MKALKRZR1X1t8OPnX9kqoN4QRaA4wkfo0j22hfYC2sqQD4TqfmeS7eNkjuct6tsXaqgmX6"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-yg-shifo-wenzhuang",
+    "name": "阳谷县石佛镇温庄村",
+    "aliases": [
+      "石佛温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "阳谷县",
+      "石佛镇",
+      "温庄村"
+    ],
+    "city": "聊城市",
+    "district": "阳谷县",
+    "town": "石佛镇",
+    "coordinates": {
+      "lng": 115.862,
+      "lat": 36.171,
+      "precision": "town",
+      "note": "阳谷县石佛镇温庄村参考坐标"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "阳谷县",
+      "鲁西温氏",
+      "聊城阳谷",
+      "石佛镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于聊城市阳谷县石佛镇，邻近徐楼村，系官方建制行政村，填补了阳谷县温姓聚落档案的空白。",
+    "introduction": "温庄村隶属山东省聊城市阳谷县石佛镇，坐落于鲁西黄河以北平原农区，与徐楼村等行政村毗邻。阳谷县历史上紧邻京杭大运河与金堤河水系，明初洪洞移民建村众多；石佛镇温庄村作为官方登记的独立行政村，已获维基百科及亿个村地名库多重核验，与同县阿城镇温碾村南北呼应，具体立村年代与族谱世系待查阅《阳谷县志》核考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阳谷县石佛镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "聊城阳谷县石佛镇温姓命名行政村，具体迁入年代与字辈待核当地谱牒。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居形成温庄聚落，隶属阳谷县辖境",
+        "detail": "温姓定居形成温庄聚落，隶属阳谷县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "属聊城市阳谷县石佛镇下辖行政村",
+        "detail": "属聊城市阳谷县石佛镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "阳谷县石佛镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "阳谷县石佛镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9k2Cfj_m8qs9SHOZfBIN0c7O4Gfyo0FxFjUSROCj5ZB1ONnvQEzAgqbG29hZmluGyBRsxB65rwdTWCv73KHPeyySe6WoK_d8f_oDzRaogt8SWfAlFuNEvriFZvLLmdqeW4tGzyUGN-DQqLMAHOLGZqje8ZfKNUwL_qLzTFM4mdhBl4I1lkVIHWbgkV_BH",
+        "grade": "A"
+      },
+      {
+        "title": "阳谷县石佛镇温庄村地名档案",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "阳谷县石佛镇温庄村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpuj7L3ZLjb6zOGfD92XsJyRG0y6J3lHqUAAiwAD2wwhwmIQ6-8MyCTZEXX8M97voBBbCVP8qCOEttB6I_7ysmEUYq18UbI0kAis6JjSn7hMPFax6ikNr2b0pjabGoik9e7un6NoQnjtdXC---Dx5tBWGw",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科与亿个村地名库",
+        "status": "已核原文",
+        "detail": "互证聊城市阳谷县石佛镇下辖温庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9k2Cfj_m8qs9SHOZfBIN0c7O4Gfyo0FxFjUSROCj5ZB1ONnvQEzAgqbG29hZmluGyBRsxB65rwdTWCv73KHPeyySe6WoK_d8f_oDzRaogt8SWfAlFuNEvriFZvLLmdqeW4tGzyUGN-DQqLMAHOLGZqje8ZfKNUwL_qLzTFM4mdhBl4I1lkVIHWbgkV_BH"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-yg-wennian",
+    "name": "阳谷县阿城镇温碾村",
+    "aliases": [
+      "温碾"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "阳谷县",
+      "阿城镇",
+      "温碾村"
+    ],
+    "city": "聊城市",
+    "district": "阳谷县",
+    "town": "阿城镇",
+    "coordinates": {
+      "lng": 115.96191,
+      "lat": 36.12091,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温碾村 · ID 12272375）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "阳谷县",
+      "鲁西温氏",
+      "聊城阳谷",
+      "运河古镇阿城",
+      "P4扫村档案"
+    ],
+    "summary": "位于聊城市阳谷县京杭大运河古镇阿城镇，系以温姓与农具“碾”合称的官方行政村，兼具运河农耕地名特色。",
+    "introduction": "温碾村隶属山东省聊城市阳谷县阿城镇，地处京杭大运河沿岸历史名镇阿城片区。阿城镇自古为运河盐粮转运重镇，周边形成大量以姓氏加生活生产设施命名的鲁西传统村落，“温碾村”即因早年温姓聚居与石碾标志得名。目前该村已获维基百科阿城镇行政村名录确认，具体始迁祖及是否与石佛镇温庄村同源尚待查阅当地县志与宗谱考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阳谷县阿城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阳谷县阿城镇运河带温姓命名村落，村名兼具姓氏与传统农作印记，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓于运河古镇阿城一带定居成村，名温碾",
+        "detail": "温姓于运河古镇阿城一带定居成村，名温碾。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属聊城市阳谷县阿城镇下辖行政村",
+        "detail": "隶属聊城市阳谷县阿城镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "阳谷县阿城镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "阳谷县阿城镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHph6nINOGMWuyib3zo0OaG0gqROGbR8pGa6LeRUIb-GWYKyIUIGefTJTraxjLOwkSA3Muv0aqxKv37QpfbnaquCfjmQGbuh0Rdo7vZdfDuUbd56ArJuHl0ZLVlvcTIkDCoj55Vd2gDhJhDhLSAbY1N",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科阿城镇条目",
+        "status": "已核原文",
+        "detail": "阿城镇下辖行政村名录明确收录温碾村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHph6nINOGMWuyib3zo0OaG0gqROGbR8pGa6LeRUIb-GWYKyIUIGefTJTraxjLOwkSA3Muv0aqxKv37QpfbnaquCfjmQGbuh0Rdo7vZdfDuUbd56ArJuHl0ZLVlvcTIkDCoj55Vd2gDhJhDhLSAbY1N"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-lc-cp-wenhou",
+    "name": "茌平区温陈街道温侯村",
+    "aliases": [
+      "温侯"
+    ],
+    "regionPath": [
+      "山东省",
+      "聊城市",
+      "茌平区",
+      "温陈街道",
+      "温侯村"
+    ],
+    "city": "聊城市",
+    "district": "茌平区",
+    "town": "温陈街道",
+    "coordinates": {
+      "lng": 116.11627,
+      "lat": 36.54932,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温侯村 · ID 12274415）"
+    },
+    "clusterGroup": "鲁西温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "聊城市",
+      "茌平区",
+      "鲁西温氏",
+      "聊城茌平",
+      "温陈街道",
+      "P4扫村档案"
+    ],
+    "summary": "位于聊城市茌平区温陈街道，紧邻同街道温庄村，系温、侯两姓合称的独立行政村，属茌平核心温姓聚集片区。",
+    "introduction": "温侯村隶属山东省聊城市茌平区温陈街道办事处（原温陈乡），坐落于茌平城区东北平原地带。温陈街道因温、陈二姓大聚落得名，域内除已有建档的温庄村外，还独立建有温侯村。该村名典型反映了鲁西平原多姓合村联居的历史格局，其行政村建制已获维基百科温陈街道名录核实，与周边温庄村、乐平铺镇温坊村的支脉关联待进一步核查当地族谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "茌平区温陈街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "聊城茌平区温陈街道温姓聚落群成员，与温庄村毗邻，具体立村年代与世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温、侯等姓聚居成村，隶属茌平县辖境",
+        "detail": "温、侯等姓聚居成村，隶属茌平县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属聊城市茌平区温陈街道下辖独立行政村",
+        "detail": "隶属聊城市茌平区温陈街道下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "茌平区温陈街道下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "茌平区温陈街道下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhJXNAn72y1VI0AoLkyVRSsGZpAVmUP1CFe7w8l0gRTLjOcZE1UnWHGnnuqF3lkCGHF-8Mq41LsDDxgbIcvoET53xyY-kcrMxlWN4wnL-o0BfnSg9wmk7zmiOpBWQEJn4qJqLpxcqq5ItvFZ4sYKq6LG4g6PtxnzuA",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科温陈街道条目",
+        "status": "已核原文",
+        "detail": "温陈街道下辖行政村同时列有温庄村与温侯村，确认系独立行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhJXNAn72y1VI0AoLkyVRSsGZpAVmUP1CFe7w8l0gRTLjOcZE1UnWHGnnuqF3lkCGHF-8Mq41LsDDxgbIcvoET53xyY-kcrMxlWN4wnL-o0BfnSg9wmk7zmiOpBWQEJn4qJqLpxcqq5ItvFZ4sYKq6LG4g6PtxnzuA"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

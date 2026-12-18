@@ -16,10 +16,10 @@
     "district": "召陵区",
     "town": "万金镇",
     "coordinates": {
-      "lng": 114.138,
-      "lat": 33.635,
-      "precision": "town",
-      "note": "定位至漯河市召陵区万金镇温王村片区乡镇级坐标。"
+      "lng": 114.22341,
+      "lat": 33.48182,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温王村 · ID 10634454）"
     },
     "clusterGroup": "河南驻马店西平温姓分布",
     "dialectGroup": "待考",
@@ -109,7 +109,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ha-lh-zl-wenwang.jpg",
@@ -136,10 +136,10 @@
     "district": "舞阳县",
     "town": "文峰乡",
     "coordinates": {
-      "lng": 113.598,
-      "lat": 33.402,
-      "precision": "town",
-      "note": "定位至漯河市舞阳县文峰乡温楼村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 113.41272,
+      "lat": 33.22735,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温楼村 · ID 13616905）"
     },
     "clusterGroup": "河南漯河温姓分布",
     "dialectGroup": "待考",
@@ -216,6 +216,121 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-lh-yh-kongzhongguo",
+    "name": "源汇区空冢郭镇空冢郭村（西平十四世温玉尚支系）",
+    "aliases": [
+      "空冢郭东头",
+      "空冢郭村"
+    ],
+    "regionPath": [
+      "河南省",
+      "漯河市",
+      "源汇区",
+      "空冢郭镇",
+      "空冢郭村"
+    ],
+    "city": "漯河市",
+    "district": "源汇区",
+    "town": "空冢郭镇",
+    "coordinates": {
+      "lng": 113.94,
+      "lat": 33.53,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "漯河市",
+      "源汇区",
+      "中原温氏",
+      "漯河源汇",
+      "西平温氏支脉",
+      "隐性温姓村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省漯河市源汇区空冢郭镇。据《河南省西平县温氏族谱》明确记载，西平权寨老温村十四世祖温玉尚迁至现漯河市源汇区空冢郭东头定居，繁衍至今已逾百人。",
+    "introduction": "空冢郭村隶属河南省漯河市源汇区空冢郭镇，地处澧河流域豫中南平原，南接驻马店西平县。据家谱网收录的《河南省西平县温氏族谱》详载，西平权寨老温村温希珏支脉十四世祖温玉尚，因避灾谋生北迁至现漯河市源汇区空冢郭村东头落户立业，枝繁叶茂，现温氏后裔已繁衍百余人。该村与召陵区万金镇温王村（九世祖温师亮迁居）同为山东昌邑迁豫西平温氏北扩至漯河的两大确凿谱系支点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "源汇区空冢郭镇"
+    },
+    "lineage": {
+      "founder": "温玉尚（西平温氏十四世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村温希珏支十四世祖温玉尚北迁空冢郭村东头，繁衍百余人，谱系清晰。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "河南省驻马店市西平县权寨镇老温村（远祖山东莱州府昌邑县仁固村）",
+          "dynastyOrPeriod": "清代中后期",
+          "detail": "西平老温村温希珏支十四世祖温玉尚北迁空冢郭村东头，繁衍百余人，谱系清晰。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间",
+        "title": "远祖温希珏自山东莱州府昌邑县仁固村迁居河南西",
+        "detail": "远祖温希珏自山东莱州府昌邑县仁固村迁居河南西平老温村。"
+      },
+      {
+        "period": "清代中后期",
+        "title": "十四世祖温玉尚自西平迁至漯河源汇空冢郭东头定",
+        "detail": "十四世祖温玉尚自西平迁至漯河源汇空冢郭东头定居，渐成百余人支脉。"
+      },
+      {
+        "period": "当代",
+        "title": "纳入《河南省西平县温氏族谱》统修支系，与西平",
+        "detail": "纳入《河南省西平县温氏族谱》统修支系，与西平总支保持宗亲往来。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》迁徙支脉录（载十四世祖温玉尚迁漯河空冢郭东头）",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》迁徙支脉录（载十四世祖温玉尚迁漯河空冢郭东头）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBuwJcnpvUmfoo3p3-v6aqZAxCWQrLEXNZjI6QRW3lOGjnxRzU81UiMyScHewvSrtYIicJllghVTUnrKI6HRsuKzhPV-AH4R6qaQjvnQnXc0kgXbKXMjUbHlTw6al",
+        "grade": "B"
+      },
+      {
+        "title": "西平温氏各支迁居村落考",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "西平温氏各支迁居村落考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏族谱十四世迁居实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确记载十四世祖温玉尚迁至漯河市源汇区空冢郭东头，繁衍百余人。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBuwJcnpvUmfoo3p3-v6aqZAxCWQrLEXNZjI6QRW3lOGjnxRzU81UiMyScHewvSrtYIicJllghVTUnrKI6HRsuKzhPV-AH4R6qaQjvnQnXc0kgXbKXMjUbHlTw6al"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

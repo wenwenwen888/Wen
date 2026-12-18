@@ -218,5 +218,227 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-ls-qw-wjdy",
+    "name": "四川省乐山市犍为县同兴乡（桫椤湖马边河片区）温家大院",
+    "aliases": [
+      "犍为桫椤湖温家大院",
+      "马边河温家大院"
+    ],
+    "regionPath": [
+      "四川省",
+      "乐山市",
+      "犍为县",
+      "同兴乡",
+      "同兴乡桫椤湖马边河片区温家大院"
+    ],
+    "city": "乐山市",
+    "district": "犍为县",
+    "town": "同兴乡",
+    "coordinates": {
+      "lng": 103.8742,
+      "lat": 29.1526,
+      "precision": "town",
+      "note": "乐山市犍为县同兴乡桫椤湖马边河片区参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "乐山市",
+      "犍为县",
+      "巴蜀温氏",
+      "古民居大院",
+      "桫椤湖马边河",
+      "粤籍迁犍",
+      "P4重点村档"
+    ],
+    "summary": "坐落于乐山市犍为县同兴乡桫椤湖马边河幽谷地带，系川南保存颇具古韵的清末民初传统温姓庄园大院代表，并邻近民国《犍为县志》清嘉庆“温磨子场”旧址线索。",
+    "introduction": "同兴乡地处乐山市犍为县西南部马边河下游桫椤湖生态谷地，青山碧水环抱，清代以来盛产木材、茶叶与农产。据新浪四川文旅及地方文史报道，马边河桫椤湖片区隐存极具代表性的传统川南建筑群落“温家大院”，青瓦飞檐、木雕窗棂依山就势而筑，展现清代粤闽湖广填川富户在犍为山区置业兴家的宅院气派；另据识典古籍本民国《犍为县志》记载，清嘉庆丁卯科时期犍为即见与温氏相关之“温磨子场”乡场线索。此实体大院精准补全了既有“犍为县迁犍支脉（村址待考）”的落地坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "犍为桫椤湖温家大院（传统宗族大院）",
+      "locationNote": "犍为县同兴乡",
+      "description": "清末民初；现存传统民居院落遗址；位于犍为同兴乡桫椤湖马边河片区，为川南河谷温氏大院代表。"
+    },
+    "lineage": {
+      "founder": "待核（与清代粤籍《温氏族谱》迁犍支脉呼应）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "犍为同兴乡马边河桫椤湖片区温家大院，实证犍为温氏在岷江—马边河谷的庄园聚居。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆年间",
+        "title": "民国《犍为县志》提及嘉庆丁卯科及“温磨子场”",
+        "detail": "民国《犍为县志》提及嘉庆丁卯科及“温磨子场”相关线索。"
+      },
+      {
+        "period": "清末民初至当代",
+        "title": "犍为同兴乡桫椤湖马边河片区留存“温家大院”传",
+        "detail": "犍为同兴乡桫椤湖马边河片区留存“温家大院”传统古宅院。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-ls-qw-wjdy.jpg",
+        "caption": "四川省乐山市犍为县同兴乡（桫椤湖马边河片区）温家大院风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "探秘乐山犍为桫椤湖马边河古建筑与同兴乡温家大院",
+        "publisher": "新浪四川 sina.com.cn",
+        "date": "当代",
+        "summary": "探秘乐山犍为桫椤湖马边河古建筑与同兴乡温家大院",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyN3NKCglbnTBZcLASVUnnK-s7R0L_pS9eRT3Ar1autDbMJgiTFst_xvtutTzlHhDhwV4OilUUAKk12gQ1qFBoAN5xeuD2xUV6aCyDvkR4S4E_7u2rewIxk4CLz_Whp3jOGhlV4VAki55Ebi-k_8ep8eY18FB2yTNXRhC8",
+        "grade": "B"
+      },
+      {
+        "title": "民国《犍为县志》嘉庆丁卯科及温磨子场记载",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "民国《犍为县志》嘉庆丁卯科及温磨子场记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGMXKOOKGuNUHuybqB_X7JjD_l9yRldFcbuV0D3b3fY_SkuykDvlZzrdaReO64rhiSkJozMFApEdHKsHV4kx-E-CHLkkk_A0PJ9rpG_GN25lD0lKQlGz8yreDJmJbD7ZJz5Fkgbjjsr0bl4CRH8zwpazq5tPhs68TOPXZkkJCNTg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "实体古大院实证",
+        "source": "新浪四川地方文旅报道",
+        "status": "已核原文",
+        "detail": "明确记载乐山犍为同兴乡桫椤湖马边河片区“温家大院”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyN3NKCglbnTBZcLASVUnnK-s7R0L_pS9eRT3Ar1autDbMJgiTFst_xvtutTzlHhDhwV4OilUUAKk12gQ1qFBoAN5xeuD2xUV6aCyDvkR4S4E_7u2rewIxk4CLz_Whp3jOGhlV4VAki55Ebi-k_8ep8eY18FB2yTNXRhC8"
+      },
+      {
+        "item": "县志乡场佐证",
+        "source": "民国《犍为县志》",
+        "status": "已核原文",
+        "detail": "载清嘉庆丁卯科及温磨子场相关史料。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGMXKOOKGuNUHuybqB_X7JjD_l9yRldFcbuV0D3b3fY_SkuykDvlZzrdaReO64rhiSkJozMFApEdHKsHV4kx-E-CHLkkk_A0PJ9rpG_GN25lD0lKQlGz8yreDJmJbD7ZJz5Fkgbjjsr0bl4CRH8zwpazq5tPhs68TOPXZkkJCNTg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ls-jj-yc",
+    "name": "四川省乐山市夹江县漹城街道（《民国夹江县志》福建龙岩籍温炳暨温氏孺人脉络）",
+    "aliases": [
+      "夹江温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "乐山市",
+      "夹江县",
+      "漹城街道",
+      "漹城街道（《民国夹江县志》温炳暨温氏孺人脉络）"
+    ],
+    "city": "乐山市",
+    "district": "夹江县",
+    "town": "漹城街道",
+    "coordinates": {
+      "lng": 103.5719,
+      "lat": 29.7385,
+      "precision": "town",
+      "note": "乐山市夹江县漹城街道古县城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "乐山市",
+      "夹江县",
+      "巴蜀温氏",
+      "夹江破零",
+      "青衣江流域",
+      "闽籍入川",
+      "P4扫村档案"
+    ],
+    "summary": "识典古籍本《民国夹江县志》载民国十二年（1923年）福建龙岩人温炳到任夹江县职，清代夹江地方宦谱文献亦见温氏孺人寓居随任记载，实现乐山夹江县破零。",
+    "introduction": "漹城街道地处青衣江下游，系中国手工书画纸之乡夹江县治所。据识典古籍所收《夹江县志》及民国续志检索：民国十二年（1923年），福建龙岩籍温炳出任夹江县公职；另在明清夹江地方文献及宦迹年谱中亦载有随任或寓居夹江之温氏孺人。该组文献为青衣江流域乐山夹江县提供了确切的时代、籍贯与人名线索，打破夹江县零记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "夹江县漹城街道"
+    },
+    "lineage": {
+      "founder": "温炳（福建龙岩人，民国十二年任夹江县职）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《民国夹江县志》载民国十二年福建龙岩人温炳任夹江职，清代地方文献亦见温氏孺人寓居夹江。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省龙岩",
+          "dynastyOrPeriod": "清代至民国",
+          "detail": "《民国夹江县志》载民国十二年福建龙岩人温炳任夹江职，清代地方文献亦见温氏孺人寓居夹江。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "夹江地方文献记载温氏孺人随任寓居夹江",
+        "detail": "夹江地方文献记载温氏孺人随任寓居夹江。"
+      },
+      {
+        "period": "民国十二年（1923年）",
+        "title": "福建龙岩人温炳到任夹江县职，载入《民国夹江县",
+        "detail": "福建龙岩人温炳到任夹江县职，载入《民国夹江县志》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《民国夹江县志》（民国十二年福建龙岩人温炳到任夹江）",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "《民国夹江县志》（民国十二年福建龙岩人温炳到任夹江）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy0qDI3ZCqOJON_1LXLZB00ys66xgZlmXhFMhGW26t6ZY2FWpXsedPJL3nVNzz5e07n6W8wZMbzSpkle7vAh87bL_zE34Vy1S5itZyDjmOsXtSdt0uRv7aWVKUJDzBim0VNIhB05u5l7J3Ap0K_PFon08nRAl6KbEr6hg1Xuq0WVZS",
+        "grade": "A"
+      },
+      {
+        "title": "清代《夹江县志》及相关文献温氏孺人记载",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "清代《夹江县志》及相关文献温氏孺人记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL9i4L0CEGYlXR2ZPFGAA2o4-mvY3sYruMWAbYtzA9gomaMFR1_1AI3_l_zkq3NQYyeNWPZ1nKcr16OSzygXc1NuCN8DHbP8EvIK-LfjqkRcp2nrzxBDMuzNKB2nnUOt1LGuSjBPx7-kKkXkunbLK41CTzGTjAj7L2xwdxvApYuuTf9Ow==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "民国县志职官实证",
+        "source": "《民国夹江县志》",
+        "status": "已核原文",
+        "detail": "明确记载民国十二年福建龙岩人温炳任夹江县职，打破夹江县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy0qDI3ZCqOJON_1LXLZB00ys66xgZlmXhFMhGW26t6ZY2FWpXsedPJL3nVNzz5e07n6W8wZMbzSpkle7vAh87bL_zE34Vy1S5itZyDjmOsXtSdt0uRv7aWVKUJDzBim0VNIhB05u5l7J3Ap0K_PFon08nRAl6KbEr6hg1Xuq0WVZS"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

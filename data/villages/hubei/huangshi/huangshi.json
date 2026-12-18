@@ -78,5 +78,113 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-hs-hs-huangshi-wenshi",
+    "name": "黄石市鄂东南温氏支脉（四十宇字辈支）",
+    "aliases": [
+      "黄石温氏支脉"
+    ],
+    "regionPath": [
+      "湖北省",
+      "黄石市",
+      "黄石市（含大冶、阳新片区）",
+      "乡镇待考",
+      "黄石市温氏字辈分布片区"
+    ],
+    "city": "黄石市",
+    "district": "黄石市（含大冶、阳新片区）",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 115.039,
+      "lat": 30.201,
+      "precision": "town",
+      "note": "黄石市（含大冶、阳新片区）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "黄石市",
+      "黄石市（含大冶、阳新片区）",
+      "湖广温氏",
+      "湖北",
+      "黄石",
+      "鄂东南",
+      "四十宇字辈"
+    ],
+    "summary": "中国家谱网收录的黄石市鄂东南温氏宗族支脉，保存长达四十字的完整字辈诗，反映长江南岸与江西九江瑞昌隔江相望地区的温氏移民传承。",
+    "introduction": "黄石市（辖大冶市、阳新县及市区）地处湖北省东南部、长江中游南岸，东临江西瑞昌、武宁，明清以来与赣北宗族往来极为密切。除已建档的大冶市罗家桥街道民爱村温家湾外，据中国家谱网收录的湖北各地温氏字辈资料，黄石地区还保存有一套完整的四十宇温氏字辈：“其生上正兴，学成日新明，英秀先登桂，开传景山荣，修得谋宜定，来时运望隆，书香能永世，志远可光宗”。该派语文辞典雅、世代传承有序，具体对应大冶、阳新或黄石城郊的村湾落脚点待实地走访核对老谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "黄石市（含大冶、阳新片区）乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属鄂东南黄石地区保存完整四十字派语的温氏宗族支脉，具体村湾待核。",
+      "generationPoem": [
+        "其生上正兴",
+        "学成日新明",
+        "英秀先登桂",
+        "开传景山荣",
+        "修得谋宜定",
+        "来时运望隆",
+        "书香能永世",
+        "志远可光宗"
+      ],
+      "generationPoemNote": "据中国家谱网收录湖北省黄石市温氏四十宇字辈原文"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "中国家谱网收录黄石市温氏完整四十宇字辈文献",
+        "detail": "中国家谱网收录黄石市温氏完整四十宇字辈文献。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省黄石市温氏四十宇字辈谱牒记录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省黄石市温氏四十宇字辈谱牒记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      },
+      {
+        "title": "鄂东南黄石、咸宁与赣北跨江温氏移民背景简述",
+        "publisher": "搜狐文史",
+        "date": "2024",
+        "summary": "鄂东南黄石、咸宁与赣北跨江温氏移民背景简述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCOvOcGwR4MX8TxSQlnA7cBRXbpM2EOFE0cTOKvdaQ79534ikkXOnNkIGoIvWHRMVGD2mwllcV1a40M8namICtWuoPDzRJn3LaSJ07ibbuyIuSZekkFT9ywi7Gno9OJIA=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "字辈实证",
+        "source": "中国家谱网",
+        "status": "已核原文",
+        "detail": "收录黄石市温氏完整四十宇字辈诗，系鄂东南温氏重要谱牒线索，具体村落待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

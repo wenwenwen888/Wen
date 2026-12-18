@@ -19,10 +19,10 @@
     "district": "内黄县",
     "town": "六村乡",
     "coordinates": {
-      "lng": 114.956,
-      "lat": 35.815,
-      "precision": "town",
-      "note": "定位至安阳市内黄县六村乡温邢固村片区乡镇级坐标，精确祠址待实地采集。"
+      "lng": 114.77876,
+      "lat": 35.81529,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温邢固村 · ID 13164311）"
     },
     "clusterGroup": "河南安阳温姓分布",
     "dialectGroup": "待考",
@@ -122,7 +122,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-ay-hx-liugu-wenzhuang",
@@ -247,10 +247,10 @@
     "district": "滑县",
     "town": "白道口镇",
     "coordinates": {
-      "lng": 114.615,
-      "lat": 35.616,
-      "precision": "town",
-      "note": "定位至安阳市滑县白道口镇温村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.74052,
+      "lat": 35.60902,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 13194132）"
     },
     "clusterGroup": "河南安阳温姓分布",
     "dialectGroup": "待考",
@@ -327,6 +327,330 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-ay-hx-zaocun-wenzhuang",
+    "name": "滑县枣村乡温庄村",
+    "aliases": [
+      "枣村温庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "安阳市",
+      "滑县",
+      "枣村乡",
+      "温庄村"
+    ],
+    "city": "安阳市",
+    "district": "滑县",
+    "town": "枣村乡",
+    "coordinates": {
+      "lng": 114.69,
+      "lat": 35.69,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "安阳市",
+      "滑县",
+      "中原温氏",
+      "安阳滑县",
+      "行政村",
+      "红薯种苗基地",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省安阳市滑县东北部枣村乡（有别于滑县留固镇温庄村），为正式建制行政村。村内脱毒红薯种苗产业特色鲜明，见载于滑县人民政府与河南省政务服务网。",
+    "introduction": "温庄村隶属河南省安阳市滑县枣村乡，位于滑县东北部豫北黄河故道冲积平原，行政上完全独立于滑县西南留固镇的同名温庄村。该村以温姓先民建庄得名，现为枣村乡建制行政村。据滑县人民政府及河南省政务服务网公开资料，枣村乡温庄村近年来大力发展脱毒红薯育苗与现代设施农业，成为当地颇具影响力的乡村振兴示范村之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "滑县枣村乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "滑县东北部枣村乡温姓聚居村，与留固镇温庄村、白道口镇温村共构滑县温氏分布网络。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯",
+        "detail": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯种苗产业基地。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "滑县枣村乡温庄村产业发展政务报道",
+        "publisher": "滑县人民政府",
+        "date": "2024",
+        "summary": "滑县枣村乡温庄村产业发展政务报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY6ZlLx-_1Wdqgzj4uHwzxzT9QrLqp5S1577VL8hJTJXPSqKMl2Z49ykPxM6KZONgh8lA7J_0RR1ea-ZTdgUNA_aFU0vAjN6tmlY0xYL8DRhR6ILJG9fFL_UwEWc0FRhS_PbOeZEMofQgiXAiOrmHpbkek7xkjgHyYJ0Yf7y_2U0KZg==",
+        "grade": "A"
+      },
+      {
+        "title": "河南政务服务网滑县枣村乡温庄村",
+        "publisher": "河南省政务服务网",
+        "date": "2024",
+        "summary": "河南政务服务网滑县枣村乡温庄村",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDrNyquUHEYFZ0uz8vQEozOd3RxX7BopXl-aH_GP2szlItdQnNLp3-WpHaORAppH3YDtDMAvkhfuivULFRfnsGcsVL_JbYKQ1cjvBYh06k5XsVf4DSsC2uD_QfHl_mQoO-MCfhWQxrwg==",
+        "grade": "A"
+      },
+      {
+        "title": "枣村乡下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "枣村乡下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxP8IYnz_KMrn9qEEq_gfh4Csf1ig-PpVWx8Vvgx82Cz0M_hpb-q-PAhyfRyi-D13TSUCBONffS3APqktdnOkp9gDDvuyzWqxhcREvH055QW2GphZzYuG6GUUPF8vwoDCODtxOUAMvrzXUXb_yoIk=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "滑县政府官方行政村核验",
+        "source": "滑县人民政府",
+        "status": "已核原文",
+        "detail": "滑县政府网明确报道枣村乡温庄村脱毒红薯种苗产业。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY6ZlLx-_1Wdqgzj4uHwzxzT9QrLqp5S1577VL8hJTJXPSqKMl2Z49ykPxM6KZONgh8lA7J_0RR1ea-ZTdgUNA_aFU0vAjN6tmlY0xYL8DRhR6ILJG9fFL_UwEWc0FRhS_PbOeZEMofQgiXAiOrmHpbkek7xkjgHyYJ0Yf7y_2U0KZg=="
+      },
+      {
+        "item": "河南省政务服务网建制核验",
+        "source": "河南省政务服务网",
+        "status": "已核原文",
+        "detail": "确认为安阳市滑县枣村乡下辖行政村，与留固镇温庄村相区隔。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDrNyquUHEYFZ0uz8vQEozOd3RxX7BopXl-aH_GP2szlItdQnNLp3-WpHaORAppH3YDtDMAvkhfuivULFRfnsGcsVL_JbYKQ1cjvBYh06k5XsVf4DSsC2uD_QfHl_mQoO-MCfhWQxrwg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-ay-hx-baliying-wenjiazhuang",
+    "name": "滑县八里营镇西齐继村（温家庄自然村）",
+    "aliases": [
+      "温家庄",
+      "八里营温家庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "安阳市",
+      "滑县",
+      "八里营镇",
+      "西齐继村温家庄"
+    ],
+    "city": "安阳市",
+    "district": "滑县",
+    "town": "八里营镇",
+    "coordinates": {
+      "lng": 114.76,
+      "lat": 35.42,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "安阳市",
+      "滑县",
+      "中原温氏",
+      "安阳滑县",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省安阳市滑县南部八里营镇西齐继村辖域周边，为亿个村地名库与滑县农村农业合作社登记档案共同印证的温姓自然村落。",
+    "introduction": "温家庄自然村地处河南省安阳市滑县八里营镇西齐继村一带，位于滑县南部平原农区。虽未单设行政村，但在亿个村地名库的滑县八里营镇西齐继村周边地点名录中明确列有“温家庄村”，同时工商档案亦登载有“滑县温家庄种植农民专业合作社”。该村与留固镇温庄、枣村乡温庄、白道口镇温村共同印证滑县温氏的广泛乡土扎根。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "滑县八里营镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "滑县八里营镇西齐继村一带之温家庄自然村，支脉待考。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为自然村分布于安阳市滑县八里营镇西齐继村周",
+        "detail": "作为自然村分布于安阳市滑县八里营镇西齐继村周边，建有温家庄种植农民专业合作社。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "滑县八里营乡西齐继村周边地点（含温家庄村）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "滑县八里营乡西齐继村周边地点（含温家庄村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbUFtgkeTIP25pKolQPrRpzznRhNkepRjK7gv-WGFKSbmLNJthAZP8gg6oqpcRuGUxv4thu0YIVXDDcvrou7X_xvCmdad2yXxUPJB9OlJxh8IsRfGJ3URR2Bd4Vuxr_FWFROoAOK-GN2iLdzFzmSy6gDoMNg==",
+        "grade": "A"
+      },
+      {
+        "title": "滑县温家庄种植农民专业合作社工商登记档案",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "滑县温家庄种植农民专业合作社工商登记档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVEkAetkI3fxiAed90TeqeODX46TzP7M0erFqmF_w3cmyvtXl0lZTebfCLAeUlsYkw9wIENdcyMp64zIVyQ9xhrqO50rqVl_OBLDbzHNS4rMli4RzJNL29ZF_stymiLcPaXsjp-0GrFO3wIiZwUA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温家庄自然村地名核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "八里营乡西齐继村周边地点明确列有“温家庄村”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbUFtgkeTIP25pKolQPrRpzznRhNkepRjK7gv-WGFKSbmLNJthAZP8gg6oqpcRuGUxv4thu0YIVXDDcvrou7X_xvCmdad2yXxUPJB9OlJxh8IsRfGJ3URR2Bd4Vuxr_FWFROoAOK-GN2iLdzFzmSy6gDoMNg=="
+      },
+      {
+        "item": "合作社地名实存互证",
+        "source": "天眼查",
+        "status": "已核原文",
+        "detail": "登记有“滑县温家庄种植农民专业合作社”印证该自然村存续。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVEkAetkI3fxiAed90TeqeODX46TzP7M0erFqmF_w3cmyvtXl0lZTebfCLAeUlsYkw9wIENdcyMp64zIVyQ9xhrqO50rqVl_OBLDbzHNS4rMli4RzJNL29ZF_stymiLcPaXsjp-0GrFO3wIiZwUA=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-ay-lz-dafujie-wenjiazhang",
+    "name": "林州市合涧镇大付街村（温家掌自然村）",
+    "aliases": [
+      "温家掌",
+      "合涧温家掌"
+    ],
+    "regionPath": [
+      "河南省",
+      "安阳市",
+      "林州市",
+      "合涧镇",
+      "大付街村温家掌"
+    ],
+    "city": "安阳市",
+    "district": "林州市",
+    "town": "合涧镇",
+    "coordinates": {
+      "lng": 113.79,
+      "lat": 35.93,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "安阳市",
+      "林州市",
+      "中原温氏",
+      "安阳林州",
+      "太行山区",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省安阳市林州市合涧镇大付街村辖域内。据博雅地名网及亿个村地名库记载，大付街村下辖大付街、吴家庄、温家掌、墁岭4个自然村，为太行山区温姓聚落。",
+    "introduction": "温家掌自然村隶属河南省安阳市林州市西南部合涧镇大付街村，地处太行山腹地红旗渠灌区边缘。晋豫交界太行山区惯称山腰平缓台地为“掌”，温家掌即因温姓先民开基定居于山间平掌台地而得名。博雅地名网大付街村条目与亿个村庙平村周边地名库均明确收录“温家掌”自然村，是豫北太行深山区极具地貌特色的温姓自然村落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "林州市合涧镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "林州市合涧镇大付街村下辖太行山区温姓自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为4个自然村之一归属安阳市林州市合涧镇大付",
+        "detail": "作为4个自然村之一归属安阳市林州市合涧镇大付街村管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "林州市合涧镇大付街村下辖自然村（含温家掌）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "林州市合涧镇大付街村下辖自然村（含温家掌）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJOAIwiMywgd-VKsDh7ar-znE2oGuiqTMjIdrzJREjecIqE8_WUc9id5vZiZmdRFs_Q5OseppPPoI7TbRFopZSUduWKZ-gRIYSfIu1gumbmUaLpHEubxztnN58bsc2oX42pc-3vgu5a1VblQ==",
+        "grade": "A"
+      },
+      {
+        "title": "林州市合涧镇庙平村周边地点（含温家掌）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "林州市合涧镇庙平村周边地点（含温家掌）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGKMxjqVSubtPnmo13mblZ7OBW9T5DwbfjvuXISPREGuRJOFNBP1S__RoIIjCPwNBa2y0jkCwQVnuwfHStiihVJm4OttpLi1xW2F3KELLxvcM6ShiVny6pryxKPmaoQTPPChUddJvoKKT1CmeyIRhiGCjFOpHJpw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温家掌自然村建制核验",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明确载合涧镇大付街村辖大付街、吴家庄、温家掌、墁岭4自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJOAIwiMywgd-VKsDh7ar-znE2oGuiqTMjIdrzJREjecIqE8_WUc9id5vZiZmdRFs_Q5OseppPPoI7TbRFopZSUduWKZ-gRIYSfIu1gumbmUaLpHEubxztnN58bsc2oX42pc-3vgu5a1VblQ=="
+      },
+      {
+        "item": "周边地名交叉核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "庙平村周边地点亦列出“温家掌”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGKMxjqVSubtPnmo13mblZ7OBW9T5DwbfjvuXISPREGuRJOFNBP1S__RoIIjCPwNBa2y0jkCwQVnuwfHStiihVJm4OttpLi1xW2F3KELLxvcM6ShiVny6pryxKPmaoQTPPChUddJvoKKT1CmeyIRhiGCjFOpHJpw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

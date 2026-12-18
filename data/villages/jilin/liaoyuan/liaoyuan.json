@@ -229,5 +229,210 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "jl-p4-ly-dl-wendayuan",
+    "name": "辽源市东辽县平岗镇温家大院",
+    "aliases": [
+      "温大院",
+      "温家大院"
+    ],
+    "regionPath": [
+      "吉林省",
+      "辽源市",
+      "东辽县",
+      "平岗镇",
+      "温家大院"
+    ],
+    "city": "辽源市",
+    "district": "东辽县",
+    "town": "平岗镇",
+    "coordinates": {
+      "lng": 124.85517,
+      "lat": 42.86717,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（辽源市东辽县平岗镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "辽源市",
+      "东辽县",
+      "闯关东温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于吉林省辽源市东辽县西部平岗镇，邻近辽吉交界西丰走廊，以“温大院/温家大院”见录于GeoNames，填补东辽县温氏聚落空白。",
+    "introduction": "温家大院（GeoNames 亦录作“温大院”）位于吉林省辽源市东辽县平岗镇平桓线沿线，南接辽宁省西丰县。清末盛京围场（海龙、西安、西丰一带）开禁放荒后，大批冀鲁移民携资立庄，常以家族合院建筑“大院”作为屯落名称。本聚落获 GeoNames 中国地名库（编号10913596）精确坐标著录，与辽源东丰县已建档片区形成地理呼应，具体院落建置年代与温氏支派待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东辽县平岗镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家大院”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省辽源市东辽县平岗镇管辖范围，地理坐标",
+        "detail": "属吉林省辽源市东辽县平岗镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平岗镇 (东辽县)政区概况（吉林省辽源市东辽县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "平岗镇 (东辽县)政区概况（吉林省辽源市东辽县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%B2%97%E9%95%87_(%E4%B8%9C%E8%BE%BD%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家大院",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家大院",
+        "url": "https://www.geonames.org/10913596",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家大院”，坐标 (124.85517, 42.86717)，与东辽县平岗镇空间方位吻合。",
+        "url": "https://www.geonames.org/10913596"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "jl-p4-ly-dl-wenjiagou",
+    "name": "辽源市东辽县辽河源镇温家沟",
+    "aliases": [
+      "温家沟",
+      "东辽温家沟"
+    ],
+    "regionPath": [
+      "吉林省",
+      "辽源市",
+      "东辽县",
+      "辽河源镇",
+      "温家沟"
+    ],
+    "city": "辽源市",
+    "district": "东辽县",
+    "town": "辽河源镇",
+    "coordinates": {
+      "lng": 125.40578,
+      "lat": 42.84665,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（辽源市东辽县辽河源镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "辽源市",
+      "东辽县",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于吉林省辽源市东辽县东南部辽河源镇保安河流域，地处东辽河发源丘陵地带，系GeoNames实录自然屯。",
+    "introduction": "温家沟位于吉林省辽源市东辽县辽河源镇保安河一带，地处哈达岭余脉低山丘陵区，距平岗镇温家大院约四十五公里。辽河源镇为东辽河源头所在，清代原属盛京皇家围场禁地，光绪年间开垦后始成村屯。该屯见载于 GeoNames 中国地名数据库（编号12760918），坐落于沟谷农田之间，体现清末民初关东山地温姓垦户依沟建屯的聚落特征，其族谱与世系资料尚待核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东辽县辽河源镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省辽源市东辽县辽河源镇管辖范围，地理坐",
+        "detail": "属吉林省辽源市东辽县辽河源镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "辽河源镇政区概况（吉林省辽源市东辽县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "辽河源镇政区概况（吉林省辽源市东辽县）",
+        "url": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E6%B2%B3%E6%BA%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家沟",
+        "url": "https://www.geonames.org/12760918",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家沟”，坐标 (125.40578, 42.84665)，与东辽县辽河源镇空间方位吻合。",
+        "url": "https://www.geonames.org/12760918"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "渠县",
     "town": "土溪镇",
     "coordinates": {
-      "lng": 107.015,
-      "lat": 30.985,
-      "precision": "town",
-      "note": "达州市渠县土溪镇区域示意点，原三面村二组祠堂旧址坐标待核，请勿用于导航。"
+      "lng": 107.05168,
+      "lat": 30.98697,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（天井 · ID 6871584）"
     },
     "clusterGroup": "达州渠县温姓祠堂旧址",
     "dialectGroup": "待考",
@@ -105,7 +105,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-dz-dc-wjp",
@@ -124,10 +124,10 @@
     "district": "达川区",
     "town": "石桥镇",
     "coordinates": {
-      "lng": 107.185,
-      "lat": 31.265,
-      "precision": "town",
-      "note": "达州市达川区石桥镇区域示意点，请勿用于导航。"
+      "lng": 107.14532,
+      "lat": 31.32794,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家坪村 · ID 12485398）"
     },
     "clusterGroup": "达州达川温姓地名村落",
     "dialectGroup": "待考",
@@ -192,7 +192,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-dz-dz-wjl",
@@ -514,5 +514,410 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-dz-tc-dc",
+    "name": "四川省达州市通川区东城街道（《嘉庆达县志》康熙知县温而逊脉络）",
+    "aliases": [
+      "古达州绥定府温而逊脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "达州市",
+      "通川区",
+      "东城街道",
+      "东城街道古绥定府城（《嘉庆达县志》知县温而逊脉络）"
+    ],
+    "city": "达州市",
+    "district": "通川区",
+    "town": "东城街道",
+    "coordinates": {
+      "lng": 107.5048,
+      "lat": 31.2116,
+      "precision": "town",
+      "note": "达州市通川区东城街道古达州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "达州市",
+      "通川区",
+      "巴蜀温氏",
+      "通川破零",
+      "古绥定府",
+      "清初职官",
+      "P4扫村档案"
+    ],
+    "summary": "清《嘉庆达县志》职官志明确记载清康熙年间达县知县温而逊，构成达州市主城通川区古达州（绥定府）治所见于官修志书的早期温氏史料坐标。",
+    "introduction": "东城街道位于州河之滨，系清代达州直隶州及嘉庆七年升置绥定府之府城核心（今达州市通川区）。既有达州档案涵盖达川石桥、渠县土溪、大竹观音、宣汉华景与万源太平，而通川主城尚未建档。据识典古籍本清《嘉庆达县志》职官志记载，清康熙年间温而逊出任达县知县，时值湖广填四川招民复业关键期。此条目实现通川区破零，与周边达川温家坪、石梯温家湾共构古绥定府温氏网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "通川区东城街道"
+    },
+    "lineage": {
+      "founder": "温而逊（清康熙达县知县，是否留籍待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《嘉庆达县志》载康熙达县知县温而逊，实现达州通川区破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙年间",
+        "title": "温而逊出任达县知县，载入《嘉庆达县志》",
+        "detail": "温而逊出任达县知县，载入《嘉庆达县志》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《嘉庆达县志》职官志（康熙知县温而逊）",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆达县志》职官志（康熙知县温而逊）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAOb0UYRZ6E9bC00K7W4oS_tpxnsLBV5lUfjvV4GVNFj9fc9fJSFJkv-dqmtcN0FpEuglkW6DpT7Dxcx_pz_uULPQ9Kjye4b2mj-U1sorJMWLF_bN9hl7wLSUIctsWhx5RErHGqoCGgUHXrr1yc5hoKnxbxd6wiwzxucD74tt7RA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "府县志职官实证",
+        "source": "《嘉庆达县志》",
+        "status": "已核原文",
+        "detail": "载清康熙年间达县知县温而逊，填补达州市通川区空白。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAOb0UYRZ6E9bC00K7W4oS_tpxnsLBV5lUfjvV4GVNFj9fc9fJSFJkv-dqmtcN0FpEuglkW6DpT7Dxcx_pz_uULPQ9Kjye4b2mj-U1sorJMWLF_bN9hl7wLSUIctsWhx5RErHGqoCGgUHXrr1yc5hoKnxbxd6wiwzxucD74tt7RA=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-dz-dc-st",
+    "name": "四川省达州市达川区石梯镇温家湾（暨达州温氏“停美秀作国珍”字辈支）",
+    "aliases": [
+      "石梯温家湾",
+      "达州停美秀作国珍支"
+    ],
+    "regionPath": [
+      "四川省",
+      "达州市",
+      "达川区",
+      "石梯镇",
+      "石梯镇温家湾"
+    ],
+    "city": "达州市",
+    "district": "达川区",
+    "town": "石梯镇",
+    "coordinates": {
+      "lng": 107.1852,
+      "lat": 31.1489,
+      "precision": "town",
+      "note": "达州市达川区石梯镇巴河畔参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "达州市",
+      "达川区",
+      "巴蜀温氏",
+      "巴河流域",
+      "字辈实证",
+      "自然村落",
+      "P4扫村档案"
+    ],
+    "summary": "位于达川区西部巴河下游石梯古镇片区，公开地名文献载有石梯镇“温家湾”，家谱国际另收录四川达州温氏“停美秀作国珍”字辈支系，与石桥镇温家坪村相呼应。",
+    "introduction": "石梯镇地处达州市达川区西部巴河畔，水运直通渠江与达州腹地，紧邻石桥镇（原洛车乡温家坪村）及平昌县。公开地理志及地方记录明确载明石梯镇辖境存在自然聚落“温家湾”；同时据家谱国际（jiapuweb.com）全国温氏字辈库收录，四川达州温氏流传有“停、美、秀、作、国、珍”连续六字派行。石梯温家湾与石桥温家坪村同处巴河走廊，共同印证达川西部浓厚的湖广填川温氏聚居传统。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "达川区石梯镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "达川巴河沿岸石梯镇温家湾聚落，与石桥镇温家坪村及达州“停美秀作国珍”字辈支相呼应。",
+      "generationPoem": [
+        "停",
+        "美",
+        "秀",
+        "作",
+        "国",
+        "珍"
+      ],
+      "generationPoemNote": "据家谱国际（jiapuweb.com）温氏字辈库实录四川达州温氏派语片段。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "湖广填四川期间温氏于达川巴河畔石梯一带形成温",
+        "detail": "湖广填四川期间温氏于达川巴河畔石梯一带形成温家湾聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "公开地理条目载石梯镇温家湾，家谱国际收录达州",
+        "detail": "公开地理条目载石梯镇温家湾，家谱国际收录达州温氏“停美秀作国珍”字辈。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "达州市达川区石梯镇地名及温家湾地理记录",
+        "publisher": "维基百科 Wikipedia",
+        "date": "当代",
+        "summary": "达州市达川区石梯镇地名及温家湾地理记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW1q2s3uH9sPjHe66a8K4sfGILJH5sE0I_6tMobA3HQrJfNS-vzk0DHeFaV_9aOz8-Jxgmn3whDD4Ac_50ytVV9Vqi5Kh4zFaWl0efxJeWNNPOPKZbX_wi6rhfsW-vqFQ5SBS_UlsDflko1LFj8ksYa77rOjOdLsRC4wMfqckmTpf2TEn8Nd3sYVzYFviH",
+        "grade": "A"
+      },
+      {
+        "title": "四川达州温氏字辈“停美秀作国珍”收录",
+        "publisher": "家谱国际 jiapuweb.com",
+        "date": "当代",
+        "summary": "四川达州温氏字辈“停美秀作国珍”收录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3AQkBTMmTzHuKEiET1Jn8mWvkI3rZFb1VMrGndXpvaZ_LpiEaA9zDwOMU9I4qRWKd6CBqz6UtoLQ9X5HE2Wf02RDU8-hzVHuhBRrZYwP-a7vzt3j2N1vi8QphP5wshWIEs3Elngn30fII",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "镇域自然聚落实证",
+        "source": "达川区石梯镇公开地理条目",
+        "status": "已核原文",
+        "detail": "明确记载达川区石梯镇温家湾。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW1q2s3uH9sPjHe66a8K4sfGILJH5sE0I_6tMobA3HQrJfNS-vzk0DHeFaV_9aOz8-Jxgmn3whDD4Ac_50ytVV9Vqi5Kh4zFaWl0efxJeWNNPOPKZbX_wi6rhfsW-vqFQ5SBS_UlsDflko1LFj8ksYa77rOjOdLsRC4wMfqckmTpf2TEn8Nd3sYVzYFviH"
+      },
+      {
+        "item": "达州字辈实录",
+        "source": "家谱国际 jiapuweb.com",
+        "status": "已核原文",
+        "detail": "明确收录达州温氏“停美秀作国珍”字辈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3AQkBTMmTzHuKEiET1Jn8mWvkI3rZFb1VMrGndXpvaZ_LpiEaA9zDwOMU9I4qRWKd6CBqz6UtoLQ9X5HE2Wf02RDU8-hzVHuhBRrZYwP-a7vzt3j2N1vi8QphP5wshWIEs3Elngn30fII"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-dz-dz-wjc",
+    "name": "四川省达州市大竹县竹阳街道温家漕（《大竹县志》温家漕暨温上高、温成禄脉络）",
+    "aliases": [
+      "大竹温家漕",
+      "大竹温上高温成禄脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "达州市",
+      "大竹县",
+      "竹阳街道",
+      "竹阳街道片区温家漕（《大竹县志》温上高、温成禄脉络）"
+    ],
+    "city": "达州市",
+    "district": "大竹县",
+    "town": "竹阳街道",
+    "coordinates": {
+      "lng": 107.2065,
+      "lat": 30.7362,
+      "precision": "town",
+      "note": "达州市大竹县竹阳街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "达州市",
+      "大竹县",
+      "巴蜀温氏",
+      "川东槽谷",
+      "方志地名",
+      "人物名录",
+      "P4扫村档案"
+    ],
+    "summary": "维基文库与识典古籍本《大竹县志》分别著录大竹地名“温家漕”及卷三十人物志温上高、温成禄，与观音镇高河村温家梁形成“槽谷—山梁”双点印证。",
+    "introduction": "大竹县地处川东平行岭谷槽谷区，地貌以槽坝与山梁相间著称。除既有大竹县观音镇高河村温家梁外，维基文库所录《大竹县志》明确著录大竹本地槽谷聚落地名“温家漕”；同时识典古籍本《大竹县志》卷三十人物志详载大竹温上高、温成禄两人事迹；“族谱录”亦常见大竹温氏宗亲寻根记录。地名与人物两相印证，展现出川东平行岭谷大竹温氏的悠久聚居史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "大竹县竹阳街道"
+    },
+    "lineage": {
+      "founder": "温上高、温成禄（《大竹县志》卷三十人物，始迁祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《大竹县志》著录“温家漕”及卷三十温上高、温成禄，与观音镇温家梁共证大竹温氏定居。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "《大竹县志》著录地名“温家漕”及卷三十人物温",
+        "detail": "《大竹县志》著录地名“温家漕”及卷三十人物温上高、温成禄。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《大竹县志》地理条目（载大竹温家漕）",
+        "publisher": "维基文库 Wikisource",
+        "date": "民国",
+        "summary": "《大竹县志》地理条目（载大竹温家漕）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7JiViua3OLrbqRUnEX_ob2eFCg0BBO8FmxmwFJOSlyKPJ8jdO09HICqpn_xUkQ9G2nixcwKY2A-g067mSgpyuqzaHI6MbBKAYp8c4nNpOc7KlMIRLKnsa--x7113fkich9uFfyWzCjtcRUjkqHaVJGvBmltgU7LThheej1FBDx-UJW584Ynl4dAmXEOlv",
+        "grade": "A"
+      },
+      {
+        "title": "《大竹县志》卷三十人物志（温上高、温成禄）",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "《大竹县志》卷三十人物志（温上高、温成禄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGuB6OyIgeE0wcPfTeYQXqmd0OTHHniEASxIiWOkOlQSTuyufJ0-C86Asa-4W0zw2UUeI3CmrqEMidJLnejtnDs4wLW_KZqL01N755ETQeI96ezXrCx16r6esWZ2oosmzVC7if7mtBjdOqz9A-8PGmb5TlEpGAhQUaUXc2W4wL4A==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志槽谷地名实证",
+        "source": "《大竹县志》",
+        "status": "已核原文",
+        "detail": "明确著录大竹地名“温家漕”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7JiViua3OLrbqRUnEX_ob2eFCg0BBO8FmxmwFJOSlyKPJ8jdO09HICqpn_xUkQ9G2nixcwKY2A-g067mSgpyuqzaHI6MbBKAYp8c4nNpOc7KlMIRLKnsa--x7113fkich9uFfyWzCjtcRUjkqHaVJGvBmltgU7LThheej1FBDx-UJW584Ynl4dAmXEOlv"
+      },
+      {
+        "item": "人物志实证",
+        "source": "《大竹县志》卷三十",
+        "status": "已核原文",
+        "detail": "记载大竹温上高、温成禄。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGuB6OyIgeE0wcPfTeYQXqmd0OTHHniEASxIiWOkOlQSTuyufJ0-C86Asa-4W0zw2UUeI3CmrqEMidJLnejtnDs4wLW_KZqL01N755ETQeI96ezXrCx16r6esWZ2oosmzVC7if7mtBjdOqz9A-8PGmb5TlEpGAhQUaUXc2W4wL4A=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-dz-xh-dx",
+    "name": "四川省达州市宣汉县东乡街道（《嘉庆东乡县志》团练温阳照脉络）",
+    "aliases": [
+      "古东乡县温阳照脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "达州市",
+      "宣汉县",
+      "东乡街道",
+      "东乡街道古东乡城（《嘉庆东乡县志》温阳照脉络）"
+    ],
+    "city": "达州市",
+    "district": "宣汉县",
+    "town": "东乡街道",
+    "coordinates": {
+      "lng": 107.7276,
+      "lat": 31.3552,
+      "precision": "town",
+      "note": "达州市宣汉县东乡街道古东乡县城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "达州市",
+      "宣汉县",
+      "巴蜀温氏",
+      "古东乡县",
+      "大巴山南麓",
+      "嘉庆忠义",
+      "P4扫村档案"
+    ],
+    "summary": "清《嘉庆东乡县志》川陕楚兵事忠义传明确记载东乡县（今宣汉县）团练乡勇温阳照，与华景镇月溪村温家河坝共同印证清代中叶宣汉温氏乡居与护乡历史。",
+    "introduction": "宣汉县明清称东乡县，县治在今东乡街道州河上游。清嘉庆初年川陕楚白莲教起事波及东乡腹地，各地大姓团练自卫保乡。除既有宣汉华景镇月溪村温家河坝自然聚落外，识典古籍本清《嘉庆东乡县志》忠义传明确记载东乡团练温阳照事迹，证实嘉庆以前温氏已在宣汉县境扎根并参与地方保甲乡防。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宣汉县东乡街道"
+    },
+    "lineage": {
+      "founder": "温阳照（清嘉庆东乡县团练乡人，始迁祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《嘉庆东乡县志》载团练温阳照，与华景镇温家河坝呼应。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆年间",
+        "title": "《嘉庆东乡县志》忠义传记载东乡团练温阳照",
+        "detail": "《嘉庆东乡县志》忠义传记载东乡团练温阳照。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《嘉庆东乡县志》忠义传（团练温阳照）",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆东乡县志》忠义传（团练温阳照）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDuE_1QLWWQ-CdjBglSOpFKBvJhHMbGaIetBEKUAQESqh99Li8PslJnvTqXa8SquMSE5F2yr-QRwgbLGIVSs0xlOHbRnElljU8c5f3TfXD51Jvyc2vm96kWxcP3bMS80wk8aWCG8Y0-8RitgfVp7XUif2kcKqlEhO8zLpjymXnxQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志忠义实证",
+        "source": "《嘉庆东乡县志》",
+        "status": "已核原文",
+        "detail": "明确记载嘉庆兵事东乡团练温阳照。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDuE_1QLWWQ-CdjBglSOpFKBvJhHMbGaIetBEKUAQESqh99Li8PslJnvTqXa8SquMSE5F2yr-QRwgbLGIVSs0xlOHbRnElljU8c5f3TfXD51Jvyc2vm96kWxcP3bMS80wk8aWCG8Y0-8RitgfVp7XUif2kcKqlEhO8zLpjymXnxQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

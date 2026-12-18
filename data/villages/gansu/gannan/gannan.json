@@ -1,0 +1,114 @@
+[
+  {
+    "id": "gs-p4-gn-zn-wenqi",
+    "name": "卓尼县纳浪镇温旗村",
+    "regionPath": [
+      "甘肃省",
+      "甘南藏族自治州",
+      "卓尼县",
+      "纳浪镇",
+      "温旗村"
+    ],
+    "city": "甘南藏族自治州",
+    "district": "卓尼县",
+    "town": "纳浪镇",
+    "coordinates": {
+      "lng": 103.673938,
+      "lat": 34.562183,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "甘南藏族自治州",
+      "卓尼县",
+      "秦陇温氏",
+      "甘肃",
+      "甘南",
+      "甘南破零",
+      "行政村"
+    ],
+    "summary": "位于甘南州卓尼县纳浪镇洮河沿岸，为甘南州首处获民政部地名库明确记载“因姓氏而命名”的温姓关联行政村，现辖6组264户1160人。",
+    "introduction": "温旗村位于甘肃省甘南藏族自治州卓尼县东南部纳浪镇洮河沿岸，距县城约26公里，系甘南藏族自治州目前唯一获官方地名档案明确记载以姓氏命名的温字行政村。据中华人民共和国民政部《中国·国家地名信息库》记载：“温旗因姓氏而命名”，1962年前曾属临潭县管辖，1962年划归卓尼县纳浪乡设立温旗大队，1968年改为温旗村民委员会并沿用至今（区划代码623022105201）。另据卓尼县人民政府公开的《温旗村村情简介》，全村下辖6个村民小组、264户1160人，呈现洮河流域汉藏交融的农牧村落风貌。该村早期温姓立村脉络与临潭—卓尼旧卫所移民的关系尚待族谱与方志进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "卓尼县纳浪镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "甘南洮河流域涉温姓命名行政村，1962年前隶属临潭县，现为多姓杂居村落，温氏早期立村源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1962年前",
+        "title": "温旗村以姓氏得名成村，隶属临潭县管辖",
+        "detail": "温旗村以姓氏得名成村，隶属临潭县管辖。"
+      },
+      {
+        "period": "1962年—1968年",
+        "title": "1962年划归卓尼县纳浪乡建温旗大队，196",
+        "detail": "1962年划归卓尼县纳浪乡建温旗大队，1968年改为温旗村民委员会。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属卓尼县纳浪镇，辖6个村民小组、264户1",
+        "detail": "隶属卓尼县纳浪镇，辖6个村民小组、264户1160人，收录于民政部国家地名信息库与国家统计局城乡区划库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gs-p4-gn-zn-wenqi.jpg",
+        "caption": "卓尼县纳浪镇温旗村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省甘南藏族自治州卓尼县温旗村（代码62302220121610000002）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省甘南藏族自治州卓尼县温旗村（代码62302220121610000002）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b754a49eaf27f28867f2e3a57f79191a&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "国家统计局五级行政区划代码表（623022105201 卓尼县纳浪镇温旗村村民委员会）",
+        "publisher": "国家统计局 / 开源中国行政区划数据集",
+        "date": "2024",
+        "summary": "国家统计局五级行政区划代码表（623022105201 卓尼县纳浪镇温旗村村民委员会）",
+        "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温旗因姓氏而命名，村民委员会是村民自我管理，自我教育，自我服务的基层群众性自治组织。；地名来历：因驻地在温旗村而得名。；历史沿革：1962年前属临潭县管辖，1962年划归卓尼县纳浪乡，建温旗大队，1968年改为温旗村民委员会，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b754a49eaf27f28867f2e3a57f79191a&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "行政村区划编码核验",
+        "source": "国家统计局城乡划分代码表",
+        "status": "已核原文",
+        "detail": "确认623022105201为甘肃省甘南藏族自治州卓尼县纳浪镇温旗村村民委员会，与民政部地名库“温旗因姓氏而命名”互相印证。",
+        "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  }
+]

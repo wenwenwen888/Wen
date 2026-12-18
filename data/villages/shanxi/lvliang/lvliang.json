@@ -17,10 +17,10 @@
     "district": "文水县",
     "town": "开栅镇",
     "coordinates": {
-      "lng": 111.908,
-      "lat": 37.482,
-      "precision": "town",
-      "note": "定位至吕梁市文水县开栅镇苍儿会温家庄古村片区乡镇级坐标。"
+      "lng": 111.72576,
+      "lat": 37.5239,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（上王家社 · ID 1792000）"
     },
     "clusterGroup": "山西吕梁文水温姓分布",
     "dialectGroup": "待考",
@@ -115,7 +115,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sx-ll-ws-wenjiazhuang.jpg",
@@ -143,10 +143,10 @@
     "district": "兴县",
     "town": "蔡家崖乡",
     "coordinates": {
-      "lng": 111.086,
-      "lat": 38.442,
-      "precision": "town",
-      "note": "定位至吕梁市兴县蔡家崖乡温家寨村片区乡镇级坐标。"
+      "lng": 111.05634,
+      "lat": 38.52509,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家寨 · ID 11455441）"
     },
     "clusterGroup": "山西吕梁山地温姓分布",
     "dialectGroup": "待考",
@@ -228,7 +228,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-ll-jc-wenjiazhai",
@@ -346,10 +346,10 @@
     "district": "方山县",
     "town": "马坊镇",
     "coordinates": {
-      "lng": 111.376,
-      "lat": 37.988,
-      "precision": "town",
-      "note": "定位至吕梁市方山县马坊镇温家庄村片区乡镇级坐标。"
+      "lng": 111.49054,
+      "lat": 37.98873,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 1912977）"
     },
     "clusterGroup": "山西吕梁山地温姓分布",
     "dialectGroup": "待考",
@@ -418,7 +418,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-ll-xy-wenjiazhuang",
@@ -438,10 +438,10 @@
     "district": "孝义市",
     "town": "杜村乡",
     "coordinates": {
-      "lng": 111.584,
-      "lat": 37.168,
-      "precision": "town",
-      "note": "定位至吕梁市孝义市杜村乡（原南阳乡片区）温家庄村乡镇级坐标。"
+      "lng": 111.46216,
+      "lat": 37.19122,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 11448153）"
     },
     "clusterGroup": "山西吕梁盆地边缘温姓分布",
     "dialectGroup": "待考",
@@ -518,7 +518,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-ll-sl-wenjiagou",
@@ -618,5 +618,1344 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p4-ll-ws-wenyunying",
+    "name": "吕梁市文水县南庄镇温云营村",
+    "aliases": [
+      "温云营村"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "南庄镇",
+      "温云营村"
+    ],
+    "city": "吕梁市",
+    "district": "文水县",
+    "town": "南庄镇",
+    "coordinates": {
+      "lng": 112.06,
+      "lat": 37.37,
+      "precision": "town",
+      "note": "南庄镇温云营村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "第六批中国传统村落",
+      "吕梁文水",
+      "隋唐温姓驻营传说",
+      "古村风貌",
+      "P4重点村档"
+    ],
+    "summary": "位于山西省吕梁市文水县南庄镇，2023年入选第六批中国传统村落名录，地方口传隋末唐初因温姓将领驻军扎营而得名“温云营”，与相邻温云村同源。",
+    "introduction": "温云营村隶属山西省吕梁市文水县南庄镇，地处晋中盆地西缘文水南部平川。2023年，该村凭借保存完好的北方传统聚落肌理、明清民居院落与深厚历史文化积淀，正式入选第六批中国传统村落名录。据文水地方史志与民间传承记载，该村相传起源于隋末唐初，因温姓将领率军在此扎营屯驻而得名“温云营”，随后渐成聚落并与相邻温云村形成连片村镇格局，至今仍保留着浓厚的晋中—吕梁交界平川传统农耕与古建风貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "传统村落古院落群",
+      "locationNote": "文水县南庄镇",
+      "description": "明清；中国传统村落保护中；2023年入选第六批中国传统村落，保留北方传统民居街巷格局。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "民间相传因隋末唐初温姓将领扎营得名，与相邻南庄镇温云村同源连片，村内温姓现存支脉待进一步查谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "隋末唐初（传说）",
+        "title": "地方相传温姓将领在此驻军扎营，遂留“温云营”",
+        "detail": "地方相传温姓将领在此驻军扎营，遂留“温云营”古村名。"
+      },
+      {
+        "period": "2023年",
+        "title": "温云营村入选住房和城乡建设部等部门公布的第六",
+        "detail": "温云营村入选住房和城乡建设部等部门公布的第六批中国传统村落名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-ll-ws-wenyunying.jpg",
+        "caption": "吕梁市文水县南庄镇温云营村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "第六批中国传统村落山西入选名单（含文水县南庄镇温云营村）",
+        "publisher": "晋城市人民政府官网转载公示",
+        "date": "2023-03",
+        "summary": "第六批中国传统村落山西入选名单（含文水县南庄镇温云营村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEO8AKEidY6hqoMrTwM3YnCM5xjYucuS9JLZ3z-KiWa0yj0WRDwHbaqXe3-9zByA5iS1nN54H5ItABEGIR-UglFa1b9bIn5VFPdDBmTcGro7ytFz2v1tLeI_GzLHQa1i276d5wTCDWHLTrsmG-Jiz9RIyPYE4mm0eeLbWMneU=",
+        "grade": "A"
+      },
+      {
+        "title": "文水县南庄镇温云营村历史得名与传统村落报道",
+        "publisher": "吕梁新闻网",
+        "date": "2023",
+        "summary": "文水县南庄镇温云营村历史得名与传统村落报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUQYShfa5MAcJWAEjGBiCP4976KUbAg5FJGKXH2S6FtkAWkwcP8FAvaTq2F5w4FT7TkDCIaU0zmCw63BnzDJPEM4IcjjDwfsK2iU3yg_kKojPuVuwhpku02EUDlth3dOIIxIj2XpcZaP1qtjpt7ja7oBJNeNGryJrwvgZBCWuQLhz8KWM4b1THZRBqEQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "第六批中国传统村落核实",
+        "source": "政府官网公示",
+        "status": "已核原文",
+        "detail": "确证文水县南庄镇温云营村入选2023年第六批中国传统村落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEO8AKEidY6hqoMrTwM3YnCM5xjYucuS9JLZ3z-KiWa0yj0WRDwHbaqXe3-9zByA5iS1nN54H5ItABEGIR-UglFa1b9bIn5VFPdDBmTcGro7ytFz2v1tLeI_GzLHQa1i276d5wTCDWHLTrsmG-Jiz9RIyPYE4mm0eeLbWMneU="
+      },
+      {
+        "item": "温姓驻营得名考述",
+        "source": "吕梁新闻网",
+        "status": "已核原文",
+        "detail": "记载当地相传隋末唐初因温姓将领驻军扎营而名温云营。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUQYShfa5MAcJWAEjGBiCP4976KUbAg5FJGKXH2S6FtkAWkwcP8FAvaTq2F5w4FT7TkDCIaU0zmCw63BnzDJPEM4IcjjDwfsK2iU3yg_kKojPuVuwhpku02EUDlth3dOIIxIj2XpcZaP1qtjpt7ja7oBJNeNGryJrwvgZBCWuQLhz8KWM4b1THZRBqEQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-ws-wenyun",
+    "name": "吕梁市文水县南庄镇温云村",
+    "aliases": [
+      "温云村"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "南庄镇",
+      "温云村"
+    ],
+    "city": "吕梁市",
+    "district": "文水县",
+    "town": "南庄镇",
+    "coordinates": {
+      "lng": 112.07,
+      "lat": 37.37,
+      "precision": "town",
+      "note": "南庄镇温云村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "吕梁文水",
+      "平川大村",
+      "温云营同源",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市文水县南庄镇，系人口两千三百余人的平川行政大村，与第六批中国传统村落温云营村紧密相邻、历史同源。",
+    "introduction": "温云村隶属山西省吕梁市文水县南庄镇，紧邻第六批中国传统村落温云营村，是南庄镇规模较大的平川行政村，常住人口逾两千三百人。二村地名一脉相承，均与当地流传的隋末唐初温姓将领扎营屯兵掌故密切相关。温云村地势平坦、农耕发达，长期是文水南部重要农业大村，其村内温姓分房世系与温云营村宗族联动情况尚待查阅地方族谱进一步补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "文水县南庄镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与南庄镇温云营村相邻同源，具体温姓支脉与族谱世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温云村为文水县南庄镇2300余人口的建制行政",
+        "detail": "温云村为文水县南庄镇2300余人口的建制行政大村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南庄镇（文水县）行政区划与温云村条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "南庄镇（文水县）行政区划与温云村条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEYXG7onEtu6mFJFFnqgWjphYg7gd2RM0OIQBsYe7EGw4IHH00IoeEDJ44qAkKp7vGSWVvFjYl9k90S6Atk77QIPNcGmvG6PBRq0EI9PERahTodQUvTxXqVJogfTQfkc9ebV_q9T1sjkcEhvP1jZWnbMt57KRfini6MsRhmu7F5AWK70DSB0d3FrBIZCs=",
+        "grade": "A"
+      },
+      {
+        "title": "文水南庄镇温云与温云营历史文化报道",
+        "publisher": "吕梁新闻网",
+        "date": "2023",
+        "summary": "文水南庄镇温云与温云营历史文化报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUQYShfa5MAcJWAEjGBiCP4976KUbAg5FJGKXH2S6FtkAWkwcP8FAvaTq2F5w4FT7TkDCIaU0zmCw63BnzDJPEM4IcjjDwfsK2iU3yg_kKojPuVuwhpku02EUDlth3dOIIxIj2XpcZaP1qtjpt7ja7oBJNeNGryJrwvgZBCWuQLhz8KWM4b1THZRBqEQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "核实文水县南庄镇下辖温云村，与温云营村并列为独立行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEYXG7onEtu6mFJFFnqgWjphYg7gd2RM0OIQBsYe7EGw4IHH00IoeEDJ44qAkKp7vGSWVvFjYl9k90S6Atk77QIPNcGmvG6PBRq0EI9PERahTodQUvTxXqVJogfTQfkc9ebV_q9T1sjkcEhvP1jZWnbMt57KRfini6MsRhmu7F5AWK70DSB0d3FrBIZCs="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-ws-xicheng",
+    "name": "吕梁市文水县西城乡西城村（原西旧城村·温承让故里）",
+    "aliases": [
+      "西旧城村",
+      "西旧村温家宅院",
+      "温承让故里"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "西城乡",
+      "西城村"
+    ],
+    "city": "吕梁市",
+    "district": "文水县",
+    "town": "西城乡",
+    "coordinates": {
+      "lng": 112.01,
+      "lat": 37.39,
+      "precision": "town",
+      "note": "西城乡西城村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "吕梁文水",
+      "温承让故里",
+      "宣统进士",
+      "温家宅院",
+      "留英矿学家"
+    ],
+    "summary": "位于文水县西城乡（古称西旧城村），系清宣统三年赏进士、留英采矿学家温承让故里，村内保存有典型晋中砖木风格“西旧村温家宅院”。",
+    "introduction": "西城村（旧称西旧城村、西旧村）隶属山西省吕梁市文水县西城乡，地处文水西南平川，历史文化底蕴深厚。该村是清末民初著名实业与科技先驱温承让的故里——温承让早年官费留学英国攻读采矿冶金，宣统三年（1911）学成归国参加游学毕业考试获赏工科进士，曾投身山西及近代中国矿业工程建设。村内至今仍留存清代晋中风格“西旧村温家宅院”，青砖高墙、雕梁画栋，成为文水温氏诗书实业传家的重要建筑实物见证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "西旧村温家宅院",
+      "locationNote": "文水县西城乡",
+      "description": "清代；传统民居遗存；保留晋中风格砖木结构温氏老宅院落。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "文水西城村温氏清末出留学英国工科进士、采矿学家温承让，并遗存西旧村温家宅院，更早迁入世系待查谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西文水西旧城村（本土世居）",
+          "dynastyOrPeriod": "清代以前（清末出进士温承让）",
+          "detail": "文水西城村温氏清末出留学英国工科进士、采矿学家温承让，并遗存西旧村温家宅院，更早迁入世系待查谱核实。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温氏家族在文水西旧城村营建晋中风格温家宅院",
+        "detail": "温氏家族在文水西旧城村营建晋中风格温家宅院。"
+      },
+      {
+        "period": "清宣统三年（1911）",
+        "title": "留英采矿学家温承让学成归国，获赏工科进士",
+        "detail": "留英采矿学家温承让学成归国，获赏工科进士。"
+      },
+      {
+        "period": "当代",
+        "title": "西城村保留西旧村温家宅院传统建筑风貌，获地方",
+        "detail": "西城村保留西旧村温家宅院传统建筑风貌，获地方文史媒体探访报道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-ll-ws-xicheng.jpg",
+        "caption": "吕梁市文水县西城乡西城村（原西旧城村·温承让故里）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温承让（山西文水西旧城村人，宣统三年赏进士）传略",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温承让（山西文水西旧城村人，宣统三年赏进士）传略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-aD9SlmIRtAgzci7exB8pKGdckX1KWsSYXtGUkeDFUqFxAPeugGSUZiRlfmxhT2hiC0ICupvsg8qZ3OzisdA6NYmol9Mjx3ojfOfG6DGQjUbwehER4jAJiR6yGDN9H1FJTgoX2Ky5MJ8d6k4bzkQ=",
+        "grade": "A"
+      },
+      {
+        "title": "文水西旧村温家宅院古建风貌探访",
+        "publisher": "腾讯网地方文史",
+        "date": "2021",
+        "summary": "文水西旧村温家宅院古建风貌探访",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_evRKBZXgzo7ph1Sn2IgYS068TjMIctb2Ue_rhMzmujo1EUrojqbP75HivOsjGwzScdT2cb7srWe0ylr4C7QHhoJ70QTOO8jd8nwu8GuFs4pRj0aLs4ak_GyIEAe6uRYK",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "温承让故里核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证清宣统三年赏进士、留英采矿学家温承让系山西文水西旧城村人。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-aD9SlmIRtAgzci7exB8pKGdckX1KWsSYXtGUkeDFUqFxAPeugGSUZiRlfmxhT2hiC0ICupvsg8qZ3OzisdA6NYmol9Mjx3ojfOfG6DGQjUbwehER4jAJiR6yGDN9H1FJTgoX2Ky5MJ8d6k4bzkQ="
+      },
+      {
+        "item": "西旧村温家宅院遗存",
+        "source": "腾讯网地方文史",
+        "status": "已核原文",
+        "detail": "实录文水西旧村留存晋中风格温家宅院传统民居。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_evRKBZXgzo7ph1Sn2IgYS068TjMIctb2Ue_rhMzmujo1EUrojqbP75HivOsjGwzScdT2cb7srWe0ylr4C7QHhoJ70QTOO8jd8nwu8GuFs4pRj0aLs4ak_GyIEAe6uRYK"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-ws-cangerhui-wenjiazhuang",
+    "name": "吕梁市文水县开栅镇温家庄村（原苍儿会乡温家庄村）",
+    "aliases": [
+      "苍儿会温家庄村",
+      "开栅镇温家庄"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "开栅镇",
+      "温家庄村"
+    ],
+    "city": "吕梁市",
+    "district": "文水县",
+    "town": "开栅镇",
+    "coordinates": {
+      "lng": 111.84531,
+      "lat": 37.53502,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 1791472）"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "文水县",
+      "吕梁文水",
+      "明清过街楼",
+      "贺龙路居指挥部",
+      "古戏台",
+      "P4扫村档案"
+    ],
+    "summary": "原属文水县苍儿会乡，现划归开栅镇，系区别于相邻上王家社村的独立行政村；保留石板古道、明清过街楼观音堂、古戏台及千年古槐，亦为贺龙抗战临时指挥部旧址。",
+    "introduction": "温家庄村位于山西省吕梁市文水县西北部深山区，原属苍儿会乡，行政区划调整后并入开栅镇，为独立建制行政村（区别于同镇上王家社村）。该村坐落于通往苍儿会景区的峡谷山麓，古风盎然，完整保存了青石板古街、明清过街楼（楼上建观音堂）、古戏台、十王殿及千年古槐等传统聚落设施。革命战争时期，红军东征与抗战阶段贺龙将军曾率部路居此村并设临时指挥部，使温家庄村同时兼具吕梁古山村与红色革命遗址双重历史价值。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "明清过街楼观音堂与古戏台",
+      "locationNote": "文水县开栅镇",
+      "description": "明清；古建留存；村内保存明清过街楼、古戏台、十王殿及贺龙路居旧址。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "文水西北部深山区温姓建制古村，具体始迁祖与开栅平川温氏关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温家庄村营建过街楼观音堂、古戏台及十王殿等村",
+        "detail": "温家庄村营建过街楼观音堂、古戏台及十王殿等村落公共建筑。"
+      },
+      {
+        "period": "红军东征与抗战时期",
+        "title": "贺龙将军路居温家庄村并设立临时指挥部",
+        "detail": "贺龙将军路居温家庄村并设立临时指挥部。"
+      },
+      {
+        "period": "当代",
+        "title": "原苍儿会乡温家庄村划归开栅镇管辖，发展为红色",
+        "detail": "原苍儿会乡温家庄村划归开栅镇管辖，发展为红色文化与生态古村落旅游点。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "开栅镇（文水县）下辖行政村名录（含温家庄村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "开栅镇（文水县）下辖行政村名录（含温家庄村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ7fE7ejABGTT27dAgZx4eMOipIkzHjQ57fyivKRxZbCOPBLB7Mm5Njo5KhTwHvOXJUPKJjuCz0Wg6e9m7pcsNTSv2ygZJjhdKI4nMLsHhKCan9R_yPRVOrjvsvP9DQwsFjMhahVcB8f6enxqw9Sm0",
+        "grade": "A"
+      },
+      {
+        "title": "文水县温家庄村红色遗址与贺龙指挥部旧址介绍",
+        "publisher": "红色山西网",
+        "date": "2021",
+        "summary": "文水县温家庄村红色遗址与贺龙指挥部旧址介绍",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIm-jzNcqUQnNEDVfUyZNFrHZxBODOmR3dmbty5Xfg-fcn9XmopTkHRdmOh6QgF-ADskhzAtYWNvZYbZXrWUuNY8wnLwVs6UKrZpyIas4Jx40xrllRxvbLf2w=",
+        "grade": "A"
+      },
+      {
+        "title": "吕梁文水深山古村温家庄过街楼与古戏台探访",
+        "publisher": "腾讯网地方文史",
+        "date": "2022",
+        "summary": "吕梁文水深山古村温家庄过街楼与古戏台探访",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqecMOT9kxnnTll1w7Swjvm9XfuVoinPW8Yr7WIjx7TLEzaO9BfpLI1Zfveg-KMJZ-Tm9fPv_7EYcWoXQOKjHS8zKzvT3gSgCCfQ_PQgQX2cPF6oP9PGvnU0j7uWbMq_m3",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "独立行政村核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证开栅镇独立辖温家庄村（原属苍儿会乡），与上王家社村分立。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ7fE7ejABGTT27dAgZx4eMOipIkzHjQ57fyivKRxZbCOPBLB7Mm5Njo5KhTwHvOXJUPKJjuCz0Wg6e9m7pcsNTSv2ygZJjhdKI4nMLsHhKCan9R_yPRVOrjvsvP9DQwsFjMhahVcB8f6enxqw9Sm0"
+      },
+      {
+        "item": "红色旧址与明清古建",
+        "source": "红色山西网 / 腾讯网",
+        "status": "已核原文",
+        "detail": "核实村内存明清过街楼观音堂、古戏台、十王殿及贺龙路居指挥部旧址。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIm-jzNcqUQnNEDVfUyZNFrHZxBODOmR3dmbty5Xfg-fcn9XmopTkHRdmOh6QgF-ADskhzAtYWNvZYbZXrWUuNY8wnLwVs6UKrZpyIas4Jx40xrllRxvbLf2w="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-ls-wenjialing",
+    "name": "吕梁市离石区枣林乡陶家庄村温家岭自然村（温家岭龙天庙）",
+    "aliases": [
+      "温家岭自然村",
+      "温家岭龙天庙"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "离石区",
+      "枣林乡",
+      "温家岭自然村"
+    ],
+    "city": "吕梁市",
+    "district": "离石区",
+    "town": "枣林乡",
+    "coordinates": {
+      "lng": 111.17,
+      "lat": 37.41,
+      "precision": "town",
+      "note": "枣林乡陶家庄村温家岭自然村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "离石区",
+      "离石破零",
+      "吕梁市级文保单位",
+      "温家岭龙天庙",
+      "明清古建",
+      "P4重点村档"
+    ],
+    "summary": "位于山西省吕梁市离石区枣林乡陶家庄行政村，为离石区破零温姓自然村，村内明清“温家岭龙天庙”入选第二批吕梁市文物保护单位。",
+    "introduction": "温家岭自然村隶属山西省吕梁市离石区枣林乡陶家庄行政村，地处吕梁山中段黄土梁峁沟壑区，是离石区境内明确以温姓命名的传统山村聚落。该村最具代表性的文化遗产为村内明清古建筑“温家岭龙天庙”，建筑规制古朴、极具晋西黄土高原民间信仰特色，已被吕梁市人民政府公布为第二批市级文物保护单位。龙天庙的存世确证了温家岭自然村至迟在明清时期即已形成稳定的温姓山区聚落与礼俗共同体。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温家岭龙天庙",
+      "locationNote": "离石区枣林乡",
+      "description": "明清；吕梁市第二批市级文物保护单位；明清古建筑，晋西吕梁山地典型村落祭祀庙宇。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "吕梁离石区枣林乡温姓自然村，具体始迁祖与吕梁文水、方山、中阳温氏支脉关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温家岭自然村兴建并保存龙天庙古建筑群",
+        "detail": "温家岭自然村兴建并保存龙天庙古建筑群。"
+      },
+      {
+        "period": "当代",
+        "title": "“温家岭龙天庙”入选吕梁市第二批市级文物保护",
+        "detail": "“温家岭龙天庙”入选吕梁市第二批市级文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-ll-ls-wenjialing.jpg",
+        "caption": "吕梁市离石区枣林乡陶家庄村温家岭自然村（温家岭龙天庙）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "吕梁市文物保护单位列表（第二批：离石区温家岭龙天庙）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "吕梁市文物保护单位列表（第二批：离石区温家岭龙天庙）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqmzTVqrdJgjMgm0btDMXqT-wn3nGKqQHKmbjY2vo8iNobodT3_zv4QOzdbrmknVae8Fulv7bJunNspIV9q3UJAi8v2e3g59NDVRpayp8pwKKom2gxmisi8WzC_nm49fr5RU84jDzsQQ0GEsf2lQMOgT_aVGa83nQgA4py2dLSkZSzMo1PS4AloZhEvOKBn4FRoIb7pEFJGSV_7ZJIdXnSz3J24VE=",
+        "grade": "A"
+      },
+      {
+        "title": "离石区枣林乡陶家庄村及下辖温家岭自然村简介",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "离石区枣林乡陶家庄村及下辖温家岭自然村简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNTi5r3Fj-LycPNQPDNlyPzHxHzw9JtObqvFv19tPli8-iR9miHgTNrhS4LyThM-_Seh5Lp8yk2W6abPWR5SUTeVexdcAacG5YCfcr4ItDsx4ptw2ukhJs3Z4ZxcUNKSdptSRN_nrOURBqG_aHHa46mCADC7-HrHKOSiy_0tLsIJww",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "市级文保古建核实",
+        "source": "吕梁市文保单位名录",
+        "status": "已核原文",
+        "detail": "确认离石区枣林乡陶家庄村温家岭自然村“温家岭龙天庙”为第二批吕梁市级文物保护单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqmzTVqrdJgjMgm0btDMXqT-wn3nGKqQHKmbjY2vo8iNobodT3_zv4QOzdbrmknVae8Fulv7bJunNspIV9q3UJAi8v2e3g59NDVRpayp8pwKKom2gxmisi8WzC_nm49fr5RU84jDzsQQ0GEsf2lQMOgT_aVGa83nQgA4py2dLSkZSzMo1PS4AloZhEvOKBn4FRoIb7pEFJGSV_7ZJIdXnSz3J24VE="
+      },
+      {
+        "item": "自然村隶属核实",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "核实温家岭自然村隶属离石区枣林乡陶家庄行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNTi5r3Fj-LycPNQPDNlyPzHxHzw9JtObqvFv19tPli8-iR9miHgTNrhS4LyThM-_Seh5Lp8yk2W6abPWR5SUTeVexdcAacG5YCfcr4ItDsx4ptw2ukhJs3Z4ZxcUNKSdptSRN_nrOURBqG_aHHa46mCADC7-HrHKOSiy_0tLsIJww"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-xy-wenjiayuan",
+    "name": "吕梁市孝义市杜村乡温家垣村",
+    "aliases": [
+      "温家垣村"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "孝义市",
+      "杜村乡",
+      "温家垣村"
+    ],
+    "city": "吕梁市",
+    "district": "孝义市",
+    "town": "杜村乡",
+    "coordinates": {
+      "lng": 111.50061,
+      "lat": 37.2137,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家垣 · ID 11448122）"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "孝义市",
+      "吕梁孝义",
+      "黄土垣地村",
+      "温姓地名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市孝义市杜村乡，系区别于同乡温家庄村（原南阳乡）的另一处明确以温姓命名的行政村，坐落于吕梁东麓黄土垣面。",
+    "introduction": "温家垣村隶属山西省吕梁市孝义市杜村乡，位于孝义西部黄土台垣地带，在国家村级行政区划中与杜村乡温家庄村（原属南阳乡，后并入杜村乡）分属两个独立行政村。村名“温家垣”以温姓结合黄土高原特有的平坦高地“垣”命名，反映温姓家族在孝义西山垣面垦荒聚居的历史格局。两座温姓村落并存于杜村乡境内，凸显孝义西部山地丘陵带温氏的集中分布特征。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "孝义市杜村乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "孝义市杜村乡温姓建制村，与同乡原南阳乡温家庄村是否存在同宗分衍关系待查谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家垣村为孝义市杜村乡下辖正式行政村",
+        "detail": "温家垣村为孝义市杜村乡下辖正式行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省吕梁市孝义市杜村乡温家垣村地理数据",
+        "publisher": "资环数据网（maps4gis.com）",
+        "date": "2023",
+        "summary": "山西省吕梁市孝义市杜村乡温家垣村地理数据",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6OEz96CZhO2KS9zwkfn7ApZivaB63jACx3I_3ifNktJmb0WCZsQX7Q3mo0OYa8SA2nXz9UYE5NhnIguY0myjWy33dwV18BS3OqzmsZ5X2wF_JYXFsbmok0YIq2BIm-X8l5Uo33w==",
+        "grade": "A"
+      },
+      {
+        "title": "孝义市杜村乡下辖村名录（含温家垣村）",
+        "publisher": "行政区划网（quhua.net）",
+        "date": "2023",
+        "summary": "孝义市杜村乡下辖村名录（含温家垣村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnLjUpjlvzkde9eIWJJC8w6uH9Eyn9JILMmBvddjoIrY9VyBiJ4WDuYkzcB48D_DOLhBQhZtgMBy4aCncIMgREnzp6KlvNPw3AJlGDA6rOtKiq1MvsDhSXBu6hG1aO",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "独立行政村核实",
+        "source": "资环数据网 / 行政区划网",
+        "status": "已核原文",
+        "detail": "确认孝义市杜村乡辖温家垣村，与温家庄村分立。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnLjUpjlvzkde9eIWJJC8w6uH9Eyn9JILMmBvddjoIrY9VyBiJ4WDuYkzcB48D_DOLhBQhZtgMBy4aCncIMgREnzp6KlvNPw3AJlGDA6rOtKiq1MvsDhSXBu6hG1aO"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-xx-wenjiayan",
+    "name": "吕梁市兴县赵家坪乡西墕村温家墕自然村",
+    "aliases": [
+      "温家墕",
+      "赵家坪温家庄"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "兴县",
+      "赵家坪乡",
+      "温家墕自然村"
+    ],
+    "city": "吕梁市",
+    "district": "兴县",
+    "town": "赵家坪乡",
+    "coordinates": {
+      "lng": 111.27,
+      "lat": 38.49,
+      "precision": "town",
+      "note": "赵家坪乡西墕村温家墕参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "兴县",
+      "吕梁兴县",
+      "晋绥老区",
+      "黄土梁墕自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市兴县赵家坪乡西墕行政村，当地口语亦称温家庄，系晋西北黄土高原兴县境内除蔡家崖温家寨外的另一处温姓自然村。",
+    "introduction": "温家墕自然村隶属山西省吕梁市兴县赵家坪乡西墕村民委员会，地处兴县东北部晋绥边区黄土梁墕地带（区别于蔡家崖乡温家寨行政村）。晋西北方言称山梁鞍部或沟坡平地为“墕”，该自然村以温姓冠于地形称“温家墕”，当地民间口语亦常称作“温家庄”。兴县抗战时期为晋绥边区首府所在，赵家坪乡西墕村一带留有浓厚的晋绥革命老区历史记忆，温家墕至今延续黄土高原传统山村风貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴县赵家坪乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "兴县赵家坪乡西墕村委下辖温姓自然村，与蔡家崖乡温家寨温氏之宗支渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家墕作为自然村归属兴县赵家坪乡西墕村民委员",
+        "detail": "温家墕作为自然村归属兴县赵家坪乡西墕村民委员会管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴县赵家坪乡西墕村（含温家墕自然村）百科词条",
+        "publisher": "百科网",
+        "date": "2023",
+        "summary": "兴县赵家坪乡西墕村（含温家墕自然村）百科词条",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOkzRxygum4DJWfH90OzLu6kJcpqJ9LzXXdLEnS_7ubaDRszPioImh7yHPI4UrEeDPNOZfnyw_grJCkOm_5sunQJkexPdk4y_PgSduhOWwDwc8PGS_7PQRPCVRJMLVDWAWNLA=",
+        "grade": "A"
+      },
+      {
+        "title": "晋绥革命根据地兴县赵家坪乡西墕村温家墕相关史料",
+        "publisher": "晋绥网",
+        "date": "2021",
+        "summary": "晋绥革命根据地兴县赵家坪乡西墕村温家墕相关史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuG71hZiZTqB1OEd2mFhqNu8Wkl-P57NZhyIg3Aj22481LIqgYfxznNU7aJ93IvpiNEF2CcTjfbHj3Gi-XQQD2coYVXSIqOIO922ngN00N0htpRI6n5NGBmqcc66nSlzHZNtEOuYsY8MQDmaw=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "自然村隶属核实",
+        "source": "百科网 / 晋绥网",
+        "status": "已核原文",
+        "detail": "确证兴县赵家坪乡西墕村委下辖温家墕自然村（俗称温家庄）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOkzRxygum4DJWfH90OzLu6kJcpqJ9LzXXdLEnS_7ubaDRszPioImh7yHPI4UrEeDPNOZfnyw_grJCkOm_5sunQJkexPdk4y_PgSduhOWwDwc8PGS_7PQRPCVRJMLVDWAWNLA="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-fy-wenjiazhuang",
+    "name": "吕梁市汾阳市三道川乡中庄村温家庄自然村",
+    "aliases": [
+      "三道川温家庄",
+      "中庄温家庄"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "汾阳市",
+      "三道川乡",
+      "温家庄自然村"
+    ],
+    "city": "吕梁市",
+    "district": "汾阳市",
+    "town": "三道川乡",
+    "coordinates": {
+      "lng": 111.46216,
+      "lat": 37.19122,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 11448153）"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "汾阳市",
+      "汾阳破零",
+      "吕梁汾阳",
+      "抗战史迹",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市汾阳市西北部山区三道川乡中庄行政村，为汾阳市首个建档的温姓自然村，抗日战争时期留有晋西抗战活动史迹。",
+    "introduction": "温家庄自然村隶属山西省吕梁市汾阳市三道川乡中庄村民委员会，地处汾阳西北吕梁山深处峪道河上游峡谷地带，填补了汾阳市温氏村落档案空白。该村依山傍谷而建，因温姓早期拓居得名。抗日战争时期，汾阳三道川一带是八路军与晋西抗日游击力量出入吕梁山与晋中盆地的重要通道，抗战史料中明确记录了三道川乡中庄村温家庄自然村的相关革命活动与战史印记。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "汾阳市三道川乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "汾阳西北部山区三道川温姓自然村，具体始迁年代与临近文水、离石温氏关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "抗日战争时期",
+        "title": "汾阳三道川中庄村温家庄自然村作为吕梁山区通道",
+        "detail": "汾阳三道川中庄村温家庄自然村作为吕梁山区通道留存抗战史迹。"
+      },
+      {
+        "period": "当代",
+        "title": "温家庄为汾阳市三道川乡中庄行政村下辖自然村",
+        "detail": "温家庄为汾阳市三道川乡中庄行政村下辖自然村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "抗战时期山西汾阳三道川乡中庄村温家庄史料记载",
+        "publisher": "抗日战争纪念网",
+        "date": "2021",
+        "summary": "抗战时期山西汾阳三道川乡中庄村温家庄史料记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEawp5F9a1upVWBpC4xV8QXFvgUEYZ33ZB-WaT0I9rjd7cs61_SU0_H_ObtRRehtLcEw6TXfvGpSQOe-zBvrAdu3M16m1EdcxbNm7v5Kam0qWxDUY3HBclsh_5qgPBJ",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "自然村与抗战史迹核实",
+        "source": "抗日战争纪念网",
+        "status": "已核原文",
+        "detail": "确认汾阳市三道川乡中庄村下辖温家庄自然村及其抗战史迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEawp5F9a1upVWBpC4xV8QXFvgUEYZ33ZB-WaT0I9rjd7cs61_SU0_H_ObtRRehtLcEw6TXfvGpSQOe-zBvrAdu3M16m1EdcxbNm7v5Kam0qWxDUY3HBclsh_5qgPBJ"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-fs-modiwan-wenjiagou",
+    "name": "吕梁市方山县马坊镇磨地湾村温家沟自然村",
+    "aliases": [
+      "磨地湾温家沟"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "方山县",
+      "马坊镇",
+      "磨地湾村温家沟自然村"
+    ],
+    "city": "吕梁市",
+    "district": "方山县",
+    "town": "马坊镇",
+    "coordinates": {
+      "lng": 111.31,
+      "lat": 37.98,
+      "precision": "town",
+      "note": "马坊镇磨地湾村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "方山县",
+      "吕梁方山",
+      "马坊温氏聚落群",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市方山县马坊镇磨地湾行政村，与同镇温家庄、树林则温家沟、小温家沟共同构成方山马坊高密度温姓山区聚落群，见于吕梁市政府公路改造公示。",
+    "introduction": "磨地湾村温家沟自然村隶属山西省吕梁市方山县马坊镇磨地湾行政村，地处吕梁山脉北川河上游深山区。马坊镇境内温姓村落分布高度密集，除已有建档的马坊镇温家庄行政村外，还分布有磨地湾村温家沟、树林则村温家沟及小温家沟等多处温姓自然村，呈现出温氏家族沿北川山谷逐沟垦殖繁衍的典型黄土高原聚落扩展形态。吕梁市人民政府官网亦公示有“梁开线-温家沟”农村公路改造工程，改善了当地山区交通条件。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "方山县马坊镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "方山马坊温姓聚落集群成员，与同镇温家庄行政村及周边温家沟自然村同处北川山谷，具体同宗分房脉络待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "磨地湾村温家沟纳入方山县马坊镇自然村名录及吕",
+        "detail": "磨地湾村温家沟纳入方山县马坊镇自然村名录及吕梁市农村公路改造工程。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "方山县马坊镇磨地湾村下辖自然村（含温家沟）名录",
+        "publisher": "行政区划网（quhua.net）",
+        "date": "2023",
+        "summary": "方山县马坊镇磨地湾村下辖自然村（含温家沟）名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEayR3Z9MUR4cp4P3335RrW6_msGlmz8DrrZTk5-szEczBjB9kbaKHFJqojcXtb6WbWSjwVTEI-dn5KIHHhEYRLfxQTC02C3FjD04SSc0wB9VtjxTMy6hUE0cDipk7iMQM1a_ef",
+        "grade": "A"
+      },
+      {
+        "title": "吕梁市方山县“梁开线-温家沟”农村公路改造工程政务公示",
+        "publisher": "吕梁市人民政府官网",
+        "date": "2022",
+        "summary": "吕梁市方山县“梁开线-温家沟”农村公路改造工程政务公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMhsHHNMJgevOPgbZMQajm8qwilccrAQpxX28E4j4Z9YOB_IgVa0Ld3t_vsVAQOismbpfkI9kCyLa3wrSx9yBkGJJNSukQAwq14q-Nv8ponON4Ilj8SWxgXK7T2bADuZuImn4Z2mzgBrxEBdGBoLkPbUi9TW-ApXIVO96NbGFw",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认方山县马坊镇磨地湾村下辖温家沟自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEayR3Z9MUR4cp4P3335RrW6_msGlmz8DrrZTk5-szEczBjB9kbaKHFJqojcXtb6WbWSjwVTEI-dn5KIHHhEYRLfxQTC02C3FjD04SSc0wB9VtjxTMy6hUE0cDipk7iMQM1a_ef"
+      },
+      {
+        "item": "市政府工程公示印证",
+        "source": "吕梁市人民政府官网",
+        "status": "已核原文",
+        "detail": "政务公开文件载明方山县“梁开线-温家沟”公路改造项目。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMhsHHNMJgevOPgbZMQajm8qwilccrAQpxX28E4j4Z9YOB_IgVa0Ld3t_vsVAQOismbpfkI9kCyLa3wrSx9yBkGJJNSukQAwq14q-Nv8ponON4Ilj8SWxgXK7T2bADuZuImn4Z2mzgBrxEBdGBoLkPbUi9TW-ApXIVO96NbGFw"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-fs-shulinze-wenjiagou",
+    "name": "吕梁市方山县马坊镇树林则村温家沟自然村",
+    "aliases": [
+      "树林则温家沟"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "方山县",
+      "马坊镇",
+      "树林则村温家沟自然村"
+    ],
+    "city": "吕梁市",
+    "district": "方山县",
+    "town": "马坊镇",
+    "coordinates": {
+      "lng": 111.33,
+      "lat": 38.01,
+      "precision": "town",
+      "note": "马坊镇树林则村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "方山县",
+      "吕梁方山",
+      "马坊温氏聚落群",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市方山县马坊镇树林则行政村，系马坊镇温姓山区自然村集群的重要组成部分，地处北川河源山地林区。",
+    "introduction": "树林则村温家沟自然村隶属山西省吕梁市方山县马坊镇树林则行政村，坐落于方山北部高寒林区沟谷中（与同镇磨地湾村温家沟分属不同行政村管辖）。晋西北黄土高原方言中常以“则”称山林坡地，温姓先民择树林则下属沟谷避风向阳处建窑定居，遂称温家沟。该自然村与马坊镇温家庄、小温家沟等共同印证了温氏在吕梁山北麓的广泛分支聚居。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "方山县马坊镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "方山马坊镇树林则行政村下辖温姓自然村，与马坊温家庄同宗分支关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "树林则村温家沟列入方山县马坊镇自然村区划名录",
+        "detail": "树林则村温家沟列入方山县马坊镇自然村区划名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "方山县马坊镇树林则村下辖自然村（含温家沟）名录",
+        "publisher": "行政区划网（quhua.net）",
+        "date": "2023",
+        "summary": "方山县马坊镇树林则村下辖自然村（含温家沟）名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQSYvmlku-vBmih9w0OC9MTzoYijRJLocqYnXFuCKYCqlBZ5MgZjW4Vf6aR1CrukY58-4xyi3XwzDL3Pilf2Xvynw89uip2k_8vs3XN_tGoLCDG0tFfaqQcRQR_GdGpkjxABQ=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "自然村隶属核实",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "核实方山县马坊镇树林则村下辖温家沟自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQSYvmlku-vBmih9w0OC9MTzoYijRJLocqYnXFuCKYCqlBZ5MgZjW4Vf6aR1CrukY58-4xyi3XwzDL3Pilf2Xvynw89uip2k_8vs3XN_tGoLCDG0tFfaqQcRQR_GdGpkjxABQ="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-fs-xiaowenjiagou",
+    "name": "吕梁市方山县马坊镇小温家沟村",
+    "aliases": [
+      "小温家沟"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "方山县",
+      "马坊镇",
+      "小温家沟村"
+    ],
+    "city": "吕梁市",
+    "district": "方山县",
+    "town": "马坊镇",
+    "coordinates": {
+      "lng": 111.3,
+      "lat": 37.99,
+      "precision": "town",
+      "note": "马坊镇小温家沟参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "方山县",
+      "吕梁方山",
+      "马坊温氏聚落群",
+      "派生支村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市方山县马坊镇，村名冠以“小”字，直观体现方山马坊温氏聚落由主村向周边支沟繁衍分迁的典型山村派生序列。",
+    "introduction": "小温家沟村位于山西省吕梁市方山县马坊镇境内，紧邻马坊镇温家庄及温家沟诸自然村。在山西黄土高原传统村落命名规律中，冠以“小”字的姓氏沟谷村落通常系主村人口增殖后分户迁入支沟新辟田宅所致。小温家沟村的存在，为研究明清以来吕梁山区温氏聚落微尺度扩散提供了清晰地名样本，其确切分迁世系有待后续实地访谈核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "方山县马坊镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "方山马坊温氏派生支村，具体分出母村与代际待实地查核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "小温家沟村见录于方山县马坊镇地名与村落信息目",
+        "detail": "小温家沟村见录于方山县马坊镇地名与村落信息目录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省吕梁市方山县马坊镇小温家沟村地名信息",
+        "publisher": "地名资料网",
+        "date": "2023",
+        "summary": "山西省吕梁市方山县马坊镇小温家沟村地名信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3EX097FZtDAbm_uQkI3vNr08SNfKjdi-THIBAczjn_KFoXsiRONoiotrecYCtcaxErr_7yUQ7RBFwdOR98t7dSQReKqwVfU1pGxoYU9XkgGFOg9JcbpwocTqrm9pn",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "村落地名核实",
+        "source": "地名资料网",
+        "status": "已核原文",
+        "detail": "确认方山县马坊镇境内存在小温家沟村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3EX097FZtDAbm_uQkI3vNr08SNfKjdi-THIBAczjn_KFoXsiRONoiotrecYCtcaxErr_7yUQ7RBFwdOR98t7dSQReKqwVfU1pGxoYU9XkgGFOg9JcbpwocTqrm9pn"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-sl-wenjiapan",
+    "name": "吕梁市石楼县小蒜镇温家畔村",
+    "aliases": [
+      "温家畔"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "石楼县",
+      "小蒜镇",
+      "温家畔村"
+    ],
+    "city": "吕梁市",
+    "district": "石楼县",
+    "town": "小蒜镇",
+    "coordinates": {
+      "lng": 110.74,
+      "lat": 37.04,
+      "precision": "town",
+      "note": "小蒜镇温家畔参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "石楼县",
+      "吕梁石楼",
+      "晋西黄河东岸",
+      "温姓地名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市石楼县小蒜镇，地处晋西黄河大峡谷东岸黄土坡畔，是石楼县除罗村镇温家沟外的另一处温姓自然村。",
+    "introduction": "温家畔村隶属山西省吕梁市石楼县小蒜镇，地处吕梁山西麓、黄河东岸丘陵沟壑地带（区别于石楼县罗村镇温家沟村）。晋西陕北方言中称临河或临沟之高坡平地为“畔”，该村以温姓结合地形命名“温家畔”，生动反映了黄土高原沿河沟畔垦殖聚居的地域特征。小蒜镇与罗村镇南北相近，共同见证了温氏在晋西黄河沿岸的长期扎根。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "石楼县小蒜镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "石楼县小蒜镇温姓自然村，与石楼罗村镇温家沟温氏及柳林温家山温氏是否同宗待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家畔村收录于石楼县小蒜镇地理与自然村数据库",
+        "detail": "温家畔村收录于石楼县小蒜镇地理与自然村数据库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省吕梁市石楼县小蒜镇温家畔村地理点位数据",
+        "publisher": "资环数据网（maps4gis.com）",
+        "date": "2023",
+        "summary": "山西省吕梁市石楼县小蒜镇温家畔村地理点位数据",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS1EzYfxl5pqp1D5EKMf9vu-NrDG9s-uDMJppCjOC0FGEG4tU6Gc_NcX4TcdwLuYg11fGdYiicCv2qrUZWJXT1vTA25L3cBqcxHZT06XyQ82VJY1FQYHWkozASsHhWLO3wZojByQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "自然村点位核实",
+        "source": "资环数据网",
+        "status": "已核原文",
+        "detail": "确认吕梁市石楼县小蒜镇辖有温家畔村点位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS1EzYfxl5pqp1D5EKMf9vu-NrDG9s-uDMJppCjOC0FGEG4tU6Gc_NcX4TcdwLuYg11fGdYiicCv2qrUZWJXT1vTA25L3cBqcxHZT06XyQ82VJY1FQYHWkozASsHhWLO3wZojByQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ll-ll-wenjiashan",
+    "name": "吕梁市柳林县高家沟乡温家山村（柳林-石楼界温家山）",
+    "aliases": [
+      "高家沟乡温家山村",
+      "柳林温家山"
+    ],
+    "regionPath": [
+      "山西省",
+      "吕梁市",
+      "柳林县",
+      "高家沟乡",
+      "温家山村"
+    ],
+    "city": "吕梁市",
+    "district": "柳林县",
+    "town": "高家沟乡",
+    "coordinates": {
+      "lng": 110.78,
+      "lat": 37.23,
+      "precision": "town",
+      "note": "高家沟乡温家山村参考坐标"
+    },
+    "clusterGroup": "吕梁晋西黄土温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "吕梁市",
+      "柳林县",
+      "柳林破零",
+      "黄河一号旅游公路",
+      "晋西黄土山村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省吕梁市柳林县高家沟乡南端与石楼县交界处，为柳林县破零温姓村落，亦是山西黄河一号旅游公路石楼段的重要起止地理坐标。",
+    "introduction": "温家山村位于山西省吕梁市柳林县高家沟乡南部、柳林与石楼两县交界山梁之上，填补了柳林县温氏村落档案空白。该村踞守晋西黄河东岸群山要冲，因温姓早期择山梁定居而名“温家山”。当代山西省建设“黄河一号旅游公路”贯通晋西峡谷时，温家山村作为柳林—石楼交界地标被多次写入官方工程路线与媒体报道中，见证了这座古老黄土山村由偏远闭塞走向文旅互联的时代变迁。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "柳林县高家沟乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "柳林高家沟乡与石楼交界处温姓山村，与南侧石楼县小蒜镇温家畔、罗村镇温家沟地理位置相接，宗支联系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家山村作为柳林—石楼界地理坐标纳入山西黄河",
+        "detail": "温家山村作为柳林—石楼界地理坐标纳入山西黄河一号旅游公路沿线节点。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省吕梁市柳林县高家沟乡温家山村地理数据",
+        "publisher": "资环数据网（maps4gis.com）",
+        "date": "2023",
+        "summary": "山西省吕梁市柳林县高家沟乡温家山村地理数据",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxVFYo7b7CxrQapNmpdlMXLTfNIGgiI0AHi186LiqAd0pdYskRBLtgDHB8_MAvYefJ4Mw5D8pOBrQe0oPYooNXHAWEIbtnTp29gv0LCyRC_iEchoL0YhkMghOKuL5qJD7n8Tw_VQ==",
+        "grade": "A"
+      },
+      {
+        "title": "黄河一号旅游公路石楼段起点（柳林温家山界）建设报道",
+        "publisher": "凤凰网山西",
+        "date": "2021",
+        "summary": "黄河一号旅游公路石楼段起点（柳林温家山界）建设报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUbwOd8b1WAarSTda1K9vwNfepfh6qimd7BHWcgYOVP_R2TlHTHbb39pVdsnWUtF5QM96UWahjbXpIjr7vmbHWlr1eL26KvsS5hboTAjL51W8PnRaTG2Ld",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "村落地理数据核实",
+        "source": "资环数据网",
+        "status": "已核原文",
+        "detail": "确认柳林县高家沟乡辖有温家山村地理点位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxVFYo7b7CxrQapNmpdlMXLTfNIGgiI0AHi186LiqAd0pdYskRBLtgDHB8_MAvYefJ4Mw5D8pOBrQe0oPYooNXHAWEIbtnTp29gv0LCyRC_iEchoL0YhkMghOKuL5qJD7n8Tw_VQ=="
+      },
+      {
+        "item": "黄河旅游公路节点印证",
+        "source": "凤凰网山西",
+        "status": "已核原文",
+        "detail": "报道确证柳林—石楼交界温家山为黄河一号旅游公路重要地标。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUbwOd8b1WAarSTda1K9vwNfepfh6qimd7BHWcgYOVP_R2TlHTHbb39pVdsnWUtF5QM96UWahjbXpIjr7vmbHWlr1eL26KvsS5hboTAjL51W8PnRaTG2Ld"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -103,10 +103,10 @@
     "district": "康乐县",
     "town": "景古镇",
     "coordinates": {
-      "lng": 103.68,
-      "lat": 35.19,
-      "precision": "town",
-      "note": "康乐县景古镇区域示意坐标，未核温家河村委会精确点位，请勿用于导航。"
+      "lng": 103.663,
+      "lat": 35.1484,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家河 · ID 10755978）"
     },
     "clusterGroup": "甘肃临夏洮河温氏",
     "dialectGroup": "待考",
@@ -170,7 +170,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gs-p3-lx-kl-wjs",
@@ -282,5 +282,100 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "gs-p4-lx-jss-wenjiashan",
+    "name": "积石山县安集镇温家山社",
+    "aliases": [
+      "温家山"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "临夏回族自治州",
+      "积石山保安族东乡族撒拉族自治县",
+      "安集镇",
+      "温家山社"
+    ],
+    "city": "临夏回族自治州",
+    "district": "积石山保安族东乡族撒拉族自治县",
+    "town": "安集镇",
+    "coordinates": {
+      "lng": 103.02767,
+      "lat": 35.731781,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "临夏回族自治州",
+      "积石山保安族东乡族撒拉族自治县",
+      "秦陇温氏",
+      "甘肃",
+      "临夏",
+      "积石山破零",
+      "临夏新县"
+    ],
+    "summary": "位于甘肃省临夏回族自治州积石山保安族东乡族撒拉族自治县安集镇，据民政部国家地名信息库记载，因本地所在区域居民姓温，故得名温家山社，为当地有据可查的温姓聚落。",
+    "introduction": "积石山县安集镇温家山社地处甘肃省临夏回族自治州积石山保安族东乡族撒拉族自治县安集镇（东经103.0277°、北纬35.7318°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码62292720622200000047，地名类别：农村居民点）。据地名库原文记载，因本地所在区域居民姓温，故得名温家山社。历史沿革方面，1999年建成以来一直沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "积石山保安族东乡族撒拉族自治县安集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃临夏积石山保安族东乡族撒拉族自治县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1999年建成以来一直",
+        "detail": "据国家地名信息库记载，1999年建成以来一直沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62292720622200000047），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省临夏回族自治州积石山保安族东乡族撒拉族自治县温家山（代码62292720622200000047）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省临夏回族自治州积石山保安族东乡族撒拉族自治县温家山（代码62292720622200000047）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=f6cfa7edd724578d28ef3c71af4e970f&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因本地所在区域居民姓温，故得名温家山社。；地名来历：自1999年建村命名为温家山。；历史沿革：1999年建成以来一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=f6cfa7edd724578d28ef3c71af4e970f&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

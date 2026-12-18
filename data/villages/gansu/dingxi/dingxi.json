@@ -144,10 +144,10 @@
     "district": "岷县",
     "town": "中寨镇",
     "coordinates": {
-      "lng": 103.9647,
-      "lat": 34.6492,
-      "precision": "town",
-      "note": "甘肃省定西市岷县中寨镇温家山村片区参考坐标（参照中寨镇中心），请勿用于精确导航。"
+      "lng": 103.93273,
+      "lat": 34.63361,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家山 · ID 7343197）"
     },
     "clusterGroup": "陇中兰白定临温氏群落",
     "dialectGroup": "待考",
@@ -247,7 +247,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gs-p3-dx-mx-wjs.jpg",
@@ -510,10 +510,10 @@
     "district": "渭源县",
     "town": "锹峪镇",
     "coordinates": {
-      "lng": 104.265,
-      "lat": 35.145,
-      "precision": "town",
-      "note": "甘肃省定西市渭源县锹峪镇新丰村片区示意点，请勿用于精确导航。"
+      "lng": 104.171,
+      "lat": 35.0508,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（新丰 · ID 10756168）"
     },
     "clusterGroup": "陇中兰白定临温氏群落",
     "dialectGroup": "待考",
@@ -587,7 +587,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gs-p3-dx-wy-xf.jpg",
@@ -596,5 +596,851 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "gs-p4-dx-tw-wenjiagou",
+    "name": "通渭县榜罗镇温家沟",
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "通渭县",
+      "榜罗镇",
+      "温家沟"
+    ],
+    "city": "定西市",
+    "district": "通渭县",
+    "town": "榜罗镇",
+    "coordinates": {
+      "lng": 105.476509,
+      "lat": 35.125456,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "通渭县",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "通渭破零",
+      "陕甘迁徙实证"
+    ],
+    "summary": "位于定西市通渭县榜罗镇，据民政部国家地名库明确记载，清末一户温姓人家自陕西韩城西迁至此谋生定居、繁衍生息而得名。",
+    "introduction": "温家沟位于甘肃省定西市通渭县榜罗镇，是秦陇地区极少数在国家官方地名档案中直接载明跨省迁出地的温姓村落。据中华人民共和国民政部《中国·国家地名信息库》原文记载：“据传，清朝末年，有一户姓温的人家从陕西韩城为了生计流浪至现今地点，随着人口越来越多，命名温家沟。”该记载清晰勾勒出清末关中东府（韩城）温氏沿陇海古道西迁陇中通渭谋生拓荒的真实历史轨迹，填补了定西市通渭县温氏聚落的空白。具体迁甘始祖名讳与后裔字辈排行尚待田野谱牒核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "通渭县榜罗镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末自陕西韩城西迁陇中通渭榜罗落户的温氏支脉，人口渐繁而成温家沟聚落。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "陕西韩城",
+          "dynastyOrPeriod": "清末",
+          "detail": "清末自陕西韩城西迁陇中通渭榜罗落户的温氏支脉，人口渐繁而成温家沟聚落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末",
+        "title": "温姓一户自陕西韩城为生计西迁至通渭榜罗落户定",
+        "detail": "温姓一户自陕西韩城为生计西迁至通渭榜罗落户定居，渐成温家沟。"
+      },
+      {
+        "period": "当代",
+        "title": "历史地名沿用至今，收录于民政部《中国·国家地",
+        "detail": "历史地名沿用至今，收录于民政部《中国·国家地名信息库》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gs-p4-dx-tw-wenjiagou.jpg",
+        "caption": "通渭县榜罗镇温家沟风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市通渭县温家沟（代码62112110322200000101）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市通渭县温家沟（代码62112110322200000101）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3f7f673649aeff87e8b7cedf5f0d04c&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：据传，清朝末年，有一户姓温的人家从陕西韩城为了生计流浪至现今地点，随着人口越来越多，虽命名名温家沟。；地名来历：以姓氏命名。；历史沿革：历史地名沿用至今",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3f7f673649aeff87e8b7cedf5f0d04c&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-ad-wenjiagou",
+    "name": "安定区团结镇庙川村温家沟",
+    "aliases": [
+      "温家沟"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "安定区",
+      "团结镇",
+      "温家沟（庙川村）"
+    ],
+    "city": "定西市",
+    "district": "安定区",
+    "town": "团结镇",
+    "coordinates": {
+      "lng": 104.63315,
+      "lat": 35.470924,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "安定区",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "安定破零",
+      "陇中温氏"
+    ],
+    "summary": "位于甘肃省定西市安定区团结镇，据民政部国家地名信息库记载，因有温姓人到此定居，且居住在一条干枯的沟旁边，故而得名温家沟，为当地有据可查的温姓聚落。",
+    "introduction": "安定区团结镇庙川村温家沟地处甘肃省定西市安定区团结镇（东经104.6332°、北纬35.4709°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码62110210922200000070，地名类别：农村居民点）。据地名库原文记载，因有温姓人到此定居，且居住在一条干枯的沟旁边，故而得名温家沟。历史沿革方面，1949年曾属通安驿区（通安驿归陇西）所管。1958年成立人民公社，属团结公社管理，并命名为庙川大队。1978年更名为庙川村村民委员会，2000年撤乡建镇，温家沟属庙川村民委员会至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "安定区团结镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西安定区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1949年曾属通安驿区",
+        "detail": "据国家地名信息库记载，1949年曾属通安驿区（通安驿归陇西）所管。1958年成立人民公社，属团结公社管理，并命名为庙川大队。1978年更名为庙川村村民委员会，2000年撤乡建镇，温家沟属庙川村。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62110210922200000070），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市安定区温家沟（代码62110210922200000070）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市安定区温家沟（代码62110210922200000070）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d2ece317c846a777a2b9e230016df041&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因有温姓人到此定居，且居住在一条干枯的沟旁边，故而得名温家沟。；地名来历：因姓氏而得名。；历史沿革：1949年曾属通安驿区（通安驿归陇西）所管。1958年成立人民公社，属团结公社管理，并命名为庙川大队。1978年更名为庙川村村民委员会，2000年撤乡建镇，温家沟属庙川村民委员会至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d2ece317c846a777a2b9e230016df041&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-ad-wenjiawan",
+    "name": "安定区石峡湾乡温家湾",
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "安定区",
+      "石峡湾乡",
+      "温家湾"
+    ],
+    "city": "定西市",
+    "district": "安定区",
+    "town": "石峡湾乡",
+    "coordinates": {
+      "lng": 104.688004,
+      "lat": 35.8795,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "安定区",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "安定破零",
+      "民国聚落"
+    ],
+    "summary": "位于甘肃省定西市安定区石峡湾乡，据民政部国家地名信息库记载，此地民国时期温家人居住，故称作温家湾，为当地有据可查的温姓聚落。",
+    "introduction": "安定区石峡湾乡温家湾地处甘肃省定西市安定区石峡湾乡（东经104.6880°、北纬35.8795°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家湾”（地名代码62110220222200000148，地名类别：农村居民点）。据地名库原文记载，此地民国时期温家人居住，故称作温家湾。历史沿革方面，从解放初期开始沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "安定区石峡湾乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西安定区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，从解放初期开始沿用至今",
+        "detail": "据国家地名信息库记载，从解放初期开始沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62110220222200000148），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市安定区温家湾（代码62110220222200000148）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市安定区温家湾（代码62110220222200000148）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d1689a05fc6f07ed550b1b9c6feddcf8&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：此地民国时期温家人居住，故称作温家湾。；地名来历：因姓氏而得名。；历史沿革：从解放初期开始沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d1689a05fc6f07ed550b1b9c6feddcf8&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-ad-wenjiacha",
+    "name": "安定区香泉镇葛家岔村温家岔",
+    "aliases": [
+      "温家岔"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "安定区",
+      "香泉镇（葛家岔村）",
+      "温家岔（葛家岔村）"
+    ],
+    "city": "定西市",
+    "district": "安定区",
+    "town": "香泉镇（葛家岔村）",
+    "coordinates": {
+      "lng": 104.682644,
+      "lat": 35.777829,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "安定区",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "安定破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省定西市安定区香泉镇（葛家岔村），据民政部国家地名信息库记载，因温姓而命名，为当地有据可查的温姓聚落。",
+    "introduction": "安定区香泉镇葛家岔村温家岔地处甘肃省定西市安定区香泉镇（葛家岔村）（东经104.6826°、北纬35.7778°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家岔”（地名代码62110211022200000061，地名类别：农村居民点）。据地名库原文记载，因温姓而命名。历史沿革方面，建国前属南阳乡，建国之后设为北坪乡，1953年又设为葛家岔区，1958年与新集、石峡湾合并为葛家岔公社，1961年新集乡、石峡湾乡划出，1983年改为葛家岔乡，2002年撤乡建镇由于地理环境向阳，属于阳屲，隶属于葛家岔村一居民点。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "安定区香泉镇（葛家岔村）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西安定区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国及建国前",
+        "title": "据国家地名信息库记载，建国前属南阳乡，建国之",
+        "detail": "据国家地名信息库记载，建国前属南阳乡，建国之后设为北坪乡，1953年又设为葛家岔区，1958年与新集、石峡湾合并为葛家岔公社，1961年新集乡、石峡湾乡划出，1983年改为。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62110211022200000061），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市安定区温家岔（代码62110211022200000061）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市安定区温家岔（代码62110211022200000061）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ee759cec7f6a207cac590708c5940e27&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因温姓而命名。；地名来历：以姓氏而得名。；历史沿革：建国前属南阳乡，建国之后设为北坪乡，1953年又设为葛家岔区，1958年与新集、石峡湾合并为葛家岔公社，1961年新集乡、石峡湾乡划出，1983年改为葛家岔乡，2002年撤乡建镇由于地理环境向阳，属于阳屲，隶属于葛家岔村一居民点。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=ee759cec7f6a207cac590708c5940e27&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-tw-wenjiacha",
+    "name": "通渭县寺子川乡温家岔",
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "通渭县",
+      "寺子川乡",
+      "温家岔"
+    ],
+    "city": "定西市",
+    "district": "通渭县",
+    "town": "寺子川乡",
+    "coordinates": {
+      "lng": 105.393218,
+      "lat": 35.379956,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "通渭县",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "通渭新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省定西市通渭县寺子川乡，据民政部国家地名信息库记载，因温姓命名，为当地有据可查的温姓聚落。",
+    "introduction": "通渭县寺子川乡温家岔地处甘肃省定西市通渭县寺子川乡（东经105.3932°、北纬35.3800°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家岔”（地名代码62112120922200000036，地名类别：农村居民点）。据地名库原文记载，因温姓命名。历史沿革方面，历史沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "通渭县寺子川乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西通渭县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，历史沿用至今",
+        "detail": "据国家地名信息库记载，历史沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62112120922200000036），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市通渭县温家岔（代码62112120922200000036）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市通渭县温家岔（代码62112120922200000036）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d189fd7d2e68bf43bdec1c78ecfe7cff&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因温姓命名。；地名来历：以姓氏命名。；历史沿革：历史沿用至今",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d189fd7d2e68bf43bdec1c78ecfe7cff&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-wy-huichuan-wjz",
+    "name": "渭源县会川镇温家庄",
+    "aliases": [
+      "温家庄"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "会川镇",
+      "温家庄（会川）"
+    ],
+    "city": "定西市",
+    "district": "渭源县",
+    "town": "会川镇",
+    "coordinates": {
+      "lng": 103.970657,
+      "lat": 35.120464,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "渭源新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省定西市渭源县会川镇，据民政部国家地名信息库记载，因居民点居民最初多为温姓家人居住而得名，为当地有据可查的温姓聚落。",
+    "introduction": "渭源县会川镇温家庄地处甘肃省定西市渭源县会川镇（东经103.9707°、北纬35.1205°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家庄”（地名代码62112310222200000109，地名类别：农村居民点）。据地名库原文记载，因居民点居民最初多为温姓家人居住而得名。历史沿革方面，群众惯用，约定俗称，口口相传，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "渭源县会川镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西渭源县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，群众惯用，约定俗称，口",
+        "detail": "据国家地名信息库记载，群众惯用，约定俗称，口口相传，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62112310222200000109），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市渭源县温家庄（代码62112310222200000109）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市渭源县温家庄（代码62112310222200000109）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b21cee54d19c0f194265f593c7d19366&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因居民点居民最初多为温姓家人居住而得名。；地名来历：以姓氏和人文地理实体而命名。；历史沿革：群众惯用，约定俗称，口口相传，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b21cee54d19c0f194265f593c7d19366&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-wy-qingyuan-wjz",
+    "name": "渭源县清源镇温家庄",
+    "aliases": [
+      "清源镇温家庄"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "清源镇",
+      "温家庄（清源）"
+    ],
+    "city": "定西市",
+    "district": "渭源县",
+    "town": "清源镇",
+    "coordinates": {
+      "lng": 104.221957,
+      "lat": 35.133711,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "渭源新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省定西市渭源县清源镇，据民政部国家地名信息库记载，因此地温家人居住居多，且居住在山庄，故得名温家庄，为当地有据可查的温姓聚落。",
+    "introduction": "渭源县清源镇温家庄地处甘肃省定西市渭源县清源镇（东经104.2220°、北纬35.1337°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“清源镇温家庄”（地名代码62112310022200000383，地名类别：农村居民点）。据地名库原文记载，因此地温家人居住居多，且居住在山庄，故得名温家庄。历史沿革方面，古地名，口口相传沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "渭源县清源镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西渭源县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，古地名，口口相传沿用至",
+        "detail": "据国家地名信息库记载，古地名，口口相传沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62112310022200000383），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市渭源县清源镇温家庄（代码62112310022200000383）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市渭源县清源镇温家庄（代码62112310022200000383）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b9d890da2973dee9a83a0ed29b080ae2&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因此地温家人居住居多，且居住在山庄，故得名温家庄。；地名来历：以姓氏和地理实体命名。；历史沿革：古地名，口口相传沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b9d890da2973dee9a83a0ed29b080ae2&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-wy-majiaji-wjp",
+    "name": "渭源县麻家集镇温家坪",
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "麻家集镇",
+      "温家坪"
+    ],
+    "city": "定西市",
+    "district": "渭源县",
+    "town": "麻家集镇",
+    "coordinates": {
+      "lng": 104.137376,
+      "lat": 35.293386,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "渭源新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省定西市渭源县麻家集镇，据民政部国家地名信息库记载，因居民点居民最初多为温姓家人，居住地地势比较平坦而得名，为当地有据可查的温姓聚落。",
+    "introduction": "渭源县麻家集镇温家坪地处甘肃省定西市渭源县麻家集镇（东经104.1374°、北纬35.2934°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家坪”（地名代码62112310722200000190，地名类别：农村居民点）。据地名库原文记载，因居民点居民最初多为温姓家人，居住地地势比较平坦而得名。历史沿革方面，群众惯用，约定俗称，口口相传，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "渭源县麻家集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西渭源县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，群众惯用，约定俗称，口",
+        "detail": "据国家地名信息库记载，群众惯用，约定俗称，口口相传，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62112310722200000190），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市渭源县温家坪（代码62112310722200000190）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市渭源县温家坪（代码62112310722200000190）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=21388189e36c88b73e0d70a94cef5545&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因居民点居民最初多为温姓家人，居住地地势比较平坦而得名。；地名来历：以姓氏和自然地理实体而命名。；历史沿革：群众惯用，约定俗称，口口相传，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=21388189e36c88b73e0d70a94cef5545&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-dx-wy-shangwan-wjs",
+    "name": "渭源县上湾镇温家山",
+    "regionPath": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "上湾镇",
+      "温家山"
+    ],
+    "city": "定西市",
+    "district": "渭源县",
+    "town": "上湾镇",
+    "coordinates": {
+      "lng": 104.15881,
+      "lat": 35.049846,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "定西市",
+      "渭源县",
+      "秦陇温氏",
+      "甘肃",
+      "定西",
+      "渭源新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省定西市渭源县上湾镇，据民政部国家地名信息库记载，因居民点居民最初多为温姓家人，居住地地形地貌为山体地带而得名，为当地有据可查的温姓聚落。",
+    "introduction": "渭源县上湾镇温家山地处甘肃省定西市渭源县上湾镇（东经104.1588°、北纬35.0498°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码62112320022200000073，地名类别：农村居民点）。据地名库原文记载，因居民点居民最初多为温姓家人，居住地地形地貌为山体地带而得名。历史沿革方面，群众惯用，约定俗称，口口相传，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "渭源县上湾镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃定西渭源县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，群众惯用，约定俗称，口",
+        "detail": "据国家地名信息库记载，群众惯用，约定俗称，口口相传，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62112320022200000073），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省定西市渭源县温家山（代码62112320022200000073）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省定西市渭源县温家山（代码62112320022200000073）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d4960ae7317420852fe22cdde1682cad&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因居民点居民最初多为温姓家人，居住地地形地貌为山体地带而得名。；地名来历：以姓氏和自然地理实体而命名。；历史沿革：群众惯用，约定俗称，口口相传，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d4960ae7317420852fe22cdde1682cad&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

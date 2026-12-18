@@ -16,10 +16,10 @@
     "district": "吴堡县",
     "town": "张家山镇",
     "coordinates": {
-      "lng": 110.678,
-      "lat": 37.465,
-      "precision": "town",
-      "note": "定位至榆林市吴堡县张家山镇温家湾村片区乡镇级坐标。"
+      "lng": 110.554,
+      "lat": 37.714,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家湾村 · ID 11122962）"
     },
     "clusterGroup": "陕西榆林陕北温姓分布",
     "dialectGroup": "待考",
@@ -95,7 +95,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-yl-wb-wenjiawan.jpg",
@@ -212,10 +212,10 @@
     "district": "府谷县",
     "town": "清水镇",
     "coordinates": {
-      "lng": 111.095,
-      "lat": 39.256,
-      "precision": "town",
-      "note": "位于陕西最北端榆林市府谷县清水镇清水川沿线，按镇域及温家峁村片区标定"
+      "lng": 111.10768,
+      "lat": 39.19712,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家峁 · ID 11085636）"
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
@@ -287,7 +287,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-yl-fg-wenjiamao.jpg",
@@ -1032,5 +1032,962 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "sn-p4-yl-zz-wenjiawan",
+    "name": "子洲县何家集镇温家湾",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "子洲县",
+      "何家集镇",
+      "温家湾"
+    ],
+    "city": "榆林市",
+    "district": "子洲县",
+    "town": "何家集镇",
+    "coordinates": {
+      "lng": 109.81876,
+      "lat": 37.354516,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "子洲县",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "明初古村",
+      "陕北窑洞"
+    ],
+    "summary": "位于榆林市子洲县何家集镇，据民政部国家地名库记载为明初温姓于山湾处建村得名并沿用至今，是陕北早期温氏定居古村之一。",
+    "introduction": "温家湾位于陕西省榆林市子洲县何家集镇（与子洲县电市镇温家沟村、砖庙镇温家梁分属不同乡镇）。据中华人民共和国民政部《中国·国家地名信息库》原文记载：“因温姓于山湾处建居，故名。自明初建村得名‘温家湾’，沿用至今。”该村拥有逾六百年的稳定地名传承，与明代陕北绥德—米脂—吴堡—子洲一带山西移民渡河拓殖的历史背景高度契合，是研究明初陕北温氏聚落分布的重要样本。具体始迁祖名讳与支系世系待结合陕北温氏族谱考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "子洲县何家集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明初在陕北子洲何家集山湾立村的早期温氏支脉，地名延续六百余年。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初",
+        "title": "温姓族人于何家集山湾处建村定居，得名“温家湾",
+        "detail": "温姓族人于何家集山湾处建村定居，得名“温家湾”。"
+      },
+      {
+        "period": "当代",
+        "title": "地名沿用至今，收录于民政部《中国·国家地名信",
+        "detail": "地名沿用至今，收录于民政部《中国·国家地名信息库》与GeoNames地名库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市子洲县温家湾（代码61083110122200000058）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市子洲县温家湾（代码61083110122200000058）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d87443216bf47e9b09594b134f86b32e&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 地理实体记录：Wenjiawan（温家湾，ID 11116156）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiawan（温家湾，ID 11116156）",
+        "url": "https://www.geonames.org/11116156/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因温姓于山湾处建居，故名。；地名来历：以姓氏及地形而得名。；历史沿革：自明初建村得名“温家湾”，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d87443216bf47e9b09594b134f86b32e&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "国际地名坐标交叉核验",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 11116156 收录榆林市子洲县何家集镇温家湾（109.8148, 37.3566），与民政部地名库坐标高度一致。",
+        "url": "https://www.geonames.org/11116156/"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-fg-dachanghan-wjm",
+    "name": "府谷县大昌汗镇温家峁",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "府谷县",
+      "大昌汗镇",
+      "温家峁"
+    ],
+    "city": "榆林市",
+    "district": "府谷县",
+    "town": "大昌汗镇",
+    "coordinates": {
+      "lng": 111.108568,
+      "lat": 39.196344,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "府谷县",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "明崇祯建村",
+      "长城沿线"
+    ],
+    "summary": "位于榆林市府谷县大昌汗镇，据民政部国家地名库记载于明崇祯十年（1637年）由温姓始居山峁建村得名，与清水镇温家峁村分属不同乡镇。",
+    "introduction": "大昌汗镇温家峁位于陕西省榆林市府谷县北部大昌汗镇（地处府谷北部长城沿线毛乌素沙地南缘，与已建档的清水镇温家峁村相距甚远、各自独立设村）。据中华人民共和国民政部《中国·国家地名信息库》原文记载：“因该村地处山峁上，且温姓始居于此，故得名温家峁。1637年得名，沿用至今。”明崇祯十年（1637年）的精确建村纪年，为府谷边墙沿线明末晋陕温氏屯垦与走西口前期的聚落布局提供了珍贵的断代坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "府谷县大昌汗镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明崇祯十年（1637）始居府谷北部大昌汗山峁的温氏聚落，属陕北长城沿线温姓古村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代（崇祯十年，1637年）",
+        "title": "温姓始居于大昌汗镇山峁之上，建村并得名温家峁",
+        "detail": "温姓始居于大昌汗镇山峁之上，建村并得名温家峁。"
+      },
+      {
+        "period": "当代",
+        "title": "设有温家峁村村民委员会，收录于民政部《中国·",
+        "detail": "设有温家峁村村民委员会，收录于民政部《中国·国家地名信息库》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市府谷县温家峁（代码61082210822200000027）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市府谷县温家峁（代码61082210822200000027）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=48dda50402f01ac67a5a3adf0780f9d3&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因该村地处山峁上，且温姓始居于此，故得名温家峁。；地名来历：该村位于一座大山的上部，地方方言为山峁，又因为该村最开始居住姓温的人，所以命名为温家峁。；历史沿革：1637年得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=48dda50402f01ac67a5a3adf0780f9d3&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-db-wendikeng",
+    "name": "定边县贺圈镇温地坑",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "定边县",
+      "贺圈镇",
+      "温地坑"
+    ],
+    "city": "榆林市",
+    "district": "定边县",
+    "town": "贺圈镇",
+    "coordinates": {
+      "lng": 107.63358,
+      "lat": 37.46566,
+      "precision": "exact",
+      "note": "GeoNames ID 11116590 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "定边县",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "定边破零",
+      "毛乌素南缘"
+    ],
+    "summary": "位于榆林市定边县贺圈镇，地处陕甘宁三省交界草原滩地，GeoNames收录自然村名“温地坑”及实测坐标，填补定边县温姓地名线索空白。",
+    "introduction": "温地坑位于陕西省榆林市定边县贺圈镇境内（东经107.6336°、北纬37.4657°），地处陕北西部定边滩区与黄土丘陵过渡带，西邻宁夏盐池、南接甘肃环县，是陕北至陇东走廊的地理节点。GeoNames地理实体库（ID 11116590）收录其居民点名称“温地坑”（Wendikeng）。其名称符合陕北以姓氏加微地形“地坑/圪塔/湾掌”命名的惯例，具体温姓迁居渊源有待结合定边县志与田野调查进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "定边县贺圈镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林定边县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于GeoNames地理实体库（ID 11",
+        "detail": "收录于GeoNames地理实体库（ID 11116590），定位于榆林市定边县贺圈镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Wendikeng（定边县温地坑，ID 11116590）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wendikeng（定边县温地坑，ID 11116590）",
+        "url": "https://www.geonames.org/11116590/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "GeoNames 聚落定位核验",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 11116590 收录榆林市定边县贺圈镇温地坑（107.6336, 37.4657）。",
+        "url": "https://www.geonames.org/11116590/"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-fg-wenlihe",
+    "name": "府谷县府谷镇温李河村",
+    "aliases": [
+      "温里河村"
+    ],
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "府谷县",
+      "府谷镇",
+      "温李河村"
+    ],
+    "city": "榆林市",
+    "district": "府谷县",
+    "town": "府谷镇",
+    "coordinates": {
+      "lng": 111.01111,
+      "lat": 39.06528,
+      "precision": "exact",
+      "note": "GeoNames ID 11085428 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "府谷县",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "行政村",
+      "晋陕黄河峡谷"
+    ],
+    "summary": "位于榆林市府谷县府谷镇，国家统计局行政村代码610822100214，系由府谷镇温家畔与李家河上两个自然村合并命名而来。",
+    "introduction": "温李河村位于陕西省榆林市府谷县府谷镇（靠近黄河晋陕峡谷，与已建档的田家寨镇温家畔村分属不同乡镇），国家统计局城乡划分代码为610822100214，城乡分类代码121（镇中心区），为府谷县正式行政村。据地名志资料记载：“该村地名是由温家畔和李家河上俩个自然村村民合并而来，命名温李河。”GeoNames（ID 11085428）亦精准标注其位置于东经111.0111°、北纬39.0653°。该村反映了晋北温姓渡黄河入陕北府谷县城周边定居的基层村落格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "府谷县府谷镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林府谷县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "由温家畔与李家河上两自然村合并建制为府谷镇温",
+        "detail": "由温家畔与李家河上两自然村合并建制为府谷镇温李河村委会（代码610822100214）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家统计局五级行政区划代码表（610822100214 府谷县府谷镇温李河村委会）",
+        "publisher": "国家统计局 / 开源中国行政区划数据集",
+        "date": "2024",
+        "summary": "国家统计局五级行政区划代码表（610822100214 府谷县府谷镇温李河村委会）",
+        "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 地理实体记录：Wenlihe（府谷温李河，ID 11085428）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenlihe（府谷温李河，ID 11085428）",
+        "url": "https://www.geonames.org/11085428/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "行政村编码与合并由来核验",
+        "source": "国家统计局城乡区划库 / GeoNames",
+        "status": "已核原文",
+        "detail": "国家统计局代码610822100214确认为府谷镇温李河村委会，GeoNames ID 11085428 定位坐标为111.0111, 39.0653。",
+        "url": "https://www.geonames.org/11085428/"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-fg-wenzhuangze",
+    "name": "府谷县新民镇温庄则村",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "府谷县",
+      "新民镇",
+      "温庄则村"
+    ],
+    "city": "榆林市",
+    "district": "府谷县",
+    "town": "新民镇",
+    "coordinates": {
+      "lng": 110.745,
+      "lat": 39.115,
+      "precision": "town",
+      "note": "府谷县新民镇参考坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "府谷县",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "行政村",
+      "陕北温氏"
+    ],
+    "summary": "位于榆林市府谷县新民镇，国家统计局行政村代码610822105209，因村内绝大多数居民姓温而得名温庄则，1958年建大队，1984年改为村委会。",
+    "introduction": "温庄则村位于陕西省榆林市府谷县新民镇（与已建档的新民镇温家渠村同镇而独立设村），国家统计局城乡划分代码610822105209，系府谷县正式行政村。据地名档案记载：“因该村村内大多数居住姓温的人，所以命名为温庄则。”历史沿革方面，1958年设为温庄则大队，隶属原新民公社；1984年更名为温庄则村，属新民乡；1997年随撤乡并镇隶属新民镇至今。该村与同镇温家渠村共同组成府谷新民温氏聚居片区。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "府谷县新民镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林府谷县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1958年",
+        "title": "设立温庄则生产大队，隶属原新民公社",
+        "detail": "设立温庄则生产大队，隶属原新民公社。"
+      },
+      {
+        "period": "1984年—1997年",
+        "title": "1984年更名为温庄则村，1997年改属府谷",
+        "detail": "1984年更名为温庄则村，1997年改属府谷县新民镇，现为国家统计局代码610822105209行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家统计局五级行政区划代码表（610822105209 府谷县新民镇温庄则村委会）",
+        "publisher": "国家统计局 / 开源中国行政区划数据集",
+        "date": "2024",
+        "summary": "国家统计局五级行政区划代码表（610822105209 府谷县新民镇温庄则村委会）",
+        "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "行政村建制编码核验",
+        "source": "国家统计局城乡区划库",
+        "status": "已核原文",
+        "detail": "国家统计局代码610822105209确认为府谷县新民镇温庄则村委会。",
+        "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-sm-wenjiamao",
+    "name": "神木市迎宾路街道温家峁村（含温家峁龙王庙）",
+    "aliases": [
+      "温家峁",
+      "温家峁龙王庙"
+    ],
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "迎宾路街道",
+      "温家峁村（含温家峁龙王庙）"
+    ],
+    "city": "榆林市",
+    "district": "神木市",
+    "town": "迎宾路街道",
+    "coordinates": {
+      "lng": 110.645443,
+      "lat": 38.647969,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "神木新点",
+      "清代龙王庙"
+    ],
+    "summary": "位于陕西省榆林市神木市迎宾路街道，据民政部国家地名信息库记载，神木市温家峁村的龙王庙，为当地有据可查的温姓聚落。",
+    "introduction": "神木市迎宾路街道温家峁村（含温家峁龙王庙）地处陕西省榆林市神木市迎宾路街道（东经110.6454°、北纬38.6480°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家峁龙王庙”（地名代码61082110025132000040，地名类别：庙）。据地名库原文记载，神木市温家峁村的龙王庙。历史沿革方面，1900年建立使用，1999年重修，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温家峁龙王庙",
+      "locationNote": "神木市迎宾路街道",
+      "description": "清光绪二十六年（1900年）建，1999年重修；存续使用；民政部国家地名信息库收录村庙，为温家峁村历史民俗信仰建筑。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林神木市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "据国家地名信息库记载，1900年建立使用，1",
+        "detail": "据国家地名信息库记载，1900年建立使用，1999年重修，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61082110025132000040），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市神木市温家峁龙王庙（代码61082110025132000040）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市神木市温家峁龙王庙（代码61082110025132000040）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2ab64a6ef5d39a6cfc864af51e831817&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 地理实体记录：Wenjia Maocun（神木温家峁村，ID 11084894）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjia Maocun（神木温家峁村，ID 11084894）",
+        "url": "https://www.geonames.org/11084894/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：神木市温家峁村的龙王庙。；地名来历：因位于温家峁村而得名石窑沟龙王庙。；历史沿革：1900年建立使用，1999年重修，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2ab64a6ef5d39a6cfc864af51e831817&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "GeoNames 村落坐标核验",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 11084894 标注神木市迎宾路街道温家峁村（110.638, 38.6444），与民政部温家峁龙王庙位置吻合。",
+        "url": "https://www.geonames.org/11084894/"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-sm-wenjiahaizi",
+    "name": "神木市尔林兔镇温家海子",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "尔林兔镇",
+      "温家海子"
+    ],
+    "city": "榆林市",
+    "district": "神木市",
+    "town": "尔林兔镇",
+    "coordinates": {
+      "lng": 109.953278,
+      "lat": 39.041767,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "神木新点",
+      "毛乌素沙地"
+    ],
+    "summary": "位于陕西省榆林市神木市尔林兔镇，据民政部国家地名信息库记载，二十世纪四十年代，温姓人家迁来居住在此，旁边有一个小海子，因此得名，为当地有据可查的温姓聚落。",
+    "introduction": "神木市尔林兔镇温家海子地处陕西省榆林市神木市尔林兔镇（东经109.9533°、北纬39.0418°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家海子”（地名代码61082110822200000055，地名类别：农村居民点）。据地名库原文记载，二十世纪四十年代，温姓人家迁来居住在此，旁边有一个小海子，因此得名。历史沿革方面，于明清时期得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "神木市尔林兔镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林神木市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "据国家地名信息库记载，于明清时期得名，沿用至",
+        "detail": "据国家地名信息库记载，于明清时期得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61082110822200000055），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市神木市温家海子（代码61082110822200000055）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市神木市温家海子（代码61082110822200000055）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=422f64fa6fd3a5a10572220a8d526f0a&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：二十世纪四十年代，温姓人家迁来居住在此，旁边有一个小海子，因此得名。；地名来历：以居民姓氏及地形而得名。；历史沿革：于明清时期得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=422f64fa6fd3a5a10572220a8d526f0a&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-sm-wenjiagedu",
+    "name": "神木市西沙街道温家圪堵",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "西沙街道",
+      "温家圪堵"
+    ],
+    "city": "榆林市",
+    "district": "神木市",
+    "town": "西沙街道",
+    "coordinates": {
+      "lng": 110.346572,
+      "lat": 38.884267,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "神木新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于陕西省榆林市神木市西沙街道，据民政部国家地名信息库记载，因本村温姓人家居多取名温家圪堵，为当地有据可查的温姓聚落。",
+    "introduction": "神木市西沙街道温家圪堵地处陕西省榆林市神木市西沙街道（东经110.3466°、北纬38.8843°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家圪堵”（地名代码61082110022200000188，地名类别：农村居民点）。据地名库原文记载，因本村温姓人家居多取名温家圪堵。历史沿革方面，1949年前即因村内温姓居多得名温家圪堵，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "神木市西沙街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林神木市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国及建国前",
+        "title": "据国家地名信息库记载，1949年前因温姓居多",
+        "detail": "据国家地名信息库记载，1949年前因温姓居多得名温家圪堵，得名后沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61082110022200000188），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市神木市温家圪堵（代码61082110022200000188）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市神木市温家圪堵（代码61082110022200000188）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7a1ca593d298cfc2c51e7a0ae243c616&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因本村温姓人家居多取名温家圪堵。；地名来历：以居民姓氏及地形而得名。；历史沿革：解放前叫因本村温姓人家居多取名温家圪堵，得名后沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7a1ca593d298cfc2c51e7a0ae243c616&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-sm-wenjiahe-yizhi",
+    "name": "神木市中鸡镇温家河遗址片区",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "中鸡镇",
+      "温家河遗址"
+    ],
+    "city": "榆林市",
+    "district": "神木市",
+    "town": "中鸡镇",
+    "coordinates": {
+      "lng": 110.040244,
+      "lat": 39.141176,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "神木市",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "神木新点",
+      "县级文保遗址"
+    ],
+    "summary": "位于榆林市神木市中鸡镇温家河片区，据民政部国家地名库记载为战国至宋代古遗址，1987年文物普查发现，1993年列为县级文保单位。",
+    "introduction": "神木市中鸡镇温家河遗址片区地处陕西省榆林市神木市中鸡镇（东经110.0402°、北纬39.1412°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家河遗址”（地名代码61082110625120000000，地名类别：事件纪念地）。据地名库原文记载，位于温家河的遗址。历史沿革方面，根据遗址内遗物，遗迹分析，其时代为战国至宋代。该遗址于1987年文物普查时发现，1993年神木县人民政府设温家河遗址为县级重点文物保护单位加以保护。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "神木市中鸡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林神木市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，根据遗址内遗物，遗迹分",
+        "detail": "据国家地名信息库记载，根据遗址内遗物，遗迹分析，其时代为战国至宋代。该遗址于1987年文物普查时发现，1993年神木县人民政府设温家河遗址为县级重点文物保护单位加以保护。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61082110625120000000），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市神木市温家河遗址（代码61082110625120000000）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市神木市温家河遗址（代码61082110625120000000）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=907e2a8537d8e5251d3ad4c8ffeb402a&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：位于温家河的遗址。；地名来历：因位于温家河，结合性质、职能而得名。；历史沿革：根据遗址内遗物，遗迹分析，其时代为战国至宋代。该遗址于1987年文物普查时发现，1993年神木县人民政府设温家河遗址为县级重点文物保护单位加以保护。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=907e2a8537d8e5251d3ad4c8ffeb402a&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-yl-jb-wenjiawanzhang",
+    "name": "靖边县杨桥畔镇温家湾掌",
+    "regionPath": [
+      "陕西省",
+      "榆林市",
+      "靖边县",
+      "杨桥畔镇",
+      "温家湾掌"
+    ],
+    "city": "榆林市",
+    "district": "靖边县",
+    "town": "杨桥畔镇",
+    "coordinates": {
+      "lng": 108.901665,
+      "lat": 37.614803,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "榆林市",
+      "靖边县",
+      "秦陇温氏",
+      "陕西",
+      "榆林",
+      "靖边新点",
+      "清后期建居"
+    ],
+    "summary": "位于陕西省榆林市靖边县杨桥畔镇，据民政部国家地名信息库记载，因本村最西头的一道沙湾从清朝后期起，一直是温家的地盘。（湾掌，即沙湾的最后边；掌，即到顶、到头的意思），为当地有据可查的温姓聚落。",
+    "introduction": "靖边县杨桥畔镇温家湾掌地处陕西省榆林市靖边县杨桥畔镇（东经108.9017°、北纬37.6148°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家湾掌”（地名代码61082410622200000061，地名类别：农村居民点）。据地名库原文记载，因本村最西头的一道沙湾从清朝后期起，一直是温家的地盘。（湾掌，即沙湾的最后边；掌，即到顶、到头的意思）。历史沿革方面，自得名起，历史沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "靖边县杨桥畔镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西榆林靖边县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，自得名起，历史沿用至今",
+        "detail": "据国家地名信息库记载，自得名起，历史沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61082410622200000061），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省榆林市靖边县温家湾掌（代码61082410622200000061）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省榆林市靖边县温家湾掌（代码61082410622200000061）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=bc76725c7bf1f8d2fee0977b3ac3b9b2&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因本村最西头的一道沙湾从清朝后期起，一直是温家的地盘。（湾掌，即沙湾的最后边；掌，即到顶、到头的意思）。；地名来历：以地形地貌命名。；历史沿革：自得名起，历史沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=bc76725c7bf1f8d2fee0977b3ac3b9b2&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

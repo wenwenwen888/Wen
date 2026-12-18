@@ -568,5 +568,413 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-nj-zz-wjwj",
+    "name": "四川省内江市资中县金李井镇老君村温家屋基",
+    "aliases": [
+      "老君村温家屋基",
+      "金李井温家屋基"
+    ],
+    "regionPath": [
+      "四川省",
+      "内江市",
+      "资中县",
+      "金李井镇",
+      "金李井镇老君村温家屋基"
+    ],
+    "city": "内江市",
+    "district": "资中县",
+    "town": "金李井镇",
+    "coordinates": {
+      "lng": 104.7695,
+      "lat": 29.7492,
+      "precision": "town",
+      "note": "内江市资中县金李井镇老君村参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "内江市",
+      "资中县",
+      "巴蜀温氏",
+      "粤籍客属入川",
+      "资中核心区",
+      "自然村落",
+      "P4重点村档"
+    ],
+    "summary": "“亿个村”明确收录资中县金李井镇老君村下辖自然聚落“温家屋基”，地处清咸丰《内江温氏族谱》所载粤籍五华贵和公后裔入川资中核心丘陵带。",
+    "introduction": "金李井镇老君村位于四川省内江市资中县西南部，系川中著名浅丘产粮与糖蔗区。据乡村地名库“亿个村（yigecun.com）”明确收录，老君村下辖自然村落保留“温家屋基”地名——“屋基”为川中及粤赣客属移民建宅开基的典型称谓。据清咸丰九年（1859年）内江资中《温氏族谱》（河婆网文史考证原文）记载，源自福建上杭、广东五华登輋乡的贵和公、志聪公后裔在元明清三代大举由粤入川，密集定居于资中、内江、威远、隆昌、仁寿五县。老君村温家屋基与重龙谷田坝、球溪温家沟共同呈现资中温氏丘陵星罗棋布的聚居格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "资中县金李井镇"
+    },
+    "lineage": {
+      "founder": "待核（毗邻资中粤籍五华贵和公派温氏核心区）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "金李井镇老君村温姓开基老宅聚落，紧邻资中重龙谷田坝粤籍贵和公温氏核心分布区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代（咸丰九年修谱）",
+        "title": "内江资中粤籍贵和公后裔修纂《温氏族谱》，记录",
+        "detail": "内江资中粤籍贵和公后裔修纂《温氏族谱》，记录资中多处温氏支脉。"
+      },
+      {
+        "period": "当代",
+        "title": "“亿个村”地名档案收录资中县金李井镇老君村“",
+        "detail": "“亿个村”地名档案收录资中县金李井镇老君村“温家屋基”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-nj-zz-wjwj.jpg",
+        "caption": "四川省内江市资中县金李井镇老君村温家屋基风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省内江市资中县金李井镇老君村周边地点（含温家屋基）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省内江市资中县金李井镇老君村周边地点（含温家屋基）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6pLP2v0x23cQj6sLzuObYWJ8rKXinOSeegOcU3A3kJ-XYiFyL9lWoXPYThWXb7GNP124DIlebUH-bkjbQRV9l0-7R630tt_0c55TQ5-D8esFIkn-8KjGtmXiAVBLcV78ly3sHws2Fma_JrQ7Mlgi6ZeWMHw==",
+        "grade": "A"
+      },
+      {
+        "title": "清咸丰九年内江资中《温氏族谱》与广东五华贵和公入川考证",
+        "publisher": "河婆网 hepo.org",
+        "date": "当代",
+        "summary": "清咸丰九年内江资中《温氏族谱》与广东五华贵和公入川考证",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "自然村落建档",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录资中县金李井镇老君村温家屋基。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6pLP2v0x23cQj6sLzuObYWJ8rKXinOSeegOcU3A3kJ-XYiFyL9lWoXPYThWXb7GNP124DIlebUH-bkjbQRV9l0-7R630tt_0c55TQ5-D8esFIkn-8KjGtmXiAVBLcV78ly3sHws2Fma_JrQ7Mlgi6ZeWMHw=="
+      },
+      {
+        "item": "粤籍迁川谱牒佐证",
+        "source": "清咸丰九年内江《温氏族谱》考证",
+        "status": "已核原文",
+        "detail": "印证清代资中系广东五华贵和公后裔入川核心聚居县。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-nj-zz-wxh",
+    "name": "四川省内江市资中县重龙镇古资州城（《光绪资州直隶州志》温新华家族脉络）",
+    "aliases": [
+      "古资州温新华家族"
+    ],
+    "regionPath": [
+      "四川省",
+      "内江市",
+      "资中县",
+      "重龙镇",
+      "重龙镇古资州城（《光绪资州直隶州志》温新华家族）"
+    ],
+    "city": "内江市",
+    "district": "资中县",
+    "town": "重龙镇",
+    "coordinates": {
+      "lng": 104.8522,
+      "lat": 29.7763,
+      "precision": "town",
+      "note": "内江市资中县重龙镇古资州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "内江市",
+      "资中县",
+      "巴蜀温氏",
+      "古资州",
+      "方志列女",
+      "P4扫村档案"
+    ],
+    "summary": "清《光绪资州直隶州志》列女志原文记载“温氏，谢廷楷妻，温新华女，生子家修，年一十九夫故，矢志不移”，为资州老城厢确凿清代温氏家室实录。",
+    "introduction": "资中县重龙镇为清代资州直隶州治所，统辖资阳、仁寿、内江、井研四县，系川中政治文教中心。既有档案已录重龙镇谷田坝村粤籍温德基修谱地；而据中国哲学书电子化计划（ctext.org）所收清《光绪资州直隶州志》列女志原文记载：“温氏，谢廷楷妻。温新华女，生子家修，年一十九夫故，矢志不移……现年五十。”该条直录资州父名“温新华”及姻亲谢氏，为资州直隶州官修方志中清晰的温氏家族实证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "资中县重龙镇"
+    },
+    "lineage": {
+      "founder": "温新华（清光绪间资州人，与贵和公支系关系待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《光绪资州直隶州志》明载温新华之女适谢廷楷，系古资州城厢温氏方志实录。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪年间",
+        "title": "《光绪资州直隶州志》列女志记载温新华之女谢廷",
+        "detail": "《光绪资州直隶州志》列女志记载温新华之女谢廷楷妻温氏守节事迹。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《光绪资州直隶州志》列女志（温新华女、谢廷楷妻温氏）",
+        "publisher": "中国哲学书电子化计划 ctext.org",
+        "date": "清光绪",
+        "summary": "《光绪资州直隶州志》列女志（温新华女、谢廷楷妻温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE_nQ3U-OZbv3jPLludfEGS0wUrWQZrV9mGz3N2tHWy2BWT-Nj1HAK2WexJauvrsM6mhXIqEc2T1qQ8q6LPS8omd0kF3K2j3Gr3OJ_MzTRLtNnBjzgZRrJ-RC4KIc5DudmvlPvjJb2wAyHnqYcUg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "州志家族实证",
+        "source": "《光绪资州直隶州志》",
+        "status": "已核原文",
+        "detail": "原文明确记载“温氏，谢廷楷妻，温新华女，生子家修”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE_nQ3U-OZbv3jPLludfEGS0wUrWQZrV9mGz3N2tHWy2BWT-Nj1HAK2WexJauvrsM6mhXIqEc2T1qQ8q6LPS8omd0kF3K2j3Gr3OJ_MzTRLtNnBjzgZRrJ-RC4KIc5DudmvlPvjJb2wAyHnqYcUg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-nj-wy-wys",
+    "name": "四川省内江市威远县镇西镇五云山片区（《嘉庆威远县志》温玉筒车水利遗存）",
+    "aliases": [
+      "五云山温玉筒车",
+      "威远五云山温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "内江市",
+      "威远县",
+      "镇西镇",
+      "镇西镇五云山片区（温玉筒车水利遗存）"
+    ],
+    "city": "内江市",
+    "district": "威远县",
+    "town": "镇西镇",
+    "coordinates": {
+      "lng": 104.5812,
+      "lat": 29.5561,
+      "precision": "town",
+      "note": "内江市威远县镇西镇五云山片区参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "内江市",
+      "威远县",
+      "巴蜀温氏",
+      "穹窿地貌",
+      "筒车水利",
+      "清代农垦",
+      "P4扫村档案"
+    ],
+    "summary": "清《嘉庆威远县志》水利门明载“五云山温玉有筒车一架”，记录清中期威远穹窿丘陵区温氏农户兴修水利灌溉农田的生动实景，与严陵温家坝互为印证。",
+    "introduction": "威远县以川南穹窿地貌闻名，溪河切穿深谷，清代移民多于河岸架设大型竹木筒车提水灌溉梯田。除已有严陵镇清溪河畔温家坝外，识典古籍本清《嘉庆威远县志》水利门中具体记述：“五云山温玉有筒车一架。”该条精细到人名、山名与具体农田水利设施的清代实录，证实清嘉庆以前温氏已深入威远穹窿腹地开荒置业，与清咸丰内江《温氏族谱》所记粤籍贵和公后裔迁威远之史实完全吻合。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "威远县镇西镇"
+    },
+    "lineage": {
+      "founder": "温玉（清嘉庆威远五云山乡人）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《嘉庆威远县志》载五云山温玉设筒车灌溉，展现清代威远穹窿山区温氏农垦实景。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆年间",
+        "title": "《嘉庆威远县志》记载“五云山温玉有筒车一架”",
+        "detail": "《嘉庆威远县志》记载“五云山温玉有筒车一架”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《嘉庆威远县志》水利卷（五云山温玉有筒车一架）",
+        "publisher": "识典古籍",
+        "date": "清嘉庆",
+        "summary": "《嘉庆威远县志》水利卷（五云山温玉有筒车一架）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDOgFqpGeyZ8sjBNCPuFWf-iboYs1PNOZ6olaSYlJogidxbWdM1tIfepIBRLQpf8vHkvAnJnQl37RFvCu02UihhKlcarfkpAH2TMGsoe57nnvyJI292SvqdCAUzurGtx1DtyyIVsd_RjjR7dasw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "水利设施实证",
+        "source": "《嘉庆威远县志》",
+        "status": "已核原文",
+        "detail": "原文明确记载“五云山温玉有筒车一架”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDOgFqpGeyZ8sjBNCPuFWf-iboYs1PNOZ6olaSYlJogidxbWdM1tIfepIBRLQpf8vHkvAnJnQl37RFvCu02UihhKlcarfkpAH2TMGsoe57nnvyJI292SvqdCAUzurGtx1DtyyIVsd_RjjR7dasw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-nj-lc-gh",
+    "name": "四川省内江市隆昌市古湖街道（《道光隆昌县志》温氏暨五华贵和公迁隆昌支脉）",
+    "aliases": [
+      "隆昌粤籍温氏",
+      "古隆昌温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "内江市",
+      "隆昌市",
+      "古湖街道",
+      "古湖街道（《道光隆昌县志》暨粤籍迁隆昌支脉）"
+    ],
+    "city": "内江市",
+    "district": "隆昌市",
+    "town": "古湖街道",
+    "coordinates": {
+      "lng": 105.2873,
+      "lat": 29.3396,
+      "precision": "town",
+      "note": "内江市隆昌市古湖街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "内江市",
+      "隆昌市",
+      "巴蜀温氏",
+      "隆昌破零",
+      "粤籍客属入川",
+      "成渝古驿道",
+      "P4扫村档案"
+    ],
+    "summary": "清《道光隆昌县志》卷三十一列女载吕伯仁妻温氏孝闻乡里，清咸丰九年内江《温氏族谱》又明载广东五华贵和公后裔大量迁居隆昌，打破隆昌市温氏零记录。",
+    "introduction": "隆昌市位于成渝古驿道川南门户，素以清代青石牌坊群著称。清咸丰九年（1859年）内江资中温德基主修之《温氏族谱》明确记载，源自福建上杭、广东五华登輋乡的贵和公后裔在元明清三代由粤入川，其中隆昌与内江、资中、威远、仁寿并列为五大核心落籍县。清《道光隆昌县志》卷三十一《列女传》亦实录隆昌吕伯仁妻温氏事舅姑以孝闻。族谱与官修县志双重互证，正式填补内江市隆昌县域温氏聚落档案空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "隆昌市古湖街道"
+    },
+    "lineage": {
+      "founder": "贵和公后裔（粤东迁隆昌支，具体入隆始迁祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清咸丰内江《温氏族谱》载五华贵和公后裔大举迁隆昌，《道光隆昌县志》载吕伯仁妻温氏。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省五华县登輋乡（源出福建上杭）",
+          "dynastyOrPeriod": "清代",
+          "detail": "清咸丰内江《温氏族谱》载五华贵和公后裔大举迁隆昌，《道光隆昌县志》载吕伯仁妻温氏。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光年间",
+        "title": "《道光隆昌县志》卷三十一列女传载吕伯仁妻温氏",
+        "detail": "《道光隆昌县志》卷三十一列女传载吕伯仁妻温氏孝行。"
+      },
+      {
+        "period": "清咸丰九年（1859年）",
+        "title": "内江《温氏族谱》记载广东五华贵和公后裔播迁隆",
+        "detail": "内江《温氏族谱》记载广东五华贵和公后裔播迁隆昌等县。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《道光隆昌县志》卷三十一列女传（吕伯仁妻温氏）",
+        "publisher": "识典古籍",
+        "date": "清道光",
+        "summary": "《道光隆昌县志》卷三十一列女传（吕伯仁妻温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxldG5w9LFlQS-mC_IwGeJ1-ajsg695qIVEa-PReiaEoorUk-fGF0avRnf0OxfnNl4f0FiM2464wyopaFtUk-bK58BHxKHTlswz8XBrwGz8xJ3JhlnypkGU0XCFzP5XOLl1I9j5WERhdiRKaqns2tM3NzKrb6OA4rdudsZWVbuK-Pm",
+        "grade": "A"
+      },
+      {
+        "title": "清咸丰九年内江《温氏族谱》五华贵和公后裔迁隆昌考证",
+        "publisher": "河婆网 hepo.org",
+        "date": "当代",
+        "summary": "清咸丰九年内江《温氏族谱》五华贵和公后裔迁隆昌考证",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志节孝实证",
+        "source": "《道光隆昌县志》卷三十一",
+        "status": "已核原文",
+        "detail": "载隆昌吕伯仁妻温氏事舅姑以孝闻。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxldG5w9LFlQS-mC_IwGeJ1-ajsg695qIVEa-PReiaEoorUk-fGF0avRnf0OxfnNl4f0FiM2464wyopaFtUk-bK58BHxKHTlswz8XBrwGz8xJ3JhlnypkGU0XCFzP5XOLl1I9j5WERhdiRKaqns2tM3NzKrb6OA4rdudsZWVbuK-Pm"
+      },
+      {
+        "item": "迁川谱牒实证",
+        "source": "清咸丰九年内江《温氏族谱》",
+        "status": "已核原文",
+        "detail": "明载广东五华贵和公后裔大量迁居四川隆昌，打破隆昌零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

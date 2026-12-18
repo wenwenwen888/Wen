@@ -219,10 +219,10 @@
       "永德村温家屯"
     ],
     "coordinates": {
-      "lng": 127.167,
-      "lat": 46.7,
-      "precision": "town",
-      "note": "采用绥化市北林区东部三河镇驻地（WGS-84，约东经127°10′、北纬46°42′）参考坐标，请勿用于精确导航。"
+      "lng": 127.21614,
+      "lat": 46.98446,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯 · ID 11564018）"
     },
     "clusterGroup": "黑龙江松嫩草原垦区温姓聚落",
     "dialectGroup": "待考",
@@ -306,7 +306,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-sh-bl-wenjiatun.jpg",
@@ -434,5 +434,329 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "hl-p4-sh-ms-wenjiatun",
+    "name": "绥化市明水县通达镇温家屯",
+    "aliases": [
+      "温家屯",
+      "明水温家屯"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "绥化市",
+      "明水县",
+      "通达镇",
+      "温家屯"
+    ],
+    "city": "绥化市",
+    "district": "明水县",
+    "town": "通达镇",
+    "coordinates": {
+      "lng": 125.702566,
+      "lat": 47.23658,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（明水县通达镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "黑龙江省",
+      "绥化市",
+      "明水县",
+      "闯关东温氏",
+      "空白县破零",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于黑龙江省绥化市明水县通达镇，松嫩平原中部黑土农区，获OpenStreetMap与GeoNames双库精确坐标互证，实现明水县破零。",
+    "introduction": "温家屯坐落于黑龙江省绥化市明水县通达镇辖区。明水县于民国十二年（1923年）由青冈、拜泉析置，系晚清至民国闯关东移民深入呼兰河以北、通肯河流域拓荒的核心县域之一。本屯同时见载于 OpenStreetMap（node/13913720716）与 GeoNames 中国地名库（11576614），坐标高度一致，印证其为稳定存续的传统自然屯落；屯内温氏祖籍、入垦年代及现存人口结构尚待地方志与宗亲线索补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "明水县通达镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属黑龙江省绥化市明水县通达镇管辖范围，地理坐",
+        "detail": "属黑龙江省绥化市明水县通达镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "通达镇政区概况（黑龙江省绥化市明水县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "通达镇政区概况（黑龙江省绥化市明水县）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%80%9A%E8%BE%BE%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：明水县温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：明水县温家屯",
+        "url": "https://www.openstreetmap.org/node/13913720716",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯",
+        "url": "https://www.geonames.org/11576614",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于黑龙江省绥化市明水县通达镇一带，经纬度 (125.702566, 47.23658)。",
+        "url": "https://www.openstreetmap.org/node/13913720716"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (125.702566, 47.23658)，与明水县通达镇空间方位吻合。",
+        "url": "https://www.geonames.org/11576614"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hl-p4-sh-wk-wenjiatun",
+    "name": "绥化市望奎县卫星镇温家屯",
+    "aliases": [
+      "温家屯",
+      "望奎温家屯"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "绥化市",
+      "望奎县",
+      "卫星镇",
+      "温家屯"
+    ],
+    "city": "绥化市",
+    "district": "望奎县",
+    "town": "卫星镇",
+    "coordinates": {
+      "lng": 126.7354,
+      "lat": 46.74616,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（望奎县卫星镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "黑龙江省",
+      "绥化市",
+      "望奎县",
+      "闯关东温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于黑龙江省绥化市望奎县卫星镇呼兰河以北平原，系GeoNames实录自然屯，补齐绥化望奎县温氏村落空白。",
+    "introduction": "温家屯位于黑龙江省绥化市望奎县卫星镇境内，地处松嫩平原中东部、克音河与通肯河流域沃野之间。望奎清末称双龙城，系海伦厅放荒垦殖重镇，民国七年（1918年）正式设县，关内移民沿呼兰—海伦驿道北上立屯甚密。本屯获 GeoNames 中国地名数据库（11580345）精确经纬度著录，与周边北林区三河镇、海伦市海兴镇及永和乡的温家屯群落连成呼兰河—通肯河温氏拓垦带，具体迁徙世系待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "望奎县卫星镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属黑龙江省绥化市望奎县卫星镇管辖范围，地理坐",
+        "detail": "属黑龙江省绥化市望奎县卫星镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "卫星镇政区概况（黑龙江省绥化市望奎县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "卫星镇政区概况（黑龙江省绥化市望奎县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8D%AB%E6%98%9F%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯",
+        "url": "https://www.geonames.org/11580345",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (126.7354, 46.74616)，与望奎县卫星镇空间方位吻合。",
+        "url": "https://www.geonames.org/11580345"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hl-p4-sh-hl-yonghe",
+    "name": "绥化市海伦市永和镇温家屯",
+    "aliases": [
+      "温家屯",
+      "永和温家屯"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "绥化市",
+      "海伦市",
+      "永和乡",
+      "温家屯"
+    ],
+    "city": "绥化市",
+    "district": "海伦市",
+    "town": "永和乡",
+    "coordinates": {
+      "lng": 126.669057,
+      "lat": 47.433368,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（海伦市永和乡/永和镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "黑龙江省",
+      "绥化市",
+      "海伦市",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于黑龙江省绥化市海伦市西部永和乡（永和镇）通肯河东岸，与已有海兴镇自治村温家屯分属不同乡镇。",
+    "introduction": "温家屯位于黑龙江省绥化市海伦市永和乡（原称永和乡，部分图件标为永和镇），地处海伦市西北部黑土平原。海伦清光绪年间置海伦直隶厅，是黑龙江中北部最早放荒招垦的农业大县之一。除海伦南境海兴镇自治村温家屯外，OpenStreetMap 另于海伦西北部永和辖区标绘此独立温家屯节点（node/13893597023），足见清末民初闯关东温姓移民在海伦多点落籍的历史格局，具体支派源流待查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海伦市永和乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属黑龙江省绥化市海伦市永和乡管辖范围，地理坐",
+        "detail": "属黑龙江省绥化市海伦市永和乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "永和乡 (海伦市)政区概况（黑龙江省绥化市海伦市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "永和乡 (海伦市)政区概况（黑龙江省绥化市海伦市）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%92%8C%E4%B9%A1_(%E6%B5%B7%E4%BC%A6%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：海伦市温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：海伦市温家屯",
+        "url": "https://www.openstreetmap.org/node/13893597023",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于黑龙江省绥化市海伦市永和乡一带，经纬度 (126.669057, 47.433368)。",
+        "url": "https://www.openstreetmap.org/node/13893597023"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

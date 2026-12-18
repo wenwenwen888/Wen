@@ -93,5 +93,550 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "sn-p4-sl-df-wenjiashan",
+    "name": "丹凤县土门镇八十河村温家山",
+    "aliases": [
+      "温家山"
+    ],
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "丹凤县",
+      "土门镇",
+      "温家山（八十河村）"
+    ],
+    "city": "商洛市",
+    "district": "丹凤县",
+    "town": "土门镇",
+    "coordinates": {
+      "lng": 110.320065,
+      "lat": 33.507131,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "商洛市",
+      "丹凤县",
+      "秦陇温氏",
+      "陕西",
+      "商洛",
+      "丹凤破零",
+      "清咸丰建村"
+    ],
+    "summary": "位于陕西省商洛市丹凤县土门镇，据民政部国家地名信息库记载，因当初山上有一户姓温的人家得名，为当地有据可查的温姓聚落。",
+    "introduction": "丹凤县土门镇八十河村温家山地处陕西省商洛市丹凤县土门镇（东经110.3201°、北纬33.5071°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码61102210722200000020，地名类别：农村居民点）。据地名库原文记载，因当初山上有一户姓温的人家得名。历史沿革方面，该点于清咸丰年间（约1854年）形成。沿用至今。现为八十河村东坡组。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丹凤县土门镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西商洛丹凤县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "据国家地名信息库记载，该点于清咸丰年间（约1",
+        "detail": "据国家地名信息库记载，该点于清咸丰年间（约1854年）形成。沿用至今。现为八十河村东坡组。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61102210722200000020），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省商洛市丹凤县温家山（代码61102210722200000020）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省商洛市丹凤县温家山（代码61102210722200000020）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d7cb76748b8533263aaa8bc168682c89&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因当初山上有一户姓温的人家得名。；地名来历：以姓氏命名。；历史沿革：该点于清咸丰年间（约1854年）形成。沿用至今。现为八十河村东坡组。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d7cb76748b8533263aaa8bc168682c89&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-sl-df-wenjiahe",
+    "name": "丹凤县龙驹寨街道温家河",
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "丹凤县",
+      "龙驹寨街道",
+      "温家河"
+    ],
+    "city": "商洛市",
+    "district": "丹凤县",
+    "town": "龙驹寨街道",
+    "coordinates": {
+      "lng": 110.38539,
+      "lat": 33.56506,
+      "precision": "exact",
+      "note": "GeoNames ID 11316792 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "商洛市",
+      "丹凤县",
+      "秦陇温氏",
+      "陕西",
+      "商洛",
+      "丹凤破零",
+      "丹江流域"
+    ],
+    "summary": "位于商洛市丹凤县龙驹寨街道丹江支流谷地，GeoNames国际地名库收录其自然村名“温家河”及精确坐标，为丹凤县温姓聚落补充线索。",
+    "introduction": "温家河位于陕西省商洛市丹凤县龙驹寨街道东南山谷地带（东经110.3854°、北纬33.5651°），地处商洛丹江沿岸交通孔道。GeoNames地理实体数据库（ID 11316792）收录其居民点名称“温家河”（Wenjiahe）与实测经纬度，与同县土门镇清咸丰年间形成的温家山自然村形成地域呼应。该地温姓迁入年代与世系源流有待后续查阅《丹凤县志》及田野走访进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丹凤县龙驹寨街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西商洛丹凤县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于GeoNames地理实体库（ID 11",
+        "detail": "收录于GeoNames地理实体库（ID 11316792），定位于丹凤县龙驹寨街道片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Wenjiahe（丹凤县温家河，ID 11316792）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiahe（丹凤县温家河，ID 11316792）",
+        "url": "https://www.geonames.org/11316792/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "GeoNames 聚落定位核验",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 11316792 收录商洛市丹凤县温家河（110.3854, 33.5651）。",
+        "url": "https://www.geonames.org/11316792/"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-sl-za-wenjiakuduo",
+    "name": "镇安县高峰镇温家苦舵",
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "镇安县",
+      "高峰镇",
+      "温家苦舵"
+    ],
+    "city": "商洛市",
+    "district": "镇安县",
+    "town": "高峰镇",
+    "coordinates": {
+      "lng": 109.22404,
+      "lat": 33.331233,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "商洛市",
+      "镇安县",
+      "秦陇温氏",
+      "陕西",
+      "商洛",
+      "镇安破零",
+      "秦岭南坡"
+    ],
+    "summary": "位于陕西省商洛市镇安县高峰镇，据民政部国家地名信息库记载，温氏迁此处耕种土地并建立村落故名，为当地有据可查的温姓聚落。",
+    "introduction": "镇安县高峰镇温家苦舵地处陕西省商洛市镇安县高峰镇（东经109.2240°、北纬33.3312°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家苦舵”（地名代码61102510722200000126，地名类别：农村居民点）。据地名库原文记载，温氏迁此处耕种土地并建立村落故名。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "镇安县高峰镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西商洛镇安县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，自得名，沿用至今",
+        "detail": "据国家地名信息库记载，自得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61102510722200000126），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省商洛市镇安县温家苦舵（代码61102510722200000126）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省商洛市镇安县温家苦舵（代码61102510722200000126）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7a480772e93870c039d6f6d310644bfb&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温氏迁此处耕种土地并建立村落故名。；地名来历：以姓氏命名。；历史沿革：自得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7a480772e93870c039d6f6d310644bfb&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-sl-sz-wenjiagou",
+    "name": "商州区麻街镇温家沟",
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "商州区",
+      "麻街镇",
+      "温家沟"
+    ],
+    "city": "商洛市",
+    "district": "商州区",
+    "town": "麻街镇",
+    "coordinates": {
+      "lng": 109.644676,
+      "lat": 33.837084,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "商洛市",
+      "商州区",
+      "秦陇温氏",
+      "陕西",
+      "商洛",
+      "商州破零",
+      "清宣统地名"
+    ],
+    "summary": "位于陕西省商洛市商州区麻街镇，据民政部国家地名信息库记载，因该沟原居住温姓人家而得名，为当地有据可查的温姓聚落。",
+    "introduction": "商州区麻街镇温家沟地处陕西省商洛市商州区麻街镇（东经109.6447°、北纬33.8371°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61100210813420000031，地名类别：山谷、谷地）。据地名库原文记载，因该沟原居住温姓人家而得名。历史沿革方面，清宣统年间（约1909年）得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "商州区麻街镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西商洛商州区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "据国家地名信息库记载，清宣统年间（约1909",
+        "detail": "据国家地名信息库记载，清宣统年间（约1909年）得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61100210813420000031），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省商洛市商州区温家沟（代码61100210813420000031）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省商洛市商州区温家沟（代码61100210813420000031）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7c26e1ac48395f25a12cce1d48e03c87&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因该沟原居住温姓人家而得名。；地名来历：以姓氏和地形命名。；历史沿革：清宣统年间（约1909年）得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7c26e1ac48395f25a12cce1d48e03c87&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-sl-ln-baiyusi-wjc",
+    "name": "洛南县柏峪寺镇温家村",
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "洛南县",
+      "柏峪寺镇",
+      "温家村"
+    ],
+    "city": "商洛市",
+    "district": "洛南县",
+    "town": "柏峪寺镇",
+    "coordinates": {
+      "lng": 110.257785,
+      "lat": 34.101598,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "商洛市",
+      "洛南县",
+      "秦陇温氏",
+      "陕西",
+      "商洛",
+      "洛南新点",
+      "1661年建村"
+    ],
+    "summary": "位于陕西省商洛市洛南县柏峪寺镇，据民政部国家地名信息库记载，因该村以温姓居民居住最多而得名，为当地有据可查的温姓聚落。",
+    "introduction": "洛南县柏峪寺镇温家村地处陕西省商洛市洛南县柏峪寺镇（东经110.2578°、北纬34.1016°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家村”（地名代码61102111622200000054，地名类别：农村居民点）。据地名库原文记载，因该村以温姓居民居住最多而得名。历史沿革方面，1661年得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "洛南县柏峪寺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西商洛洛南县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "据国家地名信息库记载，1661年得名，沿用至",
+        "detail": "据国家地名信息库记载，1661年得名，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61102111622200000054），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省商洛市洛南县温家村（代码61102111622200000054）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省商洛市洛南县温家村（代码61102111622200000054）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=46a4656e75c4ce6c94b9f5a2c109b512&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因该村以温姓居民居住最多而得名。；地名来历：以姓氏命名。；历史沿革：1661年得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=46a4656e75c4ce6c94b9f5a2c109b512&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-sl-ln-baoan-wjj",
+    "name": "洛南县保安镇温家涧",
+    "regionPath": [
+      "陕西省",
+      "商洛市",
+      "洛南县",
+      "保安镇",
+      "温家涧"
+    ],
+    "city": "商洛市",
+    "district": "洛南县",
+    "town": "保安镇",
+    "coordinates": {
+      "lng": 110.016212,
+      "lat": 34.136063,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "商洛市",
+      "洛南县",
+      "秦陇温氏",
+      "陕西",
+      "商洛",
+      "洛南新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于陕西省商洛市洛南县保安镇，据民政部国家地名信息库记载，因此涧处温姓人居住较多而得名，为当地有据可查的温姓聚落。",
+    "introduction": "洛南县保安镇温家涧地处陕西省商洛市洛南县保安镇（东经110.0162°、北纬34.1361°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家涧”（地名代码61102111222200000118，地名类别：农村居民点）。据地名库原文记载，因此涧处温姓人居住较多而得名。该聚落名称自形成以来沿用至今，见证了温氏宗亲在当地扎根繁衍的基层聚落脉络。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "洛南县保安镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西商洛洛南县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61102111222200000118），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省商洛市洛南县温家涧（代码61102111222200000118）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省商洛市洛南县温家涧（代码61102111222200000118）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=90f0a9468ab3a80f96434b9f94f79895&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因此涧处温姓人居住较多而得名。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=90f0a9468ab3a80f96434b9f94f79895&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

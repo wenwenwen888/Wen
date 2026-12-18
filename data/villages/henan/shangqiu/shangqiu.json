@@ -17,10 +17,10 @@
     "district": "民权县",
     "town": "野岗镇",
     "coordinates": {
-      "lng": 115.055,
-      "lat": 34.598,
-      "precision": "town",
-      "note": "定位至商丘市民权县野岗镇温庄村片区乡镇级坐标（镇驻地北约6公里），精确村址待实地采集。"
+      "lng": 115.036,
+      "lat": 34.75,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 9131298）"
     },
     "clusterGroup": "河南商丘温姓分布",
     "dialectGroup": "待考",
@@ -104,7 +104,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-sq-ly-wenzhuang",
@@ -124,10 +124,10 @@
     "district": "梁园区",
     "town": "水池铺镇",
     "coordinates": {
-      "lng": 115.535,
-      "lat": 34.432,
-      "precision": "town",
-      "note": "定位至商丘市梁园区水池铺镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.5,
+      "lat": 34.4031,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 9131120）"
     },
     "clusterGroup": "河南商丘温姓分布",
     "dialectGroup": "待考",
@@ -204,6 +204,670 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-sq-sy-likou-wentang",
+    "name": "睢阳区李口镇温堂村",
+    "aliases": [
+      "温堂村",
+      "兴龙庙温堂"
+    ],
+    "regionPath": [
+      "河南省",
+      "商丘市",
+      "睢阳区",
+      "李口镇",
+      "温堂村"
+    ],
+    "city": "商丘市",
+    "district": "睢阳区",
+    "town": "李口镇",
+    "coordinates": {
+      "lng": 115.63,
+      "lat": 34.23,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "商丘市",
+      "睢阳区",
+      "中原温氏",
+      "商丘睢阳",
+      "明万历建村",
+      "洪洞移民",
+      "行政村"
+    ],
+    "summary": "位于河南省商丘市睢阳区南部李口镇，邮编476126。据博雅地名网详载，明万历二十四年（1597年）温氏自山西洪洞县迁至兴龙庙定居，因始祖姓温故名“温堂”。",
+    "introduction": "温堂村隶属河南省商丘市睢阳区李口镇，地处豫东平原古归德府商丘南境，邮政编码476126。据博雅地名网收录的商丘市地名志明确记载：明神宗万历二十四年（公元1597年，注：干支万历二十四/二十五年间），温氏先祖自山西洪洞县东迁至当地兴龙庙一带垦荒定居，后人因感念始祖姓温而取村名为“温堂”，相沿四百余年不改。该村迁徙年代精确至年号纪年，是豫东商丘市史料最清晰的温姓建制行政村之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "睢阳区李口镇"
+    },
+    "lineage": {
+      "founder": "待核（明万历二十四年洪洞迁商温氏始祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明万历年间自山西洪洞迁至商丘李口兴龙庙，以姓立名“温堂”，繁衍四百余年。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县",
+          "dynastyOrPeriod": "明万历二十四年（1597年）",
+          "detail": "明万历年间自山西洪洞迁至商丘李口兴龙庙，以姓立名“温堂”，繁衍四百余年。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明万历二十四年（1597年）",
+        "title": "温氏先祖自山西洪洞县迁居兴龙庙定居，始名“温",
+        "detail": "温氏先祖自山西洪洞县迁居兴龙庙定居，始名“温堂”。"
+      },
+      {
+        "period": "当代",
+        "title": "现为商丘市睢阳区李口镇下辖行政村，邮编476",
+        "detail": "现为商丘市睢阳区李口镇下辖行政村，邮编476126。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "商丘市睢阳区李口镇温堂村地名由来（明万历二十四年温氏自洪洞迁兴龙庙）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "商丘市睢阳区李口镇温堂村地名由来（明万历二十四年温氏自洪洞迁兴龙庙）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNPrqXkhoHfOPS_B3hYO1ViSmtUqhlRa80ky_zlttwsOGBq6fbtGHyjC_RlqzNqce5Y7cItj9WBOV6FnV94IQQsp0bsQtqZUjOeNQ72j_6wOraF18R9XtQ-iCmIUbUdvgYPABBSFXTqQu_FGYKORXscTDb_A==",
+        "grade": "A"
+      },
+      {
+        "title": "商丘市睢阳区李口镇温堂村邮编476126",
+        "publisher": "IP138邮编库",
+        "date": "2024",
+        "summary": "商丘市睢阳区李口镇温堂村邮编476126",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtvRAQDV9yI7N-y-veoh06G9mmTjKCu6FFV5Y6FYqLdrs9MtdaD4Q6g5RbqpWnoUsKDa932v5gbeCzTybwyofcKUS2kJiQZ3kBnEdn0YYAOhPrCtsxpdiKdjgJt88VrgGlkmCvCFbt63f_wRKm3Q==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "明万历二十四年洪洞温氏建村考",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明载明万历二十四年（1597年）温氏自山西洪洞县迁至兴龙庙，因始祖姓温故名温堂。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNPrqXkhoHfOPS_B3hYO1ViSmtUqhlRa80ky_zlttwsOGBq6fbtGHyjC_RlqzNqce5Y7cItj9WBOV6FnV94IQQsp0bsQtqZUjOeNQ72j_6wOraF18R9XtQ-iCmIUbUdvgYPABBSFXTqQu_FGYKORXscTDb_A=="
+      },
+      {
+        "item": "邮编与行政建制互证",
+        "source": "IP138邮编库",
+        "status": "已核原文",
+        "detail": "确认为商丘市睢阳区李口镇温堂村，邮编476126。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtvRAQDV9yI7N-y-veoh06G9mmTjKCu6FFV5Y6FYqLdrs9MtdaD4Q6g5RbqpWnoUsKDa932v5gbeCzTybwyofcKUS2kJiQZ3kBnEdn0YYAOhPrCtsxpdiKdjgJt88VrgGlkmCvCFbt63f_wRKm3Q=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-sq-nl-huabao-wenmiao",
+    "name": "宁陵县华堡镇温庙村",
+    "aliases": [
+      "温庙村"
+    ],
+    "regionPath": [
+      "河南省",
+      "商丘市",
+      "宁陵县",
+      "华堡镇",
+      "温庙村"
+    ],
+    "city": "商丘市",
+    "district": "宁陵县",
+    "town": "华堡镇",
+    "coordinates": {
+      "lng": 115.32,
+      "lat": 34.52,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "商丘市",
+      "宁陵县",
+      "中原温氏",
+      "商丘宁陵",
+      "行政村",
+      "代码411423106210",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省商丘市宁陵县华堡镇，现行行政区划代码411423106210，邮编476731。系宁陵县正式建制行政村，以温姓先民建庙立村得名，见载于维基百科、IP138及博雅地名网。",
+    "introduction": "温庙村隶属河南省商丘市宁陵县北部华堡镇（原华堡乡），地处黄河故道冲积平原酥梨之乡腹地，行政区划代码411423106210，邮政编码476731。该村以温姓先民建庙聚族得名，现为华堡镇正式建制行政村，在维基百科、博雅地名网商丘市温姓村落录及IP138邮编库中均有完整收录，与邻县民权野岗镇温庄村遥相呼应。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁陵县华堡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "商丘市宁陵县华堡镇温姓聚居建庙得名之行政村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为商丘市宁陵县华堡镇下辖行政村，代码411",
+        "detail": "现为商丘市宁陵县华堡镇下辖行政村，代码411423106210，邮编476731。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宁陵县华堡镇下辖行政村名录（温庙村411423106210）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "宁陵县华堡镇下辖行政村名录（温庙村411423106210）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdMy0c6m-IuOItYEs6QhUr3hrZ41otxHXgMZZEOv1qtWVvSbI1c-UQsQQOc5UgyaoiRPZP0gFNfOjKB-x3o4FeWtBSi1IH8MBD1Sz3gKjpAwk0zRzRBSglPLcYYMrSAzHEoWJDSeAv1nIrtBjpfic=",
+        "grade": "A"
+      },
+      {
+        "title": "商丘市宁陵县华堡镇温庙村邮编476731",
+        "publisher": "IP138邮编库",
+        "date": "2024",
+        "summary": "商丘市宁陵县华堡镇温庙村邮编476731",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHawWFGF5kdXJ5fZqSs5LuwNxQtpIDWjkE8BA0U4TPNkGtV2uEwv0cfGRweuj0D7qPF3EkL0hP-6MiRzfaYhcbwWvqtvjtkpqBmEcVNTKcT19BiB05h6RXjwFP-1kSzrhtkcfL8ZH69",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "华堡镇温庙村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认为宁陵县华堡镇行政村，代码411423106210。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdMy0c6m-IuOItYEs6QhUr3hrZ41otxHXgMZZEOv1qtWVvSbI1c-UQsQQOc5UgyaoiRPZP0gFNfOjKB-x3o4FeWtBSi1IH8MBD1Sz3gKjpAwk0zRzRBSglPLcYYMrSAzHEoWJDSeAv1nIrtBjpfic="
+      },
+      {
+        "item": "邮编库互证",
+        "source": "IP138邮编库",
+        "status": "已核原文",
+        "detail": "核验邮编476731，归属宁陵县华堡镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHawWFGF5kdXJ5fZqSs5LuwNxQtpIDWjkE8BA0U4TPNkGtV2uEwv0cfGRweuj0D7qPF3EkL0hP-6MiRzfaYhcbwWvqtvjtkpqBmEcVNTKcT19BiB05h6RXjwFP-1kSzrhtkcfL8ZH69"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-sq-yc-xinqiao-wenyoufang",
+    "name": "永城市新桥镇温油坊村",
+    "aliases": [
+      "温油坊村"
+    ],
+    "regionPath": [
+      "河南省",
+      "商丘市",
+      "永城市",
+      "新桥镇",
+      "温油坊村"
+    ],
+    "city": "商丘市",
+    "district": "永城市",
+    "town": "新桥镇",
+    "coordinates": {
+      "lng": 116.293,
+      "lat": 33.7893,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温油坊 · ID 9131984）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "商丘市",
+      "永城市",
+      "中原温氏",
+      "商丘永城",
+      "手工业得名",
+      "行政村",
+      "P4重点村档"
+    ],
+    "summary": "位于河南省商丘市代管永城市新桥镇南4公里，邮编476600，下辖5个自然村。据博雅地名网详载，因早期温姓迁居此处开设油坊而得名“温油坊村”，系豫东特色手工业温姓大村。",
+    "introduction": "温油坊村隶属河南省永城市北部新桥镇，距新桥镇驻地南约4公里，下辖5个自然村，邮政编码476600。据博雅地名网村名由来记载，早期温姓先祖迁至豫皖苏交界永城平原定居，于此开设传统榨油作坊，因油坊声名远播、商农辐辏而渐成村落，遂定名为“温油坊村”。该村集姓氏迁徙与中原传统农副手工业记忆于一体，是豫东永城市最具特色的温姓建制行政村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "永城市新桥镇"
+    },
+    "lineage": {
+      "founder": "待核（早期温姓油坊开基先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "早期温姓迁永城新桥开设榨油作坊成村，今辖5个自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓先民迁至新桥镇南开设油坊，聚居成村并得名",
+        "detail": "温姓先民迁至新桥镇南开设油坊，聚居成村并得名“温油坊”。"
+      },
+      {
+        "period": "当代",
+        "title": "现为商丘市永城市新桥镇下辖行政村，管辖5个自",
+        "detail": "现为商丘市永城市新桥镇下辖行政村，管辖5个自然村，邮编476600。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "永城市新桥镇温油坊村地名由来（早期温姓迁此开设油坊得名，辖5自然村）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "永城市新桥镇温油坊村地名由来（早期温姓迁此开设油坊得名，辖5自然村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKexyw3nrhtdbKRMss_eDVIk0mo6og4XTVocDlTyz8stCAEDtA1tsgJJXdGOSAjJ5CaQphM5AVgCCMwMf9TFoFnE9VEcOWl-gmHK59VnnO-Pk3W6S6x3CeTspGNFCM4t6JJ5QO4m48JAJg9ME_8VY=",
+        "grade": "A"
+      },
+      {
+        "title": "永城市新桥镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "永城市新桥镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGbr2P2xBNgWp1gj_uwR75eKcqDis0AGg6jhkFNuc1uQT76fu3RDBX2RcSAYB4ZBI6o7AVd0DIvVfb8x2Plu1FyVYxsz-WETVu6dF3x8NJ6ubJ-D3wknMDNqGnH2eUTIaszG__aDJh2UenKCubTL23NfwUkoOmVyEWI8pwv6bL_rEdmLPxqGqog5zW4ZI=",
+        "grade": "A"
+      },
+      {
+        "title": "新桥镇温油坊村行政代码档案",
+        "publisher": "便民查询网",
+        "date": "2024",
+        "summary": "新桥镇温油坊村行政代码档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN6dDq3WtDji6iaxV-cs7FmrE53RjgdiUrqBJF0d-mnW8UOHupVuwGxhrE8zSx3QF-tF3TLQUr3x3ZNHZwg491cvyB7XQqU-40UvMTojUl6_mHKFWJMYsqAfWjtiwGvCXYEdOmf8eaBUe1UzvSXzNGwjs=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温姓开油坊建村史料核验",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明确载位于新桥镇南4公里，辖5自然村，因早期温姓迁此开设油坊得名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKexyw3nrhtdbKRMss_eDVIk0mo6og4XTVocDlTyz8stCAEDtA1tsgJJXdGOSAjJ5CaQphM5AVgCCMwMf9TFoFnE9VEcOWl-gmHK59VnnO-Pk3W6S6x3CeTspGNFCM4t6JJ5QO4m48JAJg9ME_8VY="
+      },
+      {
+        "item": "行政村建制互证",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认为永城市新桥镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGbr2P2xBNgWp1gj_uwR75eKcqDis0AGg6jhkFNuc1uQT76fu3RDBX2RcSAYB4ZBI6o7AVd0DIvVfb8x2Plu1FyVYxsz-WETVu6dF3x8NJ6ubJ-D3wknMDNqGnH2eUTIaszG__aDJh2UenKCubTL23NfwUkoOmVyEWI8pwv6bL_rEdmLPxqGqog5zW4ZI="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-sq-yc-mangshan-wenzhuang",
+    "name": "永城市芒山镇后尧村（温庄自然村）",
+    "aliases": [
+      "芒山温庄",
+      "后尧温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "商丘市",
+      "永城市",
+      "芒山镇",
+      "后尧村温庄"
+    ],
+    "city": "商丘市",
+    "district": "永城市",
+    "town": "芒山镇",
+    "coordinates": {
+      "lng": 116.49,
+      "lat": 34.21,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "商丘市",
+      "永城市",
+      "中原温氏",
+      "商丘永城",
+      "芒砀山麓",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省永城市东北部芒山镇（芒砀山麓）后尧村周边，系亿个村地名库明确收录之“温庄”自然村，与新桥镇温油坊村南北相望。",
+    "introduction": "温庄自然村地处河南省永城市芒山镇后尧村一带，紧邻豫鲁苏皖四省交界的芒砀山文化区。据亿个村地名库收录的永城市芒山镇后尧村周边地点档案，明确列有后窑村、前尧村、夏庄村、谭庄、温庄等自然聚落。该自然村进一步完善了商丘永城市东部芒山片区的温姓村落分布。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "永城市芒山镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "永城市芒山镇后尧村周边温庄自然村，具体支脉待考。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为自然村收录于永城市芒山镇后尧村周边地名档",
+        "detail": "作为自然村收录于永城市芒山镇后尧村周边地名档案。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "永城市芒山镇后尧村周边地点（含温庄）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "永城市芒山镇后尧村周边地点（含温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHmbxzWKsLw1S27pvZ4dokeLwwpd8psjF3aZhAptiSAPkFBKoLyJAZ1k_yA7lXEzVAhSaDerGV9hWL8R32uoyKCFFF-pwmd0ZaDyw7H98-bhbZEmel1iXQ4OVTSk1ZYDc19dfvPIZ4x7PTxhXJ-fqZQ2m8sQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "芒山镇后尧村温庄自然村核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "后尧村周边地点明确列有“温庄”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHmbxzWKsLw1S27pvZ4dokeLwwpd8psjF3aZhAptiSAPkFBKoLyJAZ1k_yA7lXEzVAhSaDerGV9hWL8R32uoyKCFFF-pwmd0ZaDyw7H98-bhbZEmel1iXQ4OVTSk1ZYDc19dfvPIZ4x7PTxhXJ-fqZQ2m8sQ=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-sq-xy-sanggu-wenzhuangzhai",
+    "name": "夏邑县桑固乡大李庄村（温庄自然村·《夏邑县志》温庄寨）",
+    "aliases": [
+      "温庄寨",
+      "桑固温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "商丘市",
+      "夏邑县",
+      "桑固乡",
+      "大李庄村温庄"
+    ],
+    "city": "商丘市",
+    "district": "夏邑县",
+    "town": "桑固乡",
+    "coordinates": {
+      "lng": 116.05,
+      "lat": 34.19,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "商丘市",
+      "夏邑县",
+      "中原温氏",
+      "商丘夏邑",
+      "明清县志",
+      "沱河流域",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省商丘市夏邑县桑固乡沱河流域大李庄村、杨半楼村之间。明清《夏邑县志·卷一》村庄名录载有“温庄寨”，今亿个村地名库桑固乡大李庄、杨半楼周边仍存“温庄”自然村。",
+    "introduction": "温庄（古称温庄寨）地处河南省商丘市夏邑县桑固乡（古作桑堌乡）沱河沿岸大李庄村与杨半楼村相邻地带。据识典古籍收录的明清《夏邑县志·卷一》村庄名录明确记载有“温庄寨”，体现了豫东平原明清筑寨防卫的聚落形态；而现代亿个村地名库中，桑固乡大李庄村与杨半楼村两处村庄档案均不约而同将其周边自然村记为“温庄”。古今文献双重呼应，确证夏邑县桑固乡温姓村落数百年来的原地延续。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "夏邑县桑固乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明清《夏邑县志》载为“温庄寨”，现存为夏邑县桑固乡大李庄、杨半楼周边之温庄自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《夏邑县志·卷一》村庄名录记载“温庄寨”",
+        "detail": "《夏邑县志·卷一》村庄名录记载“温庄寨”。"
+      },
+      {
+        "period": "当代",
+        "title": "延续为商丘市夏邑县桑固乡大李庄村、杨半楼村周",
+        "detail": "延续为商丘市夏邑县桑固乡大李庄村、杨半楼村周边“温庄”自然村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明清《夏邑县志·卷一》村庄名录载“温庄寨”原文",
+        "publisher": "识典古籍",
+        "date": "明清",
+        "summary": "明清《夏邑县志·卷一》村庄名录载“温庄寨”原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6BnvDqi7ahHLVT6P943PJQCCeSeOOM-Z5kFetV35OzhpPwuIhhJNNxHdUyc3XTrrxiuSTg4bH5hVrbnHmJTpe-47etY0NeJFqH84JLOY7QCVMh5KBBMqMpvyxbPdLG2REXIgEoP_A_D3fmpDDmBHeVuilvw==",
+        "grade": "A"
+      },
+      {
+        "title": "夏邑县桑固乡大李庄村周边地点（含温庄、沱河）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "夏邑县桑固乡大李庄村周边地点（含温庄、沱河）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3LjNvosWIO8nMf8vUYgbOZD7TF2FJePVlcd4i4WOrdvMCZLoX1RZlo_OzmOj8pe_iNMSIH1_3QuOWRrFukPjZvyzOXhTxFCH2saPs-uV50GZzAta1i7aufY3Q6vbBkeD8Bz4b8shd_tqDpz1rMZXVadyxDXRqLg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "明清《夏邑县志》温庄寨原文核验",
+        "source": "识典古籍",
+        "status": "已核原文",
+        "detail": "《夏邑县志·卷一》村庄名录明确载有“温庄寨”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6BnvDqi7ahHLVT6P943PJQCCeSeOOM-Z5kFetV35OzhpPwuIhhJNNxHdUyc3XTrrxiuSTg4bH5hVrbnHmJTpe-47etY0NeJFqH84JLOY7QCVMh5KBBMqMpvyxbPdLG2REXIgEoP_A_D3fmpDDmBHeVuilvw=="
+      },
+      {
+        "item": "桑固乡现存温庄自然村互证",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "桑固乡大李庄村周边地点明确列有“温庄”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3LjNvosWIO8nMf8vUYgbOZD7TF2FJePVlcd4i4WOrdvMCZLoX1RZlo_OzmOj8pe_iNMSIH1_3QuOWRrFukPjZvyzOXhTxFCH2saPs-uV50GZzAta1i7aufY3Q6vbBkeD8Bz4b8shd_tqDpz1rMZXVadyxDXRqLg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-sq-ly-guantang",
+    "name": "梁园区观堂镇观堂村（清代关堂·民权温氏咸丰前旧居故地）",
+    "aliases": [
+      "关堂",
+      "观堂镇"
+    ],
+    "regionPath": [
+      "河南省",
+      "商丘市",
+      "梁园区",
+      "观堂镇",
+      "观堂村"
+    ],
+    "city": "商丘市",
+    "district": "梁园区",
+    "town": "观堂镇",
+    "coordinates": {
+      "lng": 115.46,
+      "lat": 34.48,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "商丘市",
+      "梁园区",
+      "中原温氏",
+      "商丘梁园",
+      "黄河决口迁徙",
+      "洪洞温氏支脉",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省商丘市梁园区西部观堂镇（古称关堂，紧邻民权、睢县）。据民权野岗镇温庄志载，洪洞温氏自仪封转迁睢州关堂聚居，清咸丰黄河决口关堂被淹后再迁民权温庄。",
+    "introduction": "观堂镇位于河南省商丘市梁园区西部，毗邻睢县、民权县，旧志常作“关堂”。据博雅地名网收录的商丘市民权县野岗镇温庄村地名沿革明确记载：“明初温氏自山西洪洞县首迁河南仪封，后转迁至山东、睢州等地。清咸丰年间因黄河决口、关堂被淹，温氏族人再迁此定居，以姓氏命名温庄。”该史料清晰串连起山西洪洞—开封仪封—商丘关堂（今观堂镇）—民权野岗温庄的明清豫东温氏迁徙链条。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梁园区观堂镇"
+    },
+    "lineage": {
+      "founder": "待核（洪洞—仪封—关堂迁徙支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清咸丰五年（1855年）黄河铜瓦厢决口前豫东温氏重要聚居中转地，水淹后转迁民权温庄。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县经河南兰考仪封转迁",
+          "dynastyOrPeriod": "清咸丰以前",
+          "detail": "清咸丰五年（1855年）黄河铜瓦厢决口前豫东温氏重要聚居中转地，水淹后转迁民权温庄。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "洪洞温氏自仪封辗转迁居睢州关堂（今商丘梁园区",
+        "detail": "洪洞温氏自仪封辗转迁居睢州关堂（今商丘梁园区观堂镇一带）。"
+      },
+      {
+        "period": "清咸丰年间",
+        "title": "黄河决口淹没关堂，温氏族人避水再迁民权野岗定",
+        "detail": "黄河决口淹没关堂，温氏族人避水再迁民权野岗定居立温庄村。"
+      },
+      {
+        "period": "当代",
+        "title": "原观堂乡已撤乡设镇为商丘市梁园区观堂镇",
+        "detail": "原观堂乡已撤乡设镇为商丘市梁园区观堂镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "民权野岗镇温庄村地名由来（载清咸丰黄河决口关堂被淹，温氏再迁）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "民权野岗镇温庄村地名由来（载清咸丰黄河决口关堂被淹，温氏再迁）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1iot1qycwNmQ6WdbwakuDp_GMSKlOV95IqJXJZUZBb4tTTGPriqTQglp6inGXj-cPQp32GRLJ-wKXDkEXtj7X__0p8N0coKAQb7zGGrRJTQgbWQbOl1ALvr_3Duq-H_G8Bi-bSNETMh4Fslr_xBOtD7_U0BR1sMLR",
+        "grade": "A"
+      },
+      {
+        "title": "商丘市梁园区观堂镇行政区划沿革",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "商丘市梁园区观堂镇行政区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlnXly_xbjtw1E9WjnTTM2kOPZP31DEasMLBi7DQ-PrOfElSukod4MACUoUhXNPYfXFwjDs7h0v2Cq0PiRwVKJ0cIYVFKEXkMYsU9XASzYI5kEDrSEbh5R8KCqbH8GD0vY-sdGcuVwqiuvBKQklKF5zzgf1pR-daF9FUtQi5xd-tfmxICltha1WabztFDr",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "清咸丰关堂被淹温氏迁徙史料",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明确载清咸丰年间黄河决口关堂被淹，温氏族人再迁野岗温庄。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1iot1qycwNmQ6WdbwakuDp_GMSKlOV95IqJXJZUZBb4tTTGPriqTQglp6inGXj-cPQp32GRLJ-wKXDkEXtj7X__0p8N0coKAQb7zGGrRJTQgbWQbOl1ALvr_3Duq-H_G8Bi-bSNETMh4Fslr_xBOtD7_U0BR1sMLR"
+      },
+      {
+        "item": "观堂镇区划核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证商丘西部关堂今属梁园区观堂镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlnXly_xbjtw1E9WjnTTM2kOPZP31DEasMLBi7DQ-PrOfElSukod4MACUoUhXNPYfXFwjDs7h0v2Cq0PiRwVKJ0cIYVFKEXkMYsU9XASzYI5kEDrSEbh5R8KCqbH8GD0vY-sdGcuVwqiuvBKQklKF5zzgf1pR-daF9FUtQi5xd-tfmxICltha1WabztFDr"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

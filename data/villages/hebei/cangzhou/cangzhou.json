@@ -17,10 +17,10 @@
     "district": "沧县",
     "town": "大褚村回族乡",
     "coordinates": {
-      "lng": 116.715,
-      "lat": 38.285,
-      "precision": "town",
-      "note": "定位至沧州市沧县大褚村回族乡温洼东村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.64517,
+      "lat": 38.27926,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温洼东村 · ID 9630830）"
     },
     "clusterGroup": "河北沧州温姓分布",
     "dialectGroup": "待考",
@@ -105,7 +105,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-cz-cx-wenchu",
@@ -124,10 +124,10 @@
     "district": "沧县",
     "town": "大褚村回族乡",
     "coordinates": {
-      "lng": 116.732,
-      "lat": 38.278,
-      "precision": "town",
-      "note": "定位至沧州市沧县大褚村回族乡温褚村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.68567,
+      "lat": 38.29076,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温褚村 · ID 12561413）"
     },
     "clusterGroup": "河北沧州温姓分布",
     "dialectGroup": "待考",
@@ -205,7 +205,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-cz-wq-wenjiazhai",
@@ -225,10 +225,10 @@
     "district": "吴桥县",
     "town": "安陵镇",
     "coordinates": {
-      "lng": 116.375,
-      "lat": 37.675,
-      "precision": "town",
-      "note": "定位至沧州市吴桥县安陵镇温家寨村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.45125,
+      "lat": 37.74739,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家寨村 · ID 12662701）"
     },
     "clusterGroup": "河北沧州温姓分布",
     "dialectGroup": "待考",
@@ -313,7 +313,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-cz-np-wenwuba",
@@ -334,10 +334,10 @@
     "district": "南皮县",
     "town": "王寺镇",
     "coordinates": {
-      "lng": 116.825,
-      "lat": 38.015,
-      "precision": "town",
-      "note": "定位至沧州市南皮县王寺镇温五拔村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.91873,
+      "lat": 38.02738,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温五拔村 · ID 12368747）"
     },
     "clusterGroup": "河北沧州温姓分布",
     "dialectGroup": "待考",
@@ -422,6 +422,509 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cz-wq-wangwencun",
+    "name": "吴桥县宋门乡王温村",
+    "aliases": [
+      "王温庄村",
+      "王温村"
+    ],
+    "regionPath": [
+      "河北省",
+      "沧州市",
+      "吴桥县",
+      "宋门乡",
+      "王温村"
+    ],
+    "city": "沧州市",
+    "district": "吴桥县",
+    "town": "宋门乡",
+    "coordinates": {
+      "lng": 116.39601,
+      "lat": 37.59495,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（王温庄 · ID 9289024）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "沧州市",
+      "吴桥县",
+      "燕赵温氏",
+      "沧州吴桥",
+      "双姓合名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省沧州市吴桥县宋门乡的行政村（又名王温庄村，区划代码130928201227），毗邻宣惠河与管庄引水渠，与同县安陵镇温家寨村形成县域双点呼应。",
+    "introduction": "王温村（部分地图与地名录亦作王温庄村）隶属于河北省沧州市吴桥县南部宋门乡（旧称东宋门乡），国家统计用区划代码为130928201227，周边紧邻宣惠河、管庄引水渠及簸箕刘村、第五屯村等冀鲁交界平原村落。在华北平原吴桥运河东岸乡村命名传统中，双姓合名村多由两大家族共居立村而来。王温村与吴桥县安陵镇温家寨村南北相望，共同构成沧州南部大运河沿线吴桥县域内的温姓行政村分布。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "吴桥县宋门乡",
+      "description": "未见公开宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "吴桥县宋门乡王、温双姓合名行政村，与同县安陵镇温家寨村同属冀东南大运河沿线温姓聚落带。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《吴桥县地名志》及村谱"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为河北省沧州市吴桥县宋门乡下辖行政村（代码",
+        "detail": "列为河北省沧州市吴桥县宋门乡下辖行政村（代码130928201227）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "河北省沧州市吴桥县宋门乡王温村村民委员会代码页",
+        "publisher": "亿文区划查询",
+        "date": "2024",
+        "summary": "河北省沧州市吴桥县宋门乡王温村村民委员会代码页",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExZef8wupElNT6t64mDdO2LKzzPWo5m84UrJuEIow9Lup3lWPV9hEfP1yPdJeWqHxGQipj-9eRg_PAzNGI5DaBHTlvioZ25gPasFJpSVXwdsl1A3yAK9rd02i2xJ0iL3GKGVQKvw==",
+        "grade": "A"
+      },
+      {
+        "title": "吴桥县东宋门乡王温村（王温庄村）概况",
+        "publisher": "亿个村",
+        "date": "2024",
+        "summary": "吴桥县东宋门乡王温村（王温庄村）概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtoZa3hXt2eAeoDW4hxBWbdmU333247Dl_AdH7zlIwIaHxO9sTsIefCqkR1slzS4i7t4QZNF4xbtiudcUn-GjR6LouhzVUwrJ2fbqT4C3Si1HUdo9Ta_9cVEZitwJLrGARQp0eBv5l9iAXP3M7Jg4tCxz0ug==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "行政村区划代码核验",
+        "source": "亿文区划查询（国家统计代码）",
+        "status": "已核原文",
+        "detail": "确认王温村村民委员会隶属河北省沧州市吴桥县宋门乡，12位区划代码130928201227。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExZef8wupElNT6t64mDdO2LKzzPWo5m84UrJuEIow9Lup3lWPV9hEfP1yPdJeWqHxGQipj-9eRg_PAzNGI5DaBHTlvioZ25gPasFJpSVXwdsl1A3yAK9rd02i2xJ0iL3GKGVQKvw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cz-cx-zhangwadong",
+    "name": "沧县大褚村回族乡张洼东村",
+    "aliases": [
+      "张洼东"
+    ],
+    "regionPath": [
+      "河北省",
+      "沧州市",
+      "沧县",
+      "大褚村回族乡",
+      "张洼东村"
+    ],
+    "city": "沧州市",
+    "district": "沧县",
+    "town": "大褚村回族乡",
+    "coordinates": {
+      "lng": 117.06,
+      "lat": 38.28,
+      "precision": "town",
+      "note": "大褚村回族乡参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "沧州市",
+      "沧县",
+      "燕赵温氏",
+      "沧州沧县",
+      "大褚村连片聚落",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省沧州市沧县大褚村回族乡的行政村，紧邻同乡温洼东村与温褚村，博雅地名网记载村内亦有温姓居民分布，共成沧县东郊温姓连片村落群。",
+    "introduction": "张洼东村隶属于河北省沧州市沧县大褚村回族乡，坐落于沧州东郊低洼平原地带，与同乡温洼东村、牛洼东村、温褚村紧密相邻。据博雅地名网大褚村回族乡诸村资料记载，大褚村乡温褚村以温、刘二姓居多，温洼东村亦有温、张等姓聚居，而毗邻的张洼东村同样分布有温姓居民，体现了渤海西岸低洼地片区温氏宗族在相邻数村之间互通衍居的聚落生态。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "沧县大褚村回族乡",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与大褚村回族乡温洼东村、温褚村相邻的温姓分居村落，系沧县东郊温氏连片分布区成员。",
+      "generationPoem": [],
+      "generationPoemNote": "沧州温氏公开支派曾见“守忠传家远，崇德继……”残句，该村归属待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为沧县大褚村回族乡下辖行政村，博雅地名网载",
+        "detail": "列为沧县大褚村回族乡下辖行政村，博雅地名网载其有温姓居民分布。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "沧县大褚村回族乡张洼东村及周边温姓分布页面",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "沧县大褚村回族乡张洼东村及周边温姓分布页面",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7eK-4l4fJ3FAMvqCQHqkuaAAiUsVpd9F4d4iIOQ89o_z9aSCzp4RUEv0TTjsoxioDheaVJVAiI2x1AY2EfbG47WqMG9Ya_J6dRztOSHIaq8O3-9U5h96V7H8HZq8ZhWPrxlVFPQyhs6RXDLVZ1voQsboB2v4js-HL2g==",
+        "grade": "A"
+      },
+      {
+        "title": "大褚村回族乡行政区划列表（含温洼东、张洼东等）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "大褚村回族乡行政区划列表（含温洼东、张洼东等）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0c4u0NZ3TEcIamsrCS9yehbjy-pfkT0OGNwYaQqxts90cmCslc1455Fm-8_1SmEcJK0ZYjaB1vvxS5LItPaE_DJUUanC53Elh-bHWTg6lrWQ12ELDKg2dEqh0Gw6-SX7bfORpEQs-KbpEP3g6SRea9diTiUO2CKWqjjFQ_nmO_D38uLBWJTKBgbU=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "村落温姓居民分布核验",
+        "source": "博雅地名网·沧县大褚村回族乡条目",
+        "status": "已核原文",
+        "detail": "确认沧县大褚村回族乡张洼东村存在温姓居民分布，与同乡温洼东村、温褚村连片毗邻。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7eK-4l4fJ3FAMvqCQHqkuaAAiUsVpd9F4d4iIOQ89o_z9aSCzp4RUEv0TTjsoxioDheaVJVAiI2x1AY2EfbG47WqMG9Ya_J6dRztOSHIaq8O3-9U5h96V7H8HZq8ZhWPrxlVFPQyhs6RXDLVZ1voQsboB2v4js-HL2g=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cz-bt-botou-wenshici",
+    "name": "泊头市泊头镇烈女温氏祠（明交河温钦氏支）",
+    "aliases": [
+      "交河泊头温氏祠",
+      "烈女温氏祠"
+    ],
+    "regionPath": [
+      "河北省",
+      "沧州市",
+      "泊头市",
+      "泊头镇",
+      "泊头镇古镇片区（温氏祠旧址）"
+    ],
+    "city": "沧州市",
+    "district": "泊头市",
+    "town": "泊头镇",
+    "coordinates": {
+      "lng": 116.57,
+      "lat": 38.07,
+      "precision": "town",
+      "note": "泊头镇参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "河北省",
+      "沧州市",
+      "泊头市",
+      "燕赵温氏",
+      "沧州泊头",
+      "明代温氏祠",
+      "大运河古镇",
+      "P4重点村档"
+    ],
+    "summary": "见载于明清《交河县志》及金石志补编，明正德六年（1511年）直隶交河县泊头镇温钦氏之女不屈殉难，管河通判陈相撰《烈女温氏祠碑记》建祠以祀，系河北罕见的明代温氏祠宇古籍实证。",
+    "introduction": "泊头镇位于京杭大运河（南运河）西岸，明清时期隶属直隶河间府交河县，为运河漕运重镇。据《交河县志》及地方金石志补编记载，明正德六年（1511年）流贼之乱波及泊头镇，当地温钦氏之女（烈女温氏）宁死不屈遇害。事平之后，管河通判陈相特为撰《烈女温氏祠碑记》以彰其节烈，并在泊头镇建“温氏祠”（烈女温氏祠）供后世瞻仰。该史料不仅确证了明代中期大运河畔泊头镇已有温氏家族世居，更保存了燕赵地区少有的明代温氏祠宇碑铭记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "烈女温氏祠（温氏祠）",
+      "locationNote": "泊头市泊头镇",
+      "description": "明正德六年（1511年）后敕建；历史旧址（载入《交河县志》及金石志，现存状况待实地勘查）；管河通判陈相撰《烈女温氏祠碑记》，纪念明正德六年殉难的交河泊头镇温钦氏之女"
+    },
+    "lineage": {
+      "founder": "温钦氏（明正德年间泊头镇温氏先人）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代大运河重镇交河县泊头镇温钦氏一脉，因正德年间立烈女温氏祠载入县志金石。",
+      "generationPoem": [],
+      "generationPoemNote": "待核泊头交河温氏旧谱"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "直隶河间府交河县泊头镇",
+          "dynastyOrPeriod": "明正德六年（1511年）以前",
+          "detail": "明代大运河重镇交河县泊头镇温钦氏一脉，因正德年间立烈女温氏祠载入县志金石。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明正德六年（1511年）",
+        "title": "流贼之变波及直隶交河县泊头镇，当地温钦氏之女",
+        "detail": "流贼之变波及直隶交河县泊头镇，当地温钦氏之女不屈遇害。"
+      },
+      {
+        "period": "明代",
+        "title": "管河通判陈相撰《烈女温氏祠碑记》，泊头镇建烈",
+        "detail": "管河通判陈相撰《烈女温氏祠碑记》，泊头镇建烈女温氏祠并载入《交河县志》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-cz-bt-botou-wenshici.jpg",
+        "caption": "泊头市泊头镇烈女温氏祠（明交河温钦氏支）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《交河县志》及金石志补编载明泊头镇《烈女温氏祠碑记》",
+        "publisher": "识典古籍",
+        "date": "明清古籍数字化本",
+        "summary": "《交河县志》及金石志补编载明泊头镇《烈女温氏祠碑记》",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyiyunkoR03FoohYDKeDILfqtSKB0gRsHh2fMUY111JFz0hBCbT2rNTz0Rq9pMb8U0cWpGzcQ1V392361SIX4HDAmo90kfBJMelxl3wMDcvQY4118znd_4GyMlaFV0XdYucTWogOLR1RCGy0D-jKsExLXWI6I-DEOqEiod",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "明代温氏祠宇及碑记核验",
+        "source": "识典古籍·《交河县志》",
+        "status": "已核原文",
+        "detail": "确证《交河县志》载明正德六年泊头镇温钦氏之女殉节及管河通判陈相撰《烈女温氏祠碑记》建温氏祠史实。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyiyunkoR03FoohYDKeDILfqtSKB0gRsHh2fMUY111JFz0hBCbT2rNTz0Rq9pMb8U0cWpGzcQ1V392361SIX4HDAmo90kfBJMelxl3wMDcvQY4118znd_4GyMlaFV0XdYucTWogOLR1RCGy0D-jKsExLXWI6I-DEOqEiod"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cz-hx-wennuanzhuang",
+    "name": "海兴县张会亭镇温暖庄村",
+    "aliases": [
+      "温暖庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "沧州市",
+      "海兴县",
+      "张会亭镇",
+      "温暖庄村"
+    ],
+    "city": "沧州市",
+    "district": "海兴县",
+    "town": "张会亭镇",
+    "coordinates": {
+      "lng": 117.46911,
+      "lat": 37.95695,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温暖庄村 · ID 9631626）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "沧州市",
+      "海兴县",
+      "燕赵温氏",
+      "沧州海兴",
+      "地名待考",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省沧州市海兴县张会亭镇（原张会亭乡）的行政村，村名以“温”字起首，周边多姓氏庄村，其是否由“温姓庄”谐音雅化而来尚待核考《海兴县地名志》。",
+    "introduction": "温暖庄村隶属于河北省沧州市海兴县张会亭镇（原张会亭乡），系该镇下辖36个行政村之一，地处渤海西南滨海平原。张会亭镇周边村庄多以姓氏冠名（如张会亭、赵庄、三王庄、魏庄、范庄等），温暖庄村在行政村序列中以“温”字起首，但目前公开网络文献未载明其最初建村姓氏，究竟系早期温姓建庄后谐音雅化抑或纯寓意吉祥命名，暂列为线索档案，待查阅《海兴县地名志》原文复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海兴县张会亭镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "海兴县张会亭镇含“温”字行政村，是否源自温姓待核地方地名档案。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《海兴县地名志》"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为河北省沧州市海兴县张会亭镇下辖行政村",
+        "detail": "列为河北省沧州市海兴县张会亭镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "张会亭镇（海兴县）行政区划条目（含温暖庄村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "张会亭镇（海兴县）行政区划条目（含温暖庄村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElqZlWDp2aGhvhVIvHgfdOcRkA3uBAEHGfLUZddlJimGj-HxNwBVhv7CKQSo_LN4dbn6OHF2nfW8eQUK89jDyOh2S6rHIxkarlKQUW3_4o1xkrC0rGd_v1uoHDFWgKcAV25QvKIagtTIN0msfl1-_lF8I4Jgb4vw1L",
+        "grade": "A"
+      },
+      {
+        "title": "海兴县张会亭乡行政区划名录",
+        "publisher": "行政区划网",
+        "date": "2023",
+        "summary": "海兴县张会亭乡行政区划名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEky6XabOqEN_ikb4kMaL4jgNzrNRJKz201cgPU2Py8JR4zPpvEPLYutT_kGm3P-jb_kv9ekD39tsrrhbzz91JIeHyAl7XjbY94YWnMu4SHqBFNpU3WZg1TALPLTR1grhMufvigjs5K",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建档核验",
+        "source": "维基百科·张会亭镇行政区划",
+        "status": "已核原文",
+        "detail": "确认温暖庄村为海兴县张会亭镇行政村，姓氏由来暂缺公开史料，归入待核线索。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElqZlWDp2aGhvhVIvHgfdOcRkA3uBAEHGfLUZddlJimGj-HxNwBVhv7CKQSo_LN4dbn6OHF2nfW8eQUK89jDyOh2S6rHIxkarlKQUW3_4o1xkrC0rGd_v1uoHDFWgKcAV25QvKIagtTIN0msfl1-_lF8I4Jgb4vw1L"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cz-hh-qijiawuxi",
+    "name": "黄骅市齐家务镇齐家务西村（温姓杂居支）",
+    "aliases": [
+      "齐西村",
+      "齐家务西"
+    ],
+    "regionPath": [
+      "河北省",
+      "沧州市",
+      "黄骅市",
+      "齐家务镇",
+      "齐家务西村"
+    ],
+    "city": "沧州市",
+    "district": "黄骅市",
+    "town": "齐家务镇",
+    "coordinates": {
+      "lng": 117.24,
+      "lat": 38.49,
+      "precision": "town",
+      "note": "齐家务镇参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "沧州市",
+      "黄骅市",
+      "燕赵温氏",
+      "沧州黄骅",
+      "滨海杂居支",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省沧州市黄骅市齐家务镇的行政村，据当地村志记载全村汉族24姓中包含温姓一支，为渤海西岸黄骅境内的温氏实录聚居点。",
+    "introduction": "齐家务西村（原称齐家务西、齐西村）隶属于河北省沧州市代管黄骅市齐家务镇（原齐家务乡），地处渤海湾西岸冲积平原。黄骅市现行行政村中无直接以“温”字冠名的村落，而据当地民间村情姓氏普查资料记载，齐家务西村共有张、杨、李、刘、袁、吴、潘、王、陈、崔、秦、郑、程、于、赵、阎、肖、郭、孔、尤、徐、苏、温、杜等24个汉族姓氏聚居，明确记录了温姓在黄骅滨海乡村的落籍存在。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "黄骅市齐家务镇",
+      "description": "多姓杂居村，未见温氏独立宗祠"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "黄骅市齐家务西村24姓之一，系渤海西岸滨海平原温姓散居实录。",
+      "generationPoem": [],
+      "generationPoemNote": "待核黄骅齐家务西村温氏家谱"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村庄姓氏记录明确载入温姓为齐家务西村24个汉",
+        "detail": "村庄姓氏记录明确载入温姓为齐家务西村24个汉族姓氏之一。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "黄骅齐家务西村村庄姓氏记录（含温姓）",
+        "publisher": "美篇地方村志",
+        "date": "2023",
+        "summary": "黄骅齐家务西村村庄姓氏记录（含温姓）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-ZE-kuDzsPvwAcEsklPg-igOL3rZU4fkA93jBziXY97ddHVsOtKuGeOJgwvTK0MbtJjLC6swc_j5_c5drFOefE9D8NiZ36nnzcPYaPVhVnLuGBgs",
+        "grade": "B"
+      },
+      {
+        "title": "齐家务镇（黄骅市）行政区划名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "齐家务镇（黄骅市）行政区划名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3G7O437tj7YI5AdPM-M9WITPFiA1xaLjxG3eE_Iih8JpN7_E-ZWD1yYSaQ1ZKfz_lPP1FzdWRPJUwiWTyY5vSOJeXjL4hbLKH2sidtYg5W5XdKslESNpGWTjWVW_i1a-uI2S0zfWjQtPUup9LeIiMBEKhAmsYk6Pq",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "村落姓氏清单核验",
+        "source": "美篇·黄骅齐家务西村村志",
+        "status": "已核原文",
+        "detail": "确认黄骅市齐家务镇齐家务西村汉族24姓中包含温姓。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-ZE-kuDzsPvwAcEsklPg-igOL3rZU4fkA93jBziXY97ddHVsOtKuGeOJgwvTK0MbtJjLC6swc_j5_c5drFOefE9D8NiZ36nnzcPYaPVhVnLuGBgs"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

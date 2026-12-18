@@ -421,5 +421,548 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p4-ty-qx-wenliqing",
+    "name": "太原市清徐县集义乡温李青村",
+    "aliases": [
+      "温李青村",
+      "三李青之一"
+    ],
+    "regionPath": [
+      "山西省",
+      "太原市",
+      "清徐县",
+      "集义乡",
+      "温李青村"
+    ],
+    "city": "太原市",
+    "district": "清徐县",
+    "town": "集义乡",
+    "coordinates": {
+      "lng": 112.48,
+      "lat": 37.54,
+      "precision": "town",
+      "note": "集义乡温李青村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "太原市",
+      "清徐县",
+      "太原清徐",
+      "温李青温氏家谱",
+      "先祖温道明",
+      "晋中战役旧址",
+      "P4重点村档"
+    ],
+    "summary": "位于太原市清徐县集义乡，为当地“三李青”之一，传世有《清徐县温李青温氏家谱》载先祖温道明世系，亦为1948年解放战争晋中战役重要合围旧址。",
+    "introduction": "温李青村隶属山西省太原市清徐县集义乡，位于清徐东南部平川，与相邻李青诸村合称“三李青”，因温姓聚族而居冠姓称温李青村。该村温氏宗族文脉绵长，据云家谱收录《清徐县温李青温氏家谱》记载，本支奉先祖温道明为一世或早期显祖，与同县清源镇温南社村、徐沟镇共同构成太原南郊清徐温氏核心聚居群落。近代史上，1948年7月解放战争晋中战役期间，人民解放军曾在温李青一带实施重要战场合围，为村落添注了厚重的红色历史记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清徐县集义乡",
+      "description": "待核；传世《清徐县温李青温氏家谱》存目，旧祠堂遗存待核。"
+    },
+    "lineage": {
+      "founder": "温道明（见《清徐县温李青温氏家谱》）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《清徐县温李青温氏家谱》记录先祖温道明派下世系，与清徐温南社村温氏同处太原盆地腹心。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原清徐（谱载本土繁衍，更早源流待核）",
+          "dynastyOrPeriod": "明清时期（待核具体年代）",
+          "detail": "《清徐县温李青温氏家谱》记录先祖温道明派下世系，与清徐温南社村温氏同处太原盆地腹心。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温道明派下温氏在清徐集义温李青村聚族繁衍并修",
+        "detail": "温道明派下温氏在清徐集义温李青村聚族繁衍并修纂家谱。"
+      },
+      {
+        "period": "1948年7月",
+        "title": "解放战争晋中战役期间，温李青村一带成为重要合",
+        "detail": "解放战争晋中战役期间，温李青村一带成为重要合围作战地域。"
+      },
+      {
+        "period": "当代",
+        "title": "温李青村为清徐县集义乡建制行政村，《清徐县温",
+        "detail": "温李青村为清徐县集义乡建制行政村，《清徐县温李青温氏家谱》收入数字家谱库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-ty-qx-wenliqing.jpg",
+        "caption": "太原市清徐县集义乡温李青村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "集义乡（清徐县）行政区划与温李青村条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "集义乡（清徐县）行政区划与温李青村条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtb2MJ2DJfYBuBpu9wLPAgOUOlpVpON1c1iDi5bTsqdFC1zZenpiF_UjRWOlVyCDC4XImTj9lGFUxJ-e9huuvah5Md49pRYjCKwe1-ePRaXqvwaMp0skYNYq8imyMJKp5Qwx-IO-P9pR7fArpczNNX",
+        "grade": "A"
+      },
+      {
+        "title": "《清徐县温李青温氏家谱》（先祖温道明）目录",
+        "publisher": "云家谱",
+        "date": "2023",
+        "summary": "《清徐县温李青温氏家谱》（先祖温道明）目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0q149OMfAnKMXAlkfa_vHKpJd3T-Y6d5NoEEm6ndWKhLgcI_ejKNXSGocHjc37itK122SXCzVJkz6abO9SngH-K5xKR-sw8mNeubwi_j-acSXAmYJVhO7ERdtZFN7LID8bYCwT_sEPvt42MsajeY=",
+        "grade": "B"
+      },
+      {
+        "title": "1948年晋中战役温李青一带战史记载",
+        "publisher": "抗日战争纪念网",
+        "date": "2021",
+        "summary": "1948年晋中战役温李青一带战史记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3A_javIGh9grmEvSzX_8FWkVNaz-sJ6ooKHS9xGdjOiLBOgCX-03MSI5OX9FWEYCJnb5ajqsFzvMpyGuGnQ4Bs4mrjHI5oeWBsi7hYRnMPFUAbjvup92pSn-E3qvZg2Gu08BZFRgnp1NDJI_oGA4ISMvPi7I59w==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认山西省太原市清徐县集义乡辖温李青村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtb2MJ2DJfYBuBpu9wLPAgOUOlpVpON1c1iDi5bTsqdFC1zZenpiF_UjRWOlVyCDC4XImTj9lGFUxJ-e9huuvah5Md49pRYjCKwe1-ePRaXqvwaMp0skYNYq8imyMJKp5Qwx-IO-P9pR7fArpczNNX"
+      },
+      {
+        "item": "温氏家谱先祖记录",
+        "source": "云家谱",
+        "status": "已核目录",
+        "detail": "收录《清徐县温李青温氏家谱》，明确记载先祖温道明。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0q149OMfAnKMXAlkfa_vHKpJd3T-Y6d5NoEEm6ndWKhLgcI_ejKNXSGocHjc37itK122SXCzVJkz6abO9SngH-K5xKR-sw8mNeubwi_j-acSXAmYJVhO7ERdtZFN7LID8bYCwT_sEPvt42MsajeY="
+      },
+      {
+        "item": "晋中战役史迹",
+        "source": "抗日战争纪念网",
+        "status": "已核原文",
+        "detail": "记载1948年晋中战役在清徐温李青村一带的军事行动。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3A_javIGh9grmEvSzX_8FWkVNaz-sJ6ooKHS9xGdjOiLBOgCX-03MSI5OX9FWEYCJnb5ajqsFzvMpyGuGnQ4Bs4mrjHI5oeWBsi7hYRnMPFUAbjvup92pSn-E3qvZg2Gu08BZFRgnp1NDJI_oGA4ISMvPi7I59w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ty-qx-xugou",
+    "name": "太原市清徐县徐沟镇（明初温海迁出祖地）",
+    "aliases": [
+      "古徐沟县",
+      "徐沟温氏迁出地"
+    ],
+    "regionPath": [
+      "山西省",
+      "太原市",
+      "清徐县",
+      "徐沟镇",
+      "徐沟镇旧境"
+    ],
+    "city": "太原市",
+    "district": "清徐县",
+    "town": "徐沟镇",
+    "coordinates": {
+      "lng": 112.55,
+      "lat": 37.56,
+      "precision": "town",
+      "note": "清徐县徐沟镇参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "太原市",
+      "清徐县",
+      "太原清徐",
+      "古徐沟县",
+      "明初温海迁出祖地",
+      "武乡温氏溯源",
+      "P4扫村档案"
+    ],
+    "summary": "古为太原府徐沟县，今属太原市清徐县徐沟镇；据《武乡温家沟温氏宗谱》记载，明初始迁祖温海即自清徐县徐沟镇外迁至武乡故城镇温家沟开基。",
+    "introduction": "徐沟镇位于山西省太原市清徐县东南部，历史上曾长期独立置徐沟县，属太原府，是太原盆地南部的历史文化名镇与晋商古镇。该镇在山西省内温氏迁徙史中具有清晰谱牒坐标：据2014年温廷琇编修《武乡温家沟温氏宗谱》（太原堂）及地方宗亲文献明确记载，长治市武乡县故城镇温家沟村始迁祖温海，于明代初期自清徐县徐沟镇迁出，南下入太行山西麓立业繁衍。这一确切记载成为太原郡望温氏在明初向晋东南上党地区播迁的典型实物谱证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清徐县徐沟镇"
+    },
+    "lineage": {
+      "founder": "温海（明初自徐沟镇外迁武乡温家沟始迁祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《武乡温家沟温氏宗谱》载明初温海自清徐县徐沟镇迁出，证明元明之际徐沟镇为太原南郊重要温氏祖居与外迁节点。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原府徐沟县（今清徐县徐沟镇）",
+          "dynastyOrPeriod": "元末明初以前世居，明初分迁",
+          "detail": "《武乡温家沟温氏宗谱》载明初温海自清徐县徐沟镇迁出，证明元明之际徐沟镇为太原南郊重要温氏祖居与外迁节点。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代初期",
+        "title": "温海自太原府徐沟（今清徐县徐沟镇）迁往武乡故",
+        "detail": "温海自太原府徐沟（今清徐县徐沟镇）迁往武乡故城镇温家沟开基立村。"
+      },
+      {
+        "period": "2014年",
+        "title": "《武乡温家沟温氏宗谱》续修成书，明确追溯太原",
+        "detail": "《武乡温家沟温氏宗谱》续修成书，明确追溯太原堂清徐徐沟祖源。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "武乡温家沟温氏自清徐徐沟镇明初迁出源流考",
+        "publisher": "腾讯网文史频道",
+        "date": "2022",
+        "summary": "武乡温家沟温氏自清徐徐沟镇明初迁出源流考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGliXNd0AtHxwwQQranYFyUnFMPEQ5d-mGAk23gDO-wlRf2-grxQzwxtFOHsZEbeOS1CEyAopucqRLiqSxoLsM-qAZxFRhvTtyu4yGNL2XnLO5ryoN8Qp1JE7uztZ_lxZjj",
+        "grade": "B"
+      },
+      {
+        "title": "《武乡温家沟温氏宗谱》（温廷琇编，2014年）条目",
+        "publisher": "华人寻根网（jiapulib.com）",
+        "date": "2023",
+        "summary": "《武乡温家沟温氏宗谱》（温廷琇编，2014年）条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAtoAg0-gmpcGyWyd-3icyQdHwxxvK4pU-Lfq9kVY_Ac5fzZBaE-YgcmSk3a-bHCrSGbtL7Je5WqJZD8ffwkJlDz5imm-r7GIhEbdveBa7TS_TEwmEnQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "明初徐沟外迁谱证",
+        "source": "腾讯网文史 / 华人寻根网",
+        "status": "已核原文",
+        "detail": "《武乡温家沟温氏宗谱》及宗亲考述明载明初始迁祖温海迁自清徐县徐沟镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGliXNd0AtHxwwQQranYFyUnFMPEQ5d-mGAk23gDO-wlRf2-grxQzwxtFOHsZEbeOS1CEyAopucqRLiqSxoLsM-qAZxFRhvTtyu4yGNL2XnLO5ryoN8Qp1JE7uztZ_lxZjj"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ty-jcp-zhongxiawen",
+    "name": "太原市尖草坪区向阳镇中下温村",
+    "aliases": [
+      "中下温村",
+      "古下温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "太原市",
+      "尖草坪区",
+      "向阳镇",
+      "中下温村"
+    ],
+    "city": "太原市",
+    "district": "尖草坪区",
+    "town": "向阳镇",
+    "coordinates": {
+      "lng": 112.44,
+      "lat": 37.99,
+      "precision": "town",
+      "note": "向阳镇中下温村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "太原市",
+      "尖草坪区",
+      "太原城北",
+      "古下温村",
+      "省级美丽休闲乡村",
+      "永乐大典旧志",
+      "P4扫村档案"
+    ],
+    "summary": "位于太原市尖草坪区向阳镇，系“下温三村”核心行政村与山西省级美丽休闲乡村；《永乐大典》引太原旧志即载“县北三十里下温村”，历史悠久。",
+    "introduction": "中下温村隶属山西省太原市尖草坪区向阳镇，位于太原城北汾河西岸山前平川，与南下温村、北下温村合称“下温三村”。该聚落源远流长，据《永乐大典》及明清《太原府志》《阳曲县志》古迹卷记载：“宋高望墓，在县北三十里下温村”，且旧志同期记有金代温尚书墓等太原城北温氏古迹，印证至迟在宋金元时期太原北郊下温村已成定名聚落。当代中下温村获评山西省级美丽休闲乡村，兼具城郊田园生态与古村记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "尖草坪区向阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太原城北历史悠久的“下温”聚落核心，宋明旧志已有“下温村”记载，村内历代温姓世系与分衍南/中/北三村细节待查族谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "宋明时期",
+        "title": "《永乐大典》引太原旧志载太原城北三十里“下温",
+        "detail": "《永乐大典》引太原旧志载太原城北三十里“下温村”。"
+      },
+      {
+        "period": "当代",
+        "title": "中下温村隶属尖草坪区向阳镇，入选山西省级美丽",
+        "detail": "中下温村隶属尖草坪区向阳镇，入选山西省级美丽休闲乡村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省太原市尖草坪区向阳镇中下温村介绍",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "山西省太原市尖草坪区向阳镇中下温村介绍",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZItGuvs1sywL2ISbUAKxePPH-m5-_40vRWoPhNJmTmncOifaI50NkVS1Vs1YUjZE5yn6l2EZYIl59SJ0KBiqCIRO-yDSr8C1ZsUDVgFZpp1j0on43L9PSuHcNtQG8CD95A95-L2yeb-QaRr2Kglam0xNj_FtWeqB2QBbMPM0C-qi-Gg==",
+        "grade": "A"
+      },
+      {
+        "title": "太原尖草坪区向阳镇中下温村省级美丽休闲乡村报道",
+        "publisher": "搜狐网",
+        "date": "2022",
+        "summary": "太原尖草坪区向阳镇中下温村省级美丽休闲乡村报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrsIxkw74DhcuiDPdUXYU4zXXnwrmpAUrjA9_shI6kOz4Y1dMNhoUqsygTW-VP4BKiFz2rp3Vq3UCYl-hs_QT-tPXhF3eYIz-y6iPO5m1z94Mrq8odFuBZEl1gU1wPOwqCb_qzM67Aj-BWeeTTK2Q5nCk-cqXsDjlphkD54aKG9X5OpiszqSM=",
+        "grade": "B"
+      },
+      {
+        "title": "太原府志及《永乐大典》载县北三十里下温村文献",
+        "publisher": "识典古籍",
+        "date": "明清旧志",
+        "summary": "太原府志及《永乐大典》载县北三十里下温村文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiGZ1QrPx8Qv8WaVtGfRHnZGPFSkifgWuLvnTVkLFPoQsF4iTI5YmAeYsMNwt7_-kBbkC7ZLIwgVIJT3mFFMuQf4qcF9VwgALF8SGCagU2Cjgql0ElMWedN05OzgwLo3nxY7SS6oC7nzm35f6nkw6Kygku3V51SzZ",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与美丽乡村核实",
+        "source": "博雅地名网 / 搜狐网",
+        "status": "已核原文",
+        "detail": "确认尖草坪区向阳镇辖中下温村，并获评省级美丽休闲乡村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZItGuvs1sywL2ISbUAKxePPH-m5-_40vRWoPhNJmTmncOifaI50NkVS1Vs1YUjZE5yn6l2EZYIl59SJ0KBiqCIRO-yDSr8C1ZsUDVgFZpp1j0on43L9PSuHcNtQG8CD95A95-L2yeb-QaRr2Kglam0xNj_FtWeqB2QBbMPM0C-qi-Gg=="
+      },
+      {
+        "item": "明代旧志古下温村记载",
+        "source": "太原府志（识典古籍）",
+        "status": "已核原文",
+        "detail": "《永乐大典》引旧志明载太原城北三十里“下温村”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiGZ1QrPx8Qv8WaVtGfRHnZGPFSkifgWuLvnTVkLFPoQsF4iTI5YmAeYsMNwt7_-kBbkC7ZLIwgVIJT3mFFMuQf4qcF9VwgALF8SGCagU2Cjgql0ElMWedN05OzgwLo3nxY7SS6oC7nzm35f6nkw6Kygku3V51SzZ"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ty-jcp-nanxiawen",
+    "name": "太原市尖草坪区向阳镇南下温村",
+    "aliases": [
+      "南下温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "太原市",
+      "尖草坪区",
+      "向阳镇",
+      "南下温村"
+    ],
+    "city": "太原市",
+    "district": "尖草坪区",
+    "town": "向阳镇",
+    "coordinates": {
+      "lng": 112.44,
+      "lat": 37.98,
+      "precision": "town",
+      "note": "向阳镇南下温村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "太原市",
+      "尖草坪区",
+      "太原城北",
+      "下温三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于太原市尖草坪区向阳镇，系太原北郊古下温村分化而成的“下温三村”南村，与中下温、北下温相邻连片，属正式建制行政村。",
+    "introduction": "南下温村隶属山西省太原市尖草坪区向阳镇，坐落于中下温村南侧，同属太原北郊历史古村“下温村”衍化而成的连片村落群（南下温、中下温、北下温）。三村共享明清《太原府志》所载县北三十里古下温村的历史地名脉络，现为尖草坪区向阳镇正式建制行政村，地处太原西北山前冲积扇地带，村内具体温姓现存户数与宗谱世系尚待田野补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "尖草坪区向阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与中下温村、北下温村同源太原城北古下温村，村内温姓世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "南下温村为太原市尖草坪区向阳镇下辖建制行政村",
+        "detail": "南下温村为太原市尖草坪区向阳镇下辖建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "向阳镇（太原市尖草坪区）下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "向阳镇（太原市尖草坪区）下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认尖草坪区向阳镇下辖南下温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-ty-jcp-beixiawen",
+    "name": "太原市尖草坪区向阳镇北下温村",
+    "aliases": [
+      "北下温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "太原市",
+      "尖草坪区",
+      "向阳镇",
+      "北下温村"
+    ],
+    "city": "太原市",
+    "district": "尖草坪区",
+    "town": "向阳镇",
+    "coordinates": {
+      "lng": 112.44,
+      "lat": 38,
+      "precision": "town",
+      "note": "向阳镇北下温村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "太原市",
+      "尖草坪区",
+      "太原城北",
+      "下温三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于太原市尖草坪区向阳镇，系太原北郊古下温村分化而成的“下温三村”北村，与中下温、南下温连片，为向阳镇下辖建制行政村。",
+    "introduction": "北下温村隶属山西省太原市尖草坪区向阳镇，地处中下温村北侧，与南下温村、中下温村共同组成太原北郊历史地名“下温”村落集群。该村在行政区划名录中建制清晰，位于太原城北三十里通往阳曲方向的山前冲积平原，其得名承袭宋明旧志所载古“下温村”传统，村内具体温氏人口与家族碑谱资料待实地田野进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "尖草坪区向阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与中下温村、南下温村同源太原城北古下温村，村内温姓世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "北下温村为太原市尖草坪区向阳镇下辖建制行政村",
+        "detail": "北下温村为太原市尖草坪区向阳镇下辖建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "向阳镇（太原市尖草坪区）下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "向阳镇（太原市尖草坪区）下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认尖草坪区向阳镇下辖北下温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

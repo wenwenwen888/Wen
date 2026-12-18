@@ -16,10 +16,10 @@
     "district": "藤县",
     "town": "藤州镇",
     "coordinates": {
-      "lng": 110.931826,
-      "lat": 23.373963,
-      "precision": "county",
-      "note": "藤县区域示意点，未核村址，请勿用于导航。"
+      "lng": 110.9213,
+      "lat": 23.3755,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（胜西村 · ID 12251239）"
     },
     "clusterGroup": "藤县温姓分布",
     "dialectGroup": "待考",
@@ -74,7 +74,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-p3-wz-cx-jinpo-wenjin",
@@ -173,5 +173,296 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-wz-cw-wenmumiao",
+    "name": "梧州市万秀区（古苍梧县北）温母庙（宋代温氏龙母祀地）",
+    "aliases": [
+      "苍梧温母庙",
+      "梧州龙母祖庙古址"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "梧州市",
+      "万秀区",
+      "城北街道",
+      "古苍梧城北温母庙"
+    ],
+    "city": "梧州市",
+    "district": "万秀区",
+    "town": "城北街道",
+    "coordinates": {
+      "lng": 111.32,
+      "lat": 23.48,
+      "precision": "town",
+      "note": "梧州万秀区（古苍梧县城北・城东）参考坐标"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府民系",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "梧州市",
+      "万秀区",
+      "梧州古苍梧",
+      "永乐大典",
+      "宋元祐二年",
+      "温氏龙母",
+      "P4下沉村组"
+    ],
+    "summary": "《永乐大典》辑引宋元《苍梧县志》明载「温母庙，在苍梧县北二里，宋元祐二年迁城东一里」，为广西现存文献最早的温氏龙母祀庙古址。",
+    "introduction": "梧州古为苍梧县治（今属万秀区及苍梧古郡核心区），扼桂江、浔江汇入西江之咽喉。明代官修巨典《永乐大典》辑引旧《苍梧县志》明确记载：「温母庙，在苍梧县北二里，宋元祐二年（1087年）迁城东一里。」庙中所祀「温母」即西江流域广受崇奉的秦汉端溪温氏龙母。此条北宋元祐二年（1087年）迁庙建置记录，是广西全境方志典籍中时代最早、出处最权威的「温母」祀地实录，见证了梧州作为岭南温氏龙母文化西传枢纽的千年地位。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "苍梧温母庙（梧州龙母太庙前身）",
+      "locationNote": "万秀区城北街道",
+      "description": "北宋元祐二年（1087年）迁建（始建早于北宋）；历史文献确凿，今梧州仍承龙母庙文化脉络；《永乐大典》引旧《苍梧县志》载原在苍梧县北二里，宋元祐二年迁城东一里"
+    },
+    "lineage": {
+      "founder": "端溪温氏龙母（温母信仰祀神，非血缘宗支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广西文献时代最早的「温母庙」建置记录，承载千年西江温氏龙母文化记忆。",
+      "generationPoem": [],
+      "generationPoemNote": "属西江温氏龙母文化古迹"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古苍梧郡端溪—梧州西江走廊",
+          "dynastyOrPeriod": "北宋元祐二年（1087年）以前",
+          "detail": "广西文献时代最早的「温母庙」建置记录，承载千年西江温氏龙母文化记忆。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "北宋元祐二年（1087年）",
+        "title": "苍梧县北二里之「温母庙」迁建于城东一里，载入",
+        "detail": "苍梧县北二里之「温母庙」迁建于城东一里，载入《苍梧县志》并辑入《永乐大典》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《永乐大典》引旧《苍梧县志》（温母庙北宋元祐二年迁址条）",
+        "publisher": "维基文库（wikisource.org）",
+        "date": "明永乐",
+        "summary": "《永乐大典》引旧《苍梧县志》（温母庙北宋元祐二年迁址条）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNj4JNc3eSVFnA_UWNK4C-O6oqYxowGPo3_i5u8UNdxoY1mcvdFLxZN230Hol3SxBWEmDUgQOQ-MDDDI_SbbSKHFBOq_U8THYcedNE6oYZuiKJheEGccGZ71vqn4tCKi4E8_7kjrDnd33vvIXslG20B9fSSVUaePh6oy6fsdQk3KM1jLTkmZ_4k5QH",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "北宋元祐二年苍梧温母庙原文",
+        "source": "《永乐大典》引旧《苍梧县志》",
+        "status": "已核原文",
+        "detail": "确载「温母庙，在苍梧县北二里，宋元祐二年迁城东一里」。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNj4JNc3eSVFnA_UWNK4C-O6oqYxowGPo3_i5u8UNdxoY1mcvdFLxZN230Hol3SxBWEmDUgQOQ-MDDDI_SbbSKHFBOq_U8THYcedNE6oYZuiKJheEGccGZ71vqn4tCKi4E8_7kjrDnd33vvIXslG20B9fSSVUaePh6oy6fsdQk3KM1jLTkmZ_4k5QH"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-wz-wx-zhongdian",
+    "name": "梧州市古梧州府鹤山温文宁六子中典公迁梧支脉",
+    "aliases": [
+      "温中典迁梧支脉",
+      "鹤山迁梧温氏"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "梧州市",
+      "万秀区",
+      "城中街道",
+      "古梧州府城"
+    ],
+    "city": "梧州市",
+    "district": "万秀区",
+    "town": "城中街道",
+    "coordinates": {
+      "lng": 111.28,
+      "lat": 23.48,
+      "precision": "town",
+      "note": "梧州市区（古梧州府治）参考坐标"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府民系",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "梧州市",
+      "万秀区",
+      "广西梧州",
+      "鹤山温文宁支系",
+      "西江溯流迁徙",
+      "P4下沉村组"
+    ],
+    "summary": "《鹤山县志》及粤西温氏族谱记载，宋代南雄知州温文宁（鹤山入粤始祖）第六子温中典后裔溯西江迁居广西梧州，具体落籍村屯待核。",
+    "introduction": "梧州地处西江下游粤桂交界门户，历代为广府宗族溯西江西迁入桂首站。据《鹤山县志》及广东鹤山温氏族谱资料记载，宋代进士、曾任南雄知州的温文宁（鹤山温氏入粤始祖）育有诸子，其中第六子温中典一脉后裔顺商路溯西江而上，分迁落籍于广西古梧州府境内。该谱牒线索清晰标定了广府鹤山温氏与西江梧州之间的血缘纽带，其后裔在梧州苍梧、藤县或市区各乡镇的具体落脚村落，仍有待进一步对照两地温氏族谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核（鹤山温文宁六子中典公迁梧支脉）",
+      "locationNote": "万秀区城中街道",
+      "description": "宋末元明时期迁衍（待核）；见载粤桂温氏谱牒提要，具体梧州村祠待考；宋代南雄知州温文宁六子温中典后裔迁居梧州"
+    },
+    "lineage": {
+      "founder": "温中典支脉后裔（宋代鹤山温文宁第六子房派）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东鹤山温文宁六子温中典公后裔溯西江迁居广西古梧州府之广府温氏支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省江门市鹤山市（溯源宋代南雄知州温文宁）",
+          "dynastyOrPeriod": "宋末至明清间（待核）",
+          "detail": "广东鹤山温文宁六子温中典公后裔溯西江迁居广西古梧州府之广府温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "宋代以后",
+        "title": "广东鹤山温文宁第六子温中典公后裔迁居广西梧州",
+        "detail": "广东鹤山温文宁第六子温中典公后裔迁居广西梧州，载入鹤山地方志及温氏谱牒。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "鹤山温文宁源流考（六子温中典后裔迁居广西梧州记载）",
+        "publisher": "梧桐子地方文化网（wutongzi.com）",
+        "date": "2020",
+        "summary": "鹤山温文宁源流考（六子温中典后裔迁居广西梧州记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX9ecoj9_bsXQg59Sk--FxVVK2Wb80JCJhxXnGzIIEf7f_AjfyAUd5AfSsjDPXRO5uJD5RYMaO2-UppsQ7KxY9PGm4qxZB3JQyYE9iz35idQfwf_KT7IxpEd0=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "鹤山温文宁六子中典公后裔迁梧州记录",
+        "source": "《鹤山县志》及温氏源流资料（wutongzi.com）",
+        "status": "已核原文",
+        "detail": "确载宋代南雄知州温文宁六子温中典后裔迁居广西梧州。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX9ecoj9_bsXQg59Sk--FxVVK2Wb80JCJhxXnGzIIEf7f_AjfyAUd5AfSsjDPXRO5uJD5RYMaO2-UppsQ7KxY9PGm4qxZB3JQyYE9iz35idQfwf_KT7IxpEd0="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-wz-cx-fengxin",
+    "name": "梧州市岑溪市安平镇凤新村（温姓祭祖聚落线索）",
+    "aliases": [
+      "安平镇凤新村温姓"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "梧州市",
+      "岑溪市",
+      "安平镇",
+      "凤新村"
+    ],
+    "city": "梧州市",
+    "district": "岑溪市",
+    "town": "安平镇",
+    "coordinates": {
+      "lng": 111.10165,
+      "lat": 23.12259,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（凤新村 · ID 9919937）"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "梧州市",
+      "岑溪市",
+      "梧州岑溪",
+      "安平镇",
+      "温姓祖坟线索",
+      "P4下沉村组"
+    ],
+    "summary": "公开司法报道实证梧州市岑溪市安平镇凤新村存在温姓村民祭扫祖坟习俗，系岑溪除归义镇金坡村温金之外新增乡镇温氏线索。",
+    "introduction": "凤新村位于梧州市岑溪市东部安平镇境内，东临广东罗定边界，系粤桂传统迁徙通道。公开司法案例报道明确记述了岑溪市安平镇凤新村温姓村民在当地山场祭扫祖坟的相关事实，证实该村确有世居温姓人家及先人祖墓存续。岑溪市现有志书仅收录归义镇金坡村温金自然村一处，安平镇凤新村线索的补充有助于后续进一步核查岑溪东路靠近罗定一侧的温氏迁入脉络与聚居户数。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核",
+      "locationNote": "岑溪市安平镇",
+      "description": "待核；证实有温姓村民与祖坟，祠堂与族谱待核；公开报道证实安平镇凤新村有温姓村民祭扫祖坟"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "岑溪市安平镇凤新村温姓村民聚落线索，具体自然屯与世系待核。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "公开司法新闻报道证实岑溪市安平镇凤新村存在温",
+        "detail": "公开司法新闻报道证实岑溪市安平镇凤新村存在温姓村民及清明祭扫祖坟习俗。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "岑溪市安平镇凤新村温姓村民祭扫祖坟相关报道",
+        "publisher": "搜狐网司法资讯（sohu.com）",
+        "date": "2021",
+        "summary": "岑溪市安平镇凤新村温姓村民祭扫祖坟相关报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd4bmSKlUF9LYPm0zr1vllJNiQIO0UrD-sTPe1-FqAvuyOYNsSFr0AaHWq037XTnF5CpClD-4k2lsS_JQZ_-XlbtrxFTu3bZFMdsvs1bnsdCmsJyQi7dWOfbKlaeiGukw=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "安平镇凤新村温姓村民与祖坟实证",
+        "source": "公开司法新闻报道",
+        "status": "已核原文",
+        "detail": "证实梧州市岑溪市安平镇凤新村有温姓村民在当地祭扫祖坟。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd4bmSKlUF9LYPm0zr1vllJNiQIO0UrD-sTPe1-FqAvuyOYNsSFr0AaHWq037XTnF5CpClD-4k2lsS_JQZ_-XlbtrxFTu3bZFMdsvs1bnsdCmsJyQi7dWOfbKlaeiGukw="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

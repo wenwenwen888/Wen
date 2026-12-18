@@ -210,5 +210,287 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p4-cd-kc-wenjiagou",
+    "name": "宽城满族自治县塌山乡温家沟",
+    "aliases": [
+      "温家沟口",
+      "塌山乡温家沟"
+    ],
+    "regionPath": [
+      "河北省",
+      "承德市",
+      "宽城满族自治县",
+      "塌山乡",
+      "温家沟（自然村）"
+    ],
+    "city": "承德市",
+    "district": "宽城满族自治县",
+    "town": "塌山乡",
+    "coordinates": {
+      "lng": 118.43,
+      "lat": 40.53,
+      "precision": "town",
+      "note": "塌山乡参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "承德市",
+      "宽城满族自治县",
+      "燕赵温氏",
+      "承德宽城",
+      "燕山沟谷",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省承德市宽城满族自治县塌山乡的燕山沟谷自然聚落（又称温家沟口），毗邻蟠龙湖中上游清河源河谷，系塞北承德少见的温姓沟谷地名遗存。",
+    "introduction": "温家沟（当地亦称温家沟口）地处河北省承德市宽城满族自治县塌山乡境内，坐落于燕山山脉东段窄谷地带，临近蟠龙湖中上游及清河源河道。宽城境内多山多沟，清代关内移民出冷口、喜峰口垦荒落籍后，常以最早开垦定居之姓氏结合山沟地貌命名村落。温家沟口一带在当地水利、森林防火及清河源生态旅游资讯中均有明确地标记载，补充了承德市东南部宽城县域温姓聚落的地理坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宽城满族自治县塌山乡",
+      "description": "山区自然聚落，未见宗祠文献记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "燕山宽城塌山乡沟谷温姓自然聚落，具体立村年代与支脉源流待核县志及村民口碑。",
+      "generationPoem": [],
+      "generationPoemNote": "待核宽城塌山乡地方地名志"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为宽城满族自治县塌山乡自然地名与清河源沿线",
+        "detail": "作为宽城满族自治县塌山乡自然地名与清河源沿线地标见载于公开报道与防火名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宽城塌山乡温家沟口与清河源沿线报道",
+        "publisher": "新浪网",
+        "date": "2022",
+        "summary": "宽城塌山乡温家沟口与清河源沿线报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsU8_epGI9RIOu8lMA9Sy0PjHalqapx5VdKf25APmiCVpkqbYqRiwj4oNOtnkt-UStbvl3MAWYEPkz4PvruO__B8H40EGaBQ0pvhBTxnNPgIFtOSHNpJLRta4=",
+        "grade": "B"
+      },
+      {
+        "title": "宽城满族自治县塌山乡行政区划概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "宽城满族自治县塌山乡行政区划概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI-0o5Y734czDhUxvPhlrmQKgB5UVarCkn8yAdQb95b03iIlaaviaCvJBQgHrBTgCSUzSPZWa26P8IMlPwEtbdV_dInBiz9S8PoFjWZfqksGS9VvtjT4WoXdKbUYSJF2fWXre-RzvgqOpARXFSgAOavZYAK3pkWe5YSmPhky0kP0JUHb_kuizGmyK3dqExHC_qEwDE",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "自然村落及沟口地标核验",
+        "source": "新浪网·宽城塌山乡清河源报道",
+        "status": "已核原文",
+        "detail": "证实河北省承德市宽城满族自治县塌山乡境内存在温家沟口自然地标及山谷片区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsU8_epGI9RIOu8lMA9Sy0PjHalqapx5VdKf25APmiCVpkqbYqRiwj4oNOtnkt-UStbvl3MAWYEPkz4PvruO__B8H40EGaBQ0pvhBTxnNPgIFtOSHNpJLRta4="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cd-fn-wenjiazhuang",
+    "name": "丰宁满族自治县凤山一带温家庄",
+    "aliases": [
+      "丰宁温家庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "承德市",
+      "丰宁满族自治县",
+      "凤山镇一带",
+      "温家庄（历史聚落）"
+    ],
+    "city": "承德市",
+    "district": "丰宁满族自治县",
+    "town": "凤山镇一带",
+    "coordinates": {
+      "lng": 116.65,
+      "lat": 41.21,
+      "precision": "town",
+      "note": "丰宁凤山镇一带参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "承德市",
+      "丰宁满族自治县",
+      "燕赵温氏",
+      "承德丰宁",
+      "热河旧档",
+      "P4扫村档案"
+    ],
+    "summary": "见载于清末至民国热河教区及直隶北疆历史村落名录的丰宁境内温家庄聚落，与凤山、何营等地并载，为承德坝缘地带温姓聚居史提供线索。",
+    "introduction": "丰宁温家庄见载于清末至民国时期北京总教区与热河教区历史档案梳理的丰宁境内村落分布名录，与凤山、何营及杨家庄、杜家庄、曹庄、韩家庄等姓氏聚落并列。清代中期以来，关内直隶、山西、山东流民大量出关赴丰宁垦荒落籍，依姓氏结庄成村，“温家庄”即属这一时期塞外汉满杂居拓垦的村落产物。因现代丰宁标准行政村名录未单列温家庄，其现存自然村归属或撤并演变待查阅《丰宁满族自治县地名志》进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丰宁满族自治县凤山镇一带",
+      "description": "暂无宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末民国丰宁凤山周边热河历史档案中记载的温家庄聚落，具体支脉迁徙来源待考。",
+      "generationPoem": [],
+      "generationPoemNote": "待核丰宁地方档案"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末至民国",
+        "title": "作为热河丰宁境内村庄载入历史教区村落分布名录",
+        "detail": "作为热河丰宁境内村庄载入历史教区村落分布名录，与凤山、何营等地并列。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "热河与直隶丰宁地区历史村落与堂口分布名录（载丰宁温家庄）",
+        "publisher": "幽燕西洋历史地理博客",
+        "date": "2023",
+        "summary": "热河与直隶丰宁地区历史村落与堂口分布名录（载丰宁温家庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS3lJ32BBHKK71qZlOs2IUnvCdvVmY5BlaQ9as2MQw3Vky33L7O1JgNnSBFgxs_NslmrDEprCDHSdCZcGv0ZyUgzFypcLuWbxnWYMDRnLHJoBwSh0gZEbYgWeVNLpIVfgRQLakJI5W9I3LVe5UUeRcxnwRwaDKBrE6AJe3B_nILY8KbA4Fm_v9zmI0WvoAY5YJH92F-FZUP44s4XKALJhVRSEipZckY6yg_p49au5yGm-Yal_BMp9cSNSZTw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清末民国档案村名核验",
+        "source": "幽燕西洋·丰宁历史村落分布名录",
+        "status": "已核目录",
+        "detail": "档案明确记载承德丰宁境内存在“温家庄”村落（与凤山、何营同列），现行自然村对应待核《丰宁地名志》。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS3lJ32BBHKK71qZlOs2IUnvCdvVmY5BlaQ9as2MQw3Vky33L7O1JgNnSBFgxs_NslmrDEprCDHSdCZcGv0ZyUgzFypcLuWbxnWYMDRnLHJoBwSh0gZEbYgWeVNLpIVfgRQLakJI5W9I3LVe5UUeRcxnwRwaDKBrE6AJe3B_nILY8KbA4Fm_v9zmI0WvoAY5YJH92F-FZUP44s4XKALJhVRSEipZckY6yg_p49au5yGm-Yal_BMp9cSNSZTw=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-cd-lh-wenjiagou",
+    "name": "隆化县温家沟（庞家沟—温家沟片区）",
+    "aliases": [
+      "隆化温家沟"
+    ],
+    "regionPath": [
+      "河北省",
+      "承德市",
+      "隆化县",
+      "隆化南部山谷（近承德县两家满族乡）",
+      "温家沟（自然沟谷）"
+    ],
+    "city": "承德市",
+    "district": "隆化县",
+    "town": "隆化南部山谷（近承德县两家满族乡）",
+    "coordinates": {
+      "lng": 117.73,
+      "lat": 41.32,
+      "precision": "town",
+      "note": "隆化县参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "承德市",
+      "隆化县",
+      "燕赵温氏",
+      "承德隆化",
+      "自然沟谷",
+      "P4扫村档案"
+    ],
+    "summary": "见载于冀北燕辽地质及区域地理文献中的“庞家沟—温家沟—东山断陷带”山谷地名，邻近承德县两家满族乡庞家沟，属承德中部山区带温姓特征的自然沟谷线索。",
+    "introduction": "温家沟地处河北省承德市隆化县与承德县交界一带的燕山腹地，在冀北区域地质调查文献中被明确作为地标纳入“丰宁—隆化深断裂东段庞家沟—温家沟—东山断陷带”。承德热河山区多以清代放垦定居姓氏命名山沟（如庞家沟、温家沟），该地名并非独立建制行政村，其沟内现存农宅户数及温姓历史沿革尚待结合《隆化县地名志》实地查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "隆化县隆化南部山谷（近承德县两家满族乡）",
+      "description": "自然沟谷地名，未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "燕山腹地隆化一带“庞家沟—温家沟”自然沟谷地名线索，温姓立沟史实待核。",
+      "generationPoem": [],
+      "generationPoemNote": "待核地方地名档案"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为冀北地质地标“庞家沟—温家沟—东山断陷带",
+        "detail": "作为冀北地质地标“庞家沟—温家沟—东山断陷带”节点载入中国地质调查专业文献。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "冀北庞家沟—温家沟—东山断陷带地质调查文献",
+        "publisher": "中国地质调查局文献库",
+        "date": "2020",
+        "summary": "冀北庞家沟—温家沟—东山断陷带地质调查文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu8zMMNwSXsAiWYtAljmc7zAg4iU_JXj_5-_4soQrGgYrdOY-JYaOqD9AoSHqj6eCSC13EEjp2VUpDbp1D1s019H3_JcQf9ki07derT-TEmEF2aq9C_Bis0n3B6Tolp-qDv2UlTAhMtJzC6IUsmEPRSb1ZVAP-ffJJ0HghKP-_-m4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "地质文献地名核验",
+        "source": "中国地质调查局专业文献",
+        "status": "已核原文",
+        "detail": "确认丰宁—隆化深断裂东段存在“温家沟”地名（与庞家沟并列），具体自然村建制待核《隆化县地名志》。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu8zMMNwSXsAiWYtAljmc7zAg4iU_JXj_5-_4soQrGgYrdOY-JYaOqD9AoSHqj6eCSC13EEjp2VUpDbp1D1s019H3_JcQf9ki07derT-TEmEF2aq9C_Bis0n3B6Tolp-qDv2UlTAhMtJzC6IUsmEPRSb1ZVAP-ffJJ0HghKP-_-m4="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

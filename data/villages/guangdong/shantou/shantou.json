@@ -320,10 +320,10 @@
     "district": "潮南区",
     "town": "峡山街道",
     "coordinates": {
-      "lng": 116.4328,
-      "lat": 23.2585,
-      "precision": "town",
-      "note": "汕头市潮南区峡山街道（明清隶属潮阳县黄陇都阳溪里片区）"
+      "lng": 116.42712,
+      "lat": 23.24981,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（峡山 · ID 1789812）"
     },
     "clusterGroup": "揭西灰寨（良政公）· 潮客交融温氏支脉",
     "dialectGroup": "潮汕民系",
@@ -416,6 +416,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   }
 ]

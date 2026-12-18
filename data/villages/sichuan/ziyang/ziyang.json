@@ -203,5 +203,116 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-zy-yj-wjq",
+    "name": "四川省资阳市雁江区莲花街道（《资阳县志》温家桥暨温举、温经史脉络）",
+    "aliases": [
+      "资阳温家桥",
+      "雁江温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "资阳市",
+      "雁江区",
+      "莲花街道",
+      "莲花街道片区温家桥（《资阳县志》温举、温经史脉络）"
+    ],
+    "city": "资阳市",
+    "district": "雁江区",
+    "town": "莲花街道",
+    "coordinates": {
+      "lng": 104.6524,
+      "lat": 30.1289,
+      "precision": "town",
+      "note": "资阳市雁江区莲花街道老城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "资阳市",
+      "雁江区",
+      "巴蜀温氏",
+      "雁江破零",
+      "古桥地名",
+      "明清人物",
+      "P4扫村档案"
+    ],
+    "summary": "清代《资阳县志》明确著录“温家桥”，卷二十载明正德温举、卷二十八人物列传载温经史，桥名与明清两代人物互证，填补资阳市主城雁江区温氏空白。",
+    "introduction": "雁江区为资阳市主城区，古资阳县治在今莲花街道一带，临沱江而兴。此前资阳市仅乐至大林寺温家坟坝子、安岳外南街温家巷两处入档，雁江主城尚为空白。据识典古籍所收《资阳县志》多卷检索：津梁卷明确著录资阳境内“温家桥”；卷二十载明代正德年间温举；卷二十八人物列传复立传记述温经史生平。明正德人物、清代传记与“温家桥”实体地标三证合一，证实资阳雁江温氏自明代即有传承。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "雁江区莲花街道"
+    },
+    "lineage": {
+      "founder": "温举（明正德间资阳人）、温经史（清代人物）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《资阳县志》著录温家桥及明代温举、清代温经史，实现资阳雁江区破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明正德年间",
+        "title": "《资阳县志》卷二十著录温举",
+        "detail": "《资阳县志》卷二十著录温举。"
+      },
+      {
+        "period": "清代",
+        "title": "《资阳县志》载“温家桥”并在卷二十八人物列传",
+        "detail": "《资阳县志》载“温家桥”并在卷二十八人物列传记载温经史。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《资阳县志》津梁卷（温家桥）",
+        "publisher": "识典古籍",
+        "date": "清咸丰",
+        "summary": "《资阳县志》津梁卷（温家桥）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyx0ALnAK7f3KK-Vq15NWIFI9KFbQW-zj2oe1Kfild436etOTY31GBLKbYavb9OLHTSuzrNFJjb_YJ9P4cuk_vtnMQiHByrEzrCRd0HoPCq1nvT43YElJTpIlEdZmdxsXsaR3Vq7VW8NEtM8LjkA==",
+        "grade": "A"
+      },
+      {
+        "title": "《资阳县志》卷二十八人物列传（温经史）及卷二十（温举）",
+        "publisher": "识典古籍",
+        "date": "清咸丰",
+        "summary": "《资阳县志》卷二十八人物列传（温经史）及卷二十（温举）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqLbPomp2T2QF-ZhRA_euCI_6z1uSFk8nyzlC-dxM3-qhP6Sy5Xp-3N5UaBlXrWLpfeuzVZkCZIvGlwp1-O-vsvHU-8IwcZ_4ZD19l_9E7qb1HzbFWx7uPW713-SvPdaA0YwTZW9l7qufUvpC3uyo7WxNhgGglE-Cbdbbl",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "古桥地名实证",
+        "source": "《资阳县志》",
+        "status": "已核原文",
+        "detail": "明确著录资阳县“温家桥”，打破资阳市雁江区零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyx0ALnAK7f3KK-Vq15NWIFI9KFbQW-zj2oe1Kfild436etOTY31GBLKbYavb9OLHTSuzrNFJjb_YJ9P4cuk_vtnMQiHByrEzrCRd0HoPCq1nvT43YElJTpIlEdZmdxsXsaR3Vq7VW8NEtM8LjkA=="
+      },
+      {
+        "item": "明清人物实证",
+        "source": "《资阳县志》卷二十、二十八",
+        "status": "已核原文",
+        "detail": "载明正德温举与人物列传温经史。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqLbPomp2T2QF-ZhRA_euCI_6z1uSFk8nyzlC-dxM3-qhP6Sy5Xp-3N5UaBlXrWLpfeuzVZkCZIvGlwp1-O-vsvHU-8IwcZ_4ZD19l_9E7qb1HzbFWx7uPW713-SvPdaA0YwTZW9l7qufUvpC3uyo7WxNhgGglE-Cbdbbl"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

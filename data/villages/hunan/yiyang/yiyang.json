@@ -593,5 +593,417 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p4-yy-ah-lean-wenchong",
+    "name": "安化县乐安镇原温冲村（今并入青峰村）",
+    "aliases": [
+      "乐安温冲村",
+      "青峰村温冲片"
+    ],
+    "regionPath": [
+      "湖南省",
+      "益阳市",
+      "安化县",
+      "乐安镇",
+      "原温冲村（今青峰村）"
+    ],
+    "city": "益阳市",
+    "district": "安化县",
+    "town": "乐安镇",
+    "coordinates": {
+      "lng": 111.498,
+      "lat": 28.055,
+      "precision": "town",
+      "note": "安化县乐安镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "益阳市",
+      "安化县",
+      "湖广温氏",
+      "湖南",
+      "益阳",
+      "安化",
+      "撤并旧行政村"
+    ],
+    "summary": "益阳市安化县乐安镇历史建制村“温冲村”，据湖南省人民政府门户网站记载，在村级区划整合中与原青峰村等合并为青峰村。",
+    "introduction": "原温冲村位于湖南省益阳市安化县南部乐安镇，地处湘中梅山腹地、资水支流高寒山区，南接涟源与新化。据湖南省人民政府门户网站发布的乡村区划整合资料，乐安镇现行青峰村系由原青峰村与原温冲村等行政村合并而成。安化县境内除已收录的东坪镇（原木子乡）温家村、大福镇福欣村温家岭外，乐安镇原温冲村进一步印证了温姓聚落在安化南部梅山丘陵谷地的广泛分布，其具体温姓房支与迁入渊源待结合安化清代《温氏族谱》核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "安化县乐安镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属安化南部乐安镇历史行政村，今并入青峰村，与安化温氏支脉关联待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村级行政区划整合中，安化县乐安镇原温冲村与原",
+        "detail": "村级行政区划整合中，安化县乐安镇原温冲村与原青峰村等合并为青峰村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安化县乐安镇青峰村（由原青峰村、温冲村等合并）概况",
+        "publisher": "湖南省人民政府门户网站",
+        "date": "2024",
+        "summary": "安化县乐安镇青峰村（由原青峰村、温冲村等合并）概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4cyOvZCmdKOuifbztEc_cKBy7myNexKguUFhMptmovKRbMrnu5ZJ6Dc7p5adZ9GNWqOyD3j87mtY2XwHAMtRwLpA3ETQFYJ2mRwYGcEBbFHS37joz3pnnWNawK6nt4j7tfsjQwQE7wEmIQT8xajtgCbDH4K7PNDcXxMkprVI9-RaAy3g2r63uHDMhTuQ=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "撤并村实证",
+        "source": "湖南省人民政府门户网站",
+        "status": "已核原文",
+        "detail": "省政府官网文件明确记载安化县乐安镇青峰村由原青峰村与原温冲村等合并而成。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4cyOvZCmdKOuifbztEc_cKBy7myNexKguUFhMptmovKRbMrnu5ZJ6Dc7p5adZ9GNWqOyD3j87mtY2XwHAMtRwLpA3ETQFYJ2mRwYGcEBbFHS37joz3pnnWNawK6nt4j7tfsjQwQE7wEmIQT8xajtgCbDH4K7PNDcXxMkprVI9-RaAy3g2r63uHDMhTuQ="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-yy-ah-anhua-wenshi",
+    "name": "安化县清代《温氏族谱》太原堂支脉片区",
+    "aliases": [
+      "安化温氏",
+      "安化清代温氏支脉"
+    ],
+    "regionPath": [
+      "湖南省",
+      "益阳市",
+      "安化县",
+      "乡镇待考",
+      "安化温氏宗谱分布片区"
+    ],
+    "city": "益阳市",
+    "district": "安化县",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 111.212,
+      "lat": 28.374,
+      "precision": "town",
+      "note": "安化县参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "益阳市",
+      "安化县",
+      "湖广温氏",
+      "湖南",
+      "益阳",
+      "安化",
+      "清代族谱"
+    ],
+    "summary": "益阳市安化县清代《温氏族谱》记载的梅山山区温氏支脉，上溯河内温邑源流、标署太原堂，并与安化黄、蒋、张等大姓毗邻通婚。",
+    "introduction": "安化县地处湘中资水中游崇山峻岭间，明清时期吸引江西及湘乡、宁乡、新化等地宗族陆续迁入垦殖。据华声在线地方文史报道及中国家谱网相关文献记载，安化当地存有清代编纂的《温氏族谱》，卷首详述周初唐叔虞支子受封河内温邑的受姓源流，以“太原堂”为主要堂号，并记录了安化温氏与当地黄、蒋、张等大姓在山地村落中长期毗邻而居、世代通婚的宗族生态。该宗谱文献为安化境内温家村、温家岭、原温冲村等聚落提供了重要的历史谱牒背景。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "太原堂（安化谱载堂号）",
+      "locationNote": "安化县乡镇待考",
+      "description": "清代；实体祠堂待核；安化清代《温氏族谱》及湖南温氏通谱标署太原堂"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属湘中资水中游安化山区温氏支脉，清代修有族谱，奉太原堂。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "明清时期多由江西或周边湘乡、宁乡、新化迁入（待核具体始迁祖）",
+          "dynastyOrPeriod": "清代已有编修《温氏族谱》记载",
+          "detail": "属湘中资水中游安化山区温氏支脉，清代修有族谱，奉太原堂。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "安化温氏纂修《温氏族谱》，载明河内温邑源流及",
+        "detail": "安化温氏纂修《温氏族谱》，载明河内温邑源流及本地联姻繁衍。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖南安化清代《温氏族谱》源流与梅山姓氏考述",
+        "publisher": "华声在线",
+        "date": "2024",
+        "summary": "湖南安化清代《温氏族谱》源流与梅山姓氏考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZtLc1FAgiEk9VXotAq15hqL-5czJ0NkbssUFRmCv00Yazw-VY4G5RV4dkt95-DuOX9fd4OAbnRNcmapS6h34PN6mO88ehAS2gfRJ85Afau_oB43e1vxj01mBfDfUM2ROPocPUS5TMBQ==",
+        "grade": "B"
+      },
+      {
+        "title": "湖南太原堂温氏宗谱目录资料",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖南太原堂温氏宗谱目录资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1KFvRQG37EuEKPah2Pjbwtr208pPXTT6GMHXlRtUOyDBZaKQjv2EJB-RWwNd93iYSYmTKbwI2D9e2wQwfwubS7vsjjNDoPu32iKrWEfeW0Q==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "族谱史料",
+        "source": "华声在线/中国家谱网",
+        "status": "已核原文",
+        "detail": "确认安化存清代《温氏族谱》文献记载，溯源唐叔虞封河内温邑，与本地黄、蒋、张等族毗邻通婚。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZtLc1FAgiEk9VXotAq15hqL-5czJ0NkbssUFRmCv00Yazw-VY4G5RV4dkt95-DuOX9fd4OAbnRNcmapS6h34PN6mO88ehAS2gfRJ85Afau_oB43e1vxj01mBfDfUM2ROPocPUS5TMBQ=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-yy-tj-zhanxi-wenjiachong",
+    "name": "桃江县沾溪镇伍家洲村温家冲",
+    "aliases": [
+      "伍家洲温家冲",
+      "温家冲水库片区"
+    ],
+    "regionPath": [
+      "湖南省",
+      "益阳市",
+      "桃江县",
+      "沾溪镇",
+      "伍家洲村温家冲"
+    ],
+    "city": "益阳市",
+    "district": "桃江县",
+    "town": "沾溪镇",
+    "coordinates": {
+      "lng": 112.012,
+      "lat": 28.431,
+      "precision": "town",
+      "note": "桃江县沾溪镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "益阳市",
+      "桃江县",
+      "湖广温氏",
+      "湖南",
+      "益阳",
+      "桃江",
+      "温家冲水库"
+    ],
+    "summary": "益阳市桃江县沾溪镇伍家洲村下辖自然冲谷聚落“温家冲”，建有温家冲水库，今依托水库风光发展乡村休闲垂钓与生态采摘农业。",
+    "introduction": "温家冲位于湖南省益阳市桃江县西南部沾溪镇伍家洲村，地处资水南岸低山丘陵与竹林谷地间。该自然聚落因早期温姓族人依山冲定居而得名，谷内兴建的小型农田水利设施亦命名为“温家冲水库”。据地方乡村旅游及水利信息资料，伍家洲村近年来依托温家冲水库及周边竹山茶园资源，发展休闲垂钓、生态采摘等农旅融合项目。桃江县内现有三堂街乌旗山温家湾、大栗港筑金坝温家公屋及红金村，沾溪镇温家冲进一步补全了桃江资水两岸温氏自然地名版图。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "桃江县沾溪镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属桃江县沾溪镇伍家洲村下辖自然山冲聚落，温姓支脉源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "桃江县沾溪镇伍家洲村依托温家冲水库开发生态垂",
+        "detail": "桃江县沾溪镇伍家洲村依托温家冲水库开发生态垂钓与乡村休闲旅游。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "桃江县沾溪镇伍家洲温家冲水库乡村生态旅游概况",
+        "publisher": "地方农业旅游信息网",
+        "date": "2024",
+        "summary": "桃江县沾溪镇伍家洲温家冲水库乡村生态旅游概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtbRoOpWqnwcLaJTZysFJLhi7gjqQhYXfyGOmsZ3X3fQHn-BgcKyr4cwbBEOIaBz539m5m68ZZlobP7pfyxKXCsMDE_IT5lFzxYPNQDObbSe6zF0hQa4p2Le4cQZgZQXbbKj3Agg==",
+        "grade": "B"
+      },
+      {
+        "title": "湖南省桃江县沾溪镇行政区划（含伍家洲村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖南省桃江县沾溪镇行政区划（含伍家洲村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpR03JGLCsWm9i4S-iUW2i5FEaigh4-RDSNFT3WgTOaYp3qsnONytPPoyPDZmcSu7Hr5tQ87Go6UE2b9jrTOOVFzBeEhepapRmtb3luY7OXCppw1j2fIpn7tFGWU98xekGEkjFBWvZeeCqkAFE9nM=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "自然聚落与水利实证",
+        "source": "地方农旅网/维基百科",
+        "status": "已核原文",
+        "detail": "确认桃江县沾溪镇伍家洲村境内存在自然冲谷“温家冲”及“温家冲水库”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtbRoOpWqnwcLaJTZysFJLhi7gjqQhYXfyGOmsZ3X3fQHn-BgcKyr4cwbBEOIaBz539m5m68ZZlobP7pfyxKXCsMDE_IT5lFzxYPNQDObbSe6zF0hQa4p2Le4cQZgZQXbbKj3Agg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-yy-tj-daligang-hongjin",
+    "name": "桃江县大栗港镇红金村（温涛烈士故里）",
+    "aliases": [
+      "大栗港红金村"
+    ],
+    "regionPath": [
+      "湖南省",
+      "益阳市",
+      "桃江县",
+      "大栗港镇",
+      "红金村"
+    ],
+    "city": "益阳市",
+    "district": "桃江县",
+    "town": "大栗港镇",
+    "coordinates": {
+      "lng": 111.83111,
+      "lat": 28.47609,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（红金村 · ID 13155162）"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "益阳市",
+      "桃江县",
+      "湖广温氏",
+      "湖南",
+      "益阳",
+      "桃江",
+      "革命烈士故里"
+    ],
+    "summary": "益阳市桃江县大栗港镇下辖行政村“红金村”，系边防二等功革命烈士温涛（1987—2020）故乡，独立于同镇已建档的筑金坝村温家公屋。",
+    "introduction": "红金村位于湖南省益阳市桃江县西部大栗港镇，地处资水中游峡谷丘陵地带，楠竹茂密、溪流纵横。该村是当代革命烈士温涛的故里。据桃江县人民政府门户网站及华声在线公开报道，温涛（1987年3月—2020年11月15日）出生于桃江县大栗港镇红金村，系中共党员、中国人民解放军陆军四级军士长，服役期间荣立二等功一次，2020年11月在边境执行任务时光荣牺牲，被追授革命烈士；2021年12月3日烈士骨灰魂归故里安葬于桃江县烈士墓园，全县群众与中小学生夹道相送。红金村为当代湘中温氏家国情怀留下厚重红色记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "桃江县大栗港镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "桃江县大栗港镇温姓村落之一，与邻村筑金坝温家公屋同处大栗港片区，具体房支世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1987年3月",
+        "title": "温涛出生于益阳市桃江县大栗港镇红金村",
+        "detail": "温涛出生于益阳市桃江县大栗港镇红金村。"
+      },
+      {
+        "period": "2020年11月15日",
+        "title": "陆军四级军士长、二等功臣温涛在边境执行任务中",
+        "detail": "陆军四级军士长、二等功臣温涛在边境执行任务中光荣牺牲，追授革命烈士。"
+      },
+      {
+        "period": "2021年12月3日",
+        "title": "温涛烈士骨灰魂归桃江故里隆重安葬，家乡干群夹",
+        "detail": "温涛烈士骨灰魂归桃江故里隆重安葬，家乡干群夹道迎英烈。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hn-p4-yy-tj-daligang-hongjin.jpg",
+        "caption": "桃江县大栗港镇红金村（温涛烈士故里）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "桃江籍二等功革命烈士温涛（大栗港镇红金村）魂归故里报道",
+        "publisher": "桃江县人民政府门户网站",
+        "date": "2021-12-03",
+        "summary": "桃江籍二等功革命烈士温涛（大栗港镇红金村）魂归故里报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0AOlcoyRQEHbU3iZYxyJ7BgadEE0vdMF91_V8Xocr_5DOON6Pz2oH_y1gEmxdkXiT__G1ZXvIXN556R6RNl4x-FSdWqUWgzKJWbQwRws7W67_6l7xq-R-CUmfSSBZeiYh2TdzGc9Dxz-C0Sdwjw==",
+        "grade": "A"
+      },
+      {
+        "title": "边境牺牲烈士温涛生平与故里追思报道",
+        "publisher": "华声在线",
+        "date": "2021-12",
+        "summary": "边境牺牲烈士温涛生平与故里追思报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4lleOUQZ8n0DnZlCL6tkTCWYzZ01Fv86GPRS_vyTlWCYRTnS3FPeXWfBZpDLQCezPKcXZ8O97poEed8KxcCXYMgVNFM552P7L_sq6CyM1daGQ_ZURT8OConcK7hNVvGel7ZBpDoST",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "烈士故里官方实证",
+        "source": "桃江县人民政府网",
+        "status": "已核原文",
+        "detail": "官方明确记载革命烈士温涛系湖南省益阳市桃江县大栗港镇红金村人，生前荣立二等功，2020年11月牺牲。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0AOlcoyRQEHbU3iZYxyJ7BgadEE0vdMF91_V8Xocr_5DOON6Pz2oH_y1gEmxdkXiT__G1ZXvIXN556R6RNl4x-FSdWqUWgzKJWbQwRws7W67_6l7xq-R-CUmfSSBZeiYh2TdzGc9Dxz-C0Sdwjw=="
+      },
+      {
+        "item": "英烈安葬报道",
+        "source": "华声在线",
+        "status": "已核原文",
+        "detail": "2021年12月3日温涛烈士骨灰魂归桃江安葬，家乡各界自发迎送纪念。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4lleOUQZ8n0DnZlCL6tkTCWYzZ01Fv86GPRS_vyTlWCYRTnS3FPeXWfBZpDLQCezPKcXZ8O97poEed8KxcCXYMgVNFM552P7L_sq6CyM1daGQ_ZURT8OConcK7hNVvGel7ZBpDoST"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

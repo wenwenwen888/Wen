@@ -107,10 +107,10 @@
       "温屋江温屋片区"
     ],
     "coordinates": {
-      "lng": 109.291,
-      "lat": 22.417,
-      "precision": "county",
-      "note": "采用灵山县城（灵城街道）WGS-84参考坐标，对应灵山县绕城公路K4+530温屋江大桥所依“温屋江”及沿岸温屋地片"
+      "lng": 109.29303,
+      "lat": 22.42317,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（灵城 · ID 1803552）"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -185,7 +185,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-qz-ls-wenwujiang.jpg",
@@ -210,10 +210,10 @@
       "灵山温宗德支脉片区"
     ],
     "coordinates": {
-      "lng": 109.291,
-      "lat": 22.417,
-      "precision": "county",
-      "note": "采用灵山县中心WGS-84县域代表坐标，因族谱记温宗德迁居“灵山”，具体落籍村镇待实地对接"
+      "lng": 109.29303,
+      "lat": 22.42317,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（灵城 · ID 1803552）"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "客家民系",
@@ -279,7 +279,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-qz-ls-zongde.jpg",
@@ -304,10 +304,10 @@
       "钦州温氏“祥盛昌成”支脉片区"
     ],
     "coordinates": {
-      "lng": 108.617,
-      "lat": 21.952,
-      "precision": "county",
-      "note": "采用钦州市钦南区中心（WGS-84）市域代表坐标，因字辈记录标为“广西钦州地区”，具体镇村待实地对接"
+      "lng": 108.6282,
+      "lat": 21.95998,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（向阳街道 · ID 12252110）"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -373,7 +373,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-qz-qn-xiangsheng.jpg",
@@ -382,5 +382,113 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-qz-pb-xiaojiang",
+    "name": "钦州市浦北县小江街道古蓬三一冬（杨屋地・明代温伯三郎旧居）",
+    "aliases": [
+      "古蓬三一冬杨屋地",
+      "宋温两堂香火故地"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "钦州市",
+      "浦北县",
+      "小江街道",
+      "古蓬三一冬（杨屋地）"
+    ],
+    "city": "钦州市",
+    "district": "浦北县",
+    "town": "小江街道",
+    "coordinates": {
+      "lng": 109.56,
+      "lat": 22.27,
+      "precision": "town",
+      "note": "浦北县小江街道参考坐标"
+    },
+    "clusterGroup": "北部湾粤客温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "钦州市",
+      "浦北县",
+      "钦州浦北",
+      "明代温伯三郎",
+      "宋温两堂香火",
+      "合浦高仰司",
+      "P4重点村档"
+    ],
+    "summary": "浦北小江宋氏族谱确载明嘉靖万历间合浦高仰司蓬三一冬（今浦北小江杨屋地）温伯三郎招广东宋余千为婿，后裔世承「宋温两堂香火」。",
+    "introduction": "浦北县古属廉州府合浦县高仰司，小江街道位于今浦北县城。据浦北小江宋氏族谱详细记载：明代嘉靖、万历年间，廉州府合浦县高仰司属下「蓬三一冬」（土名杨屋地，即今浦北县小江街道一带）已有当地土著/早迁户主温伯三郎与妻吴妙英定居立业；因膝下仅育独女温妙仙，遂招自广东迁桂的宋余千入赘为婿，并约定后世子孙永奉「宋温两堂香火」。这段明代谱牒实录精确保存了16世纪中晚期浦北小江古乡里温氏先民的真名实姓与地方基层组织「冬」制地名，弥足珍贵。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "宋温两堂香火（明代杨屋地故居）",
+      "locationNote": "浦北县小江街道",
+      "description": "明嘉靖、万历年间；见载浦北小江族谱，后裔世承两堂香火；明代温伯三郎、吴妙英夫妇招婿宋余千，后裔兼祧宋温两堂"
+    },
+    "lineage": {
+      "founder": "温伯三郎（妻吴妙英，女温妙仙，婿宋余千）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代浦北县小江古高仰司蓬三一冬温伯三郎旧居支脉，以「宋温两堂香火」延续四百余年。",
+      "generationPoem": [],
+      "generationPoemNote": "后裔入宋氏宗谱兼承「宋温两堂香火」"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "明代已世居廉州府合浦县高仰司蓬三一冬（今浦北小江）",
+          "dynastyOrPeriod": "明嘉靖、万历年间（16世纪中晚期）及以前",
+          "detail": "明代浦北县小江古高仰司蓬三一冬温伯三郎旧居支脉，以「宋温两堂香火」延续四百余年。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明嘉靖、万历年间",
+        "title": "廉州府合浦县高仰司蓬三一冬（杨屋地）温伯三郎",
+        "detail": "廉州府合浦县高仰司蓬三一冬（杨屋地）温伯三郎招广东宋余千为婿，立约世奉「宋温两堂香火」。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-beibu.jpg",
+        "caption": "广西北部湾滨海平缓乡村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浦北小江明代高仰司蓬三一冬温伯三郎与宋温两堂渊源考",
+        "publisher": "今日头条地方族谱文史（toutiao.com）",
+        "date": "2022",
+        "summary": "浦北小江明代高仰司蓬三一冬温伯三郎与宋温两堂渊源考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI-blt7Hi1GMuRDb3BVlfop1T5QyDinKkg0GzscqD_ifdAFBPYi9DcIRqM2BWuw8bedkGjXxMUrq73vOFEU4PstexR_CvmRrGyWsmsxFlFi2WpsB9NOcv7M4WVlUj09b8bx9AdJYeBmz7d",
+        "grade": "B"
+      },
+      {
+        "title": "广西浦北小江明代蓬三一冬（杨屋地）温伯三郎谱牒史料",
+        "publisher": "广西族谱文化网（gzpwh.com）",
+        "date": "2023",
+        "summary": "广西浦北小江明代蓬三一冬（杨屋地）温伯三郎谱牒史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2cLN1XO4M_zdq__BGcfiXjGthZxmYKbf3WGb8t3DviuUYfUqVzsYXMN-IWGYwTPAImGi_pJO0SWuiS5OvufgGkuDhDKjHkT8GZwRXRVsJMDNYxI09IPjx_pj80sNAvN9Zv-pbLLHRZDaY8Qk_SPA=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "明嘉靖万历间温伯三郎与宋温两堂香火谱载原文",
+        "source": "浦北小江宋氏族谱（gzpwh.com / toutiao.com）",
+        "status": "已核原文",
+        "detail": "确载明代廉州府合浦县高仰司蓬三一冬（土名杨屋地）温伯三郎、妻吴妙英招广东宋余千娶独女温妙仙，世承「宋温两堂香火」。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2cLN1XO4M_zdq__BGcfiXjGthZxmYKbf3WGb8t3DviuUYfUqVzsYXMN-IWGYwTPAImGi_pJO0SWuiS5OvufgGkuDhDKjHkT8GZwRXRVsJMDNYxI09IPjx_pj80sNAvN9Zv-pbLLHRZDaY8Qk_SPA="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

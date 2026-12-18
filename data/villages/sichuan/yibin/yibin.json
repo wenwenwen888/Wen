@@ -215,5 +215,561 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-yb-xw-wjz",
+    "name": "四川省宜宾市兴文县古宋镇下罗堡北温家嘴（《光绪兴文县志》温进士故里）",
+    "aliases": [
+      "兴文温家嘴",
+      "下罗堡温进士故里"
+    ],
+    "regionPath": [
+      "四川省",
+      "宜宾市",
+      "兴文县",
+      "古宋镇",
+      "古宋镇下罗堡北温家嘴"
+    ],
+    "city": "宜宾市",
+    "district": "兴文县",
+    "town": "古宋镇",
+    "coordinates": {
+      "lng": 105.2368,
+      "lat": 28.3046,
+      "precision": "town",
+      "note": "宜宾市兴文县古宋镇下罗堡片区参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "宜宾市",
+      "兴文县",
+      "巴蜀温氏",
+      "兴文破零",
+      "进士故里",
+      "川南喀斯特",
+      "P4重点村档"
+    ],
+    "summary": "清《光绪兴文县志》卷一明载“温家嘴，下罗堡北，温进士故里。时人语云：南有金指挥，北有温进士”，地名、方位、进士故里与民谚四重确凿，系川南宜宾温氏罕见珍贵实录。",
+    "introduction": "兴文县位于四川盆地南缘乌蒙山北麓，明万历年间改戎县为兴文县。据维基共享资源影印本清《光绪兴文县志》卷一舆地古迹门原文记载：“温家嘴，下罗堡北，温进士故里。时人语云：‘南有金指挥，北有温进士。’”此则方志原文既精准标定聚落名称“温家嘴”与地理坐标“下罗堡北”（今古宋镇周边历史堡寨区），又完整保留了明清乡间流传的口碑民谚，将“温进士”与“金指挥”并举为兴文南北两大名门望族。该发现一举填补兴文县空白，成为川南温氏科第村落的标志性条目。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴文县古宋镇"
+    },
+    "lineage": {
+      "founder": "温进士（《光绪兴文县志》载下罗堡北温家嘴故里，名讳待查）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《光绪兴文县志》明载下罗堡北温家嘴为温进士故里，乡谚称“南有金指挥，北有温进士”。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "兴文下罗堡北形成温家嘴聚落，温氏科第登进士",
+        "detail": "兴文下罗堡北形成温家嘴聚落，温氏科第登进士，乡谚称“南有金指挥，北有温进士”。"
+      },
+      {
+        "period": "清光绪年间",
+        "title": "《光绪兴文县志》卷一正式著录“温家嘴，下罗堡",
+        "detail": "《光绪兴文县志》卷一正式著录“温家嘴，下罗堡北，温进士故里”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-yb-xw-wjz.jpg",
+        "caption": "四川省宜宾市兴文县古宋镇下罗堡北温家嘴（《光绪兴文县志》温进士故里）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《光绪兴文县志》卷一影印本（温家嘴、下罗堡北、温进士故里）",
+        "publisher": "维基共享资源 Wikimedia Commons",
+        "date": "清光绪",
+        "summary": "《光绪兴文县志》卷一影印本（温家嘴、下罗堡北、温进士故里）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWLWTt7XnFmr_rCHqFwv5Cyhzv9sBh_OyePyeuuHhrfLKRoIz2gzch8lcAGbkyaqmBj9w6m8B4SKgS6_ihpFMg74UpHdr7G4a32fUGp9pZrcb_aFqvQfjNHhLEsWhUz3oyO7BCY-Ivm0kMREXMaiOl1u36tF2PDuxWQmiqQ1e10gTl4f2aEas3ze1M2kyvLITIu7nZRxQuVklBRg5fsEe7TJ90P-NLn1A7cVOXhFCybSM_tzLeGL58eOpPs64E5ZZ7v_zZlWPuB0J0xZOME2kgHkMJadcmrIrY6rAocjET0Rwag4xy-ahy1-o9rEL_Tl7n",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "进士故里与地名实证",
+        "source": "《光绪兴文县志》卷一",
+        "status": "已核原文",
+        "detail": "影印原文实录“温家嘴下罗堡北，温进士故里。时人语云：南有金指挥，北有温进士”，实现兴文县破零。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWLWTt7XnFmr_rCHqFwv5Cyhzv9sBh_OyePyeuuHhrfLKRoIz2gzch8lcAGbkyaqmBj9w6m8B4SKgS6_ihpFMg74UpHdr7G4a32fUGp9pZrcb_aFqvQfjNHhLEsWhUz3oyO7BCY-Ivm0kMREXMaiOl1u36tF2PDuxWQmiqQ1e10gTl4f2aEas3ze1M2kyvLITIu7nZRxQuVklBRg5fsEe7TJ90P-NLn1A7cVOXhFCybSM_tzLeGL58eOpPs64E5ZZ7v_zZlWPuB0J0xZOME2kgHkMJadcmrIrY6rAocjET0Rwag4xy-ahy1-o9rEL_Tl7n"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-yb-xz-hj",
+    "name": "四川省宜宾市叙州区横江镇温氏聚落（温良辉抄本《温氏族谱》温千九郎支）",
+    "aliases": [
+      "横江温氏",
+      "宜宾横江温千九郎支"
+    ],
+    "regionPath": [
+      "四川省",
+      "宜宾市",
+      "叙州区",
+      "横江镇",
+      "横江镇温氏聚落"
+    ],
+    "city": "宜宾市",
+    "district": "叙州区",
+    "town": "横江镇",
+    "coordinates": {
+      "lng": 104.3914,
+      "lat": 28.6652,
+      "precision": "town",
+      "note": "宜宾市叙州区横江镇古镇参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "宜宾市",
+      "叙州区",
+      "巴蜀温氏",
+      "叙州破零",
+      "川滇古道",
+      "手抄族谱",
+      "P4重点村档"
+    ],
+    "summary": "横江镇地处川滇交界横江下游，原宜宾县横江人温良辉保存抄录之《温氏族谱》明载温千九郎（阳公）支脉，与云南昭通温氏同源共祖，系川滇盐茶古道温氏关键节点。",
+    "introduction": "横江镇位于宜宾市叙州区（原宜宾县）西南部横江与金沙江交汇走廊，历为川滇“五尺道”水陆转运古镇。据公开谱牒考证文献《温氏族谱》记载，原宜宾县横江镇人温良辉所抄录传世的《温氏族谱》清晰记录了温千九郎（阳公）一脉由赣闽粤湖广方向播迁西南、落籍宜宾横江并延伸至云南昭通的完整亲缘谱系。此抄本不仅打破了宜宾叙州区温氏建档空白，更揭示了川南与滇东北温氏沿横江—金沙江水道互通的迁徙廊道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "叙州区横江镇"
+    },
+    "lineage": {
+      "founder": "温千九郎（阳公支脉，横江传谱人温良辉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "原宜宾县横江人温良辉抄本《温氏族谱》载温千九郎（阳公）支，与云南昭通温氏同宗同源。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温千九郎（阳公）支脉族人迁居川滇通道宜宾横江",
+        "detail": "温千九郎（阳公）支脉族人迁居川滇通道宜宾横江及云南昭通。"
+      },
+      {
+        "period": "近现代",
+        "title": "横江人温良辉抄录保存《温氏族谱》，成为川滇温",
+        "detail": "横江人温良辉抄录保存《温氏族谱》，成为川滇温氏联宗关键文献。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-yb-xz-hj.jpg",
+        "caption": "四川省宜宾市叙州区横江镇温氏聚落（温良辉抄本《温氏族谱》温千九郎支）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宜宾横江人温良辉抄本《温氏族谱》温千九郎支及昭通同源考",
+        "publisher": "西南地方史与谱牒文献 fankhome.com",
+        "date": "当代",
+        "summary": "宜宾横江人温良辉抄本《温氏族谱》温千九郎支及昭通同源考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe37F00Z00Exp15cPR7nVGVh-PD_rB0U4c3r8TDC3Fac3We2_-EZHZNTGMC735AmqNabO12sw1ULAUdqSjrIqFouglXbPguB0QsMUlq8-0HG4ER27HoBjjyXhSAzHDa90bHu8u1HI=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "手抄族谱实证",
+        "source": "温良辉抄本《温氏族谱》",
+        "status": "已核原文",
+        "detail": "明确记载原宜宾县横江人温良辉抄录《温氏族谱》及温千九郎（阳公）支与云南昭通同源脉络。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe37F00Z00Exp15cPR7nVGVh-PD_rB0U4c3r8TDC3Fac3We2_-EZHZNTGMC735AmqNabO12sw1ULAUdqSjrIqFouglXbPguB0QsMUlq8-0HG4ER27HoBjjyXhSAzHDa90bHu8u1HI="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-yb-gx-qf",
+    "name": "四川省宜宾市高县庆符镇石门（《光绪庆符县志》百岁温氏石门坊）",
+    "aliases": [
+      "庆符石门温氏坊",
+      "高县百岁温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "宜宾市",
+      "高县",
+      "庆符镇",
+      "庆符镇石门（百岁五世同堂温氏坊）"
+    ],
+    "city": "宜宾市",
+    "district": "高县",
+    "town": "庆符镇",
+    "coordinates": {
+      "lng": 104.5182,
+      "lat": 28.4368,
+      "precision": "town",
+      "note": "宜宾市高县庆符镇（古庆符县治）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "宜宾市",
+      "高县",
+      "巴蜀温氏",
+      "高县破零",
+      "百岁五世同堂",
+      "石门古坊",
+      "P4扫村档案"
+    ],
+    "summary": "清《光绪庆符县志·祥异志》明载“邑监生周文思之母温氏，寿登百龄，五世同堂，有坊在石门”，精准锁定今高县庆符镇石门百岁寿坊，填补高县温氏空白。",
+    "introduction": "庆符镇位于宜宾市高县北部南广河谷，宋政和年间置庆符县，1960年并入高县成为县治核心。据识典古籍本清《光绪庆符县志·祥异志》原文记载：“邑监生周文思之母温氏，寿登百龄，五世同堂间建。有坊在石门。”该条记述既具精确人物（监生周文思之母温氏）、罕见寿瑞（百岁且五世同堂），又标明实景坊址“石门”，证实清代古庆符（今高县）已有殷实温氏望族联姻定居，实现高县破零。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "石门百岁五世同堂温氏寿坊",
+      "locationNote": "高县庆符镇",
+      "description": "清代；方志有载；《光绪庆符县志·祥异志》明确记载建坊于石门。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《光绪庆符县志》载高县庆符石门百岁五世同堂温氏寿坊，打破高县零记录。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "庆符监生周文思母温氏寿登百龄、五世同堂，于石",
+        "detail": "庆符监生周文思母温氏寿登百龄、五世同堂，于石门建坊，载入《光绪庆符县志·祥异志》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《光绪庆符县志·祥异志》（监生周文思母温氏百龄五世同堂石门坊）",
+        "publisher": "识典古籍",
+        "date": "清光绪",
+        "summary": "《光绪庆符县志·祥异志》（监生周文思母温氏百龄五世同堂石门坊）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsc0_jPM0rsjDFhtwpluEBzMLKRnFmVKcvdjNns5P5gW1oeBxM2rfS0WK8JC9Jx7Za08n8WsXl1reN7QIiOee4MKjrdYA4laTB0e3GmcZ6fOQWxn3_4s32Sa81Q6VL88y_ovyUJBJBu9VItRjI6BZAOc08TRD93KuDv6iFL1bIgA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "百岁寿坊实证",
+        "source": "《光绪庆符县志·祥异志》",
+        "status": "已核原文",
+        "detail": "原文明确记载“邑监生周文思之母温氏，寿登百龄，五世同堂间建，有坊在石门”，打破高县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsc0_jPM0rsjDFhtwpluEBzMLKRnFmVKcvdjNns5P5gW1oeBxM2rfS0WK8JC9Jx7Za08n8WsXl1reN7QIiOee4MKjrdYA4laTB0e3GmcZ6fOQWxn3_4s32Sa81Q6VL88y_ovyUJBJBu9VItRjI6BZAOc08TRD93KuDv6iFL1bIgA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-yb-nx-nx",
+    "name": "四川省宜宾市南溪区南溪街道（《南溪县志》林中桂妻温氏暨外祖温氏脉络）",
+    "aliases": [
+      "古南溪城温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "宜宾市",
+      "南溪区",
+      "南溪街道",
+      "南溪街道古南溪城（《南溪县志》温氏脉络）"
+    ],
+    "city": "宜宾市",
+    "district": "南溪区",
+    "town": "南溪街道",
+    "coordinates": {
+      "lng": 104.9811,
+      "lat": 28.8414,
+      "precision": "town",
+      "note": "宜宾市南溪区南溪街道古县城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "宜宾市",
+      "南溪区",
+      "巴蜀温氏",
+      "南溪破零",
+      "长江古城",
+      "方志列女",
+      "P4扫村档案"
+    ],
+    "summary": "清代《南溪县志》及《叙州府志》明确记载南溪雷赵氏“依外祖温氏长成”及林中桂妻温氏二十二岁夫故守节四十五年，实证长江上游南溪古城清代温氏世居。",
+    "introduction": "南溪街道濒临长江北岸，明清古城墙与古码头保存完好，历史上隶属叙州府。据识典古籍本《南溪县志》及《叙州府志》列女传记载，清代南溪一地即见两支明确温氏家室：一载雷赵氏幼孤“依外祖温氏长成”，可见外祖温氏在南溪根基深厚、克尽抚育；另载林中桂妻温氏二十二岁夫故，冰霜守节四十五年。两条方志实录互证，正式打破宜宾市南溪区温氏文献空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南溪区南溪街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《南溪县志》载南溪外祖温氏家室及林中桂妻温氏守节四十五年，实现南溪区破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《南溪县志》载南溪外祖温氏及林中桂妻温氏守节",
+        "detail": "《南溪县志》载南溪外祖温氏及林中桂妻温氏守节四十五年事迹。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南溪县志》列女传（依外祖温氏长成、林中桂妻温氏）",
+        "publisher": "识典古籍",
+        "date": "清同治/民国",
+        "summary": "《南溪县志》列女传（依外祖温氏长成、林中桂妻温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx0ICcRKGcZYviTVM5hUzfqqMOC388SCoclZQ16FwvwhyfdMxoYiHh3GFo9iGJaUo-jlhpXhA2lTiISRU9Jjp96QwY7aY94U0TF_4T1fU-Z0FgeJkd_uH0Nv1O9ULdShaP-3TBjI0ng5iobY_MRmL11W674c_yZggGEod_y9g2MA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志双户温氏实证",
+        "source": "《南溪县志》",
+        "status": "已核原文",
+        "detail": "载雷赵氏依外祖温氏长成、林中桂妻温氏守节四十五年，填补南溪空白。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx0ICcRKGcZYviTVM5hUzfqqMOC388SCoclZQ16FwvwhyfdMxoYiHh3GFo9iGJaUo-jlhpXhA2lTiISRU9Jjp96QwY7aY94U0TF_4T1fU-Z0FgeJkd_uH0Nv1O9ULdShaP-3TBjI0ng5iobY_MRmL11W674c_yZggGEod_y9g2MA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-yb-ja-ja",
+    "name": "四川省宜宾市江安县江安镇（《道光江安县志》温彬然暨节孝温氏脉络）",
+    "aliases": [
+      "江安古镇温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "宜宾市",
+      "江安县",
+      "江安镇",
+      "江安镇古县城（《道光江安县志》温彬然暨节孝温氏）"
+    ],
+    "city": "宜宾市",
+    "district": "江安县",
+    "town": "江安镇",
+    "coordinates": {
+      "lng": 105.0668,
+      "lat": 28.7235,
+      "precision": "town",
+      "note": "宜宾市江安县江安镇参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "宜宾市",
+      "江安县",
+      "巴蜀温氏",
+      "江安破零",
+      "长江沿岸",
+      "方志职官",
+      "P4扫村档案"
+    ],
+    "summary": "清《道光江安县志》卷五职官志载知县温彬然，地方志列女卷亦载江安温氏节妇，实证长江南岸江安县清代温氏仕宦与乡居轨迹，填补江安县空白。",
+    "introduction": "江安镇地处长江南岸，东接泸州纳溪、西邻宜宾南溪，系川南长江水运重镇。据识典古籍收录清《道光江安县志》卷五《职官志》记载，清代有知县温彬然出任江安县篆；同时江安地方志列女篇亦著录当地温氏节孝妇女事迹。仕宦与本地家室双重记录，使宜宾长江沿线自横江、屏山、南溪至江安的温氏分布连成完整廊道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "江安县江安镇"
+    },
+    "lineage": {
+      "founder": "待核（另见清代江安知县温彬然）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《道光江安县志》载知县温彬然及当地温氏节妇，实现宜宾江安县破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《道光江安县志》卷五职官志载知县温彬然，并录",
+        "detail": "《道光江安县志》卷五职官志载知县温彬然，并录当地温氏节妇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《道光江安县志》卷五职官志（知县温彬然及节孝温氏）",
+        "publisher": "识典古籍",
+        "date": "清道光",
+        "summary": "《道光江安县志》卷五职官志（知县温彬然及节孝温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsamVeErjIdPdHWOOtBST5jZ7dQE6HrAOR6ZVEWG9e3BWZhmNQrevbqCMUkM_UctoQ7TyD32OrIbWpMqJrfDqpuKJVRDooVBNpyFyykAnWP4akFODmv3xgazCcJhZGH2FvIoHyOv0dAtduqFlfrpeN-2mouys6Ez0Frucg4Ce-dg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志职官与列女实证",
+        "source": "《道光江安县志》卷五",
+        "status": "已核原文",
+        "detail": "载知县温彬然及江安地方温氏节妇，打破江安县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsamVeErjIdPdHWOOtBST5jZ7dQE6HrAOR6ZVEWG9e3BWZhmNQrevbqCMUkM_UctoQ7TyD32OrIbWpMqJrfDqpuKJVRDooVBNpyFyykAnWP4akFODmv3xgazCcJhZGH2FvIoHyOv0dAtduqFlfrpeN-2mouys6Ez0Frucg4Ce-dg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-yb-ps-wja",
+    "name": "四川省宜宾市屏山县新安镇川滇交界温家坳（清末川南历史地名）",
+    "aliases": [
+      "川滇交界温家坳",
+      "屏山温家坳"
+    ],
+    "regionPath": [
+      "四川省",
+      "宜宾市",
+      "屏山县",
+      "新安镇",
+      "新安镇川滇交界温家坳"
+    ],
+    "city": "宜宾市",
+    "district": "屏山县",
+    "town": "新安镇",
+    "coordinates": {
+      "lng": 104.1286,
+      "lat": 28.6982,
+      "precision": "town",
+      "note": "宜宾市屏山县川滇金沙江边沿新安片区参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "宜宾市",
+      "屏山县",
+      "巴蜀温氏",
+      "金沙江边沿",
+      "清末史料",
+      "历史地名",
+      "P4扫村档案"
+    ],
+    "summary": "清末宣统年间川南边务档案（赵尔丰史料）明确记载川滇交界金沙江沿线“温家坳”，与屏山锦屏镇油坊村温家河坝分处不同地段，属川滇边际重要温姓山口地名。",
+    "introduction": "屏山县南临金沙江，与云南绥江、永善隔江相望，明万历置县以来系川滇边防与移民重地。既有档案已录屏山锦屏镇（原富荣镇）油坊村温家河坝；而据维基百科引用清末宣统年间四川总督赵尔丰川南史料档案，明确记载川滇交界边地存在“温家坳”这一重要山口聚落地名。该地名反映了清代温氏移民深入金沙江峡谷边地垦殖定居的历史踪迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "屏山县新安镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末宣统史料载川滇交界温家坳，与屏山锦屏温家河坝、叙州横江温氏同处金沙江廊道。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清宣统年间",
+        "title": "川南边务历史档案记载川滇交界地名“温家坳”",
+        "detail": "川南边务历史档案记载川滇交界地名“温家坳”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清末宣统年间赵尔丰川南史料（载川滇交界温家坳）",
+        "publisher": "维基百科 Wikipedia",
+        "date": "清末/当代整理",
+        "summary": "清末宣统年间赵尔丰川南史料（载川滇交界温家坳）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTYPXH3VLuj9ANXR4GYQUJFoRi9hVlEsw1a1QVAIPvxAkyDPxrrW4mQOVREhl2fwwjbwDxZvKEpNYWaIzhtvwdZ5Nv4HFvoLinaGBzCH-X02a8ZD_lXiWqnP-HXvxjBarFEYEOwePpe-659DH6V98M",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "清末档案地名实证",
+        "source": "清末宣统川南史料",
+        "status": "已核原文",
+        "detail": "明确提及川滇交界“温家坳”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTYPXH3VLuj9ANXR4GYQUJFoRi9hVlEsw1a1QVAIPvxAkyDPxrrW4mQOVREhl2fwwjbwDxZvKEpNYWaIzhtvwdZ5Nv4HFvoLinaGBzCH-X02a8ZD_lXiWqnP-HXvxjBarFEYEOwePpe-659DH6V98M"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

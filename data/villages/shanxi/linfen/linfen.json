@@ -18,10 +18,10 @@
     "district": "洪洞县",
     "town": "辛村镇",
     "coordinates": {
-      "lng": 111.792,
-      "lat": 36.228,
-      "precision": "town",
-      "note": "定位至临汾市洪洞县辛村镇白石村温家大院片区乡镇级坐标。"
+      "lng": 111.58861,
+      "lat": 36.23639,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（白石 · ID 11462704）"
     },
     "clusterGroup": "山西临汾洪洞温姓分布",
     "dialectGroup": "待考",
@@ -129,7 +129,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-lf-ht-wanan-wenjiazhuang",
@@ -328,5 +328,375 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p4-lf-ht-wenjiapu",
+    "name": "临汾市洪洞县大槐树镇温家堡（霍泉小霍渠古村）",
+    "aliases": [
+      "洪洞温家堡",
+      "小霍渠温家堡"
+    ],
+    "regionPath": [
+      "山西省",
+      "临汾市",
+      "洪洞县",
+      "大槐树镇",
+      "古温家堡"
+    ],
+    "city": "临汾市",
+    "district": "洪洞县",
+    "town": "大槐树镇",
+    "coordinates": {
+      "lng": 111.67,
+      "lat": 36.26,
+      "precision": "town",
+      "note": "洪洞县大槐树镇霍泉灌区参考坐标"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "临汾市",
+      "洪洞县",
+      "临汾洪洞",
+      "霍泉水利古村",
+      "山西通志",
+      "P4扫村档案"
+    ],
+    "summary": "清雍正、光绪《山西通志》水利略明确记载洪洞霍泉小霍渠、清水渠引水灌溉苗村及“温家堡”，系明清洪洞大槐树核心灌区内的历史温姓村堡。",
+    "introduction": "温家堡见载于识典古籍所收清雍正本及光绪本《山西通志》水利卷目。志书详述晋南著名古代灌溉工程洪洞霍泉水系时明载：小霍渠、清水渠引霍泉水自广胜寺下流，依次灌溉苗村、温家堡等沿渠农田。洪洞县大槐树一带作为明初全国移民大迁徙核心发源地，境内已有辛村镇白石村温家大院、万安镇温家庄、明姜镇温家庄三处建档村落，而《山西通志》所载霍泉灌区“温家堡”则进一步补全了洪洞县城周边水浇平川温氏古堡的方志实录，其今村名沿革待结合洪洞地名志核勘。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "洪洞县大槐树镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代省志所载洪洞霍泉小霍渠沿线温家堡古村，与洪洞万安、明姜、白石温氏之渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清雍正、光绪年间",
+        "title": "《山西通志》水利卷记载洪洞小霍渠、清水渠引霍",
+        "detail": "《山西通志》水利卷记载洪洞小霍渠、清水渠引霍水灌溉苗村、温家堡。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《山西通志》水利略（小霍渠引霍水溉苗村、温家堡）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《山西通志》水利略（小霍渠引霍水溉苗村、温家堡）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAyaAget4Se-hTW2j4PcdHxWlXeWDhkvD7gVwsr93mAc7BsYiD3F4wz1UkSJmJOpBH0sTPH149tI9u7wN6LqSg-EUmvKXrvkcc-vxMSD0ZEJBcyfHhzDiHGkg0PwkrZOWs8GKVAbTmv5NzW7K1Fkon7IyV2GjWUtn62uo1",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "清代省志霍泉灌区古堡",
+        "source": "《山西通志》（识典古籍）",
+        "status": "已核原文",
+        "detail": "水利略明载小霍渠、清水渠引霍泉水灌溉苗村、温家堡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAyaAget4Se-hTW2j4PcdHxWlXeWDhkvD7gVwsr93mAc7BsYiD3F4wz1UkSJmJOpBH0sTPH149tI9u7wN6LqSg-EUmvKXrvkcc-vxMSD0ZEJBcyfHhzDiHGkg0PwkrZOWs8GKVAbTmv5NzW7K1Fkon7IyV2GjWUtn62uo1"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-lf-hz-wenjiazhuang",
+    "name": "临汾市霍州市温家庄（舍支观故地）",
+    "aliases": [
+      "霍州温家庄",
+      "舍支观温家庄"
+    ],
+    "regionPath": [
+      "山西省",
+      "临汾市",
+      "霍州市",
+      "开元街道",
+      "古温家庄"
+    ],
+    "city": "临汾市",
+    "district": "霍州市",
+    "town": "开元街道",
+    "coordinates": {
+      "lng": 111.75,
+      "lat": 36.57,
+      "precision": "town",
+      "note": "霍州市区周边参考坐标"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "临汾市",
+      "霍州市",
+      "霍州破零",
+      "四库全书山西通志",
+      "舍支观",
+      "P4扫村档案"
+    ],
+    "summary": "文渊阁《四库全书》本《山西通志》卷一百六十八寺观条明载“舍支观，在温家庄，霍州”，为临汾霍州市破零提供确凿的清代官方通志实据。",
+    "introduction": "霍州温家庄明确见载于《钦定四库全书》收录之《山西通志》卷一百六十八（寺观类）。该卷载录霍州境内历代寺观古迹时直言：“舍支观，在温家庄，霍州。”霍州地处晋中灵石韩信岭之南、临汾洪洞之北，扼守汾河峡谷南北咽喉，正是太原晋中温氏与晋南平阳洪洞温氏之间最为关键的地理过渡通道。四库本省志关于霍州温家庄与舍支观的明确记载，实证至迟在清代以前霍州境内已形成定名温家庄聚落，其现今村址归属尚待结合清代《霍州直隶州志》实地查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "舍支观（旧志载）",
+      "locationNote": "霍州市开元街道",
+      "description": "清以前旧志载；历史遗址待核；《四库全书·山西通志》卷168载“舍支观，在温家庄，霍州”。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代官方省志所载霍州温家庄古村，扼守灵石至洪洞通道，今址与后裔世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆年间",
+        "title": "《四库全书·山西通志》卷168明确著录“舍支",
+        "detail": "《四库全书·山西通志》卷168明确著录“舍支观，在温家庄，霍州”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《山西通志》（四库全书本）卷一百六十八·霍州温家庄舍支观",
+        "publisher": "维基文库",
+        "date": "清乾隆",
+        "summary": "《山西通志》（四库全书本）卷一百六十八·霍州温家庄舍支观",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnTDdgOSuO50GPa2BN1NUDuoQygtO2Ud3jxlIv68UPwQoPQGuilX3ac37S5L_A_edtC3TXfS-t_8Uvw8Tr9NEFpPpSpchoVMxh4nzglMb0avFC3DRuiDVw8FikslIWfrek1q3O1M2fZDHcgriCYzcYsjr3zBmn_csf1denSb_dyu1fvm5aDJKFyUWXQ2BtIoIsLqkKvX9b5810Q4bGHOKdi6Zw24BcuLDipsmgqpumTMbwblBXPek=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "四库本省志村落与道观",
+        "source": "《山西通志》卷168（维基文库）",
+        "status": "已核原文",
+        "detail": "原文确载“舍支观，在温家庄，霍州”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnTDdgOSuO50GPa2BN1NUDuoQygtO2Ud3jxlIv68UPwQoPQGuilX3ac37S5L_A_edtC3TXfS-t_8Uvw8Tr9NEFpPpSpchoVMxh4nzglMb0avFC3DRuiDVw8FikslIWfrek1q3O1M2fZDHcgriCYzcYsjr3zBmn_csf1denSb_dyu1fvm5aDJKFyUWXQ2BtIoIsLqkKvX9b5810Q4bGHOKdi6Zw24BcuLDipsmgqpumTMbwblBXPek="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-lf-gx-wenjiagou",
+    "name": "临汾市古县岳阳镇温家沟",
+    "aliases": [
+      "古岳阳温家沟",
+      "岳阳镇温家沟"
+    ],
+    "regionPath": [
+      "山西省",
+      "临汾市",
+      "古县",
+      "岳阳镇",
+      "温家沟"
+    ],
+    "city": "临汾市",
+    "district": "古县",
+    "town": "岳阳镇",
+    "coordinates": {
+      "lng": 111.92,
+      "lat": 36.27,
+      "precision": "town",
+      "note": "古县岳阳镇城南参考坐标"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "临汾市",
+      "古县",
+      "古县破零",
+      "明成化二年旧志",
+      "岳阳县志",
+      "P4扫村档案"
+    ],
+    "summary": "古县旧称岳阳县，明清《岳阳县志》卷三城池考明确记载“明成化二年，温家沟水涨，将南面一半冲壤”，系明中期以前即已得名的确凿温姓地名线索。",
+    "introduction": "岳阳镇温家沟位于山西省临汾市古县县城南侧（古县历史上长期称岳阳县，1971年析安泽县复置古县）。据识典古籍与中国哲学书电子化计划所收旧《岳阳县志》卷三城池考记载：“明成化二年（1466），温家沟水涨，将南面一半冲壤。”这一纪年精确至明宪宗成化二年的方志灾害史料，直接证实至迟在15世纪中叶明代前期，古岳阳城南已存在以温姓命名的“温家沟”地名，为临汾太岳山区古县温氏早期活动留下珍贵纪年坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "古县岳阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明清《岳阳县志》城池考记明成化二年城南温家沟，当地温氏历史聚居详情待查今古县地名志核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明成化二年（1466）",
+        "title": "《岳阳县志》卷三载岳阳城南“温家沟水涨，将南",
+        "detail": "《岳阳县志》卷三载岳阳城南“温家沟水涨，将南面一半冲壤”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《岳阳县志》卷三·城池考（明成化二年温家沟水涨）",
+        "publisher": "识典古籍",
+        "date": "明清旧志",
+        "summary": "《岳阳县志》卷三·城池考（明成化二年温家沟水涨）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvXbMuyA4-K5snL8KVqjc-5IuKaibPu22jfocVC7EYQEfyexEW8I8ZuIdWOFrGliiYZ872fZFHrsCdNvUCQwadpCOCvlXuELFKwLGn_ZPmDfmawHUovk2BwxHIQ29Q3ZKOYW3a9ZDP1e3UmXZOJsZg1txd9QQR",
+        "grade": "A"
+      },
+      {
+        "title": "《岳阳县志》城池卷温家沟原文电子版",
+        "publisher": "中国哲学书电子化计划（ctext.org）",
+        "date": "明清旧志",
+        "summary": "《岳阳县志》城池卷温家沟原文电子版",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXWYIZMpY10RI_hJ25nRzLeqRi24vSitB0xZbYME_6-u_E9tf-dBfqXAKEXMEDeESX2tUXC99mPCObtXHbeC7HoLrrJdXGLG0EcV2YSqIddbrI5Jh58Q8yK-u8XoXamkG0cdEmhdTnAZgph28=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "明代纪年县志实录",
+        "source": "《岳阳县志》卷三",
+        "status": "已核原文",
+        "detail": "双古籍平台互证原文载“明成化二年，温家沟水涨，将南面一半冲壤”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvXbMuyA4-K5snL8KVqjc-5IuKaibPu22jfocVC7EYQEfyexEW8I8ZuIdWOFrGliiYZ872fZFHrsCdNvUCQwadpCOCvlXuELFKwLGn_ZPmDfmawHUovk2BwxHIQ29Q3ZKOYW3a9ZDP1e3UmXZOJsZg1txd9QQR"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-lf-xx-wenyangpu",
+    "name": "临汾市隰县温阳堡（康熙《隰州志》载）",
+    "aliases": [
+      "温阳堡",
+      "温阳厉坛"
+    ],
+    "regionPath": [
+      "山西省",
+      "临汾市",
+      "隰县",
+      "龙泉镇",
+      "古温阳堡"
+    ],
+    "city": "临汾市",
+    "district": "隰县",
+    "town": "龙泉镇",
+    "coordinates": {
+      "lng": 110.94,
+      "lat": 36.69,
+      "precision": "town",
+      "note": "隰县城关周边参考坐标"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "临汾市",
+      "隰县",
+      "隰县线索",
+      "康熙隰州志",
+      "吕梁南麓",
+      "P4扫村档案"
+    ],
+    "summary": "清康熙《隰州志》载有“温阳”及“温阳厉坛”等历史堡址坛庙地名，作为临汾吕梁山南麓隰县境内的带“温”字旧志线索存档，是否温姓得名尚待考实。",
+    "introduction": "温阳堡（及温阳厉坛）见载于识典古籍所收清康熙年间纂修《隰州志》。隰县位于山西省临汾市西北部吕梁山南麓，北接石楼县温家沟与温家畔，东连霍州、洪洞。康熙《隰州志》在坛庙与堡里条目下录有“温阳”“温阳厉坛”等古地名。鉴于“温阳”一词既可能源自向阳温暖之地理特征，亦不排除与古代温姓聚居堡寨相关，本条目秉持审慎存疑原则列为“方志线索（clue）”，以备后续结合隰县新旧地名志及碑刻谱牒进一步甄别。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "隰县龙泉镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清康熙《隰州志》载温阳、温阳厉坛，是否系温姓立堡得名尚待核考。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙年间",
+        "title": "《隰州志》著录境内“温阳”与“温阳厉坛”地名",
+        "detail": "《隰州志》著录境内“温阳”与“温阳厉坛”地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "【康熙】隰州志·温阳及温阳厉坛记载",
+        "publisher": "识典古籍",
+        "date": "清康熙",
+        "summary": "【康熙】隰州志·温阳及温阳厉坛记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEtXYvgZCcdHjQICKawosE4fYLPgcDBStjbVXm0X2_idlSxnhnHQUxwdMaUmrpPszdm8DjXEpsCQRRLyZWCYUdJ7dBlBPrKdqfcsspXuviIO1BolsTMoajgy5ZSdR5KlMJV8Zlse3qGWNjTn7R04fuV9mZ40DyQ3GP",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "清代州志地名线索",
+        "source": "康熙《隰州志》（识典古籍）",
+        "status": "已核原文",
+        "detail": "检出康熙《隰州志》载有“温阳”“温阳厉坛”，是否温姓得名待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEtXYvgZCcdHjQICKawosE4fYLPgcDBStjbVXm0X2_idlSxnhnHQUxwdMaUmrpPszdm8DjXEpsCQRRLyZWCYUdJ7dBlBPrKdqfcsspXuviIO1BolsTMoajgy5ZSdR5KlMJV8Zlse3qGWNjTn7R04fuV9mZ40DyQ3GP"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

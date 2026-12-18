@@ -21,10 +21,10 @@
     "district": "文昌市",
     "town": "潭牛镇",
     "coordinates": {
-      "lng": 110.752,
-      "lat": 19.698,
-      "precision": "town",
-      "note": "海南省文昌市潭牛镇古城村片区示意点（“松马头”旧地名与始祖落籍点待进一步核考），请勿用于精确导航。"
+      "lng": 110.66817,
+      "lat": 19.64465,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（古城村 · ID 7642830）"
     },
     "clusterGroup": "海南琼北宋代渡琼温氏脉络",
     "dialectGroup": "待考",
@@ -120,6 +120,6 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

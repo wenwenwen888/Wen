@@ -16,10 +16,10 @@
     "district": "巩义市",
     "town": "新中镇",
     "coordinates": {
-      "lng": 113.192,
-      "lat": 34.712,
-      "precision": "town",
-      "note": "定位至郑州市巩义市新中镇温堂村片区乡镇级坐标。"
+      "lng": 113.22141,
+      "lat": 34.7014,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温堂村 · ID 13359613）"
     },
     "clusterGroup": "河南郑州巩义温姓线索",
     "dialectGroup": "待考",
@@ -81,7 +81,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ha-zz-gy-wentang.jpg",
@@ -108,10 +108,10 @@
     "district": "新密市",
     "town": "米村镇",
     "coordinates": {
-      "lng": 113.305,
-      "lat": 34.578,
-      "precision": "town",
-      "note": "定位至郑州市新密市米村镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 113.32019,
+      "lat": 34.6192,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13398361）"
     },
     "clusterGroup": "河南郑州温姓分布",
     "dialectGroup": "待考",
@@ -188,6 +188,453 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zz-df-quhe-zhuanlou",
+    "name": "登封市告成镇曲河村（明代温氏砖楼）",
+    "aliases": [
+      "曲河村",
+      "温氏砖楼"
+    ],
+    "regionPath": [
+      "河南省",
+      "郑州市",
+      "登封市",
+      "告成镇",
+      "曲河村"
+    ],
+    "city": "郑州市",
+    "district": "登封市",
+    "town": "告成镇",
+    "coordinates": {
+      "lng": 113.16423,
+      "lat": 34.38744,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（曲河村 · ID 10406657）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "郑州市",
+      "登封市",
+      "中原温氏",
+      "郑州登封",
+      "郑州市文保单位",
+      "明代温氏砖楼",
+      "隐性温姓古建村"
+    ],
+    "summary": "位于河南省郑州市登封市告成镇，为宋代曲河窑遗址所在。村内保存有明代“温氏砖楼”，2002年列登封市文保、2023年10月入选第三批郑州市文物保护单位，系豫中珍贵温氏明代宗族遗存。",
+    "introduction": "曲河村隶属河南省郑州市登封市告成镇，坐落于嵩山南麓颍河支流曲河畔，历史悠久，既是宋代著名登封窑（曲河窑）古瓷窑遗址所在，亦留存有中原罕见的明代宗族防御与居住建筑——“温氏砖楼”。该砖楼与村中靳氏土楼并称，砌筑精良、形制古朴，2002年公布为登封市文物保护单位，2023年10月正式晋升为第三批郑州市文物保护单位，实证了明代以来温氏望族在嵩山告成一带的兴盛与营建水平。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "曲河村温氏砖楼（明代温氏宗族楼阁古建）",
+      "locationNote": "登封市告成镇",
+      "description": "明代；郑州市第三批文物保护单位（2023年公布）；2002年列为登封市文物保护单位，2023年10月晋升郑州市文物保护单位，保存完整。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "登封告成曲河村温氏明代营造砖楼留存至今，系豫中极具建筑价值的温氏宗族遗产。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "曲河村温氏家族营建“温氏砖楼”，与村中靳氏土",
+        "detail": "曲河村温氏家族营建“温氏砖楼”，与村中靳氏土楼并峙。"
+      },
+      {
+        "period": "2002年",
+        "title": "温氏砖楼公布为登封市文物保护单位",
+        "detail": "温氏砖楼公布为登封市文物保护单位。"
+      },
+      {
+        "period": "2023年10月",
+        "title": "温氏砖楼入选第三批郑州市文物保护单位",
+        "detail": "温氏砖楼入选第三批郑州市文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-p4-zz-df-quhe-zhuanlou.jpg",
+        "caption": "登封市告成镇曲河村（明代温氏砖楼）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "登封市告成镇曲河村与明代温氏砖楼概况",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "登封市告成镇曲河村与明代温氏砖楼概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESEEDegV9qb9xg5nVJTx83itj2iDDNPs47KcgrsKCaT3AsKdE40Qge3XpZ0gEMejAJfcnswsS-x8mzfcTU9sV05EDu840px91LhPm-7OK_9b4mbQC_xnDTVp--Us2DEOQkVktHMHyw1Qp50sY_Hbyzt_Lwbsg=",
+        "grade": "A"
+      },
+      {
+        "title": "登封曲河村温氏砖楼入选第三批郑州市文物保护单位报道",
+        "publisher": "掌上登封",
+        "date": "2023-10",
+        "summary": "登封曲河村温氏砖楼入选第三批郑州市文物保护单位报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYbLXT15mYZtswCr4giD7u5cd0vZhEdNMRoUfU-zdlRrzd1jDWc17gHGCnWaUtfGxk4AUzXwM-3t-_su5GG2CbrccQs4qVHx0gl22UMnf-pzD1d0ZLpDHjsz_CPSgyrMxQbMY=",
+        "grade": "B"
+      },
+      {
+        "title": "郑州市文物保护单位名录（含曲河村温氏砖楼）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "郑州市文物保护单位名录（含曲河村温氏砖楼）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx8PhlXwm4pdy0_6bNVMq0ZU01F3dMnESnfk4a0j-OaXepBEi7GqzflvumC5NCsX1lWLLArn_pPwtccDZouUYeEKNLhsPO7rX3S_naqOXD1XfCWGcQyrz7Z632mRwfR5U8KWgAQ71QYC_naQnuXf8aB74-ZX1uAxuMHaW0UoNM5aFxGnaHuEjjAPxRBTqNoDkWXKyCkFb-_p-RJIZ8nMNELEm5bI=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "明代温氏砖楼郑州市文保核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证登封市告成镇曲河村明代温氏砖楼于2023年10月列入第三批郑州市文物保护单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx8PhlXwm4pdy0_6bNVMq0ZU01F3dMnESnfk4a0j-OaXepBEi7GqzflvumC5NCsX1lWLLArn_pPwtccDZouUYeEKNLhsPO7rX3S_naqOXD1XfCWGcQyrz7Z632mRwfR5U8KWgAQ71QYC_naQnuXf8aB74-ZX1uAxuMHaW0UoNM5aFxGnaHuEjjAPxRBTqNoDkWXKyCkFb-_p-RJIZ8nMNELEm5bI="
+      },
+      {
+        "item": "曲河村地名与古建互证",
+        "source": "掌上登封",
+        "status": "已核原文",
+        "detail": "详细报道曲河村温氏砖楼与靳氏土楼并称及晋升市保历程。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYbLXT15mYZtswCr4giD7u5cd0vZhEdNMRoUfU-zdlRrzd1jDWc17gHGCnWaUtfGxk4AUzXwM-3t-_su5GG2CbrccQs4qVHx0gl22UMnf-pzD1d0ZLpDHjsz_CPSgyrMxQbMY="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zz-df-daye-wengou",
+    "name": "登封市大冶镇温沟村",
+    "aliases": [
+      "温沟村"
+    ],
+    "regionPath": [
+      "河南省",
+      "郑州市",
+      "登封市",
+      "大冶镇",
+      "温沟村"
+    ],
+    "city": "郑州市",
+    "district": "登封市",
+    "town": "大冶镇",
+    "coordinates": {
+      "lng": 113.2462,
+      "lat": 34.41101,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温沟村 · ID 13396781）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "郑州市",
+      "登封市",
+      "中原温氏",
+      "郑州登封",
+      "嵩山东麓",
+      "行政村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省郑州市登封市东部大冶镇，邮编452473。系登封市正式建制行政村，与告成镇曲河村温氏砖楼东西呼应，共同反映嵩山丘陵区温氏聚落分布。",
+    "introduction": "温沟村隶属河南省郑州市登封市大冶镇，地处嵩山东南丘陵浅山区，紧邻卢店、大金店等传统矿冶农耕古镇，邮政编码452473。该村现为大冶镇下辖正式行政村，在维基百科行政区划、IP138邮编库及亿个村地名库中均有明确建档，与相邻告成镇曲河村温氏砖楼相距不远，系登封境内重要温姓村落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "登封市大冶镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "登封市大冶镇温姓建制行政村，具体迁入世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为郑州市登封市大冶镇下辖行政村，邮编452",
+        "detail": "现为郑州市登封市大冶镇下辖行政村，邮编452473。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "登封市大冶镇下辖行政村名录（含温沟村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "登封市大冶镇下辖行政村名录（含温沟村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2mNIBmSxc7udbpIZQBfdlg0jfv7xmh1KoObahub2bSymvYIYxXu4_pXl6qDK4NFZcWZe1yReXQ_pkxob660OG6Yi3nMfZ7KTYAxr4zljfFc1FO59KQryo8dLsvSLfEjRQM83nBFtftVF6ET_PEPZK",
+        "grade": "A"
+      },
+      {
+        "title": "登封市大冶镇温沟村邮编452473",
+        "publisher": "IP138邮编库",
+        "date": "2024",
+        "summary": "登封市大冶镇温沟村邮编452473",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6XDK_pIidIJlVfbhzeWHQL0P0dePwh3559rDl0TgoGOQ0u--JbSJ1Hu2xsT7rNUGm70BcJrY2d2HDdT0j_7RvkRoTO4Kvtw6rbwzNj2J1fxI9yqWQ6pfRDt7tdil3ERUltDVI0NElRDGPIw4Dz7Lb",
+        "grade": "A"
+      },
+      {
+        "title": "登封市大冶镇温沟村地名档案",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "登封市大冶镇温沟村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH038h-zvHYDsAGj4E8aqGacDsqGkQq8AHksZmDYV3m5vpvvjZWn9RBxucG5DyqPWoWZlYTx1u_X6y5m1mWFpagbc1le3sBmqpHast19Sq5eqvKrLR-UhoZ1_9515Ctp6P8bMjMwMhXDIhWFV9kpUKO7BIHw8TLT4HYDeNK0OiQ_7Y=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "大冶镇温沟村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认为郑州市登封市大冶镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2mNIBmSxc7udbpIZQBfdlg0jfv7xmh1KoObahub2bSymvYIYxXu4_pXl6qDK4NFZcWZe1yReXQ_pkxob660OG6Yi3nMfZ7KTYAxr4zljfFc1FO59KQryo8dLsvSLfEjRQM83nBFtftVF6ET_PEPZK"
+      },
+      {
+        "item": "邮编与地名库互证",
+        "source": "IP138邮编库",
+        "status": "已核原文",
+        "detail": "确认邮编452473，归属登封市大冶镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6XDK_pIidIJlVfbhzeWHQL0P0dePwh3559rDl0TgoGOQ0u--JbSJ1Hu2xsT7rNUGm70BcJrY2d2HDdT0j_7RvkRoTO4Kvtw6rbwzNj2J1fxI9yqWQ6pfRDt7tdil3ERUltDVI0NElRDGPIw4Dz7Lb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zz-gy-qilipu-wenjiadu",
+    "name": "巩义市河洛镇七里铺村（明清古温家渡）",
+    "aliases": [
+      "七里铺村",
+      "温家渡"
+    ],
+    "regionPath": [
+      "河南省",
+      "郑州市",
+      "巩义市",
+      "河洛镇",
+      "七里铺村"
+    ],
+    "city": "郑州市",
+    "district": "巩义市",
+    "town": "河洛镇",
+    "coordinates": {
+      "lng": 113.07132,
+      "lat": 34.81515,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（七里铺村 · ID 10408203）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "郑州市",
+      "巩义市",
+      "中原温氏",
+      "郑州巩义",
+      "河洛交汇",
+      "乾隆巩县志",
+      "温家渡"
+    ],
+    "summary": "位于河南省郑州市巩义市河洛镇，地处伊洛河汇入黄河要津，与北岸温县隔河相望。清乾隆《巩县志·卷二》明载“温家渡，在县东七里铺”，历史上温姓聚居并经营渡口航运。",
+    "introduction": "七里铺村隶属河南省郑州市巩义市河洛镇，北濒黄河、伊洛河交汇之河洛汇流处，隔黄河与温姓发源地焦作温县遥相对望。清乾隆《巩县志·卷之二·地理志》明确记载：“温家渡，在县东七里铺。”据地方文史考述，明清时期七里铺一带聚居众多温姓人家，世代以经营黄河、洛水摆渡与漕运航运为业，遂称此重要津渡为“温家渡”，沟通巩县与北岸温县商旅宗亲往来，是河洛文化带上极具交通史与姓氏史价值的古渡口聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "巩义市河洛镇"
+    },
+    "lineage": {
+      "founder": "待核（明清温家渡温氏船户聚落）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明清河洛交汇处温姓航运渡口聚落，清乾隆《巩县志》明载“温家渡，在县东七里铺”。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "七里铺一带温姓聚居营渡，乾隆《巩县志·卷二》",
+        "detail": "七里铺一带温姓聚居营渡，乾隆《巩县志·卷二》明载“温家渡，在县东七里铺”。"
+      },
+      {
+        "period": "当代",
+        "title": "现为郑州市巩义市河洛镇七里铺村，地处河洛汇流",
+        "detail": "现为郑州市巩义市河洛镇七里铺村，地处河洛汇流文化区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-p4-zz-gy-qilipu-wenjiadu.jpg",
+        "caption": "巩义市河洛镇七里铺村（明清古温家渡）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清乾隆《巩县志·卷二·地理志》载“温家渡，在县东七里铺”",
+        "publisher": "维基共享古籍影印库",
+        "date": "清乾隆年间",
+        "summary": "清乾隆《巩县志·卷二·地理志》载“温家渡，在县东七里铺”",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH83trFiOtIrE2BVqBfTky2IQarrjbH0eX0hdHGRQDfpkggFxptv8adQvfDKBuoM1UgmzlsVvn6vZY1JsL0Ep41BbwLc2CBJlgtuzfTdVKITOjzuptSBrYwrGLbpi4sPLN4KGxKzo52QPPtqYAcqx1Az_r19H-cjI0i8PKoZD7mL3SC2dRQZG-bNXMOQbAYeIxOeHPHvwTl0o89QNBEMTqgUeBc4YK1nZKYOQ4ASFloFGITjXQuBvmhId8yJI0BR4avbLTkaE8HcxFuPkDX0XePF1BhTNMA8RGg3yv-QTXhNWJHUroU8AAu",
+        "grade": "A"
+      },
+      {
+        "title": "巩义明清古渡温家渡与七里铺温姓航运史考",
+        "publisher": "华人头条文史",
+        "date": "2023",
+        "summary": "巩义明清古渡温家渡与七里铺温姓航运史考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG3Tg6DIRS_oQh180qxIM91ACo0TlU6csy8hMMkr2FAbWS6RC-gbaq-dYB8JprKom898M5vjHLLy55yZfHei4PIFmedG1vqKojWomvHyoEAkaddQ3l-pa3pMwfsTpOph9rSPHWdXW2CpHwc2rtdo5Y-7PhPuNUGcjhZTpW3g_INhnvDqvHWsg=",
+        "grade": "B"
+      },
+      {
+        "title": "巩义市河洛镇行政区划名录（含七里铺村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "巩义市河洛镇行政区划名录（含七里铺村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn1AgYu3MSqGxR77pCs0Oo7Libt7_oBxg1sfRh3YVzjoKR6dJP9gnhUUQM9fLG3JwaLcLKhAoh2BxX8SUEiHc-XtX_icVLBKzMlUkG2rv3xlWyF_vzKKqKSIJx4Qoe4DRfF1QZ9KhF4n_G7SjEZ2pZYZH3Jq47DDL-aSmZ4ygHWQAIwqvhod1r9lH9NcdF-Eucc6lZs4DwCx1D_xMnahEPCBqCbQDxtLfhaAnokRhgY3MuR7Jct9zpOD9jeMffPv5knkS4CSIXEfMK",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "清乾隆《巩县志》温家渡原文核验",
+        "source": "维基共享古籍影印库",
+        "status": "已核原文",
+        "detail": "卷二地理志明载“温家渡，在县东七里铺”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH83trFiOtIrE2BVqBfTky2IQarrjbH0eX0hdHGRQDfpkggFxptv8adQvfDKBuoM1UgmzlsVvn6vZY1JsL0Ep41BbwLc2CBJlgtuzfTdVKITOjzuptSBrYwrGLbpi4sPLN4KGxKzo52QPPtqYAcqx1Az_r19H-cjI0i8PKoZD7mL3SC2dRQZG-bNXMOQbAYeIxOeHPHvwTl0o89QNBEMTqgUeBc4YK1nZKYOQ4ASFloFGITjXQuBvmhId8yJI0BR4avbLTkaE8HcxFuPkDX0XePF1BhTNMA8RGg3yv-QTXhNWJHUroU8AAu"
+      },
+      {
+        "item": "七里铺温姓营渡史料互证",
+        "source": "华人头条文史",
+        "status": "已核原文",
+        "detail": "载明清七里铺聚居较多温姓以航运摆渡为业，北对温县渡口。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG3Tg6DIRS_oQh180qxIM91ACo0TlU6csy8hMMkr2FAbWS6RC-gbaq-dYB8JprKom898M5vjHLLy55yZfHei4PIFmedG1vqKojWomvHyoEAkaddQ3l-pa3pMwfsTpOph9rSPHWdXW2CpHwc2rtdo5Y-7PhPuNUGcjhZTpW3g_INhnvDqvHWsg="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zz-gy-mihe-dongwentang",
+    "name": "巩义市米河镇双楼村（东温堂自然村）",
+    "aliases": [
+      "东温堂"
+    ],
+    "regionPath": [
+      "河南省",
+      "郑州市",
+      "巩义市",
+      "米河镇",
+      "双楼村东温堂"
+    ],
+    "city": "郑州市",
+    "district": "巩义市",
+    "town": "米河镇",
+    "coordinates": {
+      "lng": 113.17,
+      "lat": 34.77,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "郑州市",
+      "巩义市",
+      "中原温氏",
+      "郑州巩义",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省郑州市巩义市米河镇双楼村周边山岭地带，紧邻新中镇温堂村东侧，系亿个村地名库明确收录之“东温堂”自然村落。",
+    "introduction": "东温堂自然村地处河南省郑州市巩义市东部米河镇双楼村与新中镇交界丘陵地带。据亿个村地名库收录的米河镇双楼村周边地点档案，明确列有“东温堂”自然村，与双楼后沟、东岭、和山口等相邻。该自然村位于新中镇温堂村东侧，反映出巩义东部嵩山北麓温堂温氏沿山谷向东分衍的聚落态势。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "巩义市米河镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "米河镇双楼村周边之东温堂自然村，与新中镇温堂村东西相邻。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为自然村收录于郑州市巩义市米河镇双楼村周边",
+        "detail": "作为自然村收录于郑州市巩义市米河镇双楼村周边地名档案。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "巩义市米河镇双楼村周边地点（含东温堂）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "巩义市米河镇双楼村周边地点（含东温堂）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbe9wvfeS1Tsegue76J1fvHwu8qoaYJpnUmDqyUj1bbA4SAyh8r9USXR8sVerQicszEcW8Dsdri5pjahify2ng9k7edZNiS8ljV08DNhXOw-n0pchMasuHy2Kdq7JqkmpqCrSXKxJGgS3K2qCKzgHLNbWL",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "东温堂自然村地名核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "米河镇双楼村周边地点明确列有“东温堂”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbe9wvfeS1Tsegue76J1fvHwu8qoaYJpnUmDqyUj1bbA4SAyh8r9USXR8sVerQicszEcW8Dsdri5pjahify2ng9k7edZNiS8ljV08DNhXOw-n0pchMasuHy2Kdq7JqkmpqCrSXKxJGgS3K2qCKzgHLNbWL"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

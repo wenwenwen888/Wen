@@ -709,10 +709,10 @@
     "district": "怀集县",
     "town": "怀城街道",
     "coordinates": {
-      "lng": 112.1825,
-      "lat": 23.9132,
-      "precision": "county",
-      "note": "肇庆市怀集县怀城街道（怀集19镇街温氏普查建档入口）"
+      "lng": 112.17629,
+      "lat": 23.91952,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（怀城 · ID 1807687）"
     },
     "clusterGroup": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
     "dialectGroup": "广府与客家交融",
@@ -791,7 +791,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-zq-fk-jk",
@@ -811,10 +811,10 @@
     "district": "封开县",
     "town": "江口街道",
     "coordinates": {
-      "lng": 111.5029,
-      "lat": 23.4348,
-      "precision": "county",
-      "note": "肇庆市封开县江口街道（西江与贺江交汇处，全县16镇街温氏普查建档入口）"
+      "lng": 111.4974,
+      "lat": 23.43916,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（江口 · ID 1806333）"
     },
     "clusterGroup": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
     "dialectGroup": "广府民系",
@@ -887,7 +887,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-zq-hj-lb",
@@ -908,10 +908,10 @@
     "district": "怀集县",
     "town": "坳仔镇",
     "coordinates": {
-      "lng": 112.1825,
-      "lat": 23.9132,
-      "precision": "county",
-      "note": "怀集县参考点，非村址，不可用于导航。"
+      "lng": 112.27443,
+      "lat": 23.77976,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（璃玻村 · ID 12469711）"
     },
     "clusterGroup": "怀集县温姓分布",
     "dialectGroup": "待考",
@@ -974,7 +974,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-zq-hj-ya",
@@ -994,10 +994,10 @@
     "district": "怀集县",
     "town": "怀城街道",
     "coordinates": {
-      "lng": 112.1825,
-      "lat": 23.9132,
-      "precision": "county",
-      "note": "怀集县参考点，非村址，不可用于导航。"
+      "lng": 112.01763,
+      "lat": 23.97548,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（永红村 · ID 12469802）"
     },
     "clusterGroup": "怀集县温姓分布",
     "dialectGroup": "待考",
@@ -1060,6 +1060,6 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -102,5 +102,322 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.5 配图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-tn-md-wenlinzhai",
+    "name": "台南市麻豆区北势里温邻宅（含温邻巷）",
+    "aliases": [
+      "臺南市麻豆區北勢里溫鄰宅",
+      "溫鄰宅",
+      "溫鄰巷",
+      "Wenlinzhai"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台南市",
+      "麻豆区",
+      "北势里",
+      "温邻宅"
+    ],
+    "city": "台南市",
+    "district": "麻豆区",
+    "town": "北势里",
+    "coordinates": {
+      "lng": 120.2461,
+      "lat": 23.1937,
+      "precision": "exact",
+      "note": "台湾地区内政部《台湾地名辞书》麻豆区北势里温邻宅精确坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台南市",
+      "麻豆区",
+      "康熙早期",
+      "台湾地名辞书",
+      "P4重点村档"
+    ],
+    "summary": "清康熙二十年（1681）福建人温邻入垦今台南市麻豆区北势里，兼营杂货致富并广置田园邸宅，形成“温邻宅”与“温邻巷”，为台湾官修地名辞书所载最早温姓古庄之一。",
+    "introduction": "温邻宅位于台湾省台南市麻豆区北势里，庄内通往过港仔的传统巷道亦因之名为“温邻巷”（坐标120.2463, 23.1938）。据台湾内政部《台湾地名辞书》权威条目记载：“康熙二十年（1681）福建人温邻入垦兼营杂货因而致富，广置田園邸宅，故名。”清初康熙二十年尚属明郑晚期末叶，温邻即由福建渡海入垦倒风内海畔的麻豆平原并建庄立宅，早于清代康熙中期以后大规模粤东客家渡台潮，是台湾西南平原罕见有确切1681年纪年的早期闽籍温氏开基聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "清初温邻邸宅旧址（今北势里温邻宅聚落）",
+      "locationNote": "麻豆区北势里",
+      "description": "清康熙二十年（1681）开基；传统庄名与温邻巷沿用至今；原清初邸宅实体待实地踏勘，聚落与巷道仍名温邻宅、温邻巷。"
+    },
+    "lineage": {
+      "founder": "温邻（1681年福建入垦先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "1681年福建籍温邻入垦麻豆北势里所建之早期闽籍温氏聚落。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省（具体县份待核）",
+          "dynastyOrPeriod": "清康熙二十年（1681）",
+          "detail": "1681年福建籍温邻入垦麻豆北势里所建之早期闽籍温氏聚落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙二十年（1681）",
+        "title": "福建人温邻入垦麻豆北势一带，兼营杂货致富，广",
+        "detail": "福建人温邻入垦麻豆北势一带，兼营杂货致富，广置田园邸宅，形成温邻宅与温邻巷。"
+      },
+      {
+        "period": "当代",
+        "title": "《台湾地名辞书》与内政部聚落地名库正式登录“",
+        "detail": "《台湾地名辞书》与内政部聚落地名库正式登录“温邻宅”与“温邻巷”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-p4-tn-md-wenlinzhai.jpg",
+        "caption": "台南市麻豆区北势里温邻宅（含温邻巷）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区地名资料_聚落类（《台湾地名辞书》：台南市麻豆区北势里温邻宅、温邻巷）",
+        "publisher": "台湾地区内政部（政府资料开放平台）",
+        "date": "2026",
+        "summary": "台湾地区地名资料_聚落类（《台湾地名辞书》：台南市麻豆区北势里温邻宅、温邻巷）",
+        "url": "https://data.gov.tw/dataset/53677",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "1681年福建温邻入垦核实",
+        "source": "台湾地区内政部《台湾地名辞书》",
+        "status": "已核原文",
+        "detail": "原文载：“康熙二十年（1681）福建人温邻入垦兼营杂货因而致富，广置田园邸宅，故名。”并单列“温邻巷”。",
+        "url": "https://data.gov.tw/dataset/53677"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tn-nx-meixian",
+    "name": "台南市楠西区广东梅县迁台温氏聚落",
+    "aliases": [
+      "臺南市楠西區溫氏",
+      "楠西溫氏族譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台南市",
+      "楠西区",
+      "楠西区",
+      "楠西梅县迁台温氏"
+    ],
+    "city": "台南市",
+    "district": "楠西区",
+    "town": "楠西区",
+    "coordinates": {
+      "lng": 120.4858,
+      "lat": 23.1734,
+      "precision": "town",
+      "note": "台湾省台南市楠西区区治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台南市",
+      "楠西区",
+      "梅县温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆台湾地区家谱联合目录民国72年《温氏族谱》著录，台南市楠西区居有原籍广东梅县之客家温氏支系，在当地传衍五代以上。",
+    "introduction": "楠西区位于台湾省台南市东北隅曾文溪上游山间盆地，清末以来吸引不少客籍与闽籍先民入山拓垦果园与山林。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0026825，美国犹他家谱学会编号1392109）收录之民国72年（1983）《温氏族谱》著录，本支宗亲由温瑞亮提供、赵振绩面访，明载原籍广东省梅县，落籍台南县楠西乡（今台南市楠西区），记述五世代世系，为台南近山浅山区客家温氏定居的重要谱牒佐证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "楠西区楠西区"
+    },
+    "lineage": {
+      "founder": "待核（广东梅县迁台先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东梅县迁台落籍台南楠西山间盆地之客家温氏支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅县",
+          "dynastyOrPeriod": "清末至日治时期（民国72年已传5世）",
+          "detail": "广东梅县迁台落籍台南楠西山间盆地之客家温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1983年（民国72年）",
+        "title": "赵振绩面访编录台南县楠西乡梅县温氏《温氏族谱",
+        "detail": "赵振绩面访编录台南县楠西乡梅县温氏《温氏族谱》，微缩入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0026825，台南县楠西乡广东梅县支）",
+        "publisher": "台湾国家图书馆",
+        "date": "1983",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0026825，台南县楠西乡广东梅县支）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ffcc060d31a047d8a8cf75f741204344fDM3ODc20.8yuz9ntXcQ7MkRLUAbGBf8HlFc_mI5b1z4nS5EmZCpk_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "楠西梅县温氏族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0026825载原籍广东省梅县，5世代，包含地区台南县楠西乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ffcc060d31a047d8a8cf75f741204344fDM3ODc20.8yuz9ntXcQ7MkRLUAbGBf8HlFc_mI5b1z4nS5EmZCpk_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tn-zx-futougang",
+    "name": "台南市中西区佛头港与临安路温氏史迹（清知县温溶碑记与莆田温达泉支）",
+    "aliases": [
+      "臺南佛頭港溫溶碑記",
+      "臺南臨安路莆田溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台南市",
+      "中西区",
+      "佛头港/临安路片区",
+      "佛头港与临安路温氏史迹"
+    ],
+    "city": "台南市",
+    "district": "中西区",
+    "town": "佛头港/临安路片区",
+    "coordinates": {
+      "lng": 120.1955,
+      "lat": 22.999,
+      "precision": "exact",
+      "note": "台湾省台南市中西区五条港佛头港及临安路片区坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "台南市",
+      "中西区",
+      "文化资产古物",
+      "莆田温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "台南府城五条港佛头港留存清嘉庆二十一年（1816）台湾县知县温溶立《严禁佛头港货物分界独挑碑记》法定古物，同区临安路亦见国图藏《莆田迁台温氏家谱》温达泉支。",
+    "introduction": "台南市中西区五条港佛头港一带为清代台湾府城核心商港街区。据台湾文化部文化资产局国家文化资产网著录，清嘉庆二十一年（1816年），时任台湾县知县温溶奉宪立《严禁佛头港货物分界独挑碑记》，以整饬港口脚夫垄断陋规、维系府城商业秩序，今登录为台南市法定古物。此外，台湾国家图书馆家谱联合目录（登录号nclfamily0020672）另收民国68年（1979）居住台南市临安路161号温丽娟提供之《浦田（莆田）迁台温氏家谱》，载始祖温达泉由福建莆田渡台传四代，双证府城中西区温氏官宦与庶民史迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "中西区佛头港/临安路片区"
+    },
+    "lineage": {
+      "founder": "温达泉（莆田迁台支始祖）；清嘉庆台湾县知县温溶立碑",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "兼涵清代台湾县知县温溶府城佛头港治政古碑与近代福建莆田温达泉派下台南府城居户。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省莆田县（温达泉支）",
+          "dynastyOrPeriod": "清嘉庆二十一年（1816）碑记；近代临安路定居",
+          "detail": "兼涵清代台湾县知县温溶府城佛头港治政古碑与近代福建莆田温达泉派下台南府城居户。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆二十一年（1816）",
+        "title": "台湾县知县温溶奉宪立《严禁佛头港货物分界独挑",
+        "detail": "台湾县知县温溶奉宪立《严禁佛头港货物分界独挑碑记》。"
+      },
+      {
+        "period": "1979年（民国68年）",
+        "title": "台南市临安路温氏提供《浦田迁台温氏家谱》录入",
+        "detail": "台南市临安路温氏提供《浦田迁台温氏家谱》录入台湾家谱联合目录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化资产网：严禁佛头港货物分界独挑碑记（嘉庆21年台湾县知县温溶立）",
+        "publisher": "台湾文化部文化资产局",
+        "date": "2015-05-11",
+        "summary": "国家文化资产网：严禁佛头港货物分界独挑碑记（嘉庆21年台湾县知县温溶立）",
+        "url": "https://nchdb.boch.gov.tw/city/TN/assets/overview/antiquity/20150511000002/",
+        "grade": "A"
+      },
+      {
+        "title": "台湾地区家谱联合目录：《浦田(莆田?)迁台温氏家谱》（nclfamily0020672）",
+        "publisher": "台湾国家图书馆",
+        "date": "1979",
+        "summary": "台湾地区家谱联合目录：《浦田(莆田?)迁台温氏家谱》（nclfamily0020672）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2daf4c702ba74f9590468a09237c8846fDMxNzIz0.rLty_iKgbWDTrW8FYrQiptJy5bIlEeT4_MSVTGQLgJA_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "清知县温溶法定古物碑记",
+        "source": "台湾文化部国家文化资产网",
+        "status": "已核原文",
+        "detail": "登录清嘉庆二十一年（1816）台湾县知县温溶立《严禁佛头港货物分界独挑碑记》古物档案。",
+        "url": "https://nchdb.boch.gov.tw/city/TN/assets/overview/antiquity/20150511000002/"
+      },
+      {
+        "item": "临安路莆田温氏家谱",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0020672载始祖温达泉、原籍福建莆田、台南市临安路161号温氏提供。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2daf4c702ba74f9590468a09237c8846fDMxNzIz0.rLty_iKgbWDTrW8FYrQiptJy5bIlEeT4_MSVTGQLgJA_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

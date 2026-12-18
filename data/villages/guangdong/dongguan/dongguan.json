@@ -455,10 +455,10 @@
     "district": "东坑镇",
     "town": "东坑镇",
     "coordinates": {
-      "lng": 113.746262,
-      "lat": 23.046237,
-      "precision": "county",
-      "note": "东莞市参考点，非村址，不可用于导航。"
+      "lng": 113.94139,
+      "lat": 22.98889,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（东坑镇 · ID 1913188）"
     },
     "clusterGroup": "东坑镇温姓分布",
     "dialectGroup": "待考",
@@ -526,6 +526,6 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

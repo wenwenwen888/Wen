@@ -16,10 +16,10 @@
     "district": "宝塔区",
     "town": "枣园街道",
     "coordinates": {
-      "lng": 109.418,
-      "lat": 36.632,
-      "precision": "town",
-      "note": "定位至延安市宝塔区枣园街道温家沟村片区街道级坐标。"
+      "lng": 109.30864,
+      "lat": 36.6358,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家沟村 · ID 11150254）"
     },
     "clusterGroup": "陕西延安陕北温姓分布",
     "dialectGroup": "待考",
@@ -101,7 +101,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-ya-bt-wenjiagou.jpg",
@@ -125,10 +125,10 @@
     "district": "延川县",
     "town": "乾坤湾镇",
     "coordinates": {
-      "lng": 110.422,
-      "lat": 36.826,
-      "precision": "town",
-      "note": "位于延安市延川县乾坤湾镇黄土高原丘陵沟壑区，按镇域及温家塬片区标定"
+      "lng": 110.35474,
+      "lat": 36.75363,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家塬村 · ID 11150649）"
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
@@ -189,7 +189,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sn-p3-ya-yc-wenjiayuan.jpg",
@@ -381,10 +381,10 @@
     "district": "子长市",
     "town": "瓦窑堡街道",
     "coordinates": {
-      "lng": 109.675,
-      "lat": 37.143,
-      "precision": "county",
-      "note": "党史文献载为“安定县北区温家坡”，今属延安市子长市，暂按市治瓦窑堡街道坐标标定"
+      "lng": 109.60582,
+      "lat": 37.21597,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家坡 · ID 11136398）"
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
@@ -445,7 +445,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-ya-zc-wenjiapo.jpg",

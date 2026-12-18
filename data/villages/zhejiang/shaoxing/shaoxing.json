@@ -96,5 +96,96 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "zj-p4-sx-yc-wenjiawan",
+    "name": "绍兴市越城区东浦—斗门片区温家湾（温家湾湖周边聚落地名线索）",
+    "aliases": [
+      "温家湾",
+      "温家湾湖片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "绍兴市",
+      "越城区",
+      "东浦街道",
+      "温家湾片区"
+    ],
+    "city": "绍兴市",
+    "district": "越城区",
+    "town": "东浦街道",
+    "coordinates": {
+      "lng": 120.538,
+      "lat": 30.052,
+      "precision": "town",
+      "note": "越城区东浦街道参考坐标"
+    },
+    "clusterGroup": "浙东宁绍吴越温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "绍兴市",
+      "越城区",
+      "浙江温氏",
+      "绍兴越城",
+      "温家湾",
+      "地名线索",
+      "P4扫村档案"
+    ],
+    "summary": "浙江省政府网站公开的绍兴市越城区水系规划确载东浦、斗门交界处存“温家湾湖”与温家湾地片，其温姓聚居渊源待核地方志。",
+    "introduction": "温家湾（及相关水体温家湾湖）位于浙江省绍兴市越城区西北部水网平原，地处东浦街道与斗门街道交界地带、古浙东运河水系沿线。浙江省政府网站公开的绍兴水利与空间规划档案明确著录“温家湾湖”地名。江南水乡河湾多以早期沿岸聚居姓氏冠名（如本市上虞区崧厦街道原温泾村），但温家湾是否确由古代温姓家族筑湾定居得名，目前公开资料尚未见《山阴县志》或越城地名志明文考释，故审慎列为待核地名线索（已严格排除非温姓之柯桥温渎村与司马温公祠）。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "越城区东浦街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "绍兴越城区东浦、斗门交界实存“温家湾/温家湾湖”地名线索，是否源自温姓聚居待核地名志。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "浙江省政府网站绍兴水系规划档案确载越城区东浦",
+        "detail": "浙江省政府网站绍兴水系规划档案确载越城区东浦、斗门片区“温家湾湖”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "绍兴市越城区东浦、斗门片区水系及温家湾湖规划公示",
+        "publisher": "浙江省人民政府网站",
+        "date": "2022",
+        "summary": "绍兴市越城区东浦、斗门片区水系及温家湾湖规划公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM9zTFqbuNZzwxu9gFEpIvOrLwcZ4LY7iN-JkWzamTNOeGlk16n3Vlb2iXf87AvrsnTQuDkd8_MhtZHXRXY6nSvKZbxo9HRaQN6VBGYJu5jJWya7YTvTrR_G5b3RS1Sq4NFevrm8igWYB1ZaodOdn2nTLZ0HgH1BtDCR-jAprwbkAsjIbmNgFdY_QbtdQp4B1BPzlejS3xEThb4W_Ib0wDaAfIDlx4tmDZyyZDM7_3Bnjm2sI4x7-h",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "官方地名核实",
+        "source": "浙江省政府网站",
+        "status": "已核原文",
+        "detail": "官方水系规划确载越城区东浦、斗门交界存“温家湾湖”，温姓渊源待实地核查方志。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM9zTFqbuNZzwxu9gFEpIvOrLwcZ4LY7iN-JkWzamTNOeGlk16n3Vlb2iXf87AvrsnTQuDkd8_MhtZHXRXY6nSvKZbxo9HRaQN6VBGYJu5jJWya7YTvTrR_G5b3RS1Sq4NFevrm8igWYB1ZaodOdn2nTLZ0HgH1BtDCR-jAprwbkAsjIbmNgFdY_QbtdQp4B1BPzlejS3xEThb4W_Ib0wDaAfIDlx4tmDZyyZDM7_3Bnjm2sI4x7-h"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

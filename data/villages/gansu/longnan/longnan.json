@@ -298,5 +298,320 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "gs-p4-ln-wx-wenjiagou",
+    "name": "文县石鸡坝镇水磨沟村温家沟",
+    "aliases": [
+      "温家沟"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "陇南市",
+      "文县",
+      "石鸡坝镇",
+      "温家沟（水磨沟村）"
+    ],
+    "city": "陇南市",
+    "district": "文县",
+    "town": "石鸡坝镇",
+    "coordinates": {
+      "lng": 104.469395,
+      "lat": 33.059094,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "陇南市",
+      "文县",
+      "秦陇温氏",
+      "甘肃",
+      "陇南",
+      "文县破零",
+      "白龙江流域"
+    ],
+    "summary": "位于甘肃省陇南市文县石鸡坝镇，据民政部国家地名信息库记载，据查、此地最早居民为温姓人，因此而命名为温家沟，为当地有据可查的温姓聚落。",
+    "introduction": "文县石鸡坝镇水磨沟村温家沟地处甘肃省陇南市文县石鸡坝镇（东经104.4694°、北纬33.0591°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码62122222022200000029，地名类别：农村居民点）。据地名库原文记载，据查、此地最早居民为温姓人，因此而命名为温家沟。历史沿革方面，解放前由插柳乡温家沟行政村管辖，1950年后归水磨沟大队，1986年由水磨沟村村民委员会命名并报陇南地区人民政府审批得名，至今都是水磨沟村温家沟村民小组。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "文县石鸡坝镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃陇南文县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国及建国前",
+        "title": "据国家地名信息库记载，解放前由插柳乡温家沟行",
+        "detail": "据国家地名信息库记载，解放前由插柳乡温家沟行政村管辖，1950年后归水磨沟大队，1986年由水磨沟村村民委员会命名并报陇南地区人民政府审批得名，至今都是水磨沟村温家沟村民小。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62122222022200000029），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省陇南市文县温家沟（代码62122222022200000029）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省陇南市文县温家沟（代码62122222022200000029）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=8fe3d499e9de0017dc78614e7632965a&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地理节点：文县石鸡坝镇温家沟村（node/12752309631）",
+        "publisher": "OpenStreetMap",
+        "date": "2026",
+        "summary": "OpenStreetMap 地理节点：文县石鸡坝镇温家沟村（node/12752309631）",
+        "url": "https://www.openstreetmap.org/node/12752309631",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：据查、此地最早居民为温姓人，因此而命名为温家沟。；地名来历：1986年由水磨沟村村民委员会命名并报陇南地区人民政府审批得名。；历史沿革：解放前由插柳乡温家沟行政村管辖，1950年后归水磨沟大队，1986年由水磨沟村村民委员会命名并报陇南地区人民政府审批得名，至今都是水磨沟村温家沟村民小组。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=8fe3d499e9de0017dc78614e7632965a&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "OSM 坐标互证",
+        "source": "OpenStreetMap",
+        "status": "已核原文",
+        "detail": "OSM node/12752309631 标注文县石鸡坝镇温家沟村（104.4693, 33.0587），与民政部地名库重合。",
+        "url": "https://www.openstreetmap.org/node/12752309631"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-ln-lx-mahe-wjw",
+    "name": "礼县马河乡温家湾",
+    "aliases": [
+      "温家湾"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "陇南市",
+      "礼县",
+      "马河乡",
+      "温家湾（马河乡）"
+    ],
+    "city": "陇南市",
+    "district": "礼县",
+    "town": "马河乡",
+    "coordinates": {
+      "lng": 105.455262,
+      "lat": 34.315703,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "陇南市",
+      "礼县",
+      "秦陇温氏",
+      "甘肃",
+      "陇南",
+      "礼县新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于甘肃省陇南市礼县马河乡，据民政部国家地名信息库记载，因有温姓居住及周边环境而得名，为当地有据可查的温姓聚落。",
+    "introduction": "礼县马河乡温家湾地处甘肃省陇南市礼县马河乡（东经105.4553°、北纬34.3157°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家湾”（地名代码62122620322200000059，地名类别：农村居民点）。据地名库原文记载，因有温姓居住及周边环境而得名。历史沿革方面，约定俗成、群众惯用，自地名起，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "礼县马河乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃陇南礼县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，约定俗成、群众惯用，自",
+        "detail": "据国家地名信息库记载，约定俗成、群众惯用，自地名起，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62122620322200000059），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省陇南市礼县温家湾（代码62122620322200000059）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省陇南市礼县温家湾（代码62122620322200000059）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=5f690efeb13814074fda5cbcb64b3a64&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 地理实体记录：Wenjiawan（礼县马河乡温家湾，ID 10429633）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiawan（礼县马河乡温家湾，ID 10429633）",
+        "url": "https://www.geonames.org/10429633/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因有温姓居住及周边环境而得名。；地名来历：因其该地有居民居住及地理位置而名。；历史沿革：约定俗成、群众惯用，自地名起，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=5f690efeb13814074fda5cbcb64b3a64&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "GeoNames 坐标互证",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 10429633 标注礼县马河乡温家湾（105.455, 34.3147）。",
+        "url": "https://www.geonames.org/10429633/"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-ln-lx-yacheng-wjh",
+    "name": "礼县崖城镇温家河",
+    "regionPath": [
+      "甘肃省",
+      "陇南市",
+      "礼县",
+      "崖城镇",
+      "温家河"
+    ],
+    "city": "陇南市",
+    "district": "礼县",
+    "town": "崖城镇",
+    "coordinates": {
+      "lng": 105.183,
+      "lat": 34.3401,
+      "precision": "exact",
+      "note": "GeoNames ID 10429573 / OSM node/4932146393 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "陇南市",
+      "礼县",
+      "秦陇温氏",
+      "甘肃",
+      "陇南",
+      "礼县新点",
+      "西汉水流域"
+    ],
+    "summary": "位于陇南市礼县崖城镇西汉水上游谷地，GeoNames与OSM均收录居民点“温家河”及精确坐标，为礼县温氏聚落新添据点。",
+    "introduction": "温家河位于甘肃省陇南市礼县崖城镇境内（东经105.1830°、北纬34.3401°），与已建档的草坪乡中山村温家湾及马河乡温家湾分属不同乡镇。GeoNames地理实体库（ID 10429573）与OpenStreetMap（node/4932146393）均收录其自然村名“温家河”（Wenjiahe），为礼县西汉水流域温氏聚落的实测地理坐标点。具体迁徙世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "礼县崖城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃陇南礼县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "GeoNames（ID 10429573）与",
+        "detail": "GeoNames（ID 10429573）与OpenStreetMap（node/4932146393）收录礼县崖城镇温家河。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Wenjiahe（礼县崖城镇温家河，ID 10429573）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiahe（礼县崖城镇温家河，ID 10429573）",
+        "url": "https://www.geonames.org/10429573/",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地理节点：礼县崖城镇温家河（node/4932146393）",
+        "publisher": "OpenStreetMap",
+        "date": "2026",
+        "summary": "OpenStreetMap 地理节点：礼县崖城镇温家河（node/4932146393）",
+        "url": "https://www.openstreetmap.org/node/4932146393",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "双库聚落定位核验",
+        "source": "GeoNames / OpenStreetMap",
+        "status": "已核原文",
+        "detail": "确认礼县崖城镇温家河实测坐标为105.1830, 34.3401。",
+        "url": "https://www.openstreetmap.org/node/4932146393"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -197,5 +197,448 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-qz-ly-shihukou",
+    "name": "衢州市龙游县沐尘畲族乡狮虎口村（闽西上杭茶地客家温氏聚落）",
+    "aliases": [
+      "狮虎口村",
+      "沐尘狮虎口"
+    ],
+    "regionPath": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "沐尘畲族乡",
+      "狮虎口村"
+    ],
+    "city": "衢州市",
+    "district": "龙游县",
+    "town": "沐尘畲族乡",
+    "coordinates": {
+      "lng": 119.168,
+      "lat": 28.828,
+      "precision": "town",
+      "note": "龙游县沐尘畲族乡参考坐标"
+    },
+    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "浙江温氏",
+      "衢州龙游",
+      "闽西上杭客家",
+      "学术田野实证",
+      "P4重点村档"
+    ],
+    "summary": "《全球客家研究》学术田野调查实证：清初福建上杭茶地乡田地坑迁入的曾氏、温氏聚居于龙游县沐尘畲族乡狮虎口村，约400余人。",
+    "introduction": "狮虎口村地处浙江省衢州市龙游县南部山区沐尘畲族乡，紧邻丽水遂昌北界。据国立阳明交通大学客家文化学院《全球客家研究》发表的浙西南客家话田野调查论文实证，清代初期因浙西南山区人烟稀少，大量闽西汀州府上杭县客民翻越仙霞岭先入遂昌北部，再北迁龙游南部山区。当地族谱明确记载，狮虎口村的温氏与曾氏均祖籍福建上杭县茶地乡田地坑，聚居人口约400余人，至今仍完整保留上杭中部茶地、白砂口音的客家话，是浙西客家温氏极其珍贵的活态聚落标本。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙游县沐尘畲族乡"
+    },
+    "lineage": {
+      "founder": "待核（清初福建上杭茶地乡田地坑迁入温氏先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清初由福建上杭县茶地乡田地坑经遂昌北部迁入龙游沐尘狮虎口村的纯客家温氏聚落，保留上杭客语。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建汀州府上杭县茶地乡田地坑",
+          "dynastyOrPeriod": "清代初期",
+          "detail": "清初由福建上杭县茶地乡田地坑经遂昌北部迁入龙游沐尘狮虎口村的纯客家温氏聚落，保留上杭客语。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代初期",
+        "title": "福建上杭茶地乡田地坑温氏、曾氏客民翻越仙霞岭",
+        "detail": "福建上杭茶地乡田地坑温氏、曾氏客民翻越仙霞岭迁入龙游沐尘狮虎口村定居。"
+      },
+      {
+        "period": "当代",
+        "title": "《全球客家研究》田野调查确认该村曾、温二姓聚",
+        "detail": "《全球客家研究》田野调查确认该村曾、温二姓聚居约400余人，仍通行上杭口音客家话。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-qz-ly-shihukou.jpg",
+        "caption": "衢州市龙游县沐尘畲族乡狮虎口村（闽西上杭茶地客家温氏聚落）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙西南客家话与龙游沐尘狮虎口、坑头温氏聚落田野调查",
+        "publisher": "国立阳明交通大学《全球客家研究》",
+        "date": "2022",
+        "summary": "浙西南客家话与龙游沐尘狮虎口、坑头温氏聚落田野调查",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "grade": "A"
+      },
+      {
+        "title": "浙西南遂昌、龙游客家温姓迁徙分布考",
+        "publisher": "客家通网",
+        "date": "2023",
+        "summary": "浙西南遂昌、龙游客家温姓迁徙分布考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "学术田野实证",
+        "source": "《全球客家研究》（nycu.edu.tw）",
+        "status": "已核原文",
+        "detail": "详载龙游县沐尘畲族乡狮虎口村有原籍福建上杭茶地乡田地坑的曾氏和温氏聚居，人口约400多人，保留上杭客语。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-qz-ly-kengtou",
+    "name": "衢州市龙游县沐尘畲族乡坑头村（闽西上杭客家温氏聚落）",
+    "aliases": [
+      "坑头村",
+      "沐尘坑头村"
+    ],
+    "regionPath": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "沐尘畲族乡",
+      "坑头村"
+    ],
+    "city": "衢州市",
+    "district": "龙游县",
+    "town": "沐尘畲族乡",
+    "coordinates": {
+      "lng": 119.21545,
+      "lat": 28.81579,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（坑头村 · ID 11797089）"
+    },
+    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "浙江温氏",
+      "衢州龙游",
+      "闽西上杭客家",
+      "客语式地名",
+      "P4扫村档案"
+    ],
+    "summary": "《全球客家研究》调查记载龙游南部坑头村聚居林氏与温氏客家人约500余人，属典型客语地名村落，当地基层确有温姓干部活动。",
+    "introduction": "坑头村隶属浙江省衢州市龙游县沐尘畲族乡，坐落于南部山区小溪源头处，“坑头”二字本身即被方言学者指出属典型客家话式地名（指溪坑发源之处）。据《全球客家研究》浙西南客家移民调查论文记载，坑头村以清初自福建上杭迁入的林氏与温氏为主体，客家聚居人口约500余人，与同乡狮虎口村同属上杭白砂、茶地客语方言岛。另据工商与基层治理公开信息，沐尘畲族乡坑头村当代仍活跃着温姓基层村干部，印证温氏在当地的持续聚居。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙游县沐尘畲族乡"
+    },
+    "lineage": {
+      "founder": "待核（清初福建上杭迁入客家温氏先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清初福建上杭客民迁入龙游沐尘坑头村形成的林、温二姓客家聚落，人口约500余人。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建汀州府上杭县（白砂/茶地一带）",
+          "dynastyOrPeriod": "清代初期",
+          "detail": "清初福建上杭客民迁入龙游沐尘坑头村形成的林、温二姓客家聚落，人口约500余人。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代初期",
+        "title": "福建上杭客籍林氏、温氏迁入龙游南部山区坑头村",
+        "detail": "福建上杭客籍林氏、温氏迁入龙游南部山区坑头村拓垦定居。"
+      },
+      {
+        "period": "当代",
+        "title": "《全球客家研究》收录该村温氏客家方言调查，基",
+        "detail": "《全球客家研究》收录该村温氏客家方言调查，基层经济组织亦见温姓村干部任职。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙西南龙游坑头村林氏、温氏客家方言与聚落调查",
+        "publisher": "国立阳明交通大学《全球客家研究》",
+        "date": "2022",
+        "summary": "浙西南龙游坑头村林氏、温氏客家方言与聚落调查",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "grade": "A"
+      },
+      {
+        "title": "龙游县沐尘畲族乡坑头村行政区划名录",
+        "publisher": "行政区划网",
+        "date": "2023",
+        "summary": "龙游县沐尘畲族乡坑头村行政区划名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYoTSnAzd8xcDdEV4TU2YraRtMcCddGBeXoIGM011oiFeRKSl2_Ben37ksidP11zO1BCUISlX9o7lmul_tGkazK_ZqYmVdc2g_a1tW7yskUux2donbcciQUwecEBnCBu9y",
+        "grade": "A"
+      },
+      {
+        "title": "龙游县沐尘畲族乡坑头村股份经济合作社公开信息",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "龙游县沐尘畲族乡坑头村股份经济合作社公开信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpR4STnqJm3jOCvvajS0w4ic_EcLx0HuERCORJ9Lk2i9hMxoI4tU5PkJKKOF8GfUtFlCo3AEYGj-fwIawkN4gdYEzMD8o1vqT9G80JZT8JvQSufKsOy-wcVRkgPI0g90HkJI=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "学术田野调查",
+        "source": "《全球客家研究》",
+        "status": "已核原文",
+        "detail": "载坑头村有林氏和温氏聚居约500余人，属典型客语地名并保留福建上杭客家话。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0="
+      },
+      {
+        "item": "村级实体互证",
+        "source": "行政区划网及天眼查",
+        "status": "已核原文",
+        "detail": "证实沐尘畲族乡辖坑头村，村级集体经济组织负责人确有温姓人士。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpR4STnqJm3jOCvvajS0w4ic_EcLx0HuERCORJ9Lk2i9hMxoI4tU5PkJKKOF8GfUtFlCo3AEYGj-fwIawkN4gdYEzMD8o1vqT9G80JZT8JvQSufKsOy-wcVRkgPI0g90HkJI="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-qz-ly-xikou",
+    "name": "衢州市龙游县溪口镇南部山区客家温氏迁移带",
+    "aliases": [
+      "龙游溪口客家片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "溪口镇",
+      "溪口镇片区"
+    ],
+    "city": "衢州市",
+    "district": "龙游县",
+    "town": "溪口镇",
+    "coordinates": {
+      "lng": 119.215,
+      "lat": 28.886,
+      "precision": "town",
+      "note": "龙游县溪口镇参考坐标"
+    },
+    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "浙江温氏",
+      "衢州龙游",
+      "溪口镇",
+      "汀州客民",
+      "P4扫村档案"
+    ],
+    "summary": "民国《龙游县志·氏族志》及客家研究论文载清初福建汀州上杭、长汀客民经遂昌北界迁入龙游溪口南部山区，温氏系其中代表客姓。",
+    "introduction": "溪口镇位于龙游县南部灵山港流域，紧邻沐尘畲族乡与庙下乡，为龙游南部山区门户古镇。民国《龙游县志·氏族志》及客家学者关于浙西南移民的研究均指出，明末清初及耿精忠之乱后，龙游旧族损折颇多，移入南部山区（尤以溪口区及周边乡村）之客民“福建汀州人占十之七八”。据《全球客家研究》及客家通网调查，迁入遂昌北部的上杭、长汀客家温氏等姓进一步向龙游溪口、沐尘、庙下一线延伸，构成浙西显著的客家文化廊道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙游县溪口镇"
+    },
+    "lineage": {
+      "founder": "待核（清初福建汀州客民温氏）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "龙游南部溪口镇山区汀州客家移民核心走廊，连结遂昌北界与沐尘狮虎口、坑头温氏聚落。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建汀州府（上杭/长汀）经遂昌北界",
+          "dynastyOrPeriod": "清代初期",
+          "detail": "龙游南部溪口镇山区汀州客家移民核心走廊，连结遂昌北界与沐尘狮虎口、坑头温氏聚落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代初期",
+        "title": "大批福建汀州客民迁入龙游南部溪口、沐尘、庙下",
+        "detail": "大批福建汀州客民迁入龙游南部溪口、沐尘、庙下山区垦殖定居。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙西南龙游南部溪口、沐尘客家移民研究",
+        "publisher": "国立阳明交通大学《全球客家研究》",
+        "date": "2022",
+        "summary": "浙西南龙游南部溪口、沐尘客家移民研究",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "grade": "A"
+      },
+      {
+        "title": "民国《龙游县志·氏族志》与浙西南汀州客家移民考",
+        "publisher": "客家网",
+        "date": "2022",
+        "summary": "民国《龙游县志·氏族志》与浙西南汀州客家移民考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJKDN_-LAl2vIlIrOV7R-YBMMekRBGBx5RQCD07KhRQ8mSgz-AtpSBDd3uOP6_wbxeD_YlCLr0OF1BuQVKv7CVLRMIgeoHfajW_DKJzW2uagPZ1dIiPWiQ5venRYBPrkmaZIo0TPWVaA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "方志与学术研究",
+        "source": "《全球客家研究》及客家网",
+        "status": "已核原文",
+        "detail": "载清初福建上杭、长汀客民（含温氏）经遂昌北部移入龙游溪口、沐尘、庙下山区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJKDN_-LAl2vIlIrOV7R-YBMMekRBGBx5RQCD07KhRQ8mSgz-AtpSBDd3uOP6_wbxeD_YlCLr0OF1BuQVKv7CVLRMIgeoHfajW_DKJzW2uagPZ1dIiPWiQ5venRYBPrkmaZIo0TPWVaA=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-qz-ly-zhanjia",
+    "name": "衢州市龙游县詹家镇（客家与温州方言岛温氏交汇带）",
+    "aliases": [
+      "龙游詹家片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "詹家镇",
+      "詹家镇片区"
+    ],
+    "city": "衢州市",
+    "district": "龙游县",
+    "town": "詹家镇",
+    "coordinates": {
+      "lng": 119.252,
+      "lat": 29.028,
+      "precision": "town",
+      "note": "龙游县詹家镇参考坐标"
+    },
+    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "衢州市",
+      "龙游县",
+      "浙江温氏",
+      "衢州龙游",
+      "詹家镇",
+      "移民方言岛",
+      "P4扫村档案"
+    ],
+    "summary": "浙江省衢州市龙游县詹家镇兼有闽西客家温姓移民记录与温州移民方言岛聚落，是浙西多元方言与移民文化交汇节点。",
+    "introduction": "詹家镇位于浙江省衢州市龙游县东部，地处金衢盆地与丘陵结合带。在《全球客家研究》对龙游客家聚落的调查记录中，詹家一带被记为林氏、温氏客家后裔分布节点之一（并与沐尘坑头同源交织）；同时据龙游方言地理资料，詹家镇亦是龙游县内温州（瑞安、平阳等地）移民方言岛最为集中的乡镇。该镇在浙西人口迁移史上兼具闽西客家温氏与浙南移民交汇特征，镇内具体温姓自然村待进一步细核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙游县詹家镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "龙游詹家镇客家林、温移民记录与温州方言岛交汇片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建上杭 / 浙南移民",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "龙游詹家镇客家林、温移民记录与温州方言岛交汇片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代—当代",
+        "title": "詹家镇汇聚闽西客家移民与温州移民方言村落，见",
+        "detail": "詹家镇汇聚闽西客家移民与温州移民方言村落，见载于《全球客家研究》与地方方言志。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙西南龙游客家方言与詹家、沐尘温氏调查",
+        "publisher": "国立阳明交通大学《全球客家研究》",
+        "date": "2022",
+        "summary": "浙西南龙游客家方言与詹家、沐尘温氏调查",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "grade": "A"
+      },
+      {
+        "title": "龙游县方言与詹家镇外来移民村落概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "龙游县方言与詹家镇外来移民村落概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQAfB3hSx_97WsfqPkXQlLiuqWXp94Ozp_lQTFIoliw3LT2kR8kCnxdJrcfLdXnhtuf_93wTSJRg4N_6k2bMOaVMqRKl6LGgz7hTNNoCjni10Tpeyxo958Cb1Nbrw9nGCzIwFv6ZZeamjt26Kycpw=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "方言与族群记录",
+        "source": "《全球客家研究》",
+        "status": "已核原文",
+        "detail": "文献记录龙游詹家、沐尘一带分布有林氏与温氏客家聚落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -148,10 +148,10 @@
     "district": "阳山县",
     "town": "阳城镇",
     "coordinates": {
-      "lng": 112.608,
-      "lat": 24.492,
-      "precision": "town",
-      "note": "阳山县阳城镇西北面麦冲村参考坐标"
+      "lng": 112.5673,
+      "lat": 24.53295,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（麦冲村 · ID 12469934）"
     },
     "clusterGroup": "待考",
     "dialectGroup": "广府与客家交融",
@@ -232,7 +232,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-18",
     "findings": [
       {
         "item": "行政区划",

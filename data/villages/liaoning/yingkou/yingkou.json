@@ -14,10 +14,10 @@
       "贵子沟村温家沟"
     ],
     "coordinates": {
-      "lng": 122.712,
-      "lat": 40.156,
-      "precision": "town",
-      "note": "采用营口市盖州市东南部万福镇贵子沟村（赤山风景区脚下，WGS-84）参考坐标，覆盖温家沟自然屯及县保“温家沟崔家大院”"
+      "lng": 122.60396,
+      "lat": 40.11221,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家沟 · ID 7886320）"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
@@ -113,7 +113,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-yk-gz-wjg.jpg",
@@ -122,5 +122,311 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-yk-gz-wentun",
+    "name": "营口市盖州市陈屯镇温屯",
+    "aliases": [
+      "温屯",
+      "盖州温屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "营口市",
+      "盖州市",
+      "陈屯镇",
+      "温屯"
+    ],
+    "city": "营口市",
+    "district": "盖州市",
+    "town": "陈屯镇",
+    "coordinates": {
+      "lng": 122.301,
+      "lat": 40.0251,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（盖州市陈屯镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "营口市",
+      "盖州市",
+      "胶辽闯关东",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省营口市盖州市南部陈屯镇熊岳河—碧流河分水丘陵带，系GeoNames实录传统“温屯”聚落。",
+    "introduction": "温屯坐落于辽宁省营口市盖州市南境陈屯镇盖亮线与熊城线沿线丘陵区。盖州古称盖州卫、盖平县，明代军屯与清代胶东、冀东移民交织，境内以单姓加“屯”命名的传统聚落多具较早建屯历史。本屯见录于 GeoNames 中国地名库（7885633），距东侧既有万福镇贵子沟村温家沟逾二十七公里，属独立温姓聚落，具体世系与明清盖平温氏渊源待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "盖州市陈屯镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省营口市盖州市陈屯镇管辖范围，地理坐标",
+        "detail": "属辽宁省营口市盖州市陈屯镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "陈屯镇政区概况（辽宁省营口市盖州市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "陈屯镇政区概况（辽宁省营口市盖州市）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E5%B1%AF%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温屯",
+        "url": "https://www.geonames.org/7885633",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温屯”，坐标 (122.301, 40.0251)，与盖州市陈屯镇空间方位吻合。",
+        "url": "https://www.geonames.org/7885633"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-yk-gz-yangyun",
+    "name": "营口市盖州市杨运镇温家沟",
+    "aliases": [
+      "温家沟",
+      "杨运温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "营口市",
+      "盖州市",
+      "杨运镇",
+      "温家沟"
+    ],
+    "city": "营口市",
+    "district": "盖州市",
+    "town": "杨运镇",
+    "coordinates": {
+      "lng": 122.24456,
+      "lat": 40.08935,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（盖州市杨运镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "营口市",
+      "盖州市",
+      "胶辽闯关东",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省营口市盖州市西南部杨运镇果乡丘陵带，距陈屯镇温屯约九公里，系GeoNames实录自然村。",
+    "introduction": "温家沟位于辽宁省营口市盖州市杨运镇熊城线沿线丘陵地带，东近千山余脉，西距渤海辽东湾海岸不远。杨运镇为辽南知名苹果与山果产区，丘陵谷地多清代成村的胶东移民聚落。该村获 GeoNames 中国地名数据库（7885552）精确坐标著录，与陈屯镇温屯、什字街镇温家沟及万福镇温家沟共同显示盖州南部山地温姓分布之密集，具体支派待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "盖州市杨运镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省营口市盖州市杨运镇管辖范围，地理坐标",
+        "detail": "属辽宁省营口市盖州市杨运镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "杨运镇政区概况（辽宁省营口市盖州市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "杨运镇政区概况（辽宁省营口市盖州市）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E8%BF%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家沟",
+        "url": "https://www.geonames.org/7885552",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家沟”，坐标 (122.24456, 40.08935)，与盖州市杨运镇空间方位吻合。",
+        "url": "https://www.geonames.org/7885552"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-yk-gz-shizijie",
+    "name": "营口市盖州市什字街镇温家沟",
+    "aliases": [
+      "温家沟",
+      "什字街温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "营口市",
+      "盖州市",
+      "什字街镇",
+      "温家沟"
+    ],
+    "city": "营口市",
+    "district": "盖州市",
+    "town": "什字街镇",
+    "coordinates": {
+      "lng": 122.371,
+      "lat": 40.0143,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（盖州市什字街镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "营口市",
+      "盖州市",
+      "胶辽闯关东",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省营口市盖州市南部什字街镇浅山区，东接万福镇、西邻陈屯镇，系GeoNames实录独立山谷聚落。",
+    "introduction": "温家沟坐落于辽宁省营口市盖州市什字街镇北土线沿线山地沟谷中，西距陈屯镇温屯约六公里，东北距既有万福镇贵子沟村温家沟约二十二公里。该村见录于 GeoNames 中国地名库（7886236），在营口盖州南部形成独立的温姓沟谷聚落锚点，其建村时代及与周边温屯、温家沟是否存在同宗分迁关系，尚待查阅《盖平县志》及地方谱牒复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "盖州市什字街镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省营口市盖州市什字街镇管辖范围，地理坐",
+        "detail": "属辽宁省营口市盖州市什字街镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "什字街镇政区概况（辽宁省营口市盖州市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "什字街镇政区概况（辽宁省营口市盖州市）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BB%80%E5%AD%97%E8%A1%97%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家沟",
+        "url": "https://www.geonames.org/7886236",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家沟”，坐标 (122.371, 40.0143)，与盖州市什字街镇空间方位吻合。",
+        "url": "https://www.geonames.org/7886236"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

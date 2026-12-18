@@ -122,10 +122,10 @@
     "district": "唐县",
     "town": "北罗镇",
     "coordinates": {
-      "lng": 114.95,
-      "lat": 38.68,
-      "precision": "town",
-      "note": "保定市唐县北罗镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 114.85172,
+      "lat": 38.68715,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 1912787）"
     },
     "clusterGroup": "保定太行山麓温姓聚落群",
     "dialectGroup": "待考",
@@ -207,7 +207,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-bd-gbd-wenjiatun",
@@ -227,10 +227,10 @@
     "district": "高碑店市",
     "town": "东盛街道",
     "coordinates": {
-      "lng": 115.895,
-      "lat": 39.328,
-      "precision": "town",
-      "note": "定位至保定市高碑店市东盛街道温家屯村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.91019,
+      "lat": 39.30882,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯村 · ID 9641350）"
     },
     "clusterGroup": "河北保定温姓分布",
     "dialectGroup": "待考",
@@ -307,7 +307,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-bd-jx-wentun",
@@ -327,10 +327,10 @@
     "district": "竞秀区",
     "town": "大马坊乡",
     "coordinates": {
-      "lng": 115.425,
-      "lat": 38.912,
-      "precision": "town",
-      "note": "定位至保定市竞秀区大马坊乡温屯村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.3823,
+      "lat": 38.95079,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屯村 · ID 12650721）"
     },
     "clusterGroup": "河北保定温姓分布",
     "dialectGroup": "待考",
@@ -407,7 +407,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-bd-ls-wenxinzhuang",
@@ -427,10 +427,10 @@
     "district": "涞水县",
     "town": "义安镇",
     "coordinates": {
-      "lng": 115.685,
-      "lat": 39.422,
-      "precision": "town",
-      "note": "定位至保定市涞水县义安镇温辛庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.80144,
+      "lat": 39.36958,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温辛庄村 · ID 9641398）"
     },
     "clusterGroup": "河北保定温姓分布",
     "dialectGroup": "待考",
@@ -508,6 +508,508 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-bd-gb-wenjiazuo",
+    "name": "高碑店市肖官营镇温家佐村",
+    "aliases": [
+      "温家佐"
+    ],
+    "regionPath": [
+      "河北省",
+      "保定市",
+      "高碑店市",
+      "肖官营镇",
+      "温家佐村"
+    ],
+    "city": "保定市",
+    "district": "高碑店市",
+    "town": "肖官营镇",
+    "coordinates": {
+      "lng": 116.0416,
+      "lat": 39.35829,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家佐村 · ID 9641256）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "保定市",
+      "高碑店市",
+      "燕赵温氏",
+      "保定高碑店",
+      "行政村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省保定市高碑店市肖官营镇的行政村，以“温家佐”冠名，与同市东盛街道温家屯村遥相呼应，系冀中平原北部高碑店域内重要温姓建制村。",
+    "introduction": "温家佐村隶属于河北省保定市代管高碑店市肖官营镇，地处冀中平原北部拒马河、白沟河冲积平原之间，周边与善巨庄村、龙湾村、潘家营村、阎家营村等传统村落相邻。高碑店市旧称新城县，明初以来为京南重要屯垦与移民安插区，“温家佐”与同市东盛街道“温家屯”共同保存了温姓家族在京南冀中开村置庄的地名印记，现为肖官营镇下辖稳定行政村，具体始迁祖与建村纪年待结合《高碑店市地名志》进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "高碑店市肖官营镇",
+      "description": "暂未见公开宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "高碑店市肖官营镇以温姓命名的传统行政村，与同市东盛街道温家屯村共处京南温氏分布带。",
+      "generationPoem": [],
+      "generationPoemNote": "待核新城/高碑店温氏谱牒"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为河北省保定市高碑店市肖官营镇下辖行政村（",
+        "detail": "列为河北省保定市高碑店市肖官营镇下辖行政村（温家佐村）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "肖官营镇（高碑店市）行政区划名录（含温家佐村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "肖官营镇（高碑店市）行政区划名录（含温家佐村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTgigDiACLfc8sZRivMxE0kKDeGY0LppNz9PKBcZWqTDZGRKrjT8BHsjOCCqXVks3Z-P1Zu0M632VG-PJ3lXrIvM4tNWWYuM_TXAG4XzXjDrU4ZLim4NSEtGQ5TPPvu_v9S67JV7o_YYo2nT4C07dsvOYwdh_cGY=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建档核验",
+        "source": "维基百科·肖官营镇行政区划",
+        "status": "已核原文",
+        "detail": "确认温家佐村为河北省保定市高碑店市肖官营镇正式下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTgigDiACLfc8sZRivMxE0kKDeGY0LppNz9PKBcZWqTDZGRKrjT8BHsjOCCqXVks3Z-P1Zu0M632VG-PJ3lXrIvM4tNWWYuM_TXAG4XzXjDrU4ZLim4NSEtGQ5TPPvu_v9S67JV7o_YYo2nT4C07dsvOYwdh_cGY="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-bd-dx-houcunying-nandi",
+    "name": "定兴县定兴镇侯村营村南地",
+    "aliases": [
+      "侯村营南地",
+      "南地"
+    ],
+    "regionPath": [
+      "河北省",
+      "保定市",
+      "定兴县",
+      "定兴镇",
+      "侯村营村南地"
+    ],
+    "city": "保定市",
+    "district": "定兴县",
+    "town": "定兴镇",
+    "coordinates": {
+      "lng": 115.81,
+      "lat": 39.26,
+      "precision": "town",
+      "note": "定兴镇参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "河北省",
+      "保定市",
+      "定兴县",
+      "燕赵温氏",
+      "保定定兴",
+      "清道光迁居",
+      "P4扫村档案"
+    ],
+    "summary": "隶属河北省保定市定兴县定兴镇侯村营村的自然聚落片区，据定兴县地名史料记载，清道光年间温姓与张、肖二姓自外地迁居侯村营村南侧形成“南地”。",
+    "introduction": "侯村营村南地位于河北省保定市定兴县定兴镇辖区内，紧邻高碑店市与易县。据定兴县地名沿革资料记载，清代道光年间（1821—1850年），温姓、张姓、肖姓三户人家由外地迁徙至侯村营村之南侧搭庐定居、开荒耕种，因坐落于主村正南方向，渐成相对独立的聚落片区，当地遂称“南地”。该记录为清代中后期直隶保定府北部京畿沿线温姓民间迁徙建居提供了确切年代与落脚坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "定兴县定兴镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清道光年间温姓与张、肖二姓三户迁居侯村营村南侧，形成“南地”自然聚落。",
+      "generationPoem": [],
+      "generationPoemNote": "待核定兴温氏家乘"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光年间（1821—1850年）",
+        "title": "温、张、肖三姓人家由外地迁居定兴县侯村营村南",
+        "detail": "温、张、肖三姓人家由外地迁居定兴县侯村营村南侧定居，称“南地”。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属河北省保定市定兴县定兴镇侯村营村管辖",
+        "detail": "隶属河北省保定市定兴县定兴镇侯村营村管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "定兴县定兴镇侯村营村及南地村名由来考述",
+        "publisher": "搜狐网地方文史",
+        "date": "2023",
+        "summary": "定兴县定兴镇侯村营村及南地村名由来考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAV-IBuPPXt3KPWS-m0wl9yNj9UdvkbNZhcttWkmkpjtDeVQHtg0Y2efsbnvdc0PFid3bTqhsSQBIpZtXsZZYpmXReaOPlKUvmQSogMIGwZYsllQHKdrlutYc8XOY=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清道光温姓迁居核验",
+        "source": "定兴县地名由来资料",
+        "status": "已核原文",
+        "detail": "载明清道光年间（1821—1850年）温、张、肖三户迁居定兴镇侯村营村之南形成“南地”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAV-IBuPPXt3KPWS-m0wl9yNj9UdvkbNZhcttWkmkpjtDeVQHtg0Y2efsbnvdc0PFid3bTqhsSQBIpZtXsZZYpmXReaOPlKUvmQSogMIGwZYsllQHKdrlutYc8XOY="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-bd-lx-liwuxibeijie",
+    "name": "蠡县蠡吾镇西北街（温家戳脚故里）",
+    "aliases": [
+      "蠡县西北街",
+      "温敬铭故里"
+    ],
+    "regionPath": [
+      "河北省",
+      "保定市",
+      "蠡县",
+      "蠡吾镇",
+      "西北街（温氏武学世家）"
+    ],
+    "city": "保定市",
+    "district": "蠡县",
+    "town": "蠡吾镇",
+    "coordinates": {
+      "lng": 115.56931,
+      "lat": 38.49109,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（西北街村 · ID 12578386）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "保定市",
+      "蠡县",
+      "燕赵温氏",
+      "保定蠡县",
+      "温家戳脚",
+      "P4重点村档"
+    ],
+    "summary": "位于河北省保定市蠡县蠡吾镇西北街，系中国传统武术“戳脚”温家流派（枝子门）一代宗师、武汉体育学院教授温敬铭祖居与出生地，具独特冀中温氏武学世家底蕴。",
+    "introduction": "蠡吾镇西北街地处河北省保定市蠡县古县城核心片区。蠡县素称“中国武术之乡”，传统拳术“戳脚”在当地薪火相传，其中“温家流派（枝子门）”在近现代华北武林独树一帜。著名武术家、教育家、武汉体育学院教授温敬铭即生于蠡县蠡吾镇西北街。该街区温氏一脉将冀中传统乡土武学发扬至全国体育院校与武术界，成为保定冀中平原极具文化辨识度的温氏世家地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蠡县蠡吾镇",
+      "description": "无宗祠记载；存温家戳脚武学非遗传承脉络"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "保定蠡县蠡吾镇西北街温氏武学世家，代表人物为戳脚温家流派宗师温敬铭。",
+      "generationPoem": [],
+      "generationPoemNote": "待核蠡县温氏族谱"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "直隶保定府蠡县（今保定市蠡县）",
+          "dynastyOrPeriod": "清代以前",
+          "detail": "保定蠡县蠡吾镇西北街温氏武学世家，代表人物为戳脚温家流派宗师温敬铭。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末至民国",
+        "title": "蠡县温家戳脚（枝子门）在冀中流传，武术名家温",
+        "detail": "蠡县温家戳脚（枝子门）在冀中流传，武术名家温敬铭出生于蠡吾镇西北街。"
+      },
+      {
+        "period": "当代",
+        "title": "戳脚列入传统武术传承体系，蠡县西北街作为温敬",
+        "detail": "戳脚列入传统武术传承体系，蠡县西北街作为温敬铭故里与温家戳脚源地载入地方文史。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-bd-lx-liwuxibeijie.jpg",
+        "caption": "蠡县蠡吾镇西北街（温家戳脚故里）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温敬铭词条（载出生于河北蠡县西北街）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温敬铭词条（载出生于河北蠡县西北街）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLtMTVIhxWQzdacbfa9dUSFIfURmkiSXwMikOy2g9dFXmyfcSeXxTnF8Atp-6tFYjjSFaVaDQvLP9SGyDMhF64SyqJHRqQfxuhW-LIB25rUURloQOoVu_rWbuCYwME1SU0YeunnKFzHy5y9rt8_gE=",
+        "grade": "A"
+      },
+      {
+        "title": "蠡县传统武术戳脚温家流派与温敬铭事略",
+        "publisher": "搜狐网",
+        "date": "2023",
+        "summary": "蠡县传统武术戳脚温家流派与温敬铭事略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Nzx3rZ-M-szektttMQlk-YL_R_hSbNqB9kzl5bVa11dAzTKCdweFlGl7dnbyYoOMiSUaVwIIlbFmvzwXYiJVfxpnLP7OYzr_x4rdz0bSvgh54SbhPAww7qoEP-77A==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "温氏世家故里核验",
+        "source": "维基百科·温敬铭词条",
+        "status": "已核原文",
+        "detail": "确证武术名家温敬铭出生于河北省保定市蠡县县城（蠡吾镇）西北街。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLtMTVIhxWQzdacbfa9dUSFIfURmkiSXwMikOy2g9dFXmyfcSeXxTnF8Atp-6tFYjjSFaVaDQvLP9SGyDMhF64SyqJHRqQfxuhW-LIB25rUURloQOoVu_rWbuCYwME1SU0YeunnKFzHy5y9rt8_gE="
+      },
+      {
+        "item": "戳脚温家流派核验",
+        "source": "搜狐网·蠡县武术文化资料",
+        "status": "已核原文",
+        "detail": "确认蠡县戳脚存在“温家流派（枝子门）”，温敬铭为其代表性宗师。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Nzx3rZ-M-szektttMQlk-YL_R_hSbNqB9kzl5bVa11dAzTKCdweFlGl7dnbyYoOMiSUaVwIIlbFmvzwXYiJVfxpnLP7OYzr_x4rdz0bSvgh54SbhPAww7qoEP-77A=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-bd-qy-wenjiaqiao",
+    "name": "清苑区唐河下游温家桥旧地",
+    "aliases": [
+      "清苑温家桥"
+    ],
+    "regionPath": [
+      "河北省",
+      "保定市",
+      "清苑区",
+      "清苑唐河下游段",
+      "温家桥（历史地名）"
+    ],
+    "city": "保定市",
+    "district": "清苑区",
+    "town": "清苑唐河下游段",
+    "coordinates": {
+      "lng": 115.49,
+      "lat": 38.77,
+      "precision": "town",
+      "note": "清苑区参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "保定市",
+      "清苑区",
+      "燕赵温氏",
+      "保定清苑",
+      "清代舆图",
+      "P4扫村档案"
+    ],
+    "summary": "见载于清代水利舆图档案《勘估唐河刷清苑县下游温家桥一带淤塞段落图说》，记录直隶清苑县唐河下游以温家命名的古桥与河岸地标。",
+    "introduction": "温家桥地名出自《北京图书馆舆图要录》所收清代直隶河工档案《勘估唐河刷清苑县下游温家桥一带淤塞段落图说》，系唐河流经保定府清苑县下游河段的一处重要桥梁与水工地标。清代直隶畿辅平原桥梁多以两岸大姓或建桥户命名（如温家桥），反映清苑县唐河沿岸历史上曾有温姓家族聚居或捐资架桥。因当代清苑区标准行政村名录中已无温家桥村名，其今址与周边村落沿革尚待结合清苑地方水志进一步核对。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清苑区清苑唐河下游段",
+      "description": "无宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代直隶清苑县唐河下游温家桥水工古地名，反映温氏在清苑河畔活动史迹。",
+      "generationPoem": [],
+      "generationPoemNote": "待核清苑县志"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "见载于《勘估唐河刷清苑县下游温家桥一带淤塞段",
+        "detail": "见载于《勘估唐河刷清苑县下游温家桥一带淤塞段落图说》，为唐河清苑段重要地标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "北京图书馆舆图要录（载《勘估唐河刷清苑县下游温家桥一带淤塞段落图说》）",
+        "publisher": "中央研究院历史语言研究所典藏目录",
+        "date": "2020",
+        "summary": "北京图书馆舆图要录（载《勘估唐河刷清苑县下游温家桥一带淤塞段落图说》）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBB3cFPLVO3ydpKvoJX_QVZR-6v5es0LsJuwmxunRQzHnYc1-bGiVrZ35F5YDmkYaRrVVi1JPbGHUFwgzJZj54wOZr9XHzaTd6swegdBenv4bXBHI7D5tiNC4VksmAumyIBA1kChzIZnMvMxriyt4Gog0xScOCmY7KrW9xPta87GUW6cay7n2QXmtG-lbKqg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清代舆图地名核验",
+        "source": "中央研究院典藏·《北京图书馆舆图要录》",
+        "status": "已核目录",
+        "detail": "确认清代直隶清苑县唐河下游存在“温家桥”河段与桥梁地名，现行对应自然村待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBB3cFPLVO3ydpKvoJX_QVZR-6v5es0LsJuwmxunRQzHnYc1-bGiVrZ35F5YDmkYaRrVVi1JPbGHUFwgzJZj54wOZr9XHzaTd6swegdBenv4bXBHI7D5tiNC4VksmAumyIBA1kChzIZnMvMxriyt4Gog0xScOCmY7KrW9xPta87GUW6cay7n2QXmtG-lbKqg=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-bd-lc-baodinghuizuwen",
+    "name": "保定老城回族温氏聚落（安温同源支）",
+    "aliases": [
+      "保定回族温家",
+      "保定安温两家"
+    ],
+    "regionPath": [
+      "河北省",
+      "保定市",
+      "莲池区",
+      "保定老城清真寺片区",
+      "保定老城回族温氏片区"
+    ],
+    "city": "保定市",
+    "district": "莲池区",
+    "town": "保定老城清真寺片区",
+    "coordinates": {
+      "lng": 115.48,
+      "lat": 38.86,
+      "precision": "town",
+      "note": "保定老城参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "保定市",
+      "莲池区",
+      "燕赵温氏",
+      "保定莲池",
+      "回族温氏",
+      "P4扫村档案"
+    ],
+    "summary": "据薛文波《回回姓氏考》及民国《温安家乘要录》记载，保定地区历史上形成“安温两家不分”的回族温氏聚落，与山东德州北营村温氏源流相通。",
+    "introduction": "在华北回族姓氏史研究文献（如薛文波《回回姓氏考》及民国《温安家乘要录》）中，河北保定地区的温姓回族占有特殊地位。当地长期流传“安、温两家不分”的宗族记忆，据谱牒与民俗考证，其先世与山东德州北营村温、安二姓源流相通（明代以来由域外归附后裔或北方地名首音汉化改姓并融入回族），在明清时期于保定老城及周边清真寺街巷聚居繁衍，成为燕赵大地汉、回多元温氏文化交融的珍贵历史样本。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莲池区保定老城清真寺片区",
+      "description": "回族聚落以清真寺及《温安家乘要录》谱牒为宗族纽带，不设汉式宗祠"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "保定回族温氏群体，流传“安温两家不分”传统，与山东德州北营村温氏源流相通。",
+      "generationPoem": [],
+      "generationPoemNote": "民国修有《温安家乘要录》，具体字辈待核原谱"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "回族温氏与安氏在保定地区定居繁衍，形成“安温",
+        "detail": "回族温氏与安氏在保定地区定居繁衍，形成“安温两家不分”宗族传统。"
+      },
+      {
+        "period": "民国时期",
+        "title": "编修《温安家乘要录》，并获薛文波《回回姓氏考",
+        "detail": "编修《温安家乘要录》，并获薛文波《回回姓氏考》等民俗史学著作引述记载。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "回回姓氏考及保定温安两姓回族渊源考述",
+        "publisher": "便民查询网姓氏库",
+        "date": "2023",
+        "summary": "回回姓氏考及保定温安两姓回族渊源考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvoLPXxB_c0vnZOR_6ihwQF9PLcDSr8gNwgFYP0ujKkmYZ5DnO-lRLG9xTyw5ifB3av4Cbtlp90p09INBoWUXkZEtSnlq9UiwRDYDFLTxgjjQTwQ0JSUKvzsj8lS3G7j-Cy92mZ90=",
+        "grade": "B"
+      },
+      {
+        "title": "河北保定与山东德州回族温氏、安氏同源考",
+        "publisher": "搜狐网",
+        "date": "2022",
+        "summary": "河北保定与山东德州回族温氏、安氏同源考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHboPo3TeXSChjU2QydllbJAITrnDSlCHEB9QTK1OFwMHhissmkIDfm6Wj-tptWqITr3VfmHGh2S4KhEJv7cuKVRjrAVtSHcnp9NM6mbnABZsJ1ksde1UeEnxH9gBc=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "回族温氏家乘与民俗核验",
+        "source": "《回回姓氏考》及《温安家乘要录》引文",
+        "status": "已核原文",
+        "detail": "确认河北保定地区存在“安温两家不分”的回族温姓群体，并与山东德州温安二姓同源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvoLPXxB_c0vnZOR_6ihwQF9PLcDSr8gNwgFYP0ujKkmYZ5DnO-lRLG9xTyw5ifB3av4Cbtlp90p09INBoWUXkZEtSnlq9UiwRDYDFLTxgjjQTwQ0JSUKvzsj8lS3G7j-Cy92mZ90="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

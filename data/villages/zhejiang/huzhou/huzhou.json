@@ -18,10 +18,10 @@
     "district": "南浔区",
     "town": "南浔镇",
     "coordinates": {
-      "lng": 120.415,
-      "lat": 30.842,
-      "precision": "town",
-      "note": "湖州市南浔区南浔镇辑里村片区示意坐标，请勿用于精确导航。"
+      "lng": 120.42117,
+      "lat": 30.8322,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（辑里村 · ID 11714566）"
     },
     "clusterGroup": "太湖乌程温氏望族",
     "dialectGroup": "待考",
@@ -125,7 +125,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "zj-hz-wx-chaoyang",
@@ -474,5 +474,441 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-hz-cx-zhicheng",
+    "name": "湖州市长兴县雉城街道（原长兴雉城镇宋明古温氏发源地）",
+    "aliases": [
+      "长兴雉城温氏",
+      "古长兴温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "湖州市",
+      "长兴县",
+      "雉城街道",
+      "雉城古城区"
+    ],
+    "city": "湖州市",
+    "district": "长兴县",
+    "town": "雉城街道",
+    "coordinates": {
+      "lng": 119.912,
+      "lat": 31.022,
+      "precision": "town",
+      "note": "长兴县雉城街道参考坐标"
+    },
+    "clusterGroup": "浙北吴越太湖温氏望族",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "湖州市",
+      "长兴县",
+      "浙江温氏",
+      "湖州长兴",
+      "宋明古族",
+      "外迁源地",
+      "P4重点村档"
+    ],
+    "summary": "多部江南宗谱互证：宋末元初江阴始迁祖温天与原籍湖州长兴，明嘉靖间温伯元、伯亨、伯彦三兄弟亦自长兴雉城镇迁温州瑞安陶山。",
+    "introduction": "雉城街道（原雉城镇）为浙江省湖州市长兴县治所在，地处太湖西岸千年古邑。跨区域宗谱文献双向印证了宋元至明代长兴雉城作为浙北温氏重要发源与播迁节点的历史地位：其一，据江苏江阴温氏源流考略，始迁祖温天与（字子达，号菊泉）原籍浙江湖州府长兴县，宋末元初避乱北迁江苏江阴；其二，据温州瑞安《太原温氏宗谱》记载，明代嘉靖年间温伯元、温伯亨、温伯彦兄弟三人自湖州府长兴县雉城镇南迁瑞安陶山开基。两谱相距数百年而同指长兴，足证太湖西岸长兴温氏底蕴深厚。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "长兴县雉城街道"
+    },
+    "lineage": {
+      "founder": "温天与（宋末迁江阴）、温伯元/温伯亨/温伯彦（明嘉靖迁瑞安）等",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宋元至明代太湖西岸湖州府长兴县雉城古温氏重镇，分衍江苏江阴与浙江瑞安陶山等多支。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "湖州府长兴县雉城镇",
+          "dynastyOrPeriod": "宋末元初以前",
+          "detail": "宋元至明代太湖西岸湖州府长兴县雉城古温氏重镇，分衍江苏江阴与浙江瑞安陶山等多支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "宋末元初",
+        "title": "长兴籍温天与（字子达，号菊泉）避乱迁居江苏江",
+        "detail": "长兴籍温天与（字子达，号菊泉）避乱迁居江苏江阴，开创江阴温氏一脉。"
+      },
+      {
+        "period": "明嘉靖年间",
+        "title": "长兴县雉城镇温伯元、温伯亨、温伯彦三兄弟南迁",
+        "detail": "长兴县雉城镇温伯元、温伯亨、温伯彦三兄弟南迁温州瑞安陶山开基。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-hz-cx-zhicheng.jpg",
+        "caption": "湖州市长兴县雉城街道（原长兴雉城镇宋明古温氏发源地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江瑞安陶山《太原温氏宗谱》（长兴县雉城镇温伯元兄弟迁瑞记载）",
+        "publisher": "今日头条",
+        "date": "2023",
+        "summary": "浙江瑞安陶山《太原温氏宗谱》（长兴县雉城镇温伯元兄弟迁瑞记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDud4irvWTTSkEbPhFcA_1D6X53EglceUPXjFQMnDCEaBUVWaHPGuBkYxHrx1bsMm-uAZl72SWI-SEYqRfl0h3fj4NEpoVPfN1y_HXFkq_Jw57ROdV1eCbKWdn7yqPwA==",
+        "grade": "B"
+      },
+      {
+        "title": "江南温氏迁徙源流考略（长兴温天与迁江阴与瑞安支系）",
+        "publisher": "今日头条",
+        "date": "2023",
+        "summary": "江南温氏迁徙源流考略（长兴温天与迁江阴与瑞安支系）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4oAzfIR6mdOtnzK1fth41FA1CFUzuJ0TcklTSjm64EhsdTW6HtPFLfem6OCJfMtJqVHOkeeeixAM3kPjqHBDqFZc1GMeRsNW8DCwTuA050molgv1MXgDVf65MfqAN5Q==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "南迁实证",
+        "source": "瑞安《太原温氏宗谱》",
+        "status": "已核原文",
+        "detail": "载明嘉靖间温伯元、温伯亨、温伯彦兄弟三人自湖州府长兴县雉城镇迁瑞安陶山。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDud4irvWTTSkEbPhFcA_1D6X53EglceUPXjFQMnDCEaBUVWaHPGuBkYxHrx1bsMm-uAZl72SWI-SEYqRfl0h3fj4NEpoVPfN1y_HXFkq_Jw57ROdV1eCbKWdn7yqPwA=="
+      },
+      {
+        "item": "北迁互证",
+        "source": "江南温氏迁徙源流考略",
+        "status": "已核原文",
+        "detail": "载江阴温氏始迁祖温天与原籍浙江湖州府长兴县，宋末元初迁江苏江阴。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4oAzfIR6mdOtnzK1fth41FA1CFUzuJ0TcklTSjm64EhsdTW6HtPFLfem6OCJfMtJqVHOkeeeixAM3kPjqHBDqFZc1GMeRsNW8DCwTuA050molgv1MXgDVf65MfqAN5Q=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-hz-wx-daochangshan",
+    "name": "湖州市吴兴区道场乡道场山（明末抗清忠烈温璜墓遗址）",
+    "aliases": [
+      "道场山温璜墓",
+      "乌程温璜墓"
+    ],
+    "regionPath": [
+      "浙江省",
+      "湖州市",
+      "吴兴区",
+      "道场乡",
+      "道场山"
+    ],
+    "city": "湖州市",
+    "district": "吴兴区",
+    "town": "道场乡",
+    "coordinates": {
+      "lng": 120.098,
+      "lat": 30.822,
+      "precision": "town",
+      "note": "吴兴区道场乡参考坐标"
+    },
+    "clusterGroup": "浙北吴越太湖温氏望族",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "湖州市",
+      "吴兴区",
+      "浙江温氏",
+      "湖州吴兴",
+      "温璜",
+      "温氏母训",
+      "P4扫村档案"
+    ],
+    "summary": "据《浙江通志》及旧《乌程县志》记载，明崇祯进士、徽州推官、抗清殉国忠烈温璜（《温氏母训》作者）墓葬位于吴兴道场山。",
+    "introduction": "道场山位于浙江省湖州市吴兴区南部道场乡，自唐宋以来为湖州文化名山与乡贤陵寝汇聚之地。据明清《浙江通志》《乌程县志》及《南疆逸史》记载，湖州乌程望族温氏俊彦温璜（字于石、宝忠，初名以介，大学士温体仁再从弟）三岁而孤，母陆氏苦节教子，崇祯十六年（1643）成进士，授徽州府推官；明亡之际抗清殉国，清乾隆间赐谥忠烈，其所录《温氏母训》收入《四库全书》儒家类，传诵江南。地方志确载温璜衣冠/墓葬在乌程道场山，为吴越温氏忠烈家风的重要人文遗址。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "吴兴区道场乡"
+    },
+    "lineage": {
+      "founder": "温璜（明末抗清殉国忠烈、乌程温氏名贤）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明清湖州乌程温氏望族忠烈代表温璜墓葬遗址所在，与毗山温体仁墓、南浔辑里村共构乌程温氏文化地标群。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "湖州府乌程县（今湖州吴兴/南浔）",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "明清湖州乌程温氏望族忠烈代表温璜墓葬遗址所在，与毗山温体仁墓、南浔辑里村共构乌程温氏文化地标群。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明崇祯十六年（1643年）",
+        "title": "乌程人温璜成进士，授徽州府推官",
+        "detail": "乌程人温璜成进士，授徽州府推官。"
+      },
+      {
+        "period": "明末清初（1645年）",
+        "title": "徽州城陷，温璜抗清殉国，著有《温氏母训》；旧",
+        "detail": "徽州城陷，温璜抗清殉国，著有《温氏母训》；旧志载温璜墓位于乌程道场山。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江通志及乌程旧志·温璜墓在道场山记载",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "浙江通志及乌程旧志·温璜墓在道场山记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpYK-RfjmR3rA7vbSBzFRKz2QKVam_w4K-7m5aFRBMCyweqv3FZiBJGnloR4mTTVsHyzpaMLdZi9KpLcsjcDomv4RidKJW6FZhVdXc-4ph1seYj5hRrlCfJhi3jOG5Y-IiOYVTNlgrGsVz7fkKViMM8wTo8ik3",
+        "grade": "A"
+      },
+      {
+        "title": "温璜生平及《温氏母训》史料",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温璜生平及《温氏母训》史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEudWdN3RFAb4UzFnewBbqhroCXwBJC8ORaLCpbb2Q0T-oj43ZM6kPSXNexMjk5U2_H-MxGK3qRYdibV5HmLlHQA59ZilN_Ijsqo2u9wt1KJrFrSKPSDlbpcXA87SCv_8JDL6ZihUlI",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "墓葬方志",
+        "source": "识典古籍《浙江通志》/旧《乌程县志》",
+        "status": "已核原文",
+        "detail": "地方志明确记载明末抗清忠烈温璜墓位于乌程道场山。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpYK-RfjmR3rA7vbSBzFRKz2QKVam_w4K-7m5aFRBMCyweqv3FZiBJGnloR4mTTVsHyzpaMLdZi9KpLcsjcDomv4RidKJW6FZhVdXc-4ph1seYj5hRrlCfJhi3jOG5Y-IiOYVTNlgrGsVz7fkKViMM8wTo8ik3"
+      },
+      {
+        "item": "人物传记",
+        "source": "维基百科《明史》引述",
+        "status": "已核原文",
+        "detail": "温璜系乌程温体仁再从弟，崇祯进士，所著《温氏母训》载入《四库全书》。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEudWdN3RFAb4UzFnewBbqhroCXwBJC8ORaLCpbb2Q0T-oj43ZM6kPSXNexMjk5U2_H-MxGK3qRYdibV5HmLlHQA59ZilN_Ijsqo2u9wt1KJrFrSKPSDlbpcXA87SCv_8JDL6ZihUlI"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-hz-nx-nanxun",
+    "name": "湖州市南浔区南浔镇古镇片区（明清辑里温氏望族七房聚居带）",
+    "aliases": [
+      "南浔温氏望族",
+      "浔溪温氏七房"
+    ],
+    "regionPath": [
+      "浙江省",
+      "湖州市",
+      "南浔区",
+      "南浔镇",
+      "南浔古镇片区"
+    ],
+    "city": "湖州市",
+    "district": "南浔区",
+    "town": "南浔镇",
+    "coordinates": {
+      "lng": 120.425,
+      "lat": 30.878,
+      "precision": "town",
+      "note": "南浔区南浔镇参考坐标"
+    },
+    "clusterGroup": "浙北吴越太湖温氏望族",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "湖州市",
+      "南浔区",
+      "浙江温氏",
+      "湖州南浔",
+      "辑里湖丝",
+      "七房望族",
+      "P4扫村档案"
+    ],
+    "summary": "南浔望族史料详载明清至民国因经营辑里湖丝而兴盛的南浔温氏七大房支（温达、温梅、温文禾、温璞、温允治、温鹤立、温崧曾家族）。",
+    "introduction": "南浔镇自南宋建镇至清末隶属乌程县震泽乡，以“辑里湖丝”驰名中外。区别于镇郊辑里村原乡聚落，南浔古镇核心商贸区在明清至民国时期云集了辑里温氏移居入镇经商、治学的各大房支。据南浔望族研究史料记载，当地温氏主要名门分支包括温达家族、温梅家族、温文禾家族、温璞家族、温允治家族、温鹤立家族及温崧曾家族等七大支系，依托丝绸贸易与诗书耕读跻身江南巨族，深刻塑造了近代南浔古镇的商帮与宅园风貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南浔区南浔镇"
+    },
+    "lineage": {
+      "founder": "温达、温梅、温文禾、温璞、温允治、温鹤立、温崧曾诸支",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "南浔古镇明清民国丝商望族“辑里温氏”七大房支商贸宅居片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "湖州乌程辑里村（移居南浔古镇）",
+          "dynastyOrPeriod": "明清至民国",
+          "detail": "南浔古镇明清民国丝商望族“辑里温氏”七大房支商贸宅居片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清—民国",
+        "title": "辑里温氏七大名门分支在南浔古镇深耕湖丝商贸与",
+        "detail": "辑里温氏七大名门分支在南浔古镇深耕湖丝商贸与书香家学，成为太湖流域著名望族。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南浔望族考：辑里温氏七大家族分支录",
+        "publisher": "新浪网",
+        "date": "2022",
+        "summary": "南浔望族考：辑里温氏七大家族分支录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8AeKbfjDdWO7pzHfDm8qAGQO3LBfjFXIvF4bU6Z7HYqzeXbRJXlF0vE4fotqsei0n5fHXngsn9vO9cwTWruEbStpyx4WQY_dpZOviVzOd3lj8GUSbVVAhc4vmXcCp5izV8Ui1nRYkFnAwt2XKMvHX",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "七房望族录",
+        "source": "新浪网南浔望族史料",
+        "status": "已核原文",
+        "detail": "明确列举南浔辑里温氏温达、温梅、温文禾、温璞、温允治、温鹤立、温崧曾七大分支家族。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8AeKbfjDdWO7pzHfDm8qAGQO3LBfjFXIvF4bU6Z7HYqzeXbRJXlF0vE4fotqsei0n5fHXngsn9vO9cwTWruEbStpyx4WQY_dpZOviVzOd3lj8GUSbVVAhc4vmXcCp5izV8Ui1nRYkFnAwt2XKMvHX"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-hz-wx-zhachuan",
+    "name": "湖州市吴兴区老城厢（清初史学家温睿临“霅川温氏”故里片区）",
+    "aliases": [
+      "霅川温氏",
+      "乌程温睿临故里"
+    ],
+    "regionPath": [
+      "浙江省",
+      "湖州市",
+      "吴兴区",
+      "月河街道",
+      "老城厢霅川片区"
+    ],
+    "city": "湖州市",
+    "district": "吴兴区",
+    "town": "月河街道",
+    "coordinates": {
+      "lng": 120.096,
+      "lat": 30.872,
+      "precision": "town",
+      "note": "吴兴区月河街道参考坐标"
+    },
+    "clusterGroup": "浙北吴越太湖温氏望族",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "湖州市",
+      "吴兴区",
+      "浙江温氏",
+      "湖州吴兴",
+      "温睿临",
+      "南疆逸史",
+      "P4扫村档案"
+    ],
+    "summary": "清康熙举人、著名南明史学家温睿临（乌程人，自署“霅川温氏”）世居湖州霅溪流域，著《南疆逸史》，系清代乌程温氏学脉代表。",
+    "introduction": "湖州老城因霅溪穿城而过，古称霅川（今吴兴区老城厢一带，区别于小西街朝阳巷近代温宅）。明末清初，乌程温氏一族不仅在朝野显赫，更在浙东史学界留下深远影响：康熙四十四年（1705）举人温睿临（字邻翼，号哂园，明首辅温体仁族孙）与万斯同等浙东史家交游切磋，搜罗明季忠义事迹著成《南疆逸史》（后经李瑶勘定为《南疆绎史》，文中屡称“霅川温氏”）。其学术传承印证了清代湖州城厢乌程温氏绵延不绝的书香根基。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "吴兴区月河街道"
+    },
+    "lineage": {
+      "founder": "温睿临（字邻翼，号哂园，“霅川温氏”）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清初著名史学家温睿临“霅川温氏”世居湖州老城厢霅溪一带之学术望族脉络。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "湖州府乌程县",
+          "dynastyOrPeriod": "清代康熙年间",
+          "detail": "清初著名史学家温睿临“霅川温氏”世居湖州老城厢霅溪一带之学术望族脉络。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙四十四年（1705年）",
+        "title": "乌程人温睿临中举，与万斯同参论明史并撰成《南",
+        "detail": "乌程人温睿临中举，与万斯同参论明史并撰成《南疆逸史》，自署“霅川温氏”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南疆绎史（霅川温氏温睿临原著）",
+        "publisher": "维基文库",
+        "date": "2024",
+        "summary": "南疆绎史（霅川温氏温睿临原著）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ7vppgBKlIw4vPluZZ_ftTOTdpX16ytJcuoMc1pSSUELQKeYNLJQt5jj0OzfwESg6UrGBknU-TJCzn95EyjRUfEWB96YUzCMaZI0iDiu6Uc7yvEJkvVfZ5uf7c1KhMHgor9UteJJpEVm8n36aWHyw6kPfh0oSYuxQy7DNpqy3xzu6chw=",
+        "grade": "A"
+      },
+      {
+        "title": "温睿临生平与乌程籍贯考",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温睿临生平与乌程籍贯考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJTTfieXZPawibi_lj6SiLICz8G9sRHjZYiZb5A1Yjyiur9fFyPWvs182UJxlcr48S-opH96hQ5Ex0xEXC4Px7QdbKwGnVbHC81JsqYkkHxs7FCYIFEPnN7WDlhTwghQCWNNPbR7pyFY_WdH5AcHSa",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "典籍署名",
+        "source": "维基文库《南疆绎史》",
+        "status": "已核原文",
+        "detail": "确证乌程温睿临著《南疆逸史》，文献称其“霅川温氏”，世居湖州霅溪流域。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ7vppgBKlIw4vPluZZ_ftTOTdpX16ytJcuoMc1pSSUELQKeYNLJQt5jj0OzfwESg6UrGBknU-TJCzn95EyjRUfEWB96YUzCMaZI0iDiu6Uc7yvEJkvVfZ5uf7c1KhMHgor9UteJJpEVm8n36aWHyw6kPfh0oSYuxQy7DNpqy3xzu6chw="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

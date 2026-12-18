@@ -479,5 +479,328 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p4-cs-nx-wenjiatangchong",
+    "name": "宁乡市温家塘冲（旧谱载冲垅聚落）",
+    "aliases": [
+      "宁乡温家塘冲"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "宁乡市",
+      "乡镇待考",
+      "温家塘冲"
+    ],
+    "city": "长沙市",
+    "district": "宁乡市",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 112.551,
+      "lat": 28.277,
+      "precision": "town",
+      "note": "宁乡市参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "长沙市",
+      "宁乡市",
+      "湖广温氏",
+      "湖南",
+      "长沙",
+      "宁乡",
+      "古籍宗谱线索"
+    ],
+    "summary": "见于长沙宁乡地方宗谱与古籍文献记载的传统冲垅小地名“温家塘冲”，反映湘中丘陵地带以姓氏结合塘冲地形命名的基层聚落记忆。",
+    "introduction": "宁乡市位于湖南省长沙市西部，沩水流经全境，境内丘陵起伏、冲垅密布，传统乡村聚落多以姓氏加“塘”“冲”命名。在识典古籍及地方宗谱文献中，长沙宁乡一带留有“温家塘冲”的地名记载，用于标注山塘、冲谷及周边民居聚落方位。因近现代行政区划历经多次撤乡并镇与合村并组，该微观地名未作为独立建制村列入现行统计名录，其今属具体乡镇、行政村以及温姓族人现存居住情况待查核《宁乡县地名志》进一步落实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁乡市乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属长沙宁乡旧谱及古籍所载微观冲垅地名，具体支脉世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "地方宗谱及方志文献记载宁乡一带“温家塘冲”地",
+        "detail": "地方宗谱及方志文献记载宁乡一带“温家塘冲”地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖南宁乡宗谱文献“温家塘冲”地名记录",
+        "publisher": "民间族谱网",
+        "date": "2024",
+        "summary": "湖南宁乡宗谱文献“温家塘冲”地名记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MvjKaADRESwgZ3MN2sRELHc7tiyRwwCtdZd9WOW8yeuuxwAHkK7Bv6GwSUIK4wCujSgcBmj_LYQhbGVz7HLT5ur3VvpT9O4V5A7j4qa_CiPIs67yxBxCIvabARvQ3YiBzEm1wFP8gUr0OZiTGVVcDjqy1j0b8Z9gcSN1oJLcjecB",
+        "grade": "B"
+      },
+      {
+        "title": "湖南地方古籍“温家塘”相关文献检索",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "湖南地方古籍“温家塘”相关文献检索",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5ajT-6mhgR4TMJ6weCgBoFMWoBNvpJZf4ya9EsZrgcJhWpsIgmGpElsB2HJOUrtj-fYzeLaGn-klLPWw1Vvzzw42W8l-DkyieNTiz1pkWUU5wv_fX1DRQWzgI672EUXnpDrdqS0ayPd4iIv9N8yeov9m0aYpQ",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "古籍地名",
+        "source": "民间族谱网/识典古籍",
+        "status": "已核目录",
+        "detail": "长沙宁乡地方宗谱与古籍中见“温家塘冲”塘坝与小聚落地名记录，今属乡镇待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MvjKaADRESwgZ3MN2sRELHc7tiyRwwCtdZd9WOW8yeuuxwAHkK7Bv6GwSUIK4wCujSgcBmj_LYQhbGVz7HLT5ur3VvpT9O4V5A7j4qa_CiPIs67yxBxCIvabARvQ3YiBzEm1wFP8gUr0OZiTGVVcDjqy1j0b8Z9gcSN1oJLcjecB"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-cs-nx-xiaduopu-wenshi",
+    "name": "宁乡市夏铎铺镇温氏村民组片区",
+    "aliases": [
+      "夏铎铺温姓村民组"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "宁乡市",
+      "夏铎铺镇",
+      "夏铎铺镇温姓村民组片区"
+    ],
+    "city": "长沙市",
+    "district": "宁乡市",
+    "town": "夏铎铺镇",
+    "coordinates": {
+      "lng": 112.662,
+      "lat": 28.215,
+      "precision": "town",
+      "note": "宁乡市夏铎铺镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "长沙市",
+      "宁乡市",
+      "湖广温氏",
+      "湖南",
+      "长沙",
+      "宁乡",
+      "基层治理实证"
+    ],
+    "summary": "长沙市宁乡市夏铎铺镇乡村网格片区，红网公开报道记载当地温姓村民小组长温建国长期扎根基层服务乡邻，印证该镇存在温姓村居户。",
+    "introduction": "夏铎铺镇地处湖南省长沙市宁乡市东部、湘江支流靳江河上游，东接岳麓山余脉，系宁乡东大门传统农耕乡镇。据湖南红网公开报道，夏铎铺镇在推进农村“片长、组长、邻长”三长制网格化治理过程中，村民小组长温建国积极反映并协调解决本组群众饮水难与乡村基础设施改造问题，成为当地基层治理典型案例。该官方媒体实证表明夏铎铺镇农村片区存在温姓常住村民，但具体所属行政村、自然屋场名称及迁入源流仍待实地走访核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁乡市夏铎铺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "现存当代官媒证实的宁乡夏铎铺镇温姓农村居民线索，宗族源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "红网报道宁乡市夏铎铺镇村民小组长温建国履职解",
+        "detail": "红网报道宁乡市夏铎铺镇村民小组长温建国履职解决饮水与基建问题。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宁乡市夏铎铺镇“三长制”基层治理报道（组长温建国）",
+        "publisher": "红网",
+        "date": "2024",
+        "summary": "宁乡市夏铎铺镇“三长制”基层治理报道（组长温建国）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOdh4yS34w_FSOpP959xdvTJVL9tV_eWD8FAG9SG_3S25zDewjYd2IWXwCmSl72AQYlsdNmIXs1_Wk6mYTb00j4nKsZTSlJf5OAYamVaBbNgc3RM1QzLYyHrpOfLARruUWYZHN_CLw6CnJ",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "村居人物实证",
+        "source": "红网",
+        "status": "已核原文",
+        "detail": "红网报道宁乡市夏铎铺镇推行三长制中村民小组长温建国服务乡邻事迹，具体行政村名待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOdh4yS34w_FSOpP959xdvTJVL9tV_eWD8FAG9SG_3S25zDewjYd2IWXwCmSl72AQYlsdNmIXs1_Wk6mYTb00j4nKsZTSlJf5OAYamVaBbNgc3RM1QzLYyHrpOfLARruUWYZHN_CLw6CnJ"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-cs-ly-zhangfang-shanghong",
+    "name": "浏阳市张坊镇（原上洪、人溪片区）客属温氏聚落",
+    "aliases": [
+      "张坊上洪温氏",
+      "浏东客属温屋片区"
+    ],
+    "regionPath": [
+      "湖南省",
+      "长沙市",
+      "浏阳市",
+      "张坊镇",
+      "张坊镇原上洪—人溪片区"
+    ],
+    "city": "长沙市",
+    "district": "浏阳市",
+    "town": "张坊镇",
+    "coordinates": {
+      "lng": 114.075,
+      "lat": 28.235,
+      "precision": "town",
+      "note": "浏阳市张坊镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "长沙市",
+      "浏阳市",
+      "湖广温氏",
+      "湖南",
+      "长沙",
+      "浏阳客家",
+      "忠武堂"
+    ],
+    "summary": "浏阳市东乡客属核心区张坊镇原上洪、人溪一带温氏聚居片区，属清代由粤闽赣迁入的客家温氏支脉，与《浏阳温氏祠族谱》忠武堂一脉相承。",
+    "introduction": "张坊镇位于湖南省长沙市浏阳市东部大围山西麓，历史上包含原上洪乡、人溪乡等山区乡镇，属典型的浏阳“东乡话”客家方言区。据清光绪二十八年（1902年）木活字本《浏阳温氏祠族谱》（十三卷首一卷，忠武堂，温达赓、温恒兴主修）及梅州网等客家研究文献记载，浏阳温氏尊唐代虔化县令温誗公为始祖，清代初年起陆续由江西石城、广东梅州及福建等地迁入浏阳东乡山区，在张坊镇原上洪、人溪等村落依山建屋繁衍，形成具有山区客家民居特色的聚居片区，独立于另档收录的金龟山温氏宗祠与浏东板冈谱载旧地。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "浏阳温氏宗祠（忠武堂支脉关联）",
+      "locationNote": "浏阳市张坊镇",
+      "description": "清代；族谱明载祠图与尝产记；张坊片区宗亲统属浏阳忠武堂温氏祠族谱体系"
+    },
+    "lineage": {
+      "founder": "远祖尊温誗（浏东支先祖含温法优等）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属浏阳东乡客家温氏核心分布区之一，奉忠武堂，谱载由粤闽赣迁湘。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西石城、广东梅州及福建客属祖地",
+          "dynastyOrPeriod": "清初迁入，清光绪二十八年（1902）续修宗谱",
+          "detail": "属浏阳东乡客家温氏核心分布区之一，奉忠武堂，谱载由粤闽赣迁湘。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代初期",
+        "title": "粤、闽、赣客家温氏先民陆续迁入浏阳东部张坊",
+        "detail": "粤、闽、赣客家温氏先民陆续迁入浏阳东部张坊、上洪、人溪等山区开垦定居。"
+      },
+      {
+        "period": "清光绪二十八年（1902）",
+        "title": "温达赓、温恒兴主修十三卷木活字本《浏阳温氏祠",
+        "detail": "温达赓、温恒兴主修十三卷木活字本《浏阳温氏祠族谱》（忠武堂）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《浏阳温氏祠族谱》（清光绪二十八年忠武堂木活字本）提要",
+        "publisher": "古籍家谱网",
+        "date": "1902",
+        "summary": "《浏阳温氏祠族谱》（清光绪二十八年忠武堂木活字本）提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdo6pJOMVpXf9oQM4Slyd_ehyWPdPE6ElMY8dmVgexCC3gLusAwVt0TrDnTy8htJglkLNGs4oXIheTcRF8NplvK6K5RsS9PezrajtXgDeNuQW56MaKNA3eWiva0FpaUEGFg==",
+        "grade": "B"
+      },
+      {
+        "title": "湖南浏阳温氏族谱馆藏目录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖南浏阳温氏族谱馆藏目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpgENaeebbgUmWPARBwxuItdsmFTS_RxTS0kD2l8mzOwzMUfMrF5AN8Mk6W4PcB72pUyOM3c6r3KHLJwWoIGSbAmS6X1u7VP04w6stg4PHtw==",
+        "grade": "B"
+      },
+      {
+        "title": "浏阳张坊等东乡客家姓氏与宗祠文化考述",
+        "publisher": "梅州网",
+        "date": "2024",
+        "summary": "浏阳张坊等东乡客家姓氏与宗祠文化考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvpsafRTW44gk008LgKp1gyISc1v4oCYS3dzLs9eq31CprA6r_qCiriv5L6rO4pcN1ogn_lQgvAQNcwfxiU5RiS62POPOGVEwnnMs-2O7Wy-KCrPFg5uNNrr-0iJMNpPbhxExl6k8unmpDi3pxPJ2I",
+        "grade": "B"
+      },
+      {
+        "title": "浏阳东乡客家方言区乡镇分布概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "浏阳东乡客家方言区乡镇分布概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtyY_-HFVUrUB-f2MCcNdi-kfaf-KjqJicgKcyiJx-aWPVUQk9mqAV53vwZA1EM-eGXDijKNK-TgJmZ4j9Zcdae1MHbIV0XCKQ-gXHFPpU35MJacEkyYnHvH3qYu8Bbpi3emHpmeoMhXwEVVe66b4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "客属聚落分布",
+        "source": "梅州网/中国家谱网",
+        "status": "已核原文",
+        "detail": "明确记载浏阳张坊镇原上洪、人溪等东乡客家片区有温氏宗亲聚居，属粤闽赣迁湘客家温氏。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvpsafRTW44gk008LgKp1gyISc1v4oCYS3dzLs9eq31CprA6r_qCiriv5L6rO4pcN1ogn_lQgvAQNcwfxiU5RiS62POPOGVEwnnMs-2O7Wy-KCrPFg5uNNrr-0iJMNpPbhxExl6k8unmpDi3pxPJ2I"
+      },
+      {
+        "item": "宗谱考证",
+        "source": "古籍家谱网",
+        "status": "已核目录",
+        "detail": "清光绪二十八年木活字本《浏阳温氏祠族谱》忠武堂载明祠堂记、尝产记及由石城等地迁浏阳渊源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdo6pJOMVpXf9oQM4Slyd_ehyWPdPE6ElMY8dmVgexCC3gLusAwVt0TrDnTy8htJglkLNGs4oXIheTcRF8NplvK6K5RsS9PezrajtXgDeNuQW56MaKNA3eWiva0FpaUEGFg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -1822,10 +1822,10 @@
     "district": "曲江区",
     "town": "马坝镇",
     "coordinates": {
-      "lng": 113.6195,
-      "lat": 24.696,
-      "precision": "town",
-      "note": "韶关市曲江区政府驻地马坝镇乐村坪村温屋自然村（北江东岸马坝盆地）"
+      "lng": 113.47629,
+      "lat": 24.58308,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 8201102）"
     },
     "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
     "dialectGroup": "广府与客家交融",
@@ -1903,7 +1903,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-zj-xs-hls",
@@ -2134,10 +2134,10 @@
     "district": "南雄市",
     "town": "湖口镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.40126,
+      "lat": 25.17276,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（湖口镇 · ID 1806725）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2212,7 +2212,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-sk-xl",
@@ -2231,10 +2231,10 @@
     "district": "南雄市",
     "town": "水口镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.47992,
+      "lat": 25.12392,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（下楼村 · ID 12484031）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2316,7 +2316,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-zt-yh",
@@ -2335,10 +2335,10 @@
     "district": "南雄市",
     "town": "主田镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.29583,
+      "lat": 25.06528,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（主田镇 · ID 1917425）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2433,7 +2433,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-hk-sx",
@@ -2452,10 +2452,10 @@
     "district": "南雄市",
     "town": "黄坑镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.50541,
+      "lat": 25.22425,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（黄坑镇 · ID 1807402）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2547,7 +2547,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-pt-ck",
@@ -2567,10 +2567,10 @@
     "district": "南雄市",
     "town": "坪田镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.62445,
+      "lat": 25.1915,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（坪田镇 · ID 1917449）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2652,7 +2652,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-wj-zy",
@@ -2671,10 +2671,10 @@
     "district": "南雄市",
     "town": "乌迳镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.61138,
+      "lat": 25.2533,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（乌迳镇 · ID 1791164）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2756,7 +2756,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-jt-ww",
@@ -2775,10 +2775,10 @@
     "district": "南雄市",
     "town": "江头镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不用于村口导航。"
+      "lng": 114.44544,
+      "lat": 25.08648,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（江头镇 · ID 1917430）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -2853,7 +2853,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-rh-fx-zl",
@@ -2872,10 +2872,10 @@
     "district": "仁化县",
     "town": "扶溪镇",
     "coordinates": {
-      "lng": 113.748627,
-      "lat": 25.088226,
-      "precision": "county",
-      "note": "仁化县区划参考点，非村址，不用于村口导航。"
+      "lng": 113.85759,
+      "lat": 25.2177,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（扶溪镇 · ID 1810879）"
     },
     "clusterGroup": "仁化县温姓分布",
     "dialectGroup": "待考",
@@ -2936,7 +2936,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-hk-hk",
@@ -2956,10 +2956,10 @@
     "district": "南雄市",
     "town": "湖口镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.40126,
+      "lat": 25.17276,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（湖口 · ID 1806725）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3028,7 +3028,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-ys-dt",
@@ -3048,10 +3048,10 @@
     "district": "南雄市",
     "town": "油山镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.52474,
+      "lat": 25.28102,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大塘 · ID 1917492）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3120,7 +3120,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-hk-xc",
@@ -3140,10 +3140,10 @@
     "district": "南雄市",
     "town": "黄坑镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.47045,
+      "lat": 25.22715,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（许村 · ID 8212878）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3212,7 +3212,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-jt-yp",
@@ -3232,10 +3232,10 @@
     "district": "南雄市",
     "town": "江头镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.44544,
+      "lat": 25.08648,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（江头镇 · ID 1917430）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3304,7 +3304,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-jt-wl",
@@ -3324,10 +3324,10 @@
     "district": "南雄市",
     "town": "江头镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.47089,
+      "lat": 25.0193,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（武岭村 · ID 12483920）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3396,7 +3396,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-nm-llk",
@@ -3418,10 +3418,10 @@
     "district": "南雄市",
     "town": "南亩镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.55587,
+      "lat": 25.16187,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（南亩镇 · ID 1917455）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3497,7 +3497,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-nm-lx",
@@ -3517,10 +3517,10 @@
     "district": "南雄市",
     "town": "南亩镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.55587,
+      "lat": 25.16187,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（南亩镇 · ID 1917455）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3589,7 +3589,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-sk-xh",
@@ -3609,10 +3609,10 @@
     "district": "南雄市",
     "town": "水口镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.39677,
+      "lat": 25.14299,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（下湖村 · ID 12484055）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3681,7 +3681,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-sk-db",
@@ -3701,10 +3701,10 @@
     "district": "南雄市",
     "town": "水口镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.46978,
+      "lat": 25.15511,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大部村 · ID 12484067）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3773,7 +3773,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-xz-wz",
@@ -3793,10 +3793,10 @@
     "district": "南雄市",
     "town": "雄州街道",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.33417,
+      "lat": 25.10519,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（五洲村 · ID 12484007）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3865,7 +3865,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-xz-hn",
@@ -3885,10 +3885,10 @@
     "district": "南雄市",
     "town": "雄州街道",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.29763,
+      "lat": 25.11405,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（河南村 · ID 12484013）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -3957,7 +3957,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-zj-cj",
@@ -3977,10 +3977,10 @@
     "district": "南雄市",
     "town": "珠玑镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.3466,
+      "lat": 25.16936,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（长迳 · ID 8212931）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -4049,7 +4049,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-wj-dz",
@@ -4069,10 +4069,10 @@
     "district": "南雄市",
     "town": "乌迳镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.61138,
+      "lat": 25.2533,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（乌迳镇 · ID 1791164）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -4141,7 +4141,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-wj-kj",
@@ -4161,10 +4161,10 @@
     "district": "南雄市",
     "town": "乌迳镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.61138,
+      "lat": 25.2533,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（乌迳镇 · ID 1791164）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -4233,7 +4233,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-zj-mg",
@@ -4253,10 +4253,10 @@
     "district": "南雄市",
     "town": "珠玑镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.35943,
+      "lat": 25.18545,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（珠玑镇 · ID 1917469）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -4325,7 +4325,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sg-nx-ys-ss",
@@ -4346,10 +4346,10 @@
     "district": "南雄市",
     "town": "油山镇",
     "coordinates": {
-      "lng": 114.311593,
-      "lat": 25.114575,
-      "precision": "county",
-      "note": "南雄市区划参考点，非村址，不可用于导航。"
+      "lng": 114.52284,
+      "lat": 25.27603,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（油山镇 · ID 8558523）"
     },
     "clusterGroup": "南雄市温姓分布",
     "dialectGroup": "待考",
@@ -4416,6 +4416,309 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-sg-wy-wc-ml",
+    "name": "翁城镇墨岭村（入韶温氏早期落脚祖地）",
+    "aliases": [
+      "翁源墨岭",
+      "翁城墨岭村"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "翁源县",
+      "翁城镇",
+      "墨岭村"
+    ],
+    "city": "韶关市",
+    "district": "翁源县",
+    "town": "翁城镇",
+    "coordinates": {
+      "lng": 113.77658,
+      "lat": 24.42913,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（墨岭村 · ID 12491757）"
+    },
+    "clusterGroup": "粤北韶关客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "韶关市",
+      "翁源县",
+      "客家温氏",
+      "韶关翁源",
+      "入韶早期祖地",
+      "字辈实载",
+      "P4下沉村组"
+    ],
+    "summary": "两广温氏谱牒多载部分先祖由福建入韶州时最早落脚翁源翁城镇墨岭村，行用“大所道秉观能以正…”字辈。",
+    "introduction": "墨岭村位于广东省韶关市翁源县翁城镇（与已有胜利村、富陂村分属不同行政村）。据香港宗亲文史资料、都市圈及家谱网多源两广温氏谱牒文献记载，宋元至明代部分温氏先祖自福建辗转迁入粤北韶州（今韶关）时，最早落脚点之一即为翁源县翁城墨岭，此后枝分粤北及两广多地。该支行用字辈“大所道秉观能以正立定乃汝则必福景…”，具有重要的跨省迁徙源流坐标意义。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "翁源县翁城镇"
+    },
+    "lineage": {
+      "founder": "待核（福建入韶州翁源墨岭早期始祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "两广温氏谱牒著录的入韶早期落脚祖地之一，位于翁源县翁城镇墨岭村。",
+      "generationPoem": [
+        "大所道秉",
+        "观能以正",
+        "立定乃汝",
+        "则必福景"
+      ],
+      "generationPoemNote": "据家谱网与香港宗亲文史资料实录翁源墨岭支字辈前十六字。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省（迁入韶州翁源墨岭）",
+          "dynastyOrPeriod": "宋元至明代",
+          "detail": "两广温氏谱牒著录的入韶早期落脚祖地之一，位于翁源县翁城镇墨岭村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "宋元至明代",
+        "title": "部分入韶温氏先祖自福建迁抵翁源翁城墨岭落脚开",
+        "detail": "部分入韶温氏先祖自福建迁抵翁源翁城墨岭落脚开基。"
+      },
+      {
+        "period": "明清以降",
+        "title": "墨岭温氏繁衍并分衍粤北及两广各地，传续“大所",
+        "detail": "墨岭温氏繁衍并分衍粤北及两广各地，传续“大所道秉观能以正…”字辈。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "两广温氏由福建入韶州翁源墨岭源流考",
+        "publisher": "香港宗亲文史资料（ysa-hk）",
+        "date": "2021",
+        "summary": "两广温氏由福建入韶州翁源墨岭源流考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxx77hYRNI9C76fQZC5kh_jRaPWIZEoBA25r0Z6_7bxuQRaFgTiaHla2BMZWLV8456T6zoMZXe1ToOcuvIkEnetFC_zGDJkDZhyeNT1C5Xzu-UIpHgXo8=",
+        "grade": "B"
+      },
+      {
+        "title": "广东韶关翁源墨岭温氏字辈与支派汇总",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2023",
+        "summary": "广东韶关翁源墨岭温氏字辈与支派汇总",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQX6VZZW7nXFl88vgU_PxwF2P6_vu6TUcb3YvD37hIwaJPLswHrsDVYOLQYaub-vrp4uLSfJCGVWQyGbV4Yag4xrcRCa2gzacWOelaqrg_OskDHKoQf4KSeVkUQmZPt5d5MomONbSgBZ6Z",
+        "grade": "B"
+      },
+      {
+        "title": "翁源县翁城镇墨岭村温氏源流简介",
+        "publisher": "都市圈地方志（dushiquan）",
+        "date": "2022",
+        "summary": "翁源县翁城镇墨岭村温氏源流简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOtKYiB9UfjPNTlk2vZhd8ltvW7Ly9VOQUnbx2r0vne4M8J7Jntcfld0uEbhHdILhQhAy7h10R9IiQXhBBwYPTv8-I1ZFa9oCCDn6pO_ENS4rm62YCfZYEq5Q=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "三源互证入韶祖地与字辈",
+        "source": "ysa-hk / 家谱网 / 都市圈",
+        "status": "已核原文",
+        "detail": "三处谱牒与地方文献共同印证翁源翁城镇墨岭村为入韶温氏早期落脚祖地，并实录“大所道秉观能以正立定乃汝则必福景…”字辈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxx77hYRNI9C76fQZC5kh_jRaPWIZEoBA25r0Z6_7bxuQRaFgTiaHla2BMZWLV8456T6zoMZXe1ToOcuvIkEnetFC_zGDJkDZhyeNT1C5Xzu-UIpHgXo8="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-sg-wy-tl-ww",
+    "name": "铁龙镇龙化工区温屋村",
+    "aliases": [
+      "铁龙温屋村",
+      "翁源龙化工区温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "翁源县",
+      "铁龙镇",
+      "龙化工区温屋村"
+    ],
+    "city": "韶关市",
+    "district": "翁源县",
+    "town": "铁龙镇",
+    "coordinates": {
+      "lng": 114.088,
+      "lat": 24.478,
+      "precision": "town",
+      "note": "翁源县铁龙镇参考坐标"
+    },
+    "clusterGroup": "粤北韶关客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "韶关市",
+      "翁源县",
+      "客家温氏",
+      "韶关翁源",
+      "邮编地名库",
+      "P4下沉村组"
+    ],
+    "summary": "韶关翁源县铁龙镇（原铁龙林场）龙化工区下辖温屋村，收录于全国邮政编码地名库。",
+    "introduction": "龙化工区温屋村位于广东省韶关市翁源县铁龙镇（翁源东北部林区乡镇，与已有翁城镇、龙仙镇分属不同乡镇）。该村名收录于邮编库广东省韶关市翁源县基层地名目录中，属于粤北山区林场工区体系下的自然村落线索，其温氏居民迁入历史与世系归属尚待实地核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "翁源县铁龙镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省韶关市翁源县铁龙镇龙化工区温屋村邮编目录",
+        "publisher": "邮编库（youbianku.cn）",
+        "date": "2024",
+        "summary": "广东省韶关市翁源县铁龙镇龙化工区温屋村邮编目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhUtcuxNDZYA0dYDhGm-HRzxItsB8TD4WwKW2qyXTBa4LDG6vJ24fWZ-ddu4iSLzQ8fteca0UiOR3omu_S4UJJ3o1Qh3oBc95e8b6DAVXVvFtEMYiMuk7abXzCyPkDAbPTNk4XXh0X3pb-zVkaa_wmUF5ajt-oWVoVaAib1tdNctgY6NNdhr8j3gf_LzhDBRHuYAUbqaOobChfhpXad9vtd9KmO04t9OdaSssZrE5D5anvMW_WDz8tSb6Gcl_vSNe9ry1UOP2SxbDEvjYSo_qPFYqnDe3nsG9gbwPYLmCtIowVP1niC635wKQKDvCtaqBMs5NVE8QXoto9YoMk7-_gcbs55aTnZNMD3NzAbbc=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "邮编地名核验",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库收录韶关市翁源县铁龙镇龙化工区温屋村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhUtcuxNDZYA0dYDhGm-HRzxItsB8TD4WwKW2qyXTBa4LDG6vJ24fWZ-ddu4iSLzQ8fteca0UiOR3omu_S4UJJ3o1Qh3oBc95e8b6DAVXVvFtEMYiMuk7abXzCyPkDAbPTNk4XXh0X3pb-zVkaa_wmUF5ajt-oWVoVaAib1tdNctgY6NNdhr8j3gf_LzhDBRHuYAUbqaOobChfhpXad9vtd9KmO04t9OdaSssZrE5D5anvMW_WDz8tSb6Gcl_vSNe9ry1UOP2SxbDEvjYSo_qPFYqnDe3nsG9gbwPYLmCtIowVP1niC635wKQKDvCtaqBMs5NVE8QXoto9YoMk7-_gcbs55aTnZNMD3NzAbbc="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-sg-sx-sq-wx",
+    "name": "司前镇温下村",
+    "aliases": [
+      "始兴司前温下村"
+    ],
+    "regionPath": [
+      "广东省",
+      "韶关市",
+      "始兴县",
+      "司前镇",
+      "温下村"
+    ],
+    "city": "韶关市",
+    "district": "始兴县",
+    "town": "司前镇",
+    "coordinates": {
+      "lng": 114.07542,
+      "lat": 24.68313,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温下村 · ID 12483623）"
+    },
+    "clusterGroup": "粤北韶关客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "韶关市",
+      "始兴县",
+      "客家温氏",
+      "韶关始兴",
+      "邮编地名库",
+      "P4下沉村组"
+    ],
+    "summary": "韶关始兴县司前镇温下村为独立建制村委会（邮编512532），与同镇温屋村并存，为始兴温姓地名线索。",
+    "introduction": "温下村位于广东省韶关市始兴县司前镇（邮政编码512532），在区划名录中与同镇已有“温屋村”同为独立村落单元。始兴县南邻翁源、北接南雄，是粤北客家围楼之乡。温下村明确收录于全国邮政编码行政村名录，其村名是否源自温姓聚落及与司前温屋村的宗族关联尚待结合始兴县地名志与族谱进一步核证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "始兴县司前镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省韶关市始兴县司前镇温下村邮编地址目录",
+        "publisher": "邮编库（youbianku.cn）",
+        "date": "2024",
+        "summary": "广东省韶关市始兴县司前镇温下村邮编地址目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM3YxVgolvZS6ig-ScJdgTg9kcVaePt75NBWUEQ_HIgIU9ffauWzCJcMauczX4qVLGyITBYaUfIe5V1WmW5KLsIkx5ylm7eaROM6W1GusGTJZAlBZPBR8xWhlvzR-2_j-7faZTfw9lxdfLBbWwy-zzmLDX3M-R8gfHy-RGjbP3F5DKY0T75QvhPZfwJJqe5vr0YVSvQo9WFthGlaDALgO88YJ_hNAJzTxeyMC9ocEb2Vh8LxS-oJqOm5wycOl5e26YRIQ_hLPkohzv10hy6Wkapivbi2GUUkmTVKrUxtM_GA0keEpDkkc0MGszJtGEUoB2cuzf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "邮编库独立村委名录",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库收录始兴县司前镇温下村（邮编512532），独立于司前温屋村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM3YxVgolvZS6ig-ScJdgTg9kcVaePt75NBWUEQ_HIgIU9ffauWzCJcMauczX4qVLGyITBYaUfIe5V1WmW5KLsIkx5ylm7eaROM6W1GusGTJZAlBZPBR8xWhlvzR-2_j-7faZTfw9lxdfLBbWwy-zzmLDX3M-R8gfHy-RGjbP3F5DKY0T75QvhPZfwJJqe5vr0YVSvQo9WFthGlaDALgO88YJ_hNAJzTxeyMC9ocEb2Vh8LxS-oJqOm5wycOl5e26YRIQ_hLPkohzv10hy6Wkapivbi2GUUkmTVKrUxtM_GA0keEpDkkc0MGszJtGEUoB2cuzf"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

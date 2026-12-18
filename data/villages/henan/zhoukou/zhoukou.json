@@ -16,10 +16,10 @@
     "district": "太康县",
     "town": "逊母口镇",
     "coordinates": {
-      "lng": 114.745,
-      "lat": 34.042,
-      "precision": "town",
-      "note": "定位至周口市太康县逊母口镇温庄村片区乡镇级坐标。"
+      "lng": 114.66277,
+      "lat": 34.04508,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13725307）"
     },
     "clusterGroup": "河南周口温姓线索",
     "dialectGroup": "待考",
@@ -72,8 +72,8 @@
         "detail": "核实太康县逊母口镇温庄村为实名行政村，温氏族谱与人口构成待核。"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ha-zk-tk-wenzhuang.jpg",
@@ -100,10 +100,10 @@
     "district": "扶沟县",
     "town": "汴岗镇",
     "coordinates": {
-      "lng": 114.485,
-      "lat": 34.122,
-      "precision": "town",
-      "note": "定位至周口市扶沟县汴岗镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.49831,
+      "lat": 33.99418,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温楼村 · ID 13709984）"
     },
     "clusterGroup": "河南周口温姓分布",
     "dialectGroup": "待考",
@@ -180,6 +180,224 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zk-xc-guangwu-wenzhuang",
+    "name": "项城市光武街道温庄",
+    "aliases": [
+      "光武温庄",
+      "项城温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "周口市",
+      "项城市",
+      "光武街道",
+      "温庄"
+    ],
+    "city": "周口市",
+    "district": "项城市",
+    "town": "光武街道",
+    "coordinates": {
+      "lng": 114.87,
+      "lat": 33.43,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "周口市",
+      "项城市",
+      "中原温氏",
+      "周口项城",
+      "标准地名公报",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省周口市代管项城市光武街道办事处辖区内。项城市人民政府标准地名公报及行政区划公示文件明确收录“光武街道温庄”自然村，填补了项城市温姓村落空白。",
+    "introduction": "温庄自然村隶属河南省周口市项城市光武街道办事处（原光武镇），地处沙颍河南岸豫东平原。据项城市人民政府官方网站发布的行政区划与标准地名公报明确载录，光武街道办事处辖域内设有“温庄”自然村。该村与太康县逊母口镇温庄村、扶沟县汴岗镇温楼村及包屯镇温庄共同构建了周口市温姓乡村分布框架。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "项城市光武街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "周口市项城市光武街道官方标准地名公报确认之温庄自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "归属周口市项城市光武街道办事处管辖，载入项城",
+        "detail": "归属周口市项城市光武街道办事处管辖，载入项城市人民政府标准地名公报。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "项城市人民政府标准地名公报（载光武街道办事处温庄）",
+        "publisher": "项城市人民政府",
+        "date": "2024",
+        "summary": "项城市人民政府标准地名公报（载光武街道办事处温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ5xpoURGnTJsD9n10J95qwWbDV0aZrWdQb9S4YTrZ75rLy7jQ5PEbvmnt27Snh9v0TE9bMpjkSACa6UGqykaxirAG2Ifa0wMmK63ZYGVaGmGwhWaPg6D7Fq1Bf-cgtRfE7gNK7014yNlYarF7RReK4lDmvV9wwmASoVDCuaXFlQivgKUA0bmnHGullUqWw3xbbjBWykXpeOyFYWah06ULtg==",
+        "grade": "A"
+      },
+      {
+        "title": "项城市行政区划与自然村名录公示",
+        "publisher": "项城市人民政府",
+        "date": "2024",
+        "summary": "项城市行政区划与自然村名录公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGie4MUC68EesIqLYYkea5CZjon67URanf0zQd6u-gg8Kpjz1P5Z3yyrhhrmC86pxy_F3QKuhbmlEBvWxQO5K5c-SKMovagbAeFzBxOV2gQsTcmuIc6dso9z5tYhOWxJTTOJbMCHdWP-4EPCC_hyPrwk_52e7CWECsq5q4rAJo6sqBUhfQvM-kRITrccXkHKIBSyJd1dan2mqcaip_wct4Pow==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "光武街道温庄官方标准地名核验",
+        "source": "项城市人民政府",
+        "status": "已核原文",
+        "detail": "项城市政府网标准地名公报明确将温庄划归光武街道办事处管辖。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ5xpoURGnTJsD9n10J95qwWbDV0aZrWdQb9S4YTrZ75rLy7jQ5PEbvmnt27Snh9v0TE9bMpjkSACa6UGqykaxirAG2Ifa0wMmK63ZYGVaGmGwhWaPg6D7Fq1Bf-cgtRfE7gNK7014yNlYarF7RReK4lDmvV9wwmASoVDCuaXFlQivgKUA0bmnHGullUqWw3xbbjBWykXpeOyFYWah06ULtg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zk-fg-baotun-wenzhuang",
+    "name": "扶沟县包屯镇任庄村（温庄自然村·《扶沟县志》东斗仓温家庄）",
+    "aliases": [
+      "东斗仓温家庄",
+      "包屯温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "周口市",
+      "扶沟县",
+      "包屯镇",
+      "任庄村温庄"
+    ],
+    "city": "周口市",
+    "district": "扶沟县",
+    "town": "包屯镇",
+    "coordinates": {
+      "lng": 114.37,
+      "lat": 34.19,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "周口市",
+      "扶沟县",
+      "中原温氏",
+      "周口扶沟",
+      "明清扶沟县志",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省周口市扶沟县北部包屯镇（古东斗仓即今包屯镇斗仓村）。明清《扶沟县河南志·卷三》明确记载“东斗仓地方……温家庄”，今亿个村包屯镇任庄村周边仍存“温庄”自然村。",
+    "introduction": "温庄（明清旧志作温家庄）位于河南省周口市扶沟县北部包屯镇任庄村与斗仓村一带，地处贾鲁河平原，完全独立于扶沟西南汴岗镇的温楼村。据中国哲学书电子化计划收录的明清《扶沟县河南志·卷之三》保甲聚落原文明确记载：“东斗仓地方……白亭城、张家庄、温家庄。”经核实行政区划，东斗仓即今包屯镇斗仓村；而现代亿个村地名库包屯镇任庄村周边地点仍明确列有“温庄”，实证扶沟北部温氏村落自明清迄今的清晰传承。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "扶沟县包屯镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明清《扶沟县河南志》东斗仓地方载“温家庄”，今存为包屯镇任庄村周边之温庄自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《扶沟县河南志·卷三》明载“东斗仓地方……温",
+        "detail": "《扶沟县河南志·卷三》明载“东斗仓地方……温家庄”。"
+      },
+      {
+        "period": "当代",
+        "title": "东斗仓今属扶沟县包屯镇斗仓村，邻近任庄村周边",
+        "detail": "东斗仓今属扶沟县包屯镇斗仓村，邻近任庄村周边仍延续“温庄”自然村名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明清《扶沟县河南志·卷之三》东斗仓地方温家庄原文",
+        "publisher": "中国哲学书电子化计划",
+        "date": "明清",
+        "summary": "明清《扶沟县河南志·卷之三》东斗仓地方温家庄原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBd_YAGEHerVDNdxQK2jk32DyK_GH6TDXkrGjj2_7XoNnI9YAcs5XqCyQVxj-fd324Jjg4LHBWC-eSe7lTGtHKbprvv-9UUBYuCkWPs8V2-lRBv3jrXvIbTg3M12GLpsK2cLGZ",
+        "grade": "A"
+      },
+      {
+        "title": "扶沟县包屯镇任庄村周边地点（含温庄）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "扶沟县包屯镇任庄村周边地点（含温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFezPT5HKfESf8BSTjEGKc4wxh2ZtegaJlsReoHbxzDRbdcZIX2MznJ8O_hfRKlghcemMclCPrf-PwJtRat0hhUJhOG_O7XI_Km6ycLb9JoeYurw_vRh9lrkOtWlfmvYvZan02lDk07v5BgDQuiYfEwgpRnGIB0",
+        "grade": "A"
+      },
+      {
+        "title": "扶沟县包屯镇行政区划（含斗仓村、任庄村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "扶沟县包屯镇行政区划（含斗仓村、任庄村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrM3zpq35MPu0nOloaqpdpkSBdBHn5hCMylljtiDsWZtKOpOD6iySd-pvpNHFOh2fUc85CzOnzh_FiGJCQiFeDxGhE6d_BJUIRdLYs_ASUdAZe8lCaEJqidd9WL70qJEOR-MEoI2i4iR6Nn-Aqdclj",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "明清《扶沟县河南志》温家庄原文核验",
+        "source": "中国哲学书电子化计划",
+        "status": "已核原文",
+        "detail": "卷三保甲聚落明确记载“东斗仓地方……白亭城、张家庄、温家庄”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBd_YAGEHerVDNdxQK2jk32DyK_GH6TDXkrGjj2_7XoNnI9YAcs5XqCyQVxj-fd324Jjg4LHBWC-eSe7lTGtHKbprvv-9UUBYuCkWPs8V2-lRBv3jrXvIbTg3M12GLpsK2cLGZ"
+      },
+      {
+        "item": "包屯镇温庄自然村与斗仓村互证",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "包屯镇任庄村周边地点明确列有“温庄”，且东斗仓即今包屯镇斗仓村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFezPT5HKfESf8BSTjEGKc4wxh2ZtegaJlsReoHbxzDRbdcZIX2MznJ8O_hfRKlghcemMclCPrf-PwJtRat0hhUJhOG_O7XI_Km6ycLb9JoeYurw_vRh9lrkOtWlfmvYvZan02lDk07v5BgDQuiYfEwgpRnGIB0"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

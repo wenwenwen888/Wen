@@ -117,10 +117,10 @@
     "district": "浑源县",
     "town": "千佛岭乡",
     "coordinates": {
-      "lng": 113.792,
-      "lat": 39.558,
-      "precision": "town",
-      "note": "定位至大同市浑源县千佛岭乡温庄村片区乡镇级坐标。"
+      "lng": 113.74005,
+      "lat": 39.44193,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 1791382）"
     },
     "clusterGroup": "山西大同雁北温姓线索",
     "dialectGroup": "待考",
@@ -197,7 +197,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-dt-xr-beiwenyao",
@@ -298,5 +298,339 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sx-p4-dt-zy-xiwenyao",
+    "name": "大同市左云县三屯乡西温窑村（西温窑1号烽火台）",
+    "aliases": [
+      "西温窑村",
+      "西温窑1号烽火台"
+    ],
+    "regionPath": [
+      "山西省",
+      "大同市",
+      "左云县",
+      "三屯乡",
+      "西温窑村"
+    ],
+    "city": "大同市",
+    "district": "左云县",
+    "town": "三屯乡",
+    "coordinates": {
+      "lng": 112.76,
+      "lat": 40.04,
+      "precision": "town",
+      "note": "三屯乡西温窑村参考坐标"
+    },
+    "clusterGroup": "大同雁北长城边堡温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "大同市",
+      "左云县",
+      "左云破零",
+      "山西省级文保单位",
+      "明长城烽火台",
+      "雁北温窑",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省大同市左云县三屯乡，为左云县破零温姓村落，村境保存明代“西温窑1号烽火台”，已被公布为山西省文物保护单位。",
+    "introduction": "西温窑村隶属山西省大同市左云县三屯乡，地处塞北长城沿线黄土丘陵台地，与东邻新荣区郭家窑乡北温窑村同属晋北“温窑”系列古村。左云古为明代大同镇左卫边防重镇，明长城边墙与墩台纵横交错。该村境内完整保存有明代军事防御建筑“西温窑1号烽火台”，系夯土筑成的长城警戒墩台，已正式列入山西省文物保护单位名录，直观印证了明清边堡屯垦背景下温姓军民在晋北长城沿线落籍聚居的历史画卷。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "西温窑1号烽火台",
+      "locationNote": "左云县三屯乡",
+      "description": "明代；山西省文物保护单位；明长城大同镇防御体系重要墩台遗存。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "晋北左云明长城沿线温姓窑村，与邻区新荣北温窑同处大同西北丘陵，具体宗支世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "大同镇左卫于西温窑一带修筑明长城1号烽火台",
+        "detail": "大同镇左卫于西温窑一带修筑明长城1号烽火台。"
+      },
+      {
+        "period": "当代",
+        "title": "“西温窑1号烽火台”公布为山西省文物保护单位",
+        "detail": "“西温窑1号烽火台”公布为山西省文物保护单位，西温窑村属左云县三屯乡。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省文物保护单位名录（含左云县三屯乡西温窑1号烽火台）",
+        "publisher": "维基文库",
+        "date": "2023",
+        "summary": "山西省文物保护单位名录（含左云县三屯乡西温窑1号烽火台）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ZTw6-qas3Yi_u7KhVDsb-mXSxSDLcTg5UX-3qtYGVltFzJMiDkoQEHrXSoGtR2a3yaDAIAPXB1-TLgOW_vBFJwpWLVzCfwGArYuEKxilglvUijmAh8SphUBckLjROBSibj-X5Eakvfzp5TimvVQDUxnnawBIiXSMH5bzAXgN7lUSJnrE5-Eipa7-bYtu5RpL6Sk4xfCVWtI5ZABFLvPFY5F22Hv2fAnDL4O9yLKivTmR4fir0I1EYM4rcYzumIk5GO1v",
+        "grade": "A"
+      },
+      {
+        "title": "大同市左云县三屯乡下辖村名录（含西温窑村）",
+        "publisher": "行政区划网（quhua.net）",
+        "date": "2023",
+        "summary": "大同市左云县三屯乡下辖村名录（含西温窑村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaBxz8LZbnDDmt4NN8DQr7cfV18kpUv0utCAisehfi1vB1AY_HPMCJhDvQizKWK8FDBjfQvpj-UyCHBSSoxev8u6GLj4Iz37Aq2E9cb_-WxUGIMiLznQpsuUn6s1rRZ5PFzQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "省级文保单位核实",
+        "source": "维基文库（省保名录）",
+        "status": "已核原文",
+        "detail": "确证左云县三屯乡西温窑村明代“西温窑1号烽火台”为山西省文物保护单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ZTw6-qas3Yi_u7KhVDsb-mXSxSDLcTg5UX-3qtYGVltFzJMiDkoQEHrXSoGtR2a3yaDAIAPXB1-TLgOW_vBFJwpWLVzCfwGArYuEKxilglvUijmAh8SphUBckLjROBSibj-X5Eakvfzp5TimvVQDUxnnawBIiXSMH5bzAXgN7lUSJnrE5-Eipa7-bYtu5RpL6Sk4xfCVWtI5ZABFLvPFY5F22Hv2fAnDL4O9yLKivTmR4fir0I1EYM4rcYzumIk5GO1v"
+      },
+      {
+        "item": "行政村区划核实",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认大同市左云县三屯乡下辖西温窑村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaBxz8LZbnDDmt4NN8DQr7cfV18kpUv0utCAisehfi1vB1AY_HPMCJhDvQizKWK8FDBjfQvpj-UyCHBSSoxev8u6GLj4Iz37Aq2E9cb_-WxUGIMiLznQpsuUn6s1rRZ5PFzQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-dt-lq-wenbeipu",
+    "name": "大同市灵丘县石家田乡温北堡村",
+    "aliases": [
+      "温北堡村",
+      "清代古温堡村"
+    ],
+    "regionPath": [
+      "山西省",
+      "大同市",
+      "灵丘县",
+      "石家田乡",
+      "温北堡村"
+    ],
+    "city": "大同市",
+    "district": "灵丘县",
+    "town": "石家田乡",
+    "coordinates": {
+      "lng": 114.23,
+      "lat": 39.46,
+      "precision": "town",
+      "note": "石家田乡温北堡村参考坐标"
+    },
+    "clusterGroup": "大同雁北长城边堡温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "大同市",
+      "灵丘县",
+      "灵丘破零",
+      "清代温堡分化",
+      "温姓定居得名",
+      "晋东北",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省大同市灵丘县石家田乡，博雅地名网明确记载清代因温姓率先定居称“温堡村”，后分化为温北堡与温东堡两座独立行政村。",
+    "introduction": "温北堡村隶属山西省大同市灵丘县石家田乡，地处太行山北端唐河流域平川与丘陵交接处，为灵丘县破零温姓行政村。据博雅地名网所收灵丘县地名沿革明确记载，该聚落建村于清代，因温姓族人率先定居筑堡而得名“温堡村”；后随着村落规模扩大，按方位分化为温北堡与温东堡两座相邻行政村。这一清晰的清代地名演化史，直接证实了温氏在晋东北灵丘盆地的拓荒建堡与持续繁衍。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "灵丘县石家田乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代温姓定居灵丘石家田筑“温堡村”后北分而成，与温东堡村同根同源，具体祖籍迁出地待查谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温姓族人定居今石家田乡一带筑堡成村，初名“温",
+        "detail": "温姓族人定居今石家田乡一带筑堡成村，初名“温堡村”，后分化为温北堡与温东堡。"
+      },
+      {
+        "period": "当代",
+        "title": "温北堡村为大同市灵丘县石家田乡下辖正式行政村",
+        "detail": "温北堡村为大同市灵丘县石家田乡下辖正式行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "灵丘县石家田乡温北堡村地名由来（清代温姓定居温堡村）",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "灵丘县石家田乡温北堡村地名由来（清代温姓定居温堡村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM3maxp5cOzMuVjLgwcyHknaqO0zvH3QTDDCo4Wg67UcOkIPyzODVSuXyCF8Eb1MVHKorrQV0sNPiZOcM4Bk0ie-6Kc08e7vwfsUUs4DwH9rf63iNFyTahKTssRQVSlNQ9p7iTbzqlq84aPMAb2POU7TEc4D_hFWTXVkK3CGDR4KxoJM363cM=",
+        "grade": "A"
+      },
+      {
+        "title": "石家田乡（灵丘县）下辖行政村名录（含温北堡村、温东堡村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "石家田乡（灵丘县）下辖行政村名录（含温北堡村、温东堡村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnmBP0ehQOhz_vd7sOKcisSeB261koIDviv8HnCBBIDe00TVKrRuePRy5XAmBG9vfZApB5H4z5UZv1vxEIuvv0snmzUCpbgZMvRY7ORJ6B-VJa_NI6zspS53FXcaLseYJ2ZDM8hx7lvyvK7BEPDOn-4OIXikY7GAE=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "清代温姓建村地名考证",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明载清代因温姓定居称温堡村，后分为温东堡和温北堡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM3maxp5cOzMuVjLgwcyHknaqO0zvH3QTDDCo4Wg67UcOkIPyzODVSuXyCF8Eb1MVHKorrQV0sNPiZOcM4Bk0ie-6Kc08e7vwfsUUs4DwH9rf63iNFyTahKTssRQVSlNQ9p7iTbzqlq84aPMAb2POU7TEc4D_hFWTXVkK3CGDR4KxoJM363cM="
+      },
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认灵丘县石家田乡下辖温北堡村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnmBP0ehQOhz_vd7sOKcisSeB261koIDviv8HnCBBIDe00TVKrRuePRy5XAmBG9vfZApB5H4z5UZv1vxEIuvv0snmzUCpbgZMvRY7ORJ6B-VJa_NI6zspS53FXcaLseYJ2ZDM8hx7lvyvK7BEPDOn-4OIXikY7GAE="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-dt-lq-wendongpu",
+    "name": "大同市灵丘县石家田乡温东堡村",
+    "aliases": [
+      "温东堡村",
+      "古温堡东村"
+    ],
+    "regionPath": [
+      "山西省",
+      "大同市",
+      "灵丘县",
+      "石家田乡",
+      "温东堡村"
+    ],
+    "city": "大同市",
+    "district": "灵丘县",
+    "town": "石家田乡",
+    "coordinates": {
+      "lng": 114.32733,
+      "lat": 39.54195,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温东堡村 · ID 11427134）"
+    },
+    "clusterGroup": "大同雁北长城边堡温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "大同市",
+      "灵丘县",
+      "大同灵丘",
+      "清代温堡分化",
+      "抗战老兵故乡",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省大同市灵丘县石家田乡，与温北堡村同源于清代温姓定居所建“温堡村”，亦因百岁抗战老兵事迹获人民网等央媒报道。",
+    "introduction": "温东堡村隶属山西省大同市灵丘县石家田乡，与温北堡村紧邻，同为石家田乡正式下辖行政村。根据灵丘县地名志记载，清代温姓先民在当地定居建堡初称“温堡村”，后析分为东、北二堡，温东堡即为原温堡东片聚落。抗日战争时期，灵丘地处平型关大战与晋察冀抗日根据地前沿，温东堡村走出了百岁抗战老兵曹廷明等爱国志士，其事迹曾获人民网专题报道，展现了这座晋东北古堡村庄的家国担当。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "灵丘县石家田乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与相邻温北堡村同源清代温姓“温堡村”，具体先祖世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "由温姓定居之“温堡村”按方位分化立村，名温东",
+        "detail": "由温姓定居之“温堡村”按方位分化立村，名温东堡村。"
+      },
+      {
+        "period": "当代",
+        "title": "温东堡村为灵丘县石家田乡行政村，百岁抗战老兵",
+        "detail": "温东堡村为灵丘县石家田乡行政村，百岁抗战老兵事迹获人民网报道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "灵丘县石家田乡温东堡村百岁抗战老兵曹廷明事迹报道",
+        "publisher": "人民网",
+        "date": "2020",
+        "summary": "灵丘县石家田乡温东堡村百岁抗战老兵曹廷明事迹报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7ZbwShmAB1e-d2WTKnak6jEnr1OJIrLIHtEcWfFPrJrrqe0V7KqFRGYBWbwrlsUNTE093EhNsjfNxrlG9QJ0SiHWhDsp6sbHxWjJCt837D531uonyyV25_Dq8PlXM8x5nUaP4VMtRMm_L8oZ5immyJXM=",
+        "grade": "B"
+      },
+      {
+        "title": "石家田乡（灵丘县）下辖行政村名录（含温东堡村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "石家田乡（灵丘县）下辖行政村名录（含温东堡村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnmBP0ehQOhz_vd7sOKcisSeB261koIDviv8HnCBBIDe00TVKrRuePRy5XAmBG9vfZApB5H4z5UZv1vxEIuvv0snmzUCpbgZMvRY7ORJ6B-VJa_NI6zspS53FXcaLseYJ2ZDM8hx7lvyvK7BEPDOn-4OIXikY7GAE=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认灵丘县石家田乡下辖温东堡村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnmBP0ehQOhz_vd7sOKcisSeB261koIDviv8HnCBBIDe00TVKrRuePRy5XAmBG9vfZApB5H4z5UZv1vxEIuvv0snmzUCpbgZMvRY7ORJ6B-VJa_NI6zspS53FXcaLseYJ2ZDM8hx7lvyvK7BEPDOn-4OIXikY7GAE="
+      },
+      {
+        "item": "央媒村情与抗战人物报道",
+        "source": "人民网",
+        "status": "已核原文",
+        "detail": "报道灵丘县石家田乡温东堡村及当地抗战老兵事迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7ZbwShmAB1e-d2WTKnak6jEnr1OJIrLIHtEcWfFPrJrrqe0V7KqFRGYBWbwrlsUNTE093EhNsjfNxrlG9QJ0SiHWhDsp6sbHxWjJCt837D531uonyyV25_Dq8PlXM8x5nUaP4VMtRMm_L8oZ5immyJXM="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

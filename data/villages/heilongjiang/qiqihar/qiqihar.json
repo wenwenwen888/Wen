@@ -14,10 +14,10 @@
       "讷河温氏支脉片区"
     ],
     "coordinates": {
-      "lng": 124.877,
-      "lat": 48.484,
-      "precision": "county",
-      "note": "采用齐齐哈尔市讷河市主城雨亭街道（嫩江左岸讷谟尔河平原中心，WGS-84）参考坐标，锚定齐齐哈尔讷河“文明开景运，德厚启鸿昌”温氏支脉，请勿用于精确导航。"
+      "lng": 124.87574,
+      "lat": 48.47601,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（雨亭街道 · ID 12459767）"
     },
     "clusterGroup": "黑龙江嫩江平原温姓聚落",
     "dialectGroup": "待考",
@@ -112,7 +112,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-qqhr-nh-wenming.jpg",
@@ -121,5 +121,124 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "hl-p4-qqhr-kd-wenjiatun",
+    "name": "齐齐哈尔市克东县玉岗镇温家屯",
+    "aliases": [
+      "温家屯",
+      "克东温家屯"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "齐齐哈尔市",
+      "克东县",
+      "玉岗镇",
+      "温家屯"
+    ],
+    "city": "齐齐哈尔市",
+    "district": "克东县",
+    "town": "玉岗镇",
+    "coordinates": {
+      "lng": 126.449003,
+      "lat": 47.980319,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（克东县玉岗镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "黑龙江省",
+      "齐齐哈尔市",
+      "克东县",
+      "闯关东温氏",
+      "空白县破零",
+      "双库互证",
+      "P4重点村档"
+    ],
+    "summary": "位于黑龙江省齐齐哈尔市克东县南部玉岗镇，北纬47.98°松嫩平原北缘，获OSM与GeoNames双库精确互证，填补克东县空白。",
+    "introduction": "温家屯位于黑龙江省齐齐哈尔市克东县玉岗镇境内，地处小兴安岭西麓向松嫩平原过渡的漫川漫岗黑土带，纬度近北纬48度，是黑龙江省目前获开源地理库与国际地名库双重精确互证的最北端“温家屯”之一。克东清末原属通肯、克山放荒区，民国初年设克东设治局后大批山东、河北、辽宁籍农民北上拓垦成屯。本屯在 OpenStreetMap（node/13737963986）与 GeoNames（8523255）中坐标完全重合，实存确凿，具体温氏支系源流待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "克东县玉岗镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属黑龙江省齐齐哈尔市克东县玉岗镇管辖范围，地",
+        "detail": "属黑龙江省齐齐哈尔市克东县玉岗镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "玉岗镇政区概况（黑龙江省齐齐哈尔市克东县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "玉岗镇政区概况（黑龙江省齐齐哈尔市克东县）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E5%B2%97%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：克东县温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：克东县温家屯",
+        "url": "https://www.openstreetmap.org/node/13737963986",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯",
+        "url": "https://www.geonames.org/8523255",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于黑龙江省齐齐哈尔市克东县玉岗镇一带，经纬度 (126.449003, 47.980319)。",
+        "url": "https://www.openstreetmap.org/node/13737963986"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (126.449003, 47.980319)，与克东县玉岗镇空间方位吻合。",
+        "url": "https://www.geonames.org/8523255"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

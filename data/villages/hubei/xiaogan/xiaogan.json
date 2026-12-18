@@ -163,5 +163,324 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-xg-xn-xiaogang-wenjiawan",
+    "name": "孝感市孝南区肖港镇温家湾",
+    "aliases": [
+      "肖港温家湾"
+    ],
+    "regionPath": [
+      "湖北省",
+      "孝感市",
+      "孝南区",
+      "肖港镇",
+      "肖港镇温家湾"
+    ],
+    "city": "孝感市",
+    "district": "孝南区",
+    "town": "肖港镇",
+    "coordinates": {
+      "lng": 113.848,
+      "lat": 31.028,
+      "precision": "town",
+      "note": "孝南区肖港镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "孝感市",
+      "孝南区",
+      "湖广温氏",
+      "湖北",
+      "孝感",
+      "自然湾",
+      "P4扫村档案"
+    ],
+    "summary": "孝感市孝南区全国重点镇肖港镇下辖自然湾“温家湾”，地处澴河流域平原水网，属鄂东北孝感城北传统姓氏村湾。",
+    "introduction": "肖港镇位于湖北省孝感市孝南区西北部，地处澴河西岸平原地带，系全国重点镇和孝南北部重要农贸重镇。据地方区划与乡村地名查询资料（sttcq.com 等）记载，肖港镇下辖自然村湾中包含名为“温家湾”的村民聚落。孝感地区历史上温氏文化绵长，中国家谱网亦收录有孝感温氏三十二字完整字辈“大所道秉观，能以正立定，乃汝则必福，景玉树宝文，可泰锡晋仁，敬子惠奕世永庆”。肖港镇温家湾为孝南区填补了具象自然湾实证，具体隶属行政村及房支待实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "孝南区肖港镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属孝感市孝南区肖港镇下辖自然湾，具体行政村及温氏始迁世系待核。",
+      "generationPoem": [
+        "大所道秉观",
+        "能以正立定",
+        "乃汝则必福",
+        "景玉树宝文",
+        "可泰锡晋仁",
+        "敬子惠奕世永庆"
+      ],
+      "generationPoemNote": "系中国家谱网收录孝感市温氏流传字辈，肖港温家湾具体支脉是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "乡村地名与区划资料载录孝感市孝南区肖港镇自然",
+        "detail": "乡村地名与区划资料载录孝感市孝南区肖港镇自然湾温家湾。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省孝感市孝南区肖港镇温家湾地名记录",
+        "publisher": "乡村地名信息网",
+        "date": "2024",
+        "summary": "湖北省孝感市孝南区肖港镇温家湾地名记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVkuxsXDZBvWMbDW5AsWBTz0diHskL6ntOpGxO8JqTwPJaMNNJ9qWgWCbGtuhKFXZizNxfRC7R9AvbD-WyE5c07dhknNxq2QxRjFmGn0uSkJss-ZvKxD9Zj5gz",
+        "grade": "A"
+      },
+      {
+        "title": "孝感市孝南区肖港镇行政区划概况",
+        "publisher": "街道查询网",
+        "date": "2024",
+        "summary": "孝感市孝南区肖港镇行政区划概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0smG_xjVuM2uwk-eCOrO9cLMTns26pDRwSjjOIVy1hoVEEUByYi7iZjzFuvrx8tKK2Mi0sxATOV5tRw7jLZVjt9fKb8Qpw0vKPmIRC4Hrhb-li1k30cGR7NdNn6ZtvdJ4EwieurvpooBA0Cj_rrNGkwl1Na3Y38JOPZER",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "自然湾建档",
+        "source": "乡村地名信息网",
+        "status": "已核原文",
+        "detail": "确证孝感市孝南区肖港镇辖区内存在自然村湾“温家湾”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVkuxsXDZBvWMbDW5AsWBTz0diHskL6ntOpGxO8JqTwPJaMNNJ9qWgWCbGtuhKFXZizNxfRC7R9AvbD-WyE5c07dhknNxq2QxRjFmGn0uSkJss-ZvKxD9Zj5gz"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xg-xc-doushan-wenlu",
+    "name": "孝感市孝昌县陡山乡建中村温陆",
+    "aliases": [
+      "温陆湾",
+      "建中村温陆"
+    ],
+    "regionPath": [
+      "湖北省",
+      "孝感市",
+      "孝昌县",
+      "陡山乡",
+      "建中村温陆"
+    ],
+    "city": "孝感市",
+    "district": "孝昌县",
+    "town": "陡山乡",
+    "coordinates": {
+      "lng": 113.972,
+      "lat": 31.186,
+      "precision": "town",
+      "note": "孝昌县陡山乡参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "孝感市",
+      "孝昌县",
+      "湖广温氏",
+      "湖北",
+      "孝感",
+      "孝昌",
+      "双姓合居自然村"
+    ],
+    "summary": "孝感市孝昌县陡山乡建中村下辖自然村“温陆”（又称温陆湾），由温、陆两姓共同聚居得名，亿个村与博雅地名网均有详实收录。",
+    "introduction": "温陆自然村（亦称温陆湾）位于湖北省孝感市孝昌县南部陡山乡建中村，地处鄂东北丘陵向江汉平原过渡地带。据亿个村中国村庄数据库、维基百科陡山乡行政区划及博雅地名网记载，建中村原为农业合作化时期建中大队，周边分布有陆东、陆西、陆岗、陆中村等诸多陆姓村落，而建中村下辖的“温陆”自然村则因温姓与陆姓共同聚族而居得名，是鄂东北少见的温姓双姓复合命名自然村。孝昌县已建档邹岗镇温家湾，陡山乡建中村温陆进一步充实了孝感地区温姓自然村落分布。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "孝昌县陡山乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属孝昌县陡山乡建中村温、陆两姓合居自然村，温姓迁入年代与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "亿个村数据库及博雅地名网收录孝昌县陡山乡建中",
+        "detail": "亿个村数据库及博雅地名网收录孝昌县陡山乡建中村自然村温陆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省孝昌县陡山乡建中村自然村温陆信息",
+        "publisher": "亿个村网",
+        "date": "2024",
+        "summary": "湖北省孝昌县陡山乡建中村自然村温陆信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJLBK3Q-hNRoQOYJv1Inc7AxnvkFskp0AZ-UjjU3Y4SDk2fwB0PmsjI2ZhsmKRZzTUPijtK9RExxvfeRYacoKpH3sK6aZd54b4q90qhkfeH3JevWo2JrVwB6WoNGgqj8BsDz8kpXhsTdAcs7RprPB_oDg1y4Es",
+        "grade": "A"
+      },
+      {
+        "title": "孝昌县陡山乡建中村历史沿革概况",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "孝昌县陡山乡建中村历史沿革概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTTRh4yC9fmQXTCI5Wc-uwGURKZSUXvLi74a30jM6t5AcEwzNTrhlcMJbbGFx9f725BpFwGbjVt8Q7B8VveBe_ubtXrSrebvWKFdR_RNcNGdcp8xO9DaJtDQ64-fbPZNLrHPlb1kQLE9pt8VdH8bVHmIXedNfsiEyYYOHRK9Xx",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省孝昌县陡山乡行政区划",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省孝昌县陡山乡行政区划",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8UV1wijaTP3F61rCYG_0ceo1SwwBycdWRX_h3XCG29fLsg9dadzfO8AV_gmOpJvUeBCKIcBkFIICWiepKiov1AbPJzXP12vEe6GNxxEkmeG_dbyQ7KuJrspLiUzgzuS0tckcf-r1AtC55yapslkU=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "双姓自然村实证",
+        "source": "亿个村网/博雅地名网",
+        "status": "已核原文",
+        "detail": "确认孝感市孝昌县陡山乡建中村下辖自然村“温陆（温陆湾）”，系温、陆两姓聚居自然村落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJLBK3Q-hNRoQOYJv1Inc7AxnvkFskp0AZ-UjjU3Y4SDk2fwB0PmsjI2ZhsmKRZzTUPijtK9RExxvfeRYacoKpH3sK6aZd54b4q90qhkfeH3JevWo2JrVwB6WoNGgqj8BsDz8kpXhsTdAcs7RprPB_oDg1y4Es"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xg-yc-wenjiachong",
+    "name": "孝感市应城市温家冲（宗谱载自然冲谷）",
+    "aliases": [
+      "应城温家冲"
+    ],
+    "regionPath": [
+      "湖北省",
+      "孝感市",
+      "应城市",
+      "乡镇待考",
+      "应城温家冲"
+    ],
+    "city": "孝感市",
+    "district": "应城市",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 113.573,
+      "lat": 30.929,
+      "precision": "town",
+      "note": "应城市参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "孝感市",
+      "应城市",
+      "湖广温氏",
+      "湖北",
+      "孝感",
+      "应城",
+      "宗谱线索"
+    ],
+    "summary": "宗谱网记载的湖北省孝感市应城市一带传统山冲聚落“温家冲”，系鄂中丘陵与江汉平原北缘衔接带的温姓古地名线索。",
+    "introduction": "应城市由湖北省孝感市代管，北依大洪山余脉低岗、南接汉北平原，以蒲阳古邑和膏盐之乡闻名。据宗谱网（zongpu.com）收录的湖北地方宗谱地名检索结果，应城一带存在“温家冲”的自然山冲地名记载，印证历史上当地丘陵乡镇有温姓先民傍冲而居。由于现行标准行政村名录中应城并无独立的“温家冲村”，该地名属于村级以下自然冲谷或历史谱载旧称，其具体对应今属乡镇、行政村及现存温氏族人分布尚待查阅《应城市地名志》进一步落实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "应城市乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属孝感应城市宗谱所载温家冲线索，具体乡镇与世系待核。",
+      "generationPoem": [
+        "大所道秉观",
+        "能以正立定",
+        "乃汝则必福",
+        "景玉树宝文",
+        "可泰锡晋仁",
+        "敬子惠奕世永庆"
+      ],
+      "generationPoemNote": "系中国家谱网收录孝感地区温氏流传字辈，应城支脉是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "湖北地方宗谱文献载录应城一带“温家冲”自然冲",
+        "detail": "湖北地方宗谱文献载录应城一带“温家冲”自然冲谷地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北应城一带“温家冲”宗谱地名记录",
+        "publisher": "宗谱网",
+        "date": "2024",
+        "summary": "湖北应城一带“温家冲”宗谱地名记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0u-BqpYSrBf049uBexmjs_3TS8TnfIBGCpQO_aXZhPOMQaGIZ3sJpIf6uVnPaTjiP8T9GbhM3N682kM_STtJFWEOeKkPlAEaO64u7Wbr00LjbTCwBwJJb59YApxNbj-gW4J99rlje8lLc8neh3RDQqlmDWswN6vkrfUytuAT26qQ2IU9GHqqi41iETyqmLE4=",
+        "grade": "B"
+      },
+      {
+        "title": "湖北省应城市行政区划概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省应城市行政区划概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1Uq1zBb62F8Vdr1lxJI4cCmHnCWrSQ3xtzaziljjr3EhyJB7ogW1Im0c61PzXqQly933UiVz-ZkXAOShPBGJPyPCrGym18RkPkv_509bLtxorxgiindDY0atRb1z_RWcl_FI3IjR6U52ZENkiXbeN",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "宗谱冲谷线索",
+        "source": "宗谱网",
+        "status": "已核目录",
+        "detail": "宗谱数据库载及湖北应城“温家冲”地名，具体今属乡镇村组待实地复核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0u-BqpYSrBf049uBexmjs_3TS8TnfIBGCpQO_aXZhPOMQaGIZ3sJpIf6uVnPaTjiP8T9GbhM3N682kM_STtJFWEOeKkPlAEaO64u7Wbr00LjbTCwBwJJb59YApxNbj-gW4J99rlje8lLc8neh3RDQqlmDWswN6vkrfUytuAT26qQ2IU9GHqqi41iETyqmLE4="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

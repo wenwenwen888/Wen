@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ah-p4-wh-ww-wenjiawei",
+    "name": "芜湖市无为市·温家圩",
+    "aliases": [
+      "温家圩",
+      "无为温家圩"
+    ],
+    "regionPath": [
+      "安徽省",
+      "芜湖市",
+      "无为市",
+      "无为州古水系片（浣江河流域）",
+      "温家圩"
+    ],
+    "city": "芜湖市",
+    "district": "无为市",
+    "town": "无为州古水系片（浣江河流域）",
+    "coordinates": {
+      "lng": 117.911,
+      "lat": 31.303,
+      "precision": "town",
+      "note": "安徽省芜湖市无为市古浣江河水系圩区参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "芜湖市",
+      "无为市",
+      "苏皖温氏",
+      "安徽",
+      "芜湖破零",
+      "无为",
+      "方志古圩落"
+    ],
+    "summary": "清代《无为州志》卷三明确著录之皖江圩田古聚落，志书详载“水源董家桥诸冲，经温家圩，出关家桥而南，以浣江河为汇”，系芜湖市首次实现建档破零的温氏村落。",
+    "introduction": "温家圩位于安徽省芜湖市无为市（明清为无为州）水网圩区，是清代《无为州志》明确记载的温姓围垦圩落。据识典古籍所收《无为州志》卷三疆域水利志原文记载：“水源董家桥诸冲，经温家圩，出关家桥而南，以浣江河为汇……众水合抱，自高趋下，为一州之胜。”无为素称“皖中大圩区”，明清先民多以宗族合力筑堤围圩并冠以姓氏；“温家圩”在州志水利主干脉络中的确切定位，不仅证实了明清温氏在皖江无为围圩立村的历史事实，也正式打破芜湖市温氏村落档案零记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "无为市无为州古水系片（浣江河流域）",
+      "description": "待核；清代州志著录之古圩聚落，现今对应无为乡镇村民组及旧祠遗迹待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "皖江无为州古水网圩区由温姓围筑定名之传统圩落，紧邻巢湖温家套温村及马鞍山含山温氏分布带。",
+      "generationPoem": [],
+      "generationPoemNote": "待核无为地方志及与巢湖温村、含山温氏的江北皖江支脉联系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《无为州志》卷三明确著录浣江河上游水系“经温",
+        "detail": "《无为州志》卷三明确著录浣江河上游水系“经温家圩，出关家桥而南”。"
+      },
+      {
+        "period": "当代",
+        "title": "原文经识典古籍数字化收录，成为考证芜湖无为历",
+        "detail": "原文经识典古籍数字化收录，成为考证芜湖无为历史温姓圩落的核心信史。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ah-p4-wh-ww-wenjiawei.jpg",
+        "caption": "芜湖市无为市·温家圩风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清《无为州志》卷三载“经温家圩，出关家桥而南，以浣江河为汇”原文",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "清《无为州志》卷三载“经温家圩，出关家桥而南，以浣江河为汇”原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLJLLny1jEIjLhiulryOOwaWiEfYvhc7uSxIvjGnhpnrCRA4phM7XxUeHqrhYtU9U_vMb2bhYsnb2044Ekt_kQlFTZNLBnzMdBYJ2KadPiLMm_2oDfG-0NjULIllmTQy7a2jWoTBeGbG4m3yOG4x9tFfR-EWgGpWHG082F",
+        "grade": "A"
+      },
+      {
+        "title": "《无为州志》疆域水利卷温家圩条目（互证页）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《无为州志》疆域水利卷温家圩条目（互证页）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_YgOlah5nCgJzp--lcwhtEDUAJfAYQRcRZHXBM1OVPbTUESSyFVGgwckznzKbatYGWPnvMgR4PiKGHH8YZ9tdR7aek67wf7zwviSGktTrZNhi2mJ-LpBi4iHxIIZFcv8NjvoDkM8DtkBkckfujsRl67adfgJVSXibOx2C",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "清代州志古圩落建档",
+        "source": "《无为州志》卷三 / 识典古籍",
+        "status": "已核原文",
+        "detail": "明确记载“水源董家桥诸冲，经温家圩，出关家桥而南，以浣江河为汇”，打破芜湖市空白。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLJLLny1jEIjLhiulryOOwaWiEfYvhc7uSxIvjGnhpnrCRA4phM7XxUeHqrhYtU9U_vMb2bhYsnb2044Ekt_kQlFTZNLBnzMdBYJ2KadPiLMm_2oDfG-0NjULIllmTQy7a2jWoTBeGbG4m3yOG4x9tFfR-EWgGpWHG082F"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  }
+]

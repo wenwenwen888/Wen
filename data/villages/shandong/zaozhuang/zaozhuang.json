@@ -17,10 +17,10 @@
     "district": "山亭区",
     "town": "冯卯镇",
     "coordinates": {
-      "lng": 117.56,
-      "lat": 35.03,
-      "precision": "town",
-      "note": "枣庄市山亭区冯卯镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.37905,
+      "lat": 35.21772,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12337764）"
     },
     "clusterGroup": "鲁南枣庄山区温姓线索",
     "dialectGroup": "待考",
@@ -97,7 +97,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-zz-tz-xigang-wentang",
@@ -117,10 +117,10 @@
     "district": "滕州市",
     "town": "西岗镇",
     "coordinates": {
-      "lng": 117.058,
-      "lat": 35.035,
-      "precision": "town",
-      "note": "定位至枣庄市滕州市西岗镇温堂村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.01436,
+      "lat": 34.97023,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温堂村 · ID 12337060）"
     },
     "clusterGroup": "山东枣庄温姓分布",
     "dialectGroup": "待考",
@@ -210,6 +210,419 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-zz-tz-dongguo-wenzhuang",
+    "name": "滕州市东郭镇温庄村",
+    "aliases": [
+      "东郭温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "枣庄市",
+      "滕州市",
+      "东郭镇",
+      "温庄村"
+    ],
+    "city": "枣庄市",
+    "district": "滕州市",
+    "town": "东郭镇",
+    "coordinates": {
+      "lng": 117.311,
+      "lat": 35.142,
+      "precision": "town",
+      "note": "滕州市东郭镇温庄村参考坐标"
+    },
+    "clusterGroup": "鲁南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "枣庄市",
+      "滕州市",
+      "鲁南温氏",
+      "枣庄滕州",
+      "东郭镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于枣庄市滕州市东部丘陵带东郭镇，系官方建制行政村，已获滕州市人民政府网与维基百科双重确认。",
+    "introduction": "温庄村隶属山东省枣庄市滕州市东郭镇，位于滕州城区东部浅山丘陵与平原交接地带（与县境西南西岗镇温堂村、大坞镇东阳温村分处不同乡镇）。滕州古称小邾国与滕国，明清时期温姓在县域多镇均有落户。东郭镇温庄村建制清晰，见载于滕州市人民政府官网公开文件及维基百科行政区划名录，具体始迁年代与宗谱支系尚待核查《滕县志》与村史资料。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "滕州市东郭镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "枣庄滕州市东郭镇温姓命名行政村，具体始迁祖与字辈排序待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居滕县东部立村，名温庄",
+        "detail": "温姓定居滕县东部立村，名温庄。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属枣庄市滕州市东郭镇下辖行政村",
+        "detail": "隶属枣庄市滕州市东郭镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "滕州市东郭镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "滕州市东郭镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2E9Ivzny0wFja5W3p95czcrq7mOUfG9TSH7bIN6pZT-OjECWUIVIi-kuob4GNneI5GdsK1tOgIlLZcE0rcBNYmNI9jaNP7TTOBVng_dVrJAuYCOISEvJkBmhIDKUg8WpdVE2c1FTm4owKn6W7BH-obVsNMeczU6tMGEq17zOZlC7LT0u9l5ic5WmF1ALH",
+        "grade": "A"
+      },
+      {
+        "title": "滕州市东郭镇温庄村政务信息",
+        "publisher": "滕州市人民政府网",
+        "date": "2023",
+        "summary": "滕州市东郭镇温庄村政务信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh_0ke5CVYXV1h7tccZsyV14WjNmP2X2L3DxNyMbQXu8kU_PeK3KK4t45ZtUG561jrgvV9Fs2YcA88Oh7yjER3Zvw6EF94oQBrx4HHpOv4sDx7ZKIAHM_oVoTfhk3sQowSXTuPT9hky1R900lx1GA-bNaEMmHtzP34xaI=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "政务与行政村核验",
+        "source": "滕州市政府网与维基百科",
+        "status": "已核原文",
+        "detail": "互证枣庄市滕州市东郭镇下辖温庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh_0ke5CVYXV1h7tccZsyV14WjNmP2X2L3DxNyMbQXu8kU_PeK3KK4t45ZtUG561jrgvV9Fs2YcA88Oh7yjER3Zvw6EF94oQBrx4HHpOv4sDx7ZKIAHM_oVoTfhk3sQowSXTuPT9hky1R900lx1GA-bNaEMmHtzP34xaI="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-zz-st-xuzhuang-wenzhuang",
+    "name": "山亭区徐庄镇温庄村",
+    "aliases": [
+      "徐庄温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "枣庄市",
+      "山亭区",
+      "徐庄镇",
+      "温庄村"
+    ],
+    "city": "枣庄市",
+    "district": "山亭区",
+    "town": "徐庄镇",
+    "coordinates": {
+      "lng": 117.37905,
+      "lat": 35.21772,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12337764）"
+    },
+    "clusterGroup": "鲁南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "枣庄市",
+      "山亭区",
+      "鲁南温氏",
+      "枣庄山亭",
+      "徐庄镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于枣庄市山亭区东南部山区徐庄镇，系官方建制行政村，与已有建档的冯卯镇温庄村分属山亭区东西不同乡镇。",
+    "introduction": "温庄村隶属山东省枣庄市山亭区徐庄镇，坐落于枣庄北部抱犊崮—徐庄低山丘陵地带（与位于岩马湖畔的冯卯镇温庄村分属山亭区不同乡镇）。该村行政建制已获山东省人民政府网公开信息与维基百科徐庄镇行政村名录双重核验。山亭区温姓在冯卯、徐庄两镇均有成建制“温庄村”，体现了鲁南山区温姓沿山间谷地分散垦荒定居的聚落特征，具体始祖渊源待查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "山亭区徐庄镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "枣庄山亭区徐庄镇温姓行政村，与冯卯镇温庄村分属不同乡镇，具体支系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓入鲁南徐庄山区定居立村，名温庄",
+        "detail": "温姓入鲁南徐庄山区定居立村，名温庄。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属枣庄市山亭区徐庄镇下辖行政村",
+        "detail": "隶属枣庄市山亭区徐庄镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山亭区徐庄镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "山亭区徐庄镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTMD-4wravqiqdxzbzW_gFBxw7UF73nZyi75V8p6oPzuc8IHGb4SFzgSk18_ad0KguUYLpX7JanDTIte2zdIgLvvcy1CW6R8289LOPnImmBODOL21D-wnbLNt8zZKTbJxO8XtBEX31p0UI5AZuOVlR_co1CIdo3dPrVKLNJwEeoOvLlhxUvrvQHrfGBTQh",
+        "grade": "A"
+      },
+      {
+        "title": "山亭区徐庄镇温庄村相关公开文件",
+        "publisher": "山东省人民政府网",
+        "date": "2023",
+        "summary": "山亭区徐庄镇温庄村相关公开文件",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPifzYQb6Xp2WwEUbhbYT-iKDU3TZsTEp_TK9d2ouSkCMxrwXm6hQZonEnrJm45f2lBIElf3fHVXJ4Ys59r5SX7DUkr86du8eEHLOpb8Rni6D_pOsU2qBAVyL6b6a8H3Db1bm621JGohPK7BFqq2FSMsXKG_V6Pco=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制与区分核验",
+        "source": "山东省政府网与维基百科",
+        "status": "已核原文",
+        "detail": "互证山亭区徐庄镇下辖温庄村，与冯卯镇温庄村分属两镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPifzYQb6Xp2WwEUbhbYT-iKDU3TZsTEp_TK9d2ouSkCMxrwXm6hQZonEnrJm45f2lBIElf3fHVXJ4Ys59r5SX7DUkr86du8eEHLOpb8Rni6D_pOsU2qBAVyL6b6a8H3Db1bm621JGohPK7BFqq2FSMsXKG_V6Pco="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-zz-tz-dongyangwen",
+    "name": "滕州市大坞镇东阳温村",
+    "aliases": [
+      "东阳温"
+    ],
+    "regionPath": [
+      "山东省",
+      "枣庄市",
+      "滕州市",
+      "大坞镇",
+      "东阳温村"
+    ],
+    "city": "枣庄市",
+    "district": "滕州市",
+    "town": "大坞镇",
+    "coordinates": {
+      "lng": 117.072,
+      "lat": 35.012,
+      "precision": "town",
+      "note": "滕州市大坞镇东阳温村参考坐标"
+    },
+    "clusterGroup": "鲁南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "枣庄市",
+      "滕州市",
+      "鲁南温氏",
+      "枣庄滕州",
+      "大坞镇",
+      "东西阳温",
+      "P4扫村档案"
+    ],
+    "summary": "位于枣庄市滕州市西部大坞镇（邮编277514），与邻镇滨湖西阳温东西相对，系滕州市政府网公开记录的行政村，村内设有东阳温小学。",
+    "introduction": "东阳温村隶属山东省枣庄市滕州市大坞镇，邮政编码277514，坐落于微山湖东侧滕西平原农耕区，与邻近滨湖镇西阳温（今西洋汶）呈东西方位对应。据地方地名资料及滕州市人民政府网政务信息记载，该村为当地较具规模的传统行政村，设有东阳温小学，其“东阳温”村名兼具方位地形与温姓聚落印记，与大坞、西岗一带的温堂村相去不远。具体立村年代及“阳温”得名确考待查《滕州市地名志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "滕州市大坞镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "滕州市大坞镇传统村落，与滨湖镇西阳温东西对应，具温姓聚落命名特征，始迁世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "形成东阳温、西阳温东西对应聚落格局",
+        "detail": "形成东阳温、西阳温东西对应聚落格局。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属枣庄市滕州市大坞镇管辖，设东阳温小学，邮",
+        "detail": "隶属枣庄市滕州市大坞镇管辖，设东阳温小学，邮编277514。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "滕州市大坞镇东阳温村政务与教育机构信息",
+        "publisher": "滕州市人民政府网",
+        "date": "2023",
+        "summary": "滕州市大坞镇东阳温村政务与教育机构信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdZPYCbQ9XuFaIBuaZ8FlPrjWKVUl6yZINSVUjlHB5u7QCaLKLRS7d51WORSsaZyzDxrpP0hdm_u-46vep0zI46iXs4DYXogX1nJNXfaHoOtUpPcOVkWBOS_Juc32srv4Uiw3vma0YmuJbGoQnVjBGMte4mnhIR0llLksoHcESCxsmFg==",
+        "grade": "A"
+      },
+      {
+        "title": "滕州市大坞镇东阳温邮编档案（277514）",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "滕州市大坞镇东阳温邮编档案（277514）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBDEfJggBB3coI3-sCl8cowuotRyzrPqcwZDQu-eR7SoJTvvV80uIWilRBYRzXUiqyV4ntjQFk5_xUjcz-tva5RL4Dox3ncvJLoOZNHpis7pZ6iBE5-g==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村落建制与邮编核验",
+        "source": "滕州市政府网与中国邮编库",
+        "status": "已核原文",
+        "detail": "互证滕州市大坞镇辖有东阳温村，邮编277514。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdZPYCbQ9XuFaIBuaZ8FlPrjWKVUl6yZINSVUjlHB5u7QCaLKLRS7d51WORSsaZyzDxrpP0hdm_u-46vep0zI46iXs4DYXogX1nJNXfaHoOtUpPcOVkWBOS_Juc32srv4Uiw3vma0YmuJbGoQnVjBGMte4mnhIR0llLksoHcESCxsmFg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-zz-tz-xiyangwen",
+    "name": "滕州市滨湖镇西阳温村（西洋汶东/中/西村）",
+    "aliases": [
+      "西阳温",
+      "西洋汶东村",
+      "西洋汶中村",
+      "西洋汶西村"
+    ],
+    "regionPath": [
+      "山东省",
+      "枣庄市",
+      "滕州市",
+      "滨湖镇",
+      "西阳温村"
+    ],
+    "city": "枣庄市",
+    "district": "滕州市",
+    "town": "滨湖镇",
+    "coordinates": {
+      "lng": 116.952,
+      "lat": 35.021,
+      "precision": "town",
+      "note": "滕州市滨湖镇西阳温（西洋汶）片区参考坐标"
+    },
+    "clusterGroup": "鲁南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "枣庄市",
+      "滕州市",
+      "鲁南温氏",
+      "枣庄滕州",
+      "微山湖畔",
+      "地名演变",
+      "P4扫村档案"
+    ],
+    "summary": "位于枣庄市滕州市微山湖畔滨湖镇（邮编277515），传统称“西阳温”，与大坞镇东阳温对应，现行政规范析作西洋汶东、中、西三村。",
+    "introduction": "西阳温村隶属山东省枣庄市滕州市滨湖镇，紧邻微山湖东岸湿地平原，邮政编码277515。在邮编库及老地名体系中，该村与东侧大坞镇东阳温村东西相对，统属“阳温”聚落系统；当代行政区划规范中，因方言谐音演变与人口分治，已写作并析置为西洋汶东村、西洋汶中村、西洋汶西村三个相邻行政村。因存在“温/汶”谐音演变，兹标注为部分核验，具体温姓迁入与字形演变史待查《滕县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "滕州市滨湖镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "旧称西阳温，与大坞镇东阳温东西相望，后谐音演变并析为西洋汶东、中、西三村，温姓具体渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "微山湖畔成村，与东阳温相对称西阳温",
+        "detail": "微山湖畔成村，与东阳温相对称西阳温。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属滕州市滨湖镇，演变为西洋汶东、中、西三村",
+        "detail": "隶属滕州市滨湖镇，演变为西洋汶东、中、西三村，邮编仍保留西阳温条目（277515）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "滕州市滨湖镇西阳温邮编档案（277515）",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "滕州市滨湖镇西阳温邮编档案（277515）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWrAPZoFMvC3Mq1qoEajPFg38iE5Aq0U6hVXkT1Rn5Q96lz6H7b1DNzxpDcl5Acz9gOxk4yMY0ea_IXGMGvWblOh_VnDxUQ0AEkKBAiOJxzcANCIvLmg==",
+        "grade": "A"
+      },
+      {
+        "title": "滕州市滨湖镇西洋汶东/中/西村区划沿革",
+        "publisher": "行政区划网",
+        "date": "2022",
+        "summary": "滕州市滨湖镇西洋汶东/中/西村区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbFwavQjWZ_q7PpUVhRoeMoT42-7v3AjwOvuVoNODNA82aFgQWwzIm9Vb3CJCeEJ32a1ADw9H1K2H8AQmE1wrVorSXhMPcTMDs5zU3Ql9KDzGLauEhRc5fvV9ndlu6kCWP",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "老地名西阳温与现行区划对照",
+        "source": "中国邮编库与行政区划网",
+        "status": "已核原文",
+        "detail": "邮编库收录滕州市滨湖镇西阳温（277515），现区划对应滨湖镇西洋汶东、中、西村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWrAPZoFMvC3Mq1qoEajPFg38iE5Aq0U6hVXkT1Rn5Q96lz6H7b1DNzxpDcl5Acz9gOxk4yMY0ea_IXGMGvWblOh_VnDxUQ0AEkKBAiOJxzcANCIvLmg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

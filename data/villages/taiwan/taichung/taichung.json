@@ -190,5 +190,315 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-tc-hl-guiyu",
+    "name": "台中市后里区十一世祖温桂昱派下聚落",
+    "aliases": [
+      "臺中市后里區溫桂昱派下",
+      "后里溫氏族譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台中市",
+      "后里区",
+      "后里区",
+      "后里温桂昱派下"
+    ],
+    "city": "台中市",
+    "district": "后里区",
+    "town": "后里区",
+    "coordinates": {
+      "lng": 120.7185,
+      "lat": 24.3049,
+      "precision": "town",
+      "note": "台湾省台中市后里区区治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台中市",
+      "后里区",
+      "温桂昱派",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国73年《温氏族谱》与1975年《温姓大族谱》互证，台中市后里区聚居有十一世祖温桂昱派下温氏，自十一世延续至十八世。",
+    "introduction": "后里区位于台湾省台中市北端大安溪与大甲溪之间的台地平原，北接苗栗三义，南临丰原，为台中盆地北缘重要的客闽交汇农垦区。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0027327，美国犹他家谱学会编号1392273）收录之民国73年（1984）《温氏族谱》著录，后里温氏以第11世祖温桂昱为派下始祖，记载11至18世代传承；1975年《温姓大族谱》亦专列“桂昱公渡台祖派下世系说明及世系表”，双重印证后里区温氏自清代渡台立基的悠久脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "后里区后里区"
+    },
+    "lineage": {
+      "founder": "温桂昱（11世渡台祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "台中市后里台地温桂昱公派下支脉，兼见于国图地方家谱与1975年全台《温姓大族谱》。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1975年（民国64年）",
+        "title": "《温姓大族谱》专篇收录桂昱公渡台祖派下世系说",
+        "detail": "《温姓大族谱》专篇收录桂昱公渡台祖派下世系说明及世系表。"
+      },
+      {
+        "period": "1984年（民国73年）",
+        "title": "林丽娟于台中县后里乡面访微缩《温氏族谱》（n",
+        "detail": "林丽娟于台中县后里乡面访微缩《温氏族谱》（nclfamily0027327）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0027327，台中县后里乡温桂昱派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1984",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0027327，台中县后里乡温桂昱派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=08f151a132734a8abf8189ae9740436efDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      },
+      {
+        "title": "《温姓大族谱》目次（载桂昱公渡台祖派下世系说明及世系表）",
+        "publisher": "澎湖县图书馆/国立公共资讯图书馆族谱数据库",
+        "date": "1975",
+        "summary": "《温姓大族谱》目次（载桂昱公渡台祖派下世系说明及世系表）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "后里温桂昱派族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0027327载始祖温桂昱（11世祖），11~18世代，包含地区台中县后里乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=08f151a132734a8abf8189ae9740436efDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "全台大族谱桂昱公支互证",
+        "source": "《温姓大族谱》数位目录",
+        "status": "已核目录",
+        "detail": "1975年《温姓大族谱》专列“桂昱公渡台祖派下世系说明”与“世系表”。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tc-lj-hucuo",
+    "name": "台中市龙井区忠和里虎厝温姓聚落",
+    "aliases": [
+      "臺中市龍井區忠和里虎厝",
+      "虎厝",
+      "Hucuo"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台中市",
+      "龙井区",
+      "忠和里",
+      "虎厝"
+    ],
+    "city": "台中市",
+    "district": "龙井区",
+    "town": "忠和里",
+    "coordinates": {
+      "lng": 120.5147,
+      "lat": 24.2171,
+      "precision": "exact",
+      "note": "台湾地区内政部《台湾地名辞书》龙井区忠和里虎厝精确坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台中市",
+      "龙井区",
+      "海线聚落",
+      "台湾地名辞书",
+      "P4扫盲档案"
+    ],
+    "summary": "位于台中市海线龙井区忠和里的“虎厝”小聚落，官修《台湾地名辞书》确载十九世纪初即有居民定居，并记录当地温姓耆老口述聚落早期拓垦自保史。",
+    "introduction": "虎厝聚落位于台湾省台中市龙井区忠和里，地处大肚山以西台中海线平原。据台湾内政部政府资料开放平台收录之《台湾地名辞书》聚落条目记载：“十九世纪初有居民至此定居，人数最多时约有七、八户住家。据当地耆老温先生表示，早期虎厝居民为求自保，故而发展出强悍之性格，使附近聚落对虎厝留下鲜明的印象。”该官修地名田野访谈证实龙井海线忠和里虎厝聚落有世居温氏居民留存地方集体记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙井区忠和里"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "台中海线龙井忠和里虎厝聚落温姓居户，具体始迁祖与族谱待实地补核。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "19世纪初（清中叶）",
+        "title": "居民始定居龙井忠和里虎厝，盛时约七、八户",
+        "detail": "居民始定居龙井忠和里虎厝，盛时约七、八户。"
+      },
+      {
+        "period": "当代",
+        "title": "《台湾地名辞书》采录当地温姓耆老口述并登录聚",
+        "detail": "《台湾地名辞书》采录当地温姓耆老口述并登录聚落坐标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区地名资料_聚落类（《台湾地名辞书》：台中市龙井区忠和里虎厝）",
+        "publisher": "台湾地区内政部（政府资料开放平台）",
+        "date": "2026",
+        "summary": "台湾地区地名资料_聚落类（《台湾地名辞书》：台中市龙井区忠和里虎厝）",
+        "url": "https://data.gov.tw/dataset/53677",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "虎厝聚落温姓耆老史料",
+        "source": "台湾地区内政部《台湾地名辞书》",
+        "status": "已核原文",
+        "detail": "原文载19世纪初定居虎厝，采录当地耆老温先生口述史，坐标120.5147, 24.2171。",
+        "url": "https://data.gov.tw/dataset/53677"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tc-fy-meixi",
+    "name": "台中市丰原区嘉应州梅溪宫地温氏聚落（异支《温氏家谱》）",
+    "aliases": [
+      "臺中市豐原區嘉應州溫氏",
+      "豐原梅溪宮地溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台中市",
+      "丰原区",
+      "丰原区",
+      "丰原嘉应州梅溪温氏"
+    ],
+    "city": "台中市",
+    "district": "丰原区",
+    "town": "丰原区",
+    "coordinates": {
+      "lng": 120.7222,
+      "lat": 24.2521,
+      "precision": "town",
+      "note": "台湾省台中市丰原区区治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台中市",
+      "丰原区",
+      "嘉应州温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "丰原区除现有建档的温润柏派下外，台湾国家图书馆另收两部丰原《温氏家谱》与《太原温家族谱》，确载原籍“嘉应州南门河背历琳保梅溪宫地”客籍支脉。",
+    "introduction": "丰原区（古称葫芦墩）位于台中盆地东北角，扼大甲溪出山谷口，系清代粤东客属与闽南移民商贸交汇重镇。除前已建档之温润柏派下源流区外，据台湾国家图书馆“台湾地区家谱联合目录数据库”另收两部丰原温氏谱册（编号070《温氏家谱》、编号071《太原温家族谱》）著录，其中清晰标明原籍为“嘉应州南门河背历琳保梅溪宫地”，确证丰原地区尚有自梅州城南梅溪宫地渡台之太原堂客家温氏支系繁衍。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丰原区丰原区"
+    },
+    "lineage": {
+      "founder": "待核（嘉应州南门梅溪宫地迁台丰原先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东梅州城南梅溪宫地迁居台中丰原之太原堂客家温氏支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州南门河背历琳保梅溪宫地（今梅州市梅江区）",
+          "dynastyOrPeriod": "清代至民国延续",
+          "detail": "广东梅州城南梅溪宫地迁居台中丰原之太原堂客家温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国时期",
+        "title": "于台中县丰原市面访微缩《温氏家谱》与《太原温",
+        "detail": "于台中县丰原市面访微缩《温氏家谱》与《太原温家族谱》入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏家谱》（台中县丰原市，嘉应州南门河背梅溪宫地）",
+        "publisher": "台湾国家图书馆",
+        "date": "1983",
+        "summary": "台湾地区家谱联合目录：《温氏家谱》（台中县丰原市，嘉应州南门河背梅溪宫地）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=f9c94d61c17b456f8da3e9c6e4567c45fDM4MjYy0.SRVMfgGXg_BNO_6yH0Xf_sWRWYoWoFINLG6_5EgibRs_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      },
+      {
+        "title": "台湾地区家谱联合目录：《太原温家族谱》（台中县丰原市）",
+        "publisher": "台湾国家图书馆",
+        "date": "1983",
+        "summary": "台湾地区家谱联合目录：《太原温家族谱》（台中县丰原市）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=84653679f1db416e884085858fcacd63fDM4MjY10.YlyD5Xf6PZzH72B2DkjZaYIZVy14JunyxZeKv2PitL4_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "丰原嘉应州梅溪宫地家谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "国图目录载原籍嘉应州南门河背历琳保梅溪宫地、包含地区台中县丰原市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=f9c94d61c17b456f8da3e9c6e4567c45fDM4MjYy0.SRVMfgGXg_BNO_6yH0Xf_sWRWYoWoFINLG6_5EgibRs_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -100,5 +100,96 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-gy-jg-pa",
+    "name": "四川省广元市剑阁县普安镇（《同治剑州志》廪生温恭脉络）",
+    "aliases": [
+      "古剑州温恭脉络",
+      "剑阁普安温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "广元市",
+      "剑阁县",
+      "普安镇",
+      "普安镇古剑州城（《同治剑州志》廪生温恭脉络）"
+    ],
+    "city": "广元市",
+    "district": "剑阁县",
+    "town": "普安镇",
+    "coordinates": {
+      "lng": 105.4752,
+      "lat": 32.0241,
+      "precision": "town",
+      "note": "广元市剑阁县普安镇（古剑州城）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "广元市",
+      "剑阁县",
+      "巴蜀温氏",
+      "剑阁破零",
+      "金牛蜀道",
+      "学宫廪生",
+      "P4扫村档案"
+    ],
+    "summary": "清同治癸酉重修《剑州志》卷一学宫生员名录原文著录“温恭，廪生”，实证清代蜀道雄关古剑州（今广元市剑阁县普安镇）已有温氏士子入籍州学，填补剑阁县空白。",
+    "introduction": "普安镇地处川北金牛古蜀道腹地，自唐宋至清历为剑州州治所在（今剑阁老县城）。此前广元市仅苍溪县高坡镇茯苓村温家河一处入档，蜀道核心剑阁县尚为空白。据识典古籍收录清同治癸酉年李梅宾纂修《剑州志》卷一学宫生员及绅士名录明文记载：“温恭，廪生。”清代廪膳生员须具本地州县土著或入籍学额资格，此条铁证确认清代古剑州境内已有读书温氏定居繁衍，成功打破广元市剑阁县零记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "剑阁县普安镇"
+    },
+    "lineage": {
+      "founder": "温恭（清代剑州学宫廪生，始迁祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《同治剑州志》卷一录学宫廪生温恭，打破广元市剑阁县温氏零记录。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清同治十二年（1873年）",
+        "title": "《同治剑州志》卷一学宫生员名录著录“温恭，廪",
+        "detail": "《同治剑州志》卷一学宫生员名录著录“温恭，廪生”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《同治剑州志》卷一学宫生员名录（温恭，廪生）",
+        "publisher": "识典古籍",
+        "date": "1873",
+        "summary": "《同治剑州志》卷一学宫生员名录（温恭，廪生）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDC1q5meDnbslAWXAY74LOsI4oiUpl5XL80k7Y-mPfhb2u6o-4QaeI3aAM7b_l3ejY2gxNJZzG7OccGgvfsCZqirzbCdNFUnBxR4bUAjOC3R6UTZYF4V14wrvOS__x45-IWgzKsG72JKYaGWHfK-1UZFDabigin-PRX8I3qNKH",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "州志廪生实证",
+        "source": "《同治剑州志》卷一",
+        "status": "已核原文",
+        "detail": "原文记载“温恭，廪生”，打破广元剑阁县温氏零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDC1q5meDnbslAWXAY74LOsI4oiUpl5XL80k7Y-mPfhb2u6o-4QaeI3aAM7b_l3ejY2gxNJZzG7OccGgvfsCZqirzbCdNFUnBxR4bUAjOC3R6UTZYF4V14wrvOS__x45-IWgzKsG72JKYaGWHfK-1UZFDabigin-PRX8I3qNKH"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

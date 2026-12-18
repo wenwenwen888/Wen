@@ -17,10 +17,10 @@
     "district": "阜新蒙古族自治县",
     "town": "建设镇",
     "coordinates": {
-      "lng": 121.485,
-      "lat": 42.192,
-      "precision": "town",
-      "note": "辽宁省阜新市阜新蒙古族自治县建设镇区域示意点，请勿用于导航。"
+      "lng": 121.24,
+      "lat": 42.0543,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家窝铺村 · ID 11509083）"
     },
     "clusterGroup": "辽西北农牧交错带温姓聚落",
     "dialectGroup": "待考",
@@ -83,7 +83,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ln-p3-fx-fm-zdtwjc",
@@ -203,5 +203,225 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-fx-fm-wenjiawobao",
+    "name": "阜新市阜新蒙古族自治县大固本镇温家窝堡",
+    "aliases": [
+      "温家窝堡",
+      "大固本温家窝堡"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "阜新市",
+      "阜新蒙古族自治县",
+      "大固本镇",
+      "温家窝堡"
+    ],
+    "city": "阜新市",
+    "district": "阜新蒙古族自治县",
+    "town": "大固本镇",
+    "coordinates": {
+      "lng": 122.228,
+      "lat": 42.2612,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（阜新蒙古族自治县大固本镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "阜新市",
+      "阜新蒙古族自治县",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省阜新市阜新蒙古族自治县东北部大固本镇，紧邻彰武县西界与长深高速沿线，系GeoNames实录自然屯。",
+    "introduction": "温家窝堡位于辽宁省阜新市阜新蒙古族自治县大固本镇巴力嘎苏、务泡线附近，东接彰武县界，距县西既有建设镇温家窝铺逾八十公里。大固本镇地处医巫闾山北麓向彰武沙地过渡走廊，清代为土默特左翼旗牧垦区，汉蒙农民杂居成屯。该聚落见载于 GeoNames 中国地名数据库（11521699），补充了阜新东北部温氏地名村落坐标，具体立屯支脉待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜新蒙古族自治县大固本镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家窝堡”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省阜新市阜新蒙古族自治县大固本镇管辖范",
+        "detail": "属辽宁省阜新市阜新蒙古族自治县大固本镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大固本镇政区概况（辽宁省阜新市阜新蒙古族自治县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "大固本镇政区概况（辽宁省阜新市阜新蒙古族自治县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9B%BA%E6%9C%AC%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家窝堡",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家窝堡",
+        "url": "https://www.geonames.org/11521699",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家窝堡”，坐标 (122.228, 42.2612)，与阜新蒙古族自治县大固本镇空间方位吻合。",
+        "url": "https://www.geonames.org/11521699"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-fx-fm-wentouyingzi",
+    "name": "阜新市阜新蒙古族自治县八家子镇温头营子",
+    "aliases": [
+      "温头营子",
+      "八家子温头营子"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "阜新市",
+      "阜新蒙古族自治县",
+      "八家子镇",
+      "温头营子"
+    ],
+    "city": "阜新市",
+    "district": "阜新蒙古族自治县",
+    "town": "八家子镇",
+    "coordinates": {
+      "lng": 121.570153,
+      "lat": 42.190615,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（阜新县八家子镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "阜新市",
+      "阜新蒙古族自治县",
+      "辽西温氏",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省阜新市阜新蒙古族自治县中北部八家子镇，获OSM与GeoNames双库互证，地名是否源自温姓待方志复核。",
+    "introduction": "温头营子坐落于辽宁省阜新市阜新蒙古族自治县八家子镇宫八线、努尔拜营子附近，地处细河上游丘陵农牧区。该自然村同时见录于 OpenStreetMap（node/12465183017）与 GeoNames（7404065），经纬度高度吻合。鉴于阜新为土默特左翼旗故地，“营子”多系清代蒙旗庄头或汉族佃垦聚落，惟“温头”二字究竟源于早期温姓头户抑或蒙语地名音译，公开文献尚未明证，暂按线索等级录存以待查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜新蒙古族自治县八家子镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温头营子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省阜新市阜新蒙古族自治县八家子镇管辖范",
+        "detail": "属辽宁省阜新市阜新蒙古族自治县八家子镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "八家子镇 (阜新县)政区概况（辽宁省阜新市阜新蒙古族自治县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "八家子镇 (阜新县)政区概况（辽宁省阜新市阜新蒙古族自治县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%AE%B6%E5%AD%90%E9%95%87_(%E9%98%9C%E6%96%B0%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：阜新蒙古族自治县温头营子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：阜新蒙古族自治县温头营子",
+        "url": "https://www.openstreetmap.org/node/12465183017",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温头营子",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温头营子",
+        "url": "https://www.geonames.org/7404065",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温头营子”，位于辽宁省阜新市阜新蒙古族自治县八家子镇一带，经纬度 (121.570153, 42.190615)。",
+        "url": "https://www.openstreetmap.org/node/12465183017"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温头营子”，坐标 (121.570153, 42.190615)，与阜新蒙古族自治县八家子镇空间方位吻合。",
+        "url": "https://www.geonames.org/7404065"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

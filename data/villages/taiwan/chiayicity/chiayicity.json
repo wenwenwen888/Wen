@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tw-p4-cy-cy-shancun",
+    "name": "嘉义市温山村纂修《温姓族谱》宗亲聚落",
+    "aliases": [
+      "嘉義市溫氏宗親",
+      "嘉義市溫姓族譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "嘉义市",
+      "东区/西区",
+      "嘉义市区",
+      "嘉义市温氏宗亲聚落"
+    ],
+    "city": "嘉义市",
+    "district": "东区/西区",
+    "town": "嘉义市区",
+    "coordinates": {
+      "lng": 120.4491,
+      "lat": 23.4801,
+      "precision": "town",
+      "note": "台湾省嘉义市市区参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "嘉义市",
+      "东区/西区",
+      "温姓族谱",
+      "宗亲文献",
+      "P4扫盲档案"
+    ],
+    "summary": "1981年由温山村在嘉义市纂修编印《温姓族谱》，与中埔乡平和温敦朴派下脉络相连，见证诸罗古城嘉义市区温氏宗亲的修谱传承，实现嘉义市破零。",
+    "introduction": "嘉义市古称诸罗城，为嘉南平原中北部商业与文教中心。据云家谱馆藏书目（编号843374）著录，1981年由当地宗亲温山村于嘉义市纂修编印《温姓族谱》，成为诸罗城内明确留有编修出版地与纂修人记录的温氏谱牒文献。该谱与同于1981年入录微缩的嘉义县中埔乡温敦朴派下《温姓族谱》时间完全吻合、地域毗邻，反映清代漳州平和温氏入垦嘉义平原后，由近山乡庄向嘉义市区扩展定居的宗族网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东区/西区嘉义市区"
+    },
+    "lineage": {
+      "founder": "温敦朴（待核与中埔支同源细节）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "嘉义市区温氏宗亲修谱节点，1981年由温山村编印嘉义市版《温姓族谱》。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省漳州府平和县（参见嘉义温敦朴支）",
+          "dynastyOrPeriod": "清代至民国延续",
+          "detail": "嘉义市区温氏宗亲修谱节点，1981年由温山村编印嘉义市版《温姓族谱》。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1981年",
+        "title": "温山村于嘉义市纂修编印《温姓族谱》",
+        "detail": "温山村于嘉义市纂修编印《温姓族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓族谱》（1981年嘉义市，温山村纂修）书目信息",
+        "publisher": "云家谱（yunjiapu.com）",
+        "date": "1981",
+        "summary": "《温姓族谱》（1981年嘉义市，温山村纂修）书目信息",
+        "url": "https://www.yunjiapu.com/book/843374",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "嘉义市温姓族谱书目核实",
+        "source": "云家谱书目库",
+        "status": "已核目录",
+        "detail": "书目编号843374收录1981年嘉义市温山村纂修《温姓族谱》。",
+        "url": "https://www.yunjiapu.com/book/843374"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  }
+]

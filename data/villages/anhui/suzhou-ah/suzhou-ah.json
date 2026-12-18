@@ -91,5 +91,309 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "ah-p4-sz-xx-wenliuzhuang",
+    "name": "宿州市萧县赵庄镇赵庄村温刘庄自然村",
+    "aliases": [
+      "温刘庄",
+      "赵庄温刘庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "宿州市",
+      "萧县",
+      "赵庄镇",
+      "温刘庄自然村"
+    ],
+    "city": "宿州市",
+    "district": "萧县",
+    "town": "赵庄镇",
+    "coordinates": {
+      "lng": 116.862,
+      "lat": 34.432,
+      "precision": "town",
+      "note": "宿州市萧县赵庄镇赵庄村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "宿州市",
+      "萧县",
+      "苏皖温氏",
+      "安徽",
+      "宿州",
+      "双姓合村",
+      "P4扫村档案"
+    ],
+    "summary": "安徽省宿州市萧县北部赵庄镇赵庄行政村下辖6个自然村之一，采用淮海平原典型“温、刘”双姓命名格局，北接徐州丰县、沛县温氏密集带。",
+    "introduction": "温刘庄自然村位于安徽省宿州市萧县北部赵庄镇赵庄行政村境内，紧邻苏皖省界徐州丰沛与铜山片区。据博雅地名网（tcmap.com.cn）收录的萧县赵庄镇赵庄村区划资料，赵庄行政村共下辖赵庄、韩庄、盛屯、陈堂寺、王庄、温刘庄等6个自然村（27个村民小组，全村人口约4098人）。该村“温刘”双姓合称与隔界相望的徐州铜山房村温刘村高度呼应，是苏皖省界黄淮平原温氏自然聚落连续分布的直接佐证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "萧县赵庄镇",
+      "description": "待核；皖北平原自然村，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宿州萧县北境赵庄镇温、刘双姓合居自然村，地理上紧密衔接徐州丰沛温氏群落。",
+      "generationPoem": [],
+      "generationPoemNote": "待核萧县赵庄温氏与毗邻丰县、铜山温刘村的宗亲渊源。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入博雅地名网宿州市萧县赵庄镇赵庄村下辖自然",
+        "detail": "载入博雅地名网宿州市萧县赵庄镇赵庄村下辖自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省宿州市萧县赵庄镇赵庄村行政区划与自然村名录",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省宿州市萧县赵庄镇赵庄村行政区划与自然村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbt-p1X-LTHOrytdPRLl8bvonpJwD2nr19u6inAc4G1YgH-yju32uMEi2ba7xe5gC5okEnj3lY9fPl5x0dCA4JFVHqrDwWwDoW4RjJ1TS-q2J6IsP8TD0a6j7NcHQIGhME3gwbQBU_S-jc5RmZ5N9DQduV1EbxQAJj3g9H2NKCs34Zlw==",
+        "grade": "A"
+      },
+      {
+        "title": "萧县赵庄镇赵庄村面积人口与自然村详录（含温刘庄）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "萧县赵庄镇赵庄村面积人口与自然村详录（含温刘庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh2o8a3fcR9suttkKbBl5XVbGw-p-vRCLac69LUkbHmgPQMwY9FqUqAKR9rROV55QbEJi62sWrc9E3QLauGHsrajqI1EGr0SkYPvjrKOeNSEeYAsIj5pQJVtAgfv__kDlxP4nxfGZDdNCwn-dHh_8Fr4Cazzj6RIlNU2AQJ3epfb-S",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "明确记载萧县赵庄镇赵庄村辖赵庄、韩庄、盛屯、陈堂寺、王庄、温刘庄6个自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbt-p1X-LTHOrytdPRLl8bvonpJwD2nr19u6inAc4G1YgH-yju32uMEi2ba7xe5gC5okEnj3lY9fPl5x0dCA4JFVHqrDwWwDoW4RjJ1TS-q2J6IsP8TD0a6j7NcHQIGhME3gwbQBU_S-jc5RmZ5N9DQduV1EbxQAJj3g9H2NKCs34Zlw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-sz-lb-wenlouzhuang",
+    "name": "宿州市灵璧县九顶镇京渠村（冠山片）温楼庄",
+    "aliases": [
+      "温楼庄",
+      "九顶温楼庄",
+      "冠山温楼庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "宿州市",
+      "灵璧县",
+      "九顶镇",
+      "温楼庄"
+    ],
+    "city": "宿州市",
+    "district": "灵璧县",
+    "town": "九顶镇",
+    "coordinates": {
+      "lng": 117.562,
+      "lat": 33.489,
+      "precision": "town",
+      "note": "宿州市灵璧县九顶镇京渠村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "宿州市",
+      "灵璧县",
+      "苏皖温氏",
+      "安徽",
+      "宿州",
+      "灵璧",
+      "自然村"
+    ],
+    "summary": "安徽省宿州市灵璧县九顶镇京渠村（冠山片区）下辖自然村落，邮编234221，区别于朝阳镇温楼子与尹集镇后温家，为灵璧县第三处实证温姓村落。",
+    "introduction": "温楼庄位于安徽省宿州市灵璧县中南部九顶镇京渠村（毗邻冠山村片区，邮政编码234221）。邮编库（youbianku.com）安徽省宿州市灵璧县九顶镇村级地址数据库明确收录有“宿州市灵璧县九顶镇京渠村温楼庄”及冠山片对应地址记录。此前灵璧县已建档朝阳镇温楼子与尹集镇尹楼村后温家，九顶镇温楼庄的补录进一步完善了宿州灵璧全县南北向温氏自然村落图谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "灵璧县九顶镇",
+      "description": "待核；皖北自然村落，暂无独立温氏宗祠公开记载。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宿州灵璧九顶镇实证温姓自然村，与朝阳镇温楼子、尹集后温家共同构成灵璧温氏三镇分布格局。",
+      "generationPoem": [],
+      "generationPoemNote": "待核灵璧九顶镇温姓族谱与朝阳镇温楼子同宗关系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "邮编库明确收录“安徽省宿州市灵璧县九顶镇京渠",
+        "detail": "邮编库明确收录“安徽省宿州市灵璧县九顶镇京渠村温楼庄”（邮编234221）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省宿州市灵璧县九顶镇京渠村温楼庄邮编地址档案",
+        "publisher": "邮编库",
+        "date": "2024",
+        "summary": "安徽省宿州市灵璧县九顶镇京渠村温楼庄邮编地址档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoZY6_If8RBNEmWA8ftkWot5T8WCHuBprvbcy9RaymyWzllQUp4f6FvOJIUMHMRqTNEzWa9IXE75TQshf6dMNBnEzO-WY0mviWnEQ4yu91EEOYA4_hheppcOtVPGlGdAK3H98IJe_PuECty3IrXyvywGcCSIWjulB9MCn77yKVvhfr3trwWKWJJ5HaZC1FNtyC93tTS3uGtC8bUWMNTjAX",
+        "grade": "A"
+      },
+      {
+        "title": "宿州市灵璧县九顶镇冠山村温楼庄邮编互证记录",
+        "publisher": "邮编库",
+        "date": "2024",
+        "summary": "宿州市灵璧县九顶镇冠山村温楼庄邮编互证记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbv3AEc1s48jsjeY5nMHlCFi6KSPe4lzyFMXY2JJD3fdOdSJWN2CyVlEyiYer2FIXEBhm6R-mjPO55j4X4tm1hTB5D6Rto6TdD4ig4EJlnGBvcFXcORxOOoyMFMnaYyVIi-1XO9ntnW5n-sxhLXzb6zsq-FQj8jAO-gI-WsI6J2GMAxfz7VfnAlmgjtJAFdgx9jULUjhiazglpCjE_cmFo",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "村级邮编地址核实",
+        "source": "邮编库（youbianku.com）",
+        "status": "已核原文",
+        "detail": "明确登记“安徽省宿州市灵璧县九顶镇京渠村温楼庄”，邮编234221。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoZY6_If8RBNEmWA8ftkWot5T8WCHuBprvbcy9RaymyWzllQUp4f6FvOJIUMHMRqTNEzWa9IXE75TQshf6dMNBnEzO-WY0mviWnEQ4yu91EEOYA4_hheppcOtVPGlGdAK3H98IJe_PuECty3IrXyvywGcCSIWjulB9MCn77yKVvhfr3trwWKWJJ5HaZC1FNtyC93tTS3uGtC8bUWMNTjAX"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-sz-yq-wangtangwenjia",
+    "name": "宿州市埇桥区支河乡王塘村温家",
+    "aliases": [
+      "支河温家",
+      "王塘温家"
+    ],
+    "regionPath": [
+      "安徽省",
+      "宿州市",
+      "埇桥区",
+      "支河镇（原支河乡）",
+      "温家"
+    ],
+    "city": "宿州市",
+    "district": "埇桥区",
+    "town": "支河镇（原支河乡）",
+    "coordinates": {
+      "lng": 117.131,
+      "lat": 33.892,
+      "precision": "town",
+      "note": "宿州市埇桥区支河镇王塘村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "宿州市",
+      "埇桥区",
+      "苏皖温氏",
+      "安徽",
+      "宿州",
+      "埇桥",
+      "自然村"
+    ],
+    "summary": "安徽省宿州市埇桥区北部支河镇（原支河乡）王塘行政村境内自然村，见载于亿个村乡村地名数据库，与北部曹村镇温村村遥相呼应。",
+    "introduction": "王塘村温家地处安徽省宿州市埇桥区北部支河镇（原支河乡）王塘行政村境内，北接曹村镇与徐州铜山区。据“亿个村”（yigecun.com）收录的宿州市埇桥区支河乡王塘村档案，明确列明该村周边及所辖自然聚落包含“刘庄、前孟家、董家、后孟家、李台孜、杜家村、滕家、温家、霞东村”等。此前埇桥区仅收录曹村镇温村村一处，支河王塘温家的发现印证了宿州北境夹沟—曹村—支河低山平原带温姓自然聚落的连片存在。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "埇桥区支河镇（原支河乡）",
+      "description": "待核；皖北平原自然村落，暂未见公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宿州埇桥北部支河镇王塘村下辖“温家”自然村，邻近曹村镇温村村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核埇桥区支河与曹村镇温氏支派渊源。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入亿个村宿州市埇桥区支河乡王塘村自然聚落名",
+        "detail": "载入亿个村宿州市埇桥区支河乡王塘村自然聚落名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省宿州市埇桥区支河乡王塘村聚落名录（含温家）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "安徽省宿州市埇桥区支河乡王塘村聚落名录（含温家）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJb9MeR-OfoZNdk2u5qPGcFF52eDOyu3bcNUrJ_b9UY0K86GbPDU86U5u6_rCM7oLra3BoqUm1n1zWRU1DL-QkptG8WA1fZV9QgHs_KAcxGe2tUB6_Ta8tU7zjqo8cimTpcpgS6RwzC-qSwE_0UJF8R4bV",
+        "grade": "A"
+      },
+      {
+        "title": "宿州市埇桥区支河乡王塘村周边自然村详表",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "宿州市埇桥区支河乡王塘村周边自然村详表",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-OQLESrEZj5w0y_PqN89MoWEZCSiXFF0SAyvpr5oW-JpxAu56ISpaOl4EOJkTxyse2VRkxIsZN0Nwmo3cmkDSLsO6axFQoqZDndbvtJ4C4ld0TkuNYdC5t-HdUcSRioMN1ZoqcY7rDZQFBaS5wdglzoGYVA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "亿个村（yigecun.com）",
+        "status": "已核原文",
+        "detail": "明确列出宿州市埇桥区支河乡王塘村辖区及周边包含自然村“温家”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJb9MeR-OfoZNdk2u5qPGcFF52eDOyu3bcNUrJ_b9UY0K86GbPDU86U5u6_rCM7oLra3BoqUm1n1zWRU1DL-QkptG8WA1fZV9QgHs_KAcxGe2tUB6_Ta8tU7zjqo8cimTpcpgS6RwzC-qSwE_0UJF8R4bV"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

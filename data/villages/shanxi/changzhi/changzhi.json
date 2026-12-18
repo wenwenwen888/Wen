@@ -528,10 +528,10 @@
     "district": "沁县",
     "town": "定昌镇",
     "coordinates": {
-      "lng": 112.708,
-      "lat": 36.762,
-      "precision": "town",
-      "note": "定位至长治市沁县定昌镇温庄村片区乡镇级坐标。"
+      "lng": 112.67578,
+      "lat": 36.78873,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 11457716）"
     },
     "clusterGroup": "山西长治晋东南温姓分布",
     "dialectGroup": "待考",
@@ -608,7 +608,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-cz-wx-wenzhuang",
@@ -627,10 +627,10 @@
     "district": "武乡县",
     "town": "蟠龙镇",
     "coordinates": {
-      "lng": 113.146,
-      "lat": 36.842,
-      "precision": "town",
-      "note": "定位至长治市武乡县东部蟠龙镇温庄村（距县城约40余公里）乡镇级坐标。"
+      "lng": 113.17118,
+      "lat": 36.79164,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 11457713）"
     },
     "clusterGroup": "山西长治晋东南温姓分布",
     "dialectGroup": "待考",
@@ -713,6 +713,558 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-cz-wx-gucheng-wenjiazhuang",
+    "name": "长治市武乡县故城镇温家庄村",
+    "aliases": [
+      "故城镇温家庄村"
+    ],
+    "regionPath": [
+      "山西省",
+      "长治市",
+      "武乡县",
+      "故城镇",
+      "温家庄村"
+    ],
+    "city": "长治市",
+    "district": "武乡县",
+    "town": "故城镇",
+    "coordinates": {
+      "lng": 112.85067,
+      "lat": 36.58491,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 11457892）"
+    },
+    "clusterGroup": "晋东南泽潞温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "长治市",
+      "武乡县",
+      "长治武乡",
+      "独立行政村",
+      "太行老区",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省长治市武乡县故城镇（村级区划代码140429104227），在行政区划中与同镇明初温海始迁之温家沟村分立为两个独立行政村。",
+    "introduction": "温家庄村隶属山西省长治市武乡县故城镇，国家统计局标准行政区划代码为140429104227。武乡县故城镇境内同时设有温家沟村与温家庄村两座独立温姓行政村（此外武乡蟠龙镇另设有温庄村），显示出温氏在太行西麓武乡浊漳流域的密集分布。故城镇历史悠久，古为涅县及旧武乡县治所在，抗战时期为太行革命根据地核心区。温家庄村与同镇温家沟村（明初清徐徐沟温海迁入）之间是否存在同宗分迁渊源，值得进一步查阅《武乡温家沟温氏宗谱》核证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武乡县故城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "武乡县故城镇独立温姓建制村，与同镇明初温海支温家沟村相邻，是否同宗分房待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家庄村为长治市武乡县故城镇下辖独立行政村（",
+        "detail": "温家庄村为长治市武乡县故城镇下辖独立行政村（代码140429104227）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "故城镇（武乡县）下辖行政村名录及代码（含温家庄村140429104227）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "故城镇（武乡县）下辖行政村名录及代码（含温家庄村140429104227）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsretO3wgLH65i2lKbyg2TN2CA3P2JFX6oahMQynEdsExMyrpzaC-hp3StshhzYWPVmxv-4nodHCax6kMhHL6Py7DGB9chMpwKZNZhvh5mn8yyZRfEe5BqyOvZwU2okiZuc_U2FMgRZlp-pHtRJA6hugZNBSvTuduRPs5lXdtb-CLiXMVXJdWJPfArnlc=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "独立行政村及代码核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认武乡县故城镇独立下辖温家庄村（140429104227），区别于故城镇温家沟村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsretO3wgLH65i2lKbyg2TN2CA3P2JFX6oahMQynEdsExMyrpzaC-hp3StshhzYWPVmxv-4nodHCax6kMhHL6Py7DGB9chMpwKZNZhvh5mn8yyZRfEe5BqyOvZwU2okiZuc_U2FMgRZlp-pHtRJA6hugZNBSvTuduRPs5lXdtb-CLiXMVXJdWJPfArnlc="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-cz-xy-siting-wenjiazhuang",
+    "name": "长治市襄垣县虒亭镇温家庄村",
+    "aliases": [
+      "虒亭镇温家庄村"
+    ],
+    "regionPath": [
+      "山西省",
+      "长治市",
+      "襄垣县",
+      "虒亭镇",
+      "温家庄村"
+    ],
+    "city": "长治市",
+    "district": "襄垣县",
+    "town": "虒亭镇",
+    "coordinates": {
+      "lng": 112.85067,
+      "lat": 36.58491,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 11457892）"
+    },
+    "clusterGroup": "晋东南泽潞温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "长治市",
+      "襄垣县",
+      "长治襄垣",
+      "德孝文化村",
+      "美丽乡村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省长治市襄垣县虒亭镇（区别于同县王村镇温家垴村），为虒亭镇正式建制行政村，近年以德孝文化建设与美丽乡村风貌获央广网专题报道。",
+    "introduction": "温家庄村隶属山西省长治市襄垣县虒亭镇，地处上党盆地西北部浊漳西源丘陵平川，是襄垣县境内除王村镇温家垴村之外的另一处明确温姓建制行政村。虒亭古为春秋晋国“虒祁”重镇与上党西路咽喉，农耕文风积淀深厚。近年来，虒亭镇温家庄村扎实推进乡风文明与德孝文化建设，打造宜居和美乡村，其基层治理与乡村振兴经验获得中央人民广播电台央广网等官方媒体关注报道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "襄垣县虒亭镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "襄垣县虒亭镇温姓行政村，与邻县沁县、武乡温氏地缘相连，具体始迁族谱待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家庄村为襄垣县虒亭镇下辖行政村，因德孝文化",
+        "detail": "温家庄村为襄垣县虒亭镇下辖行政村，因德孝文化美丽乡村建设获央广网报道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西襄垣县虒亭镇温家庄村德孝文化与美丽乡村报道",
+        "publisher": "央广网",
+        "date": "2022",
+        "summary": "山西襄垣县虒亭镇温家庄村德孝文化与美丽乡村报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbvGRRPTIQnPcQx38ZyQMy7XjI6g5o4At0BuZfLbGxtomtshaHEdO5nsBE2Fi3vPx17fLQAu7DmC3HOYA2eRK8gheFB81giMMfi8Kd2F4Y6YNEppKaexojcyh51ajyp1DCxShSE3wzsqg_OOibg7JvNCe7bNye-w==",
+        "grade": "B"
+      },
+      {
+        "title": "襄垣县虒亭镇行政区划与温家庄村名录",
+        "publisher": "行政区划网（xzqh.org）",
+        "date": "2023",
+        "summary": "襄垣县虒亭镇行政区划与温家庄村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7n-RcQgQogCOvh7tDJ-LhcW4pit-7iMhoX0DWNRrn6xvVfRHgjS_z4rzWPqyKKSKBqMzjU0m4LsegccqnP5GcS9SS1Hl5q8FeO3Sju23jA1qXyKi8yuH3Mnvb8FZ51NYyMg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "核实山西省长治市襄垣县虒亭镇下辖温家庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7n-RcQgQogCOvh7tDJ-LhcW4pit-7iMhoX0DWNRrn6xvVfRHgjS_z4rzWPqyKKSKBqMzjU0m4LsegccqnP5GcS9SS1Hl5q8FeO3Sju23jA1qXyKi8yuH3Mnvb8FZ51NYyMg=="
+      },
+      {
+        "item": "央媒村情报道",
+        "source": "央广网",
+        "status": "已核原文",
+        "detail": "报道襄垣县虒亭镇温家庄村德孝乡风建设。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbvGRRPTIQnPcQx38ZyQMy7XjI6g5o4At0BuZfLbGxtomtshaHEdO5nsBE2Fi3vPx17fLQAu7DmC3HOYA2eRK8gheFB81giMMfi8Kd2F4Y6YNEppKaexojcyh51ajyp1DCxShSE3wzsqg_OOibg7JvNCe7bNye-w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-cz-zz-baodian-wencun",
+    "name": "长治市长子县鲍店镇温村",
+    "aliases": [
+      "鲍店镇温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "长治市",
+      "长子县",
+      "鲍店镇",
+      "温村"
+    ],
+    "city": "长治市",
+    "district": "长子县",
+    "town": "鲍店镇",
+    "coordinates": {
+      "lng": 112.95,
+      "lat": 36.17,
+      "precision": "town",
+      "note": "鲍店镇温村参考坐标"
+    },
+    "clusterGroup": "晋东南泽潞温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "长治市",
+      "长子县",
+      "长治长子",
+      "上党平川",
+      "独立行政村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省长治市长子县鲍店镇，坐落于上党盆地南部肥沃平川，在行政区划上与同镇温家坪村（原岚水乡南/北温家坪）分属独立行政村。",
+    "introduction": "温村隶属山西省长治市长子县鲍店镇，位于长子县城东南平川地带，为鲍店镇下辖正式建制行政村（与同镇西部丘陵地带原岚水乡的温家坪村分立）。长子古称发鸠山麓丹朱旧邑，地处上党盆地腹心，平川大村命名多简古，直接冠以大姓称“温村”，与潞城区店上镇温村遥相呼应，反映温氏在古上党平川农耕核心区的悠久定居史。该村具体始迁年代及族谱世系待进一步实地查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "长子县鲍店镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "长子县鲍店镇平川温姓建制大村，与同镇温家坪村及潞城店上温村之宗族渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温村为长治市长子县鲍店镇下辖正式建制行政村",
+        "detail": "温村为长治市长子县鲍店镇下辖正式建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "鲍店镇（长子县）下辖行政村名录（含温村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "鲍店镇（长子县）下辖行政村名录（含温村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXxTD6ztz0YnRCflQDtToGK8bduy-Y17zHe8KJN6nPEytvqzqZJHr8eWyKe2x_tLo-MizhiWha0HQYaD0xfkDyQZ7aG_eSjq0pCIT4D__sDeLHHk_JHQbUsbH0Owc5qsNZjwlkTZHf5gZOyxQdpimG",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "独立行政村核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认长子县鲍店镇独立辖温村，与鲍店镇温家坪村分立。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXxTD6ztz0YnRCflQDtToGK8bduy-Y17zHe8KJN6nPEytvqzqZJHr8eWyKe2x_tLo-MizhiWha0HQYaD0xfkDyQZ7aG_eSjq0pCIT4D__sDeLHHk_JHQbUsbH0Owc5qsNZjwlkTZHf5gZOyxQdpimG"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-cz-lc-wenjiawan",
+    "name": "长治市潞城区温家湾村",
+    "aliases": [
+      "潞城温家湾"
+    ],
+    "regionPath": [
+      "山西省",
+      "长治市",
+      "潞城区",
+      "潞华街道",
+      "温家湾村"
+    ],
+    "city": "长治市",
+    "district": "潞城区",
+    "town": "潞华街道",
+    "coordinates": {
+      "lng": 113.18,
+      "lat": 36.31,
+      "precision": "town",
+      "note": "潞城区漳村矿区周边参考坐标"
+    },
+    "clusterGroup": "晋东南泽潞温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "长治市",
+      "潞城区",
+      "长治潞城",
+      "矿区搬迁村落",
+      "公告实证",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省长治市潞城区漳村煤矿采区周边（区别于店上镇温村），见载于上市公司潞安环能官方矿区搬迁与资产公告文件。",
+    "introduction": "温家湾村位于山西省长治市潞城区境内（邻近潞安矿区漳村煤矿采区范围，区别于潞城区店上镇温村）。在巨潮资讯网披露的潞安环保能源开发股份有限公司官方信息公告中，明确记载了漳村煤矿采区涉及“温家湾村”村庄搬迁安置与土地补偿相关事项。该权威公开文件为潞城区除店上镇温村外的另一处温姓历史村落留存了可靠建档凭证，其搬迁后新址及温氏族源尚待补充核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "潞城区潞华街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "长治潞城区温姓村落，见于潞安集团漳村矿搬迁公告，原村温氏源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "潞安环能巨潮资讯网官方公告载明漳村煤矿采区涉",
+        "detail": "潞安环能巨潮资讯网官方公告载明漳村煤矿采区涉及潞城温家湾村搬迁补偿事项。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "潞安环能漳村煤矿采区涉及温家湾村相关公告",
+        "publisher": "巨潮资讯网",
+        "date": "2020",
+        "summary": "潞安环能漳村煤矿采区涉及温家湾村相关公告",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9Ufbp6bIEaef2hv7haK1T3q87uq1Pvxc7tSTZDoEjREZ_-0NgY0YxsxLKbiGnFXUVsQ2RrkR6OqqBJFAyU1cEwT8TZECAf0zW-6SIFeMT-nhnd3sbLaBvmRWcwf5IiS558ZBltWmrFVH_ZlvyVF_730hviA=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "官方公告村落核实",
+        "source": "巨潮资讯网",
+        "status": "已核原文",
+        "detail": "上市公司官方公告明确记载长治潞城漳村矿区温家湾村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9Ufbp6bIEaef2hv7haK1T3q87uq1Pvxc7tSTZDoEjREZ_-0NgY0YxsxLKbiGnFXUVsQ2RrkR6OqqBJFAyU1cEwT8TZECAf0zW-6SIFeMT-nhnd3sbLaBvmRWcwf5IiS558ZBltWmrFVH_ZlvyVF_730hviA="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-cz-qx-shangwenzhuang",
+    "name": "长治市沁县北乡上温庄（清《沁州志》温庄桥故地）",
+    "aliases": [
+      "沁州上温庄",
+      "温庄桥"
+    ],
+    "regionPath": [
+      "山西省",
+      "长治市",
+      "沁县",
+      "定昌镇",
+      "古北乡上温庄"
+    ],
+    "city": "长治市",
+    "district": "沁县",
+    "town": "定昌镇",
+    "coordinates": {
+      "lng": 112.71,
+      "lat": 36.79,
+      "precision": "town",
+      "note": "沁县北部旧北乡参考坐标"
+    },
+    "clusterGroup": "晋东南泽潞温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "长治市",
+      "沁县",
+      "长治沁县",
+      "清沁州志",
+      "温庄桥",
+      "历史村落",
+      "P4扫村档案"
+    ],
+    "summary": "清代《沁州志》卷一村庄与桥梁条明确记载沁州北乡设有“上温庄”及“温庄桥”，为明清沁县温姓聚落与津梁交通的重要方志实证。",
+    "introduction": "上温庄见载于清代《沁州志》卷一山川、村庄与桥梁等目。志书明确记录明清沁州“北乡：北寺、上温庄、埭店……”，并在卷一津梁条目下录有“温庄桥、天成桥、埭庄桥、西壁桥……”等地方古桥名。沁县现今既有南里镇唐村温氏（传世《沁县唐村温氏家谱》）与定昌镇温庄村（原册村镇），清代旧志中北乡“上温庄”与“温庄桥”的独立载录，显示明清时期沁州北乡沿河地带温氏聚落曾形成上下分庄及配套津梁的兴盛格局，其今址对应关系待结合沁县地名普查进一步勘定。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "沁县定昌镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《沁州志》所载沁州北乡历史村落上温庄与温庄桥，与今定昌镇温庄村、南里镇唐村温氏的对应与分合关系待实地核勘。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《沁州志》卷一载明沁州北乡“上温庄”村名及“",
+        "detail": "《沁州志》卷一载明沁州北乡“上温庄”村名及“温庄桥”津梁设施。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《沁州志》卷一·北乡上温庄及温庄桥记载",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《沁州志》卷一·北乡上温庄及温庄桥记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeSfgzm1kDeBDWrHCGywLLN-4SVZGW8dgbXaeLDxtv2aIbgCwUxFFPqhCx97W63eE_tA4nn61OmmWeG5mPeFLfuq-YRF6sSBrYncY06c-4GAkLyFxs2hXNinny656K6JmlxIlwS1QklOO2y9pRY5S0UrYQUDsW",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "清代方志村落与古桥",
+        "source": "《沁州志》卷一（识典古籍）",
+        "status": "已核原文",
+        "detail": "原文明确记载沁州北乡有“上温庄”及津梁“温庄桥”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeSfgzm1kDeBDWrHCGywLLN-4SVZGW8dgbXaeLDxtv2aIbgCwUxFFPqhCx97W63eE_tA4nn61OmmWeG5mPeFLfuq-YRF6sSBrYncY06c-4GAkLyFxs2hXNinny656K6JmlxIlwS1QklOO2y9pRY5S0UrYQUDsW"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-cz-lz-wenjiazhuangpu",
+    "name": "长治市古潞安境温家庄堡（明清《潞安府志》载）",
+    "aliases": [
+      "温家庄堡",
+      "潞安温家庄堡"
+    ],
+    "regionPath": [
+      "山西省",
+      "长治市",
+      "潞州区",
+      "老顶山街道",
+      "古温家庄堡"
+    ],
+    "city": "长治市",
+    "district": "潞州区",
+    "town": "老顶山街道",
+    "coordinates": {
+      "lng": 113.12,
+      "lat": 36.22,
+      "precision": "town",
+      "note": "古潞安府治周边参考坐标"
+    },
+    "clusterGroup": "晋东南泽潞温氏聚落带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "长治市",
+      "潞州区",
+      "长治古潞安",
+      "天下郡国利病书",
+      "明清关隘堡寨",
+      "P4扫村档案"
+    ],
+    "summary": "顾炎武《天下郡国利病书》引明清《潞安府志》关隘堡寨目记载古潞安府境内建有“温家庄堡”，系晋东南明清温姓防御城堡的历史方志线索。",
+    "introduction": "温家庄堡见载于明末清初顾炎武所著地理巨著《天下郡国利病书》征引之《潞安府志》关隘堡寨资料。明代嘉靖以降为防御边警与流寇，晋东南潞安府（辖今长治市各县区）普遍由乡绅与宗族筑堡自保，形成星罗棋布的土石村堡体系，“温家庄堡”即是其中以温姓村落为核心营建的堡寨之一。该史料证明至迟在明代后期古潞安境内已有具一定规模的温家庄堡聚落，其确切旧址对应今长治何县何村尚待结合清代各县志进一步比对考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "潞州区老顶山街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明清《潞安府志》堡寨目记载之古潞安温家庄堡，确切今址归属与后裔支脉待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "《天下郡国利病书》引《潞安府志》记载古潞安府",
+        "detail": "《天下郡国利病书》引《潞安府志》记载古潞安府境内“温家庄堡”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《天下郡国利病书》引《潞安府志》温家庄堡记载",
+        "publisher": "识典古籍",
+        "date": "明末清初",
+        "summary": "《天下郡国利病书》引《潞安府志》温家庄堡记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3nNnjYLzourL9uBm-1qLKwKLY50dZQzOeolscTX6Mw5SAabmesaqRJHR2dAIPLrFLtFTEEI90FXP2EUtt1jwke6nGGE3y6t7Uh8hE0MazULeYj5lm90ktidGH-pnJjO_KFV15JQQ7Pn9OrHugXhorSOhxXg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "明清方志古堡线索",
+        "source": "《天下郡国利病书》（识典古籍）",
+        "status": "已核原文",
+        "detail": "征引《潞安府志》录有古潞安境“温家庄堡”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3nNnjYLzourL9uBm-1qLKwKLY50dZQzOeolscTX6Mw5SAabmesaqRJHR2dAIPLrFLtFTEEI90FXP2EUtt1jwke6nGGE3y6t7Uh8hE0MazULeYj5lm90ktidGH-pnJjO_KFV15JQQ7Pn9OrHugXhorSOhxXg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

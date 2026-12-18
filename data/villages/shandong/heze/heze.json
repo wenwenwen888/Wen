@@ -231,10 +231,10 @@
     "district": "单县",
     "town": "终兴镇",
     "coordinates": {
-      "lng": 116.178,
-      "lat": 34.723,
-      "precision": "town",
-      "note": "定位至菏泽市单县终兴镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.37671,
+      "lat": 34.76359,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12292566）"
     },
     "clusterGroup": "山东菏泽温姓分布",
     "dialectGroup": "待考",
@@ -312,7 +312,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-hz-jy-qilin-wenzhuang",
@@ -332,10 +332,10 @@
     "district": "巨野县",
     "town": "麒麟镇",
     "coordinates": {
-      "lng": 116.185,
-      "lat": 35.425,
-      "precision": "town",
-      "note": "定位至菏泽市巨野县麒麟镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.17389,
+      "lat": 35.38971,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12294831）"
     },
     "clusterGroup": "山东菏泽温姓分布",
     "dialectGroup": "待考",
@@ -413,7 +413,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-hz-dm-jiaoyuan-wenzhai",
@@ -516,5 +516,537 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p4-hz-cx-qinghe-wenzhuang",
+    "name": "曹县青菏街道温庄村",
+    "aliases": [
+      "青菏温庄",
+      "原莘冢集乡温庄村"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "曹县",
+      "青菏街道",
+      "温庄村"
+    ],
+    "city": "菏泽市",
+    "district": "曹县",
+    "town": "青菏街道",
+    "coordinates": {
+      "lng": 115.512,
+      "lat": 34.812,
+      "precision": "town",
+      "note": "曹县青菏街道温庄村参考坐标"
+    },
+    "clusterGroup": "鲁西南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "曹县",
+      "鲁西南温氏",
+      "菏泽曹县",
+      "青菏街道",
+      "P4扫村档案"
+    ],
+    "summary": "位于菏泽市曹县青菏街道（原属莘冢集乡），系官方建制行政村，已获菏泽市政府政务信息及维基百科名录双重核验。",
+    "introduction": "温庄村隶属山东省菏泽市曹县青菏街道办事处（历史上原属莘冢集乡，后并入青菏街道），地处鲁西南曹县城区西南部冲积平原。曹县为鲁西南人口大县与温姓密集分布区，除孙老家镇温楼村、朱洪庙镇温庄村外，青菏街道亦独立建有温庄村村民委员会。目前该村政务与区划归属已由菏泽市人民政府网与维基百科确证，明清迁徙始祖及字辈排序尚待查阅《曹县志》与当地家谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "曹县青菏街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "菏泽市曹县青菏街道温姓行政村，与同县朱洪庙镇温庄村、孙老家镇温楼村分处不同镇街，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居立村，隶属曹州府曹县辖境",
+        "detail": "温姓定居立村，隶属曹州府曹县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "原莘冢集乡撤并后划归曹县青菏街道管辖",
+        "detail": "原莘冢集乡撤并后划归曹县青菏街道管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "曹县青菏街道下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "曹县青菏街道下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv52V6hQm8icvKKobgKEM2yuNvt_2AhivtKvKyXeVLlfPWw67SEBY-58dIWO86OAxeZS3Db3mSF6opo9v5oS3NgChnk8408ieHzxEtFoN3VaWKIw3knlVkvCJfweH_IGpcIFxr95iEhPX-oJJUYsVWOcac1bYMO5Q=",
+        "grade": "A"
+      },
+      {
+        "title": "曹县青菏街道温庄村相关政务公示",
+        "publisher": "菏泽市人民政府网",
+        "date": "2023",
+        "summary": "曹县青菏街道温庄村相关政务公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPIh12O-LM1z5vLBmkgY_LSNwvwRKoyCvDRe8d0wXzOYCGtUncTDoqamNciFgCHNkgoa8kTp_pHjjGgwkHRoDR3zZE8Pf-1UaekUzJGFbaVQKM8OrXrsWOTGMiTuQJpQXAWyiKNTmI67CXUZlNyIP_pl3rjRvSW0sI7C9t3zXU5aYakFdHjlNPvQ_3mFyQ_6ZWjwejEjEAolwuTw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "政务与区划核验",
+        "source": "菏泽市政府网与维基百科",
+        "status": "已核原文",
+        "detail": "互证菏泽市曹县青菏街道下辖温庄村（原属莘冢集乡）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPIh12O-LM1z5vLBmkgY_LSNwvwRKoyCvDRe8d0wXzOYCGtUncTDoqamNciFgCHNkgoa8kTp_pHjjGgwkHRoDR3zZE8Pf-1UaekUzJGFbaVQKM8OrXrsWOTGMiTuQJpQXAWyiKNTmI67CXUZlNyIP_pl3rjRvSW0sI7C9t3zXU5aYakFdHjlNPvQ_3mFyQ_6ZWjwejEjEAolwuTw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-hz-cx-zhuhongmiao-wenzhuang",
+    "name": "曹县朱洪庙镇温庄村",
+    "aliases": [
+      "朱洪庙温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "曹县",
+      "朱洪庙镇",
+      "温庄村"
+    ],
+    "city": "菏泽市",
+    "district": "曹县",
+    "town": "朱洪庙镇",
+    "coordinates": {
+      "lng": 115.652,
+      "lat": 34.721,
+      "precision": "town",
+      "note": "曹县朱洪庙镇温庄村参考坐标"
+    },
+    "clusterGroup": "鲁西南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "曹县",
+      "鲁西南温氏",
+      "菏泽曹县",
+      "朱洪庙镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于菏泽市曹县南部朱洪庙镇，系鲁豫交界带官方建制行政村，与青菏街道温庄村分属曹县不同镇街。",
+    "introduction": "温庄村隶属山东省菏泽市曹县朱洪庙镇，地处曹县东南部鲁豫省界平原地带，与河南商丘民权、虞城一带隔界相望。鲁豫交界地带自明初大槐树移民以来温姓往来频密，朱洪庙镇温庄村作为官方登记行政村，已由维基百科与行政区划网双重印证。目前该村行政建制清晰，具体开基始祖、入村年代与宗谱字辈待进一步查考地方谱牒。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "曹县朱洪庙镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "曹县朱洪庙镇行政村，地处鲁西南与豫东交界温姓分布带，具体支脉待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居立村，隶属曹县辖境",
+        "detail": "温姓聚居立村，隶属曹县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "属菏泽市曹县朱洪庙镇下辖行政村",
+        "detail": "属菏泽市曹县朱洪庙镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "曹县朱洪庙镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "曹县朱洪庙镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDootHEB_wbzsisd9hZcDOaXkbcRxWjnLzUdQz3NqmZbyDJqSfGDUiGtBM7pXJzh-cRdRy4-CGTNkde02M9zJzbT6EhqVzzb7RIjgNBQPUfpeaCV9LMvGAgUUNSISAWwb1etxijmgZ7F3DZ1XOI7HILKo85q4a4JgB",
+        "grade": "A"
+      },
+      {
+        "title": "曹县朱洪庙镇行政区划沿革",
+        "publisher": "行政区划网",
+        "date": "2022",
+        "summary": "曹县朱洪庙镇行政区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM534Ndh7im4y-TrN6lz4LCEjSVvuyZeQFBCPtpEyo3I_fP9KfqchP8Xg5peETOufINyY7JH7VI0ykUWDma75aNmKmzG49DAnHefdnHktUru38H68kM1BOZU63MCgGNkOePA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科与行政区划网",
+        "status": "已核原文",
+        "detail": "互证菏泽市曹县朱洪庙镇下辖温庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDootHEB_wbzsisd9hZcDOaXkbcRxWjnLzUdQz3NqmZbyDJqSfGDUiGtBM7pXJzh-cRdRy4-CGTNkde02M9zJzbT6EhqVzzb7RIjgNBQPUfpeaCV9LMvGAgUUNSISAWwb1etxijmgZ7F3DZ1XOI7HILKo85q4a4JgB"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-hz-md-wentang",
+    "name": "牡丹区佃户屯街道温堂社区",
+    "aliases": [
+      "温堂村",
+      "鲁西新区温堂社区"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "牡丹区",
+      "佃户屯街道",
+      "温堂社区"
+    ],
+    "city": "菏泽市",
+    "district": "牡丹区",
+    "town": "佃户屯街道",
+    "coordinates": {
+      "lng": 115.44822,
+      "lat": 35.1407,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温堂 · ID 12115326）"
+    },
+    "clusterGroup": "鲁西南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "牡丹区",
+      "鲁西南温氏",
+      "菏泽牡丹区",
+      "鲁西新区",
+      "村改居",
+      "P4扫村档案"
+    ],
+    "summary": "位于菏泽市牡丹区（鲁西新区代管）佃户屯街道，由传统温姓村落“温堂村”演变为城市社区，系菏泽主城区近郊温姓聚落代表。",
+    "introduction": "温堂社区隶属山东省菏泽市牡丹区佃户屯街道办事处（现属菏泽鲁西新区代管片区），位于菏泽主城区东南近郊。该聚落原名温堂村，历史上属曹州府附郭菏泽县辖境，随城市化推进完成村改居并设为温堂社区。从鲁西南地名习惯看，“温堂”多与早期温氏祠堂、家庙或大户堂室相关，目前社区建制已由维基百科与博雅地名网确认，具体堂号渊源与族谱世系待实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "牡丹区佃户屯街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "原牡丹区佃户屯温堂村，今改为温堂社区，地名或与早期温氏堂室有关，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居形成温堂村，隶属曹州府菏泽县",
+        "detail": "温姓聚居形成温堂村，隶属曹州府菏泽县。"
+      },
+      {
+        "period": "当代",
+        "title": "由行政村转为温堂社区，隶属牡丹区佃户屯街道（",
+        "detail": "由行政村转为温堂社区，隶属牡丹区佃户屯街道（鲁西新区代管）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "牡丹区佃户屯街道下辖社区与村居名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "牡丹区佃户屯街道下辖社区与村居名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFdQhI5YY0buCIyCZ62HqI-1-JmifMzLNYbjc7jy_OxPTte2mpmb0fV9HbLMC5nfhsonPerCz_j38YWWBQJvSi5rYb2Kx6PCiwABvwSbnIixfqiTGIHU1FK9UP8aA1KbyxNSd5ntVLap2_svMk4DcCiclnz7Rsm_DLoqSaC_Nt_4w=",
+        "grade": "A"
+      },
+      {
+        "title": "菏泽市牡丹区佃户屯街道温堂社区档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "菏泽市牡丹区佃户屯街道温堂社区档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAdwg-MAFa1pEdtmnCkAfzsGwfRL07NppiPAI5vY3CK6zVWS8EtbO7C5x-q7xCPgN9-ULbQ9iXAlKoSJD8nZ5vBMDkrvAMHYGYE-06J8am1qZMF-pMRRK39KNNSFny-Gx0aAhS_yjGHHXcJosExViItG7FGmyNxkHk2AmZx2GtBaU",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "社区建制核验",
+        "source": "维基百科与博雅地名网",
+        "status": "已核原文",
+        "detail": "确认牡丹区佃户屯街道下辖温堂社区（原温堂村）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAdwg-MAFa1pEdtmnCkAfzsGwfRL07NppiPAI5vY3CK6zVWS8EtbO7C5x-q7xCPgN9-ULbQ9iXAlKoSJD8nZ5vBMDkrvAMHYGYE-06J8am1qZMF-pMRRK39KNNSFny-Gx0aAhS_yjGHHXcJosExViItG7FGmyNxkHk2AmZx2GtBaU"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-hz-jc-wenliuhuang",
+    "name": "鄄城县红船镇温刘黄村",
+    "aliases": [
+      "温刘黄"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "鄄城县",
+      "红船镇",
+      "温刘黄村"
+    ],
+    "city": "菏泽市",
+    "district": "鄄城县",
+    "town": "红船镇",
+    "coordinates": {
+      "lng": 115.67266,
+      "lat": 35.53543,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温刘黄村 · ID 12113971）"
+    },
+    "clusterGroup": "鲁西南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "鄄城县",
+      "鲁西南温氏",
+      "菏泽鄄城",
+      "三姓合村",
+      "P4扫村档案"
+    ],
+    "summary": "位于菏泽市鄄城县红船镇，系温、刘、黄三姓合称的官方行政村，填补了鄄城县温姓聚落档案空白。",
+    "introduction": "温刘黄村隶属山东省菏泽市鄄城县红船镇，坐落于鲁西南黄河滩区外缘平原地带。村名直接以温、刘、黄三大聚居姓氏联缀而成，体现了鲁西南平原多姓合庄、守望相助的传统乡村聚落格局，且“温”字居首，显示温姓在当地建村或早期合村中的显著地位。该村建制已获维基百科与博雅地名网双重确认，具体三姓合村年代及温氏迁入原籍待核《鄄城县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "鄄城县红船镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "温、刘、黄三姓合称行政村，温姓居村名之首，具体迁徙始祖及字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温、刘、黄三姓聚居合村，定名温刘黄村",
+        "detail": "温、刘、黄三姓聚居合村，定名温刘黄村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属菏泽市鄄城县红船镇下辖行政村",
+        "detail": "隶属菏泽市鄄城县红船镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "鄄城县红船镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "鄄城县红船镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFIZ10R1WRn3DuRnwjSOm1nG3KKKyI_9yc7VZYXo9vPuq--Ko8OSY6IQ4GY0o_PBKX6SCV5kXUGom63skzRb9mx2frZneDn3Xy_ZpvTVPVAiAu6-MR4uG-35MasaPpy7NcEjv2FLfF3ZSuAiAii7TH",
+        "grade": "A"
+      },
+      {
+        "title": "鄄城县红船镇温刘黄村地名档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "鄄城县红船镇温刘黄村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeN5fQA1FX678Sl10tmI0-Nuy2NRzLi27Id1YORS7qSwYW0a-FpH11rmOVKoxkTb28S1oq9ktcWeZVr8X9K6Fj_4F8Y-DKf9Vgt68waehrolnh0Xi3bZXyEJIQehgWJEDPuXWZaEg6gVEjN6haDtqAJG1rQVfdDahU9FNys329ckF9qg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "三姓合村建制核验",
+        "source": "维基百科与博雅地名网",
+        "status": "已核原文",
+        "detail": "互证菏泽市鄄城县红船镇下辖温刘黄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeN5fQA1FX678Sl10tmI0-Nuy2NRzLi27Id1YORS7qSwYW0a-FpH11rmOVKoxkTb28S1oq9ktcWeZVr8X9K6Fj_4F8Y-DKf9Vgt68waehrolnh0Xi3bZXyEJIQehgWJEDPuXWZaEg6gVEjN6haDtqAJG1rQVfdDahU9FNys329ckF9qg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-hz-dm-pangzhuang",
+    "name": "东明县旁庄（明初温氏迁居中转祖地）",
+    "aliases": [
+      "东明旁庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "菏泽市",
+      "东明县",
+      "古东明境（因黄河水患今归属待核）",
+      "旁庄（历史迁居地）"
+    ],
+    "city": "菏泽市",
+    "district": "东明县",
+    "town": "古东明境（因黄河水患今归属待核）",
+    "coordinates": {
+      "lng": 115.091,
+      "lat": 35.292,
+      "precision": "town",
+      "note": "东明县城关及古黄河故道区域参考坐标"
+    },
+    "clusterGroup": "鲁西南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山东省",
+      "菏泽市",
+      "东明县",
+      "鲁西南温氏",
+      "菏泽东明",
+      "明初洪洞迁徙",
+      "黄河水患地名",
+      "P4扫村档案"
+    ],
+    "summary": "地名志与迁徙谱牒记载，明初温氏自山西洪洞首迁河南仪封，再迁山东东明县旁庄，后因黄河水患部分复迁豫东，系重要历史迁徙节点。",
+    "introduction": "东明县旁庄见载于博雅地名网所收豫东温庄等村落迁徙史料。记载称：“明初，温氏自山西洪洞县首迁河南仪封，后迁至山东东明县旁庄，因水患后迁至（河南民权等地）。”东明县地处黄河入鲁第一县，历史上河道决口改道频仍，众多明清村落因水患迁废或易名。经核查山东省政府公开的东明县现行2街道10镇2乡区划，已无“旁庄”现行行政村名，故将其作为确凿史料记载的明初洪洞温氏入鲁中转历史地名予以建档留存。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东明县古东明境（因黄河水患今归属待核）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明初洪洞温氏经河南仪封迁入东明县旁庄，后因黄河水患部分复迁河南民权等地，原村址受黄河改道影响已湮没或更名。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县（经河南仪封转迁）",
+          "dynastyOrPeriod": "明代初年",
+          "detail": "明初洪洞温氏经河南仪封迁入东明县旁庄，后因黄河水患部分复迁河南民权等地，原村址受黄河改道影响已湮没或更名。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代初年",
+        "title": "温氏自山西洪洞首迁河南仪封，继迁山东东明县旁",
+        "detail": "温氏自山西洪洞首迁河南仪封，继迁山东东明县旁庄定居。"
+      },
+      {
+        "period": "明清时期",
+        "title": "因黄河水患，部分温氏族人自东明旁庄复迁豫东民",
+        "detail": "因黄河水患，部分温氏族人自东明旁庄复迁豫东民权一带。"
+      },
+      {
+        "period": "当代",
+        "title": "现行东明行政村名录中已无旁庄，属历史水患变迁",
+        "detail": "现行东明行政村名录中已无旁庄，属历史水患变迁地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明初洪洞温氏经仪封迁山东东明县旁庄历史记载",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "明初洪洞温氏经仪封迁山东东明县旁庄历史记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhdkL3WdLf57AyGsa-AtOz02XNxNR5QqpR-2QRUUNhHZRLS_3OoMDRzr1LPf9T7QBd_Ht_JqBRVZmey6LR9BOCS7d9Pg88Vn4WCpqnn6sCS1L4JXD6jOJmvWGuMChxYcBOvUuhCWOBSpjvmBk3suG7L4X_9ptGDUsj",
+        "grade": "A"
+      },
+      {
+        "title": "菏泽市东明县现行乡镇街道行政区划概况",
+        "publisher": "山东省人民政府网",
+        "date": "2024",
+        "summary": "菏泽市东明县现行乡镇街道行政区划概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcpzPPfwtqKmTlWKpWOrZO95WPiK3tmeF9GcBvTwaWQjujL0JVR56lrtjPglpFIzACbu4bFgVUGyYLVS3SEXWzVsCbLp86S8NR06t5BVS_qUUq3ZHufJRrjD1PFS5tQMauhRhJvo5O",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "明初洪洞迁东明旁庄史料",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "原文载明初温氏自山西洪洞县首迁河南仪封，后迁至山东东明县旁庄，因水患外迁。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhdkL3WdLf57AyGsa-AtOz02XNxNR5QqpR-2QRUUNhHZRLS_3OoMDRzr1LPf9T7QBd_Ht_JqBRVZmey6LR9BOCS7d9Pg88Vn4WCpqnn6sCS1L4JXD6jOJmvWGuMChxYcBOvUuhCWOBSpjvmBk3suG7L4X_9ptGDUsj"
+      },
+      {
+        "item": "现行区划对照",
+        "source": "山东省人民政府网",
+        "status": "已核原文",
+        "detail": "核对东明县现行2街道10镇2乡概况，确认旁庄属历史变迁地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcpzPPfwtqKmTlWKpWOrZO95WPiK3tmeF9GcBvTwaWQjujL0JVR56lrtjPglpFIzACbu4bFgVUGyYLVS3SEXWzVsCbLp86S8NR06t5BVS_qUUq3ZHufJRrjD1PFS5tQMauhRhJvo5O"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

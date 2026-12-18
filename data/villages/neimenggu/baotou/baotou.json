@@ -124,5 +124,212 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "nm-p4-bt-tyq-wenjiacun",
+    "name": "包头市土默特右旗美岱召镇温家村",
+    "aliases": [
+      "温家村",
+      "土右旗温家村",
+      "美岱召温家村"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "包头市",
+      "土默特右旗",
+      "美岱召镇",
+      "温家村"
+    ],
+    "city": "包头市",
+    "district": "土默特右旗",
+    "town": "美岱召镇",
+    "coordinates": {
+      "lng": 110.713838,
+      "lat": 40.588959,
+      "precision": "exact",
+      "note": "OpenStreetMap 精确坐标（包头市土默特右旗美岱召镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "包头市",
+      "土默特右旗",
+      "走西口温氏",
+      "空白县破零",
+      "P4重点村档"
+    ],
+    "summary": "位于内蒙古自治区包头市土默特右旗美岱召镇阴山南麓土默川平原，紧邻明代古刹美岱召，系典型晋蒙“走西口”温家村落，实现土右旗破零。",
+    "introduction": "温家村坐落于内蒙古自治区包头市土默特右旗美岱召镇境内，北倚巍峨阴山大青山南麓，南望黄河冲积而成的土默川平原，西距明代阿勒坦汗所建古城美岱召不远。明末清初以来，大批山西晋中、晋北移民“走西口”出杀虎口进入土默川垦殖定居，方言至今通行晋语，与既有东河区老包头及土默特左旗塔布赛乡温家村共成一条土默川温氏迁徙带。本村由 OpenStreetMap 精确标绘（node/9512679655），具体山西原籍县份及世系字辈待进一步对接宗亲族谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "土默特右旗美岱召镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区包头市土默特右旗美岱召镇管辖范",
+        "detail": "属内蒙古自治区包头市土默特右旗美岱召镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/nm-p4-bt-tyq-wenjiacun.jpg",
+        "caption": "包头市土默特右旗美岱召镇温家村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "美岱召镇政区概况（内蒙古自治区包头市土默特右旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "美岱召镇政区概况（内蒙古自治区包头市土默特右旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%B2%B1%E5%8F%AC%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：土默特右旗温家村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：土默特右旗温家村",
+        "url": "https://www.openstreetmap.org/node/9512679655",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家村”，位于内蒙古自治区包头市土默特右旗美岱召镇一带，经纬度 (110.713838, 40.588959)。",
+        "url": "https://www.openstreetmap.org/node/9512679655"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-bt-gy-wenjiaqu",
+    "name": "包头市固阳县金山镇温家渠",
+    "aliases": [
+      "温家渠",
+      "固阳温家渠"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "包头市",
+      "固阳县",
+      "金山镇",
+      "温家渠"
+    ],
+    "city": "包头市",
+    "district": "固阳县",
+    "town": "金山镇",
+    "coordinates": {
+      "lng": 109.92766,
+      "lat": 40.90096,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（包头市固阳县金山镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "包头市",
+      "固阳县",
+      "走西口温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区包头市固阳县金山镇阴山后山盆地，系GeoNames实录自然村，实现包头后山固阳县破零。",
+    "introduction": "温家渠位于内蒙古自治区包头市固阳县金山镇境内，地处阴山山脉北麓后山高原农牧交错带。清乾隆至光绪年间，大批晋陕“走西口”移民翻越阴山进入后山（今固阳、武川一带）引水开渠、垦荒立村，常以姓氏配“渠”“沟”“圪旦”名村。本聚落见录于 GeoNames 中国地名数据库（8544578），与山南土默特右旗美岱召镇温家村隔阴山南北呼应，印证包头前山—后山温氏走西口双翼格局，具体支系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "固阳县金山镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家渠”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区包头市固阳县金山镇管辖范围，地",
+        "detail": "属内蒙古自治区包头市固阳县金山镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "金山镇 (固阳县)政区概况（内蒙古自治区包头市固阳县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "金山镇 (固阳县)政区概况（内蒙古自治区包头市固阳县）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E9%95%87_(%E5%9B%BA%E9%98%B3%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家渠",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家渠",
+        "url": "https://www.geonames.org/8544578",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家渠”，坐标 (109.92766, 40.90096)，与固阳县金山镇空间方位吻合。",
+        "url": "https://www.geonames.org/8544578"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -107,10 +107,10 @@
       "温家屯"
     ],
     "coordinates": {
-      "lng": 120.886,
-      "lat": 40.922,
-      "precision": "county",
-      "note": "采用葫芦岛市连山区旧锦西县治（连山）城北约五十里丘陵片区（WGS-84）参考坐标，具体现行自然屯名待核葫芦岛地名志"
+      "lng": 120.91428,
+      "lat": 40.96597,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯 · ID 7076935）"
     },
     "clusterGroup": "辽西走廊温氏群落",
     "dialectGroup": "待考",
@@ -194,7 +194,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-hld-ls-wjt.jpg",
@@ -446,5 +446,763 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-hld-np-wenjiatun",
+    "name": "葫芦岛市南票区大兴乡温家屯村",
+    "aliases": [
+      "温家屯村",
+      "温家屯",
+      "南票温家屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "南票区",
+      "大兴乡",
+      "温家屯村"
+    ],
+    "city": "葫芦岛市",
+    "district": "南票区",
+    "town": "大兴乡",
+    "coordinates": {
+      "lng": 120.915008,
+      "lat": 40.96559,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（葫芦岛市南票区大兴乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "南票区",
+      "辽西温氏",
+      "空白县破零",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市南票区大兴乡，紧邻锦州女儿河上游丘陵带，获OSM与GeoNames双库精确互证，实现南票区破零。",
+    "introduction": "温家屯村位于辽宁省葫芦岛市南票区大兴乡石陈线、达子营附近，东邻锦州市太和区与凌海市。南票区一带明清原属锦州府锦县及义州边缘，近代因煤矿开发与行政区划调整并入葫芦岛市。本村在 OpenStreetMap（node/13124816630）及 GeoNames（7076935、11515196）中均以“温家屯村/温家屯”清晰著录，与锦州太和区新民街道温家屯村相距约十五公里，属独立聚落，具体世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南票区大兴乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市南票区大兴乡管辖范围，地理坐",
+        "detail": "属辽宁省葫芦岛市南票区大兴乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大兴乡 (葫芦岛市)政区概况（辽宁省葫芦岛市南票区）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "大兴乡 (葫芦岛市)政区概况（辽宁省葫芦岛市南票区）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%85%B4%E4%B9%A1_(%E8%91%AB%E8%8A%A6%E5%B2%9B%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：南票区温家屯村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：南票区温家屯村",
+        "url": "https://www.openstreetmap.org/node/13124816630",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯村",
+        "url": "https://www.geonames.org/7076935",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯村”，位于辽宁省葫芦岛市南票区大兴乡一带，经纬度 (120.915008, 40.96559)。",
+        "url": "https://www.openstreetmap.org/node/13124816630"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯村”，坐标 (120.915008, 40.96559)，与南票区大兴乡空间方位吻合。",
+        "url": "https://www.geonames.org/7076935"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-hld-jc-wenjiawopu",
+    "name": "葫芦岛市建昌县和尚房子乡温家窝铺",
+    "aliases": [
+      "温家窝铺",
+      "建昌温家窝铺"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "建昌县",
+      "和尚房子乡",
+      "温家窝铺"
+    ],
+    "city": "葫芦岛市",
+    "district": "建昌县",
+    "town": "和尚房子乡",
+    "coordinates": {
+      "lng": 119.816199,
+      "lat": 40.489236,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（建昌县和尚房子乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "建昌县",
+      "辽西温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市建昌县南部和尚房子乡，地处燕山东脉松岭山地，实现葫芦岛市建昌县温氏村落档案破零。",
+    "introduction": "温家窝铺坐落于辽宁省葫芦岛市建昌县南境和尚房子乡东地一带，南与绥中县山地接壤。建昌县历史悠久，清代与凌源、绥中同属关外辽西走廊腹地，山地农垦中形成众多以“窝铺”“杖子”为后缀的自然村落。本村已获 OpenStreetMap 精确坐标标绘（node/12424986423），填补建昌县空白，具体温姓开基来源与现存户族待进一步调研。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "建昌县和尚房子乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家窝铺”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市建昌县和尚房子乡管辖范围，地",
+        "detail": "属辽宁省葫芦岛市建昌县和尚房子乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "和尚房子乡政区概况（辽宁省葫芦岛市建昌县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "和尚房子乡政区概况（辽宁省葫芦岛市建昌县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%92%8C%E5%B0%9A%E6%88%BF%E5%AD%90%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：建昌县温家窝铺",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：建昌县温家窝铺",
+        "url": "https://www.openstreetmap.org/node/12424986423",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家窝铺”，位于辽宁省葫芦岛市建昌县和尚房子乡一带，经纬度 (119.816199, 40.489236)。",
+        "url": "https://www.openstreetmap.org/node/12424986423"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-hld-jc-wenzhangzi",
+    "name": "葫芦岛市建昌县和尚房子乡温杖子",
+    "aliases": [
+      "温杖子",
+      "建昌温杖子"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "建昌县",
+      "和尚房子乡",
+      "温杖子"
+    ],
+    "city": "葫芦岛市",
+    "district": "建昌县",
+    "town": "和尚房子乡",
+    "coordinates": {
+      "lng": 119.781965,
+      "lat": 40.432801,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（建昌县和尚房子乡南部）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "建昌县",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市建昌县和尚房子乡南部下房子附近，距北侧温家窝铺约七公里，与绥中加碑岩乡温杖子隔山相望。",
+    "introduction": "温杖子坐落于辽宁省葫芦岛市建昌县和尚房子乡南部山区，邻近下房子与和尚房子乡第二小学一带，西南翻越山梁即抵绥中县加碑岩乡。本村在 OpenStreetMap 中独立标绘为自然聚落（node/13042571727），与同乡北侧的温家窝铺共同勾勒出建昌—绥中交界山地温姓村落的连片分布脉络，具体宗支关系待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "建昌县和尚房子乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温杖子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市建昌县和尚房子乡管辖范围，地",
+        "detail": "属辽宁省葫芦岛市建昌县和尚房子乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "和尚房子乡政区概况（辽宁省葫芦岛市建昌县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "和尚房子乡政区概况（辽宁省葫芦岛市建昌县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%92%8C%E5%B0%9A%E6%88%BF%E5%AD%90%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：建昌县温杖子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：建昌县温杖子",
+        "url": "https://www.openstreetmap.org/node/13042571727",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温杖子”，位于辽宁省葫芦岛市建昌县和尚房子乡一带，经纬度 (119.781965, 40.432801)。",
+        "url": "https://www.openstreetmap.org/node/13042571727"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-hld-xc-wenjiatun",
+    "name": "葫芦岛市兴城市围屏满族乡温家屯",
+    "aliases": [
+      "温家屯",
+      "兴城温家屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "兴城市",
+      "围屏满族乡",
+      "温家屯"
+    ],
+    "city": "葫芦岛市",
+    "district": "兴城市",
+    "town": "围屏满族乡",
+    "coordinates": {
+      "lng": 120.316204,
+      "lat": 40.548725,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（兴城市围屏满族乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "兴城市",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市兴城市西部围屏满族乡丘陵河谷，补充既有宁远古城片区之外兴城市域的实存温姓自然村屯。",
+    "introduction": "温家屯位于辽宁省葫芦岛市兴城市围屏满族乡泉眼沟、张家屯一带，地处六股河支流浅山区。兴城明清称宁远卫、宁远州，《钦定盛京通志》早有宁远州温氏记载；此前兴城仅建档古城历史片区，本屯由 OpenStreetMap 精确标绘（node/13070759325），首次为兴城西部乡村落位实体温姓自然屯，具体是否与明清宁远温氏一脉相承尚待族谱核证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴城市围屏满族乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市兴城市围屏满族乡管辖范围，地",
+        "detail": "属辽宁省葫芦岛市兴城市围屏满族乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "围屏满族乡政区概况（辽宁省葫芦岛市兴城市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "围屏满族乡政区概况（辽宁省葫芦岛市兴城市）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%9B%B4%E5%B1%8F%E6%BB%A1%E6%97%8F%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：兴城市温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：兴城市温家屯",
+        "url": "https://www.openstreetmap.org/node/13070759325",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于辽宁省葫芦岛市兴城市围屏满族乡一带，经纬度 (120.316204, 40.548725)。",
+        "url": "https://www.openstreetmap.org/node/13070759325"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-hld-sz-wenzhangzi",
+    "name": "葫芦岛市绥中县加碑岩乡温杖子",
+    "aliases": [
+      "温杖子",
+      "绥中温杖子"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "绥中县",
+      "加碑岩乡",
+      "温杖子"
+    ],
+    "city": "葫芦岛市",
+    "district": "绥中县",
+    "town": "加碑岩乡",
+    "coordinates": {
+      "lng": 119.703103,
+      "lat": 40.402585,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（绥中县加碑岩乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "绥中县",
+      "辽西温氏",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市绥中县西北部加碑岩乡九门口长城外山地，获OSM与GeoNames双库互证，属绥中西北边关温氏聚落。",
+    "introduction": "温杖子坐落于辽宁省葫芦岛市绥中县加碑岩乡葫芦头沟、山根一带，南近明长城九门口—锥子山长城防线，西接河北省青龙满族自治县。明清之际不少关内军户、垦民逾长城关口至辽西山区垦殖，以“杖子”名村。本村获 OpenStreetMap（node/13042571559）与 GeoNames（7003207）双重坐标互证，与绥中东南沿海沙河镇温家岭村相距甚远，为独立山地聚落，具体支脉待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "绥中县加碑岩乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温杖子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市绥中县加碑岩乡管辖范围，地理",
+        "detail": "属辽宁省葫芦岛市绥中县加碑岩乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "加碑岩乡政区概况（辽宁省葫芦岛市绥中县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "加碑岩乡政区概况（辽宁省葫芦岛市绥中县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E7%A2%91%E5%B2%A9%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：绥中县温杖子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：绥中县温杖子",
+        "url": "https://www.openstreetmap.org/node/13042571559",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温杖子",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温杖子",
+        "url": "https://www.geonames.org/7003207",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温杖子”，位于辽宁省葫芦岛市绥中县加碑岩乡一带，经纬度 (119.703103, 40.402585)。",
+        "url": "https://www.openstreetmap.org/node/13042571559"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温杖子”，坐标 (119.703103, 40.402585)，与绥中县加碑岩乡空间方位吻合。",
+        "url": "https://www.geonames.org/7003207"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-hld-sz-wanghu",
+    "name": "葫芦岛市绥中县网户满族乡温家屯",
+    "aliases": [
+      "温家屯",
+      "网户温家屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "绥中县",
+      "网户满族乡",
+      "温家屯"
+    ],
+    "city": "葫芦岛市",
+    "district": "绥中县",
+    "town": "网户满族乡",
+    "coordinates": {
+      "lng": 120.155,
+      "lat": 40.2099,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（绥中县网户满族乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "绥中县",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市绥中县中部网户满族乡，地处辽西走廊滨海丘陵带，系GeoNames实录独立自然屯。",
+    "introduction": "温家屯位于辽宁省葫芦岛市绥中县网户满族乡刘家屯、侯家村一带，居京哈交通走廊中段，南近渤海辽东湾。绥中明清隶属宁远州，光绪二十八年（1902年）置县，为山海关外首县，明代卫所军屯与清代移民屯落交错。该屯见载于 GeoNames 中国地名库（11512387），与沙河镇温家岭村、前所镇温家坟村分处不同乡镇，具体温姓支系源流待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "绥中县网户满族乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市绥中县网户满族乡管辖范围，地",
+        "detail": "属辽宁省葫芦岛市绥中县网户满族乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "网户满族乡政区概况（辽宁省葫芦岛市绥中县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "网户满族乡政区概况（辽宁省葫芦岛市绥中县）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BD%91%E6%88%B7%E6%BB%A1%E6%97%8F%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯",
+        "url": "https://www.geonames.org/11512387",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (120.155, 40.2099)，与绥中县网户满族乡空间方位吻合。",
+        "url": "https://www.geonames.org/11512387"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-hld-sz-wenjiagou",
+    "name": "葫芦岛市绥中县沙河镇温家沟",
+    "aliases": [
+      "温家沟",
+      "上温家沟",
+      "绥中温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "葫芦岛市",
+      "绥中县",
+      "沙河镇",
+      "温家沟"
+    ],
+    "city": "葫芦岛市",
+    "district": "绥中县",
+    "town": "沙河镇",
+    "coordinates": {
+      "lng": 120.182371,
+      "lat": 40.271498,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（绥中县沙河镇温家沟及上温家沟）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "葫芦岛市",
+      "绥中县",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省葫芦岛市绥中县沙河镇北部浅山沟谷，含温家沟与上温家沟两处相邻地标，与沙河镇温家岭村呈片区呼应。",
+    "introduction": "温家沟（北侧紧邻上温家沟）位于辽宁省葫芦岛市绥中县沙河镇杨家沟附近丘陵沟谷，距已有建档的沙河镇温家岭村有一定距离。OpenStreetMap 分别标绘了温家沟（node/12451023070）及上温家沟（node/12451023069），呈现沿山沟上下梯次延展的温姓村落布局，印证绥中沙河镇一带温氏聚居的地域连片特征，具体宗支与温家岭村之渊源尚待族谱对照。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "绥中县沙河镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省葫芦岛市绥中县沙河镇管辖范围，地理坐",
+        "detail": "属辽宁省葫芦岛市绥中县沙河镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "沙河镇 (绥中县)政区概况（辽宁省葫芦岛市绥中县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "沙河镇 (绥中县)政区概况（辽宁省葫芦岛市绥中县）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E6%B2%B3%E9%95%87_(%E7%BB%A5%E4%B8%AD%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：绥中县温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：绥中县温家沟",
+        "url": "https://www.openstreetmap.org/node/12451023070",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 相邻地标：上温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 相邻地标：上温家沟",
+        "url": "https://www.openstreetmap.org/node/12451023069",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于辽宁省葫芦岛市绥中县沙河镇一带，经纬度 (120.182371, 40.271498)。",
+        "url": "https://www.openstreetmap.org/node/12451023070"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

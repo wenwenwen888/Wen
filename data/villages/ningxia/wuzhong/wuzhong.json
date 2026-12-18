@@ -17,10 +17,10 @@
     "district": "同心县",
     "town": "同心县域中部片区",
     "coordinates": {
-      "lng": 105.914,
-      "lat": 36.982,
-      "precision": "county",
-      "note": "宁夏回族自治区吴忠市同心县温家滩片区县域示意坐标，确切下属乡镇及村社精确点位待实地核准，请勿用于导航。"
+      "lng": 105.782,
+      "lat": 37.0271,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家滩 · ID 10204270）"
     },
     "clusterGroup": "宁夏六盘山—中部温氏",
     "dialectGroup": "待考",
@@ -102,7 +102,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 宁夏",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/nx-p3-wz-tx-wjt.jpg",

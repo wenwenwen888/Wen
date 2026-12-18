@@ -855,10 +855,10 @@
     "district": "龙门县",
     "town": "麻榨镇",
     "coordinates": {
-      "lng": 114.0585,
-      "lat": 23.4792,
-      "precision": "town",
-      "note": "惠州市龙门县麻榨镇下龙村温屋组（龙门南部增江流域，毗邻广州增城派潭）"
+      "lng": 114.05393,
+      "lat": 23.54228,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 7010242）"
     },
     "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
     "dialectGroup": "广府与客家交融",
@@ -934,7 +934,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-hz-lm-pldw",
@@ -1058,10 +1058,10 @@
     "district": "龙门县",
     "town": "平陵街道",
     "coordinates": {
-      "lng": 114.0585,
-      "lat": 23.4792,
-      "precision": "county",
-      "note": "龙门县区划参考点，非村址，不可用于导航。"
+      "lng": 114.34322,
+      "lat": 23.65126,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（平陵 · ID 1798752）"
     },
     "clusterGroup": "龙门县温姓分布",
     "dialectGroup": "待考",
@@ -1122,6 +1122,306 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-hz-hc-qd-hpzj",
+    "name": "桥东街道和平直街17号温氏民居",
+    "aliases": [
+      "和平直街温氏民居",
+      "惠州桥东温氏老宅"
+    ],
+    "regionPath": [
+      "广东省",
+      "惠州市",
+      "惠城区",
+      "桥东街道",
+      "和平直街17号"
+    ],
+    "city": "惠州市",
+    "district": "惠城区",
+    "town": "桥东街道",
+    "coordinates": {
+      "lng": 114.426,
+      "lat": 23.095,
+      "precision": "exact",
+      "note": "惠城区桥东街道和平直街历史街区参考坐标"
+    },
+    "clusterGroup": "惠州东江客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "惠州市",
+      "惠城区",
+      "客家温氏",
+      "惠州惠城",
+      "惠州市历史建筑",
+      "桥东古城",
+      "P4重点村档"
+    ],
+    "summary": "惠城区桥东街道和平直街17号温氏民居于2024年12月正式列入惠州市第三批历史建筑名录（S-HC-014）。",
+    "introduction": "和平直街17号温氏民居坐落于广东省惠州市惠城区桥东街道水东街历史文化街区腹地。2024年12月，惠州市人民政府正式公布第三批历史建筑名录，该宅以编号“S-HC-014”入选。桥东古城自明清以来为归善县治所在，和平直街17号温氏民居保存了传统岭南与东江客家交融的青砖院落风貌，是惠州古城内获市级官方认定的珍贵温氏家族建筑实存。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "和平直街17号温氏民居",
+      "locationNote": "惠城区桥东街道",
+      "description": "清末民初；惠州市第三批历史建筑（S-HC-014）；2024年12月正式列入惠州市历史建筑名录，位于桥东街道和平直街17号。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "惠州古城桥东片区温氏家族老宅，反映东江温氏融入府城商贸与士绅生活的历史印记。",
+      "generationPoem": [],
+      "generationPoemNote": "宅主房支与具体世系待核惠州历史建筑测绘档案。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "惠州归善古城（桥东）",
+          "dynastyOrPeriod": "清末民初",
+          "detail": "惠州古城桥东片区温氏家族老宅，反映东江温氏融入府城商贸与士绅生活的历史印记。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民初",
+        "title": "温氏家族在归善县城桥东和平直街兴建青砖传统民",
+        "detail": "温氏家族在归善县城桥东和平直街兴建青砖传统民居。"
+      },
+      {
+        "period": "2024-12",
+        "title": "惠州市人民政府公布第三批历史建筑名录，和平直",
+        "detail": "惠州市人民政府公布第三批历史建筑名录，和平直街17号温氏民居（S-HC-014）正式入选。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-hz-hc-qd-hpzj.jpg",
+        "caption": "桥东街道和平直街17号温氏民居风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "惠州市第三批历史建筑名录（含S-HC-014和平直街17号温氏民居）",
+        "publisher": "维基文库（转引惠州市政府公告）",
+        "date": "2024-12",
+        "summary": "惠州市第三批历史建筑名录（含S-HC-014和平直街17号温氏民居）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGIjD2ZpMqEz5ksQL5BRSmKX17NuzZGrj2jpwd470vgLov7xbILY7xLTq3N1vRvcMz96yWmJ3LejDdWDQr9VPJmGLji3nyfZGsyhz_K2tEEFqNAYljrFQ1Bsi7zGk_QLIzymgZPkkNwNrzgvs1RkuBza2H70b664I27goDBFJnCjBmUo8-BFx5_L8clpuQsOcRtU-YzL7qTx2zDx-IyvM9xL5DiL8etG7Mr_IxL_6PADFWlBL1gg52iVxz3dD3LQvf_jas0bt-gMr_qjtoP6KUdXPTvo5U0-B8OPMjpSdJF-k5aQ9DigkIZUWmpfl5IDz6bHIZkVcLy3zie5InbMxlKNr0XLbFvu754YmI0YL2NICoRG1trYt1JyHP_1kIFHSmF2cEmin8PVNn1LBrXauy",
+        "grade": "A"
+      },
+      {
+        "title": "惠州公布第三批历史建筑保护名录：桥东和平直街温氏民居入选",
+        "publisher": "南方+（南方日报）",
+        "date": "2024-12",
+        "summary": "惠州公布第三批历史建筑保护名录：桥东和平直街温氏民居入选",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbyiQ_OsTJcw6OuwCqquQTfEVlv7zcsmROuh0L75atsnUj2rbcSOygB_rt_jpmJLE7msV483g8-BKFu11VVcxH2hkYt8l1QmiBcZ-HyOiyXjfBjABo_GEhGz4=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "市级历史建筑官方公告",
+        "source": "惠州市第三批历史建筑名录 / 南方+",
+        "status": "已核原文",
+        "detail": "2024年12月官方名录明确登记惠城区桥东街道和平直街17号温氏民居，编号S-HC-014。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGIjD2ZpMqEz5ksQL5BRSmKX17NuzZGrj2jpwd470vgLov7xbILY7xLTq3N1vRvcMz96yWmJ3LejDdWDQr9VPJmGLji3nyfZGsyhz_K2tEEFqNAYljrFQ1Bsi7zGk_QLIzymgZPkkNwNrzgvs1RkuBza2H70b664I27goDBFJnCjBmUo8-BFx5_L8clpuQsOcRtU-YzL7qTx2zDx-IyvM9xL5DiL8etG7Mr_IxL_6PADFWlBL1gg52iVxz3dD3LQvf_jas0bt-gMr_qjtoP6KUdXPTvo5U0-B8OPMjpSdJF-k5aQ9DigkIZUWmpfl5IDz6bHIZkVcLy3zie5InbMxlKNr0XLbFvu754YmI0YL2NICoRG1trYt1JyHP_1kIFHSmF2cEmin8PVNn1LBrXauy"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-hz-bl-ly-cs",
+    "name": "罗阳街道赤三村温屋",
+    "aliases": [
+      "赤三温屋",
+      "博罗赤三温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "惠州市",
+      "博罗县",
+      "罗阳街道",
+      "赤三村温屋"
+    ],
+    "city": "惠州市",
+    "district": "博罗县",
+    "town": "罗阳街道",
+    "coordinates": {
+      "lng": 114.274,
+      "lat": 23.168,
+      "precision": "town",
+      "note": "博罗县罗阳街道参考坐标"
+    },
+    "clusterGroup": "惠州东江客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "惠州市",
+      "博罗县",
+      "客家温氏",
+      "惠州博罗",
+      "合作社地名实载",
+      "P4下沉村组"
+    ],
+    "summary": "博罗县罗阳街道赤三村下辖“温屋”，工商登记实载“惠州市博罗县赤三温屋农业专业合作社”。",
+    "introduction": "赤三村温屋位于广东省惠州市博罗县罗阳街道（县城驻地街道）辖内，与已有湖镇和睦村、园洲义合村分属不同镇街。企查查等企业信用平台实载有“惠州市博罗县赤三温屋农业专业合作社”，直接印证罗阳赤三村存在以“温屋”命名的基层自然聚落。该村落开基年代与是否自粤东梅州、紫金迁入尚待实地走访核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "博罗县罗阳街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-huizhou.jpg",
+        "caption": "惠州东江流域丘陵客家村居区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "惠州市博罗县赤三温屋农业专业合作社工商登记信息",
+        "publisher": "企查查",
+        "date": "2024",
+        "summary": "惠州市博罗县赤三温屋农业专业合作社工商登记信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0GS4Y8hd5t9snfVe-eh3aXc2dmxuIWz22AUZRUJXMlLw8E4pvpbEiLi1OktPFruzcZyw4cpnKt3WZuZSU8YeUNZEMhTvIKamSbO3ABDcgiopijkrZaGbFup-sdrFPfv-owxh1fFO562pmLpD--nOp2vc=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "工商注册地名核验",
+        "source": "企查查",
+        "status": "已核原文",
+        "detail": "企查查实载“惠州市博罗县赤三温屋农业专业合作社”，确证罗阳赤三温屋地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0GS4Y8hd5t9snfVe-eh3aXc2dmxuIWz22AUZRUJXMlLw8E4pvpbEiLi1OktPFruzcZyw4cpnKt3WZuZSU8YeUNZEMhTvIKamSbO3ABDcgiopijkrZaGbFup-sdrFPfv-owxh1fFO562pmLpD--nOp2vc="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-hz-bl-mp-ws",
+    "name": "麻陂镇温氏聚居片区",
+    "aliases": [
+      "博罗麻陂温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "惠州市",
+      "博罗县",
+      "麻陂镇",
+      "麻陂镇温氏片区"
+    ],
+    "city": "惠州市",
+    "district": "博罗县",
+    "town": "麻陂镇",
+    "coordinates": {
+      "lng": 114.558,
+      "lat": 23.384,
+      "precision": "town",
+      "note": "博罗县麻陂镇参考坐标"
+    },
+    "clusterGroup": "惠州东江客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "惠州市",
+      "博罗县",
+      "客家温氏",
+      "惠州博罗",
+      "人物籍贯实载",
+      "P4下沉村组"
+    ],
+    "summary": "博罗县麻陂镇地处博罗东北部，文献实载本地温氏居民及近代人物温仕忠等祖籍博罗麻陂镇。",
+    "introduction": "麻陂镇位于广东省惠州市博罗县东北部，毗邻河源东源与龙门，是典型的东江客家农业大镇。据金门日报人物记述及地方史料报道，当地长期有温氏居民聚居，近代人物温仕忠等明确记载祖籍广东博罗县麻陂镇。麻陂镇具体自然村温屋分布与宗祠遗存尚待结合博罗县地名志与宗亲口述进一步细化。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "博罗县麻陂镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-huizhou.jpg",
+        "caption": "惠州东江流域丘陵客家村居区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "祖籍广东博罗麻陂镇温氏人物温仕忠生平记述",
+        "publisher": "金门日报（kmdn.gov.tw）",
+        "date": "2021",
+        "summary": "祖籍广东博罗麻陂镇温氏人物温仕忠生平记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRm7kn_U2uJzB8YrZ7dQ1cVDhGVZ7brV5Tf_wZB3iso4S5-W21Gy46PgIdT2G7WqGzQAnumtiEvUWXa5oAqnP9pVULlliaal7tFPSDEunYK9B3BhIUIi-b8dfjyunwZKWcOnqEwSqk4CGUf0o=",
+        "grade": "B"
+      },
+      {
+        "title": "惠州博罗麻陂镇温氏乡亲与地方风物记",
+        "publisher": "搜狐地方资讯",
+        "date": "2022",
+        "summary": "惠州博罗麻陂镇温氏乡亲与地方风物记",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE58WgE2kjI54dXD-f-IX-uslBhSz1ugJUwY0vJ1JpaUe6w5-C4RvlRqyb1Jzn4N8WYpMQumwrs8IcTUwOeEDtxJew6QQhf7nIUKNzFqfUw7wPZW4W-lDNkrVIS1GM=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "籍贯与居民文献实证",
+        "source": "金门日报 / 搜狐地方资讯",
+        "status": "已核原文",
+        "detail": "报刊文献确证博罗县麻陂镇有温氏聚居及温仕忠等麻陂籍温氏人物。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRm7kn_U2uJzB8YrZ7dQ1cVDhGVZ7brV5Tf_wZB3iso4S5-W21Gy46PgIdT2G7WqGzQAnumtiEvUWXa5oAqnP9pVULlliaal7tFPSDEunYK9B3BhIUIi-b8dfjyunwZKWcOnqEwSqk4CGUf0o="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

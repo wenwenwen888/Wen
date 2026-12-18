@@ -16,10 +16,10 @@
     "district": "铅山县",
     "town": "石塘镇",
     "coordinates": {
-      "lng": 117.709,
-      "lat": 28.315,
-      "precision": "county",
-      "note": "铅山县区域示意点，未核村址，请勿用于导航。"
+      "lng": 117.84493,
+      "lat": 28.1142,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（石塘镇 · ID 1794981）"
     },
     "clusterGroup": "铅山县温姓分布",
     "dialectGroup": "待考",
@@ -89,7 +89,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "jx-p3-sr-yg-raozhou",
@@ -105,10 +105,10 @@
     "district": "余干县",
     "town": "古埠镇",
     "coordinates": {
-      "lng": 116.578,
-      "lat": 28.697,
-      "precision": "county",
-      "note": "定位至上饶市余干县古埠镇（古饶州府余干水运重镇）"
+      "lng": 116.80152,
+      "lat": 28.71732,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（古埠镇 · ID 1809619）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "待考",
@@ -216,7 +216,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-sr-yg-raozhou.jpg",

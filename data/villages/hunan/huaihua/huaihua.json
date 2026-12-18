@@ -362,5 +362,305 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p4-hh-yl-maxipu-wenjiaping",
+    "name": "沅陵县麻溪铺镇温家坪村（红军买甘蔗旧址）",
+    "aliases": [
+      "麻溪铺温家坪"
+    ],
+    "regionPath": [
+      "湖南省",
+      "怀化市",
+      "沅陵县",
+      "麻溪铺镇",
+      "温家坪村"
+    ],
+    "city": "怀化市",
+    "district": "沅陵县",
+    "town": "麻溪铺镇",
+    "coordinates": {
+      "lng": 110.525,
+      "lat": 28.431,
+      "precision": "town",
+      "note": "沅陵县麻溪铺镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "怀化市",
+      "沅陵县",
+      "湖广温氏",
+      "湖南",
+      "怀化",
+      "沅陵",
+      "红二六军团"
+    ],
+    "summary": "怀化市沅陵县麻溪铺镇温家坪村，1935年11月26日贺龙、萧克率红二、六军团长征路经此村，留下严守纪律买甘蔗留铜钱的著名红色党史佳话《甘蔗与铜钱》。",
+    "introduction": "温家坪村位于湖南省怀化市沅陵县南部麻溪铺镇，地处雪峰山北麓与沅水支流谷地之间，独立于已建档的沅陵荔溪乡双合村温家坪组与北溶乡大淇口村温家坪组。据沅陵县史志办及沅陵新闻网党史专栏详实记载，1935年11月26日清晨，贺龙、萧克率领中国工农红军第二、六军团长征转移途经麻溪铺镇温家坪村。红军指战员严守群众纪律、秋毫无犯，向村中贫苦农民宋宏友父子购买田间甘蔗解渴并留下足额铜钱，在湘西大山深处传下《甘蔗与铜钱》的军民鱼水佳话，成为沅陵最具代表性的红色村落记忆之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "沅陵县麻溪铺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属沅陵县麻溪铺镇著名红色历史村落，村名冠“温家坪”，当地早期温姓开基及迁徙脉络待进一步查核沅陵县志。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1935年11月26日",
+        "title": "贺龙、萧克率红二、六军团长征途经麻溪铺镇温家",
+        "detail": "贺龙、萧克率红二、六军团长征途经麻溪铺镇温家坪村，留下“买甘蔗留铜钱”著名红色故事。"
+      },
+      {
+        "period": "当代",
+        "title": "沅陵县党史与地方媒体多次专题报道温家坪村《甘",
+        "detail": "沅陵县党史与地方媒体多次专题报道温家坪村《甘蔗与铜钱》红色革命记忆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hn-p4-hh-yl-maxipu-wenjiaping.jpg",
+        "caption": "沅陵县麻溪铺镇温家坪村（红军买甘蔗旧址）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《甘蔗与铜钱》——红二、六军团途经麻溪铺镇温家坪村红色党史纪实",
+        "publisher": "沅陵新闻网",
+        "date": "2024",
+        "summary": "《甘蔗与铜钱》——红二、六军团途经麻溪铺镇温家坪村红色党史纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIQuooCAASqj-22cYeKntJ6_QfweP3LBwU1yFO9teujz54Nmt5agfkh4Oj6pCmrN84B98odd8Jx25Z7HARYGCMgjcIPcjafnr3PoPnGdnVwoQ_JoUJDZsA4BQTl-Y2rT1hXN3x6IEXSHQ4",
+        "grade": "A"
+      },
+      {
+        "title": "1935年11月贺龙率红军过沅陵麻溪铺镇史志专题",
+        "publisher": "沅陵新闻网",
+        "date": "2024",
+        "summary": "1935年11月贺龙率红军过沅陵麻溪铺镇史志专题",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-uU2H91ogLZFAkoYhEYxjR724Tpy0arYiPHaq-wn8acheIVA6fIvk43F6JrzPyE8Jr1ngmWGr03870Rls4ZN3-pn4zOEDq_L46UfPcSlNSxJcjlXoNzeXIeamn4t6qiCOKB4zhPV-_WuI",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "红色党史实证",
+        "source": "沅陵新闻网",
+        "status": "已核原文",
+        "detail": "详实记载1935年11月26日红二、六军团长征路经沅陵县麻溪铺镇温家坪村买甘蔗留铜钱的著名党史故事。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIQuooCAASqj-22cYeKntJ6_QfweP3LBwU1yFO9teujz54Nmt5agfkh4Oj6pCmrN84B98odd8Jx25Z7HARYGCMgjcIPcjafnr3PoPnGdnVwoQ_JoUJDZsA4BQTl-Y2rT1hXN3x6IEXSHQ4"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-hh-hc-wenjiachong",
+    "name": "怀化市鹤城区温家冲片区",
+    "aliases": [
+      "怀化温家冲",
+      "温家冲左线大桥片区"
+    ],
+    "regionPath": [
+      "湖南省",
+      "怀化市",
+      "鹤城区",
+      "乡镇待考",
+      "鹤城区温家冲"
+    ],
+    "city": "怀化市",
+    "district": "鹤城区",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 110.002,
+      "lat": 27.569,
+      "precision": "town",
+      "note": "鹤城区参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "怀化市",
+      "鹤城区",
+      "湖广温氏",
+      "湖南",
+      "怀化",
+      "渝怀铁路二线",
+      "自然冲谷"
+    ],
+    "summary": "怀化市鹤城区怀化铁路枢纽周边自然冲谷地名“温家冲”，渝怀铁路二线环评报告与中科院地质文献均载“温家冲左线大桥”与“温家冲向斜”。",
+    "introduction": "温家冲位于湖南省怀化市主城区鹤城区周边丘陵沟谷地带，地处武陵山与雪峰山过渡的怀化盆地边缘。在湖南省生态环境厅等部门公示的《渝怀铁路梅江至怀化段增建第二线工程（怀化枢纽段）环境影响报告书》及中国科学院地质研究文献中，明确以当地自然地名命名了“温家冲左线大桥”“温家冲左线大桥拌和站”及地质构造“温家冲向斜”。这一权威工程与科学文献组合确证了怀化枢纽片区存在传统山冲地名“温家冲”，其周边具体行政村及温姓居民现状待实地复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "鹤城区乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属怀化市鹤城区枢纽周边传统山冲地名，温姓聚居源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "渝怀铁路增建二线怀化枢纽工程建设“温家冲左线",
+        "detail": "渝怀铁路增建二线怀化枢纽工程建设“温家冲左线大桥”，地质文献载录“温家冲向斜”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "渝怀铁路梅江至怀化段增建二线工程环评报告（载温家冲左线大桥）",
+        "publisher": "政府政务公开网",
+        "date": "2024",
+        "summary": "渝怀铁路梅江至怀化段增建二线工程环评报告（载温家冲左线大桥）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGF5OoxuwdMAhvteeF0VZQmw16uweGm9ZNBuAmUlEHJapxHyaLNkpSBESA-ZYRxuErE7HOtkhz9qB7F76MkiFx4IoTnZP5JDp7wX5eLVc4c59Lr1tyKsqEIVaTYqtG2YDNzAd8Cv9zBulQ6ID1VFCrZkyePK2ew3KD2b2wy0TzTOKQkhqj3oB9tBspuR4WZZcVm8cejiQE8xt9SLRqcqNvbnx3GnaywTassfwwyep-me90YaIXMjlPcRrDwZA=",
+        "grade": "A"
+      },
+      {
+        "title": "怀化枢纽“温家冲向斜”地质文献记录",
+        "publisher": "中国科学院文献库",
+        "date": "2024",
+        "summary": "怀化枢纽“温家冲向斜”地质文献记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVsOHK7F8h894v3J-cEs2cfnatwCVkjrnfkctk71bHxgkKaERan5BhypZj_Iwx5ercm-KqFlb7oCXwRLL7mO2Qz3ymR_SdUSYNp9Ok01tdAIXavnIjmidOTJyVs295oQtEByLAPo221PwdVOFQRbP3enpFvEzNIKN-VQqIWg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "铁路工程与地质地名实证",
+        "source": "环评公开报告/中科院文献",
+        "status": "已核原文",
+        "detail": "环评与中科院文献交叉确证怀化市鹤城区怀化枢纽段存在传统山冲地名“温家冲”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGF5OoxuwdMAhvteeF0VZQmw16uweGm9ZNBuAmUlEHJapxHyaLNkpSBESA-ZYRxuErE7HOtkhz9qB7F76MkiFx4IoTnZP5JDp7wX5eLVc4c59Lr1tyKsqEIVaTYqtG2YDNzAd8Cv9zBulQ6ID1VFCrZkyePK2ew3KD2b2wy0TzTOKQkhqj3oB9tBspuR4WZZcVm8cejiQE8xt9SLRqcqNvbnx3GnaywTassfwwyep-me90YaIXMjlPcRrDwZA="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-hh-cx-shangpuxi-wenxi",
+    "name": "辰溪县上蒲溪瑶族乡温溪村",
+    "aliases": [
+      "上蒲溪温溪村"
+    ],
+    "regionPath": [
+      "湖南省",
+      "怀化市",
+      "辰溪县",
+      "上蒲溪瑶族乡",
+      "温溪村"
+    ],
+    "city": "怀化市",
+    "district": "辰溪县",
+    "town": "上蒲溪瑶族乡",
+    "coordinates": {
+      "lng": 110.41956,
+      "lat": 27.62216,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温溪 · ID 10368067）"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "怀化市",
+      "辰溪县",
+      "湖广温氏",
+      "湖南",
+      "怀化",
+      "辰溪",
+      "行政村"
+    ],
+    "summary": "怀化市辰溪县南端上蒲溪瑶族乡下辖正式行政村“温溪村”，地处沅水中上游深山溪谷，系瑶汉杂居村落，村名或源温姓开基或因溪水得名待考。",
+    "introduction": "温溪村位于湖南省怀化市辰溪县南端上蒲溪瑶族乡，地处雪峰山西麓高山溪谷地带，与中蒲溪、上蒲溪、蒲潭等村落同属一乡。该村是辰溪县唯一现行标准行政村名“温溪村”（经核实同县黄溪口镇并无温溪村）。上蒲溪一带自古为沅水中上游瑶汉民族交融区，溪流纵横、山林幽深。关于“温溪”得名，地方文献并存温姓先民傍溪开基与溪水温润两说，因尚缺该村温氏宗谱直接互证，本档案客观标注为部分核实（partial），以待后续田野复核姓氏结构。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "辰溪县上蒲溪瑶族乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属辰溪县上蒲溪瑶族乡正式建制行政村，地名系温姓开基或水文命名尚待田野复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "设为湖南省怀化市辰溪县上蒲溪瑶族乡下辖正式行",
+        "detail": "设为湖南省怀化市辰溪县上蒲溪瑶族乡下辖正式行政村温溪村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖南省辰溪县上蒲溪瑶族乡行政区划（含温溪村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖南省辰溪县上蒲溪瑶族乡行政区划（含温溪村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkIpU-cOhgBaA7VggS2M6I6jwc7WCVcI3G4ftO-dXe0Eoq0azrkIL8nIcMf9aSTSaSkgciMXvvT_TrEBHKMuRlqllAxkAVLh0czIcxzpy8ntnHFEgTKBx2P6Ei6pxYmGP42g3LXXjsSKhPqYv2DUf2BQt-28KN59FHPzDzWkKkyJkcPP2hdDcjKBtS",
+        "grade": "A"
+      },
+      {
+        "title": "辰溪县上蒲溪瑶族乡温溪村乡村区划记录",
+        "publisher": "乡镇区划网",
+        "date": "2024",
+        "summary": "辰溪县上蒲溪瑶族乡温溪村乡村区划记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4gIytvUG26aPVfA4EQ_HNBfjAF9bs7njkfKgRz4JRvSCJLpJioLc1pX7MNvpqaBoCqeM8jpgFvqIZdJ6yg9MDT896eviWJPqeqDB4V8MWkY_GzHbwYhoQz5-d7e2O9nZfFTd98fTLs9HF5GD8Uw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "行政村核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证辰溪县上蒲溪瑶族乡下辖正式行政村温溪村，并排除黄溪口镇同名误传；温姓开基比例待实地核查。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkIpU-cOhgBaA7VggS2M6I6jwc7WCVcI3G4ftO-dXe0Eoq0azrkIL8nIcMf9aSTSaSkgciMXvvT_TrEBHKMuRlqllAxkAVLh0czIcxzpy8ntnHFEgTKBx2P6Ei6pxYmGP42g3LXXjsSKhPqYv2DUf2BQt-28KN59FHPzDzWkKkyJkcPP2hdDcjKBtS"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

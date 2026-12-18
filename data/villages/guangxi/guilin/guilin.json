@@ -17,10 +17,10 @@
     "district": "荔浦市",
     "town": "双江镇",
     "coordinates": {
-      "lng": 110.4,
-      "lat": 24.49,
-      "precision": "county",
-      "note": "荔浦市区域示意点，未核村址，请勿用于导航。"
+      "lng": 110.38453,
+      "lat": 24.61811,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（双江镇 · ID 8625458）"
     },
     "clusterGroup": "荔浦市温姓分布",
     "dialectGroup": "待考",
@@ -89,7 +89,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-gl-szk",
@@ -110,10 +110,10 @@
     "district": "临桂区",
     "town": "南边山镇",
     "coordinates": {
-      "lng": 110.2,
-      "lat": 25.24,
-      "precision": "county",
-      "note": "临桂区区域示意点，未核村址，请勿用于导航。"
+      "lng": 110.26549,
+      "lat": 24.95617,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（南边山镇 · ID 8625510）"
     },
     "clusterGroup": "临桂区温姓分布",
     "dialectGroup": "待考",
@@ -182,7 +182,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-guilin-lg-klh",

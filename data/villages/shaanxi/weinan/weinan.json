@@ -221,10 +221,10 @@
     "district": "白水县",
     "town": "北塬镇",
     "coordinates": {
-      "lng": 109.622,
-      "lat": 35.228,
-      "precision": "town",
-      "note": "位于渭南市白水县北塬镇杨武村北端，按北塬镇杨武村区域标定"
+      "lng": 109.55711,
+      "lat": 35.35896,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 11213414）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -285,7 +285,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-wn-bs-wenjiacun.jpg",
@@ -294,5 +294,599 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "sn-p4-wn-hc-wenjialing",
+    "name": "韩城市板桥镇温家岭村",
+    "regionPath": [
+      "陕西省",
+      "渭南市",
+      "韩城市",
+      "板桥镇",
+      "温家岭村"
+    ],
+    "city": "渭南市",
+    "district": "韩城市",
+    "town": "板桥镇",
+    "coordinates": {
+      "lng": 110.399689,
+      "lat": 35.501571,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "渭南市",
+      "韩城市",
+      "秦陇温氏",
+      "陕西",
+      "渭南",
+      "韩城破零",
+      "明万历建村"
+    ],
+    "summary": "位于渭南市韩城市板桥镇，据民政部国家地名库记载为明万历年间温姓居山岭建村得名，2001年因采煤地质原因迁建至竹园村西北1公里处。",
+    "introduction": "温家岭村位于陕西省渭南市韩城市板桥镇，系韩城市首次建档的明代温姓古村。据中华人民共和国民政部《中国·国家地名信息库》原文记载：“明万历年间因温姓居住山岭之上得名温家岭，2001年，由于煤矿地形迁至竹园村西北1公里处。”该村不仅填补了渭南韩城市温氏村落档案的空白，而且与甘肃省定西市通渭县榜罗镇温家沟“清末温姓自陕西韩城迁入”的官方地名记录遥相呼应，印证了韩城作为关中东府温氏西迁陇中的重要历史节点之一。具体明万历初迁始祖名讳及字辈世系有待结合韩城地方志与宗谱进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "韩城市板桥镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明万历年间立村于韩城北部山岭的关中东府温氏古支，并与清末西迁甘肃通渭的韩城温姓形成地缘呼应。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代（万历年间）",
+        "title": "温姓族人定居于山岭之上，建村并得名温家岭",
+        "detail": "温姓族人定居于山岭之上，建村并得名温家岭。"
+      },
+      {
+        "period": "2001年",
+        "title": "因煤矿地形影响，整村迁至竹园村西北约1公里处",
+        "detail": "因煤矿地形影响，整村迁至竹园村西北约1公里处。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于民政部《中国·国家地名信息库》，隶属韩",
+        "detail": "收录于民政部《中国·国家地名信息库》，隶属韩城市板桥镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sn-p4-wn-hc-wenjialing.jpg",
+        "caption": "韩城市板桥镇温家岭村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省渭南市韩城市温家岭村（代码61058110822200000105）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省渭南市韩城市温家岭村（代码61058110822200000105）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7d77d041ddfed2041d6334b0368eab28&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因温姓居住山岭之上。；地名来历：以姓氏命名。；历史沿革：明万历年间因温姓居住山岭之上得名温家岭，2001年，由于煤矿地形迁至竹园村西北1公里处。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=7d77d041ddfed2041d6334b0368eab28&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-wn-dl-qingchi",
+    "name": "大荔县羌白镇青池村（温家大院故址）",
+    "aliases": [
+      "清池村温家",
+      "大荔温家大院"
+    ],
+    "regionPath": [
+      "陕西省",
+      "渭南市",
+      "大荔县",
+      "羌白镇",
+      "青池村（温家大院）"
+    ],
+    "city": "渭南市",
+    "district": "大荔县",
+    "town": "羌白镇",
+    "coordinates": {
+      "lng": 109.845,
+      "lat": 34.812,
+      "precision": "town",
+      "note": "大荔县羌白镇青池村片区参考坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "陕西省",
+      "渭南市",
+      "大荔县",
+      "秦陇温氏",
+      "陕西",
+      "渭南",
+      "大荔破零",
+      "关中大院"
+    ],
+    "summary": "位于渭南市大荔县羌白镇青池村，清代同治以前当地回族温氏温纪泰赴四川自贡经营盐井发家，回乡置地兴建温家大院，部分后裔清同治间西迁甘肃平凉。",
+    "introduction": "青池村（亦作清池村）位于陕西省渭南市大荔县羌白镇，系关中东府大荔回族温氏的历史聚居地。据地方文史记述，大荔青池村温家早年发迹者为温纪泰，曾远赴四川自贡经营盐井致富，返乡后广置田产并兴建颇具规模的温家大院，在当地享有“温善人”之称。清代同治年间关中战乱期间，部分大荔温氏族人西迁甘肃平凉北原西阳一带落户，与甘肃省平凉市崆峒区西阳回族乡（寨河乡）温家崾岘“清同治年间陕西温姓回族迁入定居”的民政部官方地名记录形成跨省历史互证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "大荔青池村温家大院",
+      "locationNote": "大荔县羌白镇",
+      "description": "清代；历史宅院遗迹（现状待核）；清代温纪泰经商致富后在羌白镇青池村营建的温氏宅院。"
+    },
+    "lineage": {
+      "founder": "温纪泰（清代发家先辈）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代大荔羌白镇青池村回族温氏望族，温纪泰经商自贡盐井兴家，清同治年间部分族人西迁甘肃平凉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "陕西大荔羌白镇青池村（原籍待核）",
+          "dynastyOrPeriod": "清代（同治以前）",
+          "detail": "清代大荔羌白镇青池村回族温氏望族，温纪泰经商自贡盐井兴家，清同治年间部分族人西迁甘肃平凉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代（同治前）",
+        "title": "大荔羌白镇青池村温纪泰赴川经营自贡盐井兴家",
+        "detail": "大荔羌白镇青池村温纪泰赴川经营自贡盐井兴家，返乡置地营建温家大院。"
+      },
+      {
+        "period": "清同治年间",
+        "title": "部分青池村温氏后人西迁甘肃平凉北原西阳一带定",
+        "detail": "部分青池村温氏后人西迁甘肃平凉北原西阳一带定居。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sn-p4-wn-dl-qingchi.jpg",
+        "caption": "大荔县羌白镇青池村（温家大院故址）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大荔：温善人和温家大院",
+        "publisher": "今日头条（大荔地方文史）",
+        "date": "2018-05-27",
+        "summary": "大荔：温善人和温家大院",
+        "url": "https://www.toutiao.com/article/6560261360477798926/",
+        "grade": "B"
+      },
+      {
+        "title": "中国·国家地名信息库：甘肃平凉崆峒区温家崾岘（佐证清同治陕西温姓回族西迁）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃平凉崆峒区温家崾岘（佐证清同治陕西温姓回族西迁）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=61e0cde9f33e5ffc4a45e2a81712e096&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "温家大院与温纪泰文史线索",
+        "source": "今日头条地方文史《大荔：温善人和温家大院》",
+        "status": "已核原文",
+        "detail": "记载大荔温家原居羌白镇青池村（回族），发家人温纪泰在四川自贡办盐井致富后回乡购置土地并建温家大院。",
+        "url": "https://www.toutiao.com/article/6560261360477798926/"
+      },
+      {
+        "item": "陕甘西迁平凉官方地名旁证",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "甘肃平凉崆峒区温家崾岘条明确载“在清同治年间，陕西温姓回族迁移到此定居”，与大荔青池村温氏西迁平凉西阳的家族记忆高度吻合。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=61e0cde9f33e5ffc4a45e2a81712e096&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-wn-pc-wenjiayuan",
+    "name": "蒲城县奉先街道黄家村温家塬",
+    "regionPath": [
+      "陕西省",
+      "渭南市",
+      "蒲城县",
+      "奉先街道",
+      "温家塬"
+    ],
+    "city": "渭南市",
+    "district": "蒲城县",
+    "town": "奉先街道",
+    "coordinates": {
+      "lng": 109.643074,
+      "lat": 34.969989,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "渭南市",
+      "蒲城县",
+      "秦陇温氏",
+      "陕西",
+      "渭南",
+      "蒲城破零",
+      "紫荆塬"
+    ],
+    "summary": "位于陕西省渭南市蒲城县奉先街道，据民政部国家地名信息库记载，姓温的人居住较多并处紫荆塬命名，为当地有据可查的温姓聚落。",
+    "introduction": "蒲城县奉先街道黄家村温家塬地处陕西省渭南市蒲城县奉先街道（东经109.6431°、北纬34.9700°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家塬”（地名代码61052610022200000054，地名类别：农村居民点）。据地名库原文记载，姓温的人居住较多并处紫荆塬命名。历史沿革方面，1958年红旗人民公社，1961年为东杨人民公社，黄家大队。1984年5月更名为东杨乡、黄家村委会。1993年—2010年、2011至今改为城关镇黄家村村民委会。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蒲城县奉先街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西渭南蒲城县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年红旗人民公社",
+        "detail": "据国家地名信息库记载，1958年红旗人民公社，1961年为东杨人民公社，黄家大队。1984年5月更名为东杨乡、黄家村委会。1993年—2010年、2011至今改为城关镇黄家村村民委会。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61052610022200000054），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省渭南市蒲城县温家塬（代码61052610022200000054）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省渭南市蒲城县温家塬（代码61052610022200000054）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=c550dfcc2fe03823c56cd9f4f8d4c52c&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：姓温的人居住较多并处紫荆塬命名。；地名来历：因姓氏和所处塬上得名。；历史沿革：1958年红旗人民公社，1961年为东杨人民公社，黄家大队。1984年5月更名为东杨乡、黄家村委会。1993年—2010年、2011至今改为城关镇黄家村村民委会。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=c550dfcc2fe03823c56cd9f4f8d4c52c&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-wn-lw-wenjiaxiang",
+    "name": "临渭区交斜镇温家巷",
+    "regionPath": [
+      "陕西省",
+      "渭南市",
+      "临渭区",
+      "交斜镇",
+      "温家巷"
+    ],
+    "city": "渭南市",
+    "district": "临渭区",
+    "town": "交斜镇",
+    "coordinates": {
+      "lng": 109.676084,
+      "lat": 34.699826,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "陕西省",
+      "渭南市",
+      "临渭区",
+      "秦陇温氏",
+      "陕西",
+      "渭南",
+      "临渭破零",
+      "村内温姓聚居巷"
+    ],
+    "summary": "位于陕西省渭南市临渭区交斜镇，据民政部国家地名信息库记载，道路旁居民姓氏主要姓温，为当地有据可查的温姓聚落。",
+    "introduction": "临渭区交斜镇温家巷地处陕西省渭南市临渭区交斜镇（东经109.6761°、北纬34.6998°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家巷”（地名代码61050210523710000008，地名类别：村内街巷）。据地名库原文记载，道路旁居民姓氏主要姓温。历史沿革方面，2025年8月设立，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "临渭区交斜镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西渭南临渭区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，2025年8月设立，沿",
+        "detail": "据国家地名信息库记载，2025年8月设立，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61050210523710000008），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省渭南市临渭区温家巷（代码61050210523710000008）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省渭南市临渭区温家巷（代码61050210523710000008）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d38e2db7421a6d224047f2bf7d7a4dae&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：道路旁居民姓氏主要姓温；地名来历：以姓氏命名；历史沿革：2025年8月设立，沿用至今",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d38e2db7421a6d224047f2bf7d7a4dae&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-wn-fp-dancun-wj",
+    "name": "富平县淡村镇湾渡村温家",
+    "regionPath": [
+      "陕西省",
+      "渭南市",
+      "富平县",
+      "淡村镇",
+      "温家（湾渡村）"
+    ],
+    "city": "渭南市",
+    "district": "富平县",
+    "town": "淡村镇",
+    "coordinates": {
+      "lng": 109.089457,
+      "lat": 34.759289,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "渭南市",
+      "富平县",
+      "秦陇温氏",
+      "陕西",
+      "渭南",
+      "富平新点",
+      "关中温氏"
+    ],
+    "summary": "位于陕西省渭南市富平县淡村镇，据民政部国家地名信息库记载，该村以温姓为主，故称，为当地有据可查的温姓聚落。",
+    "introduction": "富平县淡村镇湾渡村温家地处陕西省渭南市富平县淡村镇（东经109.0895°、北纬34.7593°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家”（地名代码61052810522200000049，地名类别：农村居民点）。据地名库原文记载，该村以温姓为主，故称。历史沿革方面，1958年属湾渡生产大队，1966-1976年，属湾渡大队革委会。1977-1983年，属湾渡大队管委会。1984年属湾渡村村民委员会，村名沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "富平县淡村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西渭南富平县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年属湾渡生产大",
+        "detail": "据国家地名信息库记载，1958年属湾渡生产大队，1966-1976年，属湾渡大队革委会。1977-1983年，属湾渡大队管委会。1984年属湾渡村村民委员会，村名沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61052810522200000049），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省渭南市富平县温家（代码61052810522200000049）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省渭南市富平县温家（代码61052810522200000049）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=456271979980d370e21c6e0704a631e1&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：该村以温姓为主，故称。；地名来历：以姓氏而得名。；历史沿革：1958年属湾渡生产大队，1966-1976年，属湾渡大队革委会。1977-1983年，属湾渡大队管委会。1984年属湾渡村村民委员会，村名沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=456271979980d370e21c6e0704a631e1&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-wn-fp-xuezhe-wj",
+    "name": "富平县薛镇温家自然村",
+    "regionPath": [
+      "陕西省",
+      "渭南市",
+      "富平县",
+      "薛镇",
+      "温家（薛镇）"
+    ],
+    "city": "渭南市",
+    "district": "富平县",
+    "town": "薛镇",
+    "coordinates": {
+      "lng": 109.23277,
+      "lat": 34.986572,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "渭南市",
+      "富平县",
+      "秦陇温氏",
+      "陕西",
+      "渭南",
+      "富平新点",
+      "关中温氏"
+    ],
+    "summary": "位于陕西省渭南市富平县薛镇，据民政部国家地名信息库记载，该村以温姓居住为主，故名，为当地有据可查的温姓聚落。",
+    "introduction": "富平县薛镇温家自然村地处陕西省渭南市富平县薛镇（东经109.2328°、北纬34.9866°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家”（地名代码61052810922200000022，地名类别：农村居民点）。据地名库原文记载，该村以温姓居住为主，故名。该聚落名称自形成以来沿用至今，见证了温氏宗亲在当地扎根繁衍的基层聚落脉络。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "富平县薛镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西渭南富平县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61052810922200000022），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省渭南市富平县温家（代码61052810922200000022）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省渭南市富平县温家（代码61052810922200000022）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=a74cea0416d8022a07934bf8e0a21da3&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地理节点：富平县薛镇温家（node/14290963113）",
+        "publisher": "OpenStreetMap",
+        "date": "2026",
+        "summary": "OpenStreetMap 地理节点：富平县薛镇温家（node/14290963113）",
+        "url": "https://www.openstreetmap.org/node/14290963113",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：该村以温姓居住为主，故名。；地名来历：以姓氏而得名。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=a74cea0416d8022a07934bf8e0a21da3&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "OSM 坐标交叉核验",
+        "source": "OpenStreetMap",
+        "status": "已核原文",
+        "detail": "OSM node/14290963113 标注富平县薛镇温家自然村，与民政部地名库实测坐标一致。",
+        "url": "https://www.openstreetmap.org/node/14290963113"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

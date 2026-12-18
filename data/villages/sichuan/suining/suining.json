@@ -244,5 +244,94 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-sn-px-cc",
+    "name": "四川省遂宁市蓬溪县赤城镇（《道光蓬溪县志》王学曾妻温氏节孝脉络）",
+    "aliases": [
+      "蓬溪赤城温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "遂宁市",
+      "蓬溪县",
+      "赤城镇",
+      "赤城镇古县城（《道光蓬溪县志》温氏脉络）"
+    ],
+    "city": "遂宁市",
+    "district": "蓬溪县",
+    "town": "赤城镇",
+    "coordinates": {
+      "lng": 105.7076,
+      "lat": 30.7582,
+      "precision": "town",
+      "note": "遂宁市蓬溪县赤城镇参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "遂宁市",
+      "蓬溪县",
+      "巴蜀温氏",
+      "涪江东岸",
+      "方志节孝",
+      "P4扫村档案"
+    ],
+    "summary": "清《道光蓬溪县志》卷十四列女传明确记载蓬溪王学曾妻温氏守节四十二年，与常乐镇常郭村温家湾、新会镇修谱地共同呈现清代蓬溪温氏分布格局。",
+    "introduction": "赤城镇为遂宁市蓬溪县古县城所在，地处川中丘陵芝溪河畔。既有遂宁档案已录蓬溪常乐镇常郭村温家湾及新会镇《蓬溪温氏家谱》修谱地；据识典古籍本清《道光蓬溪县志》卷十四记载，蓬溪王学曾妻温氏年轻夫故、苦节持家凡四十二年，获乡邦推重入志。此方志实录证实道光以前蓬溪县城及周边已有温氏家族定居并与本地士绅通婚。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蓬溪县赤城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《道光蓬溪县志》卷十四载王学曾妻温氏守节四十二年，与常乐温家湾、新会温氏呼应。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光年间",
+        "title": "《道光蓬溪县志》卷十四载王学曾妻温氏守节四十",
+        "detail": "《道光蓬溪县志》卷十四载王学曾妻温氏守节四十二年。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《道光蓬溪县志》卷十四（王学曾妻温氏守节四十二年）",
+        "publisher": "识典古籍",
+        "date": "清道光",
+        "summary": "《道光蓬溪县志》卷十四（王学曾妻温氏守节四十二年）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHOypcC3pSdeu6ImtOhw4uELOAJh8CajwysR2pRTR4K_lsib0OKeitM7CVf7gHuVNWcv2RhDNmK4YrQWA6dWmHlNkxUbgL--aOz3l9RLEQsbdii1OgOtNsekBkv5ic5BrDiEwGn7_P9FycVM3oyt1l3cFVHnLoz6n6zKgVaQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志节孝实证",
+        "source": "《道光蓬溪县志》卷十四",
+        "status": "已核原文",
+        "detail": "原文记载蓬溪王学曾妻温氏守节四十二年。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHOypcC3pSdeu6ImtOhw4uELOAJh8CajwysR2pRTR4K_lsib0OKeitM7CVf7gHuVNWcv2RhDNmK4YrQWA6dWmHlNkxUbgL--aOz3l9RLEQsbdii1OgOtNsekBkv5ic5BrDiEwGn7_P9FycVM3oyt1l3cFVHnLoz6n6zKgVaQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

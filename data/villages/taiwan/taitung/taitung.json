@@ -247,5 +247,202 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.5 配图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-tt-tml-jiulang",
+    "name": "台东县太麻里乡福建永定温九郎派下聚落",
+    "aliases": [
+      "臺東縣太麻里鄉溫九郎派下",
+      "太麻里永定溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台东县",
+      "太麻里乡",
+      "太麻里乡",
+      "太麻里永定温九郎派下"
+    ],
+    "city": "台东县",
+    "district": "太麻里乡",
+    "town": "太麻里乡",
+    "coordinates": {
+      "lng": 121.0074,
+      "lat": 22.6152,
+      "precision": "town",
+      "note": "台湾省台东县太麻里乡乡治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台东县",
+      "太麻里乡",
+      "永定温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国74年《温姓祖谱》（nclfamily0016883）著录，台东县南回海岸太麻里乡聚居有原籍福建省永定县、始祖温九郎派下（1至18世代）温氏家族。",
+    "introduction": "太麻里乡位于台湾省台东县南端太平洋西岸，背倚大武山脉，为东台湾南回走廊重镇。台东温氏除现有建档的成功镇成广澳温泰坤家族及鹿野乡永安村温家茶厂外，据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0016883，美国犹他家谱学会编号1411463）收录之民国74年（1985）太麻里乡《温姓祖谱》著录，当地聚居有原籍福建省永定县、尊温九郎为始祖并记录1至18世代之闽西客家温氏支脉，将台东温氏版图由纵谷与东海岸进一步拓展至南回太平洋畔。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太麻里乡太麻里乡"
+    },
+    "lineage": {
+      "founder": "温九郎（闽西永定渊源始祖，在台开基祖待核原谱）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "福建永定县温九郎派下移居台东太麻里乡之闽西客属温氏支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省汀州府永定县",
+          "dynastyOrPeriod": "日治至战后移居太麻里（谱记1至18世代）",
+          "detail": "福建永定县温九郎派下移居台东太麻里乡之闽西客属温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年8月21日（民国74年）",
+        "title": "林美嫔于台东县太麻里乡面访微缩《温姓祖谱》入",
+        "detail": "林美嫔于台东县太麻里乡面访微缩《温姓祖谱》入藏台湾国家图书馆（nclfamily0016883）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温姓祖谱》（nclfamily0016883，台东县太麻里乡福建永定温九郎派）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温姓祖谱》（nclfamily0016883，台东县太麻里乡福建永定温九郎派）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=7e46410b6a77471ab012b00ab8bb11c1fDI3OTM00.iZIZOn1DIZyRHDagZoUgd53x65yh0lFz4tS8FNE9OHM_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "太麻里永定温氏祖谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0016883明载始祖温九郎、原籍福建省永定县、1~18世代、包含地区台东县太麻里乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=7e46410b6a77471ab012b00ab8bb11c1fDI3OTM00.iZIZOn1DIZyRHDagZoUgd53x65yh0lFz4tS8FNE9OHM_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tt-gs-xinfu",
+    "name": "台东县关山镇新福部落（Parupu）温仁治家族聚落",
+    "aliases": [
+      "臺東縣關山鎮新福部落溫氏",
+      "關山新福部落Parupu"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台东县",
+      "关山镇",
+      "新福里",
+      "新福部落温氏家族"
+    ],
+    "city": "台东县",
+    "district": "关山镇",
+    "town": "新福里",
+    "coordinates": {
+      "lng": 121.1755,
+      "lat": 23.063,
+      "precision": "town",
+      "note": "台湾省台东县关山镇新福部落（Parupu）参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台东县",
+      "关山镇",
+      "新福部落",
+      "国家文化记忆库",
+      "P4扫盲档案"
+    ],
+    "summary": "台湾国家文化记忆库人物志《温仁治 Komod》确载阿美族温仁治原籍花莲瑞穗拉加善部落，随民国40年代族人南移垦殖定居台东县关山镇新福部落，并于2016至2019年出任部落头目。",
+    "introduction": "新福部落（阿美语Parupu）位于台湾省台东县关山镇北部花东纵谷水田带，水源充沛。据台湾文化部“国家文化记忆库”人物志档案《温仁治 Komod》（典藏号550456）详载：温仁治（Komod）生于1948年花莲县瑞穗乡拉加善部落（Langasan），民国40年代起因瑞穗富源地区缺水，随批迁徙南下台东关山开垦良田，定居关山镇新福部落，并于2016年至2019年担任新福部落头目。该官方口述史真实记录了花东纵谷阿美族温姓家族跨县移垦定居的历史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "关山镇新福里"
+    },
+    "lineage": {
+      "founder": "温仁治（Komod）家族（民国40年代自瑞穗南迁关山）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "花莲瑞穗阿美族温姓家族南迁台东关山镇新福部落聚居史实（战后改从汉姓之原住民温氏）。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "花莲县瑞穗乡拉加善部落（富源地区）",
+          "dynastyOrPeriod": "1950年代（民国40年代）移垦关山",
+          "detail": "花莲瑞穗阿美族温姓家族南迁台东关山镇新福部落聚居史实（战后改从汉姓之原住民温氏）。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1950年代（民国40年代）",
+        "title": "因瑞穗富源缺水，族人南下台东关山拓垦，温仁治",
+        "detail": "因瑞穗富源缺水，族人南下台东关山拓垦，温仁治家族定居新福部落。"
+      },
+      {
+        "period": "2016—2019年",
+        "title": "温仁治（Komod）出任关山镇新福部落头目",
+        "detail": "温仁治（Komod）出任关山镇新福部落头目，事迹入藏国家文化记忆库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化记忆库：温仁治 Komod（载台东县关山镇新福部落温氏家族移垦史）",
+        "publisher": "台湾文化部国家文化记忆库",
+        "date": "2020",
+        "summary": "国家文化记忆库：温仁治 Komod（载台东县关山镇新福部落温氏家族移垦史）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=550456",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "关山新福部落温氏人物志核实",
+        "source": "台湾国家文化记忆库",
+        "status": "已核原文",
+        "detail": "典藏号550456详载温仁治（Komod）由瑞穗拉加善迁居台东关山镇新福部落并任部落头目。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=550456"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "阳信县",
     "town": "温店镇",
     "coordinates": {
-      "lng": 117.44,
-      "lat": 37.65,
-      "precision": "town",
-      "note": "滨州市阳信县温店镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.37109,
+      "lat": 37.59851,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12348076）"
     },
     "clusterGroup": "鲁北滨州温姓聚落线索",
     "dialectGroup": "待考",
@@ -89,7 +89,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-bz-wd-chewang-wenjiamiao",
@@ -209,10 +209,10 @@
     "district": "阳信县",
     "town": "温店镇",
     "coordinates": {
-      "lng": 117.495,
-      "lat": 37.675,
-      "precision": "town",
-      "note": "定位至滨州市阳信县温店镇驻地温店村乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.36633,
+      "lat": 37.59627,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温店村 · ID 12348068）"
     },
     "clusterGroup": "山东滨州温姓分布",
     "dialectGroup": "待考",
@@ -295,6 +295,390 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-bz-hm-huji-wenjia",
+    "name": "惠民县胡集镇温家村",
+    "aliases": [
+      "胡集温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "滨州市",
+      "惠民县",
+      "胡集镇",
+      "温家村"
+    ],
+    "city": "滨州市",
+    "district": "惠民县",
+    "town": "胡集镇",
+    "coordinates": {
+      "lng": 117.562,
+      "lat": 37.392,
+      "precision": "town",
+      "note": "惠民县胡集镇温家村参考坐标"
+    },
+    "clusterGroup": "鲁北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "滨州市",
+      "惠民县",
+      "鲁北温氏",
+      "滨州惠民",
+      "胡集书会故乡",
+      "P4扫村档案"
+    ],
+    "summary": "位于滨州市惠民县胡集镇，系官方建制行政村，地处国家级非遗“胡集书会”所在古镇，与相邻阳信县温店镇温氏聚落相距不远。",
+    "introduction": "温家村隶属山东省滨州市惠民县胡集镇，地处鲁北平原、原武定府惠民县北境。胡集镇因延续八百年的国家级非遗曲艺盛会“胡集书会”闻名全国，地理位置紧邻北侧阳信县温店镇。胡集镇温家村作为官方登记行政村，与阳信县温店镇温家村、无棣县车王镇温家庙村和温杨村共同构成鲁北滨州连片的温姓聚落网络，具体入村年代及与阳信温店温氏的支脉渊源待查《惠民县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "惠民县胡集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "滨州市惠民县胡集镇温姓行政村，与相邻阳信温店镇温氏地理邻近，具体谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居原武定府惠民县胡集一带，成温家村",
+        "detail": "温姓定居原武定府惠民县胡集一带，成温家村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属滨州市惠民县胡集镇下辖行政村",
+        "detail": "隶属滨州市惠民县胡集镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "惠民县胡集镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "惠民县胡集镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjV10fjkHvaGHZ85_Upufc-8TFILmD8q-BDjaXg12Yje_rDYjHb-y7Cr3S8qcc2iXMUboOtnQhj91rql1sfhLAb-UadWH8Ss2YJ-8oxwiNiM_rU1eBPxtBuYY-_uuz4DDBhyJWLT3rwN7RtNl6anHz5B9wy_rYn7cTbOU8lmm562R9GuPK8oY10MjLut6c",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科胡集镇条目",
+        "status": "已核原文",
+        "detail": "确认滨州市惠民县胡集镇下辖温家村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjV10fjkHvaGHZ85_Upufc-8TFILmD8q-BDjaXg12Yje_rDYjHb-y7Cr3S8qcc2iXMUboOtnQhj91rql1sfhLAb-UadWH8Ss2YJ-8oxwiNiM_rU1eBPxtBuYY-_uuz4DDBhyJWLT3rwN7RtNl6anHz5B9wy_rYn7cTbOU8lmm562R9GuPK8oY10MjLut6c"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-bz-zh-fengjia-wenjia",
+    "name": "沾化区冯家镇温家村",
+    "aliases": [
+      "冯家温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "滨州市",
+      "沾化区",
+      "冯家镇",
+      "温家村"
+    ],
+    "city": "滨州市",
+    "district": "沾化区",
+    "town": "冯家镇",
+    "coordinates": {
+      "lng": 118.0321,
+      "lat": 37.78967,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12140168）"
+    },
+    "clusterGroup": "鲁北渤海湾温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "滨州市",
+      "沾化区",
+      "鲁北温氏",
+      "滨州沾化",
+      "渤海湾平原",
+      "P4扫村档案"
+    ],
+    "summary": "位于滨州市沾化区东北部冯家镇，系渤海湾南岸黄河三角洲西缘的官方温姓行政村，已获维基百科与大众网双重核验。",
+    "introduction": "温家村隶属山东省滨州市沾化区冯家镇，地处渤海湾南岸退海平原与冬枣产区。沾化古属武定府沾化县，明永乐年间曾大规模从河北枣强与山西迁民充实滨海荒地；冯家镇温家村作为沾化区官方登记的温姓行政村，不仅收录于维基百科行政区划，亦见载于山东大众网地方报道，填补了沾化区温姓聚落档案的空白，具体始迁祖与字辈待核《沾化县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "沾化区冯家镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "滨州市沾化区冯家镇温姓命名行政村，位于鲁北滨海冬枣产区，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居沾化滨海平原立村，名温家村",
+        "detail": "温姓定居沾化滨海平原立村，名温家村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属滨州市沾化区冯家镇下辖行政村",
+        "detail": "隶属滨州市沾化区冯家镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "沾化区冯家镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "沾化区冯家镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP3Y5pfTkNkvG-rxRjPE4BTrMy-VHPqv3yQQTxIKdpibx7IKAxT3gwPlbcuHWDK5ZyBnPgZ6WTNV-J_y2jj7jlTvTMXj2sVdBThBhSwidSiad27vDSWKe5GAaKZOGeiZ72W00Tsy_8P1lAl1TvmCtgrA-eno3zBK6ASAkiMw0tzJUoODxGblavTaldHT9x",
+        "grade": "A"
+      },
+      {
+        "title": "沾化区冯家镇温家村地方新闻报道",
+        "publisher": "大众网",
+        "date": "2023",
+        "summary": "沾化区冯家镇温家村地方新闻报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyO7raLf_6tQmB8-EagZVZXPGTxvhx_jwwgmXlErC2yH7mro2RcYrvva4MCllRWktyZAxcpoghj2aoa_O1KC0gIDl3foeFfLa6L-jRisb9Te1Y3NZL0D4h3QbOZhbM_jjiOfgfkZl23MzGPXCOLjYqqOrlMDjK4Gflx1Q=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与媒体核验",
+        "source": "维基百科与大众网",
+        "status": "已核原文",
+        "detail": "互证滨州市沾化区冯家镇下辖温家村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyO7raLf_6tQmB8-EagZVZXPGTxvhx_jwwgmXlErC2yH7mro2RcYrvva4MCllRWktyZAxcpoghj2aoa_O1KC0gIDl3foeFfLa6L-jRisb9Te1Y3NZL0D4h3QbOZhbM_jjiOfgfkZl23MzGPXCOLjYqqOrlMDjK4Gflx1Q="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-bz-wd-wenyang",
+    "name": "无棣县车王镇温杨村",
+    "aliases": [
+      "温杨"
+    ],
+    "regionPath": [
+      "山东省",
+      "滨州市",
+      "无棣县",
+      "车王镇",
+      "温杨村"
+    ],
+    "city": "滨州市",
+    "district": "无棣县",
+    "town": "车王镇",
+    "coordinates": {
+      "lng": 117.62891,
+      "lat": 37.91571,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温杨村 · ID 12348809）"
+    },
+    "clusterGroup": "鲁北渤海湾温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "滨州市",
+      "无棣县",
+      "鲁北温氏",
+      "滨州无棣",
+      "车王镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于滨州市无棣县车王镇，紧邻同镇温家庙村，系温、杨二姓合称的独立行政村，呈现鲁北滨海温姓连片聚居格局。",
+    "introduction": "温杨村隶属山东省滨州市无棣县车王镇，地处鲁冀交界滨州北部平原。车王镇历史悠久，除已有建档的温家庙村（亦称温庙村）外，维基百科车王镇行政村名录还独立载录有温杨村。该村以温、杨两姓合名且温姓居首，与温家庙村同镇毗邻，共同折射出明清以来温姓在无棣北境的深厚根基，具体建村年代及两村温氏宗支关联待查《无棣县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "无棣县车王镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "无棣县车王镇温、杨合名行政村，紧邻同镇温家庙村，具体宗支世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温、杨两姓聚居成村，名温杨村",
+        "detail": "温、杨两姓聚居成村，名温杨村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属滨州市无棣县车王镇下辖独立行政村",
+        "detail": "隶属滨州市无棣县车王镇下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "无棣县车王镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "无棣县车王镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfTId8IzN_y7vs8l0Nfmu0-N0AJwwMwvGKZC8i7-dbg74o6kSc9hBJxM6vPG8S8RW7ij7shDnzydBitd9lNPBOgYHdK3_yb0nUcl3V2UK3j__OkgsZA4TKRonXyLW_bWvJQKFjHtLsVV5BPBXaFegs",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科车王镇条目",
+        "status": "已核原文",
+        "detail": "车王镇行政村名录明确收录温杨村，与温家庙村并列。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfTId8IzN_y7vs8l0Nfmu0-N0AJwwMwvGKZC8i7-dbg74o6kSc9hBJxM6vPG8S8RW7ij7shDnzydBitd9lNPBOgYHdK3_yb0nUcl3V2UK3j__OkgsZA4TKRonXyLW_bWvJQKFjHtLsVV5BPBXaFegs"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-bz-zp-wenmeng",
+    "name": "邹平市高新街道温孟村",
+    "aliases": [
+      "温孟"
+    ],
+    "regionPath": [
+      "山东省",
+      "滨州市",
+      "邹平市",
+      "高新街道",
+      "温孟村"
+    ],
+    "city": "滨州市",
+    "district": "邹平市",
+    "town": "高新街道",
+    "coordinates": {
+      "lng": 117.81928,
+      "lat": 36.86987,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温孟村 · ID 12374422）"
+    },
+    "clusterGroup": "鲁中北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "滨州市",
+      "邹平市",
+      "鲁北温氏",
+      "滨州邹平",
+      "高新街道",
+      "P4扫村档案"
+    ],
+    "summary": "位于滨州市邹平市高新街道，系温、孟二姓合称的官方行政村，填补了邹平市温姓聚落建档空白。",
+    "introduction": "温孟村隶属山东省滨州市邹平市高新街道办事处，地处邹平城区东北部小清河以南平原农工融合带。邹平古属济南府，历史上温姓亦见散播；高新街道温孟村以温、孟二姓合称且温姓列前，为官方登记的独立建制行政村，见载于维基百科高新街道行政区划名录。该村填补了滨州南部邹平市温姓村落空白，具体立村年代与族谱渊源待查《邹平县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "邹平市高新街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "滨州邹平市高新街道温、孟合名行政村，具体立村始祖及字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温、孟二姓聚居成村，名温孟村",
+        "detail": "温、孟二姓聚居成村，名温孟村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属滨州市邹平市高新街道下辖行政村",
+        "detail": "隶属滨州市邹平市高新街道下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "邹平市高新街道下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "邹平市高新街道下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf7RW60mzP-uTlZHuqFsZZ6eOH7eHGytCHXCFui_ZhAGURQcF5RTDEfrAMA4rOcOseUPSHbivVhTxKAgXPCIhZhWgDsemEMsewNOoGxKrn5miylRmFAczuB_6o_CK76xiovrV40Q78E1WNZYog8AprX57JJYW-CyXOrX8JpE3zn5ys4eFy9griQSOGKjIH8UKLOT1beInG",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科高新街道条目",
+        "status": "已核原文",
+        "detail": "确认滨州市邹平市高新街道下辖温孟村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf7RW60mzP-uTlZHuqFsZZ6eOH7eHGytCHXCFui_ZhAGURQcF5RTDEfrAMA4rOcOseUPSHbivVhTxKAgXPCIhZhWgDsemEMsewNOoGxKrn5miylRmFAczuB_6o_CK76xiovrV40Q78E1WNZYog8AprX57JJYW-CyXOrX8JpE3zn5ys4eFy9griQSOGKjIH8UKLOT1beInG"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

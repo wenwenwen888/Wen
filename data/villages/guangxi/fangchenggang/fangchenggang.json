@@ -208,5 +208,107 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-fcg-fc-daba",
+    "name": "防城港市防城区茅岭镇大坝村（温氏祖祠）",
+    "aliases": [
+      "大坝村温氏祖祠",
+      "茅岭镇大坝村"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "防城港市",
+      "防城区",
+      "茅岭镇",
+      "大坝村"
+    ],
+    "city": "防城港市",
+    "district": "防城区",
+    "town": "茅岭镇",
+    "coordinates": {
+      "lng": 108.42577,
+      "lat": 21.84156,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大坝村 · ID 9902088）"
+    },
+    "clusterGroup": "北部湾粤客温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "防城港市",
+      "防城区",
+      "防城港防城",
+      "温氏祖祠",
+      "广西纪委监委实录",
+      "清明祭祖",
+      "P4重点村档"
+    ],
+    "summary": "广西纪委监委官网两度实名报道防城港市防城区茅岭镇大坝村建有「温氏祖祠」，每逢清明节族人聚祠祭扫，属官方权威核实的现存温氏祖祠村落。",
+    "introduction": "大坝村位于防城港市防城区东部茅岭镇境内，地处茅岭江流域冲积平原与低丘地带，濒临北部湾。广西壮族自治区纪委监委官方网站在清明节基层督查报道中，两次明确点名记载「防城区茅岭镇大坝村温氏祖祠」，纪检干部曾于清明祭扫期间深入该村温氏祖祠实地走访督导文明祭祀与安全保障工作。这一权威官方信源直接证实大坝村存在完整运作、定期举行宗族祭祀的实体「温氏祖祠」，极大充实了防城港市除防城镇之外的乡镇级温氏宗祠坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "大坝村温氏祖祠",
+      "locationNote": "防城区茅岭镇",
+      "description": "当代存续（始建年代待核）；现存完好，清明节常态化举行宗族祭扫；广西纪委监委官网两次实名报道防城区茅岭镇大坝村温氏祖祠"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "防城区茅岭镇大坝村实体温氏祖祠所在宗族聚落，清明宗亲祭扫传统延续至今。",
+      "generationPoem": [],
+      "generationPoemNote": "待实地踏勘大坝村温氏祖祠碑刻与族谱核实"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "广西纪委监委官网报道防城区茅岭镇大坝村温氏祖",
+        "detail": "广西纪委监委官网报道防城区茅岭镇大坝村温氏祖祠清明祭祖及基层走访督查。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-beibu.jpg",
+        "caption": "广西北部湾滨海平缓乡村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "防城区基层纪检清明走访茅岭镇大坝村温氏祖祠报道",
+        "publisher": "广西壮族自治区纪委监委网站（gxjjw.gov.cn）",
+        "date": "2023",
+        "summary": "防城区基层纪检清明走访茅岭镇大坝村温氏祖祠报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIsZ_s6yYLCTXJSibLYopC6GWv2Sr_kfnJ08AE05s_nSSWfkGVnEfodU0SHDRBbLjjoAHtjt68idsFgWJMhEzCmuMy9d7Ew0XfiG4nSay6tr1GgSCTxrvx_MMBuDNJmQ7pfl9gJCqNHIrk9H14XqZ09kc=",
+        "grade": "A"
+      },
+      {
+        "title": "防城区茅岭镇大坝村温氏祖祠节日期间安全与移风易俗督查通报",
+        "publisher": "广西壮族自治区纪委监委网站（gxjjw.gov.cn）",
+        "date": "2024",
+        "summary": "防城区茅岭镇大坝村温氏祖祠节日期间安全与移风易俗督查通报",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3Zsr9gxrs4tkIrMhH96XZVHY2kZDlZnH6AuX_FxZn7dq9XN22QoknRfH-ZCfVXI-uUjZCnTnj5S-TsU6cpB1PR_GHVkytUMLYKOEtvm7kFkh0RyoIUoDOzQJrMRvjgPzSMnQxWvqmt7vo-ni_h1JjU0s=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "茅岭镇大坝村温氏祖祠实体存续官方证实",
+        "source": "广西壮族自治区纪委监委网站",
+        "status": "已核原文",
+        "detail": "官方报道明确提及防城区茅岭镇大坝村设有「温氏祖祠」，清明节族人聚此祭扫。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIsZ_s6yYLCTXJSibLYopC6GWv2Sr_kfnJ08AE05s_nSSWfkGVnEfodU0SHDRBbLjjoAHtjt68idsFgWJMhEzCmuMy9d7Ew0XfiG4nSay6tr1GgSCTxrvx_MMBuDNJmQ7pfl9gJCqNHIrk9H14XqZ09kc="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

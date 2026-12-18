@@ -16,10 +16,10 @@
     "district": "夏县",
     "town": "泗交镇",
     "coordinates": {
-      "lng": 111.438,
-      "lat": 35.068,
-      "precision": "town",
-      "note": "定位至运城市夏县泗交镇温峪村中条山片区乡镇级坐标。"
+      "lng": 111.54396,
+      "lat": 35.13351,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温峪 · ID 11426151）"
     },
     "clusterGroup": "山西运城河东温姓线索",
     "dialectGroup": "待考",
@@ -96,6 +96,324 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-yc-xj-songwenzhuang",
+    "name": "运城市新绛县横桥镇宋温庄村（宋温庄戏台·古宋温村）",
+    "aliases": [
+      "宋温庄村",
+      "古宋温村",
+      "宋温庄戏台"
+    ],
+    "regionPath": [
+      "山西省",
+      "运城市",
+      "新绛县",
+      "横桥镇",
+      "宋温庄村"
+    ],
+    "city": "运城市",
+    "district": "新绛县",
+    "town": "横桥镇",
+    "coordinates": {
+      "lng": 111.23182,
+      "lat": 35.52565,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（宋温庄 · ID 7603578）"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "运城市",
+      "新绛县",
+      "新绛破零",
+      "县级文保宋温庄戏台",
+      "清代新绛县志",
+      "宋温双姓古村",
+      "P4重点村档"
+    ],
+    "summary": "位于运城市新绛县横桥镇（代码140825108218），博雅地名网载其原为宋、温两系家族早期住地；清《新绛县志》载宋温村三座功名牌坊，村内清代宋温庄戏台为县级文保单位。",
+    "introduction": "宋温庄村隶属山西省运城市新绛县横桥镇，地处古绛州汾河下游平川，国家统计局行政区划代码为140825108218，是运城市历史文献最为丰厚的温氏关联古村之一。据博雅地名网所录地方地名沿革记载，该村早期因宋、温两姓家族合居拓基而得名，旧志称“宋温村”。清代《新绛县志》明确载有村内明清功名坊表多座，包括“大驷伯坊（在宋温村北门内）”“联桂坊（在宋温村）”“联捷坊（在宋温村大街）”，足见明清时期宋温村文风昌盛、科第不绝。村中现存清代古戏台“宋温庄戏台”，已公布为新绛县文物保护单位。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "宋温庄戏台（古宋温村坊表遗址）",
+      "locationNote": "新绛县横桥镇",
+      "description": "清代；新绛县级文物保护单位；村内存清代县保单位宋温庄戏台，清《新绛县志》载有大驷伯坊、联桂坊、联捷坊。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "博雅地名网载系宋、温两系家族早期住地，明清文教兴盛，村内温氏历代谱牒与迁衍脉络待田野核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《新绛县志》载宋温村北门内及大街建有大驷伯坊",
+        "detail": "《新绛县志》载宋温村北门内及大街建有大驷伯坊、联桂坊、联捷坊三座科举仕宦牌坊。"
+      },
+      {
+        "period": "清代",
+        "title": "村内兴建宋温庄古戏台",
+        "detail": "村内兴建宋温庄古戏台。"
+      },
+      {
+        "period": "当代",
+        "title": "宋温庄村属新绛县横桥镇（代码14082510",
+        "detail": "宋温庄村属新绛县横桥镇（代码140825108218），宋温庄戏台列为新绛县文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-yc-xj-songwenzhuang.jpg",
+        "caption": "运城市新绛县横桥镇宋温庄村（宋温庄戏台·古宋温村）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "新绛县横桥镇宋温庄村地名沿革（宋、温两系早期住地）",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "新绛县横桥镇宋温庄村地名沿革（宋、温两系早期住地）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_UxZY5a-BpwK4mjDkgiG3esqDcaMJrzOR5eR4iI1Fm8xraDka-vwl-NpWp4i23S-vDolGYTaj4T8xgn1p413DoJZ374s_-cnsVKRUrtvy60u5ar1QIVxB2-i59PnRM0PQ7onQOm7HFqti8knLnrIng83wHhinXm1fcxsc9foR3EnR0m11eP4=",
+        "grade": "A"
+      },
+      {
+        "title": "新绛县文物保护单位列表（含清代宋温庄戏台）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "新绛县文物保护单位列表（含清代宋温庄戏台）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoJFNOSsS6fFoEvDS0OBQE4PbCe9F0c2WcCewxNXrbvZ7UVVtTlBlHNTveBHMu2CKNepg2qvY8D3NG_mNWdLnYUEP-ZFDn77uihOZ6DZqEQ3VF8i9P_nOj23Yj-HmMVKI9PIuzEownLLaU0TKaPMhEtCLjekpy8qwVX4RP5Vt-9NiMPB5wfjENOsQNyZj6BQf2DcsuCSMlCz5kPeczZ2Z9LgIE_3h2FO-2dbOSDuzTpTdpITwN3Ic9N35OT3Vlwp-_A516YEpzZ48x6g==",
+        "grade": "A"
+      },
+      {
+        "title": "《新绛县志》宋温村大驷伯坊、联桂坊、联捷坊记载",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《新绛县志》宋温村大驷伯坊、联桂坊、联捷坊记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt8JfLk8PS3dep798gyeRBU-MYq8wkT1PO3L5yQhvWNef1J5owqBnAaLsFYA17GKEr20hiHl6kR8ccFSwQ_oSNXiuVp6U7WyY7--I-aN1Fxx2SBjzxHJEfJhQ2An-dDy8VHg03IXoIrHPhdMWnFnmTpD7ZFfMiI2a3",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "双姓得名与建制核实",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "确认横桥镇宋温庄村原为宋、温两系家族早期住地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_UxZY5a-BpwK4mjDkgiG3esqDcaMJrzOR5eR4iI1Fm8xraDka-vwl-NpWp4i23S-vDolGYTaj4T8xgn1p413DoJZ374s_-cnsVKRUrtvy60u5ar1QIVxB2-i59PnRM0PQ7onQOm7HFqti8knLnrIng83wHhinXm1fcxsc9foR3EnR0m11eP4="
+      },
+      {
+        "item": "县级文保古戏台核实",
+        "source": "新绛县文保单位名录",
+        "status": "已核原文",
+        "detail": "确证清代“宋温庄戏台”为新绛县文物保护单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoJFNOSsS6fFoEvDS0OBQE4PbCe9F0c2WcCewxNXrbvZ7UVVtTlBlHNTveBHMu2CKNepg2qvY8D3NG_mNWdLnYUEP-ZFDn77uihOZ6DZqEQ3VF8i9P_nOj23Yj-HmMVKI9PIuzEownLLaU0TKaPMhEtCLjekpy8qwVX4RP5Vt-9NiMPB5wfjENOsQNyZj6BQf2DcsuCSMlCz5kPeczZ2Z9LgIE_3h2FO-2dbOSDuzTpTdpITwN3Ic9N35OT3Vlwp-_A516YEpzZ48x6g=="
+      },
+      {
+        "item": "清代县志宋温村牌坊",
+        "source": "《新绛县志》（识典古籍）",
+        "status": "已核原文",
+        "detail": "原文载宋温村建有大驷伯坊、联桂坊、联捷坊。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt8JfLk8PS3dep798gyeRBU-MYq8wkT1PO3L5yQhvWNef1J5owqBnAaLsFYA17GKEr20hiHl6kR8ccFSwQ_oSNXiuVp6U7WyY7--I-aN1Fxx2SBjzxHJEfJhQ2An-dDy8VHg03IXoIrHPhdMWnFnmTpD7ZFfMiI2a3"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-yc-pl-wenjiagou",
+    "name": "运城市平陆县温家沟（清《平陆县续志》载）",
+    "aliases": [
+      "平陆温家沟"
+    ],
+    "regionPath": [
+      "山西省",
+      "运城市",
+      "平陆县",
+      "圣人涧镇",
+      "古温家沟"
+    ],
+    "city": "运城市",
+    "district": "平陆县",
+    "town": "圣人涧镇",
+    "coordinates": {
+      "lng": 111.21,
+      "lat": 34.84,
+      "precision": "town",
+      "note": "平陆县城周边参考坐标"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "运城市",
+      "平陆县",
+      "平陆破零",
+      "清平陆县续志",
+      "中条山南麓",
+      "P4扫村档案"
+    ],
+    "summary": "见载于清代《平陆县续志》舆地类，记录山西最南端黄河岸边平陆县境内历史地名“温家沟”，为运城中条山南麓温姓聚落提供清代方志实证。",
+    "introduction": "平陆县温家沟明确见载于清代《平陆县续志》舆地类卷目（维基共享资源藏影印本可核）。平陆县地处山西省最南端、中条山南麓与黄河峡谷北岸，古为虞国故地与茅津古渡咽喉，南隔黄河直通豫西陕州。清代方志在平陆舆地聚落与沟壑条下录有“温家沟”，证明清代河东温氏已跨越中条山深入黄河渡口北岸丘陵沟谷垦居，其现今村落沿革与具体归属乡镇尚待结合平陆现行地名志勘实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平陆县圣人涧镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《平陆县续志》所载黄河沿岸平陆温家沟，今址自然村归属及温氏后裔待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《平陆县续志》舆地类收录平陆县境内“温家沟”",
+        "detail": "《平陆县续志》舆地类收录平陆县境内“温家沟”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清《平陆县续志》舆地类（载平陆县温家沟）影印文献",
+        "publisher": "维基共享资源（Wikimedia Commons）",
+        "date": "清代",
+        "summary": "清《平陆县续志》舆地类（载平陆县温家沟）影印文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuUoYNcBF-kZJLcKgZpiUJjduyVCCVtTDr3gOwIqljm8glBCPHG7RD503kj00RoTYsM7qiMIOX7js5e4G8uCZjXwjiwuMS3VNRpBRg1alViMOg8N89qEUq3swHLmeGcdtI7tGv7bdMiOiZXd6Bky5ncdhP8u3rthAf_pJOsMsr2WO30V8RBnNccteW-VHe-gesl0WW3Ic063Vm3fPbyDAvQk9dzK9ScpCDG-cgZxR5yLm--xKvi4y3alXo5Ucb1cEIbqowSpJ7D1V9iWG7iYASXlWWJZVJIoss8C4W4ek5g8XxY47I-Uz0rw4FoipalpJt_w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "清代县志影印原文",
+        "source": "清《平陆县续志》",
+        "status": "已核原文",
+        "detail": "舆地类原文载有山西平陆县“温家沟”地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuUoYNcBF-kZJLcKgZpiUJjduyVCCVtTDr3gOwIqljm8glBCPHG7RD503kj00RoTYsM7qiMIOX7js5e4G8uCZjXwjiwuMS3VNRpBRg1alViMOg8N89qEUq3swHLmeGcdtI7tGv7bdMiOiZXd6Bky5ncdhP8u3rthAf_pJOsMsr2WO30V8RBnNccteW-VHe-gesl0WW3Ic063Vm3fPbyDAvQk9dzK9ScpCDG-cgZxR5yLm--xKvi4y3alXo5Ucb1cEIbqowSpJ7D1V9iWG7iYASXlWWJZVJIoss8C4W4ek5g8XxY47I-Uz0rw4FoipalpJt_w=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-yc-yh-anyi",
+    "name": "运城市盐湖区安邑街道（河东安邑太原郡温氏支脉）",
+    "aliases": [
+      "古安邑县温氏",
+      "河东安邑温氏"
+    ],
+    "regionPath": [
+      "山西省",
+      "运城市",
+      "盐湖区",
+      "安邑街道",
+      "安邑古境"
+    ],
+    "city": "运城市",
+    "district": "盐湖区",
+    "town": "安邑街道",
+    "coordinates": {
+      "lng": 111.06,
+      "lat": 35.06,
+      "precision": "town",
+      "note": "盐湖区安邑街道参考坐标"
+    },
+    "clusterGroup": "晋南大槐树与河东温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "运城市",
+      "盐湖区",
+      "运城盐湖",
+      "古安邑",
+      "太原郡温氏宗谱",
+      "P4扫村档案"
+    ],
+    "summary": "古安邑为夏都旧地与历代河东重镇，今属运城市盐湖区安邑街道；据维基共享资源影印本《太原郡温氏宗谱》记载，河东安邑系温氏重要历史支脉居地。",
+    "introduction": "安邑位于山西省运城市盐湖区东部，历史极为悠久，曾为夏朝都邑及汉魏隋唐河东名县、明清解州属邑。在维基共享资源公开典藏的古籍影印本《太原郡温氏宗谱》源流记载中，明确提及“河东安邑”温氏支脉，说明太原郡望温氏在历史上沿汾河—涑水通道南下河东盐池重镇安邑，形成重要地方支系。该谱牒线索与相邻夏县泗交镇温峪村、新绛宋温庄村及平陆温家沟相互呼应，勾勒出河东运城盆地温氏的历史播迁版图，具体安邑辖下定居村坊待进一步田野查谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "盐湖区安邑街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《太原郡温氏宗谱》载有河东安邑温氏支脉，具体所居安邑村巷与近现代后裔待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡望南下河东安邑（见《太原郡温氏宗谱》）",
+          "detail": "《太原郡温氏宗谱》载有河东安邑温氏支脉，具体所居安邑村巷与近现代后裔待核。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历代谱牒记载",
+        "title": "《太原郡温氏宗谱》著录河东安邑温氏支脉",
+        "detail": "《太原郡温氏宗谱》著录河东安邑温氏支脉。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《太原郡温氏宗谱》（载河东安邑温氏支脉）影印文献",
+        "publisher": "维基共享资源（Wikimedia Commons）",
+        "date": "传统谱本",
+        "summary": "《太原郡温氏宗谱》（载河东安邑温氏支脉）影印文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoaYpnu0IBgNhrxb7NB0cITTRbnD70iq78SpkzVmHXUrJoV0IyZ-KrDZuR02v0tMCPguFZa4Z6WuAwCWsEj-FH6gupBBj-svKKX-8WGYCEr-EGWa8I2GoIpXl-Un9Pmyh0_YP_DgwbwfU8TraSpgRtSfHwBaVDbAs5UAzceSFyZtiAakVfuptnAmKSJFguZdAhtQ6nKeLsRt1AH59JL7i4LNvwDxdQH7Mcx98UnvBaRMsHrlNgiqS7-Sh8mAEi2rgRhr3lqrZuet1pyC0WQ-bgBDYrIKzWWicnqma1k8UOevRO0maSvccZ8VjpIX9EZ3vYCFT0JWN4mkcjyN_FDx3YHf6MFvyELAOjzTd5TAWJYLPQx6TmoVBn",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "宗谱河东安邑支脉线索",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "古籍谱本影印件明确记录河东安邑温氏支脉。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoaYpnu0IBgNhrxb7NB0cITTRbnD70iq78SpkzVmHXUrJoV0IyZ-KrDZuR02v0tMCPguFZa4Z6WuAwCWsEj-FH6gupBBj-svKKX-8WGYCEr-EGWa8I2GoIpXl-Un9Pmyh0_YP_DgwbwfU8TraSpgRtSfHwBaVDbAs5UAzceSFyZtiAakVfuptnAmKSJFguZdAhtQ6nKeLsRt1AH59JL7i4LNvwDxdQH7Mcx98UnvBaRMsHrlNgiqS7-Sh8mAEi2rgRhr3lqrZuet1pyC0WQ-bgBDYrIKzWWicnqma1k8UOevRO0maSvccZ8VjpIX9EZ3vYCFT0JWN4mkcjyN_FDx3YHf6MFvyELAOjzTd5TAWJYLPQx6TmoVBn"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

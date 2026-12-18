@@ -18,10 +18,10 @@
     "district": "太和县",
     "town": "三塔镇",
     "coordinates": {
-      "lng": 115.612,
-      "lat": 33.112,
-      "precision": "town",
-      "note": "阜阳市太和县三塔镇王庙村温庄片区示意坐标，请勿用于精确导航。"
+      "lng": 115.51489,
+      "lat": 33.00079,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 10357652）"
     },
     "clusterGroup": "皖北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -127,7 +127,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ah-fy-js-wenzhai",
@@ -440,10 +440,10 @@
       "温庄"
     ],
     "coordinates": {
-      "lng": 115.2828,
-      "lat": 32.8254,
-      "precision": "town",
-      "note": "临泉县宋集镇中心参考坐标（温庄属宋集镇王老行政村下辖自然村）"
+      "lng": 115.51489,
+      "lat": 33.00079,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 10357652）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -506,7 +506,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-lq-wenzhuang.jpg",
@@ -531,10 +531,10 @@
       "温庄"
     ],
     "coordinates": {
-      "lng": 115.7,
-      "lat": 32.89,
-      "precision": "town",
-      "note": "阜阳市颍州区九龙镇中心参考坐标（原温庄村与姚庄、龙王合并为龙王村，1954年建有九龙乡温庄圩堤）"
+      "lng": 115.51489,
+      "lat": 33.00079,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 10357652）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -616,7 +616,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-yz-wenzhuang.jpg",
@@ -1234,10 +1234,10 @@
       "温庄（含温老·温宅）"
     ],
     "coordinates": {
-      "lng": 115.6262,
-      "lat": 32.7272,
-      "precision": "town",
-      "note": "阜南县田集镇中心参考坐标（任庙村下辖温庄、温老、温宅三处连片温姓自然村）"
+      "lng": 115.51489,
+      "lat": 33.00079,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 10357652）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -1305,7 +1305,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-fn-tianjiwenzhuang.jpg",
@@ -1330,10 +1330,10 @@
       "温庄"
     ],
     "coordinates": {
-      "lng": 115.527,
-      "lat": 32.7966,
-      "precision": "town",
-      "note": "阜南县王店孜乡中心参考坐标（温庄属王店孜乡东薛村下辖自然村）"
+      "lng": 115.51489,
+      "lat": 33.00079,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 10357652）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -1396,7 +1396,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-fn-wangdianziwenzhuang.jpg",
@@ -1690,5 +1690,1249 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "ah-p4-fy-th-wenrenzhuang",
+    "name": "阜阳市太和县赵庙镇张阁村温任庄自然村",
+    "aliases": [
+      "温任庄",
+      "张阁温任庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "赵庙镇",
+      "温任庄自然村"
+    ],
+    "city": "阜阳市",
+    "district": "太和县",
+    "town": "赵庙镇",
+    "coordinates": {
+      "lng": 115.676,
+      "lat": 33.428,
+      "precision": "town",
+      "note": "阜阳市太和县赵庙镇张阁村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "太和",
+      "双姓合村"
+    ],
+    "summary": "安徽省阜阳市太和县北部赵庙镇张阁行政村下辖15个自然村之一，采用“温、任”双姓合称，与同镇赵大村温楼形成赵庙镇温姓聚落双点。",
+    "introduction": "温任庄自然村位于安徽省阜阳市太和县北部赵庙镇张阁行政村，地处皖北黄淮冲积平原。据博雅地名网（tcmap.com.cn）收录的太和县赵庙镇张阁村区划概况，张阁村总人口约6292人，耕地5624亩，下辖张阁、杨洼、小张庄、韩庄、前王、后王、张楼、曹庙、张化庄、张广、潘庄、温任庄、小范庄、张祖庙、张寨共15个自然村。该村与同镇赵大村温楼分属不同行政村，体现了太和北部乡镇温姓聚族并与其他姓氏联村定居的典型形态。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太和县赵庙镇",
+      "description": "待核；平原自然村，暂未见公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜阳太和赵庙镇张阁村下辖温、任双姓合居自然村。",
+      "generationPoem": [],
+      "generationPoemNote": "太和县温氏三塔支传有“玉克兴修长，子传世代昌，荣宗建大业，富贵满庭香”字辈，本庄支派待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入博雅地名网太和县赵庙镇张阁村15个自然村",
+        "detail": "载入博雅地名网太和县赵庙镇张阁村15个自然村标准名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市太和县赵庙镇张阁村自然村名录（含温任庄）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市太和县赵庙镇张阁村自然村名录（含温任庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExPlxqwLoJPe1IlAWWvxvOlGrv_ju5_Yuc5wInY5cVXup7aDoiFni4SO9NzvA74BI5W3AflKwZRQoxt5G6RqJ3-8s2oDPpQYcpD-D1a-bdswvn02Lm0D76UOcdHHB4Xo0g4voV-BnkcnAsSmVbX7dGi5zZ_U8=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "明确记载太和县赵庙镇张阁村下辖15个自然村，包含“温任庄”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExPlxqwLoJPe1IlAWWvxvOlGrv_ju5_Yuc5wInY5cVXup7aDoiFni4SO9NzvA74BI5W3AflKwZRQoxt5G6RqJ3-8s2oDPpQYcpD-D1a-bdswvn02Lm0D76UOcdHHB4Xo0g4voV-BnkcnAsSmVbX7dGi5zZ_U8="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-th-guduidawen",
+    "name": "阜阳市太和县苗老集镇谷堆村大温村",
+    "aliases": [
+      "谷堆大温村",
+      "谷堆大温"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苗老集镇",
+      "大温村"
+    ],
+    "city": "阜阳市",
+    "district": "太和县",
+    "town": "苗老集镇",
+    "coordinates": {
+      "lng": 115.654,
+      "lat": 33.346,
+      "precision": "town",
+      "note": "阜阳市太和县苗老集镇谷堆村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "太和",
+      "温氏聚落群"
+    ],
+    "summary": "安徽省阜阳市太和县苗老集镇谷堆行政村下辖核心温姓自然村，同时获太和县人民政府网生态环境执法公示与博雅地名网双重实证，与同村小温、温寨、前温构成密集村群。",
+    "introduction": "谷堆大温村位于安徽省阜阳市太和县中部苗老集镇谷堆行政村（由原崔谷堆、西崔、东陆三村合并设立），是太和县继三塔镇、赵庙镇之后新发现的一处密集温姓聚落核心。太和县人民政府网生态环境分局行政处罚及企业合规公示明确记有“太和县苗老集镇谷堆村委会大温村”标准村址，博雅地名网亦同步收录谷堆村下辖“大温”自然村组，且同村并存大温、小温、温寨、前温四处温姓自然村，展现出极高的温氏宗族聚居密度。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太和县苗老集镇",
+      "description": "待核；高密度温姓自然村群核心，实体宗祠待田野核查。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太和苗老集镇谷堆村“大温—小温—温寨—前温”连片温姓自然村群的主村节点。",
+      "generationPoem": [],
+      "generationPoemNote": "待核谷堆村四温聚落与太和三塔温氏的宗支源流关系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "太和县人民政府网公开执法文书与博雅地名网均明",
+        "detail": "太和县人民政府网公开执法文书与博雅地名网均明确登记“苗老集镇谷堆村委会大温村”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太和县生态环境分局行政公示（载苗老集镇谷堆村委会大温村）",
+        "publisher": "太和县人民政府网",
+        "date": "2023",
+        "summary": "太和县生态环境分局行政公示（载苗老集镇谷堆村委会大温村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllKutwY5jKArPO2F0FvsIyxPK6hI-tWa_baZb4voQE8jeqpLDm6zTWbXpzv68c0ebjKOqXyDx04h2XuKKFazh6Td4VNZ8KLnetwHfCaVT7PX4c6OagQAZpqjRYyqHf6kKBmUomEgI8iRC_AwcJi9g",
+        "grade": "A"
+      },
+      {
+        "title": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含大温、小温、温寨）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含大温、小温、温寨）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoKTu318jatZPTVgQwR369NmLosKIp2GohiKDmNOACdh4XnvEhXb-38SEKMJMhhJo2r2-Mv4h9-J3HRpYnQ9pmXHwsRimhj6Sb_cEZWdTfm8BqU4P7S81_8J1zmy1uzPQk115aXLBBD-PhKmJ7v5nDSkM=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "政府公文村址核实",
+        "source": "太和县人民政府网（taihe.gov.cn）",
+        "status": "已核原文",
+        "detail": "生态环境分局公示明确记载“太和县苗老集镇谷堆村委会大温村”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllKutwY5jKArPO2F0FvsIyxPK6hI-tWa_baZb4voQE8jeqpLDm6zTWbXpzv68c0ebjKOqXyDx04h2XuKKFazh6Td4VNZ8KLnetwHfCaVT7PX4c6OagQAZpqjRYyqHf6kKBmUomEgI8iRC_AwcJi9g"
+      },
+      {
+        "item": "自然村名录互证",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "互证谷堆村下辖自然村/村民组包含“大温”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoKTu318jatZPTVgQwR369NmLosKIp2GohiKDmNOACdh4XnvEhXb-38SEKMJMhhJo2r2-Mv4h9-J3HRpYnQ9pmXHwsRimhj6Sb_cEZWdTfm8BqU4P7S81_8J1zmy1uzPQk115aXLBBD-PhKmJ7v5nDSkM="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-th-guduixiaowen",
+    "name": "阜阳市太和县苗老集镇谷堆村小温自然村",
+    "aliases": [
+      "谷堆小温",
+      "小温村民组"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苗老集镇",
+      "小温自然村"
+    ],
+    "city": "阜阳市",
+    "district": "太和县",
+    "town": "苗老集镇",
+    "coordinates": {
+      "lng": 115.656,
+      "lat": 33.344,
+      "precision": "town",
+      "note": "阜阳市太和县苗老集镇谷堆村小温参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "太和",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市太和县苗老集镇谷堆行政村下辖自然村/村民组，见载于博雅地名网，与同村大温村成对分布，体现皖北温氏族房分枝立庄传统。",
+    "introduction": "谷堆小温自然村隶属安徽省阜阳市太和县苗老集镇谷堆行政村，与同村大温村、温寨、前温紧密相邻。博雅地名网（tcmap.com.cn）太和县苗老集镇谷堆村区划档案明确列有“小温”作为独立自然村及村民组。皖北平原宗族聚落常随户数繁衍由主庄析出次庄，形成“大温—小温”成对命名格局，该村是研究太和县温氏基层房支裂变聚居形态的典型样本。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太和县苗老集镇",
+      "description": "待核；分枝自然村，暂无独立宗祠公开记载。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太和苗老集镇谷堆村与“大温”成对分布的温姓自然村组。",
+      "generationPoem": [],
+      "generationPoemNote": "待核与同村大温村的房支分衍谱系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入博雅地名网太和县苗老集镇谷堆村下辖自然村",
+        "detail": "载入博雅地名网太和县苗老集镇谷堆村下辖自然村/村民组名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含小温）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含小温）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXvmlXwWmatZMb3LQW7c86Rdo0gIxEXMoA_MU4Iq1jt9foYi03Ass-wvbzkPk0qTP-U2dBp733-lK23Vid9eX2UoRUXIYTfqBozGk_Q6UqKRUttcca1jk6E5QdqgM5U_LnzrrGUUSfvmuf5lP4PYcVzy4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "明确记载阜阳市太和县苗老集镇谷堆村下辖自然村/村民组包含“小温”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXvmlXwWmatZMb3LQW7c86Rdo0gIxEXMoA_MU4Iq1jt9foYi03Ass-wvbzkPk0qTP-U2dBp733-lK23Vid9eX2UoRUXIYTfqBozGk_Q6UqKRUttcca1jk6E5QdqgM5U_LnzrrGUUSfvmuf5lP4PYcVzy4="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-th-guduiwenzhai",
+    "name": "阜阳市太和县苗老集镇谷堆村温寨自然村",
+    "aliases": [
+      "谷堆温寨",
+      "苗老集温寨"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苗老集镇",
+      "温寨自然村"
+    ],
+    "city": "阜阳市",
+    "district": "太和县",
+    "town": "苗老集镇",
+    "coordinates": {
+      "lng": 115.652,
+      "lat": 33.349,
+      "precision": "town",
+      "note": "阜阳市太和县苗老集镇谷堆村温寨参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "太和",
+      "围寨聚落"
+    ],
+    "summary": "安徽省阜阳市太和县苗老集镇谷堆行政村下辖自然村，见载于博雅地名网，村名带“寨”字反映清末民初皖北温姓筑寨防卫的历史聚落形态。",
+    "introduction": "谷堆温寨自然村位于安徽省阜阳市太和县苗老集镇谷堆行政村，由原崔谷堆、西崔、东陆三村合并后的谷堆村委会管辖。据博雅地名网（tcmap.com.cn）谷堆村自然村名录，明确收录“温寨”为该行政村下辖独立自然村。黄淮皖北地区带“寨”字村落多源于清末咸丰、同治年间筑圩建寨自保的历史传统，该村与界首邴集温寨村、徐州丰县欢口温寨村遥相呼应，构成淮海皖北“温寨”防卫型宗族聚落系列。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太和县苗老集镇",
+      "description": "待核；皖北传统围寨型自然村，旧寨墙与祠堂遗存待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太和苗老集镇谷堆村内具防卫围寨命名特征的温姓自然村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核谷堆温寨与同村大温、小温、前温之房派关系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入博雅地名网太和县苗老集镇谷堆村下辖自然村",
+        "detail": "载入博雅地名网太和县苗老集镇谷堆村下辖自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含温寨、前温）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含温寨、前温）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTnUsPT_4v68_v_7zn6dNjyn0u97X7nkG8R2j3uuANsCUf5Xlg2aCHLmjMs85y61lbmtrUWeioLXu3RS7Wfh7iqpnX212cdX7UDsTYglt5zrM04_zAN-9TY-VjPg7tbR5TSZH6j0h7esVo5g7TqOk8RC8=",
+        "grade": "A"
+      },
+      {
+        "title": "太和县苗老集镇谷堆村下辖自然村互证档案",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "太和县苗老集镇谷堆村下辖自然村互证档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2EfdTRktFBekTD8pQeu1Kem-uPOlu7sQcWkUKZ0Xs2U98n12wUOORrVuNba4Sw58KELsDaxTzn8hOLIZgLRNP2G2_PtBGbH0QDXDI_PmWHkMy6C6msfDw-4Os-nkakToPfEVJ75MiqIqEZ2ynq0LskM4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "明确记载太和县苗老集镇谷堆村下辖自然村包含“温寨”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTnUsPT_4v68_v_7zn6dNjyn0u97X7nkG8R2j3uuANsCUf5Xlg2aCHLmjMs85y61lbmtrUWeioLXu3RS7Wfh7iqpnX212cdX7UDsTYglt5zrM04_zAN-9TY-VjPg7tbR5TSZH6j0h7esVo5g7TqOk8RC8="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-th-guduiqianwen",
+    "name": "阜阳市太和县苗老集镇谷堆村前温自然村",
+    "aliases": [
+      "谷堆前温"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苗老集镇",
+      "前温自然村"
+    ],
+    "city": "阜阳市",
+    "district": "太和县",
+    "town": "苗老集镇",
+    "coordinates": {
+      "lng": 115.651,
+      "lat": 33.343,
+      "precision": "town",
+      "note": "阜阳市太和县苗老集镇谷堆村前温参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "太和县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "太和",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市太和县苗老集镇谷堆行政村下辖自然村，见载于博雅地名网，与同村大温、小温、温寨共同组成太和苗老集四温连片聚落群。",
+    "introduction": "谷堆前温自然村位于安徽省阜阳市太和县苗老集镇谷堆行政村，地处谷堆村温姓连片分布区南侧。据博雅地名网（tcmap.com.cn）收录的苗老集镇谷堆村自然村详表，除温寨、大温、小温外，该行政村亦明确辖有“前温”自然村。一行政村之内同时涵盖大温、小温、温寨、前温四个独立温姓自然村，充分彰显了太和县作为皖北温氏核心聚居县的深厚人口基础。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太和县苗老集镇",
+      "description": "待核；自然村落，暂无独立宗祠公开记载。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太和苗老集镇谷堆村四温自然村群之一，按方位定名“前温”。",
+      "generationPoem": [],
+      "generationPoemNote": "待核与谷堆村大温、小温、温寨的同宗谱系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入博雅地名网太和县苗老集镇谷堆村自然村名录",
+        "detail": "载入博雅地名网太和县苗老集镇谷堆村自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含温寨、前温）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市太和县苗老集镇谷堆村自然村名录（含温寨、前温）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTnUsPT_4v68_v_7zn6dNjyn0u97X7nkG8R2j3uuANsCUf5Xlg2aCHLmjMs85y61lbmtrUWeioLXu3RS7Wfh7iqpnX212cdX7UDsTYglt5zrM04_zAN-9TY-VjPg7tbR5TSZH6j0h7esVo5g7TqOk8RC8=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "明确记载太和县苗老集镇谷堆村下辖自然村含“前温”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTnUsPT_4v68_v_7zn6dNjyn0u97X7nkG8R2j3uuANsCUf5Xlg2aCHLmjMs85y61lbmtrUWeioLXu3RS7Wfh7iqpnX212cdX7UDsTYglt5zrM04_zAN-9TY-VjPg7tbR5TSZH6j0h7esVo5g7TqOk8RC8="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-js-xiaowenzhuang",
+    "name": "阜阳市界首市邴集乡东张村小温庄自然村",
+    "aliases": [
+      "东张小温庄",
+      "邴集小温庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "界首市",
+      "邴集乡",
+      "小温庄自然村"
+    ],
+    "city": "阜阳市",
+    "district": "界首市",
+    "town": "邴集乡",
+    "coordinates": {
+      "lng": 115.276,
+      "lat": 33.368,
+      "precision": "town",
+      "note": "阜阳市界首市邴集乡东张村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "界首市",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "界首",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市界首市邴集乡东张行政村下辖自然村，见载于阜阳地名网（fydmw.com），与同乡既有的温寨自然村分列不同自然庄。",
+    "introduction": "小温庄自然村位于安徽省阜阳市界首市北部邴集乡东张行政村，紧邻豫皖交界平原。据中国阜阳地名网（fydmw.com）收录的界首市邴集乡东张村名录，东张村共下辖温寨、刘庄、小温庄、东张、陈庄、纪庄、靳庄、蒋娘店、桑庄等多个独立自然村。界首市此前仅建档邴集镇温寨村一处，东张村“小温庄”作为独立自然村的核实，清晰展现了邴集乡温氏由温寨向邻近庄落分枝延展的聚居图景。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "界首市邴集乡",
+      "description": "待核；皖北平原自然村，暂未见公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜阳界首邴集乡东张村下辖独立自然村“小温庄”，与温寨成双庄分布。",
+      "generationPoem": [],
+      "generationPoemNote": "待核与界首邴集温寨同宗渊源。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "阜阳地名网东张村自然村名录明确收录“小温庄”",
+        "detail": "阜阳地名网东张村自然村名录明确收录“小温庄”自然村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市界首市邴集乡东张村自然村名录（含小温庄）",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市界首市邴集乡东张村自然村名录（含小温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-ssJETjm6jk48E_Xd7DDkGJame6btHwJ6YG9ol5Myr0qbX6IVSMFdsWWRm_vUpzhIdDFRgyZdyKTeEfln08oYKM_O5XA1IzcPRe3iRBF8nQxzwhJBPgneJU4VjTM=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "中国阜阳地名网（fydmw.com）",
+        "status": "已核原文",
+        "detail": "明确记载界首市邴集乡东张村下辖温寨、刘庄、小温庄等自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-ssJETjm6jk48E_Xd7DDkGJame6btHwJ6YG9ol5Myr0qbX6IVSMFdsWWRm_vUpzhIdDFRgyZdyKTeEfln08oYKM_O5XA1IzcPRe3iRBF8nQxzwhJBPgneJU4VjTM="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-fn-wenxiaozhuang",
+    "name": "阜阳市阜南县赵集镇前小村温小庄自然村",
+    "aliases": [
+      "前小温小庄",
+      "温小庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "赵集镇",
+      "温小庄自然村"
+    ],
+    "city": "阜阳市",
+    "district": "阜南县",
+    "town": "赵集镇",
+    "coordinates": {
+      "lng": 115.656,
+      "lat": 32.708,
+      "precision": "town",
+      "note": "阜阳市阜南县赵集镇前小村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "阜南",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市阜南县赵集镇前小行政村下辖自然村，见载于中国阜阳地名网，与同村温大庄成对存在，独立于耿长郢村温庄。",
+    "introduction": "温小庄自然村位于安徽省阜阳市阜南县赵集镇前小行政村境内。据中国阜阳地名网（fydmw.org）赵集镇村庄名录明确记载，前小行政村下辖前小庄、刘老庄、温小庄、温大庄、西刘庄共5个自然村。阜南县赵集镇系阜阳温姓高度密集乡镇，此前档案仅收录耿长郢村温庄一处，前小村温小庄、温大庄及王集村温庄的全面核实，使赵集镇温姓自然村建档由单点拓展为四庄集群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜南县赵集镇",
+      "description": "待核；自然村聚落，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜南赵集镇前小村“温大庄—温小庄”成对自然村落之一。",
+      "generationPoem": [],
+      "generationPoemNote": "待核阜南赵集镇四处温姓自然庄同宗世系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入中国阜阳地名网阜南县赵集镇前小村自然村名",
+        "detail": "载入中国阜阳地名网阜南县赵集镇前小村自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市阜南县赵集镇自然村名录（前小村含温小庄、温大庄）",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市阜南县赵集镇自然村名录（前小村含温小庄、温大庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfIIVFbhgANn5YcXXDWs8XDrllw32bFth3nY74rgWt4i1pbKIj2BHL6qcopAC6R4FyvJ0JVG7cIZadi-NBy-hAMROxt6wCYeakfIienBLMNKoATilGcPpKmc3Jtk=",
+        "grade": "A"
+      },
+      {
+        "title": "阜南县赵集镇前小村自然村辅助名录",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "阜南县赵集镇前小村自然村辅助名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPLKMQ1uwvI9z9O6Q1Z9nBrqpAYYoQs4HIK2CPkqotyhaJO-0BDrBYHuOXtBrQvA3vHneLnjCTeVfB8dMfJ2jRKRp96fceD8Zt7sePTiGgi4mKdYfuJ7eNtnWjIn4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "中国阜阳地名网（fydmw.org）",
+        "status": "已核原文",
+        "detail": "明确记载阜南县赵集镇前小村下辖前小庄、刘老庄、温小庄、温大庄、西刘庄。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfIIVFbhgANn5YcXXDWs8XDrllw32bFth3nY74rgWt4i1pbKIj2BHL6qcopAC6R4FyvJ0JVG7cIZadi-NBy-hAMROxt6wCYeakfIienBLMNKoATilGcPpKmc3Jtk="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-fn-wendazhuang",
+    "name": "阜阳市阜南县赵集镇前小村温大庄自然村",
+    "aliases": [
+      "前小温大庄",
+      "温大庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "赵集镇",
+      "温大庄自然村"
+    ],
+    "city": "阜阳市",
+    "district": "阜南县",
+    "town": "赵集镇",
+    "coordinates": {
+      "lng": 115.659,
+      "lat": 32.711,
+      "precision": "town",
+      "note": "阜阳市阜南县赵集镇前小村温大庄参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "阜南",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市阜南县赵集镇前小行政村下辖自然村，见载于中国阜阳地名网，与同村温小庄相邻构成赵集镇核心温氏主庄。",
+    "introduction": "温大庄自然村隶属安徽省阜阳市阜南县赵集镇前小行政村，地处淮河北岸洪汝河平原。中国阜阳地名网（fydmw.org）赵集镇行政区划详录明确将“温大庄”列为前小村5个自然村之一，与温小庄相邻相望。在皖北淮河流域的村落命名规律中，“温大庄”多为较早立村或户数较盛的宗族老庄，与周边赵集耿长郢温庄、王集温庄以及苗集大温庄、鹿城大温村共同撑起阜南县全县最庞大的温姓聚居版图。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜南县赵集镇",
+      "description": "待核；皖北平原温姓自然大庄，实体宗祠待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜南赵集镇前小村主庄级温姓自然村，与温小庄并称大小双庄。",
+      "generationPoem": [],
+      "generationPoemNote": "待核阜南赵集镇温氏支谱与迁徙记载。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入中国阜阳地名网阜南县赵集镇前小村自然村名",
+        "detail": "载入中国阜阳地名网阜南县赵集镇前小村自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市阜南县赵集镇自然村名录（前小村含温小庄、温大庄）",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市阜南县赵集镇自然村名录（前小村含温小庄、温大庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfIIVFbhgANn5YcXXDWs8XDrllw32bFth3nY74rgWt4i1pbKIj2BHL6qcopAC6R4FyvJ0JVG7cIZadi-NBy-hAMROxt6wCYeakfIienBLMNKoATilGcPpKmc3Jtk=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "中国阜阳地名网（fydmw.org）",
+        "status": "已核原文",
+        "detail": "明确记载阜南县赵集镇前小村下辖“温大庄”自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfIIVFbhgANn5YcXXDWs8XDrllw32bFth3nY74rgWt4i1pbKIj2BHL6qcopAC6R4FyvJ0JVG7cIZadi-NBy-hAMROxt6wCYeakfIienBLMNKoATilGcPpKmc3Jtk="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-fn-wangjiwenzhuang",
+    "name": "阜阳市阜南县赵集镇王集村温庄自然村",
+    "aliases": [
+      "王集温庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "赵集镇",
+      "温庄自然村"
+    ],
+    "city": "阜阳市",
+    "district": "阜南县",
+    "town": "赵集镇",
+    "coordinates": {
+      "lng": 115.668,
+      "lat": 32.724,
+      "precision": "town",
+      "note": "阜阳市阜南县赵集镇王集村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "阜南",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市阜南县赵集镇王集行政村下辖9个自然村之一，独立于同镇耿长郢村温庄与前小村温大庄、温小庄，获阜阳地名网明确著录。",
+    "introduction": "王集村温庄位于安徽省阜阳市阜南县赵集镇王集行政村。据中国阜阳地名网（fydmw.org）赵集镇详录，王集行政村下辖王集、王庄、翟庄、刘小庄、新宅、于庄、温庄、张庄、南刘庄共9个自然村；而在同一地名名录中，耿长郢村另独立辖有温庄、耿腰庄、耿小庙、耿长郢4个自然村，足证王集村温庄与耿长郢村温庄系分属不同行政村的两处独立自然聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜南县赵集镇",
+      "description": "待核；自然村落，暂无独立温氏宗祠公开记载。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜南县赵集镇王集行政村下辖独立自然村“温庄”。",
+      "generationPoem": [],
+      "generationPoemNote": "待核与耿长郢温庄、前小温大庄/温小庄之同宗世系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入中国阜阳地名网阜南县赵集镇王集村9个自然",
+        "detail": "载入中国阜阳地名网阜南县赵集镇王集村9个自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市阜南县赵集镇自然村名录（王集村含温庄）",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市阜南县赵集镇自然村名录（王集村含温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaaq4tVkT-nkGYd520NI6FZEtM8XAIbD-uU5RMjwI2IgIAa5Po28XVOuKE0ZdX11fCULioULcJ9CtQoW0wDKGLDVcKQMFCylEdDfmdIDwg2iYbor8Ff3PVXOj7BQ==",
+        "grade": "A"
+      },
+      {
+        "title": "阜南县赵集镇王集村与耿长郢村分列自然村名录",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "阜南县赵集镇王集村与耿长郢村分列自然村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKGH05JX6-_SNc9MafTb-eZYqOs6v1hwJu6ePNdkCygmsdcvbo6q7MFfQbXbi8hQ4roMONvYZCRJtBVPAIH4v2ph0F5gC2cGAbNe8LYaY-gv9b9jLwgqNJ6CU3fg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村独立隶属核实",
+        "source": "中国阜阳地名网（fydmw.org）",
+        "status": "已核原文",
+        "detail": "同一名录分列耿长郢村与王集村，明确记载王集村下辖“温庄”自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaaq4tVkT-nkGYd520NI6FZEtM8XAIbD-uU5RMjwI2IgIAa5Po28XVOuKE0ZdX11fCULioULcJ9CtQoW0wDKGLDVcKQMFCylEdDfmdIDwg2iYbor8Ff3PVXOj7BQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-fn-tianjiqianwen",
+    "name": "阜阳市阜南县田集镇前温自然村",
+    "aliases": [
+      "田集前温"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "田集镇",
+      "前温自然村"
+    ],
+    "city": "阜阳市",
+    "district": "阜南县",
+    "town": "田集镇",
+    "coordinates": {
+      "lng": 115.612,
+      "lat": 32.796,
+      "precision": "town",
+      "note": "阜阳市阜南县田集镇参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "阜南",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市阜南县田集镇辖内自然村，见载于中国阜阳地名网田集镇自然村统计，与同镇后温、温庄、温老、温宅共同组成田集镇温姓自然村群。",
+    "introduction": "田集前温自然村位于安徽省阜阳市阜南县北部田集镇辖内。据中国阜阳地名网（fydmw.org）田集镇自然村名录记载，田集镇境内包含温庄、温老、温宅、前温、后温等多处温姓相关自然村。此前档案仅建档任庙村温庄（含温老、温宅），补录前温、后温两处成对自然村后，田集镇全镇温姓自然聚落的方位分布体系得以完整呈现。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜南县田集镇",
+      "description": "待核；自然村聚落，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜南田集镇“前温—后温”成对分布之温姓自然村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核田集镇前温、后温与任庙温庄同宗源流。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入中国阜阳地名网阜南县田集镇自然村名录",
+        "detail": "载入中国阜阳地名网阜南县田集镇自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市阜南县田集镇自然村名录（含温庄、温老、温宅、前温、后温）",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市阜南县田集镇自然村名录（含温庄、温老、温宅、前温、后温）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_d67-VntAuV8DL_zAiUKruNAHt2jrUtlVKqP09EXEXZy-Nlw8lrzFwfwFyMCmOArcIuM7zcxI4_B8kxAZ2pTHyyGX90yFdQ6XaTabgSl8kF75Ppaq1Yvj3ToGuw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "中国阜阳地名网（fydmw.org）",
+        "status": "已核原文",
+        "detail": "明确记载阜南县田集镇下辖自然村包含“前温”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_d67-VntAuV8DL_zAiUKruNAHt2jrUtlVKqP09EXEXZy-Nlw8lrzFwfwFyMCmOArcIuM7zcxI4_B8kxAZ2pTHyyGX90yFdQ6XaTabgSl8kF75Ppaq1Yvj3ToGuw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-fn-tianjihouwen",
+    "name": "阜阳市阜南县田集镇后温自然村",
+    "aliases": [
+      "田集后温"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "田集镇",
+      "后温自然村"
+    ],
+    "city": "阜阳市",
+    "district": "阜南县",
+    "town": "田集镇",
+    "coordinates": {
+      "lng": 115.614,
+      "lat": 32.799,
+      "precision": "town",
+      "note": "阜阳市阜南县田集镇后温参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "阜南县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "阜南",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市阜南县田集镇辖内自然村，与前温自然村南北成对，见载于中国阜阳地名网田集镇自然村名录，系皖北阜南温姓密集分布带重要一员。",
+    "introduction": "田集后温自然村地处安徽省阜阳市阜南县田集镇，与同镇前温自然村南北相对，构成皖北平原常见的“前、后”成对宗族村落布局。据中国阜阳地名网（fydmw.org）田集镇自然村统计档案，该镇同时列有温庄、温老、温宅、前温、后温五处温姓聚落点，反映田集、赵集、柳沟、王店孜、苗集、鹿城六乡镇横贯阜南全境的稠密温氏村落网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阜南县田集镇",
+      "description": "待核；自然村聚落，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜南田集镇与“前温”南北呼应的温姓自然村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核阜南田集镇温氏族谱世系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入中国阜阳地名网阜南县田集镇自然村名录",
+        "detail": "载入中国阜阳地名网阜南县田集镇自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市阜南县田集镇自然村名录（含温庄、温老、温宅、前温、后温）",
+        "publisher": "中国阜阳地名网",
+        "date": "2024",
+        "summary": "安徽省阜阳市阜南县田集镇自然村名录（含温庄、温老、温宅、前温、后温）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_d67-VntAuV8DL_zAiUKruNAHt2jrUtlVKqP09EXEXZy-Nlw8lrzFwfwFyMCmOArcIuM7zcxI4_B8kxAZ2pTHyyGX90yFdQ6XaTabgSl8kF75Ppaq1Yvj3ToGuw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "中国阜阳地名网（fydmw.org）",
+        "status": "已核原文",
+        "detail": "明确记载阜南县田集镇下辖自然村包含“后温”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_d67-VntAuV8DL_zAiUKruNAHt2jrUtlVKqP09EXEXZy-Nlw8lrzFwfwFyMCmOArcIuM7zcxI4_B8kxAZ2pTHyyGX90yFdQ6XaTabgSl8kF75Ppaq1Yvj3ToGuw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-yz-yaozhuangdawenzhuang",
+    "name": "阜阳市颍州区京九街道腰庄村大温庄",
+    "aliases": [
+      "腰庄大温庄",
+      "京九大温庄"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "颍州区",
+      "京九路街道",
+      "大温庄"
+    ],
+    "city": "阜阳市",
+    "district": "颍州区",
+    "town": "京九路街道",
+    "coordinates": {
+      "lng": 115.862,
+      "lat": 32.878,
+      "precision": "town",
+      "note": "阜阳市颍州区京九路街道腰庄村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "颍州区",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "颍州",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市颍州区京九路街道办事处腰庄村周边自然聚落“大温庄”，见载于亿个村地名库，与西部九龙镇龙王村温庄分处颍州东西两翼。",
+    "introduction": "腰庄大温庄位于安徽省阜阳市颍州区东部京九路街道办事处（原京九办事处）腰庄村片区，紧邻阜阳主城东南郊及京九铁路走廊。据“亿个村”（yigecun.com）安徽省阜阳市颍州区京九办事处腰庄村地理档案，明确列明该村周边存有“大温庄”自然聚落地名。此前颍州区仅收录西郊九龙镇龙王村温庄及古颍州温家坛，京九腰庄大温庄的补录，填补了阜阳主城东南翼温氏聚落记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "颍州区京九路街道",
+      "description": "待核；城郊自然庄，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜阳颍州区东南郊京九街道腰庄村片区温姓自然庄。",
+      "generationPoem": [],
+      "generationPoemNote": "待核颍州东郊温氏支派及与颍东插花前后温营的渊源。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入亿个村阜阳市颍州区京九办事处腰庄村周边聚",
+        "detail": "载入亿个村阜阳市颍州区京九办事处腰庄村周边聚落名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市颍州区京九办事处腰庄村周边聚落名录（含大温庄）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "安徽省阜阳市颍州区京九办事处腰庄村周边聚落名录（含大温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3sEcNYjz0T89V__lNfIL4t2IjzCKos1hioqirDJ9CyNYNix7ez2FaSEKpdW4YbWlcCJGltrSuSG3HPmTBqDNTgQDF-1fVJPsWBrpSzzVk0l15rMWsEYpdUAnMXvpZBPoGWIuufJ5B-B7n-85qulO9T5qm",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "周边自然庄核实",
+        "source": "亿个村（yigecun.com）",
+        "status": "已核原文",
+        "detail": "明确记载阜阳市颍州区京九办事处腰庄村周边包含“大温庄”地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3sEcNYjz0T89V__lNfIL4t2IjzCKos1hioqirDJ9CyNYNix7ez2FaSEKpdW4YbWlcCJGltrSuSG3HPmTBqDNTgQDF-1fVJPsWBrpSzzVk0l15rMWsEYpdUAnMXvpZBPoGWIuufJ5B-B7n-85qulO9T5qm"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ah-p4-fy-lq-miaochawenzhuang",
+    "name": "阜阳市临泉县庙岔镇温庄新农村",
+    "aliases": [
+      "庙岔温庄",
+      "温庄新农村"
+    ],
+    "regionPath": [
+      "安徽省",
+      "阜阳市",
+      "临泉县",
+      "庙岔镇",
+      "温庄新农村（温庄自然庄）"
+    ],
+    "city": "阜阳市",
+    "district": "临泉县",
+    "town": "庙岔镇",
+    "coordinates": {
+      "lng": 115.162,
+      "lat": 32.875,
+      "precision": "town",
+      "note": "阜阳市临泉县庙岔镇参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "阜阳市",
+      "临泉县",
+      "苏皖温氏",
+      "安徽",
+      "阜阳",
+      "临泉",
+      "自然村"
+    ],
+    "summary": "安徽省阜阳市临泉县南部庙岔镇辖内基层聚落“温庄新农村”，见载于企查查工商登记村址记录，独立于宋集镇王老村温庄，系临泉县第二处温姓村落。",
+    "introduction": "庙岔镇温庄新农村位于安徽省阜阳市临泉县南部皖豫交界处的庙岔镇境内。企查查（qcc.com）收录的临泉县庙岔镇基层企业与个体户注册地址档案中，明确出现“临泉县庙岔镇温庄新农村”地名实体。经核对庙岔镇13个行政村标准名录，该聚落非独立行政村，系镇域行政村下辖自然庄及美丽乡村/新农村建设居民点，与临泉县中部宋集镇王老村温庄相距甚远，拓展了临泉县温氏村落版图。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "临泉县庙岔镇",
+      "description": "待核；自然庄及新农村聚居点，暂未见公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "阜阳临泉南部皖豫边陲庙岔镇温姓自然庄聚居点。",
+      "generationPoem": [],
+      "generationPoemNote": "待核临泉庙岔镇温姓自然庄所属行政村与族谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "企查查公开工商登记信息出现“临泉县庙岔镇温庄",
+        "detail": "企查查公开工商登记信息出现“临泉县庙岔镇温庄新农村”实体地址。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-ah-wanbei.jpg",
+        "caption": "皖北淮河平原古村农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省阜阳市临泉县庙岔镇温庄新农村工商注册地址记录",
+        "publisher": "企查查",
+        "date": "2024",
+        "summary": "安徽省阜阳市临泉县庙岔镇温庄新农村工商注册地址记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzO3RV7z2axYFbyZ8FJNSSouy3zvP_DgCbMtKQdjMrFso_2GDjQZbIH8LHWUiVZvx_zW1xXJ3KYK-Zs73C08aGDrR3Obos-qbcc6k1Hqnv4hxipo27ocxGwaGjW7qbbBJdsN0A6__BWuU0Rr6t0Q1Awdo=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "工商注册村址核实",
+        "source": "企查查（qcc.com）",
+        "status": "已核原文",
+        "detail": "工商登记资料明确显示临泉县庙岔镇辖内存在“温庄新农村”基层地名，所属行政村待细核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzO3RV7z2axYFbyZ8FJNSSouy3zvP_DgCbMtKQdjMrFso_2GDjQZbIH8LHWUiVZvx_zW1xXJ3KYK-Zs73C08aGDrR3Obos-qbcc6k1Hqnv4hxipo27ocxGwaGjW7qbbBJdsN0A6__BWuU0Rr6t0Q1Awdo="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

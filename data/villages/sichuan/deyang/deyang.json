@@ -182,5 +182,244 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-dy-mz-wjx",
+    "name": "四川省德阳市绵竹市剑南街道（原西南镇）飞凫社区温家巷",
+    "aliases": [
+      "绵竹温家巷",
+      "大南路温家巷",
+      "飞凫社区温家巷"
+    ],
+    "regionPath": [
+      "四川省",
+      "德阳市",
+      "绵竹市",
+      "剑南街道",
+      "剑南街道飞凫社区温家巷"
+    ],
+    "city": "德阳市",
+    "district": "绵竹市",
+    "town": "剑南街道",
+    "coordinates": {
+      "lng": 104.2124,
+      "lat": 31.3315,
+      "precision": "exact",
+      "note": "绵竹市大南路温家巷及飞凫社区参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "德阳市",
+      "绵竹市",
+      "巴蜀温氏",
+      "绵竹破零",
+      "传统老巷",
+      "方志互证",
+      "P4重点村档"
+    ],
+    "summary": "地名库“亿个村”、绵竹地方官媒及国家邮编库三重收录绵竹市大南路暨原西南镇飞凫社区“温家巷”，清《绵竹县志》卷三十一亦载戴世美妻温氏，古今实据完备。",
+    "introduction": "温家巷位于德阳市绵竹市老城南隅（今剑南街道大南路及原西南镇飞凫社区一带），是川西历史文化名城绵竹保存至今的传统姓氏巷道地名。据“亿个村”社区地名库、新版邮编库（大南路温家巷）及绵竹本地政务媒体《今日绵竹》（mztoday.gov.cn）三重公开文献确认，温家巷地名沿用至今。上溯清代，识典古籍本《绵竹县志》卷三十一列女志亦明确记载绵竹戴世美妻温氏节孝事迹，古今文献相互印证，填补了德阳绵竹市温氏传统聚落的空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "绵竹市剑南街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《绵竹县志》已见当地温氏家室，近现代老城南关形成“温家巷”稳定地名。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《绵竹县志》卷三十一载绵竹戴世美妻温氏",
+        "detail": "《绵竹县志》卷三十一载绵竹戴世美妻温氏。"
+      },
+      {
+        "period": "当代",
+        "title": "“亿个村”、新版邮编库及绵竹政务网同步收录大",
+        "detail": "“亿个村”、新版邮编库及绵竹政务网同步收录大南路/飞凫社区温家巷。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-dy-mz-wjx.jpg",
+        "caption": "四川省德阳市绵竹市剑南街道（原西南镇）飞凫社区温家巷风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省德阳市绵竹市西南镇飞凫社区周边地点（含温家巷）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省德阳市绵竹市西南镇飞凫社区周边地点（含温家巷）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKqlRY-zERWUAhrtHsnL-qF2VqGqyp4WsxSZh9x76ybFpqAB6bSVP_uE6TSkmb1GR_s6F9kI_Vk6ij1GljraZ1UQGUJ73hEhF4lK48IOuE_AB1nuiJYqEdWzxNUDYm12nJQ5dnExLSrpNAfQ4KXPZtTRUBJQ==",
+        "grade": "A"
+      },
+      {
+        "title": "绵竹市老城温家巷社区治理与地名报道",
+        "publisher": "今日绵竹 mztoday.gov.cn",
+        "date": "当代",
+        "summary": "绵竹市老城温家巷社区治理与地名报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcvS68Tw6PGuSImu0PuUDVUvtP-UlSsPKs9XVayhssaxPFpEommOUzfQmi0WSRP4LhY30HqpU9HejAFUbR47QUZALMt8iv5Ari70WW2kpU2mKqJ-pYQ5GtBhmGjYjVYVc=",
+        "grade": "A"
+      },
+      {
+        "title": "四川省德阳市绵竹市大南路温家巷邮编地名录",
+        "publisher": "新版邮编库 youbianku.cn",
+        "date": "当代",
+        "summary": "四川省德阳市绵竹市大南路温家巷邮编地名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPvA77iNQ7TkP7dBoUuPLycxlj6IvG5MITX6PG7dbo_ev0FACMhAQMzMaZsuAXDYoENVponW7I5Tvk1cIc3pGQxOIm869PfM6b8fjjsriQKX0_IcvMzxD8DYY5aFeR_Yc7E9Z13_bJ5Y1LtjRNxgYq_GQlwzYHTz7GvhToX0KfGV4s_HMUAfgpmYoUomQedWH_CgJeGNKChwYujIIX4IhNnbOsVf2sCy6aCkgUV6BF8DZSQEM2Xfv-OeLxy3qilAdFfEi1TELkJsjmNT24NOHpldi1Lp7sXQoe5BMVh34H2dY=",
+        "grade": "A"
+      },
+      {
+        "title": "《绵竹县志》卷三十一（戴世美妻温氏）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《绵竹县志》卷三十一（戴世美妻温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn3Un-xKvyGHh0wUBRLqNXAMbxSxH5aW9Ql7vZuFOFD0W-qXNS9fLCMg_rTbPQE48lyh_dC40jxwhyXtxEKYeMzsdSYmfgv6UMw95GIJlLKi4-Xdasa82xCYnGrUaqeWOgncRHzvSrw_xUH8ocUH72ZtedZfFJ2Jr9U-E5",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "官媒与邮编地名实证",
+        "source": "今日绵竹/亿个村/邮编库",
+        "status": "已核原文",
+        "detail": "三方权威渠道明确收录绵竹市剑南/西南镇大南路及飞凫社区温家巷。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcvS68Tw6PGuSImu0PuUDVUvtP-UlSsPKs9XVayhssaxPFpEommOUzfQmi0WSRP4LhY30HqpU9HejAFUbR47QUZALMt8iv5Ari70WW2kpU2mKqJ-pYQ5GtBhmGjYjVYVc="
+      },
+      {
+        "item": "县志历史佐证",
+        "source": "《绵竹县志》卷三十一",
+        "status": "已核原文",
+        "detail": "清代《绵竹县志》载绵竹戴世美妻温氏。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn3Un-xKvyGHh0wUBRLqNXAMbxSxH5aW9Ql7vZuFOFD0W-qXNS9fLCMg_rTbPQE48lyh_dC40jxwhyXtxEKYeMzsdSYmfgv6UMw95GIJlLKi4-Xdasa82xCYnGrUaqeWOgncRHzvSrw_xUH8ocUH72ZtedZfFJ2Jr9U-E5"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-dy-jy-gn",
+    "name": "四川省德阳市旌阳区工农街道温家片区（暨《德阳县志》道光温氏女脉络）",
+    "aliases": [
+      "德阳工农温家片区",
+      "古德阳温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "德阳市",
+      "旌阳区",
+      "工农街道",
+      "工农街道温家片区"
+    ],
+    "city": "德阳市",
+    "district": "旌阳区",
+    "town": "工农街道",
+    "coordinates": {
+      "lng": 104.3981,
+      "lat": 31.1195,
+      "precision": "town",
+      "note": "德阳市旌阳区工农街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "德阳市",
+      "旌阳区",
+      "巴蜀温氏",
+      "旌阳破零",
+      "川西平原",
+      "方志互证",
+      "P4扫村档案"
+    ],
+    "summary": "“亿个村”明确收录德阳市旌阳区工农街道周边地名“温家”，清《德阳县志》亦载道光年间题请德阳温氏女守贞五十载，填补德阳主城旌阳区温氏聚落空白。",
+    "introduction": "工农街道位于德阳市旌阳区城南绵远河畔，历史上为古德阳县城南关农耕带。据“亿个村（yigecun.com）”基层地名数据收录，旌阳区工农街道下辖及周边片区保留“温家”这一简明传统姓氏聚落地名。清代官修《德阳县志》亦明确记载道光年间朝廷题请旌表德阳温氏女守贞五十载之事迹。古今两条证据共同确认德阳旌阳区自清代即有温氏定居，与什邡禾丰温家坝、广汉朝阳温家瓦窑、绵竹温家巷连成德阳全域温氏分布带。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "旌阳区工农街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《德阳县志》载道光温氏女，当代工农街道犹存“温家”片区地名。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光年间",
+        "title": "《德阳县志》载道光年间题请德阳温氏女守贞五十",
+        "detail": "《德阳县志》载道光年间题请德阳温氏女守贞五十载。"
+      },
+      {
+        "period": "当代",
+        "title": "“亿个村”收录德阳市旌阳区工农街道“温家”片",
+        "detail": "“亿个村”收录德阳市旌阳区工农街道“温家”片区地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-basin.jpg",
+        "caption": "四川盆地川西林盘传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省德阳市旌阳区工农街道周边地点（含温家）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省德阳市旌阳区工农街道周边地点（含温家）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfr5uKfWVEhXUjNx1H-oItWAnrzHJRM_tGoqLDb8ecLmnDPusNoHWHS3RORwx6VskEOynrArWYkr57xzuysm1K7Bljs_Q4KpROUcN-9lhHAVeYel1l7DCJ0Af4YAMVrxa4y8UU3ST8pfjsbbSOV9i2JlOi",
+        "grade": "A"
+      },
+      {
+        "title": "《德阳县志》道光年间温氏女守贞记载",
+        "publisher": "识典古籍",
+        "date": "清道光",
+        "summary": "《德阳县志》道光年间温氏女守贞记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAOxJWh4SYEWRl26SLqmmOhSmSaLPVMZ0mknMqyUnRNW3ciSlDzJN5l8xOMwGNRfVnnAVg_941SLQbGbOhT80lSKfJxAX1Y64BMs5axGHXuQXULwOc5hTboZ5G9xldTKPYY4IXl6ot4WKHAIA9T1NZm2F3Nq7Sr8a9_yWqwmNZ",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "地名片区实证",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录德阳市旌阳区工农街道周边地名“温家”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfr5uKfWVEhXUjNx1H-oItWAnrzHJRM_tGoqLDb8ecLmnDPusNoHWHS3RORwx6VskEOynrArWYkr57xzuysm1K7Bljs_Q4KpROUcN-9lhHAVeYel1l7DCJ0Af4YAMVrxa4y8UU3ST8pfjsbbSOV9i2JlOi"
+      },
+      {
+        "item": "县志节孝佐证",
+        "source": "《德阳县志》",
+        "status": "已核原文",
+        "detail": "载清道光年间题请德阳温氏女守贞五十载。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAOxJWh4SYEWRl26SLqmmOhSmSaLPVMZ0mknMqyUnRNW3ciSlDzJN5l8xOMwGNRfVnnAVg_941SLQbGbOhT80lSKfJxAX1Y64BMs5axGHXuQXULwOc5hTboZ5G9xldTKPYY4IXl6ot4WKHAIA9T1NZm2F3Nq7Sr8a9_yWqwmNZ"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

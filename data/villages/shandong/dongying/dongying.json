@@ -18,10 +18,10 @@
     "district": "东营区",
     "town": "胜园街道",
     "coordinates": {
-      "lng": 118.498,
-      "lat": 37.415,
-      "precision": "town",
-      "note": "定位至东营市东营区胜园街道温家村片区街道级坐标，精确村址待实地采集。"
+      "lng": 118.42434,
+      "lat": 37.38603,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12346704）"
     },
     "clusterGroup": "山东东营温姓分布",
     "dialectGroup": "待考",
@@ -104,7 +104,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-dy-gr-huaguan-wenlou",
@@ -124,10 +124,10 @@
     "district": "广饶县",
     "town": "花官镇",
     "coordinates": {
-      "lng": 118.582,
-      "lat": 37.136,
-      "precision": "town",
-      "note": "定位至东营市广饶县花官镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 118.3836,
+      "lat": 37.19012,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温楼村 · ID 12376579）"
     },
     "clusterGroup": "山东东营温姓分布",
     "dialectGroup": "待考",
@@ -197,6 +197,307 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dy-gr-wenzhuangdong",
+    "name": "广饶县丁庄街道温庄东村",
+    "aliases": [
+      "丁庄温庄东"
+    ],
+    "regionPath": [
+      "山东省",
+      "东营市",
+      "广饶县",
+      "丁庄街道",
+      "温庄东村"
+    ],
+    "city": "东营市",
+    "district": "广饶县",
+    "town": "丁庄街道",
+    "coordinates": {
+      "lng": 118.592,
+      "lat": 37.252,
+      "precision": "town",
+      "note": "广饶县丁庄街道温庄东村参考坐标"
+    },
+    "clusterGroup": "鲁北黄河三角洲温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "东营市",
+      "广饶县",
+      "鲁北温氏",
+      "东营广饶",
+      "丁庄街道",
+      "东西温庄",
+      "P4扫村档案"
+    ],
+    "summary": "位于东营市广饶县东北部丁庄街道，与温庄西村东西毗邻，系山东省官方政务名录确认的广饶温姓行政村。",
+    "introduction": "温庄东村隶属山东省东营市广饶县丁庄街道（原丁庄镇），地处广饶东北部黄河三角洲南缘退海平原（与已有建档的广饶县花官镇温楼村分处不同镇街）。该村与西侧温庄西村原为同一温庄聚落，后因人口繁衍按东西方位析置为两个独立行政村，均明确见载于山东省人民政府公开名录及凤凰网地方报道。广饶古称乐安县，明初山西、枣强移民众多，具体温庄析村年代与字辈待核《广饶县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "广饶县丁庄街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与相邻温庄西村同源分治，属广饶县丁庄街道温姓对村，具体立村年代与世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓在古乐安县（广饶）丁庄一带定居成村，后析",
+        "detail": "温姓在古乐安县（广饶）丁庄一带定居成村，后析分为东西二村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属东营市广饶县丁庄街道下辖独立行政村",
+        "detail": "隶属东营市广饶县丁庄街道下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山东省涉广饶县丁庄街道温庄东村、温庄西村官方公开名录",
+        "publisher": "山东省人民政府网",
+        "date": "2023",
+        "summary": "山东省涉广饶县丁庄街道温庄东村、温庄西村官方公开名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAZXo2pAWy0CrbN7I_UcAcRAUlIayUI5tsYkdgyMApmq1YN6J918rDVqjaaXyBu4NJT1zYn3uIYIE_GwEt7AbFXLgQoVoZx79bqZGiEfqTuGJt7PfUwgwKtJm8zSHlC0_1yrvHuBWhBTcwT8RrU5f_JdIJggMLbBDUQvKK_LhI5Icd2A1D0dpX4LJA1koivAshJy4cwfDu9Rg-F64wzVFDTBaVgLg=",
+        "grade": "A"
+      },
+      {
+        "title": "广饶县丁庄街道温庄东村、西村基层报道",
+        "publisher": "凤凰网山东",
+        "date": "2023",
+        "summary": "广饶县丁庄街道温庄东村、西村基层报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOYL6rBIT5LFPoKHLOdjFuTwdQQo8gE-_b1KmLVvK6XMwVk4hAZRWFKQtt0kdtkO6-lM85SMmEnoVUWegxTeBw9LKRuVTXZ2PuEigQVO4Xx5UeSbtmzMko",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "官方名录建制核验",
+        "source": "山东省人民政府网与凤凰网",
+        "status": "已核原文",
+        "detail": "互证东营市广饶县丁庄街道下辖温庄东村与温庄西村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAZXo2pAWy0CrbN7I_UcAcRAUlIayUI5tsYkdgyMApmq1YN6J918rDVqjaaXyBu4NJT1zYn3uIYIE_GwEt7AbFXLgQoVoZx79bqZGiEfqTuGJt7PfUwgwKtJm8zSHlC0_1yrvHuBWhBTcwT8RrU5f_JdIJggMLbBDUQvKK_LhI5Icd2A1D0dpX4LJA1koivAshJy4cwfDu9Rg-F64wzVFDTBaVgLg="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dy-gr-wenzhuangxi",
+    "name": "广饶县丁庄街道温庄西村",
+    "aliases": [
+      "丁庄温庄西"
+    ],
+    "regionPath": [
+      "山东省",
+      "东营市",
+      "广饶县",
+      "丁庄街道",
+      "温庄西村"
+    ],
+    "city": "东营市",
+    "district": "广饶县",
+    "town": "丁庄街道",
+    "coordinates": {
+      "lng": 118.571,
+      "lat": 37.252,
+      "precision": "town",
+      "note": "广饶县丁庄街道温庄西村参考坐标"
+    },
+    "clusterGroup": "鲁北黄河三角洲温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "东营市",
+      "广饶县",
+      "鲁北温氏",
+      "东营广饶",
+      "丁庄街道",
+      "东西温庄",
+      "P4扫村档案"
+    ],
+    "summary": "位于东营市广饶县丁庄街道，与温庄东村东西并立，同为山东省官方公开名录确认的独立行政村。",
+    "introduction": "温庄西村隶属山东省东营市广饶县丁庄街道，与温庄东村隔街相望，地处黄河三角洲南缘平原农耕区。两村原系同源温姓聚落“温庄”，随宗族与村落规模扩大而按方位拆分为温庄东村与温庄西村，现均为丁庄街道独立行政村，见载于山东省人民政府网公开政务名录及媒体报道。该村与同县花官镇温楼村、东营区胜园街道温家村共同勾勒出东营市温姓村落的主要分布脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "广饶县丁庄街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与温庄东村同属广饶丁庄温庄原村分立之东西两村，具体始迁祖与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温庄聚落随人口扩展析出温庄西村",
+        "detail": "温庄聚落随人口扩展析出温庄西村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属东营市广饶县丁庄街道下辖独立行政村",
+        "detail": "隶属东营市广饶县丁庄街道下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山东省涉广饶县丁庄街道温庄西村官方公开名录",
+        "publisher": "山东省人民政府网",
+        "date": "2023",
+        "summary": "山东省涉广饶县丁庄街道温庄西村官方公开名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAZXo2pAWy0CrbN7I_UcAcRAUlIayUI5tsYkdgyMApmq1YN6J918rDVqjaaXyBu4NJT1zYn3uIYIE_GwEt7AbFXLgQoVoZx79bqZGiEfqTuGJt7PfUwgwKtJm8zSHlC0_1yrvHuBWhBTcwT8RrU5f_JdIJggMLbBDUQvKK_LhI5Icd2A1D0dpX4LJA1koivAshJy4cwfDu9Rg-F64wzVFDTBaVgLg=",
+        "grade": "A"
+      },
+      {
+        "title": "广饶县丁庄街道温庄西村相关报道",
+        "publisher": "凤凰网山东",
+        "date": "2023",
+        "summary": "广饶县丁庄街道温庄西村相关报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOYL6rBIT5LFPoKHLOdjFuTwdQQo8gE-_b1KmLVvK6XMwVk4hAZRWFKQtt0kdtkO6-lM85SMmEnoVUWegxTeBw9LKRuVTXZ2PuEigQVO4Xx5UeSbtmzMko",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "官方名录建制核验",
+        "source": "山东省人民政府网与凤凰网",
+        "status": "已核原文",
+        "detail": "互证东营市广饶县丁庄街道下辖温庄西村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAZXo2pAWy0CrbN7I_UcAcRAUlIayUI5tsYkdgyMApmq1YN6J918rDVqjaaXyBu4NJT1zYn3uIYIE_GwEt7AbFXLgQoVoZx79bqZGiEfqTuGJt7PfUwgwKtJm8zSHlC0_1yrvHuBWhBTcwT8RrU5f_JdIJggMLbBDUQvKK_LhI5Icd2A1D0dpX4LJA1koivAshJy4cwfDu9Rg-F64wzVFDTBaVgLg="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dy-dyq-dasong",
+    "name": "东营区史口镇大宋村",
+    "aliases": [
+      "史口大宋村"
+    ],
+    "regionPath": [
+      "山东省",
+      "东营市",
+      "东营区",
+      "史口镇",
+      "大宋村"
+    ],
+    "city": "东营市",
+    "district": "东营区",
+    "town": "史口镇",
+    "coordinates": {
+      "lng": 118.45586,
+      "lat": 37.37793,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大宋村 · ID 9276958）"
+    },
+    "clusterGroup": "鲁北黄河三角洲温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "东营市",
+      "东营区",
+      "鲁北温氏",
+      "东营东营区",
+      "史口镇",
+      "地名志明载",
+      "P4扫村档案"
+    ],
+    "summary": "位于东营市东营区西部史口镇，博雅地名网村情档案明确记载该村人口姓氏组成中包含温姓。",
+    "introduction": "大宋村隶属山东省东营市东营区史口镇，地处东营城区西部传统农耕古镇史口片区（邻近同区胜园街道温家村）。据博雅地名网收录的地方村情资料记载，该村为多姓聚居村落，人口姓氏构成中明确载有温姓居民。史口镇历史上以传统集镇与“史口烧鸡”闻名鲁北，大宋村温姓记录补充了东营区除胜园街道温家村之外的温姓乡土分布，具体入村年代与支系源流尚待查阅当地志书核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东营区史口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "博雅地名网载史口镇大宋村人口姓氏包含温姓，具体迁入年代与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "多姓聚居成村，形成史口大宋聚落",
+        "detail": "多姓聚居成村，形成史口大宋聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属东营市东营区史口镇管辖，村内人口包含温姓",
+        "detail": "隶属东营市东营区史口镇管辖，村内人口包含温姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东营区史口镇大宋村村情与人口姓氏构成档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "东营区史口镇大宋村村情与人口姓氏构成档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8LFmmec9rs3s-asVZKx-INJY0iblX4cwCA0ErEiRIo-nBKNBQqbki_ofCqdPqO9mmcfnJKKEaGArLElz0Pj9QLf4TwTxrodcDy5D0-nF4-ruPhIhCdy_ByY2dIu82a_Un17_6pjtBoq8=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村内温姓实证",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "村情档案明载东营市东营区史口镇大宋村人口组成含温姓。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8LFmmec9rs3s-asVZKx-INJY0iblX4cwCA0ErEiRIo-nBKNBQqbki_ofCqdPqO9mmcfnJKKEaGArLElz0Pj9QLf4TwTxrodcDy5D0-nF4-ruPhIhCdy_ByY2dIu82a_Un17_6pjtBoq8="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

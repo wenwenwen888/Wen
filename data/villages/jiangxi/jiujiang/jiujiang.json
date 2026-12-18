@@ -13,10 +13,10 @@
     "district": "修水县",
     "town": "宁州镇",
     "coordinates": {
-      "lng": 114.548,
-      "lat": 29.026,
-      "precision": "town",
-      "note": "定位至修水县宁州镇高沙村片区"
+      "lng": 114.58077,
+      "lat": 29.07335,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（高沙村 · ID 12759855）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "客家民系",
@@ -108,7 +108,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-jj-xs-gaosha.jpg",

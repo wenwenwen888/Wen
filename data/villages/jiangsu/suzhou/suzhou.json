@@ -434,5 +434,282 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "js-p4-sz-ks-nanwenjiaojing",
+    "name": "苏州市昆山市巴城镇茅沙塘村南温焦泾",
+    "aliases": [
+      "南温焦泾"
+    ],
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "昆山市",
+      "巴城镇",
+      "南温焦泾"
+    ],
+    "city": "苏州市",
+    "district": "昆山市",
+    "town": "巴城镇",
+    "coordinates": {
+      "lng": 120.892,
+      "lat": 31.435,
+      "precision": "town",
+      "note": "苏州市昆山市巴城镇茅沙塘村参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "苏州市",
+      "昆山市",
+      "苏皖温氏",
+      "江苏",
+      "苏州",
+      "昆山",
+      "江南水乡"
+    ],
+    "summary": "江苏省苏州市昆山市巴城镇茅沙塘行政村下辖自然村，与北温焦泾成对分布在阳澄湖东岸水网泾浜两侧，属典型的太湖平原水乡聚落。",
+    "introduction": "南温焦泾隶属江苏省苏州市昆山市巴城镇茅沙塘行政村，地处阳澄湖东侧水网密布的江南圩田平原。据博雅地名网收录的昆山市巴城镇茅沙塘村区划资料，该行政村下辖包含南温焦泾、北温焦泾等自然村落。江南吴语区以“泾”称中小支流河浜，“温焦泾”系河流名与沿河聚落合称，分南北两岸成村，体现了苏南昆山、常熟一带“因姓命浜泾、依泾立村宅”的水乡地名特征，弥补了昆山地区温姓相关村落建档空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "昆山市巴城镇",
+      "description": "待核；江南水乡自然村，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "昆山巴城阳澄湖水系“温焦泾”南岸自然聚落，与北温焦泾隔泾相望。",
+      "generationPoem": [],
+      "generationPoemNote": "待核昆山巴城地方村志及“温焦泾”得名渊源。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "编入苏州市昆山市巴城镇茅沙塘村下辖自然村名录",
+        "detail": "编入苏州市昆山市巴城镇茅沙塘村下辖自然村名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "苏州市昆山市巴城镇茅沙塘村区划及自然村名录",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "苏州市昆山市巴城镇茅沙塘村区划及自然村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "确认昆山市巴城镇茅沙塘村下辖“南温焦泾”自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "js-p4-sz-ks-beiwenjiaojing",
+    "name": "苏州市昆山市巴城镇茅沙塘村北温焦泾",
+    "aliases": [
+      "北温焦泾"
+    ],
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "昆山市",
+      "巴城镇",
+      "北温焦泾"
+    ],
+    "city": "苏州市",
+    "district": "昆山市",
+    "town": "巴城镇",
+    "coordinates": {
+      "lng": 120.893,
+      "lat": 31.438,
+      "precision": "town",
+      "note": "苏州市昆山市巴城镇茅沙塘村北温焦泾参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "苏州市",
+      "昆山市",
+      "苏皖温氏",
+      "江苏",
+      "苏州",
+      "昆山",
+      "江南水乡"
+    ],
+    "summary": "江苏省苏州市昆山市巴城镇茅沙塘行政村下辖自然村，位于温焦泾北岸，与南温焦泾构成江南阳澄湖水网对称双村格局。",
+    "introduction": "北温焦泾位于江苏省苏州市昆山市巴城镇茅沙塘村北侧水网地带，与南温焦泾同载于博雅地名网巴城镇茅沙塘村自然村名录。两村以河浜“温焦泾”为轴分居南北，属于江南太湖流域典型的线状临水自然村形态。在苏州大市范围内，除姑苏平江温家岸、白塔西路温宅及常熟莫城温家浜、虞山温家弄外，昆山巴城南、北温焦泾进一步丰富了苏南水网温字地名与潜在温姓聚落的地理谱系。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "昆山市巴城镇",
+      "description": "待核；自然村聚落，暂无公开温氏宗祠记录。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "昆山巴城“温焦泾”北岸自然村，与南温焦泾成对分布。",
+      "generationPoem": [],
+      "generationPoemNote": "待核昆山巴城地方志对温焦泾姓氏源流之考释。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "载入苏州市昆山市巴城镇茅沙塘行政村下辖自然村",
+        "detail": "载入苏州市昆山市巴城镇茅沙塘行政村下辖自然村序列。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "苏州市昆山市巴城镇茅沙塘村区划及自然村名录",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "苏州市昆山市巴城镇茅沙塘村区划及自然村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名录核实",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "确认昆山市巴城镇茅沙塘村下辖“北温焦泾”自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "js-p4-sz-wz-wenbang",
+    "name": "苏州市吴中水系古境·温浜",
+    "aliases": [
+      "温浜",
+      "吴中温浜"
+    ],
+    "regionPath": [
+      "江苏省",
+      "苏州市",
+      "吴中区（古吴中水系片）",
+      "古吴中圩区水系",
+      "温浜"
+    ],
+    "city": "苏州市",
+    "district": "吴中区（古吴中水系片）",
+    "town": "古吴中圩区水系",
+    "coordinates": {
+      "lng": 120.632,
+      "lat": 31.262,
+      "precision": "town",
+      "note": "苏州市吴中圩田水系参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "苏州市",
+      "吴中区（古吴中水系片）",
+      "苏皖温氏",
+      "江苏",
+      "苏州",
+      "明代水利文献",
+      "江南水乡"
+    ],
+    "summary": "明代张国维《吴中水利全书》卷五著录之苏州吴中圩田水系古地名“温浜”，印证明代江南太湖流域即已有以温姓冠名之河浜圩落。",
+    "introduction": "温浜见载于明代应天巡抚张国维编纂的江南水利巨著《吴中水利全书》卷五。该书系统详录明代苏州府及太湖流域诸县圩田河浜名称与疏浚水系，其中明确著录“温浜”之名。江南水乡素有以沿岸首垦大户姓氏命名小河支浜的习俗，如苏州姑苏温家岸、常熟莫城温家浜、昆山巴城温焦泾皆循此例；明代官修水利全书对“温浜”的著录，将苏州地区温姓水乡聚落地名的可靠文献上限明确推至明代崇祯以前。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "吴中区（古吴中水系片）古吴中圩区水系",
+      "description": "待核；明代水利典籍古水乡地名，今对应具体村落位置待考。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代《吴中水利全书》所录江南吴中河浜地名，反映明代太湖流域温姓依浜定居之历史存在。",
+      "generationPoem": [],
+      "generationPoemNote": "待核苏州府旧志以精确定位古“温浜”所属都图。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明崇祯年间（1636年前后）",
+        "title": "张国维《吴中水利全书》卷五收录江南圩田河浜“",
+        "detail": "张国维《吴中水利全书》卷五收录江南圩田河浜“温浜”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明张国维《吴中水利全书》卷五著录江南“温浜”原文",
+        "publisher": "识典古籍",
+        "date": "明代",
+        "summary": "明张国维《吴中水利全书》卷五著录江南“温浜”原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfPZgkRpW2PNL_bAzdBq9u7nmO6_BGeFLumCEiYW9lQ5Pra8ziBtWVvxnJzAL75KOsObSWHJNS7JlFqcYxmmtdip6bCO0nEpypXzLp64RzwEQ-fws7W2JLh2DRriWznpNlPPfwQXKp78hC9x3m-3RPQ7Xy",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "明代水利典籍核实",
+        "source": "《吴中水利全书》/ 识典古籍",
+        "status": "已核原文",
+        "detail": "卷五吴中圩田浜港名录中明确著录“温浜”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfPZgkRpW2PNL_bAzdBq9u7nmO6_BGeFLumCEiYW9lQ5Pra8ziBtWVvxnJzAL75KOsObSWHJNS7JlFqcYxmmtdip6bCO0nEpypXzLp64RzwEQ-fws7W2JLh2DRriWznpNlPPfwQXKp78hC9x3m-3RPQ7Xy"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

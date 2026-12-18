@@ -539,10 +539,10 @@
       "温家屯"
     ],
     "coordinates": {
-      "lng": 127.1167,
-      "lat": 45.75,
-      "precision": "town",
-      "note": "采用哈尔滨市宾县宾西镇驻地（蜚克图河东岸，WGS-84，约东经127°07′、北纬45°45′）参考坐标，请勿用于精确导航。"
+      "lng": 127.19019,
+      "lat": 45.80484,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯 · ID 7629688）"
     },
     "clusterGroup": "黑龙江松嫩平原温姓聚落",
     "dialectGroup": "待考",
@@ -626,7 +626,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-hrb-bx-wenjiatun.jpg",
@@ -651,10 +651,10 @@
       "哈尔滨蓬莱迁入温氏支脉片区"
     ],
     "coordinates": {
-      "lng": 126.648,
-      "lat": 45.789,
-      "precision": "county",
-      "note": "采用哈尔滨市道外区靖宇街道（原傅家甸华商老城核心，清末民初山东闯关东移民首要落脚区，WGS-84）示意坐标，请勿用于精确导航。"
+      "lng": 126.63833,
+      "lat": 45.78142,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（靖宇街道 · ID 12462901）"
     },
     "clusterGroup": "黑龙江松嫩平原温姓聚落",
     "dialectGroup": "待考",
@@ -760,7 +760,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-hrb-dw-penglai.jpg",
@@ -894,5 +894,144 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "hl-p4-hrb-ac-shangjing",
+    "name": "哈尔滨市阿城区金上京会宁府遗址片区（女真温迪罕氏改温姓故地）",
+    "aliases": [
+      "金上京会宁府",
+      "上京忽论失懒",
+      "温迪罕氏故地"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "哈尔滨市",
+      "阿城区",
+      "阿什河街道",
+      "金上京会宁府遗址片区"
+    ],
+    "city": "哈尔滨市",
+    "district": "阿城区",
+    "town": "阿什河街道",
+    "coordinates": {
+      "lng": 126.95191,
+      "lat": 45.54558,
+      "precision": "town",
+      "note": "阿城区阿什河街道金上京会宁府遗址参考坐标"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "黑龙江省",
+      "哈尔滨市",
+      "阿城区",
+      "女真温迪罕改温",
+      "空白县破零",
+      "正史实录",
+      "P4重点村档"
+    ],
+    "summary": "位于黑龙江省哈尔滨市阿城区阿什河畔金上京会宁府遗址一带，《金史·国语解》明载女真“温迪罕曰温”，乃金源女真改汉姓温氏的核心历史故地。",
+    "introduction": "金上京会宁府故城坐落于黑龙江省哈尔滨市阿城区南郊阿什河西岸，为金朝开国都城。据元脱脱等修《金史·卷一百三十五·金国语解》明载：“温迪罕曰温”，即金代女真望族温迪罕氏（亦作温敦、温迪痕）入主中原及后世演进中多以汉姓“温”传世。《金史·温迪罕移室懑传》亦明确记载名将温迪罕移室懑由速频迁居上京（今哈尔滨阿城区）忽论失懒，世袭谋克。作为黑龙江省内有正史明文印证的“温迪罕改温”源头片区，本档案填补了阿城区历史温氏溯源的空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "阿城区阿什河街道",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "温迪罕氏先祖（女真世族改汉姓温）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "据《金史·卷135·国语解》“温迪罕曰温”及《温迪罕移室懑传》，女真温迪罕氏世居上京忽论失懒一带，构成北方满洲/女真源流",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "速频及金上京会宁府（今黑龙江哈尔滨阿城区）",
+          "dynastyOrPeriod": "金代（12世纪）",
+          "detail": "据《金史·卷135·国语解》“温迪罕曰温”及《温迪罕移室懑传》，女真温迪罕氏世居上京忽论失懒一带，构成北方满洲/女真源流温姓的重要支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "金代",
+        "title": "温迪罕移室懑等女真温迪罕氏宗族迁居上京（今哈",
+        "detail": "温迪罕移室懑等女真温迪罕氏宗族迁居上京（今哈尔滨阿城区）忽论失懒，世袭谋克。"
+      },
+      {
+        "period": "元代",
+        "title": "《金史·卷135·国语解》正式载录“温迪罕曰",
+        "detail": "《金史·卷135·国语解》正式载录“温迪罕曰温”，确立该族汉姓归属。"
+      },
+      {
+        "period": "当代",
+        "title": "金上京会宁府遗址列为全国重点文物保护单位，成",
+        "detail": "金上京会宁府遗址列为全国重点文物保护单位，成为考证东北女真源流温氏的重要历史地标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hl-p4-hrb-ac-shangjing.jpg",
+        "caption": "哈尔滨市阿城区金上京会宁府遗址片区（女真温迪罕氏改温姓故地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "阿城区政区概况（黑龙江省哈尔滨市阿城区）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "阿城区政区概况（黑龙江省哈尔滨市阿城区）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9F%8E%E5%8C%BA",
+        "grade": "A"
+      },
+      {
+        "title": "金史·卷一百三十五·金国语解（载“温迪罕曰温”）",
+        "publisher": "维基文库（二十四史点校本底本）",
+        "date": "1344",
+        "summary": "金史·卷一百三十五·金国语解（载“温迪罕曰温”）",
+        "url": "https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2/%E5%8D%B7135",
+        "grade": "A"
+      },
+      {
+        "title": "温迪罕移室懑（载迁居上京忽论失懒）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温迪罕移室懑（载迁居上京忽论失懒）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E8%BF%AA%E7%BD%95%E7%A7%BB%E5%AE%A4%E6%87%91",
+        "grade": "A"
+      },
+      {
+        "title": "会宁府（金上京故城遗址）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "会宁府（金上京故城遗址）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9C%83%E5%AF%A7%E5%BA%9C",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "正史姓氏源流核证",
+        "source": "《金史·卷135·金国语解》",
+        "status": "已核原文",
+        "detail": "《金史·国语解》姓氏条明文记载“温迪罕曰温”，证实金代女真大姓温迪罕氏对应汉姓温氏。",
+        "url": "https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2/%E5%8D%B7135"
+      },
+      {
+        "item": "世居地片区史籍印证",
+        "source": "《金史·温迪罕移室懑传》/维基百科",
+        "status": "已核原文",
+        "detail": "记载温迪罕移室懑“迁居上京（今黑龙江阿城区）忽论失懒，世袭谋克”，确立阿城金上京片区与温迪罕氏的直接地理关联。",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E8%BF%AA%E7%BD%95%E7%A7%BB%E5%AE%A4%E6%87%91"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

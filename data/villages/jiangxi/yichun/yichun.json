@@ -275,10 +275,10 @@
     "district": "奉新县",
     "town": "冯川镇",
     "coordinates": {
-      "lng": 115.391,
-      "lat": 28.698,
-      "precision": "county",
-      "note": "定位至奉新县冯川镇（古奉新乡核心县治区域）"
+      "lng": 115.38333,
+      "lat": 28.7,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（冯川镇 · ID 1811408）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "待考",
@@ -367,7 +367,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-yc-fx-wenjiabian.jpg",
@@ -488,5 +488,202 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "jx-p4-yc-tg-shunhua-zaojiao",
+    "name": "铜鼓县永宁镇顺化村皂角组（铜鼓温氏宗祠）",
+    "aliases": [
+      "铜鼓温氏宗祠",
+      "顺化村皂角组"
+    ],
+    "regionPath": [
+      "江西省",
+      "宜春市",
+      "铜鼓县",
+      "永宁镇",
+      "顺化村皂角组·温氏宗祠"
+    ],
+    "city": "宜春市",
+    "district": "铜鼓县",
+    "town": "永宁镇",
+    "coordinates": {
+      "lng": 114.372,
+      "lat": 28.525,
+      "precision": "town",
+      "note": "永宁镇参考坐标"
+    },
+    "clusterGroup": "赣西客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江西省",
+      "宜春市",
+      "铜鼓县",
+      "客家温氏",
+      "宜春铜鼓",
+      "温氏宗祠",
+      "清乾隆古建筑",
+      "文物保护单位"
+    ],
+    "summary": "位于宜春市铜鼓县永宁镇顺化村皂角组，存有始建于清乾隆四十六年至四十八年（1781—1783年）的“铜鼓温氏宗祠”，土木结构、三进两天井，为县级文物保护单位。",
+    "introduction": "顺化村皂角组隶属江西省宜春市铜鼓县永宁镇，地处湘鄂赣边客家核心县铜鼓县城近郊。铜鼓为清初粤东、赣南客家大批北迁“棚民”垦殖形成的赣西纯客县之一。据博雅地名网文物条目与科学网实地考察纪实记载，顺化村皂角组保存着始建于清乾隆四十六年至四十八年（1781—1783年）的“铜鼓温氏宗祠”，为土木砖构、三进两天井传统格局，现存上、中、下三厅及左右厢房，已列入地方文物保护单位，历史上顺化小学亦曾设址于此祠内。该祠是赣西客家温氏清代定居繁衍的标杆级实物遗存。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "铜鼓温氏宗祠",
+      "locationNote": "铜鼓县永宁镇",
+      "description": "清乾隆四十六年至四十八年（1781—1783年）；文物保护单位（现存上中下三厅及左右厢房）；土木结构、三进两天井，清乾隆间建成，旧时顺化小学曾设于祠内。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属赣西客家名县铜鼓永宁镇顺化村温氏宗支，清乾隆四十六至四十八年兴建三进两天井温氏宗祠。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆四十六年至四十八年（1781—1783年）",
+        "title": "永宁镇顺化村皂角组温氏宗族建成三进两天井土木",
+        "detail": "永宁镇顺化村皂角组温氏宗族建成三进两天井土木结构“铜鼓温氏宗祠”。"
+      },
+      {
+        "period": "近现代",
+        "title": "顺化小学曾设址于温氏宗祠内办学，宗祠后获列为",
+        "detail": "顺化小学曾设址于温氏宗祠内办学，宗祠后获列为文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/jx-p4-yc-tg-shunhua-zaojiao.jpg",
+        "caption": "铜鼓县永宁镇顺化村皂角组（铜鼓温氏宗祠）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "铜鼓温氏宗祠文物及实地踏勘纪实",
+        "publisher": "科学网博客",
+        "date": "2025",
+        "summary": "铜鼓温氏宗祠文物及实地踏勘纪实",
+        "url": "https://blog.sciencenet.cn/blog-1251036-1497401.html",
+        "grade": "B"
+      },
+      {
+        "title": "铜鼓温氏宗祠（永宁镇顺化村皂角组）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "铜鼓温氏宗祠（永宁镇顺化村皂角组）",
+        "url": "https://www.tcmap.com.cn/landscape/124/tongguwenshizong.html",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 赣南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "清乾隆温氏宗祠建筑与文保核实",
+        "source": "科学网踏勘纪实及博雅地名网文物库",
+        "status": "已核原文",
+        "detail": "确认铜鼓温氏宗祠坐落于永宁镇顺化村皂角组，建于1781—1783年，三进两天井土木结构，系文物保护单位。",
+        "url": "https://blog.sciencenet.cn/blog-1251036-1497401.html"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "jx-p4-yc-sg-jingtou-wenjia",
+    "name": "上高县镇渡乡井头村温家组",
+    "aliases": [
+      "井头村温家组",
+      "镇渡温家"
+    ],
+    "regionPath": [
+      "江西省",
+      "宜春市",
+      "上高县",
+      "镇渡乡",
+      "温家组"
+    ],
+    "city": "宜春市",
+    "district": "上高县",
+    "town": "镇渡乡",
+    "coordinates": {
+      "lng": 114.955,
+      "lat": 28.185,
+      "precision": "town",
+      "note": "镇渡乡参考坐标"
+    },
+    "clusterGroup": "赣西温氏延展带",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "江西省",
+      "宜春市",
+      "上高县",
+      "江西温氏",
+      "宜春上高",
+      "温家组",
+      "镇渡乡",
+      "P4下沉村组"
+    ],
+    "summary": "位于宜春市上高县镇渡乡井头村。工程招投标平台公开信息明载“井头村温家组污水处理站”建设项目，建设单位井头村联系人为温友根，证实温家组为实有温姓聚落。",
+    "introduction": "温家组隶属江西省宜春市上高县镇渡乡井头村，地处锦江支流丘陵农区，毗邻万载县客家聚居带。根据千里马招标网公开的农村环保基建项目信息，镇渡乡井头村推进建设“井头村温家组污水处理站”（配套污水池、砼路面及管网），且建设单位村级法定代表人/联系人即为温友根，组名与温姓村负责人双双印证井头村温家组为上高县确切存在的温姓自然聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "上高县镇渡乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属宜春上高县镇渡乡井头村以“温家”命名的自然村组，村级负责人亦姓温，世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "上高县镇渡乡井头村实施温家组污水处理站及配套",
+        "detail": "上高县镇渡乡井头村实施温家组污水处理站及配套路面管网工程。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-jx-hills.jpg",
+        "caption": "赣南红壤溪谷山村聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "井头村温家组污水处理站建设项目公告",
+        "publisher": "千里马招标网",
+        "date": "2024",
+        "summary": "井头村温家组污水处理站建设项目公告",
+        "url": "https://jx.qianlima.com/zbcontent-656158403.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 赣南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "温家组及温姓负责人核实",
+        "source": "千里马招标网拟在建项目公告",
+        "status": "已核原文",
+        "detail": "项目公告明确记载“镇渡乡井头村温家组污水处理站”，联系人温友根。",
+        "url": "https://jx.qianlima.com/zbcontent-656158403.html"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

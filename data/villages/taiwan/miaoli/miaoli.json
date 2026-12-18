@@ -942,5 +942,512 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-ml-st-chongpeng",
+    "name": "苗栗县狮潭乡温氏崇朋公派下聚落（梅县岩前城迁台支）",
+    "aliases": [
+      "苗栗縣獅潭鄉溫氏崇朋公派下",
+      "獅潭溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "狮潭乡",
+      "狮潭乡",
+      "狮潭温崇朋公派下"
+    ],
+    "city": "苗栗县",
+    "district": "狮潭乡",
+    "town": "狮潭乡",
+    "coordinates": {
+      "lng": 120.9203,
+      "lat": 24.5405,
+      "precision": "town",
+      "note": "台湾省苗栗县狮潭乡乡治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "狮潭乡",
+      "梅县岩前城",
+      "国家图书馆家谱",
+      "P4重点村档"
+    ],
+    "summary": "据台湾国家图书馆藏民国48年序《温氏崇朋公派下族谱》，原籍广东梅县岩前城来台祖温崇朋偕妻钟氏葬石井桐子坪，其孙和相公尝返梅县抄谱回台，狮潭传衍七世。",
+    "introduction": "狮潭乡位于台湾省苗栗县中部八卦力山与八角崠山之间的狭长纵谷，为典型的苗栗内山客家拓垦重镇。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0019975，美国犹他家谱学会编号1130368）典藏之民国48年（1959）六月序《温氏崇朋公派下族谱》详载：本支属梅县岩前温氏，上溯唐叔虞、上杭祖元旺公，原籍广东省梅县岩前城，来台祖温崇朋公偕妻钟氏安葬于石井（桐子坪）；其孙和相公曾专程渡海返大陆原乡梅县岩前城抄录老谱携回台湾，合总谱五十世（含来台七世），是苗栗内山脉络最完整的客家温氏跨海续谱实证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "来台祖温崇朋公偕钟氏佳城（石井桐子坪）",
+      "locationNote": "狮潭乡狮潭乡",
+      "description": "清代立葬；详载于民国48年谱序；谱载来台祖崇朋公偕妻钟氏合葬于石井（桐子坪）。"
+    },
+    "lineage": {
+      "founder": "温崇朋（来台祖，上溯上杭祖元旺公）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "梅县岩前城迁台苗栗狮潭支脉，孙辈和相公返原乡抄谱回台，保留50世总世系与7代在台传承。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅县岩前城（先世自福建上杭迁粤）",
+          "dynastyOrPeriod": "清代（至1959年已来台七世）",
+          "detail": "梅县岩前城迁台苗栗狮潭支脉，孙辈和相公返原乡抄谱回台，保留50世总世系与7代在台传承。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "来台祖温崇朋自广东梅县岩前城渡台，后偕妻钟氏",
+        "detail": "来台祖温崇朋自广东梅县岩前城渡台，后偕妻钟氏安葬石井桐子坪；其孙和相公返梅县岩前城抄谱回台。"
+      },
+      {
+        "period": "1959年（民国48年）",
+        "title": "重序《温氏崇朋公派下族谱》，录50世（含来台",
+        "detail": "重序《温氏崇朋公派下族谱》，录50世（含来台7世）；1977年微缩入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏崇朋公派下族谱》（nclfamily0019975，苗栗县狮潭乡）",
+        "publisher": "台湾国家图书馆",
+        "date": "1959",
+        "summary": "台湾地区家谱联合目录：《温氏崇朋公派下族谱》（nclfamily0019975，苗栗县狮潭乡）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1467134f80214f5bb82dcbf998b91902fDMxMDI20.puKW4tohT2YEywA21beLV3VB3K6C16_vVPpcY_PkTBk_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "狮潭崇朋公派族谱与返乡抄谱史实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0019975明载梅县岩前城温氏、来台祖崇朋公偕妻钟氏葬石井桐子坪、孙和相公返原乡抄谱回台，包含地区苗栗县狮潭乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1467134f80214f5bb82dcbf998b91902fDMxMDI20.puKW4tohT2YEywA21beLV3VB3K6C16_vVPpcY_PkTBk_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-ml-tf-rongji",
+    "name": "苗栗县头份市田寮里荣吉公派下公厅及佳城",
+    "aliases": [
+      "苗栗縣頭份鎮田寮庄榮吉公派下公廳",
+      "頭份田寮榮吉公佳城"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "田寮里",
+      "田寮庄荣吉公派下公厅"
+    ],
+    "city": "苗栗县",
+    "district": "头份市",
+    "town": "田寮里",
+    "coordinates": {
+      "lng": 120.892,
+      "lat": 24.6775,
+      "precision": "town",
+      "note": "台湾省苗栗县头份市田寮里参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "温氏公厅",
+      "温姓大族谱",
+      "P4扫盲档案"
+    ],
+    "summary": "1975年《温姓大族谱》宗祠祖堂佳城专章并列著录“苗栗县头份镇田寮庄荣吉公派下公厅”与“荣吉公派下佳城”，与同庄兆旺公派下分立公厅、共盛头份中港溪畔。",
+    "introduction": "头份市田寮里位于中港溪北岸，是苗栗温氏最为密集的客庄核心之一。除世所熟知的温殿玉尝兆旺公派下外，据台湾公共图书馆族谱数据库收录之1975年《温姓大族谱》“宗祠、祖堂、佳城”专卷明载，田寮庄同时建有“苗栗县头份镇田寮庄荣吉公派下公厅”与“苗栗县头份镇田寮庄荣吉公派下佳城”，并于世系篇单列“荣吉公渡台祖派下世系表”。荣吉公与兆旺公两大派下在田寮庄各有公厅与佳城，展现了中港溪畔温氏多支并行聚族而居的盛况。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "头份田寮庄荣吉公派下公厅暨派下佳城",
+      "locationNote": "头份市田寮里",
+      "description": "清代至民国建置；著录于1975年《温姓大族谱》；与田寮庄兆旺公派下公厅分属不同渡台祖支系。"
+    },
+    "lineage": {
+      "founder": "温荣吉（荣吉公渡台祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苗栗头份田寮庄温荣吉公渡台祖派下，单建公厅与佳城，与同庄兆旺公支并立。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客属地区（详见《温姓大族谱》荣吉公世系表）",
+          "dynastyOrPeriod": "清代",
+          "detail": "苗栗头份田寮庄温荣吉公渡台祖派下，单建公厅与佳城，与同庄兆旺公支并立。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1975年（民国64年）",
+        "title": "《温姓大族谱》专录头份镇田寮庄荣吉公派下公厅",
+        "detail": "《温姓大族谱》专录头份镇田寮庄荣吉公派下公厅、佳城及荣吉公渡台祖世系表。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温姓大族谱》目次（载苗栗县头份镇田寮庄荣吉公派下公厅及佳城）",
+        "publisher": "澎湖县图书馆/国立公共资讯图书馆族谱数据库",
+        "date": "1975",
+        "summary": "《温姓大族谱》目次（载苗栗县头份镇田寮庄荣吉公派下公厅及佳城）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      },
+      {
+        "title": "台湾华文电子书库：《温姓大族谱》（1975年版）",
+        "publisher": "台湾国家图书馆",
+        "date": "1975",
+        "summary": "台湾华文电子书库：《温姓大族谱》（1975年版）",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "荣吉公公厅及佳城核实",
+        "source": "《温姓大族谱》数位目录",
+        "status": "已核原文",
+        "detail": "专章明列“苗栗县头份镇田寮庄荣吉公派下公厅”“荣吉公派下佳城”及“荣吉公渡台祖派下世系表”。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-ml-ml-wenhehe",
+    "name": "苗栗县祭祀公业法人苗栗县温合和宗族片区",
+    "aliases": [
+      "祭祀公業法人苗栗縣温合和",
+      "苗栗溫合和祭祀公業"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "苗栗市",
+      "苗栗县辖区",
+      "祭祀公业法人温合和"
+    ],
+    "city": "苗栗县",
+    "district": "苗栗市",
+    "town": "苗栗县辖区",
+    "coordinates": {
+      "lng": 120.8214,
+      "lat": 24.5602,
+      "precision": "town",
+      "note": "台湾省苗栗县政府所在地（苗栗市）参考坐标，具体公业宗地乡镇待查县府清册"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "苗栗市",
+      "祭祀公业法人",
+      "温合和",
+      "P4扫盲档案"
+    ],
+    "summary": "完成台湾法定非营利法人登记之“祭祀公业法人苗栗县温合和”（统一编号61000891），是苗栗县境内核准法人化运作的温氏宗族祀产组织实体。",
+    "introduction": "祭祀公业为台湾传统宗族基于祭祀共同先祖、管理公田祠产而设立的习惯法财产组织，经《祭祀公业条例》施行后依法转型为“祭祀公业法人”。据台湾公开商业与非营利机关团体统一编号数据库著录，“祭祀公业法人苗栗县温合和”已完成法定立案登记（统一编号61000891），系苗栗县境内继新竹峨眉温五德之外极具代表性的温姓祭祀公业法人，见证苗栗客庄温氏宗族以公业蒸尝维系世代祭祀的组织传承。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "祭祀公业法人苗栗县温合和（公业祀产组织）",
+      "locationNote": "苗栗市苗栗县辖区",
+      "description": "传统公业延续并完成当代法人登记；合法立案登记（统编61000891）；具体享祀先祖讳名、公厅坐落与派下乡镇清册待向苗栗县民政处核补。"
+    },
+    "lineage": {
+      "founder": "待核（温合和公业享祀先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苗栗县登记在案之“祭祀公业法人苗栗县温合和”，为苗栗温氏宗族共有祀产法人。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "依法完成“祭祀公业法人苗栗县温合和”登记，获",
+        "detail": "依法完成“祭祀公业法人苗栗县温合和”登记，获编统一编号61000891。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾法人登记查询：祭祀公业法人苗栗县温合和（统一编号61000891）",
+        "publisher": "FindTW 台湾工商与法人公开资料库",
+        "date": "2026",
+        "summary": "台湾法人登记查询：祭祀公业法人苗栗县温合和（统一编号61000891）",
+        "url": "https://findtw.com/company/61000891",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "苗栗温合和祭祀公业法人登记",
+        "source": "FindTW 台湾法人公开资料库",
+        "status": "已核原文",
+        "detail": "确认存在“祭祀公业法人苗栗县温合和”，统一编号61000891。",
+        "url": "https://findtw.com/company/61000891"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-ml-hl-wenku",
+    "name": "苗栗县后龙镇水尾里温窟（含秀水里地名线索）",
+    "aliases": [
+      "苗栗縣後龍鎮水尾里溫窟",
+      "溫窟"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "后龙镇",
+      "水尾里/秀水里",
+      "温窟"
+    ],
+    "city": "苗栗县",
+    "district": "后龙镇",
+    "town": "水尾里/秀水里",
+    "coordinates": {
+      "lng": 120.7644,
+      "lat": 24.6392,
+      "precision": "exact",
+      "note": "台湾地区内政部《台湾地名辞书》后龙镇水尾里温窟精确坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "后龙镇",
+      "台湾地名辞书",
+      "待核线索",
+      "P4扫盲档案"
+    ],
+    "summary": "位于苗栗县沿海后龙镇水尾里与秀水里交界处的传统聚落“温窟”，见载于官方《台湾地名辞书》；因田调仅释“窟”为洼地而未载“温”字由来，审慎列为线索。",
+    "introduction": "温窟坐落于台湾省苗栗县后龙镇外埔水尾道路以东（水尾里与秀水里交界，坐标120.7644, 24.6392）。据台湾内政部政府资料开放平台收录之《台湾地名辞书》与田野调查记录，该处原为荒凉沼泽洼地（台语称洼地为“窟”），经当地居民辛勤开垦始成良田。由于官方辞书尚未明载“温”字究竟源自温姓垦户抑或近海鱼塭（“塭”字借音），本志按严谨考证标准先予建档列为待核线索，供后续对照后龙镇志与日治土地台帐复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "后龙镇水尾里/秀水里"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苗栗海线后龙镇水尾里“温窟”官方聚落地名线索，姓氏归属尚待地方文献复核。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "《台湾地名辞书》与内政部聚落地名库登录苗栗县",
+        "detail": "《台湾地名辞书》与内政部聚落地名库登录苗栗县后龙镇水尾里“温窟”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区地名资料_聚落类（《台湾地名辞书》：苗栗县后龙镇水尾里温窟）",
+        "publisher": "台湾地区内政部（政府资料开放平台）",
+        "date": "2026",
+        "summary": "台湾地区地名资料_聚落类（《台湾地名辞书》：苗栗县后龙镇水尾里温窟）",
+        "url": "https://data.gov.tw/dataset/53677",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "后龙温窟官方聚落地名线索",
+        "source": "台湾地区内政部《台湾地名辞书》",
+        "status": "已核原文",
+        "detail": "收录后龙镇水尾里/秀水里“温窟”（120.7644, 24.6392），未明载“温”是否系温姓，列为clue线索。",
+        "url": "https://data.gov.tw/dataset/53677"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-ml-tf-chengli",
+    "name": "苗栗县头份市松口界溪十八世温承李公支（孝行传世脉络）",
+    "aliases": [
+      "苗栗縣頭份市溫承李公派下",
+      "十八世祖溫承李公孝行事蹟"
+    ],
+    "regionPath": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "头份市",
+      "头份温承李公支"
+    ],
+    "city": "苗栗县",
+    "district": "头份市",
+    "town": "头份市",
+    "coordinates": {
+      "lng": 120.9095,
+      "lat": 24.686,
+      "precision": "town",
+      "note": "台湾省苗栗县头份市市区参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "苗栗县",
+      "头份市",
+      "松口界溪温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国72年《十八世祖考谥操惠敦孝讳承李温公孝行事迹》与1975年《温姓大族谱》双证，头份市聚居原籍广东嘉应州松口界溪桂竹园下之温承李公支。",
+    "introduction": "苗栗县头份市乃中港溪流域客家温氏重镇，汇聚梅县松口界溪桂竹园下多房支派。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0025463，美国犹他家谱学会编号1390341）典藏之民国72年（1983）《十八世祖考谥操惠敦孝讳承李温公孝行事迹》详载：本支原籍广东省嘉应州松口界溪桂竹园下，以十八世温承李公（谥操惠敦孝）孝行著称乡里；1975年《温姓大族谱》忠孝义志专卷亦特辟“温公承李孝行事迹”一篇表彰其德范，是苗栗头份松口温氏极具家风文化特色的支脉。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "头份市头份市"
+    },
+    "lineage": {
+      "founder": "温承李（18世祖，谥操惠敦孝）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东梅县松口界溪桂竹园下迁居苗栗头份之温承李公支，以孝行载入《温姓大族谱》与国图家谱。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州松口界溪桂竹园下（今梅县区松口镇）",
+          "dynastyOrPeriod": "清代",
+          "detail": "广东梅县松口界溪桂竹园下迁居苗栗头份之温承李公支，以孝行载入《温姓大族谱》与国图家谱。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1975年（民国64年）",
+        "title": "《温姓大族谱》忠孝义志专篇收录“温公承李孝行",
+        "detail": "《温姓大族谱》忠孝义志专篇收录“温公承李孝行事迹”。"
+      },
+      {
+        "period": "1983年5月（民国72年）",
+        "title": "王素慧等于苗栗县头份镇面访微缩温承李公孝行事",
+        "detail": "王素慧等于苗栗县头份镇面访微缩温承李公孝行事迹谱册入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《十八世祖考谥操惠敦孝讳承李温公孝行事迹》（nclfamily0025463）",
+        "publisher": "台湾国家图书馆",
+        "date": "1983",
+        "summary": "台湾地区家谱联合目录：《十八世祖考谥操惠敦孝讳承李温公孝行事迹》（nclfamily0025463）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=257796aaab2540988b472ad1e2eace30fDM2NTE00.VerLqBnqNMcjgb79GjUjofaC_Vh_D0SuhzKr1zRzJek_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      },
+      {
+        "title": "《温姓大族谱》目次（忠孝义志载温公承李孝行事迹）",
+        "publisher": "澎湖县图书馆/国立公共资讯图书馆族谱数据库",
+        "date": "1975",
+        "summary": "《温姓大族谱》目次（忠孝义志载温公承李孝行事迹）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "头份温承李公孝行谱册核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0025463载始祖承李公、原籍广东嘉应州松口界溪桂竹园下、苗栗县头份镇。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=257796aaab2540988b472ad1e2eace30fDM2NTE00.VerLqBnqNMcjgb79GjUjofaC_Vh_D0SuhzKr1zRzJek_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "全台大族谱孝行专篇互证",
+        "source": "《温姓大族谱》数位目录",
+        "status": "已核原文",
+        "detail": "1975年《温姓大族谱》专篇收载“温公承李孝行事迹”。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "隆德县",
     "town": "温堡乡",
     "coordinates": {
-      "lng": 105.91,
-      "lat": 35.42,
-      "precision": "town",
-      "note": "隆德县温堡乡飞地温堡村示意坐标，未核村委会精确点位，请勿用于导航。"
+      "lng": 105.9616,
+      "lat": 35.45335,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温堡 · ID 1791545）"
     },
     "clusterGroup": "宁夏六盘山温氏",
     "dialectGroup": "待考",
@@ -100,7 +100,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "nx-gy-pywg",
@@ -120,10 +120,10 @@
     "district": "彭阳县",
     "town": "古城镇",
     "coordinates": {
-      "lng": 106.56,
-      "lat": 35.91,
-      "precision": "town",
-      "note": "彭阳县古城镇温沟村示意坐标，未核村委会精确定位，请勿用于导航。"
+      "lng": 106.493,
+      "lat": 35.8484,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温沟 · ID 10203726）"
     },
     "clusterGroup": "宁夏六盘山温氏",
     "dialectGroup": "待考",
@@ -195,6 +195,220 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nx-p4-gy-xj-wentangcun",
+    "name": "固原市西吉县什字乡温唐村",
+    "aliases": [
+      "温唐村",
+      "温唐"
+    ],
+    "regionPath": [
+      "宁夏回族自治区",
+      "固原市",
+      "西吉县",
+      "什字乡",
+      "温唐村"
+    ],
+    "city": "固原市",
+    "district": "西吉县",
+    "town": "什字乡",
+    "coordinates": {
+      "lng": 105.955084,
+      "lat": 35.760088,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（宁夏固原市西吉县什字乡温唐村）"
+    },
+    "clusterGroup": "青宁新藏温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "宁夏回族自治区",
+      "固原市",
+      "西吉县",
+      "六盘山温氏",
+      "空白县破零",
+      "建制行政村",
+      "P4重点村档"
+    ],
+    "summary": "位于宁夏回族自治区固原市西吉县南部什字乡，六盘山西麓葫芦河流域，系国家统计局正式建制行政村（编码640422208207），实现西吉县破零。",
+    "introduction": "温唐村隶属宁夏回族自治区固原市西吉县什字乡，国家统计局12位区划代码为640422208207，并获 GeoNames 中国地名数据库（7349949）精确坐标收录。该村地处六盘山西麓黄土丘陵沟壑区，南距隆德县温堡乡温堡村仅约三十三公里，东与彭阳县古城镇温沟村隔六盘山相望。西吉、隆德、彭阳一带明清同属固原州与静宁州交界农耕区，温唐村以温、唐二姓联名立村，与温堡村、温沟村共同构成宁南六盘山麓清晰的温氏聚落三角，具体温姓支脉迁入时代待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西吉县什字乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温唐村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属宁夏回族自治区固原市西吉县什字乡管辖范围",
+        "detail": "属宁夏回族自治区固原市西吉县什字乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qingzang-xin.jpg",
+        "caption": "西北河湟绿洲乡村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "什字乡行政区划与下辖建制村名录（国家统计局区划代码 640422208207）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "什字乡行政区划与下辖建制村名录（国家统计局区划代码 640422208207）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BB%80%E5%AD%97%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温唐村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温唐村",
+        "url": "https://www.geonames.org/7349949",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《什字乡》条目",
+        "status": "已核原文",
+        "detail": "核定宁夏回族自治区固原市西吉县什字乡下辖正式建制村“温唐村”，国家统计局12位区划代码为 640422208207。",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BB%80%E5%AD%97%E4%B9%A1"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温唐村”，坐标 (105.955084, 35.760088)，与西吉县什字乡空间方位吻合。",
+        "url": "https://www.geonames.org/7349949"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nx-p4-gy-yz-wenziwan",
+    "name": "固原市原州区炭山乡片区温子湾",
+    "aliases": [
+      "温子湾",
+      "固原温子湾"
+    ],
+    "regionPath": [
+      "宁夏回族自治区",
+      "固原市",
+      "原州区",
+      "炭山乡",
+      "温子湾"
+    ],
+    "city": "固原市",
+    "district": "原州区",
+    "town": "炭山乡",
+    "coordinates": {
+      "lng": 106.4724,
+      "lat": 36.48347,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（固原市原州区北部炭山乡片区）"
+    },
+    "clusterGroup": "青宁新藏温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "宁夏回族自治区",
+      "固原市",
+      "原州区",
+      "六盘山温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于宁夏回族自治区固原市原州区北境清水河谷丘陵带炭山乡片区，银昆高速沿线，系GeoNames实录自然村，实现原州区破零。",
+    "introduction": "温子湾坐落于宁夏回族自治区固原市原州区最北端炭山乡高台与银昆高速沿线黄土丘陵沟谷，北接吴忠市同心县。原州区古为明代九边重镇固原卫治所，清水河谷历来是关中、陇东通往宁夏平原的南北咽喉，明代屯田军户与清代移民在沿线沟湾聚居成村。本聚落见录于 GeoNames 中国地名数据库（7515637），串联起南侧隆德温堡、彭阳温沟、西吉温唐与北侧同心温家滩的宁夏温氏南北分布带，具体温姓渊源待进一步实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原州区炭山乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温子湾”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属宁夏回族自治区固原市原州区炭山乡管辖范围",
+        "detail": "属宁夏回族自治区固原市原州区炭山乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qingzang-xin.jpg",
+        "caption": "西北河湟绿洲乡村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "炭山乡政区概况（宁夏回族自治区固原市原州区）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "炭山乡政区概况（宁夏回族自治区固原市原州区）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%82%AD%E5%B1%B1%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温子湾",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温子湾",
+        "url": "https://www.geonames.org/7515637",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温子湾”，坐标 (106.4724, 36.48347)，与原州区炭山乡空间方位吻合。",
+        "url": "https://www.geonames.org/7515637"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

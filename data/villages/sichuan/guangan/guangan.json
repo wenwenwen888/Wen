@@ -17,10 +17,10 @@
     "district": "岳池县",
     "town": "石垭镇",
     "coordinates": {
-      "lng": 106.512,
-      "lat": 30.506,
-      "precision": "town",
-      "note": "广安市岳池县石垭镇温家堡社区（镇政府驻地）区域示意点，请勿用于导航。"
+      "lng": 106.49229,
+      "lat": 30.47232,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家堡社区 · ID 12526302）"
     },
     "clusterGroup": "广安岳池实名温姓社区聚落",
     "dialectGroup": "待考",
@@ -99,7 +99,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-ga-ls-wjw",
@@ -318,5 +318,373 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-ga-gaq-wjf",
+    "name": "四川省广安市广安区虎城乡双河村温家坟",
+    "aliases": [
+      "虎城双河温家坟"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "虎城乡",
+      "虎城乡双河村温家坟"
+    ],
+    "city": "广安市",
+    "district": "广安区",
+    "town": "虎城乡",
+    "coordinates": {
+      "lng": 106.7621,
+      "lat": 30.5214,
+      "precision": "town",
+      "note": "广安市广安区虎城乡双河村参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "巴蜀温氏",
+      "华蓥山西麓",
+      "自然村落",
+      "P4扫村档案"
+    ],
+    "summary": "“亿个村”乡村地名库明确收录广安市广安区虎城乡双河村下辖及周边地名“温家坟”，系华蓥山西麓丘陵区确凿温姓祖茔聚落地标。",
+    "introduction": "虎城乡双河村位于广安市广安区东北部华蓥山前浅丘地带（部分区划后属前锋/广安片区沿革）。据乡村地名平台“亿个村（yigecun.com）”明确收录，双河村周边自然地名包含“温家坟”，表明清代以来当地曾有温氏家族择地建茔、世居耕读。与广安区白马乡、白市镇温家溪共同构成广安丘陵区密集的温氏地名群落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "广安区虎城乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广安虎城乡双河村温姓祖茔聚落，具体支系待结合《广安州新志》及当地宗亲核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "“亿个村”地名库收录广安区虎城乡双河村“温家",
+        "detail": "“亿个村”地名库收录广安区虎城乡双河村“温家坟”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省广安市广安区虎城乡双河村周边地点（含温家坟）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省广安市广安区虎城乡双河村周边地点（含温家坟）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0b9YQVmbZ3z4sYxGIIVAf0HAV_cEb-KlxDBSqRAu2EzMFWof6R1CZPcMU0Y6oiajTozaFz0sZwViFug2J6Ey9-E0dNLipDd0omSeB-T_zHBxQE4MqBWknJBWJRHCpoF-ZRyGXFWCHNu3PZ5lZRXLK_WRZsw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "自然地名建档",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录广安区虎城乡双河村温家坟。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0b9YQVmbZ3z4sYxGIIVAf0HAV_cEb-KlxDBSqRAu2EzMFWof6R1CZPcMU0Y6oiajTozaFz0sZwViFug2J6Ey9-E0dNLipDd0omSeB-T_zHBxQE4MqBWknJBWJRHCpoF-ZRyGXFWCHNu3PZ5lZRXLK_WRZsw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ga-gaq-bs",
+    "name": "四川省广安市广安区白市镇碑垭村温家溪（暨代市镇新观村段）",
+    "aliases": [
+      "白市碑垭温家溪",
+      "代市新观温家溪"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "白市镇",
+      "白市镇碑垭村温家溪"
+    ],
+    "city": "广安市",
+    "district": "广安区",
+    "town": "白市镇",
+    "coordinates": {
+      "lng": 106.7982,
+      "lat": 30.4895,
+      "precision": "town",
+      "note": "广安市广安区白市镇碑垭村（毗邻代市镇新观村）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "巴蜀温氏",
+      "溪谷聚落",
+      "跨镇水系",
+      "P4扫村档案"
+    ],
+    "summary": "“亿个村”地名库分别收录广安区白市镇碑垭村及代市镇新观村（今属前锋区）周边地名“温家溪”，区别于既有白马乡温家溪，呈现沿溪多村联属的温氏水系地名带。",
+    "introduction": "白市镇碑垭村与代市镇新观村地处广安东部华蓥山西侧浅丘（2013年区划调整后代市划归前锋区）。不同于既有广安区西部白马乡温家溪，“亿个村（yigecun.com）”两处独立行政村条目同步收录了白市镇碑垭村与代市镇新观村交界溪谷的“温家溪”地名，印证清代以来温氏在广安东部溪谷沿线聚居耕作的广泛分布。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "广安区白市镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "白市镇碑垭村与代市镇新观村交界溪谷温家溪聚落，与白马乡温家溪分处不同流域段。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "“亿个村”同步收录广安白市镇碑垭村及代市镇新",
+        "detail": "“亿个村”同步收录广安白市镇碑垭村及代市镇新观村“温家溪”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省广安市广安区白市镇碑垭村周边地点（含温家溪）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省广安市广安区白市镇碑垭村周边地点（含温家溪）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcKKZxKzlvPGRVfH7xZtWU7pGziegyhCcB7_HZC3gDrrpDCZtTSNLIXpntzJW5Y4lgrGGJ4NappRQSmtnPB_3L6_fLZK767KQBFNwJkuy88zma_BggKyMihymzo74fpw0fWC-y8BOM_j9F__uXzUAAVmRh3g==",
+        "grade": "A"
+      },
+      {
+        "title": "四川省广安市代市镇新观村周边地点（含温家溪）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省广安市代市镇新观村周边地点（含温家溪）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9g4WTyy1co8fLzOx8LU21hmyTxO4_9epqAKgd9vFHpqSto-Y5-WRa6OkFlctqCFVPRwYjT2_GZEWhSEfFq32MfuqDmu-g8-Gs34ms8b0X_JUaq6MkyKE4mfSzojyYDS1zGbGRXRUQG63bojgEGfnheY-1Tg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "双村交叉地名实证",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "白市镇碑垭村与代市镇新观村两条独立村情页面均收录“温家溪”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcKKZxKzlvPGRVfH7xZtWU7pGziegyhCcB7_HZC3gDrrpDCZtTSNLIXpntzJW5Y4lgrGGJ4NappRQSmtnPB_3L6_fLZK767KQBFNwJkuy88zma_BggKyMihymzo74fpw0fWC-y8BOM_j9F__uXzUAAVmRh3g=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ga-gaq-nh",
+    "name": "四川省广安市广安区浓洄街道（《广安州新志·氏族志》广安温氏脉络）",
+    "aliases": [
+      "古广安州氏族志温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "浓洄街道",
+      "浓洄街道古广安州城（《广安州新志·氏族志》温氏）"
+    ],
+    "city": "广安市",
+    "district": "广安区",
+    "town": "浓洄街道",
+    "coordinates": {
+      "lng": 106.6412,
+      "lat": 30.4741,
+      "precision": "town",
+      "note": "广安市广安区浓洄街道古广安州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "广安市",
+      "广安区",
+      "巴蜀温氏",
+      "古广安州",
+      "氏族志立目",
+      "P4扫村档案"
+    ],
+    "summary": "清末官修《广安州新志·氏族志》专门著录广安温氏，作为渠江流域古广安州本地定居姓氏之一载入氏族专志，与州境多处温家地名相互印证。",
+    "introduction": "浓洄街道系渠江畔古广安州老城所在，明清历为川东顺庆府属重要散州。据识典古籍本清光绪《广安州新志·氏族志》记载，广安温氏已被正式编入全州《氏族志》体系，凸显清代广安温氏在当地氏族版图中的稳定地位。该总志氏族条目与广安区白马乡、白市镇温家溪、虎城温家坟以及岳池温家堡、邻水温家湾连成完整的古广安州温氏脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "广安区浓洄街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《广安州新志·氏族志》正式著录广安温氏，统筹州境温氏氏族源流。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪年间",
+        "title": "《广安州新志·氏族志》著录广安温氏",
+        "detail": "《广安州新志·氏族志》著录广安温氏。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《广安州新志·氏族志》（广安温氏）",
+        "publisher": "识典古籍",
+        "date": "清光绪",
+        "summary": "《广安州新志·氏族志》（广安温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfhekTbdBHsWbF2hzU7VoXBux5Sf7BQJMplWI6LaeVQfwnzIIL8mZivE8MUD3yMkw71vY2NgLyKUWtV0H5jg9E7A_e8-s2u3rvqJ_RKJrGwlhxZlNSTRTYB4gujb-VahrGOL4uKKJY8KBGOQ9R-1DWuL8jEquMjqZCHQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "州志氏族实证",
+        "source": "《广安州新志·氏族志》",
+        "status": "已核原文",
+        "detail": "古籍《氏族志》明确收录广安温氏。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfhekTbdBHsWbF2hzU7VoXBux5Sf7BQJMplWI6LaeVQfwnzIIL8mZivE8MUD3yMkw71vY2NgLyKUWtV0H5jg9E7A_e8-s2u3rvqJ_RKJrGwlhxZlNSTRTYB4gujb-VahrGOL4uKKJY8KBGOQ9R-1DWuL8jEquMjqZCHQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-ga-ls-wjy",
+    "name": "四川省广安市邻水县坛同镇温家岩（温家岩古道观）",
+    "aliases": [
+      "邻水温家岩",
+      "坛同温家岩道观"
+    ],
+    "regionPath": [
+      "四川省",
+      "广安市",
+      "邻水县",
+      "坛同镇",
+      "坛同镇温家岩"
+    ],
+    "city": "广安市",
+    "district": "邻水县",
+    "town": "坛同镇",
+    "coordinates": {
+      "lng": 106.9125,
+      "lat": 30.1872,
+      "precision": "town",
+      "note": "广安市邻水县坛同镇温家岩片区参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "广安市",
+      "邻水县",
+      "巴蜀温氏",
+      "华蓥山东麓",
+      "古道观地标",
+      "P4扫村档案"
+    ],
+    "summary": "位于广安市邻水县坛同镇境内，崖畔筑有地方著名“温家岩道观”，与同镇五洞桥村温家湾相呼应，构成邻水南部坛同片区双地标温氏聚落带。",
+    "introduction": "坛同镇地处广安市邻水县南部，南接重庆长寿、渝北，属明月山与铜锣山之间的川东槽谷重镇。除既有五洞桥村温家湾（温家湾路）外，公开百科及地方宗教文化资料明确记载坛同镇另有地名“温家岩”及其“温家岩古道观”。一镇之内同时拥有“温家湾”与“温家岩”两处传统地名，生动印证清代湖广填四川以来温氏在邻水南部坛同槽谷的密集聚居。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温家岩古道观",
+      "locationNote": "邻水县坛同镇",
+      "description": "清代（待核）；地方公开资料有载；位于邻水县坛同镇温家岩，以温姓岩壁地名命名。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "邻水坛同镇温家岩片区，与同镇五洞桥村温家湾同属坛同温氏聚居片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至当代",
+        "title": "邻水县坛同镇形成“温家岩”地名及温家岩古道观",
+        "detail": "邻水县坛同镇形成“温家岩”地名及温家岩古道观。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省广安市邻水县坛同镇温家岩道观条目",
+        "publisher": "百科文史 baike.com",
+        "date": "当代",
+        "summary": "四川省广安市邻水县坛同镇温家岩道观条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTlz8WmOXpXl0cufsZD4J2zUij3LaoConymT6uuG7KRq_UE_L-H6x5hD7kz7uic8h4S4AsAAcjQzY7uBzTxblJfesvCIVM-aTp8AuAZOksHAcofTRjUSQ-T0ussB33jWDBcxlX",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "地标道观实证",
+        "source": "百科文史条目",
+        "status": "已核原文",
+        "detail": "明确记载邻水县坛同镇温家岩及温家岩古道观。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTlz8WmOXpXl0cufsZD4J2zUij3LaoConymT6uuG7KRq_UE_L-H6x5hD7kz7uic8h4S4AsAAcjQzY7uBzTxblJfesvCIVM-aTp8AuAZOksHAcofTRjUSQ-T0ussB33jWDBcxlX"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

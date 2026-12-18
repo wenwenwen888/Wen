@@ -1,0 +1,215 @@
+[
+  {
+    "id": "jl-p4-bc-da-wenjiatun",
+    "name": "白城市大安市海坨乡片区温家屯",
+    "aliases": [
+      "温家屯",
+      "大安温家屯"
+    ],
+    "regionPath": [
+      "吉林省",
+      "白城市",
+      "大安市",
+      "海坨乡",
+      "温家屯"
+    ],
+    "city": "白城市",
+    "district": "大安市",
+    "town": "海坨乡",
+    "coordinates": {
+      "lng": 123.84625,
+      "lat": 45.177434,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（大安市东南部海坨乡片区）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "白城市",
+      "大安市",
+      "闯关东温氏",
+      "地市破零",
+      "P4重点村档"
+    ],
+    "summary": "位于吉林省白城市大安市东南部海坨乡片区，是白城市域内首个获精确地理标绘证实的“温家屯”自然聚落，填补吉西松嫩平原温氏村落空白。",
+    "introduction": "温家屯坐落于吉林省白城市大安市东南部平原地带，临近大安与乾安交界农牧过渡区，属海坨乡及十达线沿线传统自然屯。大安旧称大赉，清末光绪年间放荒招垦后，大批直隶、山东闯关东移民沿嫩江与松花江平原迁入立屯。本屯以“温家屯”见录于 OpenStreetMap 开源地理数据库，经纬度明晰，标志着白城市在《中华温氏村落志》中实现零的突破。目前屯内温姓户数、迁入年代及支脉源流尚待结合大安地名志与宗亲口述进一步核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "大安市海坨乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省白城市大安市海坨乡管辖范围，地理坐标",
+        "detail": "属吉林省白城市大安市海坨乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/jl-p4-bc-da-wenjiatun.jpg",
+        "caption": "白城市大安市海坨乡片区温家屯风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "海坨乡政区概况（吉林省白城市大安市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "海坨乡政区概况（吉林省白城市大安市）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%9D%A8%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：大安市温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：大安市温家屯",
+        "url": "https://www.openstreetmap.org/node/13731617069",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于吉林省白城市大安市海坨乡一带，经纬度 (123.84625, 45.177434)。",
+        "url": "https://www.openstreetmap.org/node/13731617069"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "jl-p4-bc-tn-wenbaocun",
+    "name": "白城市洮南市福顺镇温保村",
+    "aliases": [
+      "温保村",
+      "温保屯"
+    ],
+    "regionPath": [
+      "吉林省",
+      "白城市",
+      "洮南市",
+      "福顺镇",
+      "温保村"
+    ],
+    "city": "白城市",
+    "district": "洮南市",
+    "town": "福顺镇",
+    "coordinates": {
+      "lng": 122.61134,
+      "lat": 45.39718,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（洮南市福顺镇温保村）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "白城市",
+      "洮南市",
+      "闯关东温氏",
+      "建制行政村",
+      "P4扫盲档案"
+    ],
+    "summary": "位于吉林省白城市洮南市福顺镇，系国家统计局正式建制行政村（编码220881105224），与GeoNames地名库相互印证，村名温姓渊源待考。",
+    "introduction": "温保村隶属吉林省白城市洮南市福顺镇，国家统计局统计用区划代码为220881105224，并见录于 GeoNames 中国地名数据库（编号10873811）。洮南位于科尔沁草原东缘与嫩江平原交汇处，清光绪三十年（1904年）置洮南府后，关内移民沿草原农垦带定居设屯。作为白城市境内罕见的带“温”字建制行政村，温保村已确证现存实体与精确坐标；惟“温保”二字是否确因早期温姓垦户或屯保建置得名，公开方志尚未明载，暂录为待核线索档案以备实地查证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "洮南市福顺镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温保村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省白城市洮南市福顺镇管辖范围，地理坐标",
+        "detail": "属吉林省白城市洮南市福顺镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "福顺镇行政区划与下辖建制村名录（国家统计局区划代码 220881105224）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "福顺镇行政区划与下辖建制村名录（国家统计局区划代码 220881105224）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E9%A1%BA%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温保村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温保村",
+        "url": "https://www.geonames.org/10873811",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《福顺镇》条目",
+        "status": "已核原文",
+        "detail": "核定吉林省白城市洮南市福顺镇下辖正式建制村“温保村”，国家统计局12位区划代码为 220881105224。",
+        "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E9%A1%BA%E9%95%87"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温保村”，坐标 (122.61134, 45.39718)，与洮南市福顺镇空间方位吻合。",
+        "url": "https://www.geonames.org/10873811"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  }
+]

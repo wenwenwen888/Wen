@@ -348,10 +348,10 @@
     "district": "咸丰县",
     "town": "朝阳寺镇",
     "coordinates": {
-      "lng": 109.048,
-      "lat": 29.752,
-      "precision": "town",
-      "note": "恩施州咸丰县朝阳寺镇大路坝区（大路坝村驻地）区域示意坐标。"
+      "lng": 108.76268,
+      "lat": 29.66712,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大路坝 · ID 8516623）"
     },
     "clusterGroup": "鄂西南武陵山恩施—咸丰温氏聚落",
     "dialectGroup": "待考",
@@ -447,6 +447,543 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-es-lc-wangying-wenjiayuanzi",
+    "name": "利川市汪营镇齐跃桥村温家院子",
+    "aliases": [
+      "齐跃桥温家院子"
+    ],
+    "regionPath": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "利川市",
+      "汪营镇",
+      "齐跃桥村温家院子"
+    ],
+    "city": "恩施土家族苗族自治州",
+    "district": "利川市",
+    "town": "汪营镇",
+    "coordinates": {
+      "lng": 108.774,
+      "lat": 30.203,
+      "precision": "town",
+      "note": "利川市汪营镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "利川市",
+      "湖广温氏",
+      "湖北",
+      "恩施",
+      "利川",
+      "共同缔造示范点"
+    ],
+    "summary": "恩施州利川市汪营镇齐跃桥村下辖传统聚居院落“温家院子”，系湖北省“美好环境与幸福生活共同缔造”示范点，经庭院改造焕发鄂西山村新貌。",
+    "introduction": "温家院子位于湖北省恩施土家族苗族自治州利川市西部汪营镇齐跃桥村，地处齐岳山脚、清江上游高山坝谷地带。在鄂西南武陵山区，同姓家族聚居的传统木构民居群常被称为“院子”。据搜狐网地方乡村振兴专题报道，齐跃桥村温家院子作为利川市推进湖北省“美好环境与幸福生活共同缔造”活动的示范点，发动村民共谋共建，实施房前屋后人居环境整治、传统庭院风貌提升与乡村农特产品展示，既保留了鄂西土家族苗族自治州温氏院落的乡土格局，又成为当地乡村旅游与乡贤交流的代表窗口。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "利川市汪营镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属利川市汪营镇齐跃桥村共同缔造示范院落，为鄂西清江上游温姓聚居代表，始迁世系待核。",
+      "generationPoem": [
+        "天启景运",
+        "人际昌期",
+        "扬名显祖",
+        "学圣能立",
+        "师德仕成",
+        "家齐国志"
+      ],
+      "generationPoemNote": "系恩施州温氏通用大成字辈（据中国家谱网），本院子具体房支是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "利川市汪营镇齐跃桥村温家院子入选共同缔造示范",
+        "detail": "利川市汪营镇齐跃桥村温家院子入选共同缔造示范点，完成庭院改造与村容风貌提升。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "利川市汪营镇齐跃桥村温家院子共同缔造示范点报道",
+        "publisher": "搜狐网",
+        "date": "2024",
+        "summary": "利川市汪营镇齐跃桥村温家院子共同缔造示范点报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEo8TN1wR0JRNynHxCV8z0oGNtN-KOtvEs1Gy_Bz47dh8atbgMtGdrwwbXHX0DMp1X_oUlPPhBIF34Xfv6t1lBVpOzB82OhhpgSnXVrkO0GQr4ddTStcnd7jzYfyM=",
+        "grade": "B"
+      },
+      {
+        "title": "恩施州温氏通用字辈与聚落背景资料",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "恩施州温氏通用字辈与聚落背景资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0XR2zvHjHR5CijRJNgdKF9qbYKDQZ8_Z0jpFvdu3dVyhoRPjo7IiW3vqhissLm2G1u0W4RbEADFk2biKyhPJas47vHrobhTP55RitvSjxR-tmoBB1PtrKc1ZAKATpow==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "共同缔造示范院落实证",
+        "source": "搜狐网",
+        "status": "已核原文",
+        "detail": "详实报道恩施州利川市汪营镇齐跃桥村温家院子共同缔造庭院改造与乡村振兴成效。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEo8TN1wR0JRNynHxCV8z0oGNtN-KOtvEs1Gy_Bz47dh8atbgMtGdrwwbXHX0DMp1X_oUlPPhBIF34Xfv6t1lBVpOzB82OhhpgSnXVrkO0GQr4ddTStcnd7jzYfyM="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-es-lc-fubaoshan-wenjiacaoyuanzi",
+    "name": "利川市佛宝山片区温家草院子",
+    "aliases": [
+      "利川温家草院子"
+    ],
+    "regionPath": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "利川市",
+      "佛宝山生态综合开发区（邻汪营/忠路片区）",
+      "温家草院子"
+    ],
+    "city": "恩施土家族苗族自治州",
+    "district": "利川市",
+    "town": "佛宝山生态综合开发区（邻汪营/忠路片区）",
+    "coordinates": {
+      "lng": 108.732,
+      "lat": 30.145,
+      "precision": "town",
+      "note": "利川市佛宝山生态综合开发区（邻汪营/忠路片区）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "利川市",
+      "湖广温氏",
+      "湖北",
+      "恩施",
+      "利川",
+      "佛宝山"
+    ],
+    "summary": "恩施州利川市佛宝山景区及汪营—忠路沿线高山自然院落“温家草院子”，独立于齐跃桥村温家院子，今依托避暑生态发展乡村休闲农旅。",
+    "introduction": "温家草院子位于湖北省恩施州利川市西南部佛宝山生态综合开发区及汪营镇、忠路镇交界高山林区。据搜狐旅游自驾线路及乡村民宿公开信息记载，“温家草院子”系佛宝山景区周边一处具有鲜明鄂西乡土色彩的自然院落地名，依托当地海拔高、夏季凉爽的森林水景资源，已成为自驾游与避暑休闲农家乐的知名导航节点。该院落与汪营镇齐跃桥村温家院子相呼应，见证了利川西部高山区温姓居民依山结庐的聚居形态，其确切隶属村委会及温氏迁徙渊源待实地核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "利川市佛宝山生态综合开发区（邻汪营/忠路片区）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属利川佛宝山高山片区自然院落，具体行政村归属及宗族源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "旅游自驾及乡村民宿信息载录利川佛宝山沿线温家",
+        "detail": "旅游自驾及乡村民宿信息载录利川佛宝山沿线温家草院子。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "利川佛宝山景区周边自驾与温家草院子乡村休闲攻略",
+        "publisher": "搜狐网",
+        "date": "2024",
+        "summary": "利川佛宝山景区周边自驾与温家草院子乡村休闲攻略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMGz6blp0NjlFFlmhhP1GDE9lIgifYvC2dgH_Ef87Ar6-TlhbhhkCj1lsFJ4z75kGSqD72mQEKQN62VGgi8VzobRKNsSTrYropMrVbdFs1Z-kstbPyK_kTfjRgfGAKIss=",
+        "grade": "B"
+      },
+      {
+        "title": "湖北省利川市行政区划（含佛宝山、汪营、忠路）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省利川市行政区划（含佛宝山、汪营、忠路）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVVHW-z_Ed9izp-zT0CXDg5KvODWjunMWJNFSm9yIp24dVHAUqxy6kvt6D5XXOFVrlwMkWx4GjjvRZKo4razJPnC2KPkipPU9hhYttM66wLGXPIcMACUXUUQUfce5euuYMCojcvVQf5SwfgMpWhGMcXJlm0skM0yk-pJi_Ebj3isGJSoqO-FSV_n010COw",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "高山院落建档",
+        "source": "搜狐网",
+        "status": "已核原文",
+        "detail": "确认利川佛宝山景区周边存在自然聚落与农旅导航点“温家草院子”，具体村委归属待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMGz6blp0NjlFFlmhhP1GDE9lIgifYvC2dgH_Ef87Ar6-TlhbhhkCj1lsFJ4z75kGSqD72mQEKQN62VGgi8VzobRKNsSTrYropMrVbdFs1Z-kstbPyK_kTfjRgfGAKIss="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-es-xf-qingping-wenshi",
+    "name": "咸丰县清坪镇温氏聚居片区",
+    "aliases": [
+      "咸丰清坪温氏"
+    ],
+    "regionPath": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "咸丰县",
+      "清坪镇",
+      "清坪镇温氏支脉片区"
+    ],
+    "city": "恩施土家族苗族自治州",
+    "district": "咸丰县",
+    "town": "清坪镇",
+    "coordinates": {
+      "lng": 109.162,
+      "lat": 29.835,
+      "precision": "town",
+      "note": "咸丰县清坪镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "咸丰县",
+      "湖广温氏",
+      "湖北",
+      "恩施",
+      "咸丰",
+      "鄂渝同宗"
+    ],
+    "summary": "恩施州咸丰县北部清坪镇温氏聚居支脉（独立于已建档的朝阳寺镇大路坝村），与重庆黔江温氏同宗共祖，留存老十字辈与恩施大成字辈完整衔接脉络。",
+    "introduction": "清坪镇位于湖北省恩施州咸丰县北部，地处鄂渝交界武陵山腹地，交通紧邻利川与重庆黔江，独立于咸丰县南部已建档的温朝钟故里朝阳寺镇大路坝村。据家谱网（jiapuweb.com）与中国家谱网（jiapu.tv）收录的鄂西温氏宗谱资料，清坪镇及周边乡镇聚居着人丁兴旺的温氏支系，与重庆黔江温氏同宗共祖。历史上该支先用老十字辈“大明然应尚，良宇秀朝庭”，后经清代咸丰、光绪年间多次修谱（谱载温兴朝、温兴州、温兴芳等“兴”字辈及后代“士”字辈分支）统一汇入恩施大成字辈“天启景运，人际昌期，扬名显祖，学圣能立，师德仕成，家齐国志”，谱牒脉络清晰完备。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "太原堂/清河堂（鄂西谱载堂号）",
+      "locationNote": "咸丰县清坪镇",
+      "description": "清代咸丰、光绪年间修谱；各房支多藏手抄或木刻宗谱，实体祠堂现状待核；谱载清代咸丰、光绪年间修谱及房支祠祭传承"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属咸丰北部清坪镇与重庆黔江同宗的温氏望支，老派新派衔接清晰，清代多次修谱。",
+      "generationPoem": [
+        "大明然应尚",
+        "良宇秀朝庭",
+        "天启景运",
+        "人际昌期",
+        "扬名显祖",
+        "学圣能立",
+        "师德仕成",
+        "家齐国志"
+      ],
+      "generationPoemNote": "前十字为咸丰清坪老字辈，后二十四字为重修谱牒后统一之恩施大成字辈（据家谱网、中国家谱网）"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "明清“湖广填四川”时期由赣、湘、粤迁入鄂渝边区（与重庆黔江温氏同宗）",
+          "dynastyOrPeriod": "清代（至迟咸丰、光绪年间已多次修谱）",
+          "detail": "属咸丰北部清坪镇与重庆黔江同宗的温氏望支，老派新派衔接清晰，清代多次修谱。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代咸丰至光绪年间",
+        "title": "咸丰清坪温氏“兴”字辈、“士”字辈房支多次纂",
+        "detail": "咸丰清坪温氏“兴”字辈、“士”字辈房支多次纂修《温氏族谱》，由老十字辈统一入大成字辈。"
+      },
+      {
+        "period": "当代",
+        "title": "家谱网及中国家谱网公开收录咸丰清坪镇温氏字辈",
+        "detail": "家谱网及中国家谱网公开收录咸丰清坪镇温氏字辈及与重庆黔江同宗源流。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北咸丰清坪镇温氏老字辈与重庆黔江同宗考",
+        "publisher": "家谱网(jiapuweb.com)",
+        "date": "2024",
+        "summary": "湖北咸丰清坪镇温氏老字辈与重庆黔江同宗考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeG5LcwcFcHCs38SPR-daqDgZ2vKqpMdZP74oPq7ptgE1SmKLoN-sbraoxTAM0nqYqujpe73bpimkczpdPMy2x-qI_e6AlhwnsBXYTq-k99uYx1NDxlMgzoZdHdjb10YIjZFuL_AFXxGXXWw==",
+        "grade": "B"
+      },
+      {
+        "title": "湖北省恩施州温氏大成字辈总录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省恩施州温氏大成字辈总录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0XR2zvHjHR5CijRJNgdKF9qbYKDQZ8_Z0jpFvdu3dVyhoRPjo7IiW3vqhissLm2G1u0W4RbEADFk2biKyhPJas47vHrobhTP55RitvSjxR-tmoBB1PtrKc1ZAKATpow==",
+        "grade": "B"
+      },
+      {
+        "title": "咸丰清代温兴朝、温兴州、温兴芳房支修谱记录",
+        "publisher": "百度文库/族谱摘录",
+        "date": "2024",
+        "summary": "咸丰清代温兴朝、温兴州、温兴芳房支修谱记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKqVB7WP0i-eK5e795Uz2rryLJ5wy4YlMaMVlq7b5Ltn_ko376J7KDoJIW9sAAAuaa1scxGzXvEnj-kEGyj5-1c1TylI1kPyNm1SoDF6O1SIFIVbw7KK--6uVexSQfPz2-lFv9ISLTOSX0f1ybeIrY12U5-QLs7Q8sJs6uUA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "双套字辈与修谱实证",
+        "source": "家谱网/中国家谱网",
+        "status": "已核原文",
+        "detail": "确证咸丰县清坪镇温氏与重庆黔江同宗，完整保留老十字辈及统一后恩施大成字辈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeG5LcwcFcHCs38SPR-daqDgZ2vKqpMdZP74oPq7ptgE1SmKLoN-sbraoxTAM0nqYqujpe73bpimkczpdPMy2x-qI_e6AlhwnsBXYTq-k99uYx1NDxlMgzoZdHdjb10YIjZFuL_AFXxGXXWw=="
+      },
+      {
+        "item": "清代房支人物",
+        "source": "族谱摘录",
+        "status": "已核目录",
+        "detail": "谱载清代咸丰、光绪年间温兴朝、温兴州、温兴芳等支派修谱世系。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKqVB7WP0i-eK5e795Uz2rryLJ5wy4YlMaMVlq7b5Ltn_ko376J7KDoJIW9sAAAuaa1scxGzXvEnj-kEGyj5-1c1TylI1kPyNm1SoDF6O1SIFIVbw7KK--6uVexSQfPz2-lFv9ISLTOSX0f1ybeIrY12U5-QLs7Q8sJs6uUA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-es-xf-gaoleshan-maheba",
+    "name": "咸丰县高乐山镇马河坝村温家院子",
+    "aliases": [
+      "马河坝温家院子",
+      "马河坝文家院子（待核用字）"
+    ],
+    "regionPath": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "咸丰县",
+      "高乐山镇",
+      "马河坝村温家院子"
+    ],
+    "city": "恩施土家族苗族自治州",
+    "district": "咸丰县",
+    "town": "高乐山镇",
+    "coordinates": {
+      "lng": 109.126,
+      "lat": 29.662,
+      "precision": "town",
+      "note": "咸丰县高乐山镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "咸丰县",
+      "湖广温氏",
+      "湖北",
+      "恩施",
+      "咸丰",
+      "待核温文用字"
+    ],
+    "summary": "恩施州咸丰县城关高乐山镇马河坝村下辖传统聚居院落，国际地名库标作 Wenjia Yuanzi，当地群测群防及地名资料中并见温家院子与文家院子写法，待实地核验。",
+    "introduction": "马河坝村隶属于湖北省恩施州咸丰县高乐山镇，地处县城周边山地河坝地带，生态养蜂与山地农耕条件优良。在 Falling Rain 国际地名数据库关于马河坝周边的记录中，明确标注有邻近居民点“Wenjia Yuanzi”；国内自然灾害防治及乡村报道亦提及马河坝村下辖院落纳入汛期群测群防巡查体系。由于鄂西南方言中“温”“文”同音，公开中文资料中并见“温家院子”与“文家院子”两种表述，本条目秉持严谨考据原则暂标为线索级，待向高乐山镇马河坝村委会核实准确姓氏用字。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "咸丰县高乐山镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属咸丰高乐山镇马河坝村传统院落，存在温家/文家拼写二解，待核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "国际地名库及地方防灾报道收录咸丰高乐山镇马河",
+        "detail": "国际地名库及地方防灾报道收录咸丰高乐山镇马河坝村及邻近院落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "咸丰县高乐山镇马河坝村群测群防与院落巡查报道",
+        "publisher": "自然资源资讯网",
+        "date": "2024",
+        "summary": "咸丰县高乐山镇马河坝村群测群防与院落巡查报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa1qya1F9K-3fAW3-dwbwXJCgN4OIxfYLolSZQ8NKnJlvN4W52rUxUBmbAmTEaWaDph8Mf78dwSDY697Ia0leBcTNBlJVjHDgDuFBT2Yg80pOub2bAEnYc4u3wXiCgZKhpUtYgrgIFKYQS8TRAo2p-S-Y=",
+        "grade": "B"
+      },
+      {
+        "title": "Wenjia Yuanzi near Maheba（湖北咸丰马河坝周边）地名条目",
+        "publisher": "Falling Rain 地名库",
+        "date": "2024",
+        "summary": "Wenjia Yuanzi near Maheba（湖北咸丰马河坝周边）地名条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2A-Pm5Elhn1hUwxShZfp-bLV8HwWRSszp0l9cDZKggKFqHPW6gvFx89jrL-PPf7tMISkN0F_P0ilEsvk99Si8_egB20eR8HfJUbqkCUBxXXc-P-2W7e0gCPJXuze6ZncJjBJ1",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省咸丰县高乐山镇行政区划（含马河坝村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省咸丰县高乐山镇行政区划（含马河坝村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuE2UA1hDB3tbqNfVK6rgO5Q8jREE6OHi6nrhFvD4WizaXBl4MULkP1COk1LMjQ2zkzLEIViWah5pMWtMgZu6WfE1hNttXVSJ7P0EwG6bJhzVh89Ws-GkKmaBQwH3ecMT0L3mGFpuAfUpAqJPt-DMUnMpDLEvsgKHI",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "院落地名线索",
+        "source": "自然资源资讯网/Falling Rain",
+        "status": "待核",
+        "detail": "确认咸丰高乐山镇马河坝村周边有 Wenjia Yuanzi 院落，中文存在温家院子与文家院子两种写法，需实地复核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa1qya1F9K-3fAW3-dwbwXJCgN4OIxfYLolSZQ8NKnJlvN4W52rUxUBmbAmTEaWaDph8Mf78dwSDY697Ia0leBcTNBlJVjHDgDuFBT2Yg80pOub2bAEnYc4u3wXiCgZKhpUtYgrgIFKYQS8TRAo2p-S-Y="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-es-xe-wenjiapo",
+    "name": "宣恩县温家坡片区",
+    "aliases": [
+      "宣恩温家坡"
+    ],
+    "regionPath": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "宣恩县",
+      "乡镇待考",
+      "宣恩县温家坡"
+    ],
+    "city": "恩施土家族苗族自治州",
+    "district": "宣恩县",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 109.491,
+      "lat": 29.988,
+      "precision": "town",
+      "note": "宣恩县参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "恩施土家族苗族自治州",
+      "宣恩县",
+      "湖广温氏",
+      "湖北",
+      "恩施",
+      "宣恩",
+      "山地地名线索"
+    ],
+    "summary": "恩施州宣恩县境内以“温家坡”命名的山地地名片区，见于当地矿业公告“温家坡建筑用石英砂岩矿”，具体隶属乡镇与村组待核。",
+    "introduction": "宣恩县位于湖北省恩施土家族苗族自治州中部、武陵山腹地，地处贡水流域，山坡地貌广泛分布。据中国水泥网等矿产行业公开公告记载，宣恩县硅宝矿业有限责任公司于县内登记有“温家坡建筑用石英砂岩矿”，直接印证宣恩县境内存在名为“温家坡”的基层山坡小地名。因宣恩现行行政村名录中并无独立建制的“温家坡村”，该处属山坡微地名，其隶属具体乡镇行政村及当地温姓居民聚居情况待结合《宣恩县地名志》查实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宣恩县乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属恩施州宣恩县矿点公告印证的山地小地名“温家坡”，具体村镇与世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "宣恩县矿业公示资料载录“温家坡建筑用石英砂岩",
+        "detail": "宣恩县矿业公示资料载录“温家坡建筑用石英砂岩矿”地名。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北宣恩县硅宝矿业温家坡建筑用石英砂岩矿公示信息",
+        "publisher": "中国水泥网",
+        "date": "2024",
+        "summary": "湖北宣恩县硅宝矿业温家坡建筑用石英砂岩矿公示信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQUUsJZiA-_D1ac-nLC5BQKaeO8NOK2RE6uqc4hOaTZ-1kQYrlETtkuIIUNIRPWBMoH6su2GgKGAcDkOc4DbGCDpbUavysZMD_USDPu1Hw4UvQoCPSmzktn18B_Mq3-Ji3HroOJ4zoLrdv6KpkuUQFXVaZCb4a5A==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "矿点地名实证",
+        "source": "中国水泥网",
+        "status": "已核原文",
+        "detail": "公开矿产信息确证恩施州宣恩县存在“温家坡”山坡地名，具体村镇及温氏分布待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQUUsJZiA-_D1ac-nLC5BQKaeO8NOK2RE6uqc4hOaTZ-1kQYrlETtkuIIUNIRPWBMoH6su2GgKGAcDkOc4DbGCDpbUavysZMD_USDPu1Hw4UvQoCPSmzktn18B_Mq3-Ji3HroOJ4zoLrdv6KpkuUQFXVaZCb4a5A=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

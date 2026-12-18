@@ -132,10 +132,10 @@
       "温寺村"
     ],
     "coordinates": {
-      "lng": 119.873,
-      "lat": 31.868,
-      "precision": "town",
-      "note": "定位于常州市新北区罗溪镇东部温寺村区域，紧邻常州航空产业园，邮编213136。"
+      "lng": 119.82509,
+      "lat": 31.9176,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温寺村 · ID 11617958）"
     },
     "clusterGroup": "苏南江南温氏群落",
     "dialectGroup": "待考",
@@ -213,7 +213,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/js-p3-cz-xb-wensicun.jpg",
@@ -322,5 +322,113 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "js-p4-cz-ly-wengangshan",
+    "name": "常州市溧阳市戴埠镇洋桥·温岗山",
+    "aliases": [
+      "温岗山",
+      "戴埠洋桥温岗山"
+    ],
+    "regionPath": [
+      "江苏省",
+      "常州市",
+      "溧阳市",
+      "戴埠镇",
+      "温岗山"
+    ],
+    "city": "常州市",
+    "district": "溧阳市",
+    "town": "戴埠镇",
+    "coordinates": {
+      "lng": 119.489,
+      "lat": 31.302,
+      "precision": "town",
+      "note": "常州市溧阳市戴埠镇参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "常州市",
+      "溧阳市",
+      "苏皖温氏",
+      "江苏",
+      "常州",
+      "溧阳",
+      "苏浙皖交界"
+    ],
+    "summary": "江苏省常州市溧阳市戴埠镇洋桥片区丘陵地名聚落，见载于国家税务总局江苏省税务局基层纳税人地址公示及地方文旅地名资料，紧邻苏皖交界广德片区。",
+    "introduction": "温岗山位于江苏省常州市溧阳市南部山区戴埠镇洋桥一带，地处天目山余脉苏浙皖三省交界丘陵地带。该地名同时见于国家税务总局江苏省税务局公开的常州溧阳基层涉税地址记录（明确写作“戴埠镇洋桥温岗山”）以及溧阳地方旅游地理资料。戴埠镇西南即接壤安徽省宣城市广德市，与广德誓节温村、四合温村、杨滩温家湾及温家冲一山相隔，呈现跨省丘陵山地温姓地名连续分布的地理格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "溧阳市戴埠镇",
+      "description": "待核；丘陵自然地片与山村聚落，暂未见独立温氏宗祠记载。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "常州溧阳戴埠南山丘陵带温姓相关地名聚落，地理上与皖南广德温氏村落群隔山相邻。",
+      "generationPoem": [],
+      "generationPoemNote": "待核溧阳南山丘陵温姓移民来源（含清末民初浙皖闽赣客民迁入线索）。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "国家税务总局江苏省税务局公示信息与溧阳地方地",
+        "detail": "国家税务总局江苏省税务局公示信息与溧阳地方地理资料均记载“戴埠镇洋桥温岗山”地址实体。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家税务总局江苏省税务局常州溧阳涉税地址公示（含戴埠镇洋桥温岗山）",
+        "publisher": "国家税务总局江苏省税务局",
+        "date": "2023",
+        "summary": "国家税务总局江苏省税务局常州溧阳涉税地址公示（含戴埠镇洋桥温岗山）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtW9d2MU1cqYwFZInlGCUn7rXtAYI5A8-CjZEMc6t-8CfbL21O6ew6trSS0iko3-odTyFfe5nzEVstvkwQJoosV0VJgvC8zcjvhaAvAmu9LYpchHq2wn40rJshiXnvAWrdyXZunTvPbknCJ44axiujWd11vGF6EdHxTxxmDjqKRjaA0m_NZom6Vygd0W9nVv382Sjq9GvqRkNiIoTfGmVa9aMbyXeA721SXA==",
+        "grade": "A"
+      },
+      {
+        "title": "溧阳市戴埠镇温岗山地方地理资料",
+        "publisher": "欣欣旅游网",
+        "date": "2023",
+        "summary": "溧阳市戴埠镇温岗山地方地理资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8DLsqm4tGvCKzgg1XPwtm4JoVLoL5S1GyhDemz7HlKV3g5pWBgV6yYPJ6jULiwtUNgT9bZCNornsN06zdqghRbB1c6pcsTOVFkCkfAg7NxxUEw2ulrcqwgw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "官方政务地址核实",
+        "source": "国家税务总局江苏省税务局",
+        "status": "已核原文",
+        "detail": "政务公开记录中明确出现“溧阳市戴埠镇洋桥温岗山”地名地址。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtW9d2MU1cqYwFZInlGCUn7rXtAYI5A8-CjZEMc6t-8CfbL21O6ew6trSS0iko3-odTyFfe5nzEVstvkwQJoosV0VJgvC8zcjvhaAvAmu9LYpchHq2wn40rJshiXnvAWrdyXZunTvPbknCJ44axiujWd11vGF6EdHxTxxmDjqKRjaA0m_NZom6Vygd0W9nVv382Sjq9GvqRkNiIoTfGmVa9aMbyXeA721SXA=="
+      },
+      {
+        "item": "地方地名辅助印证",
+        "source": "欣欣旅游网",
+        "status": "已核原文",
+        "detail": "确认温岗山属常州市溧阳市戴埠镇境内地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8DLsqm4tGvCKzgg1XPwtm4JoVLoL5S1GyhDemz7HlKV3g5pWBgV6yYPJ6jULiwtUNgT9bZCNornsN06zdqghRbB1c6pcsTOVFkCkfAg7NxxUEw2ulrcqwgw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

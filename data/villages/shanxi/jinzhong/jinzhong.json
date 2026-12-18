@@ -159,10 +159,10 @@
     "district": "太谷区",
     "town": "胡村镇",
     "coordinates": {
-      "lng": 112.512,
-      "lat": 37.456,
-      "precision": "town",
-      "note": "定位至山西省晋中市太谷区胡村镇敦坊村片区乡镇级坐标。"
+      "lng": 112.57114,
+      "lat": 37.49083,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（敦坊 · ID 11443818）"
     },
     "clusterGroup": "山西晋中太谷温姓分布",
     "dialectGroup": "待考",
@@ -260,7 +260,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sx-jz-tg-dunfang.jpg",
@@ -615,10 +615,10 @@
     "district": "介休市",
     "town": "义棠镇",
     "coordinates": {
-      "lng": 111.825,
-      "lat": 36.992,
-      "precision": "town",
-      "note": "定位至晋中市介休市义棠镇温家沟村片区乡镇级坐标。"
+      "lng": 111.61129,
+      "lat": 36.90866,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家沟 · ID 11448570）"
     },
     "clusterGroup": "山西晋中介休温姓分布",
     "dialectGroup": "待考",
@@ -695,7 +695,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-jz-tg-fancun-wenjiazhuang",
@@ -716,10 +716,10 @@
     "district": "太谷区",
     "town": "范村镇",
     "coordinates": {
-      "lng": 112.696,
-      "lat": 37.362,
-      "precision": "town",
-      "note": "定位至晋中市太谷区范村镇温家庄村与彭温庄村片区乡镇级坐标。"
+      "lng": 112.99225,
+      "lat": 37.39181,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 1791473）"
     },
     "clusterGroup": "山西晋中太谷温姓分布",
     "dialectGroup": "待考",
@@ -797,7 +797,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-jz-ls-duanchun-wenjiazhuang",
@@ -907,10 +907,10 @@
     "district": "昔阳县",
     "town": "乐平镇",
     "coordinates": {
-      "lng": 113.716,
-      "lat": 37.606,
-      "precision": "town",
-      "note": "定位至晋中市昔阳县乐平镇温家庄村片区乡镇级坐标。"
+      "lng": 113.5583,
+      "lat": 37.57427,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 11443753）"
     },
     "clusterGroup": "山西晋中太行西麓温姓线索",
     "dialectGroup": "待考",
@@ -987,6 +987,1902 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-qx-wenqu",
+    "name": "晋中市祁县古县镇温曲村",
+    "aliases": [
+      "温曲村",
+      "古温曲遗址"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "古县镇",
+      "温曲村"
+    ],
+    "city": "晋中市",
+    "district": "祁县",
+    "town": "古县镇",
+    "coordinates": {
+      "lng": 112.4,
+      "lat": 37.31,
+      "precision": "town",
+      "note": "古县镇温曲村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "太原郡望",
+      "晋中祁县",
+      "宋元温氏墓群",
+      "战汉遗址",
+      "非遗武秧歌"
+    ],
+    "summary": "位于山西祁县古县镇，紧邻春秋战汉古祁县城，村内保存战国至汉代温曲遗址（出土汉“祁”字板瓦）及宋元温氏家族墓群与买地券，为太原温氏核心祖地村落。",
+    "introduction": "温曲村隶属山西省晋中市祁县古县镇，地处太原盆地南缘、春秋战汉古祁县治所附近，是海内外太原温氏极为关键的考古与历史村落。考古调查发现村内有战国至汉代温曲遗址，出土汉代“祁”字板瓦等遗物；同时发掘有宋元时期温氏家族墓群及买地券等实物铭刻，直接印证了温氏自汉晋以降绵延至宋元时期在祁县古县镇一带聚族而居、世代归葬的连续历史。当代该村还以气势雄浑的晋中传统民间艺术“温曲武秧歌”闻名三晋。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "宋元温氏家族墓群遗址",
+      "locationNote": "祁县古县镇",
+      "description": "宋元时期；考古遗址；村境发现宋元温氏家族墓群与买地券，为太原温氏祖居祁县的珍贵实物实证。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "地处西汉温何迁居太原郡祁县后的核心地域，村内宋元温氏家族墓群证实宋元时期温氏仍在此聚族生息。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡祁县（本土世居望族）",
+          "dynastyOrPeriod": "汉晋以降至宋元延续聚居",
+          "detail": "地处西汉温何迁居太原郡祁县后的核心地域，村内宋元温氏家族墓群证实宋元时期温氏仍在此聚族生息。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "战国至汉代",
+        "title": "温曲遗址形成聚落遗存，出土汉代“祁”字板瓦",
+        "detail": "温曲遗址形成聚落遗存，出土汉代“祁”字板瓦，毗邻古祁县城。"
+      },
+      {
+        "period": "宋元时期",
+        "title": "温氏家族在温曲村形成家族墓群并留存买地券等铭",
+        "detail": "温氏家族在温曲村形成家族墓群并留存买地券等铭刻实物。"
+      },
+      {
+        "period": "当代",
+        "title": "温曲村隶属祁县古县镇，传承晋中特色民间艺术“",
+        "detail": "温曲村隶属祁县古县镇，传承晋中特色民间艺术“温曲武秧歌”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-jz-qx-wenqu.jpg",
+        "caption": "晋中市祁县古县镇温曲村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "祁县温曲遗址与历史文化报道",
+        "publisher": "央视网",
+        "date": "2020",
+        "summary": "祁县温曲遗址与历史文化报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKvAojOcjJvOKoeYakJ09OLnq12e24J7-4h7o3FsQG9gOE0B73D44w9Roix1GPgSIt8Cu-ZN5fVMf9JaWzwPYQ2wIur_Sclm9xxGBTslq3vfuqR58hcgQi__Y7kKHFvpH4Gu7h9drzIVEsFxmErbPbebNcb_fT3YXRFg==",
+        "grade": "B"
+      },
+      {
+        "title": "祁县古县镇温曲村历史遗址与宋元温氏墓葬资料",
+        "publisher": "太原道",
+        "date": "2019",
+        "summary": "祁县古县镇温曲村历史遗址与宋元温氏墓葬资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoT2x0-fwfkQgv3BGxvTealCFPsaA_babg5HsXtjKFh5ivRUSW5eB4aoQ7c5tDAQJtvvEoPpmYYF-m21s53HofizsfCTeSKfghmDtRqw3NTrXWE14CnutvbGGrEw_wBrIRww==",
+        "grade": "B"
+      },
+      {
+        "title": "祁县古县镇温曲武秧歌民间艺术介绍",
+        "publisher": "中国晋剧网",
+        "date": "2021",
+        "summary": "祁县古县镇温曲武秧歌民间艺术介绍",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRYt-PCVXGqHPNJplhMYaBgV4Tdm7U1jZYP1qe3HsyU5TyqaH7cuS1cjE9SI9Y-KR-jtxL2Y5ZeYLZspnAwWMfQsYIZWv3PhEc9FTtm_lBTZtjmYpn-OUZJ4Pxpaci7G1iPA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "战汉温曲遗址",
+        "source": "央视网 / 太原道",
+        "status": "已核原文",
+        "detail": "温曲村保存战国至汉代文化遗存，曾出土汉代“祁”字板瓦。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKvAojOcjJvOKoeYakJ09OLnq12e24J7-4h7o3FsQG9gOE0B73D44w9Roix1GPgSIt8Cu-ZN5fVMf9JaWzwPYQ2wIur_Sclm9xxGBTslq3vfuqR58hcgQi__Y7kKHFvpH4Gu7h9drzIVEsFxmErbPbebNcb_fT3YXRFg=="
+      },
+      {
+        "item": "宋元温氏家族墓群",
+        "source": "太原道",
+        "status": "已核原文",
+        "detail": "考古资料记录温曲村发现宋元温氏家族墓群及买地券实物。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoT2x0-fwfkQgv3BGxvTealCFPsaA_babg5HsXtjKFh5ivRUSW5eB4aoQ7c5tDAQJtvvEoPpmYYF-m21s53HofizsfCTeSKfghmDtRqw3NTrXWE14CnutvbGGrEw_wBrIRww=="
+      },
+      {
+        "item": "温曲武秧歌民俗",
+        "source": "中国晋剧网",
+        "status": "已核原文",
+        "detail": "记录古县镇温曲村传统社火“温曲武秧歌”传承脉络。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRYt-PCVXGqHPNJplhMYaBgV4Tdm7U1jZYP1qe3HsyU5TyqaH7cuS1cjE9SI9Y-KR-jtxL2Y5ZeYLZspnAwWMfQsYIZWv3PhEc9FTtm_lBTZtjmYpn-OUZJ4Pxpaci7G1iPA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-qx-shangguxian",
+    "name": "晋中市祁县古县镇上古县村",
+    "aliases": [
+      "上古县村",
+      "古祁县治所"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "古县镇",
+      "上古县村"
+    ],
+    "city": "晋中市",
+    "district": "祁县",
+    "town": "古县镇",
+    "coordinates": {
+      "lng": 112.41,
+      "lat": 37.3,
+      "precision": "town",
+      "note": "古县镇上古县村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "太原郡望",
+      "晋中祁县",
+      "古祁县城",
+      "汉晋温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于祁县古县镇，系春秋至西晋古祁县城核心旧址之一，史载西汉温何徙居太原郡祁县，东汉温序、曹魏温恢、东晋温峤等皆以此古县为郡望根基。",
+    "introduction": "上古县村隶属山西省晋中市祁县古县镇，与相邻的下古县村共同构成春秋时期晋国置祁县后的首座县城旧址，沿用长达约八百年至西晋时期。据《新唐书·宰相世系表》及海内外温氏宗谱记载，西汉初年栒侯温疥之孙温何（或作温仁）徙居太原郡祁县，开启“太原温氏”千年望族基业。东汉护羌校尉温序、曹魏凉州刺史温恢、东晋名臣温峤及唐代温大雅、温彦博、温庭筠等均以太原祁县为祖籍地望，上古县村正是汉魏时期太原温氏所居古祁县的核心城址所在。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "祁县古县镇"
+    },
+    "lineage": {
+      "founder": "温何（汉代徙居太原郡祁县，见谱牒与正史地望）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太原温氏汉魏时期核心郡望城址，与下古县村、温曲村、会善村共同构成祁县温氏祖地文化带。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "河内温邑徙太原郡祁县",
+          "dynastyOrPeriod": "西汉时期（古祁县治所阶段）",
+          "detail": "太原温氏汉魏时期核心郡望城址，与下古县村、温曲村、会善村共同构成祁县温氏祖地文化带。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "春秋末期（前514年）",
+        "title": "晋国分祁氏之田置祁县，首任县大夫贾辛治于今上",
+        "detail": "晋国分祁氏之田置祁县，首任县大夫贾辛治于今上、下古县村一带。"
+      },
+      {
+        "period": "汉晋时期",
+        "title": "温氏先祖徙居太原郡祁县，渐成海内望族，涌现温",
+        "detail": "温氏先祖徙居太原郡祁县，渐成海内望族，涌现温序、温恢、温峤等名臣。"
+      },
+      {
+        "period": "当代",
+        "title": "上古县村为祁县古县镇行政村，保存古祁县城历史",
+        "detail": "上古县村为祁县古县镇行政村，保存古祁县城历史记忆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "古县镇（祁县）行政区划与古祁县沿革",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "古县镇（祁县）行政区划与古祁县沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7d8et0bStiA8rAvAQYpM4vlLFRliDdriKPh-6n-qU7fHimRBT__ImSY2f-ichyGecsdAB-fdV6hZR2TOV1HA4HjU4v1dXAcHNIzofjEsYVEuWWgYQjcdMnrABnSsEAl_dr4SJdmGVgARdb1Kdj1GstipfW9Oa3dZ_RcTMaQyagmyNVWA9",
+        "grade": "A"
+      },
+      {
+        "title": "太原堂温氏源流与山西祁县祖籍考",
+        "publisher": "香港温氏宗亲文献网",
+        "date": "2021",
+        "summary": "太原堂温氏源流与山西祁县祖籍考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERxHyEEpuy8rNP0_aXAvpxMtXOtw1VfW1RACWGiuX_b4Begj2g-esY5mQesjFRKHHfsBUI5g9d6F2UepUS_Wb2f53l4uoa89rnFt-ZhhZwBrvjvydAj6VJ",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "古祁县治所行政村核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认古县镇辖上古县村，为古代祁县早期治所所在。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7d8et0bStiA8rAvAQYpM4vlLFRliDdriKPh-6n-qU7fHimRBT__ImSY2f-ichyGecsdAB-fdV6hZR2TOV1HA4HjU4v1dXAcHNIzofjEsYVEuWWgYQjcdMnrABnSsEAl_dr4SJdmGVgARdb1Kdj1GstipfW9Oa3dZ_RcTMaQyagmyNVWA9"
+      },
+      {
+        "item": "太原温氏祖籍地望",
+        "source": "香港温氏宗亲文献网",
+        "status": "已核原文",
+        "detail": "谱牒资料载温氏自西汉徙居太原郡祁县并形成望族。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERxHyEEpuy8rNP0_aXAvpxMtXOtw1VfW1RACWGiuX_b4Begj2g-esY5mQesjFRKHHfsBUI5g9d6F2UepUS_Wb2f53l4uoa89rnFt-ZhhZwBrvjvydAj6VJ"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-qx-xiaguxian",
+    "name": "晋中市祁县古县镇下古县村",
+    "aliases": [
+      "下古县村",
+      "春秋古祁县城旧址"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "古县镇",
+      "下古县村"
+    ],
+    "city": "晋中市",
+    "district": "祁县",
+    "town": "古县镇",
+    "coordinates": {
+      "lng": 112.4,
+      "lat": 37.29,
+      "precision": "town",
+      "note": "古县镇下古县村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "太原郡望",
+      "晋中祁县",
+      "春秋古祁县",
+      "P4扫村档案"
+    ],
+    "summary": "位于祁县古县镇，与上古县村共同构成春秋至西晋古祁县首座县城旧址，系西汉至西晋太原郡祁县温氏早期繁衍与郡望形成的核心城邑地望。",
+    "introduction": "下古县村隶属山西省晋中市祁县古县镇，位于祁县中南部，与上古县村比邻。据《周礼》及乾隆《祁县志》等方志史料记载，春秋末期公元前514年晋国六卿分祁地置县，首任县大夫贾辛于今上、下古县村一带营建祁县第一座县城，并作为祁县政治经济中心延续至西晋末期达八百年之久。西汉以降太原温氏在祁县落籍崛起、历东汉温序至魏晋温恢诸贤，其活动中心即依托上、下古县所代表的古祁县城。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "祁县古县镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与上古县村同为春秋战汉古祁县城址，属太原温氏早期形成郡望的历史城邑核心。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡祁县古县城",
+          "dynastyOrPeriod": "两汉至西晋（古祁县城时期）",
+          "detail": "与上古县村同为春秋战汉古祁县城址，属太原温氏早期形成郡望的历史城邑核心。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "春秋至西晋",
+        "title": "下古县村与上古县村一带为古祁县首座县城所在地",
+        "detail": "下古县村与上古县村一带为古祁县首座县城所在地，历时约八百年。"
+      },
+      {
+        "period": "当代",
+        "title": "下古县村为祁县古县镇下辖行政村",
+        "detail": "下古县村为祁县古县镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "古县镇（祁县）下辖村落名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "古县镇（祁县）下辖村落名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwEht54Q6miEyLVxtDxczdAn1PXOqD8DXhBlktJY3s5BLhABTravJB3000bYi4LysnFD3Zv-ywk0VIJ1Lwd5Vq8fth5FrAsdLBWX1jawYanVlBGUVipOtUKg98zz13RuXFYM-WycGxtmZR0vGZJthoNXHNCgOWArQ30j22pJhEr7vuqAs=",
+        "grade": "A"
+      },
+      {
+        "title": "祁县古祁县城变迁（上古县村、下古县村）考述",
+        "publisher": "中国网络电视台（CNTV）",
+        "date": "2018",
+        "summary": "祁县古祁县城变迁（上古县村、下古县村）考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScseOTW5DyK4ck1xnftzZN8jyLJiihmhTm4n3Y_pedJUYYdwWQbAAkyJ9XJbqbwacBH42LPNhnrr14NdHnwPw9cWV3a0MmvoqC_i96z9c7SSm8i02tRXSp5AgIPWk6Ys=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "核实下古县村为山西省晋中市祁县古县镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwEht54Q6miEyLVxtDxczdAn1PXOqD8DXhBlktJY3s5BLhABTravJB3000bYi4LysnFD3Zv-ywk0VIJ1Lwd5Vq8fth5FrAsdLBWX1jawYanVlBGUVipOtUKg98zz13RuXFYM-WycGxtmZR0vGZJthoNXHNCgOWArQ30j22pJhEr7vuqAs="
+      },
+      {
+        "item": "古祁县城址史料",
+        "source": "CNTV文史资料",
+        "status": "已核原文",
+        "detail": "确认上、下古县村一带为春秋至西晋末古祁县第一座县城旧址。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScseOTW5DyK4ck1xnftzZN8jyLJiihmhTm4n3Y_pedJUYYdwWQbAAkyJ9XJbqbwacBH42LPNhnrr14NdHnwPw9cWV3a0MmvoqC_i96z9c7SSm8i02tRXSp5AgIPWk6Ys="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-qx-qicheng",
+    "name": "晋中市祁县昭馀镇祁城村（原西六支乡）",
+    "aliases": [
+      "祁城村",
+      "西晋古祁县城"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "昭馀镇",
+      "祁城村"
+    ],
+    "city": "晋中市",
+    "district": "祁县",
+    "town": "昭馀镇",
+    "coordinates": {
+      "lng": 112.35634,
+      "lat": 37.34473,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（祁城 · ID 11443930）"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "太原郡望",
+      "晋中祁县",
+      "西晋北魏县治",
+      "P4扫村档案"
+    ],
+    "summary": "原属祁县西六支乡，2021年并入昭馀镇，为西晋武帝至北魏太和年间二百余年古祁县治所旧址，正值东晋名臣温峤及太原温氏门阀极盛时期。",
+    "introduction": "祁城村位于山西省晋中市祁县昭馀镇（原属西六支乡，2021年5月祁县撤乡并镇后整建制并入昭馀镇）。据地方建置沿革记载，西晋武帝时期祁县县令李喜将县城自古县镇旧址迁至祁城村，此后祁城村作为太原郡祁县县治延续二百余年，直至北魏孝文帝太和年间方迁往今昭馀古城。西晋至北魏恰逢太原温氏由地方大族跃升为全国一流高门、涌现司徒温羡与东晋忠武公温峤及北朝文豪温子升的关键时期，祁城村因此承载着这一阶段太原温氏郡望县治的重要历史坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "祁县昭馀镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西晋至北魏二百余年间祁县县治所在，与温峤、温羡、温子升等太原温氏极盛史期高度重合。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡祁县",
+          "dynastyOrPeriod": "西晋至北魏（古县治时期）",
+          "detail": "西晋至北魏二百余年间祁县县治所在，与温峤、温羡、温子升等太原温氏极盛史期高度重合。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "西晋至北魏",
+        "title": "祁县县城迁治祁城村，作为太原郡祁县政治中心延",
+        "detail": "祁县县城迁治祁城村，作为太原郡祁县政治中心延续二百余年。"
+      },
+      {
+        "period": "2021年5月",
+        "title": "祁县撤销西六支乡并入昭馀镇，祁城村划归昭馀镇",
+        "detail": "祁县撤销西六支乡并入昭馀镇，祁城村划归昭馀镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "祁县历史沿革与祁城村古县治考",
+        "publisher": "行政区划网",
+        "date": "2021",
+        "summary": "祁县历史沿革与祁城村古县治考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5ghTZrxNJRVoM35A2M_BqMKyQvrA7WQcbbAA38YXPUVzyInQFx0b9aHkayP73btq9fvvVXrxZ6B9yZMr1qTd10A_wy0mxNZPFlLHOQzrm3Axy7fwhZbki8HHprFPiKA==",
+        "grade": "A"
+      },
+      {
+        "title": "西六支乡撤并入昭馀镇及祁城村区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "西六支乡撤并入昭馀镇及祁城村区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_lzB3YYBs5xh8mVr-hv6MzA93vWqLTIpKTX1Lu0UCayBQbEAZMNM8h-zP6HaAdgcCQSUtLxRo1kUgFrrQ2nbxgVSoapmAFIpkSlgRi6C9sRPFtiARXnda0rZ4WkqeB26GPEK-rw6NCguxOainJ4cPZr3NZKgqEjlT",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "西晋北魏祁县故城遗址",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认西晋至北魏太和年间祁县县治位于祁城村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5ghTZrxNJRVoM35A2M_BqMKyQvrA7WQcbbAA38YXPUVzyInQFx0b9aHkayP73btq9fvvVXrxZ6B9yZMr1qTd10A_wy0mxNZPFlLHOQzrm3Axy7fwhZbki8HHprFPiKA=="
+      },
+      {
+        "item": "2021年行政归属变更",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "核实2021年5月西六支乡撤销并入昭馀镇，祁城村现属昭馀镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_lzB3YYBs5xh8mVr-hv6MzA93vWqLTIpKTX1Lu0UCayBQbEAZMNM8h-zP6HaAdgcCQSUtLxRo1kUgFrrQ2nbxgVSoapmAFIpkSlgRi6C9sRPFtiARXnda0rZ4WkqeB26GPEK-rw6NCguxOainJ4cPZr3NZKgqEjlT"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-qx-zhaoyu-gucheng",
+    "name": "晋中市祁县昭馀镇古城片区（明清祁县温氏故里）",
+    "aliases": [
+      "昭馀古城温氏",
+      "祁县城厢温氏"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "昭馀镇",
+      "昭馀古城片区"
+    ],
+    "city": "晋中市",
+    "district": "祁县",
+    "town": "昭馀镇",
+    "coordinates": {
+      "lng": 112.33,
+      "lat": 37.36,
+      "precision": "town",
+      "note": "祁县昭馀古城参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "祁县",
+      "太原郡望",
+      "晋中祁县",
+      "清嘉庆温氏家谱",
+      "乾隆祁县志",
+      "P4扫村档案"
+    ],
+    "summary": "北魏太和年间至今之祁县县城（昭馀古城），乾隆《祁县志》详载温氏历代人物与明万历温尚武，祁县文管所珍藏清嘉庆十八年木活字本《山西祁县温氏家谱二卷》。",
+    "introduction": "祁县昭馀古城自北魏太和年间迁建以来，一直是祁县政治文化核心。清乾隆四十五年（1780）陈时纂修《祁县志》卷六选举等卷，不仅追述汉孝廉温恢、魏孝廉温凌、晋孝廉温峤、后魏温子升、隋进士温彦博等太原温氏先贤，亦录有明万历年间温尚武等明清本土温氏科举人物。尤为珍贵的是，清嘉庆十八年（1813）由温秀容校定的木刻活字印本《山西祁县温氏家谱二卷》现藏于祁县文物管理所，成为清代祁县城厢及周边温氏宗族存续与修谱传承的核心实证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "祁县昭馀镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "祁县文物管理所藏清嘉庆十八年（1813）温秀容校定《山西祁县温氏家谱二卷》，乾隆《祁县志》载明万历温尚武等人物。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡祁县（本土延续）",
+          "dynastyOrPeriod": "北魏以降至明清（清嘉庆十八年修谱）",
+          "detail": "祁县文物管理所藏清嘉庆十八年（1813）温秀容校定《山西祁县温氏家谱二卷》，乾隆《祁县志》载明万历温尚武等人物。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明万历年间",
+        "title": "乾隆《祁县志》卷六选举录有祁县温尚武等人名",
+        "detail": "乾隆《祁县志》卷六选举录有祁县温尚武等人名。"
+      },
+      {
+        "period": "清嘉庆十八年（1813）",
+        "title": "温秀容校定木刻活字印本《山西祁县温氏家谱二卷",
+        "detail": "温秀容校定木刻活字印本《山西祁县温氏家谱二卷》，后入藏祁县文物管理所。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "【乾隆】祁县志·卷六选举",
+        "publisher": "识典古籍",
+        "date": "清乾隆四十五年",
+        "summary": "【乾隆】祁县志·卷六选举",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJMABeGwCm6kJ-SlrzsLzuFcFoaUAKxSj6BHEIGwoeUBSdYVpRXElvuowCsdObS3q8dSXKO89til9m--t4-w0JxzC-81EttlKGrPLzu7A7kNO_rNcX-c3K3R1sbBWEYy57SiTsdaTbAxlqxP83RBFkEiAChz75fR_mG4o=",
+        "grade": "A"
+      },
+      {
+        "title": "清嘉庆十八年《山西祁县温氏家谱二卷》藏本记载",
+        "publisher": "香港温氏宗亲文献网",
+        "date": "2021",
+        "summary": "清嘉庆十八年《山西祁县温氏家谱二卷》藏本记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTl7V9RJ9Lpc15WHR5WQA7pdiS5GxFAfPa5k1Biv4Z88Wf-AGbpw46bCdnr5JylRaSXpU0DUxcZW3ePAY38wlbWTlDvoMx3HwIVwUNnCOZeFSaqId9h938",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "乾隆县志选举实录",
+        "source": "乾隆《祁县志》卷六",
+        "status": "已核原文",
+        "detail": "志录温恢、温凌、温峤、温子升、温彦博及明万历温尚武等祁县温氏科举人物。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJMABeGwCm6kJ-SlrzsLzuFcFoaUAKxSj6BHEIGwoeUBSdYVpRXElvuowCsdObS3q8dSXKO89til9m--t4-w0JxzC-81EttlKGrPLzu7A7kNO_rNcX-c3K3R1sbBWEYy57SiTsdaTbAxlqxP83RBFkEiAChz75fR_mG4o="
+      },
+      {
+        "item": "清代祁县温氏家谱藏本",
+        "source": "香港温氏宗亲文献网",
+        "status": "已核目录",
+        "detail": "记述清嘉庆十八年温秀容校定木活字本《山西祁县温氏家谱二卷》藏祁县文管所。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTl7V9RJ9Lpc15WHR5WQA7pdiS5GxFAfPa5k1Biv4Z88Wf-AGbpw46bCdnr5JylRaSXpU0DUxcZW3ePAY38wlbWTlDvoMx3HwIVwUNnCOZeFSaqId9h938"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-py-wenjiadi",
+    "name": "晋中市平遥县朱坑乡温家底村",
+    "aliases": [
+      "温家底村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "平遥县",
+      "朱坑乡",
+      "温家底村"
+    ],
+    "city": "晋中市",
+    "district": "平遥县",
+    "town": "朱坑乡",
+    "coordinates": {
+      "lng": 112.41259,
+      "lat": 37.18695,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家底 · ID 11444053）"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "平遥县",
+      "平遥破零",
+      "晋中平遥",
+      "温姓地名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市平遥县东南部山区朱坑乡，为平遥县境内明确以“温家”命名的行政村，填补平遥县温氏村落档案空白。",
+    "introduction": "温家底村隶属山西省晋中市平遥县东南部山区朱坑乡，地处太岳山北麓丘陵沟谷地带，是平遥县首个建档的典型温姓地名行政村。村名“温家底”遵循晋中山区以姓氏结合沟底地形命名的传统规制，反映早期温姓家族择沟谷低平避风处开基立村的聚落格局。该村在行政区划与地图地名名录中均有明确建制记录，其始迁年代与温氏现存户数尚待结合当地家谱做田野补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平遥县朱坑乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平遥东南部山区典型温姓地名村，具体始迁祖与是否源自相邻祁县、太谷或介休温氏待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家底村为平遥县朱坑乡下辖行政村，录入国家基",
+        "detail": "温家底村为平遥县朱坑乡下辖行政村，录入国家基层地名及村落数据库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省晋中市平遥县朱坑乡温家底村简介",
+        "publisher": "亿个村",
+        "date": "2023",
+        "summary": "山西省晋中市平遥县朱坑乡温家底村简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSnZj9gHBmcAVJxwqOyv7fSEVq0_rZJeNi5FgdzXHYe6tcIJg4gcmW0grQd4Ms_zh9y6U3Z7P8Z8t_4nG5Cro2lx3La4YaBF0KejY8BHpF8ql6MHiZ-8i5sPQ92_z7ES1LgAZ390aZTMxWVDkRD855L9foGg==",
+        "grade": "A"
+      },
+      {
+        "title": "平遥县朱坑乡温家底村位置与区划信息",
+        "publisher": "33地图网",
+        "date": "2023",
+        "summary": "平遥县朱坑乡温家底村位置与区划信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHziO5Uq21G2W9QY0dwuHsEZ7cjaUdYnzSpyHTW6JAybCaFTYzgajL2Dp2DF7OBLNSlTaWyre5umK_bdpqNWWg7o6Ez71k_ZFJEH3vDYvHr_YeQtrjF_fj_CLePD5nKfEIUpg3SIW8O6Ned_cY=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村名录核实",
+        "source": "亿个村 / 33地图网",
+        "status": "已核原文",
+        "detail": "确认山西省晋中市平遥县朱坑乡辖温家底村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSnZj9gHBmcAVJxwqOyv7fSEVq0_rZJeNi5FgdzXHYe6tcIJg4gcmW0grQd4Ms_zh9y6U3Z7P8Z8t_4nG5Cro2lx3La4YaBF0KejY8BHpF8ql6MHiZ-8i5sPQ92_z7ES1LgAZ390aZTMxWVDkRD855L9foGg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-py-haowen",
+    "name": "晋中市平遥县襄垣乡郝温村",
+    "aliases": [
+      "郝温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "平遥县",
+      "襄垣乡",
+      "郝温村"
+    ],
+    "city": "晋中市",
+    "district": "平遥县",
+    "town": "襄垣乡",
+    "coordinates": {
+      "lng": 112.16,
+      "lat": 37.13,
+      "precision": "town",
+      "note": "襄垣乡郝温村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "平遥县",
+      "晋中平遥",
+      "双姓地名村",
+      "平遥酥梨",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市平遥县襄垣乡，系典型双姓组合村名行政村，当代以平遥酥梨规模化种植成为特色农业专业村。",
+    "introduction": "郝温村隶属山西省晋中市平遥县襄垣乡，位于平遥县城西南平川与丘陵过渡带，为该乡下辖正式行政村。村名“郝温”呈现山西农村常见的双姓并举命名特征（推测与郝、温二姓合居立村相关，确切得名源流尚待核查县志与村碑）。当代该村依托晋中盆地优越的光热与土壤条件，发展成为平遥酥梨核心专业村之一，屡见于官方媒体乡村振兴报道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平遥县襄垣乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "双姓地名村落，村内温氏源流及与郝氏合村历史待田野查考村志碑刻。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "郝温村为平遥县襄垣乡行政村，发展成为平遥酥梨",
+        "detail": "郝温村为平遥县襄垣乡行政村，发展成为平遥酥梨特色种植专业村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "襄垣乡（平遥县）行政区划与郝温村条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "襄垣乡（平遥县）行政区划与郝温村条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBtJhZtp6Ygi7tTs9qk-Lv1nRTwtgkt-OZPZIBwbhT_krfEFAMwke9W-k97A9bkm6muw_lkNkYgW1MNCNDYtlpfBpSNKV-EpWrmU37DfIDzoHAQnaEvdWWghdqV3HuPeKCCELjKktyYO30w1wbn6M",
+        "grade": "A"
+      },
+      {
+        "title": "平遥县襄垣乡郝温村酥梨产业发展报道",
+        "publisher": "中国新闻网",
+        "date": "2022",
+        "summary": "平遥县襄垣乡郝温村酥梨产业发展报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUlr2iOVEJDkYwnYCYspErw_BpYXYmS08IoI-ZCW7RVAHy5GhxErlUQBjQkdi_ZVpnP9bWGNOSdU0UwhhKZ9YZVnTJd-WdWPzkz_4xdBGbkBqhvK9r84ALIqYfxuH12rkHskSi6vgArC7Jl1cOYU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认平遥县襄垣乡下辖郝温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBtJhZtp6Ygi7tTs9qk-Lv1nRTwtgkt-OZPZIBwbhT_krfEFAMwke9W-k97A9bkm6muw_lkNkYgW1MNCNDYtlpfBpSNKV-EpWrmU37DfIDzoHAQnaEvdWWghdqV3HuPeKCCELjKktyYO30w1wbn6M"
+      },
+      {
+        "item": "村情产业报道",
+        "source": "中国新闻网",
+        "status": "已核原文",
+        "detail": "报道平遥县襄垣乡郝温村酥梨种植产业概况。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUlr2iOVEJDkYwnYCYspErw_BpYXYmS08IoI-ZCW7RVAHy5GhxErlUQBjQkdi_ZVpnP9bWGNOSdU0UwhhKZ9YZVnTJd-WdWPzkz_4xdBGbkBqhvK9r84ALIqYfxuH12rkHskSi6vgArC7Jl1cOYU="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-py-wenjiagou",
+    "name": "晋中市平遥县卜宜乡温家沟（军寨村温家沟片区）",
+    "aliases": [
+      "卜宜乡温家沟",
+      "军寨村温家沟"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "平遥县",
+      "卜宜乡",
+      "温家沟片区"
+    ],
+    "city": "晋中市",
+    "district": "平遥县",
+    "town": "卜宜乡",
+    "coordinates": {
+      "lng": 112.14,
+      "lat": 37.06,
+      "precision": "town",
+      "note": "卜宜乡军寨村周边参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "平遥县",
+      "晋中平遥",
+      "自然地片",
+      "矿区地名",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市平遥县西南部卜宜乡军寨村附近，见于国家能源局等官方煤矿安监公示文件，系平遥与介休交界带温家沟自然地片。",
+    "introduction": "平遥县卜宜乡温家沟片区位于平遥县西南部山区军寨村一带，毗邻介休市义棠镇温家沟村方向。在国家能源局及煤炭安全监管公开名录中，该地明确记录有以地名命名的“平遥县兴盛煤化有限责任公司温家沟煤矿”（驻址平遥县卜宜乡军寨村）。该地名线索表明在平遥南山与介休交界沟谷地带存在以“温家沟”为名的自然聚落或沟道地片，具体温姓居住沿革待进一步实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平遥县卜宜乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "位于平遥南山与介休交界地带，与相邻介休义棠镇温家沟是否存在宗族渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "国家能源局等政务公开文件载明平遥县卜宜乡军寨",
+        "detail": "国家能源局等政务公开文件载明平遥县卜宜乡军寨村温家沟地片及煤矿信息。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平遥县卜宜乡军寨村温家沟煤矿相关公开信息",
+        "publisher": "国家能源局",
+        "date": "2022",
+        "summary": "平遥县卜宜乡军寨村温家沟煤矿相关公开信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZ_IGrb4WGEWk5IPsvlflQNZ28f-fIKpNPIalzB24qkyTSo8TbHMifNOlK99bCE2T0BzGLJdDqbJyclsIALtFAnZOUrQPgF4d3o162kqxzQnd9sPH3RtBhtCd9QcUU9gV4Z-0VcxoIg0=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "官方地名线索核实",
+        "source": "国家能源局",
+        "status": "已核原文",
+        "detail": "政务公告明确提及平遥县卜宜乡军寨村温家沟煤矿地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZ_IGrb4WGEWk5IPsvlflQNZ28f-fIKpNPIalzB24qkyTSo8TbHMifNOlK99bCE2T0BzGLJdDqbJyclsIALtFAnZOUrQPgF4d3o162kqxzQnd9sPH3RtBhtCd9QcUU9gV4Z-0VcxoIg0="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-tg-baicheng",
+    "name": "晋中市太谷区北洸镇白城村（白城村温家巷）",
+    "aliases": [
+      "白城村",
+      "白城村温家巷",
+      "白城乡太谷温氏"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "太谷区",
+      "北洸镇",
+      "白城村"
+    ],
+    "city": "晋中市",
+    "district": "太谷区",
+    "town": "北洸镇",
+    "coordinates": {
+      "lng": 112.4911,
+      "lat": 37.36298,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（白城 · ID 11443921）"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "太谷区",
+      "太谷温氏",
+      "温常绶归葬地",
+      "温承惠故居",
+      "温家巷",
+      "太谷饼发源"
+    ],
+    "summary": "位于山西太谷区北洸镇，清乾隆进士温常绶归葬白城乡之原，直隶总督温承惠晚年移居白城村；清咸丰九年太谷饼老字号鑫炳记即创立于白城村温家巷。",
+    "introduction": "白城村隶属山西省晋中市太谷区北洸镇（原北洸乡），是清代太谷名门温氏家族除敦坊村外最具盛名的族居与归葬之地。清乾隆三十四年（1769）进士、提督陕甘学政温常绶卒后归葬于白城乡之原；其子、曾任直隶总督与闽浙巡抚的清代名臣温承惠晚年亦移居白城村安度余年。村内至今留有“温家巷”古巷名，清咸丰九年（1859），国家级非物质文化遗产太谷饼的核心老字号“鑫炳记”便创始于白城村温家巷，见证了明清太谷温氏望族与晋商市井文化的深度交融。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温常绶墓及温家巷历史街区",
+      "locationNote": "太谷区北洸镇",
+      "description": "清代；历史遗址与老巷存名；白城村留存温家巷古巷名及清代太谷温氏归葬、寓居史迹。"
+    },
+    "lineage": {
+      "founder": "温常绶、温承惠一脉（太谷敦坊温氏支系）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "系清代太谷温氏显宦核心脉络：温常绶（乾隆进士）归葬白城，其子温承惠（直隶总督）晚年移居白城村，后人出探花温忠翰、进士温启",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太谷敦坊村移居并归葬白城村",
+          "dynastyOrPeriod": "清乾隆至道光年间",
+          "detail": "系清代太谷温氏显宦核心脉络：温常绶（乾隆进士）归葬白城，其子温承惠（直隶总督）晚年移居白城村，后人出探花温忠翰、进士温启鹏等。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆年间",
+        "title": "进士、陕甘学政温常绶归葬太谷白城乡之原",
+        "detail": "进士、陕甘学政温常绶归葬太谷白城乡之原。"
+      },
+      {
+        "period": "清道光年间",
+        "title": "原直隶总督温承惠晚年移居白城村",
+        "detail": "原直隶总督温承惠晚年移居白城村。"
+      },
+      {
+        "period": "清咸丰九年（1859）",
+        "title": "太谷饼中华老字号“鑫炳记”于白城村温家巷创立",
+        "detail": "太谷饼中华老字号“鑫炳记”于白城村温家巷创立。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-jz-tg-baicheng.jpg",
+        "caption": "晋中市太谷区北洸镇白城村（白城村温家巷）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温常绶生平与归葬太谷白城记载",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温常绶生平与归葬太谷白城记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg3YbZrMKMZXxRDHuqIbEnGxyYWvRGe4chY9ihdQ4uLSzB1akYSDWgqiIq5NM3Z-LrRMOjIp2jdnQ1KQf32Zt0sbudLhrWxQpyIqDSSvy3qbiI8LPhGdIouLamwzN8fh9Ow5W4lXsi104-6_YPy9aG",
+        "grade": "A"
+      },
+      {
+        "title": "太谷白城村与温承惠晚年移居史迹",
+        "publisher": "醋记网地方文史",
+        "date": "2021",
+        "summary": "太谷白城村与温承惠晚年移居史迹",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFht2dMbzyqvCbrQRoQ5GbmQXH5m1MCuqWi4BhgiT_FAAJTBofOX_gs8NwO7NuFabl390j17lT6M810bASJ7Y3BYx0MBGwjRr3xcEVMAiN1Ea3Nxkfvi2OU9y4=",
+        "grade": "B"
+      },
+      {
+        "title": "鑫炳记太谷饼创立于白城村温家巷报道",
+        "publisher": "忻州日报网",
+        "date": "2022",
+        "summary": "鑫炳记太谷饼创立于白城村温家巷报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYSqaeFQcnmcK7xhHBWqKbxiXtsiaQlYFndhtna1JZNbkQvcuxQRvipgp7SKc6uOeR8kX_V3qhJni4x84bEtBN-beSC--8yPrVgWON5w248U1ofMoka9TYdJ8nuBJI2Q==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "温常绶归葬白城记载",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证清乾隆进士温常绶归葬太谷白城乡之原。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg3YbZrMKMZXxRDHuqIbEnGxyYWvRGe4chY9ihdQ4uLSzB1akYSDWgqiIq5NM3Z-LrRMOjIp2jdnQ1KQf32Zt0sbudLhrWxQpyIqDSSvy3qbiI8LPhGdIouLamwzN8fh9Ow5W4lXsi104-6_YPy9aG"
+      },
+      {
+        "item": "温承惠移居白城史迹",
+        "source": "地方文史报道",
+        "status": "已核原文",
+        "detail": "记载直隶总督温承惠晚年移居太谷白城村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFht2dMbzyqvCbrQRoQ5GbmQXH5m1MCuqWi4BhgiT_FAAJTBofOX_gs8NwO7NuFabl390j17lT6M810bASJ7Y3BYx0MBGwjRr3xcEVMAiN1Ea3Nxkfvi2OU9y4="
+      },
+      {
+        "item": "白城村温家巷实证",
+        "source": "忻州日报网",
+        "status": "已核原文",
+        "detail": "确证清咸丰九年鑫炳记创立于太谷白城村温家巷。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYSqaeFQcnmcK7xhHBWqKbxiXtsiaQlYFndhtna1JZNbkQvcuxQRvipgp7SKc6uOeR8kX_V3qhJni4x84bEtBN-beSC--8yPrVgWON5w248U1ofMoka9TYdJ8nuBJI2Q=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-tg-yangyi-wenjiagou",
+    "name": "晋中市太谷区阳邑乡温家沟村",
+    "aliases": [
+      "阳邑乡温家沟村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "太谷区",
+      "阳邑乡",
+      "温家沟村"
+    ],
+    "city": "晋中市",
+    "district": "太谷区",
+    "town": "阳邑乡",
+    "coordinates": {
+      "lng": 112.71,
+      "lat": 37.39,
+      "precision": "town",
+      "note": "阳邑乡温家沟村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "太谷区",
+      "晋中太谷",
+      "山区温姓村",
+      "太谷东山",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市太谷区阳邑乡，系太谷东部丘陵山区明确以温姓命名的行政村，地处太谷通往昔阳、左权古道沿线。",
+    "introduction": "温家沟村隶属山西省晋中市太谷区阳邑乡，位于太谷东南部丘陵沟壑区，在国家行政区划中为阳邑乡下辖独立行政村（区别于范村镇温家庄村与胡村镇敦坊村）。阳邑一带历史悠久，东接太行西麓、通往昔阳与榆社方向，地方姓氏文史提及太谷东部山区温氏曾成为当地向晋东山区播迁的重要节点之一。现存村落仍以传统山地农耕与杂粮果品种植为主。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太谷区阳邑乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太谷东山阳邑乡温姓建制村，与太谷平川温氏及昔阳、榆社温氏的迁徙脉络待进一步对谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家沟村为太谷区阳邑乡下辖行政村，录入国家行",
+        "detail": "温家沟村为太谷区阳邑乡下辖行政村，录入国家行政区划名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "阳邑乡（太谷区）下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "阳邑乡（太谷区）下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZejfDS9ktHouEZpbUNUXDjB-QSzRbqby01pXjyLrfVsRY6dzSImCNqtmO94nSsjKscWUFz8DBXVFrJvt-Fo1Co3OP1Sjn09SWi7-PNXvRAAWtjSayc9NUuijK2qusLFuaISHGeTef314KBDKKhTc=",
+        "grade": "A"
+      },
+      {
+        "title": "太谷阳邑乡与晋中温氏山区聚落文化述略",
+        "publisher": "搜狐网",
+        "date": "2021",
+        "summary": "太谷阳邑乡与晋中温氏山区聚落文化述略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJzFrFTWbMl3Olm0mj2EgQymXV3EggnbIzuBrNYyQvizLMB8bXA1FLZuUA1ES_CJ3IuAi341nM6wAolUSVH6ekXDsi_s2pP_E8hg7zfZ-XOb-lNMct2CPuCWqrrA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认山西省晋中市太谷区阳邑乡下辖温家沟村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZejfDS9ktHouEZpbUNUXDjB-QSzRbqby01pXjyLrfVsRY6dzSImCNqtmO94nSsjKscWUFz8DBXVFrJvt-Fo1Co3OP1Sjn09SWi7-PNXvRAAWtjSayc9NUuijK2qusLFuaISHGeTef314KBDKKhTc="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-tg-mingxing",
+    "name": "晋中市太谷区明星镇古城片区（清《太谷县志》温氏旧里）",
+    "aliases": [
+      "太谷古城温氏",
+      "咸丰太谷县志温氏"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "太谷区",
+      "明星镇",
+      "太谷古城片区"
+    ],
+    "city": "晋中市",
+    "district": "太谷区",
+    "town": "明星镇",
+    "coordinates": {
+      "lng": 112.55,
+      "lat": 37.42,
+      "precision": "town",
+      "note": "太谷古城明星镇参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "太谷区",
+      "晋中太谷",
+      "咸丰太谷县志",
+      "科举世家",
+      "P4扫村档案"
+    ],
+    "summary": "清咸丰五年刻本《太谷县志》选举卷详载太谷温常绶、温启鹏、温如珩、温惇等科举仕宦人物，反映明清太谷城厢与敦坊、白城联动的温氏士绅文化圈。",
+    "introduction": "明星镇为山西省晋中市太谷区城关古城所在，清代有“金太谷”之誉。据识典古籍所收清咸丰五年（1855）章青选修、汪和纂《太谷县志》卷四、卷五选举及任官名录记载，清代太谷温氏科第鼎盛，志书中明确载有温常绶（乾隆进士）、温启鹏（嘉庆进士、内阁侍读学士）以及温如珩、温惇等温姓举贡仕宦人物。太谷古城作为县学、书院与晋商金融中心，与胡村镇敦坊村温氏宗祠、北洸镇白城村温家巷共同构成清代太谷温氏“耕读传家、仕商并举”的历史空间格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "太谷区明星镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "咸丰《太谷县志》录有温常绶、温启鹏、温如珩、温惇等科举人物，具体各支在太谷古城内旧宅坊巷位置待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太谷本土（关联敦坊村、白城村温氏）",
+          "dynastyOrPeriod": "清代（见咸丰五年《太谷县志》）",
+          "detail": "咸丰《太谷县志》录有温常绶、温启鹏、温如珩、温惇等科举人物，具体各支在太谷古城内旧宅坊巷位置待核。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清咸丰五年（1855）",
+        "title": "《太谷县志》刻本刊行，系统收录太谷温常绶、温",
+        "detail": "《太谷县志》刻本刊行，系统收录太谷温常绶、温启鹏、温如珩、温惇等选举仕宦记录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "【咸丰】太谷县志·选举表（温常绶、温启鹏）",
+        "publisher": "识典古籍",
+        "date": "清咸丰五年",
+        "summary": "【咸丰】太谷县志·选举表（温常绶、温启鹏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6_hdsuWITcmDmNxVGr2x7GscFDm4z55mmRVPSME-tHLhEEg8TzCMHCRaxEPi2Svfl3yRrGL3LUwHRo2gGWkAS6OEfQ7XQfqYJEA2uK-jfl-LiNg5flzzZuKeL3xxXgeW2HJw4VrhTh_3UW5tz4bZ5uDO4V7ZOo5eUarGOdgxu",
+        "grade": "A"
+      },
+      {
+        "title": "【咸丰】太谷县志·选举任官名录（温如珩、温惇）",
+        "publisher": "识典古籍",
+        "date": "清咸丰五年",
+        "summary": "【咸丰】太谷县志·选举任官名录（温如珩、温惇）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg3YoLmATwCHE_z9zcgz-KiA0oNypY7I1VyZ-hVdpv3_MnLeHhv9Rd45J4HRXM-uVX_5lwT3OvXhsfSJMf2kr5YSpnQYbZb3KMWMnLS2wfr6eewPHPkzDEecOdkYpgMXuzz7knbfvJs9-3R2y4BqJIMgb0",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "咸丰县志温氏科举实录",
+        "source": "清咸丰《太谷县志》",
+        "status": "已核原文",
+        "detail": "志书明确收录温常绶、温启鹏、温如珩、温惇等太谷温氏人物。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6_hdsuWITcmDmNxVGr2x7GscFDm4z55mmRVPSME-tHLhEEg8TzCMHCRaxEPi2Svfl3yRrGL3LUwHRo2gGWkAS6OEfQ7XQfqYJEA2uK-jfl-LiNg5flzzZuKeL3xxXgeW2HJw4VrhTh_3UW5tz4bZ5uDO4V7ZOo5eUarGOdgxu"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-jx-hongshan-wencun",
+    "name": "晋中市介休市洪山镇温村（原三佳乡温村）",
+    "aliases": [
+      "洪山镇温村",
+      "三佳乡温村",
+      "介休东温村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "介休市",
+      "洪山镇",
+      "温村"
+    ],
+    "city": "晋中市",
+    "district": "介休市",
+    "town": "洪山镇",
+    "coordinates": {
+      "lng": 111.96486,
+      "lat": 37.03836,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 11448372）"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "介休市",
+      "晋中介休",
+      "清乾隆温氏东支族谱",
+      "秦王庙",
+      "洪山渠水利",
+      "P4重点村档"
+    ],
+    "summary": "原属介休三佳乡，2021年整建制并入洪山镇；《介休县志》《汾州府志》载温村受洪山源西河渠灌溉并建有秦王庙，清乾隆《温氏东支族谱》亦属介休洪山片区。",
+    "introduction": "温村隶属山西省晋中市介休市洪山镇，原属三佳乡，2021年撤乡并镇后划归洪山镇管辖，系区别于镇域片区的独立建制行政村。该村在明清地方志中记载颇详：据《汾州府志》与乾隆《介休县志》载，介休洪山源神池中都河西河开渠引水灌溉楮屯、曹麻、温村、宋底、崇贤、下庄六村；志书古迹卷又载“秦王庙在县东温村”，相传唐太宗讨刘武周曾驻兵于此，土人立庙，周边亦有助国圣母庙记载。另据中国家谱数据库目录，清乾隆四十五年（1780）温璞、温瑗纂修《温氏东支族谱》即出于山西介休洪山一带，足见介休温氏在当地深厚宗族根基。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "古秦王庙遗址（旧志载）",
+      "locationNote": "介休市洪山镇",
+      "description": "唐传明清志载；待核；《介休县志》《汾州府志》载县东温村有秦王庙，温氏私祠遗存待实地查考。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清乾隆四十五年（1780）介休温璞、温瑗纂修《温氏东支族谱》（四册，索取号SZJP00467），洪山镇温村为当地历史悠久",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西介休（关联清乾隆《温氏东支族谱》）",
+          "dynastyOrPeriod": "唐代以前已有村名传说，明清方志确载",
+          "detail": "清乾隆四十五年（1780）介休温璞、温瑗纂修《温氏东支族谱》（四册，索取号SZJP00467），洪山镇温村为当地历史悠久的温姓地名大村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "唐初（传说）/ 明清方志",
+        "title": "《汾州府志》《介休县志》载介休县东温村秦王庙",
+        "detail": "《汾州府志》《介休县志》载介休县东温村秦王庙及中都河西河渠引水溉温村等六村。"
+      },
+      {
+        "period": "清乾隆四十五年（1780）",
+        "title": "介休温璞、温瑗等纂修《温氏东支族谱》刻本/抄",
+        "detail": "介休温璞、温瑗等纂修《温氏东支族谱》刻本/抄本。"
+      },
+      {
+        "period": "2021年",
+        "title": "介休市撤销三佳乡并入洪山镇，温村划归洪山镇管",
+        "detail": "介休市撤销三佳乡并入洪山镇，温村划归洪山镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-jz-jx-hongshan-wencun.jpg",
+        "caption": "晋中市介休市洪山镇温村（原三佳乡温村）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "三佳乡并入洪山镇及温村行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "三佳乡并入洪山镇及温村行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6pwiKoMqW0bDL8365kFAoV-tXpuhFjd_HgR1WQ4OEYBmG2Fmxz4nBLVsD-WvUs9P-MkM9iwTw1dv5_qeugSPmGCLEdU1fPKRTx1fhbfpFDyiPo636nR3__L2_O4GF7yDvROQbeyfOIQ7KOv37KTvo",
+        "grade": "A"
+      },
+      {
+        "title": "【乾隆】介休县志·温村秦王庙记载",
+        "publisher": "识典古籍",
+        "date": "清乾隆三十五年",
+        "summary": "【乾隆】介休县志·温村秦王庙记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJqdxSRug4w67LI3eJOnUfX_6RoCNC1BZiQNbUXV6n_8B_ayzHHM6KWDaWxtK2CuoMGZUf1eGYX0fxAcgh7V_nvOh9-gbMTm4Ey79Cgm1y-P-r4Ba6tmz2nelBuTyJS89xO8wjBD3ptof4PZ6h0wp5KvdO",
+        "grade": "A"
+      },
+      {
+        "title": "汾州府志·介休中都河西河渠引溉温村六村记载",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "汾州府志·介休中都河西河渠引溉温村六村记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUhMvZ6FabhFsqcwmPvXGOl3xhAuJpyhb5QW7LLzML1YsL-kqWxtolnrgPeFoBG43fpnxDwTMveCz8_UnfnT-u7u73gbO4IQqxSmE0_OLkBE_JS3TUBUEo_if0lb7FrwAMdRQrCcGT3EJUBfCA7ktV4w==",
+        "grade": "A"
+      },
+      {
+        "title": "清乾隆四十五年《温氏东支族谱》（山西介休）馆藏目录",
+        "publisher": "中国家谱数据库",
+        "date": "2023",
+        "summary": "清乾隆四十五年《温氏东支族谱》（山西介休）馆藏目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGYhEfWBb0LeKntJf7h_90OADqu-rc0NYfVtCuU9R4AL7HyGEtXdRhc-QwtPNPI_yWZjMl5EC8zJVGkMp5WJUaYoRuDvKKHVP85LR8yWEECsOofCUxmKdzxBeH8thsPg==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村区划变更核实",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认原三佳乡温村于2021年并入介休市洪山镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6pwiKoMqW0bDL8365kFAoV-tXpuhFjd_HgR1WQ4OEYBmG2Fmxz4nBLVsD-WvUs9P-MkM9iwTw1dv5_qeugSPmGCLEdU1fPKRTx1fhbfpFDyiPo636nR3__L2_O4GF7yDvROQbeyfOIQ7KOv37KTvo"
+      },
+      {
+        "item": "明清方志水利与庙宇",
+        "source": "《介休县志》 / 《汾州府志》",
+        "status": "已核原文",
+        "detail": "旧志明确记载介休县东温村建有秦王庙，并受洪山源西河渠灌溉。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJqdxSRug4w67LI3eJOnUfX_6RoCNC1BZiQNbUXV6n_8B_ayzHHM6KWDaWxtK2CuoMGZUf1eGYX0fxAcgh7V_nvOh9-gbMTm4Ey79Cgm1y-P-r4Ba6tmz2nelBuTyJS89xO8wjBD3ptof4PZ6h0wp5KvdO"
+      },
+      {
+        "item": "介休温氏东支族谱",
+        "source": "中国家谱数据库",
+        "status": "已核目录",
+        "detail": "收录清乾隆四十五年（1780）介休温璞、温瑗纂修《温氏东支族谱》（SZJP00467）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGYhEfWBb0LeKntJf7h_90OADqu-rc0NYfVtCuU9R4AL7HyGEtXdRhc-QwtPNPI_yWZjMl5EC8zJVGkMp5WJUaYoRuDvKKHVP85LR8yWEECsOofCUxmKdzxBeH8thsPg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-jx-nanjie-wenjiaxiang",
+    "name": "晋中市介休市南街村温家巷",
+    "aliases": [
+      "介休温家巷",
+      "南街村温家巷"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "介休市",
+      "北关街道",
+      "南街村温家巷"
+    ],
+    "city": "晋中市",
+    "district": "介休市",
+    "town": "北关街道",
+    "coordinates": {
+      "lng": 111.91,
+      "lat": 37.03,
+      "precision": "town",
+      "note": "介休古城南街村温家巷参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "介休市",
+      "晋中介休",
+      "古城历史街巷",
+      "传统民居",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市介休古城南街村，系以温姓命名的传统历史街巷片区，近年当地对温家巷42号历史建筑实施保护与活化利用。",
+    "introduction": "温家巷位于山西省晋中市介休古城南街村，是介休传统城厢格局中留存至今的姓氏古巷。作为三晋琉璃古都与晋商重镇，介休城内外明清时期聚居着包括温氏在内的众多士绅商贾家族，南街村温家巷即留存了温氏早年居此的地名印记。当代介休市推进古城历史街区保护与更新，将温家巷42号等传统院落建筑活化利用为社区文化与红色教育阵地，使这一古老街巷得以延续活力。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "介休市北关街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "介休古城南街村温姓历史街巷，与介休东支、万安村温氏的具体分支关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "介休南街村温家巷保留历史街巷名，温家巷42号",
+        "detail": "介休南街村温家巷保留历史街巷名，温家巷42号历史建筑完成改造活化利用。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省晋中市介休市南街村温家巷地名邮编信息",
+        "publisher": "邮编库",
+        "date": "2023",
+        "summary": "山西省晋中市介休市南街村温家巷地名邮编信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8XQ_eHO5o6pP2s4PPcSE_LqmhYSall3zwCGYGoP-MkoPmEI0suu9fXwg0PxqtUgeumsdtF1XZscZ4ojg-VYJKtZVCyd8iP0833TwN21SwGpbP0CPsPa9NiBEQBtcEIYSYHhml7mm16FEw9L6rE7cRCrdq4twQRWp_iRTKhpMw5WLn9rDJV2qwqLdR0SuSfD47QszVtXiGxNrsRuyeEcIiGYr_vgAZYdhJaBLHrXJRlWu8IENgyk8mD5t22tLD_GZ9G1iEoLr5",
+        "grade": "A"
+      },
+      {
+        "title": "介休市南街村温家巷42号历史建筑保护利用报道",
+        "publisher": "地方新闻媒体",
+        "date": "2022",
+        "summary": "介休市南街村温家巷42号历史建筑保护利用报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF64ihLR-btnOg6qpa1WxlnLZaL-zYBzOnCeBKlpq2Bo-tjOT1i08SjEhSX8iprNKZsznQf7ARTVsBjOv2pLp5FbZq6dEESLqBX3DBadiWZYTCmtcjyRGmiaNikSodVew-53B8=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "街巷地名建档",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "确认介休市南街村设有温家巷标准地名地址。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8XQ_eHO5o6pP2s4PPcSE_LqmhYSall3zwCGYGoP-MkoPmEI0suu9fXwg0PxqtUgeumsdtF1XZscZ4ojg-VYJKtZVCyd8iP0833TwN21SwGpbP0CPsPa9NiBEQBtcEIYSYHhml7mm16FEw9L6rE7cRCrdq4twQRWp_iRTKhpMw5WLn9rDJV2qwqLdR0SuSfD47QszVtXiGxNrsRuyeEcIiGYr_vgAZYdhJaBLHrXJRlWu8IENgyk8mD5t22tLD_GZ9G1iEoLr5"
+      },
+      {
+        "item": "历史建筑保护利用",
+        "source": "地方媒体报道",
+        "status": "已核原文",
+        "detail": "报道介休市温家巷42号历史建筑活化利用情况。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF64ihLR-btnOg6qpa1WxlnLZaL-zYBzOnCeBKlpq2Bo-tjOT1i08SjEhSX8iprNKZsznQf7ARTVsBjOv2pLp5FbZq6dEESLqBX3DBadiWZYTCmtcjyRGmiaNikSodVew-53B8="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-ls-jiaokou-wenjiagou",
+    "name": "晋中市灵石县交口乡温家沟村（温家沟村玉皇庙）",
+    "aliases": [
+      "交口乡温家沟村",
+      "温家沟玉皇庙"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "灵石县",
+      "交口乡",
+      "温家沟村"
+    ],
+    "city": "晋中市",
+    "district": "灵石县",
+    "town": "交口乡",
+    "coordinates": {
+      "lng": 111.61129,
+      "lat": 36.90866,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家沟 · ID 11448570）"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "灵石县",
+      "晋中灵石",
+      "温家沟村玉皇庙",
+      "明清古建文保",
+      "温姓地名村",
+      "P4重点村档"
+    ],
+    "summary": "位于山西省晋中市灵石县交口乡（村代码140729205203），村内完整保存明清时期“温家沟村玉皇庙”，已被公布为晋中市/灵石县文物保护单位。",
+    "introduction": "温家沟村隶属山西省晋中市灵石县交口乡，位于灵石北部黄土丘陵沟谷地带，国家统计局行政区划代码为140729205203（区别于灵石段纯镇温家庄村）。该村历史底蕴深厚，以温姓早期择沟立村而得名，村内现存明清时期古建筑群“温家沟村玉皇庙”，保存着典型的晋中明清传统木构与砖石庙宇形制，已被正式列为文物保护单位。玉皇庙不仅是当地古代岁时祈雨祭祀的公共礼制空间，也成为该村明清时期聚落兴盛的实物见证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温家沟村玉皇庙",
+      "locationNote": "灵石县交口乡",
+      "description": "明清；文物保护单位；明清时期村落公共祭祀古建筑，现列为市/县级文物保护单位。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "灵石县交口乡典型温姓建制村，与灵石段纯镇温家庄、梁家墕乡温家岭同属灵石温氏分布带，具体支脉族谱待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温家沟村兴建并修葺村落玉皇庙古建筑",
+        "detail": "温家沟村兴建并修葺村落玉皇庙古建筑。"
+      },
+      {
+        "period": "当代",
+        "title": "温家沟村玉皇庙被列为晋中市/灵石县文物保护单",
+        "detail": "温家沟村玉皇庙被列为晋中市/灵石县文物保护单位，村落属交口乡建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-jz-ls-jiaokou-wenjiagou.jpg",
+        "caption": "晋中市灵石县交口乡温家沟村（温家沟村玉皇庙）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "交口乡（灵石县）下辖行政村名录（含温家沟村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "交口乡（灵石县）下辖行政村名录（含温家沟村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjlhU9NCcCqZnXTp8K0728TUmSQqIAF8Om5-TgVblv1axZ8x1Vpc4Glm3-x77nwUWkH6OJ2gz5EMvme8s4l6P5BKagiKHpbAsig_6-h3efPJza2UeXuuKxVyT6_8yh6_eYIGUPuSTrHH9FqNxHqwQnSA_yBK9ikzJGCjm8XNdI0waa8zGghbl1sgfc9cc=",
+        "grade": "A"
+      },
+      {
+        "title": "晋中市/灵石县文物保护单位列表（含温家沟村玉皇庙）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "晋中市/灵石县文物保护单位列表（含温家沟村玉皇庙）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtFToLbb3FKKfUGVCHd35Qg3nJYWqGf9VLWJ30MLKZ9iStTbRw69tmLQxEiriCqHEJEPQo4Ch0rSfzR86A6jsKaRPs0hZZhFX0kBtUJHhvMV2ubmLKqmj_R5ZYAk8AgVIAltS05j3xBBoUYAl5u7K4HvAtMLPUB_1Mu2vTHI80-EtacVHp2cz99WSEhIrIwL_CFNkfHWBAgZTeDf9UWX2O6qeewQa6J9F80X4n2pRtBulpJRCC8UpEdPNTq4w8yDx9lNvqi1bmglJaWQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "核实灵石县交口乡辖温家沟村（代码140729205203）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjlhU9NCcCqZnXTp8K0728TUmSQqIAF8Om5-TgVblv1axZ8x1Vpc4Glm3-x77nwUWkH6OJ2gz5EMvme8s4l6P5BKagiKHpbAsig_6-h3efPJza2UeXuuKxVyT6_8yh6_eYIGUPuSTrHH9FqNxHqwQnSA_yBK9ikzJGCjm8XNdI0waa8zGghbl1sgfc9cc="
+      },
+      {
+        "item": "明清古建文保核实",
+        "source": "晋中市/灵石县文保单位名录",
+        "status": "已核原文",
+        "detail": "确证交口乡温家沟村明清“温家沟村玉皇庙”入选文物保护单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtFToLbb3FKKfUGVCHd35Qg3nJYWqGf9VLWJ30MLKZ9iStTbRw69tmLQxEiriCqHEJEPQo4Ch0rSfzR86A6jsKaRPs0hZZhFX0kBtUJHhvMV2ubmLKqmj_R5ZYAk8AgVIAltS05j3xBBoUYAl5u7K4HvAtMLPUB_1Mu2vTHI80-EtacVHp2cz99WSEhIrIwL_CFNkfHWBAgZTeDf9UWX2O6qeewQa6J9F80X4n2pRtBulpJRCC8UpEdPNTq4w8yDx9lNvqi1bmglJaWQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-ls-wenjialing",
+    "name": "晋中市灵石县梁家墕乡温家岭村",
+    "aliases": [
+      "温家岭村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "灵石县",
+      "梁家墕乡",
+      "温家岭村"
+    ],
+    "city": "晋中市",
+    "district": "灵石县",
+    "town": "梁家墕乡",
+    "coordinates": {
+      "lng": 111.63,
+      "lat": 36.88,
+      "precision": "town",
+      "note": "梁家墕乡温家岭村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "灵石县",
+      "晋中灵石",
+      "山地温姓村",
+      "温姓地名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市灵石县梁家墕乡，系灵石西部吕梁山麓黄土梁峁区明确以温姓命名的建制行政村，与段纯镇温家庄、交口乡温家沟遥相呼应。",
+    "introduction": "温家岭村隶属山西省晋中市灵石县梁家墕乡，坐落于灵石西部黄土丘陵山岭地带，是梁家墕乡下辖的正式行政村。该村以温姓结合高岭地貌命名为“温家岭”，与灵石境内的段纯镇温家庄村、交口乡温家沟村遥相呼应，呈现出温氏在灵石县东西两翼沟壑梁峁地带的广泛扎根态势。村落长期延续晋西吕梁余脉旱作梯田与窑洞院落结合的传统山村风貌。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "灵石县梁家墕乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "灵石县西部梁家墕乡温姓行政村，具体始迁年代与族谱世系待实地核查。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家岭村列为灵石县梁家墕乡下辖行政村",
+        "detail": "温家岭村列为灵石县梁家墕乡下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梁家墕乡（灵石县）行政区划与温家岭村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "梁家墕乡（灵石县）行政区划与温家岭村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuf-YFyh_mndff_DaB33eG96w6nC8z0BQyBrk5s35sCTgwHMSlRjp1Sh4syZ69wB7yVDPid9dFVI-iXnsXb3Arm3w0TiGwvWiMLdwvGycoECDM9X7PxhumCyR_RN_Xd0ggPBIUZ_2wTg5ymn4BOFQ69nlWrsXX4O_8",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认山西省晋中市灵石县梁家墕乡辖温家岭村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuf-YFyh_mndff_DaB33eG96w6nC8z0BQyBrk5s35sCTgwHMSlRjp1Sh4syZ69wB7yVDPid9dFVI-iXnsXb3Arm3w0TiGwvWiMLdwvGycoECDM9X7PxhumCyR_RN_Xd0ggPBIUZ_2wTg5ymn4BOFQ69nlWrsXX4O_8"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-zq-wencheng",
+    "name": "晋中市左权县辽阳镇温城村（原龙泉乡）",
+    "aliases": [
+      "温城村",
+      "龙泉乡温城村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "左权县",
+      "辽阳镇",
+      "温城村"
+    ],
+    "city": "晋中市",
+    "district": "左权县",
+    "town": "辽阳镇",
+    "coordinates": {
+      "lng": 113.32439,
+      "lat": 36.95556,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温城 · ID 1791537）"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "左权县",
+      "左权破零",
+      "太行一号公路",
+      "晋中左权",
+      "P4扫村档案"
+    ],
+    "summary": "原属山西省晋中市左权县龙泉乡，撤乡并镇后划归辽阳镇，为左权县首个建档的“温”字地名行政村，地处太行一号旅游公路生态农业带。",
+    "introduction": "温城村隶属山西省晋中市左权县辽阳镇（原属龙泉乡，2021年乡镇区划调整后并入辽阳镇），位于左权县城南部清漳河谷与太行山腹地，为正式建制行政村。该村历史悠久，名曰“温城”（是否与古辽州温姓聚居或古城堡遗址相关，尚待核考旧《辽州志》与当地碑刻）。近年来，温城村依托太行一号旅游公路建设，成为新华网等央媒报道的太行山区特色生态农业与乡村休闲示范村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "左权县辽阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "左权县辽阳镇带“温”字行政村，村内温姓居住史及“温城”得名渊源待查考《辽州志》核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2021年",
+        "title": "左权县撤乡并镇调整，原龙泉乡温城村划归辽阳镇",
+        "detail": "左权县撤乡并镇调整，原龙泉乡温城村划归辽阳镇管辖。"
+      },
+      {
+        "period": "当代",
+        "title": "温城村依托太行一号公路推进生态农业与乡村文旅",
+        "detail": "温城村依托太行一号公路推进生态农业与乡村文旅振兴。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "辽阳镇（左权县）下辖村落与温城村条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "辽阳镇（左权县）下辖村落与温城村条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIpNEFPm0zlSUdCRDWSdsJZSQrV9pv1BGIi3Jp7Ipz1Ef2LDKVRalUo4lxQ6-OAQPBcbMgHqvNBootwYBcLtgErA9qllUzNDqigG0GlYRapZwGMC5OcUdHVIsrIiZVIBvmBPmZkBUZ5pDKTHThGhXU67m0EemIlyScTL8FdOiqxDD18xqPXhcVBUIh8ik6",
+        "grade": "A"
+      },
+      {
+        "title": "山西左权辽阳镇温城村乡村振兴与生态农业报道",
+        "publisher": "新华网",
+        "date": "2022",
+        "summary": "山西左权辽阳镇温城村乡村振兴与生态农业报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmQNdR5Wu1-AMiIV-Er2Mwn4gkL0YdAo_kWX9DJLIIHiHtoggThzb3WnhkBfFPaJ7urz32ISfL2krXriOoHE8Hlmj46WhOtCbf-0DS5-ZGk3yIhOZbyRKMmgkJckhfXK4JBnljb4a-26W9l9kWmIVVdgEQDg==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村区划确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "核实原龙泉乡温城村现属左权县辽阳镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIpNEFPm0zlSUdCRDWSdsJZSQrV9pv1BGIi3Jp7Ipz1Ef2LDKVRalUo4lxQ6-OAQPBcbMgHqvNBootwYBcLtgErA9qllUzNDqigG0GlYRapZwGMC5OcUdHVIsrIiZVIBvmBPmZkBUZ5pDKTHThGhXU67m0EemIlyScTL8FdOiqxDD18xqPXhcVBUIh8ik6"
+      },
+      {
+        "item": "官媒村情报道",
+        "source": "新华网",
+        "status": "已核原文",
+        "detail": "报道左权县温城村依托太行山区生态优势发展乡村产业。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmQNdR5Wu1-AMiIV-Er2Mwn4gkL0YdAo_kWX9DJLIIHiHtoggThzb3WnhkBfFPaJ7urz32ISfL2krXriOoHE8Hlmj46WhOtCbf-0DS5-ZGk3yIhOZbyRKMmgkJckhfXK4JBnljb4a-26W9l9kWmIVVdgEQDg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-jz-ys-wenjiazhuang",
+    "name": "晋中市榆社县箕城镇温家庄村",
+    "aliases": [
+      "箕城镇温家庄村"
+    ],
+    "regionPath": [
+      "山西省",
+      "晋中市",
+      "榆社县",
+      "箕城镇",
+      "温家庄村"
+    ],
+    "city": "晋中市",
+    "district": "榆社县",
+    "town": "箕城镇",
+    "coordinates": {
+      "lng": 112.97,
+      "lat": 37.07,
+      "precision": "town",
+      "note": "箕城镇温家庄村参考坐标"
+    },
+    "clusterGroup": "太原晋中温氏郡望核心",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "晋中市",
+      "榆社县",
+      "榆社破零",
+      "晋中榆社",
+      "温姓地名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省晋中市榆社县城关箕城镇，为榆社县首个建档的温姓地名行政村，地处浊漳北源河谷盆地与太谷通往武乡古道沿线。",
+    "introduction": "温家庄村隶属山西省晋中市榆社县箕城镇，位于太行山西麓、浊漳北源支流河谷地带，毗邻榆社县城，是榆社县境内明确以“温家庄”命名的基层行政村。该村地处太谷、祁县向武乡、沁县过渡的晋中南古道咽喉，地理上恰连结太原郡望盆地与上党长治武乡、沁县温氏聚落带，具有重要的区域通道地理意义。该村温氏具体始迁年代与宗谱世系待进一步实地调研核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "榆社县箕城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "榆社县箕城镇温姓建制村，地处太谷至武乡通道，具体族源与明清迁徙关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家庄村为榆社县箕城镇下辖行政村，收录于中国",
+        "detail": "温家庄村为榆社县箕城镇下辖行政村，收录于中国行政区划网名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-jinzhong.jpg",
+        "caption": "山西晋中明清青砖院落古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省晋中市榆社县箕城镇下辖村名录（含温家庄村）",
+        "publisher": "行政区划网（quhua.net）",
+        "date": "2023",
+        "summary": "山西省晋中市榆社县箕城镇下辖村名录（含温家庄村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPKGdahS1R9g_ARyPJV2wbAsHDBptPf8_iNJGcp1Hl7RdDdX_-PgzDAIhWVYVzJMRGNQB2stKXr3kkSAE4m1OM2STsXOpByJWMIdv2PKeOsRBLFS-7GOSenRnhR3LSE8gip6NQZA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "核实山西省晋中市榆社县箕城镇辖温家庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPKGdahS1R9g_ARyPJV2wbAsHDBptPf8_iNJGcp1Hl7RdDdX_-PgzDAIhWVYVzJMRGNQB2stKXr3kkSAE4m1OM2STsXOpByJWMIdv2PKeOsRBLFS-7GOSenRnhR3LSE8gip6NQZA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

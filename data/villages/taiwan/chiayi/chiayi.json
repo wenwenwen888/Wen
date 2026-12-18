@@ -1,0 +1,103 @@
+[
+  {
+    "id": "tw-p4-cy-zp-dunpu",
+    "name": "嘉义县中埔乡温敦朴派下聚落（漳州平和徙台支）",
+    "aliases": [
+      "嘉義縣中埔鄉溫敦朴派下",
+      "中埔溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "嘉义县",
+      "中埔乡",
+      "中埔乡",
+      "中埔温敦朴派下聚落"
+    ],
+    "city": "嘉义县",
+    "district": "中埔乡",
+    "town": "中埔乡",
+    "coordinates": {
+      "lng": 120.5228,
+      "lat": 23.4254,
+      "precision": "town",
+      "note": "台湾省嘉义县中埔乡乡治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "嘉义县",
+      "中埔乡",
+      "平和温氏",
+      "国家图书馆家谱",
+      "P4重点村档"
+    ],
+    "summary": "据台湾国家图书馆藏民国70年《温姓族谱》著录，福建漳州府平和县温敦朴为徙台一世祖，落籍嘉义县中埔乡并传衍一至十一世，实现嘉义县温氏破零。",
+    "introduction": "嘉义县中埔乡地处嘉南平原东缘与阿里山丘陵交界，清代以来为闽粤移民入垦诸罗近山的重要聚落区。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0023354，美国犹他家谱学会编号1307123）所收民国70年（1981）《温姓族谱》著录，本支原籍福建省漳州府平和县，尊“徙台一世温敦朴”为开基始祖，在嘉义县中埔乡繁衍一至十一世，世系完整延续逾两百年，系目前嘉义县最具确凿原籍与十一世传承记录的温氏宗族聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "中埔乡中埔乡"
+    },
+    "lineage": {
+      "founder": "温敦朴（徙台一世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "福建漳州平和迁台嘉义中埔支脉，尊温敦朴为徙台一世祖，至1981年已传十一世。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省漳州府平和县",
+          "dynastyOrPeriod": "清代（传衍1至11世）",
+          "detail": "福建漳州平和迁台嘉义中埔支脉，尊温敦朴为徙台一世祖，至1981年已传十一世。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "始祖温敦朴自福建漳州府平和县渡台，落籍嘉义中",
+        "detail": "始祖温敦朴自福建漳州府平和县渡台，落籍嘉义中埔一带繁衍。"
+      },
+      {
+        "period": "1981年（民国70年）",
+        "title": "修纂《温姓族谱》，记1至11世；1982年由",
+        "detail": "修纂《温姓族谱》，记1至11世；1982年由美国犹他家谱学会微缩并入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温姓族谱》（nclfamily0023354，嘉义县中埔乡温敦朴派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1981",
+        "summary": "台湾地区家谱联合目录：《温姓族谱》（nclfamily0023354，嘉义县中埔乡温敦朴派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=e7d7a490b8994bb783e64deb13dde125fDM0NDA10.4e_9zaqirVywWuFdwchrG7U2X7Uo95xbf7GP77LsLHE_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "嘉义中埔温氏族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0023354载始祖徙台1世敦朴，原籍福建省漳州府平和县，1~11世，包含地区嘉义县中埔乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=e7d7a490b8994bb783e64deb13dde125fDM0NDA10.4e_9zaqirVywWuFdwchrG7U2X7Uo95xbf7GP77LsLHE_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  }
+]

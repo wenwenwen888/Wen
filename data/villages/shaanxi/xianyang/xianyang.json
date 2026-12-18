@@ -488,5 +488,316 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "sn-p4-xy-ys-wenjiagou",
+    "name": "永寿县永平镇碾子沟村温家沟",
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "永寿县",
+      "永平镇",
+      "温家沟"
+    ],
+    "city": "咸阳市",
+    "district": "永寿县",
+    "town": "永平镇",
+    "coordinates": {
+      "lng": 108.002709,
+      "lat": 34.8933,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "咸阳市",
+      "永寿县",
+      "秦陇温氏",
+      "陕西",
+      "咸阳",
+      "永寿破零",
+      "渭北旱塬"
+    ],
+    "summary": "位于陕西省咸阳市永寿县永平镇，据民政部国家地名信息库记载，因温姓人居住于沟边而得名，为当地有据可查的温姓聚落。",
+    "introduction": "永寿县永平镇碾子沟村温家沟地处陕西省咸阳市永寿县永平镇（东经108.0027°、北纬34.8933°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61042611022200000123，地名类别：农村居民点）。据地名库原文记载，因温姓人居住于沟边而得名。历史沿革方面，1958年隶属碾子沟大队管辖，1984年隶属于碾子沟村民委员会管辖至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "永寿县永平镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西咸阳永寿县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年隶属碾子沟大",
+        "detail": "据国家地名信息库记载，1958年隶属碾子沟大队管辖，1984年隶属于碾子沟村民委员会管辖至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61042611022200000123），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：陕西省咸阳市永寿县温家沟（代码61042611022200000123）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：陕西省咸阳市永寿县温家沟（代码61042611022200000123）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b00398d6d5275687256e56a19b16cf84&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因温姓人居住于沟边而得名。；地名来历：因村民姓氏和所处地形而得名。；历史沿革：1958年隶属碾子沟大队管辖，1984年隶属于碾子沟村民委员会管辖至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b00398d6d5275687256e56a19b16cf84&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-xy-xp-wenxin",
+    "name": "兴平市丰仪镇温新村（东温坊村）",
+    "aliases": [
+      "东温坊村",
+      "东温阳坊"
+    ],
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "兴平市",
+      "丰仪镇",
+      "温新村（东温坊村）"
+    ],
+    "city": "咸阳市",
+    "district": "兴平市",
+    "town": "丰仪镇",
+    "coordinates": {
+      "lng": 108.413056,
+      "lat": 34.274739,
+      "precision": "exact",
+      "note": "GeoNames ID 11374746 / OSM node/14070596584 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "咸阳市",
+      "兴平市",
+      "秦陇温氏",
+      "陕西",
+      "咸阳",
+      "兴平破零",
+      "行政村"
+    ],
+    "summary": "位于咸阳市兴平市丰仪镇，国家统计局行政村代码610481108217，辖东温坊等2个自然村、11个村民小组、约3700人，填补兴平市空白。",
+    "introduction": "温新村位于陕西省咸阳市兴平市丰仪镇西侧约6公里，北临陇海铁路，344国道穿村而过，国家统计局城乡划分代码为610481108217，系兴平市现存正式行政村。GeoNames（ID 11374746、1999166）与OpenStreetMap（node/14070596584）均在村址标注传统自然村名“东温坊村”（旧称东温阳坊），与西侧赵村镇西温坊村（西温阳坊）东西呼应，构成关中兴平“温坊”片区聚落。全村辖2个自然村、11个村民小组，人口约3700人。具体温姓立坊年代与支系源流尚待地方志进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴平市丰仪镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西咸阳兴平市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史沿革",
+        "title": "当地以“东温坊（东温阳坊）”自然村传世，与西",
+        "detail": "当地以“东温坊（东温阳坊）”自然村传世，与西侧西温坊村东西相邻。"
+      },
+      {
+        "period": "当代",
+        "title": "建制为兴平市丰仪镇温新村委会（国家统计局代码",
+        "detail": "建制为兴平市丰仪镇温新村委会（国家统计局代码610481108217），辖2个自然村、11组约3700人。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家统计局五级行政区划代码表（610481108217 兴平市丰仪镇温新村委会）",
+        "publisher": "国家统计局 / 开源中国行政区划数据集",
+        "date": "2024",
+        "summary": "国家统计局五级行政区划代码表（610481108217 兴平市丰仪镇温新村委会）",
+        "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 地理实体记录：Dongwenfangcun（东温坊村，ID 11374746）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Dongwenfangcun（东温坊村，ID 11374746）",
+        "url": "https://www.geonames.org/11374746/",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地理节点：东温坊村（node/14070596584）",
+        "publisher": "OpenStreetMap",
+        "date": "2026",
+        "summary": "OpenStreetMap 地理节点：东温坊村（node/14070596584）",
+        "url": "https://www.openstreetmap.org/node/14070596584",
+        "grade": "A"
+      },
+      {
+        "title": "【美丽乡村看兴平】丰仪温新展新姿",
+        "publisher": "搜狐网（兴平融媒转载）",
+        "date": "2017-11-20",
+        "summary": "【美丽乡村看兴平】丰仪温新展新姿",
+        "url": "https://www.sohu.com/a/205582402_155731",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "行政村编码与东温坊地名互证",
+        "source": "国家统计局城乡区划库 / GeoNames",
+        "status": "已核原文",
+        "detail": "国家统计局代码610481108217对应兴平市丰仪镇温新村委会，GeoNames ID 11374746 与 OSM node/14070596584 实测坐标定位其核心自然村为东温坊村。",
+        "url": "https://www.geonames.org/11374746/"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sn-p4-xy-xp-xiwenfang",
+    "name": "兴平市赵村镇西温坊村（西温阳坊）",
+    "aliases": [
+      "西温阳坊",
+      "温坊"
+    ],
+    "regionPath": [
+      "陕西省",
+      "咸阳市",
+      "兴平市",
+      "赵村镇",
+      "西温坊村（西温阳坊）"
+    ],
+    "city": "咸阳市",
+    "district": "兴平市",
+    "town": "赵村镇",
+    "coordinates": {
+      "lng": 108.380119,
+      "lat": 34.275625,
+      "precision": "exact",
+      "note": "GeoNames ID 1999114 / OSM node/14070596591 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "陕西省",
+      "咸阳市",
+      "兴平市",
+      "秦陇温氏",
+      "陕西",
+      "咸阳",
+      "兴平破零",
+      "关中温坊"
+    ],
+    "summary": "位于咸阳市兴平市赵村镇（临近桑镇与汤坊镇），与东温坊村东西相望约3公里，GeoNames与OSM均收录其古村名“西温阳坊/西温坊村”。",
+    "introduction": "西温坊村（亦称西温阳坊）位于陕西省咸阳市兴平市赵村镇东部，距丰仪镇东温坊村（温新村）约3公里，南邻汤坊镇温坊片区，共同构成渭河中游北岸兴平古“温坊”聚落带。GeoNames（ID 1999114）标注为“西温阳坊”（Xiwenyangfang），OpenStreetMap（node/14070596591）标注为“西温坊村”，地理位置清晰可靠。关于“温坊”是否系唐宋以来温姓营坊抑或古地名流变，尚待兴平县志与谱牒资料进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴平市赵村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属陕西咸阳兴平市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "GeoNames（ID 1999114）与O",
+        "detail": "GeoNames（ID 1999114）与OpenStreetMap（node/14070596591）均收录西温坊村（西温阳坊）实测聚落坐标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Xiwenyangfang（西温阳坊，ID 1999114）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Xiwenyangfang（西温阳坊，ID 1999114）",
+        "url": "https://www.geonames.org/1999114/",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地理节点：西温坊村（node/14070596591）",
+        "publisher": "OpenStreetMap",
+        "date": "2026",
+        "summary": "OpenStreetMap 地理节点：西温坊村（node/14070596591）",
+        "url": "https://www.openstreetmap.org/node/14070596591",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "西温坊聚落双库定位",
+        "source": "GeoNames / OpenStreetMap",
+        "status": "已核原文",
+        "detail": "确认西温阳坊（西温坊村）位于兴平市赵村镇（108.3801, 34.2756），与东温坊村隔田相望。",
+        "url": "https://www.openstreetmap.org/node/14070596591"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

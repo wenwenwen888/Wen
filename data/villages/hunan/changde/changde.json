@@ -220,5 +220,193 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p4-cd-lx-wenjialing",
+    "name": "常德市澧县温家岭片区",
+    "aliases": [
+      "澧县温家岭"
+    ],
+    "regionPath": [
+      "湖南省",
+      "常德市",
+      "澧县",
+      "乡镇待考",
+      "澧县温家岭"
+    ],
+    "city": "常德市",
+    "district": "澧县",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 111.758,
+      "lat": 29.633,
+      "precision": "town",
+      "note": "澧县参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "常德市",
+      "澧县",
+      "湖广温氏",
+      "湖南",
+      "常德",
+      "澧阳平原边缘",
+      "P4扫村档案"
+    ],
+    "summary": "常德市澧县乡村涉农企业“澧县温家岭农业发展有限公司”冠名印证的基层山岭聚落地名“温家岭”，具体所属乡镇与村组待核。",
+    "introduction": "澧县位于湖南省西北部常德市境、澧水下游澧阳平原及周边丘岗地带，历史农业底蕴深厚。公开政务与企业公示信息中出现“澧县温家岭农业发展有限公司”，反映澧县境内某丘岗乡村保留有以“温家岭”为名的传统山岭地名。因“温家岭”未列入澧县现行行政村标准名录，属于村级以下自然山岭或居民点称谓，故暂以线索级建档，其具体所属镇街及温姓居住现状待结合《澧县地名志》查实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "澧县乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属常德澧县企业冠名印证的温家岭微观地名线索，宗族世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "常德市澧县设立“澧县温家岭农业发展有限公司”",
+        "detail": "常德市澧县设立“澧县温家岭农业发展有限公司”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "澧县温家岭农业发展有限公司公示信息",
+        "publisher": "湖南地方政务信息网",
+        "date": "2024",
+        "summary": "澧县温家岭农业发展有限公司公示信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJKVxbJKHTufvPuuOpq2tIOZZl2E_Ung8VNOTzfPln0jsNYxzpwrSLYtyDEE8tFHjWT7MOqpNS-eHjKGVN1Iv-SQM2KvXIfK7xL52WUyMFFhGuxHlqra7lqn9_nif1ADVJ2Vrks4p6Ew98mNmT8n-7myzwz3-P27wMx8Ohhc9XYDz0IHfZZ-ZLSAoAvCJkyVyX_x9gR9d2elgTXeqhKo2I5gCCe37WgflHTJfrvGVScSrwDCV8RYkcZgABDEcaqQ081oojtftLIZhS5RS_dEfxiQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "地名企业印证",
+        "source": "地方政务信息网",
+        "status": "已核原文",
+        "detail": "公开信息载有“澧县温家岭农业发展有限公司”，印证常德澧县存在温家岭地名，具体村镇待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJKVxbJKHTufvPuuOpq2tIOZZl2E_Ung8VNOTzfPln0jsNYxzpwrSLYtyDEE8tFHjWT7MOqpNS-eHjKGVN1Iv-SQM2KvXIfK7xL52WUyMFFhGuxHlqra7lqn9_nif1ADVJ2Vrks4p6Ew98mNmT8n-7myzwz3-P27wMx8Ohhc9XYDz0IHfZZ-ZLSAoAvCJkyVyX_x9gR9d2elgTXeqhKo2I5gCCe37WgflHTJfrvGVScSrwDCV8RYkcZgABDEcaqQ081oojtftLIZhS5RS_dEfxiQ=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-cd-wl-wuling-wenshi",
+    "name": "常德市武陵区（旧武陵县）清代温氏支脉",
+    "aliases": [
+      "旧武陵县温氏"
+    ],
+    "regionPath": [
+      "湖南省",
+      "常德市",
+      "武陵区",
+      "乡镇待考",
+      "旧武陵县温氏分布片区"
+    ],
+    "city": "常德市",
+    "district": "武陵区",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 111.698,
+      "lat": 29.032,
+      "precision": "town",
+      "note": "武陵区参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "常德市",
+      "武陵区",
+      "湖广温氏",
+      "湖南",
+      "常德",
+      "湖南通志",
+      "清代方志线索"
+    ],
+    "summary": "清修《湖南通志·列女传》明确记载的常德府旧武陵县温氏族人史料，为沅水下游常德城郊清代温姓家族留存正史方志实证。",
+    "introduction": "武陵区为今湖南省常德市主城区，明清时期为常德府附郭武陵县治所所在。据中国哲学书电子化计划（ctext.org）收录的清修《湖南通志》卷一百三十三至一百三十八《人物志·列女传》原文，武陵县条目下明确载录“温妻汪氏”等温姓家族节妇抚孤史料，同时《湖南通志》选举志中亦偶见湖南温姓贡举人员记录。这表明至迟在清代，常德武陵县域已存在定居的温氏家庭与宗族脉络，其具体乡里村落名称待结合旧《武陵县志》进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武陵区乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "见载于清代官修《湖南通志》的常德府武陵县温氏方志线索，具体村居与支派待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "官修《湖南通志·列女传》载录常德府武陵县温氏",
+        "detail": "官修《湖南通志·列女传》载录常德府武陵县温氏族人节孝事迹。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《湖南通志·人物志·列女传》（武陵县温氏记录）",
+        "publisher": "中国哲学书电子化计划(ctext.org)",
+        "date": "清代",
+        "summary": "《湖南通志·人物志·列女传》（武陵县温氏记录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHECFufFp7k1ll6_gPT6HQIGfQNR14lHEAq7XWRnI-UzlHTZKhfyLtV8g7gHy2ybPWzJ6UWWu09wDpZxkKEIWSYiTOuAQSWiDRWSMcfFn_c8-csaVwYq8gbhyubVwfhwqJMW79UihDJNVudTY7L",
+        "grade": "A"
+      },
+      {
+        "title": "《湖南通志·选举志》相关文献卷次",
+        "publisher": "中国哲学书电子化计划(ctext.org)",
+        "date": "清代",
+        "summary": "《湖南通志·选举志》相关文献卷次",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkse5FBi76i6jQR2FPFMNx7vEbwMa0AblcAxSJ9Z1ttGxvbcRdIGZEW0ACjofYsZOiMb3wf9dgfuFPJd_RIQU9j4VaK1ngdIyvAFPmdTBhdhSRWuoHFbuuf87wmELrhG_15OrFqDbNHMgLcNbb",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "官修通志实证",
+        "source": "中国哲学书电子化计划《湖南通志》",
+        "status": "已核原文",
+        "detail": "《湖南通志》列女传明确记载旧武陵县“温妻汪氏”等温姓居民史料，具体村落地址待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHECFufFp7k1ll6_gPT6HQIGfQNR14lHEAq7XWRnI-UzlHTZKhfyLtV8g7gHy2ybPWzJ6UWWu09wDpZxkKEIWSYiTOuAQSWiDRWSMcfFn_c8-csaVwYq8gbhyubVwfhwqJMW79UihDJNVudTY7L"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

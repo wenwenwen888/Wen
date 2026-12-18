@@ -137,10 +137,10 @@
     "district": "濮阳县",
     "town": "城关镇",
     "coordinates": {
-      "lng": 115.028,
-      "lat": 35.712,
-      "precision": "town",
-      "note": "定位至濮阳市濮阳县城关镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.03038,
+      "lat": 35.71779,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13179409）"
     },
     "clusterGroup": "河南濮阳温姓分布",
     "dialectGroup": "待考",
@@ -217,6 +217,515 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-py-py-qianzhangwen",
+    "name": "濮阳县梁庄镇前张温村",
+    "aliases": [
+      "前张温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "梁庄镇",
+      "前张温村"
+    ],
+    "city": "濮阳市",
+    "district": "濮阳县",
+    "town": "梁庄镇",
+    "coordinates": {
+      "lng": 115.16516,
+      "lat": 35.61569,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（前张温村 · ID 13179861）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "中原温氏",
+      "濮阳濮阳县",
+      "双姓合村",
+      "张温三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省濮阳市濮阳县梁庄镇，系当地“张温”系列三行政村之一（与孙张温村、贾张温村相邻），为张、温两姓早期共居分衍形成的建制行政村。",
+    "introduction": "前张温村隶属河南省濮阳市濮阳县东部梁庄镇，地处豫鲁交界黄河冲积平原。梁庄镇境内集中分布有前张温村、孙张温村、贾张温村三个相邻行政村，村名皆保留“张温”双姓核心词根，反映出历史上张、温两姓先民合村垦殖、后随子孙繁衍析置分村的典型华北平原宗族聚落演变规律。该村现为梁庄镇正式建制行政村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "濮阳县梁庄镇"
+    },
+    "lineage": {
+      "founder": "待核（张、温双姓合建）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "濮阳县梁庄镇张温系列三行政村之首，张、温双姓合村繁衍分化而来。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为濮阳市濮阳县梁庄镇下辖行政村，与孙张温",
+        "detail": "现为濮阳市濮阳县梁庄镇下辖行政村，与孙张温、贾张温村毗邻。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "濮阳县梁庄镇下辖行政村名录（前张温、孙张温、贾张温）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "濮阳县梁庄镇下辖行政村名录（前张温、孙张温、贾张温）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9qZg5H-2M5jGmE48lYUO9jWP___KEOXo8yL0RuCIlab_M7qvlAAZcMVJioeoiHwWELtjWCk1yyUc7OwPTDajxCoHWf3RaddxxRAzSn5MCjI8U931wWqbzLxZUFl8__M1sQa4bvLs8kLBeIGhAoqZReupJwPV8hEol6SwqhCuEP_KxAMx_79ghdGS-CCot",
+        "grade": "A"
+      },
+      {
+        "title": "濮阳县梁庄镇村落区划代码",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "濮阳县梁庄镇村落区划代码",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXtq89bMKx7UtfAXYO6NN8zgGlFUZ-vfnXjCUBxtxD4JhIIDzrOavEyBD7YMuHC8tBoxtDZcMmrMaX3eadjiUazkY8pZxBDwWd8rgvW-0fC_TgnPPp6hfs4u4Piza9kIWX",
+        "grade": "A"
+      },
+      {
+        "title": "梁庄镇张温系列村庄地名志",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "梁庄镇张温系列村庄地名志",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlgMxymbXMkGZvr5f5W-fDM-jjGFThNpln4mWHFLJKhSWTwWAfityC-RmBpdpJBTZG8PGhzqPDn6qRZ089k7OUlCFfUiHjaU_T5XuiA_r6WSAVUXMBcYSQm05s-TpMiroVfW8_cp0LiJJfb24JliMRB1Gxusu8EQ08PD1-0wV9_2cs1l2w",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "前张温村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "梁庄镇下辖行政村名录明确列出前张温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9qZg5H-2M5jGmE48lYUO9jWP___KEOXo8yL0RuCIlab_M7qvlAAZcMVJioeoiHwWELtjWCk1yyUc7OwPTDajxCoHWf3RaddxxRAzSn5MCjI8U931wWqbzLxZUFl8__M1sQa4bvLs8kLBeIGhAoqZReupJwPV8hEol6SwqhCuEP_KxAMx_79ghdGS-CCot"
+      },
+      {
+        "item": "区划网与地名志互证",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认前张温村、孙张温村、贾张温村同属梁庄镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXtq89bMKx7UtfAXYO6NN8zgGlFUZ-vfnXjCUBxtxD4JhIIDzrOavEyBD7YMuHC8tBoxtDZcMmrMaX3eadjiUazkY8pZxBDwWd8rgvW-0fC_TgnPPp6hfs4u4Piza9kIWX"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-py-py-sunzhangwen",
+    "name": "濮阳县梁庄镇孙张温村",
+    "aliases": [
+      "孙张温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "梁庄镇",
+      "孙张温村"
+    ],
+    "city": "濮阳市",
+    "district": "濮阳县",
+    "town": "梁庄镇",
+    "coordinates": {
+      "lng": 115.16313,
+      "lat": 35.62793,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（孙张温村 · ID 13179593）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "中原温氏",
+      "濮阳濮阳县",
+      "双姓合村",
+      "张温三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省濮阳市濮阳县梁庄镇，与前张温村、贾张温村毗邻，属古“张温”聚落分化后并入孙姓共同聚居形成的独立建制行政村。",
+    "introduction": "孙张温村隶属河南省濮阳市濮阳县梁庄镇，毗邻前张温村、贾张温村，为梁庄镇正式建制行政村。村名由孙、张、温三姓叠加而成，直观体现了豫东北黄河平原农村聚落“母村分化、新姓嵌入”的命名特点，见证了温氏与张、孙诸姓在濮阳东部平原世代比邻而居的历史图景。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "濮阳县梁庄镇"
+    },
+    "lineage": {
+      "founder": "待核（张、温、孙诸姓合居）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "梁庄镇张温聚落群三行政村之一。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为濮阳市濮阳县梁庄镇下辖行政村",
+        "detail": "现为濮阳市濮阳县梁庄镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "濮阳县梁庄镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "濮阳县梁庄镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9qZg5H-2M5jGmE48lYUO9jWP___KEOXo8yL0RuCIlab_M7qvlAAZcMVJioeoiHwWELtjWCk1yyUc7OwPTDajxCoHWf3RaddxxRAzSn5MCjI8U931wWqbzLxZUFl8__M1sQa4bvLs8kLBeIGhAoqZReupJwPV8hEol6SwqhCuEP_KxAMx_79ghdGS-CCot",
+        "grade": "A"
+      },
+      {
+        "title": "濮阳县梁庄镇村落区划代码",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "濮阳县梁庄镇村落区划代码",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXtq89bMKx7UtfAXYO6NN8zgGlFUZ-vfnXjCUBxtxD4JhIIDzrOavEyBD7YMuHC8tBoxtDZcMmrMaX3eadjiUazkY8pZxBDwWd8rgvW-0fC_TgnPPp6hfs4u4Piza9kIWX",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "孙张温村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "梁庄镇行政村名录明确收录孙张温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9qZg5H-2M5jGmE48lYUO9jWP___KEOXo8yL0RuCIlab_M7qvlAAZcMVJioeoiHwWELtjWCk1yyUc7OwPTDajxCoHWf3RaddxxRAzSn5MCjI8U931wWqbzLxZUFl8__M1sQa4bvLs8kLBeIGhAoqZReupJwPV8hEol6SwqhCuEP_KxAMx_79ghdGS-CCot"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-py-py-jiazhangwen",
+    "name": "濮阳县梁庄镇贾张温村",
+    "aliases": [
+      "贾张温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "梁庄镇",
+      "贾张温村"
+    ],
+    "city": "濮阳市",
+    "district": "濮阳县",
+    "town": "梁庄镇",
+    "coordinates": {
+      "lng": 115.16518,
+      "lat": 35.62332,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（贾张温村 · ID 9180801）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "中原温氏",
+      "濮阳濮阳县",
+      "双姓合村",
+      "张温三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省濮阳市濮阳县梁庄镇，与前张温村、孙张温村连片相邻，由原张温聚落合贾姓析置而成，系濮阳县正式建制行政村。",
+    "introduction": "贾张温村隶属河南省濮阳市濮阳县梁庄镇，地处前张温村、孙张温村近旁，同为梁庄镇建制行政村。村名承续“张温”底名并冠以贾姓，完整呈现了濮阳县梁庄片区张、温、贾等姓氏共居共荣的乡村社会形态，与该县城关镇温庄村、王称堌镇温庄村共同展现濮阳县温姓村落的高密度分布。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "濮阳县梁庄镇"
+    },
+    "lineage": {
+      "founder": "待核（张、温、贾诸姓合居）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "梁庄镇张温聚落群三行政村之一。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为濮阳市濮阳县梁庄镇下辖行政村",
+        "detail": "现为濮阳市濮阳县梁庄镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "濮阳县梁庄镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "濮阳县梁庄镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9qZg5H-2M5jGmE48lYUO9jWP___KEOXo8yL0RuCIlab_M7qvlAAZcMVJioeoiHwWELtjWCk1yyUc7OwPTDajxCoHWf3RaddxxRAzSn5MCjI8U931wWqbzLxZUFl8__M1sQa4bvLs8kLBeIGhAoqZReupJwPV8hEol6SwqhCuEP_KxAMx_79ghdGS-CCot",
+        "grade": "A"
+      },
+      {
+        "title": "梁庄镇村庄地名志",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "梁庄镇村庄地名志",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlgMxymbXMkGZvr5f5W-fDM-jjGFThNpln4mWHFLJKhSWTwWAfityC-RmBpdpJBTZG8PGhzqPDn6qRZ089k7OUlCFfUiHjaU_T5XuiA_r6WSAVUXMBcYSQm05s-TpMiroVfW8_cp0LiJJfb24JliMRB1Gxusu8EQ08PD1-0wV9_2cs1l2w",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "贾张温村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "梁庄镇行政村名录明确收录贾张温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9qZg5H-2M5jGmE48lYUO9jWP___KEOXo8yL0RuCIlab_M7qvlAAZcMVJioeoiHwWELtjWCk1yyUc7OwPTDajxCoHWf3RaddxxRAzSn5MCjI8U931wWqbzLxZUFl8__M1sQa4bvLs8kLBeIGhAoqZReupJwPV8hEol6SwqhCuEP_KxAMx_79ghdGS-CCot"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-py-py-liutun-wenmiao",
+    "name": "濮阳县柳屯镇温庙（1942年柳下屯·温庙抗战旧址）",
+    "aliases": [
+      "温庙",
+      "濮县温庙"
+    ],
+    "regionPath": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "柳屯镇",
+      "温庙"
+    ],
+    "city": "濮阳市",
+    "district": "濮阳县",
+    "town": "柳屯镇",
+    "coordinates": {
+      "lng": 115.22,
+      "lat": 35.63,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "濮阳市",
+      "濮阳县",
+      "中原温氏",
+      "濮阳濮阳县",
+      "红色抗战史迹",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省濮阳市濮阳县柳屯镇（古柳下屯）一带，为抗日战争史料明确记载的1942年4至5月“濮县柳下屯、温庙战斗”发生地，兼具温姓传统村落与冀鲁豫抗战历史价值。",
+    "introduction": "温庙地处河南省濮阳市濮阳县东部柳屯镇（古称柳下屯）一带，历史上属原濮县辖境，系冀鲁豫抗日根据地核心腹地。据抗日战争纪念网等权威抗战史料记载，1942年4月至5月间，侵华日军合围扫荡河南濮县柳下屯、温庙一带，当地抗日军民依托村落顽强坚守，史称“柳下屯、温庙战斗”。该地名留存了濮阳东部温姓建庙立村的乡土史迹与光荣抗战记忆。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "濮阳县柳屯镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "濮阳县柳屯镇一带传统温姓村落，1942年抗战史迹见载于权威史料。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1942年4-5月",
+        "title": "日军合围濮县柳下屯、温庙一带，当地军民顽强抗",
+        "detail": "日军合围濮县柳下屯、温庙一带，当地军民顽强抗击，载入抗战史册。"
+      },
+      {
+        "period": "当代",
+        "title": "所在柳下屯现为濮阳市濮阳县柳屯镇辖区",
+        "detail": "所在柳下屯现为濮阳市濮阳县柳屯镇辖区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "1942年河南濮县柳下屯、温庙抗战史料",
+        "publisher": "抗日战争纪念网",
+        "date": "2023",
+        "summary": "1942年河南濮县柳下屯、温庙抗战史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErHeRWq6OgrDJS_FM7mKPh577sn7CKEI5bV00VHr4tXFP31AOxfyE7sM6wPi6Ry5ktbWScG6mMo7HoaWgwE-Z0mQFj2Ozv4q6BG_WkRZ0l79awo9YKhpOlWvMaxQeG",
+        "grade": "B"
+      },
+      {
+        "title": "濮阳县柳屯镇（古柳下屯）历史沿革",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "濮阳县柳屯镇（古柳下屯）历史沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHavOuhCSm9gy-Ib0ZphIeYgISkiyu0JG2Xxp8m00JdRK677I8n3aFc3iNk45Dz2WPo3uBTOaCHkvuF15HjgwG-IImXg-JBgzKQq1gTSln1PE4EIwd_XecBlUT4un4nSQQp0rRBKThzQc5MYT2Z92U=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "1942年温庙抗战史料核验",
+        "source": "抗日战争纪念网",
+        "status": "已核原文",
+        "detail": "明确记载1942年4至5月日军合围河南濮县柳下屯、温庙一带史实。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErHeRWq6OgrDJS_FM7mKPh577sn7CKEI5bV00VHr4tXFP31AOxfyE7sM6wPi6Ry5ktbWScG6mMo7HoaWgwE-Z0mQFj2Ozv4q6BG_WkRZ0l79awo9YKhpOlWvMaxQeG"
+      },
+      {
+        "item": "柳下屯现属濮阳县柳屯镇核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证古柳下屯即今濮阳县柳屯镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHavOuhCSm9gy-Ib0ZphIeYgISkiyu0JG2Xxp8m00JdRK677I8n3aFc3iNk45Dz2WPo3uBTOaCHkvuF15HjgwG-IImXg-JBgzKQq1gTSln1PE4EIwd_XecBlUT4un4nSQQp0rRBKThzQc5MYT2Z92U="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-py-fx-wenxiaotun",
+    "name": "范县杨集乡温小屯村",
+    "aliases": [
+      "温小屯村"
+    ],
+    "regionPath": [
+      "河南省",
+      "濮阳市",
+      "范县",
+      "杨集乡",
+      "温小屯村"
+    ],
+    "city": "濮阳市",
+    "district": "范县",
+    "town": "杨集乡",
+    "coordinates": {
+      "lng": 115.44665,
+      "lat": 35.77471,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温小屯村 · ID 9132516）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "濮阳市",
+      "范县",
+      "中原温氏",
+      "濮阳范县",
+      "行政村",
+      "明代屯田",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省濮阳市范县杨集乡，与前小屯村毗邻，为范县正式建制行政村。村名“温小屯”体现豫东北黄河故道明清屯垦时期温姓家族建屯立村的聚落特征。",
+    "introduction": "温小屯村隶属河南省濮阳市范县杨集乡，地处豫东北黄河冲积平原，紧邻前小屯村等传统屯田村落。该村为杨集乡现行正式建制行政村，以“温”姓结合明清屯田聚落通名“小屯”命名，反映了历史上温氏先民在范县一带屯垦立业、聚族成村的迁徙足迹，是濮阳市除濮阳县外又一重要的温姓建制村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "范县杨集乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "濮阳市范县杨集乡温姓行政村，具体迁来世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为濮阳市范县杨集乡下辖行政村，与前小屯村相",
+        "detail": "现为濮阳市范县杨集乡下辖行政村，与前小屯村相邻。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "范县杨集乡下辖行政村名录（含温小屯村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "范县杨集乡下辖行政村名录（含温小屯村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6I3rQ7vD7aSLWmdwcA5GNJnc73T5KpdFJd4dHluoysoz3Mjert3t3bONzV4IEPEckPuU1RRJNwlPJwXaIFxu93ZhgdiaG1t5H5hOjszS5KwIMYm0uM7JmfR6I2Htor1wRZ6FBso9oin04tzpE_MukMyRS1UnJYYzfhBlRLtBjoN1CDk=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温小屯村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认为濮阳市范县杨集乡下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6I3rQ7vD7aSLWmdwcA5GNJnc73T5KpdFJd4dHluoysoz3Mjert3t3bONzV4IEPEckPuU1RRJNwlPJwXaIFxu93ZhgdiaG1t5H5hOjszS5KwIMYm0uM7JmfR6I2Htor1wRZ6FBso9oin04tzpE_MukMyRS1UnJYYzfhBlRLtBjoN1CDk="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

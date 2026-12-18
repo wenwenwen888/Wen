@@ -319,5 +319,511 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-ls-sc-beijie",
+    "name": "丽水市遂昌县北界镇（遂昌北部汀州上杭客家温姓聚落带）",
+    "aliases": [
+      "遂昌北界客家温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "丽水市",
+      "遂昌县",
+      "北界镇",
+      "北界镇片区"
+    ],
+    "city": "丽水市",
+    "district": "遂昌县",
+    "town": "北界镇",
+    "coordinates": {
+      "lng": 119.308,
+      "lat": 28.698,
+      "precision": "town",
+      "note": "遂昌县北界镇参考坐标"
+    },
+    "clusterGroup": "浙西南丽水客家温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "丽水市",
+      "遂昌县",
+      "浙江温氏",
+      "丽水遂昌",
+      "浙江客家第一县",
+      "北界镇",
+      "P4扫村档案"
+    ],
+    "summary": "遂昌被誉为“浙江客家第一县”，温姓被确认为遂昌纯客家姓氏之一；北界镇是清初上杭温氏入遂昌并北迁龙游的核心中转聚落带。",
+    "introduction": "北界镇位于浙江省丽水市遂昌县最北部，紧邻衢州市龙游县沐尘畲族乡与溪口镇。据客家通网及《全球客家研究》对遂昌客家的系统调查，遂昌全县客家姓氏中，温姓与林、涂、赖、罗、傅、巫等并列为纯客家姓氏；清代前期闽西汀州府上杭（白砂、茶地）等地客家先民翻越仙霞岭迁入遂昌北部北界、应村等乡镇落户，部分后裔再沿山谷向龙游沐尘狮虎口、坑头等地播迁。北界镇由此成为连接丽水与衢州两地客家温氏的关键地理枢纽。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "遂昌县北界镇"
+    },
+    "lineage": {
+      "founder": "待核（清初福建汀州上杭迁入客家温氏）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "“浙江客家第一县”遂昌北部北界镇纯客家温姓聚落及北迁龙游中转枢纽。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建汀州府上杭县",
+          "dynastyOrPeriod": "清代初期",
+          "detail": "“浙江客家第一县”遂昌北部北界镇纯客家温姓聚落及北迁龙游中转枢纽。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代初期",
+        "title": "福建上杭客民（含纯客家姓氏温姓）迁入遂昌北界",
+        "detail": "福建上杭客民（含纯客家姓氏温姓）迁入遂昌北界镇，并向龙游南部山区继续播迁。"
+      },
+      {
+        "period": "当代",
+        "title": "客家文化与方言研究证实北界镇与龙游南部共属上",
+        "detail": "客家文化与方言研究证实北界镇与龙游南部共属上杭中部客家方言片。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江遂昌纯客家姓氏（含温姓）与北界迁龙游路线考",
+        "publisher": "客家通网",
+        "date": "2023",
+        "summary": "浙江遂昌纯客家姓氏（含温姓）与北界迁龙游路线考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ==",
+        "grade": "B"
+      },
+      {
+        "title": "遂昌北部北界与龙游南部上杭客家话同源研究",
+        "publisher": "国立阳明交通大学《全球客家研究》",
+        "date": "2022",
+        "summary": "遂昌北部北界与龙游南部上杭客家话同源研究",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "纯客姓确认",
+        "source": "客家通网遂昌客家调查",
+        "status": "已核原文",
+        "detail": "明确将温姓列为遂昌纯客家姓氏之一，并载客民先入遂昌北部北界、应村再迁龙游南部。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-ls-sc-yingcun",
+    "name": "丽水市遂昌县应村乡（浙西南汀州客家温姓支脉带）",
+    "aliases": [
+      "遂昌应村客家片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "丽水市",
+      "遂昌县",
+      "应村乡",
+      "应村乡片区"
+    ],
+    "city": "丽水市",
+    "district": "遂昌县",
+    "town": "应村乡",
+    "coordinates": {
+      "lng": 119.248,
+      "lat": 28.665,
+      "precision": "town",
+      "note": "遂昌县应村乡参考坐标"
+    },
+    "clusterGroup": "浙西南丽水客家温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "丽水市",
+      "遂昌县",
+      "浙江温氏",
+      "丽水遂昌",
+      "应村乡",
+      "汀州客民",
+      "P4扫村档案"
+    ],
+    "summary": "位于丽水市遂昌县西北部应村乡，与北界镇紧密相连，系清初闽西汀州客家温姓入迁遂昌并辐射龙游的重要山区乡镇。",
+    "introduction": "应村乡地处丽水市遂昌县北部高寒山区，东接北界镇、北邻龙游县，历为遂昌西北乡客家文化密集分布区。据浙西南客家分布志与客家通网文献记载，清代三藩之乱后大批汀州府长汀、上杭、连城客民入迁遂昌西北诸乡（含应村乡、北界镇、新路湾镇等），温姓作为遂昌纯客家姓氏之一即随汀州移民潮落籍于此，部分后裔进一步翻山进入龙游南部。应村乡下辖具体温姓自然村名待实地核考村志。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "遂昌县应村乡"
+    },
+    "lineage": {
+      "founder": "待核（清初福建汀州客民）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "遂昌西北乡应村乡汀州客家移民带温姓支脉，紧邻北界镇与龙游南部。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建汀州府（上杭/长汀）",
+          "dynastyOrPeriod": "清代前期",
+          "detail": "遂昌西北乡应村乡汀州客家移民带温姓支脉，紧邻北界镇与龙游南部。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代前期",
+        "title": "福建汀州府客家先民迁入遂昌应村乡等西北山区垦",
+        "detail": "福建汀州府客家先民迁入遂昌应村乡等西北山区垦殖定居。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "遂昌西北乡（北界、应村等）客家姓氏与移民分布",
+        "publisher": "丽水地方文化网",
+        "date": "2023",
+        "summary": "遂昌西北乡（北界、应村等）客家姓氏与移民分布",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zjQuFhOL26sj8z1PN5gY6kBG4VnYbtrD7cxZ2YCEmfvaggfHl3O4hwd7s2HGYH60nJvfb8BFiGMYmkXUTQWHAKHNO9NS4DL-8PQjIJaubuTRqlOcdWklqsP-e_7Oeyr2JK-oYxw6ylnf",
+        "grade": "B"
+      },
+      {
+        "title": "遂昌客家纯客姓温姓与迁徙网络调查",
+        "publisher": "客家通网",
+        "date": "2023",
+        "summary": "遂昌客家纯客姓温姓与迁徙网络调查",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "乡镇分布",
+        "source": "丽水地方文化网及客家通网",
+        "status": "已核原文",
+        "detail": "载遂昌温姓属纯客家姓氏，西北乡北界、应村为客家村落密集带与北迁通道。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zjQuFhOL26sj8z1PN5gY6kBG4VnYbtrD7cxZ2YCEmfvaggfHl3O4hwd7s2HGYH60nJvfb8BFiGMYmkXUTQWHAKHNO9NS4DL-8PQjIJaubuTRqlOcdWklqsP-e_7Oeyr2JK-oYxw6ylnf"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-ls-sc-wangcunkou",
+    "name": "丽水市遂昌县王村口镇—乌溪江流域客家温姓片区",
+    "aliases": [
+      "遂昌乌溪江客家温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "丽水市",
+      "遂昌县",
+      "王村口镇",
+      "王村口—乌溪江片区"
+    ],
+    "city": "丽水市",
+    "district": "遂昌县",
+    "town": "王村口镇",
+    "coordinates": {
+      "lng": 118.965,
+      "lat": 28.435,
+      "precision": "town",
+      "note": "遂昌县王村口镇参考坐标"
+    },
+    "clusterGroup": "浙西南丽水客家温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "丽水市",
+      "遂昌县",
+      "浙江温氏",
+      "丽水遂昌",
+      "王村口镇",
+      "乌溪江流域",
+      "P4扫村档案"
+    ],
+    "summary": "遂昌西部乌溪江流域（王村口、湖山、蔡源、石练等）系闽西汀州客民入浙第一站，地方客家统计将温姓列为千人以下客姓分支。",
+    "introduction": "王村口镇位于遂昌县西南部乌溪江畔，自古为闽浙赣交界重要水陆隘口与红色古镇。据遂昌地方客家姓氏统计资料，遂昌客家人口主要分布于乌溪江流域及钱塘江上游约二十个乡镇（含王村口、湖山、蔡源、石练、黄沙腰等），其中温姓属于人口千人以下的纯客姓分支，历史上多由闽西汀州及赣南经仙霞岭古道迁入山区村落小范围聚居。具体单村宗谱与祖屋遗存尚待结合遂昌县志进一步普查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "遂昌县王村口镇"
+    },
+    "lineage": {
+      "founder": "待核（明清闽西赣南客家温氏）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "遂昌西南部乌溪江流域客家文化圈中的千人以下纯客姓温氏散居片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建汀州 / 江西赣南",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "遂昌西南部乌溪江流域客家文化圈中的千人以下纯客姓温氏散居片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "闽西、赣南客家先民沿仙霞岭古道迁入乌溪江流域",
+        "detail": "闽西、赣南客家先民沿仙霞岭古道迁入乌溪江流域王村口、湖山、蔡源等山区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "“浙江客家第一县”遂昌客家姓氏统计（含温姓分支）",
+        "publisher": "网易新闻",
+        "date": "2023",
+        "summary": "“浙江客家第一县”遂昌客家姓氏统计（含温姓分支）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9tAG43_T3Q8e7HjdAifNsIUzayI3IEDK5_o7ugP_yJA6cn6Kv_zBFFEQIiFdkzKJ3hFPU49Vg5X8H66g_WdMfC-lCtHAV8UFiSYPJmIXL5O4x3eHNeTqYrLaXG2Oz_1D4QbtxEfNQfhIc",
+        "grade": "B"
+      },
+      {
+        "title": "遂昌乌溪江及钱塘江流域客家乡镇分布志",
+        "publisher": "丽水地方文化网",
+        "date": "2023",
+        "summary": "遂昌乌溪江及钱塘江流域客家乡镇分布志",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zjQuFhOL26sj8z1PN5gY6kBG4VnYbtrD7cxZ2YCEmfvaggfHl3O4hwd7s2HGYH60nJvfb8BFiGMYmkXUTQWHAKHNO9NS4DL-8PQjIJaubuTRqlOcdWklqsP-e_7Oeyr2JK-oYxw6ylnf",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "人口统计线索",
+        "source": "网易新闻遂昌客家研究",
+        "status": "已核原文",
+        "detail": "记载遂昌温姓属千人以下客姓分支，散居于王村口、湖山、蔡源等客家乡镇圈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9tAG43_T3Q8e7HjdAifNsIUzayI3IEDK5_o7ugP_yJA6cn6Kv_zBFFEQIiFdkzKJ3hFPU49Vg5X8H66g_WdMfC-lCtHAV8UFiSYPJmIXL5O4x3eHNeTqYrLaXG2Oz_1D4QbtxEfNQfhIc"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-ls-qy-wenao",
+    "name": "丽水市庆元县五大堡乡温岙（温岙背聚落地名线索）",
+    "aliases": [
+      "庆元温岙",
+      "温岙背"
+    ],
+    "regionPath": [
+      "浙江省",
+      "丽水市",
+      "庆元县",
+      "五大堡乡",
+      "温岙（温岙背）"
+    ],
+    "city": "丽水市",
+    "district": "庆元县",
+    "town": "五大堡乡",
+    "coordinates": {
+      "lng": 119.128,
+      "lat": 27.648,
+      "precision": "town",
+      "note": "庆元县五大堡乡参考坐标"
+    },
+    "clusterGroup": "浙西南丽水客家温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "丽水市",
+      "庆元县",
+      "浙江温氏",
+      "丽水庆元",
+      "五大堡乡",
+      "地名线索",
+      "P4扫村档案"
+    ],
+    "summary": "浙江省政府水利规划与官媒报道确载庆元县五大堡乡存“温岙”“温岙背”及“温岙溪”地名，是否源自温姓开基待核地名志。",
+    "introduction": "温岙（亦作温嶴、温岙背）位于浙江省丽水市庆元县五大堡乡山区，境内有温岙溪流经。浙江省政府门户网站公开的庆元县饮用水水源保护区规划及潮新闻等媒体报道均明确记载了五大堡乡“温岙”片区及温岙生态中药材基地。庆元地处浙闽边界百山祖腹地，历史上闽北、闽西客民入山垦殖频繁，但“温岙”地名究系早期温姓山民开基定居，抑或因山岙温暖小气候得名，目前公开资料尚未见《庆元县地名志》明文考证，故审慎标注为待核线索。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "庆元县五大堡乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "庆元县五大堡乡冠“温”字实存地理聚落名（温岙/温岙背），温姓渊源待核县地名志。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "浙江省政府水资源规划文件及媒体报道确载五大堡",
+        "detail": "浙江省政府水资源规划文件及媒体报道确载五大堡乡温岙片区与温岙溪。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "庆元县饮用水水源保护区及温岙支流规划公示",
+        "publisher": "浙江省人民政府网站",
+        "date": "2022",
+        "summary": "庆元县饮用水水源保护区及温岙支流规划公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBeBynpJPppEeX1GR3bxOGW_o2l6nWjNmca73ALtgmvfPuKBAPevBKe9WelbapVAbUIr9RhEY_KoIYIrejyaWphytM4ALTS8qWul4RT4ATrb6bq6WTNNuW1_Y3eO_lmUUjQOYsFcTMylXBGSVJBOfmYKx4vQ0G-zzgiTQI8190FtV9F455IzZFXt1HLxDf22jlxvWQcfZKoVAMRwyi_Tj6OBW9wv9gf1jtwb4BcxwozmP1SpsgEEPndQs6sAOfpPxSmerBGmstyeX7LyZT",
+        "grade": "A"
+      },
+      {
+        "title": "庆元县五大堡乡温岙中药材生态基地报道",
+        "publisher": "潮新闻",
+        "date": "2023",
+        "summary": "庆元县五大堡乡温岙中药材生态基地报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWLh6pJbrndf9oIiRHp23kFX2QubEaQIiBg_cliiwaSxuGLqx9HYVxXm-E1R1LjX2QApgzUx9NKy32Jgjb9mH-wPWqAlHu6Rq8HRgTmfJEbtklxkm6R70e37W-k33sy_Mr8w==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "官方地名核实",
+        "source": "浙江省政府网站",
+        "status": "已核原文",
+        "detail": "确证庆元县五大堡乡存在“温岙”地片及温岙支流，但是否因温姓得名待核地名志。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBeBynpJPppEeX1GR3bxOGW_o2l6nWjNmca73ALtgmvfPuKBAPevBKe9WelbapVAbUIr9RhEY_KoIYIrejyaWphytM4ALTS8qWul4RT4ATrb6bq6WTNNuW1_Y3eO_lmUUjQOYsFcTMylXBGSVJBOfmYKx4vQ0G-zzgiTQI8190FtV9F455IzZFXt1HLxDf22jlxvWQcfZKoVAMRwyi_Tj6OBW9wv9gf1jtwb4BcxwozmP1SpsgEEPndQs6sAOfpPxSmerBGmstyeX7LyZT"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-ls-lq-wenkeng",
+    "name": "丽水市龙泉市温坑（龙泉小北区历史山村地名线索）",
+    "aliases": [
+      "龙泉温坑"
+    ],
+    "regionPath": [
+      "浙江省",
+      "丽水市",
+      "龙泉市",
+      "龙渊街道",
+      "温坑（历史地名）"
+    ],
+    "city": "丽水市",
+    "district": "龙泉市",
+    "town": "龙渊街道",
+    "coordinates": {
+      "lng": 119.142,
+      "lat": 28.074,
+      "precision": "town",
+      "note": "龙泉市龙渊街道参考坐标"
+    },
+    "clusterGroup": "浙西南丽水客家温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "丽水市",
+      "龙泉市",
+      "浙江温氏",
+      "丽水龙泉",
+      "党史地名",
+      "地名线索",
+      "P4扫村档案"
+    ],
+    "summary": "浙闽党史文献载土地革命时期红军挺进师及龙泉小北区委曾辖“温坑”山村，其与浙闽边温姓移民的渊源待核地方志。",
+    "introduction": "据福建及浙西南党史方志网站公开的土地革命战争时期史料记载，红军挺进师及中共龙浦县委、龙遂县委在浙闽边山区开展游击活动期间，龙泉小北区委下辖游击据点即包含名为“温坑”的山村地名。龙泉历史上毗邻福建浦城、松溪及遂昌、庆元，系明清闽赣移民重要迁入地。因“温坑”在现行龙泉市行政村名录中已未单列，其确切今址及是否系温姓先民开基得名尚待查阅《龙泉市地名志》进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙泉市龙渊街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "见载于浙闽党史方志的龙泉小北区“温坑”历史山村线索，温姓渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国（土地革命时期）",
+        "title": "浙西南党史文献记录龙泉小北区委管辖区域包含“",
+        "detail": "浙西南党史文献记录龙泉小北区委管辖区域包含“温坑”村落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-lishui.jpg",
+        "caption": "浙西南丽水山区夯土古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙闽边革命根据地与龙泉小北区温坑党史文献",
+        "publisher": "福建党史方志网",
+        "date": "2022",
+        "summary": "浙闽边革命根据地与龙泉小北区温坑党史文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQ63R2d7PQKeFKCP4AfZwPEiS0cucjH6MOpNeZojBbU-qqcDhYU9ZTJV_BMdn-6TbNQV0vvOSlnyQU3xbFhg870-lnmA2GhxhDSxnpCfw7EDlPKrBY0ivEzaBOEOg9NXRW-vFzIdZZMRd01J1RJRMKbfd51CM00I3-31G-Zr6GyM0UxrReRowLYtchB2BEAJOof7QjAd_F1yL",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "史料地名线索",
+        "source": "福建党史方志网",
+        "status": "已核原文",
+        "detail": "土地革命史料确载龙泉小北区委辖有“温坑”，但是否属温姓聚落待核县志。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQ63R2d7PQKeFKCP4AfZwPEiS0cucjH6MOpNeZojBbU-qqcDhYU9ZTJV_BMdn-6TbNQV0vvOSlnyQU3xbFhg870-lnmA2GhxhDSxnpCfw7EDlPKrBY0ivEzaBOEOg9NXRW-vFzIdZZMRd01J1RJRMKbfd51CM00I3-31G-Zr6GyM0UxrReRowLYtchB2BEAJOof7QjAd_F1yL"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

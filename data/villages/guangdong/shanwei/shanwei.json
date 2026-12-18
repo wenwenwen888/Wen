@@ -799,10 +799,10 @@
     "district": "陆河县",
     "town": "新田镇",
     "coordinates": {
-      "lng": 115.656241,
-      "lat": 23.302555,
-      "precision": "county",
-      "note": "陆河县区划参考点，不指示村址或旧址，不用于导航。"
+      "lng": 115.84622,
+      "lat": 22.82837,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（湖坑 · ID 7012944）"
     },
     "clusterGroup": "陆河县温姓分布",
     "dialectGroup": "待考",
@@ -863,7 +863,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-sw-lh-xt-lx",
@@ -883,10 +883,10 @@
     "district": "陆河县",
     "town": "新田镇",
     "coordinates": {
-      "lng": 115.656241,
-      "lat": 23.302555,
-      "precision": "county",
-      "note": "陆河县区划参考点，不指示村址或旧址，不用于导航。"
+      "lng": 115.54966,
+      "lat": 23.18445,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（新田镇 · ID 1919816）"
     },
     "clusterGroup": "陆河县温姓分布",
     "dialectGroup": "待考",
@@ -941,6 +941,6 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   }
 ]

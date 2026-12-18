@@ -1377,10 +1377,10 @@
     "district": "恩平市",
     "town": "恩城街道",
     "coordinates": {
-      "lng": 112.3049,
-      "lat": 22.1828,
-      "precision": "county",
-      "note": "江门市恩平市恩城街道（恩平全市温氏谱牒与《全粤村情·恩平市卷》核补入口）"
+      "lng": 112.3134,
+      "lat": 22.18282,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（恩城街道 · ID 11153413）"
     },
     "clusterGroup": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
     "dialectGroup": "广府民系",
@@ -1467,7 +1467,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-kp-pc",
@@ -1487,10 +1487,10 @@
     "district": "开平市",
     "town": "三埠街道",
     "coordinates": {
-      "lng": 112.6922,
-      "lat": 22.3765,
-      "precision": "county",
-      "note": "江门市开平市三埠街道（开平15镇街温氏普查建档入口）"
+      "lng": 112.68769,
+      "lat": 22.36136,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（三埠街道 · ID 1789211）"
     },
     "clusterGroup": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
     "dialectGroup": "广府民系",
@@ -1563,7 +1563,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-hs-hc-cx",
@@ -1583,10 +1583,10 @@
     "district": "鹤山市",
     "town": "鹤城镇",
     "coordinates": {
-      "lng": 112.96429,
-      "lat": 22.76523,
-      "precision": "county",
-      "note": "鹤山市区划参考点，非村址，不能用于村口导航。"
+      "lng": 112.81387,
+      "lat": 22.65699,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（城西村 · ID 8366511）"
     },
     "clusterGroup": "鹤山市温姓分布",
     "dialectGroup": "客家民系",
@@ -1661,7 +1661,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-hs-hc-hg",
@@ -1681,10 +1681,10 @@
     "district": "鹤山市",
     "town": "鹤城镇",
     "coordinates": {
-      "lng": 112.96429,
-      "lat": 22.76523,
-      "precision": "county",
-      "note": "鹤山市区划参考点，非村址，不能用于村口导航。"
+      "lng": 112.80436,
+      "lat": 22.59697,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（禾谷 · ID 8366458）"
     },
     "clusterGroup": "鹤山市温姓分布",
     "dialectGroup": "客家民系",
@@ -1759,7 +1759,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-wb",
@@ -1781,10 +1781,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -1873,7 +1873,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-yy",
@@ -1894,10 +1894,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -1986,7 +1986,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-zb",
@@ -2007,10 +2007,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2099,7 +2099,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-km",
@@ -2119,10 +2119,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2211,7 +2211,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-dbk",
@@ -2232,10 +2232,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2324,7 +2324,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-jr",
@@ -2344,10 +2344,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2436,7 +2436,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-kk",
@@ -2456,10 +2456,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2548,7 +2548,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-ss",
@@ -2568,10 +2568,10 @@
     "district": "台山市",
     "town": "台城街道",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.7799,
+      "lat": 22.25135,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（台城街道 · ID 1793700）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2660,7 +2660,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-ys",
@@ -2682,10 +2682,10 @@
     "district": "台山市",
     "town": "冲蒌镇",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.80747,
+      "lat": 22.12948,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（冲蒌镇 · ID 1814918）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2760,7 +2760,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-fcy",
@@ -2779,10 +2779,10 @@
     "district": "台山市",
     "town": "冲蒌镇",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.77534,
+      "lat": 22.08945,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（甫草洋 · ID 6854498）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2857,7 +2857,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jm-ts-xhs",
@@ -2876,10 +2876,10 @@
     "district": "台山市",
     "town": "冲蒌镇",
     "coordinates": {
-      "lng": 112.7654,
-      "lat": 22.2738,
-      "precision": "county",
-      "note": "台山市参考点，非村址，不可用于导航。"
+      "lng": 112.80747,
+      "lat": 22.12948,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（冲蒌镇 · ID 1814918）"
     },
     "clusterGroup": "台山市温姓分布",
     "dialectGroup": "待考",
@@ -2954,6 +2954,6 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

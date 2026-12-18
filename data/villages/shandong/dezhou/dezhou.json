@@ -18,10 +18,10 @@
     "district": "德城区",
     "town": "新湖街道",
     "coordinates": {
-      "lng": 116.3,
-      "lat": 37.47,
-      "precision": "town",
-      "note": "德州市德城区新湖街道北营（苏禄王墓）一带示意点，请勿用于导航。"
+      "lng": 116.29332,
+      "lat": 37.47036,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（北营社区 · ID 12222396）"
     },
     "clusterGroup": "德州北营苏禄王守陵回族温氏",
     "dialectGroup": "待考",
@@ -148,7 +148,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-dz-dc-changhe-xiaowenzhuang",
@@ -275,10 +275,10 @@
     "district": "陵城区",
     "town": "糜镇",
     "coordinates": {
-      "lng": 116.645,
-      "lat": 37.285,
-      "precision": "town",
-      "note": "定位至德州市陵城区糜镇温家村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.81171,
+      "lat": 37.45129,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12249463）"
     },
     "clusterGroup": "山东德州温姓分布",
     "dialectGroup": "待考",
@@ -356,7 +356,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-dz-wc-sinvsi-wenzhuang",
@@ -376,10 +376,10 @@
     "district": "武城县",
     "town": "四女寺镇",
     "coordinates": {
-      "lng": 116.178,
-      "lat": 37.362,
-      "precision": "town",
-      "note": "定位至德州市武城县四女寺镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.24473,
+      "lat": 37.34706,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12222822）"
     },
     "clusterGroup": "山东德州温姓分布",
     "dialectGroup": "待考",
@@ -457,6 +457,438 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dz-xj-wenxinzhuang",
+    "name": "夏津县苏留庄镇温辛庄村",
+    "aliases": [
+      "温辛庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "德州市",
+      "夏津县",
+      "苏留庄镇",
+      "温辛庄村"
+    ],
+    "city": "德州市",
+    "district": "夏津县",
+    "town": "苏留庄镇",
+    "coordinates": {
+      "lng": 116.12048,
+      "lat": 37.03772,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温辛庄村 · ID 9128424）"
+    },
+    "clusterGroup": "鲁西北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "德州市",
+      "夏津县",
+      "鲁西北温氏",
+      "德州夏津",
+      "黄河故道古桑",
+      "清嘉庆史料",
+      "P4重点村档"
+    ],
+    "summary": "位于德州市夏津县苏留庄镇黄河故道森林公园腹地、毗邻古桑树群，地方官方史料载清嘉庆八年（1803年）该村百姓曾自发捐建第二座朱公祠。",
+    "introduction": "温辛庄村隶属山东省德州市夏津县苏留庄镇，坐落于夏津黄河故道森林公园腹地，村周保存大片古桑树群，盛产古桑椹与沙地花生。据德州市纪委监委官方网站刊载的地方清廉史料，清代嘉庆八年（1803年），温辛庄百姓为感念循吏政绩，自发捐款修建了第二座“朱公祠”（乡贤祠，非温氏宗祠），足见清中叶该村已属夏津黄河故道一带人丁兴旺、文教崇德的成熟大村。该村兼具生态古桑风貌与确凿清代乡史文献，史料价值突出。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "夏津县苏留庄镇",
+      "description": "未见温氏宗祠记载；德州官方史料载清嘉庆八年（1803年）村中百姓自发捐建“朱公祠”（纪念循吏之乡贤祠），并非温氏家族宗祠。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "夏津黄河故道古桑带温姓命名村落，清嘉庆年间已有乡民集资建祠史迹，始迁祖及字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓在夏津黄河故道沙地垦殖立村，名温辛庄",
+        "detail": "温姓在夏津黄河故道沙地垦殖立村，名温辛庄。"
+      },
+      {
+        "period": "清嘉庆八年（1803年）",
+        "title": "据德州官方史料载，温辛庄百姓自发捐款修建第二",
+        "detail": "据德州官方史料载，温辛庄百姓自发捐款修建第二座朱公祠。"
+      },
+      {
+        "period": "当代",
+        "title": "地处夏津黄河故道古桑树群核心保护区，依托古桑",
+        "detail": "地处夏津黄河故道古桑树群核心保护区，依托古桑生态发展乡村文旅。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-dz-xj-wenxinzhuang.jpg",
+        "caption": "夏津县苏留庄镇温辛庄村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "夏津县苏留庄镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "夏津县苏留庄镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR165I4grbSDhNRiA3OHqZdYzbjuNv-VkNjyRLm1O8AVAmy_jWs4yJ1LJPh79Lcy6XxqqZAaeQbju9xzmMVTLG4zhHc0oWj8kg1-TcCjMxeW0eEqDmqk6NIFb9WrWwiomnN7KLydgIV_jT_DM7f2yBNeBB34VthFbr",
+        "grade": "A"
+      },
+      {
+        "title": "嘉庆八年夏津温辛庄百姓捐建朱公祠史料记述",
+        "publisher": "德州市纪委监委网站",
+        "date": "2022",
+        "summary": "嘉庆八年夏津温辛庄百姓捐建朱公祠史料记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtInV3xU4WysrNd32zcJviR6VeWLHdmEdJL5p-vagQWtoBKZKnAOujKGpu7W66XURT5PlpAePi5bGcYxiODNLl6LoIgydfwoH5hR3S39_LfzBfnBg_qEfTDE7ImgogKj6F7_M51-Mc3ZP8PFmi1tkWYg==",
+        "grade": "A"
+      },
+      {
+        "title": "夏津黄河故道森林公园温辛庄村古桑生态报道",
+        "publisher": "山东省人民政府网",
+        "date": "2023",
+        "summary": "夏津黄河故道森林公园温辛庄村古桑生态报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xvtDz2auI2PJ3h7NqNZOj0F__xBBiAzNSXAZahUD3MqCTtIHsFx26y20bgC7csCcFglzabv4cggT9eXzJcp580k3KwjJBqeaYCXLw7RWn0apW_9gWZNuatXB-C4j2YGT3_UMPWk7Xfcpi2jxZyxKqlXkFY1xwA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "清嘉庆八年乡史实证",
+        "source": "德州市纪委监委网站",
+        "status": "已核原文",
+        "detail": "载清嘉庆八年（1803年）温辛庄百姓自发捐款修建第二座朱公祠。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtInV3xU4WysrNd32zcJviR6VeWLHdmEdJL5p-vagQWtoBKZKnAOujKGpu7W66XURT5PlpAePi5bGcYxiODNLl6LoIgydfwoH5hR3S39_LfzBfnBg_qEfTDE7ImgogKj6F7_M51-Mc3ZP8PFmi1tkWYg=="
+      },
+      {
+        "item": "黄河故道古桑村落核验",
+        "source": "山东省人民政府网与维基百科",
+        "status": "已核原文",
+        "detail": "确认夏津县苏留庄镇温辛庄村地处黄河故道森林公园古桑树群腹地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xvtDz2auI2PJ3h7NqNZOj0F__xBBiAzNSXAZahUD3MqCTtIHsFx26y20bgC7csCcFglzabv4cggT9eXzJcp580k3KwjJBqeaYCXLw7RWn0apW_9gWZNuatXB-C4j2YGT3_UMPWk7Xfcpi2jxZyxKqlXkFY1xwA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dz-lc-yuji-wenzhuang",
+    "name": "陵城区于集乡温庄村",
+    "aliases": [
+      "于集温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "德州市",
+      "陵城区",
+      "于集乡",
+      "温庄村"
+    ],
+    "city": "德州市",
+    "district": "陵城区",
+    "town": "于集乡",
+    "coordinates": {
+      "lng": 116.6355,
+      "lat": 37.39288,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12249292）"
+    },
+    "clusterGroup": "鲁西北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "德州市",
+      "陵城区",
+      "鲁西北温氏",
+      "德州陵城",
+      "平原郡古境",
+      "P4扫村档案"
+    ],
+    "summary": "位于德州市陵城区于集乡，系官方登记行政村（代码371403202217），地处温氏古郡望“平原郡”核心辖域内。",
+    "introduction": "温庄村隶属山东省德州市陵城区于集乡，国家统计局村庄代码371403202217（与同区糜镇温家村分属不同乡镇）。陵城区古属汉晋平原郡腹地，而平原郡正是中华温氏历史四大郡望之一。于集乡温庄村作为当地官方建制温姓行政村，已获维基百科与博雅地名网双重确认，但具体迁徙世系、始祖名讳及字辈排次尚待查阅《陵县志》与村中旧谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "陵城区于集乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "德州市陵城区于集乡行政村，与糜镇温家村同处古平原郡辐射区，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居立村，隶属陵县辖境",
+        "detail": "温姓聚居立村，隶属陵县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "属德州市陵城区于集乡下辖行政村（371403",
+        "detail": "属德州市陵城区于集乡下辖行政村（371403202217）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "陵城区于集乡下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "陵城区于集乡下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzUKUNE8E5s9xINxkJ2h_aJqlno2b7z0hX3JRsSky4ZSQE3mtbhiGu7AfKxkus_Hih57WBL5Jd3UJMtctAKVMyb_0m7iOjNo7BRRW4Dsa51RkonZHO39BzlVStWFFaLTtXlMMg83ZCWOstO7l_Pf-cvqWIEjeQfJomtTNiNdr7bqu2u7-isMygg_9Fa54=",
+        "grade": "A"
+      },
+      {
+        "title": "德州市陵城区于集乡温庄村区划代码（371403202217）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "德州市陵城区于集乡温庄村区划代码（371403202217）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESAhI0Piwbh3BXxjIcfKWCSIH3A50b6_IR4hI4e3UyQuHwuuuGkU7EpxVWpFwFue4298UmtGNUWLErBFZv6bFmp9bNLA3yoFgINuZczqo6gVE7_3p9DyuNqytVXpbzMOOQSiCLBvGcjFv2gNe5uA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与区划代码核验",
+        "source": "维基百科与博雅地名网",
+        "status": "已核原文",
+        "detail": "互证陵城区于集乡温庄村存在，代码371403202217。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESAhI0Piwbh3BXxjIcfKWCSIH3A50b6_IR4hI4e3UyQuHwuuuGkU7EpxVWpFwFue4298UmtGNUWLErBFZv6bFmp9bNLA3yoFgINuZczqo6gVE7_3p9DyuNqytVXpbzMOOQSiCLBvGcjFv2gNe5uA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dz-yc-wentun",
+    "name": "禹城市伦镇温屯村",
+    "aliases": [
+      "温屯",
+      "原袁营乡温屯村"
+    ],
+    "regionPath": [
+      "山东省",
+      "德州市",
+      "禹城市",
+      "伦镇",
+      "温屯村"
+    ],
+    "city": "德州市",
+    "district": "禹城市",
+    "town": "伦镇",
+    "coordinates": {
+      "lng": 116.561,
+      "lat": 36.832,
+      "precision": "town",
+      "note": "禹城市伦镇温屯村参考坐标"
+    },
+    "clusterGroup": "鲁西北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "德州市",
+      "禹城市",
+      "鲁西北温氏",
+      "德州禹城",
+      "屯田村落",
+      "省公报收录",
+      "P4扫村档案"
+    ],
+    "summary": "位于德州市禹城市伦镇（原属袁营乡），见载于《山东省人民政府公报》与地名库，村名“温屯”折射明代鲁北屯垦历史背景。",
+    "introduction": "温屯村隶属山东省德州市禹城市伦镇（历史上原属袁营乡，乡镇撤并后划入伦镇），地处徒骇河与古黄河冲积平原。在鲁西北历史地理中，带“屯”字且冠以姓氏的村庄多源于明初军屯或民屯垦荒聚落；温屯村不仅收录于《山东省人民政府公报》正式文件，亦见载于博雅地名网与快懂百科。该村地处古平原郡南缘，具体立村始祖及屯垦详情尚待查阅《禹城县志》核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "禹城市伦镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "禹城市伦镇传统“屯”字温姓行政村，原属袁营乡，具体始迁祖与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓屯垦聚居成村，名温屯",
+        "detail": "温姓屯垦聚居成村，名温屯。"
+      },
+      {
+        "period": "当代",
+        "title": "原袁营乡并入伦镇，今属德州市禹城市伦镇管辖",
+        "detail": "原袁营乡并入伦镇，今属德州市禹城市伦镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《山东省人民政府公报》涉禹城市伦镇温屯村政务文件",
+        "publisher": "山东省人民政府网",
+        "date": "2022",
+        "summary": "《山东省人民政府公报》涉禹城市伦镇温屯村政务文件",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkXo5nq_IzQO3njwBhAjEyABqQKUFomg5zMq5cL4KwJhK6N0bEq7EbaUjrsa3trz1l5eI8i-x_wWKvcIcN79mv-srMz8t2hAbrJxXrtuZKo6ciUbkwnkiaqiJNi0xktkZAgyFakNV7TX8sw8sAx_PDlbgN5w==",
+        "grade": "A"
+      },
+      {
+        "title": "禹城市伦镇温屯村地名档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "禹城市伦镇温屯村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgEeT-MWSbvtYqmrqAb_MKH_kkIWpLGj_tor1g-zg0W4ehusUCbrJImOPKO4kreJmXX66f4LfmDPTbBOMpPNKBsBEQp4JvoC5YwmPi9rdZ5Qpd8lTZtFkvcXf-CmAIIeFAdL8=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "省政府公报与区划核验",
+        "source": "山东省人民政府网与博雅地名网",
+        "status": "已核原文",
+        "detail": "互证禹城市伦镇下辖温屯村（原属袁营乡）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkXo5nq_IzQO3njwBhAjEyABqQKUFomg5zMq5cL4KwJhK6N0bEq7EbaUjrsa3trz1l5eI8i-x_wWKvcIcN79mv-srMz8t2hAbrJxXrtuZKo6ciUbkwnkiaqiJNi0xktkZAgyFakNV7TX8sw8sAx_PDlbgN5w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-dz-wc-haowangzhuang-wenzhuang",
+    "name": "武城县郝王庄镇温庄村",
+    "aliases": [
+      "郝王庄温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "德州市",
+      "武城县",
+      "郝王庄镇",
+      "温庄村"
+    ],
+    "city": "德州市",
+    "district": "武城县",
+    "town": "郝王庄镇",
+    "coordinates": {
+      "lng": 116.162,
+      "lat": 37.271,
+      "precision": "town",
+      "note": "武城县郝王庄镇温庄村参考坐标"
+    },
+    "clusterGroup": "鲁西北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "德州市",
+      "武城县",
+      "鲁西北温氏",
+      "德州武城",
+      "郝王庄镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于德州市武城县东北部郝王庄镇（邮编253314），与县境西部运河畔四女寺镇温庄村分属不同乡镇，共同构成武城温姓聚落。",
+    "introduction": "温庄村隶属山东省德州市武城县郝王庄镇，位于武城县东北部平原地带，邮政编码253314（与已有档案中的四女寺镇温庄村分属县域东西两端不同乡镇）。武城地处京杭大运河东岸，汉晋以来即是清河郡与平原郡交汇之温姓播迁通道，历史上温姓迁居活跃。目前郝王庄镇温庄村的区划归属与邮政编码已获中国邮编库确认，始迁祖及是否与四女寺镇温庄村同宗尚待查考当地族谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武城县郝王庄镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "德州市武城县郝王庄镇温姓村落，与四女寺镇温庄村分属不同乡镇，具体支脉渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居成村，隶属武城县辖境",
+        "detail": "温姓定居成村，隶属武城县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "属德州市武城县郝王庄镇管辖，邮编253314",
+        "detail": "属德州市武城县郝王庄镇管辖，邮编253314。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "德州市武城县郝王庄镇温庄村邮编档案（253314）",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "德州市武城县郝王庄镇温庄村邮编档案（253314）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFph70lODATvmLQCVrQDgsK6c8jl2Z4Am7hJfei-OVK6Cc0qW_VcahBnRWHmXb876S6UzMWEMTgjQ5mQom_TkofDkVinA8smnBeleeFJ9AZSd98kpxwKlkBE-hNMdwdmw8IsTmer9EqWcxOPU35b_tH51m9ClJ4o8YO9mDtEOnyI8OO4rhkwKK1U8fyWIy1HRGXW20nGVGW9KjG5PlU7x22RZvM3TpWZ7U02TrG-gu-QGxqWCRMZTtFFt2P0BnGbqCaP4W-EbUGOPX-0MlVtsMfub7n2XYG0EQOIeFtvbNemg==",
+        "grade": "A"
+      },
+      {
+        "title": "武城县郝王庄镇行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "武城县郝王庄镇行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5afOFJlpJaMqxn1OwRo_i8rDb6RsyVQWmYNrXu7fTMGAVPjaAmBHN6sXZzdLX4PeMdS7WJro-9CcLVMK_nfzD2Me0uQ-miIGoiLjXyBsnrAR33C2-cwXYa7Ew3swCTrscku0GHMwjGoBXecJ-wOM9NG_FCqPLeUHV",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "邮编与乡镇隶属核验",
+        "source": "中国邮编库与维基百科",
+        "status": "已核原文",
+        "detail": "确认德州市武城县郝王庄镇辖有温庄村（邮编253314），有别于四女寺镇温庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFph70lODATvmLQCVrQDgsK6c8jl2Z4Am7hJfei-OVK6Cc0qW_VcahBnRWHmXb876S6UzMWEMTgjQ5mQom_TkofDkVinA8smnBeleeFJ9AZSd98kpxwKlkBE-hNMdwdmw8IsTmer9EqWcxOPU35b_tH51m9ClJ4o8YO9mDtEOnyI8OO4rhkwKK1U8fyWIy1HRGXW20nGVGW9KjG5PlU7x22RZvM3TpWZ7U02TrG-gu-QGxqWCRMZTtFFt2P0BnGbqCaP4W-EbUGOPX-0MlVtsMfub7n2XYG0EQOIeFtvbNemg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

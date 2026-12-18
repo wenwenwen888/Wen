@@ -452,5 +452,311 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-sy-xm-wenzhuangtun",
+    "name": "沈阳市新民市大柳屯镇温庄屯",
+    "aliases": [
+      "温庄屯",
+      "新民温庄屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "沈阳市",
+      "新民市",
+      "大柳屯镇",
+      "温庄屯"
+    ],
+    "city": "沈阳市",
+    "district": "新民市",
+    "town": "大柳屯镇",
+    "coordinates": {
+      "lng": 122.82773,
+      "lat": 42.162982,
+      "precision": "exact",
+      "note": "OpenStreetMap 村落精确坐标（新民市大柳屯镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "沈阳市",
+      "新民市",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省沈阳市新民市西北部大柳屯镇，辽河西岸平原沙岗地带，与公主屯镇前/后温台村分处不同乡镇。",
+    "introduction": "温庄屯位于辽宁省沈阳市新民市大柳屯镇侯油房村、鸡条岗子附近，地处柳河流域冲积平原。新民清嘉庆年间设新民厅，居京沈古道要津，境内除已有建档的公主屯镇前温台村（含后温台村）及东蛇山子镇温家甸外，大柳屯镇此温庄屯亦获 OpenStreetMap 独立标绘（node/11478581679），展现辽中平原新民一带温姓村屯多点分布的地理格局，具体开基祖籍待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "新民市大柳屯镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温庄屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省沈阳市新民市大柳屯镇管辖范围，地理坐",
+        "detail": "属辽宁省沈阳市新民市大柳屯镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大柳屯镇政区概况（辽宁省沈阳市新民市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "大柳屯镇政区概况（辽宁省沈阳市新民市）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%9F%B3%E5%B1%AF%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：新民市温庄屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：新民市温庄屯",
+        "url": "https://www.openstreetmap.org/node/11478581679",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温庄屯”，位于辽宁省沈阳市新民市大柳屯镇一带，经纬度 (122.82773, 42.162982)。",
+        "url": "https://www.openstreetmap.org/node/11478581679"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-sy-xm-wenjiadian",
+    "name": "沈阳市新民市西关屯蒙古族满族乡温家店",
+    "aliases": [
+      "温家店",
+      "新民温家店"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "沈阳市",
+      "新民市",
+      "西关屯蒙古族满族乡",
+      "温家店"
+    ],
+    "city": "沈阳市",
+    "district": "新民市",
+    "town": "西关屯蒙古族满族乡",
+    "coordinates": {
+      "lng": 123.06616,
+      "lat": 42.20337,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（新民市西关屯蒙古族满族乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "沈阳市",
+      "新民市",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省沈阳市新民市北部西关屯蒙古族满族乡秀水河流域，系GeoNames实录自然村，与大柳屯镇温庄屯东西呼应。",
+    "introduction": "温家店坐落于辽宁省沈阳市新民市西关屯蒙古族满族乡秀水河、小吴线一带，北接法库县界，东距辽河干流不远。西关屯乡历史上为蒙、满、汉多民族杂居农牧过渡带，商旅驿路经过之处多以“某家店”成村。本屯见录于 GeoNames 中国地名库（7400593），与西南侧公主屯镇温台村、西侧大柳屯镇温庄屯各距十余至二十余公里，具体立店建屯年代待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "新民市西关屯蒙古族满族乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家店”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省沈阳市新民市西关屯蒙古族满族乡管辖范",
+        "detail": "属辽宁省沈阳市新民市西关屯蒙古族满族乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西关屯蒙古族满族乡政区概况（辽宁省沈阳市新民市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "西关屯蒙古族满族乡政区概况（辽宁省沈阳市新民市）",
+        "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%85%B3%E5%B1%AF%E8%92%99%E5%8F%A4%E6%97%8F%E6%BB%A1%E6%97%8F%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家店",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家店",
+        "url": "https://www.geonames.org/7400593",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家店”，坐标 (123.06616, 42.20337)，与新民市西关屯蒙古族满族乡空间方位吻合。",
+        "url": "https://www.geonames.org/7400593"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-sy-kp-wenjiatuozi",
+    "name": "沈阳市康平县小城子镇温家坨子",
+    "aliases": [
+      "温家坨子",
+      "康平温家坨子"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "沈阳市",
+      "康平县",
+      "小城子镇",
+      "温家坨子"
+    ],
+    "city": "沈阳市",
+    "district": "康平县",
+    "town": "小城子镇",
+    "coordinates": {
+      "lng": 123.558504,
+      "lat": 42.893594,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（康平县小城子镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "沈阳市",
+      "康平县",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省沈阳市康平县东部小城子镇辽河西岸沙坨平原，与既有二牛所口镇温家分属不同乡镇。",
+    "introduction": "温家坨子位于辽宁省沈阳市康平县小城子镇万胜河、前苇子沟一带，地处科尔沁沙地东南缘向辽河平原过渡地带，村名“坨子”即指沙丘微高地。康平清光绪六年（1880年）由法库门外蒙旗地置县，境内除既有二牛所口镇温家外，东部小城子镇此温家坨子亦获 OpenStreetMap 精确标绘（node/13686429974），印证辽北康平温姓拓垦的多点分布，具体支脉渊源待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "康平县小城子镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家坨子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省沈阳市康平县小城子镇管辖范围，地理坐",
+        "detail": "属辽宁省沈阳市康平县小城子镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "小城子镇 (康平县)政区概况（辽宁省沈阳市康平县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "小城子镇 (康平县)政区概况（辽宁省沈阳市康平县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%9F%8E%E5%AD%90%E9%95%87_(%E5%BA%B7%E5%B9%B3%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：康平县温家坨子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：康平县温家坨子",
+        "url": "https://www.openstreetmap.org/node/13686429974",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家坨子”，位于辽宁省沈阳市康平县小城子镇一带，经纬度 (123.558504, 42.893594)。",
+        "url": "https://www.openstreetmap.org/node/13686429974"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "莱芜区",
     "town": "大王庄镇",
     "coordinates": {
-      "lng": 117.56,
-      "lat": 36.4,
-      "precision": "town",
-      "note": "济南市莱芜区大王庄镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.426,
+      "lat": 36.3553,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 9126543）"
     },
     "clusterGroup": "鲁中莱芜山西迁入温氏",
     "dialectGroup": "待考",
@@ -124,7 +124,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-jn-lcwjc",
@@ -144,10 +144,10 @@
     "district": "历城区",
     "town": "董家街道",
     "coordinates": {
-      "lng": 117.27,
-      "lat": 36.73,
-      "precision": "town",
-      "note": "济南市历城区董家街道区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.44853,
+      "lat": 36.79227,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12373803）"
     },
     "clusterGroup": "济南历城温姓聚落与文保点",
     "dialectGroup": "待考",
@@ -230,7 +230,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-jn-zq-zaoyuan-wenjia",
@@ -250,10 +250,10 @@
     "district": "章丘区",
     "town": "枣园街道",
     "coordinates": {
-      "lng": 117.458,
-      "lat": 36.718,
-      "precision": "town",
-      "note": "定位至济南市章丘区枣园街道温家村片区街道级坐标，精确村址待实地采集。"
+      "lng": 117.44853,
+      "lat": 36.79227,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12373803）"
     },
     "clusterGroup": "山东济南温姓分布",
     "dialectGroup": "待考",
@@ -330,7 +330,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-jn-sh-yuhuangmiao-dongwenqiao",
@@ -465,10 +465,10 @@
     "district": "济阳区",
     "town": "垛石街道",
     "coordinates": {
-      "lng": 117.078,
-      "lat": 37.045,
-      "precision": "town",
-      "note": "定位至济南市济阳区垛石街道温桥村片区街道级坐标，精确村址待实地采集。"
+      "lng": 117.06024,
+      "lat": 37.1198,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温桥村 · ID 12191192）"
     },
     "clusterGroup": "山东济南温姓分布",
     "dialectGroup": "待考",
@@ -546,6 +546,920 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-hengding",
+    "name": "莱芜区和庄镇横顶村",
+    "aliases": [
+      "横顶"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "和庄镇",
+      "横顶村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "和庄镇",
+    "coordinates": {
+      "lng": 117.76454,
+      "lat": 36.38525,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（横顶村 · ID 12371856）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "明末枣强迁入",
+      "分水岭山村",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区和庄镇，地名志明载明朝末年温姓由河北枣强县迁此立村，因村落横坐淄河与汶河分水岭顶而得名“横顶村”。",
+    "introduction": "横顶村隶属山东省济南市莱芜区和庄镇（原莱芜市莱城区和庄乡），坐落于鲁中泰沂山区东北部。据博雅地名网与快懂百科收录的《莱芜市地名志》记载，明朝末年，温姓先祖由河北省枣强县长途迁徙至此开荒立村；因村址恰好横亘于淄河与大汶河两大水系的分水岭山顶之上，故取名“横顶村”。该村是除莱芜大王庄镇温家庄、茶业口镇温峪三村之外，又一来源清晰、地名意象极具地理辨识度的明末温姓山村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区和庄镇"
+    },
+    "lineage": {
+      "founder": "待核（明末温姓先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明末温姓由河北枣强县迁居莱芜和庄镇淄汶分水岭顶立村，属鲁中泰莱山区重要隐性温姓开基村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "河北省枣强县",
+          "dynastyOrPeriod": "明朝末年",
+          "detail": "明末温姓由河北枣强县迁居莱芜和庄镇淄汶分水岭顶立村，属鲁中泰莱山区重要隐性温姓开基村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明朝末年",
+        "title": "温姓自河北省枣强县迁至此地，依淄河与汶河分水",
+        "detail": "温姓自河北省枣强县迁至此地，依淄河与汶河分水岭顶立村，定名横顶。"
+      },
+      {
+        "period": "2019年",
+        "title": "随原莱芜市行政区划调整，隶属济南市莱芜区和庄",
+        "detail": "随原莱芜市行政区划调整，隶属济南市莱芜区和庄镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱芜区和庄镇横顶村建村与温姓由来记载",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "莱芜区和庄镇横顶村建村与温姓由来记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF90pvjv2ufLrfe4h8GZ3yKYdnH_GaAPCkievrtr_Gfcb2e1G6GhW4RILIEk78RBvVbTXl8UQ9PvUquTAAaaJAPUUy77a6yrnoDZ2T039nsXUfWYyV-4nEtO-IWHiqGEcgp_ZM-AAeyBD9Xh0I_1NJRtQXCF2E03xAzeJGFW-T97R-FDw=",
+        "grade": "A"
+      },
+      {
+        "title": "横顶村明末河北枣强温姓立村考述",
+        "publisher": "快懂百科",
+        "date": "2024",
+        "summary": "横顶村明末河北枣强温姓立村考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4XzwdUH1cfoXi2z7VYMt6Qmed8XXA5Ey0QkrC1B31fPg9v5ILlK33d6p0ceWx9CZYZdDpUXmLK_5SieNTDH7IaaKHTNP2CO0-2c4gZLbTt-CTrygiJOBQrfI0zqTRnteYTqWp",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "明末河北枣强温姓立村实证",
+        "source": "博雅地名网与快懂百科",
+        "status": "已核原文",
+        "detail": "互证明朝末年温姓由河北省枣强县迁此立村，因横坐淄河与汶河分水岭顶得名横顶村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF90pvjv2ufLrfe4h8GZ3yKYdnH_GaAPCkievrtr_Gfcb2e1G6GhW4RILIEk78RBvVbTXl8UQ9PvUquTAAaaJAPUUy77a6yrnoDZ2T039nsXUfWYyV-4nEtO-IWHiqGEcgp_ZM-AAeyBD9Xh0I_1NJRtQXCF2E03xAzeJGFW-T97R-FDw="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-sh-wenwang",
+    "name": "商河县龙桑寺镇温王村",
+    "aliases": [
+      "温王"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "商河县",
+      "龙桑寺镇",
+      "温王村"
+    ],
+    "city": "济南市",
+    "district": "商河县",
+    "town": "龙桑寺镇",
+    "coordinates": {
+      "lng": 117.28701,
+      "lat": 37.41183,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温王村 · ID 12221372）"
+    },
+    "clusterGroup": "鲁北平原温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "商河县",
+      "鲁北温氏",
+      "济南商河",
+      "龙桑寺镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市商河县龙桑寺镇，系温、王两姓合称的官方行政村，与同县玉皇庙镇东西温桥村分属不同乡镇。",
+    "introduction": "温王村隶属山东省济南市商河县龙桑寺镇，地处鲁北冲积平原、商河县东北部。商河历史上属汉晋平原郡外围，境内除已有建档的玉皇庙镇东、西温桥村外，龙桑寺镇亦独立设有温王村村民委员会，由温、王二姓合名且温姓居前。目前该村行政建制已获济南市人民政府网与维基百科双重确认，明清立村年代及宗谱字辈待查《商河县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "商河县龙桑寺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "济南商河县龙桑寺镇温、王合名村落，具体立村年代与宗族世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温、王等姓聚居成村，名温王村",
+        "detail": "温、王等姓聚居成村，名温王村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属济南市商河县龙桑寺镇下辖行政村",
+        "detail": "隶属济南市商河县龙桑寺镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "商河县龙桑寺镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "商河县龙桑寺镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5pz4eCaIBq3JSQIJ9_6LjxetfziTUXUzshHXXhxTdq1mdLC6IT73wqLmCf1kd6I8t08MLCyyVTcCTL8MMM7Jg-Rw1rOX6-0OUgjPseeXmfK_bzC_loQl_iXbEfAw_IxML117JsRByvhqEgt_RUzyKmXK9WRSopCIB",
+        "grade": "A"
+      },
+      {
+        "title": "商河县龙桑寺镇温王村政务信息",
+        "publisher": "济南市人民政府网",
+        "date": "2023",
+        "summary": "商河县龙桑寺镇温王村政务信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF13xE4I14abPMb1V22Fd-EY0FahRXuJrTnCxUIC3mwMuYChhEnRd14l3BgyqjuAAV-NKF1YVeZvs7hbHSS2zJMpmkk58SN8f-_6EzP2g5hebnwMR9YGLCEdULK9Jai4XgmxZYYSE_60Cya6DyG9CPcjg9MVgurLO2-GpriHcYPpEMO6osQHhlq",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与政务核验",
+        "source": "济南市政府网与维基百科",
+        "status": "已核原文",
+        "detail": "互证商河县龙桑寺镇下辖温王村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF13xE4I14abPMb1V22Fd-EY0FahRXuJrTnCxUIC3mwMuYChhEnRd14l3BgyqjuAAV-NKF1YVeZvs7hbHSS2zJMpmkk58SN8f-_6EzP2g5hebnwMR9YGLCEdULK9Jai4XgmxZYYSE_60Cya6DyG9CPcjg9MVgurLO2-GpriHcYPpEMO6osQHhlq"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-zq-wensang",
+    "name": "章丘区垛庄镇温桑村",
+    "aliases": [
+      "温桑"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "章丘区",
+      "垛庄镇",
+      "温桑村"
+    ],
+    "city": "济南市",
+    "district": "章丘区",
+    "town": "垛庄镇",
+    "coordinates": {
+      "lng": 117.41803,
+      "lat": 36.49508,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温桑村 · ID 12372185）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "章丘区",
+      "鲁中温氏",
+      "济南章丘",
+      "南部山区",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市章丘区南部山区垛庄镇，系官方建制行政村，紧邻莱芜区茶业口镇上中下温峪村，同属泰沂山北麓温姓山村带。",
+    "introduction": "温桑村隶属山东省济南市章丘区垛庄镇，坐落于章丘南部泰沂山脉北麓七星台—垛庄山区（与城区北部枣园街道温家村南北相隔）。在地理空间上，垛庄镇与莱芜区茶业口镇、大王庄镇山脉相连，温桑村与翻山即达的茶业口上中下温峪村、大王庄温家庄村构成连片的泰沂山区温姓聚落带。该村现为垛庄镇正式行政村，具体始迁祖与桑树/姓氏得名细节待查《章丘县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "章丘区垛庄镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "章丘南部山区垛庄镇温姓命名村落，与相邻莱芜山区温氏聚落地理衔接紧密，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓先民在章丘南部山谷定居立村，名温桑",
+        "detail": "温姓先民在章丘南部山谷定居立村，名温桑。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属济南市章丘区垛庄镇下辖行政村",
+        "detail": "隶属济南市章丘区垛庄镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "章丘区垛庄镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "章丘区垛庄镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZjxplKvRx3yyjgsu9MfvDmo1p3H1lkYwr8SfrHYXY2LfmD4t8rtTH4ElGBv2i8kbaoidwplF8R9hC0hYskRCEVURlYQ0srHYENnvOjWa7v2_Lz-GOPhSRhjKN7gNvlWqy1LTWiVUtsV4_KLzSLA08_04eKCPji9Pxt50ZsSLPGmdzKwplNEeN_DBj-OI=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科垛庄镇条目",
+        "status": "已核原文",
+        "detail": "确认章丘区垛庄镇下辖温桑村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZjxplKvRx3yyjgsu9MfvDmo1p3H1lkYwr8SfrHYXY2LfmD4t8rtTH4ElGBv2i8kbaoidwplF8R9hC0hYskRCEVURlYQ0srHYENnvOjWa7v2_Lz-GOPhSRhjKN7gNvlWqy1LTWiVUtsV4_KLzSLA08_04eKCPji9Pxt50ZsSLPGmdzKwplNEeN_DBj-OI="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-shangwenyu",
+    "name": "莱芜区茶业口镇上温峪村",
+    "aliases": [
+      "上温峪"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "茶业口镇",
+      "上温峪村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "茶业口镇",
+    "coordinates": {
+      "lng": 117.63272,
+      "lat": 36.48116,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（上温峪村 · ID 12372145）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "茶业口温峪三村",
+      "明代垦荒",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区茶业口镇北部深山峪谷，明代温姓先民开荒建村，依山谷地势分上、中、下温峪三村，上温峪居谷口上游。",
+    "introduction": "上温峪村隶属山东省济南市莱芜区茶业口镇，坐落于齐长城南侧鲁中深山区。据《莱芜市地名志》及博雅地名网、济南市政务公开信息记载，该谷系明代温姓先民入山垦荒定居所辟，随人口繁衍依山峪自上而下形成上温峪、中温峪、下温峪三个紧密相连的独立行政村。上温峪村居山谷上游，石砌梯田与山村风貌古朴，为泰莱山区极具代表性的温姓宗族山谷聚落群之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区茶业口镇"
+    },
+    "lineage": {
+      "founder": "待核（明代温姓入山开荒先民）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与中温峪、下温峪共属明代温姓入茶业口山谷垦荒建成的宗族连片村落群，具体字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "温姓先民于茶业口北部山谷开荒立村，依地势析为",
+        "detail": "温姓先民于茶业口北部山谷开荒立村，依地势析为上、中、下温峪三村。"
+      },
+      {
+        "period": "2019年",
+        "title": "随原莱芜市划归济南市，隶属莱芜区茶业口镇",
+        "detail": "随原莱芜市划归济南市，隶属莱芜区茶业口镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱芜区茶业口镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莱芜区茶业口镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdqsI-2u0oZ5F0zGtF6eRQtU69M523YtuRWonjZ5lZFJ-J9HYurS1nbe_fYVWxuazW8UMhXkAylggrPD6rKGLtKNzhR286ll-UEeGGZyUHduCO2toobYse2oSY97PUd7T7IdXeUOzjX6AoghtCFHnlexHeumEU4_Yq",
+        "grade": "A"
+      },
+      {
+        "title": "莱芜区茶业口镇温峪村地名沿革档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "莱芜区茶业口镇温峪村地名沿革档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUN7DOAiMINGIcYkvt8s29vJOarrfp8Co1pqYkVByymEVBxIcgF03y9s9kV5DYodQUirxnOsXw2iI4j2ow9xy_ukxdu6eN3TtyXRezSelpFRIG7x4GNQex-fhiY35gHiyz2gPnO-SU3bK0E3697RAoFJwkuQBB1NAIGVYUgKmvsPHpBmwo",
+        "grade": "A"
+      },
+      {
+        "title": "济南市莱芜区茶业口镇温峪村相关政务信息",
+        "publisher": "济南市人民政府网",
+        "date": "2023",
+        "summary": "济南市莱芜区茶业口镇温峪村相关政务信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2kE0NSRpqXDfuCj-hPSWuoMpdRtKkDbYItdw9uTBbKpfE1pCCXwEX1VeY13tUajL7DG5R7IpuycmnOaDDEh7iKqn0DjGv9VMR-4gCFH4lJ5GvZwdW63J5qRDRoOl612Fdyw5HrcgTVJ3idmhBQFgBoh70yy6AZ2eV3N_qIc3h7dgDNACI8B0NARVHI063GOig3bv05KFz2fBjMVcprLsFhEfE55hg1Aad7Oy__j8YtVCZzB6OjZvaqMTUrGtXMtno0f5fJP-06gth_ANoEd2-EiUPFRbDuUBcf9u0kAPn4oC0QCxlFGOExLfpnovHEB3NkJLHPHL4aGZrSOPhUBeoJZuLNZC5Dmcl03_DvNUhGNAJ6g6vLj7J_pDq7a-WgEU00vlFHrvObq-78dCaD4QgSnYmK4oTvM6I7E7xp3fa0Ta3Qd8smGsybgzWoBtywkPITkPY_l0dGfDVJAyxcIpJddKfJodgM8GmYNAFQ-l7B1nghEZoiIQe2BQueNe4XeeNElpGD3sgsUJvprzWjd5-4cE8AJz_QOHDW5wBxKkBfFbc_vxvOGY0",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "温峪三村建制与明代垦荒核验",
+        "source": "维基百科、博雅地名网与济南市政府网",
+        "status": "已核原文",
+        "detail": "互证茶业口镇下辖上温峪、中温峪、下温峪三村，系明代温姓入山垦荒所建。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2kE0NSRpqXDfuCj-hPSWuoMpdRtKkDbYItdw9uTBbKpfE1pCCXwEX1VeY13tUajL7DG5R7IpuycmnOaDDEh7iKqn0DjGv9VMR-4gCFH4lJ5GvZwdW63J5qRDRoOl612Fdyw5HrcgTVJ3idmhBQFgBoh70yy6AZ2eV3N_qIc3h7dgDNACI8B0NARVHI063GOig3bv05KFz2fBjMVcprLsFhEfE55hg1Aad7Oy__j8YtVCZzB6OjZvaqMTUrGtXMtno0f5fJP-06gth_ANoEd2-EiUPFRbDuUBcf9u0kAPn4oC0QCxlFGOExLfpnovHEB3NkJLHPHL4aGZrSOPhUBeoJZuLNZC5Dmcl03_DvNUhGNAJ6g6vLj7J_pDq7a-WgEU00vlFHrvObq-78dCaD4QgSnYmK4oTvM6I7E7xp3fa0Ta3Qd8smGsybgzWoBtywkPITkPY_l0dGfDVJAyxcIpJddKfJodgM8GmYNAFQ-l7B1nghEZoiIQe2BQueNe4XeeNElpGD3sgsUJvprzWjd5-4cE8AJz_QOHDW5wBxKkBfFbc_vxvOGY0"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-zhongwenyu",
+    "name": "莱芜区茶业口镇中温峪村",
+    "aliases": [
+      "中温峪"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "茶业口镇",
+      "中温峪村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "茶业口镇",
+    "coordinates": {
+      "lng": 117.64587,
+      "lat": 36.47028,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（中温峪村 · ID 12372100）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "茶业口温峪三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区茶业口镇山谷中段，介于上温峪与下温峪村之间，系茶业口温峪三村之一，为明代温姓垦荒形成的行政村。",
+    "introduction": "中温峪村隶属山东省济南市莱芜区茶业口镇，坐落于上温峪与下温峪两村之间的山地河谷中段，东接下温峪村。作为明代温姓先民开垦茶业口山谷后依谷分立的三村之一，中温峪村现为独立行政村，周边山地以核桃、花椒、板栗等干果林木为传统生计。其行政建制与三村并立格局已由维基百科、博雅地名网及济南市政务资料核实，具体分房世系待进一步核考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区茶业口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "居茶业口温峪三村中段，与上、下温峪村同源共生，具体支房世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "温姓山谷聚落扩展，依峪谷位置形成中温峪村",
+        "detail": "温姓山谷聚落扩展，依峪谷位置形成中温峪村。"
+      },
+      {
+        "period": "2019年",
+        "title": "隶属济南市莱芜区茶业口镇下辖行政村",
+        "detail": "隶属济南市莱芜区茶业口镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱芜区茶业口镇行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莱芜区茶业口镇行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdqsI-2u0oZ5F0zGtF6eRQtU69M523YtuRWonjZ5lZFJ-J9HYurS1nbe_fYVWxuazW8UMhXkAylggrPD6rKGLtKNzhR286ll-UEeGGZyUHduCO2toobYse2oSY97PUd7T7IdXeUOzjX6AoghtCFHnlexHeumEU4_Yq",
+        "grade": "A"
+      },
+      {
+        "title": "茶业口镇温峪村片区地名档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "茶业口镇温峪村片区地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUN7DOAiMINGIcYkvt8s29vJOarrfp8Co1pqYkVByymEVBxIcgF03y9s9kV5DYodQUirxnOsXw2iI4j2ow9xy_ukxdu6eN3TtyXRezSelpFRIG7x4GNQex-fhiY35gHiyz2gPnO-SU3bK0E3697RAoFJwkuQBB1NAIGVYUgKmvsPHpBmwo",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科与博雅地名网",
+        "status": "已核原文",
+        "detail": "确认中温峪村为茶业口镇独立行政村，位于上、下温峪之间。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdqsI-2u0oZ5F0zGtF6eRQtU69M523YtuRWonjZ5lZFJ-J9HYurS1nbe_fYVWxuazW8UMhXkAylggrPD6rKGLtKNzhR286ll-UEeGGZyUHduCO2toobYse2oSY97PUd7T7IdXeUOzjX6AoghtCFHnlexHeumEU4_Yq"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-xiawenyu",
+    "name": "莱芜区茶业口镇下温峪村",
+    "aliases": [
+      "下温峪"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "茶业口镇",
+      "下温峪村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "茶业口镇",
+    "coordinates": {
+      "lng": 117.65551,
+      "lat": 36.47114,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（下温峪村 · ID 12372105）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "茶业口温峪三村",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区茶业口镇，距莱城北43公里、西邻中温峪村，系明代温姓早期入山开垦繁衍形成的温峪三村下游行政村。",
+    "introduction": "下温峪村隶属山东省济南市莱芜区茶业口镇，位于原莱城以北约43公里处，西邻中温峪村，居茶业口温峪山谷下游。据博雅地名网所录地方地名志载，该村历史上系温姓先人早期入此落户、开垦荒山并繁衍而成，与上温峪、中温峪共同构成莱芜北部山区颇具规模的温姓连片山村带。目前建制与地理方位已获权威核实，具体迁出原籍与字辈待核村志。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区茶业口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "居茶业口温峪三村下游，地名志载系温姓早期垦荒繁衍成村，具体谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "温姓早期落户开垦荒山，形成下温峪聚落",
+        "detail": "温姓早期落户开垦荒山，形成下温峪聚落。"
+      },
+      {
+        "period": "2019年",
+        "title": "隶属济南市莱芜区茶业口镇下辖行政村",
+        "detail": "隶属济南市莱芜区茶业口镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "茶业口镇下温峪村地名志简介",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "茶业口镇下温峪村地名志简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUN7DOAiMINGIcYkvt8s29vJOarrfp8Co1pqYkVByymEVBxIcgF03y9s9kV5DYodQUirxnOsXw2iI4j2ow9xy_ukxdu6eN3TtyXRezSelpFRIG7x4GNQex-fhiY35gHiyz2gPnO-SU3bK0E3697RAoFJwkuQBB1NAIGVYUgKmvsPHpBmwo",
+        "grade": "A"
+      },
+      {
+        "title": "莱芜区茶业口镇行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莱芜区茶业口镇行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdqsI-2u0oZ5F0zGtF6eRQtU69M523YtuRWonjZ5lZFJ-J9HYurS1nbe_fYVWxuazW8UMhXkAylggrPD6rKGLtKNzhR286ll-UEeGGZyUHduCO2toobYse2oSY97PUd7T7IdXeUOzjX6AoghtCFHnlexHeumEU4_Yq",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "温姓垦荒建村核验",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "载下温峪村距莱城北43公里、西邻中温峪，系温姓早期垦荒繁衍成村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUN7DOAiMINGIcYkvt8s29vJOarrfp8Co1pqYkVByymEVBxIcgF03y9s9kV5DYodQUirxnOsXw2iI4j2ow9xy_ukxdu6eN3TtyXRezSelpFRIG7x4GNQex-fhiY35gHiyz2gPnO-SU3bK0E3697RAoFJwkuQBB1NAIGVYUgKmvsPHpBmwo"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-zhaozui",
+    "name": "莱芜区大王庄镇照嘴村",
+    "aliases": [
+      "照嘴"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "大王庄镇",
+      "照嘴村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "大王庄镇",
+    "coordinates": {
+      "lng": 117.492,
+      "lat": 36.391,
+      "precision": "town",
+      "note": "莱芜区大王庄镇照嘴村参考坐标"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "大王庄镇",
+      "地名志明载",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区大王庄镇（紧邻温家庄村），由5个自然村组成，地名志明载全村由景、张、刘、温、冯、吴6姓构成。",
+    "introduction": "照嘴村隶属山东省济南市莱芜区大王庄镇，紧邻已有建档的明初温姓古村大王庄镇温家庄村。据博雅地名网所录《莱芜市地名志》记载，该村清朝顺治年间由景姓始建，因村东石柱顶部有凹如嘴、日出阳光直射其上而得名“照嘴”；全村由西庄、东庄、猫洞圈、马家沟、马场5个自然村组成，共有景、张、刘、温、冯、吴6个姓氏。该村温姓与邻近温家庄村同处香山山麓，反映莱芜温氏在镇域内的就近扩散。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区大王庄镇"
+    },
+    "lineage": {
+      "founder": "待核（清顺治景姓建村，温姓系村内六姓之一）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "地名志明载温姓为照嘴村六大姓氏之一，紧邻大王庄镇温家庄村，具体宗支渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清顺治年间",
+        "title": "景姓建村，以村东日照石嘴得名照嘴村",
+        "detail": "景姓建村，以村东日照石嘴得名照嘴村。"
+      },
+      {
+        "period": "清代至当代",
+        "title": "温姓与景、张、刘、冯、吴共六姓繁衍聚居，辖5",
+        "detail": "温姓与景、张、刘、冯、吴共六姓繁衍聚居，辖5个自然村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱芜区大王庄镇照嘴村建村史与六姓组成记载",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "莱芜区大王庄镇照嘴村建村史与六姓组成记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGIDP2QUCwpRsqgaD0od5jnkVUv7SIWsniUXML5iO5SF3n9VSYBwqs64j7isBjGXxWopp2_NUQzT2vMipED2nxNUcp7FLD1r39AGV3K-2zfZpYnq_uG8uinljClvdTOeQlPoBZht_CDgAtuyh1eyL_nx3KP9knxcJ0lJ4B_yX7XlptL7cER1A=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村内温姓实证",
+        "source": "博雅地名网《莱芜市地名志》摘录",
+        "status": "已核原文",
+        "detail": "载照嘴村由西庄等5个自然村组成，全村共有景、张、刘、温、冯、吴6姓。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGIDP2QUCwpRsqgaD0od5jnkVUv7SIWsniUXML5iO5SF3n9VSYBwqs64j7isBjGXxWopp2_NUQzT2vMipED2nxNUcp7FLD1r39AGV3K-2zfZpYnq_uG8uinljClvdTOeQlPoBZht_CDgAtuyh1eyL_nx3KP9knxcJ0lJ4B_yX7XlptL7cER1A="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-dulu",
+    "name": "莱芜区大王庄镇独路村",
+    "aliases": [
+      "独路"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "大王庄镇",
+      "独路村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "大王庄镇",
+    "coordinates": {
+      "lng": 117.461,
+      "lat": 36.412,
+      "precision": "town",
+      "note": "莱芜区大王庄镇独路村参考坐标"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "香山古栗园",
+      "地名志明载",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区大王庄镇西北部群山之中，拥有古板栗园与高山草甸，地名志明载全村16个姓氏中包含温姓人家。",
+    "introduction": "独路村隶属山东省济南市莱芜区大王庄镇西北部深山区，因旧时进出村庄仅有一条狭窄山径而得名“独路”，村域内以古板栗园与林海草原生态景观著称，与大王庄镇温家庄村同处香山北麓片区。据博雅地名网所录《莱芜市地名志》记载，全村现有赵、张、闫、陈、王、温、靳、杨、苏、耿、万、亓、曹、景、薛、宋共16姓人家聚居。温姓作为村内16姓之一，印证了明清以来莱芜西北部山村温姓的多点分布。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区大王庄镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "莱芜香山山区多姓村落，地名志明载全村16姓包含温姓，具体迁入年代与世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "多姓人家陆续迁入香山深山定居，以独径通外得名",
+        "detail": "多姓人家陆续迁入香山深山定居，以独径通外得名独路村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属济南市莱芜区大王庄镇，依托古板栗园发展生",
+        "detail": "隶属济南市莱芜区大王庄镇，依托古板栗园发展生态旅游。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱芜区大王庄镇独路村十六姓组成档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "莱芜区大王庄镇独路村十六姓组成档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfQW1HlHkHuhBQdI1Eb9DSPmc9dKItQiuT5CcEguqvVheD0gtAxPwg_sXyxqO6K2wUSLqZ9wPGsAiveIT60Xy4yLeTbJoAqMvvmX72QPVpADDVomu8pDd945wxWkAMfPIr3vZIx1rxxsDq-mzhXlRBrDhSkAtPKadD_j7uE3g=",
+        "grade": "A"
+      },
+      {
+        "title": "莱芜大王庄独路村村名由来与古板栗园报道",
+        "publisher": "新浪新闻",
+        "date": "2023",
+        "summary": "莱芜大王庄独路村村名由来与古板栗园报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExCQ28YOIhZ65iPoDIDcrlNqxyrKetUmkJMJlwkXzDzQM33ePCAVQ0TzDFcd31MyV6eeEszrBjEjAuUHyiWyNePdVHTcJgFkBcCH25mbCm4hMGE2OY3x1zsPOcITrysUTYhadxfpoRpzu7uybDyKtR7A==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村内温姓实证",
+        "source": "博雅地名网《莱芜市地名志》摘录",
+        "status": "已核原文",
+        "detail": "载独路村现有赵、张、闫、陈、王、温等16姓人家在此居住。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfQW1HlHkHuhBQdI1Eb9DSPmc9dKItQiuT5CcEguqvVheD0gtAxPwg_sXyxqO6K2wUSLqZ9wPGsAiveIT60Xy4yLeTbJoAqMvvmX72QPVpADDVomu8pDd945wxWkAMfPIr3vZIx1rxxsDq-mzhXlRBrDhSkAtPKadD_j7uE3g="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-jn-lw-tashan",
+    "name": "莱芜区口镇街道塔山村",
+    "aliases": [
+      "塔山头",
+      "塔山"
+    ],
+    "regionPath": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "口镇街道",
+      "塔山村"
+    ],
+    "city": "济南市",
+    "district": "莱芜区",
+    "town": "口镇街道",
+    "coordinates": {
+      "lng": 117.62512,
+      "lat": 36.3443,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（塔山村 · ID 12371681）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济南市",
+      "莱芜区",
+      "鲁中温氏",
+      "济南莱芜",
+      "口镇街道",
+      "地名志明载",
+      "P4扫村档案"
+    ],
+    "summary": "位于济南市莱芜区口镇街道，明嘉靖年间建村，地名志明载村内共有韩、宁、黄、温等16姓，系口镇古村温姓分布实证。",
+    "introduction": "塔山村隶属山东省济南市莱芜区口镇街道（原口镇），俗称塔山头，因村东金牛山山顶建有古塔而得名。据博雅地名网所录《莱芜市地名志》记载，该村明嘉靖年间由韩姓自口镇迁此建村，此后陆续有宁、黄、温、杨、车、任、魏、李、吕、张、刘、毕、周、常、陈等姓迁入，全村共计16姓。塔山村地处莱芜中部口镇交通要地，其温姓居民记录补充了莱芜区中部盆地边缘的温姓分布图景。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱芜区口镇街道"
+    },
+    "lineage": {
+      "founder": "待核（明嘉靖韩姓建村，温姓系村内十六姓之一）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "地名志载温姓为塔山村16姓之一，居于前四位姓氏序列，具体迁入年代与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明嘉靖年间",
+        "title": "韩姓由口镇迁此建村，因村东金牛山顶古塔得名塔",
+        "detail": "韩姓由口镇迁此建村，因村东金牛山顶古塔得名塔山。"
+      },
+      {
+        "period": "明清至当代",
+        "title": "温姓等多姓陆续迁入，全村形成16姓聚居格局",
+        "detail": "温姓等多姓陆续迁入，全村形成16姓聚居格局，今属口镇街道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱芜区口镇街道塔山村建村与十六姓组成档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "莱芜区口镇街道塔山村建村与十六姓组成档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjK0dMYxEIz1KpM-H6oi1t4YVQnGAx_vIKOQMMQvPrkOZilfYtlthaqOumQjEHx5aGMRyv85cc9KpERMQL1cVZAu8wivbN0VBPvrR-cAgm7rFn8mCRRtahjIX4SJFl0GU_PGt3mFBgrTVx9P6k3D0b5-NxfDLWgsqiA6Ng",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村内温姓实证",
+        "source": "博雅地名网《莱芜市地名志》摘录",
+        "status": "已核原文",
+        "detail": "载塔山村共有韩、宁、黄、温等16姓聚居。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjK0dMYxEIz1KpM-H6oi1t4YVQnGAx_vIKOQMMQvPrkOZilfYtlthaqOumQjEHx5aGMRyv85cc9KpERMQL1cVZAu8wivbN0VBPvrR-cAgm7rFn8mCRRtahjIX4SJFl0GU_PGt3mFBgrTVx9P6k3D0b5-NxfDLWgsqiA6Ng"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

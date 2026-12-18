@@ -223,10 +223,10 @@
       "古贺县马辂温氏迁桂片区"
     ],
     "coordinates": {
-      "lng": 111.547,
-      "lat": 24.415,
-      "precision": "county",
-      "note": "采用贺州市八步区（原贺县中心）WGS-84县域代表坐标，因广东揭西马辂温氏谱仅记“迁往广西贺县”"
+      "lng": 111.53781,
+      "lat": 24.4162,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（八步街道 · ID 12247846）"
     },
     "clusterGroup": "桂北桂东贺桂柳温氏群落",
     "dialectGroup": "客家民系",
@@ -292,7 +292,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-hz-bb-malu-hexian.jpg",
@@ -301,5 +301,225 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-hz-pg-guanyinyan",
+    "name": "贺州市平桂区西湾街道观音岩自然村（桂东客家温姓大姓村）",
+    "aliases": [
+      "西湾观音岩",
+      "原钟山县西湾镇观音岩"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贺州市",
+      "平桂区",
+      "西湾街道",
+      "观音岩自然村"
+    ],
+    "city": "贺州市",
+    "district": "平桂区",
+    "town": "西湾街道",
+    "coordinates": {
+      "lng": 111.606,
+      "lat": 24.5273,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（观音岩 · ID 9916891）"
+    },
+    "clusterGroup": "桂东客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "贺州市",
+      "平桂区",
+      "贺州平桂",
+      "原钟山县",
+      "桂东客家大姓村",
+      "赖温大姓",
+      "P4重点村档"
+    ],
+    "summary": "填补贺州市平桂区（原钟山县）空白：桂东客家史料明确记载西湾街道观音岩、车田头客家人约2500人，赖姓与温姓并列当地大姓。",
+    "introduction": "观音岩自然村旧属钟山县西湾镇，现隶贺州市平桂区西湾街道西湾村辖区，背靠喀斯特峰林、扼贺州矿区与桂东客家走廊。据桂东客家方言与人口调查文史资料明确记载：「居于西湾镇观音岩、车田头的客家人约有2500人，其中赖姓和温姓为当地的大姓。」观音岩温氏与相邻的八步区莲塘美仪村温屋、桂岭镇温氏同属清代乾隆以来由粤东、闽西迁入贺州盆地的重要客家宗族支系，是桂东贺州平桂区目前查证人口基础最扎实的温姓大姓自然村之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核（观音岩温氏宗祠待实地踏勘）",
+      "locationNote": "平桂区西湾街道",
+      "description": "清代迁入（待核）；现存客家大姓自然村，宗祠与族谱待实地补录；观音岩、车田头合居客家人约2500人，温姓与赖姓为当地两大姓"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "贺州市平桂区西湾街道（原钟山县西湾镇）核心客家温姓大姓村落。",
+      "generationPoem": [],
+      "generationPoemNote": "待核（需比对贺州八步桂岭「启迪维家世」等派语）"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东或闽西客家地区（桂东贺州客家人主源，待查谱核实）",
+          "dynastyOrPeriod": "清代（待核具体年代）",
+          "detail": "贺州市平桂区西湾街道（原钟山县西湾镇）核心客家温姓大姓村落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代以来",
+        "title": "粤闽客家温姓、赖姓陆续迁居原钟山县西湾镇观音",
+        "detail": "粤闽客家温姓、赖姓陆续迁居原钟山县西湾镇观音岩、车田头一带形成大型客家聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "行政区划调整后归属贺州市平桂区西湾街道，客家",
+        "detail": "行政区划调整后归属贺州市平桂区西湾街道，客家研究文献载观音岩、车田头客家人约2500人，赖、温为大姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "贺州钟山西湾客家人分布考（观音岩・车田头赖姓与温姓大姓）",
+        "publisher": "搜狐网客家文史（sohu.com）",
+        "date": "2020",
+        "summary": "贺州钟山西湾客家人分布考（观音岩・车田头赖姓与温姓大姓）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNxlwp9PFpSUYYZKIXxQxb5x7jUVGbpcyMoipveO4D5-vHoZymZQsA0KJ33YKXxWHyJJdIS4vTAYNVCYm9bZqqrD7qwmmRhSZ12jTzf77zFOLQzTT",
+        "grade": "B"
+      },
+      {
+        "title": "广西桂东贺州客家大姓聚落源流（西湾观音岩・车田头温姓）",
+        "publisher": "客家通（kejiatong.com）",
+        "date": "2021",
+        "summary": "广西桂东贺州客家大姓聚落源流（西湾观音岩・车田头温姓）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "西湾观音岩客家温姓大姓实证",
+        "source": "客家通及桂东客家文史资料",
+        "status": "已核原文",
+        "detail": "明确记载原钟山县西湾镇（今平桂区西湾街道）观音岩、车田头客家人约2500人，其中赖姓和温姓为当地大姓。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-hz-pg-chetiantou",
+    "name": "贺州市平桂区西湾街道车田头自然村（桂东客家温姓大姓村）",
+    "aliases": [
+      "西湾车田头",
+      "原钟山县西湾镇车田头"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贺州市",
+      "平桂区",
+      "西湾街道",
+      "车田头自然村"
+    ],
+    "city": "贺州市",
+    "district": "平桂区",
+    "town": "西湾街道",
+    "coordinates": {
+      "lng": 111.45,
+      "lat": 24.48,
+      "precision": "town",
+      "note": "平桂区西湾街道车田头参考坐标"
+    },
+    "clusterGroup": "桂东客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "贺州市",
+      "平桂区",
+      "贺州平桂",
+      "原钟山县",
+      "桂东客家大姓村",
+      "P4下沉村组"
+    ],
+    "summary": "与观音岩毗邻，旧属钟山县西湾镇、今隶贺州市平桂区西湾街道，桂东客家调查明载该村与观音岩合居约2500客家人，温姓与赖姓为当地大姓。",
+    "introduction": "车田头自然村位于贺州市平桂区西湾街道（原钟山县西湾镇辖区），与观音岩自然村唇齿相依。桂东客家历史文化资料记载，西湾观音岩与车田头两处核心客家自然村共聚居客家人约2500人，保留纯正桂东客家话与民俗传统，而温姓与赖姓并列为当地两大宗族。车田头自然村与观音岩共同构成平桂区西湾客家温氏连片聚居区，其具体始迁祖与族谱源流待实地进一步对接核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核",
+      "locationNote": "平桂区西湾街道",
+      "description": "清代迁入（待核）；现存客家自然村，宗祠待实地踏勘；与观音岩合称西湾核心客家村，赖姓与温姓为大姓"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "贺州市平桂区西湾街道车田头客家温姓大姓自然村，与观音岩同属西湾客家片区。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东或闽西客家地区（待查谱核实）",
+          "dynastyOrPeriod": "清代（待核）",
+          "detail": "贺州市平桂区西湾街道车田头客家温姓大姓自然村，与观音岩同属西湾客家片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至今",
+        "title": "客家温姓、赖姓聚居于原钟山县西湾镇（今平桂区",
+        "detail": "客家温姓、赖姓聚居于原钟山县西湾镇（今平桂区西湾街道）车田头村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "贺州钟山西湾客家人分布考（车田头・观音岩赖姓与温姓大姓）",
+        "publisher": "搜狐网客家文史（sohu.com）",
+        "date": "2020",
+        "summary": "贺州钟山西湾客家人分布考（车田头・观音岩赖姓与温姓大姓）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNxlwp9PFpSUYYZKIXxQxb5x7jUVGbpcyMoipveO4D5-vHoZymZQsA0KJ33YKXxWHyJJdIS4vTAYNVCYm9bZqqrD7qwmmRhSZ12jTzf77zFOLQzTT",
+        "grade": "B"
+      },
+      {
+        "title": "广西桂东贺州客家大姓聚落源流（西湾车田头温姓）",
+        "publisher": "客家通（kejiatong.com）",
+        "date": "2021",
+        "summary": "广西桂东贺州客家大姓聚落源流（西湾车田头温姓）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "西湾车田头客家温姓大姓实证",
+        "source": "客家通及桂东客家文史资料",
+        "status": "已核原文",
+        "detail": "明确记载西湾镇车田头、观音岩客家人约2500人，赖姓与温姓为当地大姓。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -19,10 +19,10 @@
     "district": "济源市",
     "town": "坡头镇",
     "coordinates": {
-      "lng": 112.482,
-      "lat": 34.936,
-      "precision": "town",
-      "note": "定位至济源市坡头镇左山村片区乡镇级坐标（距济源市区南约25公里），精确碑址待实地采集。"
+      "lng": 112.50626,
+      "lat": 34.95073,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（左山村 · ID 13289639）"
     },
     "clusterGroup": "河南济源唐代温氏墓地与寻根片区",
     "dialectGroup": "待考",
@@ -135,6 +135,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

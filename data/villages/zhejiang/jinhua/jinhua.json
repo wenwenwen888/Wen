@@ -14,10 +14,10 @@
       "古金华府城片区"
     ],
     "coordinates": {
-      "lng": 119.653,
-      "lat": 29.107,
-      "precision": "county",
-      "note": "定位至金华市婺城区古金华府城（城中街道）片区，仅作府治级方志谱牒源流坐标。"
+      "lng": 119.64855,
+      "lat": 29.10644,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（城中街道 · ID 8373683）"
     },
     "clusterGroup": "浙中浙西温氏群落",
     "dialectGroup": "待考",
@@ -95,7 +95,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/zj-p3-jh-wc-jinhuafu.jpg",
@@ -104,5 +104,117 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-jh-wy-nanbu",
+    "name": "金华市武义县南部山区（原宣平交界客民温氏与方志线索）",
+    "aliases": [
+      "武义南部温氏",
+      "原宣平交界温氏线索"
+    ],
+    "regionPath": [
+      "浙江省",
+      "金华市",
+      "武义县",
+      "柳城畲族镇",
+      "柳城—原宣平南部山区"
+    ],
+    "city": "金华市",
+    "district": "武义县",
+    "town": "柳城畲族镇",
+    "coordinates": {
+      "lng": 119.658,
+      "lat": 28.618,
+      "precision": "town",
+      "note": "武义县柳城畲族镇参考坐标"
+    },
+    "clusterGroup": "浙中金华温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "金华市",
+      "武义县",
+      "浙江温氏",
+      "金华武义",
+      "原宣平客家带",
+      "清代方志",
+      "P4扫村档案"
+    ],
+    "summary": "武义南部原宣平旧境（柳城、大溪口一带）系浙中闽西汀州客民聚居带，明清《永康县志》亦载武义温姓家庭招婿同居史料。",
+    "introduction": "武义县南部山区（1958年原处州宣平县撤销后大部并入武义，以柳城畲族镇、大溪口乡为核心）与丽水松阳、遂昌一脉相连，明清时期接纳大批福建汀州府客家移民垦殖山林，形成山下鲍、琴坛等著名客家古村落群。除客家通网所载武义南部属于浙中客家/客民核心分布区外，识典古籍所收《永康县志》等金华府旧志亦存“武义徐贤妻，父曰温，招贤同居”的明清温姓人家记载。该片区严格排除武义“温泉”地名干扰，具体单村温氏宗谱尚待实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武义县柳城畲族镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "金华武义南部原宣平客家移民走廊及明清旧志所见武义温姓人家线索。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙中武义本土及闽西汀州客民带",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "金华武义南部原宣平客家移民走廊及明清旧志所见武义温姓人家线索。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "金华旧志留存武义温姓家庭记载；清初闽西汀州客",
+        "detail": "金华旧志留存武义温姓家庭记载；清初闽西汀州客民大量迁入原宣平（今武义南部）山区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "金华永康、武义旧志（武义温姓姻亲记载）",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "金华永康、武义旧志（武义温姓姻亲记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW-PhpPIl0jTmeWv5DCn4aHubpkja0qBsQ9dR9sSITYUtAn7tZ4ANy9wQPdAlC4Z_Fhh8GyuMoGNeGHYs9g3lCMtnD5qpRJIFfaD1L-eXJIAdzisncpA4HVBYUaFUrTIwQcC3xIa79VPggmQ2w",
+        "grade": "A"
+      },
+      {
+        "title": "浙江武义南部（原宣平）闽西汀州客家村落分布研究",
+        "publisher": "客家通网",
+        "date": "2023",
+        "summary": "浙江武义南部（原宣平）闽西汀州客家村落分布研究",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRf1UXgxYDBCqd09uxJEKd16KM0uNF2w92FunFpDaGE0i3XLle14b52jFpShR1U-Vy-ZsJq5YmYhTMWWloa4oJfPQ9GwH7JubbkO72_ckRAOF85cDzJY6ceFKQh5OYDU8hWsh4iBp3NJ9djg==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "方志实录",
+        "source": "识典古籍《永康县志》",
+        "status": "已核原文",
+        "detail": "金华旧志载武义县明清时期存在温姓人家（“父曰温，招贤同居”）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW-PhpPIl0jTmeWv5DCn4aHubpkja0qBsQ9dR9sSITYUtAn7tZ4ANy9wQPdAlC4Z_Fhh8GyuMoGNeGHYs9g3lCMtnD5qpRJIFfaD1L-eXJIAdzisncpA4HVBYUaFUrTIwQcC3xIa79VPggmQ2w"
+      },
+      {
+        "item": "客家地理背景",
+        "source": "客家通网",
+        "status": "已核原文",
+        "detail": "武义南部原宣平旧境系浙中闽西汀州客民密集分布带。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRf1UXgxYDBCqd09uxJEKd16KM0uNF2w92FunFpDaGE0i3XLle14b52jFpShR1U-Vy-ZsJq5YmYhTMWWloa4oJfPQ9GwH7JubbkO72_ckRAOF85cDzJY6ceFKQh5OYDU8hWsh4iBp3NJ9djg=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

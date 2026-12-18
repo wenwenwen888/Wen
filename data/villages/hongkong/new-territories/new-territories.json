@@ -2287,5 +2287,680 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
       }
     ]
+  },
+  {
+    "id": "hk-p4-nt-sk-tailong",
+    "name": "西贡区大浪村（客家温氏滨海聚落）",
+    "aliases": [
+      "西貢區大浪村",
+      "大浪村",
+      "Tai Long Village"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "西贡区",
+      "西贡北/大浪湾",
+      "大浪村"
+    ],
+    "city": "新界",
+    "district": "西贡区",
+    "town": "西贡北/大浪湾",
+    "coordinates": {
+      "lng": 114.37439,
+      "lat": 22.41631,
+      "precision": "exact",
+      "note": "香港民政事务总署2023-2026年乡村范围GeoJSON大浪村质心坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "西贡区",
+      "客家村落",
+      "原居民村",
+      "P4重点村档"
+    ],
+    "summary": "位于香港新界西贡东郊野公园大浪湾腹地的逾260年客家温氏原居民古村，与咸田村同为大浪四湾温姓祖居重镇，属西贡乡原居民认可乡村。",
+    "introduction": "大浪村坐落于香港新界西贡东半岛大浪湾畔，背靠蚺蛇尖，面向南海，是新界东北部最具代表性的客家温氏滨海原居民村落之一。据地方史料与西贡乡事记录，大浪村与相邻咸田村均以客家温氏为核心氏族，立村历史逾二百六十年，历代由温姓族人掌管大浪湾一带农垦、渔樵与村务。该村现为香港特别行政区民政事务总署认可原居民乡村，列入西贡区乡郊代表选举名册，村内仍存传统青砖客屋格局，见证粤东客家温氏沿南海东岸拓殖新界的悠久脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "大浪村温氏祖屋与村社祭祀空间",
+      "locationNote": "西贡区西贡北/大浪湾",
+      "description": "清代立村延续；传统村落留存；具体公祠建制与开基祖讳待查原村族谱核实。"
+    },
+    "lineage": {
+      "founder": "待核（客家温氏先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西贡东大浪湾客家温氏聚落核心之一，与毗邻咸田村温氏脉络相通。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客家地区（具体原籍待核）",
+          "dynastyOrPeriod": "清代中期（约260余年前）",
+          "detail": "西贡东大浪湾客家温氏聚落核心之一，与毗邻咸田村温氏脉络相通。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "客家温氏先民入垦西贡东大浪湾畔，立大浪村，延",
+        "detail": "客家温氏先民入垦西贡东大浪湾畔，立大浪村，延续逾260年。"
+      },
+      {
+        "period": "当代",
+        "title": "纳入香港民政事务总署西贡乡认可原居民乡村名册",
+        "detail": "纳入香港民政事务总署西贡乡认可原居民乡村名册，保有传统客家村落风貌。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "咸田 (西贡) — 维基百科（载大浪村客家温氏逾260年史实）",
+        "publisher": "中文维基百科",
+        "date": "2026",
+        "summary": "咸田 (西贡) — 维基百科（载大浪村客家温氏逾260年史实）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B9%B9%E7%94%B0_(%E8%A5%BF%E8%B2%A2)",
+        "grade": "B"
+      },
+      {
+        "title": "香港民政事务总署2023年乡郊代表选举西贡乡选民与乡村范围资料",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2023",
+        "summary": "香港民政事务总署2023年乡郊代表选举西贡乡选民与乡村范围资料",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/q-sk-23.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "原居民村建档",
+        "source": "香港特别行政区民政事务总署",
+        "status": "已核原文",
+        "detail": "大浪村列为西贡区认可原居民乡村，并具官方乡村范围地理坐标。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/q-sk-23.pdf"
+      },
+      {
+        "item": "温氏宗族聚居史实",
+        "source": "中文维基百科《咸田 (西贡)》",
+        "status": "已核原文",
+        "detail": "记载大浪村及咸田村为逾260年历史之客家温氏聚居村落。",
+        "url": "https://zh.wikipedia.org/wiki/%E9%B9%B9%E7%94%B0_(%E8%A5%BF%E8%B2%A2)"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hk-p4-nt-tp-santong",
+    "name": "大埔区林村乡新塘村",
+    "aliases": [
+      "大埔區林村鄉新塘村",
+      "新塘村",
+      "San Tong"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "大埔区",
+      "林村乡",
+      "新塘村"
+    ],
+    "city": "新界",
+    "district": "大埔区",
+    "town": "林村乡",
+    "coordinates": {
+      "lng": 114.13575,
+      "lat": 22.44828,
+      "precision": "exact",
+      "note": "香港民政事务总署2023-2026年乡村范围GeoJSON新塘村质心坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "大埔区",
+      "林村乡",
+      "原居民村",
+      "P4扫盲档案"
+    ],
+    "summary": "位于香港新界大埔区林村谷地的新塘村，2023至2027年香港民政事务总署官方乡郊代表名册确载原居民代表温官球及居民代表温锦荣。",
+    "introduction": "新塘村位于香港新界大埔区林村乡核心盆地，毗邻龙丫排村与小菴山村等林村谷温氏传统村落，属大埔乡事委员会管辖的认可原居民乡村。据香港特别行政区民政事务总署2023—2027年乡郊代表选举官方名册记载，新塘村原居民代表为温官球（WAN KOON KAU），居民代表为温锦荣（WAN KAM WING），确证温氏为该村世居原居民主姓之一。新塘村地处林村河上游冲积平地，与周边林村乡各温姓村落构成大埔内陆客家宗族聚落群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "大埔区林村乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "大埔林村乡温氏原居民支脉聚落，2023—2027届原居民代表及居民代表均属温姓。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "2023—2027年大埔乡事委员会名册载新塘",
+        "detail": "2023—2027年大埔乡事委员会名册载新塘村原居民代表温官球、居民代表温锦荣。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2023-2027年乡郊代表名册：大埔乡事委员会（新塘村）",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2026-06-09",
+        "summary": "2023-2027年乡郊代表名册：大埔乡事委员会（新塘村）",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/tp_tp_20260609.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "原居民代表核实",
+        "source": "香港民政事务总署大埔乡事委员会名册",
+        "status": "已核原文",
+        "detail": "2023-2027年官方名册载新塘村原居民代表WAN KOON KAU（温官球）、居民代表WAN KAM WING（温锦荣）。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/tp_tp_20260609.pdf"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hk-p4-nt-is-taipeng",
+    "name": "离岛区南丫岛北段大坪村",
+    "aliases": [
+      "離島區南丫島北段大坪村",
+      "大坪村",
+      "Tai Peng"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "离岛区",
+      "南丫岛北段",
+      "大坪村"
+    ],
+    "city": "新界",
+    "district": "离岛区",
+    "town": "南丫岛北段",
+    "coordinates": {
+      "lng": 114.11589,
+      "lat": 22.2302,
+      "precision": "exact",
+      "note": "香港民政事务总署2023-2026年乡村范围GeoJSON大坪村质心坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "离岛区",
+      "南丫岛",
+      "原居民村",
+      "P4扫盲档案"
+    ],
+    "summary": "位于香港离岛区南丫岛北部山麓的大坪村，香港民政事务总署2023—2027年南丫岛北段乡事委员会名册确载原居民代表温扬坚。",
+    "introduction": "大坪村坐落于香港特别行政区离岛区南丫岛北段内陆缓坡，邻近榕树湾与北角村，属南丫岛北段乡事委员会管辖的认可原居民乡村。据香港民政事务总署公布的2023—2027年南丫岛北段乡事委员会乡郊代表名册，大坪村原居民代表为温扬坚（WAN YEUNG KIN），直接印证温氏早于1898年新界租借前即已落籍南丫岛大坪村并享有原居民资格。该村反映了温氏宗族除分布于新界陆地外，亦沿珠江口海岛拓展生息的历史足迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "离岛区南丫岛北段"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "南丫岛北段大坪村温姓原居民支脉，2023—2027届原居民代表为温扬坚。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "2023年4月南丫岛北段乡事委员会名册载大坪",
+        "detail": "2023年4月南丫岛北段乡事委员会名册载大坪村原居民代表温扬坚。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2023-2027年乡郊代表名册：南丫岛北段乡事委员会（大坪村）",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2023-04-01",
+        "summary": "2023-2027年乡郊代表名册：南丫岛北段乡事委员会（大坪村）",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/Is_lin_20230401.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "原居民代表核实",
+        "source": "香港民政事务总署南丫岛北段乡事委员会名册",
+        "status": "已核原文",
+        "detail": "官方名册载大坪村原居民代表WAN YEUNG KIN（温扬坚）。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/Is_lin_20230401.pdf"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hk-p4-nt-is-keungshan",
+    "name": "离岛区大澳乡上羗山及鹿湖",
+    "aliases": [
+      "離島區大澳鄉上羗山及鹿湖",
+      "上羗山",
+      "鹿湖",
+      "Sheung Keung Shan and Luk Wu"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "离岛区",
+      "大澳乡",
+      "上羗山及鹿湖"
+    ],
+    "city": "新界",
+    "district": "离岛区",
+    "town": "大澳乡",
+    "coordinates": {
+      "lng": 113.8859,
+      "lat": 22.24742,
+      "precision": "exact",
+      "note": "香港民政事务总署2023-2026年乡村范围GeoJSON上羗山及鹿湖质心坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "离岛区",
+      "大屿山",
+      "大澳乡",
+      "P4扫盲档案"
+    ],
+    "summary": "位于香港大屿山西南部大澳乡山谷的上羗山及鹿湖原居民乡村，香港民政事务总署2023—2027年大澳乡事委员会名册载原居民代表温志权。",
+    "introduction": "上羗山及鹿湖位于香港离岛区大屿山西南部山地，东接昂坪，西临大澳，以清幽山谷与传统农居及禅院聚落著称，属大澳乡事委员会辖下认可原居民乡村。据香港特别行政区民政事务总署2023—2027年大澳乡事委员会乡郊代表官方名册记载，上羗山及鹿湖原居民代表为温志权（WAN CHI KUEN），确证大屿山西岸山地亦有温氏原居民世居。该点与大屿山南区贝澳老围温姓原居民共同构成大屿山温氏聚落网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "离岛区大澳乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "大屿山大澳乡上羗山及鹿湖温姓原居民支脉，2023—2027届原居民代表温志权。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "2023—2027年大澳乡事委员会名册载上羗",
+        "detail": "2023—2027年大澳乡事委员会名册载上羗山及鹿湖原居民代表温志权。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2023-2027年乡郊代表名册：大澳乡事委员会（上羗山及鹿湖）",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2026-08-07",
+        "summary": "2023-2027年乡郊代表名册：大澳乡事委员会（上羗山及鹿湖）",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/Is_to_20260807.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "原居民代表核实",
+        "source": "香港民政事务总署大澳乡事委员会名册",
+        "status": "已核原文",
+        "detail": "官方名册载上羗山及鹿湖原居民代表WAN CHI KUEN（温志权）。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/Is_to_20260807.pdf"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hk-p4-nt-sk-namshan",
+    "name": "西贡区西贡乡南山村",
+    "aliases": [
+      "西貢區西貢鄉南山村",
+      "南山村",
+      "Nam Shan"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "西贡区",
+      "西贡乡",
+      "南山村"
+    ],
+    "city": "新界",
+    "district": "西贡区",
+    "town": "西贡乡",
+    "coordinates": {
+      "lng": 114.26419,
+      "lat": 22.39068,
+      "precision": "exact",
+      "note": "香港民政事务总署2023-2026年乡村范围GeoJSON南山村质心坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "西贡区",
+      "西贡乡",
+      "原居民村",
+      "P4扫盲档案"
+    ],
+    "summary": "位于香港新界西贡区西贡市北侧山坡的南山村，香港民政事务总署2023—2027年西贡乡事委员会官方名册确载原居民代表温强。",
+    "introduction": "南山村坐落于香港新界西贡区西贡乡，紧邻西贡墟北侧丘陵地带，属西贡乡事委员会管辖的认可原居民乡村。据香港特别行政区民政事务总署2023—2027年西贡乡事委员会乡郊代表官方名册记载，南山村原居民代表为温强（WAN KEUNG），确证温氏为该村世居原居民姓氏。南山村与西贡区蚝涌、麻南笏、大蓝湖、大埔仔等温氏村落相距不远，共同体现清代客家温氏在西贡半岛沿山谷广泛落户的聚落格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西贡区西贡乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西贡乡南山村温姓原居民支脉，2023—2027届原居民代表为温强。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "2023—2027年西贡乡事委员会名册载南山",
+        "detail": "2023—2027年西贡乡事委员会名册载南山村原居民代表温强。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2023-2027年乡郊代表名册：西贡乡事委员会（南山村）",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2026-11-27",
+        "summary": "2023-2027年乡郊代表名册：西贡乡事委员会（南山村）",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/sk_sk_20261127.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "原居民代表核实",
+        "source": "香港民政事务总署西贡乡事委员会名册",
+        "status": "已核原文",
+        "detail": "官方名册载南山村原居民代表WAN KEUNG（温强）。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/sk_sk_20261127.pdf"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hk-p4-nt-st-nimau",
+    "name": "沙田区火炭约稔凹村",
+    "aliases": [
+      "沙田區火炭約稔凹村",
+      "稔凹村",
+      "長瀝尾及稔凹",
+      "Nim Au"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "沙田区",
+      "火炭约",
+      "稔凹村"
+    ],
+    "city": "新界",
+    "district": "沙田区",
+    "town": "火炭约",
+    "coordinates": {
+      "lng": 114.1872,
+      "lat": 22.3988,
+      "precision": "town",
+      "note": "沙田火炭山谷稔凹村（与长沥尾相邻）参考坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "沙田区",
+      "火炭约",
+      "原居民村",
+      "P4扫盲档案"
+    ],
+    "summary": "位于香港新界沙田区火炭约山谷的稔凹村，与长沥尾合组原居民村选区，文献与沙田乡事委员会名册均载温氏原居民代表温云龙。",
+    "introduction": "稔凹村位于香港新界沙田区火炭约山谷一带，紧邻长沥尾村，属沙田九约传统村落及沙田乡事委员会管辖的认可原居民乡村。据沙田地方史料与香港特别行政区民政事务总署2023—2027年沙田乡事委员会官方名册，稔凹与长沥尾联合原居民代表为温云龙（WAN WAN LUNG），呈现温氏家族在沙田火炭山谷与马鞍山、马料水一带联片定居的客家原居民历史脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "沙田区火炭约"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "沙田火炭约稔凹—长沥尾温氏原居民支脉，原居民代表温云龙。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "沙田乡事委员会2023—2027年名册及地方",
+        "detail": "沙田乡事委员会2023—2027年名册及地方志载稔凹与长沥尾原居民代表温云龙。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2023-2027年乡郊代表名册：沙田乡事委员会（长沥尾及稔凹）",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2026-05-22",
+        "summary": "2023-2027年乡郊代表名册：沙田乡事委员会（长沥尾及稔凹）",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/st_st_20260522.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "长沥尾 — 中文维基百科（载长沥尾与稔凹原居民代表温云龙）",
+        "publisher": "中文维基百科",
+        "date": "2026",
+        "summary": "长沥尾 — 中文维基百科（载长沥尾与稔凹原居民代表温云龙）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E7%80%9D%E5%B0%BE",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "原居民代表核实",
+        "source": "香港民政事务总署沙田乡事委员会名册",
+        "status": "已核原文",
+        "detail": "名册载长沥尾及稔凹原居民代表为WAN WAN LUNG（温云龙）。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/st_st_20260522.pdf"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hk-p4-nt-is-cheungchau",
+    "name": "离岛区长洲墟镇温氏街坊代表史迹",
+    "aliases": [
+      "離島區長洲溫氏",
+      "長洲",
+      "Cheung Chau"
+    ],
+    "regionPath": [
+      "香港特别行政区",
+      "新界",
+      "离岛区",
+      "长洲",
+      "长洲墟镇"
+    ],
+    "city": "新界",
+    "district": "离岛区",
+    "town": "长洲",
+    "coordinates": {
+      "lng": 114.02913,
+      "lat": 22.20767,
+      "precision": "exact",
+      "note": "香港民政事务总署长洲墟镇中心参考坐标"
+    },
+    "clusterGroup": "港澳岭南温氏",
+    "dialectGroup": "广府民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "香港特别行政区",
+      "新界",
+      "离岛区",
+      "长洲",
+      "墟镇街坊",
+      "P4扫盲档案"
+    ],
+    "summary": "香港离岛区传统渔港墟镇长洲，2023—2027年香港民政事务总署长洲乡事委员会官方名册载长洲街坊代表温基，见证温氏在离岛墟镇的社会参与。",
+    "introduction": "长洲位于香港特别行政区离岛区大屿山以南，自清代中叶起发展为珠江口重要的渔业与商贸墟镇，现由长洲乡事委员会统筹地方街坊事务。据香港民政事务总署2023—2027年长洲乡事委员会乡郊代表官方名册，温基（WAN KEE）当选长洲墟镇街坊代表，反映温氏宗亲不仅在南丫岛大坪、大屿山贝澳与上羗山拥有原居民聚落，亦在长洲等香港传统渔港社区长期扎根并参与地方治理。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "离岛区长洲"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "长洲墟镇温氏居民社群节点，具体宗族支系与祖籍待核。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "2024年11月长洲乡事委员会官方名册载长洲",
+        "detail": "2024年11月长洲乡事委员会官方名册载长洲街坊代表温基。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "2023-2027年乡郊代表名册：长洲乡事委员会",
+        "publisher": "香港特别行政区民政事务总署",
+        "date": "2024-11-15",
+        "summary": "2023-2027年乡郊代表名册：长洲乡事委员会",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/Is_cc_20241115.pdf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "墟镇街坊代表核实",
+        "source": "香港民政事务总署长洲乡事委员会名册",
+        "status": "已核原文",
+        "detail": "官方名册载长洲街坊代表WAN KEE（温基）。",
+        "url": "https://www.had.gov.hk/rre/images/elections_2327/Is_cc_20241115.pdf"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

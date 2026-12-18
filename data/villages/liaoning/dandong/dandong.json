@@ -14,10 +14,10 @@
       "温家沟"
     ],
     "coordinates": {
-      "lng": 123.722,
-      "lat": 40.398,
-      "precision": "county",
-      "note": "采用丹东市凤城市城西约六十里（原西路四区大甸子—六大门—胡家沟片区，WGS-84）参考坐标，具体现行村组待实地核对"
+      "lng": 123.8615,
+      "lat": 40.36384,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（宝山镇 · ID 2038440）"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
@@ -101,7 +101,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-dd-fc-xlwjg.jpg",
@@ -238,10 +238,10 @@
       "温家堡子"
     ],
     "coordinates": {
-      "lng": 124.152,
-      "lat": 39.882,
-      "precision": "county",
-      "note": "采用丹东市东港市（原安东县主体继承县市，1965年改东沟县、1993年设东港市，WGS-84）参考坐标，燮庙村温家堡子确切旧址待核丹东旧图"
+      "lng": 123.99175,
+      "lat": 40.20296,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家堡子 · ID 7402451）"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
@@ -337,7 +337,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-dd-dg-wjbz.jpg",
@@ -346,5 +346,319 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-dd-fc-wenjiabaozi",
+    "name": "丹东市凤城市红旗镇温家堡子",
+    "aliases": [
+      "温家堡子",
+      "红旗温家堡子"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "丹东市",
+      "凤城市",
+      "红旗镇",
+      "温家堡子"
+    ],
+    "city": "丹东市",
+    "district": "凤城市",
+    "town": "红旗镇",
+    "coordinates": {
+      "lng": 123.99175,
+      "lat": 40.20296,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（凤城市红旗镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "丹东市",
+      "凤城市",
+      "辽东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省丹东市凤城市南部红旗镇凤东线沿线，大洋河以东低山谷地，系GeoNames实录传统“堡子”聚落。",
+    "introduction": "温家堡子位于辽宁省丹东市凤城市红旗镇玉龙、凤东线附近，南近东港市北界。辽东凤凰城一带自明清边墙防务及清代胶东移民迁垦以来，多以“堡子”（辽东方言读作 pùzi）称呼围院或依山聚落。本村见载于 GeoNames 中国地名库（7402451），与凤城既有宝山镇、爱阳镇两处温家沟分处不同乡镇，具体温姓支脉源流待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "凤城市红旗镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家堡子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省丹东市凤城市红旗镇管辖范围，地理坐标",
+        "detail": "属辽宁省丹东市凤城市红旗镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "红旗镇 (凤城市)政区概况（辽宁省丹东市凤城市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "红旗镇 (凤城市)政区概况（辽宁省丹东市凤城市）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%97%97%E9%95%87_(%E5%87%A4%E5%9F%8E%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家堡子",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家堡子",
+        "url": "https://www.geonames.org/7402451",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家堡子”，坐标 (123.99175, 40.20296)，与凤城市红旗镇空间方位吻合。",
+        "url": "https://www.geonames.org/7402451"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-dd-fc-xiwenjiagou",
+    "name": "丹东市凤城市蓝旗镇西温家沟",
+    "aliases": [
+      "西温家沟",
+      "蓝旗温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "丹东市",
+      "凤城市",
+      "蓝旗镇",
+      "西温家沟"
+    ],
+    "city": "丹东市",
+    "district": "凤城市",
+    "town": "蓝旗镇",
+    "coordinates": {
+      "lng": 123.7196,
+      "lat": 40.09887,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（凤城市蓝旗镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "丹东市",
+      "凤城市",
+      "辽东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省丹东市凤城市西南部蓝旗镇土牛河流域，西接岫岩、南连东港，系GeoNames实录传统山地聚落。",
+    "introduction": "西温家沟坐落于辽宁省丹东市凤城市西南部蓝旗镇土牛河、立太线附近，距离红旗镇温家堡子逾二十五公里。蓝旗镇因清代八旗驻防旗色得名，满汉民族世代杂居农耕，沟谷村落众多。该村获 GeoNames 中国地名库（7919653）精确坐标著录，冠“西”字标示其山谷方位，为辽东凤城西南部增添了又一实存温姓聚落坐标，具体族谱世系待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "凤城市蓝旗镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“西",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“西温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省丹东市凤城市蓝旗镇管辖范围，地理坐标",
+        "detail": "属辽宁省丹东市凤城市蓝旗镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "蓝旗镇政区概况（辽宁省丹东市凤城市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "蓝旗镇政区概况（辽宁省丹东市凤城市）",
+        "url": "https://zh.wikipedia.org/wiki/%E8%93%9D%E6%97%97%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：西温家沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：西温家沟",
+        "url": "https://www.geonames.org/7919653",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“西温家沟”，坐标 (123.7196, 40.09887)，与凤城市蓝旗镇空间方位吻合。",
+        "url": "https://www.geonames.org/7919653"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-dd-fc-wendongcun",
+    "name": "丹东市凤城市赛马镇温洞村",
+    "aliases": [
+      "温洞村",
+      "温洞沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "丹东市",
+      "凤城市",
+      "赛马镇",
+      "温洞村"
+    ],
+    "city": "丹东市",
+    "district": "凤城市",
+    "town": "赛马镇",
+    "coordinates": {
+      "lng": 124.31335,
+      "lat": 41.00579,
+      "precision": "exact",
+      "note": "GeoNames 精确坐标（凤城市赛马镇温洞村，北侧含温洞沟）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "丹东市",
+      "凤城市",
+      "辽东温氏",
+      "建制行政村",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省丹东市凤城市最北端赛马镇，系国家统计局正式建制行政村（编码210682114207），村名温姓渊源待考。",
+    "introduction": "温洞村隶属辽宁省丹东市凤城市赛马镇，国家统计局12位区划代码为210682114207，北侧邻近温洞沟，并获 GeoNames 中国地名库（11526184、7916047）精确坐标著录。赛马镇地处本溪与丹东交界的辽东深山区，古为边堡煤铁重镇。作为凤城市域内正式建制行政村，温洞村实体确凿；惟“温洞”地名究竟源于早期温姓依山洞而居抑或自然溶洞/暖洞地貌，公开文献尚无定论，故审慎标注为线索待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "凤城市赛马镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温洞村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省丹东市凤城市赛马镇管辖范围，地理坐标",
+        "detail": "属辽宁省丹东市凤城市赛马镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "赛马镇 (凤城市)行政区划与下辖建制村名录（国家统计局区划代码 210682114207）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "赛马镇 (凤城市)行政区划与下辖建制村名录（国家统计局区划代码 210682114207）",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%9B%E9%A9%AC%E9%95%87_(%E5%87%A4%E5%9F%8E%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温洞村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温洞村",
+        "url": "https://www.geonames.org/11526184",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《赛马镇 (凤城市)》条目",
+        "status": "已核原文",
+        "detail": "核定辽宁省丹东市凤城市赛马镇下辖正式建制村“温洞村”，国家统计局12位区划代码为 210682114207。",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%9B%E9%A9%AC%E9%95%87_(%E5%87%A4%E5%9F%8E%E5%B8%82)"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温洞村”，坐标 (124.31335, 41.00579)，与凤城市赛马镇空间方位吻合。",
+        "url": "https://www.geonames.org/11526184"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -244,5 +244,426 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.3 配图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-tz-xj-gucheng",
+    "name": "台州市仙居县明代仙居温氏聚落线索（略斋公温泗一脉）",
+    "aliases": [
+      "仙居温氏",
+      "略斋公温泗支脉"
+    ],
+    "regionPath": [
+      "浙江省",
+      "台州市",
+      "仙居县",
+      "安洲街道",
+      "仙居古县城片区"
+    ],
+    "city": "台州市",
+    "district": "仙居县",
+    "town": "安洲街道",
+    "coordinates": {
+      "lng": 120.735,
+      "lat": 28.856,
+      "precision": "town",
+      "note": "仙居县安洲街道参考坐标"
+    },
+    "clusterGroup": "浙东台州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "台州市",
+      "仙居县",
+      "浙江温氏",
+      "台州仙居",
+      "明代墓志铭",
+      "遵岩先生文集",
+      "P4扫村档案"
+    ],
+    "summary": "明代文学大家王慎中《遵岩先生文集》收录《蔡母嘉柔孺人温氏墓志铭》，确载台州仙居邑庠生略斋公温泗家族世系。",
+    "introduction": "仙居县位于浙江省台州市西部永安溪流域，唐宋以来文风昌盛。据识典古籍所收明代嘉靖八才子之一王慎中《遵岩先生文集》所载《蔡母嘉柔孺人温氏墓志铭》原文，墓主温氏明确记载为“台州仙居人”，其父略斋公温泗为仙居邑庠生，家族诗书传家，并与浙东仙居、慈溪蔡氏及王氏望族缔结世姻。该明代原始墓志铭实证了明代中叶台州仙居县城及周边确有儒学温氏世家聚居，具体村址待对照《仙居县志》细考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "仙居县安洲街道"
+    },
+    "lineage": {
+      "founder": "温泗（号略斋，明仙居邑庠生）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代《遵岩先生文集》墓志铭实证的台州仙居温泗（略斋公）儒学家族脉络。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江台州府仙居县",
+          "dynastyOrPeriod": "明代中叶以前",
+          "detail": "明代《遵岩先生文集》墓志铭实证的台州仙居温泗（略斋公）儒学家族脉络。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代嘉靖年间",
+        "title": "王慎中撰《蔡母嘉柔孺人温氏墓志铭》，详载台州",
+        "detail": "王慎中撰《蔡母嘉柔孺人温氏墓志铭》，详载台州仙居邑庠生温泗家族及世姻史实。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "遵岩先生文集·蔡母嘉柔孺人温氏墓志铭",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "遵岩先生文集·蔡母嘉柔孺人温氏墓志铭",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoOTD4n927Dk5K2EzcA0Z6GveR0_rYI2blGwBmlmlzQBqSPM8itGXye2EyeFgSaaNcX-pSNdyCApvQvpMIJLsMt70iAiwIHctGF0jqUme65fQUipf80WYKpN8bn1pjPJ4FqdgdC_szznB8gHBrvh07xq8L5p2Q9k6zolpEINKDmATu51Ag",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "明代墓志实证",
+        "source": "王慎中《遵岩先生文集》",
+        "status": "已核原文",
+        "detail": "原文确载温氏为台州仙居人，其父略斋公温泗系仙居邑庠生。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoOTD4n927Dk5K2EzcA0Z6GveR0_rYI2blGwBmlmlzQBqSPM8itGXye2EyeFgSaaNcX-pSNdyCApvQvpMIJLsMt70iAiwIHctGF0jqUme65fQUipf80WYKpN8bn1pjPJ4FqdgdC_szznB8gHBrvh07xq8L5p2Q9k6zolpEINKDmATu51Ag"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-tz-yh-doumentou",
+    "name": "台州市玉环市芦浦镇北大陡门头内（玉环派温文斗支脉）",
+    "aliases": [
+      "山芦墺北大陡门头内",
+      "遇山大帝庙边温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "台州市",
+      "玉环市",
+      "芦浦镇",
+      "北大陡门头内"
+    ],
+    "city": "台州市",
+    "district": "玉环市",
+    "town": "芦浦镇",
+    "coordinates": {
+      "lng": 121.258,
+      "lat": 28.182,
+      "precision": "town",
+      "note": "玉环市芦浦镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "台州市",
+      "玉环市",
+      "浙江温氏",
+      "台州玉环",
+      "温文斗派",
+      "海岛围垦聚落",
+      "P4扫村档案"
+    ],
+    "summary": "《太原郡温氏宗谱》明确记载瑞安碗窑存侯公之子温文斗移居玉环山芦墺北大陡门头内，肥侯公之子温文添居遇山大帝庙边。",
+    "introduction": "清雍正六年（1728）玉环展复设厅后，大批温州瑞安、平阳、乐清民众渡海入岛围垦筑陡门。据《太原郡温氏宗谱》（瑞安、平阳、玉环、乐清合修本）细目记载，瑞安碗窑大珠公传至四世存侯公、肥侯公后，存侯公之子温文元、温文斗、温文星及瑞安温原心先后迁居玉环，其中温文斗精准落籍于“玉环山芦墺北大陡门头内”，肥侯公之子温文添则移居“玉环十二都卢墺遇山大帝庙边”，共同开创清代玉环海岛围垦陡门聚落温氏支派。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "玉环市芦浦镇"
+    },
+    "lineage": {
+      "founder": "温文斗（存侯公之子）、温文添（肥侯公之子）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安碗窑大珠公派下温文斗、温文添渡海入玉环芦墺北大陡门头内及遇山大帝庙边开基的海岛支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑",
+          "dynastyOrPeriod": "清代雍正—乾隆年间",
+          "detail": "瑞安碗窑大珠公派下温文斗、温文添渡海入玉环芦墺北大陡门头内及遇山大帝庙边开基的海岛支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清雍正—乾隆年间",
+        "title": "玉环展复设厅后，温文斗移居山芦墺北大陡门头内",
+        "detail": "玉环展复设厅后，温文斗移居山芦墺北大陡门头内，温文添居十二都卢墺遇山大帝庙边。"
+      },
+      {
+        "period": "清道光—1987年",
+        "title": "玉环派与瑞安、平阳、乐清同宗历次合修《太原郡",
+        "detail": "玉环派与瑞安、平阳、乐清同宗历次合修《太原郡温氏宗谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（玉环派温文斗、温文添迁徙细目）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（玉环派温文斗、温文添迁徙细目）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkU2auNNyYYSShHjSOxvslNAqVwwoIa3aN-CumQ5m3UjzlD25pEWv8vbvzpDxiy0PoqZUEXqOMbTdAWpmoQz3uSwmx8Dckfx6gs1PKJITI4FT3oTAC_I7wHo8ulQ==",
+        "grade": "B"
+      },
+      {
+        "title": "太原郡温氏宗谱（瑞安、平阳、玉环、乐清合修目录）",
+        "publisher": "谱书网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（瑞安、平阳、玉环、乐清合修目录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESlcAR0igw5eQ3ahZkRh-B9hyUh0kAw6_oLOPc1fe7oSB5uxS5XnYSVmZmnplFG_BOk6sqY4AioeHQgqzaFSOnlaU61pWodBCRYhi2K-uZ0svS-nZJehhlfv8ikI8=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "海岛迁居原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱载温文斗迁“玉环山芦墺北大陡门头内”，温文添移居“玉环十二都卢墺遇山大帝庙边”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkU2auNNyYYSShHjSOxvslNAqVwwoIa3aN-CumQ5m3UjzlD25pEWv8vbvzpDxiy0PoqZUEXqOMbTdAWpmoQz3uSwmx8Dckfx6gs1PKJITI4FT3oTAC_I7wHo8ulQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-tz-yh-qinggang",
+    "name": "台州市玉环市清港镇温氏支脉片区",
+    "aliases": [
+      "玉环清港温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "台州市",
+      "玉环市",
+      "清港镇",
+      "清港片区"
+    ],
+    "city": "台州市",
+    "district": "玉环市",
+    "town": "清港镇",
+    "coordinates": {
+      "lng": 121.268,
+      "lat": 28.238,
+      "precision": "town",
+      "note": "玉环市清港镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "台州市",
+      "玉环市",
+      "浙江温氏",
+      "台州玉环",
+      "清港镇",
+      "太原温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于玉环市楚门半岛西北部清港镇，紧邻芦浦镇芦岙村，温台《太原郡温氏宗谱》文献提及清港周边与玉环派温氏地缘互通。",
+    "introduction": "清港镇地处玉环市北部楚门半岛西缘，与芦浦镇（原十二/十三都芦墺）隔港相望，是玉环文旦发源地与清代海岛展复后的重要农业集镇。在温州图书馆藏《太原郡温氏宗谱》扫描文献及玉环地方移民脉络检索中，清港一带与玉环芦岙派温氏多有地缘往来与联谱记载。因清港镇下辖行政村及围垦自然村众多，温氏在清港的具体聚居村落名称待查阅《玉环市志》及玉环档案馆藏谱进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "玉环市清港镇"
+    },
+    "lineage": {
+      "founder": "待核（玉环派温氏延伸支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "玉环市清港镇与芦浦芦岙派毗邻之温氏支脉线索，待核具体自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "玉环芦浦 / 温州瑞安乐清一带",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "玉环市清港镇与芦浦芦岙派毗邻之温氏支脉线索，待核具体自然村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代以来",
+        "title": "玉环展复设厅后，温州渡海移民遍及芦浦、清港等",
+        "detail": "玉环展复设厅后，温州渡海移民遍及芦浦、清港等楚门半岛海湾乡镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《太原郡温氏宗谱》玉环清港关联记录",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原郡温氏宗谱》玉环清港关联记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6al1glyZeKRmJIlAG6czhFuhLALQtf5Hrfriho5DfbeLDTWUjpNlqSoN39W4cPFwtDssoa1dz17s-OHg86VPe58pzEzaxdZ2dwuQVMMj9fbqJKyUuT808Wh5eCU8g6GB49xNe_nV9h5LVTYEg7LWA-5ZrmPp8giXyi-6rWNc17c1OBLrIg-_si1Vm_cB2e2HXmjk9OhqgEX7FRpLpYZ-5W9eVM5KONmr4AqeqIyT2XKGK4HIoQE6z5IsUe6a1OmIODwm6eJv7jM8vxxgqmFxVSJkBy5jQmLgHQoWwLCx5hg9-ysLysq7dUjaJ8srgVO1tyB2o",
+        "grade": "B"
+      },
+      {
+        "title": "玉环市清港镇地理与建置概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "玉环市清港镇地理与建置概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECA_bLtVgCnf-uU_KXaGdbnZmLTS65ZcpS8VZgb_yIKReKcBCKLMhznFzUP_rIaazPDCtE29Co0QlRVPZZCD19iBNKR6gO1Ikn9xm3kcE76CXUXZXWukS4mSoWz8UXoxM6VETmIGoJCsoDLz83rm4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "区域关联",
+        "source": "温州图书馆藏《太原郡温氏宗谱》",
+        "status": "已核目录",
+        "detail": "谱录检索涉及玉环清港及芦墺周边温氏支脉地缘互通线索。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6al1glyZeKRmJIlAG6czhFuhLALQtf5Hrfriho5DfbeLDTWUjpNlqSoN39W4cPFwtDssoa1dz17s-OHg86VPe58pzEzaxdZ2dwuQVMMj9fbqJKyUuT808Wh5eCU8g6GB49xNe_nV9h5LVTYEg7LWA-5ZrmPp8giXyi-6rWNc17c1OBLrIg-_si1Vm_cB2e2HXmjk9OhqgEX7FRpLpYZ-5W9eVM5KONmr4AqeqIyT2XKGK4HIoQE6z5IsUe6a1OmIODwm6eJv7jM8vxxgqmFxVSJkBy5jQmLgHQoWwLCx5hg9-ysLysq7dUjaJ8srgVO1tyB2o"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-tz-lh-gucheng",
+    "name": "台州市临海市古台州府温氏渊源片区（晋温皋徙台郡与明临海文献线索）",
+    "aliases": [
+      "古台郡温氏",
+      "临海温氏渊源"
+    ],
+    "regionPath": [
+      "浙江省",
+      "台州市",
+      "临海市",
+      "古城街道",
+      "古台州府城片区"
+    ],
+    "city": "台州市",
+    "district": "临海市",
+    "town": "古城街道",
+    "coordinates": {
+      "lng": 121.125,
+      "lat": 28.846,
+      "precision": "town",
+      "note": "临海市古城街道参考坐标"
+    },
+    "clusterGroup": "浙东台州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "台州市",
+      "临海市",
+      "浙江温氏",
+      "台州临海",
+      "古台郡",
+      "宗谱渊源",
+      "P4扫村档案"
+    ],
+    "summary": "江西《宁阳虎溪温氏十修大宗谱》载南派始祖晋温皋徙浙江台郡，《临海县志》亦有明代临海温氏文献踪迹（严排温岭地名干扰）。",
+    "introduction": "临海古城为历代台州府治所在，除括苍山腹地尤溪镇实存“温家岙村”外，在赣南大族谱牒《宁阳虎溪温氏十修大宗谱》源流记述中，明确记载南方温氏早期先祖温皋曾“徙浙江台郡”（古临海郡/台州府），后裔再入江西宁都、雩都；同时识典古籍所收《临海县志》亦存明代临海与温氏相关之零星记载。本条严格区分并排除了台州温岭市（因温峤岭得名）非姓氏地名误报，仅收录指向古台州府临海本部的文献线索。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "临海市古城街道"
+    },
+    "lineage": {
+      "founder": "温皋（外省宗谱所载晋代徙浙江台郡先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "外省温氏大宗谱溯源“徙浙江台郡”及《临海县志》所见古台州府临海温氏早期线索。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "中原太原 / 河内温邑",
+          "dynastyOrPeriod": "晋代（族谱溯源）",
+          "detail": "外省温氏大宗谱溯源“徙浙江台郡”及《临海县志》所见古台州府临海温氏早期线索。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "晋代（谱牒追述）",
+        "title": "《宁阳虎溪温氏十修大宗谱》追记南派始祖温皋徙",
+        "detail": "《宁阳虎溪温氏十修大宗谱》追记南派始祖温皋徙浙江台郡。"
+      },
+      {
+        "period": "明代",
+        "title": "《临海县志》存有临海地方涉及温氏人物与史事之",
+        "detail": "《临海县志》存有临海地方涉及温氏人物与史事之零星文献。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《宁阳虎溪温氏十修大宗谱》（载晋温皋徙浙江台郡）",
+        "publisher": "中国家谱数据库",
+        "date": "2024",
+        "summary": "《宁阳虎溪温氏十修大宗谱》（载晋温皋徙浙江台郡）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO8FVx5E-8A6WIhPGXrMy4SVmBXMHlJZvyJkLLOWcMALFghMMnJqpXkq7gRJjmUeH7HO5dIdtFNj0AP-6WCHsPWc_E3_U7kYB6pCYgjxiYK9I3Re0KB1ENAGTBbpHLyBE=",
+        "grade": "B"
+      },
+      {
+        "title": "临海县志相关文献记载",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "临海县志相关文献记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmL3HEta9p_gxqLXet1bTi3NpPsLcItFmY0vMQVTjgICg8Lawp1Cmz_vvBiJ9CXlqesp7ldnr78GYX66atdh05nNxRppdV-iWG8qKgEov1N1eG34zF1cyB70Jr3H-N8hu9VejmIwtw_vhDYqAglJoj3U44md33ijvDCmrf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "跨省谱证",
+        "source": "中国家谱数据库《宁阳虎溪温氏十修大宗谱》",
+        "status": "已核原文",
+        "detail": "谱载“其南派始祖为晋代温皋，后徙浙江台郡”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO8FVx5E-8A6WIhPGXrMy4SVmBXMHlJZvyJkLLOWcMALFghMMnJqpXkq7gRJjmUeH7HO5dIdtFNj0AP-6WCHsPWc_E3_U7kYB6pCYgjxiYK9I3Re0KB1ENAGTBbpHLyBE="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

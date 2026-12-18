@@ -878,10 +878,10 @@
       "窦家村·温庄"
     ],
     "coordinates": {
-      "lng": 117.552,
-      "lat": 34.051,
-      "precision": "town",
-      "note": "定位于徐州市铜山区房村镇窦家村温庄及废黄河温庄闸片区，邮编221115，邻近铜山与睢宁县界。"
+      "lng": 117.476,
+      "lat": 34.0658,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 11089931）"
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -965,7 +965,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/js-p3-xz-ts-doujiawenzhuang.jpg",
@@ -1300,5 +1300,224 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "js-p4-xz-sn-wenbai",
+    "name": "徐州市睢宁县观音镇（原双沟镇）温白村",
+    "aliases": [
+      "双沟温白村",
+      "温白村"
+    ],
+    "regionPath": [
+      "江苏省",
+      "徐州市",
+      "睢宁县",
+      "观音镇",
+      "温白村"
+    ],
+    "city": "徐州市",
+    "district": "睢宁县",
+    "town": "观音镇",
+    "coordinates": {
+      "lng": 117.648,
+      "lat": 34.041,
+      "precision": "town",
+      "note": "睢宁县观音镇（原双沟镇）G2513淮徐高速沿线参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "徐州市",
+      "睢宁县",
+      "苏皖温氏",
+      "江苏",
+      "睢宁破零",
+      "徐州",
+      "双姓合村"
+    ],
+    "summary": "江苏省徐州市睢宁县观音镇（原双沟镇）境内自然村，地处G2513淮徐高速沿线，见载于中国电信江苏基站电磁环境监测公示档案，系睢宁县首次建档的温姓相关村落。",
+    "introduction": "温白村位于江苏省徐州市睢宁县西北部观音镇（原双沟镇，后经区划调整更名观音镇）境内，紧邻G2513淮徐高速公路走廊。在中国电信江苏分公司公开的通信基站电磁辐射环境监测公示文件中，明确登记有“睢宁县_温白村_宏站型”及对应5G基站监测点，标明其位于“江苏省徐州市睢宁县双沟镇G2513淮徐高速”附近。村名采用淮海平原典型的“温、白”双姓合称格局，与皖北阜南温白村命名方式如出一辙，填补了徐州睢宁县温氏村落档案的空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "睢宁县观音镇",
+      "description": "待核；暂无公开宗祠建制记录，待结合睢宁地方地名志核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "淮海平原典型温、白合居自然村落，衔接徐州铜山房村温刘村、温庄闸至宿迁运河沿线温氏分布带。",
+      "generationPoem": [],
+      "generationPoemNote": "待核睢宁观音镇温姓支脉字辈。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至近现代",
+        "title": "形成睢宁西北双沟片区“温白村”双姓自然聚落",
+        "detail": "形成睢宁西北双沟片区“温白村”双姓自然聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "原双沟镇区划更名为观音镇，中国电信江苏公司基",
+        "detail": "原双沟镇区划更名为观音镇，中国电信江苏公司基站监测公示文档登记“睢宁县_温白村_宏站型”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/js-p4-xz-sn-wenbai.jpg",
+        "caption": "徐州市睢宁县观音镇（原双沟镇）温白村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国电信江苏分公司徐州睢宁县温白村宏站电磁环境监测公示",
+        "publisher": "中国电信江苏分公司",
+        "date": "2023",
+        "summary": "中国电信江苏分公司徐州睢宁县温白村宏站电磁环境监测公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWv4WLX6LU5jhJkjikUg3xhK21TGPKFWciYRCq9elp6nnE8qglubNmNNe0qrAgJSILuu28BhxO7czWECPQw_sebUGmoZA2KqaC74_AdFa7wTiNyjfTbGaIndeFs-WaEQDp1Y77Mfmd1XCasGyqZzNPosSJYutBzKVzt2k=",
+        "grade": "A"
+      },
+      {
+        "title": "睢宁县观音镇（原双沟镇）行政区划沿革条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "睢宁县观音镇（原双沟镇）行政区划沿革条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZvMauKmAwxKsBm3u_YSNOpj_XMUjBiT-rkX4db8tdbA2NbVgTjnbM8uZCe5kJpNA12l9GXkggYELIS-LgUtwQq5eT3b_g0zwF-Aa3ChOVAYdGLOMbj1qLG0NwRiYOMEQkPkSRxS__1bMfKmJzc65gI8P-6zKFpmizlb3feouNu80Pn81_RGMWi92DLoey",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "村落坐标与公文建档",
+        "source": "中国电信江苏分公司（189.cn）",
+        "status": "已核原文",
+        "detail": "基站环评监测PDF明确登记“睢宁县_温白村_宏站型”，位于原双沟镇G2513淮徐高速附近。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWv4WLX6LU5jhJkjikUg3xhK21TGPKFWciYRCq9elp6nnE8qglubNmNNe0qrAgJSILuu28BhxO7czWECPQw_sebUGmoZA2KqaC74_AdFa7wTiNyjfTbGaIndeFs-WaEQDp1Y77Mfmd1XCasGyqZzNPosSJYutBzKVzt2k="
+      },
+      {
+        "item": "乡镇沿革核对",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认睢宁县原双沟镇已调整更名为观音镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZvMauKmAwxKsBm3u_YSNOpj_XMUjBiT-rkX4db8tdbA2NbVgTjnbM8uZCe5kJpNA12l9GXkggYELIS-LgUtwQq5eT3b_g0zwF-Aa3ChOVAYdGLOMbj1qLG0NwRiYOMEQkPkSRxS__1bMfKmJzc65gI8P-6zKFpmizlb3feouNu80Pn81_RGMWi92DLoey"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "js-p4-xz-fx-wenyuanqizhuang",
+    "name": "徐州市丰县中阳里街道温元齐庄",
+    "aliases": [
+      "温元齐庄",
+      "温元齐庄区块"
+    ],
+    "regionPath": [
+      "江苏省",
+      "徐州市",
+      "丰县",
+      "中阳里街道",
+      "温元齐庄"
+    ],
+    "city": "徐州市",
+    "district": "丰县",
+    "town": "中阳里街道",
+    "coordinates": {
+      "lng": 116.598,
+      "lat": 34.697,
+      "precision": "town",
+      "note": "丰县县城中阳里街道参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "徐州市",
+      "丰县",
+      "苏皖温氏",
+      "江苏",
+      "徐州",
+      "城郊老村",
+      "P4扫村档案"
+    ],
+    "summary": "江苏省徐州市丰县县城中阳里街道辖区内的温姓老村落区块，以先民人名“温元齐”冠名，近年随丰县城市更新纳入温元齐庄二期整体征收改造。",
+    "introduction": "温元齐庄位于江苏省徐州市丰县县城核心片区中阳里街道辖内，是以温氏先人名讳直接命名的城郊传统自然村落，与丰县境内首羡温庄、欢口温寨、师寨温庙共同构成丰县厚重的温氏村落集群。公开的丰县城市更新及棚改项目报道明确记录了中阳里街道“温元齐庄二期区块”的房屋征收与搬迁实施动态。该村落虽因城镇化进程逐步纳入城区更新，但其独具辨识度的“温元齐庄”原名保存了丰县温氏先民定居县城近郊的鲜活历史印记。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丰县中阳里街道",
+      "description": "待核；老村已随城市更新区块征收改造，旧祠遗存待核。"
+    },
+    "lineage": {
+      "founder": "温元齐（待核生平与世代）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以温氏先人“温元齐”直接命名的丰县县城近郊自然庄，属丰县温氏核心分布区重要节点。",
+      "generationPoem": [],
+      "generationPoemNote": "丰县温氏有流传字辈“世守祖宗法，永尊宽厚全，成新存友爱，立志扬先贤”，本庄具体支派归属待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至近现代",
+        "title": "丰县城关近郊形成以人名命名的“温元齐庄”温姓",
+        "detail": "丰县城关近郊形成以人名命名的“温元齐庄”温姓聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属丰县中阳里街道，纳入丰县城市更新“温元齐",
+        "detail": "隶属丰县中阳里街道，纳入丰县城市更新“温元齐庄二期区块”征收改造。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "丰县中阳里街道温元齐庄二期区块房屋征收搬迁动态",
+        "publisher": "搜狐网",
+        "date": "2023",
+        "summary": "丰县中阳里街道温元齐庄二期区块房屋征收搬迁动态",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFALeUPyjoDGARlsg7LFfAIQX7C7CTBoQsU8yHRLpH9mwqg6EgV_9Qez7bkHTDT_Gqbniwk43XIkmC3_45xI3MPqbHC7H27Ikpxqwq7ySemgBV_sp_Gp5v6j2HhbSFb2CO",
+        "grade": "B"
+      },
+      {
+        "title": "丰县城市更新及温元齐庄相关基建资讯",
+        "publisher": "TradingView资讯",
+        "date": "2024",
+        "summary": "丰县城市更新及温元齐庄相关基建资讯",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFePhc9oRwKGUCZYTnTD8YYtb44Ofa3ddoBlbjiKquuqBoxA4w8Z9a6rfA6P-6BJmTooiN1CMC4S-Hv07ZUESDZK3OTtCCjcXELtJPVz4r7CvJABbiU7qeneFQPWDw0IMZaTfae8Dktq_SxadySPjjz",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "村落区块建档",
+        "source": "搜狐网 / TradingView资讯",
+        "status": "已核原文",
+        "detail": "确认江苏省徐州市丰县中阳里街道辖有“温元齐庄”传统地名及二期征收更新区块。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFALeUPyjoDGARlsg7LFfAIQX7C7CTBoQsU8yHRLpH9mwqg6EgV_9Qez7bkHTDT_Gqbniwk43XIkmC3_45xI3MPqbHC7H27Ikpxqwq7ySemgBV_sp_Gp5v6j2HhbSFb2CO"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

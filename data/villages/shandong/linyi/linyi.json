@@ -102,10 +102,10 @@
     "district": "兰陵县",
     "town": "向城镇",
     "coordinates": {
-      "lng": 118.188,
-      "lat": 34.872,
-      "precision": "town",
-      "note": "定位至临沂市兰陵县向城镇温家庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.8983,
+      "lat": 34.86402,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 12352757）"
     },
     "clusterGroup": "山东临沂温姓分布",
     "dialectGroup": "待考",
@@ -182,7 +182,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-ly-jn-pingshang-wenjia",
@@ -284,5 +284,432 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p4-ly-ll-chewang-wenzhuang",
+    "name": "兰陵县车辋镇温庄村",
+    "aliases": [
+      "车辋温庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "临沂市",
+      "兰陵县",
+      "车辋镇",
+      "温庄村"
+    ],
+    "city": "临沂市",
+    "district": "兰陵县",
+    "town": "车辋镇",
+    "coordinates": {
+      "lng": 117.94319,
+      "lat": 34.96757,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12352908）"
+    },
+    "clusterGroup": "鲁南沂蒙温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "临沂市",
+      "兰陵县",
+      "鲁南温氏",
+      "临沂兰陵",
+      "车辋镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于临沂市兰陵县北部车辋镇（邮编277716），与县南向城镇温家庄村分属不同乡镇，已获临沂市政府网、维基百科及邮编库三重核验。",
+    "introduction": "温庄村隶属山东省临沂市兰陵县（原苍山县）车辋镇，邮政编码277716，地处兰陵县北部浅丘平原过渡带（与已有建档的向城镇温家庄村分居县境南北）。临沂市人民政府公开信息、维基百科车辋镇名录及中国邮编库均明确收录该村建制。作为鲁南沂蒙南麓兰陵县的传统温姓命名行政村，其明清立村渊源及与向城镇温家庄村是否同宗支脉尚待查阅《苍山县志》及当地族谱考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兰陵县车辋镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "兰陵县车辋镇温姓命名行政村，与向城镇温家庄村分属南北两镇，具体支系渊源待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居立村，隶属旧兰山、费县交界车辋一带",
+        "detail": "温姓聚居立村，隶属旧兰山、费县交界车辋一带。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属临沂市兰陵县车辋镇管辖，邮编277716",
+        "detail": "隶属临沂市兰陵县车辋镇管辖，邮编277716。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兰陵县车辋镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "兰陵县车辋镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtD-IV5dZV3-SifGgKjB554p3xboozEVm8YKmjEZYd21abSXo167oCkEiKnZiIAS2cgpY0F8EerEvbSvisl0cyd411xtnXK9X40AIUo-N4mCylAACrI2ceiCkiJcn4rNU9dQDI1EzloQ56AbAjqJLXQtSjFYNxqy0OdbL8itffyTDykei3NCAKhZnEKUk8",
+        "grade": "A"
+      },
+      {
+        "title": "兰陵县车辋镇温庄村相关政务公开信息",
+        "publisher": "临沂市人民政府网",
+        "date": "2023",
+        "summary": "兰陵县车辋镇温庄村相关政务公开信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCuiOewm1dH4gb7KmdED79WYRMCL1OeWN5TGTR7v6xRXgzKoWTH0Kg0rGaq53oqHatGrTHRi_xzhwii5asbSJ0jV7IfmNF9Bj9BpicodUdvI0EotEBn7YbZakhbP7IY0EW1w==",
+        "grade": "A"
+      },
+      {
+        "title": "车辋镇温庄村邮编档案（277716）",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "车辋镇温庄村邮编档案（277716）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzqOgYDVIjOZydOmdiVMU6gF6_L_xKU2MxEY4kFwuMUAfOJr8lTURporLNjUD6-Ex2KJZ4UNf8j0ncyS6cknv-24HUA4u2N6bIo9sKAq03bzFib0eNFwWuOXgWSh3-4wnI3tf36689pBPIVqzGgMcO6DTrHWIDP3MsEAi4hqCdAE8fooAet34E9h8sggLo5043s7_NIk_0kX8HbenoFWzvsNfCmGlFYroPljl9BPNWkF6_ZUYftFSO3m5AoT76HO9CR_unLJIWbszx40WLMYhdCvKPcsP0",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "政务与区划三重核验",
+        "source": "临沂市政府网、维基百科与邮编库",
+        "status": "已核原文",
+        "detail": "互证兰陵县车辋镇下辖温庄村（邮编277716），有别于向城镇温家庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCuiOewm1dH4gb7KmdED79WYRMCL1OeWN5TGTR7v6xRXgzKoWTH0Kg0rGaq53oqHatGrTHRi_xzhwii5asbSJ0jV7IfmNF9Bj9BpicodUdvI0EotEBn7YbZakhbP7IY0EW1w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-ly-yn-wenguanzhuang",
+    "name": "沂南县苏村镇温官庄村",
+    "aliases": [
+      "温家官庄村",
+      "温官庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "临沂市",
+      "沂南县",
+      "苏村镇",
+      "温官庄村"
+    ],
+    "city": "临沂市",
+    "district": "沂南县",
+    "town": "苏村镇",
+    "coordinates": {
+      "lng": 118.491,
+      "lat": 35.622,
+      "precision": "town",
+      "note": "沂南县苏村镇温官庄村参考坐标"
+    },
+    "clusterGroup": "鲁南沂蒙温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "临沂市",
+      "沂南县",
+      "鲁南温氏",
+      "临沂沂南",
+      "官庄村落",
+      "P4扫村档案"
+    ],
+    "summary": "位于临沂市沂南县苏村镇，亦称温家官庄村，系官方建制行政村，村名“官庄”折射鲁南沂蒙历史上官田屯庄与温姓大户渊源。",
+    "introduction": "温官庄村（亦称温家官庄村）隶属山东省临沂市沂南县苏村镇，地处沂河东岸沂南县中部平原丘陵带，东邻沂水边界。在鲁南及沂蒙地区地名文化中，“官庄”冠以姓氏通常与明清时期官田庄园、屯垦管庄或当地仕宦望族相关。该村行政建制及别称已获中国邮编库与凤凰网地方报道互证，系沂南县填补空白的重要温姓行政村，具体立村年代与宗谱世系待核《沂南县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "沂南县苏村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "沂南县苏村镇温姓官庄命名行政村，亦称温家官庄，具体始迁祖与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居成村，形成温家官庄（温官庄）聚落",
+        "detail": "温姓定居成村，形成温家官庄（温官庄）聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属临沂市沂南县苏村镇下辖行政村",
+        "detail": "隶属临沂市沂南县苏村镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "沂南县苏村镇温官庄村邮编与区划信息",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "沂南县苏村镇温官庄村邮编与区划信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHioR9gBFKPxqyUuOj3qwoMXwyrGXjoTCWO9s6OwauRVf4Y75X8HhvjCqGCI76Q40i4z2dR4wW8dY9FNi0wPE6LHwojN56J3dcsI_C2kVZuWk_fuh9P5Hw98qzcn6Z9-npXfPkgEUJ16A==",
+        "grade": "A"
+      },
+      {
+        "title": "临沂市沂南县苏村镇温家官庄村报道",
+        "publisher": "凤凰网山东",
+        "date": "2023",
+        "summary": "临沂市沂南县苏村镇温家官庄村报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE47xGP25IEwSlOsnFax0tyh5jTXvNnPcFxYvhI6ctzr-xzIUuww9WiJDsMBIRrh0sOz7l4dNYBf0IvDngxqtAO5o-HehMoN9Gp8qA0H4v2AvXruP9gjkqFL9g=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与别名核验",
+        "source": "中国邮编库与凤凰网",
+        "status": "已核原文",
+        "detail": "互证临沂市沂南县苏村镇下辖温官庄村（又称温家官庄村）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHioR9gBFKPxqyUuOj3qwoMXwyrGXjoTCWO9s6OwauRVf4Y75X8HhvjCqGCI76Q40i4z2dR4wW8dY9FNi0wPE6LHwojN56J3dcsI_C2kVZuWk_fuh9P5Hw98qzcn6Z9-npXfPkgEUJ16A=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-ly-my-shangwen",
+    "name": "蒙阴县高都镇上温村",
+    "aliases": [
+      "上温"
+    ],
+    "regionPath": [
+      "山东省",
+      "临沂市",
+      "蒙阴县",
+      "高都镇",
+      "上温村"
+    ],
+    "city": "临沂市",
+    "district": "蒙阴县",
+    "town": "高都镇",
+    "coordinates": {
+      "lng": 117.978,
+      "lat": 35.8611,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（上温村 · ID 9120949）"
+    },
+    "clusterGroup": "鲁南沂蒙温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "临沂市",
+      "蒙阴县",
+      "鲁南温氏",
+      "临沂蒙阴",
+      "上下温村",
+      "沂蒙山区",
+      "P4扫村档案"
+    ],
+    "summary": "位于临沂市蒙阴县高都镇东南部山区（邮编276219），与下温村依地势上下毗邻，系官方登记的沂蒙腹地温姓行政村。",
+    "introduction": "上温村隶属山东省临沂市蒙阴县高都镇，邮政编码276219，地处沂蒙山区腹地蒙山北麓丘陵地带，南与同镇下温村紧密相连。上温村、下温村两村按山势高低分名，系典型的山地温姓聚落随人口繁衍裂变分村的地理格局，填补了蒙阴县温姓聚落档案空白。目前该村已获维基百科、博雅地名网及中国邮编库三重核验，明清立村历史及族谱支派尚待查考《蒙阴县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蒙阴县高都镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与相邻下温村共同构成蒙阴县高都镇温姓山地聚落对村，具体始迁祖与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓先民在蒙阴高都山区定居立村，依地势析为上",
+        "detail": "温姓先民在蒙阴高都山区定居立村，依地势析为上、下温村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属临沂市蒙阴县高都镇下辖行政村，邮编276",
+        "detail": "隶属临沂市蒙阴县高都镇下辖行政村，邮编276219。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "蒙阴县高都镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "蒙阴县高都镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0=",
+        "grade": "A"
+      },
+      {
+        "title": "蒙阴县高都镇上温村地名档案",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "蒙阴县高都镇上温村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvN6kZgZzRl91bCfzExLXHAPDGdVIczC106DejQrDu4hSg7OS-Oz3-rVbLHQ82_4nZRoEjtF02Jku-_uLENjLzvMdrJz6rIUJOBuc6z4UAuYOOCOOOmzaG4WDkCss945VK89YGIDA-Dnn3hmVmcxoJIQHCRmKLgcW26w==",
+        "grade": "A"
+      },
+      {
+        "title": "蒙阴县高都镇上温村邮编信息（276219）",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "蒙阴县高都镇上温村邮编信息（276219）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9rWjflsgvubyB5vEphXf-29kM5q2PuVwIvm8G26wYfKmQtX6wihw5Bt_KXAudWYX78kxtHjVZZMum1tf4kI3UjA5Q7t8prn2fvn0c-xh5DXyF-os=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制三重核验",
+        "source": "维基百科、博雅地名网与邮编库",
+        "status": "已核原文",
+        "detail": "互证蒙阴县高都镇下辖上温村、下温村，邮编276219。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-ly-my-xiawen",
+    "name": "蒙阴县高都镇下温村",
+    "aliases": [
+      "下温"
+    ],
+    "regionPath": [
+      "山东省",
+      "临沂市",
+      "蒙阴县",
+      "高都镇",
+      "下温村"
+    ],
+    "city": "临沂市",
+    "district": "蒙阴县",
+    "town": "高都镇",
+    "coordinates": {
+      "lng": 117.97911,
+      "lat": 35.84879,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（下温村 · ID 12356599）"
+    },
+    "clusterGroup": "鲁南沂蒙温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "临沂市",
+      "蒙阴县",
+      "鲁南温氏",
+      "临沂蒙阴",
+      "上下温村",
+      "沂蒙山区",
+      "P4扫村档案"
+    ],
+    "summary": "位于临沂市蒙阴县高都镇，与上温村南北毗邻，系官方登记行政村，共同构成蒙阴山区连片温姓村落对。",
+    "introduction": "下温村隶属山东省临沂市蒙阴县高都镇，紧邻同镇上温村，地处沂蒙山区低山丘陵蜜桃产区。该村与上温村因温姓聚居、依地形上下分村而得名，现均为独立建制行政村，见载于维基百科高都镇行政区划及博雅地名网。蒙阴地处沂蒙核心区，明清移民及抗战历史厚重，下温村具体始迁祖名讳与宗谱字辈待后续查阅《蒙阴县地名志》补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蒙阴县高都镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与上温村上下毗邻，属蒙阴县高都镇同源温姓山地村落对，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "随温姓山地聚落扩展，形成下温村",
+        "detail": "随温姓山地聚落扩展，形成下温村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属临沂市蒙阴县高都镇下辖独立行政村",
+        "detail": "隶属临沂市蒙阴县高都镇下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-lunan.jpg",
+        "caption": "山东鲁南沂蒙山乡石砌古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "蒙阴县高都镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "蒙阴县高都镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0=",
+        "grade": "A"
+      },
+      {
+        "title": "蒙阴县高都镇村居地名资料",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "蒙阴县高都镇村居地名资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvN6kZgZzRl91bCfzExLXHAPDGdVIczC106DejQrDu4hSg7OS-Oz3-rVbLHQ82_4nZRoEjtF02Jku-_uLENjLzvMdrJz6rIUJOBuc6z4UAuYOOCOOOmzaG4WDkCss945VK89YGIDA-Dnn3hmVmcxoJIQHCRmKLgcW26w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科与博雅地名网",
+        "status": "已核原文",
+        "detail": "高都镇下辖行政村明确同时列有上温村与下温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

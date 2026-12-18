@@ -18,10 +18,10 @@
     "district": "禹州市",
     "town": "神垕镇",
     "coordinates": {
-      "lng": 113.225,
-      "lat": 34.108,
-      "precision": "town",
-      "note": "定位至许昌市禹州市神垕镇温堂村片区乡镇级坐标。"
+      "lng": 113.19856,
+      "lat": 34.12882,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温堂 · ID 10405462）"
     },
     "clusterGroup": "河南许昌禹州温姓分布",
     "dialectGroup": "待考",
@@ -120,7 +120,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ha-xc-yz-wentang.jpg",
@@ -129,5 +129,111 @@
         "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
       }
     ]
+  },
+  {
+    "id": "ha-p4-xc-xc-shilipu-wenzhuang",
+    "name": "襄城县十里铺镇温庄",
+    "aliases": [
+      "十里铺温庄",
+      "温庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "许昌市",
+      "襄城县",
+      "十里铺镇",
+      "温庄"
+    ],
+    "city": "许昌市",
+    "district": "襄城县",
+    "town": "十里铺镇",
+    "coordinates": {
+      "lng": 113.56,
+      "lat": 33.86,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "许昌市",
+      "襄城县",
+      "中原温氏",
+      "许昌襄城",
+      "政府环评公示",
+      "邮编461701",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省许昌市襄城县十里铺镇（原十里铺乡），邮编461701。襄城县人民政府先进制造业开发区规划环评官方文件明确标注“温庄”居民点，填补了许昌襄城县温姓村落记录。",
+    "introduction": "温庄地处河南省许昌市襄城县城东十里铺镇（原十里铺乡）平原地带，邮政编码461701。据襄城县人民政府官方网站发布的先进制造业开发区规划环境影响评价公示文件明确列示，开发区及周边敏感居民点中包含“温庄”，IP138邮编库亦独立建档“许昌市襄城县十里铺乡温庄村（461701）”。该村与禹州神垕温堂村东西遥望，完善了许昌市温氏聚落图谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "襄城县十里铺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "许昌市襄城县十里铺镇温姓传统自然村聚落。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "归属许昌市襄城县十里铺镇，列入襄城县政府规划",
+        "detail": "归属许昌市襄城县十里铺镇，列入襄城县政府规划环评敏感居民点名录，邮编461701。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "襄城县先进制造业开发区规划环评公示（明确列出温庄居民点）",
+        "publisher": "襄城县人民政府",
+        "date": "2024",
+        "summary": "襄城县先进制造业开发区规划环评公示（明确列出温庄居民点）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUVLtB7FGF_S0y_pLT3dJVur98oZPWsXvCgwZcXrpyUEzIeinBJnhik6aoSgdGLdvXls7KtO1d8WpMHRl9PkfTwLUJu904jhLdiWUanKBGg_--Mcolov435W756C77hVfYhJ5rW9ehcoV_EI__ao1dLnHF9or_URc6M5HBdU-YukADZWcVSjtRJnDSHraGhdacQ74Oprh1gB7q5bUsZs5IqF00ptmSYC8BwxUJ1lEpqUQNE7sH_1XEvW_EtQawbTf9ugm1f-i8tULhVsnthQBeDR6q7Du5zie51HwOoFWCX5E069TRs_wcyCmuUnOlBD61S55kTM-Iq7gE0f2stiJjMTowz6H44V4pAk8_-8r_U8XLzE3ckh3hkEhdsrGhHxAZoi4uN-h2CJA3kz6bG99Cs9eM6ShjMSA9acb2bhgbo6rVmbEIpPm1fCx34n89lQ64Xnmj4cX3QlfYocE1ArJp7UUXgRaHFQvzBln1Nt-RGgg-qJ9J-x9aoR3NYY43kkBwNBfnDcE1XvD7xkjujcTioEiW9QKHrxqjAfc1otU4PbcXrrbpnwNeGoIADxjKsLwTBiBh0WeB15vBybsTREfexwcIJc55fAAOpoCiP72bCpPvmj4poF9GzVNtQIdZGlc=",
+        "grade": "A"
+      },
+      {
+        "title": "许昌市襄城县十里铺乡温庄村邮编461701",
+        "publisher": "IP138邮编库",
+        "date": "2024",
+        "summary": "许昌市襄城县十里铺乡温庄村邮编461701",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDCtvmhlLq9CLFyyL3FCxOmQ49fPXFA4FYSJvASKKkJqp_nZJ4dyYc7zdExUfjsyP9b0SK2QaAD4n6Vmlwq_crd1GTQhCRtriLwAvB6hFbyptzxKIUivO_8-WFi9ZU_PS7_4CsAA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "襄城县政府官方文件核验",
+        "source": "襄城县人民政府",
+        "status": "已核原文",
+        "detail": "规划环评文件明确将十里铺镇温庄列为周边居民点。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUVLtB7FGF_S0y_pLT3dJVur98oZPWsXvCgwZcXrpyUEzIeinBJnhik6aoSgdGLdvXls7KtO1d8WpMHRl9PkfTwLUJu904jhLdiWUanKBGg_--Mcolov435W756C77hVfYhJ5rW9ehcoV_EI__ao1dLnHF9or_URc6M5HBdU-YukADZWcVSjtRJnDSHraGhdacQ74Oprh1gB7q5bUsZs5IqF00ptmSYC8BwxUJ1lEpqUQNE7sH_1XEvW_EtQawbTf9ugm1f-i8tULhVsnthQBeDR6q7Du5zie51HwOoFWCX5E069TRs_wcyCmuUnOlBD61S55kTM-Iq7gE0f2stiJjMTowz6H44V4pAk8_-8r_U8XLzE3ckh3hkEhdsrGhHxAZoi4uN-h2CJA3kz6bG99Cs9eM6ShjMSA9acb2bhgbo6rVmbEIpPm1fCx34n89lQ64Xnmj4cX3QlfYocE1ArJp7UUXgRaHFQvzBln1Nt-RGgg-qJ9J-x9aoR3NYY43kkBwNBfnDcE1XvD7xkjujcTioEiW9QKHrxqjAfc1otU4PbcXrrbpnwNeGoIADxjKsLwTBiBh0WeB15vBybsTREfexwcIJc55fAAOpoCiP72bCpPvmj4poF9GzVNtQIdZGlc="
+      },
+      {
+        "item": "邮编库交叉核验",
+        "source": "IP138邮编库",
+        "status": "已核原文",
+        "detail": "载“河南省许昌市襄城县十里铺乡温庄村，邮编461701”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDCtvmhlLq9CLFyyL3FCxOmQ49fPXFA4FYSJvASKKkJqp_nZJ4dyYc7zdExUfjsyP9b0SK2QaAD4n6Vmlwq_crd1GTQhCRtriLwAvB6hFbyptzxKIUivO_8-WFi9ZU_PS7_4CsAA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

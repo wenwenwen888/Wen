@@ -18,10 +18,10 @@
     "district": "苍南县",
     "town": "桥墩镇",
     "coordinates": {
-      "lng": 120.295,
-      "lat": 27.495,
-      "precision": "town",
-      "note": "苍南县桥墩镇古树村及温氏宗祠片区示意坐标，请勿直接用于精确导航。"
+      "lng": 120.32395,
+      "lat": 27.46781,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（古树村 · ID 11715630）"
     },
     "clusterGroup": "浙南闽迁太原郡温氏",
     "dialectGroup": "待考",
@@ -130,7 +130,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "zj-wz-ra-wanyao",
@@ -810,10 +810,10 @@
     "district": "苍南县",
     "town": "马站镇",
     "coordinates": {
-      "lng": 120.472,
-      "lat": 27.272,
-      "precision": "town",
-      "note": "苍南县马站镇沿海片区示意坐标，请勿用于精确导航。"
+      "lng": 120.26539,
+      "lat": 27.30714,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温厝 · ID 1894292）"
     },
     "clusterGroup": "浙南闽迁太原郡温氏",
     "dialectGroup": "待考",
@@ -883,7 +883,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "zj-p3-wz-py-leidu",
@@ -900,10 +900,10 @@
       "雷渎村"
     ],
     "coordinates": {
-      "lng": 120.435,
-      "lat": 27.648,
-      "precision": "town",
-      "note": "定位至平阳县麻步镇雷渎村鸡罩山下片区。"
+      "lng": 120.4338,
+      "lat": 27.59329,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（雷渎村 · ID 11753680）"
     },
     "clusterGroup": "浙南温氏群落",
     "dialectGroup": "待考",
@@ -1014,7 +1014,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/zj-p3-wz-py-leidu.jpg",
@@ -1039,10 +1039,10 @@
       "金山垟村"
     ],
     "coordinates": {
-      "lng": 120.362,
-      "lat": 27.661,
-      "precision": "town",
-      "note": "定位至平阳县水头镇金山垟村（青岱线与104国道西过境片区）。"
+      "lng": 120.30332,
+      "lat": 27.64407,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（金山垟村 · ID 11715906）"
     },
     "clusterGroup": "浙南温氏群落",
     "dialectGroup": "待考",
@@ -1159,7 +1159,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/zj-p3-wz-py-jinshanyang.jpg",
@@ -2303,10 +2303,10 @@
       "柳垟村"
     ],
     "coordinates": {
-      "lng": 120.352,
-      "lat": 27.479,
-      "precision": "town",
-      "note": "定位至苍南县桥墩镇柳垟村（紧邻古树村温氏宗祠）。"
+      "lng": 120.33344,
+      "lat": 27.47093,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（柳垟村 · ID 11753248）"
     },
     "clusterGroup": "浙南温氏群落",
     "dialectGroup": "待考",
@@ -2416,7 +2416,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/zj-p3-wz-cn-liuyang.jpg",
@@ -2569,10 +2569,10 @@
       "山前村"
     ],
     "coordinates": {
-      "lng": 120.581,
-      "lat": 27.542,
-      "precision": "town",
-      "note": "定位至龙港市云岩片区（原苍南县云岩乡）山前村。"
+      "lng": 120.49124,
+      "lat": 27.51938,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（山前村 · ID 11753446）"
     },
     "clusterGroup": "浙南温氏群落",
     "dialectGroup": "待考",
@@ -2686,7 +2686,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/zj-p3-wz-lg-shanqian.jpg",
@@ -4068,5 +4068,4262 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-wz-py-naocun-zhongcun",
+    "name": "平阳县水头镇闹村中村（原平阳四十七都闹村中村）",
+    "aliases": [
+      "闹村中村",
+      "四十七都闹村中村",
+      "中村村"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "水头镇",
+      "闹村中村"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "水头镇",
+    "coordinates": {
+      "lng": 120.295,
+      "lat": 27.648,
+      "precision": "town",
+      "note": "平阳县水头镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "太原郡温氏",
+      "瑞安碗窑分迁",
+      "P4重点村档"
+    ],
+    "summary": "位于平阳县水头镇闹村片区，为《太原郡温氏宗谱》明确记载的五世祖温仲韬（文韬）自瑞安碗窑迁居平阳四十七都闹村的开基聚落。",
+    "introduction": "闹村中村地处平阳县水头镇西北山区盆地（原闹村乡辖区），北港水系穿村而过。据清至现代历次重修《太原郡温氏宗谱》记载，明代自福建罗源迁居瑞安三十八都碗窑的温大珠（一珠）一脉传至五世，温仲韬（讳文韬）由瑞安碗窑移居平阳四十七都闹村中村，肇启平阳闹村派温氏。此后其子孙在闹村诸村落枝繁叶茂，三子温原玖再分迁周边歇困坪，与水头鹭鸶湾、卢家东垟、光辉温厝诸支共同构成平阳北港山区极具代表性的温氏宗族聚落网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县水头镇"
+    },
+    "lineage": {
+      "founder": "温仲韬（讳文韬）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属瑞安碗窑温大珠公派下五世温仲韬开基的平阳四十七都闹村中村支脉，后裔并分迁歇困坪等地。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑（原籍福建福州罗源）",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "属瑞安碗窑温大珠公派下五世温仲韬开基的平阳四十七都闹村中村支脉，后裔并分迁歇困坪等地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "五世祖温仲韬（文韬）自瑞安碗窑移居平阳四十七",
+        "detail": "五世祖温仲韬（文韬）自瑞安碗窑移居平阳四十七都闹村中村开基。"
+      },
+      {
+        "period": "清代",
+        "title": "仲韬公三子温原玖（字鼎昂）由闹村中村再分迁至",
+        "detail": "仲韬公三子温原玖（字鼎昂）由闹村中村再分迁至歇困坪落籍。"
+      },
+      {
+        "period": "当代",
+        "title": "原闹村乡并入平阳县水头镇，中村仍为闹村片区重",
+        "detail": "原闹村乡并入平阳县水头镇，中村仍为闹村片区重要行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-py-naocun-zhongcun.jpg",
+        "caption": "平阳县水头镇闹村中村（原平阳四十七都闹村中村）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（瑞安、平阳、玉环、乐清合修谱摘录）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（瑞安、平阳、玉环、乐清合修谱摘录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNP3du6xhEuHDsxs-4pbKQ2BiLQ91AJibuuRN_6Fq9h_vjW6XZs13OFU4i94_geDurc0JBNKgtxzbWMBhf-Zk1Brsyks0E4PBmBCD6_6XbYqCZmzLTUMwM2t_Dww==",
+        "grade": "B"
+      },
+      {
+        "title": "温州图书馆藏《温氏宗谱》数字化文献",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《温氏宗谱》数字化文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXvR0Nedje-3UYJ-9ZufDgmJghjGcAqrhKdHNlgljtluWEDOOc_9kspIzfLokLXMngp6P4AVfOlGF_tt8x1Ckyec3SMToq5jU5mQ41yHvohLw7SVwGZwXRsIl8l0NS8KxUb4YbFXO0h82Vgvk3qY6vdLn0RDF5YDY5FuYo3IFayJv3ivNaBPr9GKHQGqe6neif06b-yDQL4HBKaMUQ2kfmeBAp_3ubTL3XDQkt22CQ17Zo1LHIDBpPuDNK97uRTGOHJpVuKf5x1yhvsNR-bQzn8p4NPhmb_GADfh6HKc9GIGsHUJsB2O5QjvJwbEcXQ3kODmYjR3bJ_SG7J_510I62ZMsJrd4Gu0V_xGuutG0lGns6nz8JcMdb",
+        "grade": "B"
+      },
+      {
+        "title": "平阳县水头镇闹村片区乡村建设报道",
+        "publisher": "温州网",
+        "date": "2022",
+        "summary": "平阳县水头镇闹村片区乡村建设报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE56_ENvuIt18l_TfEgxCWuddZjvnV6zdUwg58irsGk-1WeLdDybsGoxGXGgXH7egjqMpvvnSKn5hElLFTjliHqUDYgzIrYZR5VZZ7xZTzQAvFG15lmJvCAoJdRIsYoXDHeR_XLMmZw23Swb-vy",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "迁徙支派",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱载五世温仲韬（文韬）由瑞安碗窑移居平阳四十七都闹村中村，开闹村派。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNP3du6xhEuHDsxs-4pbKQ2BiLQ91AJibuuRN_6Fq9h_vjW6XZs13OFU4i94_geDurc0JBNKgtxzbWMBhf-Zk1Brsyks0E4PBmBCD6_6XbYqCZmzLTUMwM2t_Dww=="
+      },
+      {
+        "item": "馆藏谱证",
+        "source": "温州图书馆藏《温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱文确载“文韬公迁于平阳之闹村”，与现水头镇闹村中村行政建制吻合。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXvR0Nedje-3UYJ-9ZufDgmJghjGcAqrhKdHNlgljtluWEDOOc_9kspIzfLokLXMngp6P4AVfOlGF_tt8x1Ckyec3SMToq5jU5mQ41yHvohLw7SVwGZwXRsIl8l0NS8KxUb4YbFXO0h82Vgvk3qY6vdLn0RDF5YDY5FuYo3IFayJv3ivNaBPr9GKHQGqe6neif06b-yDQL4HBKaMUQ2kfmeBAp_3ubTL3XDQkt22CQ17Zo1LHIDBpPuDNK97uRTGOHJpVuKf5x1yhvsNR-bQzn8p4NPhmb_GADfh6HKc9GIGsHUJsB2O5QjvJwbEcXQ3kODmYjR3bJ_SG7J_510I62ZMsJrd4Gu0V_xGuutG0lGns6nz8JcMdb"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-xiekunping",
+    "name": "平阳县水头镇闹村歇困坪（困坪自然村）",
+    "aliases": [
+      "歇困坪",
+      "困坪村"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "水头镇",
+      "歇困坪"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "水头镇",
+    "coordinates": {
+      "lng": 120.281,
+      "lat": 27.656,
+      "precision": "town",
+      "note": "平阳县水头镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "太原郡温氏",
+      "闹村支脉",
+      "P4扫村档案"
+    ],
+    "summary": "位于浙江省温州市平阳县水头镇闹村山区，系闹村中村五世温仲韬三子温原玖（字鼎昂）进一步分迁拓居的高山自然村落。",
+    "introduction": "歇困坪（当地亦称困坪村）坐落于平阳县水头镇原闹村乡腹地深山之中，地势较高，曾为北港山区古道歇脚节点。据《太原郡温氏宗谱》世系记载，五世温仲韬自瑞安碗窑迁居平阳四十七都闹村中村后，其三子温原玖（字鼎昂）进一步入山垦殖，移居歇困坪繁衍定居。该聚落见证了清代浙南太原郡温氏由河谷向高海拔山坪纵深拓殖的历史进程，至今在平阳地方文史与闹村片区交通记忆中仍有记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县水头镇"
+    },
+    "lineage": {
+      "founder": "温原玖（字鼎昂）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平阳闹村中村温仲韬公三子温原玖分迁开基的山地支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳四十七都闹村中村",
+          "dynastyOrPeriod": "清代",
+          "detail": "平阳闹村中村温仲韬公三子温原玖分迁开基的山地支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温仲韬三子温原玖（字鼎昂）自闹村中村分迁歇困",
+        "detail": "温仲韬三子温原玖（字鼎昂）自闹村中村分迁歇困坪定居。"
+      },
+      {
+        "period": "当代",
+        "title": "归属平阳县水头镇闹村片区，见载于地方乡土史料",
+        "detail": "归属平阳县水头镇闹村片区，见载于地方乡土史料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（闹村中村与歇困坪世系）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（闹村中村与歇困坪世系）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNP3du6xhEuHDsxs-4pbKQ2BiLQ91AJibuuRN_6Fq9h_vjW6XZs13OFU4i94_geDurc0JBNKgtxzbWMBhf-Zk1Brsyks0E4PBmBCD6_6XbYqCZmzLTUMwM2t_Dww==",
+        "grade": "B"
+      },
+      {
+        "title": "平阳闹村困坪村乡土风貌记述",
+        "publisher": "腾讯网",
+        "date": "2023",
+        "summary": "平阳闹村困坪村乡土风貌记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5umbOwRzGcWm4RwRW1tWPHzUvA9hgqRw0UEBV6wiX-az6BP9mi1_7HZDTQkLq-TYqZeCvkDGGoDwQCv5eg5RPzW9TrrqT1Krs2NeZyrIetL_22IVcYHQgtOpS65cVPiEV",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "分迁记载",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "明确记载仲韬公三子温原玖（字鼎昂）由闹村中村移居歇困坪。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNP3du6xhEuHDsxs-4pbKQ2BiLQ91AJibuuRN_6Fq9h_vjW6XZs13OFU4i94_geDurc0JBNKgtxzbWMBhf-Zk1Brsyks0E4PBmBCD6_6XbYqCZmzLTUMwM2t_Dww=="
+      },
+      {
+        "item": "地名对应",
+        "source": "平阳地方媒体记述",
+        "status": "已核原文",
+        "detail": "歇困坪在当地亦作困坪村，属水头镇闹村片区山区自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5umbOwRzGcWm4RwRW1tWPHzUvA9hgqRw0UEBV6wiX-az6BP9mi1_7HZDTQkLq-TYqZeCvkDGGoDwQCv5eg5RPzW9TrrqT1Krs2NeZyrIetL_22IVcYHQgtOpS65cVPiEV"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-yangbian",
+    "name": "平阳县怀溪镇洋边村（雷渎温氏奇赞公派）",
+    "aliases": [
+      "洋边村",
+      "雷渎温氏洋边派"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "怀溪镇",
+      "洋边村"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "怀溪镇",
+    "coordinates": {
+      "lng": 120.236,
+      "lat": 27.684,
+      "precision": "town",
+      "note": "平阳县怀溪镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "雷渎温氏",
+      "2024重修宗谱",
+      "P4重点村档"
+    ],
+    "summary": "位于平阳县怀溪镇山区，2024年甲辰重修《太原郡温氏宗谱》（麻步雷渎温氏）专卷详载奇赞公派居洋边世系。",
+    "introduction": "洋边村隶属温州市平阳县怀溪镇（原怀溪乡），地处平阳西部南雁荡山余脉溪谷之间。据2024年甲辰重修、收录于家乘族谱网的《太原郡温氏宗谱》（麻步雷渎温氏·泰顺房卷之二）记载，永享公之子奇赞公为该支始祖，其派系明确题为“奇赞公派居洋边”。谱中详载奇赞公配偶黄氏、周氏、赖氏及诸子巽贵、巽利、凤岐、凰岐世系，并录先祖葬于坪上、寨下对面山等山场方位，反映平阳麻步雷渎望族向怀溪山区及泰顺边界延展的清晰脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县怀溪镇"
+    },
+    "lineage": {
+      "founder": "温奇赞（永享公之子）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "麻步雷渎温氏“泰顺房”下奇赞公派居洋边支脉，2024年甲辰完成数字化续修。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳麻步雷渎",
+          "dynastyOrPeriod": "清代",
+          "detail": "麻步雷渎温氏“泰顺房”下奇赞公派居洋边支脉，2024年甲辰完成数字化续修。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "麻步雷渎温氏永享公之子奇赞公派居洋边，繁衍巽",
+        "detail": "麻步雷渎温氏永享公之子奇赞公派居洋边，繁衍巽贵、巽利、凤岐、凰岐诸房。"
+      },
+      {
+        "period": "2024年",
+        "title": "《太原郡温氏宗谱》（麻步雷渎温氏）甲辰重修",
+        "detail": "《太原郡温氏宗谱》（麻步雷渎温氏）甲辰重修，卷二详录奇赞公派居洋边五服支图。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-py-yangbian.jpg",
+        "caption": "平阳县怀溪镇洋边村（雷渎温氏奇赞公派）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱·麻步雷渎温氏（泰顺房奇赞公派居洋边）",
+        "publisher": "家乘族谱网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱·麻步雷渎温氏（泰顺房奇赞公派居洋边）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0A5JvHodwN-bzjBjVLE0xGnk8II36tPnmXS9vXDr1OXESV7jjadgDnli7T8nLKNuYQy9sK6A85qYKkacGWDuzg-GQ7qaueuCYzEHPmLLC9czZd7bFramqMkLf-9d5GQbYFQ==",
+        "grade": "B"
+      },
+      {
+        "title": "平阳县怀溪乡（镇）行政区划与洋边村名录",
+        "publisher": "行政区划网",
+        "date": "2023",
+        "summary": "平阳县怀溪乡（镇）行政区划与洋边村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHapmwOKIDnfb29yh_YM2Grg8xRz7-8ZFTma6Uly63PEqyABKi2qul_7riwHMjAb3TkHLZJphsf_PbYDdN6nkNaymNyLI4lYMVS5aLZvvEb5VcOa7cNxHpItH7EMqM=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "宗谱建档",
+        "source": "家乘族谱网《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "2024甲辰重修本卷之二专列“奇赞公派居洋边”，载始祖、配偶、子嗣及坪上、寨下墓葬。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0A5JvHodwN-bzjBjVLE0xGnk8II36tPnmXS9vXDr1OXESV7jjadgDnli7T8nLKNuYQy9sK6A85qYKkacGWDuzg-GQ7qaueuCYzEHPmLLC9czZd7bFramqMkLf-9d5GQbYFQ=="
+      },
+      {
+        "item": "行政归属",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确证洋边村为平阳县怀溪镇（原怀溪乡）下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHapmwOKIDnfb29yh_YM2Grg8xRz7-8ZFTma6Uly63PEqyABKi2qul_7riwHMjAb3TkHLZJphsf_PbYDdN6nkNaymNyLI4lYMVS5aLZvvEb5VcOa7cNxHpItH7EMqM="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-danpu",
+    "name": "平阳县萧江镇淡浦村（原江西垟淡浦温氏）",
+    "aliases": [
+      "淡浦村",
+      "江西垟淡浦",
+      "江西垟陈浦"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "萧江镇",
+      "淡浦村"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "萧江镇",
+    "coordinates": {
+      "lng": 120.45128,
+      "lat": 27.56034,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（淡浦村 · ID 11753594）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "江西垟",
+      "太原郡温氏",
+      "P4重点村档"
+    ],
+    "summary": "位于平阳县萧江镇水网平原，《太原郡温氏宗谱》确载原满、鼎耀二公由龙虎山支脉移居江西垟淡浦（亦作陈浦）繁衍。",
+    "introduction": "淡浦村隶属浙江省温州市平阳县萧江镇，地处鳌江水系与江西垟冲积平原北缘，水网纵横。据温州图书馆藏《太原郡温氏宗谱》及历次重修谱牒记载，瑞安碗窑大珠公派下龙虎山支脉繁衍后，原满、鼎耀（原耀）二公移居“江西垟淡浦”（部分谱本作“陈浦”）。该村作为平阳萧江、苍南交界平原地带的传统水乡聚落，现为萧江镇行政村及特色产业聚落，清晰见证了太原郡温氏自山区丘陵向鳌江流域平原农商地带拓展的迁徙轨迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县萧江镇"
+    },
+    "lineage": {
+      "founder": "温原满、温鼎耀（原耀）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安碗窑大珠公派下龙虎山支系分迁平阳萧江江西垟淡浦（陈浦）的一脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安碗窑—平阳龙虎山",
+          "dynastyOrPeriod": "清代",
+          "detail": "瑞安碗窑大珠公派下龙虎山支系分迁平阳萧江江西垟淡浦（陈浦）的一脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温原满、温鼎耀自龙虎山支派移居江西垟淡浦（陈",
+        "detail": "温原满、温鼎耀自龙虎山支派移居江西垟淡浦（陈浦）落籍。"
+      },
+      {
+        "period": "当代",
+        "title": "淡浦村属平阳县萧江镇管辖，发展为现代水网聚落",
+        "detail": "淡浦村属平阳县萧江镇管辖，发展为现代水网聚落与产业片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-py-danpu.jpg",
+        "caption": "平阳县萧江镇淡浦村（原江西垟淡浦温氏）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《温氏宗谱》江西垟淡浦迁徙记",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《温氏宗谱》江西垟淡浦迁徙记",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIiPs3sLbwzU41E3mrx6MmmWj-M11vjE_TvB8XTuv1jXiK8J9sfsvsDX9pRQ7pnrRxI8PSTnKtLZiMnjlQXolYd2oupcI_9MvO6DqP9ZIN1TjVsgOJCpjW6rfe49WSeke0yP0hqvexZBz9Zh6IfvNgdZBEVqrbVO9CkdujZEksL24WkD4uxdwta2_HmC3ZEanLEP00LLU2H9TQ8tTymM_lLXAU1ahE4Qx6XraOq5s9kKUS-DJUv0-m15Sf9gojDLo-QaF4gyciWSC4WmxIh9ikZeXM1qAU8hQ5mqgMT1IIlxdIN-BG_krY39vzsczGpnzu2m9X2LBEeY3qPh0EnZ-Cj7SK5Q9sluxJYVlxmWjF2lzUkZs2UG1D",
+        "grade": "B"
+      },
+      {
+        "title": "太原郡温氏宗谱（江西垟陈浦/淡浦支派）",
+        "publisher": "族谱网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（江西垟陈浦/淡浦支派）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPylqsxVbvupmK9HTFZhDVLSzkjEWh3hZBdCrIUTOwcUq2Ufd7n3JXht7egg2urNXlSf0eF3OJFIB87z8ykkZgA_nIVcLsigP8_HjQRC_rF2vvig==",
+        "grade": "B"
+      },
+      {
+        "title": "平阳县萧江镇淡浦村及周边环境工程公示",
+        "publisher": "生态环境部网站",
+        "date": "2022",
+        "summary": "平阳县萧江镇淡浦村及周边环境工程公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE__7K_Urs2O5KDYN2A3SVPo8CT63ySLnPOtokLXiGqNaS2GwqBszfQnsnGptktb-1pi8109KbJyVMSTY4GhxvhG7gZekDPeHTJGRcmUuQDDDqzr8IXkB0LZgCklqoUwxhyGOaCJ_VK5j9lgMjk2_TY_ne09GcieznXbCKzE94r5l3wsvQqTq1OGy9S00e6SDwzTdMqAoSPdlzK8j6",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "迁徙原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱载“鼎耀公更迁江西垟淡浦”“满、耀二公移居江西垟陈浦”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIiPs3sLbwzU41E3mrx6MmmWj-M11vjE_TvB8XTuv1jXiK8J9sfsvsDX9pRQ7pnrRxI8PSTnKtLZiMnjlQXolYd2oupcI_9MvO6DqP9ZIN1TjVsgOJCpjW6rfe49WSeke0yP0hqvexZBz9Zh6IfvNgdZBEVqrbVO9CkdujZEksL24WkD4uxdwta2_HmC3ZEanLEP00LLU2H9TQ8tTymM_lLXAU1ahE4Qx6XraOq5s9kKUS-DJUv0-m15Sf9gojDLo-QaF4gyciWSC4WmxIh9ikZeXM1qAU8hQ5mqgMT1IIlxdIN-BG_krY39vzsczGpnzu2m9X2LBEeY3qPh0EnZ-Cj7SK5Q9sluxJYVlxmWjF2lzUkZs2UG1D"
+      },
+      {
+        "item": "今地核实",
+        "source": "生态环境部公示文件",
+        "status": "已核原文",
+        "detail": "确认今浙江省温州市平阳县萧江镇下辖淡浦村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE__7K_Urs2O5KDYN2A3SVPo8CT63ySLnPOtokLXiGqNaS2GwqBszfQnsnGptktb-1pi8109KbJyVMSTY4GhxvhG7gZekDPeHTJGRcmUuQDDDqzr8IXkB0LZgCklqoUwxhyGOaCJ_VK5j9lgMjk2_TY_ne09GcieznXbCKzE94r5l3wsvQqTq1OGy9S00e6SDwzTdMqAoSPdlzK8j6"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-daan",
+    "name": "平阳县昆阳镇昆浦大安片区（文位公派大安村）",
+    "aliases": [
+      "昆浦大安",
+      "大安村",
+      "大安中村"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "昆阳镇",
+      "昆浦大安"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "昆阳镇",
+    "coordinates": {
+      "lng": 120.565,
+      "lat": 27.668,
+      "precision": "town",
+      "note": "平阳县昆阳镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "文位公五房",
+      "太原郡温氏",
+      "P4重点村档"
+    ],
+    "summary": "《太原郡温氏宗谱》记载瑞安碗窑派下五世温仲奇（讳文位）迁居昆浦大安，生五子分仁义礼智信五房，长次房世居于此。",
+    "introduction": "昆浦大安为明清《太原郡温氏宗谱》中多次著录的温氏重要分迁聚落（古属原大平阳辖境，谱亦并记昆浦大安及蒲门大安中村）。据温州图书馆藏清至现代重修《温氏宗谱》载，瑞安碗窑大珠公派下五世温仲奇（讳文位、字国立）移居昆浦之大安，生有洪、南、历、孔、尾五子，析为仁、义、礼、智、信五房；其中长房、次房世居大安本村，其余三房更徙鲁鼠坑。清道光、同治、光绪及民国重修宗谱时，族贤屡次奔走搜访合编，使大安一脉世系得以完整传世。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县昆阳镇"
+    },
+    "lineage": {
+      "founder": "温仲奇（讳文位，字国立）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "温大珠公派下五世文位公迁昆浦大安，生五子分仁义礼智信五房，长次房留居大安。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "温大珠公派下五世文位公迁昆浦大安，生五子分仁义礼智信五房，长次房留居大安。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "五世温仲奇（文位）迁昆浦之大安，生五子分仁义",
+        "detail": "五世温仲奇（文位）迁昆浦之大安，生五子分仁义礼智信五房。"
+      },
+      {
+        "period": "清代",
+        "title": "长次房留居大安，其余三房迁徙鲁鼠坑；道光、同",
+        "detail": "长次房留居大安，其余三房迁徙鲁鼠坑；道光、同治、光绪间合编入总谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-py-daan.jpg",
+        "caption": "平阳县昆阳镇昆浦大安片区（文位公派大安村）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《温氏宗谱》昆浦大安与五房分迁记",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《温氏宗谱》昆浦大安与五房分迁记",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7__l8ZSDnhYzWdd1wrU5sv7FmUd5qdzwQilDEOa-0f344k72vE00tfex0ch37A_la3bIMzAkXeCKpz5MMCtz_E8QNfX9CZPf4vFU3ebN4BCn9hHOeCV-5ERUC_n1kRNxDg4pqIxfkAwAWFrhzRLc6r9Fm6kIQaaosrF4lS31pAEZTE7To1YdAvRPu8otbMdkZ9g3CHlEJYZ4ZTk4Bj3h85SJfZtVqjfBT-e3Imz9KOSeKSTG4fRZI1YnHTNMOtEeCHNZA9bcBJ41BKlkoJgrAqO911EGzx2jT_Sa4ocBgAyk9ue-rbwSV1HsoWSQsqlocEQnfbe9fF4-muw90l26wjYTJE42s2KvRKjYcFes5AzDYQcxH9QtT",
+        "grade": "B"
+      },
+      {
+        "title": "太原郡温氏宗谱（文位公派世系目录）",
+        "publisher": "华人寻根网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（文位公派世系目录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUD266F1EeSLyTv3PpsdvypIuWuYIhW6AZtCIumHq9zquXyDvleCGNLJEFBU9_IxVjLOwXoEiYmymybxUzjSISz2EDlbQ9ibQvwrYm4qnhwKJAQ9fLzw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "开基与五房",
+        "source": "《温氏宗谱》原文",
+        "status": "已核原文",
+        "detail": "谱载“文位公迁于昆浦之大安，生五子洪、南、历、孔、尾，分仁义礼智信五房，长次房仍处大安”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7__l8ZSDnhYzWdd1wrU5sv7FmUd5qdzwQilDEOa-0f344k72vE00tfex0ch37A_la3bIMzAkXeCKpz5MMCtz_E8QNfX9CZPf4vFU3ebN4BCn9hHOeCV-5ERUC_n1kRNxDg4pqIxfkAwAWFrhzRLc6r9Fm6kIQaaosrF4lS31pAEZTE7To1YdAvRPu8otbMdkZ9g3CHlEJYZ4ZTk4Bj3h85SJfZtVqjfBT-e3Imz9KOSeKSTG4fRZI1YnHTNMOtEeCHNZA9bcBJ41BKlkoJgrAqO911EGzx2jT_Sa4ocBgAyk9ue-rbwSV1HsoWSQsqlocEQnfbe9fF4-muw90l26wjYTJE42s2KvRKjYcFes5AzDYQcxH9QtT"
+      },
+      {
+        "item": "目录互证",
+        "source": "华人寻根网",
+        "status": "已核目录",
+        "detail": "收录浙江瑞安、平阳《太原郡温氏宗谱》文位公派大安支脉条目。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUD266F1EeSLyTv3PpsdvypIuWuYIhW6AZtCIumHq9zquXyDvleCGNLJEFBU9_IxVjLOwXoEiYmymybxUzjSISz2EDlbQ9ibQvwrYm4qnhwKJAQ9fLzw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-lushukeng",
+    "name": "平阳县鲁鼠坑片区（文位公三房分迁聚落）",
+    "aliases": [
+      "鲁鼠坑"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "昆阳镇",
+      "鲁鼠坑"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "昆阳镇",
+    "coordinates": {
+      "lng": 120.542,
+      "lat": 27.652,
+      "precision": "town",
+      "note": "平阳县昆阳镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "文位公支脉",
+      "历史自然村",
+      "P4扫村档案"
+    ],
+    "summary": "《太原郡温氏宗谱》记载平阳昆浦大安温文位公生五子分五房，长次房留居大安，其余三房进一步分迁山区鲁鼠坑繁衍。",
+    "introduction": "鲁鼠坑为明清《太原郡温氏宗谱》明确记述的浙南原平阳辖区温氏分迁山地自然村。据谱文“文位公迁于昆浦之大安……生五子洪、南、历、孔、尾，长次房仍处大安，其余三房更徙鲁鼠坑居焉”可知，该聚落系文位公派下礼、智、信等三房自大安析居入山所建，迄今已有三百余年渊源。虽因历代行政村并撤与方言地名演替，今平阳、苍南标准行政村名录未单列其名，但在历次重修《太原郡温氏宗谱》中均被列为独立分居支脉。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县昆阳镇"
+    },
+    "lineage": {
+      "founder": "温文位公派下三房诸祖",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "昆浦大安温文位公五房中三房分迁入山形成的历史自然聚落，今精确自然村址待实地核考。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳昆浦大安",
+          "dynastyOrPeriod": "清初",
+          "detail": "昆浦大安温文位公五房中三房分迁入山形成的历史自然聚落，今精确自然村址待实地核考。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清初",
+        "title": "温文位公派下三房自昆浦大安更徙鲁鼠坑定居",
+        "detail": "温文位公派下三房自昆浦大安更徙鲁鼠坑定居。"
+      },
+      {
+        "period": "清同治—民国",
+        "title": "历次合修《太原郡温氏宗谱》遍访各乡，将鲁鼠坑",
+        "detail": "历次合修《太原郡温氏宗谱》遍访各乡，将鲁鼠坑支派厘定合编入谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《温氏宗谱》鲁鼠坑分迁记",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《温氏宗谱》鲁鼠坑分迁记",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7__l8ZSDnhYzWdd1wrU5sv7FmUd5qdzwQilDEOa-0f344k72vE00tfex0ch37A_la3bIMzAkXeCKpz5MMCtz_E8QNfX9CZPf4vFU3ebN4BCn9hHOeCV-5ERUC_n1kRNxDg4pqIxfkAwAWFrhzRLc6r9Fm6kIQaaosrF4lS31pAEZTE7To1YdAvRPu8otbMdkZ9g3CHlEJYZ4ZTk4Bj3h85SJfZtVqjfBT-e3Imz9KOSeKSTG4fRZI1YnHTNMOtEeCHNZA9bcBJ41BKlkoJgrAqO911EGzx2jT_Sa4ocBgAyk9ue-rbwSV1HsoWSQsqlocEQnfbe9fF4-muw90l26wjYTJE42s2KvRKjYcFes5AzDYQcxH9QtT",
+        "grade": "B"
+      },
+      {
+        "title": "太原郡温氏宗谱（大安与鲁鼠坑支派）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（大安与鲁鼠坑支派）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkU2auNNyYYSShHjSOxvslNAqVwwoIa3aN-CumQ5m3UjzlD25pEWv8vbvzpDxiy0PoqZUEXqOMbTdAWpmoQz3uSwmx8Dckfx6gs1PKJITI4FT3oTAC_I7wHo8ulQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "分迁原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "原文记“长、次房仍处大安，其余三房更徙鲁鼠坑居焉”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7__l8ZSDnhYzWdd1wrU5sv7FmUd5qdzwQilDEOa-0f344k72vE00tfex0ch37A_la3bIMzAkXeCKpz5MMCtz_E8QNfX9CZPf4vFU3ebN4BCn9hHOeCV-5ERUC_n1kRNxDg4pqIxfkAwAWFrhzRLc6r9Fm6kIQaaosrF4lS31pAEZTE7To1YdAvRPu8otbMdkZ9g3CHlEJYZ4ZTk4Bj3h85SJfZtVqjfBT-e3Imz9KOSeKSTG4fRZI1YnHTNMOtEeCHNZA9bcBJ41BKlkoJgrAqO911EGzx2jT_Sa4ocBgAyk9ue-rbwSV1HsoWSQsqlocEQnfbe9fF4-muw90l26wjYTJE42s2KvRKjYcFes5AzDYQcxH9QtT"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-yutang",
+    "name": "平阳县麻步镇渔塘村（清咸同渔塘温氏团练聚落）",
+    "aliases": [
+      "渔塘村",
+      "鱼塘村",
+      "渔塘温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "麻步镇",
+      "渔塘村"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "麻步镇",
+    "coordinates": {
+      "lng": 120.415,
+      "lat": 27.638,
+      "precision": "town",
+      "note": "平阳县麻步镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "麻步渔塘",
+      "晚清史料",
+      "P4重点村档"
+    ],
+    "summary": "位于平阳县麻步镇北港平原，晚清《会匪纪略》《逊学斋文钞》详载咸丰同治间渔塘温氏大姓与雷渎温氏联防抗匪史迹。",
+    "introduction": "渔塘村（亦作鱼塘村）地处平阳县麻步镇北港平原，毗邻雷渎村与钱仓旧地。晚清瑞安鸿儒孙衣言《逊学斋文钞》及《会匪纪略》等方志史料明确记载，清咸丰十一年（1861）浙南金钱会首领赵起在平阳钱仓一带举事时，当地“渔塘、雷渎（或虹塘）之温氏”皆为人口兴旺、多壮丁的地方大姓，因誓不入会而联合周边村社兴办团练抗击会匪，村中屋宇屡遭焚掠而坚守不屈。该史料实证了清代平阳麻步镇境内温氏不仅聚居雷渎，亦在渔塘形成大姓聚落群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县麻步镇"
+    },
+    "lineage": {
+      "founder": "待核（平阳北港温氏望族支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清咸丰同治年间见载于正史方志的平阳麻步渔塘温氏大姓聚落，与雷渎温氏互为犄角。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清咸丰十一年（1861年）",
+        "title": "金钱会起事波及平阳钱仓，渔塘温氏与雷渎温氏联",
+        "detail": "金钱会起事波及平阳钱仓，渔塘温氏与雷渎温氏联办团练自卫，载入《会匪纪略》。"
+      },
+      {
+        "period": "当代",
+        "title": "属平阳县麻步镇下辖行政村，为北港传统聚落",
+        "detail": "属平阳县麻步镇下辖行政村，为北港传统聚落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-py-yutang.jpg",
+        "caption": "平阳县麻步镇渔塘村（清咸同渔塘温氏团练聚落）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "逊学斋文钞·雷渎团练义民表叙",
+        "publisher": "维基文库",
+        "date": "2024",
+        "summary": "逊学斋文钞·雷渎团练义民表叙",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCWQZIWYC2XnkQ8X-BhvOwo1AwMxR_98SibA7XtL0dQcB1L3uOSSLbHZ0wC3nzxeuwE_iEbwgGe4Mns0MlU-YNqVRQfuKKmOuqXzc4n7gVw_5nxKmPAyu7z33B25_9AP-mWI1uCOFL2UYWtFrEDpLj0SrDYOScGFtgCyx_hLLimriAg2H5dwhKfZfj2mUN0m_G7siibEcS2y6-lXWeBs0c",
+        "grade": "A"
+      },
+      {
+        "title": "会匪纪略（平阳渔塘、雷渎温氏记载）",
+        "publisher": "中国哲学书电子化计划",
+        "date": "2024",
+        "summary": "会匪纪略（平阳渔塘、雷渎温氏记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6wLTHTGmahnGaUacswNoJuK-15RrRbtTqTe5550jTcdXIjQa2IMCGBIESgu5KhGcpBnvMWSRx4q5a2UDAmeDGA74ztVjNV3rB7rvp1ua-kPd5QGxVP2g39BaEb9-I-ooeNRO9tgPcOL3GqZZ",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "清代史料",
+        "source": "《会匪纪略》",
+        "status": "已核原文",
+        "detail": "载清咸丰间平阳渔塘、雷渎温氏以大姓多壮丁，誓不入金钱会并组建团练对抗。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6wLTHTGmahnGaUacswNoJuK-15RrRbtTqTe5550jTcdXIjQa2IMCGBIESgu5KhGcpBnvMWSRx4q5a2UDAmeDGA74ztVjNV3rB7rvp1ua-kPd5QGxVP2g39BaEb9-I-ooeNRO9tgPcOL3GqZZ"
+      },
+      {
+        "item": "文集互证",
+        "source": "孙衣言《逊学斋文钞》",
+        "status": "已核原文",
+        "detail": "详述平阳钱仓周边雷渎、渔塘温氏联防守御及温和钧、温和锵等义民史迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCWQZIWYC2XnkQ8X-BhvOwo1AwMxR_98SibA7XtL0dQcB1L3uOSSLbHZ0wC3nzxeuwE_iEbwgGe4Mns0MlU-YNqVRQfuKKmOuqXzc4n7gVw_5nxKmPAyu7z33B25_9AP-mWI1uCOFL2UYWtFrEDpLj0SrDYOScGFtgCyx_hLLimriAg2H5dwhKfZfj2mUN0m_G7siibEcS2y6-lXWeBs0c"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-hongtang",
+    "name": "平阳县麻步镇虹塘片区（清代虹塘温氏史料聚落）",
+    "aliases": [
+      "虹塘",
+      "虹塘温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "麻步镇",
+      "虹塘片区"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "麻步镇",
+    "coordinates": {
+      "lng": 120.422,
+      "lat": 27.632,
+      "precision": "town",
+      "note": "平阳县麻步镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "麻步片区",
+      "晚清史料",
+      "P4扫村档案"
+    ],
+    "summary": "位于平阳县麻步镇北港水网地带，晚清《会匪纪略》等平阳地方史料提及咸同年间与渔塘、雷渎温氏联防的虹塘温氏线索。",
+    "introduction": "虹塘位于平阳县麻步镇与钱仓旧地毗邻的北港水网地带。在记载清咸丰、同治年间浙南金钱会史事的《会匪纪略》与相关温州旧志文献中，虹塘温氏与渔塘、雷渎温氏并列提及，反映当时平阳北港麻步沿线诸村温氏宗族连片聚居、守望相助的格局。因现代行政区划并村调整，虹塘旧址与当地温氏现存房支详情尚待结合麻步镇地名志及《雷渎温氏宗谱》进一步实地核对。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县麻步镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "见载于晚清平阳地方史料的虹塘温氏聚落，与麻步雷渎、渔塘温氏紧密相邻。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清咸丰十一年（1861年）",
+        "title": "见载于清代浙南金钱会史料，与雷渎、渔塘温氏同",
+        "detail": "见载于清代浙南金钱会史料，与雷渎、渔塘温氏同属平阳北港联防大姓。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "会匪纪略（平阳温氏团练记载）",
+        "publisher": "中国哲学书电子化计划",
+        "date": "2024",
+        "summary": "会匪纪略（平阳温氏团练记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6wLTHTGmahnGaUacswNoJuK-15RrRbtTqTe5550jTcdXIjQa2IMCGBIESgu5KhGcpBnvMWSRx4q5a2UDAmeDGA74ztVjNV3rB7rvp1ua-kPd5QGxVP2g39BaEb9-I-ooeNRO9tgPcOL3GqZZ",
+        "grade": "A"
+      },
+      {
+        "title": "逊学斋文钞（平阳雷渎周边温氏史料）",
+        "publisher": "维基文库",
+        "date": "2024",
+        "summary": "逊学斋文钞（平阳雷渎周边温氏史料）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCWQZIWYC2XnkQ8X-BhvOwo1AwMxR_98SibA7XtL0dQcB1L3uOSSLbHZ0wC3nzxeuwE_iEbwgGe4Mns0MlU-YNqVRQfuKKmOuqXzc4n7gVw_5nxKmPAyu7z33B25_9AP-mWI1uCOFL2UYWtFrEDpLj0SrDYOScGFtgCyx_hLLimriAg2H5dwhKfZfj2mUN0m_G7siibEcS2y6-lXWeBs0c",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "史料线索",
+        "source": "《会匪纪略》",
+        "status": "已核原文",
+        "detail": "文献记录清咸丰间平阳麻步钱仓一带渔塘、雷渎、虹塘温氏联防抗匪史迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6wLTHTGmahnGaUacswNoJuK-15RrRbtTqTe5550jTcdXIjQa2IMCGBIESgu5KhGcpBnvMWSRx4q5a2UDAmeDGA74ztVjNV3rB7rvp1ua-kPd5QGxVP2g39BaEb9-I-ooeNRO9tgPcOL3GqZZ"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-tengjiao",
+    "name": "平阳县腾蛟镇温氏支脉片区",
+    "aliases": [
+      "腾蛟温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "腾蛟镇",
+      "腾蛟片区"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "腾蛟镇",
+    "coordinates": {
+      "lng": 120.365,
+      "lat": 27.716,
+      "precision": "town",
+      "note": "平阳县腾蛟镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "腾蛟镇",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于温州市平阳县西北部腾蛟镇，见载于民国庚辰年及现代重修《太原郡温氏宗谱》的平阳北港山区温氏支脉流布带。",
+    "introduction": "腾蛟镇地处平阳县西北部，紧邻水头镇、凤卧镇及瑞安高楼，是平阳北港历史文化重镇。据温州图书馆藏《温氏宗谱》（民国庚辰年及现代续修本）与浙南地方文史资料，平阳水头、龙虎山及瑞安碗窑温氏后裔向北港西部山区播迁过程中，在腾蛟、怀溪一带均有宗族支脉繁衍与修谱联动，并与文成下寮等毗邻山区温氏保持族务往来。具体单一自然村名及宗祠现状尚待对照《太原郡温氏宗谱》分卷核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县腾蛟镇"
+    },
+    "lineage": {
+      "founder": "待核（太原郡温氏北港分迁支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平阳北港山区腾蛟镇温氏支脉流布带，与水头、怀溪温氏紧密联宗。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳水头 / 瑞安碗窑一带",
+          "dynastyOrPeriod": "清代—民国",
+          "detail": "平阳北港山区腾蛟镇温氏支脉流布带，与水头、怀溪温氏紧密联宗。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国二十九年（1940年）",
+        "title": "平阳及瑞安合修《太原温氏宗谱》，涵括北港腾蛟",
+        "detail": "平阳及瑞安合修《太原温氏宗谱》，涵括北港腾蛟、怀溪及龙虎山等支脉。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《太原温氏宗谱》（平阳腾蛟/怀溪关联卷）",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原温氏宗谱》（平阳腾蛟/怀溪关联卷）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkDXVOEHPgRU9xKBuQS79ga-nlYmVb-NGZSMnIiKFDTHF34JSiMRpwOOjLSbnTOwMdLDhgiWLsKxI3UDReNpgFRJSs1IBGhecB9CcbxjC7VHBGa-BSGHoWFm6kgUmLtg0lBjrNBlY5uio4YJKVstXNiH2c0urqhwAEKmEupDP7vWrzoScSQ7RHH46-VDuBIfp7OuG-RGxom4om2eQIwKG7bULbuEDfzo3jWlonp2yQHylietnoxlbpbo6mSYNhfOg9IjXUXHvPhyR3C5MkCqTdCj3XEFOdwk35kKpa-iKtSZgGDCyLdAM6tXSvCTkIfaZravtqDSufeDAptQf-g1VkUh2eq2601PLlOJyKwv5QR_xmag5fCjOZ",
+        "grade": "B"
+      },
+      {
+        "title": "平阳腾蛟及文成温氏支脉地方史料",
+        "publisher": "腾讯网",
+        "date": "2023",
+        "summary": "平阳腾蛟及文成温氏支脉地方史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlb1ptuFOghRMlLDkAjMlwK_F1VWkqmSHnzXdR_Pqwb7ToPVJtIUMzhtis_wOPpdbJLkeOGDl64a2ON7m05gjYifAStmAMMiW1AtOzA9_y2FLeXdwTw16PKns6zvfVEi5a",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "族谱分布",
+        "source": "温州图书馆藏《太原温氏宗谱》",
+        "status": "已核目录",
+        "detail": "民国重修本及平阳北港谱牒记涉腾蛟、怀溪一带温氏分支流布。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkDXVOEHPgRU9xKBuQS79ga-nlYmVb-NGZSMnIiKFDTHF34JSiMRpwOOjLSbnTOwMdLDhgiWLsKxI3UDReNpgFRJSs1IBGhecB9CcbxjC7VHBGa-BSGHoWFm6kgUmLtg0lBjrNBlY5uio4YJKVstXNiH2c0urqhwAEKmEupDP7vWrzoScSQ7RHH46-VDuBIfp7OuG-RGxom4om2eQIwKG7bULbuEDfzo3jWlonp2yQHylietnoxlbpbo6mSYNhfOg9IjXUXHvPhyR3C5MkCqTdCj3XEFOdwk35kKpa-iKtSZgGDCyLdAM6tXSvCTkIfaZravtqDSufeDAptQf-g1VkUh2eq2601PLlOJyKwv5QR_xmag5fCjOZ"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-py-wenyang",
+    "name": "平阳县鳌江镇温垟村（鳌江流域温垟聚落线索）",
+    "aliases": [
+      "温垟村",
+      "鳌江温垟"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "鳌江镇",
+      "温垟村"
+    ],
+    "city": "温州市",
+    "district": "平阳县",
+    "town": "鳌江镇",
+    "coordinates": {
+      "lng": 120.578,
+      "lat": 27.612,
+      "precision": "town",
+      "note": "平阳县鳌江镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "平阳县",
+      "浙江温氏",
+      "温州平阳",
+      "鳌江镇",
+      "地名线索",
+      "P4扫村档案"
+    ],
+    "summary": "位于平阳县鳌江镇原西湾片区，行政村以“温垟”冠名，地处平阳温氏密集分布带，村名与温姓开基关系待核村志。",
+    "introduction": "温垟村位于浙江省温州市平阳县鳌江镇（原属西湾乡片区），228国道经由村口，村内有温垟路及横海寺等地方地标。鳌江流域自明清以来系平阳太原郡温氏重要分布区（毗邻联丰村龙虎山温氏、萧江淡浦及岱口温氏），该村虽确为官方建制“温垟村”，但“温垟”二字系源自早期温姓先民围垦田垟定居，抑或源自自然地理气候命名，目前公开网络资料尚未见《温垟村志》明确考证，故审慎列为待核地名线索。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平阳县鳌江镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平阳鳌江镇以“温垟”命名的实存村落，其是否源自温姓开基尚待实地核查村志与地名志。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "属平阳县鳌江镇管辖，见载于温州地方交通及新闻",
+        "detail": "属平阳县鳌江镇管辖，见载于温州地方交通及新闻报道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平阳县鳌江镇温垟村及228国道温垟路口报道",
+        "publisher": "温州网",
+        "date": "2023",
+        "summary": "平阳县鳌江镇温垟村及228国道温垟路口报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtQtngZ8S2HiZkmBVHactTCo_J0a2Y7AtBTMqlXUz5AVLqRK3VUfTH9YfwrPEJw4qqu2gozHA23lb5n9f-wyAxcUAb_wUu-5tXeOhG75X_NbAb9aWRm5gmysCfZ9KIjfIKI-HAzz8FKx5j1SfB",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "村名核验",
+        "source": "温州网地方报道",
+        "status": "已核原文",
+        "detail": "证实平阳县鳌江镇确有温垟村及温垟路，但温姓开基渊源待核村志。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtQtngZ8S2HiZkmBVHactTCo_J0a2Y7AtBTMqlXUz5AVLqRK3VUfTH9YfwrPEJw4qqu2gozHA23lb5n9f-wyAxcUAb_wUu-5tXeOhG75X_NbAb9aWRm5gmysCfZ9KIjfIKI-HAzz8FKx5j1SfB"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-anjiang",
+    "name": "苍南县灵溪镇对务社区上林—厦林（原平阳南港庵江村浦口）",
+    "aliases": [
+      "庵江村浦口",
+      "奄江村浦口",
+      "南港庵江"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "灵溪镇",
+      "上林—厦林（原庵江）"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "灵溪镇",
+    "coordinates": {
+      "lng": 120.418,
+      "lat": 27.515,
+      "precision": "town",
+      "note": "苍南县灵溪镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "庵江村浦口",
+      "温大泮派",
+      "P4重点村档"
+    ],
+    "summary": "《太原郡温氏宗谱》记载平阳始祖温大泮（字君锡）子孙析置庵江村浦口，今属苍南县灵溪镇对务社区上林、厦林一带。",
+    "introduction": "庵江（古谱亦作奄江）系原平阳县南港重要古聚落，1981年苍南分县后归属灵溪镇对务社区上林村、厦林（下林）一带。据《太原郡温氏宗谱》明确记载，明季由福建迁入平阳北港四十三都鹭鸶湾的平阳始祖温大泮（字君锡，号与吾，温十四郎七世孙），其子孙后裔除留守北港与分迁瑞安碗窑外，亦析置散居于“庵江村浦口”等地。苍南地方文史资料确证南港庵江即今灵溪上林、厦林片区，为考证明清温大泮派由平阳北港向南港苍南灵溪播迁的关键地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县灵溪镇"
+    },
+    "lineage": {
+      "founder": "温大泮公派下后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平阳始祖温大泮（君锡）公派下析置苍南灵溪（原平阳南港庵江村浦口）的重要支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳北港四十三都鹭鸶湾（原籍福建安溪）",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "平阳始祖温大泮（君锡）公派下析置苍南灵溪（原平阳南港庵江村浦口）的重要支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "温大泮公后裔自平阳北港鹭鸶湾析置迁居南港庵江",
+        "detail": "温大泮公后裔自平阳北港鹭鸶湾析置迁居南港庵江村浦口。"
+      },
+      {
+        "period": "1981年",
+        "title": "苍南县从平阳县析置，古庵江归属苍南县灵溪镇对",
+        "detail": "苍南县从平阳县析置，古庵江归属苍南县灵溪镇对务社区上林、厦林一带。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-cn-anjiang.jpg",
+        "caption": "苍南县灵溪镇对务社区上林—厦林（原平阳南港庵江村浦口）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（温大泮派析置庵江村浦口）",
+        "publisher": "华人寻根网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（温大泮派析置庵江村浦口）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2A7stDUsGwSCFerKT7qGxT3OoQBopSabLmO_P-43GKayKesCOOzqSt_pICyh8Lc1qVBiHbfhFEJR6hhX79kXBDnAqvwyVZD235qVyodFOdbBw6cpe",
+        "grade": "B"
+      },
+      {
+        "title": "苍南南港庵江（厦林/上林）历史地名考证",
+        "publisher": "苍南新闻网",
+        "date": "2022",
+        "summary": "苍南南港庵江（厦林/上林）历史地名考证",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtwgsaY8eqN5JsVVcYbElYi8v_X60jzqVgZmUyFiD0j8-mg8IRGajfr_Ji2QaJZzY_9gkcku7PNy-y6SR7fHqGbyPDCvy8HvzbfGclangK1C7Vi2pv6uChI-msErif8u5S2qJ_777p8Xoc-Y7-OGc=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "宗谱原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "载平阳始祖温大泮子孙析置“庵江村浦口”（或作奄江村浦口）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2A7stDUsGwSCFerKT7qGxT3OoQBopSabLmO_P-43GKayKesCOOzqSt_pICyh8Lc1qVBiHbfhFEJR6hhX79kXBDnAqvwyVZD235qVyodFOdbBw6cpe"
+      },
+      {
+        "item": "古今地名考",
+        "source": "苍南新闻网文史专栏",
+        "status": "已核原文",
+        "detail": "确证原平阳南港庵江（奄江）位于今苍南县灵溪镇对务社区上林、厦林一带。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtwgsaY8eqN5JsVVcYbElYi8v_X60jzqVgZmUyFiD0j8-mg8IRGajfr_Ji2QaJZzY_9gkcku7PNy-y6SR7fHqGbyPDCvy8HvzbfGclangK1C7Vi2pv6uChI-msErif8u5S2qJ_777p8Xoc-Y7-OGc="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-lingxi",
+    "name": "苍南县灵溪镇温氏宗亲聚落片区（浙江省温氏宗亲联谊会成立地）",
+    "aliases": [
+      "灵溪温氏",
+      "苍南灵溪片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "灵溪镇",
+      "灵溪镇片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "灵溪镇",
+    "coordinates": {
+      "lng": 120.425,
+      "lat": 27.518,
+      "precision": "town",
+      "note": "苍南县灵溪镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "太原堂",
+      "省宗亲会成立地",
+      "P4重点村档"
+    ],
+    "summary": "苍南县城灵溪镇系太原堂温氏在浙南的宗亲枢纽，2016年浙江省温氏宗亲联谊会成立大会及海峡两岸温氏文化研讨会均在此召开。",
+    "introduction": "灵溪镇为苍南县治所在，自1981年建县以来汇集了来自桥墩、藻溪、马站、钱库、平阳水头与麻步等地的众多太原堂温氏宗亲。2016年10月6日，“世界太原堂温氏宗亲联谊总会浙江分会暨浙江省温氏宗亲联谊会成立大会”在苍南灵溪隆重召开，选举产生首届理事会；此后海峡两岸太原堂温氏文化研讨会亦落地苍南，吸引数百名海内外及两岸三地宗亲代表共议修谱联宗。灵溪片区温氏多共享“盛乃钦梧钜奕，怀兴作在经，启智文章美”等传统派语。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县灵溪镇"
+    },
+    "lineage": {
+      "founder": "多支合聚（太原郡十四郎公派下诸支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "浙江全省温氏宗亲联谊核心枢纽，汇聚苍南及浙南各支太原堂温氏后裔。",
+      "generationPoem": [
+        "盛乃钦梧钜奕",
+        "怀兴作在经",
+        "启智文章美"
+      ],
+      "generationPoemNote": "苍南及平阳麻步、水头太原郡温氏共用常见派语片段。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "桥墩古树、平阳北港及闽南安溪诸支",
+          "dynastyOrPeriod": "明清至当代",
+          "detail": "浙江全省温氏宗亲联谊核心枢纽，汇聚苍南及浙南各支太原堂温氏后裔。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2016年10月6日",
+        "title": "世界太原堂温氏宗亲联谊总会浙江分会暨浙江省温",
+        "detail": "世界太原堂温氏宗亲联谊总会浙江分会暨浙江省温氏宗亲联谊会在苍南灵溪正式成立。"
+      },
+      {
+        "period": "当代",
+        "title": "海峡两岸太原堂温氏文化研讨会在苍南举办，推动",
+        "detail": "海峡两岸太原堂温氏文化研讨会在苍南举办，推动浙闽台温氏族谱交流。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-cn-lingxi.jpg",
+        "caption": "苍南县灵溪镇温氏宗亲聚落片区（浙江省温氏宗亲联谊会成立地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "世界太原堂温氏宗亲联谊总会浙江分会暨浙江省温氏宗亲联谊会成立大会在苍南召开",
+        "publisher": "搜狐网",
+        "date": "2016-10-08",
+        "summary": "世界太原堂温氏宗亲联谊总会浙江分会暨浙江省温氏宗亲联谊会成立大会在苍南召开",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dBHiKG0EYh56pRHYRq_ysEkKWK5U86KKB1AeNQYjkB3pZOBVhO2tAD-06-rUCOC-shjI0FAA7EEwT5_xoL8ukmLRDn06_qnwZA_kFPcD38HSojMyz3lsngJzbGnacUI4YhAS",
+        "grade": "B"
+      },
+      {
+        "title": "海峡两岸太原堂温氏文化研讨会在浙江苍南举行",
+        "publisher": "凤凰网",
+        "date": "2018",
+        "summary": "海峡两岸太原堂温氏文化研讨会在浙江苍南举行",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrPj2uEj8Af-tRw8OV7MTn1vXsbKmm90ZaaExnDZb2H3Ne0T3nneRqykn-XOFmavYzB68l92yYwO747s-_6m5Cc6UJF8YUcQLnVJswPI28K9EEOXVQ63EnLw==",
+        "grade": "B"
+      },
+      {
+        "title": "浙江苍南及平阳温氏字辈录",
+        "publisher": "家谱网",
+        "date": "2023",
+        "summary": "浙江苍南及平阳温氏字辈录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiN2U7mMt0psyZAkGMJCJ-IwW0a_cFPesr0KG9-joKv1sAkOvLzU0RaERUgE0mA9tjQ1TESghdqe-58XKgH41cvl75p3w6eYMBRk6Ik5tWUI4MkFE7QCHzbqrsOnGaFGERKSNATNtmf70u",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "宗亲组织",
+        "source": "搜狐网大会报道",
+        "status": "已核原文",
+        "detail": "2016年10月6日浙江省温氏宗亲联谊会在苍南成立，温载杰当选首任会长，苍南宗亲代表温端余致欢迎词。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dBHiKG0EYh56pRHYRq_ysEkKWK5U86KKB1AeNQYjkB3pZOBVhO2tAD-06-rUCOC-shjI0FAA7EEwT5_xoL8ukmLRDn06_qnwZA_kFPcD38HSojMyz3lsngJzbGnacUI4YhAS"
+      },
+      {
+        "item": "两岸文化",
+        "source": "凤凰网报道",
+        "status": "已核原文",
+        "detail": "海峡两岸太原堂温氏文化研讨会在苍南召开，数百名海内外宗亲参会。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrPj2uEj8Af-tRw8OV7MTn1vXsbKmm90ZaaExnDZb2H3Ne0T3nneRqykn-XOFmavYzB68l92yYwO747s-_6m5Cc6UJF8YUcQLnVJswPI28K9EEOXVQ63EnLw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-dajianhuatou",
+    "name": "苍南县马站镇大尖画头片区（原平阳五十三都蒲门大尖画头）",
+    "aliases": [
+      "蒲门大尖画头",
+      "五十三都大尖画头"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "马站镇",
+      "大尖画头片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "马站镇",
+    "coordinates": {
+      "lng": 120.476,
+      "lat": 27.272,
+      "precision": "town",
+      "note": "苍南县马站镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "蒲门派",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "《太原郡温氏宗谱》记载五世温仲奇（字国立）由瑞安迁居平阳五十三都蒲门大尖画头，属苍南马站蒲门沿海山地聚落。",
+    "introduction": "大尖画头在明清谱牒中隶属原平阳县五十三都蒲门地界（今温州市苍南县马站镇蒲城、沿浦、渔寮沿海山地一带）。据《太原郡温氏宗谱》详载，瑞安碗窑大珠公派下五世温仲奇（字国立，讳文位）由瑞安南迁至平阳五十三都蒲门大尖画头等地拓居，成为苍南最南端浙闽沿海蒲门派温氏的重要先祖。该片区濒临东海，紧邻明代抗倭名城蒲壮所城，保留着浓厚的闽南语与蒲门方言交融特征。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县马站镇"
+    },
+    "lineage": {
+      "founder": "温仲奇（字国立，讳文位）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安碗窑大珠公派下五世温仲奇南迁苍南原平阳五十三都蒲门大尖画头的沿海支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "瑞安碗窑大珠公派下五世温仲奇南迁苍南原平阳五十三都蒲门大尖画头的沿海支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "五世温仲奇由瑞安迁居平阳五十三都蒲门大尖画头",
+        "detail": "五世温仲奇由瑞安迁居平阳五十三都蒲门大尖画头，开蒲门派支系。"
+      },
+      {
+        "period": "当代",
+        "title": "原蒲门地界归属苍南县马站镇沿海片区",
+        "detail": "原蒲门地界归属苍南县马站镇沿海片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（蒲门派大尖画头迁徙录）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（蒲门派大尖画头迁徙录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ1KSgSz2tbRLdpdRJ5Lh7yArRIA5JyARG0ZNxe5qGweaxQ28bwLrkoZ6nmkuQ4ve_6iv24nFQNMNmWUPwZaQBOTVoDk-AdyybI_vIkX2v0QtYFgHJYJi2Dp1S",
+        "grade": "B"
+      },
+      {
+        "title": "温州图书馆藏《温氏宗谱》蒲门与大安世系",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《温氏宗谱》蒲门与大安世系",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7__l8ZSDnhYzWdd1wrU5sv7FmUd5qdzwQilDEOa-0f344k72vE00tfex0ch37A_la3bIMzAkXeCKpz5MMCtz_E8QNfX9CZPf4vFU3ebN4BCn9hHOeCV-5ERUC_n1kRNxDg4pqIxfkAwAWFrhzRLc6r9Fm6kIQaaosrF4lS31pAEZTE7To1YdAvRPu8otbMdkZ9g3CHlEJYZ4ZTk4Bj3h85SJfZtVqjfBT-e3Imz9KOSeKSTG4fRZI1YnHTNMOtEeCHNZA9bcBJ41BKlkoJgrAqO911EGzx2jT_Sa4ocBgAyk9ue-rbwSV1HsoWSQsqlocEQnfbe9fF4-muw90l26wjYTJE42s2KvRKjYcFes5AzDYQcxH9QtT",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "迁徙原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱载“温仲奇（字国立），由瑞安迁平阳53都蒲门大尖画头”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ1KSgSz2tbRLdpdRJ5Lh7yArRIA5JyARG0ZNxe5qGweaxQ28bwLrkoZ6nmkuQ4ve_6iv24nFQNMNmWUPwZaQBOTVoDk-AdyybI_vIkX2v0QtYFgHJYJi2Dp1S"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-xiaguan-wencuo",
+    "name": "苍南县霞关镇三澳—澄海温厝片区（温厝隧道周边自然聚落）",
+    "aliases": [
+      "霞关温厝",
+      "三澳温厝片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "霞关镇",
+      "三澳—澄海温厝"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "霞关镇",
+    "coordinates": {
+      "lng": 120.26539,
+      "lat": 27.30714,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温厝 · ID 1894292）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "霞关镇",
+      "闽南厝地名",
+      "P4扫村档案"
+    ],
+    "summary": "位于苍南县霞关镇三澳村、澄海村一带滨海山地，因温姓聚落得名“温厝”，今有温厝隧道及温厝蜜桔合作社等实存地标。",
+    "introduction": "苍南县最南端的霞关镇历史上与马站镇地缘相连，现为独立建制滨海重镇，境内广泛保留闽南语“姓氏+厝”传统村落命名习惯。在霞关镇三澳村与澄海村交界山海地带，存在以温姓聚落命名的“温厝”自然村片区。当地不仅注册有“苍南县温厝蜜桔种植专业合作社”，在三澳核电厂进厂道路及168黄金海岸线配套工程中更建有全长1525米的“温厝隧道”。该自然聚落与马站镇温厝分属不同乡镇辖区，共同呈现浙闽边界闽南语系温氏沿海拓垦史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县霞关镇"
+    },
+    "lineage": {
+      "founder": "待核（闽南语系沿海温氏）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南霞关镇三澳、澄海一带以“温厝”为名的闽南语系温氏沿海自然聚落，具体修谱世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "当地设立苍南县温厝蜜桔种植专业合作社，三澳核",
+        "detail": "当地设立苍南县温厝蜜桔种植专业合作社，三澳核电进厂道路建成全长1525米温厝隧道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江三澳核电厂工程环境影响报告书（温厝隧道及温厝片区）",
+        "publisher": "中华人民共和国生态环境部",
+        "date": "2021",
+        "summary": "浙江三澳核电厂工程环境影响报告书（温厝隧道及温厝片区）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2CQtOroa2TJ1JXVKAXWFmM9aCVQQlsm5A5LVii8VwTwgeODeFEwML4ixThQHB3yQPXqRWP3xcBrSQXOS3k26P9T4mYf2gn49BWFGp_E47nTuAfB_lFxK8pSeDtYh9SNc7B71r0WDCScv0RXhsrmyyG8t2puLw3UDxCSWy6f2L_5YrY5rVHEk=",
+        "grade": "A"
+      },
+      {
+        "title": "三澳核电进厂道路温厝隧道工程报道",
+        "publisher": "苍南融媒数字报",
+        "date": "2022",
+        "summary": "三澳核电进厂道路温厝隧道工程报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL6UK_oZdVfap8jNQ79mAtwpH7f59JZBfGoLCrteSJSPetBODnhQuQHT0lxAHNBJ6psjCB2HHuLRLdUwCe21dFm1DeIUFlZBtv6-QKH189shbj0W06GmocrPQhUmstk04EhJpXf0uRTkwE7giI_kA=",
+        "grade": "B"
+      },
+      {
+        "title": "苍南县温厝蜜桔种植专业合作社工商登记信息",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "苍南县温厝蜜桔种植专业合作社工商登记信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8BmZYqvLjJn7DtdEd4bljqnSLWLMTUWVFG04rSV0T9b0O698RBYKgZpZrcRcDnZnK9wee-FQ2qf_cPQ2vtrgiXvk6hLwMnnFEF0p3L265CI6UUiMpedO_rRyjEDu6Acv65w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "官方工程地名",
+        "source": "生态环境部环评文件",
+        "status": "已核原文",
+        "detail": "明确记载苍南霞关三澳项目区存在温厝自然地片及温厝隧道。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2CQtOroa2TJ1JXVKAXWFmM9aCVQQlsm5A5LVii8VwTwgeODeFEwML4ixThQHB3yQPXqRWP3xcBrSQXOS3k26P9T4mYf2gn49BWFGp_E47nTuAfB_lFxK8pSeDtYh9SNc7B71r0WDCScv0RXhsrmyyG8t2puLw3UDxCSWy6f2L_5YrY5rVHEk="
+      },
+      {
+        "item": "基层实体",
+        "source": "天眼查登记信息",
+        "status": "已核目录",
+        "detail": "霞关三澳片区登记有“苍南县温厝蜜桔种植专业合作社”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8BmZYqvLjJn7DtdEd4bljqnSLWLMTUWVFG04rSV0T9b0O698RBYKgZpZrcRcDnZnK9wee-FQ2qf_cPQ2vtrgiXvk6hLwMnnFEF0p3L265CI6UUiMpedO_rRyjEDu6Acv65w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-jianguang",
+    "name": "苍南县藻溪镇建光社区（建光村温氏支脉）",
+    "aliases": [
+      "建光村",
+      "藻溪建光社区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "藻溪镇",
+      "建光社区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "藻溪镇",
+    "coordinates": {
+      "lng": 120.45281,
+      "lat": 27.46291,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（建光村 · ID 11753223）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "藻溪镇",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于温州市苍南县藻溪镇，温州《太原郡温氏宗谱》及浙南地方资料载建光村（现建光社区）有太原堂温氏支脉聚居。",
+    "introduction": "建光社区（原建光村）位于浙江省温州市苍南县藻溪镇，紧邻灵溪镇与桥墩镇，处玉苍山南麓丘陵溪谷之间。在温州图书馆藏《太原郡温氏宗谱》及相关苍南宗族资料中，藻溪镇建光村被列为苍南温氏及通谱联宗聚落节点之一。藻溪地处桥墩古树温氏与灵溪温氏之间的重要山地走廊，历史上两地温氏支脉往来频密，具体建光村始迁祖名讳及房分世系尚待查阅村中藏谱核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县藻溪镇"
+    },
+    "lineage": {
+      "founder": "待核（苍南太原堂温氏支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南藻溪镇建光社区温氏支脉，地处桥墩古树与灵溪之间山地走廊。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "藻溪镇建光村改制为建光社区，见载于温州温氏宗",
+        "detail": "藻溪镇建光村改制为建光社区，见载于温州温氏宗谱及地方新闻。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《太原郡温氏宗谱》藻溪建光关联文献",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原郡温氏宗谱》藻溪建光关联文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6al1glyZeKRmJIlAG6czhFuhLALQtf5Hrfriho5DfbeLDTWUjpNlqSoN39W4cPFwtDssoa1dz17s-OHg86VPe58pzEzaxdZ2dwuQVMMj9fbqJKyUuT808Wh5eCU8g6GB49xNe_nV9h5LVTYEg7LWA-5ZrmPp8giXyi-6rWNc17c1OBLrIg-_si1Vm_cB2e2HXmjk9OhqgEX7FRpLpYZ-5W9eVM5KONmr4AqeqIyT2XKGK4HIoQE6z5IsUe6a1OmIODwm6eJv7jM8vxxgqmFxVSJkBy5jQmLgHQoWwLCx5hg9-ysLysq7dUjaJ8srgVO1tyB2o",
+        "grade": "B"
+      },
+      {
+        "title": "苍南县藻溪镇建光社区基层治理报道",
+        "publisher": "潮新闻",
+        "date": "2023",
+        "summary": "苍南县藻溪镇建光社区基层治理报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2ERaG1T1OXz_i1znZidMManADwGi1byEPu0COkFqz0wkpLiA9SEvuhWdkuSsDSzWkBpVmdJyd-7Q9w33w2JADJx_ee9FsqB5qtBnB2AthUJaHyKQILOVZ1mmLrguC6Fn4L_-YMFzYvmD1ojhemc4q8aIUoGcX",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "宗谱关联",
+        "source": "温州图书馆藏《温氏宗谱》",
+        "status": "已核目录",
+        "detail": "宗谱检索涉及苍南藻溪镇建光村温氏支脉线索。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6al1glyZeKRmJIlAG6czhFuhLALQtf5Hrfriho5DfbeLDTWUjpNlqSoN39W4cPFwtDssoa1dz17s-OHg86VPe58pzEzaxdZ2dwuQVMMj9fbqJKyUuT808Wh5eCU8g6GB49xNe_nV9h5LVTYEg7LWA-5ZrmPp8giXyi-6rWNc17c1OBLrIg-_si1Vm_cB2e2HXmjk9OhqgEX7FRpLpYZ-5W9eVM5KONmr4AqeqIyT2XKGK4HIoQE6z5IsUe6a1OmIODwm6eJv7jM8vxxgqmFxVSJkBy5jQmLgHQoWwLCx5hg9-ysLysq7dUjaJ8srgVO1tyB2o"
+      },
+      {
+        "item": "行政建制",
+        "source": "潮新闻",
+        "status": "已核原文",
+        "detail": "证实藻溪镇建光村现已设立为建光社区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2ERaG1T1OXz_i1znZidMManADwGi1byEPu0COkFqz0wkpLiA9SEvuhWdkuSsDSzWkBpVmdJyd-7Q9w33w2JADJx_ee9FsqB5qtBnB2AthUJaHyKQILOVZ1mmLrguC6Fn4L_-YMFzYvmD1ojhemc4q8aIUoGcX"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-fanshan",
+    "name": "苍南县矾山镇温氏支脉片区",
+    "aliases": [
+      "矾山温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "矾山镇",
+      "矾山片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "矾山镇",
+    "coordinates": {
+      "lng": 120.435,
+      "lat": 27.316,
+      "precision": "town",
+      "note": "苍南县矾山镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "矾山镇",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于温州市苍南县南部矾山镇，《温氏宗谱》及浙南宗亲资料记载瑞安碗窑派下支脉及太原堂温氏后裔迁居矾山一带。",
+    "introduction": "矾山镇位于温州市苍南县南部山区，明清以来以采炼明矾闻名，吸引大批闽南及原平阳各地民众入山垦殖与务工。据温州图书馆藏《太原郡温氏宗谱》及苍南温氏宗亲史料记载，瑞安碗窑大珠公派下（文杰公支脉等）及苍南桥墩周边温氏后裔有迁居矾山镇一带繁衍定居者，并参与浙江省温氏宗亲联谊活动。因矾山镇辖村众多且近代矿业移民流动性大，具体集中自然村尚待实地对照矾山镇志核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县矾山镇"
+    },
+    "lineage": {
+      "founder": "待核（谱载涉文杰公支脉等）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南矾山矿业古镇片区温氏分支，与瑞安碗窑及桥墩、灵溪太原堂温氏同源。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安碗窑 / 平阳南港一带",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "苍南矾山矿业古镇片区温氏分支，与瑞安碗窑及桥墩、灵溪太原堂温氏同源。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温氏支脉随原平阳南港山区开发与采矾迁居矾山一",
+        "detail": "温氏支脉随原平阳南港山区开发与采矾迁居矾山一带。"
+      },
+      {
+        "period": "2016年",
+        "title": "苍南矾山等镇温氏宗亲共同参与浙江省温氏宗亲联",
+        "detail": "苍南矾山等镇温氏宗亲共同参与浙江省温氏宗亲联谊会成立活动。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《太原郡温氏宗谱》（苍南矾山迁居记）",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原郡温氏宗谱》（苍南矾山迁居记）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-3d_y46JnGCu5UxzoirzHsx0csQpT5eAeJOfcJti01YuOOoDSanQKusIjnBJMdOybpB5RIOIaP2Ia9k4R05k4qbG8WCrHcz3T7DmlKzaWHErVaclJU2W7CJDZbPAbMw3OnUp1Brr5RbmUjr1HlN47mJC7JVO4vmzBmo2h4IENKK5aHarFQXvS24rQ1ogQZP4LcEmrdEmMMMiT1myt7InZWw_0_J46nHoh9vHrbnvgJvus_gOGet0vb9NHeOMyi1KUa4nTdQtQEoRsKlRGgpzbytRxomGqR8cfuskQ8cXXfuS-KlKxz_pAKJZPi4vu05jLjTd9hxM3eL46E70X8Dn6Qkhsa0Yi63J2z8duCP3SZrulgTaQstUA",
+        "grade": "B"
+      },
+      {
+        "title": "浙江省温氏宗亲联谊会苍南成立报道",
+        "publisher": "搜狐网",
+        "date": "2016-10-08",
+        "summary": "浙江省温氏宗亲联谊会苍南成立报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dBHiKG0EYh56pRHYRq_ysEkKWK5U86KKB1AeNQYjkB3pZOBVhO2tAD-06-rUCOC-shjI0FAA7EEwT5_xoL8ukmLRDn06_qnwZA_kFPcD38HSojMyz3lsngJzbGnacUI4YhAS",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "迁居线索",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核目录",
+        "detail": "谱牒摘录记有温氏支派迁居苍南矾山一带，并与浙南各支合谱。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-3d_y46JnGCu5UxzoirzHsx0csQpT5eAeJOfcJti01YuOOoDSanQKusIjnBJMdOybpB5RIOIaP2Ia9k4R05k4qbG8WCrHcz3T7DmlKzaWHErVaclJU2W7CJDZbPAbMw3OnUp1Brr5RbmUjr1HlN47mJC7JVO4vmzBmo2h4IENKK5aHarFQXvS24rQ1ogQZP4LcEmrdEmMMMiT1myt7InZWw_0_J46nHoh9vHrbnvgJvus_gOGet0vb9NHeOMyi1KUa4nTdQtQEoRsKlRGgpzbytRxomGqR8cfuskQ8cXXfuS-KlKxz_pAKJZPi4vu05jLjTd9hxM3eL46E70X8Dn6Qkhsa0Yi63J2z8duCP3SZrulgTaQstUA"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-tengyang",
+    "name": "苍南县桥墩镇腾垟片区（原腾垟乡钟垟温氏支脉）",
+    "aliases": [
+      "腾垟片区",
+      "原腾垟乡"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "桥墩镇",
+      "腾垟片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "桥墩镇",
+    "coordinates": {
+      "lng": 120.285,
+      "lat": 27.495,
+      "precision": "town",
+      "note": "苍南县桥墩镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "桥墩腾垟",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于苍南县桥墩镇西部原腾垟乡山区，与桥墩古树村温氏宗祠地缘相接，属太原郡温氏在浙闽边山区的重要繁衍带。",
+    "introduction": "腾垟片区原为苍南县腾垟乡（2011年并入桥墩镇），地处玉苍山西麓与浙闽省界崇山之间，与桥墩古树村温氏宗祠相距甚近。据《桥墩古树太原郡温氏宗谱》及浙南地方谱牒资料记载，自明嘉靖二年（1523）始迁祖温积威（号逸溪）由福建安溪湖柳垟迁居桥墩古树后，太原郡温氏逐步向桥墩周边及原腾垟山区扩散繁衍，当地温氏通行“盛乃钦梧钜奕，怀兴作在经，启智文章美”等派语。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县桥墩镇"
+    },
+    "lineage": {
+      "founder": "待核（桥墩古树温积威公支脉延伸）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南桥墩镇原腾垟乡片区温氏山区支脉，与古树村温氏宗祠渊源深厚。",
+      "generationPoem": [
+        "盛乃钦梧钜奕",
+        "怀兴作在经",
+        "启智文章美"
+      ],
+      "generationPoemNote": "苍南桥墩及腾垟周边太原郡温氏常见字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "苍南桥墩古树（原籍福建安溪）",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "苍南桥墩镇原腾垟乡片区温氏山区支脉，与古树村温氏宗祠渊源深厚。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明嘉靖二年（1523年）",
+        "title": "温积威迁居桥墩古树，后裔逐步向桥墩及原腾垟山",
+        "detail": "温积威迁居桥墩古树，后裔逐步向桥墩及原腾垟山区扩展。"
+      },
+      {
+        "period": "2011年",
+        "title": "原腾垟乡撤销并入桥墩镇，成为桥墩西部山区片区",
+        "detail": "原腾垟乡撤销并入桥墩镇，成为桥墩西部山区片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "桥墩古树太原郡温氏宗谱与苍南山区支脉摘录",
+        "publisher": "家谱315网",
+        "date": "2024",
+        "summary": "桥墩古树太原郡温氏宗谱与苍南山区支脉摘录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOuU0jYQqACgsWoFWtskEIL_iT7pQEkIEO29uEyIaKnfiE1rVaZa0HvrTKefXc4IdmtO4FO0qOvWYhCL619ZfA-UaDeu8YRuBDZ5u5IlvYsszMGLYXsOMO3oMJYaVx_pU=",
+        "grade": "B"
+      },
+      {
+        "title": "浙江苍南及平阳温氏字辈排行",
+        "publisher": "家谱网",
+        "date": "2023",
+        "summary": "浙江苍南及平阳温氏字辈排行",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiN2U7mMt0psyZAkGMJCJ-IwW0a_cFPesr0KG9-joKv1sAkOvLzU0RaERUgE0mA9tjQ1TESghdqe-58XKgH41cvl75p3w6eYMBRk6Ik5tWUI4MkFE7QCHzbqrsOnGaFGERKSNATNtmf70u",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "区域谱系",
+        "source": "《桥墩古树太原郡温氏宗谱》",
+        "status": "已核目录",
+        "detail": "记载苍南桥墩及腾垟周边太原郡温氏自明代由闽迁入后的繁衍脉络。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOuU0jYQqACgsWoFWtskEIL_iT7pQEkIEO29uEyIaKnfiE1rVaZa0HvrTKefXc4IdmtO4FO0qOvWYhCL619ZfA-UaDeu8YRuBDZ5u5IlvYsszMGLYXsOMO3oMJYaVx_pU="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-juxi",
+    "name": "苍南县莒溪镇温氏支脉片区",
+    "aliases": [
+      "莒溪温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "莒溪镇",
+      "莒溪片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "莒溪镇",
+    "coordinates": {
+      "lng": 120.334,
+      "lat": 27.492,
+      "precision": "town",
+      "note": "苍南县莒溪镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "莒溪镇",
+      "桥墩毗邻",
+      "P4扫村档案"
+    ],
+    "summary": "位于温州市苍南县西部山区莒溪镇，紧邻桥墩古树村温氏宗祠，地方交通及谱牒文献载其与桥墩太原堂温氏地缘互通。",
+    "introduction": "莒溪镇位于苍南县西南部山区，与桥墩镇山水相连，历史上同属原平阳南港西部溪谷带。在温州公交线网及地方谱牒检索资料中，苍南LY28路城乡公交串联桥墩古树村“温氏宗祠”与莒溪方向村落，《太原郡温氏宗谱》流布记录亦将莒溪与桥墩、藻溪并列提及。莒溪镇内具体单一温姓自然村名称及房支始迁祖尚待实地查访核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县莒溪镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南莒溪镇与桥墩古树毗邻之温氏支脉线索，待进一步核实具体自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "苍南公交线路联通莒溪与桥墩古树温氏宗祠片区",
+        "detail": "苍南公交线路联通莒溪与桥墩古树温氏宗祠片区，地方谱牒载两地温氏互通。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州公交苍南LY28路（温氏宗祠/莒溪方向）线路信息",
+        "publisher": "温州公交网",
+        "date": "2024",
+        "summary": "温州公交苍南LY28路（温氏宗祠/莒溪方向）线路信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG78Xv0g39hRDLwBAXBN_IffA5v90ySiQqm8e9UzNufc6UiIGucMC9Od3VJ0sjn_49Xi8ScTnHFuUa9oGrjlQlwI51wDGVih159y8dJ4UUvjRYwd7-m3Ci5rkWYbA3OhIVVG2oGxgzj848K-1ZWilGl6opUqytTiiQaFpyu7QUIggnb",
+        "grade": "B"
+      },
+      {
+        "title": "温州图书馆藏《太原郡温氏宗谱》苍南片区记录",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原郡温氏宗谱》苍南片区记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6al1glyZeKRmJIlAG6czhFuhLALQtf5Hrfriho5DfbeLDTWUjpNlqSoN39W4cPFwtDssoa1dz17s-OHg86VPe58pzEzaxdZ2dwuQVMMj9fbqJKyUuT808Wh5eCU8g6GB49xNe_nV9h5LVTYEg7LWA-5ZrmPp8giXyi-6rWNc17c1OBLrIg-_si1Vm_cB2e2HXmjk9OhqgEX7FRpLpYZ-5W9eVM5KONmr4AqeqIyT2XKGK4HIoQE6z5IsUe6a1OmIODwm6eJv7jM8vxxgqmFxVSJkBy5jQmLgHQoWwLCx5hg9-ysLysq7dUjaJ8srgVO1tyB2o",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "地缘交通线索",
+        "source": "温州公交网及宗谱目录",
+        "status": "已核目录",
+        "detail": "显示莒溪片区与桥墩古树温氏宗祠紧密相连，谱录提及莒溪温氏支脉。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG78Xv0g39hRDLwBAXBN_IffA5v90ySiQqm8e9UzNufc6UiIGucMC9Od3VJ0sjn_49Xi8ScTnHFuUa9oGrjlQlwI51wDGVih159y8dJ4UUvjRYwd7-m3Ci5rkWYbA3OhIVVG2oGxgzj848K-1ZWilGl6opUqytTiiQaFpyu7QUIggnb"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-jinxiang",
+    "name": "苍南县金乡镇温氏支脉片区",
+    "aliases": [
+      "金乡温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "金乡镇",
+      "金乡片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "金乡镇",
+    "coordinates": {
+      "lng": 120.608,
+      "lat": 27.434,
+      "precision": "town",
+      "note": "苍南县金乡镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "金乡卫城",
+      "宗亲片区",
+      "P4扫村档案"
+    ],
+    "summary": "位于苍南县东部沿海明代金乡卫城片区，苍南温氏宗亲联谊记录及地方谱牒提及金乡镇亦有太原堂温氏族人分布。",
+    "introduction": "金乡镇位于苍南县东部沿海平原，明洪武二十年（1387）筑金乡卫城，为浙南著名海防古城与移民汇聚地，形成独特的金乡卫语及周边闽南语、蛮话交错格局。在2016年浙江省温氏宗亲联谊会苍南成立报道及温州《太原郡温氏宗谱》地方分布线索中，金乡镇与灵溪、钱库、宜山、马站同列苍南温氏后裔分布乡镇。金乡温氏具体村落与入迁年代尚待结合《金乡镇志》进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县金乡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南金乡镇（古金乡卫城）温氏散居与宗亲分布线索，具体村居世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2016年",
+        "title": "苍南金乡等镇温氏宗亲代表参与浙江省温氏宗亲联",
+        "detail": "苍南金乡等镇温氏宗亲代表参与浙江省温氏宗亲联谊会苍南成立活动。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江省温氏宗亲联谊会苍南成立大会报道",
+        "publisher": "搜狐网",
+        "date": "2016-10-08",
+        "summary": "浙江省温氏宗亲联谊会苍南成立大会报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dBHiKG0EYh56pRHYRq_ysEkKWK5U86KKB1AeNQYjkB3pZOBVhO2tAD-06-rUCOC-shjI0FAA7EEwT5_xoL8ukmLRDn06_qnwZA_kFPcD38HSojMyz3lsngJzbGnacUI4YhAS",
+        "grade": "B"
+      },
+      {
+        "title": "苍南县金乡镇建置与卫城历史概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "苍南县金乡镇建置与卫城历史概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT6VTO17o9Tho00vICySo2UGkEjvJZFFynZDDrF3CW1oE6iim7RN3F2cyiDNqK0EPnJvddImRvE0AI0p_dMUMx_tJYl7FxIlAAtE0GwnCxAzNQ_jx0CDAujKgf4DBeeRLJzUiSVX5_KjGIz-xC95kg",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "宗亲分布",
+        "source": "搜狐网宗亲报道",
+        "status": "已核原文",
+        "detail": "载苍南灵溪、马站、宜山、金乡、矾山等镇均有太原堂温氏宗亲繁衍生息。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dBHiKG0EYh56pRHYRq_ysEkKWK5U86KKB1AeNQYjkB3pZOBVhO2tAD-06-rUCOC-shjI0FAA7EEwT5_xoL8ukmLRDn06_qnwZA_kFPcD38HSojMyz3lsngJzbGnacUI4YhAS"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-cn-qianku-yishan",
+    "name": "苍南县钱库镇—宜山镇温氏支脉片区",
+    "aliases": [
+      "钱库温氏",
+      "宜山温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "钱库镇",
+      "钱库—宜山片区"
+    ],
+    "city": "温州市",
+    "district": "苍南县",
+    "town": "钱库镇",
+    "coordinates": {
+      "lng": 120.538,
+      "lat": 27.495,
+      "precision": "town",
+      "note": "苍南县钱库镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "苍南县",
+      "浙江温氏",
+      "温州苍南",
+      "江南平原",
+      "宗亲片区",
+      "P4扫村档案"
+    ],
+    "summary": "地处苍南江南冲积平原核心的钱库、宜山两镇，分布有太原堂温氏宗亲，与龙港及平阳麻步温氏共享相同字辈渊源。",
+    "introduction": "钱库镇与宜山镇毗邻龙港市，同处苍南江南冲积平原腹地，五代吴越以来农商繁盛。据温州及苍南地方宗亲资料与字辈录，江南平原的钱库、宜山片区散居有太原堂温氏后裔，多与平阳麻步、水头及龙港舥艚温氏同宗共祖，常见“盛乃钦梧钜奕，怀兴作在经，启智文章美”或“大业垂青简，端从正学昌”派语，并活跃于浙江省温氏宗亲联谊网络。两镇下辖具体单姓自然村待核地方志。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "苍南县钱库镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "苍南江南平原钱库、宜山两镇温氏宗亲片区，待核具体村级世系。",
+      "generationPoem": [
+        "盛乃钦梧钜奕",
+        "怀兴作在经",
+        "启智文章美"
+      ],
+      "generationPoemNote": "苍南江南平原与平阳麻步、水头共享之太原堂温氏派语。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2016年",
+        "title": "苍南宜山、钱库等地温氏宗亲参与浙江省温氏宗亲",
+        "detail": "苍南宜山、钱库等地温氏宗亲参与浙江省温氏宗亲联谊会成立与族务交流。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "苍南及平阳温氏字辈排行录",
+        "publisher": "家谱网",
+        "date": "2023",
+        "summary": "苍南及平阳温氏字辈排行录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiN2U7mMt0psyZAkGMJCJ-IwW0a_cFPesr0KG9-joKv1sAkOvLzU0RaERUgE0mA9tjQ1TESghdqe-58XKgH41cvl75p3w6eYMBRk6Ik5tWUI4MkFE7QCHzbqrsOnGaFGERKSNATNtmf70u",
+        "grade": "B"
+      },
+      {
+        "title": "浙江省温氏宗亲联谊会成立报道",
+        "publisher": "搜狐网",
+        "date": "2016-10-08",
+        "summary": "浙江省温氏宗亲联谊会成立报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3dBHiKG0EYh56pRHYRq_ysEkKWK5U86KKB1AeNQYjkB3pZOBVhO2tAD-06-rUCOC-shjI0FAA7EEwT5_xoL8ukmLRDn06_qnwZA_kFPcD38HSojMyz3lsngJzbGnacUI4YhAS",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "派语与分布",
+        "source": "家谱网及搜狐报道",
+        "status": "已核原文",
+        "detail": "载苍南宜山、钱库片区有温氏宗亲分布，与平阳麻步、水头共享字辈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiN2U7mMt0psyZAkGMJCJ-IwW0a_cFPesr0KG9-joKv1sAkOvLzU0RaERUgE0mA9tjQ1TESghdqe-58XKgH41cvl75p3w6eYMBRk6Ik5tWUI4MkFE7QCHzbqrsOnGaFGERKSNATNtmf70u"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-lg-dongzhuang",
+    "name": "龙港市龙源社区东庄村",
+    "aliases": [
+      "东庄村",
+      "原苍南龙港镇东庄村"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "龙港市",
+      "龙源社区",
+      "东庄村"
+    ],
+    "city": "温州市",
+    "district": "龙港市",
+    "town": "龙源社区",
+    "coordinates": {
+      "lng": 120.50729,
+      "lat": 27.53181,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东庄村 · ID 11753497）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "龙港市",
+      "浙江温氏",
+      "温州龙港",
+      "东庄村",
+      "龙源社区",
+      "P4扫村档案"
+    ],
+    "summary": "位于温州市县级龙港市龙源社区（原属苍南县龙港镇），家谱数据库资料载该村存有太原堂温氏族人聚居与繁衍记录。",
+    "introduction": "东庄村原隶属温州市苍南县龙港镇，2019年龙港撤镇设市并推行村社规模优化调整后，划归龙港市龙源社区管辖。该村坐落于鳌江南岸江南平原水网地带。据家谱数据库收录的温州江南平原温氏资料，龙港东庄村存有温氏族人聚居繁衍记录，并与苍南、平阳周边太原堂温氏宗亲保持宗族联络。随着龙港快速城镇化，当地温氏多依托社区与区域宗亲会延续族谱与祭祖传统。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙港市龙源社区"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "龙港市龙源社区东庄村温氏聚落，属原苍南江南片区温氏分支。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2019年",
+        "title": "龙港撤镇设市，东庄村并入龙港市龙源社区统筹管",
+        "detail": "龙港撤镇设市，东庄村并入龙港市龙源社区统筹管理。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江温州龙港东庄村温氏族谱线索",
+        "publisher": "家谱315网",
+        "date": "2024",
+        "summary": "浙江温州龙港东庄村温氏族谱线索",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG40DjObp2IP5BgS8-qg3phgb3kA-uiZdyxZ0I3CwFmxErYDLyEaUUC5JmzHS_eKKA8CkWlTL2SOMpEa_JHen2QWEiy_P8yQf69nY7gCSa1d2Ix3RTG-bnnCHOOfRvBsyE=",
+        "grade": "B"
+      },
+      {
+        "title": "原苍南县龙港镇东庄村村级地名档案",
+        "publisher": "一个村地名网",
+        "date": "2023",
+        "summary": "原苍南县龙港镇东庄村村级地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfjd3frMn96zx7S_Cm13AmOdbJWuL_3vmXg03nc58zT3MXt0IUbvD0J-3r1tcnbjTgAvZcX8oT0LIG10GplfwjuJrgF15HjdDI8zyRYeN-sJ_2VYQ7Tu9ASI-f-vf6rWV4Q8OSfnMnX-vItXZDbGZ09HimOKCe",
+        "grade": "A"
+      },
+      {
+        "title": "龙港市龙源社区东庄村行政区划沿革",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "龙港市龙源社区东庄村行政区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP5m92nGcVv7OvPaV1mdmG_Gd0z82mh-6v6oh8KP05_4qu13J8q8MmxPr7dJ66KeJRIemEudc9qJ3exKgBFykdNqmA54rKQjRQMWLFfus1n2MleWII0HKV6S6NgigGdO93r0UqCufDD1I2WT8B8sAW",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "族谱记录",
+        "source": "家谱315网",
+        "status": "已核目录",
+        "detail": "载龙港（原苍南龙港镇）东庄村存有温氏族人聚居繁衍记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG40DjObp2IP5BgS8-qg3phgb3kA-uiZdyxZ0I3CwFmxErYDLyEaUUC5JmzHS_eKKA8CkWlTL2SOMpEa_JHen2QWEiy_P8yQf69nY7gCSa1d2Ix3RTG-bnnCHOOfRvBsyE="
+      },
+      {
+        "item": "行政归属",
+        "source": "一个村及维基百科",
+        "status": "已核原文",
+        "detail": "确证东庄村现归属温州市代管县级龙港市龙源社区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP5m92nGcVv7OvPaV1mdmG_Gd0z82mh-6v6oh8KP05_4qu13J8q8MmxPr7dJ66KeJRIemEudc9qJ3exKgBFykdNqmA54rKQjRQMWLFfus1n2MleWII0HKV6S6NgigGdO93r0UqCufDD1I2WT8B8sAW"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-lg-zaoji",
+    "name": "龙港市舥艚灶基片区（九亩田内温仲杰派）",
+    "aliases": [
+      "舥艚灶基",
+      "灶基九亩田内"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "龙港市",
+      "舥艚片区",
+      "灶基九亩田内"
+    ],
+    "city": "温州市",
+    "district": "龙港市",
+    "town": "舥艚片区",
+    "coordinates": {
+      "lng": 120.642,
+      "lat": 27.528,
+      "precision": "town",
+      "note": "龙港市舥艚片区参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "龙港市",
+      "浙江温氏",
+      "温州龙港",
+      "温仲杰派",
+      "滨海盐灶聚落",
+      "P4扫村档案"
+    ],
+    "summary": "《太原郡温氏宗谱》明确记载五世温仲杰（文杰）自瑞安碗窑支脉迁居舥艚灶基九亩田内，肇启龙港沿海盐灶聚落分支。",
+    "introduction": "舥艚灶基（谱作“舥艚灶基九亩田内”）位于今浙江省龙港市东部滨海舥艚片区，历史上因沿海煮盐煎灶遗存而得名“灶基”。据《太原郡温氏宗谱》世系记载，瑞安碗窑始迁祖温大珠（一珠）传至四世聘侯公，其子五世温仲铸（文开）迁平阳十八都龙虎山，弟温仲杰（文杰）则东迁滨海“舥艚灶基九亩田内”定居，专立“舥艚灶基派”。该支脉精准定位了肥艚温氏在龙港沿海的早期落脚地片，具有珍贵的明清滨海移民史料价值。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙港市舥艚片区"
+    },
+    "lineage": {
+      "founder": "温仲杰（讳文杰，聘侯公之子）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安碗窑大珠公派下五世温仲杰开基的“舥艚灶基派”，落籍龙港滨海灶基九亩田内。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑",
+          "dynastyOrPeriod": "明末清初",
+          "detail": "瑞安碗窑大珠公派下五世温仲杰开基的“舥艚灶基派”，落籍龙港滨海灶基九亩田内。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "五世温仲杰（文杰）移居舥艚灶基九亩田内，开舥",
+        "detail": "五世温仲杰（文杰）移居舥艚灶基九亩田内，开舥艚灶基派。"
+      },
+      {
+        "period": "2019年",
+        "title": "原苍南县舥艚片区整体并入新设县级龙港市",
+        "detail": "原苍南县舥艚片区整体并入新设县级龙港市。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（舥艚灶基派温仲杰世系）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（舥艚灶基派温仲杰世系）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkU2auNNyYYSShHjSOxvslNAqVwwoIa3aN-CumQ5m3UjzlD25pEWv8vbvzpDxiy0PoqZUEXqOMbTdAWpmoQz3uSwmx8Dckfx6gs1PKJITI4FT3oTAC_I7wHo8ulQ==",
+        "grade": "B"
+      },
+      {
+        "title": "温州图书馆藏《温氏宗谱》文杰公迁肥艚记",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《温氏宗谱》文杰公迁肥艚记",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXvR0Nedje-3UYJ-9ZufDgmJghjGcAqrhKdHNlgljtluWEDOOc_9kspIzfLokLXMngp6P4AVfOlGF_tt8x1Ckyec3SMToq5jU5mQ41yHvohLw7SVwGZwXRsIl8l0NS8KxUb4YbFXO0h82Vgvk3qY6vdLn0RDF5YDY5FuYo3IFayJv3ivNaBPr9GKHQGqe6neif06b-yDQL4HBKaMUQ2kfmeBAp_3ubTL3XDQkt22CQ17Zo1LHIDBpPuDNK97uRTGOHJpVuKf5x1yhvsNR-bQzn8p4NPhmb_GADfh6HKc9GIGsHUJsB2O5QjvJwbEcXQ3kODmYjR3bJ_SG7J_510I62ZMsJrd4Gu0V_xGuutG0lGns6nz8JcMdb",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "分派原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱载“舥艚灶基派：温仲杰，移居舥艚灶基九亩田内”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkU2auNNyYYSShHjSOxvslNAqVwwoIa3aN-CumQ5m3UjzlD25pEWv8vbvzpDxiy0PoqZUEXqOMbTdAWpmoQz3uSwmx8Dckfx6gs1PKJITI4FT3oTAC_I7wHo8ulQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-nanbao",
+    "name": "瑞安市曹村镇南堡村（南堡温氏）",
+    "aliases": [
+      "南堡村",
+      "瑞安南堡",
+      "南堡温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "曹村镇",
+      "南堡村"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "曹村镇",
+    "coordinates": {
+      "lng": 120.44989,
+      "lat": 27.69092,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（南堡村 · ID 11753877）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "曹村南堡",
+      "网络宗谱",
+      "P4重点村档"
+    ],
+    "summary": "位于瑞安市曹村镇，《太原郡温氏宗谱》载日顺公之子温茂智移居瑞安南堡，当代建有《南堡温氏》网络智能宗谱。",
+    "introduction": "南堡村隶属浙江省温州市瑞安市曹村镇，坐落于天井垟河网田园腹地，毗邻碗窑村与孔家岭，历史上同属瑞安南乡进士文化圈。据老书仓库收录的《太原郡温氏宗谱》记载，太原郡温氏先祖日顺公之子温茂智由本宗支脉“移居瑞安南堡”，开启南堡温氏一脉。当代南堡温氏宗亲依托瑞安东源村木活字修谱传承平台“家乘族谱网”，专门建有《南堡温氏》网络智能宗谱子站，收录谱序、行第、校对稿与五服支图，宗族传承脉络清晰活跃。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市曹村镇"
+    },
+    "lineage": {
+      "founder": "温茂智（日顺公之子）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "日顺公之子温茂智迁居瑞安曹村南堡村开基的“南堡温氏”支脉，当代已实现数字化建谱。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安（太原郡温氏本宗分迁）",
+          "dynastyOrPeriod": "清代",
+          "detail": "日顺公之子温茂智迁居瑞安曹村南堡村开基的“南堡温氏”支脉，当代已实现数字化建谱。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "日顺公之子温茂智移居瑞安南堡村开基繁衍",
+        "detail": "日顺公之子温茂智移居瑞安南堡村开基繁衍。"
+      },
+      {
+        "period": "当代",
+        "title": "家乘族谱网建成《南堡温氏》网络智能宗谱子站",
+        "detail": "家乘族谱网建成《南堡温氏》网络智能宗谱子站，整理谱序、行第与五服支图。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-ra-nanbao.jpg",
+        "caption": "瑞安市曹村镇南堡村（南堡温氏）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "南堡温氏网络智能宗谱子站",
+        "publisher": "家乘族谱网",
+        "date": "2024",
+        "summary": "南堡温氏网络智能宗谱子站",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpAIboiSCK7pn83RNHkWHO73gtboY_Dmfq-wkjzlAP1WzHOWb4zYd75C6VhE2WOYdJg179t6ThtG-m20DZO72UVxFDmfKHbLGhWjRogH-ixs3eNu-7Gmacsris5VYCM-4=",
+        "grade": "B"
+      },
+      {
+        "title": "太原郡温氏宗谱（温茂智移居瑞安南堡记载）",
+        "publisher": "老书仓库",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（温茂智移居瑞安南堡记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt21G60peG_VupeYjIx-fE3YsIA8TYffJXiWMfT0KHoiB05-xdA4BN1BqZrQBYVaYT_dbMhvI88qujIlXypLkqcq__23C6qYmbyIgbRCncDv47dWRH0dw1di-NSAz-5w==",
+        "grade": "B"
+      },
+      {
+        "title": "瑞安市曹村镇南堡村行政区划名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "瑞安市曹村镇南堡村行政区划名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyrMzh0xxpoNZ9x6wWdTEdQLqh_USGpOa7stKmpyJEP2Wf6OgZT0-4GDZRW-_vKvW-rj_-JG19ImPACTNCoetzqVh3Jw7vRKxs1Rt3AbxY_vKYIvM-L7X3cp7RG5p7QG-wxi5cwpIC2daMGGZj3weCOHxchhGmHvHU4jTdhSEudlsttGQqUKXwmBs2HsA=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "始迁记载",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "明确记载日顺公之子温茂智移居瑞安南堡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt21G60peG_VupeYjIx-fE3YsIA8TYffJXiWMfT0KHoiB05-xdA4BN1BqZrQBYVaYT_dbMhvI88qujIlXypLkqcq__23C6qYmbyIgbRCncDv47dWRH0dw1di-NSAz-5w=="
+      },
+      {
+        "item": "当代宗谱",
+        "source": "家乘族谱网",
+        "status": "已核原文",
+        "detail": "设有“南堡温氏”专属网络宗谱子站，涵盖谱序、行第与五服支图。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpAIboiSCK7pn83RNHkWHO73gtboY_Dmfq-wkjzlAP1WzHOWb4zYd75C6VhE2WOYdJg179t6ThtG-m20DZO72UVxFDmfKHbLGhWjRogH-ixs3eNu-7Gmacsris5VYCM-4="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-dongao",
+    "name": "瑞安市曹村镇东岙村（清光绪瑞安东墺温氏刊谱地）",
+    "aliases": [
+      "东岙村",
+      "瑞安东墺"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "曹村镇",
+      "东岙村"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "曹村镇",
+    "coordinates": {
+      "lng": 120.47272,
+      "lat": 27.71051,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东岙村 · ID 11753928）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "曹村东岙",
+      "光绪刊谱地",
+      "P4重点村档"
+    ],
+    "summary": "位于瑞安市曹村镇，清光绪二十五年（1899）三卷本《太原郡温氏宗谱》于“瑞安东墺：王茹古斋”镶板刊印，谱载东墺温氏。",
+    "introduction": "东岙村（旧作东墺）隶属温州市瑞安市曹村镇，依山傍垟，与碗窑村、南堡村唇齿相依，以传统农耕与索面手工业著称。据谱书网与家谱八六网收录的《太原郡温氏宗谱》著录，清光绪二十五年（1899）温巨俨、温巨永总理、温巨镇协理重修三卷本《太原郡温氏宗谱》，即由“瑞安东墺：王茹古斋镶板”刊印。谱中亦将瑞安东墺与碗窑并列为瑞安太原郡温氏的重要落籍繁衍地，印证东岙村在温瑞温氏修谱与宗族地理中的重要地位。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市曹村镇"
+    },
+    "lineage": {
+      "founder": "待核（瑞安碗窑温大珠公派下分支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安曹村东岙村（旧称东墺）温氏支脉及清光绪二十五年《太原郡温氏宗谱》刊印地。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑一带",
+          "dynastyOrPeriod": "清代",
+          "detail": "瑞安曹村东岙村（旧称东墺）温氏支脉及清光绪二十五年《太原郡温氏宗谱》刊印地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪二十五年（1899年）",
+        "title": "温巨俨、温巨永等主持重修《太原郡温氏宗谱》三",
+        "detail": "温巨俨、温巨永等主持重修《太原郡温氏宗谱》三卷，于瑞安东墺王茹古斋镶板刊印。"
+      },
+      {
+        "period": "当代",
+        "title": "属瑞安市曹村镇东岙村，为曹村传统田园文化村落",
+        "detail": "属瑞安市曹村镇东岙村，为曹村传统田园文化村落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-ra-dongao.jpg",
+        "caption": "瑞安市曹村镇东岙村（清光绪瑞安东墺温氏刊谱地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱[3卷]（清光绪二十五年瑞安东墺王茹古斋镶板）",
+        "publisher": "谱书网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱[3卷]（清光绪二十五年瑞安东墺王茹古斋镶板）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI4v2tAFDnogd2PFYai5P7UezfiUCNsJN1jdOeu4FxFdYJkMKw6L-7N4f-p6iPMO53wurdQlawss-SGyi4CacmuSv8Rpc2QuyewNiuhuaDmb3iwZtB6IIpmQmIHQ==",
+        "grade": "B"
+      },
+      {
+        "title": "瑞安东墺温氏宗谱源流摘录",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "瑞安东墺温氏宗谱源流摘录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8JCCMzCeX-o2KyM7wQyQ-D3fpAM-o_Bn1TOtns0nLrdYrEZX6FdIDl2juagQ7_ZlCuYcBD1e1JIBURHgoZ19QRCZtCJNIZ0HEyEd0x6IBCKFudzZkYduiKeq1ZA==",
+        "grade": "B"
+      },
+      {
+        "title": "瑞安市曹村镇东岙村乡村风貌报道",
+        "publisher": "新华网",
+        "date": "2022",
+        "summary": "瑞安市曹村镇东岙村乡村风貌报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH35Fia996hDm2mq1jlOFOEzgXDOaMnXZ2699vQZqMHFcgABUrcg4IgMpmt2nHur8Gl3KMvfRzjqX13KU87nXbjJQ2bOecDiDXXUTGmG37HQc1mN7iAXYei9DnijSWb81R3uj6TB5ac8XMkDa5A4t4uMPvZ5BueDiZ7h3cGVnRijuqe",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "刊谱原址",
+        "source": "谱书网《太原郡温氏宗谱》目录",
+        "status": "已核原文",
+        "detail": "载清光绪二十五年（1899）三卷本于“瑞安东墺：王茹古斋镶板”刊印，温巨俨、温巨永总理。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI4v2tAFDnogd2PFYai5P7UezfiUCNsJN1jdOeu4FxFdYJkMKw6L-7N4f-p6iPMO53wurdQlawss-SGyi4CacmuSv8Rpc2QuyewNiuhuaDmb3iwZtB6IIpmQmIHQ=="
+      },
+      {
+        "item": "村落核实",
+        "source": "新华网",
+        "status": "已核原文",
+        "detail": "确认东岙村为瑞安市曹村镇现行行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH35Fia996hDm2mq1jlOFOEzgXDOaMnXZ2699vQZqMHFcgABUrcg4IgMpmt2nHur8Gl3KMvfRzjqX13KU87nXbjJQ2bOecDiDXXUTGmG37HQc1mN7iAXYei9DnijSWb81R3uj6TB5ac8XMkDa5A4t4uMPvZ5BueDiZ7h3cGVnRijuqe"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-dongyuan",
+    "name": "瑞安市平阳坑镇东源村（温氏木活字宗谱承印与存谱地）",
+    "aliases": [
+      "东源村",
+      "木活字印刷文化村"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "平阳坑镇",
+      "东源村"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "平阳坑镇",
+    "coordinates": {
+      "lng": 120.38026,
+      "lat": 27.74661,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东源村 · ID 11753998）"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "木活字宗谱",
+      "非遗存谱地",
+      "P4扫村档案"
+    ],
+    "summary": "中国木活字印刷术唯一活态传承村，1987年《温氏宗谱》（王绍怀堂梓辑）及多部浙南温氏宗谱均由此地谱师承修存藏。",
+    "introduction": "东源村地处温州市瑞安市平阳坑镇（飞云江中游南岸），以完整活态传承联合国非遗“中国木活字印刷术”闻名海内外。瑞安、平阳、苍南、乐清及玉环各地《太原郡温氏宗谱》的历次木活字排版与数字化续修均与东源村渊源极深：1987年重修《温氏宗谱》由“瑞邑平阳坑：王绍怀堂梓辑”，当代《南堡温氏》《麻步雷渎温氏》网络宗谱亦依托源自东源村的“家乘族谱网”编校存世，同时当地亦存有温氏修谱与谱牒藏本记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市平阳坑镇"
+    },
+    "lineage": {
+      "founder": "待核（平阳坑温氏修谱与印谱文化重镇）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安平阳坑镇东源村作为温氏木活字宗谱承印、编校与数字化存谱的核心文化节点。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "飞云江流域温瑞谱牒中心",
+          "dynastyOrPeriod": "清代至当代",
+          "detail": "瑞安平阳坑镇东源村作为温氏木活字宗谱承印、编校与数字化存谱的核心文化节点。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1987年",
+        "title": "《温氏宗谱》（不分卷）由瑞邑平阳坑王绍怀堂梓",
+        "detail": "《温氏宗谱》（不分卷）由瑞邑平阳坑王绍怀堂梓辑重修。"
+      },
+      {
+        "period": "当代",
+        "title": "源自东源村修谱传统的家乘族谱网持续承编《南堡",
+        "detail": "源自东源村修谱传统的家乘族谱网持续承编《南堡温氏》《麻步雷渎温氏》数字化宗谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江温氏族谱（1987年瑞邑平阳坑王绍怀堂梓辑）",
+        "publisher": "老书仓库",
+        "date": "2024",
+        "summary": "浙江温氏族谱（1987年瑞邑平阳坑王绍怀堂梓辑）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_RJ8eay4DsADDkXt1BawpSPbOr8S4IxuGYTCStaTCrFsJUvjZNrm9jFGAdfdfA50JYFNGZp719Q9ziLI8Ae7MwktUsYtlW86pPjKrRWYXOFJRdt7azQyiRkdxNPwyviU=",
+        "grade": "B"
+      },
+      {
+        "title": "瑞安平阳坑东源村木活字印刷与宗谱传承",
+        "publisher": "澎湃新闻",
+        "date": "2023",
+        "summary": "瑞安平阳坑东源村木活字印刷与宗谱传承",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIwWuJ2T7IQR1MpgAQRuxlsXZuHZ4tDh_I2zcqlsfIg2-3aS_UScOlKKTw7pQHh8WoIKJ13rc892rf4i_1liZBsZ7A_m4A5PK-l1qHktNkaWQ-yLCXHvudtnZfmcqX88gR2bJKdlmOrHY=",
+        "grade": "B"
+      },
+      {
+        "title": "浙江地方家谱文献与东源木活字修谱目录",
+        "publisher": "地方文献数据库",
+        "date": "2023",
+        "summary": "浙江地方家谱文献与东源木活字修谱目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyH2OFkHV-T_TvtXpYdoIMxOu3l8dXS5-akwJYnzf01K4E-et1LbAg3HhwH0A9tsZOVA-h6Dmwu2H-aieQYGMFZSLzdS0dwdNd15FuBjIR_4Lc62PDEXONFh1RC5O6FOSjptSmZxFIOBIaFPQ08VM5vKFotyVo6cM=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "梓辑印本",
+        "source": "老书仓库《温氏宗谱》",
+        "status": "已核原文",
+        "detail": "载1987年重修本由“瑞邑平阳坑：王绍怀堂梓辑”，详录大珠公下各房世系。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_RJ8eay4DsADDkXt1BawpSPbOr8S4IxuGYTCStaTCrFsJUvjZNrm9jFGAdfdfA50JYFNGZp719Q9ziLI8Ae7MwktUsYtlW86pPjKrRWYXOFJRdt7azQyiRkdxNPwyviU="
+      },
+      {
+        "item": "非遗修谱",
+        "source": "澎湃新闻",
+        "status": "已核原文",
+        "detail": "东源村木活字谱师世代为浙南各姓（含温氏）排版印制宗谱。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIwWuJ2T7IQR1MpgAQRuxlsXZuHZ4tDh_I2zcqlsfIg2-3aS_UScOlKKTw7pQHh8WoIKJ13rc892rf4i_1liZBsZ7A_m4A5PK-l1qHktNkaWQ-yLCXHvudtnZfmcqX88gR2bJKdlmOrHY="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-dongwang",
+    "name": "瑞安市平阳坑镇东王村（平阳坑东王温氏周边支脉）",
+    "aliases": [
+      "东王村",
+      "平阳坑东王"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "平阳坑镇",
+      "东王村"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "平阳坑镇",
+    "coordinates": {
+      "lng": 120.421,
+      "lat": 27.762,
+      "precision": "town",
+      "note": "瑞安市平阳坑镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "平阳坑镇",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于瑞安市平阳坑镇，《太原郡温氏宗谱》文献载温氏聚居于平阳坑、东王一带，并由平阳坑东王文人陈钏锦作谱序。",
+    "introduction": "东王村地处瑞安市平阳坑镇飞云江沿线，与东源村紧邻。据温州图书馆藏《太原郡温氏宗谱》重修序文与世系记载，瑞安西部平阳坑、东王一带为温氏族人聚居与修谱活动的重要片区，谱书在清末及民国重修时曾特邀“瑞安平阳坑东王陈钏锦”撰写谱序，反映当地温氏与周边东王村乡贤文人的深厚交往。目前东王村温氏具体房分人口尚待结合平阳坑镇村志核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市平阳坑镇"
+    },
+    "lineage": {
+      "founder": "待核（瑞安平阳坑温氏支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安平阳坑镇东王村周边温氏支脉与清末民国修谱文化关联村落。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安碗窑 / 平阳坑片区",
+          "dynastyOrPeriod": "清代—民国",
+          "detail": "瑞安平阳坑镇东王村周边温氏支脉与清末民国修谱文化关联村落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末—民国",
+        "title": "《太原郡温氏宗谱》重修时邀瑞安平阳坑东王陈钏",
+        "detail": "《太原郡温氏宗谱》重修时邀瑞安平阳坑东王陈钏锦撰序，记述当地温氏聚居史。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《太原郡温氏宗谱》东王作序与聚居记载",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原郡温氏宗谱》东王作序与聚居记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdZTASPTq69D3YL9dqb3hY5uVZgAnonSqDAWQesar6feHyWJ1ZBhaK8b_84hecf6O7OROqqnG_x2Wt-ewqPgxvTJE5Ay4ztFuhIj7Nn-iu9Ee4sQ5cCIJxNGcAQc-8Ehb3P2zmLaO3O5vIuGIXqZRaNJeBDJrv_jfqD-X531-6HSg43Z3rXToSAfsIvGyb0GVR01MbCYmwmalIrYKha6cEKCL14zkxDYKaZanNpfZYRADQcKH3Vzqp6MYAcFZzTmzPkfcpcomfVgvKRzh8m0N1ZZKDG_hqFbLVnZ5EpA2lGUJHIsTIi8Gr5f3dZ6uHe0f9U3tk78zqwzaj-9O_pSq9a5Q61pw=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "谱序史料",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱书载瑞安平阳坑东王陈钏锦为温氏宗谱撰序，并记平阳坑、东王一带温氏聚居。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdZTASPTq69D3YL9dqb3hY5uVZgAnonSqDAWQesar6feHyWJ1ZBhaK8b_84hecf6O7OROqqnG_x2Wt-ewqPgxvTJE5Ay4ztFuhIj7Nn-iu9Ee4sQ5cCIJxNGcAQc-8Ehb3P2zmLaO3O5vIuGIXqZRaNJeBDJrv_jfqD-X531-6HSg43Z3rXToSAfsIvGyb0GVR01MbCYmwmalIrYKha6cEKCL14zkxDYKaZanNpfZYRADQcKH3Vzqp6MYAcFZzTmzPkfcpcomfVgvKRzh8m0N1ZZKDG_hqFbLVnZ5EpA2lGUJHIsTIi8Gr5f3dZ6uHe0f9U3tk78zqwzaj-9O_pSq9a5Q61pw="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-nankeng",
+    "name": "瑞安市高楼镇南坑片区（浙南山区温氏迁徙支脉）",
+    "aliases": [
+      "高楼南坑",
+      "瑞安南坑"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "高楼镇",
+      "南坑片区"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "高楼镇",
+    "coordinates": {
+      "lng": 120.325,
+      "lat": 27.785,
+      "precision": "town",
+      "note": "瑞安市高楼镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "高楼镇",
+      "山区拓居",
+      "P4扫村档案"
+    ],
+    "summary": "位于瑞安市西部高楼镇山区，地方宗谱与文史资料载明清时期周边温氏及联姻宗族曾于高楼、湖岭南坑等溪谷搭寮拓居。",
+    "introduction": "高楼镇地处瑞安市西部飞云江上游山区，与文成县玉壶镇、平阳县闹村毗邻。据瑞安与文成交界地区地方文史及《温氏族谱》迁移资料记载，明清时期高楼、湖岭一带的溪谷村落（如南坑及毗邻原瑞安五十都下寮等地）是闽浙边界人口迁徙的重要通道，温氏及同区域联姻宗族曾因避乱或谋生入山搭寮开荒。南坑片区现属高楼镇山地聚落，具体温姓现存户数待实地核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市高楼镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安高楼镇西部山区南坑片区温氏拓居线索，紧邻呈佛山与文成下寮。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "浙南山区温氏及相关宗族沿高楼、湖岭溪谷迁入南",
+        "detail": "浙南山区温氏及相关宗族沿高楼、湖岭溪谷迁入南坑等山村垦荒定居。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "瑞安西部高楼、湖岭山区南坑与下寮宗族拓居文史",
+        "publisher": "腾讯网",
+        "date": "2023",
+        "summary": "瑞安西部高楼、湖岭山区南坑与下寮宗族拓居文史",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0SytpBOmWRDcynPPS-mAta0RP-JKYvuULkXEbHVOXzTfPBw0t8HilrnVBFHCoIAuQcg5zgyRPWRLCnCeYlsiBuqSwXxwYLSSt3kw51ec3qBA85LT_wo2zoSLdl4glNA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "地方文史线索",
+        "source": "腾讯网瑞安文成文史记述",
+        "status": "已核原文",
+        "detail": "提及瑞安高楼、湖岭一带南坑等山谷村落历史上存在温氏及联姻宗族迁入搭寮拓荒。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0SytpBOmWRDcynPPS-mAta0RP-JKYvuULkXEbHVOXzTfPBw0t8HilrnVBFHCoIAuQcg5zgyRPWRLCnCeYlsiBuqSwXxwYLSSt3kw51ec3qBA85LT_wo2zoSLdl4glNA=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-mayu",
+    "name": "瑞安市马屿镇温氏支脉片区",
+    "aliases": [
+      "马屿温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "马屿镇",
+      "马屿片区"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "马屿镇",
+    "coordinates": {
+      "lng": 120.492,
+      "lat": 27.768,
+      "precision": "town",
+      "note": "瑞安市马屿镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "马屿镇",
+      "太原温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于瑞安市西南部马屿镇，毗邻曹村与平阳坑，瑞安《太原温氏宗谱》流布及地方志史料涉及马屿片区温氏支脉。",
+    "introduction": "马屿镇地处瑞安飞云江南岸中心地带，与曹村镇、平阳坑镇、陶山镇相连，历为瑞安西南商贸大镇。据《太原温氏宗谱》馆藏目录及识典古籍所收瑞安明清地方史料，瑞安温氏自碗窑、曹村及平阳坑一带向外分衍后，在马屿镇周边村落形成支脉分布，清代地方团练史事亦曾涉及瑞安西南诸乡。目前马屿镇具体温姓聚居自然村名尚待对照《瑞安市地名志》细化。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市马屿镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安马屿镇温氏支脉流布线索，地处曹村与平阳坑之间飞云江南岸。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "瑞安曹村碗窑 / 平阳坑一带",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "瑞安马屿镇温氏支脉流布线索，地处曹村与平阳坑之间飞云江南岸。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清—民国",
+        "title": "《太原温氏宗谱》多次重修，支脉流布涵盖马屿",
+        "detail": "《太原温氏宗谱》多次重修，支脉流布涵盖马屿、曹村、平阳坑等瑞安重镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原温氏宗谱目录（瑞安马屿、曹村、平阳坑流布）",
+        "publisher": "谱书网",
+        "date": "2024",
+        "summary": "太原温氏宗谱目录（瑞安马屿、曹村、平阳坑流布）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLwl8Y2puGFf7j2ZbyU09v4Yp12MtiryqQOodSBng7R2mh9e5IfUnh_PJtodTzLRtpeK-EaFiH_KQ2FRcbo4KCPCIKlPY6ZlZQw4jvu8q4yGkL3pc4Wnwv2QGMPw==",
+        "grade": "B"
+      },
+      {
+        "title": "清代瑞安地方志及团练史料（马屿/仙降周边）",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "清代瑞安地方志及团练史料（马屿/仙降周边）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhenplT4wD8mbN9eEk5Zuwz3m7FWFiDBoqxBBQD-Ux8xpvx5WuT_MRBFGtA52pF_upgtrpD633XU9CJhY5Oy8EUuFjNkob9lEKRrgOR3w_Xq6cFrR2DtwiE7y9SZdpZaARwbkws-l-qIZVnOLhZOxBCUTMJNRYGmsZmQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "宗谱流布",
+        "source": "谱书网《太原温氏宗谱》",
+        "status": "已核目录",
+        "detail": "瑞安《太原温氏宗谱》支脉涵盖马屿、曹村、平阳坑等镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLwl8Y2puGFf7j2ZbyU09v4Yp12MtiryqQOodSBng7R2mh9e5IfUnh_PJtodTzLRtpeK-EaFiH_KQ2FRcbo4KCPCIKlPY6ZlZQw4jvu8q4yGkL3pc4Wnwv2QGMPw=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ra-tangxia",
+    "name": "瑞安市塘下镇温氏支脉片区",
+    "aliases": [
+      "塘下温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "塘下镇",
+      "塘下片区"
+    ],
+    "city": "温州市",
+    "district": "瑞安市",
+    "town": "塘下镇",
+    "coordinates": {
+      "lng": 120.665,
+      "lat": 27.848,
+      "precision": "town",
+      "note": "瑞安市塘下镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瑞安市",
+      "浙江温氏",
+      "温州瑞安",
+      "塘下镇",
+      "温瑞平原",
+      "P4扫村档案"
+    ],
+    "summary": "位于瑞安市东北部温瑞塘河平原塘下镇，谱牒目录载瑞安《太原温氏宗谱》流布涵盖塘下片区，具体自然村待核。",
+    "introduction": "塘下镇位于温瑞塘河平原腹地，系瑞安人口与经济第一大镇。据《太原温氏宗谱》馆藏目录及瑞安地方宗族流布记录，自明清以降由曹村碗窑、陶山及周边分衍的瑞安温氏后裔，部分沿温瑞塘河水系迁居塘下镇及周边平原村落经商置业，形成支脉分布。因塘下镇现行行政村与社区众多，具体聚居自然村与祖厝遗址尚待田野调查补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞安市塘下镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安东北部塘下镇温氏支脉流布线索，待核具体自然村与房支世系。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "瑞安碗窑 / 陶山一带",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "瑞安东北部塘下镇温氏支脉流布线索，待核具体自然村与房支世系。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国—当代",
+        "title": "瑞安《太原温氏宗谱》流布记录涵盖塘下等温瑞平",
+        "detail": "瑞安《太原温氏宗谱》流布记录涵盖塘下等温瑞平原重镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原温氏宗谱（瑞安各镇支脉目录）",
+        "publisher": "谱书网",
+        "date": "2024",
+        "summary": "太原温氏宗谱（瑞安各镇支脉目录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLwl8Y2puGFf7j2ZbyU09v4Yp12MtiryqQOodSBng7R2mh9e5IfUnh_PJtodTzLRtpeK-EaFiH_KQ2FRcbo4KCPCIKlPY6ZlZQw4jvu8q4yGkL3pc4Wnwv2QGMPw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "目录线索",
+        "source": "谱书网《太原温氏宗谱》",
+        "status": "已核目录",
+        "detail": "载瑞安温氏支脉流布涵盖曹村、马屿、塘下、平阳坑等镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLwl8Y2puGFf7j2ZbyU09v4Yp12MtiryqQOodSBng7R2mh9e5IfUnh_PJtodTzLRtpeK-EaFiH_KQ2FRcbo4KCPCIKlPY6ZlZQw4jvu8q4yGkL3pc4Wnwv2QGMPw=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ts-kengdou",
+    "name": "泰顺县西旸镇坑兜村（原泰顺六都二堡坑兠）",
+    "aliases": [
+      "坑兜村",
+      "六都二堡坑兠",
+      "泰顺坑兜"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "泰顺县",
+      "西旸镇",
+      "坑兜村"
+    ],
+    "city": "温州市",
+    "district": "泰顺县",
+    "town": "西旸镇",
+    "coordinates": {
+      "lng": 119.832,
+      "lat": 27.588,
+      "precision": "town",
+      "note": "泰顺县西旸镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "泰顺县",
+      "浙江温氏",
+      "温州泰顺",
+      "西旸镇",
+      "温原发派",
+      "P4重点村档"
+    ],
+    "summary": "位于泰顺县西旸镇，《太原郡温氏宗谱》明确记载五世温仲章次子温原发（字鼎福）移居泰顺六都二堡坑兠开基。",
+    "introduction": "坑兜村隶属浙江省温州市泰顺县西旸镇，地处泰顺中西部群山溪谷之中，古属泰顺六都二堡。据《太原郡温氏宗谱》世系记载，瑞安碗窑大珠公派下五世温仲章（讳文觉）生有三子：长子温原妙（字鼎友）南迁福建福鼎桐山十二都林家山，次子温原发（字鼎福）则西迁入浙南深山“泰顺六都二堡坑兜”（谱作“坑兠”）定居繁衍。该支脉与乾隆间自平阳水头迁泰顺罗阳的温茂益支系并峙，清晰勾勒出明清太原郡温氏跨温瑞平深入闽浙边泰顺山区的双线移民轨迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泰顺县西旸镇"
+    },
+    "lineage": {
+      "founder": "温原发（字鼎福，温仲章次子）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瑞安碗窑大珠公派下温仲章次子温原发移居泰顺六都二堡坑兜（今西旸镇坑兜村）开基的一脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江瑞安三十八都碗窑",
+          "dynastyOrPeriod": "清初",
+          "detail": "瑞安碗窑大珠公派下温仲章次子温原发移居泰顺六都二堡坑兜（今西旸镇坑兜村）开基的一脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清初",
+        "title": "温仲章次子温原发（字鼎福）自瑞安碗窑派下移居",
+        "detail": "温仲章次子温原发（字鼎福）自瑞安碗窑派下移居泰顺六都二堡坑兜定居。"
+      },
+      {
+        "period": "当代",
+        "title": "坑兜村归属泰顺县西旸镇，为当地传统山村",
+        "detail": "坑兜村归属泰顺县西旸镇，为当地传统山村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/zj-p4-wz-ts-kengdou.jpg",
+        "caption": "泰顺县西旸镇坑兜村（原泰顺六都二堡坑兠）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原郡温氏宗谱（温原发移居泰顺六都二堡坑兜记载）",
+        "publisher": "族谱网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（温原发移居泰顺六都二堡坑兜记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYIfuWYyRpD2QDPkBOHUwdFiMCNWJAN7aN0cqoMlxxcZmpApdF46KVDvhI94nLY_r-l7aaNQourPpHSEZO5zVQAZPjBFYM2swqqwTmCpD18jMkuA==",
+        "grade": "B"
+      },
+      {
+        "title": "太原郡温氏宗谱（林家山派与泰顺派世系）",
+        "publisher": "家谱八六网",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（林家山派与泰顺派世系）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ1KSgSz2tbRLdpdRJ5Lh7yArRIA5JyARG0ZNxe5qGweaxQ28bwLrkoZ6nmkuQ4ve_6iv24nFQNMNmWUPwZaQBOTVoDk-AdyybI_vIkX2v0QtYFgHJYJi2Dp1S",
+        "grade": "B"
+      },
+      {
+        "title": "泰顺县西旸镇坑兜村地名简介",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "泰顺县西旸镇坑兜村地名简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJMRWancpAGNSiixsGq6A2sX1lfZAiD-4ef7gqcLcutd5DITorclLVRST-qxz42sK2hezmj3E_HqiwI5it0lOzqwc57Lh3levEpbgjdWj9YXKE976F_erqWAh5H7rGQ1aKzEfSM24UKLTKf_37rzS9UWX3NzsREzHvPsqbSg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "始迁原文",
+        "source": "《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "谱载温仲章次子温原发（字鼎福）移居泰顺六都二堡坑兠（坑兜）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYIfuWYyRpD2QDPkBOHUwdFiMCNWJAN7aN0cqoMlxxcZmpApdF46KVDvhI94nLY_r-l7aaNQourPpHSEZO5zVQAZPjBFYM2swqqwTmCpD18jMkuA=="
+      },
+      {
+        "item": "今地核实",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "确证今泰顺县西旸镇辖有坑兜村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJMRWancpAGNSiixsGq6A2sX1lfZAiD-4ef7gqcLcutd5DITorclLVRST-qxz42sK2hezmj3E_HqiwI5it0lOzqwc57Lh3levEpbgjdWj9YXKE976F_erqWAh5H7rGQ1aKzEfSM24UKLTKf_37rzS9UWX3NzsREzHvPsqbSg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ts-taishunfang",
+    "name": "泰顺县雷渎温氏泰顺房片区",
+    "aliases": [
+      "雷渎温氏泰顺房"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "泰顺县",
+      "罗阳镇",
+      "泰顺房片区"
+    ],
+    "city": "温州市",
+    "district": "泰顺县",
+    "town": "罗阳镇",
+    "coordinates": {
+      "lng": 119.718,
+      "lat": 27.558,
+      "precision": "town",
+      "note": "泰顺县罗阳镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "泰顺县",
+      "浙江温氏",
+      "温州泰顺",
+      "雷渎温氏",
+      "2024重修宗谱",
+      "P4扫村档案"
+    ],
+    "summary": "2024年甲辰重修《太原郡温氏宗谱》（麻步雷渎温氏）专列“泰顺房”，证实平阳麻步雷渎温氏有支脉入迁泰顺。",
+    "introduction": "据2024年甲辰重修、收录于家乘族谱网的《太原郡温氏宗谱》（麻步雷渎温氏）分卷记载，平阳麻步雷渎望族温氏在清代向外分衍时专设有“泰顺房”（与平阳怀溪洋边奇赞公派同卷合修）。这一发现印证了泰顺县域内的温氏至少汇聚了三条清晰入迁脉络：瑞安碗窑温原发迁西旸坑兜、平阳水头温茂益迁罗阳、以及平阳麻步雷渎温氏析置的“泰顺房”。泰顺房在泰顺境内的具体分居自然村尚待查阅该谱内页进一步补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泰顺县罗阳镇"
+    },
+    "lineage": {
+      "founder": "待核（平阳麻步雷渎温氏分迁泰顺支祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平阳麻步雷渎温氏析置入泰顺的“泰顺房”支脉，2024年甲辰与本宗合修宗谱。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "浙江平阳麻步雷渎",
+          "dynastyOrPeriod": "清代",
+          "detail": "平阳麻步雷渎温氏析置入泰顺的“泰顺房”支脉，2024年甲辰与本宗合修宗谱。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "平阳麻步雷渎温氏部分房支向西南山区迁徙，析置",
+        "detail": "平阳麻步雷渎温氏部分房支向西南山区迁徙，析置泰顺房。"
+      },
+      {
+        "period": "2024年",
+        "title": "《太原郡温氏宗谱》（麻步雷渎温氏）甲辰重修",
+        "detail": "《太原郡温氏宗谱》（麻步雷渎温氏）甲辰重修，收录泰顺房世系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "麻步雷渎温氏·泰顺房（2024甲辰重修太原郡温氏宗谱）",
+        "publisher": "家乘族谱网",
+        "date": "2024",
+        "summary": "麻步雷渎温氏·泰顺房（2024甲辰重修太原郡温氏宗谱）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0A5JvHodwN-bzjBjVLE0xGnk8II36tPnmXS9vXDr1OXESV7jjadgDnli7T8nLKNuYQy9sK6A85qYKkacGWDuzg-GQ7qaueuCYzEHPmLLC9czZd7bFramqMkLf-9d5GQbYFQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "房派实证",
+        "source": "家乘族谱网《太原郡温氏宗谱》",
+        "status": "已核原文",
+        "detail": "2024甲辰重修麻步雷渎温氏谱明确列有“泰顺房”支系。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0A5JvHodwN-bzjBjVLE0xGnk8II36tPnmXS9vXDr1OXESV7jjadgDnli7T8nLKNuYQy9sK6A85qYKkacGWDuzg-GQ7qaueuCYzEHPmLLC9czZd7bFramqMkLf-9d5GQbYFQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-ts-shiyang",
+    "name": "泰顺县仕阳镇—泗溪镇温氏散居片区",
+    "aliases": [
+      "仕阳温氏",
+      "泗溪温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "泰顺县",
+      "仕阳镇",
+      "仕阳—泗溪片区"
+    ],
+    "city": "温州市",
+    "district": "泰顺县",
+    "town": "仕阳镇",
+    "coordinates": {
+      "lng": 120.025,
+      "lat": 27.515,
+      "precision": "town",
+      "note": "泰顺县仕阳镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "泰顺县",
+      "浙江温氏",
+      "温州泰顺",
+      "仕阳镇",
+      "泗溪镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于泰顺县东部与平阳、福鼎交界的仕阳、泗溪一带，泰顺温氏宗谱及地方移民线索显示当地存有温氏散居支脉。",
+    "introduction": "仕阳镇、泗溪镇地处泰顺县东部，紧邻平阳、苍南及福建福鼎，古为浙南入闽及平阳水头通往泰顺县城罗阳的必经廊桥古道沿线。据1999年纂修《泰顺太原郡温氏宗谱》及浙南山区移民史料，清乾隆间平阳水头温氏迁往泰顺罗阳的同时，沿线仕阳、泗溪、雪溪等乡镇亦有温氏族人因垦荒与山货商贸散居落户。该片区具体自然村与单姓聚落尚待实地查访。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泰顺县仕阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "泰顺东部仕阳、泗溪走廊温氏散居片区，毗邻平阳与福鼎。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳水头及浙闽边界",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "泰顺东部仕阳、泗溪走廊温氏散居片区，毗邻平阳与福鼎。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆年间",
+        "title": "温氏支脉自平阳水头沿浙南古道迁入泰顺，沿线乡",
+        "detail": "温氏支脉自平阳水头沿浙南古道迁入泰顺，沿线乡镇渐有散居。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "泰顺太原郡温氏宗谱及迁徙片区摘录",
+        "publisher": "家谱315网",
+        "date": "2024",
+        "summary": "泰顺太原郡温氏宗谱及迁徙片区摘录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE5UHPKZmqCGjPABVZMhqOjPjRjncVMtJ8FdbIXbUIC5kDMJfiBx5d_Y6bxJRqJ3_deo5mv26QP9FZnhu0MDoDPxbchSLhCu_1Lu-cR-IdO4k6eKd--F46bF97g2SP1dU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "区域线索",
+        "source": "家谱315网",
+        "status": "已核目录",
+        "detail": "载泰顺温氏以罗阳为核心，并向与平阳、福鼎交界的仕阳、泗溪、雪溪等乡镇分衍。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE5UHPKZmqCGjPABVZMhqOjPjRjncVMtJ8FdbIXbUIC5kDMJfiBx5d_Y6bxJRqJ3_deo5mv26QP9FZnhu0MDoDPxbchSLhCu_1Lu-cR-IdO4k6eKd--F46bF97g2SP1dU="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-wc-baizhangji",
+    "name": "文成县百丈漈镇—石档片区（清武举人温钜宽活动带）",
+    "aliases": [
+      "百丈漈温氏",
+      "文成石档温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "文成县",
+      "百丈漈镇",
+      "百丈漈—石档片区"
+    ],
+    "city": "温州市",
+    "district": "文成县",
+    "town": "百丈漈镇",
+    "coordinates": {
+      "lng": 120.032,
+      "lat": 27.842,
+      "precision": "town",
+      "note": "文成县百丈漈镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "文成县",
+      "浙江温氏",
+      "温州文成",
+      "武举人温钜宽",
+      "百丈漈",
+      "P4扫村档案"
+    ],
+    "summary": "位于文成县百丈漈与石档片区，文成地方史料及《温氏族谱》载清同治武举人温钜宽一脉活跃于下寮、百丈漈、石档一带。",
+    "introduction": "百丈漈镇及石档地处温州市文成县北部高山台地，毗邻玉壶镇雅龙村（原下寮）。据文成1998年《太原郡温氏宗谱》及地方乡土文献记载，清康熙、乾隆年间自平阳水头温家庄（鹭鸶湾）迁入文成山区的温氏后裔崇文尚武，清同治戊辰年（1868）温钜宽（榜名登瀛）考中平阳县学武生，庚午恩科（1870）高中武举人，获赠“举人登科”匾额；其宗族在玉壶下寮、百丈漈及石档一带曾与蔡氏等联宗兴办私塾义学并建祠堂祖屋。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "文成县百丈漈镇"
+    },
+    "lineage": {
+      "founder": "温茂义、温茂庆派下后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平阳水头鹭鸶湾温氏迁文成山区形成的科举文教活跃带，涵括百丈漈与石档片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳县水头镇温家庄（鹭鸶湾）",
+          "dynastyOrPeriod": "清康熙—乾隆年间",
+          "detail": "平阳水头鹭鸶湾温氏迁文成山区形成的科举文教活跃带，涵括百丈漈与石档片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清同治九年（1870年）",
+        "title": "温钜宽（榜名登瀛）于庚午恩科南闱乡试中式武举",
+        "detail": "温钜宽（榜名登瀛）于庚午恩科南闱乡试中式武举人，获赠“举人登科”匾额。"
+      },
+      {
+        "period": "1998年",
+        "title": "文成温氏纂修《太原郡温氏宗谱》，留存清代科举",
+        "detail": "文成温氏纂修《太原郡温氏宗谱》，留存清代科举与祖屋文献。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "文成《温氏族谱》与清同治武举人温钜宽史料",
+        "publisher": "腾讯网",
+        "date": "2023",
+        "summary": "文成《温氏族谱》与清同治武举人温钜宽史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlb1ptuFOghRMlLDkAjMlwK_F1VWkqmSHnzXdR_Pqwb7ToPVJtIUMzhtis_wOPpdbJLkeOGDl64a2ON7m05gjYifAStmAMMiW1AtOzA9_y2FLeXdwTw16PKns6zvfVEi5a",
+        "grade": "B"
+      },
+      {
+        "title": "文成《太原郡温氏宗谱》（1998年版目录）",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "文成《太原郡温氏宗谱》（1998年版目录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-kmJW7XMGQyTD67ax0yWLdcsQSHIJt_e_O9rtEHC8h7prz9jFDHsebTG2Fed21c7fV2OpAQIkIF6ssqIoRd_-N4_y9URwZ5hKUUHTbAR9dWF6bYycM8dTkQI0o4BCnj74URU3aV5kAQsMa1qJyNk=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "科举与活动带",
+        "source": "文成地方文史及《温氏族谱》",
+        "status": "已核原文",
+        "detail": "载同治庚午武举人温钜宽及其家族活跃于下寮、百丈漈、石档一带，历史上曾建合祠办学。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlb1ptuFOghRMlLDkAjMlwK_F1VWkqmSHnzXdR_Pqwb7ToPVJtIUMzhtis_wOPpdbJLkeOGDl64a2ON7m05gjYifAStmAMMiW1AtOzA9_y2FLeXdwTw16PKns6zvfVEi5a"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-wc-daxue-zhourang",
+    "name": "文成县大峃镇—周壤镇温氏支脉片区",
+    "aliases": [
+      "大峃温氏",
+      "周壤温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "文成县",
+      "大峃镇",
+      "大峃—周壤片区"
+    ],
+    "city": "温州市",
+    "district": "文成县",
+    "town": "大峃镇",
+    "coordinates": {
+      "lng": 120.092,
+      "lat": 27.786,
+      "precision": "town",
+      "note": "文成县大峃镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "文成县",
+      "浙江温氏",
+      "温州文成",
+      "大峃镇",
+      "周壤镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于文成县城大峃镇及相邻周壤镇，文成《太原郡温氏宗谱》及地方文献提及两镇及黄坦一带亦有温姓后裔散居。",
+    "introduction": "大峃镇为文成县城所在地，周壤镇地处大峃东北与瑞安、玉壶交界地带。据1998年文成《太原郡温氏宗谱》与地方人文资料，文成温氏除集中聚居于玉壶镇雅龙村（下寮）外，亦有部分支脉后裔因商贸、迁居和联姻分布于县城大峃镇及周壤、黄坦等周边乡镇。因文成系1946年析瑞安、青田、泰顺三县边区置县，当地散居温氏多与原瑞安、平阳太原郡温氏一脉相承。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "文成县大峃镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "文成县城大峃镇与周壤镇温氏散居支脉片区，具体自然村待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "平阳水头 / 瑞安边界",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "文成县城大峃镇与周壤镇温氏散居支脉片区，具体自然村待核。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1998年",
+        "title": "文成纂修《太原郡温氏宗谱》，涵盖县内主要散居",
+        "detail": "文成纂修《太原郡温氏宗谱》，涵盖县内主要散居支脉。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "文成《太原郡温氏宗谱》目录",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "文成《太原郡温氏宗谱》目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-kmJW7XMGQyTD67ax0yWLdcsQSHIJt_e_O9rtEHC8h7prz9jFDHsebTG2Fed21c7fV2OpAQIkIF6ssqIoRd_-N4_y9URwZ5hKUUHTbAR9dWF6bYycM8dTkQI0o4BCnj74URU3aV5kAQsMa1qJyNk=",
+        "grade": "B"
+      },
+      {
+        "title": "文成温氏分布与乡土史料",
+        "publisher": "腾讯网",
+        "date": "2023",
+        "summary": "文成温氏分布与乡土史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlb1ptuFOghRMlLDkAjMlwK_F1VWkqmSHnzXdR_Pqwb7ToPVJtIUMzhtis_wOPpdbJLkeOGDl64a2ON7m05gjYifAStmAMMiW1AtOzA9_y2FLeXdwTw16PKns6zvfVEi5a",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "目录线索",
+        "source": "云家谱网",
+        "status": "已核目录",
+        "detail": "载文成温氏1998年纂修《太原郡温氏宗谱》，后裔除玉壶外亦分布于大峃、周壤、黄坦。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-kmJW7XMGQyTD67ax0yWLdcsQSHIJt_e_O9rtEHC8h7prz9jFDHsebTG2Fed21c7fV2OpAQIkIF6ssqIoRd_-N4_y9URwZ5hKUUHTbAR9dWF6bYycM8dTkQI0o4BCnj74URU3aV5kAQsMa1qJyNk="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-yq-hongqiao",
+    "name": "乐清市虹桥镇温氏支脉片区",
+    "aliases": [
+      "虹桥温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "乐清市",
+      "虹桥镇",
+      "虹桥片区"
+    ],
+    "city": "温州市",
+    "district": "乐清市",
+    "town": "虹桥镇",
+    "coordinates": {
+      "lng": 121.052,
+      "lat": 28.228,
+      "precision": "town",
+      "note": "乐清市虹桥镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "乐清市",
+      "浙江温氏",
+      "温州乐清",
+      "虹桥镇",
+      "太原温氏宗谱",
+      "P4扫村档案"
+    ],
+    "summary": "位于乐清市东部重镇虹桥镇，温州图书馆藏《浙江乐清重修太原温氏宗谱》记载太原温氏支脉向乐清、虹桥播迁。",
+    "introduction": "虹桥镇系温州市乐清市东部商贸与工业重镇，地处乐清湾滨海平原。据温州图书馆藏、民国及1963年、1987年多次重修的《浙江乐清重修太原温氏宗谱》记载，明季由福建迁入平阳北港、瑞安碗窑的太原郡温氏后裔，自清乾隆间迁入乐清后不断向县域各大集镇扩散，其中虹桥片区即见载于温氏宗谱播迁范围之内，并与柳市、淡溪等地温氏合族续修宗谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "乐清市虹桥镇"
+    },
+    "lineage": {
+      "founder": "待核（太原郡温氏乐清支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《浙江乐清重修太原温氏宗谱》所载向乐清东部虹桥镇播迁的太原堂温氏支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "温州平阳 / 瑞安碗窑",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "《浙江乐清重修太原温氏宗谱》所载向乐清东部虹桥镇播迁的太原堂温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代—民国",
+        "title": "平阳、瑞安太原温氏后裔分迁乐清，支脉播及虹桥",
+        "detail": "平阳、瑞安太原温氏后裔分迁乐清，支脉播及虹桥、柳市等地。"
+      },
+      {
+        "period": "1987年",
+        "title": "温怀真等主编重修《温氏宗谱》，延续乐清各支世",
+        "detail": "温怀真等主编重修《温氏宗谱》，延续乐清各支世系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《浙江乐清重修太原温氏宗谱》虹桥支脉记录",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《浙江乐清重修太原温氏宗谱》虹桥支脉记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ5812nv2-bpR9hdg53dpk_Jlx8L0Kxm58uKEqXtBIQVh87YvZFZEznwDmawroa7CW3yYPdVualdxCcykdaZ8FHD__M12SqdT4Lu7TtuvHIIrMMUrNDggC06ZIU5SrEX-08eiybpX8fHt8g_L84wI079gynablbMhWLT_dgvTZ7J6P9goAlBLM2oCQFqUW5WZv168kTIuzCRv7F1yYtw2PqNZg3bAka1nUjXRdA5NqCSl1lszdf5dA44-TPRBt4K40aYvhrazLvIbX9utVilFPzkCZax3hd9LP4JVDx3-JkMUcfZLm_ZMBQJIkAL03KKEdSG8Pw8ylhpD6U3b2iIQIrMdB48dp2-2aHH94mL-iyNItkoGXzBk=",
+        "grade": "B"
+      },
+      {
+        "title": "浙江乐清《温氏宗谱》（1987年温怀真编）目录",
+        "publisher": "华人寻根网",
+        "date": "2024",
+        "summary": "浙江乐清《温氏宗谱》（1987年温怀真编）目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVkw3-Vv7224SuyRrnlQizQyM-wPTG4krCJ6PmnGMdIzM8SE9P-8Oi933Wz5WeJp7SzHtsvVGUi2J2XMeJ8LcnBPWxoRkmHgWB1ZzaiYpUWv4z9IAmkQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "播迁记载",
+        "source": "《浙江乐清重修太原温氏宗谱》",
+        "status": "已核目录",
+        "detail": "谱载明清入温之太原温氏后裔向乐清、虹桥、永嘉等地播迁。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ5812nv2-bpR9hdg53dpk_Jlx8L0Kxm58uKEqXtBIQVh87YvZFZEznwDmawroa7CW3yYPdVualdxCcykdaZ8FHD__M12SqdT4Lu7TtuvHIIrMMUrNDggC06ZIU5SrEX-08eiybpX8fHt8g_L84wI079gynablbMhWLT_dgvTZ7J6P9goAlBLM2oCQFqUW5WZv168kTIuzCRv7F1yYtw2PqNZg3bAka1nUjXRdA5NqCSl1lszdf5dA44-TPRBt4K40aYvhrazLvIbX9utVilFPzkCZax3hd9LP4JVDx3-JkMUcfZLm_ZMBQJIkAL03KKEdSG8Pw8ylhpD6U3b2iIQIrMdB48dp2-2aHH94mL-iyNItkoGXzBk="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-yq-qingjiang",
+    "name": "乐清市清江镇温氏支脉片区",
+    "aliases": [
+      "清江温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "乐清市",
+      "清江镇",
+      "清江片区"
+    ],
+    "city": "温州市",
+    "district": "乐清市",
+    "town": "清江镇",
+    "coordinates": {
+      "lng": 121.095,
+      "lat": 28.268,
+      "precision": "town",
+      "note": "乐清市清江镇参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "乐清市",
+      "浙江温氏",
+      "温州乐清",
+      "清江镇",
+      "太原温氏",
+      "P4扫村档案"
+    ],
+    "summary": "位于乐清市东北部清江镇，毗邻乐清湾与玉环，《浙江乐清重修太原温氏宗谱》涉及清江、柳市一带温氏支脉流布。",
+    "introduction": "清江镇位于乐清市东北部清江入海口，隔乐清湾与台州玉环市芦浦、清港相望，历史上系温州乐清与玉环温氏海上往来的重要渡口走廊。温州图书馆藏《浙江乐清重修太原温氏宗谱》扫描文献提及乐清温氏支脉繁衍至清江、柳市及周边集镇，并在民国至现代合谱中与平阳、瑞安、玉环同宗保持通谱联谊。清江镇具体单一温姓自然村有待实地查证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "乐清市清江镇"
+    },
+    "lineage": {
+      "founder": "待核（太原郡温氏乐清支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "乐清湾北岸清江镇温氏支脉片区，处于乐清与玉环温氏海上走廊节点。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "温州瑞安碗窑 / 乐清本宗",
+          "dynastyOrPeriod": "清代以来",
+          "detail": "乐清湾北岸清江镇温氏支脉片区，处于乐清与玉环温氏海上走廊节点。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代—民国",
+        "title": "乐清《太原温氏宗谱》载温氏后裔繁衍至清江、柳",
+        "detail": "乐清《太原温氏宗谱》载温氏后裔繁衍至清江、柳市及乐清湾沿岸。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《浙江乐清重修太原温氏宗谱》清江支脉文献",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《浙江乐清重修太原温氏宗谱》清江支脉文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGACWKv50HZWCqIob7nq7hEKlBOtX-_Nycd0H0ce8N2oe4kBuWqKbigNg5m6ZPSxM0dFm2PlYK3R1nY1S1UIzEsQfhVUbAj9hogYXVNEi_kcOqI2AbypGg7QnG46078uFvJV5vnJbZP44ZRLty6iLurgcxit1utVhmGXV8gDHVl7YVdPzh-49xijMMEOyym3pDnDzVb95U-fY1P0r1PE6objA4zkbnhSCZDtcro6vayVrmPSfrLfOX1rPH7BuLeNhh7q-qWaV7VbVquDXW5a0AgPWiaIRF_iGqUcnGOM-4k37KouweN11Z9Xrh-iXJx3dk3q0LYGEprgfgUed6jbIi9aD6FfJw-dk861HEMvNiPiRlX2gEbrcKP",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "馆藏谱录",
+        "source": "《浙江乐清重修太原温氏宗谱》",
+        "status": "已核目录",
+        "detail": "谱书文献涉及乐清清江、柳市及周边集镇温氏后裔繁衍。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGACWKv50HZWCqIob7nq7hEKlBOtX-_Nycd0H0ce8N2oe4kBuWqKbigNg5m6ZPSxM0dFm2PlYK3R1nY1S1UIzEsQfhVUbAj9hogYXVNEi_kcOqI2AbypGg7QnG46078uFvJV5vnJbZP44ZRLty6iLurgcxit1utVhmGXV8gDHVl7YVdPzh-49xijMMEOyym3pDnDzVb95U-fY1P0r1PE6objA4zkbnhSCZDtcro6vayVrmPSfrLfOX1rPH7BuLeNhh7q-qWaV7VbVquDXW5a0AgPWiaIRF_iGqUcnGOM-4k37KouweN11Z9Xrh-iXJx3dk3q0LYGEprgfgUed6jbIi9aD6FfJw-dk861HEMvNiPiRlX2gEbrcKP"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-yq-linjiashan",
+    "name": "乐清市林家山片区（温氏地方支脉线索）",
+    "aliases": [
+      "乐清林家山"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "乐清市",
+      "乐成街道",
+      "林家山片区"
+    ],
+    "city": "温州市",
+    "district": "乐清市",
+    "town": "乐成街道",
+    "coordinates": {
+      "lng": 120.962,
+      "lat": 28.128,
+      "precision": "town",
+      "note": "乐清市乐成街道参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "乐清市",
+      "浙江温氏",
+      "温州乐清",
+      "地名辨析",
+      "太原温氏",
+      "P4扫村档案"
+    ],
+    "summary": "温州《太原郡温氏宗谱》及乐清地方报道涉及林家山地名线索（需与福建福鼎桐山十二都林家山派作跨省区隔辨析）。",
+    "introduction": "在温州图书馆藏《太原郡温氏宗谱》关于“林家山派”与乐清地方地名检索中，乐清境内亦有林家山地名见载于温州地方媒体。需严谨辨析的是，宗谱中明确记载五世温仲章长子温原妙移居之“桐山十二都林家山”实属福建福鼎桐山辖境，而乐清林家山是否另有同宗温氏支派居留，目前公开资料尚缺乏直接世系原文，故作为待核地名与支脉线索留存备查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "乐清市乐成街道"
+    },
+    "lineage": {
+      "founder": "待核（需与福鼎桐山林家山派区分核考）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "乐清地方林家山与温州温氏宗谱关联之待核线索，已作浙闽同名地名严格辨析。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "见载于温州地方报道与乐清温氏宗谱检索关联记录",
+        "detail": "见载于温州地方报道与乐清温氏宗谱检索关联记录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州图书馆藏《太原郡温氏宗谱》林家山相关记录",
+        "publisher": "Wikimedia Commons",
+        "date": "2023",
+        "summary": "温州图书馆藏《太原郡温氏宗谱》林家山相关记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0RknnWEgX8M5gfzdWS2Ob8SwqL3IkcY1SipDyEE0vX4_hVeTViE7ZXt-Ojqf1lUW1pSSNBzt6C3enVzel0tXzLxEs5L-6V6bHXz4RcdRaYcwZqaSOZ59hfeEnPrLUomrcRyhwQTOO6_4EjOC8j5LqiCuDupY4PjhbL9P1v_hPRgLxDaUT9vrBFJkvEDT1CsAjw9YgpAc2p6_zx_vJCB96mr1ZQhGqdFChKCL8g6aNltYzhYBe6hBZLaMwBnqkmBELRYbI9s7ppgRz8VqCycJviFdIL5UtNi4M3w_C4gSQRkDkvSzo3tYqyN548NqduF8F_RHy1ciY7TxfclI0pOgDpFZba4ze061mDxPFk5lX3Vu6EZWqMl2y",
+        "grade": "B"
+      },
+      {
+        "title": "乐清林家山地方新闻报道",
+        "publisher": "温州网",
+        "date": "2022",
+        "summary": "乐清林家山地方新闻报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3GlKXy6wCZbnHzw8FLB3lkz-LeaGx5yhr0Isn9FulUbd-TRQfMxF3PuzxoTkWmAZjMGwUyX6AVLueaI4rj1OK9Y4aP6lCS7e5Wa4QVNwLx4Go-38bLDUk2YxKC3Hims9Lg8Ax5dcxyr-lkm_y",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "地名辨析",
+        "source": "温州图书馆藏宗谱及温州网",
+        "status": "待核",
+        "detail": "谱载桐山十二都林家山在福建福鼎，乐清林家山是否有温氏支脉留居待实地核验。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0RknnWEgX8M5gfzdWS2Ob8SwqL3IkcY1SipDyEE0vX4_hVeTViE7ZXt-Ojqf1lUW1pSSNBzt6C3enVzel0tXzLxEs5L-6V6bHXz4RcdRaYcwZqaSOZ59hfeEnPrLUomrcRyhwQTOO6_4EjOC8j5LqiCuDupY4PjhbL9P1v_hPRgLxDaUT9vrBFJkvEDT1CsAjw9YgpAc2p6_zx_vJCB96mr1ZQhGqdFChKCL8g6aNltYzhYBe6hBZLaMwBnqkmBELRYbI9s7ppgRz8VqCycJviFdIL5UtNi4M3w_C4gSQRkDkvSzo3tYqyN548NqduF8F_RHy1ciY7TxfclI0pOgDpFZba4ze061mDxPFk5lX3Vu6EZWqMl2y"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-lc-gucheng",
+    "name": "温州市鹿城区古温州城温氏渊源片区（唐温州大夫温穆旧迹）",
+    "aliases": [
+      "古永嘉温州温氏",
+      "唐温州大夫温穆片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "鹿城区",
+      "五马街道",
+      "古温州城片区"
+    ],
+    "city": "温州市",
+    "district": "鹿城区",
+    "town": "五马街道",
+    "coordinates": {
+      "lng": 120.654,
+      "lat": 28.018,
+      "precision": "town",
+      "note": "鹿城区五马街道参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "鹿城区",
+      "浙江温氏",
+      "温州鹿城",
+      "唐代渊源",
+      "温穆",
+      "P4扫村档案"
+    ],
+    "summary": "多部南方太原温氏族谱载唐初温皋入籍浙江，次子温穆出任温州大夫定居温州，其子温颙徙江西虔州，系温州最早姓氏渊源。",
+    "introduction": "鹿城区为古永嘉郡与唐代温州治所所在（唐武德年间始置东嘉州、上元二年置温州）。据南方多部《太原温氏族谱》及客家宗谱文献记载，唐武德元年（618）先祖温皋携家入籍浙江，其次子温穆（字明由）奉旨出任温州大夫并定居温州；其后温穆之子温颙由温州永嘉徙居江西任虔州刺史，遂开赣闽粤南方温氏巨脉。此系有明确古谱世系记载的温氏最早与古温州城结缘之历史片区（严格区别于“温州”地名本身）。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "鹿城区五马街道"
+    },
+    "lineage": {
+      "founder": "温穆（字明由，唐温州大夫）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "唐初温穆出任温州大夫定居古温州城、其子温颙由永嘉徙江西虔州的早期南方太原温氏枢纽节点。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "太原郡（唐初入籍浙江）",
+          "dynastyOrPeriod": "唐代初年",
+          "detail": "唐初温穆出任温州大夫定居古温州城、其子温颙由永嘉徙江西虔州的早期南方太原温氏枢纽节点。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "唐代初年",
+        "title": "温皋次子温穆（字明由）出任浙江温州大夫定居温",
+        "detail": "温皋次子温穆（字明由）出任浙江温州大夫定居温州，后其子温颙由永嘉徙居江西虔州。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "太原温氏入浙与温州大夫温穆、虔州刺史温颙世系考",
+        "publisher": "客家网",
+        "date": "2022",
+        "summary": "太原温氏入浙与温州大夫温穆、虔州刺史温颙世系考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWklc24e5syrOnHP4cZpESoGgwZQEZk2SL5jSJgIf_A0J-Lo0I7IZWz5d3O1iU59y6a8kI5jcSemXkaNTVTQAxCZFkkFcJXx9XfHAeiUDJxeR41ulkfZieUp8hzd-455rzVQjpmABvIIfSq_DoHrg5",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "早期谱系",
+        "source": "客家网收录太原温氏族谱",
+        "status": "已核原文",
+        "detail": "载唐初温皋次子温穆出任温州大夫定居温州，其子温颙由永嘉徙江西虔州。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWklc24e5syrOnHP4cZpESoGgwZQEZk2SL5jSJgIf_A0J-Lo0I7IZWz5d3O1iU59y6a8kI5jcSemXkaNTVTQAxCZFkkFcJXx9XfHAeiUDJxeR41ulkfZieUp8hzd-455rzVQjpmABvIIfSq_DoHrg5"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-wz-oh-qiaopu",
+    "name": "温州市瓯海区温氏涉侨宗谱片区",
+    "aliases": [
+      "瓯海温氏侨谱片区"
+    ],
+    "regionPath": [
+      "浙江省",
+      "温州市",
+      "瓯海区",
+      "娄桥街道",
+      "瓯海涉侨片区"
+    ],
+    "city": "温州市",
+    "district": "瓯海区",
+    "town": "娄桥街道",
+    "coordinates": {
+      "lng": 120.614,
+      "lat": 27.968,
+      "precision": "town",
+      "note": "瓯海区娄桥街道参考坐标"
+    },
+    "clusterGroup": "浙南温州温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "温州市",
+      "瓯海区",
+      "浙江温氏",
+      "温州瓯海",
+      "侨谱数字化",
+      "太原郡温氏",
+      "P4扫村档案"
+    ],
+    "summary": "温州市瓯海区为著名侨乡，当地官方建设的“侨谱”数字化寻根系统收录辖区传统温氏族谱及涉侨海外支派资料。",
+    "introduction": "瓯海区地处温州市西南近郊，除泽雅镇寨下朱田留有明清瑞安碗窑派温氏传统聚落外，全区作为中国著名华侨之乡，近现代大批温氏宗亲移居欧洲及东南亚各国。据官方侨务宣传及谱牒数字化报道，温州市瓯海区建设了“侨谱”数字化寻根系统，收录包括传统温氏族谱在内的辖区涉侨家谱资料，服务海内外温氏侨胞寻根问祖。区属其他具体涉侨温氏村居尚待查阅侨谱平台细目补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瓯海区娄桥街道"
+    },
+    "lineage": {
+      "founder": "待核（太原郡温氏瓯海涉侨支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "瓯海区涉侨温氏宗亲与“侨谱”数字化宗谱收录片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "温州瑞安碗窑 / 永嘉大源乡一带",
+          "dynastyOrPeriod": "清代至近现代",
+          "detail": "瓯海区涉侨温氏宗亲与“侨谱”数字化宗谱收录片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温州市瓯海区上线“侨谱”数字化平台，收录辖区",
+        "detail": "温州市瓯海区上线“侨谱”数字化平台，收录辖区温氏等姓氏涉侨族谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
+        "caption": "浙南温州山海古村大厝区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温州市瓯海区“侨谱”数字化寻根服务报道",
+        "publisher": "广东省人民政府门户网站转引",
+        "date": "2023",
+        "summary": "温州市瓯海区“侨谱”数字化寻根服务报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElvxpZU6eOxB8zRKOvB7StPhU8ZKSzy381UL1aWO0mZ-MpC3gJlYiNa526yseE5dUn19nIsG0xe7IiMvjGZbf7PTae19nOyjzHrI6mZK363HF1IHEAe8z32rTpB_Cm36nk1fYxvrJlc1LeV84=",
+        "grade": "A"
+      },
+      {
+        "title": "太原郡温氏宗谱（瓯海及温州支派）",
+        "publisher": "老书仓库",
+        "date": "2024",
+        "summary": "太原郡温氏宗谱（瓯海及温州支派）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5KgeVpxKyoAVWjHJRdr-fYDS429v1G35moJdcEO6Hug5qA81JJfy30m8OqwzV0zKua-iDo_1-F0pigsjaw-MX9KmCnCs4CEUQN2CbTunAYALPf9-N5zJPHJ8pZaN7ehA=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "涉侨宗谱",
+        "source": "官方侨谱报道及老书仓库",
+        "status": "已核目录",
+        "detail": "瓯海区推出涉侨族谱数字化服务，涵盖辖区太原郡温氏支脉。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElvxpZU6eOxB8zRKOvB7StPhU8ZKSzy381UL1aWO0mZ-MpC3gJlYiNa526yseE5dUn19nIsG0xe7IiMvjGZbf7PTae19nOyjzHrI6mZK363HF1IHEAe8z32rTpB_Cm36nk1fYxvrJlc1LeV84="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

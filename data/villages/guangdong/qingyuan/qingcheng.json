@@ -1769,10 +1769,10 @@
     "district": "清城区",
     "town": "凤城街道",
     "coordinates": {
-      "lng": 113.048698,
-      "lat": 23.688976,
-      "precision": "county",
-      "note": "改归凤城街道，暂取区中心，待实测"
+      "lng": 113.03021,
+      "lat": 23.73506,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（凤城街道 · ID 8333999）"
     },
     "clusterGroup": "清城近郊旧志散居支脉",
     "dialectGroup": "广府民系",
@@ -1853,7 +1853,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-18",
     "findings": [
       {
         "item": "行政区划",
@@ -2087,10 +2087,10 @@
     "district": "清城区",
     "town": "龙塘镇",
     "coordinates": {
-      "lng": 113.048698,
-      "lat": 23.688976,
-      "precision": "county",
-      "note": "行政区中心示意，非村址"
+      "lng": 113.07,
+      "lat": 23.59889,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（龙塘镇 · ID 1802400）"
     },
     "clusterGroup": "待考",
     "dialectGroup": "待考",
@@ -2202,7 +2202,7 @@
         "status": "待查原页"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "verificationStatus": "partial",
     "auditGroup": "有温姓记载"
   },
@@ -2222,10 +2222,10 @@
     "district": "清城区",
     "town": "洲心街道",
     "coordinates": {
-      "lng": 113.048698,
-      "lat": 23.688976,
-      "precision": "county",
-      "note": "清城区参考中心，待实测"
+      "lng": 113.08537,
+      "lat": 23.6841,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（洲心街道 · ID 1784082）"
     },
     "clusterGroup": "待考",
     "dialectGroup": "待考",
@@ -2337,7 +2337,7 @@
         "status": "待查原页"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "verificationStatus": "partial",
     "auditGroup": "有温姓记载"
   }

@@ -16,10 +16,10 @@
     "district": "怀仁市",
     "town": "毛家皂镇",
     "coordinates": {
-      "lng": 113.186,
-      "lat": 39.776,
-      "precision": "town",
-      "note": "定位至朔州市怀仁市毛家皂镇温庄村片区乡镇级坐标。"
+      "lng": 113.26948,
+      "lat": 39.94063,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄 · ID 7511538）"
     },
     "clusterGroup": "山西朔州桑干河温姓线索",
     "dialectGroup": "待考",
@@ -96,7 +96,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-sz-yx-wenjiafang",
@@ -115,10 +115,10 @@
     "district": "应县",
     "town": "臧寨乡",
     "coordinates": {
-      "lng": 113.128,
-      "lat": 39.556,
-      "precision": "town",
-      "note": "定位至朔州市应县臧寨乡温家坊村片区乡镇级坐标。"
+      "lng": 113.12428,
+      "lat": 39.69082,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家坊 · ID 7515051）"
     },
     "clusterGroup": "山西朔州桑干河温姓线索",
     "dialectGroup": "待考",
@@ -195,6 +195,108 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-sz-sy-wenliang",
+    "name": "朔州市山阴县温氏故里（明永乐进士温良籍贯地）",
+    "aliases": [
+      "山阴温氏故里",
+      "明进士温良籍贯"
+    ],
+    "regionPath": [
+      "山西省",
+      "朔州市",
+      "山阴县",
+      "岱岳镇",
+      "古山阴县境"
+    ],
+    "city": "朔州市",
+    "district": "山阴县",
+    "town": "岱岳镇",
+    "coordinates": {
+      "lng": 112.82,
+      "lat": 39.53,
+      "precision": "town",
+      "note": "山阴县岱岳镇参考坐标"
+    },
+    "clusterGroup": "大同雁北长城边堡温氏带",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "山西省",
+      "朔州市",
+      "山阴县",
+      "山阴破零",
+      "明永乐十九年进士",
+      "温良籍贯",
+      "雁北朔州",
+      "P4扫村档案"
+    ],
+    "summary": "明永乐九年举人、永乐十九年进士、官至户部郎中之温良史载籍贯为山西山阴县，成为朔州市山阴县明初温氏科举望族存在的确凿正史人物线索。",
+    "introduction": "山阴县位于山西省朔州市中北部桑干河上游平川，东接应县（存臧寨乡温家坊村）、北邻怀仁市（存毛家皂镇温庄村）。据明代科举题名碑录及维基百科人物传略记载，明朝永乐九年（1411）乡试举人、永乐十九年（1421）辛丑科进士、历官户部郎中的名臣温良，即系山西大同府山阴县人。这一确凿的明初进士籍贯记录，填补了朔州市山阴县温氏历史档案空白，并与应县温家坊、怀仁温庄连成桑干河盆地雁北温氏分布链，温良具体原籍村落尚待进一步核查明清《山阴县志》补实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "山阴县岱岳镇"
+    },
+    "lineage": {
+      "founder": "温良（明永乐十九年进士，户部郎中，山西山阴人）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明永乐十九年进士温良系山西山阴县人，具体所居山阴旧村及后裔支脉待查旧志族谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西大同府山阴县",
+          "dynastyOrPeriod": "明初以前世居山阴",
+          "detail": "明永乐十九年进士温良系山西山阴县人，具体所居山阴旧村及后裔支脉待查旧志族谱核实。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐九年（1411）",
+        "title": "山西山阴人温良考中举人",
+        "detail": "山西山阴人温良考中举人。"
+      },
+      {
+        "period": "明永乐十九年（1421）",
+        "title": "温良登辛丑科进士第，后官至户部郎中",
+        "detail": "温良登辛丑科进士第，后官至户部郎中。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温良（明永乐十九年进士，山西山阴人）人物条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温良（明永乐十九年进士，山西山阴人）人物条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG83mtl9JPhGnCH69Dl1BW-HCVy-MSda_j93C9FnZflbwEeYYaUib0RogKx-5p6z3V1YDVGY3PMDN54_YrDtUYNzaaQ1CUupira-PIu4F_koD9katOFCEYpk5HxHFNC6KVnTX3zuxkqH4CWbTRknVOZoMf3JVV_KW1iWPDM6I0vyHY1ptc3_ZX8vDdJA-Sj",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "明代进士籍贯核实",
+        "source": "维基百科（明进士题名）",
+        "status": "已核原文",
+        "detail": "确证永乐十九年进士、户部郎中温良籍贯为山西山阴县。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG83mtl9JPhGnCH69Dl1BW-HCVy-MSda_j93C9FnZflbwEeYYaUib0RogKx-5p6z3V1YDVGY3PMDN54_YrDtUYNzaaQ1CUupira-PIu4F_koD9katOFCEYpk5HxHFNC6KVnTX3zuxkqH4CWbTRknVOZoMf3JVV_KW1iWPDM6I0vyHY1ptc3_ZX8vDdJA-Sj"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

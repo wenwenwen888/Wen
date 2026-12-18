@@ -111,5 +111,578 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-tp-tp-defen",
+    "name": "台北市泉州安溪林边乡温德份派下聚落",
+    "aliases": [
+      "臺北市安溪溫德份派下",
+      "臺北安溪溫氏族譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台北市",
+      "台北市",
+      "台北市区",
+      "台北安溪温德份派下"
+    ],
+    "city": "台北市",
+    "district": "台北市",
+    "town": "台北市区",
+    "coordinates": {
+      "lng": 121.5654,
+      "lat": 25.033,
+      "precision": "town",
+      "note": "台湾省台北市参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "台北市",
+      "泉州安溪温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国74年《温氏族谱》著录，台北市聚居有原籍福建泉州府安溪县林边乡、始祖温德份派下之闽南温氏支系，在台传衍八世代。",
+    "introduction": "台北盆地清代以来为福建泉州安溪移民重镇，除现有建档的天津宜兴埠《温氏世系图》外，台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0017016，美国犹他家谱学会编号1411465）藏有民国74年（1985）由温宏裕提供、赵振绩面访之《温氏族谱》，明确载明本支原籍福建省泉州府安溪县林边乡，始祖为温德份，在台北延续八世代。该谱补齐了大台北地区早期闽南泉州安溪温氏渡台聚居的重要谱系脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "台北市台北市区"
+    },
+    "lineage": {
+      "founder": "温德份",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "福建泉州安溪林边乡迁台台北支脉，传衍八世，属闽南泉属温氏。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省泉州府安溪县林边乡",
+          "dynastyOrPeriod": "清代（至1985年已传八世代）",
+          "detail": "福建泉州安溪林边乡迁台台北支脉，传衍八世，属闽南泉属温氏。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年（民国74年）",
+        "title": "赵振绩面访温宏裕编录《温氏族谱》，微缩入藏台",
+        "detail": "赵振绩面访温宏裕编录《温氏族谱》，微缩入藏台湾国家图书馆（nclfamily0017016）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0017016，台北市泉州安溪温德份派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0017016，台北市泉州安溪温德份派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=f327955dd91647c4b8706475e90ea5c5fDI4MDY30.l3qhutJvDfcCol_e8EWRYgS2nVpH69BXXmgvd8thH6s_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "台北泉州安溪温氏族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0017016明载始祖温德份、原籍泉州府安溪县林边乡、8世代、包含地区台北市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=f327955dd91647c4b8706475e90ea5c5fDI4MDY30.l3qhutJvDfcCol_e8EWRYgS2nVpH69BXXmgvd8thH6s_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tp-tp-tailun",
+    "name": "台北市广东长乐水口寨本务楼太原堂温太纶派下聚落",
+    "aliases": [
+      "臺北市五華水口寨本務樓太原堂溫氏",
+      "溫桓正太原堂溫氏祖譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台北市",
+      "台北市",
+      "台北市区",
+      "台北长乐本务楼太原堂温氏"
+    ],
+    "city": "台北市",
+    "district": "台北市",
+    "town": "台北市区",
+    "coordinates": {
+      "lng": 121.5335,
+      "lat": 25.0418,
+      "precision": "town",
+      "note": "台湾省台北市中正—大安片区参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "台北市",
+      "长乐五华温氏",
+      "太原堂",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏《太原堂温氏祖谱》著录，台北市聚居有原籍广东长乐县（今五华县）水口寨本务楼太原堂、始祖温太纶派下之粤东客籍温氏。",
+    "introduction": "广东长乐县（今梅州市五华县）系岭南客家温氏重要发祥祖地之一。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0016940）典藏之温桓正编《太原堂温氏祖谱》著录，本支原籍广东省顶斜长乐县水口寨本务楼太原堂，尊温太纶为始祖，经赵振绩面访调查录存于台北市。该谱清晰保存了五华水口寨本务楼太原堂温氏东渡台北的原始堂号与楼居祖籍信息。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "台北市台北市区"
+    },
+    "lineage": {
+      "founder": "温太纶",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东五华水口寨本务楼太原堂温太纶派下移居台北支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省长乐县（今五华县）水口寨本务楼太原堂",
+          "dynastyOrPeriod": "近现代延续",
+          "detail": "广东五华水口寨本务楼太原堂温太纶派下移居台北支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年（民国74年）",
+        "title": "温桓正编《太原堂温氏祖谱》经面访微缩入藏台湾",
+        "detail": "温桓正编《太原堂温氏祖谱》经面访微缩入藏台湾国家图书馆（nclfamily0016940）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《太原堂温氏祖谱》（nclfamily0016940，长乐水口寨本务楼太原堂）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《太原堂温氏祖谱》（nclfamily0016940，长乐水口寨本务楼太原堂）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=525d9adf6a8b48888692a6cdb0e210cdfDI3OTkx0.IudoPtoNskVlcTyHKI7HBlZSe8VCMrO85wP9zHcpIIU_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "台北长乐本务楼太原堂祖谱",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0016940明载编者温桓正、始祖温太纶、原籍广东长乐县水口寨本务楼太原堂、台北市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=525d9adf6a8b48888692a6cdb0e210cdfDI3OTkx0.IudoPtoNskVlcTyHKI7HBlZSe8VCMrO85wP9zHcpIIU_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tp-tp-fuchu",
+    "name": "台北市广东梅县丙村镇温复出派下聚落",
+    "aliases": [
+      "臺北市梅縣丙村鎮溫復出派下",
+      "溫維經藏溫氏家譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台北市",
+      "台北市",
+      "台北市区",
+      "台北梅县丙村温复出派下"
+    ],
+    "city": "台北市",
+    "district": "台北市",
+    "town": "台北市区",
+    "coordinates": {
+      "lng": 121.5435,
+      "lat": 25.0265,
+      "precision": "town",
+      "note": "台湾省台北市大安—松山片区参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "台北市",
+      "梅县丙村温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国75年温维经提供《温氏家谱》著录，原籍广东梅县丙村镇二十二世温复出（见心）派下支系迁居台北市，延续至二十七世代。",
+    "introduction": "梅县丙村镇地处广东梅江下游，为嘉应州客家温氏重要发源古镇。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0019587，美国犹他家谱学会编号1609861）收录之民国75年（1986）《温氏家谱》著录，本谱由温维经提供、赵振绩面访，明载原籍广东省梅县丙村镇，尊始祖温复出（号见心），记载第22至27世代世系，定居于台北市，与安溪温德份支、五华温太纶支共同展现大台北都会多元温氏宗族图谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "台北市台北市区"
+    },
+    "lineage": {
+      "founder": "温复出（见心，22世起录）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东梅县丙村镇温复出派下迁居台北支脉，1986年由温维经提供家谱微缩存世。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅县丙村镇",
+          "dynastyOrPeriod": "近现代（22至27世代）",
+          "detail": "广东梅县丙村镇温复出派下迁居台北支脉，1986年由温维经提供家谱微缩存世。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1986年（民国75年）",
+        "title": "赵振绩面访温维经微缩梅县丙村镇《温氏家谱》入",
+        "detail": "赵振绩面访温维经微缩梅县丙村镇《温氏家谱》入藏台湾国家图书馆（nclfamily0019587）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏家谱》（nclfamily0019587，台北市梅县丙村温复出派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1986",
+        "summary": "台湾地区家谱联合目录：《温氏家谱》（nclfamily0019587，台北市梅县丙村温复出派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=edcdc3cd6a4746fe827051e4505d048efDMwNjM40.4rsTgy7TfVCOtZBUCJSQ4lN9g_qJp99yDJkHcPXcgKM_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "台北梅县丙村温氏家谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0019587明载始祖温复出（见心）、原籍广东梅县丙村镇、22~27世代、包含地区台北市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=edcdc3cd6a4746fe827051e4505d048efDMwNjM40.4rsTgy7TfVCOtZBUCJSQ4lN9g_qJp99yDJkHcPXcgKM_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tp-tp-junyou",
+    "name": "台北市广东松源十八世温俊佑派下聚落",
+    "aliases": [
+      "臺北市松源溫俊佑派下",
+      "臺北溫氏祖譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台北市",
+      "台北市",
+      "台北市区",
+      "台北松源温俊佑派下"
+    ],
+    "city": "台北市",
+    "district": "台北市",
+    "town": "台北市区",
+    "coordinates": {
+      "lng": 121.5525,
+      "lat": 25.0525,
+      "precision": "town",
+      "note": "台湾省台北市松山区参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "台北市",
+      "梅县松源温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国73年《温氏祖谱》（nclfamily0028575）著录，原籍广东松源十八世祖温俊佑派下聚居台北市，自十八世延续至二十五世共八代传承。",
+    "introduction": "广东梅县松源镇为岭南温氏六郎公发祥地，其裔孙遍布台湾桃竹苗、高屏及大台北地区。据台湾国家图书馆“台湾地区家谱联合目录数据库”（美国犹他家谱学会编号1407305）收录之民国73年（1984）温源凤提供《温氏祖谱》著录，本支原籍广东松源，尊第18世祖温俊佑为始祖，谱记第18至25世代共八代世系，由赵振绩面访编录于台北市，成为松源温氏在大台北都会延续宗脉的又一实证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "台北市台北市区"
+    },
+    "lineage": {
+      "founder": "温俊佑（18世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东梅县松源镇十八世温俊佑派下台北支脉，连绵八代。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅县松源镇",
+          "dynastyOrPeriod": "清代至民国（18至25世代）",
+          "detail": "广东梅县松源镇十八世温俊佑派下台北支脉，连绵八代。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1984年9月（民国73年）",
+        "title": "赵振绩面访温源凤微缩广东松源《温氏祖谱》入藏",
+        "detail": "赵振绩面访温源凤微缩广东松源《温氏祖谱》入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏祖谱》（台北市广东松源温俊佑派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1984",
+        "summary": "台湾地区家谱联合目录：《温氏祖谱》（台北市广东松源温俊佑派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=aa5d5bd5522a4c6488ebe534f6a73fe2fDM5NjY40.GjwA0KpFcd8ocl1WlJ_Jt_1QF58ph9Vad7GYrcfOUv8_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "台北广东松源温俊佑祖谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "国图目录载始祖温俊佑（18世祖）、原籍广东松源、18~25世代、包含地区台北市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=aa5d5bd5522a4c6488ebe534f6a73fe2fDM5NjY40.GjwA0KpFcd8ocl1WlJ_Jt_1QF58ph9Vad7GYrcfOUv8_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tp-ss-daokai",
+    "name": "台北市松山区道开公派下陆丰温氏聚落",
+    "aliases": [
+      "臺北市松山區溫道開派下",
+      "松山溫家族譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台北市",
+      "松山区",
+      "松山区",
+      "松山道开公派下温氏"
+    ],
+    "city": "台北市",
+    "district": "松山区",
+    "town": "松山区",
+    "coordinates": {
+      "lng": 121.5605,
+      "lat": 25.05,
+      "precision": "town",
+      "note": "台湾省台北市松山区区治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "台北市",
+      "松山区",
+      "陆丰温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏《温家族谱2》著录，原籍广东惠州陆丰县吉溪乡柏树甲横岭阁十九世来台祖温道开派下后裔，北迁定居台北市松山区并与花莲吉安支脉同谱。",
+    "introduction": "台北市松山区古称锡口，日治至战后迅速发展为台北东区重要商住城区，吸纳了大批桃竹苗客籍宗亲北上立业。据台湾国家图书馆“台湾地区家谱联合目录数据库”典藏之《温家族谱2》（编号035，源自美国犹他家谱学会微缩资料）明确著录：本支原籍广东省惠州府陆丰县吉溪乡柏树甲横岭阁，上溯9世祖温乃恭、10世祖温坦元及19世来台祖温道开，包含地区并列“台北市松山区”与花莲县吉安乡，记录了陆丰横岭阁温氏由桃竹苗向首善之区台北松山与东台湾花莲双向分迁的完整轨迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "松山区松山区"
+    },
+    "lineage": {
+      "founder": "温道开（19世来台祖，上溯9世温乃恭、10世温坦元）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东陆丰横岭阁温道开派下北迁台北市松山区之都会客属分支。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省惠州府陆丰县吉溪乡柏树甲横岭阁",
+          "dynastyOrPeriod": "清代渡台、战后北迁台北松山区",
+          "detail": "广东陆丰横岭阁温道开派下北迁台北市松山区之都会客属分支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国时期",
+        "title": "编录《温家族谱2》，记陆丰横岭阁道开公派下分",
+        "detail": "编录《温家族谱2》，记陆丰横岭阁道开公派下分居台北市松山区与花莲吉安乡。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温家族谱2》（台北市松山区温道开派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1979",
+        "summary": "台湾地区家谱联合目录：《温家族谱2》（台北市松山区温道开派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=739807ec739d4a2eb8c56a17f1c393d9fDMxNDk10.W3VvTJdj9CJXUo0ei9WsXjptIJHohv4hFhiThq3mIdM_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "台北松山区温氏族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "国图目录载9世温乃恭、10世温坦元、19世来台祖温道开，原籍陆丰横岭阁，包含地区台北市松山区。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=739807ec739d4a2eb8c56a17f1c393d9fDMxNDk10.W3VvTJdj9CJXUo0ei9WsXjptIJHohv4hFhiThq3mIdM_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-tp-wh-wanda",
+    "name": "台北市万华区万大路温氏宗亲聚落（杨梅支北迁脉络）",
+    "aliases": [
+      "臺北市萬華區萬大路溫氏",
+      "溫涂慈順功德榜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "台北市",
+      "万华区",
+      "万大路片区",
+      "万华万大路温氏"
+    ],
+    "city": "台北市",
+    "district": "万华区",
+    "town": "万大路片区",
+    "coordinates": {
+      "lng": 121.4988,
+      "lat": 25.0252,
+      "precision": "exact",
+      "note": "台湾省台北市万华区万大路423巷片区参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "台北市",
+      "万华区",
+      "桃园北迁",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏《温涂慈顺功德榜》（nclfamily0023223）著录，桃园杨梅温氏裔孙北迁定居台北市万华区万大路423巷一带，维系客属传统功德榜祭祀仪轨。",
+    "introduction": "万华区（古艋舺、加蚋仔）为台北市西区最早开发的传统城区之一，战后亦汇集不少来自桃园杨梅等地的客籍家庭。据台湾国家图书馆“台湾地区家谱联合目录数据库”（编号054，源自美国犹他家谱学会台湾家谱微缩资料）收录之《温涂慈顺功德榜》著录，该宗族文献明载包含地区为杨梅，而族人居址登记为“台湾省台北市万大路423巷”（今台北市万华区），为桃园杨梅温氏战后北迁台北万华并延续客家功德榜礼俗的具象微观实录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "万华区万大路片区"
+    },
+    "lineage": {
+      "founder": "待核（杨梅温氏北迁台北万华支系）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "桃园杨梅客属温氏北迁定居台北市万华区万大路一带的宗族延伸节点。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "桃园市杨梅区（客属温氏）",
+          "dynastyOrPeriod": "战后北迁定居",
+          "detail": "桃园杨梅客属温氏北迁定居台北市万华区万大路一带的宗族延伸节点。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1982年（民国71年）",
+        "title": "《温涂慈顺功德榜》经面访微缩入藏台湾国家图书",
+        "detail": "《温涂慈顺功德榜》经面访微缩入藏台湾国家图书馆台湾家谱联合目录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温涂慈顺功德榜》（载台北市万大路423巷、杨梅温氏）",
+        "publisher": "台湾国家图书馆",
+        "date": "1982",
+        "summary": "台湾地区家谱联合目录：《温涂慈顺功德榜》（载台北市万大路423巷、杨梅温氏）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=b4b267130d3744d08a714b2b3913c1d5fDM0MjY50.Yi8ZYAv8_tW_bXbE5OFN4GywTzGoU0uY57FjVtURDB8_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "万华万大路温氏功德榜核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "国图目录载《温涂慈顺功德榜》，记居址台北市万大路423巷，并关联杨梅温氏。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=b4b267130d3744d08a714b2b3913c1d5fDM0MjY50.Yi8ZYAv8_tW_bXbE5OFN4GywTzGoU0uY57FjVtURDB8_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

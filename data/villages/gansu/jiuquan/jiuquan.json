@@ -234,10 +234,10 @@
     "district": "敦煌市",
     "town": "七里镇（古龙勒/沙州片区）",
     "coordinates": {
-      "lng": 94.662,
-      "lat": 40.142,
-      "precision": "county",
-      "note": "甘肃省酒泉市敦煌市古沙州敦煌郡乡里（历史文献温姓活动片区示意点），请勿用于精确导航。"
+      "lng": 94.60882,
+      "lat": 40.11512,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（七里镇 · ID 1529261）"
     },
     "clusterGroup": "河西走廊温氏群落",
     "dialectGroup": "待考",
@@ -317,7 +317,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gs-p3-jq-dh-sl.jpg",
@@ -326,5 +326,187 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "gs-p4-jq-dh-wenjiawan",
+    "name": "敦煌市转渠口镇阶州村温家湾",
+    "aliases": [
+      "温家湾"
+    ],
+    "regionPath": [
+      "甘肃省",
+      "酒泉市",
+      "敦煌市",
+      "转渠口镇",
+      "温家湾（阶州村）"
+    ],
+    "city": "酒泉市",
+    "district": "敦煌市",
+    "town": "转渠口镇",
+    "coordinates": {
+      "lng": 94.774445,
+      "lat": 40.297222,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "酒泉市",
+      "敦煌市",
+      "秦陇温氏",
+      "甘肃",
+      "酒泉",
+      "敦煌新实村",
+      "河西绿洲"
+    ],
+    "summary": "位于甘肃省酒泉市敦煌市转渠口镇，据民政部国家地名信息库记载，因温姓人家在此居住，故名温家湾，后把在其周边居住形成的乡村小聚落称为温家湾，为当地有据可查的温姓聚落。",
+    "introduction": "敦煌市转渠口镇阶州村温家湾地处甘肃省酒泉市敦煌市转渠口镇（东经94.7744°、北纬40.2972°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家湾”（地名代码62098210422200000082，地名类别：农村居民点）。据地名库原文记载，因温姓人家在此居住，故名温家湾，后把在其周边居住形成的乡村小聚落称为温家湾。历史沿革方面，1958年属于敦煌人民公社红敦大队石槽生产队；1961年属转渠口人民公社石槽、西沙门两个大队；1965年归为石槽大队；1966年划归向阳大队；1969年又归石槽大队；1970年经公社管理委员会统一规划陆续修建、改建、逐步扩大，形成了现在的居民点；1983年3月撤大队设村，归石槽村；2007年9月，石槽村撤村并入阶州村，最终归阶州村。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "敦煌市转渠口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃酒泉敦煌市本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，1958年属于敦煌人民",
+        "detail": "据国家地名信息库记载，1958年属于敦煌人民公社红敦大队石槽生产队；1961年属转渠口人民公社石槽、西沙门两个大队；1965年归为石槽大队；1966年划归向阳大队；1969年又归石槽大队；19。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62098210422200000082），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省酒泉市敦煌市温家湾（代码62098210422200000082）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省酒泉市敦煌市温家湾（代码62098210422200000082）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=f9367c6241455951c465d2d7c7a380b1&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因温姓人家在此居住，故名温家湾，后把在其周边居住形成的乡村小聚落称为温家湾。；地名来历：以湾为名。；历史沿革：1958年属于敦煌人民公社红敦大队石槽生产队；1961年属转渠口人民公社石槽、西沙门两个大队；1965年归为石槽大队；1966年划归向阳大队；1969年又归石槽大队；1970年经公社管理委员会统一规划陆续修建、改建、逐步扩大，形成了现在的居民点；1983年3月撤大队设村，归石槽村；2007年9月，石槽村撤村并入阶州村，最终归阶州村。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=f9367c6241455951c465d2d7c7a380b1&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-jq-sb-wenjiatai",
+    "name": "肃北县党城湾镇温家台",
+    "regionPath": [
+      "甘肃省",
+      "酒泉市",
+      "肃北蒙古族自治县",
+      "党城湾镇",
+      "温家台"
+    ],
+    "city": "酒泉市",
+    "district": "肃北蒙古族自治县",
+    "town": "党城湾镇",
+    "coordinates": {
+      "lng": 94.8045,
+      "lat": 39.6108,
+      "precision": "exact",
+      "note": "GeoNames ID 10484931 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "酒泉市",
+      "肃北蒙古族自治县",
+      "秦陇温氏",
+      "甘肃",
+      "酒泉",
+      "肃北破零",
+      "党河上游"
+    ],
+    "summary": "位于酒泉市肃北蒙古族自治县党城湾镇党河上游谷地，GeoNames收录自然地名居民点“温家台”及实测坐标，填补肃北县空白。",
+    "introduction": "温家台位于甘肃省酒泉市肃北蒙古族自治县党城湾镇党河上游片区（东经94.8045°、北纬39.6108°），北通敦煌转渠口镇温家湾。GeoNames地理实体库（ID 10484931）收录其居民点名称“温家台”（Wenjiatai），地处祁连山西端山前绿洲带。该地名填补了肃北县温姓聚落线索空白，具体温姓在此农垦或牧居的历史年代尚待地方档案与田野核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "肃北蒙古族自治县党城湾镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃酒泉肃北蒙古族自治县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于GeoNames地理实体库（ID 10",
+        "detail": "收录于GeoNames地理实体库（ID 10484931），定位于酒泉市肃北县党城湾镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Wenjiatai（肃北县温家台，ID 10484931）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiatai（肃北县温家台，ID 10484931）",
+        "url": "https://www.geonames.org/10484931/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "GeoNames 聚落定位核验",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 10484931 收录酒泉市肃北蒙古族自治县党城湾镇温家台（94.8045, 39.6108）。",
+        "url": "https://www.geonames.org/10484931/"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

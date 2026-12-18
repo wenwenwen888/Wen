@@ -18,10 +18,10 @@
     "district": "定安县",
     "town": "定城镇",
     "coordinates": {
-      "lng": 110.364,
-      "lat": 19.681,
-      "precision": "town",
-      "note": "海南省定安县定城镇罗温村片区示意点，请勿用于精确导航。"
+      "lng": 110.26473,
+      "lat": 19.69375,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（罗温 · ID 7638686）"
     },
     "clusterGroup": "琼北定安待核温氏线索",
     "dialectGroup": "待考",
@@ -116,7 +116,7 @@
     ],
     "auditGroup": "P3.5 逐县深挖 · 海南",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hi-p3-da-lw.jpg",

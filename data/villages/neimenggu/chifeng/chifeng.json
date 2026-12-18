@@ -603,5 +603,526 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "nm-p4-cf-wnt-wenjiagou",
+    "name": "赤峰市翁牛特旗五分地镇温家沟",
+    "aliases": [
+      "温家沟",
+      "翁牛特温家沟"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "赤峰市",
+      "翁牛特旗",
+      "五分地镇",
+      "温家沟"
+    ],
+    "city": "赤峰市",
+    "district": "翁牛特旗",
+    "town": "五分地镇",
+    "coordinates": {
+      "lng": 118.80589,
+      "lat": 43.038986,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（赤峰市翁牛特旗五分地镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "赤峰市",
+      "翁牛特旗",
+      "热河蒙东温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区赤峰市翁牛特旗西南部五分地镇西拉木伦河南岸丘陵带，实现翁牛特旗温氏村落档案破零。",
+    "introduction": "温家沟坐落于内蒙古自治区赤峰市翁牛特旗五分地镇境内，南接赤峰松山区，地处大兴安岭南段余脉向科尔沁沙地过渡的浅山河谷。翁牛特旗清代隶属昭乌达盟，乾隆以后大批冀鲁及山西移民出热河口外垦殖定居，“五分地”亦为典型清代丈量地亩之农垦地名。本村已获 OpenStreetMap 精确标绘（node/8333158151），补齐赤峰市翁牛特旗空白，具体开基来源与族谱待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "翁牛特旗五分地镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区赤峰市翁牛特旗五分地镇管辖范围",
+        "detail": "属内蒙古自治区赤峰市翁牛特旗五分地镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "五分地镇政区概况（内蒙古自治区赤峰市翁牛特旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "五分地镇政区概况（内蒙古自治区赤峰市翁牛特旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%88%86%E5%9C%B0%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：翁牛特旗温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：翁牛特旗温家沟",
+        "url": "https://www.openstreetmap.org/node/8333158151",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于内蒙古自治区赤峰市翁牛特旗五分地镇一带，经纬度 (118.80589, 43.038986)。",
+        "url": "https://www.openstreetmap.org/node/8333158151"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-cf-ah-wenjiawopu",
+    "name": "赤峰市敖汉旗牛古吐镇温家窝铺",
+    "aliases": [
+      "温家窝铺",
+      "敖汉温家窝铺"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "赤峰市",
+      "敖汉旗",
+      "牛古吐镇",
+      "温家窝铺"
+    ],
+    "city": "赤峰市",
+    "district": "敖汉旗",
+    "town": "牛古吐镇",
+    "coordinates": {
+      "lng": 120.321128,
+      "lat": 42.468825,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（赤峰市敖汉旗牛古吐镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "赤峰市",
+      "敖汉旗",
+      "热河蒙东温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区赤峰市敖汉旗中部牛古吐镇老哈河与教来河分水丘陵带，实现敖汉旗温氏村落档案破零。",
+    "introduction": "温家窝铺坐落于内蒙古自治区赤峰市敖汉旗牛古吐镇（2018年撤乡设镇）境内，南邻辽西朝阳北票，东接通辽奈曼旗。敖汉旗清代属昭乌达盟，乾隆至光绪年间冀鲁与辽西移民大量北上垦荒，留下众多“某家窝铺”村屯。本村由 OpenStreetMap 精确标绘定位（node/8430847447），填补赤峰市敖汉旗空白，其具体迁入年代与宗亲源流尚待地方志与宗谱核证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "敖汉旗牛古吐镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家窝铺”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区赤峰市敖汉旗牛古吐镇管辖范围",
+        "detail": "属内蒙古自治区赤峰市敖汉旗牛古吐镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "牛古吐镇政区概况（内蒙古自治区赤峰市敖汉旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "牛古吐镇政区概况（内蒙古自治区赤峰市敖汉旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E5%8F%A4%E5%90%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：敖汉旗温家窝铺",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：敖汉旗温家窝铺",
+        "url": "https://www.openstreetmap.org/node/8430847447",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家窝铺”，位于内蒙古自治区赤峰市敖汉旗牛古吐镇一带，经纬度 (120.321128, 42.468825)。",
+        "url": "https://www.openstreetmap.org/node/8430847447"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-cf-kskt-wanheyong",
+    "name": "赤峰市克什克腾旗万合永镇温家营子",
+    "aliases": [
+      "温家营子",
+      "万合永温家营子"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "赤峰市",
+      "克什克腾旗",
+      "万合永镇",
+      "温家营子"
+    ],
+    "city": "赤峰市",
+    "district": "克什克腾旗",
+    "town": "万合永镇",
+    "coordinates": {
+      "lng": 117.944163,
+      "lat": 43.313743,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（克什克腾旗万合永镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "赤峰市",
+      "克什克腾旗",
+      "热河蒙东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区赤峰市克什克腾旗东南部万合永镇西拉木伦河谷农垦带，与既有同兴镇安乐村温营子分属不同乡镇。",
+    "introduction": "温家营子坐落于内蒙古自治区赤峰市克什克腾旗万合永镇境内，地处大兴安岭南麓西拉木伦河上游谷地。克什克腾旗历史上为蒙汉农牧交融重地，清末放垦后除同兴镇安乐村温营子外，万合永镇亦有本处温家营子独立见录于 OpenStreetMap（node/8421927603），且与北邻林西县新林镇温家营子隔河相望，呈现出西拉木伦河流域温氏营子连片拓居的清晰脉络，具体世系待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "克什克腾旗万合永镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家营子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区赤峰市克什克腾旗万合永镇管辖范",
+        "detail": "属内蒙古自治区赤峰市克什克腾旗万合永镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "万合永镇政区概况（内蒙古自治区赤峰市克什克腾旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "万合永镇政区概况（内蒙古自治区赤峰市克什克腾旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%90%88%E6%B0%B8%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：克什克腾旗温家营子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：克什克腾旗温家营子",
+        "url": "https://www.openstreetmap.org/node/8421927603",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家营子”，位于内蒙古自治区赤峰市克什克腾旗万合永镇一带，经纬度 (117.944163, 43.313743)。",
+        "url": "https://www.openstreetmap.org/node/8421927603"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-cf-nc-shangwenjia",
+    "name": "赤峰市宁城县右北平镇上温家营子",
+    "aliases": [
+      "上温家营子",
+      "下温家营子",
+      "右北平温家营子"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "赤峰市",
+      "宁城县",
+      "右北平镇",
+      "上温家营子"
+    ],
+    "city": "赤峰市",
+    "district": "宁城县",
+    "town": "右北平镇",
+    "coordinates": {
+      "lng": 118.798837,
+      "lat": 41.439967,
+      "precision": "exact",
+      "note": "OpenStreetMap 精确坐标（宁城县右北平镇上/下温家营子）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "赤峰市",
+      "宁城县",
+      "热河蒙东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区赤峰市宁城县西南部右北平镇，含相邻上温家营子与下温家营子两处自然村，与大城子镇、必斯营子镇温氏群落相呼应。",
+    "introduction": "上温家营子与东北侧约一公里半处的下温家营子，同位于内蒙古自治区赤峰市宁城县右北平镇（2018年由甸子镇更名）境内，西倚燕山七老图山脉，东临老哈河谷。宁城县古称辽中京大定府、清属平泉州与喀喇沁中旗，温姓聚落颇盛，已有大城子镇（山西祁县温家庄迁蒙支）与必斯营子镇温杖子村入档。本片区上、下温家营子由 OpenStreetMap 分别精确标绘（node/9464950915、node/9464949267），具体是否与大城子晋商移民支同源待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁城县右北平镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“上",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“上温家营子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区赤峰市宁城县右北平镇管辖范围",
+        "detail": "属内蒙古自治区赤峰市宁城县右北平镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "右北平镇政区概况（内蒙古自治区赤峰市宁城县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "右北平镇政区概况（内蒙古自治区赤峰市宁城县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8F%B3%E5%8C%97%E5%B9%B3%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：宁城县上温家营子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：宁城县上温家营子",
+        "url": "https://www.openstreetmap.org/node/9464950915",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 相邻自然村：下温家营子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 相邻自然村：下温家营子",
+        "url": "https://www.openstreetmap.org/node/9464949267",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“上温家营子”，位于内蒙古自治区赤峰市宁城县右北平镇一带，经纬度 (118.798837, 41.439967)。",
+        "url": "https://www.openstreetmap.org/node/9464950915"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-cf-nc-youbeiping",
+    "name": "赤峰市宁城县右北平镇温杖子",
+    "aliases": [
+      "温杖子",
+      "右北平温杖子"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "赤峰市",
+      "宁城县",
+      "右北平镇",
+      "温杖子"
+    ],
+    "city": "赤峰市",
+    "district": "宁城县",
+    "town": "右北平镇",
+    "coordinates": {
+      "lng": 118.861526,
+      "lat": 41.353035,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（宁城县右北平镇南部）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "赤峰市",
+      "宁城县",
+      "热河蒙东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区赤峰市宁城县右北平镇南部浅山区，距必斯营子镇温杖子村西北约六公里，距上温家营子南约十公里。",
+    "introduction": "温杖子坐落于内蒙古自治区赤峰市宁城县右北平镇南境山谷中，邻近辽蒙冀三省区交界走廊。在 OpenStreetMap 中，该村（node/9464949440）与东南侧必斯营子镇行政村温杖子村（node/9464949646）空间分离约六公里，分属不同乡镇。宁城南部“温杖子”“温家营子”呈带状相连，生动体现了清代热河口外温氏宗族沿老哈河支流梯次拓居的历史轨迹，具体支派待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁城县右北平镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温杖子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区赤峰市宁城县右北平镇管辖范围",
+        "detail": "属内蒙古自治区赤峰市宁城县右北平镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "右北平镇政区概况（内蒙古自治区赤峰市宁城县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "右北平镇政区概况（内蒙古自治区赤峰市宁城县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8F%B3%E5%8C%97%E5%B9%B3%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：宁城县温杖子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：宁城县温杖子",
+        "url": "https://www.openstreetmap.org/node/9464949440",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温杖子”，位于内蒙古自治区赤峰市宁城县右北平镇一带，经纬度 (118.861526, 41.353035)。",
+        "url": "https://www.openstreetmap.org/node/9464949440"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

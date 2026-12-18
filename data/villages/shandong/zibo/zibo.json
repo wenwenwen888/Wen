@@ -17,10 +17,10 @@
     "district": "临淄区",
     "town": "凤凰镇",
     "coordinates": {
-      "lng": 118.23,
-      "lat": 36.89,
-      "precision": "town",
-      "note": "淄博市临淄区凤凰镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 118.28306,
+      "lat": 36.87898,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12374491）"
     },
     "clusterGroup": "鲁中淄博温姓聚落线索",
     "dialectGroup": "待考",
@@ -82,7 +82,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-zb-gq-changjia-wenjia",
@@ -102,10 +102,10 @@
     "district": "高青县",
     "town": "常家镇",
     "coordinates": {
-      "lng": 117.915,
-      "lat": 37.248,
-      "precision": "town",
-      "note": "定位至淄博市高青县常家镇温家村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.97306,
+      "lat": 37.25167,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12346002）"
     },
     "clusterGroup": "山东淄博温姓分布",
     "dialectGroup": "待考",
@@ -183,6 +183,109 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-zb-gq-wenjiafang",
+    "name": "高青县青城镇温家坊村",
+    "aliases": [
+      "温坊村",
+      "青城温家坊"
+    ],
+    "regionPath": [
+      "山东省",
+      "淄博市",
+      "高青县",
+      "青城镇",
+      "温家坊村"
+    ],
+    "city": "淄博市",
+    "district": "高青县",
+    "town": "青城镇",
+    "coordinates": {
+      "lng": 117.63403,
+      "lat": 37.19763,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家坊村 · ID 12345784）"
+    },
+    "clusterGroup": "鲁北黄河沿岸温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "淄博市",
+      "高青县",
+      "鲁北温氏",
+      "淄博高青",
+      "千年古镇青城",
+      "P4扫村档案"
+    ],
+    "summary": "位于淄博市高青县西部千年古镇青城镇，俗称温坊村，系官方登记行政村，与县东常家镇温家村分属不同乡镇。",
+    "introduction": "温家坊村隶属山东省淄博市高青县青城镇，民间亦常简称为温坊村，坐落于黄河南岸历史古镇青城片区（原青城县治所在，与已有建档的高青县常家镇温家村分处县境东西两端）。青城镇明清时期商贸手工业发达，周边多以姓氏加“坊”命名聚落，温家坊村即反映早期温姓在古青城一带定居并兴办作坊的历史轨迹。目前该村行政建制已获维基百科与亿个村地名库核实，具体迁徙世系待查《青城县志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "高青县青城镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "高青县古青城镇温姓命名行政村，俗称温坊村，具体始迁祖与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居古青城县境，以姓氏与作坊得名温家坊",
+        "detail": "温姓定居古青城县境，以姓氏与作坊得名温家坊。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属淄博市高青县青城镇下辖行政村",
+        "detail": "隶属淄博市高青县青城镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "高青县青城镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "高青县青城镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwJk3mxv13dTVK0dghdjwZABKMrAbJtRlX0FMuHynbsB2rJnTzVGBdYSHLV17E6RPZ6jSWan4vp52HFEYAUSo6yidj0kT-UYu03Km5yyHtXw08ZyvrlOh9qibWxJqYxAlgevlFj3xkNO19DEnoviOhE6_GITmQFIGnd_UI7VSRb24b_JGNUxpKZowwKho=",
+        "grade": "A"
+      },
+      {
+        "title": "淄博市高青县青城镇温家坊村地名档案",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "淄博市高青县青城镇温家坊村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-09BawQIVMt5s58-1Cn4Zopg1dt4sFTeKmT5fFHAfkKKh5IWYW61NJR8SnKs7kANrceiqRdujvZ1fEWTKXn61oTSct6yQwJaEvIxvFSSlDLNpiLPNHPTtBFQAqlfpAA5wo_wFDkCKwO_HSIywF9FLsjrssk43",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科与亿个村地名库",
+        "status": "已核原文",
+        "detail": "互证淄博市高青县青城镇下辖温家坊村，区别于常家镇温家村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwJk3mxv13dTVK0dghdjwZABKMrAbJtRlX0FMuHynbsB2rJnTzVGBdYSHLV17E6RPZ6jSWan4vp52HFEYAUSo6yidj0kT-UYu03Km5yyHtXw08ZyvrlOh9qibWxJqYxAlgevlFj3xkNO19DEnoviOhE6_GITmQFIGnd_UI7VSRb24b_JGNUxpKZowwKho="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

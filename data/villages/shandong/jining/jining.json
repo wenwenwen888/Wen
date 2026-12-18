@@ -16,10 +16,10 @@
     "district": "梁山县",
     "town": "赵堌堆乡",
     "coordinates": {
-      "lng": 116.01,
-      "lat": 35.89,
-      "precision": "town",
-      "note": "梁山县赵堌堆乡区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 115.91905,
+      "lat": 35.94076,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（崔温村 · ID 12296532）"
     },
     "clusterGroup": "鲁西南黄河沿线温姓聚落",
     "dialectGroup": "待考",
@@ -96,7 +96,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-jng-ws-ciqiu-dongwenkou",
@@ -117,10 +117,10 @@
     "district": "汶上县",
     "town": "次丘镇",
     "coordinates": {
-      "lng": 116.432,
-      "lat": 35.728,
-      "precision": "town",
-      "note": "定位至济宁市汶上县次丘镇东温口村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.38644,
+      "lat": 35.65842,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东温口村 · ID 12295701）"
     },
     "clusterGroup": "山东济宁温姓分布",
     "dialectGroup": "待考",
@@ -210,7 +210,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-jng-ss-quanlin-wenyouzhuang",
@@ -312,5 +312,99 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p4-jng-ss-dasong",
+    "name": "泗水县泗张镇大宋村",
+    "aliases": [
+      "泗张大宋村"
+    ],
+    "regionPath": [
+      "山东省",
+      "济宁市",
+      "泗水县",
+      "泗张镇",
+      "大宋村"
+    ],
+    "city": "济宁市",
+    "district": "泗水县",
+    "town": "泗张镇",
+    "coordinates": {
+      "lng": 117.341,
+      "lat": 35.562,
+      "precision": "town",
+      "note": "泗水县泗张镇大宋村参考坐标"
+    },
+    "clusterGroup": "鲁西南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "济宁市",
+      "泗水县",
+      "鲁西南温氏",
+      "济宁泗水",
+      "地名志明载",
+      "P4扫村档案"
+    ],
+    "summary": "位于济宁市泗水县南部泗张镇，博雅地名网村情与姓氏历史记载明确收录村内居民姓氏包含温姓。",
+    "introduction": "大宋村隶属山东省济宁市泗水县泗张镇，地处泗水南部尼山—安山浅丘地带。泗水县境内除已有建档的泉林镇温尤庄村外，据博雅地名网收录的地方地名与人口姓氏历史记载，泗张镇大宋村亦为一处传统多姓聚居大村，村内除主体宋姓外，明确载录包含温姓及高、黄、卢、赵、张等数十个姓氏。该记录补充了泗水县南部山区温姓居民的村落分布实据，具体迁入时间与支系源流尚待进一步田野查核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泗水县泗张镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "博雅地名网载泗张镇大宋村人口姓氏包含温姓，具体迁入年代及与泉林镇温尤庄村关系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "宋姓立村，温姓等多姓陆续迁入形成多姓大村",
+        "detail": "宋姓立村，温姓等多姓陆续迁入形成多姓大村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属济宁市泗水县泗张镇管辖",
+        "detail": "隶属济宁市泗水县泗张镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
+        "caption": "山东鲁西黄河冲积平原农院区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "泗水县泗张镇大宋村地名与人口姓氏记载",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "泗水县泗张镇大宋村地名与人口姓氏记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI3-iI-XbWtSSxT2Cn8p1zF7ZA7ZaNiquOPn3rk0QFmk0s-P7It9ZP-Ly6xme1ppNXyDkydqfIlAb8mpuuRGEBAHySICHhzZws-uetrIxK08adXllhCY-8zAs6GkvC477Y54E9Dq2C01s=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "村内温姓居民实证",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "载济宁市泗水县泗张镇大宋村人口姓氏包含温姓、高、黄、卢、赵、张等。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI3-iI-XbWtSSxT2Cn8p1zF7ZA7ZaNiquOPn3rk0QFmk0s-P7It9ZP-Ly6xme1ppNXyDkydqfIlAb8mpuuRGEBAHySICHhzZws-uetrIxK08adXllhCY-8zAs6GkvC477Y54E9Dq2C01s="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

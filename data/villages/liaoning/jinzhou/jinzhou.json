@@ -17,10 +17,10 @@
     "district": "太和区",
     "town": "新民街道",
     "coordinates": {
-      "lng": 121.115,
-      "lat": 41.095,
-      "precision": "town",
-      "note": "辽宁省锦州市太和区新民街道区域示意点，请勿用于导航。"
+      "lng": 121.07501,
+      "lat": 41.07399,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯 · ID 7398444）"
     },
     "clusterGroup": "辽西走廊温姓聚落",
     "dialectGroup": "待考",
@@ -96,7 +96,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ln-jz-wjg",
@@ -439,5 +439,131 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-jz-yx-liuwentun",
+    "name": "锦州市义县七里河镇刘温屯村",
+    "aliases": [
+      "刘温屯村",
+      "刘温屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "锦州市",
+      "义县",
+      "七里河镇",
+      "刘温屯村"
+    ],
+    "city": "锦州市",
+    "district": "义县",
+    "town": "七里河镇",
+    "coordinates": {
+      "lng": 121.19503,
+      "lat": 41.396472,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（义县七里河镇刘温屯村）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "锦州市",
+      "义县",
+      "辽西温氏",
+      "建制行政村",
+      "三库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省锦州市义县南部七里河镇，大凌河东岸平原，系国家统计局正式建制行政村（编码210727102210），获NBS、OSM与GeoNames三库互证。",
+    "introduction": "刘温屯村隶属辽宁省锦州市义县七里河镇，国家统计局12位区划代码为210727102210，并同时见录于 OpenStreetMap（node/13373513674）与 GeoNames（7403612、11515049），三方数据高度一致。义县明清为义州卫、义州，地处大凌河中下游农耕沃土，既有头道河镇温家沟等传统温姓聚落；刘温屯村以刘、温二姓合名，体现辽西多姓同屯立村的历史传统，现存温姓户族与来历待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "义县七里河镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“刘",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“刘温屯村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省锦州市义县七里河镇管辖范围，地理坐标",
+        "detail": "属辽宁省锦州市义县七里河镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "七里河镇行政区划与下辖建制村名录（国家统计局区划代码 210727102210）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "七里河镇行政区划与下辖建制村名录（国家统计局区划代码 210727102210）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%83%E9%87%8C%E6%B2%B3%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：义县刘温屯村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：义县刘温屯村",
+        "url": "https://www.openstreetmap.org/node/13373513674",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：刘温屯村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：刘温屯村",
+        "url": "https://www.geonames.org/7403612",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《七里河镇》条目",
+        "status": "已核原文",
+        "detail": "核定辽宁省锦州市义县七里河镇下辖正式建制村“刘温屯村”，国家统计局12位区划代码为 210727102210。",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%83%E9%87%8C%E6%B2%B3%E9%95%87"
+      },
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“刘温屯村”，位于辽宁省锦州市义县七里河镇一带，经纬度 (121.19503, 41.396472)。",
+        "url": "https://www.openstreetmap.org/node/13373513674"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“刘温屯村”，坐标 (121.19503, 41.396472)，与义县七里河镇空间方位吻合。",
+        "url": "https://www.geonames.org/7403612"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

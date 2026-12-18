@@ -17,10 +17,10 @@
     "district": "深州市",
     "town": "辰时镇",
     "coordinates": {
-      "lng": 115.65,
-      "lat": 37.98,
-      "precision": "town",
-      "note": "衡水市深州市辰时镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 115.61891,
+      "lat": 38.03733,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 12651023）"
     },
     "clusterGroup": "冀中南衡水深州温姓线索",
     "dialectGroup": "待考",
@@ -89,7 +89,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-hs-gc-wenzhuang",
@@ -109,10 +109,10 @@
     "district": "故城县",
     "town": "郑口镇",
     "coordinates": {
-      "lng": 116.012,
-      "lat": 37.338,
-      "precision": "town",
-      "note": "定位至衡水市故城县郑口镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.95754,
+      "lat": 37.28431,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 12663766）"
     },
     "clusterGroup": "河北衡水温姓分布",
     "dialectGroup": "待考",
@@ -190,6 +190,131 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-hs-wq-qianxidai",
+    "name": "武强县北代镇前西代村（温三郁故里）",
+    "aliases": [
+      "前西代村",
+      "温三郁故里"
+    ],
+    "regionPath": [
+      "河北省",
+      "衡水市",
+      "武强县",
+      "北代镇",
+      "前西代村"
+    ],
+    "city": "衡水市",
+    "district": "武强县",
+    "town": "北代镇",
+    "coordinates": {
+      "lng": 115.9073,
+      "lat": 38.04058,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（前西代村 · ID 9631494）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "衡水市",
+      "武强县",
+      "燕赵温氏",
+      "衡水武强",
+      "抗战红色村",
+      "P4重点村档"
+    ],
+    "summary": "位于河北省衡水市武强县北代镇，系抗日战争时期晋察冀边区“民族气节模范”少年英雄温三郁故里，村中温氏家庭曾为掩护八路军区小队的抗日堡垒户与地道联络点。",
+    "introduction": "前西代村隶属于河北省衡水市武强县北代镇（原北代乡），地处冀中平原滹沱河故道南侧。该村因抗战时期著名少年英雄温三郁的壮烈事迹而闻名冀中与晋察冀边区。抗战期间，前西代村温氏一家为坚定抗日堡垒户，温三郁之父从事地下交通工作，兄长参加八路军抗日游击队，家中修筑地道多次掩护地方干部与武强县一区小队。1943年3月（一说1942年1月）日伪军突袭围村搜捕地道，年仅十二三岁的温三郁面对威逼利诱坚贞不屈，被砍断五指仍未泄露秘密。1944年冀中八分区群英会与晋察冀边区第二届群英大会先后授予其“民族气节模范”称号。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武强县北代镇",
+      "description": "无宗祠记载；村中留存抗战地道与温三郁事迹红色记忆"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "冀中武强前西代村温氏抗日堡垒户世家，出晋察冀边区“民族气节模范”温三郁。",
+      "generationPoem": [],
+      "generationPoemNote": "待核武强前西代村温氏支谱"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1930年",
+        "title": "温三郁出生于河北省武强县北代镇前西代村温氏抗",
+        "detail": "温三郁出生于河北省武强县北代镇前西代村温氏抗日家庭。"
+      },
+      {
+        "period": "1943年",
+        "title": "日伪突袭前西代村搜捕藏于温家地道中的八路军武",
+        "detail": "日伪突袭前西代村搜捕藏于温家地道中的八路军武强县一区小队，温三郁断指守密、宁死不屈。"
+      },
+      {
+        "period": "1944年—1945年",
+        "title": "先后获冀中八分区群英会及晋察冀边区第二届群英",
+        "detail": "先后获冀中八分区群英会及晋察冀边区第二届群英大会授予“民族气节模范”称号，聂荣臻司令员亲自颁授银质纪念章。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-hs-wq-qianxidai.jpg",
+        "caption": "武强县北代镇前西代村（温三郁故里）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温三郁条目及籍贯信息（武强县北代镇前西代村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温三郁条目及籍贯信息（武强县北代镇前西代村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbcGX3x-otvpfuQ24a85HGMRShHtZHXKIChwXzqT4A5b1n_qffiVsnYtJlipGh6u3ryPWdD7iiCCz5OhiUqm0SkfkC6PcmPcONJn3W72Ewd9abQOAFQ-PNlzWjEGpi2EhR58orQWXC3qXhOvjgwwpj",
+        "grade": "A"
+      },
+      {
+        "title": "少年抗日英雄温三郁：断指守密的民族气节模范",
+        "publisher": "党建网",
+        "date": "2021",
+        "summary": "少年抗日英雄温三郁：断指守密的民族气节模范",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5SIjrbhPvgL5kN5uhkQybLedD9qGy2GcFlkOclq-mlWDw0fr1RBYgYy7P36uCYU-8hqNSmkDnGcq2IfnQe1UwqvrNlqHXSTwuKwDd87W8-WQFa6stBHC2L8QR_nRmTgLdLaDWPWq-r07Zawqdjzs8S3zXpTqrfzM=",
+        "grade": "A"
+      },
+      {
+        "title": "衡水武强前西代村温三郁事迹记述",
+        "publisher": "京报网",
+        "date": "2022",
+        "summary": "衡水武强前西代村温三郁事迹记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgI2i76VGq5wDPph8Ct4QWvewHMXvlc8N1CmloSmh0Cx4qy4KcxVI3h_dKJwk-jX3hqZrEtdrKHCB5cIPKrDiAy0enWsPVTlZ6camJ0t1W1CgGoi6sZF-P9y8EjscSMpUsXrq4mW-7GwzPk7rCaJFqXggR0ysK",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "温氏故里及红色堡垒户核验",
+        "source": "党建网·温三郁抗战史料",
+        "status": "已核原文",
+        "detail": "确认温三郁为衡水市武强县北代镇前西代村人，其温姓家庭为抗战堡垒户并在院内建地道掩护八路军区小队。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5SIjrbhPvgL5kN5uhkQybLedD9qGy2GcFlkOclq-mlWDw0fr1RBYgYy7P36uCYU-8hqNSmkDnGcq2IfnQe1UwqvrNlqHXSTwuKwDd87W8-WQFa6stBHC2L8QR_nRmTgLdLaDWPWq-r07Zawqdjzs8S3zXpTqrfzM="
+      },
+      {
+        "item": "行政村归属核验",
+        "source": "维基百科·温三郁条目",
+        "status": "已核原文",
+        "detail": "确认行政区划隶属河北省衡水市武强县北代镇前西代村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbcGX3x-otvpfuQ24a85HGMRShHtZHXKIChwXzqT4A5b1n_qffiVsnYtJlipGh6u3ryPWdD7iiCCz5OhiUqm0SkfkC6PcmPcONJn3W72Ewd9abQOAFQ-PNlzWjEGpi2EhR58orQWXC3qXhOvjgwwpj"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

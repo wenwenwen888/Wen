@@ -128,5 +128,109 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "jl-p4-yb-lj-wenjiacun",
+    "name": "延边朝鲜族自治州龙井市东盛涌镇温家村",
+    "aliases": [
+      "温家村",
+      "온가촌",
+      "龙井温家村"
+    ],
+    "regionPath": [
+      "吉林省",
+      "延边朝鲜族自治州",
+      "龙井市",
+      "东盛涌镇",
+      "温家村"
+    ],
+    "city": "延边朝鲜族自治州",
+    "district": "龙井市",
+    "town": "东盛涌镇",
+    "coordinates": {
+      "lng": 129.49445,
+      "lat": 42.822437,
+      "precision": "exact",
+      "note": "OpenStreetMap 朝汉双语标绘精确坐标（龙井市东盛涌镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "吉林省",
+      "延边朝鲜族自治州",
+      "龙井市",
+      "闯关东温氏",
+      "朝汉双语地名",
+      "P4重点村档"
+    ],
+    "summary": "位于吉林省延边朝鲜族自治州龙井市东盛涌镇海兰江谷地，以朝汉双语“温家村 온가촌”实录于开源地理库，展现延边多民族交融聚落风貌。",
+    "introduction": "温家村（朝鲜语标绘为 온가촌）位于吉林省延边朝鲜族自治州龙井市东盛涌镇境内，地处长白山东麓海兰江冲积盆地，地势平坦、水田广布。东盛涌镇为延边重要稻作农区，清末民初以来山东、河北汉族移民与朝鲜族居民比邻垦殖，形成众多汉朝交融村屯。该村在 OpenStreetMap 中明确保留汉文“温家村”与谚文“온가촌”双语地名标绘，系延边州除珲春温特赫部古城外极具特色的当代温姓命名自然聚落，具体建屯世系待进一步访查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙井市东盛涌镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属吉林省延边朝鲜族自治州龙井市东盛涌镇管辖范",
+        "detail": "属吉林省延边朝鲜族自治州龙井市东盛涌镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东盛涌镇政区概况（吉林省延边朝鲜族自治州龙井市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "东盛涌镇政区概况（吉林省延边朝鲜族自治州龙井市）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E7%9B%9B%E6%B6%8C%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：龙井市温家村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：龙井市温家村",
+        "url": "https://www.openstreetmap.org/node/11060766196",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家村”，位于吉林省延边朝鲜族自治州龙井市东盛涌镇一带，经纬度 (129.49445, 42.822437)。",
+        "url": "https://www.openstreetmap.org/node/11060766196"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

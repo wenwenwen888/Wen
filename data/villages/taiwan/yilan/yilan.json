@@ -1,0 +1,200 @@
+[
+  {
+    "id": "tw-p4-il-zw-bagu",
+    "name": "宜兰县壮围乡古亭村八股（清代温姓合股开垦聚落）",
+    "aliases": [
+      "宜蘭縣壯圍鄉古亭村八股",
+      "八股",
+      "Bagu"
+    ],
+    "regionPath": [
+      "台湾省",
+      "宜兰县",
+      "壮围乡",
+      "古亭村",
+      "八股"
+    ],
+    "city": "宜兰县",
+    "district": "壮围乡",
+    "town": "古亭村",
+    "coordinates": {
+      "lng": 121.7989,
+      "lat": 24.7834,
+      "precision": "exact",
+      "note": "台湾地区内政部《台湾地名辞书》官方聚落坐标（121.7989, 24.7834）"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "宜兰县",
+      "壮围乡",
+      "兰阳平原",
+      "合股开垦",
+      "P4重点村档"
+    ],
+    "summary": "位于宜兰县壮围乡古亭村的传统聚落“八股”，据官方《台湾地名辞书》确载系林、吴、何、曹、温、陈等姓合为八股共同垦殖得名，实现宜兰县温氏建档破零。",
+    "introduction": "八股聚落坐落于台湾省宜兰县壮围乡古亭村境内，地处兰阳平原北部冲积沃土。据台湾内政部政府资料开放平台收录之《台湾地名辞书》聚落权威条目明载：“据称林、吴、何、曹、温、陈等姓合为八股，共同垦殖本区，故名。”清嘉庆以降汉人合股入垦噶玛兰（兰阳平原），实行结首与合股分地制度，温姓先民参与八股合垦古亭一带并留存地名记忆，为温氏参与台湾东北部宜兰拓垦的官方地名学确证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "壮围乡古亭村"
+    },
+    "lineage": {
+      "founder": "待核（清代八股合垦温姓先民）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代兰阳平原壮围乡古亭村八股合股拓垦温姓支脉，与官修地名辞书及入兰温氏谱牒相互印证。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温姓与林、吴、何、曹、陈等姓合为八股，共同垦",
+        "detail": "温姓与林、吴、何、曹、陈等姓合为八股，共同垦殖壮围古亭一带，形成“八股”聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "《台湾地名辞书》与台湾地区地名资料库正式收录",
+        "detail": "《台湾地名辞书》与台湾地区地名资料库正式收录八股聚落及温姓合垦由来。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-p4-il-zw-bagu.jpg",
+        "caption": "宜兰县壮围乡古亭村八股（清代温姓合股开垦聚落）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区地名资料_聚落类（《台湾地名辞书》：宜兰县壮围乡古亭村八股）",
+        "publisher": "台湾地区内政部（政府资料开放平台）",
+        "date": "2026",
+        "summary": "台湾地区地名资料_聚落类（《台湾地名辞书》：宜兰县壮围乡古亭村八股）",
+        "url": "https://data.gov.tw/dataset/53677",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "温姓合股开垦地名核实",
+        "source": "台湾地区内政部《台湾地名辞书》聚落数据集",
+        "status": "已核原文",
+        "detail": "原文载：“据称林、吴、何、曹、温、陈等姓合为八股，共同垦殖本区，故名。”坐标121.7989, 24.7834。",
+        "url": "https://data.gov.tw/dataset/53677"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-il-il-shunde",
+    "name": "宜兰县开兰温顺德派下聚落（漳浦淇养洲渡台支）",
+    "aliases": [
+      "宜蘭開蘭溫順德派下",
+      "宜蘭溫氏族譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "宜兰县",
+      "宜兰市",
+      "兰阳平原片区",
+      "开兰温顺德派下片区"
+    ],
+    "city": "宜兰县",
+    "district": "宜兰市",
+    "town": "兰阳平原片区",
+    "coordinates": {
+      "lng": 121.753,
+      "lat": 24.757,
+      "precision": "town",
+      "note": "台湾省宜兰县宜兰市（古噶玛兰厅城）参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "台湾省",
+      "宜兰县",
+      "宜兰市",
+      "漳浦温氏",
+      "入兰始祖",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆台湾地区家谱联合目录《温氏族谱》著录，福建漳州漳浦县淇养洲桃仔园十五世温祥贵渡台、十六世温顺德为“入兰始祖”，确证闽南漳浦温氏开兰世系。",
+    "introduction": "本脉温氏见载于台湾国家图书馆古籍与特藏文献资源“台湾地区家谱联合目录数据库”（登录号nclfamily0014658）所藏《温氏族谱》。谱目明确著录其祖籍为福建省漳州府漳浦县淇养洲桃仔园，入谱始祖暨渡台始祖为第十五世温祥贵，其下一代第十六世温顺德特记为“入兰始祖”，清晰勾勒出福建漳浦闽南温氏先渡台湾西部、次代即翻山入垦噶玛兰（今宜兰县）的迁徙轨迹，与壮围乡古亭村八股温姓合垦地名共同填补宜兰县温氏谱牒空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宜兰市兰阳平原片区"
+    },
+    "lineage": {
+      "founder": "温祥贵（15世渡台始祖）、温顺德（16世入兰始祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "福建漳浦淇养洲桃仔园迁台开兰支脉，15世温祥贵渡台，16世温顺德入垦宜兰。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省漳州府漳浦县淇养洲桃仔园",
+          "dynastyOrPeriod": "清代（入兰拓垦期）",
+          "detail": "福建漳浦淇养洲桃仔园迁台开兰支脉，15世温祥贵渡台，16世温顺德入垦宜兰。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "15世温祥贵自福建漳浦县淇养洲桃仔园渡台；1",
+        "detail": "15世温祥贵自福建漳浦县淇养洲桃仔园渡台；16世温顺德移垦宜兰，尊为入兰始祖。"
+      },
+      {
+        "period": "当代",
+        "title": "《温氏族谱》著录于台湾国家图书馆台湾地区家谱",
+        "detail": "《温氏族谱》著录于台湾国家图书馆台湾地区家谱联合目录（nclfamily0014658）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0014658，载入兰始祖温顺德）",
+        "publisher": "台湾国家图书馆",
+        "date": "2026",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0014658，载入兰始祖温顺德）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=8e56d46408e74005b4e6e5431a33aac0fDI1NzA50.Y89vHmTV4gq7ErigKnicLiE2Mwe22ocT6KCmuiFU1p0_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "入兰始祖谱牒著录核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0014658明载祖籍福建漳浦县淇养洲桃仔园，15世渡台始祖温祥贵，16世入兰始祖温顺德。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=8e56d46408e74005b4e6e5431a33aac0fDI1NzA50.Y89vHmTV4gq7ErigKnicLiE2Mwe22ocT6KCmuiFU1p0_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  }
+]

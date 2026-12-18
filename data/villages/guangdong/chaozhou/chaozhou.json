@@ -17,10 +17,10 @@
     "district": "饶平县",
     "town": "三饶镇",
     "coordinates": {
-      "lng": 116.9542,
-      "lat": 23.8685,
-      "precision": "county",
-      "note": "潮州市饶平县三饶/饶洋客潮交界片区（全市普查建档入口）"
+      "lng": 116.8224,
+      "lat": 23.98512,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（三饶镇 · ID 1796641）"
     },
     "clusterGroup": "普宁新峰（敦睦堂福安公）与潮汕（澄海 / 饶平）支脉",
     "dialectGroup": "潮汕与客家交融",
@@ -107,7 +107,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-cz-xq-wcl",
@@ -320,5 +320,96 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-p4-cz-xq-yx-dy",
+    "name": "意溪镇东洋温翁厝",
+    "aliases": [
+      "东洋温翁厝",
+      "意溪温翁厝"
+    ],
+    "regionPath": [
+      "广东省",
+      "潮州市",
+      "湘桥区",
+      "意溪镇",
+      "东洋温翁厝"
+    ],
+    "city": "潮州市",
+    "district": "湘桥区",
+    "town": "意溪镇",
+    "coordinates": {
+      "lng": 116.682,
+      "lat": 23.694,
+      "precision": "town",
+      "note": "潮州市湘桥区意溪镇参考坐标"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "潮汕民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "潮州市",
+      "湘桥区",
+      "潮汕温氏",
+      "潮州湘桥",
+      "邮编地名库",
+      "温翁合姓地名",
+      "P4下沉村组"
+    ],
+    "summary": "潮州市湘桥区意溪镇下辖自然村“东洋温翁厝”（邮编521051），为韩江东岸温、翁两姓地名线索。",
+    "introduction": "东洋温翁厝位于广东省潮州市湘桥区意溪镇（韩江东岸，邮政编码521051），与已有凤新街道莲云温厝岭分属不同镇街。潮汕方言称聚居村落或大宅为“厝”，邮编库明确收录了“湘桥区意溪镇东洋温翁厝”，显示当地历史上与温、翁二姓聚居相关。具体温氏户数、源流及宗祠情况尚待实地核访。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "湘桥区意溪镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-chaoke.jpg",
+        "caption": "粤东潮客交界丘陵乡野村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省潮州市湘桥区意溪镇东洋温翁厝邮编目录",
+        "publisher": "邮编库（youbianku.cn）",
+        "date": "2024",
+        "summary": "广东省潮州市湘桥区意溪镇东洋温翁厝邮编目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvfugVjMNvYXEJdKNbCgWRocakxtugsTSXLCWUJU9rHsCZhui0rYR2gJkYSgDIQxfgIgdO4L7rrtHxYjb1FmizT3b6eDzWRJZ77Adwj0K9RvBXny3GqCitHJKa5vCqPlZ6PQ5Meo9GQzLXxrSkhxsA-gSkTC3Mi7q4Xzlf1dNt25m8KPeHAVv5yAY2eovXWfuAAVFiwrkIy-PnrBin5BoExIPmwITX-0QJ6jdUpKZrfsLgGu_OYuB_-9VSCjwje2hTtmhmI5Ggqe_LQIv3_hO872nHLpnd0q8EvUsQvPgcYVuT1XCClWdvHPVAo7rMBwuShSVWVVvsStT39bl3g3ZlFr3rbxD5kfxbMKGBB-pJ",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "潮汕地名邮编库核验",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库收录潮州市湘桥区意溪镇东洋温翁厝（邮编521051）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvfugVjMNvYXEJdKNbCgWRocakxtugsTSXLCWUJU9rHsCZhui0rYR2gJkYSgDIQxfgIgdO4L7rrtHxYjb1FmizT3b6eDzWRJZ77Adwj0K9RvBXny3GqCitHJKa5vCqPlZ6PQ5Meo9GQzLXxrSkhxsA-gSkTC3Mi7q4Xzlf1dNt25m8KPeHAVv5yAY2eovXWfuAAVFiwrkIy-PnrBin5BoExIPmwITX-0QJ6jdUpKZrfsLgGu_OYuB_-9VSCjwje2hTtmhmI5Ggqe_LQIv3_hO872nHLpnd0q8EvUsQvPgcYVuT1XCClWdvHPVAo7rMBwuShSVWVVvsStT39bl3g3ZlFr3rbxD5kfxbMKGBB-pJ"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -1400,8 +1400,8 @@
         "detail": "官方不动产档案确证赤坭下连珠村有温姓世居户，具体开基源流与宗祠仍需核查镇志。"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-16",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-hd-cn-xlz.jpg",
@@ -1770,10 +1770,10 @@
     "district": "增城区",
     "town": "宁西街道",
     "coordinates": {
-      "lng": 113.81096,
-      "lat": 23.26144,
-      "precision": "county",
-      "note": "增城区参考点，非温屋社村址。"
+      "lng": 113.65489,
+      "lat": 23.21722,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（宁西 · ID 1916895）"
     },
     "clusterGroup": "广州东北翼（增城派潭 / 新塘 / 白云帽峰山 / 黄埔油麻山）温氏支脉",
     "dialectGroup": "广府与客家交融",
@@ -1840,7 +1840,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-zc-yn-hd.jpg",
@@ -2290,10 +2290,10 @@
     "district": "天河区",
     "town": "新塘街道",
     "coordinates": {
-      "lng": 113.335367,
-      "lat": 23.13559,
-      "precision": "county",
-      "note": "天河区区划参考点，非村址，不能用于村口导航。"
+      "lng": 113.40685,
+      "lat": 23.16257,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（新塘街道 · ID 7504574）"
     },
     "clusterGroup": "天河区温姓分布",
     "dialectGroup": "待考",
@@ -2385,7 +2385,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-gz-by-th-dp",
@@ -2407,10 +2407,10 @@
     "district": "白云区",
     "town": "太和镇",
     "coordinates": {
-      "lng": 113.27324,
-      "lat": 23.15792,
-      "precision": "county",
-      "note": "白云区区划参考点，非村址，不可用于导航。"
+      "lng": 113.34962,
+      "lat": 23.29228,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（太和镇 · ID 1793688）"
     },
     "clusterGroup": "白云区温姓分布",
     "dialectGroup": "待考",
@@ -2477,7 +2477,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-gz-by-th-xjz",
@@ -2498,10 +2498,10 @@
     "district": "白云区",
     "town": "太和镇",
     "coordinates": {
-      "lng": 113.27324,
-      "lat": 23.15792,
-      "precision": "county",
-      "note": "白云区区划参考点，不指示村址或旧址，不用于导航。"
+      "lng": 113.34962,
+      "lat": 23.29228,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（太和镇 · ID 1793688）"
     },
     "clusterGroup": "白云区温姓分布",
     "dialectGroup": "待考",
@@ -2580,6 +2580,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   }
 ]

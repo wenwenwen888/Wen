@@ -506,10 +506,10 @@
     "district": "房山区",
     "town": "大石窝镇",
     "coordinates": {
-      "lng": 115.8205,
-      "lat": 39.545,
-      "precision": "town",
-      "note": "北京市房山区大石窝镇石窝村及镇域核心参考坐标，请勿用于精确导航。"
+      "lng": 115.8092,
+      "lat": 39.55728,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（石窝村 · ID 10313551）"
     },
     "clusterGroup": "北京京西温姓聚落",
     "dialectGroup": "待考",
@@ -609,7 +609,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 北京",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/bj-p3-fs-swxd.jpg",
@@ -1235,5 +1235,130 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "bj-p4-bj-hr-wenzhazicun",
+    "name": "北京市怀柔区宝山镇温栅子村",
+    "aliases": [
+      "温栅子村",
+      "温栅子"
+    ],
+    "regionPath": [
+      "北京市",
+      "北京市",
+      "怀柔区",
+      "宝山镇",
+      "温栅子村"
+    ],
+    "city": "北京市",
+    "district": "怀柔区",
+    "town": "宝山镇",
+    "coordinates": {
+      "lng": 116.367282,
+      "lat": 40.893893,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（怀柔区宝山镇温栅子村）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "北京市",
+      "怀柔区",
+      "京北燕山温氏",
+      "建制行政村",
+      "三库互证",
+      "P4重点村档"
+    ],
+    "summary": "位于北京市怀柔区最北端宝山镇白河上游燕山深谷，系国家统计局正式建制行政村（编码110116111215），获NBS、OSM与GeoNames三库互证。",
+    "introduction": "温栅子村隶属北京市怀柔区宝山镇，地处燕山深处白河支流谷地、111国道西侧，北邻河北省丰宁满族自治县，与怀柔南麓既有建档的渤海镇田仙峪村相距逾六十公里。本村为国家统计局正式建制行政村（区划代码110116111215），同时获 OpenStreetMap（node/2958280749）与 GeoNames（10313366）精确坐标互证，村前尚有“道温路”及温栅子公交站地标。明清京北边关山区常以姓氏加“栅子”（木栅围护聚落）名村，展现燕山北麓温姓先民傍溪立村的历史印记，具体开基祖籍与族谱待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "怀柔区宝山镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温栅子村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属北京市北京市怀柔区宝山镇管辖范围，地理坐标",
+        "detail": "属北京市北京市怀柔区宝山镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/bj-p4-bj-hr-wenzhazicun.jpg",
+        "caption": "北京市怀柔区宝山镇温栅子村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宝山镇 (北京市)行政区划与下辖建制村名录（国家统计局区划代码 110116111215）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "宝山镇 (北京市)行政区划与下辖建制村名录（国家统计局区划代码 110116111215）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%AE%9D%E5%B1%B1%E9%95%87_(%E5%8C%97%E4%BA%AC%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：怀柔区温栅子村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：怀柔区温栅子村",
+        "url": "https://www.openstreetmap.org/node/2958280749",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温栅子村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温栅子村",
+        "url": "https://www.geonames.org/10313366",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《宝山镇 (北京市)》条目",
+        "status": "已核原文",
+        "detail": "核定北京市北京市怀柔区宝山镇下辖正式建制村“温栅子村”，国家统计局12位区划代码为 110116111215。",
+        "url": "https://zh.wikipedia.org/wiki/%E5%AE%9D%E5%B1%B1%E9%95%87_(%E5%8C%97%E4%BA%AC%E5%B8%82)"
+      },
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温栅子村”，位于北京市北京市怀柔区宝山镇一带，经纬度 (116.367282, 40.893893)。",
+        "url": "https://www.openstreetmap.org/node/2958280749"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温栅子村”，坐标 (116.367282, 40.893893)，与怀柔区宝山镇空间方位吻合。",
+        "url": "https://www.geonames.org/10313366"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

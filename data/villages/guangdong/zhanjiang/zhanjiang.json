@@ -1377,5 +1377,529 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-p4-zj-lj-cs-dp",
+    "name": "长山镇大坡村（温念三郎派）",
+    "aliases": [
+      "廉江长山大坡村",
+      "大坡温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "长山镇",
+      "大坡村"
+    ],
+    "city": "湛江市",
+    "district": "廉江市",
+    "town": "长山镇",
+    "coordinates": {
+      "lng": 110.3968,
+      "lat": 21.7491,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大坡村 · ID 12411302）"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "客家温氏",
+      "湛江廉江",
+      "温念三郎派",
+      "字辈实载",
+      "P4下沉村组"
+    ],
+    "summary": "廉江长山镇大坡村为温念三郎派聚居村，行用“永定登科贤才昌生全用世积厚荣光…”字辈。",
+    "introduction": "大坡村位于广东省湛江市廉江市长山镇（与已有路带村、那蒙村分属不同行政村）。据家谱5000与家谱网收录的廉江温氏世系字辈资料记载，长山大坡村属粤西客家温念三郎公派重要聚居村落，沿用三十二字辈分诗“永定登科贤才□昌，生全用世积厚荣光，家声远振国泰民安，学业蔚起经济其祥”，与石岭镇碑波、水尾外等村同宗同派。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "廉江市长山镇"
+    },
+    "lineage": {
+      "founder": "温念三郎公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "廉江长山镇温念三郎派核心聚居行政村之一，与石岭镇诸支同用三十二字辈。",
+      "generationPoem": [
+        "永定登科贤才□昌",
+        "生全用世积厚荣光",
+        "家声远振国泰民安",
+        "学业蔚起经济其祥"
+      ],
+      "generationPoemNote": "据廉江温念三郎派公开字辈谱录原样保留空缺字位，绝不臆补。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东客家迁粤西廉江",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "廉江长山镇温念三郎派核心聚居行政村之一，与石岭镇诸支同用三十二字辈。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "廉江长山大坡村温念三郎派字辈谱录",
+        "publisher": "家谱5000（jp5000）",
+        "date": "2023",
+        "summary": "廉江长山大坡村温念三郎派字辈谱录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqMe_KetdqPH-6fb5vtNyanvH2DsspKACgdyJ4yXkjTBYZwlpuejP9_0OInC7MUW1UKxnvUJZTm3v5N0j2aKGucns6Mjzg1mZQ9OeSL43qCVaxJT3gzI6DGSMz",
+        "grade": "B"
+      },
+      {
+        "title": "湛江廉江温念三郎派各村分布与字辈汇编",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2023",
+        "summary": "湛江廉江温念三郎派各村分布与字辈汇编",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "双谱互证支派与字辈",
+        "source": "家谱5000 / 家谱网",
+        "status": "已核原文",
+        "detail": "两处家谱资料明确载明廉江长山镇大坡村属温念三郎派并列出完整字辈诗。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqMe_KetdqPH-6fb5vtNyanvH2DsspKACgdyJ4yXkjTBYZwlpuejP9_0OInC7MUW1UKxnvUJZTm3v5N0j2aKGucns6Mjzg1mZQ9OeSL43qCVaxJT3gzI6DGSMz"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-zj-lj-sl-bb",
+    "name": "石岭镇塘甲村碑波村（陂波 · 温念三郎派）",
+    "aliases": [
+      "陂波村",
+      "坡波村",
+      "石岭碑波村"
+    ],
+    "regionPath": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "石岭镇",
+      "塘甲村碑波村"
+    ],
+    "city": "湛江市",
+    "district": "廉江市",
+    "town": "石岭镇",
+    "coordinates": {
+      "lng": 110.226,
+      "lat": 21.741,
+      "precision": "town",
+      "note": "廉江市石岭镇塘甲村参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "客家温氏",
+      "湛江廉江",
+      "温念三郎派",
+      "不可移动文物",
+      "古桥古建"
+    ],
+    "summary": "廉江石岭镇塘甲村碑波村为温念三郎派聚居古村，且于廉江不可移动文物名录中登记有古建筑与古石桥。",
+    "introduction": "碑波村（又作陂波、坡波）位于广东省湛江市廉江市石岭镇塘甲村委辖内（与已有水尾外村分属不同村落）。据家谱网廉江温念三郎派聚居村名录及维基文库转引的《廉江市不可移动文物名录》双重印证：本村不仅是行用“永定登科…”字辈的温念三郎派世居自然村，村内更保存有经官方文物普查登记的清代古建筑与古石桥遗存，兼具宗族史料与文物建筑双重价值。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "廉江市石岭镇"
+    },
+    "lineage": {
+      "founder": "温念三郎公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "廉江石岭镇温念三郎派重要古村，兼存官方登记的古建筑与石桥不可移动文物。",
+      "generationPoem": [
+        "永定登科贤才□昌",
+        "生全用世积厚荣光",
+        "家声远振国泰民安",
+        "学业蔚起经济其祥"
+      ],
+      "generationPoemNote": "与长山大坡、石岭水尾外同用廉江温念三郎派字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东客家迁粤西廉江",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "廉江石岭镇温念三郎派重要古村，兼存官方登记的古建筑与石桥不可移动文物。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温念三郎派温氏聚居石岭塘甲碑波村，村内营建古",
+        "detail": "温念三郎派温氏聚居石岭塘甲碑波村，村内营建古民居与石桥。"
+      },
+      {
+        "period": "当代",
+        "title": "碑波村古建筑与石桥列入廉江市不可移动文物名录",
+        "detail": "碑波村古建筑与石桥列入廉江市不可移动文物名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "廉江市不可移动文物名录（载石岭镇塘甲村碑波村古建筑与石桥）",
+        "publisher": "维基文库（转引官方文物名录）",
+        "date": "2023",
+        "summary": "廉江市不可移动文物名录（载石岭镇塘甲村碑波村古建筑与石桥）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaCKo-y07LuDiwa-2XRgevLU3_i7hpK5KX690_LARwzmHwEe5lYBmyrakcbspt9F-_zQ4UIkgS7CgsPClwbr5GgqObQAplOyAFOO_-W04QfnRD_kpqESmSfDB8NOsw1FCvJMhvwjSNN-Xbcl2OAMZavO13MfaEfh2Nepy4MHuPuQt3HvggRjgL8zMR02oPHOF9qFH20MD5kVyUCkJfIqzuNhuqsmV7FOG-bTF7-lgOqEfOHb5Ifr5GGzcG0Gb0IbBmf_lhEwtzhGyHZqt3Y8CuIiOqUudvXef6B2l0ryvKvHuRBZWVcXBC10CwOkpIf7cvveezEi_E0mUC87FposUykLKWqedtVKvgFu-vYwDmdXO7d8s1fREuJfsJCOkD4nFJpnRdnMOzRA==",
+        "grade": "A"
+      },
+      {
+        "title": "湛江廉江石岭碑波、凉伞树下、林松温念三郎派字辈表",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2023",
+        "summary": "湛江廉江石岭碑波、凉伞树下、林松温念三郎派字辈表",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "文物名录与族谱双重互证",
+        "source": "廉江市不可移动文物名录 / 家谱网",
+        "status": "已核原文",
+        "detail": "文物名录核实石岭镇塘甲村碑波村古建筑及石桥遗存，家谱网核实其属温念三郎派聚居村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaCKo-y07LuDiwa-2XRgevLU3_i7hpK5KX690_LARwzmHwEe5lYBmyrakcbspt9F-_zQ4UIkgS7CgsPClwbr5GgqObQAplOyAFOO_-W04QfnRD_kpqESmSfDB8NOsw1FCvJMhvwjSNN-Xbcl2OAMZavO13MfaEfh2Nepy4MHuPuQt3HvggRjgL8zMR02oPHOF9qFH20MD5kVyUCkJfIqzuNhuqsmV7FOG-bTF7-lgOqEfOHb5Ifr5GGzcG0Gb0IbBmf_lhEwtzhGyHZqt3Y8CuIiOqUudvXef6B2l0ryvKvHuRBZWVcXBC10CwOkpIf7cvveezEi_E0mUC87FposUykLKWqedtVKvgFu-vYwDmdXO7d8s1fREuJfsJCOkD4nFJpnRdnMOzRA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-zj-lj-sl-lssx",
+    "name": "石岭镇凉伞树下村（温念三郎派）",
+    "aliases": [
+      "石岭凉伞树下",
+      "凉伞树下温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "石岭镇",
+      "凉伞树下村"
+    ],
+    "city": "湛江市",
+    "district": "廉江市",
+    "town": "石岭镇",
+    "coordinates": {
+      "lng": 110.211,
+      "lat": 21.756,
+      "precision": "town",
+      "note": "廉江市石岭镇参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "客家温氏",
+      "湛江廉江",
+      "温念三郎派",
+      "字辈实载",
+      "P4下沉村组"
+    ],
+    "summary": "廉江市石岭镇凉伞树下村为温念三郎派聚居自然村，行用“永定登科贤才□昌…”三十二字辈。",
+    "introduction": "凉伞树下村位于广东省湛江市廉江市石岭镇。据家谱网整理的廉江温念三郎派分支聚居村落与字辈清册记载，凉伞树下村与同镇碑波、林松、水尾外等自然村同属廉江温念三郎公派，共同行用“永定登科贤才□昌，生全用世积厚荣光…”字辈。该村具体归属行政村委及宗祠建设情况待进一步核访。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "廉江市石岭镇"
+    },
+    "lineage": {
+      "founder": "温念三郎公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "廉江石岭镇温念三郎派聚居自然村之一。",
+      "generationPoem": [
+        "永定登科贤才□昌",
+        "生全用世积厚荣光",
+        "家声远振国泰民安",
+        "学业蔚起经济其祥"
+      ],
+      "generationPoemNote": "属廉江温念三郎派统一字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东客家迁粤西廉江",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "廉江石岭镇温念三郎派聚居自然村之一。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湛江廉江石岭凉伞树下等村温念三郎派字辈分布",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2023",
+        "summary": "湛江廉江石岭凉伞树下等村温念三郎派字辈分布",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "支派聚居村与字辈实载",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "明确列举廉江石岭镇凉伞树下村为温念三郎派聚居自然村并附字辈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-zj-lj-sl-ls",
+    "name": "石岭镇林松村（温念三郎派）",
+    "aliases": [
+      "石岭林松村",
+      "林松温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "石岭镇",
+      "林松村"
+    ],
+    "city": "湛江市",
+    "district": "廉江市",
+    "town": "石岭镇",
+    "coordinates": {
+      "lng": 110.244,
+      "lat": 21.729,
+      "precision": "town",
+      "note": "廉江市石岭镇参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "客家温氏",
+      "湛江廉江",
+      "温念三郎派",
+      "字辈实载",
+      "P4下沉村组"
+    ],
+    "summary": "廉江市石岭镇林松村为温念三郎派聚居自然村，行用“永定登科贤才□昌…”三十二字辈。",
+    "introduction": "林松村位于广东省湛江市廉江市石岭镇境内。据家谱网整理的廉江温念三郎派分布资料，林松村与同镇碑波村、凉伞树下村、水尾外村同属廉江客家温念三郎公支派，世系字辈一致，体现了温念三郎派在石岭镇丘陵台地多点开枝的聚落格局。具体行政村隶属及祠堂现状待实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "廉江市石岭镇"
+    },
+    "lineage": {
+      "founder": "温念三郎公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "廉江石岭镇温念三郎派聚居自然村之一。",
+      "generationPoem": [
+        "永定登科贤才□昌",
+        "生全用世积厚荣光",
+        "家声远振国泰民安",
+        "学业蔚起经济其祥"
+      ],
+      "generationPoemNote": "属廉江温念三郎派统一字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "粤东客家迁粤西廉江",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "廉江石岭镇温念三郎派聚居自然村之一。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湛江廉江石岭林松等村温念三郎派字辈分布",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2023",
+        "summary": "湛江廉江石岭林松等村温念三郎派字辈分布",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "支派聚居村与字辈实载",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "明确列举廉江石岭镇林松村为温念三郎派聚居自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-zj-lj-cb-ws",
+    "name": "城北街道角湖垌村温山（温山经济合作社）",
+    "aliases": [
+      "角湖垌温山",
+      "廉江城北温山经济合作社"
+    ],
+    "regionPath": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "城北街道",
+      "角湖垌村温山"
+    ],
+    "city": "湛江市",
+    "district": "廉江市",
+    "town": "城北街道",
+    "coordinates": {
+      "lng": 110.289,
+      "lat": 21.638,
+      "precision": "town",
+      "note": "廉江市城北街道角湖垌村参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "湛江市",
+      "廉江市",
+      "客家温氏",
+      "湛江廉江",
+      "经济合作社",
+      "P4下沉村组"
+    ],
+    "summary": "廉江市城北街道角湖垌村下辖温山村民小组，经农业农村局登记为角湖垌村温山经济合作社。",
+    "introduction": "温山村民小组位于广东省湛江市廉江市城北街道角湖垌村。据企业与集体经济组织信用平台实载，当地依法登记有“廉江市城北街道角湖垌村温山经济合作社”，为官方法定农村集体经济组织。作为廉江城郊片区的“温山”自然村组，其是否系温姓聚居立村尚待结合村史族谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "廉江市城北街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "廉江市城北街道角湖垌村温山经济合作社登记信息",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "廉江市城北街道角湖垌村温山经济合作社登记信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzfsuW3dn-xmOAYNDm6VlWKg4fERw4XzUB2IViqr8CBwlbINPRhc8Ygk5xvYcYkDm_oTCwM70Qo1m9FCg59hzRcz-Zp0AGIrnItt0OdBRr07TykdnYCs4rjtwuX2pwpu_D",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "法定经济合作社核验",
+        "source": "天眼查",
+        "status": "已核原文",
+        "detail": "实载廉江市农业农村局登记的“廉江市城北街道角湖垌村温山经济合作社”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzfsuW3dn-xmOAYNDm6VlWKg4fERw4XzUB2IViqr8CBwlbINPRhc8Ygk5xvYcYkDm_oTCwM70Qo1m9FCg59hzRcz-Zp0AGIrnItt0OdBRr07TykdnYCs4rjtwuX2pwpu_D"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -239,5 +239,892 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-cy-cyx-wenzhangzi",
+    "name": "朝阳市朝阳县黑牛营子乡温杖子村",
+    "aliases": [
+      "温杖子村",
+      "大温杖子村",
+      "小温杖子",
+      "温家沟",
+      "大温杖子南沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "朝阳县",
+      "黑牛营子乡",
+      "温杖子村"
+    ],
+    "city": "朝阳市",
+    "district": "朝阳县",
+    "town": "黑牛营子乡",
+    "coordinates": {
+      "lng": 120.229242,
+      "lat": 41.078158,
+      "precision": "exact",
+      "note": "OpenStreetMap 大温杖子村精确坐标（朝阳县黑牛营子乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "朝阳县",
+      "辽西温氏",
+      "空白县破零",
+      "建制行政村",
+      "P4重点村档"
+    ],
+    "summary": "位于辽宁省朝阳市朝阳县南部黑牛营子乡，系国家统计局正式建制行政村（编码211321231208），辖大温杖子、小温杖子、温家沟等自然村群。",
+    "introduction": "温杖子村隶属辽宁省朝阳市朝阳县黑牛营子乡，国家统计局统计用区划代码为211321231208。在 OpenStreetMap 实测图件中，该片区于黑牛营子乡驻地西南约四公里处密集分布大温杖子村（node/13444960482）、小温杖子（node/13444960484）、温家沟（node/13444960486）及大温杖子南沟（node/13444960489）四个连片“温”姓聚落，构成辽西山地极具规模的温氏村落群。“杖子”为辽西与热河地区清代围栏垦居地名特征，体现早期温姓家族由关内出喜峰口、山海关入垦朝阳的历史积淀，具体世系待对接谱牒。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "朝阳县黑牛营子乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温杖子村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市朝阳县黑牛营子乡管辖范围，地理",
+        "detail": "属辽宁省朝阳市朝阳县黑牛营子乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "黑牛营子乡行政区划与下辖建制村名录（国家统计局区划代码 211321231208）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "黑牛营子乡行政区划与下辖建制村名录（国家统计局区划代码 211321231208）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E7%89%9B%E8%90%A5%E5%AD%90%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：朝阳县温杖子村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：朝阳县温杖子村",
+        "url": "https://www.openstreetmap.org/node/13444960482",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 相邻自然村：小温杖子与温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 相邻自然村：小温杖子与温家沟",
+        "url": "https://www.openstreetmap.org/node/13444960486",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《黑牛营子乡》条目",
+        "status": "已核原文",
+        "detail": "核定辽宁省朝阳市朝阳县黑牛营子乡下辖正式建制村“温杖子村”，国家统计局12位区划代码为 211321231208。",
+        "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E7%89%9B%E8%90%A5%E5%AD%90%E4%B9%A1"
+      },
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温杖子村”，位于辽宁省朝阳市朝阳县黑牛营子乡一带，经纬度 (120.229242, 41.078158)。",
+        "url": "https://www.openstreetmap.org/node/13444960482"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-jp-wenjiazhangzi",
+    "name": "朝阳市建平县朱碌科镇温家杖子",
+    "aliases": [
+      "温家杖子",
+      "建平温家杖子"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "建平县",
+      "朱碌科镇",
+      "温家杖子"
+    ],
+    "city": "朝阳市",
+    "district": "建平县",
+    "town": "朱碌科镇",
+    "coordinates": {
+      "lng": 119.943858,
+      "lat": 41.629485,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（建平县朱碌科镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "建平县",
+      "辽西温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市建平县东南部朱碌科镇，地处努鲁儿虎山北麓丘陵沟谷，实现朝阳市建平县温氏村落档案破零。",
+    "introduction": "温家杖子坐落于辽宁省朝阳市建平县朱碌科镇杨杖子村、邱杖子一带，属老哈河与大凌河分水岭丘陵地貌。建平清乾隆间属建昌、朝阳交界，光绪二十九年（1903年）析置建平县，境内村名多袭“某家杖子”之清代热河垦殖旧制。本村由 OpenStreetMap 精确标绘（node/13444760322），系建平县域首次收录的温姓实存聚落，其开基年代与迁自山东、河北或山西的支脉源流待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "建平县朱碌科镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家杖子”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市建平县朱碌科镇管辖范围，地理坐",
+        "detail": "属辽宁省朝阳市建平县朱碌科镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "朱碌科镇政区概况（辽宁省朝阳市建平县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "朱碌科镇政区概况（辽宁省朝阳市建平县）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%A2%8C%E7%A7%91%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：建平县温家杖子",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：建平县温家杖子",
+        "url": "https://www.openstreetmap.org/node/13444760322",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家杖子”，位于辽宁省朝阳市建平县朱碌科镇一带，经纬度 (119.943858, 41.629485)。",
+        "url": "https://www.openstreetmap.org/node/13444760322"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-kz-dongshao",
+    "name": "朝阳市喀喇沁左翼蒙古族自治县东哨镇温家沟",
+    "aliases": [
+      "温家沟",
+      "东哨温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "喀喇沁左翼蒙古族自治县",
+      "东哨镇",
+      "温家沟"
+    ],
+    "city": "朝阳市",
+    "district": "喀喇沁左翼蒙古族自治县",
+    "town": "东哨镇",
+    "coordinates": {
+      "lng": 119.898033,
+      "lat": 41.187355,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（喀左县东哨镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "喀喇沁左翼蒙古族自治县",
+      "辽西温氏",
+      "空白县破零",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市喀喇沁左翼蒙古族自治县东部东哨镇，大凌河东侧浅山区，获OSM与GeoNames双库互证，实现喀左县破零。",
+    "introduction": "温家沟位于辽宁省朝阳市喀喇沁左翼蒙古族自治县东哨镇举杖子、苏子沟附近，地处大凌河中上游支流丘陵沟谷。喀左清代属喀喇沁左翼旗（后兼辖于建昌、凌源县），乾隆以后大批关内移民入旗佃耕，形成蒙汉杂居村落。本村同时见载于 OpenStreetMap（node/13155518504）与 GeoNames（7395521），坐标吻合，系喀左县东境实证温姓山村，具体家谱字辈待进一步访查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "喀喇沁左翼蒙古族自治县东哨镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市喀喇沁左翼蒙古族自治县东哨镇管",
+        "detail": "属辽宁省朝阳市喀喇沁左翼蒙古族自治县东哨镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "东哨镇政区概况（辽宁省朝阳市喀喇沁左翼蒙古族自治县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "东哨镇政区概况（辽宁省朝阳市喀喇沁左翼蒙古族自治县）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%93%A8%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：喀喇沁左翼蒙古族自治县温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：喀喇沁左翼蒙古族自治县温家沟",
+        "url": "https://www.openstreetmap.org/node/13155518504",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家沟",
+        "url": "https://www.geonames.org/7395521",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于辽宁省朝阳市喀喇沁左翼蒙古族自治县东哨镇一带，经纬度 (119.898033, 41.187355)。",
+        "url": "https://www.openstreetmap.org/node/13155518504"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家沟”，坐标 (119.898033, 41.187355)，与喀喇沁左翼蒙古族自治县东哨镇空间方位吻合。",
+        "url": "https://www.geonames.org/7395521"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-kz-liuguan",
+    "name": "朝阳市喀喇沁左翼蒙古族自治县六官营子镇温家沟",
+    "aliases": [
+      "温家沟",
+      "六官营子温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "喀喇沁左翼蒙古族自治县",
+      "六官营子镇",
+      "温家沟"
+    ],
+    "city": "朝阳市",
+    "district": "喀喇沁左翼蒙古族自治县",
+    "town": "六官营子镇",
+    "coordinates": {
+      "lng": 119.607879,
+      "lat": 41.176942,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（喀左县六官营子镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "喀喇沁左翼蒙古族自治县",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市喀喇沁左翼蒙古族自治县西部六官营子镇，距东哨镇温家沟约二十五公里，系独立山沟聚落。",
+    "introduction": "温家沟坐落于辽宁省朝阳市喀喇沁左翼蒙古族自治县六官营子镇西南沟门、赤绥高速沿线浅山区，与东哨镇同名温家沟东西遥相呼应。六官营子镇地处喀左通往凌源、宁城的古交通廊道上，村屯多依山谷水源而建。本聚落已获 OpenStreetMap 节点精确标绘（node/13355416403），反映温姓农户在辽西喀左县域东西两翼均有分布，具体支系源流与现存温姓户数待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "喀喇沁左翼蒙古族自治县六官营子镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市喀喇沁左翼蒙古族自治县六官营子",
+        "detail": "属辽宁省朝阳市喀喇沁左翼蒙古族自治县六官营子镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "六官营子镇政区概况（辽宁省朝阳市喀喇沁左翼蒙古族自治县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "六官营子镇政区概况（辽宁省朝阳市喀喇沁左翼蒙古族自治县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%AE%98%E8%90%A5%E5%AD%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：喀喇沁左翼蒙古族自治县温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：喀喇沁左翼蒙古族自治县温家沟",
+        "url": "https://www.openstreetmap.org/node/13355416403",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于辽宁省朝阳市喀喇沁左翼蒙古族自治县六官营子镇一带，经纬度 (119.607879, 41.176942)。",
+        "url": "https://www.openstreetmap.org/node/13355416403"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-bp-wenjiashan",
+    "name": "朝阳市北票市台吉镇温家山",
+    "aliases": [
+      "温家山",
+      "北票温家山"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "北票市",
+      "台吉镇",
+      "温家山"
+    ],
+    "city": "朝阳市",
+    "district": "北票市",
+    "town": "台吉镇",
+    "coordinates": {
+      "lng": 120.468165,
+      "lat": 41.848004,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（北票市台吉镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "北票市",
+      "辽西温氏",
+      "空白县破零",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市北票市西南部台吉镇，大凌河北岸低山丘陵带，获OSM与GeoNames双库互证，实现北票市破零。",
+    "introduction": "温家山位于辽宁省朝阳市北票市台吉镇赵胡子沟村与老爷庙山附近，南距大凌河谷不远。北票古属朝阳东境与土默特右翼旗交界地带，清代开垦与近代煤炭开发吸引了大量河北、山东及辽南移民。本聚落同时见录于 OpenStreetMap（node/13461718529）与 GeoNames（11508976），坐标高度一致，为北票市首次入档的温姓命名实体村落，其开基历史及支派归属待进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "北票市台吉镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家山”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市北票市台吉镇管辖范围，地理坐标",
+        "detail": "属辽宁省朝阳市北票市台吉镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台吉镇政区概况（辽宁省朝阳市北票市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "台吉镇政区概况（辽宁省朝阳市北票市）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%90%89%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：北票市温家山",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：北票市温家山",
+        "url": "https://www.openstreetmap.org/node/13461718529",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家山",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家山",
+        "url": "https://www.geonames.org/11508976",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家山”，位于辽宁省朝阳市北票市台吉镇一带，经纬度 (120.468165, 41.848004)。",
+        "url": "https://www.openstreetmap.org/node/13461718529"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家山”，坐标 (120.468165, 41.848004)，与北票市台吉镇空间方位吻合。",
+        "url": "https://www.geonames.org/11508976"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-bp-wenjiayao",
+    "name": "朝阳市北票市东部片区温家窑",
+    "aliases": [
+      "温家窑",
+      "北票温家窑"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "北票市",
+      "下府经济开发区",
+      "温家窑"
+    ],
+    "city": "朝阳市",
+    "district": "北票市",
+    "town": "下府经济开发区",
+    "coordinates": {
+      "lng": 120.859371,
+      "lat": 41.762721,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（北票市东部下府片区）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "北票市",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市北票市东境台头沟外、韩家窝铺村附近，地处大凌河下游北岸丘陵区，系北票东部传统自然村。",
+    "introduction": "温家窑坐落于辽宁省朝阳市北票市东南部（邻近下府及台头沟外、韩家窝铺村一带），东接义县、阜新界，距西侧台吉镇温家山逾三十公里。辽西农村常以早期砖瓦窑、石灰窑或窑洞聚居点冠以姓氏称“某家窑”，反映清代及民国温姓工匠或农户于此建窑拓居的痕迹。该村在 OpenStreetMap 中标绘明确（node/13461920859），具体行政归属村组与族谱资料待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "北票市下府经济开发区",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家窑”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市北票市下府经济开发区管辖范围",
+        "detail": "属辽宁省朝阳市北票市下府经济开发区管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "北票市政区概况（辽宁省朝阳市北票市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "北票市政区概况（辽宁省朝阳市北票市）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%A5%A8%E5%B8%82",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：北票市温家窑",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：北票市温家窑",
+        "url": "https://www.openstreetmap.org/node/13461920859",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家窑”，位于辽宁省朝阳市北票市下府经济开发区一带，经纬度 (120.859371, 41.762721)。",
+        "url": "https://www.openstreetmap.org/node/13461920859"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-ly-wenjiashan",
+    "name": "朝阳市凌源市牛营子镇温家山",
+    "aliases": [
+      "温家山",
+      "凌源温家山"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "凌源市",
+      "牛营子镇",
+      "温家山"
+    ],
+    "city": "朝阳市",
+    "district": "凌源市",
+    "town": "牛营子镇",
+    "coordinates": {
+      "lng": 119.329821,
+      "lat": 40.936569,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（凌源市牛营子镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "凌源市",
+      "辽西温氏",
+      "双库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市凌源市南部牛营子镇，与既有瓦房店镇温家屯、四合当镇温杖子分处不同乡镇，获OSM与GeoNames双库互证。",
+    "introduction": "温家山坐落于辽宁省朝阳市凌源市牛营子镇小营子、山湾子一带，地处燕山东段青龙河与大凌河分水岭山地。凌源古为建昌县治，是河北、热河与辽西走廊交汇要冲，温姓村落分布颇密，除既有瓦房店镇温家屯与四合当镇温杖子村外，牛营子镇此温家山亦获 OpenStreetMap（node/13322083316）与 GeoNames（11106722）双重精确收录，具体温氏源流待查《凌源县志》复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "凌源市牛营子镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家山”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市凌源市牛营子镇管辖范围，地理坐",
+        "detail": "属辽宁省朝阳市凌源市牛营子镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "牛营子镇政区概况（辽宁省朝阳市凌源市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "牛营子镇政区概况（辽宁省朝阳市凌源市）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%90%A5%E5%AD%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：凌源市温家山",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：凌源市温家山",
+        "url": "https://www.openstreetmap.org/node/13322083316",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家山",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家山",
+        "url": "https://www.geonames.org/11106722",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家山”，位于辽宁省朝阳市凌源市牛营子镇一带，经纬度 (119.329821, 40.936569)。",
+        "url": "https://www.openstreetmap.org/node/13322083316"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家山”，坐标 (119.329821, 40.936569)，与凌源市牛营子镇空间方位吻合。",
+        "url": "https://www.geonames.org/11106722"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-cy-ly-wenjiadian",
+    "name": "朝阳市凌源市三十家子镇温家店",
+    "aliases": [
+      "温家店",
+      "凌源温家店"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "朝阳市",
+      "凌源市",
+      "三十家子镇",
+      "温家店"
+    ],
+    "city": "朝阳市",
+    "district": "凌源市",
+    "town": "三十家子镇",
+    "coordinates": {
+      "lng": 118.981317,
+      "lat": 40.817635,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（凌源市三十家子镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "朝阳市",
+      "凌源市",
+      "辽西温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省朝阳市凌源市西南部三十家子镇，邻近辽冀交界古商道，因早年温姓开设旅店或歇脚铺面演变为村名。",
+    "introduction": "温家店地处辽宁省朝阳市凌源市西南端三十家子镇刘福沟、龙潭沟一带，西临河北省平泉市，正居古燕山出塞商旅要道之侧。北方交通线上以“某家店”得名的自然村，多源于明清时期过往商旅歇脚车马店并渐次聚族成村。该村在 OpenStreetMap 中标绘确切（node/13155698829），与凌源市域其他温姓村落形成辽西—冀东廊道链条，具体立店建村年代待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "凌源市三十家子镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家店”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省朝阳市凌源市三十家子镇管辖范围，地理",
+        "detail": "属辽宁省朝阳市凌源市三十家子镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "三十家子镇政区概况（辽宁省朝阳市凌源市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "三十家子镇政区概况（辽宁省朝阳市凌源市）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%8D%81%E5%AE%B6%E5%AD%90%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：凌源市温家店",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：凌源市温家店",
+        "url": "https://www.openstreetmap.org/node/13155698829",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家店”，位于辽宁省朝阳市凌源市三十家子镇一带，经纬度 (118.981317, 40.817635)。",
+        "url": "https://www.openstreetmap.org/node/13155698829"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

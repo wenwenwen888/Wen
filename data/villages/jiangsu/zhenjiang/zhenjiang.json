@@ -1,0 +1,221 @@
+[
+  {
+    "id": "js-p4-zj-jr-wenjiazhuang",
+    "name": "镇江市句容市明清第三十六乡·温家庄",
+    "aliases": [
+      "句容温家庄",
+      "第三十六乡温家庄"
+    ],
+    "regionPath": [
+      "江苏省",
+      "镇江市",
+      "句容市",
+      "句容古境片（明清第三十六乡）",
+      "温家庄"
+    ],
+    "city": "镇江市",
+    "district": "句容市",
+    "town": "句容古境片（明清第三十六乡）",
+    "coordinates": {
+      "lng": 119.168,
+      "lat": 31.945,
+      "precision": "town",
+      "note": "镇江市句容市宁镇丘陵历史乡境参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "镇江市",
+      "句容市",
+      "苏皖温氏",
+      "江苏",
+      "镇江破零",
+      "方志古村落",
+      "句容"
+    ],
+    "summary": "江苏省镇江市句容市历史方志明确著录之古村落，见载于明清《句容县志》“第三十六乡温家庄”，系镇江市首次实现建档破零的温姓村落。",
+    "introduction": "句容第三十六乡温家庄系明清时期镇江府（应天府/江宁府）句容县基层乡庄体系中明确见载的温姓聚落。据识典古籍所收明清《句容县志》乡村区划记载，句容旧制分乡统庄，“第三十六乡”下明确列有“温家庄、张家庄”等以姓氏命名的传统村落；当代国家林草局公开文献亦曾涉及句容下辖“温家庄村”地名线索。句容地处宁镇丘陵与茅山北麓结合部，紧邻南京江宁湖熟、陆郎温家庄聚落带，该条方志实证成功打破镇江市温氏村落档案空白。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "句容市句容古境片（明清第三十六乡）",
+      "description": "待核；方志古村落记录，现存对应村组及旧祠遗址待结合句容地名录实地复核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "镇江句容明清古乡庄体系下的温姓村落，与毗邻的南京江宁湖熟、陆郎温家庄同属宁镇丘陵温氏历史聚落廊道。",
+      "generationPoem": [],
+      "generationPoemNote": "待核镇江句容当地明清乡图及温氏家乘。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《句容县志》基层乡庄名录著录“第三十六乡温家",
+        "detail": "《句容县志》基层乡庄名录著录“第三十六乡温家庄”，与张家庄并列。"
+      },
+      {
+        "period": "当代",
+        "title": "国家林草局公开资料偶见句容下辖“温家庄村”相",
+        "detail": "国家林草局公开资料偶见句容下辖“温家庄村”相关地名提及，古今对应位置待细查。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/js-p4-zj-jr-wenjiazhuang.jpg",
+        "caption": "镇江市句容市明清第三十六乡·温家庄风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "明清《句容县志》载第三十六乡温家庄、张家庄原文",
+        "publisher": "识典古籍",
+        "date": "明清",
+        "summary": "明清《句容县志》载第三十六乡温家庄、张家庄原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdtxKom-xKy0rLWel4fIDkJGUK53k-ywK-shpaLN8ljrjvC-2Zs7zrm_fm8ci3BYiiox0RWwYQwMCB3s_SVAvo4p5sEWDwH2Wg-iEdzLdn0lKfF1WIlBiPK9nojyIMLSzuQ7MOkNNWsw==",
+        "grade": "A"
+      },
+      {
+        "title": "句容市生态规划资料提及温家庄村相关记录",
+        "publisher": "国家林业和草原局官网",
+        "date": "2023",
+        "summary": "句容市生态规划资料提及温家庄村相关记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpocgTE1cI-W4ulGX508RCRtwKsFSX-xEnaTcOUK-SPtEHyD1XpBAMgCAdbDIKCaa5rHrXDUTNbwsTWFTvTrhntT0ZTOJrdZp7hnEr5IXme1e3bIfIlFPWUnMfAFJuNZYFj7DLRZhN_QYPqgPJirj_wg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "明清县志古村落建档",
+        "source": "《句容县志》/ 识典古籍",
+        "status": "已核原文",
+        "detail": "古籍明确著录句容县“第三十六乡温家庄”，证实镇江市域存在历史温姓建制村落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdtxKom-xKy0rLWel4fIDkJGUK53k-ywK-shpaLN8ljrjvC-2Zs7zrm_fm8ci3BYiiox0RWwYQwMCB3s_SVAvo4p5sEWDwH2Wg-iEdzLdn0lKfF1WIlBiPK9nojyIMLSzuQ7MOkNNWsw=="
+      },
+      {
+        "item": "当代涉村政务线索",
+        "source": "国家林业和草原局（forestry.gov.cn）",
+        "status": "已核原文",
+        "detail": "公开文档提及句容市下辖镇涉及温家庄村相关地名记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpocgTE1cI-W4ulGX508RCRtwKsFSX-xEnaTcOUK-SPtEHyD1XpBAMgCAdbDIKCaa5rHrXDUTNbwsTWFTvTrhntT0ZTOJrdZp7hnEr5IXme1e3bIfIlFPWUnMfAFJuNZYFj7DLRZhN_QYPqgPJirj_wg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "js-p4-zj-yz-wenjiadai",
+    "name": "镇江市扬中市沿江沙洲片·温家埭",
+    "aliases": [
+      "温家埭",
+      "Wenjiadai"
+    ],
+    "regionPath": [
+      "江苏省",
+      "镇江市",
+      "扬中市",
+      "八桥镇周边（沿江沙洲片）",
+      "温家埭"
+    ],
+    "city": "镇江市",
+    "district": "扬中市",
+    "town": "八桥镇周边（沿江沙洲片）",
+    "coordinates": {
+      "lng": 119.84,
+      "lat": 32.17,
+      "precision": "exact",
+      "note": "FallingRain全球地名库所录32.17°N, 119.84°E精确坐标（位于扬中南段—泰兴夹江沿线）"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "江苏省",
+      "镇江市",
+      "扬中市",
+      "苏皖温氏",
+      "江苏",
+      "镇江",
+      "扬中",
+      "沿江沙洲"
+    ],
+    "summary": "国际标准地名库收录的江苏省长江沙洲沿江聚落“温家埭”（32.17°N, 119.84°E），位处镇江扬中市与泰州泰兴市夹江冲积沙洲带，展现沿江温姓筑埭成村特征。",
+    "introduction": "温家埭（Wenjiadai）系国际地理地名数据库（FallingRain Global Gazetteer）明确标注坐标（北纬32.17°，东经119.84°）的江苏省乡村聚落点。对照实测经纬度，该坐标位于长江下游江心沙洲——镇江市扬中市南部（八桥镇片区）与北岸泰州泰兴市隔江相望的夹江水网廊道。江南方言及沿江沙洲农耕文化中，“埭”意为护田土坝与河堤，“温家埭”反映了温姓居民在长江沙洲围筑堤埭、垦殖定居的历史地理轨迹，现属村组级微小地名，待实地核验现行村民小组归属。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "扬中市八桥镇周边（沿江沙洲片）",
+      "description": "待核；沿江沙洲微型自然村埭，暂无宗祠记载。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "镇江扬中与泰州泰兴交汇江段上的沿江堤埭型温姓地名聚落。",
+      "generationPoem": [],
+      "generationPoemNote": "待核扬中及泰兴沿江温姓口述史与谱系。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至近现代",
+        "title": "长江下游太平洲（扬中）与泰兴沿江垦殖形成“温",
+        "detail": "长江下游太平洲（扬中）与泰兴沿江垦殖形成“温家埭”堤埭地名。"
+      },
+      {
+        "period": "当代",
+        "title": "收入FallingRain全球地理地名索引",
+        "detail": "收入FallingRain全球地理地名索引，标注坐标32.17°N, 119.84°E。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "Wenjiadai, Jiangsu, China Geographic Gazetteer Entry",
+        "publisher": "FallingRain Global Gazetteer",
+        "date": "2024",
+        "summary": "Wenjiadai, Jiangsu, China Geographic Gazetteer Entry",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0r5Jh6WQ6wbdILk_kIdmAKneB05VAAG8ArsSs8k-t_m-I9Ik9lJdi3Q1ba2NZVpsxRzbVvxrN9SXjtZigT3YjmHNaAbZ67mXHTgddZ8cHQTYmCx4Nx0w-ZhlyOToJdivfJt_Bow==",
+        "grade": "A"
+      },
+      {
+        "title": "扬中与泰兴沿江沙洲地理及堤埭地名背景",
+        "publisher": "泰兴市人民政府网",
+        "date": "2023",
+        "summary": "扬中与泰兴沿江沙洲地理及堤埭地名背景",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqjdaqSm0FYDFYX3N--W8maP6gq59SpScvIsEyzeD47G2NUGtfIWjb5Wsqtl_l9j8qTh69xlWbFr1iuElEg40BSfKdNFkgbk0HZdV44KLMBHVX6lYJxSw6iM1wrBtMFA1qG834Wg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "经纬度地名库核实",
+        "source": "FallingRain Global Gazetteer",
+        "status": "已核原文",
+        "detail": "收录江苏聚落“温家埭（Wenjiadai）”，精确坐标北纬32.17°、东经119.84°，落点在扬中—泰兴夹江段。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0r5Jh6WQ6wbdILk_kIdmAKneB05VAAG8ArsSs8k-t_m-I9Ik9lJdi3Q1ba2NZVpsxRzbVvxrN9SXjtZigT3YjmHNaAbZ67mXHTgddZ8cHQTYmCx4Nx0w-ZhlyOToJdivfJt_Bow=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  }
+]

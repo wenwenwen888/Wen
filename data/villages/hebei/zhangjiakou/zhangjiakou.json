@@ -17,10 +17,10 @@
     "district": "宣化区",
     "town": "深井镇",
     "coordinates": {
-      "lng": 114.95,
-      "lat": 40.35,
-      "precision": "town",
-      "note": "张家口市宣化区深井镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 114.88137,
+      "lat": 40.40432,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家堡村 · ID 12439357）"
     },
     "clusterGroup": "冀西北宣府堡寨温姓线索",
     "dialectGroup": "待考",
@@ -89,7 +89,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-zjk-xh-wenjiayao",
@@ -109,10 +109,10 @@
     "district": "宣化区",
     "town": "王家湾乡",
     "coordinates": {
-      "lng": 114.955,
-      "lat": 40.382,
-      "precision": "town",
-      "note": "定位至张家口市宣化区王家湾乡温家窑村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.78911,
+      "lat": 40.313,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家窑村 · ID 12439442）"
     },
     "clusterGroup": "河北张家口温姓分布",
     "dialectGroup": "待考",
@@ -189,7 +189,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-zjk-kb-wenjiaying",
@@ -310,10 +310,10 @@
     "district": "赤城县",
     "town": "后城镇",
     "coordinates": {
-      "lng": 115.862,
-      "lat": 40.768,
-      "precision": "town",
-      "note": "定位至张家口市赤城县后城镇温家店村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.06792,
+      "lat": 40.6736,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家店村 · ID 10000274）"
     },
     "clusterGroup": "河北张家口温姓分布",
     "dialectGroup": "待考",
@@ -383,6 +383,304 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-zj-wq-wenbeigou",
+    "name": "万全区北新屯乡温北沟村",
+    "aliases": [
+      "温北沟"
+    ],
+    "regionPath": [
+      "河北省",
+      "张家口市",
+      "万全区",
+      "北新屯乡",
+      "温北沟村"
+    ],
+    "city": "张家口市",
+    "district": "万全区",
+    "town": "北新屯乡",
+    "coordinates": {
+      "lng": 114.64518,
+      "lat": 40.87979,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温北沟村 · ID 12428166）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "张家口市",
+      "万全区",
+      "燕赵温氏",
+      "张家口万全",
+      "塞外沟谷村",
+      "P4重点村档"
+    ],
+    "summary": "位于河北省张家口市万全区北新屯乡的行政村（邮编076261），地处万全丘陵沟谷地带，与宣化深井镇温家堡、王家湾乡温家窑共成冀西北温姓聚落带。",
+    "introduction": "温北沟村隶属于河北省张家口市万全区北新屯乡（邮政编码076261），坐落于北新屯乡驻地东南偏南的丘陵沟谷之中。明清时期万全卫（万全县）地处京师西北门户与塞外垦殖前沿，周边众多村落（如邻村顾家沟系明天启年间顾姓租种定居得名）均循“姓氏+沟谷地形”命名。温北沟村作为万全区唯一的温姓行政村，与宣化区温家堡、温家窑及康保县温家营、赤城县温家店共同构成了张家口塞外温氏的地理链条。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "万全区北新屯乡",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "张家口万全区北新屯乡沟谷温姓行政村，系明清塞外垦荒聚落带组成部分。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《万全县地名志》"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为河北省张家口市万全区北新屯乡下辖行政村（",
+        "detail": "列为河北省张家口市万全区北新屯乡下辖行政村（邮编076261）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-zj-wq-wenbeigou.jpg",
+        "caption": "万全区北新屯乡温北沟村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "河北省张家口市万全区北新屯乡温北沟村委会邮编页",
+        "publisher": "邮编库",
+        "date": "2024",
+        "summary": "河北省张家口市万全区北新屯乡温北沟村委会邮编页",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjVaFmnMCbxUYdcMV3f_vWt4VLSPmds_g3ogFt8d7ah5YSDyOgS7HDIv3i4fLxKvPiW-6rM_iy08gHPPm44RTL_ZMdypSrXVALoeSbw3-sMVIU3ztL1Z0wf8ibc7JfZ1VA8v36XXlxpf9BbTrUv6tQz5NBzqjUdIqMAvBreDckbWWJg9ZkWkkviA8nOp8I4VsLZFQxmRpUBk4m7B4ePDk62zN4tc8oBLSxFeu8JYz9g32MgQbjk0yUg1dgn96n8JY0kq5QCC2hCIXV3fsOAqWuqqeFIxvamM9QoVtcAK01iX6DQhBa_ygb1D1Kkgj2e5irzbWZ8jO4xMuc4_4fMjMpRb4Nxw==",
+        "grade": "A"
+      },
+      {
+        "title": "万全区北新屯乡温北沟村及邻村方位资料",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "万全区北新屯乡温北沟村及邻村方位资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDYner8sYF87iuEsB_wKsp824u1ZOVQuIpHiRTpB3jJJFmxWVbAQa2NKxAO-aMv96kdxhuQhZVQAhfezC5kO6aENuKdVugbUdncXEM1MkodA0UoL7-Gzt1F3az8yXOPJr-7frG4pmUK5PjHjgdMsF9jPUD",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "行政村及邮编核验",
+        "source": "邮编库及博雅地名网·万全区温北沟村",
+        "status": "已核原文",
+        "detail": "确认温北沟村为河北省张家口市万全区北新屯乡下辖行政村，邮编076261。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjVaFmnMCbxUYdcMV3f_vWt4VLSPmds_g3ogFt8d7ah5YSDyOgS7HDIv3i4fLxKvPiW-6rM_iy08gHPPm44RTL_ZMdypSrXVALoeSbw3-sMVIU3ztL1Z0wf8ibc7JfZ1VA8v36XXlxpf9BbTrUv6tQz5NBzqjUdIqMAvBreDckbWWJg9ZkWkkviA8nOp8I4VsLZFQxmRpUBk4m7B4ePDk62zN4tc8oBLSxFeu8JYz9g32MgQbjk0yUg1dgn96n8JY0kq5QCC2hCIXV3fsOAqWuqqeFIxvamM9QoVtcAK01iX6DQhBa_ygb1D1Kkgj2e5irzbWZ8jO4xMuc4_4fMjMpRb4Nxw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-zj-cc-paoliang-wenjiagou",
+    "name": "赤城县炮梁乡温家沟村",
+    "aliases": [
+      "炮梁温家沟",
+      "温家沟"
+    ],
+    "regionPath": [
+      "河北省",
+      "张家口市",
+      "赤城县",
+      "炮梁乡",
+      "温家沟村（自然村）"
+    ],
+    "city": "张家口市",
+    "district": "赤城县",
+    "town": "炮梁乡",
+    "coordinates": {
+      "lng": 115.63,
+      "lat": 40.82,
+      "precision": "town",
+      "note": "炮梁乡参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "张家口市",
+      "赤城县",
+      "燕赵温氏",
+      "张家口赤城",
+      "燕山北麓",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省张家口市赤城县炮梁乡的山区自然村落，区别于同县后城镇温家店村，系燕山北麓赤城境内的温姓山谷聚落。",
+    "introduction": "炮梁乡温家沟村位于河北省张家口市赤城县炮梁乡境内，地处燕山北麓与张家口东北部山区交界地带，区别于同县后城镇的温家店村。在公开的赤城县炮梁乡矿业安全及生态档案中，明确载有位于炮梁乡温家沟村的地理坐标与尾矿库地名记录，证实该地为赤城炮梁乡实际存在的温姓沟谷自然村，其建村时代与温姓户数尚待结合《赤城县地名志》核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "赤城县炮梁乡",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "赤城县炮梁乡温姓自然沟谷聚落，与后城镇温家店村形成县域双点分布。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《赤城县地名志》"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为赤城县炮梁乡下辖温家沟村自然地名载入地方",
+        "detail": "作为赤城县炮梁乡下辖温家沟村自然地名载入地方矿业安全与工程公开文档。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "赤城县炮梁乡温家沟村及矿区工程备案资料",
+        "publisher": "公开工程备案文档（Scribd）",
+        "date": "2022",
+        "summary": "赤城县炮梁乡温家沟村及矿区工程备案资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpsReN8UMMhYe2xWajcIXrpBAfLK8yvIx4EeCR9HTnyddetaskAHXK9jQbo2TjI6bFmBj6kbAxagCBq0HsLWohvHG3h67Xbtk5aIrE-7Kuch0LDHazjqTlECuwt2v6tW9_fhFWEMChbfWVtx_ipYpMmhQXEkVzzMl9g0zcxYzuDYrRM3FQnW0w00ZFYpFsW0-oMioTb_MXx3z9b4hhKfQTVtzopusV3gPuzuBbphMoFn_IRouz4ztVO4xrhTiGemncF856GY8xTvecMvMZ6IMcp6laZjZ7Z1rjNb9Lekp4dz1XPwoNqrO9Mmn3QEydGSWRvLAuobcCyc8Cfio2IsfMKTtzcr_5TdksSFeyzfMoNMo3VpO7",
+        "grade": "A"
+      },
+      {
+        "title": "赤城县行政区划列表（含炮梁乡）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "赤城县行政区划列表（含炮梁乡）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4w3nYEhM_8uTtEXUPO03LTd0G6adfO6mL-VLr3kKpKUmKZIfx8IbExm_lzNFHcdTnyUY52O0ppE7OhgFSecZ11_1r9ps7hGyJ-fuE-0vwByQD1cQ4lFUrk58QNdQ_FTFlgcz-j_8778IXbyLwnefS",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "自然村及乡镇归属核验",
+        "source": "公开工程备案资料及维基百科赤城县条目",
+        "status": "已核原文",
+        "detail": "确认张家口市赤城县炮梁乡境内存在温家沟村地名，区别于后城镇温家店村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpsReN8UMMhYe2xWajcIXrpBAfLK8yvIx4EeCR9HTnyddetaskAHXK9jQbo2TjI6bFmBj6kbAxagCBq0HsLWohvHG3h67Xbtk5aIrE-7Kuch0LDHazjqTlECuwt2v6tW9_fhFWEMChbfWVtx_ipYpMmhQXEkVzzMl9g0zcxYzuDYrRM3FQnW0w00ZFYpFsW0-oMioTb_MXx3z9b4hhKfQTVtzopusV3gPuzuBbphMoFn_IRouz4ztVO4xrhTiGemncF856GY8xTvecMvMZ6IMcp6laZjZ7Z1rjNb9Lekp4dz1XPwoNqrO9Mmn3QEydGSWRvLAuobcCyc8Cfio2IsfMKTtzcr_5TdksSFeyzfMoNMo3VpO7"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-zj-cl-xiwanzi-wenjiazhuang",
+    "name": "崇礼区西湾子一带温家庄（旧教区属村）",
+    "aliases": [
+      "西湾子温家庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "张家口市",
+      "崇礼区",
+      "西湾子镇一带",
+      "温家庄（历史聚落线索）"
+    ],
+    "city": "张家口市",
+    "district": "崇礼区",
+    "town": "西湾子镇一带",
+    "coordinates": {
+      "lng": 115.27,
+      "lat": 40.97,
+      "precision": "town",
+      "note": "西湾子镇参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "张家口市",
+      "崇礼区",
+      "燕赵温氏",
+      "张家口崇礼",
+      "西湾子旧档",
+      "P4扫村档案"
+    ],
+    "summary": "见载于旧西湾子教区历史村落名录的张家口崇礼—察哈尔交界一带温家庄聚落线索，反映清末民国坝上口外温姓村落分布。",
+    "introduction": "西湾子温家庄见载于梳理张家口及察哈尔地区历史教友村落的《幽燕西洋》档案，归属旧西湾子教区（核心教座位于今河北省张家口市崇礼区西湾子镇）下辖聚落范围。清代中后期至民国初年，大量晋冀移民出张家口赴崇礼、坝上开荒筑堡，形成诸多姓氏村庄。由于崇礼区现行标准行政村名录未单列温家庄，该旧村系自然村或已撤并迁建，暂列为线索档案，待查阅《崇礼县地名志》进一步考证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "崇礼区西湾子镇一带",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "旧西湾子教区历史档案所载崇礼一带温家庄聚落线索。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《崇礼县地名志》"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末至民国",
+        "title": "作为旧西湾子教区属村载入冀西北历史教友村落分",
+        "detail": "作为旧西湾子教区属村载入冀西北历史教友村落分布资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "旧西湾子教区历史村落分布名录（载温家庄）",
+        "publisher": "幽燕西洋历史地理博客",
+        "date": "2023",
+        "summary": "旧西湾子教区历史村落分布名录（载温家庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDaLFntGXpTHJVtBt_8jBpwOqSK8mIxSusT90uTY7fSRZ2ZxbvvLx88k_87GKYzg4KmzDQg4yLaehMvJ6mcqfRejCVpYIAeB8N0EAZ022zOG4ruXXEhbOWyURKUKHO3noi75KYLv09lj5c6lqXu96bXWGRr0GvSSj6ga8Uj8Y=",
+        "grade": "A"
+      },
+      {
+        "title": "西湾子镇（崇礼区）历史沿革条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "西湾子镇（崇礼区）历史沿革条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs2HM4bJwxzTLOEuGy2LBhBfuQynYF5KlSm6VSu4JRs7E5AAy5bD72Fk0OfIDbi0HUXoELftbiDDtzct7LrVXupckSqyAyj7YENR39tPT0oh0OtS6-SEX_xmHBtQMO8GqqYOxdj848q9h6FMM45jFv",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "旧教区村落名录核验",
+        "source": "幽燕西洋·西湾子教区历史村落名录",
+        "status": "已核目录",
+        "detail": "确认历史档案记录旧西湾子教区所属温家庄村落，现今对应自然村待核《崇礼县地名志》。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDaLFntGXpTHJVtBt_8jBpwOqSK8mIxSusT90uTY7fSRZ2ZxbvvLx88k_87GKYzg4KmzDQg4yLaehMvJ6mcqfRejCVpYIAeB8N0EAZ022zOG4ruXXEhbOWyURKUKHO3noi75KYLv09lj5c6lqXu96bXWGRr0GvSSj6ga8Uj8Y="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

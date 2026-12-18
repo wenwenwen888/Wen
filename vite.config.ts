@@ -311,7 +311,37 @@ export default defineConfig({
           ) {
             return 'villages-hakka-core';
           }
-          if (id.includes('/data/villages/')) return 'villages-national';
+          if (
+            id.includes('/data/villages/shandong/') ||
+            id.includes('/data/villages/henan/') ||
+            id.includes('/data/villages/shanxi/') ||
+            id.includes('/data/villages/hebei/') ||
+            id.includes('/data/villages/beijing/') ||
+            id.includes('/data/villages/tianjin/') ||
+            id.includes('/data/villages/liaoning/') ||
+            id.includes('/data/villages/jilin/') ||
+            id.includes('/data/villages/heilongjiang/') ||
+            id.includes('/data/villages/neimenggu/')
+          ) {
+            return 'villages-north';
+          }
+          if (
+            id.includes('/data/villages/zhejiang/') ||
+            id.includes('/data/villages/jiangsu/') ||
+            id.includes('/data/villages/anhui/') ||
+            id.includes('/data/villages/shanghai/')
+          ) {
+            return 'villages-east';
+          }
+          if (
+            id.includes('/data/villages/taiwan/') ||
+            id.includes('/data/villages/hongkong/') ||
+            id.includes('/data/villages/macau/') ||
+            id.includes('/data/villages/hainan/')
+          ) {
+            return 'villages-hmt';
+          }
+          if (id.includes('/data/villages/')) return 'villages-central-west';
           if (id.includes('/data/lineages/') || id.includes('/data/regions/')) return 'lineage-regions';
           return undefined;
         },

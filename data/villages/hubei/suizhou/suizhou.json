@@ -104,5 +104,211 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-sz-sx-wenjiamiao",
+    "name": "随县（随枣交界）温家庙（1939年随枣会战古战场）",
+    "aliases": [
+      "随枣温家庙阵地"
+    ],
+    "regionPath": [
+      "湖北省",
+      "随州市",
+      "随县",
+      "随县—枣阳交界片区（随枣走廊）",
+      "温家庙"
+    ],
+    "city": "随州市",
+    "district": "随县",
+    "town": "随县—枣阳交界片区（随枣走廊）",
+    "coordinates": {
+      "lng": 113.065,
+      "lat": 32.062,
+      "precision": "town",
+      "note": "随县随县—枣阳交界片区（随枣走廊）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "随州市",
+      "随县",
+      "湖广温氏",
+      "湖北",
+      "随州",
+      "随枣会战",
+      "抗战古战场"
+    ],
+    "summary": "位于湖北随县与枣阳交界随枣走廊的历史村庙地名“温家庙”，1939年5月抗日战争随枣会战初期，中国军队第41军第122师曾在此构筑阵地与日军激战。",
+    "introduction": "温家庙地处湖北省北部随县与枣阳市交界处的“随枣走廊”丘陵要冲，南靠大洪山北麓、北望桐柏山，自古为鄂豫兵家必争之地。据抗日战争纪念网及抗战战史档案详细记载，1939年5月上旬随枣会战打响后，日军第11集团军向随县、枣阳大举进犯；川军劲旅国民革命军第41军第122师等中国守军奉命在随县、枣阳外围的温家庙一带构筑野战防御阵地，与装备精良的日军展开惨烈拉锯攻防激战，以血肉之躯迟滞日军攻势。温家庙不仅留存了鄂北以温姓冠名的传统村庙地名，更镌刻了全民族抗战的壮烈功勋。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温家庙（抗战文献古地名）",
+      "locationNote": "随县随县—枣阳交界片区（随枣走廊）",
+      "description": "清代至民国；历史村庙，现存遗迹待实地核查；1939年随枣会战第41军122师激战阵地核心坐标"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属随枣走廊抗战战史实证的温姓村庙地名，当地温氏宗族聚居源流待查随县与枣阳县志。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1939年5月上旬",
+        "title": "抗日战争随枣会战爆发，国民革命军第41军第1",
+        "detail": "抗日战争随枣会战爆发，国民革命军第41军第122师在温家庙构筑阵地与日军第11集团军激战。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "1939年随枣会战第41军122师温家庙阵地激战战史记述",
+        "publisher": "抗日战争纪念网",
+        "date": "2024",
+        "summary": "1939年随枣会战第41军122师温家庙阵地激战战史记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEst7r6qfGqD2g_6egyp2ExpQLonvN4H9AD_J5bWxQVi1v04yedTwRXW8gDjvpuLuCOt4dtKcou2GULEyOWz21ftY0nCB8RktcBZBiy1udv9lpoUdf12aQpzSx0kv0=",
+        "grade": "A"
+      },
+      {
+        "title": "随枣会战初期日军第11集团军进犯随县枣阳档案",
+        "publisher": "抗日战争纪念网",
+        "date": "2024",
+        "summary": "随枣会战初期日军第11集团军进犯随县枣阳档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBW9A2XdQ3Xt1zG-eEAgNe_XiKsugLwm6wjrqChrH0Fv2FZ3FMzVGtGXUhR1CEipC5y8k7sPK_kwWaCGQWkDEFYSwcC_0Z1X6TGBw1mPXr6dspzJmvYF7pIP0b-B4=",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省随县行政区划与地理概况",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省随县行政区划与地理概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI6PcfqmNLk4NPpZrgA0vNUvsOb3V_8a5RAUnNqNiRQuNcOlU4Njl-NEnsl0E_B40YVH-x-2PcadGurxJwBTjrLU38nCjihF3qYXby_MBhbOdO3IWZwQmLLrdddNW_jBkTjlNn9uNc",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "抗战战场实证",
+        "source": "抗日战争纪念网",
+        "status": "已核原文",
+        "detail": "详实记载1939年5月随枣会战期间国民革命军第41军第122师在随县、枣阳交界温家庙与日军激战。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEst7r6qfGqD2g_6egyp2ExpQLonvN4H9AD_J5bWxQVi1v04yedTwRXW8gDjvpuLuCOt4dtKcou2GULEyOWz21ftY0nCB8RktcBZBiy1udv9lpoUdf12aQpzSx0kv0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-sz-sz-suizhou-wenshi",
+    "name": "随州市明清温氏族人分布片区（《湖北通志稿》载）",
+    "aliases": [
+      "旧随州温氏"
+    ],
+    "regionPath": [
+      "湖北省",
+      "随州市",
+      "曾都区（旧随州）",
+      "乡镇待考",
+      "旧随州温氏片区"
+    ],
+    "city": "随州市",
+    "district": "曾都区（旧随州）",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 113.382,
+      "lat": 31.69,
+      "precision": "town",
+      "note": "曾都区（旧随州）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "随州市",
+      "曾都区（旧随州）",
+      "湖广温氏",
+      "湖北",
+      "随州",
+      "湖北通志稿",
+      "明清方志线索"
+    ],
+    "summary": "识典古籍收录的《湖北通志稿》人物及节孝传记中明确载录随州温氏族人史料，为鄂北随州地区明清时期温姓宗族活动提供官修方志依据。",
+    "introduction": "随州市（古随州，辖今曾都区、随县及广水市）地处大洪山与桐柏山之间，历史上随枣走廊商旅与移民络绎不绝。据识典古籍（shidianguji.com）全文检索《湖北通志稿》节妇、烈女与人物传记卷次，文中明确收录有明清时期随州一带温氏宗族节孝事迹记载。结合随县吴山镇河西村温家湾（已建档）及随枣交界温家庙（本次新增），《湖北通志稿》的方志文献进一步确证了明清以来随州域内温氏家族的长期延续，其具体乡里村湾尚待核对旧《随州志》。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "曾都区（旧随州）乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属清末民国《湖北通志稿》记载的旧随州温氏方志线索，具体村湾待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "《湖北通志稿》人物节孝卷次载录随州温家节孝史",
+        "detail": "《湖北通志稿》人物节孝卷次载录随州温家节孝史料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《湖北通志稿》随州温氏节孝人物古籍记录",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "《湖北通志稿》随州温氏节孝人物古籍记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Q3ItP1c2vfE6w4sps-sguXcBWrQLUaINEpZNkCpoWYSPfZnbaE-CqI_aOxJccBO7y8-CMWoz2p0VE8pGCKrKaEa93dTuf1adf2DC2MUzivgdZq5gyKwGhhdIuXf_-FwtlWXMCRJJLlzJtKSOQoOwEAO1S7Uq8wYW2g==",
+        "grade": "A"
+      },
+      {
+        "title": "《湖北通志稿》卷三湖北温氏文献检索",
+        "publisher": "识典古籍",
+        "date": "民国",
+        "summary": "《湖北通志稿》卷三湖北温氏文献检索",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa4Z3N-IckVy47NVTgM6SAQ2-vXNpaU4TJeMOxo44-wLesjmU5C-o0DG8HKyWmg0tp4ZA2bfrrKKk-xusJJJhIHr_Uk6y9dipdl4gCkTxNrIOrEqcuNhNb2W9LkKi8zKB0YKRQUQLQXjueLfsGuiv97qsCEbWYyQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "方志古籍线索",
+        "source": "识典古籍《湖北通志稿》",
+        "status": "已核目录",
+        "detail": "《湖北通志稿》节孝传记载录明清时期随州温氏族人史料，具体村湾待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Q3ItP1c2vfE6w4sps-sguXcBWrQLUaINEpZNkCpoWYSPfZnbaE-CqI_aOxJccBO7y8-CMWoz2p0VE8pGCKrKaEa93dTuf1adf2DC2MUzivgdZq5gyKwGhhdIuXf_-FwtlWXMCRJJLlzJtKSOQoOwEAO1S7Uq8wYW2g=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

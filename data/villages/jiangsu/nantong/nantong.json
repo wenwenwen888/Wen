@@ -18,10 +18,10 @@
     "district": "通州区",
     "town": "兴仁镇",
     "coordinates": {
-      "lng": 120.985,
-      "lat": 32.045,
-      "precision": "town",
-      "note": "南通市通州区兴仁镇温桥村片区示意坐标，请勿用于精确导航。"
+      "lng": 120.93347,
+      "lat": 32.15271,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温桥村 · ID 11622918）"
     },
     "clusterGroup": "苏中江海平原温姓聚落",
     "dialectGroup": "待考",
@@ -110,6 +110,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -407,5 +407,368 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-nc-nb-wjy",
+    "name": "四川省南充市南部县滨江街道县西一里温家堰（《南部县志》水利古地名）",
+    "aliases": [
+      "南部县西温家堰"
+    ],
+    "regionPath": [
+      "四川省",
+      "南充市",
+      "南部县",
+      "滨江街道",
+      "滨江街道县西一里温家堰"
+    ],
+    "city": "南充市",
+    "district": "南部县",
+    "town": "滨江街道",
+    "coordinates": {
+      "lng": 106.0582,
+      "lat": 31.3519,
+      "precision": "town",
+      "note": "南充市南部县老城西一里参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "南充市",
+      "南部县",
+      "巴蜀温氏",
+      "嘉陵江中游",
+      "方志水利",
+      "古堰地名",
+      "P4扫村档案"
+    ],
+    "summary": "清代《南部县志》水利门明载“温家堰在县西一里”，精确标定其位于南部老城（今滨江街道）西郊一里，区别于满福街道原火峰乡温家桥，系南部温氏又一确凿实体地标。",
+    "introduction": "南部县老城位于嘉陵江西岸今滨江街道一带。此前南充南部县已收录满福街道（原火峰乡）温家桥；而据识典古籍收录清代《南部县志》水利堤堰卷明文记载：“温家堰，在县西一里。”“堰”在川北丘陵农耕体系中系乡族合力修筑的蓄水灌溉塘堰，能以“温家”命名且紧邻县城西郊一里，足见清代南部县城近郊即有温氏大户兴水利、置田业。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南部县滨江街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《南部县志》明载县西一里“温家堰”，与满福街道温家桥分属南部不同片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《南部县志》水利门明确著录“温家堰在县西一里",
+        "detail": "《南部县志》水利门明确著录“温家堰在县西一里”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《南部县志》水利卷（温家堰在县西一里）",
+        "publisher": "识典古籍",
+        "date": "清道光/民国",
+        "summary": "《南部县志》水利卷（温家堰在县西一里）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbH4bQ7ibm8ueKU5vf-myGnUvzgv88fcFj_l7ulCBIcuNXAxZjVmgm2ytPPpYRQmNHM0XxDIlIXK2mWKKLp7lmVYEvDlFuEvxAPVemknqnC5JuU4lzroP0Go9rWx_4DZ9DuICPq7apPia3bdwmbXs8stIInvMwkJ5wU1reYQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "古堰方位实证",
+        "source": "《南部县志》",
+        "status": "已核原文",
+        "detail": "原文精确标定“温家堰在县西一里”，区别于满福街道温家桥。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbH4bQ7ibm8ueKU5vf-myGnUvzgv88fcFj_l7ulCBIcuNXAxZjVmgm2ytPPpYRQmNHM0XxDIlIXK2mWKKLp7lmVYEvDlFuEvxAPVemknqnC5JuU4lzroP0Go9rWx_4DZ9DuICPq7apPia3bdwmbXs8stIInvMwkJ5wU1reYQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-nc-yl-jc",
+    "name": "四川省南充市仪陇县金城镇（《光绪仪陇县志》忠义温清安、温中和脉络）",
+    "aliases": [
+      "仪陇老县城温清安温中和脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "南充市",
+      "仪陇县",
+      "金城镇",
+      "金城镇古县城（温清安、温中和忠义脉络）"
+    ],
+    "city": "南充市",
+    "district": "仪陇县",
+    "town": "金城镇",
+    "coordinates": {
+      "lng": 106.5912,
+      "lat": 31.4981,
+      "precision": "town",
+      "note": "南充市仪陇县金城镇（清代老县城）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "南充市",
+      "仪陇县",
+      "巴蜀温氏",
+      "粤籍客属入川",
+      "清嘉庆忠义",
+      "老县城",
+      "P4扫村档案"
+    ],
+    "summary": "清《光绪仪陇县志》人物志详载清嘉庆川北兵事中邑耆民温清安被执不屈殉难、义士温中和率团勇抗敌，职官志另载温清，展现粤籍客属集聚地仪陇温氏的忠义家风。",
+    "introduction": "金城镇系仪陇县明清老县城所在，清代仪陇吸纳了大批广东梅州、五华、长乐客家人，为川东北著名客家大县。在柳垭镇虎峨坝村温家堰之外，清《光绪仪陇县志》人物忠义卷详录清嘉庆年间白莲教兵事中仪陇邑耆民温清安被执骂贼不屈殉难、乡勇义士温中和组织团练护卫乡里之事迹；同书职官志亦著录温清。老城忠义人物与柳垭乡居温家堰相互印证，凸显清代仪陇温氏深厚根基。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "仪陇县金城镇"
+    },
+    "lineage": {
+      "founder": "温清安（清嘉庆仪陇邑耆民）、温中和（清嘉庆义士）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《光绪仪陇县志》载嘉庆忠义温清安、温中和及职官温清，与柳垭温家堰共证仪陇温氏繁衍。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆年间",
+        "title": "仪陇邑耆民温清安被执不屈殉难、义士温中和率团",
+        "detail": "仪陇邑耆民温清安被执不屈殉难、义士温中和率团勇抗贼保乡。"
+      },
+      {
+        "period": "清光绪年间",
+        "title": "《光绪仪陇县志》人物志立传表彰温清安、温中和",
+        "detail": "《光绪仪陇县志》人物志立传表彰温清安、温中和忠义事迹。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《光绪仪陇县志》人物志（温清安、温中和忠义传及职官温清）",
+        "publisher": "识典古籍",
+        "date": "清光绪",
+        "summary": "《光绪仪陇县志》人物志（温清安、温中和忠义传及职官温清）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG1ypFQiGy0TOxzJBzcWWLFVqqsQJ6uk-fvgeHWLypHX67dekS-yD5xup9BfaxG7qs2B1Q5MOqIsvXOkyOK9Y6f5AhNvteOVHMMS-7aF0C24tKlq2g4Ensim7Pdjr4ORJyrg3Yglx4DPg5FlqurzHd2ksRWwfJFpgVhSakaDgc4g==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志忠义实证",
+        "source": "《光绪仪陇县志》",
+        "status": "已核原文",
+        "detail": "详载清嘉庆仪陇邑耆民温清安殉难及义士温中和团勇护乡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG1ypFQiGy0TOxzJBzcWWLFVqqsQJ6uk-fvgeHWLypHX67dekS-yD5xup9BfaxG7qs2B1Q5MOqIsvXOkyOK9Y6f5AhNvteOVHMMS-7aF0C24tKlq2g4Ensim7Pdjr4ORJyrg3Yglx4DPg5FlqurzHd2ksRWwfJFpgVhSakaDgc4g=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-nc-pa-jp",
+    "name": "四川省南充市蓬安县锦屏镇（《蓬州志》列女温氏脉络）",
+    "aliases": [
+      "古蓬州温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "南充市",
+      "蓬安县",
+      "锦屏镇",
+      "锦屏镇古蓬州城（《蓬州志》列女温氏脉络）"
+    ],
+    "city": "南充市",
+    "district": "蓬安县",
+    "town": "锦屏镇",
+    "coordinates": {
+      "lng": 106.4126,
+      "lat": 31.0285,
+      "precision": "town",
+      "note": "南充市蓬安县锦屏镇（古蓬州城）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "南充市",
+      "蓬安县",
+      "巴蜀温氏",
+      "蓬安破零",
+      "嘉陵江古州",
+      "P4扫村档案"
+    ],
+    "summary": "清代《蓬州志》及《蓬安旧志列女篇第十三》明确收录古蓬州温氏节妇事迹，填补南充市蓬安县温氏历史档案空白。",
+    "introduction": "锦屏镇（古称周口古镇、蓬州古城）坐落于嘉陵江东岸，明清为蓬州治所，民国改蓬安县。据识典古籍收录《蓬州志》及《蓬安旧志列女篇第十三》记载，清代蓬州域内有温氏节妇守节孝亲入载州志。该条方志实证位于南充仪陇、营山、高坪之间，填补了嘉陵江中游蓬安县温氏分布的空白环节。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蓬安县锦屏镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《蓬州志》载古蓬州温氏节妇，实现南充市蓬安县温氏文献破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《蓬州志》《蓬安旧志列女篇第十三》收录蓬州温",
+        "detail": "《蓬州志》《蓬安旧志列女篇第十三》收录蓬州温氏节妇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《蓬州志》《蓬安旧志列女篇第十三》（蓬州温氏节妇）",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《蓬州志》《蓬安旧志列女篇第十三》（蓬州温氏节妇）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmbTApIEv4bkidDr8coIs2_-YNCavHuINIj6EV7q023Y2m7JFiRwjqUUArO2cE2MgaGliyTTmNzPcrHJl7qk3JDQZ2IBxRYG3Skz7fCKvkyxFIzy_U56awdL-1JxDv7mVO6O2P4h_Bs4bq4YVK1-8hMoRKqEyHS4dq8WC3qXZu3ZU2",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "州志列女实证",
+        "source": "《蓬州志》",
+        "status": "已核原文",
+        "detail": "载蓬州温氏节妇，打破蓬安县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmbTApIEv4bkidDr8coIs2_-YNCavHuINIj6EV7q023Y2m7JFiRwjqUUArO2cE2MgaGliyTTmNzPcrHJl7qk3JDQZ2IBxRYG3Skz7fCKvkyxFIzy_U56awdL-1JxDv7mVO6O2P4h_Bs4bq4YVK1-8hMoRKqEyHS4dq8WC3qXZu3ZU2"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-nc-xc-jc",
+    "name": "四川省南充市西充县晋城街道（《光绪西充县志》温氏脉络）",
+    "aliases": [
+      "西充温氏脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "南充市",
+      "西充县",
+      "晋城街道",
+      "晋城街道古县城（《光绪西充县志》温氏脉络）"
+    ],
+    "city": "南充市",
+    "district": "西充县",
+    "town": "晋城街道",
+    "coordinates": {
+      "lng": 105.8998,
+      "lat": 30.9962,
+      "precision": "town",
+      "note": "南充市西充县晋城街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "南充市",
+      "西充县",
+      "巴蜀温氏",
+      "西充破零",
+      "川北丘陵",
+      "P4扫村档案"
+    ],
+    "summary": "清《光绪西充县志》卷九、卷十列女节孝篇连续著录西充温氏家室，证实清代川北浅丘西充县已有温氏定居繁衍，填补西充县温氏档案空白。",
+    "introduction": "晋城街道为南充市西充县治所，地处嘉陵江以西丘陵腹地，毗邻南部、盐亭、蓬溪。据维基共享资源影印本清《光绪西充县志》卷九、卷十列女节孝卷记载，清代西充境内有多则温氏节孝人物入志。该影印实证打破南充市西充县温氏零记录，使南充下辖南部、阆中、仪陇、高坪、蓬安、西充六区县全面连片成网。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西充县晋城街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清《光绪西充县志》卷九、卷十载西充温氏节孝，实现西充县破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪年间",
+        "title": "《光绪西充县志》卷九、卷十列女节孝篇收录西充",
+        "detail": "《光绪西充县志》卷九、卷十列女节孝篇收录西充温氏。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《光绪西充县志》卷九、卷十影印本（列女节孝篇西充温氏）",
+        "publisher": "维基共享资源 Wikimedia Commons",
+        "date": "清光绪",
+        "summary": "《光绪西充县志》卷九、卷十影印本（列女节孝篇西充温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG0Up8rczy61j3wzapGR29alTqlWyXCJYRVJ3rUDDtfBFRpqsYLrReJAZ9gIiPygAukc6FHyUdaqmlYxW5DtKXwhB1P1_NERmjr6QgH3hi8vI1u2rULe5apDCn9ZCmgStBI76fhgsu2elvCUAQa-wkwGqC7-G3b2PRU57ClRDbaPq4ASD4yX05mkjLWNiVnpeTmwgeIkIW2pW_1JAqt8W8ro2u6XJ_rMLvQ9r0T0skdcjPCCUH6clb9Q-zjcrDUIucuoaEXFG0j34MGxZ3HmiflxMqGsXC63xOZCOX0jjGdr2tWEHMID5-TqyYVn4IBQA=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "影印县志实证",
+        "source": "《光绪西充县志》卷九、卷十",
+        "status": "已核原文",
+        "detail": "影印本明确著录西充温氏列女节孝，打破西充县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG0Up8rczy61j3wzapGR29alTqlWyXCJYRVJ3rUDDtfBFRpqsYLrReJAZ9gIiPygAukc6FHyUdaqmlYxW5DtKXwhB1P1_NERmjr6QgH3hi8vI1u2rULe5apDCn9ZCmgStBI76fhgsu2elvCUAQa-wkwGqC7-G3b2PRU57ClRDbaPq4ASD4yX05mkjLWNiVnpeTmwgeIkIW2pW_1JAqt8W8ro2u6XJ_rMLvQ9r0T0skdcjPCCUH6clb9Q-zjcrDUIucuoaEXFG0j34MGxZ3HmiflxMqGsXC63xOZCOX0jjGdr2tWEHMID5-TqyYVn4IBQA="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

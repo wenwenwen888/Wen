@@ -14,10 +14,10 @@
       "温桥村"
     ],
     "coordinates": {
-      "lng": 116.7145,
-      "lat": 30.5577,
-      "precision": "town",
-      "note": "怀宁县清河乡中心参考坐标（温桥村统计用区划代码 340822203206，邮编 246115）"
+      "lng": 116.74793,
+      "lat": 30.54854,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温桥 · ID 1791447）"
     },
     "clusterGroup": "皖中江淮温氏群落",
     "dialectGroup": "待考",
@@ -112,7 +112,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ah-p3-aq-hn-wenqiao.jpg",
@@ -228,5 +228,111 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
       }
     ]
+  },
+  {
+    "id": "ah-p4-aq-tc-shiyaowenjia",
+    "name": "安庆市桐城市黄甲镇石窑村温家",
+    "aliases": [
+      "石窑温家",
+      "石窑村温家村民组"
+    ],
+    "regionPath": [
+      "安徽省",
+      "安庆市",
+      "桐城市",
+      "黄甲镇",
+      "温家（村民组）"
+    ],
+    "city": "安庆市",
+    "district": "桐城市",
+    "town": "黄甲镇",
+    "coordinates": {
+      "lng": 116.826,
+      "lat": 31.112,
+      "precision": "town",
+      "note": "安庆市桐城市黄甲镇石窑村大别山余脉山区参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "安徽省",
+      "安庆市",
+      "桐城市",
+      "苏皖温氏",
+      "安徽",
+      "安庆",
+      "桐城",
+      "大别山余脉"
+    ],
+    "summary": "安徽省安庆市桐城市西北山区黄甲镇石窑行政村下辖11个自然村民小组之一，为大别山余脉谷地内直接以“温家”命名的传统血缘自然聚落。",
+    "introduction": "石窑村温家位于安徽省安庆市桐城市西北部黄甲镇深山丘陵区，地处大别山南麓余脉龙眠山系之中。据博雅地名网收录的桐城市黄甲镇石窑村村级区划档案，石窑村共下辖11个自然村民小组，“温家”即为其明确列名的自然小组之一。安庆桐城历来是皖西南温氏繁衍重镇（桐城太原堂温氏有“崇仁承祖训，积善庆长荣，太原贻世泽”字辈传世），黄甲镇石窑村温家以实体自然村形态，将桐城温氏由城区宗支进一步落实至山区基层血缘村落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "桐城市黄甲镇",
+      "description": "待核；山区血缘自然村组，可与桐城太原堂温氏大宗祠支脉互查。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "大别山余脉桐城黄甲镇石窑村下辖“温家”自然村组，构成安庆桐城—怀宁温桥山区温氏聚落带实体村落。",
+      "generationPoem": [],
+      "generationPoemNote": "桐城太原堂温氏传有“崇仁承祖训，积善庆长荣，太原贻世泽”字辈，本组具体支派归属待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至近现代",
+        "title": "温姓家族聚居桐城西北黄甲山区，形成石窑村“温",
+        "detail": "温姓家族聚居桐城西北黄甲山区，形成石窑村“温家”自然村落。"
+      },
+      {
+        "period": "当代",
+        "title": "编列为桐城市黄甲镇石窑村11个自然村民小组之",
+        "detail": "编列为桐城市黄甲镇石窑村11个自然村民小组之一，录入全国地名库。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ah-p4-aq-tc-shiyaowenjia.jpg",
+        "caption": "安庆市桐城市黄甲镇石窑村温家风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "安徽省安庆市桐城市黄甲镇石窑村区划与自然小组名录（含温家）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "安徽省安庆市桐城市黄甲镇石窑村区划与自然小组名录（含温家）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHchkG79YjzU1fUbqEJnkbeewuH0ngEDfCg78ZT8XVb-4ZT6MEg5ugs9sAiNDkmJTzFG-CVxOnZ39hmPK2h28KQjcXUmMroLZlfjYcQ0N05S4ye_iAub9IIEr4YuO1SVK2HyQ==",
+        "grade": "A"
+      },
+      {
+        "title": "桐城市黄甲镇石窑村自然组补充档案",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "桐城市黄甲镇石窑村自然组补充档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUz4et3R9jWsWSV4-SAxYYSR1MVgcXuaCc4IhWTIMrmti4KEWUuBJgFxHvX3T_GehaCkWLmL1WsnbZswPz0eTBxpKFmtJrz8_I1S6r33xf-0M6CrfLC-BFXAJgGsqEJdYUag==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "自然村民组建档",
+        "source": "博雅地名网（tcmap.com.cn）",
+        "status": "已核原文",
+        "detail": "明确记载安徽省安庆市桐城市黄甲镇石窑村下辖11个自然小组，包含“温家”村民组。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHchkG79YjzU1fUbqEJnkbeewuH0ngEDfCg78ZT8XVb-4ZT6MEg5ugs9sAiNDkmJTzFG-CVxOnZ39hmPK2h28KQjcXUmMroLZlfjYcQ0N05S4ye_iAub9IIEr4YuO1SVK2HyQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "固始县",
     "town": "祖师庙乡",
     "coordinates": {
-      "lng": 115.652,
-      "lat": 31.928,
-      "precision": "town",
-      "note": "定位至信阳市固始县祖师庙乡七冲村片区乡镇级坐标。"
+      "lng": 115.81407,
+      "lat": 31.87368,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（七冲 · ID 10421215）"
     },
     "clusterGroup": "河南信阳固始温姓线索",
     "dialectGroup": "待考",
@@ -75,7 +75,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ha-xy-gs-wenjiawanzi.jpg",
@@ -103,10 +103,10 @@
     "district": "息县",
     "town": "张陶乡",
     "coordinates": {
-      "lng": 114.922,
-      "lat": 32.428,
-      "precision": "town",
-      "note": "定位至信阳市息县张陶乡温围孜村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.93004,
+      "lat": 32.47857,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温围孜村 · ID 10423328）"
     },
     "clusterGroup": "河南信阳温姓分布",
     "dialectGroup": "待考",
@@ -184,6 +184,430 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xy-sh-guojiazhai-wenjiaxiaowan",
+    "name": "浉河区柳林乡郭家寨村（温家小塆）",
+    "aliases": [
+      "温家小塆",
+      "温家小湾"
+    ],
+    "regionPath": [
+      "河南省",
+      "信阳市",
+      "浉河区",
+      "柳林乡",
+      "郭家寨村温家小塆"
+    ],
+    "city": "信阳市",
+    "district": "浉河区",
+    "town": "柳林乡",
+    "coordinates": {
+      "lng": 114.08,
+      "lat": 31.95,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "信阳市",
+      "浉河区",
+      "中原温氏",
+      "信阳浉河",
+      "大别山余脉",
+      "自然村塆",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省信阳市浉河区南部柳林乡郭家寨村，地处大别山北麓低山丘陵间，当地惯称山谷聚落为“塆”，温家小塆近年因周边碧绿废弃矿坑水潭景观而广受关注。",
+    "introduction": "温家小塆（亦作温家小湾）隶属河南省信阳市浉河区柳林乡郭家寨村，坐落于大别山余脉林木葱郁的丘陵塆谷间，南邻鸡公山风景区。豫南信阳方言沿袭楚豫山水地名习俗，称姓氏聚居山湾为“塆”，温家小塆即以温姓家族聚居小塆得名。近年当地废弃矿坑经雨水汇集形成翡翠色湖潭，使“郭家寨温家小塆”屡见于旅游地理报道，实证大别山北麓信阳浉河区的温姓山塆聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "浉河区柳林乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "大别山北麓信阳市浉河区柳林乡郭家寨村下辖温家小塆自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "归属信阳市浉河区柳林乡郭家寨村，温家小塆自然",
+        "detail": "归属信阳市浉河区柳林乡郭家寨村，温家小塆自然景观受到广泛报道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "信阳市浉河区柳林乡郭家寨村温家小塆地名与风光报道",
+        "publisher": "携程攻略社区",
+        "date": "2024",
+        "summary": "信阳市浉河区柳林乡郭家寨村温家小塆地名与风光报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmg40sENGMIN1m3F5hr_ywb_zf8-BYeyGcSkPXi6_O42zfuYQ9Rv1uOgZM6dm8fkY6sdlbq3NoozpgtcMhZrgnCFN9rubetTqUR__TzDiciXRPKH_pGZuSqTUcacA4yPr5CX6u7ZTIEoKAK71kTXJlgSu2jk1LPFlZCVo=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "柳林乡温家小塆地名核验",
+        "source": "携程攻略社区",
+        "status": "已核原文",
+        "detail": "明确定位为信阳市浉河区柳林乡郭家寨境内“温家小塆（温家小湾）”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmg40sENGMIN1m3F5hr_ywb_zf8-BYeyGcSkPXi6_O42zfuYQ9Rv1uOgZM6dm8fkY6sdlbq3NoozpgtcMhZrgnCFN9rubetTqUR__TzDiciXRPKH_pGZuSqTUcacA4yPr5CX6u7ZTIEoKAK71kTXJlgSu2jk1LPFlZCVo="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xy-sh-hezhai-wenzhuang",
+    "name": "浉河区双井街道何寨村（温庄自然村）",
+    "aliases": [
+      "双井温庄",
+      "何寨温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "信阳市",
+      "浉河区",
+      "双井街道",
+      "何寨村温庄"
+    ],
+    "city": "信阳市",
+    "district": "浉河区",
+    "town": "双井街道",
+    "coordinates": {
+      "lng": 114.12,
+      "lat": 32.17,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "信阳市",
+      "浉河区",
+      "中原温氏",
+      "信阳浉河",
+      "淮河支流",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省信阳市浉河区东北部双井街道何寨村辖域内，系亿个村地名库明确收录之信阳浉河区“温庄”自然村落，与南部柳林乡温家小塆南北呼应。",
+    "introduction": "温庄自然村隶属河南省信阳市浉河区双井街道何寨村，地处浉河下游城郊结合部平缓丘陵区。据亿个村地名库信阳市浉河区双井街道何寨村村情页面明确记载，其下辖及周边自然村组包含“温庄”。该村与柳林乡郭家寨温家小塆共同补全了信阳市主城区浉河区的温姓自然村落分布记录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "浉河区双井街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "信阳市浉河区双井街道何寨村下辖温庄自然村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为自然村归属信阳市浉河区双井街道何寨村片区",
+        "detail": "作为自然村归属信阳市浉河区双井街道何寨村片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "信阳市浉河区双井街道何寨村周边自然村（含温庄）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "信阳市浉河区双井街道何寨村周边自然村（含温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF67ydZdvg4k-Nr59whZMd18CpRgzWvUyEQcGlwRhA9muOq2-jqGgkvtzB1OKTGLEjhH3w4hlNBj5aIxVmLWL1c7Pbc0GHHhKkAstEE_DDzZbMaFTwSPUf1RmhtoK3-JySN9Tck7IxwqkickL3pvkLJ-euXXQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "双井街道何寨村温庄核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "何寨村地名条目明确收录周边自然村组“温庄”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF67ydZdvg4k-Nr59whZMd18CpRgzWvUyEQcGlwRhA9muOq2-jqGgkvtzB1OKTGLEjhH3w4hlNBj5aIxVmLWL1c7Pbc0GHHhKkAstEE_DDzZbMaFTwSPUf1RmhtoK3-JySN9Tck7IxwqkickL3pvkLJ-euXXQ=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xy-gs-fancheng-zudi",
+    "name": "固始县番城街道（光州固始温氏南迁闽粤祖地）",
+    "aliases": [
+      "光州固始",
+      "古固始县城"
+    ],
+    "regionPath": [
+      "河南省",
+      "信阳市",
+      "固始县",
+      "番城街道",
+      "番城古县城片区"
+    ],
+    "city": "信阳市",
+    "district": "固始县",
+    "town": "番城街道",
+    "coordinates": {
+      "lng": 115.66,
+      "lat": 32.18,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "信阳市",
+      "固始县",
+      "中原温氏",
+      "信阳固始",
+      "光州固始",
+      "闽台温氏祖地",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省信阳市固始县中心番城街道（古固始县治）。福建泉州安溪、漳州龙溪等多部《太原温氏族谱》明确记载先祖自“河南光州固始县”南迁入闽，系东南温氏寻根重镇。",
+    "introduction": "番城街道为河南省信阳市固始县老城治所所在，古属光州固始县核心城镇。固始素有“唐人故里、闽台祖地”之誉，唐宋以来中原士民屡经固始大举南迁福建、广东、台湾及海外。据谱牒目录网收录的福建安溪、龙溪《太原温氏族谱》等东南多部温氏宗谱明确记载，其入闽先祖出自“河南光州固始县”，与固始县现存祖师庙乡七冲村温家湾子等本土村落共同印证了固始在中华温氏南迁史上的重要桥梁地位。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "固始县番城街道"
+    },
+    "lineage": {
+      "founder": "待核（唐宋入闽温氏光州固始祖源）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "福建安溪、龙溪等多部《太原温氏族谱》明确溯源“河南光州固始县”，系东南温氏重要中原祖地。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "河南光州固始县",
+          "dynastyOrPeriod": "唐宋至明代南迁集散祖地",
+          "detail": "福建安溪、龙溪等多部《太原温氏族谱》明确溯源“河南光州固始县”，系东南温氏重要中原祖地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "唐宋至明代",
+        "title": "中原温氏支脉经光州固始南迁入闽，载入泉州安溪",
+        "detail": "中原温氏支脉经光州固始南迁入闽，载入泉州安溪、漳州龙溪《太原温氏族谱》。"
+      },
+      {
+        "period": "当代",
+        "title": "固始县番城街道为古县治所在，承接海内外根亲文",
+        "detail": "固始县番城街道为古县治所在，承接海内外根亲文化寻根交流。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "福建安溪、龙溪《太原温氏族谱》载先祖出自河南光州固始县谱目",
+        "publisher": "谱牒文献网",
+        "date": "2024",
+        "summary": "福建安溪、龙溪《太原温氏族谱》载先祖出自河南光州固始县谱目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyZ0uh9i5SHpdtje0zkBCqV5VVfc63YTFPeQSKKtxPuiGN6YqhrtouVZNhu6MY-wlTXiOu6TapiQMnfejSyVIdSuW8fNR8ayAVgQGGLWqRuzjh",
+        "grade": "B"
+      },
+      {
+        "title": "固始县“光州固始”中原姓氏南迁闽台祖地官方考述",
+        "publisher": "福建省台办官网",
+        "date": "2023",
+        "summary": "固始县“光州固始”中原姓氏南迁闽台祖地官方考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzHCtbwYawc2L6KpHTEsA_bVNCVI6XiesEj8LBi9pKEZcuA4KK_6QgpsAXHsCtVZ0GStMooJFMdfcBryOowILvF70WNzSfuNt0ZMniiTAQRKqoWax3_LyiFZ6GJnzvGrF1brAXfbSTgBMHNq53jYR1_Q==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "东南《太原温氏族谱》溯源光州固始实证",
+        "source": "谱牒文献网",
+        "status": "已核原文",
+        "detail": "福建安溪、龙溪《太原温氏族谱》明确记载先祖自河南光州固始县迁出。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyZ0uh9i5SHpdtje0zkBCqV5VVfc63YTFPeQSKKtxPuiGN6YqhrtouVZNhu6MY-wlTXiOu6TapiQMnfejSyVIdSuW8fNR8ayAVgQGGLWqRuzjh"
+      },
+      {
+        "item": "光州固始南迁闽台历史背景核验",
+        "source": "福建省台办官网",
+        "status": "已核原文",
+        "detail": "官方文献确证固始为中原士民南迁闽台重要集散祖地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzHCtbwYawc2L6KpHTEsA_bVNCVI6XiesEj8LBi9pKEZcuA4KK_6QgpsAXHsCtVZ0GStMooJFMdfcBryOowILvF70WNzSfuNt0ZMniiTAQRKqoWax3_LyiFZ6GJnzvGrF1brAXfbSTgBMHNq53jYR1_Q=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-xy-hc-chunshen-guangzhou",
+    "name": "潢川县春申街道（古光州治所·温氏南迁故地）",
+    "aliases": [
+      "古光州城",
+      "定城古光州"
+    ],
+    "regionPath": [
+      "河南省",
+      "信阳市",
+      "潢川县",
+      "春申街道",
+      "古光州城片区"
+    ],
+    "city": "信阳市",
+    "district": "潢川县",
+    "town": "春申街道",
+    "coordinates": {
+      "lng": 115.05,
+      "lat": 32.13,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "信阳市",
+      "潢川县",
+      "中原温氏",
+      "信阳潢川",
+      "古光州治所",
+      "中原南迁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省信阳市潢川县春申街道（隋唐明清古光州治所，1913年改置潢川县）。历代南方温氏宗谱屡记“先世出自光州”或“光州固始”，古光州城为其重要历史地标。",
+    "introduction": "春申街道与定城街道地处河南省信阳市潢川县中心，为隋、唐、宋、元、明、清历代光州治所所在，民国二年（1913年）始更名潢川县。据河南省社会科学院根亲文化研究及南方多地温氏宗谱文献记载，唐宋战乱与移民潮中，大量经由豫东南淮河上游南下江西、福建、广东的温氏先民以“光州”或“光州固始”作为中原祖籍坐标，使古光州（今潢川）成为联系中原温氏与南方温氏的重要历史地理节点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "潢川县春申街道"
+    },
+    "lineage": {
+      "founder": "待核（唐宋光州南迁温氏集散故地）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "古光州治所所在，多部南方温氏族谱记祖出光州，为豫东南温氏南迁重要历史故地。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古光州（今潢川县）",
+          "dynastyOrPeriod": "隋唐至明清古光州治所",
+          "detail": "古光州治所所在，多部南方温氏族谱记祖出光州，为豫东南温氏南迁重要历史故地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "隋唐至清代",
+        "title": "潢川长期为光州治所，成为中原温氏及诸姓南迁东",
+        "detail": "潢川长期为光州治所，成为中原温氏及诸姓南迁东南沿海的重要中转祖地。"
+      },
+      {
+        "period": "1913年至今",
+        "title": "民国二年改光州为潢川县，今城核心属春申街道",
+        "detail": "民国二年改光州为潢川县，今城核心属春申街道。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "潢川县（古光州）历史沿革与行政区划",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "潢川县（古光州）历史沿革与行政区划",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcXGKexK-qn62bw3-72N8TfgbGi62jx8NULC3taGnhhTXMACdCUqGMVRXZYOGPwtirJtcWjO7SFM-oMghp082eB5fXONq7hlCljysMoEZSDKDd4Z6O92MbjdtHCraOPU2pQM8dtqCs0UjvdhemADG8",
+        "grade": "A"
+      },
+      {
+        "title": "中原姓氏南迁光州固始历史文化研究",
+        "publisher": "河南省社会科学院",
+        "date": "2023",
+        "summary": "中原姓氏南迁光州固始历史文化研究",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY_5cLfZZfHfedkCOJWoTst0fhw5zb--EaBZEhNXpncIqLF5XLNRufTpjQGsii8XZcvXrVxZ7YmCllqgmiWH2qRx_6Fvyv40MWrS-v1eA6hh0UPOVXP0yEBnVr0yGYt6jSZEuTLSiYG6OhPQqDrgPAo2Yv",
+        "grade": "A"
+      },
+      {
+        "title": "福建《太原温氏族谱》光州固始祖源记载",
+        "publisher": "谱牒文献网",
+        "date": "2024",
+        "summary": "福建《太原温氏族谱》光州固始祖源记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyZ0uh9i5SHpdtje0zkBCqV5VVfc63YTFPeQSKKtxPuiGN6YqhrtouVZNhu6MY-wlTXiOu6TapiQMnfejSyVIdSuW8fNR8ayAVgQGGLWqRuzjh",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "古光州即今潢川县沿革核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证隋唐明清光州治所在今信阳市潢川县，1913年改名潢川。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcXGKexK-qn62bw3-72N8TfgbGi62jx8NULC3taGnhhTXMACdCUqGMVRXZYOGPwtirJtcWjO7SFM-oMghp082eB5fXONq7hlCljysMoEZSDKDd4Z6O92MbjdtHCraOPU2pQM8dtqCs0UjvdhemADG8"
+      },
+      {
+        "item": "光州南迁温氏祖源学术互证",
+        "source": "河南省社会科学院",
+        "status": "已核原文",
+        "detail": "省社科院研究证实光州为唐宋中原姓氏南迁重要祖源地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY_5cLfZZfHfedkCOJWoTst0fhw5zb--EaBZEhNXpncIqLF5XLNRufTpjQGsii8XZcvXrVxZ7YmCllqgmiWH2qRx_6Fvyv40MWrS-v1eA6hh0UPOVXP0yEBnVr0yGYt6jSZEuTLSiYG6OhPQqDrgPAo2Yv"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

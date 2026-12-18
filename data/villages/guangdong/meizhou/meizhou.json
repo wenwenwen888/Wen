@@ -2353,10 +2353,10 @@
     "district": "平远县",
     "town": "大柘镇",
     "coordinates": {
-      "lng": 115.8924,
-      "lat": 24.5712,
-      "precision": "county",
-      "note": "梅州市平远县大柘镇（县治）及仁居、东石、石正等镇温氏分布调查片区"
+      "lng": 115.89184,
+      "lat": 24.57556,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（大柘镇 · ID 1813097）"
     },
     "clusterGroup": "梅州嘉应（松口 / 五华 / 兴宁）客家温氏支脉",
     "dialectGroup": "客家民系",
@@ -2438,7 +2438,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-mz-wh-lc-hc",
@@ -2465,10 +2465,10 @@
     "district": "五华县",
     "town": "龙村镇",
     "coordinates": {
-      "lng": 115.774098,
-      "lat": 23.924258,
-      "precision": "county",
-      "note": "五华县区划参考点，不指示村址或旧址，不用于导航。"
+      "lng": 115.53297,
+      "lat": 23.55244,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（龙村镇 · ID 1802675）"
     },
     "clusterGroup": "五华县温姓分布",
     "dialectGroup": "待考",
@@ -2539,7 +2539,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-mz-wh-lc-lsd",
@@ -2559,10 +2559,10 @@
     "district": "五华县",
     "town": "龙村镇",
     "coordinates": {
-      "lng": 115.774098,
-      "lat": 23.924258,
-      "precision": "county",
-      "note": "五华县区划参考点，不指示村址或旧址，不用于导航。"
+      "lng": 115.53297,
+      "lat": 23.55244,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（龙村镇 · ID 1802675）"
     },
     "clusterGroup": "五华县温姓分布",
     "dialectGroup": "待考",
@@ -2617,7 +2617,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-mz-py-rj-rj",
@@ -2639,10 +2639,10 @@
     "district": "平远县",
     "town": "仁居镇",
     "coordinates": {
-      "lng": 115.8924,
-      "lat": 24.5712,
-      "precision": "county",
-      "note": "平远县区划参考点，非村址，不可用于导航。"
+      "lng": 115.88311,
+      "lat": 24.81702,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（仁居 · ID 1797188）"
     },
     "clusterGroup": "平远县温姓分布",
     "dialectGroup": "待考",
@@ -2699,7 +2699,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-mz-mx-yy-yn",
@@ -2718,10 +2718,10 @@
     "district": "梅县区",
     "town": "雁洋镇",
     "coordinates": {
-      "lng": 116.08256,
-      "lat": 24.26835,
-      "precision": "county",
-      "note": "梅县区区划参考点，非村址，不可用于导航。"
+      "lng": 116.38909,
+      "lat": 24.40332,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（阴那村 · ID 10863123）"
     },
     "clusterGroup": "梅县区温姓分布",
     "dialectGroup": "待考",
@@ -2782,6 +2782,3163 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-bc-hg",
+    "name": "丙村镇红光村（井塘寨 · 井塘温氏宗祠）",
+    "aliases": [
+      "井塘寨",
+      "红光村井塘",
+      "温生才故里"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "丙村镇",
+      "红光村"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "丙村镇",
+    "coordinates": {
+      "lng": 116.259,
+      "lat": 24.376,
+      "precision": "town",
+      "note": "丙村镇红光村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "温氏宗祠",
+      "全国文明村",
+      "名人故里"
+    ],
+    "summary": "梅县丙村镇红光村古称井塘寨，存井塘温氏宗祠与辛亥烈士温生才故居，亦为抗日名将温鸣剑故里。",
+    "introduction": "红光村位于广东省梅州市梅县区丙村镇梅江河畔，旧称井塘（井塘寨），获评全国文明村。据南方+及地方文史记载，村内保存有井塘温氏宗祠以及辛亥革命“红花岗四烈士”之一温生才故居，同时也是抗日将领温鸣剑的故乡。井塘温氏聚居历史悠久，传统客家民居与近代红色人文遗存交相辉映，是梅县丙村温氏除仁厚温公祠外最具历史辨识度的核心村落之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "井塘温氏宗祠",
+      "locationNote": "梅县区丙村镇",
+      "description": "清代（历代修葺）；存续；位于丙村镇红光村井塘，邻近温生才故居，为当地温氏宗族祭祀与文史地标。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属梅县丙村井塘温氏聚落，近代涌现辛亥烈士温生才、抗日名将温鸣剑等历史人物。",
+      "generationPoem": [],
+      "generationPoemNote": "具体字辈与世系待核井塘温氏族谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "井塘温氏在丙村井塘寨聚族繁衍，1870年温生",
+        "detail": "井塘温氏在丙村井塘寨聚族繁衍，1870年温生才出生于本村。"
+      },
+      {
+        "period": "1911年",
+        "title": "温生才于广州刺杀清署广州将军孚琦，壮烈就义",
+        "detail": "温生才于广州刺杀清署广州将军孚琦，壮烈就义，名列辛亥红花岗四烈士。"
+      },
+      {
+        "period": "当代",
+        "title": "红光村依托井塘温氏宗祠与温生才故居推进客家文",
+        "detail": "红光村依托井塘温氏宗祠与温生才故居推进客家文史保护，入选全国文明村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-mx-bc-hg.jpg",
+        "caption": "丙村镇红光村（井塘寨 · 井塘温氏宗祠）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "探访梅县丙村镇红光村温生才故居与古建筑群",
+        "publisher": "南方+（南方日报）",
+        "date": "2023",
+        "summary": "探访梅县丙村镇红光村温生才故居与古建筑群",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIhV1ay7drtZGSXZlPcVJhzjlAREcFHP6sSHnIWnaZAMZSy2w9WYMKZOi-pvx_Uan-iWjbWYeJADdQ6A37IWeXga9pGH_bU7cTTEKhJUmypSF4eshaF31dCMvwEwBEWUGoh1Tlo50psZgfFF6z8ihZ-M9EDDRFS1jGNMTBKlDeSOXd",
+        "grade": "B"
+      },
+      {
+        "title": "丙村井塘温氏宗祠与客家名人故里记述",
+        "publisher": "腾讯新闻",
+        "date": "2022",
+        "summary": "丙村井塘温氏宗祠与客家名人故里记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1leIS_eule_Ex79UALrCxQHDY-wnl74cC3r7JBAykB5pkI-rSffI19kqpf3Hcfu0ZKXoob9o8m1SBQT0Ur91343_SBdu6hlofWGJvqnI3Tw8o4TvBkVEs6xUX1b4a6UqU",
+        "grade": "B"
+      },
+      {
+        "title": "温生才及梅县丙村井塘故里词条",
+        "publisher": "抖音百科",
+        "date": "2024",
+        "summary": "温生才及梅县丙村井塘故里词条",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1C55z3rR_JooXE9_KlTyLVz2H86YrWXdf1Cd6Aqeuewe6PeKstruJe8wkMVlXMVmmAIQPUgRbyBTs6J4_SR4yz5T6RwBU-GHO6nkORslePlsavnFnN74oPGRFicuwNEq9XeIS",
+        "grade": "A"
+      },
+      {
+        "title": "抗日名将温鸣剑故里梅县丙村红光村史料",
+        "publisher": "地方文史网",
+        "date": "2022",
+        "summary": "抗日名将温鸣剑故里梅县丙村红光村史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ1owbiqd_jRUYFXHlauA3LshdPJ_hB6KVBmG0M9AZdU084Q5US6Lz-Cm3e-e5v2P8y9cutftz2zdw6bn5j5pgbolp0SCeVhw7YEjzS1QrqDKJhZjw2l4rYmhOtw_KDXy0aGD4Wr2vC-w6",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "温氏宗祠与名人故居",
+        "source": "南方+ / 腾讯新闻",
+        "status": "已核原文",
+        "detail": "公开报道与文史资料明确载明梅县区丙村镇红光村（井塘寨）存井塘温氏宗祠及温生才故居、温鸣剑故里。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIhV1ay7drtZGSXZlPcVJhzjlAREcFHP6sSHnIWnaZAMZSy2w9WYMKZOi-pvx_Uan-iWjbWYeJADdQ6A37IWeXga9pGH_bU7cTTEKhJUmypSF4eshaF31dCMvwEwBEWUGoh1Tlo50psZgfFF6z8ihZ-M9EDDRFS1jGNMTBKlDeSOXd"
+      },
+      {
+        "item": "历史人物籍贯核验",
+        "source": "抖音百科",
+        "status": "已核原文",
+        "detail": "核实温生才籍贯与故居位于梅县丙村井塘（今红光村）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1C55z3rR_JooXE9_KlTyLVz2H86YrWXdf1Cd6Aqeuewe6PeKstruJe8wkMVlXMVmmAIQPUgRbyBTs6J4_SR4yz5T6RwBU-GHO6nkORslePlsavnFnN74oPGRFicuwNEq9XeIS"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-bc-hs",
+    "name": "丙村镇横石村上温屋（反围龙屋 · 温屋岗口）",
+    "aliases": [
+      "上温屋",
+      "横石温屋岗口",
+      "丙村横石上温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "丙村镇",
+      "横石村"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "丙村镇",
+    "coordinates": {
+      "lng": 116.20449,
+      "lat": 24.38291,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（横石 · ID 1919379）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "反围龙屋",
+      "客家围龙屋",
+      "P4重点村档"
+    ],
+    "summary": "梅县丙村镇横石村上温屋为客家建筑史罕见的“反围龙”围龙屋代表，村内亦设温屋岗口村民小组。",
+    "introduction": "上温屋位于广东省梅州市梅县区丙村镇横石村，横石村并下辖温屋岗口村民小组。据建筑史文献及百科词条记载，常规客家围龙屋多呈“前池后围”格局，而丙村横石上温屋因地形与风水布局需要，筑成罕见的“反围龙”形制，成为研究粤东客家围龙屋形制演变的重要实物样本，亦印证温氏宗族在丙村镇除群丰、红光外在横石一带的深厚聚居传统。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "上温屋围龙屋祖堂",
+      "locationNote": "梅县区丙村镇",
+      "description": "清代；存续；以罕见“反围龙”客家围龙屋建筑形制著称，列入客家传统民居建筑研究样本。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属梅县丙村横石温氏聚落，以罕见反围龙形制客家大屋闻名建筑史界。",
+      "generationPoem": [],
+      "generationPoemNote": "支脉与字辈待核横石温氏族谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "横石温氏依地形营建罕见“反围龙”结构客家大屋",
+        "detail": "横石温氏依地形营建罕见“反围龙”结构客家大屋上温屋。"
+      },
+      {
+        "period": "当代",
+        "title": "上温屋作为“反围龙”围龙屋代表载入围龙屋建筑",
+        "detail": "上温屋作为“反围龙”围龙屋代表载入围龙屋建筑词条，横石村设温屋岗口村民小组。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-mx-bc-hs.jpg",
+        "caption": "丙村镇横石村上温屋（反围龙屋 · 温屋岗口）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "围龙屋形制与梅县丙村横石上温屋“反围龙”记述",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "围龙屋形制与梅县丙村横石上温屋“反围龙”记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoCmjFc_Up7vrpgmcDd0Wcl4-DgqllwLl_nVTM7ERxzbq68oMWaO6KNX-Zko7JvEHLgSbZxi0g8aMjGBOCW_ybgIxkRk9KYcoeNRYC_fxTmUrETf4mFvwy9GiZT8e7prK1jg6LrwIkVg2IQpuWEx4V",
+        "grade": "A"
+      },
+      {
+        "title": "梅县区丙村镇横石村及上温屋词条",
+        "publisher": "抖音百科",
+        "date": "2024",
+        "summary": "梅县区丙村镇横石村及上温屋词条",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWgtNG51g-lAct1-QXAGxUWforn1jAnTg3FvBH0F26vObqvTcwqcbDefvWBK_KR50VoEDCBODZuK-5N7IxxDqtmMZQcnHr18hapFyFUNAi_HNTw5CzTsSBFZ7dpL_HROhfV74P",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "反围龙建筑实证",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "客家围龙屋建筑条目明确以梅县丙村镇横石村上温屋作为罕见“反围龙”结构代表案例。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoCmjFc_Up7vrpgmcDd0Wcl4-DgqllwLl_nVTM7ERxzbq68oMWaO6KNX-Zko7JvEHLgSbZxi0g8aMjGBOCW_ybgIxkRk9KYcoeNRYC_fxTmUrETf4mFvwy9GiZT8e7prK1jg6LrwIkVg2IQpuWEx4V"
+      },
+      {
+        "item": "村组名录佐证",
+        "source": "抖音百科",
+        "status": "已核原文",
+        "detail": "载明丙村镇横石村下辖温屋岗口村民小组及上温屋聚落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWgtNG51g-lAct1-QXAGxUWforn1jAnTg3FvBH0F26vObqvTcwqcbDefvWBK_KR50VoEDCBODZuK-5N7IxxDqtmMZQcnHr18hapFyFUNAi_HNTw5CzTsSBFZ7dpL_HROhfV74P"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-sk-tp",
+    "name": "松口镇铜琶村（温氏精庐 · 松口体育学堂旧址）",
+    "aliases": [
+      "铜琶温氏精庐",
+      "松口体育学堂旧址",
+      "铜琶村"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "松口镇",
+      "铜琶村"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "松口镇",
+    "coordinates": {
+      "lng": 116.42808,
+      "lat": 24.50868,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（铜琶村 · ID 10862999）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "温氏精庐",
+      "辛亥革命旧址",
+      "名人故居"
+    ],
+    "summary": "梅县松口镇铜琶村存晚清翰林温仲和宅邸“温氏精庐”，1907年温靖侯于此创办“松口体育学堂”。",
+    "introduction": "铜琶村位于广东省梅州市梅县区松口镇梅江北岸，是松口古镇人文荟萃之村。据梅州市政府网、中新网及羊城晚报报道，晚清翰林、著名学者温仲和在铜琶村建有宅邸“温氏精庐”（与大塘村故居相呼应）。1907年，温仲和之子、同盟会岭东分会骨干温靖侯联合谢逸桥等仁人志士，在铜琶村温氏精庐创办“松口体育学堂”，秘密培养辛亥革命军事骨干，被誉为“小黄埔军校”，现为梅州重要近代革命遗址。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温氏精庐（松口体育学堂旧址）",
+      "locationNote": "梅县区松口镇",
+      "description": "清光绪年间（1907年辟为学堂）；文物保护遗址；晚清翰林温仲和旧宅，1907年温靖侯在此创办松口体育学堂，现存保护修缮完好。"
+    },
+    "lineage": {
+      "founder": "待核（松口温氏世系）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "梅县松口铜琶温氏书香世家，近代孕育晚清翰林温仲和、同盟会骨干温靖侯父子。",
+      "generationPoem": [],
+      "generationPoemNote": "属梅县松口温仲和家族支脉，具体开基世系待核《松口温氏族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅县松口",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "梅县松口铜琶温氏书香世家，近代孕育晚清翰林温仲和、同盟会骨干温靖侯父子。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末",
+        "title": "晚清翰林温仲和于松口铜琶村营建宅邸“温氏精庐",
+        "detail": "晚清翰林温仲和于松口铜琶村营建宅邸“温氏精庐”。"
+      },
+      {
+        "period": "1907年",
+        "title": "温靖侯等人在温氏精庐创办松口体育学堂，为黄花",
+        "detail": "温靖侯等人在温氏精庐创办松口体育学堂，为黄花岗起义等培养大批革命人才。"
+      },
+      {
+        "period": "当代",
+        "title": "松口体育学堂旧址（温氏精庐）获梅州官方修缮保",
+        "detail": "松口体育学堂旧址（温氏精庐）获梅州官方修缮保护并对外开放。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-mx-sk-tp.jpg",
+        "caption": "松口镇铜琶村（温氏精庐 · 松口体育学堂旧址）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梅州松口铜琶村松口体育学堂旧址（温氏精庐）介绍",
+        "publisher": "梅州市人民政府门户网站",
+        "date": "2023",
+        "summary": "梅州松口铜琶村松口体育学堂旧址（温氏精庐）介绍",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqDwVQJNQ99Z1LEGpFD4UNwwC3zxORK_vfQaFouJkcKYsPVrLcSX8iJotZ8NytwzejGNlo-105KBhA6tz17DJRRnen5EIcF5dhSL-l_ywIUhpU-5YzHp8fTvAAJao71FRL0Jy83cJql3gWP3U=",
+        "grade": "A"
+      },
+      {
+        "title": "探访“小黄埔军校”松口体育学堂旧址温氏精庐",
+        "publisher": "中国新闻网",
+        "date": "2021",
+        "summary": "探访“小黄埔军校”松口体育学堂旧址温氏精庐",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXYUwVeq9g_J6AcRXD2bQfkChSiyGySqxO2Vb-l2HbM0l3ePBkPfUDOjac2kBpi5yVIwA6Sz_7ZF8SzMZUyvJ6QuxD4sU8BCNsiw8MSLY9EXAHeNZcVCX8X3eaWTug7ZkZmTupyfPjIF1ghiKwCVA=",
+        "grade": "B"
+      },
+      {
+        "title": "松口古镇铜琶村温氏精庐与辛亥革命记忆",
+        "publisher": "羊城晚报",
+        "date": "2022",
+        "summary": "松口古镇铜琶村温氏精庐与辛亥革命记忆",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkOpYxhtb_sucpvEAA8zNu5OM1TO-Mw1uNWadbb3qjY4LlAtyXUBHsRGkXDXdN-orSib9YFLwZdtwC8Huib7rDTe0uBB42dVsjtZYayzaiS36AFG6ax9JReIQJylfzKjtBIj_416juukbHOOD98sP2B3nMeQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "温氏精庐与革命旧址",
+        "source": "梅州市人民政府门户网站",
+        "status": "已核原文",
+        "detail": "市政府公开资料明确载明松口镇铜琶村温氏精庐为温仲和宅邸及1907年温靖侯创办松口体育学堂旧址。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqDwVQJNQ99Z1LEGpFD4UNwwC3zxORK_vfQaFouJkcKYsPVrLcSX8iJotZ8NytwzejGNlo-105KBhA6tz17DJRRnen5EIcF5dhSL-l_ywIUhpU-5YzHp8fTvAAJao71FRL0Jy83cJql3gWP3U="
+      },
+      {
+        "item": "新闻纪实互证",
+        "source": "中国新闻网",
+        "status": "已核原文",
+        "detail": "中新网专题报道详述温仲和、温靖侯父子与铜琶村温氏精庐的历史渊源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXYUwVeq9g_J6AcRXD2bQfkChSiyGySqxO2Vb-l2HbM0l3ePBkPfUDOjac2kBpi5yVIwA6Sz_7ZF8SzMZUyvJ6QuxD4sU8BCNsiw8MSLY9EXAHeNZcVCX8X3eaWTug7ZkZmTupyfPjIF1ghiKwCVA="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-sk-mtg",
+    "name": "松口镇马头岗（温肇基公入梅始居地）",
+    "aliases": [
+      "松口马头岗",
+      "马头岗温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "松口镇",
+      "马头岗"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "松口镇",
+    "coordinates": {
+      "lng": 116.418,
+      "lat": 24.412,
+      "precision": "town",
+      "note": "松口镇马头岗片区参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "族谱祖地",
+      "石城迁粤",
+      "P4下沉村组"
+    ],
+    "summary": "1948年《梅州梅县区松口镇温氏族谱》记载始祖温肇基由江西石城县迁入松口马头岗开基。",
+    "introduction": "马头岗位于广东省梅州市梅县区松口镇境内。据民国三十七年（1948年）温季祯纂修的《梅州梅县区松口镇温氏族谱》目录及提要记载，该支始祖温肇基由江西赣州石城县南迁入粤，择居梅县松口马头岗繁衍生息，是松口镇温氏重要入梅源流节点之一。现今地名归属行政村边界尚待结合当地老地名图志进一步精确落点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区松口镇"
+    },
+    "lineage": {
+      "founder": "温肇基",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "温肇基公派由江西石城迁梅县松口马头岗开基，属粤东松口温氏重要支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "字辈与支派世系见于1948年温季祯修《松口镇温氏族谱》，原文待补录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西省赣州市石城县",
+          "detail": "温肇基公派由江西石城迁梅县松口马头岗开基，属粤东松口温氏重要支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "历史时期",
+        "title": "始祖温肇基自江西石城迁居梅县松口马头岗",
+        "detail": "始祖温肇基自江西石城迁居梅县松口马头岗。"
+      },
+      {
+        "period": "1948年",
+        "title": "族人温季祯纂修《梅州梅县区松口镇温氏族谱》载",
+        "detail": "族人温季祯纂修《梅州梅县区松口镇温氏族谱》载录马头岗始居渊源。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《梅州梅县区松口镇温氏族谱》（1948年温季祯修）提要",
+        "publisher": "望族家谱网",
+        "date": "2023",
+        "summary": "《梅州梅县区松口镇温氏族谱》（1948年温季祯修）提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1hek9WlJontmF5L4u3RXw6G1mVyPd8q_wtdMyf-8TIMkNUPx5SpHqDho3rFQ0If1PThjPb9xqNDbqEU-7pjcbtg3rUPbyhgbkD9y_qnspTWugCncKO5NesgrYMcFf7gdBC3ZwfeE5sRw=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "族谱迁徙实载",
+        "source": "望族家谱网",
+        "status": "已核目录",
+        "detail": "家谱编目提要载明1948年温季祯修《梅州梅县区松口镇温氏族谱》，始祖温肇基由江西石城迁入松口马头岗。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1hek9WlJontmF5L4u3RXw6G1mVyPd8q_wtdMyf-8TIMkNUPx5SpHqDho3rFQ0If1PThjPb9xqNDbqEU-7pjcbtg3rUPbyhgbkD9y_qnspTWugCncKO5NesgrYMcFf7gdBC3ZwfeE5sRw="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-sk-zj",
+    "name": "松口镇中井村温屋",
+    "aliases": [
+      "中井温屋",
+      "松口中井村温屋自然村"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "松口镇",
+      "中井村温屋"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "松口镇",
+    "coordinates": {
+      "lng": 116.38332,
+      "lat": 24.39994,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 6682221）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "自然村名录",
+      "P4下沉村组"
+    ],
+    "summary": "梅县松口镇中井村下辖温屋自然村，载于乡村地名资料库，具体开基世系待核实。",
+    "introduction": "温屋自然村位于广东省梅州市梅县区松口镇中井村辖内。据乡村地名库“亿个村”公开村情资料，松口镇中井村下辖多个客家自然村，其中明确列有“温屋”。松口镇历来为梅县温氏大镇，中井村温屋为该镇基层自然村级温姓地名线索，其具体始迁祖与宗祠存续情况尚待进一步田野调查与族谱核对。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区松口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梅县区松口镇中井村自然村名录（含温屋）",
+        "publisher": "亿个村",
+        "date": "2023",
+        "summary": "梅县区松口镇中井村自然村名录（含温屋）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhIN2CokXGM02EyldUXRLmtGszOtt2bvcKQBPNCutHh78_-ujaTHGik_WxkR8WcVpdaZ-kFLcnj4xLQquvlZ1Fyo_ppq-DzkFGR9OUJWaUL9lSLsZqVkVN-t_jjHlMuiQABGA9xlC53ReORnrDzRDVYgp5SsR",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "自然村地名核验",
+        "source": "亿个村",
+        "status": "已核原文",
+        "detail": "松口镇中井村村情页面收录下辖“温屋”自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhIN2CokXGM02EyldUXRLmtGszOtt2bvcKQBPNCutHh78_-ujaTHGik_WxkR8WcVpdaZ-kFLcnj4xLQquvlZ1Fyo_ppq-DzkFGR9OUJWaUL9lSLsZqVkVN-t_jjHlMuiQABGA9xlC53ReORnrDzRDVYgp5SsR"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-sy-xy",
+    "name": "松源镇小用片区（六七郎公 · 良彬公开基祖地）",
+    "aliases": [
+      "松源古小用乡",
+      "松源温氏祖地",
+      "六七郎公派松源"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "松源镇",
+      "松源小用片区"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "松源镇",
+    "coordinates": {
+      "lng": 116.456,
+      "lat": 24.531,
+      "precision": "town",
+      "note": "松源镇驻地及古小用片区参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "元末开基",
+      "宗泽公派",
+      "上杭迁粤"
+    ],
+    "summary": "元末温六七郎由福建上杭古其坑迁梅县松源开基并葬于此，良彬公复开松源古小用乡支脉。",
+    "introduction": "松源镇位于广东省梅州市梅县区东北部，毗邻福建永定、上杭及蕉岭，是客家先民由闽入粤的咽喉通道。据客家宗亲文献及香港温氏宗亲源流考证，元末温六七郎（宗泽公派六郎系）由福建上杭古其坑南迁至梅县松源开基创业并终老葬于松源；后裔温良彬更在松源古小用乡开派衍支，成为粤东梅州北部及播迁海外温氏的重要源流坐标之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "松源温氏宗祠（待核具体堂号）",
+      "locationNote": "梅县区松源镇",
+      "description": "元明以降；待核；文献载温六七郎葬于梅县松源、良彬公开派松源小用乡，具体祠宇现状待实地核查。"
+    },
+    "lineage": {
+      "founder": "温六七郎（宗泽公派）；支祖温良彬（古小用乡开派祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "元末六七郎公自福建上杭古其坑迁梅县松源开基，良彬公开松源古小用乡支派，为闽粤交界温氏重要枢纽。",
+      "generationPoem": [],
+      "generationPoemNote": "具体字辈待核松源温氏各房谱牒。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省龙岩市上杭县古其坑",
+          "dynastyOrPeriod": "元末",
+          "detail": "元末六七郎公自福建上杭古其坑迁梅县松源开基，良彬公开松源古小用乡支派，为闽粤交界温氏重要枢纽。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "元末",
+        "title": "温六七郎由福建上杭古其坑迁入梅县松源开基并葬",
+        "detail": "温六七郎由福建上杭古其坑迁入梅县松源开基并葬于松源。"
+      },
+      {
+        "period": "明清时期",
+        "title": "温良彬公在松源古小用乡开枝散叶，后裔向梅州各",
+        "detail": "温良彬公在松源古小用乡开枝散叶，后裔向梅州各地及海外播迁。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-mx-sy-xy.jpg",
+        "caption": "松源镇小用片区（六七郎公 · 良彬公开基祖地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梅县松源温六七郎公与良彬公源流考",
+        "publisher": "客家社区（hakkaonline）",
+        "date": "2020",
+        "summary": "梅县松源温六七郎公与良彬公源流考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBdIC6udEEDQUU0hlQlAL-9nI3OxHKRnYNQb-VYDxftsWA54dEY35hhItAd91OEIiOzk-Kbb3LXP7733_rMDOWo5tzbeDD7fQ5fl4-f_IUG44xAVf0LQqz53eGpsKwbD6wAirexFp9",
+        "grade": "B"
+      },
+      {
+        "title": "闽粤客家温氏南迁世系及松源开基记载",
+        "publisher": "香港宗亲文史资料（ysa-hk）",
+        "date": "2021",
+        "summary": "闽粤客家温氏南迁世系及松源开基记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWbBNdDKguEUKR_yY2Nkrh-LDV8i3qQvwz2PiiUSry5AYgWqoAV6-KMmTmf8c4mVyo_q-Dc0npiNxDZais2lLImX7SQvAgSyF5-IaRPl6ua3pwEPQ=",
+        "grade": "B"
+      },
+      {
+        "title": "梅县松源镇温氏宗族渊源汇编",
+        "publisher": "便民查询网文史库",
+        "date": "2022",
+        "summary": "梅县松源镇温氏宗族渊源汇编",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENab0ToYJ0i1Ro7ABYoCrpI5T248vAsRM9W9OG0W2xQlClUa4cpQ_it3b3ZQffx-AVN4QMkCLq9OwGjLKthQEvvRkqR3GJZjQ8ximm9pQkOaETefPmdFebaVlQ0aS47D4GWtRUhg0=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "元末迁徙始祖考证",
+        "source": "客家社区 / ysa-hk",
+        "status": "已核原文",
+        "detail": "多份闽粤温氏源流资料互相印证：元末温六七郎自福建上杭古其坑迁居梅县松源并葬于松源，良彬公为古小用乡开派祖。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBdIC6udEEDQUU0hlQlAL-9nI3OxHKRnYNQb-VYDxftsWA54dEY35hhItAd91OEIiOzk-Kbb3LXP7733_rMDOWo5tzbeDD7fQ5fl4-f_IUG44xAVf0LQqz53eGpsKwbD6wAirexFp9"
+      },
+      {
+        "item": "宗亲谱系互证",
+        "source": "香港宗亲文史资料",
+        "status": "已核原文",
+        "detail": "详述宗泽公派经上杭入梅县松源的历史脉络。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWbBNdDKguEUKR_yY2Nkrh-LDV8i3qQvwz2PiiUSry5AYgWqoAV6-KMmTmf8c4mVyo_q-Dc0npiNxDZais2lLImX7SQvAgSyF5-IaRPl6ua3pwEPQ="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-bd-lz",
+    "name": "白渡镇罗寨村温屋（罗寨村温屋经济合作社）",
+    "aliases": [
+      "白渡罗寨温屋",
+      "罗寨村温屋经济合作社"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "白渡镇",
+      "罗寨村温屋"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "白渡镇",
+    "coordinates": {
+      "lng": 116.215,
+      "lat": 24.448,
+      "precision": "town",
+      "note": "白渡镇罗寨村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "政务公告实载",
+      "经济合作社",
+      "P4下沉村组"
+    ],
+    "summary": "梅县区政府土地征收与政务公告明确载有白渡镇罗寨村温屋经济合作社，为官方法定村组。",
+    "introduction": "罗寨村温屋位于广东省梅州市梅县区白渡镇罗寨村。梅州市梅县区人民政府门户网站发布的征地及基层政务公告中，多次正式列明“白渡镇罗寨村温屋经济合作社”。该村组地处梅江干流白渡镇片区，官方法定经济合作社名称清晰，为白渡镇温氏聚居的可靠基层线索，其宗族世系与祠宇现状尚待结合族谱核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区白渡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梅县区白渡镇罗寨村温屋经济合作社土地征收政务公告",
+        "publisher": "梅州市梅县区人民政府网",
+        "date": "2023",
+        "summary": "梅县区白渡镇罗寨村温屋经济合作社土地征收政务公告",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0-JDQHDlNqtcHjqHu1BJYKR17pTvhDOWeedi1EEnxIhSgRM_QEHF-GAZyX55HYP3AmCdKDZS1Fnt9kTFFYqm2CsZjw90r1EDAq1JrqbDvo6nBTOKzNOMFd_Lkdl2Tow6EoKbj3mRyguF_cqSSwNs=",
+        "grade": "A"
+      },
+      {
+        "title": "梅县白渡镇罗寨村温屋村组项目公示",
+        "publisher": "网易新闻",
+        "date": "2023",
+        "summary": "梅县白渡镇罗寨村温屋村组项目公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEieNQpPMUWPjPmZbOg0rJaYEn0wTKbdl2cj0EKWGMG13md5ztqvvdc4urc8zcBYghqVhpqwZ8aD-BtfrTMgWxmlUSZbCsWpJ8cMVMNels1M1FYbhUoGgyiK3MJxK4DF68NfwTIwJGkJ88=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "政府公告确认村组",
+        "source": "梅州市梅县区人民政府网",
+        "status": "已核原文",
+        "detail": "区政府官方征地及政务公告明确列明“白渡镇罗寨村温屋经济合作社”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0-JDQHDlNqtcHjqHu1BJYKR17pTvhDOWeedi1EEnxIhSgRM_QEHF-GAZyX55HYP3AmCdKDZS1Fnt9kTFFYqm2CsZjw90r1EDAq1JrqbDvo6nBTOKzNOMFd_Lkdl2Tow6EoKbj3mRyguF_cqSSwNs="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-bd-bb",
+    "name": "白渡镇半步村温屋",
+    "aliases": [
+      "半步温屋",
+      "梅县白渡半步村温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "白渡镇",
+      "半步村温屋"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "白渡镇",
+    "coordinates": {
+      "lng": 116.238,
+      "lat": 24.462,
+      "precision": "town",
+      "note": "白渡镇半步村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "邮编地名库",
+      "P4下沉村组"
+    ],
+    "summary": "梅县白渡镇半步村下辖温屋自然村，载于全国邮政编码地名库（邮编514745）。",
+    "introduction": "半步村温屋位于广东省梅州市梅县区白渡镇半步村（邮政编码514745）。该自然村名收录于邮编库广东省梅州市梅县区基层地址目录中，与同镇罗寨村温屋同属梅江北岸白渡片区客家自然村落。目前已知确切邮政地名建档信息，其始迁源流与村内老屋遗存待进一步实地核证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区白渡镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省梅州市梅县区白渡镇半步村温屋邮编地址目录",
+        "publisher": "邮编库（youbianku）",
+        "date": "2024",
+        "summary": "广东省梅州市梅县区白渡镇半步村温屋邮编地址目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVuZnukfhMHsPsHCvXR__78zTGX_VE6forfOs72pfwALRD9bznx75AWZCc5_kVRE36CUXE_sLCPALLq9DijIK1lf4qgsDL92-DeRGkduQ6zRxGIThqcg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "邮政地名收录",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库明确收录梅县区白渡镇半步村温屋（邮编514745）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVuZnukfhMHsPsHCvXR__78zTGX_VE6forfOs72pfwALRD9bznx75AWZCc5_kVRE36CUXE_sLCPALLq9DijIK1lf4qgsDL92-DeRGkduQ6zRxGIThqcg=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-cd-sx",
+    "name": "城东镇石下村温屋",
+    "aliases": [
+      "城东石下温屋",
+      "石下村温屋组"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "城东镇",
+      "石下村温屋"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "城东镇",
+    "coordinates": {
+      "lng": 116.168,
+      "lat": 24.389,
+      "precision": "town",
+      "note": "城东镇石下村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "政务公告实载",
+      "房地确权",
+      "P4下沉村组"
+    ],
+    "summary": "梅县区政府“房地一体”农村宅基地确权登记公告明确记载城东镇石下村温屋自然村。",
+    "introduction": "石下村温屋位于广东省梅州市梅县区城东镇石下村。在梅州市梅县区人民政府门户网站公示的农村“房地一体”宅基地和集体建设用地确权登记名单中，多次出现城东镇石下村温屋地址及村民确权信息。该地紧邻梅州城区东北翼，官方政务公示确凿，具体温氏支脉源流待结合本地宗祠族谱补核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区城东镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梅县区城东镇石下村温屋房地一体确权登记公告（一）",
+        "publisher": "梅州市梅县区人民政府网",
+        "date": "2023",
+        "summary": "梅县区城东镇石下村温屋房地一体确权登记公告（一）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf1HrGJSmfgrImGXQENJ107aLMlhKniblOvcGKHmsNeogTUkIjddprEjRTARt2hbc-mO17u8g0FfKHS-6fayPlYotIK2aOUh5IKhl6CbcVQGSPq9jQ9HckAoMYrtljde7r4uAl8rtTl4pH__6mbDI=",
+        "grade": "A"
+      },
+      {
+        "title": "梅县区城东镇石下村温屋确权登记公示（二）",
+        "publisher": "梅州市梅县区人民政府网",
+        "date": "2023",
+        "summary": "梅县区城东镇石下村温屋确权登记公示（二）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMSeAatk30Na9K7e8dXzEoeG4M-xuJfAqSk7VbZeKXW5mU_AlogOi54ySSEEyqyM6qFqlI2JE3wKknCPYZrGe1XoIbeswLdZZ27L5SuiQo-s_JEmSMevDF3j4F50OLOmqjngh2KsDKyzQ5ELePvLU=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "官方确权公告核验",
+        "source": "梅州市梅县区人民政府网",
+        "status": "已核原文",
+        "detail": "梅县区政府两份房地一体农村宅基地确权公告均明确载明城东镇石下村温屋。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf1HrGJSmfgrImGXQENJ107aLMlhKniblOvcGKHmsNeogTUkIjddprEjRTARt2hbc-mO17u8g0FfKHS-6fayPlYotIK2aOUh5IKhl6CbcVQGSPq9jQ9HckAoMYrtljde7r4uAl8rtTl4pH__6mbDI="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-sj-wlx",
+    "name": "畲江镇武楼下（古畲坑武楼下）",
+    "aliases": [
+      "嘉应畲坑武楼下",
+      "畲坑武楼下",
+      "武楼下温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "畲江镇",
+      "武楼下"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "畲江镇",
+    "coordinates": {
+      "lng": 115.962,
+      "lat": 24.165,
+      "precision": "town",
+      "note": "畲江镇（古畲坑）参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "家谱实载",
+      "古畲坑",
+      "P4下沉村组"
+    ],
+    "summary": "古嘉应州畲坑（今梅县畲江）武楼下为温氏谱载聚居地，存《温氏兴宁富祝、嘉应畲坑武楼下族谱》。",
+    "introduction": "武楼下地处清代嘉应州畲坑（今广东省梅州市梅县区畲江镇一带），与阮桥村分属古畲坑片区不同聚居点。据云家谱及历史仓库编目收录的《温氏兴宁富祝、嘉应畲坑武楼下族谱》记载，嘉应畲坑武楼下温氏与兴宁叶塘富祝温氏同谱合修，血缘渊源一脉相承，是研究梅县畲江与兴宁叶塘两地温氏迁徙联动的重要谱牒坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区畲江镇"
+    },
+    "lineage": {
+      "founder": "待核（与兴宁富祝温富复支同谱）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "古嘉应畲坑武楼下支与兴宁叶塘富祝支联谱合修，属梅兴交界客家温氏核心支系。",
+      "generationPoem": [],
+      "generationPoemNote": "详见《温氏兴宁富祝、嘉应畲坑武楼下族谱》，原文待核录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "嘉应州畲坑（今梅县畲江）",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "古嘉应畲坑武楼下支与兴宁叶塘富祝支联谱合修，属梅兴交界客家温氏核心支系。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温氏支脉聚居嘉应畲坑武楼下，并与兴宁富祝支脉",
+        "detail": "温氏支脉聚居嘉应畲坑武楼下，并与兴宁富祝支脉保持密切宗族联系。"
+      },
+      {
+        "period": "近代",
+        "title": "两地合修《温氏兴宁富祝、嘉应畲坑武楼下族谱》",
+        "detail": "两地合修《温氏兴宁富祝、嘉应畲坑武楼下族谱》存世著录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温氏兴宁富祝、嘉应畲坑武楼下族谱》编目信息",
+        "publisher": "云家谱（yunjiapu）",
+        "date": "2023",
+        "summary": "《温氏兴宁富祝、嘉应畲坑武楼下族谱》编目信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER0K50AK-jYn54JGPspbsbvryhF8F6QsnBvrBW9e57WIAcMdbclV_YauX-nUzpGvpZOSWveLaGoLtJL3Kpy3crOEBdbotR4bNk7XP_jKFlb3nFRULmxshvm1SkRwD7ccLbS5FNLqgApAvDTLWFINc=",
+        "grade": "B"
+      },
+      {
+        "title": "嘉应畲坑武楼下温氏族谱馆藏目录",
+        "publisher": "历史仓库",
+        "date": "2023",
+        "summary": "嘉应畲坑武楼下温氏族谱馆藏目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETmh2WSCcQ4btQV3eZeF57u6cR0h_jBSRbS9_jaWdq_uHaUBilAN0eeXagJ_WDvTUaK-j4-dIkkIKh-bdKuT85OOs4rIvkgeey-wDXO5RbmZBwM-coIQFiqyxQ4W0shvjoQ2oacOikrpEhptZFfM3PZyk=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "联修族谱著录",
+        "source": "云家谱 / 历史仓库",
+        "status": "已核目录",
+        "detail": "两处家谱目录均著录《温氏兴宁富祝、嘉应畲坑武楼下族谱》，实证畲江武楼下温氏聚落存在。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER0K50AK-jYn54JGPspbsbvryhF8F6QsnBvrBW9e57WIAcMdbclV_YauX-nUzpGvpZOSWveLaGoLtJL3Kpy3crOEBdbotR4bNk7XP_jKFlb3nFRULmxshvm1SkRwD7ccLbS5FNLqgApAvDTLWFINc="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-mx-stk-wwb",
+    "name": "石坑镇温屋背",
+    "aliases": [
+      "石坑温屋背"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "石坑镇",
+      "温屋背"
+    ],
+    "city": "梅州市",
+    "district": "梅县区",
+    "town": "石坑镇",
+    "coordinates": {
+      "lng": 115.995,
+      "lat": 24.412,
+      "precision": "town",
+      "note": "石坑镇参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "梅县区",
+      "客家温氏",
+      "梅州梅县",
+      "家谱地名",
+      "P4下沉村组"
+    ],
+    "summary": "梅县石坑镇传统谱载地名“温屋背”，见于石坑温氏家谱文献，与澄坑良善公派邻近。",
+    "introduction": "温屋背位于广东省梅州市梅县区石坑镇境内。石坑镇为梅县西部重要温氏聚居镇（澄坑村为温良善公派发祥地之一），家谱资料网站收录的石坑温氏家族谱牒资料中明确提及“石坑温屋背”这一传统自然聚落地名，反映了石坑温氏除澄坑主村外向周边山窝谷地分居拓展的历史痕迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "梅县区石坑镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "见于石坑温氏谱牒的传统聚落地名，与石坑镇温氏宗族聚居圈紧密关联。",
+      "generationPoem": [],
+      "generationPoemNote": "待核石坑温氏支谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅县石坑片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "见于石坑温氏谱牒的传统聚落地名，与石坑镇温氏宗族聚居圈紧密关联。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "梅县石坑镇温氏家谱及“温屋背”地名记载",
+        "publisher": "家谱5000（jp5000）",
+        "date": "2023",
+        "summary": "梅县石坑镇温氏家谱及“温屋背”地名记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv3s-ikGA6Yxm-5kD4PV3GPIX_7q5QYqyuWePv6V3mGJ8SRa8bTbEpVeZ-Np3gTrSxm_wq2sfPRUQZSHttOmk3F6Ft0wlxCpMx1c6fdvuzJJYinJGBqDH-Ztg=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "家谱传统地名",
+        "source": "家谱5000",
+        "status": "已核原文",
+        "detail": "家谱条目载明梅县石坑温氏传统聚落地名“温屋背”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv3s-ikGA6Yxm-5kD4PV3GPIX_7q5QYqyuWePv6V3mGJ8SRa8bTbEpVeZ-Np3gTrSxm_wq2sfPRUQZSHttOmk3F6Ft0wlxCpMx1c6fdvuzJJYinJGBqDH-Ztg="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-lc-xt",
+    "name": "龙村镇下滩村（原登畲下滩 · 温训故里登云山房）",
+    "aliases": [
+      "登畲下滩村",
+      "温训故里",
+      "登云山房"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "龙村镇",
+      "下滩村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "龙村镇",
+    "coordinates": {
+      "lng": 115.588,
+      "lat": 23.796,
+      "precision": "town",
+      "note": "龙村镇下滩村（原登畲片区）参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "名人故里",
+      "登云山房",
+      "梅州四才子"
+    ],
+    "summary": "五华龙村镇下滩村（古登畲下滩）为清代“梅州客家四才子”温训故里，存登云山房文化遗存。",
+    "introduction": "下滩村位于广东省梅州市五华县龙村镇（原登畲乡下滩村），与黄狮村分属不同行政村。据羊城晚报及地方文史记载，本村是清代“梅州客家四才子”之一温训（字伊仲，号登云山人，1790—1855）的出生地与故里。温训曾主修道光《长乐县志》，并撰《弭害续议》力陈禁烟之策、直接助推林则徐虎门销烟；村内留有其读书著述的“登云山房”历史记忆，是五华温氏崇文重教的精神地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "登云山房（温训故居书室遗址）",
+      "locationNote": "五华县龙村镇",
+      "description": "清代嘉庆至道光年间；历史人文遗址；清代才子温训（号登云山人）故里书斋遗迹。"
+    },
+    "lineage": {
+      "founder": "待核（五华登畲温氏世系）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属五华龙村原登畲片区温氏聚落，清代出“梅州客家四才子”温训，文脉显赫。",
+      "generationPoem": [],
+      "generationPoemNote": "温训世系待结合《长乐温氏族谱》补核。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州五华（古长乐县）",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "属五华龙村原登畲片区温氏聚落，清代出“梅州客家四才子”温训，文脉显赫。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1790年",
+        "title": "清代名士温训出生于长乐县登畲下滩村（今五华县",
+        "detail": "清代名士温训出生于长乐县登畲下滩村（今五华县龙村镇下滩村）。"
+      },
+      {
+        "period": "道光年间",
+        "title": "温训主修《长乐县志》，作《弭害续议》倡禁鸦片",
+        "detail": "温训主修《长乐县志》，作《弭害续议》倡禁鸦片，蜚声岭南。"
+      },
+      {
+        "period": "当代",
+        "title": "下滩村作为温训故里获主流媒体多次专题报道，传",
+        "detail": "下滩村作为温训故里获主流媒体多次专题报道，传承客家耕读文脉。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-wh-lc-xt.jpg",
+        "caption": "龙村镇下滩村（原登畲下滩 · 温训故里登云山房）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清代梅州客家四才子温训与五华登畲下滩村考略",
+        "publisher": "羊城晚报",
+        "date": "2023",
+        "summary": "清代梅州客家四才子温训与五华登畲下滩村考略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zdtl0vM8lK4cPkxKYcTfl_V2H0QZ7jXVqg3Q90lyQx3c4VW3cFgKuUSsJiwoaawJgw-ABcF0Fqp0vFhSyLU_rU-qhKgWoONDd0e4_qXTNkwiYSi98M1V2TKKrYLrqetxTMvTsYVCoU4x1Bo3mXhwhxMsTMDE0N1p3aeeag==",
+        "grade": "B"
+      },
+      {
+        "title": "五华龙村下滩村：登云山人温训故里寻踪",
+        "publisher": "搜狐文化",
+        "date": "2022",
+        "summary": "五华龙村下滩村：登云山人温训故里寻踪",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkv4-v5GWHxo4AIUTH_Zea4hkAy3K3RQlDhU3lWmQGx-qIVDyMtvlKfnmXtCrZ4fwhJ2kB7d2GHH9OXxEhb5UqrR5DQLkwrYxmdIW7XSOdBRw5GMc062FCLyp3i7OgmnzDzi-VPX0OMjrvBQzDeRB7Kw==",
+        "grade": "B"
+      },
+      {
+        "title": "温训《弭害续议》与登云山房文史纪实",
+        "publisher": "搜狐文化",
+        "date": "2022",
+        "summary": "温训《弭害续议》与登云山房文史纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsxZrZ4RbTAMYzo2Li2bOgam8Q1OmfhQcvgi8AR6D16ck4Y7-KUfcpEDNLZ7sgw5IImyngDpv1c7QSA8F9Gd_-Gel4yMQrFp5Dw6vaU4MpsFAv5DAgga7wliVkqofNq80=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "名人故里实证",
+        "source": "羊城晚报 / 搜狐文化",
+        "status": "已核原文",
+        "detail": "多篇文史专文确证清代梅州四才子温训故里为五华县龙村镇原登畲下滩村，并载录登云山房史迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zdtl0vM8lK4cPkxKYcTfl_V2H0QZ7jXVqg3Q90lyQx3c4VW3cFgKuUSsJiwoaawJgw-ABcF0Fqp0vFhSyLU_rU-qhKgWoONDd0e4_qXTNkwiYSi98M1V2TKKrYLrqetxTMvTsYVCoU4x1Bo3mXhwhxMsTMDE0N1p3aeeag=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-lc-wx",
+    "name": "龙村镇梧溪村（梧溪石屋）",
+    "aliases": [
+      "五华梧溪村",
+      "梧溪石屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "龙村镇",
+      "梧溪村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "龙村镇",
+    "coordinates": {
+      "lng": 115.612,
+      "lat": 23.781,
+      "precision": "town",
+      "note": "龙村镇梧溪村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "梧溪石屋",
+      "文学遗址",
+      "P4下沉村组"
+    ],
+    "summary": "五华龙村镇梧溪村为清代才子温训长期研读创作《梧溪石屋诗抄》之寓所所在行政村。",
+    "introduction": "梧溪村为广东省梅州市五华县龙村镇下辖行政村，山溪幽静、民风淳朴。据地方文史资料及五华行政区划记载，清代五华温氏才子温训晚年与治学期间曾在梧溪构筑并寓居“梧溪石屋”，潜心著述吟咏，留下代表诗集《梧溪石屋诗抄》。梧溪村由此成为五华温氏重要的历史人文聚落与诗歌地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县龙村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与下滩村同属五华龙村温氏人文圈，因温训《梧溪石屋诗抄》传世留名。",
+      "generationPoem": [],
+      "generationPoemNote": "待核梧溪村温氏支脉族谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州五华",
+          "dynastyOrPeriod": "清代及以前",
+          "detail": "与下滩村同属五华龙村温氏人文圈，因温训《梧溪石屋诗抄》传世留名。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光至咸丰年间",
+        "title": "温训于龙村梧溪石屋读书讲学，著《梧溪石屋诗抄",
+        "detail": "温训于龙村梧溪石屋读书讲学，著《梧溪石屋诗抄》。"
+      },
+      {
+        "period": "当代",
+        "title": "梧溪村作为龙村镇行政村延续客家传统乡村风貌",
+        "detail": "梧溪村作为龙村镇行政村延续客家传统乡村风貌。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温训与《梧溪石屋诗抄》创作地龙村梧溪考",
+        "publisher": "搜狐文化",
+        "date": "2022",
+        "summary": "温训与《梧溪石屋诗抄》创作地龙村梧溪考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkv4-v5GWHxo4AIUTH_Zea4hkAy3K3RQlDhU3lWmQGx-qIVDyMtvlKfnmXtCrZ4fwhJ2kB7d2GHH9OXxEhb5UqrR5DQLkwrYxmdIW7XSOdBRw5GMc062FCLyp3i7OgmnzDzi-VPX0OMjrvBQzDeRB7Kw==",
+        "grade": "B"
+      },
+      {
+        "title": "五华县龙村镇行政村区划名录（含梧溪村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "五华县龙村镇行政村区划名录（含梧溪村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhBTauNxAGNrW7uSWSq86pT9OxQgOjC5WqxSG8gnC1qxL0tXGVt07L7XCDCneysm1suIEvZDUucfNTIyZqSoQtZfHqvoUdEn6ae_dEDyo0Xwb_EAuim8bnzXg8JyAuMC6ugYpiWf_RF3A_TwCic1mn",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "文史遗迹与行政村核验",
+        "source": "搜狐文化 / 维基百科",
+        "status": "已核原文",
+        "detail": "文史资料确证梧溪石屋为温训寓读创作之所，且梧溪村为五华县龙村镇现行行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkv4-v5GWHxo4AIUTH_Zea4hkAy3K3RQlDhU3lWmQGx-qIVDyMtvlKfnmXtCrZ4fwhJ2kB7d2GHH9OXxEhb5UqrR5DQLkwrYxmdIW7XSOdBRw5GMc062FCLyp3i7OgmnzDzi-VPX0OMjrvBQzDeRB7Kw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-lc-xf",
+    "name": "龙村镇硝芳村（原硝芳镇温氏核心腹地）",
+    "aliases": [
+      "硝芳社区",
+      "原硝芳镇温氏",
+      "硝芳村"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "龙村镇",
+      "硝芳村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "龙村镇",
+    "coordinates": {
+      "lng": 115.658,
+      "lat": 23.818,
+      "precision": "town",
+      "note": "龙村镇硝芳村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "万人温姓大乡",
+      "核心聚落",
+      "P4重点村档"
+    ],
+    "summary": "原硝芳镇（今并入龙村镇）逾八成人口姓温、族人约两万，硝芳村下辖27个村民小组，为五华温氏腹地。",
+    "introduction": "硝芳村位于广东省梅州市五华县龙村镇东部（原硝芳镇政府驻地，后撤镇并入龙村镇），现下辖27个村民小组。据南方网及客家姓氏人口资料记载，原硝芳镇境内80%以上人口为温姓，温氏族人约达两万人，占五华全县温姓人口近半壁江山，同时也是周边黄狮村等支脉的重要迁出与联宗腹地，堪称粤东客家温氏密度最高的超级聚居片区之一。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县龙村镇"
+    },
+    "lineage": {
+      "founder": "待核（五华贵和公/大一郎公后裔繁衍片区）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "原硝芳镇温姓人口占比超八成、约两万人，是五华县乃至粤东最具人口规模的温氏核心聚居腹地。",
+      "generationPoem": [],
+      "generationPoemNote": "硝芳片区下辖多房支脉，具体字辈待按各祖屋族谱分录。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州五华（古长乐县）",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "原硝芳镇温姓人口占比超八成、约两万人，是五华县乃至粤东最具人口规模的温氏核心聚居腹地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "五华温氏在硝芳河谷盆地成片繁衍，形成高度集中",
+        "detail": "五华温氏在硝芳河谷盆地成片繁衍，形成高度集中的单姓大聚落。"
+      },
+      {
+        "period": "2004年",
+        "title": "原硝芳镇撤并入龙村镇，硝芳村仍为龙村镇东片核",
+        "detail": "原硝芳镇撤并入龙村镇，硝芳村仍为龙村镇东片核心大村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-wh-lc-xf.jpg",
+        "caption": "龙村镇硝芳村（原硝芳镇温氏核心腹地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "五华龙村原硝芳镇温氏源流与黄狮支脉考述",
+        "publisher": "南方网",
+        "date": "2021",
+        "summary": "五华龙村原硝芳镇温氏源流与黄狮支脉考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOQwpU2s1aoMUe_TxE1TuPQSKVc0aXIELQd8aQxeNmJk5loT7iml82aKVuwFO5Tuc-6gWGtCVceNrGrV96DDCQ4nAx802SlFn6mS4pEa3MAlk97xGEFezXVH53dyIQtV_HZeSsWQ4WZ0hM5Kckpg0=",
+        "grade": "B"
+      },
+      {
+        "title": "五华硝芳镇温氏人口与聚居概况讨论",
+        "publisher": "客家社区（hakkaonline）",
+        "date": "2020",
+        "summary": "五华硝芳镇温氏人口与聚居概况讨论",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCnLU3mLztQiPxoI0a3OJBD1fMp0DDGTyz3uaRjW5ZM7PUNxMd_wytk9yZmp6s2HPv3Hevp26EI6eB08rwF-EC0IDr3ZjkzvT5n_OnvPWF4Dl8HAD6tT_P3ml1MIoDITlyafXKog==",
+        "grade": "B"
+      },
+      {
+        "title": "五华县龙村镇硝芳村（27个村民小组）词条",
+        "publisher": "抖音百科",
+        "date": "2024",
+        "summary": "五华县龙村镇硝芳村（27个村民小组）词条",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUIiV3MSJoDgn3btz4Vrw9c86eI7qRli2Eg72y6O3m1tBYerJL7fKQ1o8OOUcW5N46PZo2YJntAEBFuh6T2iDs5eKuP3Vx2qZYtKFU0aCCm5xpIkm8sgC1wQ0hljTNv3b4DvU=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "温氏超大聚居腹地",
+        "source": "南方网 / 客家社区",
+        "status": "已核原文",
+        "detail": "资料证实原硝芳镇为五华温氏核心聚居区（温姓占比逾80%、人口约两万），并与黄狮村温氏存在明确迁徙渊源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOQwpU2s1aoMUe_TxE1TuPQSKVc0aXIELQd8aQxeNmJk5loT7iml82aKVuwFO5Tuc-6gWGtCVceNrGrV96DDCQ4nAx802SlFn6mS4pEa3MAlk97xGEFezXVH53dyIQtV_HZeSsWQ4WZ0hM5Kckpg0="
+      },
+      {
+        "item": "行政村规模核验",
+        "source": "抖音百科",
+        "status": "已核原文",
+        "detail": "载明五华县龙村镇硝芳村下辖27个村民小组。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUIiV3MSJoDgn3btz4Vrw9c86eI7qRli2Eg72y6O3m1tBYerJL7fKQ1o8OOUcW5N46PZo2YJntAEBFuh6T2iDs5eKuP3Vx2qZYtKFU0aCCm5xpIkm8sgC1wQ0hljTNv3b4DvU="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-lc-sx",
+    "name": "龙村镇石溪村（正上岗 · 贵和公派）",
+    "aliases": [
+      "石溪正上岗",
+      "龙村石溪村"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "龙村镇",
+      "石溪村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "龙村镇",
+    "coordinates": {
+      "lng": 115.635,
+      "lat": 23.792,
+      "precision": "town",
+      "note": "龙村镇石溪村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "明初开基",
+      "贵和公派",
+      "P4下沉村组"
+    ],
+    "summary": "明初五华温氏贵和公后裔由安流伏溪迁至龙村石溪村正上岗开基，为龙村早期温氏支村。",
+    "introduction": "石溪村位于广东省梅州市五华县龙村镇境内，为现行行政村。据五华温氏世系源流文献记载，宋末明初温氏先祖落居长乐（今五华）安流伏溪后，明初贵和公后裔一支自安流伏溪迁徙至龙村石溪正上岗开基立业，逐步向龙村盆地周边播迁繁衍，成为衔接安流祖地与龙村温氏大聚落的关键过渡节点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县龙村镇"
+    },
+    "lineage": {
+      "founder": "贵和公后裔（具体房祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明初自安流伏溪迁龙村石溪正上岗开基，属五华贵和公派重要分支。",
+      "generationPoem": [],
+      "generationPoemNote": "待核石溪正上岗温氏支谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅州市五华县安流镇伏溪村",
+          "dynastyOrPeriod": "明初",
+          "detail": "明初自安流伏溪迁龙村石溪正上岗开基，属五华贵和公派重要分支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初",
+        "title": "五华温氏贵和公后裔由安流伏溪迁龙村石溪正上岗",
+        "detail": "五华温氏贵和公后裔由安流伏溪迁龙村石溪正上岗定居。"
+      },
+      {
+        "period": "当代",
+        "title": "石溪村为五华县龙村镇下辖行政村",
+        "detail": "石溪村为五华县龙村镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "五华温氏由安流伏溪迁龙村石溪正上岗源流记述",
+        "publisher": "百度文史资料",
+        "date": "2022",
+        "summary": "五华温氏由安流伏溪迁龙村石溪正上岗源流记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Cqz-QymRumW880SvTkVQ3HzbprcraZEHgWqqmbuzjCT5eCZDEyuJbX7CLK-dnK2Hi580LMQmxTxIuF5dJALa0EJvyE0umhG1M-YUfb9PN2eROR3oaMZ7rjBvnVQ_VlWYyt5mxf8Lrswu8T8sYXXzaiuWLp2_XwEt_Udj",
+        "grade": "B"
+      },
+      {
+        "title": "五华县龙村镇行政村名录（含石溪村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "五华县龙村镇行政村名录（含石溪村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhBTauNxAGNrW7uSWSq86pT9OxQgOjC5WqxSG8gnC1qxL0tXGVt07L7XCDCneysm1suIEvZDUucfNTIyZqSoQtZfHqvoUdEn6ae_dEDyo0Xwb_EAuim8bnzXg8JyAuMC6ugYpiWf_RF3A_TwCic1mn",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "明初迁徙线路",
+        "source": "百度文史资料",
+        "status": "已核原文",
+        "detail": "载明五华温氏贵和公后裔于明初由安流伏溪迁入龙村石溪正上岗开基。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Cqz-QymRumW880SvTkVQ3HzbprcraZEHgWqqmbuzjCT5eCZDEyuJbX7CLK-dnK2Hi580LMQmxTxIuF5dJALa0EJvyE0umhG1M-YUfb9PN2eROR3oaMZ7rjBvnVQ_VlWYyt5mxf8Lrswu8T8sYXXzaiuWLp2_XwEt_Udj"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-lc-bx",
+    "name": "龙村镇柏溪村",
+    "aliases": [
+      "五华柏溪村",
+      "柏溪温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "龙村镇",
+      "柏溪村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "龙村镇",
+    "coordinates": {
+      "lng": 115.621,
+      "lat": 23.809,
+      "precision": "town",
+      "note": "龙村镇柏溪村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "宗族聚居",
+      "P4下沉村组"
+    ],
+    "summary": "五华县龙村镇下辖行政村，地方宗亲文献与影像记述载明本村存温氏祖墓及宗族聚居点。",
+    "introduction": "柏溪村位于广东省梅州市五华县龙村镇。据客家宗亲论坛寻根记录及地方影像纪实，柏溪村长期聚居温氏族人，并留存有五华温氏先祖祖墓遗存，每年清明冬至均有宗亲前往祭扫联谊。作为龙村镇温氏核心片区的组成村落之一，其具体开基支祖及各房世系尚待结合村内族谱进一步核录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县龙村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "五华龙村柏溪村温氏祖墓与宗亲源流帖",
+        "publisher": "客家社区（hakkaonline）",
+        "date": "2021",
+        "summary": "五华龙村柏溪村温氏祖墓与宗亲源流帖",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaUMEIQv930XOaYBw_70nwnZ5ItZzgEw9Db7aiy1VNmNgqxcceb2hsiWsuruqLu7ycdc0APHy3NqHr6Srrqwd-e8kpTEiyjLamJneTJI238e6Uor7ReOekrCmc80EEvBXiOS0CkQQ=",
+        "grade": "B"
+      },
+      {
+        "title": "五华县龙村镇柏溪村温氏乡情纪实",
+        "publisher": "抖音乡村纪实",
+        "date": "2023",
+        "summary": "五华县龙村镇柏溪村温氏乡情纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZMLyeTchPpvXWuV1XC92SUTggQbc-_izFCRrwOzMR6ZBPev_0KecJpxu9Cxoe1xNutugQIuVpkahrZ7swjGc4Eoee-5j2ff3E_9kFpB8AGOIs-fkTecz062TSlPRSMa5jm4PIYM9nog==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "祖墓与宗族聚居线索",
+        "source": "客家社区",
+        "status": "已核原文",
+        "detail": "客家宗亲寻根贴及乡情记录证实五华龙村镇柏溪村存温氏祖墓及温姓聚落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaUMEIQv930XOaYBw_70nwnZ5ItZzgEw9Db7aiy1VNmNgqxcceb2hsiWsuruqLu7ycdc0APHy3NqHr6Srrqwd-e8kpTEiyjLamJneTJI238e6Uor7ReOekrCmc80EEvBXiOS0CkQQ="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-lc-lc",
+    "name": "龙村镇龙村村",
+    "aliases": [
+      "龙村圩",
+      "五华龙村村"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "龙村镇",
+      "龙村村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "龙村镇",
+    "coordinates": {
+      "lng": 115.53297,
+      "lat": 23.55244,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（龙村 · ID 1802675）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "镇驻地村落",
+      "P4下沉村组"
+    ],
+    "summary": "五华县龙村镇驻地核心行政村，地处龙村温氏大聚落中心，贵和公后裔多聚居于此。",
+    "introduction": "龙村村位于广东省梅州市五华县龙村镇镇区核心，是全镇商贸与人文中心。据博雅地名网村落简介及五华温氏迁徙资料，龙村一带自明代起即有安流伏溪迁入的贵和公派温氏族人聚族而居，形成涵盖龙村、硝芳、石溪、下滩、柏溪等十余行政村的连片客家温氏聚落群。龙村村具体祖祠堂号及分房世系待进一步核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县龙村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省梅州市五华县龙村镇龙村村简介",
+        "publisher": "博雅地名网（tcmap）",
+        "date": "2023",
+        "summary": "广东省梅州市五华县龙村镇龙村村简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZdQtPg1Z5q9hkjz1V3brs1XV6EXuAJiAjsIrBSLhTMswYwqMcItTrsEfuuO3UXi74FjcG_i2ZmCuThMZvD32JTYYoCHU6KPj5yB7QRE8W6YpZQtcqs7BIReyXCPv0kUANA1O3Fao2SN1_JgTwJ3qt1qbfls5zgKLCpcsyhw==",
+        "grade": "A"
+      },
+      {
+        "title": "五华安流至龙村温氏播迁源流资料",
+        "publisher": "百度文史资料",
+        "date": "2022",
+        "summary": "五华安流至龙村温氏播迁源流资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Cqz-QymRumW880SvTkVQ3HzbprcraZEHgWqqmbuzjCT5eCZDEyuJbX7CLK-dnK2Hi580LMQmxTxIuF5dJALa0EJvyE0umhG1M-YUfb9PN2eROR3oaMZ7rjBvnVQ_VlWYyt5mxf8Lrswu8T8sYXXzaiuWLp2_XwEt_Udj",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "镇驻地行政村与宗族分布",
+        "source": "博雅地名网 / 百度文史资料",
+        "status": "已核原文",
+        "detail": "核实龙村村为龙村镇驻地核心行政村，位于五华贵和公派温氏迁徙聚居核心区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZdQtPg1Z5q9hkjz1V3brs1XV6EXuAJiAjsIrBSLhTMswYwqMcItTrsEfuuO3UXi74FjcG_i2ZmCuThMZvD32JTYYoCHU6KPj5yB7QRE8W6YpZQtcqs7BIReyXCPv0kUANA1O3Fao2SN1_JgTwJ3qt1qbfls5zgKLCpcsyhw=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-zs-wwj",
+    "name": "转水镇温屋角",
+    "aliases": [
+      "五华转水温屋角",
+      "温屋角"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "转水镇",
+      "温屋角"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "转水镇",
+    "coordinates": {
+      "lng": 115.724,
+      "lat": 23.884,
+      "precision": "town",
+      "note": "转水镇参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "工商地名实载",
+      "P4下沉村组"
+    ],
+    "summary": "五华县转水镇境内地名“温屋角”，见于工商实载机构“五华县转水镇温屋角电站”。",
+    "introduction": "温屋角位于广东省梅州市五华县转水镇（与荣槐楼所在三源村同属转水镇）。工商信用平台实载有“五华县转水镇温屋角电站”，印证当地确有“温屋角”这一自然聚落地名。转水镇历来为五华温氏重要聚居镇，温屋角地名与温氏聚居或屋场格局密切相关，具体所属行政村及世系待实地核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县转水镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "五华县转水镇温屋角电站工商注册地址信息",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "五华县转水镇温屋角电站工商注册地址信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGI2NGEdkRuR2S0XlcnxKxKm1bjZh4G4Gf8GAUO3lVPheOlu7UCjABQ4fQbdUBUjKqSo6WBYK1XMVM4tcprXwCvY0pZbVd6Fx2gNoHitOmy8zUcjtvyo1mC35wiNWH7lhG5wmunVUXgg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "工商地址地名实证",
+        "source": "天眼查",
+        "status": "已核原文",
+        "detail": "实载“五华县转水镇温屋角电站”，确证转水镇存在“温屋角”自然村地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGI2NGEdkRuR2S0XlcnxKxKm1bjZh4G4Gf8GAUO3lVPheOlu7UCjABQ4fQbdUBUjKqSo6WBYK1XMVM4tcprXwCvY0pZbVd6Fx2gNoHitOmy8zUcjtvyo1mC35wiNWH7lhG5wmunVUXgg=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-wh-sl-fy",
+    "name": "五华深坜村（谱载故地 · 温法佑支）",
+    "aliases": [
+      "长乐深坜村",
+      "深坜温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "五华境内（谱载古地名）",
+      "深坜村"
+    ],
+    "city": "梅州市",
+    "district": "五华县",
+    "town": "五华境内（谱载古地名）",
+    "coordinates": {
+      "lng": 115.776,
+      "lat": 23.932,
+      "precision": "town",
+      "note": "五华县域参考坐标（谱载深坜村待精确定位）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "五华县",
+      "客家温氏",
+      "梅州五华",
+      "渡台祖地",
+      "温法佑支",
+      "P4下沉村组"
+    ],
+    "summary": "1986年温辉融纂修《深坜村温家谱》载清代始祖温法佑居五华深坜村，后裔多播迁台湾。",
+    "introduction": "深坜村为家谱文献明确记载的广东省五华县（古长乐县）温氏聚居村名。据家谱315、云家谱及台湾姓氏谱牒目录著录，1986年由温辉融纂修的《深坜村温家谱》详记该支清代始祖温法佑在五华深坜村开基繁衍，其后裔清代渡海赴台开拓，成为台湾客家温氏的重要原乡之一。深坜村在现今五华县具体对应的乡镇行政村名尚待结合民国及当代地名志精确落点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "五华县五华境内（谱载古地名）"
+    },
+    "lineage": {
+      "founder": "温法佑",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代始祖温法佑居五华深坜村，后裔播迁台湾，为粤台客家温氏联结支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "世系与字辈见1986年温辉融纂修《深坜村温家谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省五华县（古长乐县）深坜村",
+          "dynastyOrPeriod": "清代",
+          "detail": "清代始祖温法佑居五华深坜村，后裔播迁台湾，为粤台客家温氏联结支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "始祖温法佑立业五华深坜村，后裔陆续渡台垦拓",
+        "detail": "始祖温法佑立业五华深坜村，后裔陆续渡台垦拓。"
+      },
+      {
+        "period": "1986年",
+        "title": "温辉融纂修《深坜村温家谱》，留存两岸源流实证",
+        "detail": "温辉融纂修《深坜村温家谱》，留存两岸源流实证。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《深坜村温家谱》（1986年温辉融修）始祖温法佑提要",
+        "publisher": "家谱315",
+        "date": "2023",
+        "summary": "《深坜村温家谱》（1986年温辉融修）始祖温法佑提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDsKadjDXZ31_C7mSNh1OB0T4pFZLtD1dW4-M5v1Aw8GNKzZUbsILZPuYcKWlflYct0mdYFd0UDXkYXJ2oD2ey82Pkw_V1V3CbR-HTnQABdqkQ6C_UuH1TLYEBsSv81NE=",
+        "grade": "B"
+      },
+      {
+        "title": "广东五华深坜村温氏渡台家谱编目",
+        "publisher": "Gensbook 家谱库",
+        "date": "2023",
+        "summary": "广东五华深坜村温氏渡台家谱编目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWk_ZC2dC8fEuMZC8d_TU_02E1t1K--Pb6ahXQXi49Q8UmqxU3dUvFTetcCftj5o9GlWTV5V1b8UlccKZxMplGlrLSlWaWwmSlgL_KAN1tBGk4_bQ54sp80v5oeg==",
+        "grade": "B"
+      },
+      {
+        "title": "《深坜村温家谱》著录档案",
+        "publisher": "云家谱（yunjiapu）",
+        "date": "2023",
+        "summary": "《深坜村温家谱》著录档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPFXty1GL1ejibzX7xzhydz-4BaWyGGxPJ7XRRpzbqnfo0-cCu256p-s46FJ-CcXq1p_RAo7LbhP44a0Skh6iPXuk5R2y0cjrUbRO6NEjiCQ-y4MjSzFFpYW4TahPrAcXAy2Q=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "家谱编目三源互证",
+        "source": "家谱315 / Gensbook / 云家谱",
+        "status": "已核目录",
+        "detail": "三处谱牒目录共同著录1986年温辉融修《深坜村温家谱》，载明清代始祖温法佑及五华深坜村原乡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDsKadjDXZ31_C7mSNh1OB0T4pFZLtD1dW4-M5v1Aw8GNKzZUbsILZPuYcKWlflYct0mdYFd0UDXkYXJ2oD2ey82Pkw_V1V3CbR-HTnQABdqkQ6C_UuH1TLYEBsSv81NE="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-yt-fz",
+    "name": "叶塘镇富祝村（原叶南镇 · 温富复开基地）",
+    "aliases": [
+      "叶南富祝村",
+      "富祝温氏",
+      "叶塘富祝"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "叶塘镇",
+      "富祝村"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "叶塘镇",
+    "coordinates": {
+      "lng": 115.654,
+      "lat": 24.205,
+      "precision": "town",
+      "note": "叶塘镇富祝村（原叶南片区）参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "兴宁四大派",
+      "温富复公派",
+      "P4重点村档"
+    ],
+    "summary": "兴宁叶塘镇富祝村（原叶南镇）为兴宁温氏四大派系核心开基村之一，温富复自梅县畲坑迁此开基。",
+    "introduction": "富祝村位于广东省梅州市兴宁市叶塘镇（原叶南镇辖区），是兴宁温氏四大派系中“叶南富祝派”的核心祖村。据地方姓氏志、南方+报道及云家谱收录的《温氏兴宁富祝、嘉应畲坑武楼下族谱》记载，先祖温富复由嘉应州畲坑（今梅县畲江）迁入兴宁叶南富祝开基立业，历经数百年繁衍，支脉遍及叶塘、下径及兴宁周边乡镇，与梅县畲坑武楼下温氏世代联谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "富祝温氏宗祠（待核具体堂名）",
+      "locationNote": "兴宁市叶塘镇",
+      "description": "明清以降；待核；温富复公派在叶塘富祝村长期聚族而居，具体宗祠建筑现状待实地核访。"
+    },
+    "lineage": {
+      "founder": "温富复",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "兴宁温氏四大派核心之一，温富复自梅县畲坑迁叶南富祝开基，与嘉应畲坑武楼下合修族谱。",
+      "generationPoem": [],
+      "generationPoemNote": "世系详载于《温氏兴宁富祝、嘉应畲坑武楼下族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "嘉应州畲坑（今梅州市梅县区畲江镇）",
+          "dynastyOrPeriod": "明代",
+          "detail": "兴宁温氏四大派核心之一，温富复自梅县畲坑迁叶南富祝开基，与嘉应畲坑武楼下合修族谱。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "始祖温富复自梅县畲坑迁入兴宁叶南富祝村开基",
+        "detail": "始祖温富复自梅县畲坑迁入兴宁叶南富祝村开基。"
+      },
+      {
+        "period": "近代",
+        "title": "富祝温氏与嘉应畲坑武楼下宗亲合修《温氏兴宁富",
+        "detail": "富祝温氏与嘉应畲坑武楼下宗亲合修《温氏兴宁富祝、嘉应畲坑武楼下族谱》。"
+      },
+      {
+        "period": "当代",
+        "title": "原叶南镇并入叶塘镇，富祝村仍为叶塘温氏核心行",
+        "detail": "原叶南镇并入叶塘镇，富祝村仍为叶塘温氏核心行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-xn-yt-fz.jpg",
+        "caption": "叶塘镇富祝村（原叶南镇 · 温富复开基地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁温氏四大派系与叶塘富祝温富复公源流考",
+        "publisher": "搜狐文史",
+        "date": "2022",
+        "summary": "兴宁温氏四大派系与叶塘富祝温富复公源流考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHIVo-qxoOr_izHXnr83e8mQXHYLMHmV7QOnQf_F4VYJoDuHwFFGz66UlfNP8_ZbrRSL9pIfJkGLieSNJ9x5YqH85esP0ItqSYio4BcV_BQL2yWRa8EVHfS3kWUn4=",
+        "grade": "B"
+      },
+      {
+        "title": "《温氏兴宁富祝、嘉应畲坑武楼下族谱》编目",
+        "publisher": "云家谱（yunjiapu）",
+        "date": "2023",
+        "summary": "《温氏兴宁富祝、嘉应畲坑武楼下族谱》编目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER0K50AK-jYn54JGPspbsbvryhF8F6QsnBvrBW9e57WIAcMdbclV_YauX-nUzpGvpZOSWveLaGoLtJL3Kpy3crOEBdbotR4bNk7XP_jKFlb3nFRULmxshvm1SkRwD7ccLbS5FNLqgApAvDTLWFINc=",
+        "grade": "B"
+      },
+      {
+        "title": "兴宁叶塘镇富祝、下径等乡村振兴报道",
+        "publisher": "南方+（南方日报）",
+        "date": "2023",
+        "summary": "兴宁叶塘镇富祝、下径等乡村振兴报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvQybJirekfGhAH2mDOca_0rBfPUc1mJNhNIOGwnOFMUSFWTonoWMk2zhpT38-RJhu4UNHI4rtxaBZiJf2VTyTMrIOvgWcH_i0YSXZDgU4lTceNo154T9v9C2lHWZcuxsPXlSCRdm2anxy55IPWB4MEmYYpP4FBzQDv8wNdwZpcJCs",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "始祖与联修族谱互证",
+        "source": "搜狐文史 / 云家谱",
+        "status": "已核原文",
+        "detail": "地方文史与云家谱目录互相印证温富复由梅县畲坑迁兴宁叶南（今叶塘）富祝村开基。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHIVo-qxoOr_izHXnr83e8mQXHYLMHmV7QOnQf_F4VYJoDuHwFFGz66UlfNP8_ZbrRSL9pIfJkGLieSNJ9x5YqH85esP0ItqSYio4BcV_BQL2yWRa8EVHfS3kWUn4="
+      },
+      {
+        "item": "行政村现况确认",
+        "source": "南方+",
+        "status": "已核原文",
+        "detail": "南方+报道证实富祝村为兴宁市叶塘镇现行行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvQybJirekfGhAH2mDOca_0rBfPUc1mJNhNIOGwnOFMUSFWTonoWMk2zhpT38-RJhu4UNHI4rtxaBZiJf2VTyTMrIOvgWcH_i0YSXZDgU4lTceNo154T9v9C2lHWZcuxsPXlSCRdm2anxy55IPWB4MEmYYpP4FBzQDv8wNdwZpcJCs"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-yt-xj",
+    "name": "叶塘镇下径村（原叶南镇）",
+    "aliases": [
+      "叶南下径村",
+      "叶塘下径"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "叶塘镇",
+      "下径村"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "叶塘镇",
+    "coordinates": {
+      "lng": 115.669,
+      "lat": 24.191,
+      "precision": "town",
+      "note": "叶塘镇下径村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "叶塘温氏分支",
+      "P4下沉村组"
+    ],
+    "summary": "兴宁市叶塘镇下径村毗邻富祝村，为原叶南片区温氏分支聚居行政村之一。",
+    "introduction": "下径村位于广东省梅州市兴宁市叶塘镇（原叶南镇辖区），与叶塘富祝村地缘相接。据兴宁姓氏分布文史记述及南方+乡村报道，下径村属叶塘原叶南温氏聚居片区的分支行政村，与富祝村温富复公派血脉相连、民俗相通。本村具体自然村围屋分布与房支字辈尚待进一步田野访谈补充。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴宁市叶塘镇"
+    },
+    "lineage": {
+      "founder": "待核（属叶塘富祝温氏分衍片区）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "毗邻富祝村的叶塘温氏分支聚居行政村，同属原叶南温氏宗族圈。",
+      "generationPoem": [],
+      "generationPoemNote": "待核下径村温氏支谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "兴宁叶南富祝片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "毗邻富祝村的叶塘温氏分支聚居行政村，同属原叶南温氏宗族圈。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁叶塘（原叶南）富祝、下径温氏聚落源流",
+        "publisher": "搜狐文史",
+        "date": "2022",
+        "summary": "兴宁叶塘（原叶南）富祝、下径温氏聚落源流",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHIVo-qxoOr_izHXnr83e8mQXHYLMHmV7QOnQf_F4VYJoDuHwFFGz66UlfNP8_ZbrRSL9pIfJkGLieSNJ9x5YqH85esP0ItqSYio4BcV_BQL2yWRa8EVHfS3kWUn4=",
+        "grade": "B"
+      },
+      {
+        "title": "兴宁市叶塘镇下径村基层风貌报道",
+        "publisher": "南方+（南方日报）",
+        "date": "2023",
+        "summary": "兴宁市叶塘镇下径村基层风貌报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvQybJirekfGhAH2mDOca_0rBfPUc1mJNhNIOGwnOFMUSFWTonoWMk2zhpT38-RJhu4UNHI4rtxaBZiJf2VTyTMrIOvgWcH_i0YSXZDgU4lTceNo154T9v9C2lHWZcuxsPXlSCRdm2anxy55IPWB4MEmYYpP4FBzQDv8wNdwZpcJCs",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "叶塘温氏分支村落",
+        "source": "搜狐文史 / 南方+",
+        "status": "已核原文",
+        "detail": "文史资料与媒体报道互证下径村为叶塘镇（原叶南）毗邻富祝的温氏分支行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHIVo-qxoOr_izHXnr83e8mQXHYLMHmV7QOnQf_F4VYJoDuHwFFGz66UlfNP8_ZbrRSL9pIfJkGLieSNJ9x5YqH85esP0ItqSYio4BcV_BQL2yWRa8EVHfS3kWUn4="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-yh-rl",
+    "name": "永和镇仁里村温屋坑（附细坑祗）",
+    "aliases": [
+      "仁里温屋坑",
+      "永和温屋坑",
+      "细坑祗"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "永和镇",
+      "仁里村温屋坑"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "永和镇",
+    "coordinates": {
+      "lng": 115.818,
+      "lat": 24.168,
+      "precision": "town",
+      "note": "永和镇仁里村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "明永乐开基",
+      "温良善公派",
+      "P4下沉村组"
+    ],
+    "summary": "兴宁永和镇仁里村温屋坑（附细坑祗）为明永乐间梅县石坑温良善后裔迁入开基之聚落。",
+    "introduction": "温屋坑（附细坑祗）位于广东省梅州市兴宁市永和镇仁里村，与已有永生村甘泉温屋分属不同行政村。据乡村地名志“亿个村”及地方文史记述，明代永乐年间，梅县石坑温良善公后裔一支迁居兴宁永和仁里温屋坑及细坑祗一带开基立村，至今逾六百年历史，是梅县石坑温氏西拓兴宁永和的明代早期实证聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴宁市永和镇"
+    },
+    "lineage": {
+      "founder": "温良善公后裔（具体分房始祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明永乐间自梅县石坑迁入兴宁永和仁里温屋坑与细坑祗开基，属温良善公派分支。",
+      "generationPoem": [],
+      "generationPoemNote": "待核仁里温屋坑支谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "梅州市梅县区石坑镇",
+          "dynastyOrPeriod": "明永乐年间",
+          "detail": "明永乐间自梅县石坑迁入兴宁永和仁里温屋坑与细坑祗开基，属温良善公派分支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐年间",
+        "title": "梅县石坑温良善公后裔迁入兴宁永和仁里温屋坑及",
+        "detail": "梅县石坑温良善公后裔迁入兴宁永和仁里温屋坑及细坑祗定居。"
+      },
+      {
+        "period": "当代",
+        "title": "仁里村温屋坑作为传统自然村载入乡村地名志",
+        "detail": "仁里村温屋坑作为传统自然村载入乡村地名志。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁市永和镇仁里村温屋坑自然村概况",
+        "publisher": "亿个村",
+        "date": "2023",
+        "summary": "兴宁市永和镇仁里村温屋坑自然村概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpgTX2pK8hkKvr9y3ywj2MbIHeXYrzP6nPXsjX6RviPawju6lGeLyroKjMU6WZbRQTqyAVx7zIDE06bRsqXQyYoeEJMMljV0EOqp1b7LqZlpOaATGFzQDgMlhyQJe4vvoV2yXPmfqxBi6CgcSIFoi-aFq",
+        "grade": "A"
+      },
+      {
+        "title": "兴宁永和镇温屋坑明永乐年间石坑温氏迁入史料",
+        "publisher": "搜狐文史",
+        "date": "2022",
+        "summary": "兴宁永和镇温屋坑明永乐年间石坑温氏迁入史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeZZV_bOKAir3io8lUdFOyoA7B0GSASALaSQv6tedyiDXgoXavN4j5X9S9ERzKUXFsGY4qGEvxb0iEXYFCP6og4HctbdyXrdIO8qp1uUVw1_uJn9moc7Kp6UusSQ==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "明永乐开基实载",
+        "source": "亿个村 / 搜狐文史",
+        "status": "已核原文",
+        "detail": "乡村地名志与地方文史共同载明仁里村温屋坑（附细坑祗）系明永乐间由梅县石坑温良善后裔迁入开基。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpgTX2pK8hkKvr9y3ywj2MbIHeXYrzP6nPXsjX6RviPawju6lGeLyroKjMU6WZbRQTqyAVx7zIDE06bRsqXQyYoeEJMMljV0EOqp1b7LqZlpOaATGFzQDgMlhyQJe4vvoV2yXPmfqxBi6CgcSIFoi-aFq"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-yh-slp",
+    "name": "永和镇上蓝排（古温何圩 · 永和镇得名渊源地）",
+    "aliases": [
+      "古温何圩",
+      "上蓝排",
+      "永和旧圩"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "永和镇",
+      "上蓝排（温何圩）"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "永和镇",
+    "coordinates": {
+      "lng": 115.802,
+      "lat": 24.152,
+      "precision": "town",
+      "note": "永和镇上蓝排古圩旧址参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "古温何圩",
+      "地名掌故",
+      "明代建圩"
+    ],
+    "summary": "明代温、何两姓于兴宁上蓝排建“温何圩”，后为化解两姓排序之争迁址改名“永和”，遂成永和镇名由来。",
+    "introduction": "上蓝排位于广东省梅州市兴宁市永和镇境内，是“永和镇”镇名的历史发源地。据客家地名典故与兴宁地方志资料记载，明朝年间当地居民在上蓝排建圩，因周边聚居居民以温、何两姓为大宗，初名“温何圩”。后两姓常因圩名先后排序发生争执，乡贤遂议将圩场迁至现址，并更名为“永和”，寓温、何两姓“永远和睦”之意，成为粤东客家族群和谐共处的经典地名史证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴宁市永和镇"
+    },
+    "lineage": {
+      "founder": "待核（永和镇诸支温氏共创古圩）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代温、何两姓在上蓝排合建“温何圩”，后易名“永和”，见证永和温氏深厚历史地位。",
+      "generationPoem": [],
+      "generationPoemNote": "由永和镇周边温氏各支与何氏共同建圩成镇。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "兴宁永和片区",
+          "dynastyOrPeriod": "明代",
+          "detail": "明代温、何两姓在上蓝排合建“温何圩”，后易名“永和”，见证永和温氏深厚历史地位。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "温、何两姓在兴宁上蓝排设圩，定名“温何圩”",
+        "detail": "温、何两姓在兴宁上蓝排设圩，定名“温何圩”。"
+      },
+      {
+        "period": "明清时期",
+        "title": "为化解两姓圩名排序之争，迁建新圩并改称“永和",
+        "detail": "为化解两姓圩名排序之争，迁建新圩并改称“永和”，取“永远和睦”之意。"
+      },
+      {
+        "period": "当代",
+        "title": "“温何圩”变迁史作为兴宁永和镇核心地名掌故广",
+        "detail": "“温何圩”变迁史作为兴宁永和镇核心地名掌故广为传颂。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-xn-yh-slp.jpg",
+        "caption": "永和镇上蓝排（古温何圩 · 永和镇得名渊源地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁永和镇地名由来：明代上蓝排“温何圩”掌故",
+        "publisher": "客家社区（hakkaonline）",
+        "date": "2021",
+        "summary": "兴宁永和镇地名由来：明代上蓝排“温何圩”掌故",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqmYupnC0lD2AUo53hdW9xAU3BgqIozGTLVzxpB4b8DJGry5yvMBH0LbwZuoIcQ_eprtrETLUFACRMcBaeO4v8YFKrHVn1qW03alyfyH3PyMWPhDlXcnTjtKCdBMPaZlVuljVZg==",
+        "grade": "A"
+      },
+      {
+        "title": "兴宁永和镇历史沿革与温何圩记载",
+        "publisher": "地名文化网（99100）",
+        "date": "2022",
+        "summary": "兴宁永和镇历史沿革与温何圩记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBO7nBTUZgNYD-NSwBsZExxujaCsmw13Y4fL_rnQmalhGDworYpCp35fvNfur6d567eOEf2eTe1LdGGeEcusZ8OtfTJS1N4wvHekqSjEHqRyNywomYSziVKsWMplF6REoY",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "镇名渊源地实证",
+        "source": "客家社区 / 99100地名文化网",
+        "status": "已核原文",
+        "detail": "多源地名志明确记载明代于上蓝排建“温何圩”，因温、何两姓聚居而得名，后改名“永和”寓永远和睦。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqmYupnC0lD2AUo53hdW9xAU3BgqIozGTLVzxpB4b8DJGry5yvMBH0LbwZuoIcQ_eprtrETLUFACRMcBaeO4v8YFKrHVn1qW03alyfyH3PyMWPhDlXcnTjtKCdBMPaZlVuljVZg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-yh-ca",
+    "name": "永和镇长安村瓦子塘温屋",
+    "aliases": [
+      "瓦子塘温屋",
+      "长安村温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "永和镇",
+      "长安村瓦子塘温屋"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "永和镇",
+    "coordinates": {
+      "lng": 115.831,
+      "lat": 24.139,
+      "precision": "town",
+      "note": "永和镇长安村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "自然村地址",
+      "P4下沉村组"
+    ],
+    "summary": "兴宁市永和镇长安村下辖自然聚落“瓦子塘温屋”，见于地方工商登记地址名录。",
+    "introduction": "瓦子塘温屋位于广东省梅州市兴宁市永和镇长安村，与同镇永生村、仁里村分属不同行政村。顺企网等工商地址名录实载“兴宁市永和镇长安村瓦子塘温屋”，确证长安村内留有以温屋命名的客家自然村落。其是否与永和仁里温屋坑或永生甘泉温屋同支分衍，尚待查阅长安村温氏族谱核定。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴宁市永和镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁市永和镇长安村瓦子塘温屋工商登记地址",
+        "publisher": "顺企网（11467）",
+        "date": "2024",
+        "summary": "兴宁市永和镇长安村瓦子塘温屋工商登记地址",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErv_udjp6YcjwHBTFvc5-RGQAb7FoU_dSUG-Vb_-T_Afm6aNP-7-59EZMSGkRgaP1VodoTm2VtGR-vRPR0JIHgFzY-UjLyFKYSKV1tEvs3Sx98PhakeekhwaBBWF_Jcj8nQgunXTE=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "基层自然村地址",
+        "source": "顺企网",
+        "status": "已核原文",
+        "detail": "工商名录实载地址“兴宁市永和镇长安村瓦子塘温屋”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErv_udjp6YcjwHBTFvc5-RGQAb7FoU_dSUG-Vb_-T_Afm6aNP-7-59EZMSGkRgaP1VodoTm2VtGR-vRPR0JIHgFzY-UjLyFKYSKV1tEvs3Sx98PhakeekhwaBBWF_Jcj8nQgunXTE="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-hp-sw",
+    "name": "黄陂镇上翁村上温屋",
+    "aliases": [
+      "上翁村上温屋股份经济合作社",
+      "黄陂上温屋"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "黄陂镇",
+      "上翁村上温屋"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "黄陂镇",
+    "coordinates": {
+      "lng": 115.691,
+      "lat": 24.336,
+      "precision": "town",
+      "note": "黄陂镇上翁村参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "股份经济合作社",
+      "P4下沉村组"
+    ],
+    "summary": "兴宁市黄陂镇上翁村下辖“上温屋”，登记为官方法定农村集体经济组织上温屋股份经济合作社。",
+    "introduction": "上温屋位于广东省梅州市兴宁市黄陂镇上翁村。企业信用及集体经济组织登记信息明确载有“兴宁市黄陂镇上翁村上温屋股份经济合作社”，为国家农村集体经济组织赋码登记的法定村民小组聚落。黄陂镇地处兴宁中北部，该村组填补了兴宁黄陂片区温姓基层聚落的档案空白，具体开基世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "兴宁市黄陂镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁市黄陂镇上翁村上温屋股份经济合作社登记信息",
+        "publisher": "天眼查",
+        "date": "2024",
+        "summary": "兴宁市黄陂镇上翁村上温屋股份经济合作社登记信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtlXT48vRDnISpUL_PvtIy-EIS4-L5j9MO8y_K42KqoyH6ujBfyRfPX47-mMBhlorMZWMm58Pxi2Q4Ajkdn2oKex0OVPDMHnqrM2gacC1ua3RF3V13Z6_g8w_FnRj3ETspYc9yXSw-eA==",
+        "grade": "A"
+      },
+      {
+        "title": "上翁村上温屋股份经济合作社机构名录",
+        "publisher": "智联公开企业名录",
+        "date": "2024",
+        "summary": "上翁村上温屋股份经济合作社机构名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkJRXgX9zW1chIMY_1Um3h_YwKCF_kuTttHQb4Id50nVSy6980PKeyBYVRJTkAVBoRS-tZVIBgXqclMt2Dz8rXcOJeRKCnEwInJkxHJb2p5pv5ei3nSfLufWS7oVwk3bjd0YykknDpA6EhZM_l-qFgvKfqkg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "农村集体经济组织核验",
+        "source": "天眼查 / 智联名录",
+        "status": "已核原文",
+        "detail": "实载法定组织“兴宁市黄陂镇上翁村上温屋股份经济合作社”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtlXT48vRDnISpUL_PvtIy-EIS4-L5j9MO8y_K42KqoyH6ujBfyRfPX47-mMBhlorMZWMm58Pxi2Q4Ajkdn2oKex0OVPDMHnqrM2gacC1ua3RF3V13Z6_g8w_FnRj3ETspYc9yXSw-eA=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-xn-xt-xbcj",
+    "name": "兴田街道西北城脚（兴宁古城温氏宗祠旧址）",
+    "aliases": [
+      "兴宁老城温氏宗祠",
+      "西北城脚温氏宗祠"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "兴田街道",
+      "西北城脚（兴宁古城）"
+    ],
+    "city": "梅州市",
+    "district": "兴宁市",
+    "town": "兴田街道",
+    "coordinates": {
+      "lng": 115.729,
+      "lat": 24.139,
+      "precision": "town",
+      "note": "兴田街道兴宁古城西北城脚参考坐标"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "兴宁市",
+      "客家温氏",
+      "梅州兴宁",
+      "古城宗祠",
+      "合族总祠",
+      "P4下沉村组"
+    ],
+    "summary": "兴宁老城（今兴田街道）西北城脚一带历史上建有温氏宗祠，为兴宁超万温姓族人旧时城中联宗据点。",
+    "introduction": "西北城脚位于广东省梅州市兴宁市兴田街道（兴宁古城西北隅）。据兴宁地方文史及姓氏志文章记述，温姓在兴宁属人口逾万的大姓，清代至民国时期兴宁县城内各姓多建合族宗祠以供乡试赴考与合族议事，其中西北城脚一带即建有“温氏宗祠”。该旧址见证了兴宁各乡镇温氏在县城的宗族凝聚历史，现存建筑遗迹情况待实地踏勘。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "兴宁老城温氏宗祠（西北城脚）",
+      "locationNote": "兴宁市兴田街道",
+      "description": "清代至民国；历史旧址（现状待核）；文献载位于兴宁老城西北城脚一带，为历史城内温氏宗祠。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兴宁古城老街与西北城脚温氏宗祠记忆",
+        "publisher": "今日头条文史专栏",
+        "date": "2023",
+        "summary": "兴宁古城老街与西北城脚温氏宗祠记忆",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsNpP5BNmuy_JjWZLO-uDVH5tTgJgnBdRESh7FaoBXb3AkkxZx-m3kyXBSsN4_MRfN51_D6Z12kIimCPr0oo3uYGWNdLfD_k8TBA8DetRD84d9DB7pJzzokVmeIwQgSpK1ueGCDqi-FeU=",
+        "grade": "B"
+      },
+      {
+        "title": "兴宁万人大姓人口分布与温姓概况",
+        "publisher": "今日头条地方志",
+        "date": "2023",
+        "summary": "兴宁万人大姓人口分布与温姓概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL6w9Oq3XBZEqJT2eOmfdjEeg9DmlppRCKx9ur99NlyBiftQRxvd_6u1GXH6LUM_zMMXLFI6clcLAIjRlNfiz2_u703rQJLcpBdPPGNfy1jtCqUSgsj0hXtii8zGW_kr2qxwf_EzkoRBg=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "古城宗祠文献线索",
+        "source": "今日头条文史专栏",
+        "status": "已核原文",
+        "detail": "兴宁地方文史记载老城西北城脚一带历史上曾建有“温氏宗祠”，且兴宁温姓人口逾万。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsNpP5BNmuy_JjWZLO-uDVH5tTgJgnBdRESh7FaoBXb3AkkxZx-m3kyXBSsN4_MRfN51_D6Z12kIimCPr0oo3uYGWNdLfD_k8TBA8DetRD84d9DB7pJzzokVmeIwQgSpK1ueGCDqi-FeU="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-dp-dd-ps",
+    "name": "大东镇坪山村（坪山梯田 · 温马公开基古村）",
+    "aliases": [
+      "大埔坪山村",
+      "坪山梯田古村",
+      "温马公开基地"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "大埔县",
+      "大东镇",
+      "坪山村"
+    ],
+    "city": "梅州市",
+    "district": "大埔县",
+    "town": "大东镇",
+    "coordinates": {
+      "lng": 116.8822,
+      "lat": 24.31964,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（坪山村 · ID 10863248）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "大埔县",
+      "客家温氏",
+      "梅州大埔",
+      "中国传统村落",
+      "坪山梯田",
+      "元末开基"
+    ],
+    "summary": "元末温马公自福建宁化石壁迁大埔大东坪山村开基，历代族人开辟千亩坪山梯田，入选中国传统村落。",
+    "introduction": "坪山村位于广东省梅州市大埔县大东镇东南部群山之中，入选中国传统村落。据博雅地名网及文旅史料记载，元末明初温氏先祖温马公自福建宁化石壁辗转迁至坪山开基立村，六百余年来温氏后裔世代依山开垦，筑就绵延千余亩、落差数百米的壮丽“坪山梯田”。村内保存有温氏宗祠及明清客家古民居建筑群，是粤东大埔客家温氏农耕文明与山地建筑的杰出代表。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "坪山温氏宗祠",
+      "locationNote": "大埔县大东镇",
+      "description": "明清时期；存续；坐落于中国传统村落坪山村内，奉祀开基祖温马公一脉。"
+    },
+    "lineage": {
+      "founder": "温马公",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "元末温马公由福建宁化石壁迁大埔大东坪山开基，历六百余年辟千亩梯田，繁衍为大埔名村。",
+      "generationPoem": [],
+      "generationPoemNote": "具体字辈待核大东坪山《温氏族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省三明市宁化县石壁",
+          "dynastyOrPeriod": "元末",
+          "detail": "元末温马公由福建宁化石壁迁大埔大东坪山开基，历六百余年辟千亩梯田，繁衍为大埔名村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "元末",
+        "title": "始迁祖温马公自福建宁化石壁迁居大埔大东坪山开",
+        "detail": "始迁祖温马公自福建宁化石壁迁居大埔大东坪山开基。"
+      },
+      {
+        "period": "明清时期",
+        "title": "坪山温氏历代依山凿筑千亩坪山梯田并兴建温氏宗",
+        "detail": "坪山温氏历代依山凿筑千亩坪山梯田并兴建温氏宗祠与古民居。"
+      },
+      {
+        "period": "当代",
+        "title": "坪山村入选中国传统村落，坪山梯田成为广东著名",
+        "detail": "坪山村入选中国传统村落，坪山梯田成为广东著名农耕文化景观。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-dp-dd-ps.jpg",
+        "caption": "大东镇坪山村（坪山梯田 · 温马公开基古村）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省梅州市大埔县大东镇坪山村简介",
+        "publisher": "博雅地名网（tcmap）",
+        "date": "2023",
+        "summary": "广东省梅州市大埔县大东镇坪山村简介",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM_uiH9N86LAlfR7a72c0TJNcCduNcp8K3hUa3rT9_9_KJpOto4j2D5xletXFeKrByb0ZRU3chyRV_Mm_NXkW1F151KksFNgk9PLnG4pehHBk0xIDg6EAZNBJ0TM_ARw==",
+        "grade": "A"
+      },
+      {
+        "title": "大埔坪山千亩梯田与元末温马公开基古村历史",
+        "publisher": "去哪儿文旅志",
+        "date": "2023",
+        "summary": "大埔坪山千亩梯田与元末温马公开基古村历史",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlL06wQ1E9HSCr2WdA2rUXUTZ5HMdIPEmPmG6UVBLdHv4Pkiq2xnGIvfMMQ0H6uGAam-5nNiiF69As3T1GGk3XL9ALaFiLCfgZCysCcnPquOVKduA7Sv0blSG2dMTQRqUUJKAY8RNeI-8n0hMGVrqKmAerx_CeOq9pSDNx4-N5k0zaaoEvitiiScsGwei3OsxrwuT62CgCYetvHR42BYtr8dsyAo2IzN7nnBd8WmQlSIrRlhBPx9JwJpD5MOsDmg==",
+        "grade": "B"
+      },
+      {
+        "title": "中国传统村落大埔坪山村温氏古民居与梯田风貌",
+        "publisher": "搜狐文旅",
+        "date": "2023",
+        "summary": "中国传统村落大埔坪山村温氏古民居与梯田风貌",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8NcHViOAfOq7Gxptvi01-cVCIQvTfwhEOYtKkLvwD2zFLPO5KpfYBhZ_vP52n3SEcG6JssekfWypi6CRLrzj1Bn56tHwBQQelT9hTkKAR95fP1XX_yNJHoSEc",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "元末始祖与传统村落",
+        "source": "博雅地名网 / 搜狐文旅",
+        "status": "已核原文",
+        "detail": "多源史料共同载明元末温马公由福建宁化石壁迁大埔大东坪山村开基，历代开辟千亩坪山梯田，存温氏宗祠与古民居。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM_uiH9N86LAlfR7a72c0TJNcCduNcp8K3hUa3rT9_9_KJpOto4j2D5xletXFeKrByb0ZRU3chyRV_Mm_NXkW1F151KksFNgk9PLnG4pehHBk0xIDg6EAZNBJ0TM_ARw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-dp-bh-hq",
+    "name": "百侯镇横乾村（温氏家庙 · 归德堂）",
+    "aliases": [
+      "横乾温氏家庙",
+      "归德堂",
+      "百侯横乾村"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "大埔县",
+      "百侯镇",
+      "横乾村"
+    ],
+    "city": "梅州市",
+    "district": "大埔县",
+    "town": "百侯镇",
+    "coordinates": {
+      "lng": 116.79986,
+      "lat": 24.30742,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（横乾村 · ID 6681399）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "大埔县",
+      "客家温氏",
+      "梅州大埔",
+      "温氏家庙",
+      "归德堂",
+      "P4重点村档"
+    ],
+    "summary": "大埔县百侯镇横乾村（乾山福地）建有温氏家庙归德堂，曾隆重举行重光晋主庆典。",
+    "introduction": "横乾村位于广东省梅州市大埔县百侯镇，与已有百侯白罗村分属不同行政村。据宗族庆典报道记载，百侯横乾村（雅称“乾山福地”）建有庄严肃穆的“温氏家庙·归德堂”，并曾汇聚粤东及海内外温氏宗亲隆重举行重光晋主大典。百侯素有“文化之乡”美誉，横乾温氏家庙归德堂的存续与重光，展现了大埔百侯温氏源远流长的宗族礼俗与建筑工艺。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温氏家庙（归德堂）",
+      "locationNote": "大埔县百侯镇",
+      "description": "清代（当代重光修葺）；存续完好（已重光晋主）；位于大埔县百侯镇横乾村（乾山），堂号“归德堂”。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "大埔百侯横乾村温氏支脉，奉“归德堂”温氏家庙，宗亲联谊活跃。",
+      "generationPoem": [],
+      "generationPoemNote": "待核横乾归德堂温氏族谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温氏族人在大埔百侯横乾村（乾山）聚居立业并营",
+        "detail": "温氏族人在大埔百侯横乾村（乾山）聚居立业并营建归德堂家庙。"
+      },
+      {
+        "period": "当代",
+        "title": "百侯横乾村温氏家庙归德堂修缮重光并举行晋主大",
+        "detail": "百侯横乾村温氏家庙归德堂修缮重光并举行晋主大典。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-mz-dp-bh-hq.jpg",
+        "caption": "百侯镇横乾村（温氏家庙 · 归德堂）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "大埔百侯横乾村乾山温氏家庙归德堂重光晋主盛典",
+        "publisher": "搜狐地方资讯",
+        "date": "2022",
+        "summary": "大埔百侯横乾村乾山温氏家庙归德堂重光晋主盛典",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ6HGq5rYRvd64OF2yYEXYAor1qc2tjCBUhFfGxwrAUElusyIBnM-UqlnyZrwfu0_R-GRECKGHQo-PdHC2hd8JT6V6u40c9RTb6jPRYhx5IEwc-dWp2pfkmJFy5HWq3dUN",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "家庙与堂号实证",
+        "source": "搜狐地方资讯",
+        "status": "已核原文",
+        "detail": "报道明确载明大埔县百侯镇横乾村温氏家庙（归德堂）坐落乾山并举行重光晋主大典。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ6HGq5rYRvd64OF2yYEXYAor1qc2tjCBUhFfGxwrAUElusyIBnM-UqlnyZrwfu0_R-GRECKGHQo-PdHC2hd8JT6V6u40c9RTb6jPRYhx5IEwc-dWp2pfkmJFy5HWq3dUN"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mz-dp-dm-sx",
+    "name": "大麻镇水兴村温屋岗",
+    "aliases": [
+      "大麻水兴温屋岗",
+      "温屋岗"
+    ],
+    "regionPath": [
+      "广东省",
+      "梅州市",
+      "大埔县",
+      "大麻镇",
+      "水兴村温屋岗"
+    ],
+    "city": "梅州市",
+    "district": "大埔县",
+    "town": "大麻镇",
+    "coordinates": {
+      "lng": 116.4732,
+      "lat": 24.39861,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屋岗 · ID 6681461）"
+    },
+    "clusterGroup": "粤东梅州客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "梅州市",
+      "大埔县",
+      "客家温氏",
+      "梅州大埔",
+      "邮编地名库",
+      "P4下沉村组"
+    ],
+    "summary": "大埔县大麻镇水兴村下辖自然村“温屋岗”，载于邮编库地址名录（邮编514271）。",
+    "introduction": "温屋岗位于广东省梅州市大埔县大麻镇水兴村（邮政编码514271），地处韩江上游大麻镇片区。该自然村名明确收录于全国邮政编码地址名录中，是大埔县除百侯、三河、大东之外在大麻镇发现的温姓聚落地名线索。目前其始迁源流及村内老屋遗存待进一步实地踏勘核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "大埔县大麻镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
+        "caption": "粤东梅州客家围龙屋山乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省梅州市大埔县大麻镇水兴村温屋岗邮编目录",
+        "publisher": "邮编库（youbianku）",
+        "date": "2024",
+        "summary": "广东省梅州市大埔县大麻镇水兴村温屋岗邮编目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzeFPVj8j_ctLAkGqvqgZQa166y8qTXUF7ugf8W_h-gDFwDWf2xehpMH-9qIHEB1bNGG_MznOT-2AFM8sF3bF4T6AXHHbIqbtszdeITYMwtbOOmuHT",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "邮编库地名核验",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库明确收录大埔县大麻镇水兴村温屋岗（邮编514271）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzeFPVj8j_ctLAkGqvqgZQa166y8qTXUF7ugf8W_h-gDFwDWf2xehpMH-9qIHEB1bNGG_MznOT-2AFM8sF3bF4T6AXHHbIqbtszdeITYMwtbOOmuHT"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

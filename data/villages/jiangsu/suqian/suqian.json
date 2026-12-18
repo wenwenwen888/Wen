@@ -97,5 +97,238 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.3 配图）"
       }
     ]
+  },
+  {
+    "id": "js-p4-sq-sy-wenjiagou",
+    "name": "宿迁市宿豫区古皂河·温家沟",
+    "aliases": [
+      "温家沟",
+      "骆马湖西温家沟"
+    ],
+    "regionPath": [
+      "江苏省",
+      "宿迁市",
+      "宿豫区",
+      "皂河镇（古皂河片）",
+      "温家沟"
+    ],
+    "city": "宿迁市",
+    "district": "宿豫区",
+    "town": "皂河镇（古皂河片）",
+    "coordinates": {
+      "lng": 118.175,
+      "lat": 34.088,
+      "precision": "town",
+      "note": "宿迁市古皂河口至骆马湖西岸温家沟水利片区参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江苏省",
+      "宿迁市",
+      "宿豫区",
+      "苏皖温氏",
+      "江苏",
+      "宿迁",
+      "运河水利古地名",
+      "方志文献"
+    ],
+    "summary": "清代大运河中河与骆马湖水利核心古地名，见载于《大清会典》《治河奏绩书》《行水金鉴》《宿迁县志》，康熙十八年总河靳辅挑皂河口接温家沟、筑堤四千八百丈。",
+    "introduction": "温家沟位于江苏省宿迁市西北骆马湖西岸、古皂河口与邳州窑湾运河交汇地带，是清代国家漕运改道与治河史上反复著录的重要聚落水口。据《大清会典》载：“康熙七年，董口淤，运道改由骆马湖。十八年，骆马湖浅，挑皂河口接温家沟，达徐堂口，递年修筑挑濬。”河臣靳辅《治河奏绩书》亦记“西则由温家沟、万家集次达窑湾”，《宿迁县志》《行水金鉴》并载“南起皂河口，北至温家沟，筑隄四千八百丈”“上自温家沟起下至皂河”。该地见证了清初苏北运河温姓水滨聚落与漕运工程的深厚历史交织。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宿豫区皂河镇（古皂河片）",
+      "description": "待核；系清代漕运方志记载之运河水滨古聚落地名，实体宗祠遗址待考。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清初即已定型的宿迁—邳州运河沿岸温姓水滨地名聚落，与宿城洋北蔡河温庄、邳州陈楼新营温氏共同构成沂沭泗运河温氏分布带。",
+      "generationPoem": [],
+      "generationPoemNote": "待核宿迁皂河、窑湾一带温姓旧谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙十八年（1679年）",
+        "title": "河道总督靳辅开挑皂河口接温家沟、达徐塘口，南",
+        "detail": "河道总督靳辅开挑皂河口接温家沟、达徐塘口，南起皂河口北至温家沟筑堤四千八百丈。"
+      },
+      {
+        "period": "清代中叶",
+        "title": "《大清会典》《治河奏绩书》《行水金鉴》《江北",
+        "detail": "《大清会典》《治河奏绩书》《行水金鉴》《江北运程》屡载温家沟为皂河至窑湾通舟要道。"
+      },
+      {
+        "period": "当代",
+        "title": "作为宿迁大运河与古皂河历史地理地标录入江苏地",
+        "detail": "作为宿迁大运河与古皂河历史地理地标录入江苏地方文史平台。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/js-p4-sq-sy-wenjiagou.jpg",
+        "caption": "宿迁市宿豫区古皂河·温家沟风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《大清会典》与清代治河奏疏载康熙十八年挑皂河口接温家沟原文",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "《大清会典》与清代治河奏疏载康熙十八年挑皂河口接温家沟原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbRwrNsqNAZsiXZI5LdipENwiDWEojTQCVVrXBtALsA0GS83eErWjmcUaDy2Tj_a5G75NqvKs3_8kKMHS3SaRnlP5dmD_1GZE3e4Zkn-LvlmojaQyB8LFRIH1VwWE2BFK3HwGf1hGAwyTEppGeJ82zEB-Ug_8=",
+        "grade": "A"
+      },
+      {
+        "title": "靳辅《治河奏绩书》载西由温家沟万家集达窑湾原文",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "靳辅《治河奏绩书》载西由温家沟万家集达窑湾原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmNrMMRS6OBGjoAVdRLMp8wtQ4-JPdOLrF6IBT2iOtIsUIrW1L1Q8thcWBAtTNfTJrIYnyK63YESrFS6oujdRAtVsCIRIbLLF8X52kMQuE4KUCRV8Fq_7AzUm6Iv9x57TdXirNLcj3O1OxYmSAK7_-7lL6NxQ=",
+        "grade": "A"
+      },
+      {
+        "title": "《行水金鉴》卷三十六载宿迁温家沟至皂河河工原文",
+        "publisher": "中国哲学书电子化计划",
+        "date": "清代",
+        "summary": "《行水金鉴》卷三十六载宿迁温家沟至皂河河工原文",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-kT2HZobZGRr72NrFWm0k0b9r1MGi0EIarCR_-F6vJ3_AHXc7VvDwLtbD79r6tVm6mJoYWzbVqFXeHiH4mXtaa68-LYFzdRYYNkbpbJGig7dC_OQSg_T8aNIEjZu0GfQ3dF-k",
+        "grade": "A"
+      },
+      {
+        "title": "古皂河与宿迁运河历史变迁考述",
+        "publisher": "荔枝网（我苏网）",
+        "date": "2023",
+        "summary": "古皂河与宿迁运河历史变迁考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd0PwWNnxKBo4CzmbYMBB3ARe0x3SEAocCoWpsK9ZFanf-0Szpdp_hro3awcFJHTp8z6va9glY4Jz8maOjSlvEQfbC31M9zvJ-iJws16bBE8b_KjANTcxkrkqy2eNT2BVN_wj4tb-W40V_9ZCj",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "清代正典与治河文献建档",
+        "source": "《大清会典》/ 识典古籍",
+        "status": "已核原文",
+        "detail": "明确记载康熙十八年挑皂河口接温家沟达徐堂口，证实清初前即有“温家沟”聚落地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbRwrNsqNAZsiXZI5LdipENwiDWEojTQCVVrXBtALsA0GS83eErWjmcUaDy2Tj_a5G75NqvKs3_8kKMHS3SaRnlP5dmD_1GZE3e4Zkn-LvlmojaQyB8LFRIH1VwWE2BFK3HwGf1hGAwyTEppGeJ82zEB-Ug_8="
+      },
+      {
+        "item": "运河通舟水系考证",
+        "source": "《治河奏绩书》/ 识典古籍",
+        "status": "已核原文",
+        "detail": "记载“西则由温家沟、万家集次达窑湾”，与《行水金鉴》互证。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmNrMMRS6OBGjoAVdRLMp8wtQ4-JPdOLrF6IBT2iOtIsUIrW1L1Q8thcWBAtTNfTJrIYnyK63YESrFS6oujdRAtVsCIRIbLLF8X52kMQuE4KUCRV8Fq_7AzUm6Iv9x57TdXirNLcj3O1OxYmSAK7_-7lL6NxQ="
+      },
+      {
+        "item": "河工里程文献互证",
+        "source": "《行水金鉴》/ ctext.org",
+        "status": "已核原文",
+        "detail": "卷三十六记宿迁阜河“上自温家沟起下至皂河”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-kT2HZobZGRr72NrFWm0k0b9r1MGi0EIarCR_-F6vJ3_AHXc7VvDwLtbD79r6tVm6mJoYWzbVqFXeHiH4mXtaa68-LYFzdRYYNkbpbJGig7dC_OQSg_T8aNIEjZu0GfQ3dF-k"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "js-p4-sq-siy-wenzhuang",
+    "name": "宿迁市泗阳县废黄河沿线·温庄水利片区",
+    "aliases": [
+      "泗阳温庄"
+    ],
+    "regionPath": [
+      "江苏省",
+      "宿迁市",
+      "泗阳县",
+      "泗阳废黄河/淮沭河沿线",
+      "温庄"
+    ],
+    "city": "宿迁市",
+    "district": "泗阳县",
+    "town": "泗阳废黄河/淮沭河沿线",
+    "coordinates": {
+      "lng": 118.703,
+      "lat": 33.722,
+      "precision": "town",
+      "note": "宿迁市泗阳县废黄河及淮沭河枢纽沿线参考坐标"
+    },
+    "clusterGroup": "苏皖淮海江淮温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江苏省",
+      "宿迁市",
+      "泗阳县",
+      "苏皖温氏",
+      "江苏",
+      "宿迁",
+      "泗阳",
+      "水利线索"
+    ],
+    "summary": "淮河水利委员会公开文献提及的宿迁泗阳枢纽、废黄河与淮沭河沿线“温庄”地理水利节点，列为宿迁市泗阳县温氏聚落待核线索。",
+    "introduction": "在水利部淮河水利委员会（hrc.gov.cn）公开的沂沭泗流域及废黄河、淮沭河水利工程与枢纽巡查资料中，“温庄”作为沿线地理观测点与工程区段名称，与泗阳水利枢纽及废黄河故道沿线节点一同被提及。考虑到宿迁市宿城区洋北已有蔡河温庄、宿豫古皂河有温家沟，泗阳县沿废黄河故道及淮沭河一带是否存在对应温姓自然村或系跨区水利参照点，尚需结合泗阳县民政地名录做进一步田野核查，现按线索级审慎建档。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泗阳县泗阳废黄河/淮沭河沿线",
+      "description": "待核；水利工程文献线索，待核实对应自然村落与姓氏构成。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宿迁泗阳废黄河—淮沭河水利文献所见“温庄”节点线索。",
+      "generationPoem": [],
+      "generationPoemNote": "待结合泗阳地方志与地名录核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "水利部淮河水利委员会公开水文工程资料提及泗阳",
+        "detail": "水利部淮河水利委员会公开水文工程资料提及泗阳沿线“温庄”地理节点。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "淮河水利委员会沂沭泗及废黄河泗阳沿线工程资料（提及温庄）",
+        "publisher": "水利部淮河水利委员会",
+        "date": "2023",
+        "summary": "淮河水利委员会沂沭泗及废黄河泗阳沿线工程资料（提及温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU7a1LwiyhCFZK3jGvzFCWm85e1N0RJ5W8kYfmtXhU9kJ5VcN0Fq_VemLZvM8vMTx-6RMzFIqeTBzr1TqxkywbDueJUQ2wfq7_c1BhA10v4WtqTx2yuy9R1aIcP0Lves4=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "流域水利公文线索",
+        "source": "水利部淮河水利委员会（hrc.gov.cn）",
+        "status": "已核原文",
+        "detail": "官方水利文献中在泗阳枢纽及废黄河沿线段落提及“温庄”地名节点，具体村组归属待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU7a1LwiyhCFZK3jGvzFCWm85e1N0RJ5W8kYfmtXhU9kJ5VcN0Fq_VemLZvM8vMTx-6RMzFIqeTBzr1TqxkywbDueJUQ2wfq7_c1BhA10v4WtqTx2yuy9R1aIcP0Lves4="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

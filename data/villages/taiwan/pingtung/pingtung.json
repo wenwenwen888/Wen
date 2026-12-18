@@ -685,5 +685,490 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-pt-wd-lanlan",
+    "name": "屏东县万丹乡四维村滥滥庄（六堆温氏1698年首垦故地）",
+    "aliases": [
+      "屏東縣萬丹鄉四維村濫濫庄",
+      "濫濫庄",
+      "四維村"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "万丹乡",
+      "四维村",
+      "滥滥庄"
+    ],
+    "city": "屏东县",
+    "district": "万丹乡",
+    "town": "四维村",
+    "coordinates": {
+      "lng": 120.4932,
+      "lat": 22.5891,
+      "precision": "town",
+      "note": "台湾省屏东县万丹乡四维村（古滥滥庄）参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "屏东县",
+      "万丹乡",
+      "六堆发源地",
+      "康熙三十七年",
+      "P4重点村档"
+    ],
+    "summary": "清康熙三十七年（1698）秋，聚居屏东万丹滥滥庄（今四维村）的粤籍客家温、张、林、钟等先祖率先渡东港溪拓垦万峦，系高屏六堆温氏最早立足发祥故地。",
+    "introduction": "滥滥庄位于今台湾省屏东县万丹乡四维村一带，地处下淡水溪（高屏溪）东岸冲积平原，被公认为清初粤东嘉应州客家先民进入屏东平原的首个登陆与集结重镇。据《六堆志》与万峦乡志史料记载，清康熙三十七年（1698年）秋，原居于滥滥庄之温、张、林、钟等数姓客籍先民沿东港溪北上拓荒，进垦万峦二沟水（温半庄）等地，由此开启屏东六堆先锋堆温氏三百余年基业。滥滥庄虽然后期转为闽南聚落，但作为康熙年间六堆温氏渡溪前的首站故地，在台湾温氏拓垦史上具里程碑意义。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "万丹乡四维村"
+    },
+    "lineage": {
+      "founder": "清康熙年间滥滥庄温姓先民（入垦万峦之首波客籍先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "高屏六堆客家温氏最早落脚发祥站，1698年秋由此分迁拓垦万峦等地。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省嘉应州（今梅州地区）",
+          "dynastyOrPeriod": "清康熙三十七年（1698）前",
+          "detail": "高屏六堆客家温氏最早落脚发祥站，1698年秋由此分迁拓垦万峦等地。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙三十七年（1698）",
+        "title": "据《六堆志》，居于滥滥庄之温、张、林、钟等粤",
+        "detail": "据《六堆志》，居于滥滥庄之温、张、林、钟等粤籍先民北进开垦下淡水溪东岸万峦一带。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/tw-p4-pt-wd-lanlan.jpg",
+        "caption": "屏东县万丹乡四维村滥滥庄（六堆温氏1698年首垦故地）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "万峦乡 — 中文维基百科（引《六堆志》载1698年滥滥庄温、张、林、钟等先民开垦史）",
+        "publisher": "中文维基百科",
+        "date": "2026",
+        "summary": "万峦乡 — 中文维基百科（引《六堆志》载1698年滥滥庄温、张、林、钟等先民开垦史）",
+        "url": "https://zh.wikipedia.org/wiki/%E8%90%AC%E5%B7%92%E9%84%89",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "1698年滥滥庄温姓首垦史实",
+        "source": "中文维基百科《万峦乡》（引《六堆志》）",
+        "status": "已核原文",
+        "detail": "明载1698年秋居住于滥滥庄（今万丹乡四维村）之温、张、林、钟等数人率先入垦下淡水溪东岸万峦地区。",
+        "url": "https://zh.wikipedia.org/wiki/%E8%90%AC%E5%B7%92%E9%84%89"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-pt-cc-dingtian",
+    "name": "屏东县车城乡田中村顶田中央（清光绪温姓早期移垦聚落）",
+    "aliases": [
+      "屏東縣車城鄉田中村頂田中央",
+      "頂田中央",
+      "Ding Tianjhongyang"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "车城乡",
+      "田中村",
+      "顶田中央"
+    ],
+    "city": "屏东县",
+    "district": "车城乡",
+    "town": "田中村",
+    "coordinates": {
+      "lng": 120.7149,
+      "lat": 22.0813,
+      "precision": "exact",
+      "note": "台湾地区内政部《台湾地名辞书》车城乡田中村顶田中央精确坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "屏东县",
+      "车城乡",
+      "恒春半岛",
+      "台湾地名辞书",
+      "P4扫盲档案"
+    ],
+    "summary": "位于屏东县恒春半岛车城乡田中村的顶田中央聚落，官修《台湾地名辞书》明载清光绪十五年（1889）已有14户104人，聚落中以王、温、殷、蒋四姓移居较早。",
+    "introduction": "顶田中央坐落于台湾省屏东县车城乡田中村，地处恒春纵谷平原北段保力溪流域。据台湾内政部政府资料开放平台《台湾地名辞书》聚落条目著录：顶田中央形成聚落相对较晚，清光绪十五年（1889年）统计已有14户104人，居民多为闽籍杂姓，各姓在庄内分别集中于某一角落居住，其中“以王、温、殷、蒋移居较早”。该官方地名档案确证温氏早于清末光绪年间即已南下恒春半岛车城平原定居拓垦。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "车城乡田中村"
+    },
+    "lineage": {
+      "founder": "待核（清光绪年间移居顶田中央温姓先民）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "恒春半岛车城乡顶田中央清末早期移垦四姓之一（王、温、殷、蒋）。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪十五年（1889）",
+        "title": "《台湾地名辞书》载顶田中央已有14户104人",
+        "detail": "《台湾地名辞书》载顶田中央已有14户104人，以王、温、殷、蒋四姓移居较早。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区地名资料_聚落类（《台湾地名辞书》：屏东县车城乡田中村顶田中央）",
+        "publisher": "台湾地区内政部（政府资料开放平台）",
+        "date": "2026",
+        "summary": "台湾地区地名资料_聚落类（《台湾地名辞书》：屏东县车城乡田中村顶田中央）",
+        "url": "https://data.gov.tw/dataset/53677",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "清光绪温姓早期移垦核实",
+        "source": "台湾地区内政部《台湾地名辞书》",
+        "status": "已核原文",
+        "detail": "原文载清光绪十五年（1889）顶田中央14户104人，“以王、温、殷、蒋移居较早”，坐标120.7149, 22.0813。",
+        "url": "https://data.gov.tw/dataset/53677"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-pt-hc-rongdie",
+    "name": "屏东县恒春镇广东梅县温荣爹派下聚落",
+    "aliases": [
+      "屏東縣恆春鎮溫氏",
+      "恆春溫氏家譜"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "恒春镇",
+      "恒春镇",
+      "恒春梅县温荣爹派下"
+    ],
+    "city": "屏东县",
+    "district": "恒春镇",
+    "town": "恒春镇",
+    "coordinates": {
+      "lng": 120.7438,
+      "lat": 22.0041,
+      "precision": "town",
+      "note": "台湾省屏东县恒春镇镇治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "屏东县",
+      "恒春镇",
+      "梅县温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国74年《温氏家谱》著录，台湾最南端屏东县恒春镇聚居有原籍广东梅县、始祖温荣爹派下之客家温氏家族。",
+    "introduction": "恒春镇位于台湾本岛最南端屏东县恒春半岛，清光绪元年（1875年）建县筑城后吸引屏东六堆及闽粤移民相继迁入。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0018922）收录之民国74年（1985）《温氏家谱》著录，本支原籍广东省梅县，始祖记为温荣爹，包含地区为屏东县恒春镇，由邵瑞基面访调查后经美国犹他家谱学会微缩入藏。该谱与车城乡顶田中央温姓地名相呼应，构成台湾极南端恒春半岛温氏播迁实证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "恒春镇恒春镇"
+    },
+    "lineage": {
+      "founder": "温荣爹",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东梅县迁居台湾极南端屏东恒春镇之温荣爹派下客家温氏。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省梅县",
+          "dynastyOrPeriod": "近现代（民国74年谱记三世）",
+          "detail": "广东梅县迁居台湾极南端屏东恒春镇之温荣爹派下客家温氏。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年（民国74年）",
+        "title": "邵瑞基面访调查编录屏东县恒春镇《温氏家谱》",
+        "detail": "邵瑞基面访调查编录屏东县恒春镇《温氏家谱》，微缩入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏家谱》（nclfamily0018922，屏东县恒春镇广东梅县支）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏家谱》（nclfamily0018922，屏东县恒春镇广东梅县支）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=22340c33332840eba918a950b80a494dfDI5OTcz0.5kwXTrinDpTRsb_0oVlwUbPfedUlHRHdt7IgWaJ9WIk_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "恒春镇温氏家谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0018922明载始祖温荣爹、原籍广东省梅县、包含地区屏东县恒春镇。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=22340c33332840eba918a950b80a494dfDI5OTcz0.5kwXTrinDpTRsb_0oVlwUbPfedUlHRHdt7IgWaJ9WIk_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-pt-wl-chishan",
+    "name": "屏东县万峦乡赤山村（清乾隆赤山洋温宅田业故地）",
+    "aliases": [
+      "屏東縣萬巒鄉赤山村",
+      "赤山洋溫宅",
+      "赤山洋埔仔墘溫宅田"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "万峦乡",
+      "赤山村",
+      "赤山洋温宅故地"
+    ],
+    "city": "屏东县",
+    "district": "万峦乡",
+    "town": "赤山村",
+    "coordinates": {
+      "lng": 120.6126,
+      "lat": 22.5936,
+      "precision": "town",
+      "note": "台湾省屏东县万峦乡赤山村参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "屏东县",
+      "万峦乡",
+      "清乾隆古契",
+      "国家文化记忆库",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家文化记忆库藏清乾隆十八年（1753）与乾隆三十七年（1772）两通原始田契确载，屏东万峦东侧赤山洋埔仔墘早于乾隆中期即有“温宅”置产耕垦。",
+    "introduction": "赤山村位于台湾省屏东县万峦乡东缘大武山麓，毗邻万金庄，清代称为“赤山洋”。据台湾文化部“国家文化记忆库”典藏之两件清代原始土地契书实证：其一为乾隆十八年（1753年）《谢容老立卖尽绝契》（典藏号107000018153），载谢容老将坐落赤山洋、年配正供粟一石之佃田卖与“温宅上”；其二为乾隆三十七年（1772年）《吴宠立卖杜绝契》（典藏号107000018006），载道爷庄吴宠明买坐落赤山洋埔仔墘之“温宅田”。两契互证清乾隆年间万峦温氏业户已向东深入赤山洋山麓置产拓垦，与万峦本庄温半庄分属不同村落地理单元。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "万峦乡赤山村"
+    },
+    "lineage": {
+      "founder": "待核（清乾隆赤山洋温宅业户）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清乾隆中期活跃于万峦东侧赤山洋埔仔墘之温宅垦户田业史迹。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆十八年（1753）",
+        "title": "谢容老立卖尽绝契，将赤山洋佃田卖与“温宅上”",
+        "detail": "谢容老立卖尽绝契，将赤山洋佃田卖与“温宅上”并过户正供。"
+      },
+      {
+        "period": "清乾隆三十七年（1772）",
+        "title": "道爷庄吴宠杜卖原明买之赤山洋埔仔墘“温宅田”",
+        "detail": "道爷庄吴宠杜卖原明买之赤山洋埔仔墘“温宅田”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化记忆库：乾隆十八年谢容老立卖尽绝契（赤山洋温宅上）",
+        "publisher": "台湾文化部国家文化记忆库",
+        "date": "1753",
+        "summary": "国家文化记忆库：乾隆十八年谢容老立卖尽绝契（赤山洋温宅上）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018153",
+        "grade": "A"
+      },
+      {
+        "title": "国家文化记忆库：乾隆三十七年吴宠立卖杜绝契（赤山洋埔仔墘温宅田）",
+        "publisher": "台湾文化部国家文化记忆库",
+        "date": "1772",
+        "summary": "国家文化记忆库：乾隆三十七年吴宠立卖杜绝契（赤山洋埔仔墘温宅田）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018006",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "1753年赤山洋温宅古契",
+        "source": "台湾国家文化记忆库",
+        "status": "已核原文",
+        "detail": "乾隆十八年卖尽绝契原文载赤山洋佃田卖与“温宅上”，年配正供粟1石。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018153"
+      },
+      {
+        "item": "1772年赤山洋温宅田古契",
+        "source": "台湾国家文化记忆库",
+        "status": "已核原文",
+        "detail": "乾隆三十七年卖杜绝契载明赤山洋埔仔墘“温宅田”转手契约。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018006"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-pt-ps-dahu",
+    "name": "屏东县屏东市大湖里（清光绪港西大湖庄脚温家园）",
+    "aliases": [
+      "屏東市大湖里溫家園",
+      "大湖庄腳溫家園"
+    ],
+    "regionPath": [
+      "台湾省",
+      "屏东县",
+      "屏东市",
+      "大湖里",
+      "大湖庄脚温家园"
+    ],
+    "city": "屏东县",
+    "district": "屏东市",
+    "town": "大湖里",
+    "coordinates": {
+      "lng": 120.511,
+      "lat": 22.6425,
+      "precision": "town",
+      "note": "台湾省屏东县屏东市大湖里参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "屏东县",
+      "屏东市",
+      "清光绪古契",
+      "国家文化记忆库",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家文化记忆库藏清光绪二十年（1894）《李贞等人立合约字》古契，原港西大湖庄（今屏东市大湖里）南界明确载有“大湖庄脚温家园”，证清末屏东市南郊温氏产业聚落。",
+    "introduction": "大湖里位于台湾省屏东县屏东市东南部，清末及日治初期为旧制街庄“大湖庄”，毗邻麟洛与万丹交界。据台湾文化部“国家文化记忆库”典藏之清光绪二十年（1894年）《李贞等人立合约字》（典藏号107000018233）原文记载，港西下里北势仔庄李贞、李明分划坐落于土名大湖庄后洋田园，四至清晰标明“东至陈家园、西至三房田、南至大湖庄脚温家园、北至陈家李家园”。该原件古契确证清末屏东市大湖庄南端存在具规模地标的温氏家园田产。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "屏东市大湖里"
+    },
+    "lineage": {
+      "founder": "待核（清光绪大湖庄脚温家园业户）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末屏东市大湖里（旧大湖庄）南端温氏园产与家族居所古契实证。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪二十年（1894）",
+        "title": "《李贞等人立合约字》分界古契载大湖庄后洋南至",
+        "detail": "《李贞等人立合约字》分界古契载大湖庄后洋南至“大湖庄脚温家园”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化记忆库：光绪二十年李贞等人立合约字（载大湖庄脚温家园）",
+        "publisher": "台湾文化部国家文化记忆库",
+        "date": "1894",
+        "summary": "国家文化记忆库：光绪二十年李贞等人立合约字（载大湖庄脚温家园）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018233",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "1894年大湖庄脚温家园古契",
+        "source": "台湾国家文化记忆库",
+        "status": "已核原文",
+        "detail": "光绪二十年合约字原文明载大湖庄后洋土地“南至大湖庄脚温家园”。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018233"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

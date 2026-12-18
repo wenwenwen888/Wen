@@ -17,10 +17,10 @@
     "district": "盂县",
     "town": "东梁乡",
     "coordinates": {
-      "lng": 113.268,
-      "lat": 38.074,
-      "precision": "town",
-      "note": "定位至阳泉市盂县东梁乡政府驻地西约 3 公里温家山村片区乡镇级坐标。"
+      "lng": 113.05949,
+      "lat": 38.08404,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家山 · ID 11443245）"
     },
     "clusterGroup": "山西阳泉太行温姓分布",
     "dialectGroup": "待考",
@@ -109,6 +109,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

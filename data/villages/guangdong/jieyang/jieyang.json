@@ -859,10 +859,10 @@
     "district": "揭西县",
     "town": "五经富镇",
     "coordinates": {
-      "lng": 115.9785,
-      "lat": 23.5412,
-      "precision": "town",
-      "note": "揭阳市揭西县五经富镇上坡头（定位至镇域片区，村心待核）"
+      "lng": 116.07195,
+      "lat": 23.57612,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（上坡头 · ID 6683219）"
     },
     "clusterGroup": "揭西灰寨（良政公）· 潮客交融温氏支脉",
     "dialectGroup": "客家民系",
@@ -973,7 +973,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-jy-jx-jxyxl",
@@ -1789,5 +1789,659 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "gd-p4-jy-jx-hp-qbl",
+    "name": "河婆街道（古河婆温氏 · 千八郎公支）",
+    "aliases": [
+      "古河婆温氏",
+      "河婆千八郎公支"
+    ],
+    "regionPath": [
+      "广东省",
+      "揭阳市",
+      "揭西县",
+      "河婆街道",
+      "河婆片区"
+    ],
+    "city": "揭阳市",
+    "district": "揭西县",
+    "town": "河婆街道",
+    "coordinates": {
+      "lng": 115.842,
+      "lat": 23.438,
+      "precision": "town",
+      "note": "揭西县河婆街道参考坐标"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "待考",
+    "tags": [
+      "广东省",
+      "揭阳市",
+      "揭西县",
+      "客家温氏",
+      "揭阳揭西",
+      "河婆客家",
+      "千八郎公支",
+      "谱牒实载"
+    ],
+    "summary": "揭西县城河婆街道存1979年抄本《河婆温氏族谱》，载海丰吉康迁入河婆的千八郎公支脉源流。",
+    "introduction": "河婆街道位于广东省揭阳市揭西县城，是“河婆客家”文化核心发祥地。据云家谱与家谱图书馆馆藏编目著录，存世有1979年抄本《河婆温氏族谱》（千八郎公抄本），明确记载该支温氏源自海丰吉康都，迁入揭西河婆开基繁衍，与灰寨马辂、五云郑塘等支脉共同构成揭西河婆客家温氏的深厚宗族网络。河婆温氏亦多有下南洋马来西亚等地的海外侨亲支脉。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "揭西县河婆街道"
+    },
+    "lineage": {
+      "founder": "千八郎公支系（河婆始迁祖待核谱原文）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属古海丰吉康迁入揭西河婆之千八郎公支系，为河婆客家温氏与南洋侨乡重要支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "世系载于1979年《河婆温氏族谱》（千八郎公抄本）。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古海丰县吉康都（今陆河/揭西交界一带）",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "属古海丰吉康迁入揭西河婆之千八郎公支系，为河婆客家温氏与南洋侨乡重要支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "千八郎公支系由海丰吉康迁居揭西河婆繁衍生息",
+        "detail": "千八郎公支系由海丰吉康迁居揭西河婆繁衍生息。"
+      },
+      {
+        "period": "1979年",
+        "title": "族人重抄整理《河婆温氏族谱》（千八郎公抄本）",
+        "detail": "族人重抄整理《河婆温氏族谱》（千八郎公抄本）传世。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-jy-jx-hp-qbl.jpg",
+        "caption": "河婆街道（古河婆温氏 · 千八郎公支）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河婆温氏族谱》（1979年千八郎公抄本）编目",
+        "publisher": "云家谱（yunjiapu）",
+        "date": "2023",
+        "summary": "《河婆温氏族谱》（1979年千八郎公抄本）编目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUD-bIa_egwtfF1xhy9g0qmOb4dMARSdpyvUu7G8dHBe6cybqnK8gHFClnQd9Dc8apEu7F6i6b3ZSdhtk0A4nFuKpyX-S13BEr0viRt5IpE82_Ds_xoiZOCTPSZE1EbQqF",
+        "grade": "B"
+      },
+      {
+        "title": "广东揭西河婆温氏族谱馆藏提要",
+        "publisher": "家谱图书馆（jiapulib）",
+        "date": "2023",
+        "summary": "广东揭西河婆温氏族谱馆藏提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwZM0ODIuxyAFpAZAxYU5XlikzaSTjf-o5gIzUMlZmfZdmH9jzQpWL_5vzg_BEO2ogNpjrAE7ibJ5CToGMhZAgZbHmHuZTprIfzEcGhcGf_KveBuDaWA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "双馆编目实证河婆族谱",
+        "source": "云家谱 / 家谱图书馆",
+        "status": "已核目录",
+        "detail": "两家权威家谱目录均收录1979年《河婆温氏族谱》（千八郎公抄本），载录海丰吉康迁河婆源流。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUD-bIa_egwtfF1xhy9g0qmOb4dMARSdpyvUu7G8dHBe6cybqnK8gHFClnQd9Dc8apEu7F6i6b3ZSdhtk0A4nFuKpyX-S13BEr0viRt5IpE82_Ds_xoiZOCTPSZE1EbQqF"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-jy-pn-gp-ydl",
+    "name": "高埔镇洋道隆村（高埔温氏宗祠 · 高埔乡苏维埃旧址）",
+    "aliases": [
+      "洋道隆村温氏宗祠",
+      "高埔乡苏维埃政府旧址",
+      "洋道隆事件遗址"
+    ],
+    "regionPath": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "高埔镇",
+      "洋道隆村"
+    ],
+    "city": "揭阳市",
+    "district": "普宁市",
+    "town": "高埔镇",
+    "coordinates": {
+      "lng": 115.966,
+      "lat": 23.195,
+      "precision": "town",
+      "note": "普宁市高埔镇洋道隆村参考坐标"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "客家温氏",
+      "揭阳普宁",
+      "温氏宗祠",
+      "红色革命旧址",
+      "苏维埃遗址"
+    ],
+    "summary": "普宁高埔镇洋道隆村温氏宗祠为1930年高埔乡苏维埃政府旧址，主席温达初等十一烈士于此英勇殉难。",
+    "introduction": "洋道隆村位于广东省揭阳市普宁市高埔镇（大南山革命老区），与已有高埔新峰福安公祠、下营村分属不同村落。据普宁党史与地方文史报道记载，大革命及土地革命时期，高埔乡苏维埃政府曾设于洋道隆村温氏宗祠。1930年6月26日，高埔乡苏维埃政府主席温达初等11名革命志士在洋道隆村温氏宗祠遭敌围攻壮烈牺牲，史称“洋道隆事件”。1954年当地建“高埔十一烈士墓”以铭忠魂，成为潮客山区极为厚重的红色温氏宗祠地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "洋道隆村温氏宗祠（高埔乡苏维埃政府旧址）",
+      "locationNote": "普宁市高埔镇",
+      "description": "清代（1930年为乡苏维埃政府驻地）；红色革命旧址；1930年6月26日温达初等11烈士殉难处，1954年建高埔十一烈士墓纪念。"
+    },
+    "lineage": {
+      "founder": "待核（普宁高埔新峰温氏福安公派支村）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "普宁高埔大南山革命老区温氏村落，1930年温达初等十一烈士于本村温氏宗祠英勇就义。",
+      "generationPoem": [],
+      "generationPoemNote": "属大南山高埔温氏宗族聚落。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "普宁高埔新峰片区",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "普宁高埔大南山革命老区温氏村落，1930年温达初等十一烈士于本村温氏宗祠英勇就义。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1930-06-26",
+        "title": "高埔乡苏维埃政府主席温达初等11烈士在洋道隆",
+        "detail": "高埔乡苏维埃政府主席温达初等11烈士在洋道隆村温氏宗祠殉难（洋道隆事件）。"
+      },
+      {
+        "period": "1954年",
+        "title": "人民政府修建高埔十一烈士墓，永志先烈功绩",
+        "detail": "人民政府修建高埔十一烈士墓，永志先烈功绩。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/gd-p4-jy-pn-gp-ydl.jpg",
+        "caption": "高埔镇洋道隆村（高埔温氏宗祠 · 高埔乡苏维埃旧址）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.1 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "普宁高埔洋道隆事件：1930年温达初等十一烈士在温氏宗祠殉难史实",
+        "publisher": "搜狐党史文史",
+        "date": "2021",
+        "summary": "普宁高埔洋道隆事件：1930年温达初等十一烈士在温氏宗祠殉难史实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpmI5IxuAIFGHl8c-DZaLADBloQ1TLo_YFWSn7KRjh9i6SOb95ZLcZbcWmQKYqMW3c0K_t2icZg3sSAgrqtGuNGm0Wm1btj0tpqZF64HfA-TCc4B2v9iUm4AvCXX80-q0=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "红色宗祠遗址实证",
+        "source": "搜狐党史文史",
+        "status": "已核原文",
+        "detail": "详述1930年6月26日高埔乡苏维埃政府主席温达初等11烈士在普宁高埔洋道隆村温氏宗祠殉难及1954年建烈士墓史实。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpmI5IxuAIFGHl8c-DZaLADBloQ1TLo_YFWSn7KRjh9i6SOb95ZLcZbcWmQKYqMW3c0K_t2icZg3sSAgrqtGuNGm0Wm1btj0tpqZF64HfA-TCc4B2v9iUm4AvCXX80-q0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-jy-pn-cp-cp",
+    "name": "船埔镇船埔村（船埔温氏宗祠）",
+    "aliases": [
+      "船埔温氏宗祠",
+      "船埔村"
+    ],
+    "regionPath": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "船埔镇",
+      "船埔村"
+    ],
+    "city": "揭阳市",
+    "district": "普宁市",
+    "town": "船埔镇",
+    "coordinates": {
+      "lng": 115.88982,
+      "lat": 23.22484,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（船埔 · ID 1919798）"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "客家温氏",
+      "揭阳普宁",
+      "温氏宗祠",
+      "新峰福安公派",
+      "P4下沉村组"
+    ],
+    "summary": "普宁船埔镇船埔村为新峰温氏福安公派重要聚居行政村，河南路附近建有船埔温氏宗祠。",
+    "introduction": "船埔村位于广东省揭阳市普宁市船埔镇镇区核心，与已有船埔樟树村分属不同行政村。据普宁政务服务网村级名录及文旅地图实载，船埔村为新峰温氏福安公派在南阳山区的重要聚居行政村，村内河南路附近建有“船埔温氏宗祠”。该宗祠至今仍是船埔镇及周边南阳山区温氏宗亲岁时祭祖与宗族联谊的重要场所。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "船埔温氏宗祠",
+      "locationNote": "普宁市船埔镇",
+      "description": "清代（当代修缮）；存续；位于普宁市船埔镇船埔村河南路附近，为当地新峰温氏支脉宗祠。"
+    },
+    "lineage": {
+      "founder": "新峰温氏福安公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "普宁新峰温氏福安公派在船埔镇驻地形成的核心聚居村落，建有船埔温氏宗祠。",
+      "generationPoem": [],
+      "generationPoemNote": "承普宁新峰温氏福安公派字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "揭阳普宁高埔新峰",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "普宁新峰温氏福安公派在船埔镇驻地形成的核心聚居村落，建有船埔温氏宗祠。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-chaoke.jpg",
+        "caption": "粤东潮客交界丘陵乡野村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "普宁市船埔镇船埔村政务村级信息",
+        "publisher": "普宁政务服务网（pnzwfw.gov.cn）",
+        "date": "2023",
+        "summary": "普宁市船埔镇船埔村政务村级信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtwsreV5pJgmgSQZ1rbsRXpieTezEppj76zHvM4DqmdpCG9ObeWapRVuFUXyHY9BZ473YUOGE6ZHbhle6ydAJrpKN5kyi3Umr-lumPJ3WFsJ39yfjCm7x9XgtxdGGWkyncgul82YtftMD05GDcx996A==",
+        "grade": "A"
+      },
+      {
+        "title": "普宁船埔镇河南路船埔温氏宗祠地标信息",
+        "publisher": "携程地理索引",
+        "date": "2024",
+        "summary": "普宁船埔镇河南路船埔温氏宗祠地标信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeQI-6Scvs7_xEQTIUYNcrJW5zlNik1qaTfJY0LuFz1Y3-pHXvvAd_SWehVftaIeuUA9xaGddLSU3-u6HUUiVjLbWdLrgOosOnWB_93RxhA43ulzsRmNXtpWeSutsYfnuhCclgGchTVBYP0vdziSkbA99kgCWlow==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "行政村与宗祠地标互证",
+        "source": "普宁政务服务网 / 携程地理索引",
+        "status": "已核原文",
+        "detail": "政务网核实船埔村建制，地理索引实载船埔镇河南路附近“船埔温氏宗祠”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtwsreV5pJgmgSQZ1rbsRXpieTezEppj76zHvM4DqmdpCG9ObeWapRVuFUXyHY9BZ473YUOGE6ZHbhle6ydAJrpKN5kyi3Umr-lumPJ3WFsJ39yfjCm7x9XgtxdGGWkyncgul82YtftMD05GDcx996A=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-jy-pn-dp-lk",
+    "name": "大坪镇龙坑村（原龙潭坑 · 新峰福安公派）",
+    "aliases": [
+      "大坪龙潭坑",
+      "龙坑村"
+    ],
+    "regionPath": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "大坪镇",
+      "龙坑村"
+    ],
+    "city": "揭阳市",
+    "district": "普宁市",
+    "town": "大坪镇",
+    "coordinates": {
+      "lng": 115.882,
+      "lat": 23.224,
+      "precision": "town",
+      "note": "普宁市大坪镇龙坑村参考坐标"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "客家温氏",
+      "揭阳普宁",
+      "新峰福安公派",
+      "字辈实载",
+      "P4下沉村组"
+    ],
+    "summary": "普宁大坪镇龙坑村（古名龙潭坑）为新峰温氏福安公派聚居行政村，行用“子景上千仲明尚大…”字辈。",
+    "introduction": "龙坑村（原名龙潭坑）位于广东省揭阳市普宁市大坪镇，与已有大坪稔尾村分属不同行政村。据普宁政务服务网及家谱网、网易地方源流记述，龙坑村属普宁新峰温氏福安公派下聚居行政村，遵循新峰温氏传统字辈“子景上千仲明尚大时尔学士宗祖荣昌…”，与高埔、船埔、大坪稔尾温氏血脉同源、世代联宗。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "普宁市大坪镇"
+    },
+    "lineage": {
+      "founder": "新峰温氏福安公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "新峰温氏福安公派在大坪镇龙坑村（原龙潭坑）聚居繁衍之分支。",
+      "generationPoem": [
+        "子景上千",
+        "仲明尚大",
+        "时尔学士",
+        "宗祖荣昌"
+      ],
+      "generationPoemNote": "据新峰温氏字辈资料实录前十六字，后续字辈待核全谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "揭阳普宁高埔新峰",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "新峰温氏福安公派在大坪镇龙坑村（原龙潭坑）聚居繁衍之分支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-chaoke.jpg",
+        "caption": "粤东潮客交界丘陵乡野村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "普宁市大坪镇龙坑村政务信息",
+        "publisher": "普宁政务服务网（pnzwfw.gov.cn）",
+        "date": "2023",
+        "summary": "普宁市大坪镇龙坑村政务信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtwsreV5pJgmgSQZ1rbsRXpieTezEppj76zHvM4DqmdpCG9ObeWapRVuFUXyHY9BZ473YUOGE6ZHbhle6ydAJrpKN5kyi3Umr-lumPJ3WFsJ39yfjCm7x9XgtxdGGWkyncgul82YtftMD05GDcx996A==",
+        "grade": "A"
+      },
+      {
+        "title": "新峰温氏福安公派大坪龙坑村源流与字辈",
+        "publisher": "家谱网（jiapuweb）",
+        "date": "2023",
+        "summary": "新峰温氏福安公派大坪龙坑村源流与字辈",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfIxyR9_2PT6HPQ5Uz0aAA3meMHyZXdG17SfR6-Unv306-nOJlk1IxdMRzx59vZDY2j7np9uSHif1cGfrVtBWNkoy5psLuq-_UAZZZyhZ-70bJ75uHklGIywq4smnEWzX3-BYwjFR5XDPAVw==",
+        "grade": "B"
+      },
+      {
+        "title": "普宁大坪原龙潭坑温氏宗族概况",
+        "publisher": "网易新闻",
+        "date": "2022",
+        "summary": "普宁大坪原龙潭坑温氏宗族概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdg3DFMV5ns8OzVN0iut5Vuu85bspexvXIJ7clnJ0kVpvL3rZpE6VQ1EohKuSkqSDYs-u-Fx366C7VkwD0zVu9stGaarRWUB4jKoYfJIOjNY7Riwy1WD6TI8pkU8ZLsF5Q3WyC-7DkHQDc",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "字辈与支派源流核验",
+        "source": "家谱网 / 普宁政务服务网",
+        "status": "已核原文",
+        "detail": "谱牒文献与政务网互证大坪镇龙坑村（原龙潭坑）为新峰福安公派聚居村并载录字辈。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfIxyR9_2PT6HPQ5Uz0aAA3meMHyZXdG17SfR6-Unv306-nOJlk1IxdMRzx59vZDY2j7np9uSHif1cGfrVtBWNkoy5psLuq-_UAZZZyhZ-70bJ75uHklGIywq4smnEWzX3-BYwjFR5XDPAVw=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-jy-pn-ml-xf",
+    "name": "梅林镇新峰温氏南阳山聚居片区",
+    "aliases": [
+      "普宁梅林温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "梅林镇",
+      "梅林镇温氏片区"
+    ],
+    "city": "揭阳市",
+    "district": "普宁市",
+    "town": "梅林镇",
+    "coordinates": {
+      "lng": 116.012,
+      "lat": 23.258,
+      "precision": "town",
+      "note": "普宁市梅林镇参考坐标"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "客家温氏",
+      "揭阳普宁",
+      "新峰福安公派",
+      "南阳山区",
+      "P4下沉村组"
+    ],
+    "summary": "普宁南阳山区梅林镇为新峰温氏景亨、景聪、景清、景亮等房后裔播迁落脚片区之一。",
+    "introduction": "梅林镇位于广东省揭阳市普宁市西南部南阳山区，与高埔、船埔、云落相邻，是普宁著名侨乡与半山客重镇。据中华万姓网及惠来政府网转引的潮客姓氏源流记载，普宁新峰温氏自高埔分衍南阳山区诸镇时，景亨、景聪、景清、景亮等房后裔多落脚梅林镇聚居创业。镇内具体行政村及自然村宗祠建置待结合《新峰温氏族谱》进一步细分。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "普宁市梅林镇"
+    },
+    "lineage": {
+      "founder": "新峰温氏景亨/景聪/景清/景亮等房后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "普宁新峰温氏诸房后裔向南阳山区梅林镇拓展形成的聚居片区。",
+      "generationPoem": [],
+      "generationPoemNote": "承普宁新峰福安公派世系。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "普宁高埔新峰",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "普宁新峰温氏诸房后裔向南阳山区梅林镇拓展形成的聚居片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-chaoke.jpg",
+        "caption": "粤东潮客交界丘陵乡野村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "普宁新峰温氏南阳山区梅林、云落分衍考",
+        "publisher": "中华万姓网（10000xing）",
+        "date": "2022",
+        "summary": "普宁新峰温氏南阳山区梅林、云落分衍考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5jP6YoVepRchT-R-mI7pXou87vWdJQdoRoUttB9zoKQgUwAF0HJSGiIYbZUQVVWw2o3ASlMWhtYZe1k-FIqHz6eexh-bramS9AWmQ8r4AixVNpWP1lQJ8pczXygQduIpJV29Hj1fVL3UV-MyERB93_hc=",
+        "grade": "B"
+      },
+      {
+        "title": "揭阳普宁南阳山区温氏源流分布史料",
+        "publisher": "惠来县人民政府网",
+        "date": "2022",
+        "summary": "揭阳普宁南阳山区温氏源流分布史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTif8sukzlbZd6j-Pp7HNe-CA0EUAok76hOx8LVn59q-FHsnRX_lFFEKjl--pKxPyuh4R0-MCjgHqLUfOwc8nUkZNgORmV-zyBFLubGHVl8Pez0AnppWNN5OaDSyXdFMND-lIGWLPEnHgZK3mBb5uK5w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "南阳山区分衍实载",
+        "source": "惠来县人民政府网 / 中华万姓网",
+        "status": "已核原文",
+        "detail": "政务文史与万姓网均载明梅林镇为新峰温氏南阳山区分衍落脚片区之一。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTif8sukzlbZd6j-Pp7HNe-CA0EUAok76hOx8LVn59q-FHsnRX_lFFEKjl--pKxPyuh4R0-MCjgHqLUfOwc8nUkZNgORmV-zyBFLubGHVl8Pez0AnppWNN5OaDSyXdFMND-lIGWLPEnHgZK3mBb5uK5w=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-jy-pn-yl-xf",
+    "name": "云落镇新峰温氏分衍聚居片区",
+    "aliases": [
+      "普宁云落温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "云落镇",
+      "云落镇温氏片区"
+    ],
+    "city": "揭阳市",
+    "district": "普宁市",
+    "town": "云落镇",
+    "coordinates": {
+      "lng": 116.054,
+      "lat": 23.229,
+      "precision": "town",
+      "note": "普宁市云落镇参考坐标"
+    },
+    "clusterGroup": "粤东潮客交界温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "揭阳市",
+      "普宁市",
+      "客家温氏",
+      "揭阳普宁",
+      "新峰福安公派",
+      "南阳山区",
+      "P4下沉村组"
+    ],
+    "summary": "普宁市云落镇毗邻高埔与梅林，为新峰温氏向大南山北麓分衍的乡镇聚居片区之一。",
+    "introduction": "云落镇位于广东省揭阳市普宁市南部、大南山北麓，东接池尾、西连高埔与梅林。据惠来县政府网姓氏源流文章及中华万姓网记述，云落镇与梅林镇同为新峰温氏福安公派自高埔向外分衍的南阳山区落脚片区，展现了新峰温氏由山地向普宁盆地边缘渐次铺展的迁徙轨迹。镇内具体自然村落及宗祠详情尚待核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "普宁市云落镇"
+    },
+    "lineage": {
+      "founder": "新峰温氏福安公派后裔",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "新峰温氏自高埔向云落镇分衍的聚居片区。",
+      "generationPoem": [],
+      "generationPoemNote": "承普宁新峰温氏福安公派世系。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "普宁高埔新峰",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "新峰温氏自高埔向云落镇分衍的聚居片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-chaoke.jpg",
+        "caption": "粤东潮客交界丘陵乡野村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "普宁新峰温氏南阳山区梅林、云落分衍考",
+        "publisher": "中华万姓网（10000xing）",
+        "date": "2022",
+        "summary": "普宁新峰温氏南阳山区梅林、云落分衍考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5jP6YoVepRchT-R-mI7pXou87vWdJQdoRoUttB9zoKQgUwAF0HJSGiIYbZUQVVWw2o3ASlMWhtYZe1k-FIqHz6eexh-bramS9AWmQ8r4AixVNpWP1lQJ8pczXygQduIpJV29Hj1fVL3UV-MyERB93_hc=",
+        "grade": "B"
+      },
+      {
+        "title": "揭阳普宁南阳山区温氏源流分布史料",
+        "publisher": "惠来县人民政府网",
+        "date": "2022",
+        "summary": "揭阳普宁南阳山区温氏源流分布史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTif8sukzlbZd6j-Pp7HNe-CA0EUAok76hOx8LVn59q-FHsnRX_lFFEKjl--pKxPyuh4R0-MCjgHqLUfOwc8nUkZNgORmV-zyBFLubGHVl8Pez0AnppWNN5OaDSyXdFMND-lIGWLPEnHgZK3mBb5uK5w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "新峰分衍镇区核验",
+        "source": "惠来县人民政府网 / 中华万姓网",
+        "status": "已核原文",
+        "detail": "政务文史与万姓网载明云落镇为新峰温氏分衍聚居镇区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTif8sukzlbZd6j-Pp7HNe-CA0EUAok76hOx8LVn59q-FHsnRX_lFFEKjl--pKxPyuh4R0-MCjgHqLUfOwc8nUkZNgORmV-zyBFLubGHVl8Pez0AnppWNN5OaDSyXdFMND-lIGWLPEnHgZK3mBb5uK5w=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

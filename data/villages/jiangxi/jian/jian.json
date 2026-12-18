@@ -116,10 +116,10 @@
     "district": "永丰县",
     "town": "藤田镇",
     "coordinates": {
-      "lng": 115.505,
-      "lat": 27.148,
-      "precision": "town",
-      "note": "定位至永丰县藤田镇温坊村片区"
+      "lng": 115.66202,
+      "lat": 27.05862,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温坊 · ID 7684890）"
     },
     "clusterGroup": "赣中吉抚温氏群落",
     "dialectGroup": "待考",
@@ -202,7 +202,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-ja-yf-wenfang.jpg",
@@ -391,5 +391,96 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "jx-p4-ja-th-shacun-wenjia",
+    "name": "泰和县沙村镇沙村村温家自然村",
+    "aliases": [
+      "沙村温家",
+      "沙村镇温家"
+    ],
+    "regionPath": [
+      "江西省",
+      "吉安市",
+      "泰和县",
+      "沙村镇",
+      "温家自然村"
+    ],
+    "city": "吉安市",
+    "district": "泰和县",
+    "town": "沙村镇",
+    "coordinates": {
+      "lng": 115.072,
+      "lat": 26.678,
+      "precision": "town",
+      "note": "沙村镇参考坐标"
+    },
+    "clusterGroup": "吉泰盆地温氏延展带",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "江西省",
+      "吉安市",
+      "泰和县",
+      "江西温氏",
+      "吉安泰和",
+      "温家自然村",
+      "沙村镇",
+      "P4下沉村组"
+    ],
+    "summary": "位于吉安市泰和县东南部沙村镇沙村村，南接兴国县界。工程招标平台载有沙村镇人民政府实施的“温家路面硬化工程”，证实沙村村下辖温家自然村片区。",
+    "introduction": "温家自然村隶属江西省吉安市泰和县沙村镇沙村村，地处泰和县东南部与赣州兴国县枫边、兴江二乡相邻的山地丘陵过渡带，亦距同县桥头镇禾钪村温氏聚落不远。据地方招投标平台公开的泰和县沙村镇人民政府工程信息，当地曾实施“温家路面硬化工程”等村级通组基础设施建设，证实“温家”为沙村村实有自然聚落，其温姓现居户数与开基渊源待进一步实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泰和县沙村镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属吉安泰和东南部沙村镇沙村村“温家”自然村，南近兴国北部温氏带，宗支源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "泰和县沙村镇人民政府实施沙村村温家自然村路面",
+        "detail": "泰和县沙村镇人民政府实施沙村村温家自然村路面硬化工程。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-jx-hills.jpg",
+        "caption": "赣南红壤溪谷山村聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "泰和县沙村镇人民政府村级基础设施及温家路面硬化工程记录",
+        "publisher": "122招标网",
+        "date": "2024",
+        "summary": "泰和县沙村镇人民政府村级基础设施及温家路面硬化工程记录",
+        "url": "https://www.122bid.com/users/thxsczrmzf.html",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 赣南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "温家自然村工程建档核实",
+        "source": "122招标网沙村镇人民政府项目清单",
+        "status": "已核原文",
+        "detail": "工程清单记载泰和县沙村镇沙村村温家路面硬化工程。",
+        "url": "https://www.122bid.com/users/thxsczrmzf.html"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

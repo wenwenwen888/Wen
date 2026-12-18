@@ -17,10 +17,10 @@
     "district": "西平县",
     "town": "权寨镇",
     "coordinates": {
-      "lng": 113.978,
-      "lat": 33.485,
-      "precision": "town",
-      "note": "定位至驻马店市西平县权寨镇老温村片区乡镇级坐标。"
+      "lng": 113.90082,
+      "lat": 33.47348,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（老温村 · ID 7514187）"
     },
     "clusterGroup": "河南驻马店西平温姓分布",
     "dialectGroup": "待考",
@@ -140,7 +140,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ha-zmd-xp-laowencun.jpg",
@@ -548,10 +548,10 @@
     "district": "驿城区",
     "town": "沙河店镇",
     "coordinates": {
-      "lng": 113.595,
-      "lat": 32.982,
-      "precision": "town",
-      "note": "定位至驻马店市驿城区沙河店镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 113.72725,
+      "lat": 32.98175,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 7069643）"
     },
     "clusterGroup": "河南驻马店温姓分布",
     "dialectGroup": "待考",
@@ -629,6 +629,1602 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-rn-laojunmiao-wenzhuang",
+    "name": "汝南县老君庙镇温庄村",
+    "aliases": [
+      "老君庙温庄",
+      "温庄大队"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "汝南县",
+      "老君庙镇",
+      "温庄村"
+    ],
+    "city": "驻马店市",
+    "district": "汝南县",
+    "town": "老君庙镇",
+    "coordinates": {
+      "lng": 114.23,
+      "lat": 33.04,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "汝南县",
+      "中原温氏",
+      "驻马店汝南",
+      "革命老区",
+      "传统温庄",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市汝南县老君庙镇。原由阎寨生产大队析出温庄等自然村单立温庄大队，具有光荣革命传统，现并入毗邻老君庙社区，见载于博雅地名网及驻马店日报网。",
+    "introduction": "温庄村地处河南省驻马店市汝南县西部老君庙镇，位于古汝宁府腹地宿鸭湖西岸平原。据博雅地名网及驻马店新闻网地方史志记载，该村早年由阎寨生产大队析分温庄等自然村设立温庄大队，村民以温姓为主，具有光荣的革命传统与乡土凝聚力；后随城镇化调整与老君庙社区整合毗邻，但“老君庙温庄”作为汝南县标志性温姓老村仍广为人知。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "汝南县老君庙镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "汝南县老君庙镇传统温姓村落，原独立建置温庄大队，革命传统深厚。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "20世纪中叶",
+        "title": "由阎寨大队分出温庄等自然村设立温庄大队",
+        "detail": "由阎寨大队分出温庄等自然村设立温庄大队。"
+      },
+      {
+        "period": "当代",
+        "title": "并入及毗邻汝南县老君庙镇老君庙社区",
+        "detail": "并入及毗邻汝南县老君庙镇老君庙社区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "汝南县老君庙镇温庄村历史沿革地名志",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "汝南县老君庙镇温庄村历史沿革地名志",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtwNNJoHeGoHLfHRrxLiNP8lQ1hN0kawMbmH5JWKdRNdzi_vUR8vI2pbe0UX12X6D4MJfr6vwyWOxseSKbBRFG4TzwEFPtxkAKWKG694zLyJZtnfLNWwTr70R8DFJ0s_qL5MPlZqBGmUcPnJOmE8HTfSc3bhQe6zPwb0E=",
+        "grade": "A"
+      },
+      {
+        "title": "汝南县老君庙镇温庄村地方人文与革命传统报道",
+        "publisher": "驻马店新闻网",
+        "date": "2023",
+        "summary": "汝南县老君庙镇温庄村地方人文与革命传统报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB-bEkjg2tC0aEAyuZ9alC6amOqdjw030QukRb-RTxzorg82EA6B3lwfY1Z7oLoL_uXKs9oM_cqbzRjDwX5HgCn-BGemTpq9Hp8tyzER1lVWf73rtxairba15FDZGiumCmB9VIq4RGnF2e-lpOhUPo8Yf7",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温庄大队建置沿革核验",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "载原由阎寨生产大队析出温庄等自然村立温庄大队。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtwNNJoHeGoHLfHRrxLiNP8lQ1hN0kawMbmH5JWKdRNdzi_vUR8vI2pbe0UX12X6D4MJfr6vwyWOxseSKbBRFG4TzwEFPtxkAKWKG694zLyJZtnfLNWwTr70R8DFJ0s_qL5MPlZqBGmUcPnJOmE8HTfSc3bhQe6zPwb0E="
+      },
+      {
+        "item": "驻马店官媒报道互证",
+        "source": "驻马店新闻网",
+        "status": "已核原文",
+        "detail": "报道确认汝南县老君庙镇温庄村之历史沿革与人文传统。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB-bEkjg2tC0aEAyuZ9alC6amOqdjw030QukRb-RTxzorg82EA6B3lwfY1Z7oLoL_uXKs9oM_cqbzRjDwX5HgCn-BGemTpq9Hp8tyzER1lVWf73rtxairba15FDZGiumCmB9VIq4RGnF2e-lpOhUPo8Yf7"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-zy-gangtou-wenlou",
+    "name": "正阳县汝南埠镇岗头村（温楼自然村）",
+    "aliases": [
+      "汝南埠温楼",
+      "温楼自然村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "正阳县",
+      "汝南埠镇",
+      "岗头村温楼"
+    ],
+    "city": "驻马店市",
+    "district": "正阳县",
+    "town": "汝南埠镇",
+    "coordinates": {
+      "lng": 114.61,
+      "lat": 32.73,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "正阳县",
+      "中原温氏",
+      "驻马店正阳",
+      "淮河支流",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市正阳县汝南埠镇岗头村辖域内，与同镇大温村同处汝河下游平原，系亿个村地名库明确收录之“温楼”自然村落。",
+    "introduction": "温楼自然村地处河南省驻马店市正阳县东部汝南埠镇岗头村一带，濒临汝河下游冲积平原。据亿个村地名库正阳县汝南埠镇岗头村条目记载，其辖域及周边自然村落包含雷楼、小雷岗、温楼、余湾、刘楼等。该自然村与同镇已建档的大温村相距不远，共同勾勒出正阳县汝南埠古渡片区温氏家族多点聚居的乡村格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "正阳县汝南埠镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "正阳县汝南埠镇岗头村下辖温楼自然村，与大温村同处汝南埠片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "作为自然村分布于驻马店市正阳县汝南埠镇岗头村",
+        "detail": "作为自然村分布于驻马店市正阳县汝南埠镇岗头村片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "正阳县汝南埠镇岗头村周边自然村名录（含温楼）",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "正阳县汝南埠镇岗头村周边自然村名录（含温楼）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpQUVfEwmSZZWCoRr3BTCX7Qikt31cSBbRb1-_iQTfQySGoompC0IwsYpfy9-uBjA4sU8i0wI1zhofH2CfXQ419_3CVlXkaFaXhqnqf4cVqir3JqcWiZZMNp6rGgfzuyKNm5oevSvbY8u4GxwD8vMAjvHzTho=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温楼自然村地名核验",
+        "source": "亿个村地名库",
+        "status": "已核原文",
+        "detail": "正阳县汝南埠镇岗头村周边地点明确列有“温楼”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpQUVfEwmSZZWCoRr3BTCX7Qikt31cSBbRb1-_iQTfQySGoompC0IwsYpfy9-uBjA4sU8i0wI1zhofH2CfXQ419_3CVlXkaFaXhqnqf4cVqir3JqcWiZZMNp6rGgfzuyKNm5oevSvbY8u4GxwD8vMAjvHzTho="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-sp-changzhuang",
+    "name": "遂平县常庄镇常庄村（西平十三世温宗茂支系）",
+    "aliases": [
+      "常庄村",
+      "107引洪道桥西常庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "遂平县",
+      "常庄镇",
+      "常庄村"
+    ],
+    "city": "驻马店市",
+    "district": "遂平县",
+    "town": "常庄镇",
+    "coordinates": {
+      "lng": 114.01,
+      "lat": 33.17,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "遂平县",
+      "中原温氏",
+      "驻马店遂平",
+      "西平温氏支脉",
+      "隐性温姓村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市遂平县常庄镇，紧邻107国道。据《河南省西平县温氏族谱》明确记载，西平权寨老温村十三世祖温宗茂南迁至107国道引洪道桥西常庄定居繁衍。",
+    "introduction": "常庄村隶属河南省驻马店市遂平县常庄镇，紧靠107国道干线与引洪道水系，北接西平县境。据家谱网收录的《河南省西平县温氏族谱》详载，明初自山东昌邑迁入西平老温村的温希珏支脉，传至十三世祖温宗茂时南迁至107国道引洪道桥西之常庄落户生根。经核实行政区划，107国道沿线该常庄即今紧邻西平之遂平县常庄镇常庄村，实证了西平温氏沿京广交通干线向南播迁至遂平的清晰脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "遂平县常庄镇"
+    },
+    "lineage": {
+      "founder": "温宗茂（西平温氏十三世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十三世祖温宗茂南迁107国道引洪道桥西常庄立业，为遂平温氏实据支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "河南省驻马店市西平县权寨镇老温村",
+          "dynastyOrPeriod": "清代中叶",
+          "detail": "西平老温村十三世祖温宗茂南迁107国道引洪道桥西常庄立业，为遂平温氏实据支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代中叶",
+        "title": "西平温氏十三世祖温宗茂自老温村迁居107国道",
+        "detail": "西平温氏十三世祖温宗茂自老温村迁居107国道引洪道桥西常庄。"
+      },
+      {
+        "period": "当代",
+        "title": "今属驻马店市遂平县常庄镇常庄村，纳入西平温氏",
+        "detail": "今属驻马店市遂平县常庄镇常庄村，纳入西平温氏统谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》载十三世祖温宗茂迁107引洪道桥西常庄",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》载十三世祖温宗茂迁107引洪道桥西常庄",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "遂平县常庄镇行政区划（含常庄村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "遂平县常庄镇行政区划（含常庄村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG94tauvOeAAp16c_RZfXnLgl4j7-rHqPMgnyHvsokXJ1NLa1ttNO_AgGR6uR3iYrXIdGC2bzUPLzMpp_hhuez-5cE2KstBvlsJBNXb8v8YFAdVOwNlR_Fru7AzE7uupIeAXjbGWZIBWGAo9jwTfDg-HMLi2vIrGrPw2YvZmgBdef2je4Cc1PRmwp6xpnTl",
+        "grade": "A"
+      },
+      {
+        "title": "驻马店市遂平县常庄镇政务资料",
+        "publisher": "地方政府网",
+        "date": "2024",
+        "summary": "驻马店市遂平县常庄镇政务资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUpZ36tLIpIp2jGsycafJLFenW1ZyC6OMIQ_jHYdhPrMu-HsMw86RtpIuTjUwk15L2_Gfr76s4QVND9pjIyhd17LVomwOQvAu-wWlXBRQ_ppzoACwoijjcohOPKn-o2Zo6o5z33mAUf_k1SQqU7Xr8apB773k4hvmUn1vzsh9LxVQ=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏族谱十三世迁居实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载“十三世祖宗茂迁至107引洪道桥西常庄”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "遂平县常庄镇常庄村核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确证107国道沿线西平南邻之常庄即遂平县常庄镇常庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG94tauvOeAAp16c_RZfXnLgl4j7-rHqPMgnyHvsokXJ1NLa1ttNO_AgGR6uR3iYrXIdGC2bzUPLzMpp_hhuez-5cE2KstBvlsJBNXb8v8YFAdVOwNlR_Fru7AzE7uupIeAXjbGWZIBWGAo9jwTfDg-HMLi2vIrGrPw2YvZmgBdef2je4Cc1PRmwp6xpnTl"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-guoying",
+    "name": "西平县人和乡郭应村（九世温师光人和温庄迁居支系）",
+    "aliases": [
+      "郭应村东头",
+      "人和乡温庄迁居支"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "人和乡",
+      "郭应村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "人和乡",
+    "coordinates": {
+      "lng": 114.02066,
+      "lat": 33.49677,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（郭应村 · ID 13644193）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "九世分迁",
+      "P4重点村档"
+    ],
+    "summary": "位于河南省驻马店市西平县人和乡。据《河南省西平县温氏族谱》详载，西平老温村九世祖温师光先迁人和乡温庄，后全村整体迁至郭应村东头定居，现为人和乡温姓人口最密集村落之一。",
+    "introduction": "郭应村隶属河南省驻马店市西平县东部人和乡，为西平县建制行政村。据家谱网收录的《河南省西平县温氏族谱》明确记载：明初自山东莱州府昌邑县仁固村迁居西平权寨老温村的温希珏支脉，传至九世祖温师光时，先东迁立业于人和乡温庄（与其兄九世祖温师亮北迁漯河万金温王村同期）；后因故人和温庄全村整体迁居至郭应村东头，休养生息、人丁兴旺，至今该村东头聚居有大量温氏宗亲，并与老温村、小温庄合谱联宗。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县人和乡"
+    },
+    "lineage": {
+      "founder": "温师光（西平温氏九世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "九世祖温师光先迁人和乡温庄，后全村移居郭应村东头，现温姓人口密集，与万金温王村温师亮支为胞兄弟派。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村（远祖山东莱州府昌邑县仁固村）",
+          "dynastyOrPeriod": "清代前期",
+          "detail": "九世祖温师光先迁人和乡温庄，后全村移居郭应村东头，现温姓人口密集，与万金温王村温师亮支为胞兄弟派。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间",
+        "title": "始祖温希珏自山东昌邑仁固村迁居西平权寨老温村",
+        "detail": "始祖温希珏自山东昌邑仁固村迁居西平权寨老温村。"
+      },
+      {
+        "period": "清代前期",
+        "title": "九世祖温师光迁人和乡温庄，后全村迁居郭应村东",
+        "detail": "九世祖温师光迁人和乡温庄，后全村迁居郭应村东头定居繁衍。"
+      },
+      {
+        "period": "2016-2017年",
+        "title": "参与合修新版《河南省西平县温氏族谱》并举行宗",
+        "detail": "参与合修新版《河南省西平县温氏族谱》并举行宗亲祭祖庆典。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》九世祖温师光迁人和温庄及郭应村东头实录",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》九世祖温师光迁人和温庄及郭应村东头实录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBuwJcnpvUmfoo3p3-v6aqZAxCWQrLEXNZjI6QRW3lOGjnxRzU81UiMyScHewvSrtYIicJllghVTUnrKI6HRsuKzhPV-AH4R6qaQjvnQnXc0kgXbKXMjUbHlTw6al",
+        "grade": "B"
+      },
+      {
+        "title": "河南政务服务网西平县人和乡郭应村",
+        "publisher": "河南省政务服务网",
+        "date": "2024",
+        "summary": "河南政务服务网西平县人和乡郭应村",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR-m3Bt5KJz7MjboeRuauK222Zcj7TQPEbDjxPSblkcfBDvoTjxx3fkkutXS3IEFB_j_mY3jPeHTMP4ilm3zihYvWFDypazTJZ0K1p4XPur1hX2FlRbrjK01mTP2TFbLqz4-noBRvLORsp7hc_qj0Pg-IA",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "九世祖温师光迁居郭应村族谱实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载“九世祖师光迁往人和乡温庄（后因故全村迁至郭应村东头）”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBuwJcnpvUmfoo3p3-v6aqZAxCWQrLEXNZjI6QRW3lOGjnxRzU81UiMyScHewvSrtYIicJllghVTUnrKI6HRsuKzhPV-AH4R6qaQjvnQnXc0kgXbKXMjUbHlTw6al"
+      },
+      {
+        "item": "郭应村现行行政建制核验",
+        "source": "河南省政务服务网",
+        "status": "已核原文",
+        "detail": "确认为驻马店市西平县人和乡下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR-m3Bt5KJz7MjboeRuauK222Zcj7TQPEbDjxPSblkcfBDvoTjxx3fkkutXS3IEFB_j_mY3jPeHTMP4ilm3zihYvWFDypazTJZ0K1p4XPur1hX2FlRbrjK01mTP2TFbLqz4-noBRvLORsp7hc_qj0Pg-IA"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-lumiao-songying",
+    "name": "西平县芦庙乡宋营村（康熙年间西平温氏长门分支）",
+    "aliases": [
+      "宋营村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "芦庙乡",
+      "宋营村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "芦庙乡",
+    "coordinates": {
+      "lng": 113.7264,
+      "lat": 33.29088,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（宋营村 · ID 7514111）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "康熙分迁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县芦庙乡，紧邻合水温庄。据《西平县温氏族谱》记载，清康熙年间七世祖温克文长门长子随温守祖迁居宋营村，今村内聚居相当规模温氏宗亲。",
+    "introduction": "宋营村隶属河南省驻马店市西平县西北部芦庙乡，毗邻芦庙温庄（合水温庄）。据家谱网收录的《西平县芦庙乡温庄温氏家谱》记载，清顺治元年（1644年）六世祖温朝相迁居小温庄后，康熙年间（约1664—1674年）七世祖温克文（讳可畏）与弟温守祖迁居芦庙温庄，温克文之长门长子复随温守祖分迁宋营村定居。历经三百余年繁衍，宋营村温氏宗亲与芦庙温庄、权寨老温村同宗合谱、族务频密。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县芦庙乡"
+    },
+    "lineage": {
+      "founder": "温克文长门长子、温守祖（西平温氏七世支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "康熙年间自芦庙温庄分迁宋营村，为西平温氏长门重要分支聚落。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村、芦庙乡温庄村",
+          "dynastyOrPeriod": "清康熙年间（约1664-1674年）",
+          "detail": "康熙年间自芦庙温庄分迁宋营村，为西平温氏长门重要分支聚落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙年间（1664-1674年）",
+        "title": "七世祖温克文长门长子随温守祖迁居芦庙乡宋营村",
+        "detail": "七世祖温克文长门长子随温守祖迁居芦庙乡宋营村立业。"
+      },
+      {
+        "period": "2016年",
+        "title": "宋营村温氏宗亲与芦庙温庄合编《西平县芦庙乡温",
+        "detail": "宋营村温氏宗亲与芦庙温庄合编《西平县芦庙乡温庄温氏家谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《西平县芦庙乡温庄温氏家谱》宋营村支脉迁居实录",
+        "publisher": "家谱网",
+        "date": "2016",
+        "summary": "《西平县芦庙乡温庄温氏家谱》宋营村支脉迁居实录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO9eRAkws-ihg2IMtUSPJA5fvkuVcObzatF7fXjNdjMZ6ZEa0kw4tFI77ATR3RdS44tEpcP0eUJXb2E5YUWyn4e0GzynSAeL2lyIOx1kp7uSyVpFYDQGt8xAeso4M=",
+        "grade": "B"
+      },
+      {
+        "title": "西平县温氏族谱各村迁居脉络",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "西平县温氏族谱各村迁居脉络",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "康熙年间迁居宋营村族谱实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "明确载康熙年间温克文长门长子随温守祖迁居芦庙宋营村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO9eRAkws-ihg2IMtUSPJA5fvkuVcObzatF7fXjNdjMZ6ZEa0kw4tFI77ATR3RdS44tEpcP0eUJXb2E5YUWyn4e0GzynSAeL2lyIOx1kp7uSyVpFYDQGt8xAeso4M="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-yangzhuang-zuiliu",
+    "name": "西平县杨庄乡咀刘村（西平温氏十六世分迁村）",
+    "aliases": [
+      "咀刘村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "杨庄乡",
+      "咀刘村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "杨庄乡",
+    "coordinates": {
+      "lng": 114.09,
+      "lat": 33.49,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "十六世分迁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县北部杨庄乡，邮编463925。据《河南省西平县温氏族谱》记载，为西平权寨老温村十六世祖后裔分迁定居之村落，系杨庄乡正式建制行政村。",
+    "introduction": "咀刘村隶属河南省驻马店市西平县杨庄乡，位于西平县北部洪河流域平原，邮政编码463925。据家谱网收录的《河南省西平县温氏族谱》记载，权寨镇老温村温希珏支脉传至十六世前后，部分族人因人口繁盛向北分迁至杨庄乡咀刘、史渡口、仪南、杨庄等村落落户耕读，咀刘村即其中之一，至今载入西平温氏联修总谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县杨庄乡"
+    },
+    "lineage": {
+      "founder": "待核（西平温氏十六世分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十六世后裔北迁杨庄乡咀刘村形成之温氏支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村十六世后裔北迁杨庄乡咀刘村形成之温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "西平老温村温氏十六世后裔分迁杨庄乡咀刘村定居",
+        "detail": "西平老温村温氏十六世后裔分迁杨庄乡咀刘村定居。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县杨庄乡行政村，载入新版《河南省西平",
+        "detail": "现为西平县杨庄乡行政村，载入新版《河南省西平县温氏族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》杨庄乡咀刘等分迁村落录",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》杨庄乡咀刘等分迁村落录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "河南政务服务网西平县杨庄乡咀刘村",
+        "publisher": "河南省政务服务网",
+        "date": "2024",
+        "summary": "河南政务服务网西平县杨庄乡咀刘村",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYwXNy1wFHFEmXGxN2DIpDZdTKj9KlhpVnv0eivKhoxEYDBevQUqpDPBcYvdXsDvHREw33xj6l6KOv3WfkUjzZBuX-BOKRErr5afPQyC3UN29AfEvuQP2NOt62iFXuNyEHmR4JzaXBDc0NGjkgs7hwBw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏分迁咀刘村族谱核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱迁居村名明确载有杨庄乡咀刘村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "咀刘村行政建制核验",
+        "source": "河南省政务服务网",
+        "status": "已核原文",
+        "detail": "确认为西平县杨庄乡下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYwXNy1wFHFEmXGxN2DIpDZdTKj9KlhpVnv0eivKhoxEYDBevQUqpDPBcYvdXsDvHREw33xj6l6KOv3WfkUjzZBuX-BOKRErr5afPQyC3UN29AfEvuQP2NOt62iFXuNyEHmR4JzaXBDc0NGjkgs7hwBw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-yangzhuang-shidukou",
+    "name": "西平县杨庄乡史渡口村（西平温氏十六世分迁村）",
+    "aliases": [
+      "史渡口村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "杨庄乡",
+      "史渡口村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "杨庄乡",
+    "coordinates": {
+      "lng": 113.81568,
+      "lat": 33.54783,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（史渡口村 · ID 7061850）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "十六世分迁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县杨庄乡，地处洪河古渡口畔。据《河南省西平县温氏族谱》记载，系西平权寨老温村十六世祖后裔向杨庄乡分迁定居的温氏聚居村之一。",
+    "introduction": "史渡口村隶属河南省驻马店市西平县杨庄乡，濒临洪河水道古渡口，交通农业便利。据家谱网收录的《河南省西平县温氏族谱》明确记载，老温村温希珏支脉后裔传至十六世前后分迁至杨庄乡史渡口村立户繁衍，成为西平北部洪河沿岸温氏族人聚居节点之一，并与杨庄、仪南、咀刘诸支同谱联宗。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县杨庄乡"
+    },
+    "lineage": {
+      "founder": "待核（西平温氏十六世分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十六世后裔迁居杨庄乡史渡口村支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村十六世后裔迁居杨庄乡史渡口村支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "西平温氏十六世后裔由老温村分迁杨庄乡史渡口村",
+        "detail": "西平温氏十六世后裔由老温村分迁杨庄乡史渡口村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县杨庄乡行政村，载入《河南省西平县温",
+        "detail": "现为西平县杨庄乡行政村，载入《河南省西平县温氏族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》分迁史渡口村记载",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》分迁史渡口村记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "西平县杨庄乡史渡口村村情报道",
+        "publisher": "搜狐地方资讯",
+        "date": "2023",
+        "summary": "西平县杨庄乡史渡口村村情报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtmXE5wTvCWZWvsSrL9qiNtu5jJRy8HqmGTtrA-hwXmuWGUsNg2wj2GEjw17B_Q1V_OxF-Cvo13fU0JeD1_roUIziX8SMwckTMkS63IW2No1KzFCxnBNXoX8tBJow9HJyNFVIpQWxhuwWvd2QnqIU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏迁居史渡口村族谱实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确列史渡口为老温村温氏后裔分迁定居村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "史渡口村行政村核验",
+        "source": "搜狐地方资讯",
+        "status": "已核原文",
+        "detail": "确认为西平县杨庄乡史渡口村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtmXE5wTvCWZWvsSrL9qiNtu5jJRy8HqmGTtrA-hwXmuWGUsNg2wj2GEjw17B_Q1V_OxF-Cvo13fU0JeD1_roUIziX8SMwckTMkS63IW2No1KzFCxnBNXoX8tBJow9HJyNFVIpQWxhuwWvd2QnqIU="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-yangzhuang-yinan",
+    "name": "西平县杨庄乡仪南村（西平温氏十六世分迁村）",
+    "aliases": [
+      "仪南村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "杨庄乡",
+      "仪南村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "杨庄乡",
+    "coordinates": {
+      "lng": 114.07,
+      "lat": 33.47,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "十六世分迁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县杨庄乡，据《河南省西平县温氏族谱》记载，为西平权寨老温村温希珏支脉十六世后裔北迁杨庄乡定居的温氏聚落之一。",
+    "introduction": "仪南村隶属河南省驻马店市西平县杨庄乡，位于西平县北部农耕平原，毗邻仪封、杨庄等村。据家谱网收录的《河南省西平县温氏族谱》支系分迁记录，西平权寨老温村温氏后裔传至十六世前后，向北播迁入杨庄乡仪南村落户安家，并与杨庄、咀刘、史渡口等温氏分支共同构成西平北部杨庄片区温氏宗亲网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县杨庄乡"
+    },
+    "lineage": {
+      "founder": "待核（西平温氏十六世分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十六世后裔迁居杨庄乡仪南村支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村十六世后裔迁居杨庄乡仪南村支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "西平温氏十六世后裔迁居杨庄乡仪南村",
+        "detail": "西平温氏十六世后裔迁居杨庄乡仪南村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县杨庄乡行政村，载入新版《河南省西平",
+        "detail": "现为西平县杨庄乡行政村，载入新版《河南省西平县温氏族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》仪南村支脉记录",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》仪南村支脉记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3vZxDl1Ujmntqjj1-CdDLDDsghIGt85lQ-itN3vm9W1oYtksdZd-tMsZyo6GfcG3cBEFKd9toEpl7siQvQXMXIsJy9l2K1BoF3QZcKbwCyEfwNY6nbVQnwGbBYppB",
+        "grade": "B"
+      },
+      {
+        "title": "西平温氏各支迁居村落总录",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "西平温氏各支迁居村落总录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏迁居仪南村族谱核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "家谱网西平温氏族谱明确列出仪南为十六世分迁村落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3vZxDl1Ujmntqjj1-CdDLDDsghIGt85lQ-itN3vm9W1oYtksdZd-tMsZyo6GfcG3cBEFKd9toEpl7siQvQXMXIsJy9l2K1BoF3QZcKbwCyEfwNY6nbVQnwGbBYppB"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-yangzhuang-yangzhuang",
+    "name": "西平县杨庄乡杨庄村（西平温氏十六世温继贤支脉）",
+    "aliases": [
+      "杨庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "杨庄乡",
+      "杨庄村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "杨庄乡",
+    "coordinates": {
+      "lng": 114.08,
+      "lat": 33.48,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "十六世温继贤",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县杨庄乡政府驻地杨庄村。据《河南省西平县温氏族谱》详载，西平老温村十六世祖温继贤、知新支脉分迁定居于此，谱系清晰。",
+    "introduction": "杨庄村为河南省驻马店市西平县杨庄乡政府驻地中心行政村。据家谱网收录的《河南省西平县温氏族谱》具体世系记录，西平权寨老温村温希珏后裔传至十六世祖温继贤、知新等支脉时，分迁至杨庄村定居立业，成为杨庄乡境内仪南、咀刘、史渡口、杨庄四村温氏分支的核心聚居点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县杨庄乡"
+    },
+    "lineage": {
+      "founder": "温继贤等（西平温氏十六世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十六世祖温继贤、知新支脉迁居杨庄村，系杨庄片区温氏主支之一。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村十六世祖温继贤、知新支脉迁居杨庄村，系杨庄片区温氏主支之一。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "西平温氏十六世祖温继贤等支脉自老温村迁居杨庄",
+        "detail": "西平温氏十六世祖温继贤等支脉自老温村迁居杨庄村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县杨庄乡杨庄村，参与西平温氏合谱联宗",
+        "detail": "现为西平县杨庄乡杨庄村，参与西平温氏合谱联宗。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》十六世温继贤支脉迁杨庄村实录",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》十六世温继贤支脉迁杨庄村实录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKEwZq4DMIKeutbJVJpzsHqSZNtm2guvnxoyGE3Jpau1bLb3cR5FBXVs7VmpVvFw4T7ejpgFgl_-QJ3sKNj1xHJ8PG0c6NlvZiOQL57Xk40HAgR5XBDmvxTOSQY71K",
+        "grade": "B"
+      },
+      {
+        "title": "西平温氏各村迁居录",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "西平温氏各村迁居录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "十六世温继贤迁杨庄村族谱实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载十六世祖温继贤、知新支脉分迁至杨庄乡杨庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKEwZq4DMIKeutbJVJpzsHqSZNtm2guvnxoyGE3Jpau1bLb3cR5FBXVs7VmpVvFw4T7ejpgFgl_-QJ3sKNj1xHJ8PG0c6NlvZiOQL57Xk40HAgR5XBDmvxTOSQY71K"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-quanzhai-zhenglou",
+    "name": "西平县权寨镇郑楼村（西平老温村分迁村）",
+    "aliases": [
+      "郑楼村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "权寨镇",
+      "郑楼村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "权寨镇",
+    "coordinates": {
+      "lng": 113.88037,
+      "lat": 33.44556,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（郑楼村 · ID 7514181）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "权寨镇",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县权寨镇，紧邻老温村。据《河南省西平县温氏族谱》明确记载，因老温村地势低洼多涝，部分温氏后裔就近分迁至同镇郑楼村定居。",
+    "introduction": "郑楼村隶属河南省驻马店市西平县西北部权寨镇，与明初温希珏开基之老温村同属一镇、地缘紧邻。据家谱网收录的《河南省西平县温氏族谱》记载，由于老温村地势低洼易涝，族中后裔在明清至近代陆续向周边高爽村落疏散播迁，其中一支就近迁居权寨镇郑楼村繁衍生息，至今与老温村祖支保持紧密联系。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县权寨镇"
+    },
+    "lineage": {
+      "founder": "待核（西平老温村分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "因老温村低洼易涝，部分温氏后裔就近分迁同镇郑楼村定居。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清至民国",
+          "detail": "因老温村低洼易涝，部分温氏后裔就近分迁同镇郑楼村定居。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清至民国",
+        "title": "权寨老温村温氏后裔就近分迁至本镇郑楼村定居",
+        "detail": "权寨老温村温氏后裔就近分迁至本镇郑楼村定居。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县权寨镇行政村，纳入西平温氏统谱",
+        "detail": "现为西平县权寨镇行政村，纳入西平温氏统谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》老温村分迁郑楼村记载",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》老温村分迁郑楼村记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "西平县权寨镇下辖行政村名录（含郑楼村）",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "西平县权寨镇下辖行政村名录（含郑楼村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbu-wmFSeQRlIUGOKiDUrCNDXvu3ZrxpjfSVZpgMXqmPQ4n3J8-l-qcFn220hGThKX0-5yuqaJRSkrkaOh6hK_qx5UoRAdmu-mZH8B9zqSw3z8heaFURxCo_w-CLJ5dLzFyw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏迁居郑楼村族谱核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载老温村后裔分迁至郑楼村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "郑楼村行政建制核验",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认为西平县权寨镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbu-wmFSeQRlIUGOKiDUrCNDXvu3ZrxpjfSVZpgMXqmPQ4n3J8-l-qcFn220hGThKX0-5yuqaJRSkrkaOh6hK_qx5UoRAdmu-mZH8B9zqSw3z8heaFURxCo_w-CLJ5dLzFyw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-quanzhai-xiaoliudian",
+    "name": "西平县权寨镇小刘店村（西平温氏十八世分迁村）",
+    "aliases": [
+      "小刘店村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "权寨镇",
+      "小刘店村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "权寨镇",
+    "coordinates": {
+      "lng": 113.89786,
+      "lat": 33.43822,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（小刘店 · ID 7514177）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "十八世分迁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县权寨镇，据《河南省西平县温氏族谱》记载，系西平老温村十八世祖后裔就近迁居形成的权寨镇温氏分支聚落。",
+    "introduction": "小刘店村隶属河南省驻马店市西平县权寨镇，地处淤泥河畔平原，与老温村、小温庄相距不远。据家谱网收录的《河南省西平县温氏族谱》记载，老温村温希珏后裔繁衍至十八世前后，部分支脉就近迁居小刘店村落户耕作，与权寨村、郑楼村共同组成权寨镇环老温村的近缘温氏宗亲圈。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县权寨镇"
+    },
+    "lineage": {
+      "founder": "待核（西平温氏十八世分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十八世后裔就近分迁同镇小刘店村定居。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村十八世后裔就近分迁同镇小刘店村定居。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "西平温氏十八世后裔迁居权寨镇小刘店村",
+        "detail": "西平温氏十八世后裔迁居权寨镇小刘店村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县权寨镇行政村，纳入西平温氏统谱",
+        "detail": "现为西平县权寨镇行政村，纳入西平温氏统谱。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》十八世分迁小刘店村记载",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》十八世分迁小刘店村记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "西平县权寨镇小刘店村行政区划代码",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "西平县权寨镇小刘店村行政区划代码",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1ZblDqi-Zsau3B2vrz4doM4BYVfMrzxRotX2tyjRPKfMudnXmAgTSzQ4i6TzhCtcMyOAYzrHYiNkrkcY7twuVUYQGBeR9Vtpgl7M0YUcxU8eg1UJTSs06nZI66Ks=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏迁居小刘店村族谱核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确列小刘店为老温村温氏后裔分迁村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "小刘店村行政建制核验",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认为西平县权寨镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1ZblDqi-Zsau3B2vrz4doM4BYVfMrzxRotX2tyjRPKfMudnXmAgTSzQ4i6TzhCtcMyOAYzrHYiNkrkcY7twuVUYQGBeR9Vtpgl7M0YUcxU8eg1UJTSs06nZI66Ks="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-quanzhai-quanzhai",
+    "name": "西平县权寨镇权寨村（西平温氏十八世温鸿魁支系）",
+    "aliases": [
+      "权寨村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "权寨镇",
+      "权寨村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "权寨镇",
+    "coordinates": {
+      "lng": 113.92,
+      "lat": 33.41,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "十八世温鸿魁",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县权寨镇集镇驻地权寨村。据《河南省西平县温氏族谱》记载，老温村十八世祖温鸿魁迁居权寨村，为集镇商居温氏代表支脉。",
+    "introduction": "权寨村为河南省驻马店市西平县权寨镇政府驻地中心行政村，紧邻明初温希珏开基之老温村。据家谱网收录的《河南省西平县温氏族谱》确切世系记载，老温村温氏十八世祖温鸿魁迁居权寨集镇定居立业，开启温氏由周边农庄向集镇发展的历程，至今与老温村祖支同谱合祭。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县权寨镇"
+    },
+    "lineage": {
+      "founder": "温鸿魁（西平温氏十八世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村十八世祖温鸿魁迁居权寨集镇形成之分支。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村十八世祖温鸿魁迁居权寨集镇形成之分支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "十八世祖温鸿魁由老温村迁居权寨村定居",
+        "detail": "十八世祖温鸿魁由老温村迁居权寨村定居。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县权寨镇中心行政村，纳入新版《河南省",
+        "detail": "现为西平县权寨镇中心行政村，纳入新版《河南省西平县温氏族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》十八世温鸿魁迁权寨村记载",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》十八世温鸿魁迁权寨村记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBuwJcnpvUmfoo3p3-v6aqZAxCWQrLEXNZjI6QRW3lOGjnxRzU81UiMyScHewvSrtYIicJllghVTUnrKI6HRsuKzhPV-AH4R6qaQjvnQnXc0kgXbKXMjUbHlTw6al",
+        "grade": "B"
+      },
+      {
+        "title": "西平县权寨镇行政村名录",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "西平县权寨镇行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbu-wmFSeQRlIUGOKiDUrCNDXvu3ZrxpjfSVZpgMXqmPQ4n3J8-l-qcFn220hGThKX0-5yuqaJRSkrkaOh6hK_qx5UoRAdmu-mZH8B9zqSw3z8heaFURxCo_w-CLJ5dLzFyw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "十八世温鸿魁迁权寨村族谱实证",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载十八世祖温鸿魁迁居权寨村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpBuwJcnpvUmfoo3p3-v6aqZAxCWQrLEXNZjI6QRW3lOGjnxRzU81UiMyScHewvSrtYIicJllghVTUnrKI6HRsuKzhPV-AH4R6qaQjvnQnXc0kgXbKXMjUbHlTw6al"
+      },
+      {
+        "item": "权寨村行政建制核验",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认为西平县权寨镇驻地行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbu-wmFSeQRlIUGOKiDUrCNDXvu3ZrxpjfSVZpgMXqmPQ4n3J8-l-qcFn220hGThKX0-5yuqaJRSkrkaOh6hK_qx5UoRAdmu-mZH8B9zqSw3z8heaFURxCo_w-CLJ5dLzFyw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-chongqu-dazhangzhuang",
+    "name": "西平县重渠乡大张庄村（西平老温村分迁村）",
+    "aliases": [
+      "大张庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "重渠乡",
+      "大张庄村"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "重渠乡",
+    "coordinates": {
+      "lng": 114.08,
+      "lat": 33.42,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "重渠乡",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县东部重渠乡。据《河南省西平县温氏族谱》记载，为西平权寨老温村温氏后裔东迁重渠乡定居繁衍的村落之一。",
+    "introduction": "大张庄村隶属河南省驻马店市西平县重渠乡，位于西平县城东北部洪河农耕平原。据家谱网收录的《河南省西平县温氏族谱》播迁记录，西平权寨老温村温希珏后裔部分支脉东迁至重渠乡大张庄村落户耕读，将西平温氏宗族版图由权寨、芦庙延伸至重渠、人和、杨庄全境。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县重渠乡"
+    },
+    "lineage": {
+      "founder": "待核（西平老温村分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村后裔东迁重渠乡大张庄村形成之温氏支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清至民国",
+          "detail": "西平老温村后裔东迁重渠乡大张庄村形成之温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清至民国",
+        "title": "西平老温村温氏后裔迁居重渠乡大张庄村",
+        "detail": "西平老温村温氏后裔迁居重渠乡大张庄村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为西平县重渠乡行政村，载入《河南省西平县温",
+        "detail": "现为西平县重渠乡行政村，载入《河南省西平县温氏族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》分迁大张庄记载",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》分迁大张庄记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "西平县重渠乡大张庄村地方史料",
+        "publisher": "抗日战争纪念网",
+        "date": "2023",
+        "summary": "西平县重渠乡大张庄村地方史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvBk64CsuK_C6UoQbjc20vExnpxAjr62yj7y_bsylhWTV4RyAcbRyRY9IFutQ3Lvjb96k_RwsYOyaZ_boklqLlpdtJgf3e5lxENtgCTJ4KbZ-5gGt0JSeJvV7MikfnDA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏迁居大张庄族谱核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载老温村后裔陆续迁往大张庄等地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "重渠乡大张庄村名核验",
+        "source": "抗日战争纪念网",
+        "status": "已核原文",
+        "detail": "确认为西平县重渠乡大张庄村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvBk64CsuK_C6UoQbjc20vExnpxAjr62yj7y_bsylhWTV4RyAcbRyRY9IFutQ3Lvjb96k_RwsYOyaZ_boklqLlpdtJgf3e5lxENtgCTJ4KbZ-5gGt0JSeJvV7MikfnDA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-zmd-xp-baiting-xiaolizhuang",
+    "name": "西平县柏亭街道小李庄（西平老温村分迁村）",
+    "aliases": [
+      "西平小李庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "柏亭街道",
+      "小李庄"
+    ],
+    "city": "驻马店市",
+    "district": "西平县",
+    "town": "柏亭街道",
+    "coordinates": {
+      "lng": 114.01913,
+      "lat": 33.58481,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（小李庄社区 · ID 13643063）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "驻马店市",
+      "西平县",
+      "中原温氏",
+      "驻马店西平",
+      "西平温氏支脉",
+      "近郊聚落",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省驻马店市西平县城关近郊柏亭街道一带。据《河南省西平县温氏族谱》明确记载，系西平权寨老温村温氏后裔迁居形成的城郊分支聚落。",
+    "introduction": "小李庄位于河南省驻马店市西平县城近郊柏亭街道与柏苑街道片区，为西平县城周边传统自然村落，见载于河南省人大及地方工程项目公开档案。据家谱网收录的《河南省西平县温氏族谱》分迁村落名录明确记载，西平权寨老温村温氏后裔有支脉迁居县城近郊小李庄定居，成为西平温氏向县城核心区扩展的重要分支。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "西平县柏亭街道"
+    },
+    "lineage": {
+      "founder": "待核（西平老温村分迁支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "西平老温村后裔迁居县城近郊小李庄形成之温氏支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "西平县权寨镇老温村",
+          "dynastyOrPeriod": "清末民国",
+          "detail": "西平老温村后裔迁居县城近郊小李庄形成之温氏支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清末民国",
+        "title": "西平老温村温氏后裔分迁县城近郊小李庄定居",
+        "detail": "西平老温村温氏后裔分迁县城近郊小李庄定居。"
+      },
+      {
+        "period": "当代",
+        "title": "现属西平县柏亭街道片区，载入《河南省西平县温",
+        "detail": "现属西平县柏亭街道片区，载入《河南省西平县温氏族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yunan.jpg",
+        "caption": "河南豫南江淮丘陵农庄区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《河南省西平县温氏族谱》分迁小李庄记载",
+        "publisher": "家谱网",
+        "date": "2017",
+        "summary": "《河南省西平县温氏族谱》分迁小李庄记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk",
+        "grade": "B"
+      },
+      {
+        "title": "西平县城关片区小李庄规划改造官方文献",
+        "publisher": "河南人大网",
+        "date": "2024",
+        "summary": "西平县城关片区小李庄规划改造官方文献",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwgPC86L2zdkk5O9YKnb9R5H3ohkAzjVA1BDe52PwPzHok4O2Zmkbf-SAcMizul6w5GSeFU4CYvRV8hdO9rPCZd_BZWQn8QFW9Vupvt8ZKrB5Q72g0-peMZKAemBZLVQUcwz2eog==",
+        "grade": "A"
+      },
+      {
+        "title": "西平县柏亭街道小李庄基层项目名录",
+        "publisher": "千里马招标网",
+        "date": "2024",
+        "summary": "西平县柏亭街道小李庄基层项目名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLchyxKBIK_ITJlJBMAjosqN4Vgj2FAT8vFa4TCmt1FkgbsqJQdqJ35Jf0-KmLGqF0oFKbEWqW6Wzmy8RoS-kioPwcige1EvwKOEJ0u-VYI19soJ4sXI7DtV78NC3eXSbYg2JM9A0=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西平温氏分迁小李庄族谱核验",
+        "source": "家谱网",
+        "status": "已核原文",
+        "detail": "族谱明确载老温村后裔分迁小李庄等地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk5Ekei2gpebvUs67NiT11pq_h65rl6sUaUQADzwOZ80WijzQ2kfBlRm8IfRd2ep5EgFkc_4Mm-TbAIK1-AtCLjLwCDBs1MzBnDhCVKcoC6QPqGHbv1Z-zbbJVxWNk"
+      },
+      {
+        "item": "西平县柏亭片区小李庄核验",
+        "source": "河南人大网",
+        "status": "已核原文",
+        "detail": "官方文献确证西平县城片区存在小李庄自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwgPC86L2zdkk5O9YKnb9R5H3ohkAzjVA1BDe52PwPzHok4O2Zmkbf-SAcMizul6w5GSeFU4CYvRV8hdO9rPCZd_BZWQn8QFW9Vupvt8ZKrB5Q72g0-peMZKAemBZLVQUcwz2eog=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

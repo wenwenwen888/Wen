@@ -16,10 +16,10 @@
     "district": "桂平市",
     "town": "紫荆镇",
     "coordinates": {
-      "lng": 110.08,
-      "lat": 23.39,
-      "precision": "county",
-      "note": "桂平市区域示意点，未核村址，请勿用于导航。"
+      "lng": 110.01379,
+      "lat": 23.6437,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（紫荆镇 · ID 8625302）"
     },
     "clusterGroup": "桂平市温姓分布",
     "dialectGroup": "待考",
@@ -102,7 +102,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-guigang-r5-2",
@@ -121,10 +121,10 @@
     "district": "桂平市",
     "town": "寻旺乡",
     "coordinates": {
-      "lng": 110.08,
-      "lat": 23.39,
-      "precision": "county",
-      "note": "桂平市区域示意点，未核村址，请勿用于导航。"
+      "lng": 110.13794,
+      "lat": 23.38533,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大为村 · ID 9901349）"
     },
     "clusterGroup": "桂平市温姓分布",
     "dialectGroup": "待考",
@@ -179,7 +179,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-guigang-r6-1",
@@ -569,5 +569,752 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "gx-p4-gg-gb-cigu",
+    "name": "贵港市港北区庆丰镇赐谷村（西谷村・清末客家温姓聚落）",
+    "aliases": [
+      "赐谷村",
+      "西谷村",
+      "温阿玉故村"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "港北区",
+      "庆丰镇",
+      "赐谷村（西谷村）"
+    ],
+    "city": "贵港市",
+    "district": "港北区",
+    "town": "庆丰镇",
+    "coordinates": {
+      "lng": 109.49,
+      "lat": 23.22,
+      "precision": "town",
+      "note": "庆丰镇西谷村（古赐谷村）参考坐标"
+    },
+    "clusterGroup": "桂东南客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "港北区",
+      "广西贵港",
+      "客家大姓村",
+      "贵县土客械斗",
+      "太平天国史迹",
+      "P4重点村档"
+    ],
+    "summary": "清光绪《贵县志》及同治《浔州府志》载，赐谷村（今港北区庆丰镇西谷村）为贵县客家温、丘、王大姓村，1850年客家温阿玉案成为贵县土客械斗与金田起义前夕关键导火索。",
+    "introduction": "赐谷村今名西谷村，位于贵港市港北区庆丰镇，现为自治区级文物保护单位（洪秀全在贵县赐谷村活动旧址）。据清同治《浔州府志》、光绪《贵县志》及太平天国历史档案记载，清代道光年间赐谷村乃贵县北山一带著名的客家聚居大村，村中以温姓、丘姓、王姓为主要客家大姓。道光三十年（1850年），赐谷村客家温姓富户温阿玉与当地土著农氏因婚事与地方矛盾爆发激烈冲突，官府偏袒土著，遂引发轰动浔州府的贵县土客大械斗，大批走投无路的客家村民转投金田拜上帝会，直接催化了金田起义爆发，使赐谷村温姓载入中国近代史册。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "赐谷村客家历史遗址区（温氏旧祠待核）",
+      "locationNote": "港北区庆丰镇",
+      "description": "清道光三十年（1850年）及以前；村落现为西谷村（省级文保洪秀全活动遗址），温氏后裔现状待踏勘；清代贵县北山客家温、丘、王大姓聚居村"
+    },
+    "lineage": {
+      "founder": "待核（道光末年有客家温姓富户温阿玉见载史志）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代贵县北山赐谷村客家温姓大户支脉，1850年贵县土客大械斗历史亲历宗族。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东客家地区迁入（待核具体州县）",
+          "dynastyOrPeriod": "清乾隆至道光年间",
+          "detail": "清代贵县北山赐谷村客家温姓大户支脉，1850年贵县土客大械斗历史亲历宗族。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光二十四年（1844年）",
+        "title": "洪秀全、冯云山抵贵县北山赐谷村开展宣教，当地",
+        "detail": "洪秀全、冯云山抵贵县北山赐谷村开展宣教，当地聚居温、丘、王等客家大姓。"
+      },
+      {
+        "period": "清道光三十年（1850年）",
+        "title": "赐谷村客家温阿玉与土著农氏发生冲突，引发贵县",
+        "detail": "赐谷村客家温阿玉与土著农氏发生冲突，引发贵县大规模土客械斗，推动客家人汇入金田起义。"
+      },
+      {
+        "period": "当代",
+        "title": "赐谷村今为贵港市港北区庆丰镇西谷村，列为广西",
+        "detail": "赐谷村今为贵港市港北区庆丰镇西谷村，列为广西文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "同治《浔州府志》与太平天国史料：贵县赐谷村温姓与土客大械斗考",
+        "publisher": "网易历史专栏（引《浔州府志》与太平天国文献）",
+        "date": "2022",
+        "summary": "同治《浔州府志》与太平天国史料：贵县赐谷村温姓与土客大械斗考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9DP0JtmF-qopMKczl92KgnXvPn_0NODzOae-4Eq4b31t7XFKaeg2_enDa6tg_6McvbQ7BRVLgjcnOoLvrik3O-iqJm3ogfK5d2sBM-X6yOT8y8cj1SOnqbzPG36kMysTzafhTr8u6jNYH",
+        "grade": "A"
+      },
+      {
+        "title": "贵港太平天国研究专题：赐谷村客家大姓温氏与土客冲突",
+        "publisher": "贵港太平天国文化网（ggtptg.com）",
+        "date": "2021",
+        "summary": "贵港太平天国研究专题：赐谷村客家大姓温氏与土客冲突",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr-1sTTHPHJV7GCvyFAZOTd21XHSDlP_l9rq3ZynH5CAsV0bjtTGABUy6THP-FIMukiWc88_FMqz6DuHLtZpI2FlFTDzl-f48twbxaea3n8jR-kImCJT4nGU1bDooetIz8HFko-bvywvUMT20Q",
+        "grade": "B"
+      },
+      {
+        "title": "清光绪《贵县志》（赐谷村及北山土客风俗记载）",
+        "publisher": "中国哲学书电子化计划（ctext.org）",
+        "date": "清光绪",
+        "summary": "清光绪《贵县志》（赐谷村及北山土客风俗记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdkHl9CGCiNo_VX1ASSG1A8pFCfUfMSZefX_3h4h9msBi2MluDi_p2-BM3DxFxmYH-AeEGE7fZyrjdl2llHt3uo9IBVAv8stuRFScXqmvrW19ADaCvzu0zLeuKm_f5tLgE0dw=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "清道光末年赐谷村客家温姓与土客大械斗史实",
+        "source": "同治《浔州府志》・光绪《贵县志》・贵港太平天国研究网",
+        "status": "已核原文",
+        "detail": "确载贵县赐谷村（今庆丰镇西谷村）为清代客家温、丘、王大姓聚居村，1850年温阿玉事件引发贵县土客大械斗。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr-1sTTHPHJV7GCvyFAZOTd21XHSDlP_l9rq3ZynH5CAsV0bjtTGABUy6THP-FIMukiWc88_FMqz6DuHLtZpI2FlFTDzl-f48twbxaea3n8jR-kImCJT4nGU1bDooetIz8HFko-bvywvUMT20Q"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-gg-gb-guobei",
+    "name": "贵港市港北区古郭北里温氏聚落（温卓然支脉）",
+    "aliases": [
+      "古郭北里温氏",
+      "温卓然支脉"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "港北区",
+      "港城街道",
+      "古郭北里"
+    ],
+    "city": "贵港市",
+    "district": "港北区",
+    "town": "港城街道",
+    "coordinates": {
+      "lng": 109.56,
+      "lat": 23.12,
+      "precision": "town",
+      "note": "港城街道（古郭北里县西十里独山一带）参考坐标"
+    },
+    "clusterGroup": "桂东南客家温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "港北区",
+      "广西贵港",
+      "光绪贵县志",
+      "参修县志士绅",
+      "P4下沉村组"
+    ],
+    "summary": "清光绪《贵县志》卷首采访名录及卷四《兵防》明确记载郭北里县学附生温卓然（字立轩），参修县志并主持地方团练局务。",
+    "introduction": "古郭北里位于旧贵县县城西北约十里（今贵港市港北区港城街道、贵城街道西北独山一带）。据清光绪《贵县志》卷首《采访名录》及卷四《兵防》记载，郭北里县学附生温卓然（字立轩）系晚清贵县知名地方士绅，既出任光绪《贵县志》采访委员参与地方文献辑录，又曾主持地方团练局务以安乡里。该记载清晰呈现了清末贵县城郊郭北里温氏书香士绅的基层影响力，与大圩镇永福村、大仁村温屋屯同属港北区清代温氏脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核",
+      "locationNote": "港北区港城街道",
+      "description": "清光绪年间；人物见载光绪《贵县志》，村宅遗存待考；郭北里附生温卓然（字立轩）参修光绪《贵县志》"
+    },
+    "lineage": {
+      "founder": "待核（清光绪间有附生温卓然字立轩见载县志）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末贵县古郭北里温氏士绅支脉，代表人物光绪《贵县志》采访员温卓然。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪年间",
+        "title": "郭北里县学附生温卓然（字立轩）参修《贵县志》",
+        "detail": "郭北里县学附生温卓然（字立轩）参修《贵县志》并主持地方团防局务。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清光绪《贵县志》卷首《采访名录》（郭北里附生温卓然）",
+        "publisher": "中国哲学书电子化计划（ctext.org）",
+        "date": "清光绪",
+        "summary": "清光绪《贵县志》卷首《采访名录》（郭北里附生温卓然）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOTaOWhAB6i130N1WoRei0FPer9NXzZ61s2lxq2OVmIZINZrdjF1a7LKubQHnVyrIuNlcLCH1AJHP9-Xc6femQjsOWojnlMI-m2snz2vhuPCDhsqG65eXKOhXGuaFUACCqMEr-E2itwR2nK9BO",
+        "grade": "A"
+      },
+      {
+        "title": "清光绪《贵县志》卷四《兵防》（温卓然团练事迹）",
+        "publisher": "维基共享资源（光绪贵县志影印本）",
+        "date": "清光绪",
+        "summary": "清光绪《贵县志》卷四《兵防》（温卓然团练事迹）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx15J-Ku2pGNQFjDDCfwEttVh0lkcn88SOXtnSDkDFyoKJUcujJcgDvpeGqcH9pkoJDKJ-lwsSimSPGPbco0RzWcW6CNsh_cWLPCWioH1i2DaZet-0upf3zfdtgnYW5Ztq8z9Pbjk3b8fsQqloIhKmAFKWdOc5COxUv4xJU1Ux8PPduiz1ltnG48D9CvS4aooAScVlSA4HA_xYWPVEk1OCd_MzFpJ0rp3E_k7MGgVV_UP9nFnG_5Dyg5NgP85ZLQcgjhS0P1nOrmgACvWIOkp7sIXgxHe_NWaxzCO0G46BFQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "郭北里附生温卓然修志与团练原文",
+        "source": "清光绪《贵县志》卷首、卷四",
+        "status": "已核原文",
+        "detail": "确载贵县郭北里县学附生温卓然（字立轩），参修《贵县志》并办地方团练。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOTaOWhAB6i130N1WoRei0FPer9NXzZ61s2lxq2OVmIZINZrdjF1a7LKubQHnVyrIuNlcLCH1AJHP9-Xc6femQjsOWojnlMI-m2snz2vhuPCDhsqG65eXKOhXGuaFUACCqMEr-E2itwR2nK9BO"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-gg-gp-mengxu",
+    "name": "贵港市桂平市蒙圩镇蒙圩村（古赵里蒙墟・温葆和故里与温家菜园）",
+    "aliases": [
+      "古赵里蒙墟温氏",
+      "蒙圩温家菜园"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "桂平市",
+      "蒙圩镇",
+      "蒙圩村"
+    ],
+    "city": "贵港市",
+    "district": "桂平市",
+    "town": "蒙圩镇",
+    "coordinates": {
+      "lng": 110.02,
+      "lat": 23.34,
+      "precision": "town",
+      "note": "蒙圩镇蒙圩村参考坐标"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "桂平市",
+      "贵港桂平",
+      "桂平县志",
+      "温葆和诗刻",
+      "抗战历史地标",
+      "P4重点村档"
+    ],
+    "summary": "民国《桂平县志》载清光绪间赵里蒙墟（今蒙圩镇）文人温葆和，其宣统二年题刻诗留存桂平南山寺；1944年蒙圩村「温家菜园」亦为日军蒙圩大屠杀历史见证地。",
+    "introduction": "蒙圩村古称赵里蒙墟，位于贵港市桂平市西南蒙圩镇驻地，系桂平西郊交通要冲。据民国九年《桂平县志》卷四二《选举表》记载，清光绪年间赵里蒙墟人温葆和科名著称，清宣统二年（1910年）曾登桂平名胜西山南山寺，挥毫题刻《重游南山诗》留存至今。至1944年10月桂柳会战期间，侵华日军血洗蒙圩，史料明载蒙圩村「温家菜园」水塘边为日军蒙圩大屠杀遇难遗址之一。从清末文人诗刻到民国抗战惨案地标，三重史料相互印证了蒙圩村温姓世代扎根的历史脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核（历史地标见「温家菜园」与温葆和故里）",
+      "locationNote": "桂平市蒙圩镇",
+      "description": "清光绪至民国；南山寺温葆和诗刻及蒙圩抗战史迹可考，宗祠待踏勘；清末蒙墟温葆和题诗南山寺，1944年蒙圩村有「温家菜园」地名"
+    },
+    "lineage": {
+      "founder": "待核（清光绪宣统间有赵里蒙墟温葆和见载县志与摩崖题刻）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末民国桂平古赵里蒙墟（今蒙圩村）温氏文人聚落支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪至宣统二年（1910年）",
+        "title": "赵里蒙墟温葆和见载《桂平县志》选举表，并于宣",
+        "detail": "赵里蒙墟温葆和见载《桂平县志》选举表，并于宣统二年题刻《重游南山诗》于桂平南山寺。"
+      },
+      {
+        "period": "1944年10月",
+        "title": "抗日战争时期，日军在蒙圩村「温家菜园」水塘边",
+        "detail": "抗日战争时期，日军在蒙圩村「温家菜园」水塘边制造蒙圩大屠杀惨案。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "民国九年《桂平县志》卷四二《选举表》（赵里蒙墟温葆和条目）",
+        "publisher": "维基共享资源（民国桂平县志影印本）",
+        "date": "民国九年",
+        "summary": "民国九年《桂平县志》卷四二《选举表》（赵里蒙墟温葆和条目）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1w7YNpljp54niLvMyl_c9ovWATCe5Rj3jpiU9KYDcqfkIQf2aNPLlhKVNleaEh7R8A4jc5aojMqFubrvLNq9cmBxg-PuNAFQdEIB3xSUWqMraLQJdLNrbGS8rjxj4fA8vMH1RtclWBWEne0QVX6cekScPwsrbdln84nAqq-_zGXI7j6VW6XmoeF9HyuYyNKNem52LBXa_3OBzNY_l-c-eTInKnOyi8PZ21ueDJ5FB7ctgE9RBVjQs-DUtE5ysSGEG5W4tbV2ES3-xtjoXfJ4Oahz6m1tdl7ODUr7daBYW7WBID5ZfSMmweeEo3yo0fOkhvvI2Y-X0xrk=",
+        "grade": "A"
+      },
+      {
+        "title": "1944年桂平蒙圩惨案遗址史料（蒙圩村温家菜园水塘）",
+        "publisher": "抗日战争纪念网（krzzjn.com）",
+        "date": "2020",
+        "summary": "1944年桂平蒙圩惨案遗址史料（蒙圩村温家菜园水塘）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrYj-El62cZKWYbHFA_EE2ksE9ulenO0HYGUrWzC9QdHbVVgg8ZaR3RA3wz3aVGQD6ZVtEnf3sMJ-rMwIfcoz-7AVARmajJFDnph_iA4upHIa7avStkDdPBpXOxwpe",
+        "grade": "A"
+      },
+      {
+        "title": "桂平南山寺清宣统二年温葆和《重游南山诗》题刻考",
+        "publisher": "抖音百科（baike.com）",
+        "date": "2023",
+        "summary": "桂平南山寺清宣统二年温葆和《重游南山诗》题刻考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyP2ZF2ZwntU1342u10b_0YcuKzOQY8wUTYIfKmLWGGplSv8xcufUmtg7SJOFGvZ6hIIdcYt_LPhGQM1kMCrAKAkeEpkhqOkEZyzu10hk0nLnM3QkHPQgxbtxdxriPmEhrQKc9",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "赵里蒙墟温葆和县志与南山寺诗刻",
+        "source": "民国《桂平县志》卷四二及南山寺摩崖史料",
+        "status": "已核原文",
+        "detail": "确载光绪间赵里蒙墟温葆和，并有宣统二年桂平南山寺《重游南山诗》题刻传世。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1w7YNpljp54niLvMyl_c9ovWATCe5Rj3jpiU9KYDcqfkIQf2aNPLlhKVNleaEh7R8A4jc5aojMqFubrvLNq9cmBxg-PuNAFQdEIB3xSUWqMraLQJdLNrbGS8rjxj4fA8vMH1RtclWBWEne0QVX6cekScPwsrbdln84nAqq-_zGXI7j6VW6XmoeF9HyuYyNKNem52LBXa_3OBzNY_l-c-eTInKnOyi8PZ21ueDJ5FB7ctgE9RBVjQs-DUtE5ysSGEG5W4tbV2ES3-xtjoXfJ4Oahz6m1tdl7ODUr7daBYW7WBID5ZfSMmweeEo3yo0fOkhvvI2Y-X0xrk="
+      },
+      {
+        "item": "蒙圩村温家菜园历史地名",
+        "source": "抗日战争纪念网（桂平蒙圩史料）",
+        "status": "已核原文",
+        "detail": "1944年10月抗战史料明载蒙圩村「温家菜园」水塘边地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrYj-El62cZKWYbHFA_EE2ksE9ulenO0HYGUrWzC9QdHbVVgg8ZaR3RA3wz3aVGQD6ZVtEnf3sMJ-rMwIfcoz-7AVARmajJFDnph_iA4upHIa7avStkDdPBpXOxwpe"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-gg-gp-nanmu",
+    "name": "贵港市桂平市南木镇古崇姜里温氏昇平人瑞坊遗址",
+    "aliases": [
+      "古崇姜里温氏坊",
+      "昇平人瑞坊遗址"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "桂平市",
+      "南木镇",
+      "古崇姜里"
+    ],
+    "city": "贵港市",
+    "district": "桂平市",
+    "town": "南木镇",
+    "coordinates": {
+      "lng": 110.14,
+      "lat": 23.43,
+      "precision": "town",
+      "note": "桂平市南木镇（古崇姜里）参考坐标"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "桂平市",
+      "贵港桂平",
+      "昇平人瑞坊",
+      "桂平县志",
+      "P4下沉村组"
+    ],
+    "summary": "民国九年《桂平县志》卷十六《亭阁坊表》明确记载崇姜里（今桂平市南木、江口一带）有「温氏建昇平人瑞坊」，为清代官旌百岁寿民石坊遗迹。",
+    "introduction": "古崇姜里（又称姜里）位于今贵港市桂平市东部南木镇与江口镇一带，滨临浔江。据民国九年（1920年）《桂平县志》卷十六《建置・亭阁坊表》记载，清代崇姜里曾奉旨敕建「温氏昇平人瑞坊」。按照清代礼制，凡享年百岁之高寿寿民，方由州县具题请旌，赏给银两建坊并题额「昇平人瑞」。此坊表记载不仅确证清代桂平古崇姜里存在显赫温氏家族，更留下了珍贵的清代地方礼制建筑史实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温氏昇平人瑞坊（清代旌表牌坊）",
+      "locationNote": "桂平市南木镇",
+      "description": "清代；见载民国《桂平县志》卷十六，坊址现状待考；民国《桂平县志》卷十六《亭阁坊表》载崇姜里温氏建昇平人瑞坊"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代桂平东乡古崇姜里（今南木镇一带）获清廷旌表建坊的温氏宗支。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "崇姜里温氏奉旨建「昇平人瑞坊」，以旌百岁寿民",
+        "detail": "崇姜里温氏奉旨建「昇平人瑞坊」，以旌百岁寿民。"
+      },
+      {
+        "period": "民国九年（1920年）",
+        "title": "《桂平县志》卷十六《亭阁坊表》录存温氏昇平人",
+        "detail": "《桂平县志》卷十六《亭阁坊表》录存温氏昇平人瑞坊建置。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "民国九年《桂平县志》卷十六《亭阁坊表》（崇姜里温氏昇平人瑞坊）",
+        "publisher": "维基共享资源（民国桂平县志影印本）",
+        "date": "民国九年",
+        "summary": "民国九年《桂平县志》卷十六《亭阁坊表》（崇姜里温氏昇平人瑞坊）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOk_06xim7EvMEIkPpG_5-GQf_TQsxRPJCvGVFOvo6Hz_0Z9iQnWXTWhwibztF4BhV3UvbKO5v5_iNFgPHLDXZ5HfEcNHcrUU3sN9TkBNuZfbnhfau0mmqaf72PyYtIVDflRreiF-pgWjYeuFFUd3Bkp_CW2NSgVR7fjkecwfpI-a-uPIeFLOf6HnDFvKHiSmPSD6WT9wAi7meXdjbTKvNrL-1fz-nLVimxgLmTLT_1owuUhslb1Oxxf0iWU8sc2stAKAPBCYMRoXZxK6oBhnD8bFOVSQf2BkDw5ZLM1WCTBYsPPsx-g_XzJh9crQUWFbb1w_JlRX1F-c",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "崇姜里温氏昇平人瑞坊原文",
+        "source": "民国九年《桂平县志》卷十六《亭阁坊表》",
+        "status": "已核原文",
+        "detail": "确载崇姜里「温氏建昇平人瑞坊」。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOk_06xim7EvMEIkPpG_5-GQf_TQsxRPJCvGVFOvo6Hz_0Z9iQnWXTWhwibztF4BhV3UvbKO5v5_iNFgPHLDXZ5HfEcNHcrUU3sN9TkBNuZfbnhfau0mmqaf72PyYtIVDflRreiF-pgWjYeuFFUd3Bkp_CW2NSgVR7fjkecwfpI-a-uPIeFLOf6HnDFvKHiSmPSD6WT9wAi7meXdjbTKvNrL-1fz-nLVimxgLmTLT_1owuUhslb1Oxxf0iWU8sc2stAKAPBCYMRoXZxK6oBhnD8bFOVSQf2BkDw5ZLM1WCTBYsPPsx-g_XzJh9crQUWFbb1w_JlRX1F-c"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-gg-pn-xiashi-wenwu",
+    "name": "贵港市平南县上渡街道下石村下石温屋",
+    "aliases": [
+      "下石温屋"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "上渡街道",
+      "下石温屋"
+    ],
+    "city": "贵港市",
+    "district": "平南县",
+    "town": "上渡街道",
+    "coordinates": {
+      "lng": 110.36,
+      "lat": 23.51,
+      "precision": "town",
+      "note": "平南县上渡街道下石村参考坐标"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "贵港平南",
+      "下石温屋",
+      "电网公告实录",
+      "P4下沉村组"
+    ],
+    "summary": "平南供电局计划停电通知明确载平南县上渡街道下石村辖「下石温屋」（毗邻六菜塘、大拥塘），独立于上渡村温屋屯。",
+    "introduction": "下石温屋位于贵港市平南县上渡街道下石行政村境内，地处浔江南岸冲积平原，毗邻六菜塘、大拥塘等自然屯。平南供电局公开线路检修计划停电公告明确列载「下石温屋」供电台区名称。现有志书已收录同属上渡街道的上渡村温屋屯，而下石村与上渡村分属不同行政村，证实浔江南岸上渡片区分布着多处以「温屋」命名的连片温姓自然屯落，形成平南县城近郊重要的温氏聚居群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核",
+      "locationNote": "平南县上渡街道",
+      "description": "待核；现存自然屯，祠堂及源流待实地踏勘；位于上渡街道下石村，独立于上渡村温屋屯"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平南县上渡街道下石村温姓自然屯，与同街道上渡村温屋屯相邻，是否同宗待实地核查。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "平南供电局计划停电公告明确载录上渡街道下石村",
+        "detail": "平南供电局计划停电公告明确载录上渡街道下石村「下石温屋」自然屯。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平南供电局计划停电范围通知（载上渡街道下石温屋・六菜塘）",
+        "publisher": "搜狐网转平南供电局公告（sohu.com）",
+        "date": "2020",
+        "summary": "平南供电局计划停电范围通知（载上渡街道下石温屋・六菜塘）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_6dAcOJE2UkfBxbV1Qcsku8VJL3fQONQW8W5V4E0iWH98yyiEeR7R0edbjBpglBRdF9Gx5EPGNsSFlgl6jx8-IJu5gzXadYA49U9YIrDDLZG5XSjzDpwHlV4Cy-EE",
+        "grade": "A"
+      },
+      {
+        "title": "平南县上渡街道下石村行政区划条目",
+        "publisher": "维基百科（wikipedia.org）",
+        "date": "2024",
+        "summary": "平南县上渡街道下石村行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3axMxO6Phsm569QnkxVTVGfl6MKgEX-ghvO8V5BlI3Qaa1ADdkQB3A6CHv-qANkZFB6yZU1rSvm4QfJhJRDpTqSAclGB6XU8UFRBywixcktAhfF5P3V2F6_Eu3Ffo4qTkgCvvYcVNt2BZqIPX6wy_yj5-uGWn83031hLA2GYK",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "上渡街道下石村下石温屋实存核验",
+        "source": "平南供电局计划停电通知",
+        "status": "已核原文",
+        "detail": "明确载明平南县上渡街道「下石温屋」，与六菜塘、大拥塘相邻，属下石村辖自然屯。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_6dAcOJE2UkfBxbV1Qcsku8VJL3fQONQW8W5V4E0iWH98yyiEeR7R0edbjBpglBRdF9Gx5EPGNsSFlgl6jx8-IJu5gzXadYA49U9YIrDDLZG5XSjzDpwHlV4Cy-EE"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-gg-pn-liuchen-wenwu",
+    "name": "贵港市平南县六陈镇温屋片区",
+    "aliases": [
+      "六陈镇温屋"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "六陈镇",
+      "温屋"
+    ],
+    "city": "贵港市",
+    "district": "平南县",
+    "town": "六陈镇",
+    "coordinates": {
+      "lng": 110.42,
+      "lat": 23.38,
+      "precision": "town",
+      "note": "六陈镇参考坐标"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "贵港平南",
+      "六陈镇",
+      "电网公告线索",
+      "P4下沉村组"
+    ],
+    "summary": "平南供电局计划停电公告提及平南县六陈镇辖内涉及「温屋」供电片区，为平南南部乡镇新增温屋自然屯线索。",
+    "introduction": "六陈镇位于贵港市平南县南部，南接容县、藤县，历史上是粤西及桂东南客家与白话民系往来走廊。平南供电局公开的计划停电范围通知中，在六陈镇线路检修受影响地名中列及「温屋」片区。因该公告未细列其所隶属的具体行政村委名称，现将其作为平南南部六陈镇温屋线索入档，待结合平南县地名普查与村委名录进一步定位行政村及族谱支脉。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "待核",
+      "locationNote": "平南县六陈镇",
+      "description": "待核；待实地核查行政村归属；平南供电局公告提及六陈镇温屋供电片区"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平南县六陈镇温屋自然屯线索，具体行政村委及温氏世系待核。",
+      "generationPoem": [],
+      "generationPoemNote": "待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "平南供电局计划停电范围公告列及六陈镇温屋供电",
+        "detail": "平南供电局计划停电范围公告列及六陈镇温屋供电片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平南供电局六陈镇计划停电范围通知（涉及温屋片区）",
+        "publisher": "搜狐网转平南供电局公告（sohu.com）",
+        "date": "2020",
+        "summary": "平南供电局六陈镇计划停电范围通知（涉及温屋片区）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY1F97D8AeMJPNorKkER7y7VttG_evGXdgC-_FxTX4I5TvG_lmCZssYxLl1gynWlyLSpkJLAsH3UBLPppGeVOkfug6djiygZkcz2ROK9qVI2MfUGVO88ug4aLyM5f",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "六陈镇温屋供电片区公告线索",
+        "source": "平南供电局停电公告",
+        "status": "已核原文",
+        "detail": "停电范围公告明确提及平南县六陈镇温屋片区，所属具体行政村待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY1F97D8AeMJPNorKkER7y7VttG_evGXdgC-_FxTX4I5TvG_lmCZssYxLl1gynWlyLSpkJLAsH3UBLPppGeVOkfug6djiygZkcz2ROK9qVI2MfUGVO88ug4aLyM5f"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-p4-gg-pn-xiaochen",
+    "name": "贵港市平南县北小陈村温氏龙母庙・龙母井古迹",
+    "aliases": [
+      "小陈村龙母庙",
+      "平南温氏龙母祀地"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "平南街道",
+      "小陈村"
+    ],
+    "city": "贵港市",
+    "district": "平南县",
+    "town": "平南街道",
+    "coordinates": {
+      "lng": 110.437,
+      "lat": 23.5555,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（小陈 · ID 9919216）"
+    },
+    "clusterGroup": "西江流域温氏",
+    "dialectGroup": "广府民系",
+    "settlementType": "待考",
+    "tags": [
+      "广西壮族自治区",
+      "贵港市",
+      "平南县",
+      "贵港平南",
+      "端溪温氏龙母",
+      "光绪平南县志",
+      "P4下沉村组"
+    ],
+    "summary": "清光绪《平南县志》载县北十里小陈村建有龙母庙并存龙母井，专祀西江端溪温氏媪，道光五年署知县余清标曾率绅士重修。",
+    "introduction": "小陈村位于贵港市平南县城以北十里。据清光绪《平南县志》建置及古迹卷明确记载：「龙母庙，在县北小陈村，祀端溪温氏媪，道光五年署知县余清标率绅士重修，祷雨辄应。」同书并载「龙母井，县北十里小陈村」。西江流域龙母信仰奉秦汉端溪温氏女（温母）为护佑舟楫与农耕之水神，自广东德庆悦城沿西江、浔江溯流而上遍布梧州、平南、桂平等地。小陈村龙母庙与龙母井系清代平南官民共修之温氏文化古迹地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "小陈村龙母庙（祀端溪温氏媪）",
+      "locationNote": "平南县平南街道",
+      "description": "清道光五年（1825年）重修（始建更早）；见载光绪《平南县志》，遗址现状待实地核查；祀端溪温氏媪，并存龙母井，道光五年署知县余清标率绅士重修"
+    },
+    "lineage": {
+      "founder": "端溪温氏媪（西江龙母信仰祀神，非血缘村落开基祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代浔江流域平南小陈村官民共祀端溪温氏龙母的传统庙宇古迹。",
+      "generationPoem": [],
+      "generationPoemNote": "属西江温氏龙母文化祀地，非单姓血缘宗支"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古端溪（今广东德庆・西江流域信仰传播）",
+          "dynastyOrPeriod": "清道光五年（1825年）前已建庙",
+          "detail": "清代浔江流域平南小陈村官民共祀端溪温氏龙母的传统庙宇古迹。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光五年（1825年）",
+        "title": "平南署知县余清标率地方绅士重修县北十里小陈村",
+        "detail": "平南署知县余清标率地方绅士重修县北十里小陈村龙母庙（祀端溪温氏媪）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
+        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清光绪《平南县志》（县北小陈村龙母庙祀端溪温氏媪条目）",
+        "publisher": "维基共享资源（光绪平南县志影印本）",
+        "date": "清光绪",
+        "summary": "清光绪《平南县志》（县北小陈村龙母庙祀端溪温氏媪条目）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCuInTv60SJ9Lno-NlRClwbdnGWOEfWr9xl2NRnqvZ0bsN85fQ8Uo14o1hBzlgpIyunWo20Y4bMyQxEzWrhYxbov3aeMhIFiv7HvrOGqpPzxZgImbv-PEONDNMmiTLpdok64Wh6yWXXRhzBsrS3TeGiB1dov595Op9DJTPtNZOBQA6ZsDYW64_pGKe0d9uCaoYeZPZ0jTH58mraK-vaSHHrpqZA0gw-PfF2kYGUhkQ1UQfyRG9k53DoeutIdhUVFSer4UEeTR4nCBwFMGmx6QOe2G8-u505PvFSqZzLoGrCYbwa6nq5xgSC5cvraPf8380SUrDP5TppitZ6vTbddFmlhFYbwg3tUVIq3gZnG6Ap4IBdy-i6EsvcTiXz_D8HBke0_NpXBgrj5Fthcm1XzDMSecQOZUi_gkN-6o=",
+        "grade": "A"
+      },
+      {
+        "title": "清光绪《平南县志》（龙母井・小陈村龙母庙校本）",
+        "publisher": "中国哲学书电子化计划（ctext.org）",
+        "date": "清光绪",
+        "summary": "清光绪《平南县志》（龙母井・小陈村龙母庙校本）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG02g8bwaYSSPclmbK3DoyuwIe0d3prmg_DcuLVFIxg0CqAyfcHxxnnIVC1gYzMNdz58FjGj200ORZHDTIaLwGPg6wsUK25yZQfk-bDbID8IWzkbu9__OX9e9HZ2WFd08Hjr-95",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "小陈村龙母庙祀端溪温氏媪原文",
+        "source": "清光绪《平南县志》",
+        "status": "已核原文",
+        "detail": "确载「龙母庙在县北小陈村，祀端溪温氏媪，道光五年署知县余清标率绅士重修」及「龙母井，县北十里小陈村」。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG02g8bwaYSSPclmbK3DoyuwIe0d3prmg_DcuLVFIxg0CqAyfcHxxnnIVC1gYzMNdz58FjGj200ORZHDTIaLwGPg6wsUK25yZQfk-bDbID8IWzkbu9__OX9e9HZ2WFd08Hjr-95"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

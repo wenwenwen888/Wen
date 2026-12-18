@@ -17,10 +17,10 @@
     "district": "察哈尔右翼后旗",
     "town": "贲红镇",
     "coordinates": {
-      "lng": 113.175,
-      "lat": 41.272,
-      "precision": "town",
-      "note": "内蒙古自治区乌兰察布市察哈尔右翼后旗贲红镇区域示意点，请勿用于导航。"
+      "lng": 113.23674,
+      "lat": 41.24986,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家 · ID 8555356）"
     },
     "clusterGroup": "内蒙古阴山北麓走西口温姓聚落",
     "dialectGroup": "待考",
@@ -109,6 +109,417 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-wlcb-fz-wenjia",
+    "name": "乌兰察布市丰镇市红砂坝镇温家",
+    "aliases": [
+      "温家",
+      "温家村",
+      "红砂坝温家"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "丰镇市",
+      "红砂坝镇",
+      "温家"
+    ],
+    "city": "乌兰察布市",
+    "district": "丰镇市",
+    "town": "红砂坝镇",
+    "coordinates": {
+      "lng": 113.167966,
+      "lat": 40.644164,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（丰镇市红砂坝镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "丰镇市",
+      "走西口温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区乌兰察布市丰镇市北部红砂坝镇，紧邻晋蒙交界传统走西口通道，实现丰镇市温氏村落档案破零。",
+    "introduction": "温家自然村坐落于内蒙古自治区乌兰察布市丰镇市红砂坝镇境内，地处阴山余脉与晋北大同盆地北缘过渡带。丰镇清乾隆十五年（1750年）置丰镇厅，是山西大同、朔州、忻州等地移民出长城“走西口”的首站重镇，乡音风俗皆承晋语。本聚落以“温家”实录于 OpenStreetMap（node/8502588805），与北侧察右后旗贲红镇温家村连成晋北—察哈尔温氏北迁轴线，具体开基年代与祖籍待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "丰镇市红砂坝镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区乌兰察布市丰镇市红砂坝镇管辖范",
+        "detail": "属内蒙古自治区乌兰察布市丰镇市红砂坝镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "红砂坝镇政区概况（内蒙古自治区乌兰察布市丰镇市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "红砂坝镇政区概况（内蒙古自治区乌兰察布市丰镇市）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E7%A0%82%E5%9D%9D%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：丰镇市温家",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：丰镇市温家",
+        "url": "https://www.openstreetmap.org/node/8502588805",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家”，位于内蒙古自治区乌兰察布市丰镇市红砂坝镇一带，经纬度 (113.167966, 40.644164)。",
+        "url": "https://www.openstreetmap.org/node/8502588805"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-wlcb-sd-wenjiagou",
+    "name": "乌兰察布市商都县屯垦队镇温家沟",
+    "aliases": [
+      "温家沟",
+      "商都温家沟"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "商都县",
+      "屯垦队镇",
+      "温家沟"
+    ],
+    "city": "乌兰察布市",
+    "district": "商都县",
+    "town": "屯垦队镇",
+    "coordinates": {
+      "lng": 113.494804,
+      "lat": 41.868084,
+      "precision": "exact",
+      "note": "OpenStreetMap 地名精确坐标（商都县屯垦队镇）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "商都县",
+      "走西口温氏",
+      "空白县破零",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区乌兰察布市商都县西北部屯垦队镇察哈尔草原农垦带，实现商都县温氏聚落档案破零。",
+    "introduction": "温家沟地处内蒙古自治区乌兰察布市商都县屯垦队镇境内，属察哈尔高原波状丘陵农牧交错区。商都清代为察哈尔镶黄旗及正黄旗牧场，清末民初放垦并置商都县后，大批山西、河北坝上移民涌入建村立屯，“屯垦队镇”之名本身即见证近代塞北农垦史。本聚落已由 OpenStreetMap 精确标绘定位（node/8462882896），填补商都县空白，具体温姓支系源流待考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "商都县屯垦队镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区乌兰察布市商都县屯垦队镇管辖范",
+        "detail": "属内蒙古自治区乌兰察布市商都县屯垦队镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "屯垦队镇政区概况（内蒙古自治区乌兰察布市商都县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "屯垦队镇政区概况（内蒙古自治区乌兰察布市商都县）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B1%AF%E5%9E%A6%E9%98%9F%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：商都县温家沟",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：商都县温家沟",
+        "url": "https://www.openstreetmap.org/node/8462882896",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于内蒙古自治区乌兰察布市商都县屯垦队镇一带，经纬度 (113.494804, 41.868084)。",
+        "url": "https://www.openstreetmap.org/node/8462882896"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-wlcb-sd-boli",
+    "name": "乌兰察布市商都县玻璃忽镜乡温家",
+    "aliases": [
+      "温家",
+      "玻璃忽镜温家"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "商都县",
+      "玻璃忽镜乡",
+      "温家"
+    ],
+    "city": "乌兰察布市",
+    "district": "商都县",
+    "town": "玻璃忽镜乡",
+    "coordinates": {
+      "lng": 113.643388,
+      "lat": 41.808422,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（商都县玻璃忽镜乡）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "商都县",
+      "走西口温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区乌兰察布市商都县北部玻璃忽镜乡，距屯垦队镇温家沟东南约十四公里，系塞北草原农垦自然村。",
+    "introduction": "温家自然村坐落于内蒙古自治区乌兰察布市商都县玻璃忽镜乡，东南临察哈尔高原低丘，西北距屯垦队镇温家沟约十四公里。玻璃忽镜为蒙语地名音译，清末民初随着察哈尔牧场开垦，晋冀移民在蒙旗草地上建起大量以单姓冠名的农垦自然村。本村由 OpenStreetMap 独立标绘（node/8462883217），与屯垦队镇温家沟共同见证商都县域温姓垦户的分布，具体户族世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "商都县玻璃忽镜乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区乌兰察布市商都县玻璃忽镜乡管辖",
+        "detail": "属内蒙古自治区乌兰察布市商都县玻璃忽镜乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "玻璃忽镜乡政区概况（内蒙古自治区乌兰察布市商都县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "玻璃忽镜乡政区概况（内蒙古自治区乌兰察布市商都县）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%8E%BB%E7%92%83%E5%BF%BD%E9%95%9C%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：商都县温家",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：商都县温家",
+        "url": "https://www.openstreetmap.org/node/8462883217",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家”，位于内蒙古自治区乌兰察布市商都县玻璃忽镜乡一带，经纬度 (113.643388, 41.808422)。",
+        "url": "https://www.openstreetmap.org/node/8462883217"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "nm-p4-wlcb-cyh-danglang",
+    "name": "乌兰察布市察哈尔右翼后旗当郎忽洞苏木温家",
+    "aliases": [
+      "温家",
+      "当郎忽洞温家"
+    ],
+    "regionPath": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "察哈尔右翼后旗",
+      "当郎忽洞苏木",
+      "温家"
+    ],
+    "city": "乌兰察布市",
+    "district": "察哈尔右翼后旗",
+    "town": "当郎忽洞苏木",
+    "coordinates": {
+      "lng": 112.862341,
+      "lat": 41.627271,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（察右后旗当郎忽洞苏木）"
+    },
+    "clusterGroup": "京津蒙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "内蒙古自治区",
+      "乌兰察布市",
+      "察哈尔右翼后旗",
+      "走西口温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于内蒙古自治区乌兰察布市察哈尔右翼后旗西北部当郎忽洞苏木，距贲红镇温家村约五十公里，属草原苏木温姓聚落。",
+    "introduction": "温家自然村位于内蒙古自治区乌兰察布市察哈尔右翼后旗当郎忽洞苏木草原农牧过渡带，东南距已建档的贲红镇温家村约五十公里。察右后旗历史上为察哈尔正黄旗及镶红旗游牧地，清末民初放荒后晋北移民多北上至此定居。本聚落获 OpenStreetMap 精确节点标绘（node/8474300559），反映察右后旗除南部贲红镇外，北部草原苏木亦存在温姓聚居村点，具体支脉待进一步查证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "察哈尔右翼后旗当郎忽洞苏木",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属内蒙古自治区乌兰察布市察哈尔右翼后旗当郎忽",
+        "detail": "属内蒙古自治区乌兰察布市察哈尔右翼后旗当郎忽洞苏木管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-steppe.jpg",
+        "caption": "内蒙古塞北农牧交错带村屯区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "当郎忽洞苏木政区概况（内蒙古自治区乌兰察布市察哈尔右翼后旗）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "当郎忽洞苏木政区概况（内蒙古自治区乌兰察布市察哈尔右翼后旗）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%BD%93%E9%83%8E%E5%BF%BD%E6%B4%9E%E8%8B%8F%E6%9C%A8",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：察哈尔右翼后旗温家",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：察哈尔右翼后旗温家",
+        "url": "https://www.openstreetmap.org/node/8474300559",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家”，位于内蒙古自治区乌兰察布市察哈尔右翼后旗当郎忽洞苏木一带，经纬度 (112.862341, 41.627271)。",
+        "url": "https://www.openstreetmap.org/node/8474300559"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

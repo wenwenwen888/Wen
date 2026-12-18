@@ -400,5 +400,671 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-wh-cd-caidian-wenwan",
+    "name": "武汉市蔡甸区蔡甸街道五星村温湾",
+    "aliases": [
+      "五星村温塆",
+      "蔡甸温湾"
+    ],
+    "regionPath": [
+      "湖北省",
+      "武汉市",
+      "蔡甸区",
+      "蔡甸街道",
+      "五星村温湾"
+    ],
+    "city": "武汉市",
+    "district": "蔡甸区",
+    "town": "蔡甸街道",
+    "coordinates": {
+      "lng": 114.029,
+      "lat": 30.582,
+      "precision": "town",
+      "note": "蔡甸区蔡甸街道参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "武汉市",
+      "蔡甸区",
+      "湖广温氏",
+      "湖北",
+      "武汉",
+      "蔡甸",
+      "自然湾"
+    ],
+    "summary": "武汉市蔡甸区蔡甸街道五星村下辖自然湾“温湾”（亦作温塆），邮编库精确收录至村湾级地址（邮编430100），系汉江下游江汉平原东缘传统姓氏湾落。",
+    "introduction": "五星村温湾位于湖北省武汉市蔡甸区蔡甸街道，地处汉江下游南岸、江汉平原与武汉西郊湖网交汇地带，历史上属古汉阳县境。据中国邮编库（youbianku.com / youbianku.cn）标准投递地址数据，明确收录“湖北省武汉市蔡甸区蔡甸街五星村温湾”（邮政编码430100）。江汉平原村落惯称聚族而居之自然村为“湾”或“塆”，五星村温湾是目前武汉西郊蔡甸区公开邮编档案中最为确凿的温姓自然湾名，其温氏始迁年代及支脉归属尚待结合汉阳旧志核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "蔡甸区蔡甸街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属武汉蔡甸街道五星村下辖自然湾，具体迁入源流及字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "中国邮编地址库标准收录武汉市蔡甸区蔡甸街道五",
+        "detail": "中国邮编地址库标准收录武汉市蔡甸区蔡甸街道五星村温湾。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省武汉市蔡甸区蔡甸街五星村温湾邮政地址目录",
+        "publisher": "邮编库",
+        "date": "2024",
+        "summary": "湖北省武汉市蔡甸区蔡甸街五星村温湾邮政地址目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPzNqIFI5OBqRgwD8yhmgA6NffxvduivKDQWCFJkv8Ik-zWHfVZwhZPrtdhVtsENmOP3kehGc760WIrnKYydBgXxqxkb0R2V4DlnHEgpYd-UJ2NDeStDn389mgDRthlZ7u2wKA3to97po=",
+        "grade": "A"
+      },
+      {
+        "title": "武汉市蔡甸街道五星村温湾投递区划记录",
+        "publisher": "邮编库中国站",
+        "date": "2024",
+        "summary": "武汉市蔡甸街道五星村温湾投递区划记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESRP9jrXkaMIs8yYljOzpZNcyBCElE6_GLR6pDwQT4VGKTGmFAaus_lYQIc_roHeQnjw3nEeP0XC-oGFwa-8GmCUmesT_jvA_ebBC8bn3rTo642kiEjViBZsk5gjBKr41gqvMGRvX2_2GTEXuxOcW58nmedzy2GcMQbTJEYsd1K0N_YCJMxUEAHgiouwvtgpziV0euVwh-GO_OVTFcVS9S88sxhhxnDSj3sQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "邮编村湾实证",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编数据库清晰载录“湖北省武汉市蔡甸区蔡甸街五星村温湾”，邮编430100。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPzNqIFI5OBqRgwD8yhmgA6NffxvduivKDQWCFJkv8Ik-zWHfVZwhZPrtdhVtsENmOP3kehGc760WIrnKYydBgXxqxkb0R2V4DlnHEgpYd-UJ2NDeStDn389mgDRthlZ7u2wKA3to97po="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-wh-hp-yedian-wenjiagang",
+    "name": "武汉市黄陂区盘龙城叶店片区温家岗",
+    "aliases": [
+      "黄陂南乡温家岗",
+      "温家岗杨家大湾"
+    ],
+    "regionPath": [
+      "湖北省",
+      "武汉市",
+      "黄陂区",
+      "盘龙城经济开发区（叶店片区）",
+      "温家岗"
+    ],
+    "city": "武汉市",
+    "district": "黄陂区",
+    "town": "盘龙城经济开发区（叶店片区）",
+    "coordinates": {
+      "lng": 114.274,
+      "lat": 30.728,
+      "precision": "town",
+      "note": "黄陂区盘龙城经济开发区（叶店片区）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "武汉市",
+      "黄陂区",
+      "湖广温氏",
+      "湖北",
+      "武汉",
+      "黄陂",
+      "非遗发源地"
+    ],
+    "summary": "武汉市黄陂区旧南乡盘龙城叶店一带传统岗地村湾“温家岗”，系黄陂传统手工榨油非遗技艺“杨楼子榨坊”的历史发源与传承地。",
+    "introduction": "温家岗位于湖北省武汉市黄陂区南部盘龙城叶店一带，历史上属黄陂县南乡丘岗湖滨区。据中国新闻网报道及地方民俗百科记载，当地传统村落旧称“温家岗（温家岗杨家大湾）”，聚居历史可追溯至明代洪武移民潮，亦是武汉黄陂著名传统手工榨油非物质文化遗产“杨楼子榨坊”的发源与传承所在。在鄂东北黄陂密集的岗地村湾体系中，温家岗是少数以温姓留存于非遗文史与地方民俗普查中的传统地名，见证了明清以来黄陂南乡农耕手工业与多姓聚居的历史变迁。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "黄陂区盘龙城经济开发区（叶店片区）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属旧黄陂县南乡传统自然岗湾地名，承载黄陂手工榨油非遗文化记忆，温氏具体房派待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "黄陂县南乡温家岗一带形成传统农耕村湾聚落",
+        "detail": "黄陂县南乡温家岗一带形成传统农耕村湾聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "中国新闻网等权威媒体报道温家岗杨家大湾“杨楼",
+        "detail": "中国新闻网等权威媒体报道温家岗杨家大湾“杨楼子榨坊”传统手工榨油技艺传承。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "武汉黄陂温家岗杨楼子榨坊传统手工榨油技艺报道",
+        "publisher": "中国新闻网",
+        "date": "2024",
+        "summary": "武汉黄陂温家岗杨楼子榨坊传统手工榨油技艺报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuqSgDZXaB-TI9mpvGSKS5KeO3Op67HK9AeIG8dWfwv-Xw4kCLZgcOg7WiAgfkyuWlECdxnknkiFip0qg-UlDbJ2AVp3wVp-zmE9EBAxgLMtjRHEzAtLY6v4uWdRZvbahyXa5VVv0wsD2LgIQpY4=",
+        "grade": "B"
+      },
+      {
+        "title": "黄陂南乡温家岗与杨楼子榨坊民俗史料",
+        "publisher": "百科词条",
+        "date": "2024",
+        "summary": "黄陂南乡温家岗与杨楼子榨坊民俗史料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWO_vSEUGLvUEnkJJFM6lSv5Dqco0m9xIKzvxJY7C_QKIUD5ucFXpo8LhuYfasRgvz6_j_QP1cEnWmzuKOIz99gzYXPlKnY03i6W7EGzoCyJwPXqrJFm0r53u-LqghRZ7HWSKN",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "非遗古村湾实证",
+        "source": "中国新闻网",
+        "status": "已核原文",
+        "detail": "权威媒体与地方民俗资料确证黄陂盘龙城叶店旧南乡“温家岗”系传统聚落及手工榨油非遗发源地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuqSgDZXaB-TI9mpvGSKS5KeO3Op67HK9AeIG8dWfwv-Xw4kCLZgcOg7WiAgfkyuWlECdxnknkiFip0qg-UlDbJ2AVp3wVp-zmE9EBAxgLMtjRHEzAtLY6v4uWdRZvbahyXa5VVv0wsD2LgIQpY4="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-wh-xz-wangji-wenshi",
+    "name": "武汉市新洲区汪集街道温氏聚落（温清臣宗谱支）",
+    "aliases": [
+      "汪集温氏",
+      "新洲汪集清河堂温氏"
+    ],
+    "regionPath": [
+      "湖北省",
+      "武汉市",
+      "新洲区",
+      "汪集街道",
+      "汪集街道温氏支脉片区"
+    ],
+    "city": "武汉市",
+    "district": "新洲区",
+    "town": "汪集街道",
+    "coordinates": {
+      "lng": 114.663,
+      "lat": 30.805,
+      "precision": "town",
+      "note": "新洲区汪集街道参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "武汉市",
+      "新洲区",
+      "湖广温氏",
+      "湖北",
+      "武汉",
+      "新洲",
+      "温氏宗谱"
+    ],
+    "summary": "武汉市新洲区汪集街道温氏宗族聚落，存温清臣、温幼等纂修《温氏宗谱》，完整承袭黄州清河堂老派与新派三十余字字辈，脉络清晰。",
+    "introduction": "汪集街道位于湖北省武汉市新洲区中部，举水与倒水之间平原沃野，原属历史上的黄州府黄冈县辖境，1951年析置新洲县（今新洲区）。据云家谱网及中国家谱网收录资料，汪集街道一带聚居有温清臣、温幼等纂修《温氏宗谱》的温氏大支，其谱载字辈为“国正天心顺，清廷泉而良，嘉之大铭新，宗永和显百世辉煌，祖德乐长兴，芝兰毓秀星云集，松柏敷荣雨”，与明代永乐初年自江西饶州府余干县迁入黄冈县的始迁祖温国献（字文龙）一脉老派、新派高度吻合，系鄂东清河堂温氏向举水流域播迁的重要核心支系。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "清河堂（温氏宗谱体系）",
+      "locationNote": "新洲区汪集街道",
+      "description": "明清至民国；宗谱详载，汪集支祠现状待核；与黄冈温国献清河堂字辈完全同源"
+    },
+    "lineage": {
+      "founder": "远祖溯源黄冈始迁祖温国献（字文龙）；近世修谱代表温清臣、温幼",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属黄冈清河堂温国献公后裔向新洲汪集分衍之大支，保存完整老派与新派字辈。",
+      "generationPoem": [
+        "国正天心顺",
+        "清廷泉而良",
+        "嘉之大铭新",
+        "宗永和显百世辉煌",
+        "祖德乐长兴",
+        "芝兰毓秀星云集",
+        "松柏敷荣雨"
+      ],
+      "generationPoemNote": "据云家谱网收录新洲汪集街道温清臣、温幼纂修《温氏宗谱》原文"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西饶州府余干县（经旧黄冈县分衍至新洲汪集）",
+          "dynastyOrPeriod": "明清时期分衍落籍",
+          "detail": "属黄冈清河堂温国献公后裔向新洲汪集分衍之大支，保存完整老派与新派字辈。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐初年",
+        "title": "先祖温国献自江西余干迁居旧黄州府黄冈县，后裔",
+        "detail": "先祖温国献自江西余干迁居旧黄州府黄冈县，后裔分衍举水流域。"
+      },
+      {
+        "period": "清末至民国",
+        "title": "新洲汪集街道温清臣、温幼等人纂修《温氏宗谱》",
+        "detail": "新洲汪集街道温清臣、温幼等人纂修《温氏宗谱》，厘定字辈世系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "武汉市新洲区汪集街道温清臣《温氏宗谱》与字辈记录",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "武汉市新洲区汪集街道温清臣《温氏宗谱》与字辈记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_C9futW8OsjHOdbVlm8ua3OZJ_KsLV1fXpi6oFiQ9aV3bhMk5d-B4SSJsSKBDPtOAyWZz1T7HGob7Gh37xmUmxOA1EWfv_Fjfu9JMFl_4qMa3fgoYF0Am5A=",
+        "grade": "B"
+      },
+      {
+        "title": "新洲汪集温幼纂修《温氏宗谱》提要",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "新洲汪集温幼纂修《温氏宗谱》提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbC2Y2KL-m5mpJFtXZ5k-H6HV9D4mDmmOpTwlmrPVf7BWpnl1KYSczM3hJ_EZOYlCAQMaML_tuGHpGLz_cI4EN3hgOKamhApBPKFMbzkimf73GgmhghWGPsbeSfYe7dRxV16AYYfM=",
+        "grade": "B"
+      },
+      {
+        "title": "湖北黄冈—新洲温氏字辈汇总",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北黄冈—新洲温氏字辈汇总",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "宗谱与字辈核实",
+        "source": "云家谱网",
+        "status": "已核原文",
+        "detail": "确认新洲区汪集街道温清臣、温幼纂修《温氏宗谱》及完整三十余字字辈，与黄冈清河堂温国献支同源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_C9futW8OsjHOdbVlm8ua3OZJ_KsLV1fXpi6oFiQ9aV3bhMk5d-B4SSJsSKBDPtOAyWZz1T7HGob7Gh37xmUmxOA1EWfv_Fjfu9JMFl_4qMa3fgoYF0Am5A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-wh-xz-fenghuang-wenjiaao",
+    "name": "武汉市新洲区凤凰镇关圣寨村温家凹湾",
+    "aliases": [
+      "关圣村温家凹",
+      "关圣寨村温家凹8组"
+    ],
+    "regionPath": [
+      "湖北省",
+      "武汉市",
+      "新洲区",
+      "凤凰镇",
+      "关圣寨村温家凹湾"
+    ],
+    "city": "武汉市",
+    "district": "新洲区",
+    "town": "凤凰镇",
+    "coordinates": {
+      "lng": 114.778,
+      "lat": 30.946,
+      "precision": "town",
+      "note": "新洲区凤凰镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "武汉市",
+      "新洲区",
+      "湖广温氏",
+      "湖北",
+      "武汉",
+      "新洲",
+      "明代祖居湾"
+    ],
+    "summary": "武汉市新洲区凤凰镇关圣寨村下辖温家凹湾（8组），原属旧黄冈县庶安乡关山寨，系明永乐初江西余干迁鄂温氏古湾，当代经军民定点帮扶建成乌龙茶生态新村。",
+    "introduction": "温家凹湾位于湖北省武汉市新洲区北部凤凰镇关圣寨村（含8组，移动基站标称“新洲区关圣村温家凹”），地处大别山南麓丘陵，行政划归前原属黄州府黄冈县庶安乡关山寨，独立于已建档的关圣寨村温家咀与团风县关山寨温家大湾。据《温氏宗谱》及解放军报（中国军网）、人民网、新洲区政府网公开报道，明永乐初温氏先祖自江西迁居关山寨温家凹繁衍至今，村内现仍有温杰祥、温辉利等温姓村民。20世纪90年代末起，武汉警备区原政委徐宗元等老兵长期定点帮扶温家凹湾，带领乡亲修通出山公路、引水进湾并发展乌龙茶种植，使昔日翻山钻洞的偏远古湾蜕变为和美茶乡。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "清河堂关山寨温氏宗支关联",
+      "locationNote": "新洲区凤凰镇",
+      "description": "明清；谱载关山寨宗祠规制，本湾祠迹待核；与黄冈庶安乡关山寨清河堂温氏宗谱同源"
+    },
+    "lineage": {
+      "founder": "温国献（字文龙，清河堂始迁祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属旧黄冈县庶安乡关山寨温氏核心自然湾之一，行政调整后划入武汉新洲凤凰镇关圣寨村8组。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "江西饶州府余干县",
+          "dynastyOrPeriod": "明永乐初年",
+          "detail": "属旧黄冈县庶安乡关山寨温氏核心自然湾之一，行政调整后划入武汉新洲凤凰镇关圣寨村8组。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐初年",
+        "title": "温氏先祖自江西余干迁入黄州府黄冈县庶安乡关山",
+        "detail": "温氏先祖自江西余干迁入黄州府黄冈县庶安乡关山寨温家凹定居。"
+      },
+      {
+        "period": "20世纪90年代末至今",
+        "title": "武汉警备区老兵及社会力量长期定点帮扶温家凹湾",
+        "detail": "武汉警备区老兵及社会力量长期定点帮扶温家凹湾，修路引水并培育乌龙茶特色产业。"
+      },
+      {
+        "period": "当代",
+        "title": "新洲区政务公开及中国移动无线网工程确载关圣寨",
+        "detail": "新洲区政务公开及中国移动无线网工程确载关圣寨村温家凹（8组）及温姓村民。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hb-p4-wh-xz-fenghuang-wenjiaao.jpg",
+        "caption": "武汉市新洲区凤凰镇关圣寨村温家凹湾风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "凤凰镇关圣寨村温家凹湾定点帮扶与脱贫巨变报道",
+        "publisher": "中国军网/解放军报",
+        "date": "2024",
+        "summary": "凤凰镇关圣寨村温家凹湾定点帮扶与脱贫巨变报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcBmNTfHsvAH093_dnkDt5nhpyFT8fP338ny5X9wh2yovKWifSUWZCInwold5xVaCDnH5Il1cdDiVAhPf2XMpY9DHjd23lqLTXw4Norvawhl8gl4iJQOl7T_j5GfnlnNWPO62PGHyQywcOhzUwFMkulcIiBZylu08vWagRbgOWiBjyF5nGI1FEXXV6sIZDqs7CAfpDqZgHUZr2abbjLlk8QgD-6n13kOE4tA==",
+        "grade": "A"
+      },
+      {
+        "title": "武汉新洲凤凰镇温家凹湾军民共建乌龙茶乡纪实",
+        "publisher": "人民网",
+        "date": "2024",
+        "summary": "武汉新洲凤凰镇温家凹湾军民共建乌龙茶乡纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf3tq3Euj4KH7MLC_vv-0nXVj_SJFZ5EQLHxXgEwsPMtdndHDcUyeXnXSuZ2NwwIFCiiwOfmfAF3_NZNfNlD-6jH8gvAlJp4cXThaelQ07nFgZ7yKEmcXLjmqX6vW50YZQtvqzkfGg3xJiYsPVBg==",
+        "grade": "A"
+      },
+      {
+        "title": "新洲区凤凰镇关圣寨村温家凹（8组）政务公开名单",
+        "publisher": "武汉市新洲区人民政府网",
+        "date": "2024",
+        "summary": "新洲区凤凰镇关圣寨村温家凹（8组）政务公开名单",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXPubQ0X6762lICMozDJcDSmCe_wFiUFD-lLf3J5DVO0Gu9mNtFHjdsI_Yz6yWof8lq8NTg0S8NV9kXYnjSNXgT0VTiZl38hxo8HVgglZHcCvxHps9niEO5xMRnc5mGNlQ84wnh4UpX32iq-dDFGuD3V_3S1isW5zQBYC_J_ZlIV4XHPjOfGV1DhK-RgymTR_ovnOx",
+        "grade": "A"
+      },
+      {
+        "title": "新洲区关圣村温家凹无线网基站电磁环境公示",
+        "publisher": "中国移动湖北公司",
+        "date": "2024",
+        "summary": "新洲区关圣村温家凹无线网基站电磁环境公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3WJDU22LMuajQW6IUcG0-QBx0ZtuxUP1WkEw1-NK0FzwKQO64I32V7th0UQVUM7iyOX2QaKDJkxNXvokZ0JsukPvPbw-fDceTDPNaX5YG5P9fA5czWvEZLtQfxR0OlJ-WIeMwm0h4oIV6mo4ky7f7z_3TeSUc1UlB2g325BYgbFR0sXmSIA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "村湾建档与温姓实证",
+        "source": "新洲区政府网/中国移动",
+        "status": "已核原文",
+        "detail": "区政府公开文件与中国移动基站公示交叉确认凤凰镇关圣寨村温家凹（8组）及温杰祥、温辉利等温姓村民。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXPubQ0X6762lICMozDJcDSmCe_wFiUFD-lLf3J5DVO0Gu9mNtFHjdsI_Yz6yWof8lq8NTg0S8NV9kXYnjSNXgT0VTiZl38hxo8HVgglZHcCvxHps9niEO5xMRnc5mGNlQ84wnh4UpX32iq-dDFGuD3V_3S1isW5zQBYC_J_ZlIV4XHPjOfGV1DhK-RgymTR_ovnOx"
+      },
+      {
+        "item": "军民帮扶与茶村振兴",
+        "source": "中国军网/人民网",
+        "status": "已核原文",
+        "detail": "详实报道老兵定点帮扶新洲凤凰镇温家凹湾修路、改善饮水与发展乌龙茶产业历程。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcBmNTfHsvAH093_dnkDt5nhpyFT8fP338ny5X9wh2yovKWifSUWZCInwold5xVaCDnH5Il1cdDiVAhPf2XMpY9DHjd23lqLTXw4Norvawhl8gl4iJQOl7T_j5GfnlnNWPO62PGHyQywcOhzUwFMkulcIiBZylu08vWagRbgOWiBjyF5nGI1FEXXV6sIZDqs7CAfpDqZgHUZr2abbjLlk8QgD-6n13kOE4tA=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-wh-xz-fenghuang-leijiazhai",
+    "name": "武汉市新洲区凤凰镇雷家寨村（温姓聚居户）",
+    "aliases": [
+      "凤凰雷家寨温氏"
+    ],
+    "regionPath": [
+      "湖北省",
+      "武汉市",
+      "新洲区",
+      "凤凰镇",
+      "雷家寨村"
+    ],
+    "city": "武汉市",
+    "district": "新洲区",
+    "town": "凤凰镇",
+    "coordinates": {
+      "lng": 114.792,
+      "lat": 30.929,
+      "precision": "town",
+      "note": "新洲区凤凰镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "武汉市",
+      "新洲区",
+      "湖广温氏",
+      "湖北",
+      "武汉",
+      "新洲",
+      "政务公开实证"
+    ],
+    "summary": "武汉市新洲区凤凰镇雷家寨村，毗邻关圣寨村温家凹与郭家岗村温家湾，新洲区政府网公开文件实证村内有温姓常住村民户分布。",
+    "introduction": "雷家寨村位于湖北省武汉市新洲区东北部凤凰镇，与关圣寨村、郭家岗村山水相连，同处举水上游低山丘陵带。据武汉市新洲区人民政府门户网站发布的凤凰镇农村民生保障及村务公开文件记载，雷家寨村内分布有温姓村民小组或常住温姓家庭。凤凰镇系旧黄冈县庶安乡温氏向周边自然村湾扩散的核心辐射区，雷家寨村与同镇已建档的郭家岗温家湾、关圣寨温家凹及温家咀共同构成新洲东北部最密集的温姓村落微集群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "新洲区凤凰镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属新洲凤凰镇温氏密集片区多姓合居村落，与关山寨清河堂温氏地缘相邻，具体房支待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "武汉市新洲区人民政府网公开文件实证凤凰镇雷家",
+        "detail": "武汉市新洲区人民政府网公开文件实证凤凰镇雷家寨村居住温姓村民。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "新洲区凤凰镇雷家寨村温姓村民相关政务公开名录",
+        "publisher": "武汉市新洲区人民政府网",
+        "date": "2024",
+        "summary": "新洲区凤凰镇雷家寨村温姓村民相关政务公开名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe8LLSVY-FxGAvtFKjvFfWZFN2EETpRDopiZrksTQOgxMg6lzhOIagkbWyBD3-uziKlvWbIIWGEfvIsGpMHwfP-u49zJqSYcrSS2N2A7DBuJWM9RjHLFO7_rkO0thGY9KeuZBjZ4paoAsOfhXkeL1GzukMTcHlot_crIkRsu9UlYcuoZMz9eOc26wzbwCVEg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "政务实名实证",
+        "source": "新洲区人民政府网",
+        "status": "已核原文",
+        "detail": "凤凰镇村务及民生公开文件证实雷家寨村内有温姓村民常住分布。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe8LLSVY-FxGAvtFKjvFfWZFN2EETpRDopiZrksTQOgxMg6lzhOIagkbWyBD3-uziKlvWbIIWGEfvIsGpMHwfP-u49zJqSYcrSS2N2A7DBuJWM9RjHLFO7_rkO0thGY9KeuZBjZ4paoAsOfhXkeL1GzukMTcHlot_crIkRsu9UlYcuoZMz9eOc26wzbwCVEg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-wh-wh-wuhan-wenshi",
+    "name": "武汉市温氏宗族支脉（“殿大友庆贺”字辈支）",
+    "aliases": [
+      "武汉殿字辈温氏"
+    ],
+    "regionPath": [
+      "湖北省",
+      "武汉市",
+      "武汉市（具体区待核）",
+      "乡镇待考",
+      "武汉市温氏字辈支脉片区"
+    ],
+    "city": "武汉市",
+    "district": "武汉市（具体区待核）",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 114.305,
+      "lat": 30.593,
+      "precision": "town",
+      "note": "武汉市（具体区待核）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "武汉市",
+      "武汉市（具体区待核）",
+      "湖广温氏",
+      "湖北",
+      "武汉",
+      "温氏字辈",
+      "家谱线索"
+    ],
+    "summary": "中国家谱网与云家谱网共同收录的武汉市温氏独立字辈支脉，传诵二十字派语“殿大友庆贺，颖润建邦廷，忠孝传家宝，宗耀永泽昌”，有别于新洲清河堂支。",
+    "introduction": "武汉地处江汉交汇、九省通衢，历史上除新洲、黄陂源自鄂东黄冈清河堂的温氏外，江夏、汉阳与武昌城郊亦汇聚了不同迁徙源流的温氏宗支。据中国家谱网与云家谱网收录的湖北温氏字辈档案，武汉市存有一支独具特色的温氏支脉，其二十字字辈诗为“殿大友庆贺，颖润建邦廷，忠孝传家宝，宗耀永泽昌”，与黄冈、新洲清河堂“国正天心顺”字辈截然不同，反映了武汉温氏多元并存的宗族格局。该支脉具体所属城区、村湾及始迁祖信息待进一步核对宗谱原件。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武汉市（具体区待核）乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属武汉地区独立于黄冈清河堂派语的温氏宗族支脉，具体落籍村湾待核。",
+      "generationPoem": [
+        "殿大友庆贺",
+        "颖润建邦廷",
+        "忠孝传家宝",
+        "宗耀永泽昌"
+      ],
+      "generationPoemNote": "据中国家谱网与云家谱网收录武汉市温氏字辈原文"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "中国家谱网及云家谱网收录武汉市温氏二十字派语",
+        "detail": "中国家谱网及云家谱网收录武汉市温氏二十字派语档案。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北武汉市温氏字辈汇总记录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北武汉市温氏字辈汇总记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      },
+      {
+        "title": "武汉地区温氏宗族派语资料",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "武汉地区温氏宗族派语资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTMcK-ypECbKrLmzvXSvn-tlGGdtI1sBmIy_wK8y9se37LcVm36g6rEYjMvPtvJmryNF5h3s1pgDjLVvy2aRjcMhSmYn0pWy6iIwcNOYNZeoyVXsVzLOHfk5OLqsh2bXjKPR0LDaCxUNS74UIQ3_k=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "字辈目录实证",
+        "source": "中国家谱网/云家谱网",
+        "status": "已核原文",
+        "detail": "双谱库核实武汉温氏字辈“殿大友庆贺，颖润建邦廷，忠孝传家宝，宗耀永泽昌”，具体区村待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

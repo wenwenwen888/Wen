@@ -441,5 +441,108 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.7 配图）"
       }
     ]
+  },
+  {
+    "id": "qh-p4-hd-hz-wenjiawan",
+    "name": "海东市互助土族自治县丹麻镇泽林村温家湾",
+    "aliases": [
+      "温家湾",
+      "泽林温家湾",
+      "互助温家湾"
+    ],
+    "regionPath": [
+      "青海省",
+      "海东市",
+      "互助土族自治县",
+      "丹麻镇",
+      "温家湾"
+    ],
+    "city": "海东市",
+    "district": "互助土族自治县",
+    "town": "丹麻镇",
+    "coordinates": {
+      "lng": 102.127564,
+      "lat": 36.85989,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然村精确坐标（互助县丹麻镇泽林村温家湾）"
+    },
+    "clusterGroup": "青宁新藏温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "青海省",
+      "海东市",
+      "互助土族自治县",
+      "河湟温氏",
+      "P4重点村档"
+    ],
+    "summary": "位于青海省海东市互助土族自治县丹麻镇北麓泽林村山谷，距既有丹麻镇温家村约十一公里，是青海河湟谷地又一实存温姓自然村。",
+    "introduction": "温家湾位于青海省海东市互助土族自治县丹麻镇北部泽林村（国家统计局泽林村委会代码630223101214）境内，毗邻贺家庄、泽林滩与松隆沟，地处祁连山南麓达坂山前缘浅山脑山过渡带，南距已建档的丹麻镇温家村（含温家庄、温家新村）约十一公里。青海互助县丹麻与哈拉直沟片区为河湟谷地温姓最集中的传统聚居区，明代西宁卫屯田以来汉、土多民族比邻农耕。本村由 OpenStreetMap 精确标绘（node/9287281024），与丹麻温家村南北呼应，具体分迁支脉待对照地方谱牒复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "互助土族自治县丹麻镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家湾”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属青海省海东市互助土族自治县丹麻镇管辖范围",
+        "detail": "属青海省海东市互助土族自治县丹麻镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qingzang-xin.jpg",
+        "caption": "西北河湟绿洲乡村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "丹麻镇政区概况（青海省海东市互助土族自治县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "丹麻镇政区概况（青海省海东市互助土族自治县）",
+        "url": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E9%BA%BB%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：互助土族自治县温家湾",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：互助土族自治县温家湾",
+        "url": "https://www.openstreetmap.org/node/9287281024",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家湾”，位于青海省海东市互助土族自治县丹麻镇一带，经纬度 (102.127564, 36.85989)。",
+        "url": "https://www.openstreetmap.org/node/9287281024"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -119,5 +119,208 @@
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.3 配图）"
       }
     ]
+  },
+  {
+    "id": "zj-p4-hz-ca-wenjiacun",
+    "name": "杭州市淳安县温家村（气象水文监测站对应自然村线索）",
+    "aliases": [
+      "淳安温家村",
+      "联坊温氏淳安线索"
+    ],
+    "regionPath": [
+      "浙江省",
+      "杭州市",
+      "淳安县",
+      "千岛湖镇",
+      "温家村（监测站地名）"
+    ],
+    "city": "杭州市",
+    "district": "淳安县",
+    "town": "千岛湖镇",
+    "coordinates": {
+      "lng": 119.042,
+      "lat": 29.605,
+      "precision": "town",
+      "note": "淳安县千岛湖镇参考坐标"
+    },
+    "clusterGroup": "浙西浙北吴越温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "杭州市",
+      "淳安县",
+      "浙江温氏",
+      "杭州淳安",
+      "温家村",
+      "自然村线索",
+      "P4扫村档案"
+    ],
+    "summary": "浙江省气象水文通报实载“淳安县温家村站点”，且中国家谱数据库收录涉及浙江淳安之《联坊温氏坦祠十四修族谱》线索。",
+    "introduction": "淳安县地处浙江省杭州市西南部千岛湖库区（古严州府淳安、遂安两县合并而来），除界首乡原遂安一都温家坞旧址外，在浙江省近年官方降雨与水文气象通报中，亦明确出现名为“淳安县温家村”的基层监测站点名称；同时中国家谱数据库收录的《联坊温氏坦祠十四修族谱》居地索引中亦列出“浙江淳安”。因新安江水库蓄水移民及多次并村调整，“温家村”现非独立建制行政村，其所属具体乡镇与自然村归属待结合淳安水文站址及地方志核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "淳安县千岛湖镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "淳安县气象水文站实名“温家村”及家谱数据库所见淳安温氏线索，待核具体乡镇归属。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "浙江省气象水文降水通报实载“淳安县温家村站点",
+        "detail": "浙江省气象水文降水通报实载“淳安县温家村站点”；家谱数据库录涉淳安温氏条目。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "浙江降雨监测与淳安县温家村站点报道",
+        "publisher": "凤凰网",
+        "date": "2023",
+        "summary": "浙江降雨监测与淳安县温家村站点报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaZTcNCz53ZLPejSjpqfW5tUB7akAOHk2Z4WReDItNzrItlGQbzDdBOxi4xw7-1wTzoBWhLy5sdTD2sR8qCxevZ66qFYmpW3e3rFvE4vgB_0tkXiHI3IY=",
+        "grade": "B"
+      },
+      {
+        "title": "《联坊温氏坦祠十四修族谱》（居地涉浙江淳安目录）",
+        "publisher": "中国家谱数据库",
+        "date": "2024",
+        "summary": "《联坊温氏坦祠十四修族谱》（居地涉浙江淳安目录）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOjSgdkkqAIBbST7IGpc_n6xPotrm30rz-RIGAAB4yNNGYVehx1lJjUW1LVN1O-SqBO76Nzweacso9j7NTvhXbRhqmQgkB3LefG6zSjh0Xm9wnFQxCG8VQNRxohLmn3Bw=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "实存站名",
+        "source": "凤凰网浙江气象通报",
+        "status": "已核原文",
+        "detail": "浙江降水通报明确列出“淳安县温家村站点”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaZTcNCz53ZLPejSjpqfW5tUB7akAOHk2Z4WReDItNzrItlGQbzDdBOxi4xw7-1wTzoBWhLy5sdTD2sR8qCxevZ66qFYmpW3e3rFvE4vgB_0tkXiHI3IY="
+      },
+      {
+        "item": "家谱目录",
+        "source": "中国家谱数据库",
+        "status": "已核目录",
+        "detail": "《联坊温氏坦祠十四修族谱》居地著录涉及浙江淳安。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOjSgdkkqAIBbST7IGpc_n6xPotrm30rz-RIGAAB4yNNGYVehx1lJjUW1LVN1O-SqBO76Nzweacso9j7NTvhXbRhqmQgkB3LefG6zSjh0Xm9wnFQxCG8VQNRxohLmn3Bw="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "zj-p4-hz-sc-hangzhoufu",
+    "name": "杭州市上城区古钱塘—仁和片区（唐杭州刺史温氏渊源线索）",
+    "aliases": [
+      "古钱塘温氏",
+      "古杭州府温氏"
+    ],
+    "regionPath": [
+      "浙江省",
+      "杭州市",
+      "上城区",
+      "清波街道",
+      "古杭州府城片区"
+    ],
+    "city": "杭州市",
+    "district": "上城区",
+    "town": "清波街道",
+    "coordinates": {
+      "lng": 120.168,
+      "lat": 30.242,
+      "precision": "town",
+      "note": "上城区清波街道参考坐标"
+    },
+    "clusterGroup": "浙西浙北吴越温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "浙江省",
+      "杭州市",
+      "上城区",
+      "浙江温氏",
+      "杭州上城",
+      "元和姓纂",
+      "早期历史线索",
+      "P4扫村档案"
+    ],
+    "summary": "唐《元和姓纂》卷九载有温氏任杭州刺史史实，加之晋代温峤南渡江南典籍线索，构成古杭州府最早的温氏历史记录。",
+    "introduction": "杭州古称钱塘、临安，明清置钱塘、仁和两县同城而治。据识典古籍所收唐代谱牒名著《元和姓纂》卷九记载，唐代即有温氏人物出任杭州刺史；另据南渡姓氏史料及明清杭嘉湖地方志零星记载，晋代名臣温峤辅佐东晋渡江后，部分宗支留寓钱塘、临安一带，明清城厢亦有温姓流寓与封赠记录。因杭州主城未见成片单一温姓宗族村落，本条作为省会古府城早期姓氏渊源线索收录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "上城区清波街道"
+    },
+    "lineage": {
+      "founder": "待核（唐杭州刺史温氏等历史人物线索）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "古杭州府城（钱塘、仁和）见于《元和姓纂》等唐宋古籍的温氏早期官宦与流寓线索。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "中原太原 / 安定温氏",
+          "dynastyOrPeriod": "唐代以前",
+          "detail": "古杭州府城（钱塘、仁和）见于《元和姓纂》等唐宋古籍的温氏早期官宦与流寓线索。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "唐代",
+        "title": "《元和姓纂》卷九著录温氏任杭州刺史",
+        "detail": "《元和姓纂》卷九著录温氏任杭州刺史。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-zj-jiangnan.jpg",
+        "caption": "江南水乡粉墙黛瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "元和姓纂·卷九（温氏杭州刺史记载）",
+        "publisher": "识典古籍",
+        "date": "2024",
+        "summary": "元和姓纂·卷九（温氏杭州刺史记载）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6cW6pdJfaHuXkp_knaHDMTI81FxHV_FuWBoQd3GLbBfAr5voYAkhAB3BuXID-vX1Bhgd9gvI71_zv9mzaVlkhL4gbLMHx7k7xCEPsWcAWPoVg7pD4vY00dygZrHtC59kZCXtts-aoxYnqTE7nqPUDYpOQANrLtX4GfbSCcUp",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
+    "findings": [
+      {
+        "item": "唐代谱牒",
+        "source": "《元和姓纂》卷九",
+        "status": "已核原文",
+        "detail": "古籍确载温氏于唐代曾任杭州刺史，为古杭州府最早温氏文献记录之一。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6cW6pdJfaHuXkp_knaHDMTI81FxHV_FuWBoQd3GLbBfAr5voYAkhAB3BuXID-vX1Bhgd9gvI71_zv9mzaVlkhL4gbLMHx7k7xCEPsWcAWPoVg7pD4vY00dygZrHtC59kZCXtts-aoxYnqTE7nqPUDYpOQANrLtX4GfbSCcUp"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

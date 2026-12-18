@@ -478,5 +478,103 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p4-cz-rc-yanshou-wenping",
+    "name": "郴州市汝城县延寿瑶族乡温坪村",
+    "aliases": [
+      "延寿温坪村"
+    ],
+    "regionPath": [
+      "湖南省",
+      "郴州市",
+      "汝城县",
+      "延寿瑶族乡",
+      "温坪村"
+    ],
+    "city": "郴州市",
+    "district": "汝城县",
+    "town": "延寿瑶族乡",
+    "coordinates": {
+      "lng": 113.525,
+      "lat": 25.492,
+      "precision": "town",
+      "note": "汝城县延寿瑶族乡参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "郴州市",
+      "汝城县",
+      "湖广温氏",
+      "湖南",
+      "郴州",
+      "汝城",
+      "行政村"
+    ],
+    "summary": "郴州市汝城县延寿瑶族乡下辖行政村“温坪村”，地处湘粤赣交界南岭山脉北麓瑶汉交融山区，维基百科及红网均有收录。",
+    "introduction": "温坪村位于湖南省最南端郴州市汝城县延寿瑶族乡，地处罗霄山脉南端与南岭交汇的高山坪坝地带，毗邻广东仁化与韶关客属走廊。在维基百科延寿瑶族乡行政区划名录及红网湘南乡村报道中，温坪村作为当地正式行政村名被清晰记录（后期在村级整合中曾涉及与周边官亨、中坪等村调整）。湘南山区向称山间平地为“坪”，延寿一带历史上汉瑶杂居、客赣文化交汇，温坪村的地名命名留存了早期温姓族人或山坪开垦的历史足迹，具体温姓支系及迁入年代仍待实地核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "汝城县延寿瑶族乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属湘南汝城延寿山区冠温字行政村，毗邻粤北客属走廊，具体开基姓氏世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "设郴州市汝城县延寿瑶族乡温坪村，后参与基层村",
+        "detail": "设郴州市汝城县延寿瑶族乡温坪村，后参与基层村级区划优化调整。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖南省汝城县延寿瑶族乡行政区划（含温坪村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖南省汝城县延寿瑶族乡行政区划（含温坪村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqT_OJbM4z9P9AthZLw3CS7_sFoTeE_0YtgS_0Gt-a4AwOK-uThlUKVVkO8FEtqeY0axyxOkamkK2Xi0461CmgbzntnoH62I5cTh85v5MdjOFwvLz6I6ONy17r8aM1gbOmxLTihIhGFTdolsFeyLUzQo1PRnDm3V0vKxZwEdYY7N8Q",
+        "grade": "A"
+      },
+      {
+        "title": "汝城县延寿瑶族乡温坪村相关乡村报道",
+        "publisher": "红网",
+        "date": "2024",
+        "summary": "汝城县延寿瑶族乡温坪村相关乡村报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ojIHQG8OlF-mR49AberG9O7OvK4A8KJz8ZWql5P9PNHXfTQ6VCMidsvkeOA7TljsMVfd1LPyo7U4ceZFgUe4mtXf1OlvjkVSTBF75WNfJfx5yLz3SjZyOXHunyHH7veoYAwOObA_A3k=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "行政村建档",
+        "source": "维基百科/红网",
+        "status": "已核原文",
+        "detail": "确认湖南省郴州市汝城县延寿瑶族乡设有行政村温坪村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqT_OJbM4z9P9AthZLw3CS7_sFoTeE_0YtgS_0Gt-a4AwOK-uThlUKVVkO8FEtqeY0axyxOkamkK2Xi0461CmgbzntnoH62I5cTh85v5MdjOFwvLz6I6ONy17r8aM1gbOmxLTihIhGFTdolsFeyLUzQo1PRnDm3V0vKxZwEdYY7N8Q"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

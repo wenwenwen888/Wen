@@ -17,10 +17,10 @@
     "district": "松江区",
     "town": "岳阳街道",
     "coordinates": {
-      "lng": 121.227,
-      "lat": 31.005,
-      "precision": "county",
-      "note": "上海市松江区老城（古华亭县城，今岳阳街道一带）区域示意坐标，非单一遗迹点位。"
+      "lng": 121.215,
+      "lat": 31.00983,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（岳阳街道 · ID 7844545）"
     },
     "clusterGroup": "沪上松江历史温氏",
     "dialectGroup": "待考",
@@ -103,7 +103,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sh-xh-shangtu",
@@ -1918,5 +1918,340 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sh-p4-sh-js-wenhecun",
+    "name": "上海市金山区朱泾镇温河村（温河泾温氏聚居史迹）",
+    "aliases": [
+      "温河村",
+      "温河泾",
+      "新温河泾",
+      "温河乡"
+    ],
+    "regionPath": [
+      "上海市",
+      "上海市",
+      "金山区",
+      "朱泾镇",
+      "温河村"
+    ],
+    "city": "上海市",
+    "district": "金山区",
+    "town": "朱泾镇",
+    "coordinates": {
+      "lng": 121.21262,
+      "lat": 30.91405,
+      "precision": "exact",
+      "note": "中华人民共和国民政部国家地名信息库金山区温河村精确坐标"
+    },
+    "clusterGroup": "上海江南温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "上海市",
+      "金山区",
+      "朱泾镇",
+      "江南水乡",
+      "国家地名库",
+      "P4重点村档"
+    ],
+    "summary": "上海市金山区朱泾镇北部温河村，因境内古河道温河泾得名；国家民政部地名信息库确载温河泾“以姓氏得名，或因沿岸温氏聚居，故名”，实现金山区温氏建档破零。",
+    "introduction": "温河村地处上海市金山区朱泾镇北部，南起池泾、北至大泖港，水网纵横，属典型江南水乡农耕聚落。据中华人民共和国民政部“中国·国家地名信息库”权威著录，贯穿村境的温河泾（又名新温河泾，1978年取直疏浚）来历明确载为“以姓氏得名”，含义为“或因沿岸温氏聚居，故名，系沿用原有名称”；温河村即因辖区内有温河泾而得名。解放初此地曾设泖港区温河乡，历经光华社、温河大队及2004、2006年行政村撤并，至今沿用“温河村”之名，为上海远郊罕见具官方地名确证的温姓聚居古地名。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "金山区朱泾镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "上海金山朱泾镇温河泾沿岸温氏历史聚居地名实证，具体支脉待查金山地方志及族谱补核。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "解放初期",
+        "title": "设泖港区温河乡，沿用温河泾古地名",
+        "detail": "设泖港区温河乡，沿用温河泾古地名。"
+      },
+      {
+        "period": "1978年",
+        "title": "温河泾因河身弯曲自横泾向南取直新开，续称新温",
+        "detail": "温河泾因河身弯曲自横泾向南取直新开，续称新温河泾。"
+      },
+      {
+        "period": "2006年",
+        "title": "撤销原光华村与温河村，合并成立新的朱泾镇温河",
+        "detail": "撤销原光华村与温河村，合并成立新的朱泾镇温河村至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sh-p4-sh-js-wenhecun.jpg",
+        "caption": "上海市金山区朱泾镇温河村（温河泾温氏聚居史迹）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：上海市金山区朱泾镇温河村与温河泾标准地名词条",
+        "publisher": "中华人民共和国民政部",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：上海市金山区朱泾镇温河村与温河泾标准地名词条",
+        "url": "https://dmfw.mca.gov.cn/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "标准地名与温氏聚居释义",
+        "source": "民政部国家地名信息库",
+        "status": "已核原文",
+        "detail": "国家地名信息库（地名代码31011610112100000019等）明载温河泾“以姓氏得名，或因沿岸温氏聚居，故名”，温河村由此得名。",
+        "url": "https://dmfw.mca.gov.cn/"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sh-p4-sh-qp-qingxishuyuan",
+    "name": "上海市青浦区盈浦街道青溪书院旧址（清嘉庆知县温恭倡建史迹）",
+    "aliases": [
+      "青溪书院旧址",
+      "青溪园知道书院",
+      "温恭青浦史迹"
+    ],
+    "regionPath": [
+      "上海市",
+      "上海市",
+      "青浦区",
+      "盈浦街道",
+      "青溪书院旧址"
+    ],
+    "city": "上海市",
+    "district": "青浦区",
+    "town": "盈浦街道",
+    "coordinates": {
+      "lng": 121.1195,
+      "lat": 31.1488,
+      "precision": "exact",
+      "note": "上海市青浦区盈浦街道青溪园万寿塔侧青溪书院原址坐标"
+    },
+    "clusterGroup": "上海江南温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "上海市",
+      "青浦区",
+      "盈浦街道",
+      "书院史迹",
+      "清代名宦",
+      "P4扫盲档案"
+    ],
+    "summary": "位于上海市青浦区南门外万寿塔侧，清嘉庆五年（1800）由福建永定举人、青浦知县温恭与松江知府赵宜喜等倡捐创建，礼聘大儒王昶主讲，实现青浦区温氏史迹破零。",
+    "introduction": "青溪书院旧址坐落于上海市青浦区盈浦街道南门外万寿塔院右侧（今青浦环城水系公园青溪园内）。据清代地方志与史料记载，温恭系福建汀州府永定县举人，清嘉庆五年（1800年）署理并出任江苏松江府青浦县知县（任至嘉庆九年即1804年）。到任伊始，温恭与松江知府赵宜喜、前任知县卢焌共同倡捐创建青溪书院，并延请清代著名金石学者、青浦大儒王昶主持讲席，每月课士，极大振兴了清代中叶青浦文风。近年青浦于原址复建书院建筑并辟为“知道书院”，保留了闽西永定温氏官员治沪兴学的重要历史地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "青溪书院旧址（现复建知道书院）",
+      "locationNote": "青浦区盈浦街道",
+      "description": "清嘉庆五年（1800）始建；原址复建开放；属温氏先贤宦游兴学遗迹，非温氏宗祠。"
+    },
+    "lineage": {
+      "founder": "温恭（福建永定举人，清嘉庆青浦知县）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代福建永定温氏举人温恭任青浦知县期间兴学留存的江南文化史迹。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省汀州府永定县",
+          "dynastyOrPeriod": "清嘉庆五年（1800）宦游建院",
+          "detail": "清代福建永定温氏举人温恭任青浦知县期间兴学留存的江南文化史迹。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清嘉庆五年（1800）",
+        "title": "福建永定举人温恭接任青浦知县，倡捐创建青溪书",
+        "detail": "福建永定举人温恭接任青浦知县，倡捐创建青溪书院于南门外万寿塔院右侧，延聘王昶主讲。"
+      },
+      {
+        "period": "清嘉庆九年（1804）",
+        "title": "温恭卸任青浦知县",
+        "detail": "温恭卸任青浦知县。"
+      },
+      {
+        "period": "当代",
+        "title": "青浦环城水系公园于青溪书院原址复建“知道书院",
+        "detail": "青浦环城水系公园于青溪书院原址复建“知道书院”作为公益文化空间。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-shanghai.jpg",
+        "caption": "上海江南水乡古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温恭 — 中文维基百科（清嘉庆青浦知县）",
+        "publisher": "中文维基百科",
+        "date": "2026",
+        "summary": "温恭 — 中文维基百科（清嘉庆青浦知县）",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%81%AD",
+        "grade": "B"
+      },
+      {
+        "title": "卢焌 — 中文维基百科（载嘉庆五年温恭倡建青溪书院）",
+        "publisher": "中文维基百科",
+        "date": "2026",
+        "summary": "卢焌 — 中文维基百科（载嘉庆五年温恭倡建青溪书院）",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%A2%E7%84%8C",
+        "grade": "B"
+      },
+      {
+        "title": "青浦青溪书院与知道书院历史沿革报道",
+        "publisher": "上观新闻",
+        "date": "2024",
+        "summary": "青浦青溪书院与知道书院历史沿革报道",
+        "url": "https://www.shobserver.cn/wx/detail.do?id=858602",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "清代知县温恭倡建青溪书院",
+        "source": "中文维基百科《温恭》《卢焌》及上观新闻",
+        "status": "已核原文",
+        "detail": "确认福建永定举人温恭于嘉庆五年（1800）任青浦知县并倡建青溪书院，原址位于今青浦青溪园万寿塔侧。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%81%AD"
+      },
+      {
+        "item": "当代原址复建核实",
+        "source": "上观新闻",
+        "status": "已核原文",
+        "detail": "载青溪书院始建于清嘉庆五年（1800），今在青浦环城水系原址复建为知道书院。",
+        "url": "https://www.shobserver.cn/wx/detail.do?id=858602"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sh-p4-sh-hp-shxianshu",
+    "name": "上海市黄浦区老城厢原上海县署旧址（清道光知县温纶湛史迹）",
+    "aliases": [
+      "上海县署旧址",
+      "温纶湛上海县任官史迹"
+    ],
+    "regionPath": [
+      "上海市",
+      "上海市",
+      "黄浦区",
+      "豫园街道/老西门街道",
+      "老城厢县署旧址"
+    ],
+    "city": "上海市",
+    "district": "黄浦区",
+    "town": "豫园街道/老西门街道",
+    "coordinates": {
+      "lng": 121.4882,
+      "lat": 31.2248,
+      "precision": "town",
+      "note": "上海市黄浦区老城厢原上海县署（光启路一带）参考坐标"
+    },
+    "clusterGroup": "上海江南温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "上海市",
+      "黄浦区",
+      "老城厢",
+      "上海县",
+      "清代官宦",
+      "P4扫盲档案"
+    ],
+    "summary": "清道光十一年至十二年（1831—1832），贵州桐梓籍温纶湛出任江苏松江府上海县知县，为清代中期温氏官员主政上海老城厢县治之确凿职官史迹。",
+    "introduction": "老城厢原上海县署旧址位于今上海市黄浦区豫园与光启路一带，为元明清三代上海县行政中枢。据清代《上海县志》职官表及史料记载，温纶湛系贵州桐梓人，于清道光十一年（1831年）接替沈炳垣出任江苏松江府上海县知县，在任至道光十二年（1832年）卸任，后由魏文瀛接任。该记录系上海开埠前十余年间温氏官员出掌上海县治的明确官书实证，补充了清代温氏宦游沪上的历史维度。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "黄浦区豫园街道/老西门街道"
+    },
+    "lineage": {
+      "founder": "温纶湛（贵州桐梓人，清道光上海县知县）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代贵州桐梓籍温氏官员温纶湛道光年间出掌上海县之职官史迹。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "贵州省桐梓县",
+          "dynastyOrPeriod": "清道光十一年（1831）任上海县知县",
+          "detail": "清代贵州桐梓籍温氏官员温纶湛道光年间出掌上海县之职官史迹。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清道光十一年（1831）",
+        "title": "贵州桐梓人温纶湛接任江苏松江府上海县知县",
+        "detail": "贵州桐梓人温纶湛接任江苏松江府上海县知县。"
+      },
+      {
+        "period": "清道光十二年（1832）",
+        "title": "温纶湛卸任上海县知县",
+        "detail": "温纶湛卸任上海县知县。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-shanghai.jpg",
+        "caption": "上海江南水乡古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温纶湛 — 中文维基百科（清道光上海县知县）",
+        "publisher": "中文维基百科",
+        "date": "2026",
+        "summary": "温纶湛 — 中文维基百科（清道光上海县知县）",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E7%BA%B6%E6%B9%9B",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "清代上海县职官核实",
+        "source": "中文维基百科《温纶湛》",
+        "status": "已核原文",
+        "detail": "明载贵州桐梓人温纶湛于道光十一年至十二年（1831—1832）担任上海县知县。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E7%BA%B6%E6%B9%9B"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

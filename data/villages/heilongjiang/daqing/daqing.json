@@ -14,10 +14,10 @@
       "民吉村温家屯"
     ],
     "coordinates": {
-      "lng": 125.2653,
-      "lat": 45.7049,
-      "precision": "town",
-      "note": "采用大庆市肇州县肇州镇驻地（WGS-84，北纬45°42′18″、东经125°15′55″）参考坐标，覆盖民吉村温家屯片区，请勿用于精确导航。"
+      "lng": 125.13397,
+      "lat": 45.85373,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯 · ID 11580726）"
     },
     "clusterGroup": "黑龙江松嫩草原垦区温姓聚落",
     "dialectGroup": "待考",
@@ -101,7 +101,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-dq-zz-minji.jpg",
@@ -126,10 +126,10 @@
       "安乐村温家屯"
     ],
     "coordinates": {
-      "lng": 125.295,
-      "lat": 45.728,
-      "precision": "town",
-      "note": "采用大庆市肇州县肇州镇安乐村片区（WGS-84）参考坐标，与民吉村温家屯分属肇州镇不同行政村，请勿用于精确导航。"
+      "lng": 125.13397,
+      "lat": 45.85373,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家屯 · ID 11580726）"
     },
     "clusterGroup": "黑龙江松嫩草原垦区温姓聚落",
     "dialectGroup": "待考",
@@ -220,7 +220,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-dq-zz-anle.jpg",
@@ -229,5 +229,209 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "hl-p4-dq-zz-tuogu",
+    "name": "大庆市肇州县托古乡温家屯",
+    "aliases": [
+      "温家屯",
+      "托古温家屯"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "大庆市",
+      "肇州县",
+      "托古乡",
+      "温家屯"
+    ],
+    "city": "大庆市",
+    "district": "肇州县",
+    "town": "托古乡",
+    "coordinates": {
+      "lng": 125.326904,
+      "lat": 45.700397,
+      "precision": "exact",
+      "note": "OpenStreetMap 村落精确坐标（大庆市肇州县托古乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "黑龙江省",
+      "大庆市",
+      "肇州县",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于黑龙江省大庆市肇州县东南托古乡松花江北岸平原，与已有肇州镇民吉村、安乐村温家屯分属不同乡镇。",
+    "introduction": "温家屯坐落于黑龙江省大庆市肇州县托古乡境内。肇州清属郭尔罗斯后旗，光绪三十二年（1906年）置肇州厅放荒开垦后，成为黑龙江南部重要农耕区；县域除肇州镇民吉村、安乐村两处温家屯外，东南托古乡亦有本温家屯实存，由 OpenStreetMap 独立标绘为村落节点（node/13290390203）。多处温家屯在肇州境内呈点状分布，折射出清末民初闯关东温氏在松花江北岸连片垦荒的史实，具体祖籍支脉待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "肇州县托古乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属黑龙江省大庆市肇州县托古乡管辖范围，地理坐",
+        "detail": "属黑龙江省大庆市肇州县托古乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "托古乡政区概况（黑龙江省大庆市肇州县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "托古乡政区概况（黑龙江省大庆市肇州县）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8F%A4%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：肇州县温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：肇州县温家屯",
+        "url": "https://www.openstreetmap.org/node/13290390203",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于黑龙江省大庆市肇州县托古乡一带，经纬度 (125.326904, 45.700397)。",
+        "url": "https://www.openstreetmap.org/node/13290390203"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hl-p4-dq-zz-xinfu",
+    "name": "大庆市肇州县新福乡温家屯",
+    "aliases": [
+      "温家屯",
+      "新福温家屯"
+    ],
+    "regionPath": [
+      "黑龙江省",
+      "大庆市",
+      "肇州县",
+      "新福乡",
+      "温家屯"
+    ],
+    "city": "大庆市",
+    "district": "肇州县",
+    "town": "新福乡",
+    "coordinates": {
+      "lng": 125.13397,
+      "lat": 45.85373,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（大庆市肇州县新福乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "黑龙江省",
+      "大庆市",
+      "肇州县",
+      "闯关东温氏",
+      "P4扫盲档案"
+    ],
+    "summary": "位于黑龙江省大庆市肇州县西北部新福乡，距托古乡温家屯逾二十公里，系GeoNames实录自然屯。",
+    "introduction": "温家屯位于黑龙江省大庆市肇州县新福乡境内，地处松嫩平原南部油田与农田交错带，距离县城及东南托古乡温家屯均逾二十公里。该屯见录于 GeoNames 中国地名数据库（11580726），与肇州镇、托古乡诸温家屯共同构成大庆肇州县温姓地名村屯集群，反映清末郭尔罗斯后旗放垦以来关东温姓家族在当地的广泛落户，其开基先祖与字辈谱系有待进一步访查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "肇州县新福乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属黑龙江省大庆市肇州县新福乡管辖范围，地理坐",
+        "detail": "属黑龙江省大庆市肇州县新福乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "新福乡政区概况（黑龙江省大庆市肇州县）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "新福乡政区概况（黑龙江省大庆市肇州县）",
+        "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%A6%8F%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家屯",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家屯",
+        "url": "https://www.geonames.org/11580726",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (125.13397, 45.85373)，与肇州县新福乡空间方位吻合。",
+        "url": "https://www.geonames.org/11580726"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

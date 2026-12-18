@@ -219,10 +219,10 @@
       "温家村"
     ],
     "coordinates": {
-      "lng": 122.412,
-      "lat": 39.558,
-      "precision": "town",
-      "note": "采用大连市普兰店区东部城子坦街道碧流河口片区（邮编116224，WGS-84）参考坐标"
+      "lng": 122.538,
+      "lat": 39.4786,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 11481283）"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
@@ -318,7 +318,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-dl-pld-cztwjc.jpg",
@@ -455,10 +455,10 @@
       "温家沟"
     ],
     "coordinates": {
-      "lng": 121.825,
-      "lat": 39.118,
-      "precision": "town",
-      "note": "采用大连市金州区（金普新区）向应街道小黑山北麓片区（WGS-84）参考坐标，覆盖温家沟地片"
+      "lng": 121.919,
+      "lat": 39.3176,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家沟 · ID 11480356）"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
@@ -549,7 +549,7 @@
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-dl-jz-wjg.jpg",
@@ -558,5 +558,437 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
       }
     ]
+  },
+  {
+    "id": "ln-p4-dl-zh-wenloucun",
+    "name": "大连市庄河市鞍子山乡温楼村",
+    "aliases": [
+      "温楼村",
+      "庄河温楼村"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "大连市",
+      "庄河市",
+      "鞍子山乡",
+      "温楼村"
+    ],
+    "city": "大连市",
+    "district": "庄河市",
+    "town": "鞍子山乡",
+    "coordinates": {
+      "lng": 123.313396,
+      "lat": 39.882632,
+      "precision": "exact",
+      "note": "OpenStreetMap 与 GeoNames 双库互证精确坐标（庄河市鞍子山乡温楼村）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "大连市",
+      "庄河市",
+      "胶辽闯关东",
+      "建制行政村",
+      "三库互证",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省大连市庄河市东部鞍子山乡，系国家统计局正式建制行政村（编码210283204205），获NBS、OSM与GeoNames三库互证。",
+    "introduction": "温楼村隶属辽宁省大连市庄河市鞍子山乡，国家统计局12位区划代码为210283204205，并在 OpenStreetMap（node/4803096307）与 GeoNames（11827397）中均有精确坐标标绘。庄河地处辽东半岛东南部黄海北岸，清代以来大量山东登莱胶东移民渡海登岸定居，方言属胶辽官话。温楼村为庄河市域内少有的冠“温”字正式建制行政村，与西侧桂云花满族乡温家沟屯遥相呼应，具体立村始祖及是否建有老楼宅院待进一步核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "庄河市鞍子山乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温楼村”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省大连市庄河市鞍子山乡管辖范围，地理坐",
+        "detail": "属辽宁省大连市庄河市鞍子山乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "鞍子山乡行政区划与下辖建制村名录（国家统计局区划代码 210283204205）",
+        "publisher": "维基百科（援引国家统计局统计用区划代码）",
+        "date": "2023",
+        "summary": "鞍子山乡行政区划与下辖建制村名录（国家统计局区划代码 210283204205）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E5%AD%90%E5%B1%B1%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：庄河市温楼村",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：庄河市温楼村",
+        "url": "https://www.openstreetmap.org/node/4803096307",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温楼村",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温楼村",
+        "url": "https://www.geonames.org/11827397",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国家统计局建制村编码建档",
+        "source": "国家统计局统计用区划代码及《鞍子山乡》条目",
+        "status": "已核原文",
+        "detail": "核定辽宁省大连市庄河市鞍子山乡下辖正式建制村“温楼村”，国家统计局12位区划代码为 210283204205。",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9E%8D%E5%AD%90%E5%B1%B1%E4%B9%A1"
+      },
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温楼村”，位于辽宁省大连市庄河市鞍子山乡一带，经纬度 (123.313396, 39.882632)。",
+        "url": "https://www.openstreetmap.org/node/4803096307"
+      },
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温楼村”，坐标 (123.313396, 39.882632)，与庄河市鞍子山乡空间方位吻合。",
+        "url": "https://www.geonames.org/11827397"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-dl-zh-wenjiatun",
+    "name": "大连市庄河市塔岭镇温家屯",
+    "aliases": [
+      "温家屯",
+      "庄河温家屯"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "大连市",
+      "庄河市",
+      "塔岭镇",
+      "温家屯"
+    ],
+    "city": "大连市",
+    "district": "庄河市",
+    "town": "塔岭镇",
+    "coordinates": {
+      "lng": 123.243947,
+      "lat": 39.842216,
+      "precision": "exact",
+      "note": "OpenStreetMap 自然屯精确坐标（庄河市塔岭镇）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "大连市",
+      "庄河市",
+      "胶辽闯关东",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省大连市庄河市东部塔岭镇，邻近鹤大高速与鞍子山乡温楼村，系辽东半岛黄海北岸自然村屯。",
+    "introduction": "温家屯位于辽宁省大连市庄河市塔岭镇垈坑一带，西南临黄海海岸平原，东北距鞍子山乡温楼村约七公里，而距庄河北部既有建档的桂云花满族乡横道河村温家沟屯逾三十公里。该屯由 OpenStreetMap 独立标绘（node/9250475210），与相邻温楼村共同构成庄河东部温姓聚落群，反映胶东登莱移民渡海入垦辽南的历史足迹，具体支派与迁入时代待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "庄河市塔岭镇",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家屯”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省大连市庄河市塔岭镇管辖范围，地理坐标",
+        "detail": "属辽宁省大连市庄河市塔岭镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "塔岭镇政区概况（辽宁省大连市庄河市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "塔岭镇政区概况（辽宁省大连市庄河市）",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%B2%AD%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地名要素记录：庄河市温家屯",
+        "publisher": "OpenStreetMap",
+        "date": "2025",
+        "summary": "OpenStreetMap 地名要素记录：庄河市温家屯",
+        "url": "https://www.openstreetmap.org/node/9250475210",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "村落地理坐标与实体标绘",
+        "source": "OpenStreetMap 开源地理数据库",
+        "status": "已核原文",
+        "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于辽宁省大连市庄河市塔岭镇一带，经纬度 (123.243947, 39.842216)。",
+        "url": "https://www.openstreetmap.org/node/9250475210"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-dl-wfd-wenjiagou",
+    "name": "大连市瓦房店市驼山乡温家沟",
+    "aliases": [
+      "温家沟",
+      "瓦房店温家沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "大连市",
+      "瓦房店市",
+      "驼山乡",
+      "温家沟"
+    ],
+    "city": "大连市",
+    "district": "瓦房店市",
+    "town": "驼山乡",
+    "coordinates": {
+      "lng": 121.583,
+      "lat": 39.771,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（瓦房店市驼山乡）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "大连市",
+      "瓦房店市",
+      "胶辽闯关东",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省大连市瓦房店市西部驼山乡渤海东岸丘陵带，与既有土城乡温家村、杨家满族乡温家屯分属不同乡镇。",
+    "introduction": "温家沟坐落于辽宁省大连市瓦房店市西境驼山乡郎屯、王屯一带，西临渤海辽东湾海岸。瓦房店古称复州，自明代复州卫设屯及清代山东移民渡海以来，境内温姓村落密布，除既有土城乡温家村及杨家满族乡吴沙村温家屯外，西境驼山乡此温家沟亦见录于 GeoNames 中国地名库（11478815），具体温氏族源与迁入年代待查《复县志》复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瓦房店市驼山乡",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省大连市瓦房店市驼山乡管辖范围，地理坐",
+        "detail": "属辽宁省大连市瓦房店市驼山乡管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "驼山乡政区概况（辽宁省大连市瓦房店市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "驼山乡政区概况（辽宁省大连市瓦房店市）",
+        "url": "https://zh.wikipedia.org/wiki/%E9%A9%BC%E5%B1%B1%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温家沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温家沟",
+        "url": "https://www.geonames.org/11478815",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温家沟”，坐标 (121.583, 39.771)，与瓦房店市驼山乡空间方位吻合。",
+        "url": "https://www.geonames.org/11478815"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ln-p4-dl-wfd-wenbeigou",
+    "name": "大连市瓦房店市祝华街道温北沟",
+    "aliases": [
+      "温北沟",
+      "瓦房店温北沟"
+    ],
+    "regionPath": [
+      "辽宁省",
+      "大连市",
+      "瓦房店市",
+      "祝华街道",
+      "温北沟"
+    ],
+    "city": "大连市",
+    "district": "瓦房店市",
+    "town": "祝华街道",
+    "coordinates": {
+      "lng": 122.056,
+      "lat": 39.678,
+      "precision": "exact",
+      "note": "GeoNames 居民点精确坐标（瓦房店市祝华街道）"
+    },
+    "clusterGroup": "东北关东温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "辽宁省",
+      "大连市",
+      "瓦房店市",
+      "胶辽闯关东",
+      "P4扫盲档案"
+    ],
+    "summary": "位于辽宁省大连市瓦房店市中部祝华街道曲店村附近丘陵沟谷，系GeoNames实录自然村屯。",
+    "introduction": "温北沟位于辽宁省大连市瓦房店市祝华街道曲店村、曲王线沿线浅山区，地处瓦房店城区东侧。该聚落见载于 GeoNames 中国地名数据库（11481113），与瓦房店西部驼山乡温家沟、北境杨家满族乡温家屯及南境土城乡温家村呈多点分布，印证辽南复州地区温姓聚落的深厚分布基础，具体村名来历与户族世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瓦房店市祝华街道",
+      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
+        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温北沟”为名的传统聚落，具体建村年代待查县志复核。"
+      },
+      {
+        "period": "当代",
+        "title": "属辽宁省大连市瓦房店市祝华街道管辖范围，地理",
+        "detail": "属辽宁省大连市瓦房店市祝华街道管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北黑土地乡村屯落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "祝华街道政区概况（辽宁省大连市瓦房店市）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "祝华街道政区概况（辽宁省大连市瓦房店市）",
+        "url": "https://zh.wikipedia.org/wiki/%E7%A5%9D%E5%8D%8E%E8%A1%97%E9%81%93",
+        "grade": "A"
+      },
+      {
+        "title": "GeoNames 中国地名数据库条目：温北沟",
+        "publisher": "GeoNames",
+        "date": "2025",
+        "summary": "GeoNames 中国地名数据库条目：温北沟",
+        "url": "https://www.geonames.org/11481113",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
+    "findings": [
+      {
+        "item": "国际地名库聚落索引复核",
+        "source": "GeoNames 全球地名数据库（中国卷）",
+        "status": "已核原文",
+        "detail": "GeoNames 中国地名库（CN）收录居民点“温北沟”，坐标 (122.056, 39.678)，与瓦房店市祝华街道空间方位吻合。",
+        "url": "https://www.geonames.org/11481113"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

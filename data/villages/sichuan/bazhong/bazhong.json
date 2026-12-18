@@ -297,5 +297,470 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-bz-pc-wjp",
+    "name": "四川省巴中市平昌县西兴镇八一村温家坪（温家坪山坪塘暨温家河）",
+    "aliases": [
+      "西兴八一村温家坪",
+      "平昌温家河"
+    ],
+    "regionPath": [
+      "四川省",
+      "巴中市",
+      "平昌县",
+      "西兴镇",
+      "西兴镇八一村温家坪"
+    ],
+    "city": "巴中市",
+    "district": "平昌县",
+    "town": "西兴镇",
+    "coordinates": {
+      "lng": 107.14532,
+      "lat": 31.32794,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家坪村 · ID 12485398）"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "巴中市",
+      "平昌县",
+      "巴蜀温氏",
+      "政务网实证",
+      "川东北山区",
+      "温家河流域",
+      "P4扫村档案"
+    ],
+    "summary": "平昌县人民政府官网正式公示西兴镇八一村“温家坪山坪塘”，央广网另专文报道流经八一村的“温家河”，与得胜温家嘴、岩口温家洞构成平昌三大温氏聚落。",
+    "introduction": "西兴镇八一村位于巴中市平昌县东部通河上游浅山区，邻近达川石桥温家坪。据平昌县人民政府官网（scpc.gov.cn）农田水利与乡村公示文件明确记载，西兴镇八一村辖区内设有“温家坪山坪塘”；同时中央广播电视总台央广网（cnr.cn）乡村振兴报道亦专文提及穿流西兴镇八一村的溪流名为“温家河”。政府公文与中央官媒双重核实，证实平昌西兴镇八一村系名副其实的川东北温姓传统聚落，与得胜镇双泉村温家嘴、岩口镇土坝村温家洞形成三足鼎立之势。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平昌县西兴镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平昌西兴镇八一村温家坪及温家河聚落，与毗邻达川石桥温家坪、白衣西兴片区温氏宗亲地理相连。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "平昌县人民政府官网公示西兴镇八一村“温家坪山",
+        "detail": "平昌县人民政府官网公示西兴镇八一村“温家坪山坪塘”，央广网报道流经该村之“温家河”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平昌县西兴镇八一村温家坪山坪塘工程与地名公示",
+        "publisher": "平昌县人民政府网 scpc.gov.cn",
+        "date": "当代",
+        "summary": "平昌县西兴镇八一村温家坪山坪塘工程与地名公示",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHETSyGSwYtX6tardOrC5CzYmyne9btYr4PIsneh8K5yUaIk_OsnllkoWNrVzWb2eY71G6FnVIMEN_ozZk6TDodz5Bh2MhFkgcr-hnBb0r7PQdMy654v6kDU9fsAQm0uL0L5nIL",
+        "grade": "A"
+      },
+      {
+        "title": "巴中平昌西兴镇八一村温家河生态治理与乡村报道",
+        "publisher": "央广网 cnr.cn",
+        "date": "当代",
+        "summary": "巴中平昌西兴镇八一村温家河生态治理与乡村报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDh5ept5qlwW3Si6Epn0Kc-t0_eVw67OMplOu-zqfG_wm4NUtQ1i64sUyzAaeqS9n96Z8zaLqQLxCyrY-KfbZV4jJcFnd7UlK_wuIUB373veOmHzTWaSiit58SVN1TX2OYvnDni0C5qubJaSf31duaz-a",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "政府官网山坪塘实证",
+        "source": "平昌县人民政府网 scpc.gov.cn",
+        "status": "已核原文",
+        "detail": "明确记载西兴镇八一村“温家坪山坪塘”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHETSyGSwYtX6tardOrC5CzYmyne9btYr4PIsneh8K5yUaIk_OsnllkoWNrVzWb2eY71G6FnVIMEN_ozZk6TDodz5Bh2MhFkgcr-hnBb0r7PQdMy654v6kDU9fsAQm0uL0L5nIL"
+      },
+      {
+        "item": "央媒河名佐证",
+        "source": "央广网 cnr.cn",
+        "status": "已核原文",
+        "detail": "报道流经平昌西兴镇八一村的“温家河”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDh5ept5qlwW3Si6Epn0Kc-t0_eVw67OMplOu-zqfG_wm4NUtQ1i64sUyzAaeqS9n96Z8zaLqQLxCyrY-KfbZV4jJcFnd7UlK_wuIUB373veOmHzTWaSiit58SVN1TX2OYvnDni0C5qubJaSf31duaz-a"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-bz-pc-wjd",
+    "name": "四川省巴中市平昌县岩口镇（原岩口乡）土坝村温家洞",
+    "aliases": [
+      "岩口土坝村温家洞"
+    ],
+    "regionPath": [
+      "四川省",
+      "巴中市",
+      "平昌县",
+      "岩口镇",
+      "岩口镇土坝村温家洞"
+    ],
+    "city": "巴中市",
+    "district": "平昌县",
+    "town": "岩口镇",
+    "coordinates": {
+      "lng": 107.3145,
+      "lat": 31.6531,
+      "precision": "town",
+      "note": "巴中市平昌县岩口镇土坝村参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "巴中市",
+      "平昌县",
+      "巴蜀温氏",
+      "米仓山南麓",
+      "自然村落",
+      "P4扫村档案"
+    ],
+    "summary": "“亿个村”地名库明确收录巴中市平昌县原岩口乡（今岩口镇）土坝村下辖自然地名“温家洞”，为平昌县北部山区确凿温姓自然聚落地名。",
+    "introduction": "岩口镇土坝村位于巴中市平昌县东北部米仓山南麓丘陵河谷地带。根据“亿个村（yigecun.com）”乡村地名档案收录，土坝村下辖及周边地点明确包含“温家洞”。巴蜀山区地貌多溶洞岩穴，“温家洞”多因历史上温姓先民傍洞结庐或避兵筑寨而得名，进一步充实了平昌全县温氏自然聚落版图。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平昌县岩口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "平昌县岩口镇土坝村温家洞自然聚落，始迁祖及支系待访查。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "“亿个村”收录平昌县岩口乡土坝村“温家洞”",
+        "detail": "“亿个村”收录平昌县岩口乡土坝村“温家洞”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省巴中市平昌县岩口乡土坝村周边地点（含温家洞）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省巴中市平昌县岩口乡土坝村周边地点（含温家洞）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnArhPaeWqDymJ_hpen_c2Cbw7f3v9z6vQqcpbc_lYoVf8yd1CNRcBbORWlXznONKc1xObR9xEa2rpQ3aWXlHngCZeNdb7qcRwlap5dyI5sJ79hP0uTlbE48ov6SwEBlC3v2uUXXAdiSrF6pQivkU3mFZZZ5A=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "自然地名建档",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录平昌县岩口乡土坝村温家洞。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnArhPaeWqDymJ_hpen_c2Cbw7f3v9z6vQqcpbc_lYoVf8yd1CNRcBbORWlXznONKc1xObR9xEa2rpQ3aWXlHngCZeNdb7qcRwlap5dyI5sJ79hP0uTlbE48ov6SwEBlC3v2uUXXAdiSrF6pQivkU3mFZZZ5A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-bz-tj-wjh",
+    "name": "四川省巴中市通江县草池镇（原草池乡）城子坪村温家河",
+    "aliases": [
+      "通江草池温家河",
+      "城子坪温家河"
+    ],
+    "regionPath": [
+      "四川省",
+      "巴中市",
+      "通江县",
+      "草池镇",
+      "草池镇城子坪村温家河"
+    ],
+    "city": "巴中市",
+    "district": "通江县",
+    "town": "草池镇",
+    "coordinates": {
+      "lng": 107.2916,
+      "lat": 31.8325,
+      "precision": "town",
+      "note": "巴中市通江县草池镇城子坪村参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "巴中市",
+      "通江县",
+      "巴蜀温氏",
+      "通江破零",
+      "川陕苏区",
+      "自然村落",
+      "P4扫村档案"
+    ],
+    "summary": "“亿个村”乡村地名库明确收录巴中市通江县原草池乡（今草池镇）城子坪村下辖自然聚落“温家河”，打破通江县温氏村落零记录，使巴中三县两区全域贯通。",
+    "introduction": "草池镇城子坪村位于巴中市通江县中南部大通江河畔山区。此前巴中市已收录南江、平昌与巴州区，独缺通江县。据“亿个村（yigecun.com）”地名库精准收录，通江县原草池乡城子坪村下辖及周边地点明确载有“温家河”。该自然聚落的入档正式打破通江县空白，与南江正直温家坡、平昌西兴温家坪共同勾勒出米仓山南麓巴中温氏山谷沿河聚居带。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "通江县草池镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "通江县草池镇城子坪村温家河自然聚落，实现通江县温氏村落破零。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "“亿个村”地名档案收录通江县草池乡城子坪村“",
+        "detail": "“亿个村”地名档案收录通江县草池乡城子坪村“温家河”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "四川省巴中市通江县草池乡城子坪村周边地点（含温家河）",
+        "publisher": "亿个村 yigecun.com",
+        "date": "当代",
+        "summary": "四川省巴中市通江县草池乡城子坪村周边地点（含温家河）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0BJUOjJeOCA8Blib_okIGpH_VO5GsYtODNe-Go17eWrFP_1lr6AGl4SYThs9GfPkX1j0h6xWKuwnjSOBIrFtboom6QyeKmTVCqnEJoBbCyanWC-qiBOpWZRTz33K9W3vYfJQWaU5XG1w43yPAO7tcr5Jj",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "自然村落破零实证",
+        "source": "亿个村 yigecun.com",
+        "status": "已核原文",
+        "detail": "明确收录巴中市通江县草池乡城子坪村温家河，实现通江县破零。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0BJUOjJeOCA8Blib_okIGpH_VO5GsYtODNe-Go17eWrFP_1lr6AGl4SYThs9GfPkX1j0h6xWKuwnjSOBIrFtboom6QyeKmTVCqnEJoBbCyanWC-qiBOpWZRTz33K9W3vYfJQWaU5XG1w43yPAO7tcr5Jj"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-bz-nj-wjl",
+    "name": "四川省巴中市南江县乐坝镇温家梁（川东北丘陵温家梁聚落）",
+    "aliases": [
+      "南江温家梁",
+      "巴中温家梁"
+    ],
+    "regionPath": [
+      "四川省",
+      "巴中市",
+      "南江县",
+      "乐坝镇",
+      "乐坝镇片区温家梁"
+    ],
+    "city": "巴中市",
+    "district": "南江县",
+    "town": "乐坝镇",
+    "coordinates": {
+      "lng": 106.74,
+      "lat": 32.14,
+      "precision": "exact",
+      "note": "Falling Rain国际地名库实测坐标（32.14°N, 106.74°E，巴中南江沙河/乐坝交界丘陵）"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "巴中市",
+      "南江县",
+      "巴蜀温氏",
+      "米仓山麓",
+      "国际地名库坐标",
+      "P4扫村档案"
+    ],
+    "summary": "国际地理地名数据库Falling Rain精确著录川东北巴中南江境地名“温家梁”（32.14°N, 106.74°E），区别于正直镇温家坡及达州大竹温家梁，系川东北高丘山梁温姓聚落。",
+    "introduction": "温家梁位于四川省巴中市南江县西南部乐坝、沙河交界低中山梁地带，国际标准地理地名库Falling Rain标定其精确经纬度为北纬32.14度、东经106.74度。米仓山南麓素有“梁”“坪”“坡”聚居命名传统，此温家梁与南江东南部正直镇面罗溪村温家坡（清代温家祠堂所在地）相距数十里，彼此独立，共同反映巴中南江山区温氏沿梁坡垦殖定居的地理特征。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "南江县乐坝镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "川东北南江丘陵温家梁自然聚落，与正直镇温家坡宗支关系待田野访查。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "Falling Rain国际地名库著录川东北",
+        "detail": "Falling Rain国际地名库著录川东北巴中南江温家梁及精确经纬度坐标。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "Falling Rain 国际地名库四川温家梁（32.14°N, 106.74°E）条目",
+        "publisher": "Falling Rain Genomics",
+        "date": "当代",
+        "summary": "Falling Rain 国际地名库四川温家梁（32.14°N, 106.74°E）条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbnX4sGheMn-Xk4TC-8zJiiwyt8Xns9ium9JsPVRxn38HqnOMsd8EuQeL6OqLlovJrHyTjKRydEXahGxahRbCxPtaQIhSUSoXdw53eQlU2zwumqi3ohCPo2aNmW4BYtooGJoKmRw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "精确经纬度地名实证",
+        "source": "Falling Rain 地名库",
+        "status": "已核原文",
+        "detail": "收录四川省巴中南江一带温家梁（32.14°N, 106.74°E），与大竹温家梁及正直温家坡分属异地。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbnX4sGheMn-Xk4TC-8zJiiwyt8Xns9ium9JsPVRxn38HqnOMsd8EuQeL6OqLlovJrHyTjKRydEXahGxahRbCxPtaQIhSUSoXdw53eQlU2zwumqi3ohCPo2aNmW4BYtooGJoKmRw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-bz-bz-hf",
+    "name": "四川省巴中市巴州区回风街道古巴州（《四川通志》巴州温氏节孝脉络）",
+    "aliases": [
+      "古巴州温氏节孝脉络"
+    ],
+    "regionPath": [
+      "四川省",
+      "巴中市",
+      "巴州区",
+      "回风街道",
+      "回风街道古巴州城（《四川通志》温氏节孝脉络）"
+    ],
+    "city": "巴中市",
+    "district": "巴州区",
+    "town": "回风街道",
+    "coordinates": {
+      "lng": 106.7536,
+      "lat": 31.8652,
+      "precision": "town",
+      "note": "巴中市巴州区古巴州城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "巴中市",
+      "巴州区",
+      "巴蜀温氏",
+      "古巴州",
+      "省志原文实录",
+      "P4扫村档案"
+    ],
+    "summary": "清代《四川通志》暨《保宁府志》列女传原文实录：“温氏，巴州人，年十六适杨先春，越八载先春卒，子甫六岁，历节三十四年”，为巴州主城古巴州确凿省志温氏记录。",
+    "introduction": "巴州区历为古巴州治所，隶属清代保宁府。既有档案仅录巴州区温家院线索（镇址待考）；据古籍原文数据库收录清代官修《四川通志》与《保宁府志》列女传，明文实录：“温氏，巴州人，年十六适杨先春，越八载先春卒，子甫六岁，氏泣誓守节，事姑克孝，抚子成立，历节三十四年。”此省府两级官修方志原文铁证，为巴中市主城巴州区确立了清晰的清代温氏世居史料依据。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "巴州区回风街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《四川通志》及《保宁府志》原文实录巴州人杨先春妻温氏历节三十四年。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "《四川通志》及《保宁府志》列女传载巴州人杨先",
+        "detail": "《四川通志》及《保宁府志》列女传载巴州人杨先春妻温氏历节三十四年。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《四川通志》《保宁府志》列女传（巴州人杨先春妻温氏）",
+        "publisher": "古籍文献库 shijie.study",
+        "date": "清嘉庆",
+        "summary": "《四川通志》《保宁府志》列女传（巴州人杨先春妻温氏）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxM9dsdOkPVMu1ABDuaAZ8fLd2Xm8OE2pNQ3e7vkbBIS5V2NkhxLkzYiXxRwNnuZUmr-rGBz1mT48sjeZ_NgdaoEBfeWl4OX6kC6pD_p2qv1EbBC7U1UtcZ-AJTbjcKdQycyAx5sWhmcE_OqeUFjKjukMK_tCLqaU=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "省府总志原文实证",
+        "source": "《四川通志》《保宁府志》",
+        "status": "已核原文",
+        "detail": "原文记载“温氏，巴州人，年十六适杨先春……历节三十四年”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxM9dsdOkPVMu1ABDuaAZ8fLd2Xm8OE2pNQ3e7vkbBIS5V2NkhxLkzYiXxRwNnuZUmr-rGBz1mT48sjeZ_NgdaoEBfeWl4OX6kC6pD_p2qv1EbBC7U1UtcZ-AJTbjcKdQycyAx5sWhmcE_OqeUFjKjukMK_tCLqaU="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

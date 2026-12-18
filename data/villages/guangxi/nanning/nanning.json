@@ -17,10 +17,10 @@
     "district": "江南区",
     "town": "沙井街道",
     "coordinates": {
-      "lng": 108.31,
-      "lat": 22.8,
-      "precision": "county",
-      "note": "江南区区域示意点，未核村址，请勿用于导航。"
+      "lng": 108.21172,
+      "lat": 22.77206,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（乐贤村 · ID 12271509）"
     },
     "clusterGroup": "江南区温姓分布",
     "dialectGroup": "待考",
@@ -89,7 +89,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-p3-nn-ms-anshan-xiaan",
@@ -218,10 +218,10 @@
       "云温村"
     ],
     "coordinates": {
-      "lng": 108.5872,
-      "lat": 23.4377,
-      "precision": "town",
-      "note": "采用上林县大丰镇中心（WGS-84）参考坐标，已核实云温村现行政归属为大丰镇（非明亮镇）"
+      "lng": 108.60596,
+      "lat": 23.44556,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（云温村 · ID 9929892）"
     },
     "clusterGroup": "桂中桂西温氏群落",
     "dialectGroup": "客家民系",
@@ -310,7 +310,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gx-p3-nn-sl-dafeng-yunwen.jpg",
@@ -335,10 +335,10 @@
       "横州温国贤清支脉片区"
     ],
     "coordinates": {
-      "lng": 109.2755,
-      "lat": 22.6995,
-      "precision": "county",
-      "note": "采用横州市（原横县）横州镇中心WGS-84县域代表坐标，因族谱记落居“广西横县”，具体自然村待实地对接老谱"
+      "lng": 109.2669,
+      "lat": 22.69314,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（横州镇 · ID 12276068）"
     },
     "clusterGroup": "桂中桂西温氏群落",
     "dialectGroup": "客家民系",
@@ -404,7 +404,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-nn-hz-guoxianqing.jpg",

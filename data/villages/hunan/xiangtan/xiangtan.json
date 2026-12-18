@@ -194,5 +194,353 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hn-p4-xt-xx-lishan-bajiang",
+    "name": "湘乡市栗山镇巴江村（上湘巴江温杨氏聚落）",
+    "aliases": [
+      "上湘巴江",
+      "巴江温杨氏"
+    ],
+    "regionPath": [
+      "湖南省",
+      "湘潭市",
+      "湘乡市",
+      "栗山镇",
+      "巴江村"
+    ],
+    "city": "湘潭市",
+    "district": "湘乡市",
+    "town": "栗山镇",
+    "coordinates": {
+      "lng": 112.40998,
+      "lat": 27.57364,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（巴江 · ID 1989997）"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "湘潭市",
+      "湘乡市",
+      "湖广温氏",
+      "湖南",
+      "湘潭",
+      "太原堂",
+      "温杨合宗"
+    ],
+    "summary": "湘乡市栗山镇巴江村系著名“上湘巴江温杨氏”祖居村落，清顺治二年（1645）始迁祖温惟禄（又名杨惟禄）自福建上杭迁入，奉太原堂并建宗祠。",
+    "introduction": "巴江村位于湖南省湘潭市湘乡市西南部栗山镇，地处涟水支流丘陵盆地。据1917年太原堂木活字本及2000年温杨南斌编修的五册三卷首二卷《上湘巴江温杨氏三修族谱》记载，该族远奉温铜宝为太始祖，清顺治二年（1645年）始迁祖温惟禄（又名杨惟禄，字杰士，号有六）自福建省龙岩市上杭县古基村长途迁徙至湘乡巴江村定居。因历史上感恩杨氏义举形成“原温改杨、温杨合宗”的独特宗族传统，历代在巴江建有宗祠及支祠并延续修谱至今，是湘中地区文献记载最为完整详实的闽西客属温氏迁湘代表村落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "上湘巴江温杨氏宗祠（太原堂）",
+      "locationNote": "湘乡市栗山镇",
+      "description": "清代至民国；谱载建有宗祠及支祠，现状待实地核查；1917年及2000年太原堂族谱均详载巴江宗祠与支祠规制"
+    },
+    "lineage": {
+      "founder": "温惟禄（又名杨惟禄，字杰士，号有六；太始祖温铜宝）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "太原堂温杨合宗望族，清初自闽西上杭迁入湘乡巴江，清代至2000年多次续修族谱。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省龙岩市上杭县古基村",
+          "dynastyOrPeriod": "清顺治二年（1645年）",
+          "detail": "太原堂温杨合宗望族，清初自闽西上杭迁入湘乡巴江，清代至2000年多次续修族谱。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清顺治二年（1645）",
+        "title": "始迁祖温惟禄（杨惟禄）自福建上杭县古基村迁居",
+        "detail": "始迁祖温惟禄（杨惟禄）自福建上杭县古基村迁居湘乡巴江村开基。"
+      },
+      {
+        "period": "民国六年（1917）",
+        "title": "纂修太原堂木活字本《上湘巴江温杨氏续修族谱》",
+        "detail": "纂修太原堂木活字本《上湘巴江温杨氏续修族谱》。"
+      },
+      {
+        "period": "2000年",
+        "title": "温杨南斌主修五册本《上湘巴江温杨氏三修族谱》",
+        "detail": "温杨南斌主修五册本《上湘巴江温杨氏三修族谱》（三卷首二卷）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/hn-p4-xt-xx-lishan-bajiang.jpg",
+        "caption": "湘乡市栗山镇巴江村（上湘巴江温杨氏聚落）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《上湘巴江温杨氏三修族谱》（2000年太原堂五册本）提要",
+        "publisher": "华人寻根网",
+        "date": "2000",
+        "summary": "《上湘巴江温杨氏三修族谱》（2000年太原堂五册本）提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnsaj3cEkze481ESXiFGYfhcTi7Q8i5flNnLaaDeH9v0QVF1aG3yaLsElbcJYLxx89o862cu7xFVZK5Q9Ru4-8Hb1zpfk3dYQMBarns2EQbovVUxXIPA==",
+        "grade": "B"
+      },
+      {
+        "title": "湘乡巴江温杨氏迁徙与始迁祖温惟禄世系考",
+        "publisher": "腾讯新闻/地方文史",
+        "date": "2024",
+        "summary": "湘乡巴江温杨氏迁徙与始迁祖温惟禄世系考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtS33wK-Rk6htn5dbDzQGHHsYdJxhqvSMpUDCOUCd0Ukzw3JQG1S2zqZpLNaMsQ9Ua1nhK3jaeeJxt_ZQ6p4C4sVG_O-DL1zXcvfGSedQJ9gcx8mMYFq2gx0QxG4hXomE=",
+        "grade": "B"
+      },
+      {
+        "title": "上湘巴江温杨氏族谱馆藏信息",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "上湘巴江温杨氏族谱馆藏信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk6aHdj70BQELB52ikWaa9wB5Xu6SJ726MazHKYOrQc6oEYaK21Lf8hqbG8Q5UYmNw-bg0AVgdcmYVBlrOkh9mQSwH2xEBWnqpieL3PoUapZLRv1t1txmwtLA=",
+        "grade": "B"
+      },
+      {
+        "title": "湘乡市栗山镇巴江村行政信息参考",
+        "publisher": "湖南省人民政府门户网站",
+        "date": "2024",
+        "summary": "湘乡市栗山镇巴江村行政信息参考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER3u0iLp1VZiGRNETMciFI7fe3vjnolvAWIorNrfkZND8kSy6D3hS90fo0wx5REJSYr04dilpdB-VLDqeCEH90D6S2zI7JXzPseI0J8pLZt-gL3Rdpn_-zDzw20Vp201DbGVs62W17lGv5WuLpajH9g-oN8TLnBBrJjfn06Dr1Mv27FSllJq4mXZ_9fN3F0ixSb62nZK_4IuW34Ix_MkUMhFkD2fU3mMIn1iiWLLaq4x5DwdA2ehibuh7V8k_vkJ-_CHG3zoWxlwhE6Vp7diCse4r7L8GVToUxrPxK4TBJ_Rsltmdes1g=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "族谱与迁徙实证",
+        "source": "华人寻根网",
+        "status": "已核目录",
+        "detail": "明确载清顺治二年（1645）始迁祖温惟禄（杨惟禄）自福建上杭县古基村迁入湘乡巴江村，堂号太原堂，2000年三修五册。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnsaj3cEkze481ESXiFGYfhcTi7Q8i5flNnLaaDeH9v0QVF1aG3yaLsElbcJYLxx89o862cu7xFVZK5Q9Ru4-8Hb1zpfk3dYQMBarns2EQbovVUxXIPA=="
+      },
+      {
+        "item": "宗祠建制",
+        "source": "云家谱网/腾讯文史",
+        "status": "已核原文",
+        "detail": "记载巴江温杨氏在当地建有宗祠及支祠，1917年修木活字谱，保存“原温改杨”合宗渊源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk6aHdj70BQELB52ikWaa9wB5Xu6SJ726MazHKYOrQc6oEYaK21Lf8hqbG8Q5UYmNw-bg0AVgdcmYVBlrOkh9mQSwH2xEBWnqpieL3PoUapZLRv1t1txmwtLA="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-xt-xx-shutang-wenyang",
+    "name": "湘乡市书堂片区温杨氏支脉聚落",
+    "aliases": [
+      "湘乡书堂温氏",
+      "上湘书堂支"
+    ],
+    "regionPath": [
+      "湖南省",
+      "湘潭市",
+      "湘乡市",
+      "乡镇待考",
+      "书堂片区"
+    ],
+    "city": "湘潭市",
+    "district": "湘乡市",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 112.532,
+      "lat": 27.721,
+      "precision": "town",
+      "note": "湘乡市参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "客家民系",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖南省",
+      "湘潭市",
+      "湘乡市",
+      "湖广温氏",
+      "湖南",
+      "湘潭",
+      "湘乡",
+      "温杨氏分支"
+    ],
+    "summary": "《中国家谱总目》相关谱牒记载的湘乡书堂温杨氏分支聚居片区，与上湘巴江温杨氏同修族谱，脉络连结江西、湖北转徙支派。",
+    "introduction": "在云家谱网及客家通收录的《上湘巴江温杨氏三修族谱》（三卷首二卷）提要中，明确将“湘乡书堂”与“巴江”并列为该族在湘乡境内的核心分布片区，指出其根脉除闽西上杭主支外，还关联江西、湖北等地温氏后裔转徙湘中并与温、杨合修宗谱的历史过程。因历史乡都名“书堂”在当代湘乡行政区划中经历合并演变，具体对应的现代行政村名及房支分布尚待结合湘乡旧地名志进一步核对。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "湘乡市乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与上湘巴江温杨氏共修三修族谱，属湘乡境内并行记载的书堂房支聚居片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建上杭及江西、湖北转徙支脉",
+          "dynastyOrPeriod": "清代",
+          "detail": "与上湘巴江温杨氏共修三修族谱，属湘乡境内并行记载的书堂房支聚居片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "温杨氏支脉分衍或转徙至湘乡书堂片区定居",
+        "detail": "温杨氏支脉分衍或转徙至湘乡书堂片区定居。"
+      },
+      {
+        "period": "2000年",
+        "title": "与巴江支合修《上湘巴江温杨氏三修族谱》",
+        "detail": "与巴江支合修《上湘巴江温杨氏三修族谱》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《上湘巴江温杨氏三修族谱》书堂支脉提要",
+        "publisher": "云家谱网",
+        "date": "2024",
+        "summary": "《上湘巴江温杨氏三修族谱》书堂支脉提要",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfKtSWnXoId_gzAUCixE7dr6PJetimWYG5RmiHEbWDtoO6k8Y1-Vy0K7kzIO1tSpvhDoEkJeSu7mQ17zIKtSLRXfXokYKuT-VA0I9JACHa-fBcYkHjBbPzVHxXhMhG6SJMtWKJ",
+        "grade": "B"
+      },
+      {
+        "title": "湘乡书堂、巴江温杨氏迁徙记录",
+        "publisher": "客家通",
+        "date": "2024",
+        "summary": "湘乡书堂、巴江温杨氏迁徙记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5-DVZA1XTa8a5Z358RjI2hAH6Q2JYlJFX7iE76LcbxBflKfyBzf3GvUlAIouWkujPttGWz-u-zQpbI07Z8LvebOenoo4cYiuOJDc8NXQKETAEwxruZiDbAqMpZi6B_H2g5XLrD363XA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "谱载分布地",
+        "source": "云家谱网/客家通",
+        "status": "已核目录",
+        "detail": "族谱提要载明根脉关联江西、湖北等地后裔转徙湖南湘乡书堂、巴江等地并与温杨合修。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfKtSWnXoId_gzAUCixE7dr6PJetimWYG5RmiHEbWDtoO6k8Y1-Vy0K7kzIO1tSpvhDoEkJeSu7mQ17zIKtSLRXfXokYKuT-VA0I9JACHa-fBcYkHjBbPzVHxXhMhG6SJMtWKJ"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hn-p4-xt-xx-zhongsha-wenjiachong",
+    "name": "湘乡市中沙镇龙山村温家冲",
+    "aliases": [
+      "温家冲美丽屋场"
+    ],
+    "regionPath": [
+      "湖南省",
+      "湘潭市",
+      "湘乡市",
+      "中沙镇",
+      "龙山村温家冲"
+    ],
+    "city": "湘潭市",
+    "district": "湘乡市",
+    "town": "中沙镇",
+    "coordinates": {
+      "lng": 112.164,
+      "lat": 27.603,
+      "precision": "town",
+      "note": "湘乡市中沙镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖南省",
+      "湘潭市",
+      "湘乡市",
+      "湖广温氏",
+      "湖南",
+      "湘潭",
+      "湘乡",
+      "美丽屋场"
+    ],
+    "summary": "湘乡市中沙镇龙山村下辖自然屋场“温家冲”，湘乡官方新闻网多次报道当地推进温家冲美丽屋场建设与义务植树绿化。",
+    "introduction": "温家冲自然聚落位于湖南省湘潭市湘乡市西端中沙镇龙山村，地处湘乡、涟源、双峰交界丘陵山区。据湘乡新闻网公开报道及中沙镇行政区划资料，龙山村依托传统冲谷民居格局推进“温家冲美丽屋场”建设，实施人居环境整治、村道硬化、池塘清淤与绿化美化工程，成为中沙镇和美乡村建设的基层示范屋场。该自然地名清晰保留了温氏先民入冲开基的历史印记，其温姓具体迁入年代与房支字辈尚待田野查阅。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "湘乡市中沙镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属湘乡西端中沙镇龙山村下辖自然屋场，温姓支脉源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "湘乡市中沙镇龙山村建成温家冲美丽屋场并开展乡",
+        "detail": "湘乡市中沙镇龙山村建成温家冲美丽屋场并开展乡村绿化建设。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
+        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中沙镇龙山村温家冲美丽屋场建设与植树绿化报道",
+        "publisher": "湘乡新闻网",
+        "date": "2024",
+        "summary": "中沙镇龙山村温家冲美丽屋场建设与植树绿化报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcCi6edtL_fmc0z0xXsPNpXz7xsccg-_SAOIVSnSsiBBeR3DVKvqZIp_-ssmAsZLN5d0h2clbxNjw8A3v8QfhbnxvIGe88RJxsA_4LOtd7nTNEYLznkkaSqDWhDQ==",
+        "grade": "B"
+      },
+      {
+        "title": "湖南省湘乡市中沙镇行政区划（含龙山村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖南省湘乡市中沙镇行政区划（含龙山村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqhhOAioSTjRdrC3U_2PGxw4fUejC-638rhm4KZ4QQokYxsL226xT4gvL3Zgksvs8u_hajAiF3yK3JT4DuMuNINDcABNurUNCjK3r6TdMw_skeoq1bvKgRR5R3ZcWOSnCD2zpnPLWmh3h83Etl0_aEVMOMky2Sjj73TI3EWM93-rGRR-kzHVOF314nybxq",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "美丽屋场实证",
+        "source": "湘乡新闻网",
+        "status": "已核原文",
+        "detail": "湘乡官方新闻网实名报道中沙镇龙山村开展温家冲美丽屋场建设及植树绿化活动。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcCi6edtL_fmc0z0xXsPNpXz7xsccg-_SAOIVSnSsiBBeR3DVKvqZIp_-ssmAsZLN5d0h2clbxNjw8A3v8QfhbnxvIGe88RJxsA_4LOtd7nTNEYLznkkaSqDWhDQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

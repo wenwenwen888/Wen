@@ -577,10 +577,10 @@
     "district": "阳春市",
     "town": "春湾镇",
     "coordinates": {
-      "lng": 111.5528,
-      "lat": 22.4185,
-      "precision": "county",
-      "note": "阳春市参考点，非村址，不可用于导航。"
+      "lng": 111.93085,
+      "lat": 22.43914,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（春湾镇 · ID 1814768）"
     },
     "clusterGroup": "阳春市温姓分布",
     "dialectGroup": "待考",
@@ -651,6 +651,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

@@ -17,10 +17,10 @@
     "district": "宝丰县",
     "town": "文峰街道",
     "coordinates": {
-      "lng": 113.065,
-      "lat": 33.835,
-      "precision": "town",
-      "note": "定位至平顶山市宝丰县文峰街道大温庄村片区街道级坐标，精确村址待实地采集。"
+      "lng": 113.03599,
+      "lat": 33.84398,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（大温庄村 · ID 7513787）"
     },
     "clusterGroup": "河南平顶山温姓分布",
     "dialectGroup": "待考",
@@ -105,7 +105,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-pds-xh-wenji",
@@ -124,10 +124,10 @@
     "district": "新华区",
     "town": "西高皇街道",
     "coordinates": {
-      "lng": 113.268,
-      "lat": 33.762,
-      "precision": "town",
-      "note": "定位至平顶山市新华区西高皇街道温集村片区街道级坐标，精确村址待实地采集。"
+      "lng": 113.2521,
+      "lat": 33.74534,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温集村 · ID 13554996）"
     },
     "clusterGroup": "河南平顶山温姓分布",
     "dialectGroup": "待考",
@@ -196,7 +196,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-pds-rz-wenlou",
@@ -215,10 +215,10 @@
     "district": "汝州市",
     "town": "寄料镇",
     "coordinates": {
-      "lng": 112.712,
-      "lat": 33.972,
-      "precision": "town",
-      "note": "定位至平顶山市汝州市寄料镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 112.68029,
+      "lat": 34.11137,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温楼村 · ID 13554385）"
     },
     "clusterGroup": "河南平顶山温姓分布",
     "dialectGroup": "待考",
@@ -287,7 +287,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-pds-wg-wenlou",
@@ -306,10 +306,10 @@
     "district": "舞钢市",
     "town": "尚店镇",
     "coordinates": {
-      "lng": 113.532,
-      "lat": 33.308,
-      "precision": "town",
-      "note": "定位至平顶山市舞钢市尚店镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 113.41272,
+      "lat": 33.22735,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温楼村 · ID 13616905）"
     },
     "clusterGroup": "河南平顶山温姓分布",
     "dialectGroup": "待考",
@@ -386,6 +386,466 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-pds-rz-wangzhai-wenzhuang",
+    "name": "汝州市王寨乡温庄村",
+    "aliases": [
+      "王寨温庄村"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "汝州市",
+      "王寨乡",
+      "温庄村"
+    ],
+    "city": "平顶山市",
+    "district": "汝州市",
+    "town": "王寨乡",
+    "coordinates": {
+      "lng": 112.76451,
+      "lat": 34.09996,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13554293）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "汝州市",
+      "中原温氏",
+      "平顶山汝州",
+      "明初建村",
+      "行政村",
+      "P4重点村档"
+    ],
+    "summary": "位于河南省平顶山市汝州市王寨乡，行政代码410482202203，邮编467535。据博雅地名网详载，明代初年温姓始祖迁此居住建庄，清代属向二里，沿续至今为建制行政村。",
+    "introduction": "温庄村隶属河南省平顶山市汝州市王寨乡，坐落于北汝河南岸浅山平原过渡带，现行行政区划代码410482202203，邮编467535。据博雅地名网收录的《汝州地名志》记载，该村建村于明代初年，因温姓始祖迁居此处开基立业而命名“温庄”；清代行政属向二里，民国至当代历经联保、公社、大队演变，现为王寨乡正式建制行政村，与同属汝州市的寄料镇温楼村共同印证了明初温氏大规模扎根古汝州的历史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "汝州市王寨乡"
+    },
+    "lineage": {
+      "founder": "待核（明初温姓始迁祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明初温姓始祖迁至汝州王寨立村，清属向二里，繁衍六百余年。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县一带（待核）",
+          "dynastyOrPeriod": "明代初期",
+          "detail": "明初温姓始祖迁至汝州王寨立村，清属向二里，繁衍六百余年。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初",
+        "title": "温姓始祖迁居汝州王寨一带立庄，命名为“温庄”",
+        "detail": "温姓始祖迁居汝州王寨一带立庄，命名为“温庄”。"
+      },
+      {
+        "period": "清代",
+        "title": "温庄隶属汝州向二里",
+        "detail": "温庄隶属汝州向二里。"
+      },
+      {
+        "period": "当代",
+        "title": "现为平顶山市汝州市王寨乡下辖行政村，代码41",
+        "detail": "现为平顶山市汝州市王寨乡下辖行政村，代码410482202203。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "汝州市王寨乡温庄村地名由来（明初温姓始祖迁此，清属向二里）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "汝州市王寨乡温庄村地名由来（明初温姓始祖迁此，清属向二里）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtRGdMEh13VzoUr2s6TnwfjzEI5MvU3Bam32-VAOY2PkZCrFNI2ULyyOSHmrwAh3zR64JiEnFgfFRGyhQ_GSFaQaWJYlQtgChM0MNRESi8Fb5vA1fnOuvM4oN9wz9YsX4i8af5jVk511KltXTF",
+        "grade": "A"
+      },
+      {
+        "title": "河南政务服务网汝州市王寨乡温庄村",
+        "publisher": "河南省政务服务网",
+        "date": "2024",
+        "summary": "河南政务服务网汝州市王寨乡温庄村",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgNr2CrlkfZpR1hhV4_OFu-7rPMzf_jkHiPTXA-I2Aa2YEXtjgaxyDFoybPq4jn5NXjYIpFG6TFsBUeN94_TPYDYp4gemNUm9j-7MLhp9AXXxOanD3OsdxWyIqblioLgCPgTmSoJ3PO8fiqD37kxyjHJhbvaJi69FdCbJ1IBX8LVC3GzzUPyT-055pAfxKXkH0yHfhZVRcCCbIAw7BSvqMWnhT35BNfeqy",
+        "grade": "A"
+      },
+      {
+        "title": "王寨乡下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "王寨乡下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIBtMi39tinf4eemQbdRjIQ2J6VkaJxb253PJ-YrELLoCbYPaaaQHhUfl7c_H3OqkigxMjzohtfghrfKcvZFBiujQlxAVni6Lzppkzw5m5vsWzkDgHvz5sZE0cIi7M9gb6YgB-xrx-G9_gA2m6HezTrkXNpYs1IF8M9o2dvD5QMXV-iiQnT_UFgtrml7yo",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "明初温姓立村与清代里甲考",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明载明初温姓始祖迁此居住故名温庄，清代属向二里。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtRGdMEh13VzoUr2s6TnwfjzEI5MvU3Bam32-VAOY2PkZCrFNI2ULyyOSHmrwAh3zR64JiEnFgfFRGyhQ_GSFaQaWJYlQtgChM0MNRESi8Fb5vA1fnOuvM4oN9wz9YsX4i8af5jVk511KltXTF"
+      },
+      {
+        "item": "政务服务网行政建制核验",
+        "source": "河南省政务服务网",
+        "status": "已核原文",
+        "detail": "确认为平顶山市汝州市王寨乡下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgNr2CrlkfZpR1hhV4_OFu-7rPMzf_jkHiPTXA-I2Aa2YEXtjgaxyDFoybPq4jn5NXjYIpFG6TFsBUeN94_TPYDYp4gemNUm9j-7MLhp9AXXxOanD3OsdxWyIqblioLgCPgTmSoJ3PO8fiqD37kxyjHJhbvaJi69FdCbJ1IBX8LVC3GzzUPyT-055pAfxKXkH0yHfhZVRcCCbIAw7BSvqMWnhT35BNfeqy"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-pds-yx-zunhuadian-wenzhuang",
+    "name": "叶县遵化店镇温庄村（平顶山高新区托管）",
+    "aliases": [
+      "遵化店温庄村",
+      "温庄管理区"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "叶县",
+      "遵化店镇",
+      "温庄村"
+    ],
+    "city": "平顶山市",
+    "district": "叶县",
+    "town": "遵化店镇",
+    "coordinates": {
+      "lng": 113.32719,
+      "lat": 33.67017,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13558436）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "叶县",
+      "中原温氏",
+      "平顶山叶县",
+      "高新区托管",
+      "行政村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省平顶山市叶县遵化店镇，现由平顶山高新技术产业开发区托管（设遵化店镇温庄管理区）。村内保留温姓乡村聚落格局并打造有乡村文旅微节点，见载于高新区管委会官网。",
+    "introduction": "温庄村行政隶属河南省平顶山市叶县遵化店镇，紧邻平顶山东部城区，现由平顶山高新区实施托管，基层治理设“遵化店镇温庄管理区”。据平顶山高新区管委会官方网站与维基百科遵化店镇名录证实，该村为正式建制行政村，近年来结合城郊区位优势推进和美乡村建设与休闲小院文旅发展，是平顶山中东部沙河流域重要的温姓行政村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "叶县遵化店镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "叶县遵化店镇（平顶山高新区托管）温姓行政村，具体迁来支脉待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "属叶县遵化店镇，由平顶山高新区托管并设温庄管",
+        "detail": "属叶县遵化店镇，由平顶山高新区托管并设温庄管理区，推进城郊乡村文旅建设。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平顶山高新区遵化店镇温庄村及温庄管理区政务公开",
+        "publisher": "平顶山高新区管委会",
+        "date": "2024",
+        "summary": "平顶山高新区遵化店镇温庄村及温庄管理区政务公开",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6KzPvLLCIc0EPpPOAzOHrqrBQFw5vCvf0EDfnfpeyq8jPFZ0_jbGi_oQKlv2Z0CSF2_Y9kGV94SshqokG2RGgEUCkTFtz5f1HIG1xIe1tDbL1lGCfJD9ccNEI-vRvjScchhrahDC7uC1hdGDqYIWdJBuM4OzvpUzFm9OhcAqyZr_g9p5zNOIi",
+        "grade": "A"
+      },
+      {
+        "title": "叶县遵化店镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "叶县遵化店镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnSB_sYEzleYlMIJf3x6gA9fIS67-h1USLC2qbA5DXKcIq30D2hiVe3XczksApYk0NWMPE-2E1G5ZX-9AhpPcXs9RAE_UmomJg-lz6XIsOPtQILsilpjOOIItQBlpq7kMDqKIMGuTzvjvf1kEB9Yvwi8DzFPNpx_Tp",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "平顶山高新区官方核验",
+        "source": "平顶山高新区管委会",
+        "status": "已核原文",
+        "detail": "官网文件明确列出遵化店镇温庄管理区及温庄村文旅项目。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6KzPvLLCIc0EPpPOAzOHrqrBQFw5vCvf0EDfnfpeyq8jPFZ0_jbGi_oQKlv2Z0CSF2_Y9kGV94SshqokG2RGgEUCkTFtz5f1HIG1xIe1tDbL1lGCfJD9ccNEI-vRvjScchhrahDC7uC1hdGDqYIWdJBuM4OzvpUzFm9OhcAqyZr_g9p5zNOIi"
+      },
+      {
+        "item": "叶县遵化店镇行政名录互证",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认为叶县遵化店镇下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnSB_sYEzleYlMIJf3x6gA9fIS67-h1USLC2qbA5DXKcIq30D2hiVe3XczksApYk0NWMPE-2E1G5ZX-9AhpPcXs9RAE_UmomJg-lz6XIsOPtQILsilpjOOIItQBlpq7kMDqKIMGuTzvjvf1kEB9Yvwi8DzFPNpx_Tp"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-pds-ls-leiba-wenzhuang",
+    "name": "鲁山县张店乡雷叭村（温庄组·清光绪鲁山温氏族谱）",
+    "aliases": [
+      "雷叭温庄组",
+      "鲁山温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "鲁山县",
+      "张店乡",
+      "雷叭村温庄组"
+    ],
+    "city": "平顶山市",
+    "district": "鲁山县",
+    "town": "张店乡",
+    "coordinates": {
+      "lng": 113.02366,
+      "lat": 33.45697,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13627457）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "鲁山县",
+      "中原温氏",
+      "平顶山鲁山",
+      "清光绪温氏族谱",
+      "自然村组",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省平顶山市鲁山县张店乡雷叭村，下设温庄村民小组，见载于鲁山县人民政府官网；另《【河南】温氏族谱不分卷》（清光绪二十二年1896年钞本两册）亦传世于鲁山县。",
+    "introduction": "温庄组隶属河南省平顶山市鲁山县张店乡雷叭村，地处伏牛山东麓沙河谷地。鲁山县人民政府官网乡村振兴与养殖政策公示文件中明确载有“张店乡雷叭村温庄组”。尤为珍贵的是，据《中国家谱总目》相关谱牒目录记载，鲁山县传世有清光绪二十二年（1896年）钞本两册《【河南】温氏族谱不分卷》，实证清代以来鲁山地区温氏宗族文脉绵延、修谱有序，为研究豫西南伏牛山麓温氏提供了文献与实村双重支撑。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "鲁山县张店乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "鲁山县张店乡雷叭村温庄组，县内传世清光绪二十二年（1896年）两册钞本《温氏族谱》。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪二十二年（1896年）",
+        "title": "鲁山温氏纂抄《【河南】温氏族谱不分卷》两册传",
+        "detail": "鲁山温氏纂抄《【河南】温氏族谱不分卷》两册传世。"
+      },
+      {
+        "period": "当代",
+        "title": "温庄组归属平顶山市鲁山县张店乡雷叭村，见载于",
+        "detail": "温庄组归属平顶山市鲁山县张店乡雷叭村，见载于鲁山县政府官方文件。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "鲁山县张店乡雷叭村温庄组政务公开文件",
+        "publisher": "鲁山县人民政府",
+        "date": "2024",
+        "summary": "鲁山县张店乡雷叭村温庄组政务公开文件",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0z2biC-c1igMP3C-QYCn9QzI0r6VHuaeJlcw9tsjPkzxt2pWWJA2rBjBjx26hCEsDkix2sixZK3RLF8IflZNA2wQ3D-Fc2VaYMe3SYPtQXtyPqaeFvxFSdNU0zSlw26shRMIIuirG4HeSvHnK5Y6bcK3A-1tBM6L13zsjyo1I2Dmk7CamY9CZGodB6tqLpVoxXpoqUOLTZHAzt5gvp-ruy8MCls9SrgcL09AFUISNUIDX0ECGaVW7c4foETbqUMU9po972rQwQ5hbiKKHxnrWqmj7gOHdTOgBl8cgEUfzVI__IlwnQmPaqFbX_SEqEErFtWi_crc=",
+        "grade": "A"
+      },
+      {
+        "title": "鲁山县张店乡雷叭村温庄组调研记录",
+        "publisher": "新乡工程学院/地方资料",
+        "date": "2023",
+        "summary": "鲁山县张店乡雷叭村温庄组调研记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA1FZq2A7GfZNbo-ci-HR_zxCOujQH4SQBpTds5n0tGydp3ZFplwZurvL21I3CarZ3fhFa0ONUHEQ8DC-WCYqY3ZepVWz86wdMi4B9NXD6RoCCrjLSPeQ6233LIn8k5ofQpqN-hOs326TcrJwZF6juLIfXvdRjQnjrhbthQl0G13qL8YrUAEs3aD-o",
+        "grade": "B"
+      },
+      {
+        "title": "《【河南】温氏族谱不分卷》（清光绪二十二年鲁山钞本两册）谱目",
+        "publisher": "中华家谱网目录",
+        "date": "1896",
+        "summary": "《【河南】温氏族谱不分卷》（清光绪二十二年鲁山钞本两册）谱目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUAYfTvo0NKSmHLBwts8k7Axr-Cabd19BGr5zSdh2o-UyQ-o8abi3ZbGoVtmkAxuQ63MmYtWtNwnFj8zYGIUpVREUTMt1_lCzZa4L0RjejhuZgHbWHGvBhRbFYvzrErWjbWLdkNxvw",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "雷叭村温庄组官方核验",
+        "source": "鲁山县人民政府",
+        "status": "已核原文",
+        "detail": "鲁山县政府官网文件明确载录张店乡雷叭村温庄组。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0z2biC-c1igMP3C-QYCn9QzI0r6VHuaeJlcw9tsjPkzxt2pWWJA2rBjBjx26hCEsDkix2sixZK3RLF8IflZNA2wQ3D-Fc2VaYMe3SYPtQXtyPqaeFvxFSdNU0zSlw26shRMIIuirG4HeSvHnK5Y6bcK3A-1tBM6L13zsjyo1I2Dmk7CamY9CZGodB6tqLpVoxXpoqUOLTZHAzt5gvp-ruy8MCls9SrgcL09AFUISNUIDX0ECGaVW7c4foETbqUMU9po972rQwQ5hbiKKHxnrWqmj7gOHdTOgBl8cgEUfzVI__IlwnQmPaqFbX_SEqEErFtWi_crc="
+      },
+      {
+        "item": "清光绪二十二年鲁山温氏族谱目",
+        "source": "中华家谱网目录",
+        "status": "已核原文",
+        "detail": "载《【河南】温氏族谱不分卷》清光绪二十二年（1896年）钞本两册传世于鲁山。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUAYfTvo0NKSmHLBwts8k7Axr-Cabd19BGr5zSdh2o-UyQ-o8abi3ZbGoVtmkAxuQ63MmYtWtNwnFj8zYGIUpVREUTMt1_lCzZa4L0RjejhuZgHbWHGvBhRbFYvzrErWjbWLdkNxvw"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-pds-bf-lizhuang-xiaowenzhuang",
+    "name": "宝丰县文峰街道李庄村（小温庄自然村）",
+    "aliases": [
+      "小温庄",
+      "杨庄镇小温庄"
+    ],
+    "regionPath": [
+      "河南省",
+      "平顶山市",
+      "宝丰县",
+      "文峰街道",
+      "李庄村小温庄"
+    ],
+    "city": "平顶山市",
+    "district": "宝丰县",
+    "town": "文峰街道",
+    "coordinates": {
+      "lng": 113.09,
+      "lat": 33.88,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河南省",
+      "平顶山市",
+      "宝丰县",
+      "中原温氏",
+      "平顶山宝丰",
+      "大小温庄对村",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省平顶山市宝丰县文峰街道（原杨庄镇）李庄村辖域内，邮编467400。与同街道大温庄村毗邻对应，为宝丰县人民政府公开文件核实的温姓自然村。",
+    "introduction": "小温庄自然村隶属河南省平顶山市宝丰县文峰街道（原属杨庄镇）李庄村，该行政村共辖小李庄、小温庄、冀庄、白庄、火神庙等自然村，毗邻文峰街道大温庄村。在宝丰县人民政府用地规划与产业园配套保障公告中均明确载有“小温庄”。小温庄与大温庄形成典型的豫中“大、小温庄”姐妹聚落格局，反映了宝丰温氏族繁分居的乡土变迁。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宝丰县文峰街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宝丰县文峰街道李庄村下辖小温庄自然村，与大温庄村比邻对应。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "原属宝丰县杨庄镇，现归文峰街道李庄村管辖，载",
+        "detail": "原属宝丰县杨庄镇，现归文峰街道李庄村管辖，载于宝丰县政府公开文件。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yuxi.jpg",
+        "caption": "河南豫西黄土丘陵河谷村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "宝丰县人民政府关于杨庄镇/文峰街道小温庄用地及项目公告",
+        "publisher": "宝丰县人民政府",
+        "date": "2024",
+        "summary": "宝丰县人民政府关于杨庄镇/文峰街道小温庄用地及项目公告",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2dLeQB7qU4FDK713HdiDk-eoMkZqkq4m8hG6992kvQKk2zfAbNy73FsyrK1FYRBArr4l5zfAex818Bb6O3TyuVL41TxAG5uVkNE8H28fy1vVilJooiWiPUTqwrTutXLDUoq-lSDtWEYIH",
+        "grade": "A"
+      },
+      {
+        "title": "宝丰县文峰街道李庄村下辖自然村（含小温庄）概况",
+        "publisher": "乡村经济信息网",
+        "date": "2024",
+        "summary": "宝丰县文峰街道李庄村下辖自然村（含小温庄）概况",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt2LKocJVTuU6SN5na6BzhbwwBMHtlEfyv4gfnakmuYXgXCrkYhYwSmwSnbx4OCuhoJUjfzhte8UG3NXCyeUhrXLR1z92_7YxTTXrKQwLmZlDFCSukaYxK3_sCOBF7tLlu4f4pfccFbt6g",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "宝丰县政府小温庄核验",
+        "source": "宝丰县人民政府",
+        "status": "已核原文",
+        "detail": "宝丰县政府官网用地保障文件明确载有小温庄自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2dLeQB7qU4FDK713HdiDk-eoMkZqkq4m8hG6992kvQKk2zfAbNy73FsyrK1FYRBArr4l5zfAex818Bb6O3TyuVL41TxAG5uVkNE8H28fy1vVilJooiWiPUTqwrTutXLDUoq-lSDtWEYIH"
+      },
+      {
+        "item": "李庄村下辖自然村名录互证",
+        "source": "乡村经济信息网",
+        "status": "已核原文",
+        "detail": "载李庄村辖小李庄、小温庄、冀庄、白庄等自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt2LKocJVTuU6SN5na6BzhbwwBMHtlEfyv4gfnakmuYXgXCrkYhYwSmwSnbx4OCuhoJUjfzhte8UG3NXCyeUhrXLR1z92_7YxTTXrKQwLmZlDFCSukaYxK3_sCOBF7tLlu4f4pfccFbt6g"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

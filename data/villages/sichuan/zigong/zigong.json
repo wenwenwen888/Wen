@@ -241,5 +241,346 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-zg-rx-wjy",
+    "name": "四川省自贡市荣县双石镇金台村（原虎板村）温家岩",
+    "aliases": [
+      "双石温家岩",
+      "虎榜山温家岩摩崖造像"
+    ],
+    "regionPath": [
+      "四川省",
+      "自贡市",
+      "荣县",
+      "双石镇",
+      "双石镇金台村温家岩"
+    ],
+    "city": "自贡市",
+    "district": "荣县",
+    "town": "双石镇",
+    "coordinates": {
+      "lng": 104.3519,
+      "lat": 29.4312,
+      "precision": "town",
+      "note": "自贡市荣县双石镇金台村（原虎板村）参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "四川省",
+      "自贡市",
+      "荣县",
+      "巴蜀温氏",
+      "县级文保单位",
+      "摩崖造像",
+      "川南石刻",
+      "P4重点村档"
+    ],
+    "summary": "位于自贡市荣县双石镇金台村（原虎板村）虎榜山，悬崖峭壁间保存清代慈航宫四柱三门重檐歇山顶浮雕牌坊摩崖造像，为荣县文物保护单位，地名沿称“温家岩”。",
+    "introduction": "温家岩坐落于四川省自贡市荣县双石镇金台村（原虎板村）虎榜山崖壁一带，距荣县城区西南部丘陵腹地不远，系川南红砂岩丹霞崖谷地貌。崖壁之上保存有规模宏大、雕工精湛的清代“温家岩摩崖造像”（又称虎榜山慈航宫造像），正壁浮雕四柱三门重檐歇山顶仿木石构牌坊，工艺典雅，已公布为荣县县级文物保护单位。岩名“温家岩”源自清代山下及崖畔温姓聚落居所，与新桥镇温家冲共同构成自贡荣县极具辨识度的温氏文物地标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "温家岩清代慈航宫浮雕石坊摩崖造像（荣县文保单位）",
+      "locationNote": "荣县双石镇",
+      "description": "清代；现存，县级文物保护单位；四柱三门重檐歇山顶浮雕牌坊摩崖石刻，依“温家岩”崖壁雕凿。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代双石镇原虎板村虎榜山温家岩聚落，崖壁遗存清代县级文保摩崖造像。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "荣县双石镇虎榜山温家岩开凿慈航宫浮雕牌坊摩崖",
+        "detail": "荣县双石镇虎榜山温家岩开凿慈航宫浮雕牌坊摩崖造像。"
+      },
+      {
+        "period": "当代",
+        "title": "温家岩摩崖造像列入荣县文物保护单位，获得文博",
+        "detail": "温家岩摩崖造像列入荣县文物保护单位，获得文博与媒体专题记录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-zg-rx-wjy.jpg",
+        "caption": "四川省自贡市荣县双石镇金台村（原虎板村）温家岩风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "探访四川荣县双石镇金台村（原虎板村）温家岩清代摩崖造像",
+        "publisher": "网易文博田野纪实 163.com",
+        "date": "当代",
+        "summary": "探访四川荣县双石镇金台村（原虎板村）温家岩清代摩崖造像",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHa6h3Wy8n6YNFJFaIUJra1h-DsulXY9D8HqeWJzETYNUAa2igAI0WVnTB176KV-GVJSu635Oy8ouM1QBQ3_vU2IoHAfkiwXhzKAHo9Nmiy03kSTSi02DTMHgNgZ-C48ReU3SFVGRW4q0=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "文保崖刻地名实证",
+        "source": "网易文博田野纪实",
+        "status": "已核原文",
+        "detail": "图文详载荣县双石镇金台村（原虎板村）温家岩清代四柱三门重檐歇山顶浮雕摩崖造像，为县级文保单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHa6h3Wy8n6YNFJFaIUJra1h-DsulXY9D8HqeWJzETYNUAa2igAI0WVnTB176KV-GVJSu635Oy8ouM1QBQ3_vU2IoHAfkiwXhzKAHo9Nmiy03kSTSi02DTMHgNgZ-C48ReU3SFVGRW4q0="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-zg-rx-xy",
+    "name": "四川省自贡市荣县旭阳镇（《民国荣县志》温氏暨“永尚耀良元”字辈支）",
+    "aliases": [
+      "荣县永尚耀良元支",
+      "旭阳温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "自贡市",
+      "荣县",
+      "旭阳镇",
+      "旭阳镇（《民国荣县志》暨“永尚耀良元”字辈支）"
+    ],
+    "city": "自贡市",
+    "district": "荣县",
+    "town": "旭阳镇",
+    "coordinates": {
+      "lng": 104.4216,
+      "lat": 29.4552,
+      "precision": "town",
+      "note": "自贡市荣县旭阳镇老城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "自贡市",
+      "荣县",
+      "巴蜀温氏",
+      "字辈实证",
+      "方志列女",
+      "P4扫村档案"
+    ],
+    "summary": "《民国荣县志》列女传著录荣县本地温氏，现代温氏字辈库另收四川荣县温氏十字派行“永尚耀良元，家和世启贤”，为荣县温氏寻根对接重要基准。",
+    "introduction": "旭阳镇为自贡市荣县县城，历史上为古荣州治所。在双石镇温家岩与新桥镇温家冲之外，赵熙等名儒纂修的《民国荣县志》列女传明确记载荣县本地温氏家室；同时公开温氏字辈文献收录了四川荣县温氏一支清晰工整的十字辈诗：“永尚耀良元，家和世启贤。”方志人名与当代字辈相互佐证，为荣县温氏宗亲联谱溯源奠定了文献基础。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "荣县旭阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《民国荣县志》载荣县温氏，当代宗亲传用“永尚耀良元，家和世启贤”字辈。",
+      "generationPoem": [
+        "永",
+        "尚",
+        "耀",
+        "良",
+        "元",
+        "家",
+        "和",
+        "世",
+        "启",
+        "贤"
+      ],
+      "generationPoemNote": "据公开温氏字辈资料收录四川荣县温氏派语。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "民国十八年（1929年）",
+        "title": "《民国荣县志》列女传著录荣县温氏",
+        "detail": "《民国荣县志》列女传著录荣县温氏。"
+      },
+      {
+        "period": "当代",
+        "title": "温氏字辈库公开收录四川荣县温氏“永尚耀良元",
+        "detail": "温氏字辈库公开收录四川荣县温氏“永尚耀良元，家和世启贤”十字字辈。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《民国荣县志》列女传温氏记载",
+        "publisher": "识典古籍",
+        "date": "1929",
+        "summary": "《民国荣县志》列女传温氏记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNic_gtyhLSTpNaHE6sslh-xRnLhtL3o2tHArs99i3utWt7WlVIt1ABbC3I8_t6wXY1w9duLPyPNCPa2oYO-OJdh1r3hHJrZ6gawxXcV9f822kSt_lh2_cMEZxsp8U4wsMM_jBh1fn2evFUcJpegorObXvBjw7n238vWXw2sMWyw==",
+        "grade": "A"
+      },
+      {
+        "title": "四川荣县温氏字辈“永尚耀良元家和世启贤”收录",
+        "publisher": "百度百科温氏字辈资料",
+        "date": "当代",
+        "summary": "四川荣县温氏字辈“永尚耀良元家和世启贤”收录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV3yxzMRpr5iIDriMUeENjVS0FWWpHX1nmtS_cFUavQ1LXMSCy_--f_SJFUdvK_ATi6utUXYJLJBKy5D09kZci-iS90JS1fJxA_FCLiaOmwtuLiM7OU7Y3MmpmtmguC81RniwnWZjv3bPMljSboSmR9KMsr5qB0Y8-EkwLbw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "县志列女实证",
+        "source": "《民国荣县志》",
+        "status": "已核原文",
+        "detail": "《民国荣县志》列女传著录荣县温氏。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNic_gtyhLSTpNaHE6sslh-xRnLhtL3o2tHArs99i3utWt7WlVIt1ABbC3I8_t6wXY1w9duLPyPNCPa2oYO-OJdh1r3hHJrZ6gawxXcV9f822kSt_lh2_cMEZxsp8U4wsMM_jBh1fn2evFUcJpegorObXvBjw7n238vWXw2sMWyw=="
+      },
+      {
+        "item": "字辈实录",
+        "source": "温氏字辈库",
+        "status": "已核原文",
+        "detail": "明确收录荣县温氏十字字辈“永尚耀良元，家和世启贤”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV3yxzMRpr5iIDriMUeENjVS0FWWpHX1nmtS_cFUavQ1LXMSCy_--f_SJFUdvK_ATi6utUXYJLJBKy5D09kZci-iS90JS1fJxA_FCLiaOmwtuLiM7OU7Y3MmpmtmguC81RniwnWZjv3bPMljSboSmR9KMsr5qB0Y8-EkwLbw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sc-p4-zg-fs-fs",
+    "name": "四川省自贡市富顺县富世街道（《富顺县志》明天启举人温调元暨温氏节孝坊脉络）",
+    "aliases": [
+      "富顺举人温调元故里",
+      "富世温氏"
+    ],
+    "regionPath": [
+      "四川省",
+      "自贡市",
+      "富顺县",
+      "富世街道",
+      "富世街道古富顺城（举人温调元暨节孝坊脉络）"
+    ],
+    "city": "自贡市",
+    "district": "富顺县",
+    "town": "富世街道",
+    "coordinates": {
+      "lng": 104.9752,
+      "lat": 29.1815,
+      "precision": "town",
+      "note": "自贡市富顺县富世街道古县城参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "自贡市",
+      "富顺县",
+      "巴蜀温氏",
+      "川南才子之乡",
+      "明代举人",
+      "节孝建坊",
+      "P4重点村档"
+    ],
+    "summary": "《富顺县志》选举志载明天启元年辛酉科举人温调元，卷二十五及二十七复载王寿昌妻温氏、赵洪仁妻温氏请旌建坊，展现沱江下游“才子之乡”富顺温氏明清文脉。",
+    "introduction": "富世街道滨临沱江，素以文庙建筑群与明清科第鼎盛闻名，号称“川南才子之乡”。在赵化古镇温家桥之外，识典古籍本《富顺县志》多卷记录了富顺老城温氏自明末延续至清代的文脉：选举志明确著录明天启元年（1621年）辛酉科举人温调元，证实明代富顺已有温氏读书入仕；清代卷二十五、二十七列女志复详记富顺王寿昌妻温氏、赵洪仁妻温氏冰霜苦节、先后请旌建坊。明代举人与清代两座坊表互证，凸显富顺古城温氏深厚底蕴。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "富顺王寿昌妻温氏、赵洪仁妻温氏节孝坊",
+      "locationNote": "富顺县富世街道",
+      "description": "清代；方志有载；《富顺县志》卷二十五、二十七载两支温氏皆奉旨请旌建坊。"
+    },
+    "lineage": {
+      "founder": "温调元（明天启辛酉科举人，入川始祖待核）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明代即有举人温调元中式天启辛酉科，清代多见与王、赵望族联姻并请旌建坊。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明天启元年（1621年）",
+        "title": "富顺人温调元中式天启辛酉科举人，载入《富顺县",
+        "detail": "富顺人温调元中式天启辛酉科举人，载入《富顺县志》选举志。"
+      },
+      {
+        "period": "清代",
+        "title": "富顺王寿昌妻温氏、赵洪仁妻温氏相继请旌建坊",
+        "detail": "富顺王寿昌妻温氏、赵洪仁妻温氏相继请旌建坊，载入《富顺县志》卷二十五、二十七。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sc-p4-zg-fs-fs.jpg",
+        "caption": "四川省自贡市富顺县富世街道（《富顺县志》明天启举人温调元暨温氏节孝坊脉络）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《富顺县志》选举志（明天启辛酉科举人温调元）",
+        "publisher": "识典古籍",
+        "date": "清同治/民国",
+        "summary": "《富顺县志》选举志（明天启辛酉科举人温调元）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtoK-06aSNkraKOwxu27aBRKDldJyEqudDPV5S6qLsn6BqahmR8l1uZZkx2AIbYIg6E0ykN7dCM-7h0keNFWU4OyI3WmNBMP_UQf0pYpM6JioB6FbMY2uNIoHqcmQwWYMdEzh7s0uOJHZf3gQENT8Z9R2kasG_0lVpCqsCfVRa",
+        "grade": "A"
+      },
+      {
+        "title": "《富顺县志》卷二十五（王寿昌妻温氏请旌建坊）",
+        "publisher": "识典古籍",
+        "date": "清同治/民国",
+        "summary": "《富顺县志》卷二十五（王寿昌妻温氏请旌建坊）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjLqLdFlAH1fcFcnkCOCvX6yihxvIm5A8anWBZKc4JwaZuC4gClSNjG3CGXeqgg-hUyYZvSQsLsFgwcCT3VCo2oj9hj2nsoHSrdH-2typ0L8v94g8ZLOiOJtUCARBZxV_H5nf1vN3Y_v-D2hUgxQP9QM42YFoecDL9QnvPzb0qbw==",
+        "grade": "A"
+      },
+      {
+        "title": "《富顺县志》卷二十七（赵洪仁妻温氏请旌建坊）",
+        "publisher": "识典古籍",
+        "date": "清同治/民国",
+        "summary": "《富顺县志》卷二十七（赵洪仁妻温氏请旌建坊）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE3Li17XQKbs40hq00Ikg8xrKrd85f8rTdyAEtXOVQbt7fMAQ8VOYZd3cR2ya2kvsuAkH24Ef2_ENGrqQqIgV8VlFjLxPOBmForqGziHRDdU0XokZHlDPuS1D46F6X5ssoCidDd7JThZzWn8vpV1IY4SyaMdxxLG2Ea7Cf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "明代举人实证",
+        "source": "《富顺县志》选举志",
+        "status": "已核原文",
+        "detail": "明确记载明天启辛酉科举人温调元。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtoK-06aSNkraKOwxu27aBRKDldJyEqudDPV5S6qLsn6BqahmR8l1uZZkx2AIbYIg6E0ykN7dCM-7h0keNFWU4OyI3WmNBMP_UQf0pYpM6JioB6FbMY2uNIoHqcmQwWYMdEzh7s0uOJHZf3gQENT8Z9R2kasG_0lVpCqsCfVRa"
+      },
+      {
+        "item": "双坊节孝实证",
+        "source": "《富顺县志》卷二十五、二十七",
+        "status": "已核原文",
+        "detail": "记载王寿昌妻温氏、赵洪仁妻温氏请旌建坊。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjLqLdFlAH1fcFcnkCOCvX6yihxvIm5A8anWBZKc4JwaZuC4gClSNjG3CGXeqgg-hUyYZvSQsLsFgwcCT3VCo2oj9hj2nsoHSrdH-2typ0L8v94g8ZLOiOJtUCARBZxV_H5nf1vN3Y_v-D2hUgxQP9QM42YFoecDL9QnvPzb0qbw=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

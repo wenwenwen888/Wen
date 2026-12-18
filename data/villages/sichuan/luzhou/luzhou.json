@@ -249,5 +249,114 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sc-p4-lz-lx-yc",
+    "name": "四川省泸州市泸县玉蟾街道（民国《泸县志》总纂温翰桢暨泸州温氏文脉）",
+    "aliases": [
+      "泸县温翰桢故里",
+      "泸县温氏文脉"
+    ],
+    "regionPath": [
+      "四川省",
+      "泸州市",
+      "泸县",
+      "玉蟾街道",
+      "玉蟾街道（民国《泸县志》总纂温翰桢脉络）"
+    ],
+    "city": "泸州市",
+    "district": "泸县",
+    "town": "玉蟾街道",
+    "coordinates": {
+      "lng": 105.3818,
+      "lat": 29.1514,
+      "precision": "town",
+      "note": "泸州市泸县玉蟾街道参考坐标"
+    },
+    "clusterGroup": "巴蜀填川温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "四川省",
+      "泸州市",
+      "泸县",
+      "巴蜀温氏",
+      "泸县破零",
+      "清末举人",
+      "方志总纂",
+      "P4扫村档案"
+    ],
+    "summary": "民国二十七年（1938年）《泸县志》由泸县名儒温翰桢（字筱泉，清光绪举人、民国国会众议院议员）出任总纂，展现出泸州温氏在酿酒实业（温永盛）之外卓越的科举修志文脉。",
+    "introduction": "泸县历史上长期为泸州直隶州附郭大县，以宋代石刻龙桥与崇文重教著称。既有泸州档案收录江阳南城营沟头“温永盛作坊”与合江温氏线索，而泸县本境尚为空白。据县志文献提要与泸州地方史料详载，民国二十七年（1938年）纂成刊行的《民国泸县志》即由泸籍名士温翰桢（字筱泉）担任总纂——温翰桢系清光绪年间举人，民国初年当选国会众议院议员，晚年返乡潜心文献，为泸州保存了系统翔实的近代地方信史。其事迹既填补泸县空白，也彰显巴蜀温氏亦商亦儒的世家气象。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "泸县玉蟾街道"
+    },
+    "lineage": {
+      "founder": "温翰桢（字筱泉，清光绪举人、民国众议院议员、民国《泸县志》总纂）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清末民国泸州名儒温翰桢总纂民国《泸县志》，打破泸县温氏建档空白。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清光绪年间",
+        "title": "泸籍温翰桢（字筱泉）中式举人",
+        "detail": "泸籍温翰桢（字筱泉）中式举人。"
+      },
+      {
+        "period": "民国初年",
+        "title": "温翰桢当选中华民国国会众议院议员",
+        "detail": "温翰桢当选中华民国国会众议院议员。"
+      },
+      {
+        "period": "民国二十七年（1938年）",
+        "title": "温翰桢总纂完成《民国泸县志》",
+        "detail": "温翰桢总纂完成《民国泸县志》。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-bashu-hills.jpg",
+        "caption": "巴蜀丘陵山地木构民居村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "民国二十七年《泸县志》提要（总纂温翰桢）",
+        "publisher": "县志大全 xianzhidaquan.com",
+        "date": "1938/当代整理",
+        "summary": "民国二十七年《泸县志》提要（总纂温翰桢）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXyi5gaqIegrV3ZXdljILPiofV5I6_rXqrf_ePJX7M1DPoFZqdKP9ZMS_GJE5tt6yR0UVMMe_DlKL2qWSvcTXMCFDfbha6GjAxF3E8nXdJ7s_pogzvATyiFypQBvfPbHzgSi-xL6G4lsg=",
+        "grade": "A"
+      },
+      {
+        "title": "泸州温氏文史与清光绪举人温翰桢生平纪略",
+        "publisher": "中国白酒金三角文史网 baijiutriangle.com",
+        "date": "当代",
+        "summary": "泸州温氏文史与清光绪举人温翰桢生平纪略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Z7l5rAyL7OsNv576uKYjFoSKlOL2F2Rq6el8HgaDeIvGvmNJOBIEWpIKPRoQTO6nSSYgOl2j-scQN7ALlqjfH1yYLvP_f35STTYJSxKNaovh-UMxyQlRb_2vnqnRkkW9oP5JL3mfmxwvs0eh_67kglVed1JtpiJeCDz0svnJcii2SArKAWQ6ugNloec=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
+    "findings": [
+      {
+        "item": "民国县志总纂实证",
+        "source": "民国二十七年《泸县志》提要",
+        "status": "已核原文",
+        "detail": "明确记载清光绪举人、民国众议院议员温翰桢（字筱泉）总纂《泸县志》，打破泸县零记录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXyi5gaqIegrV3ZXdljILPiofV5I6_rXqrf_ePJX7M1DPoFZqdKP9ZMS_GJE5tt6yR0UVMMe_DlKL2qWSvcTXMCFDfbha6GjAxF3E8nXdJ7s_pogzvATyiFypQBvfPbHzgSi-xL6G4lsg="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

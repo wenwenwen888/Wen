@@ -18,10 +18,10 @@
     "district": "温县",
     "town": "招贤乡",
     "coordinates": {
-      "lng": 113.005,
-      "lat": 34.938,
-      "precision": "town",
-      "note": "定位至温县招贤乡上苑村片区（古温国故城遗址所在乡镇级坐标），精确碑址待实地采集。"
+      "lng": 112.92906,
+      "lat": 34.91021,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（上苑村 · ID 13371008）"
     },
     "clusterGroup": "河南焦作温县温姓发源地",
     "dialectGroup": "待考",
@@ -125,7 +125,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ha-jz-wx-shangyuan.jpg",
@@ -134,5 +134,743 @@
         "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
       }
     ]
+  },
+  {
+    "id": "ha-p4-jz-wx-anlezhai",
+    "name": "温县招贤乡安乐寨村（古温国故城核心传统村落）",
+    "aliases": [
+      "安乐寨村",
+      "古温邑核心村落"
+    ],
+    "regionPath": [
+      "河南省",
+      "焦作市",
+      "温县",
+      "招贤乡",
+      "安乐寨村"
+    ],
+    "city": "焦作市",
+    "district": "温县",
+    "town": "招贤乡",
+    "coordinates": {
+      "lng": 112.93607,
+      "lat": 34.90995,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（安乐寨村 · ID 13371112）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "焦作市",
+      "温县",
+      "中原温氏",
+      "焦作温县",
+      "古温国故城",
+      "河南省传统村落",
+      "温姓祖根地"
+    ],
+    "summary": "位于河南省焦作市温县招贤乡，与上苑村紧邻同处夏周古温国故城（温邑旧址）核心保护带，入选河南省传统村落，保留距今三千余年古城垣与厚重古温文化遗存。",
+    "introduction": "安乐寨村地处河南省焦作市温县西南部招贤乡，紧邻上苑村温国故城遗址碑，同属夏代古温国与西周苏忿生温邑故城核心地带，亦是三国司马故里所在。该村入选河南省传统村落与乡村康养旅游示范村名录，村周汇集古温国城墙残垣、古晋城遗址、东周虢公台等十余处历史文化遗迹。温县被海内外温氏普遍尊为“以国为氏、以邑得姓”的根本祖地，安乐寨村与上苑村共同构成古温城遗址寻根文化圈的核心聚落群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "古温国故城遗址文化保护区（毗邻上苑村温根碑）",
+      "locationNote": "温县招贤乡",
+      "description": "夏商周至汉代遗址；省级文物保护单位核心区；村落依托古温邑故城遗址与传统村落格局开展根亲文化保护与展示。"
+    },
+    "lineage": {
+      "founder": "待核（古温国祖源地）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "古温国故城核心传统村落，海内外温姓溯源河内温邑的重要寻根地标。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古温国（河内温邑本土发源）",
+          "dynastyOrPeriod": "夏商周以来古聚落带",
+          "detail": "古温国故城核心传统村落，海内外温姓溯源河内温邑的重要寻根地标。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "夏商周",
+        "title": "夏代古温国与西周温邑建置于今招贤乡上苑、安乐",
+        "detail": "夏代古温国与西周温邑建置于今招贤乡上苑、安乐寨一带，为中华温姓得姓祖地。"
+      },
+      {
+        "period": "当代",
+        "title": "安乐寨村入选河南省传统村落，与上苑村共同纳入",
+        "detail": "安乐寨村入选河南省传统村落，与上苑村共同纳入古温国历史文化保护展示圈。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-p4-jz-wx-anlezhai.jpg",
+        "caption": "温县招贤乡安乐寨村（古温国故城核心传统村落）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温县招贤乡安乐寨村与古温邑传统村落保护报道",
+        "publisher": "中国日报网",
+        "date": "2024",
+        "summary": "温县招贤乡安乐寨村与古温邑传统村落保护报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1M-q3ExJcPASUnrAhTEces1J1aUhGaotmxcdDWBoVz3apNcKtqFtx-9EK8ZVreneSeIPi1T-Q3fK0xOeL-Quf1CmpkEUzbjzoJbGGYhc1blQGjvy2ZfCofBSxl3osZSLlSCHli06nTNhxmcD8IR79R15eh0rSdjZ_ZE6-SOQ=",
+        "grade": "B"
+      },
+      {
+        "title": "河南政协网古温国故城遗址及招贤乡核心区考述",
+        "publisher": "河南省政协网",
+        "date": "2023",
+        "summary": "河南政协网古温国故城遗址及招贤乡核心区考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_5KOvbHuyptRoaeo6wVFyoo5f_RJLmhdfx1WyJdPfkVH2c8LRwJei6hIjLWXmyybzHACpcyPdtyXHuLVUy8lsBbuBI7Rz0COttIPf71_LnUZYbN0QFC0aRIDIklGPTMV1_5GYbQ==",
+        "grade": "A"
+      },
+      {
+        "title": "温县招贤乡安乐寨村村情地名志",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "温县招贤乡安乐寨村村情地名志",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7ii9zSrHDV-Xl_p513KTPnqeKVWsnmYDiIahy0Op7zNT-tzYIjB9aZi5GVR6CfJaBOVzpbWULUaS-_2Wda3lWtbtHl6F6xzD1Shq9xcNBeMwLl558FWPTYjSnbukudgzbJ_fAMkTQzw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "古温邑核心传统村落核验",
+        "source": "中国日报网",
+        "status": "已核原文",
+        "detail": "载安乐寨村为河南省传统村落，地处古温邑故城核心区，留存三千余年古城墙遗迹。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1M-q3ExJcPASUnrAhTEces1J1aUhGaotmxcdDWBoVz3apNcKtqFtx-9EK8ZVreneSeIPi1T-Q3fK0xOeL-Quf1CmpkEUzbjzoJbGGYhc1blQGjvy2ZfCofBSxl3osZSLlSCHli06nTNhxmcD8IR79R15eh0rSdjZ_ZE6-SOQ="
+      },
+      {
+        "item": "古温国故城遗址官方文献互证",
+        "source": "河南省政协网",
+        "status": "已核原文",
+        "detail": "确证招贤乡上苑至安乐寨一带为古温国故城遗址核心保护范围。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_5KOvbHuyptRoaeo6wVFyoo5f_RJLmhdfx1WyJdPfkVH2c8LRwJei6hIjLWXmyybzHACpcyPdtyXHuLVUy8lsBbuBI7Rz0COttIPf71_LnUZYbN0QFC0aRIDIklGPTMV1_5GYbQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-jz-wx-gucheng",
+    "name": "温县招贤乡古城村（古温城遗址毗邻古村）",
+    "aliases": [
+      "古城村"
+    ],
+    "regionPath": [
+      "河南省",
+      "焦作市",
+      "温县",
+      "招贤乡",
+      "古城村"
+    ],
+    "city": "焦作市",
+    "district": "温县",
+    "town": "招贤乡",
+    "coordinates": {
+      "lng": 112.9442,
+      "lat": 34.91115,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（古城村 · ID 13371122）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "焦作市",
+      "温县",
+      "中原温氏",
+      "焦作温县",
+      "古温城遗址",
+      "招贤乡",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省焦作市温县招贤乡，与上苑村、安乐寨村同属古温城（古温国及汉代温县故城）遗址周边古村落，村名“古城”即源于古温国及汉代故城遗迹记忆。",
+    "introduction": "古城村隶属河南省焦作市温县招贤乡，位于黄河故道北岸古温城遗址片区。招贤乡境内除上苑村北侧岗地保存古温国故城遗址外，邻近的古城村亦以古代城垣遗迹命名，直观保留了当地先民对夏商周古温国与秦汉古温城的集体地理记忆。作为温县古温邑聚落群的组成部分，古城村与上苑村、安乐寨村形成完整的古温国遗址地理走廊。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "温县招贤乡"
+    },
+    "lineage": {
+      "founder": "待核（古温邑故城遗址区）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属招贤乡古温城遗址带毗邻行政村，村名承载古温城历史遗存记忆。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古温国本土发源地",
+          "dynastyOrPeriod": "古温城遗址周边传统村落",
+          "detail": "属招贤乡古温城遗址带毗邻行政村，村名承载古温城历史遗存记忆。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "夏至汉代",
+        "title": "招贤乡上苑、安乐寨、古城村一带为古温国及汉代",
+        "detail": "招贤乡上苑、安乐寨、古城村一带为古温国及汉代温县城垣所在。"
+      },
+      {
+        "period": "当代",
+        "title": "现为焦作市温县招贤乡下辖行政村",
+        "detail": "现为焦作市温县招贤乡下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温县招贤乡行政区划名录（含上苑村、安乐寨村、古城村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温县招贤乡行政区划名录（含上苑村、安乐寨村、古城村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyFQdSt_LDGKCRf1UAyXNdBx1YnZivqQD4n4uJyvJn20eFGWK5FeQcFJQW6IL0oM_FYpK9VeydV9X8lrGQk69jGRynSSw7dlugrMs0qbNSpv4NHE8l5cPE6VQUxjRTfW-YwjNvizHkLeZni-6m32c=",
+        "grade": "A"
+      },
+      {
+        "title": "温县招贤乡古温国故城遗址与周边古村落考",
+        "publisher": "文史地理专栏",
+        "date": "2024",
+        "summary": "温县招贤乡古温国故城遗址与周边古村落考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZlPFu6d0N7q69GC42_KVe-YyoEBZfv3aShbZ4eRGWyBxFBkenFRjhD7TT9jjcP3TF6idXGla9wezZl3v0UHafBoQYTZzYN0NGt7gpTZmJ-Mk91VnFhvDzw==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "招贤乡古城村建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认招贤乡下辖古城村，与上苑村同属古温国遗址带。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyFQdSt_LDGKCRf1UAyXNdBx1YnZivqQD4n4uJyvJn20eFGWK5FeQcFJQW6IL0oM_FYpK9VeydV9X8lrGQk69jGRynSSw7dlugrMs0qbNSpv4NHE8l5cPE6VQUxjRTfW-YwjNvizHkLeZni-6m32c="
+      },
+      {
+        "item": "古温国遗址关联考述",
+        "source": "文史地理专栏",
+        "status": "已核原文",
+        "detail": "载招贤乡上苑村、古城村一带承载古温国故城历史记忆。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZlPFu6d0N7q69GC42_KVe-YyoEBZfv3aShbZ4eRGWyBxFBkenFRjhD7TT9jjcP3TF6idXGla9wezZl3v0UHafBoQYTZzYN0NGt7gpTZmJ-Mk91VnFhvDzw=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-jz-wx-dongguan",
+    "name": "温县温泉街道东关街村（隋唐明清古温县治城关旧址）",
+    "aliases": [
+      "东关街村",
+      "东关村",
+      "古温县城东关"
+    ],
+    "regionPath": [
+      "河南省",
+      "焦作市",
+      "温县",
+      "温泉街道",
+      "东关街村"
+    ],
+    "city": "焦作市",
+    "district": "温县",
+    "town": "温泉街道",
+    "coordinates": {
+      "lng": 113.08614,
+      "lat": 34.93779,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东关街社区 · ID 13370953）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河南省",
+      "焦作市",
+      "温县",
+      "中原温氏",
+      "焦作温县",
+      "古温县城",
+      "千年古县",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省焦作市温县温泉街道，为隋大业十三年（617年）迁治以来的古温县城东关关厢传统村落。注：温泉街道源于古温县城关镇更名，此条目专录古温县城核心历史聚落。",
+    "introduction": "东关街村位于河南省焦作市温县县城温泉街道（原城关镇，1986年更名温泉镇，后设温泉街道）。据《温县志》及县志大全记载，隋大业十三年（617年）温县县治迁至现今温县老城一带，此后唐、宋、元、明、清历代相沿千余年。东关街村作为紧依古温县城东门形成的传统城关村落，长期为古温邑宗族往来、祭祖寻根与商贸集散之中心。需说明的是，该街道名虽称“温泉街道”，实系温县古县城建置沿革所致，并非普通温泉汤泉村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "温县温泉街道"
+    },
+    "lineage": {
+      "founder": "待核（古温县治城关聚落）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "隋唐明清古温县城东关关厢聚落，温县千年古县历史核心片区。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古温县城（河内温邑）",
+          "dynastyOrPeriod": "隋大业十三年（617年）县治迁此以来",
+          "detail": "隋唐明清古温县城东关关厢聚落，温县千年古县历史核心片区。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "隋大业十三年（617年）",
+        "title": "温县县治迁至现温泉街道老城址，城关东关渐成聚",
+        "detail": "温县县治迁至现温泉街道老城址，城关东关渐成聚落。"
+      },
+      {
+        "period": "1986年至今",
+        "title": "原城关镇改置温泉镇后设温泉街道，东关街村保留",
+        "detail": "原城关镇改置温泉镇后设温泉街道，东关街村保留为街道下辖传统村落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "温县温泉街道行政区划（含东关街村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "温县温泉街道行政区划（含东关街村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdNxDUa5GOVrgeA2W1yAzQSDFX5TgUDdwLwR6529R_G5_PBrSOLVB7DUzRjAbbPPwi7OaBzpsjIDbO8JaGguOhnopgTxlNB5TzMbfqnzP3I8jAqndik1MDz7vkVnf9nFFhOjr6kbK5VyTX-kA2xsL3AEv1A3JeZMJHAELrDzfxL0xFgwWoViaWNkMZu89u",
+        "grade": "A"
+      },
+      {
+        "title": "《温县志》建置沿革（隋大业十三年设县治考）",
+        "publisher": "县志大全",
+        "date": "2024",
+        "summary": "《温县志》建置沿革（隋大业十三年设县治考）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl-S1tqD9VElfV-DnzMJ82j4bw_ltpkzYBDnQwKbOQ8ydpHoKU7371fgjzqKVPgHFlHmG9-FtOUMP8uJnndtgeFBo6sTqDlIdut0b46VzEArNJgmcJjtj6qBWLdnSaglwpvaE=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "温泉街道东关街村建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认温县温泉街道下辖东关街村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdNxDUa5GOVrgeA2W1yAzQSDFX5TgUDdwLwR6529R_G5_PBrSOLVB7DUzRjAbbPPwi7OaBzpsjIDbO8JaGguOhnopgTxlNB5TzMbfqnzP3I8jAqndik1MDz7vkVnf9nFFhOjr6kbK5VyTX-kA2xsL3AEv1A3JeZMJHAELrDzfxL0xFgwWoViaWNkMZu89u"
+      },
+      {
+        "item": "隋代古温县治沿革核验",
+        "source": "县志大全",
+        "status": "已核原文",
+        "detail": "载隋大业十三年（617年）于现址设温县治，1986年原城关镇改名温泉镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl-S1tqD9VElfV-DnzMJ82j4bw_ltpkzYBDnQwKbOQ8ydpHoKU7371fgjzqKVPgHFlHmG9-FtOUMP8uJnndtgeFBo6sTqDlIdut0b46VzEArNJgmcJjtj6qBWLdnSaglwpvaE="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-jz-wz-xiwencun",
+    "name": "武陟县大虹桥乡西温村（东魏古温县治旧址）",
+    "aliases": [
+      "西温村",
+      "古温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "焦作市",
+      "武陟县",
+      "大虹桥乡",
+      "西温村"
+    ],
+    "city": "焦作市",
+    "district": "武陟县",
+    "town": "大虹桥乡",
+    "coordinates": {
+      "lng": 113.26179,
+      "lat": 35.03204,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（西温村 · ID 13357778）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "焦作市",
+      "武陟县",
+      "中原温氏",
+      "焦作武陟",
+      "东魏温县旧址",
+      "古温村分衍",
+      "P4重点村档"
+    ],
+    "summary": "位于河南省焦作市武陟县大虹桥乡，行政代码410823205210。据史志考证，东魏天平三年（536年）温县治所曾迁至今武陟大虹桥乡温村一带，后世分衍为西温、东温、南温三村。",
+    "introduction": "西温村隶属河南省焦作市武陟县西南部大虹桥乡，紧邻沁河与温县交界平原，现行行政区划代码410823205210。据历代建置史料记载，南北朝东魏天平三年（536年），古温县县治曾短暂迁治于今武陟县大虹桥乡温村一带，留下“温村”古地名。后随黄河、沁河改道与人口繁衍，古温村按方位裂变为西温村、东温村与南温村，历史上当地还曾设温村乡。西温村为研究南北朝古温县治变迁与怀庆府温地村落演化的重要实体坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武陟县大虹桥乡"
+    },
+    "lineage": {
+      "founder": "待核（东魏古温县治故地）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "东魏天平三年古温县治故址，原称温村，后按方位析置西温、东温、南温三行政村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古河内温邑分衍带",
+          "dynastyOrPeriod": "东魏天平三年（536年）见载",
+          "detail": "东魏天平三年古温县治故址，原称温村，后按方位析置西温、东温、南温三行政村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "东魏天平三年（536年）",
+        "title": "温县县治迁至怀州武陟大虹桥温村一带，奠定古温",
+        "detail": "温县县治迁至怀州武陟大虹桥温村一带，奠定古温村地名根基。"
+      },
+      {
+        "period": "明清至近代",
+        "title": "原温村因人口增多及河患重组，析置西温村、东温",
+        "detail": "原温村因人口增多及河患重组，析置西温村、东温村、南温村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为焦作市武陟县大虹桥乡下辖行政村，代码41",
+        "detail": "现为焦作市武陟县大虹桥乡下辖行政村，代码410823205210。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ha-p4-jz-wz-xiwencun.jpg",
+        "caption": "武陟县大虹桥乡西温村（东魏古温县治旧址）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "焦作市武陟县大虹桥乡西温村、东温村政务公告",
+        "publisher": "焦作市人民政府",
+        "date": "2024",
+        "summary": "焦作市武陟县大虹桥乡西温村、东温村政务公告",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDYYRIUNAa-tgZoDqpLnrt6y32u1C86qi2aq7K8M5YAg-VJgWOVWwL8sFj3_KYlZg06Q2ofG31Jfw05TkwOEeBYRloVFo9o2U_BcbthLJNTYVljssMkSmkk28HNwEZQELttjbiGGWbqjgBzrhP-5YavfSAVW_2FT-Y82ddFhPIj8eWj58WzbOJ7U3eMpPf7KkQ2Vyq5rq_PkrfYQ==",
+        "grade": "A"
+      },
+      {
+        "title": "东魏天平三年温县迁治武陟大虹桥温村史考",
+        "publisher": "搜狐文史",
+        "date": "2023",
+        "summary": "东魏天平三年温县迁治武陟大虹桥温村史考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9K__9E-C6z41NH7WWZa14vuTIDW3rsHOo36yOK6BseTVIulliY6VA8xlUuvUody7cgftJhYiLXetMnJRAMyYOMjCoPLBCasjgvM8IzcUAibgrrx-GUbymLlrlgg==",
+        "grade": "B"
+      },
+      {
+        "title": "武陟县大虹桥乡行政区划代码（西温村410823205210）",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "武陟县大虹桥乡行政区划代码（西温村410823205210）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZA2h21joEkcRCGunhh8Qvuquu7oUx_LwtakIyhta0BbdDG7QphuzaV_VUxHhDW5ZsFgxerguJMZzX3aAUlNIOpZksasILCSml1gN0LSTAoVBLrVOKWi9X8zVBzFA=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "西温村官方建制核验",
+        "source": "焦作市人民政府",
+        "status": "已核原文",
+        "detail": "焦作市政府网公开文件确认武陟县大虹桥乡西温村建制。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDYYRIUNAa-tgZoDqpLnrt6y32u1C86qi2aq7K8M5YAg-VJgWOVWwL8sFj3_KYlZg06Q2ofG31Jfw05TkwOEeBYRloVFo9o2U_BcbthLJNTYVljssMkSmkk28HNwEZQELttjbiGGWbqjgBzrhP-5YavfSAVW_2FT-Y82ddFhPIj8eWj58WzbOJ7U3eMpPf7KkQ2Vyq5rq_PkrfYQ=="
+      },
+      {
+        "item": "东魏天平三年温县迁治考",
+        "source": "搜狐文史",
+        "status": "已核原文",
+        "detail": "明确载东魏天平三年（536年）温县治所迁至今武陟大虹桥温村一带。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9K__9E-C6z41NH7WWZa14vuTIDW3rsHOo36yOK6BseTVIulliY6VA8xlUuvUody7cgftJhYiLXetMnJRAMyYOMjCoPLBCasjgvM8IzcUAibgrrx-GUbymLlrlgg=="
+      },
+      {
+        "item": "行政区划代码核验",
+        "source": "行政区划网",
+        "status": "已核原文",
+        "detail": "确认为410823205210，与东温村相邻同源。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZA2h21joEkcRCGunhh8Qvuquu7oUx_LwtakIyhta0BbdDG7QphuzaV_VUxHhDW5ZsFgxerguJMZzX3aAUlNIOpZksasILCSml1gN0LSTAoVBLrVOKWi9X8zVBzFA="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-jz-wz-dongwencun",
+    "name": "武陟县大虹桥乡东温村",
+    "aliases": [
+      "东温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "焦作市",
+      "武陟县",
+      "大虹桥乡",
+      "东温村"
+    ],
+    "city": "焦作市",
+    "district": "武陟县",
+    "town": "大虹桥乡",
+    "coordinates": {
+      "lng": 113.26707,
+      "lat": 35.0308,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东温村 · ID 13357711）"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "焦作市",
+      "武陟县",
+      "中原温氏",
+      "焦作武陟",
+      "古温村分衍",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省焦作市武陟县大虹桥乡，行政代码410823205211。与西温村相邻同源，皆由东魏古温县治所在之“温村”按地理方位析置而成。",
+    "introduction": "东温村隶属河南省焦作市武陟县大虹桥乡，紧邻西温村东侧，行政区划代码410823205211。历史上该地与西温村原合称温村，系东魏天平三年（536年）古温县治故址所在；后因村落规模扩大及沁河、黄河冲积平原水患重组，依东西方位析分为东温村、西温村，周边另衍生南温村，构成武陟西南部独具特色的“古温村”聚落群。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武陟县大虹桥乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与西温村同源，系古温村东侧析置形成的建制行政村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古温村分衍",
+          "dynastyOrPeriod": "东魏温村分衍而来",
+          "detail": "与西温村同源，系古温村东侧析置形成的建制行政村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清",
+        "title": "由古温村按方位析置形成东温村",
+        "detail": "由古温村按方位析置形成东温村。"
+      },
+      {
+        "period": "当代",
+        "title": "现为焦作市武陟县大虹桥乡行政村，代码4108",
+        "detail": "现为焦作市武陟县大虹桥乡行政村，代码410823205211。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "焦作市武陟县大虹桥乡东温村政务公开信息",
+        "publisher": "焦作市人民政府",
+        "date": "2024",
+        "summary": "焦作市武陟县大虹桥乡东温村政务公开信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDYYRIUNAa-tgZoDqpLnrt6y32u1C86qi2aq7K8M5YAg-VJgWOVWwL8sFj3_KYlZg06Q2ofG31Jfw05TkwOEeBYRloVFo9o2U_BcbthLJNTYVljssMkSmkk28HNwEZQELttjbiGGWbqjgBzrhP-5YavfSAVW_2FT-Y82ddFhPIj8eWj58WzbOJ7U3eMpPf7KkQ2Vyq5rq_PkrfYQ==",
+        "grade": "A"
+      },
+      {
+        "title": "大虹桥乡下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "大虹桥乡下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV1cZ-dackR6LJQp9qsZwxww_fq4-dzTQL0iW8XOGjyMXWLGPfv4SZgEr3U2SNiR6afFmG9La4w2lz3aYvUGTHN0LITu22U0neaTfFAH_AwIwC5j5dy8wj_Zkhr2PBMKTklXBRLY78BXDvd2x1jJKaw7BOky8VX6IZ",
+        "grade": "A"
+      },
+      {
+        "title": "武陟县大虹桥乡区划代码410823205211",
+        "publisher": "行政区划网",
+        "date": "2024",
+        "summary": "武陟县大虹桥乡区划代码410823205211",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZA2h21joEkcRCGunhh8Qvuquu7oUx_LwtakIyhta0BbdDG7QphuzaV_VUxHhDW5ZsFgxerguJMZzX3aAUlNIOpZksasILCSml1gN0LSTAoVBLrVOKWi9X8zVBzFA=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "东温村官方建制核验",
+        "source": "焦作市人民政府",
+        "status": "已核原文",
+        "detail": "确认武陟县大虹桥乡东温村为正式行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDYYRIUNAa-tgZoDqpLnrt6y32u1C86qi2aq7K8M5YAg-VJgWOVWwL8sFj3_KYlZg06Q2ofG31Jfw05TkwOEeBYRloVFo9o2U_BcbthLJNTYVljssMkSmkk28HNwEZQELttjbiGGWbqjgBzrhP-5YavfSAVW_2FT-Y82ddFhPIj8eWj58WzbOJ7U3eMpPf7KkQ2Vyq5rq_PkrfYQ=="
+      },
+      {
+        "item": "区划代码与沿革互证",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "列出大虹桥乡东温村（410823205211）与西温村相邻。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV1cZ-dackR6LJQp9qsZwxww_fq4-dzTQL0iW8XOGjyMXWLGPfv4SZgEr3U2SNiR6afFmG9La4w2lz3aYvUGTHN0LITu22U0neaTfFAH_AwIwC5j5dy8wj_Zkhr2PBMKTklXBRLY78BXDvd2x1jJKaw7BOky8VX6IZ"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "ha-p4-jz-wz-nanwencun",
+    "name": "武陟县大虹桥乡南温村",
+    "aliases": [
+      "南温村"
+    ],
+    "regionPath": [
+      "河南省",
+      "焦作市",
+      "武陟县",
+      "大虹桥乡",
+      "南温村"
+    ],
+    "city": "焦作市",
+    "district": "武陟县",
+    "town": "大虹桥乡",
+    "coordinates": {
+      "lng": 113.27,
+      "lat": 35.02,
+      "precision": "town",
+      "note": "乡镇参考坐标"
+    },
+    "clusterGroup": "中原河南温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "河南省",
+      "焦作市",
+      "武陟县",
+      "中原温氏",
+      "焦作武陟",
+      "古温村分衍",
+      "P4扫村档案"
+    ],
+    "summary": "位于河南省焦作市武陟县大虹桥乡，与西温村、东温村鼎足相邻，同属古温村片区析置形成的建制行政村，见载于维基百科、博雅地名网及亿个村名录。",
+    "introduction": "南温村隶属河南省焦作市武陟县大虹桥乡，地处西温村、东温村南侧，与曲村、政通街等相邻。该村与东温村、西温村共同构成武陟县大虹桥乡“东、西、南”三温村聚落格局，渊源于东魏古温县治故地“温村”的方位分衍。三村紧密相连，在豫北怀庆府沿黄沿沁平原上清晰保留了古温地名的延续脉络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "武陟县大虹桥乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "武陟大虹桥乡古温村三村格局之一，与东温村、西温村相邻同源。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "古温村分衍",
+          "detail": "武陟大虹桥乡古温村三村格局之一，与东温村、西温村相邻同源。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "现为焦作市武陟县大虹桥乡下辖行政村，与东温村",
+        "detail": "现为焦作市武陟县大虹桥乡下辖行政村，与东温村、西温村相邻。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-ha-yubei.jpg",
+        "caption": "河南豫北黄河故道平原古村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "武陟县大虹桥乡南温村行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "武陟县大虹桥乡南温村行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmoPiqAxTtxrQp5nrXmwPBrGRYoMP1L0-Cs7CnQo4grrwI9Y9CE0q8kwLskTwG64UdbCfVZvrucHQnYAbZsnSOmYRf6TOXhIvpljANiJZN-tpLyDh3_95CGYPivtn7JthiA4tO5_2kCwmuegilRM-tqIxSa_GBwKcK",
+        "grade": "A"
+      },
+      {
+        "title": "武陟县大虹桥乡南温村地名志",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "武陟县大虹桥乡南温村地名志",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBVf58Aw2d_pBx-ElKturIe-vuRJRnijwbVzmYXUZj5nvpbSZxpG744S7US-Y0XtEORx0JMZChMpOXtIJADPPUWRIJX2zXUIm01sUUBWpWqgH0nnZdJeycc6tHjqyhoNRzx0SlmJx5FN-qq-q6osJ_52Tdrniy_F8I",
+        "grade": "A"
+      },
+      {
+        "title": "大虹桥乡西温村及周边南温村地名档案",
+        "publisher": "亿个村地名库",
+        "date": "2024",
+        "summary": "大虹桥乡西温村及周边南温村地名档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_S2m_ANQ3xn-69ABq1iOqdkex0_U4DHZ4tKmSymYrcMC120Gg6Bxto1bMJeK_KDmWP8Ccfpt5nSW_tKsu8hN75AcFCH0VwClLArt2eX0apF6wcfUbQegJ-oMW4kC4gQtGbJ62foZgbq4ULVPHIjS_Es4QVw==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
+    "findings": [
+      {
+        "item": "南温村行政建制核验",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认南温村为武陟县大虹桥乡下辖行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmoPiqAxTtxrQp5nrXmwPBrGRYoMP1L0-Cs7CnQo4grrwI9Y9CE0q8kwLskTwG64UdbCfVZvrucHQnYAbZsnSOmYRf6TOXhIvpljANiJZN-tpLyDh3_95CGYPivtn7JthiA4tO5_2kCwmuegilRM-tqIxSa_GBwKcK"
+      },
+      {
+        "item": "三温村空间格局互证",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明确载南温村与东温村、西温村毗邻对应。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBVf58Aw2d_pBx-ElKturIe-vuRJRnijwbVzmYXUZj5nvpbSZxpG744S7US-Y0XtEORx0JMZChMpOXtIJADPPUWRIJX2zXUIm01sUUBWpWqgH0nnZdJeycc6tHjqyhoNRzx0SlmJx5FN-qq-q6osJ_52Tdrniy_F8I"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

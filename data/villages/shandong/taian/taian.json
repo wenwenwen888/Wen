@@ -18,10 +18,10 @@
     "district": "泰山区",
     "town": "邱家店镇",
     "coordinates": {
-      "lng": 117.248,
-      "lat": 36.134,
-      "precision": "town",
-      "note": "定位至泰安市泰山区邱家店镇温家辛庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.26759,
+      "lat": 36.16314,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家辛庄村 · ID 12340010）"
     },
     "clusterGroup": "山东泰安温姓分布",
     "dialectGroup": "待考",
@@ -111,7 +111,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-ta-dy-wenjialing",
@@ -213,5 +213,118 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "sd-p4-ta-fc-zhengdong",
+    "name": "肥城市安临站镇正东村",
+    "aliases": [
+      "正东村",
+      "正东温氏族谱碑遗址"
+    ],
+    "regionPath": [
+      "山东省",
+      "泰安市",
+      "肥城市",
+      "安临站镇",
+      "正东村"
+    ],
+    "city": "泰安市",
+    "district": "肥城市",
+    "town": "安临站镇",
+    "coordinates": {
+      "lng": 116.72168,
+      "lat": 35.93487,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（正东村 · ID 12339392）"
+    },
+    "clusterGroup": "鲁中泰莱温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "泰安市",
+      "肥城市",
+      "鲁中温氏",
+      "泰安肥城",
+      "不可移动文物",
+      "清代温氏族谱碑",
+      "P4重点村档"
+    ],
+    "summary": "位于泰安市肥城市安临站镇，肥城市及泰安市第三次全国文物普查不可移动文物名录明确收录该村东南300米处清代“正东温氏族谱碑”。",
+    "introduction": "正东村隶属山东省泰安市肥城市安临站镇，坐落于泰山西麓肥城南部肥桃与粮棉产区。据肥城市人民政府官网发布的不可移动文物名录及《泰安市第三次全国文物普查不可移动文物名录》记载，该村东南300米处现存清代不可移动文物“正东温氏族谱碑”（名录亦载作“正东村温氏族谱碑”）。在北方宗祠普遍历劫难存的背景下，官方三普登记在案的清代石刻族谱碑为泰安肥城温氏世代聚居、续谱敬宗提供了无可辩驳的实物铁证，碑文细目尚待实地拓录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "正东温氏族谱碑（清代宗族碑刻）",
+      "locationNote": "肥城市安临站镇",
+      "description": "清代；现存（登记为泰安市及肥城市不可移动文物）；位于安临站镇正东村东南300米处，属清代温氏家族石刻族谱碑，未见独立宗祠建筑记载。"
+    },
+    "lineage": {
+      "founder": "待核（详载于清代正东温氏族谱碑，待实地拓录）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村东南存有清代官方登记不可移动文物“正东温氏族谱碑”，确证当地温氏宗族聚居修谱传统。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "当地温氏宗族于正东村东南立石刻《正东温氏族谱",
+        "detail": "当地温氏宗族于正东村东南立石刻《正东温氏族谱碑》。"
+      },
+      {
+        "period": "第三次全国文物普查",
+        "title": "“正东温氏族谱碑”正式载入《泰安市第三次全国",
+        "detail": "“正东温氏族谱碑”正式载入《泰安市第三次全国文物普查不可移动文物名录》及肥城市文物名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-ta-fc-zhengdong.jpg",
+        "caption": "肥城市安临站镇正东村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "肥城市不可移动文物名录（安临站镇正东村“正东温氏族谱碑”）",
+        "publisher": "肥城市人民政府网",
+        "date": "2022",
+        "summary": "肥城市不可移动文物名录（安临站镇正东村“正东温氏族谱碑”）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGaD_q6SMZ0iRdu0SxPtKuoRqss0YllQ1lAgzU1DhJ6HQNcggt1V5Ps2dQj2booXhJKkss2NAYbyCvxWPkWIXtfJuL_HomKpEPcfYNqbufj5HEgd1xLqb8oKVgYoGYHtnGX9xedrrmNjHxtW6YcEcMdmaOhm3AsqqMHf2vySxcRlg46c6THVof1qI3ZFMLmNrwq_P24n5UXW9hs3BSHIREVDASTIY=",
+        "grade": "A"
+      },
+      {
+        "title": "《泰安市第三次全国文物普查不可移动文物名录》（正东村温氏族谱碑）",
+        "publisher": "维基文库",
+        "date": "2023",
+        "summary": "《泰安市第三次全国文物普查不可移动文物名录》（正东村温氏族谱碑）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbv54aCnqXf0kYcFh3ddWjpWArr3QZr151TawyfW68WqC9lxfXXY5E0oKlwimoh3Johu-5oQtszDk6qCeYru_lmFzlF2mXGsZ5JwioX9NegDBJ0LIR_hpDpQoMZF3SV39jMFtdPEotP6aAPhXuHNT4GM4QgcASJi0RJ8XqrMoqG_2lKvVmU2IetsDtkBeL4JEw0zau0oUl-saRbOhdU0WzDUaHXDj15dMMJJvb386fRDzlbt05TUPd8fPcn8w5CYxT5Kc0NBjJmxWGAQn-CbJipBm2Vo4oHLvZOXcFC4KsJlRTqnTiMVL3vhx2vOiUBYc8Hlhs4VTsIG3ui9W_NHjEkDE3rTzQbBddNg==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "清代温氏族谱碑文物实证",
+        "source": "肥城市人民政府网",
+        "status": "已核原文",
+        "detail": "肥城市不可移动文物名录载安临站镇正东村东南300米处存清代“正东温氏族谱碑”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGaD_q6SMZ0iRdu0SxPtKuoRqss0YllQ1lAgzU1DhJ6HQNcggt1V5Ps2dQj2booXhJKkss2NAYbyCvxWPkWIXtfJuL_HomKpEPcfYNqbufj5HEgd1xLqb8oKVgYoGYHtnGX9xedrrmNjHxtW6YcEcMdmaOhm3AsqqMHf2vySxcRlg46c6THVof1qI3ZFMLmNrwq_P24n5UXW9hs3BSHIREVDASTIY="
+      },
+      {
+        "item": "泰安三普文物名录互证",
+        "source": "维基文库《泰安市第三次全国文物普查不可移动文物名录》",
+        "status": "已核原文",
+        "detail": "市级三普名录明确收录肥城市“正东村温氏族谱碑”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbv54aCnqXf0kYcFh3ddWjpWArr3QZr151TawyfW68WqC9lxfXXY5E0oKlwimoh3Johu-5oQtszDk6qCeYru_lmFzlF2mXGsZ5JwioX9NegDBJ0LIR_hpDpQoMZF3SV39jMFtdPEotP6aAPhXuHNT4GM4QgcASJi0RJ8XqrMoqG_2lKvVmU2IetsDtkBeL4JEw0zau0oUl-saRbOhdU0WzDUaHXDj15dMMJJvb386fRDzlbt05TUPd8fPcn8w5CYxT5Kc0NBjJmxWGAQn-CbJipBm2Vo4oHLvZOXcFC4KsJlRTqnTiMVL3vhx2vOiUBYc8Hlhs4VTsIG3ui9W_NHjEkDE3rTzQbBddNg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

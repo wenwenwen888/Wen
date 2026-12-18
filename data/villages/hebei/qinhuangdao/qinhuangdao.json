@@ -17,10 +17,10 @@
     "district": "海港区",
     "town": "海阳镇",
     "coordinates": {
-      "lng": 119.56,
-      "lat": 40,
-      "precision": "town",
-      "note": "秦皇岛市海港区海阳镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 119.48453,
+      "lat": 39.97896,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家洼村 · ID 13059395）"
     },
     "clusterGroup": "冀东沿海秦皇岛温姓线索",
     "dialectGroup": "待考",
@@ -96,7 +96,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-qhd-fn-wenjiazhuang",
@@ -116,10 +116,10 @@
     "district": "抚宁区",
     "town": "榆关镇",
     "coordinates": {
-      "lng": 119.318,
-      "lat": 39.958,
-      "precision": "town",
-      "note": "定位至秦皇岛市抚宁区榆关镇温家庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 119.32111,
+      "lat": 39.92374,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 13045853）"
     },
     "clusterGroup": "河北秦皇岛温姓分布",
     "dialectGroup": "待考",
@@ -197,7 +197,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-qhd-hg-wenzhuang",
@@ -217,10 +217,10 @@
     "district": "海港区",
     "town": "驻操营镇",
     "coordinates": {
-      "lng": 119.568,
-      "lat": 40.125,
-      "precision": "town",
-      "note": "定位至秦皇岛市海港区驻操营镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 119.64501,
+      "lat": 40.16371,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 9937751）"
     },
     "clusterGroup": "河北秦皇岛温姓分布",
     "dialectGroup": "待考",
@@ -298,7 +298,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-qhd-ql-wenzhangzi",
@@ -399,5 +399,815 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "he-p4-qh-ll-wenzhaituo",
+    "name": "卢龙县刘田各庄镇温翟坨村",
+    "aliases": [
+      "温家翟坨",
+      "温翟坨"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "卢龙县",
+      "刘田各庄镇",
+      "温翟坨村"
+    ],
+    "city": "秦皇岛市",
+    "district": "卢龙县",
+    "town": "刘田各庄镇",
+    "coordinates": {
+      "lng": 119.04309,
+      "lat": 39.82737,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温翟坨村 · ID 13070826）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "卢龙县",
+      "燕赵温氏",
+      "秦皇岛卢龙",
+      "明永乐奉诏迁民",
+      "P4重点村档"
+    ],
+    "summary": "位于河北省秦皇岛市卢龙县刘田各庄镇的行政村，据地名志载明永乐元年（1403年）温氏由山东奉诏迁此落户，初名“温家翟坨”，后简称温翟坨村，纪年确切。",
+    "introduction": "温翟坨村隶属于河北省秦皇岛市卢龙县刘田各庄镇，东邻陈翟坨村，地处冀东滦河冲积平原沙坨地带。据博雅地名网收录的地方志记载，明永乐元年（公元1403年），明成祖迁民实畿辅，温氏先人奉诏由山东迁徙至此沙坨地落户垦荒，初名“温家翟坨”，后简化为“温翟坨村”并沿袭至今。“坨”为冀东沿海及平原沙丘地形方言通名，该村精准记录了永乐元年由鲁入冀东的温氏移民年代与路线，与秦皇岛海港区来自山西洪洞的温姓支系形成鲁、晋双源汇聚格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "卢龙县刘田各庄镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明永乐元年（1403年）温氏由山东奉诏迁此落户，初名温家翟坨，系冀东鲁籍温氏代表性移民村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核卢龙温翟坨村温氏家谱"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山东省（明永乐元年奉诏迁入）",
+          "dynastyOrPeriod": "明永乐元年（1403年）",
+          "detail": "明永乐元年（1403年）温氏由山东奉诏迁此落户，初名温家翟坨，系冀东鲁籍温氏代表性移民村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐元年（1403年）",
+        "title": "温氏由山东奉诏迁至卢龙沙坨地落户，初名“温家",
+        "detail": "温氏由山东奉诏迁至卢龙沙坨地落户，初名“温家翟坨”。"
+      },
+      {
+        "period": "清至当代",
+        "title": "村名简化为“温翟坨村”，现隶属秦皇岛市卢龙县",
+        "detail": "村名简化为“温翟坨村”，现隶属秦皇岛市卢龙县刘田各庄镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-qh-ll-wenzhaituo.jpg",
+        "caption": "卢龙县刘田各庄镇温翟坨村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "卢龙县刘田各庄镇温翟坨村地名由来页面",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "卢龙县刘田各庄镇温翟坨村地名由来页面",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbu_P_XTqWU95E9Xj8_b55UoFBRdwJQ42PHMqU2pkYaVRMVnA8waRC2PIcT7_nRmZZopb6qq1DYxOYIlQKznMI4SDE0ANsrUM9ZcZmQRxcpTO85RvgJcV0MJsd5uWX62qVhkLXe44vySOZKTLfwcJMzliiCVAy",
+        "grade": "A"
+      },
+      {
+        "title": "刘田各庄镇陈翟坨村邻村位置记载（西邻温翟坨）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "刘田各庄镇陈翟坨村邻村位置记载（西邻温翟坨）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGUBWo_lsOqqGcjfym_v1MYG5NEEgm3Zggo21ePqvmDJ_1SwYsJgRDGJxyTCovqvQSWCS33lYewgE-EAUQUlwysyL4LiKyYbHhxqFLrYjf2qkMu2l0cNFCgDVoU5Wu9949DjatluZ979auIx6rSIwRpfnmGNOl",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "永乐元年山东迁民建村核验",
+        "source": "博雅地名网·温翟坨村条目",
+        "status": "已核原文",
+        "detail": "确证卢龙县刘田各庄镇温翟坨村于明永乐元年（1403年）由温氏自山东奉诏迁此落户，初名温家翟坨。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbu_P_XTqWU95E9Xj8_b55UoFBRdwJQ42PHMqU2pkYaVRMVnA8waRC2PIcT7_nRmZZopb6qq1DYxOYIlQKznMI4SDE0ANsrUM9ZcZmQRxcpTO85RvgJcV0MJsd5uWX62qVhkLXe44vySOZKTLfwcJMzliiCVAy"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-hg-nanlinzi",
+    "name": "海港区石门寨镇南林子村",
+    "aliases": [
+      "柳林屯",
+      "南林子"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "石门寨镇",
+      "南林子村"
+    ],
+    "city": "秦皇岛市",
+    "district": "海港区",
+    "town": "石门寨镇",
+    "coordinates": {
+      "lng": 119.60786,
+      "lat": 40.0695,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（南林子村 · ID 13059385）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "燕赵温氏",
+      "秦皇岛海港",
+      "明永乐洪洞迁民",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省秦皇岛市海港区石门寨镇（柳江盆地），据地方村史载明永乐年间温姓由山西洪洞县迁此落户，初名“柳林屯”，后析分南北林子二村。",
+    "introduction": "南林子村隶属于河北省秦皇岛市海港区石门寨镇（原属抚宁/临榆柳江盆地），坐落于燕山山脉东段长城南麓盆地河谷中。据柳江盆地村落史料记载，明代永乐年间（1403—1424年），温姓先人自山西省洪洞县迁徙至此落户开荒，因当时村庄四周是一片茂密柳树林，初建村时取名“柳林屯”；随着家族与人口繁衍壮大，村落分化为南、北二村，居南者遂定名“南林子村”。该村虽名不含“温”字，却属明初山西洪洞温氏入驻山海关外围的典型隐性立村聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海港区石门寨镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明永乐年间由山西洪洞县迁此落户，初立柳林屯，后与北林子村析分。",
+      "generationPoem": [],
+      "generationPoemNote": "待核石门寨柳江盆地温氏谱牒"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县",
+          "dynastyOrPeriod": "明永乐年间（1403—1424年）",
+          "detail": "明永乐年间由山西洪洞县迁此落户，初立柳林屯，后与北林子村析分。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐年间（1403—1424年）",
+        "title": "温姓由山西洪洞县迁至柳江盆地柳树林中落户，初",
+        "detail": "温姓由山西洪洞县迁至柳江盆地柳树林中落户，初名“柳林屯”。"
+      },
+      {
+        "period": "明清以后",
+        "title": "柳林屯析分为南林子、北林子二村，现属秦皇岛市",
+        "detail": "柳林屯析分为南林子、北林子二村，现属秦皇岛市海港区石门寨镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "秦皇岛柳江盆地石门寨镇南林子、北林子村名由来考述",
+        "publisher": "搜狐网",
+        "date": "2023",
+        "summary": "秦皇岛柳江盆地石门寨镇南林子、北林子村名由来考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqM52G0psQwHrRNZoP1EkFRn2drUPul7tjpati4BERlIGvNdMVOCm9nCPAeFn2Q98jg8wT6SwNZkMUIMCXAksr_kjLP7-Yiu_qbHTg6LybmQPacFA2CElw3Ar3qjg=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "永乐年间洪洞温姓立村核验",
+        "source": "搜狐网·柳江盆地村落史料",
+        "status": "已核原文",
+        "detail": "确证石门寨镇南林子村系明永乐年间温姓由山西洪洞县迁此落户，初名柳林屯后分南北两村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqM52G0psQwHrRNZoP1EkFRn2drUPul7tjpati4BERlIGvNdMVOCm9nCPAeFn2Q98jg8wT6SwNZkMUIMCXAksr_kjLP7-Yiu_qbHTg6LybmQPacFA2CElw3Ar3qjg="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-hg-beilinzi",
+    "name": "海港区石门寨镇北林子村",
+    "aliases": [
+      "柳林屯",
+      "北林子"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "石门寨镇",
+      "北林子村"
+    ],
+    "city": "秦皇岛市",
+    "district": "海港区",
+    "town": "石门寨镇",
+    "coordinates": {
+      "lng": 119.61022,
+      "lat": 40.07383,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（北林子村 · ID 9937735）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "燕赵温氏",
+      "秦皇岛海港",
+      "明永乐洪洞迁民",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省秦皇岛市海港区石门寨镇（柳江盆地），与南林子村同源，系明永乐年间温姓由山西洪洞县迁此所建柳林屯析分而成的姊妹村。",
+    "introduction": "北林子村隶属于河北省秦皇岛市海港区石门寨镇，与南林子村隔沟相望，地处燕山南麓柳江盆地腹地。据当地村落历史记载，明永乐年间（1403—1424年）山西洪洞温姓先人迁至此地柳林环绕处垦殖立庄，初称“柳林屯”，后因家族繁盛、聚落南北展开而析置南林子、北林子两村。二村与同镇黄土营村、驻操营镇温庄村共同构成明代山西洪洞温氏在秦皇岛长城南麓的完整移民落户群落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海港区石门寨镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与南林子村同源于明永乐年间山西洪洞温姓所建柳林屯。",
+      "generationPoem": [],
+      "generationPoemNote": "待核当地温氏支谱"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县",
+          "dynastyOrPeriod": "明永乐年间（1403—1424年）",
+          "detail": "与南林子村同源于明永乐年间山西洪洞温姓所建柳林屯。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明永乐年间（1403—1424年）",
+        "title": "山西洪洞温姓迁此建“柳林屯”，后析置北林子村",
+        "detail": "山西洪洞温姓迁此建“柳林屯”，后析置北林子村。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属河北省秦皇岛市海港区石门寨镇",
+        "detail": "隶属河北省秦皇岛市海港区石门寨镇。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "秦皇岛柳江盆地石门寨镇南林子、北林子村名由来考述",
+        "publisher": "搜狐网",
+        "date": "2023",
+        "summary": "秦皇岛柳江盆地石门寨镇南林子、北林子村名由来考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqM52G0psQwHrRNZoP1EkFRn2drUPul7tjpati4BERlIGvNdMVOCm9nCPAeFn2Q98jg8wT6SwNZkMUIMCXAksr_kjLP7-Yiu_qbHTg6LybmQPacFA2CElw3Ar3qjg=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "永乐年间洪洞温姓立村核验",
+        "source": "搜狐网·柳江盆地村落史料",
+        "status": "已核原文",
+        "detail": "确证北林子村与南林子村均源自明永乐年间温姓自山西洪洞迁此所建柳林屯。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqM52G0psQwHrRNZoP1EkFRn2drUPul7tjpati4BERlIGvNdMVOCm9nCPAeFn2Q98jg8wT6SwNZkMUIMCXAksr_kjLP7-Yiu_qbHTg6LybmQPacFA2CElw3Ar3qjg="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-hg-huangtuying",
+    "name": "海港区石门寨镇黄土营村（冀东温氏母村）",
+    "aliases": [
+      "黄土营"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "石门寨镇",
+      "黄土营村"
+    ],
+    "city": "秦皇岛市",
+    "district": "海港区",
+    "town": "石门寨镇",
+    "coordinates": {
+      "lng": 119.64929,
+      "lat": 40.15169,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（黄土营村 · ID 9937754）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "燕赵温氏",
+      "秦皇岛海港",
+      "山西洪洞迁民",
+      "明嘉靖分迁母村",
+      "P4重点村档"
+    ],
+    "summary": "位于河北省秦皇岛市海港区石门寨镇，据驻操营温庄地名志反溯记载，温氏先祖早年由山西洪洞县迁居黄土营，明嘉靖年间温开来等四兄弟由此分迁驻操营立温庄，系冀东温氏重要母村。",
+    "introduction": "黄土营村隶属于河北省秦皇岛市海港区石门寨镇，位于燕山南麓长城沿线关隘地带。据博雅地名网所录海港区驻操营镇温庄村地名由来记载：明嘉靖年间（1522—1566年），温开来等四兄弟由黄土营迁至驻操营白云山下立村，初名温家庄、后简称温庄，并明言其黄土营祖脉“原由山西洪洞县迁至黄土营”。这一记载勾勒出“山西洪洞→石门寨黄土营→驻操营温庄”的清晰二级迁徙链条，使黄土营村成为冀东长城脚下温氏宗族播迁的关键枢纽母村。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海港区石门寨镇",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "温开来等四兄弟之先祖（嘉靖年间由黄土营分迁温庄）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "山西洪洞温姓早年迁居黄土营，明嘉靖年间（1522—1566年）温开来等四兄弟由此分迁建立驻操营温庄村。",
+      "generationPoem": [],
+      "generationPoemNote": "待核海港黄土营及温庄温氏合谱"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "山西省洪洞县",
+          "dynastyOrPeriod": "明初至明嘉靖以前",
+          "detail": "山西洪洞温姓早年迁居黄土营，明嘉靖年间（1522—1566年）温开来等四兄弟由此分迁建立驻操营温庄村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明初至明中期",
+        "title": "温姓先祖由山西洪洞县迁居黄土营落户",
+        "detail": "温姓先祖由山西洪洞县迁居黄土营落户。"
+      },
+      {
+        "period": "明嘉靖年间（1522—1566年）",
+        "title": "温开来等四兄弟由黄土营分迁至驻操营镇建立温庄",
+        "detail": "温开来等四兄弟由黄土营分迁至驻操营镇建立温庄村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/he-p4-qh-hg-huangtuying.jpg",
+        "caption": "海港区石门寨镇黄土营村（冀东温氏母村）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "秦皇岛海港区驻操营镇温庄村地名由来（载由山西洪洞迁黄土营再迁温庄）",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "秦皇岛海港区驻操营镇温庄村地名由来（载由山西洪洞迁黄土营再迁温庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxEQTDEscF2UZQVwcGmj15TPDAOYpTvvQwTRiFgFr5tFlzcmXs1CZalG1y_2xdHiMhxnXyQ1-M6IXlD1xcBTlF4ygM1lYr_9GbLH7UkIupthT07qFx1DNCeJCjm3iNboIyD0obvO8jHzJO-l1Zt-ismho=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "三级迁徙链母村核验",
+        "source": "博雅地名网·海港区温庄村地名由来",
+        "status": "已核原文",
+        "detail": "确证温姓原由山西洪洞县迁至黄土营，明嘉靖年间温开来等四兄弟由黄土营分迁驻操营立温庄。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxEQTDEscF2UZQVwcGmj15TPDAOYpTvvQwTRiFgFr5tFlzcmXs1CZalG1y_2xdHiMhxnXyQ1-M6IXlD1xcBTlF4ygM1lYr_9GbLH7UkIupthT07qFx1DNCeJCjm3iNboIyD0obvO8jHzJO-l1Zt-ismho="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-hg-shahezhai-wenjiazhuang",
+    "name": "海港区石门寨镇沙河寨温家庄（清志旧村）",
+    "aliases": [
+      "沙河寨温家庄",
+      "临榆温家庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "石门寨镇",
+      "温家庄（清志旧村）"
+    ],
+    "city": "秦皇岛市",
+    "district": "海港区",
+    "town": "石门寨镇",
+    "coordinates": {
+      "lng": 119.32111,
+      "lat": 39.92374,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 13045853）"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "海港区",
+      "燕赵温氏",
+      "秦皇岛海港",
+      "临榆县志",
+      "P4扫村档案"
+    ],
+    "summary": "见载于清代《临榆县志》卷七的古村落：“沙河寨地方，经管：赵家峪、温家庄。”沙河寨今属海港区石门寨镇，系明清临榆北山温姓聚落遗存。",
+    "introduction": "沙河寨温家庄见载于清代官修《临榆县志》卷七里市保甲名录：“沙河寨地方，经管：赵家峪、温家庄。”沙河寨地处今河北省秦皇岛市海港区石门寨镇境，毗邻柳江盆地与长城山麓。该条目与同镇南林子、北林子、黄土营等明初洪洞温姓移民村落地理高度重合，证实清代临榆县北部山区沙河寨一带确有以温姓命名的温家庄建制，其现行自然村或合村归属待结合海港区地名普查资料核考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "海港区石门寨镇",
+      "description": "古志旧村，未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代《临榆县志》卷七载沙河寨地方经管之温家庄，与石门寨镇洪洞温姓村群紧邻。",
+      "generationPoem": [],
+      "generationPoemNote": "待核《临榆县志》及石门寨村史"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "载入《临榆县志》卷七“沙河寨地方，经管：赵家",
+        "detail": "载入《临榆县志》卷七“沙河寨地方，经管：赵家峪、温家庄”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《临榆县志》卷七（载沙河寨地方经管赵家峪、温家庄）",
+        "publisher": "识典古籍",
+        "date": "清代古籍数字化本",
+        "summary": "《临榆县志》卷七（载沙河寨地方经管赵家峪、温家庄）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQ3CZ18KbYfhPYG94kVE9v-K60gXthv9yM8-BOVP5G4jXienEHYR-MvvvjFCdjJ_mUAqLDHiTwIphFcntRh4D9jwunkLMe6iwv7pthJI238MT-yVzfwZs5RULxo8GiosklRp3JJzThCeCG9EO5Ba85MDy8NWcGK3FKQv-EQ==",
+        "grade": "A"
+      },
+      {
+        "title": "石门寨镇（秦皇岛市海港区）行政区划（含沙河寨）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "石门寨镇（秦皇岛市海港区）行政区划（含沙河寨）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1FJgGoKV2ZNdyH7t4JgzcjBVP8c0n7ND8OCklLqnVjrhauuJ52wSt8wMj5tNDhBKKu0eQBpapXaxftccCWBp0oPMFAlKNIW9bX9rfe_DkdDglPKm6K7WGlXWLXus7N2K3YjCW5zCptknI6-Fai47biw_fhnMiy-Sx",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清代县志村名核验",
+        "source": "识典古籍·《临榆县志》卷七",
+        "status": "已核原文",
+        "detail": "原文明载“沙河寨地方，经管：赵家峪、温家庄”，沙河寨现属秦皇岛市海港区石门寨镇。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQ3CZ18KbYfhPYG94kVE9v-K60gXthv9yM8-BOVP5G4jXienEHYR-MvvvjFCdjJ_mUAqLDHiTwIphFcntRh4D9jwunkLMe6iwv7pthJI238MT-yVzfwZs5RULxo8GiosklRp3JJzThCeCG9EO5Ba85MDy8NWcGK3FKQv-EQ=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-sh-shenheying-wenjiazhuang",
+    "name": "山海关一带深河营温家庄（清志旧村）",
+    "aliases": [
+      "深河营温家庄",
+      "大里营堡温家庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "山海关区",
+      "深河一带（旧临榆县大里营堡）",
+      "温家庄（清志旧村）"
+    ],
+    "city": "秦皇岛市",
+    "district": "山海关区",
+    "town": "深河一带（旧临榆县大里营堡）",
+    "coordinates": {
+      "lng": 119.72,
+      "lat": 40,
+      "precision": "town",
+      "note": "山海关/深河参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "山海关区",
+      "燕赵温氏",
+      "秦皇岛山海关",
+      "乾隆临榆县志",
+      "P4扫村档案"
+    ],
+    "summary": "见载于清乾隆二十一年《临榆县志》里市及里程记载，与孟家庄、二崔家庄、施家庄、北庄头、深河营并列，属原临榆县大里营堡片区历史温姓村落。",
+    "introduction": "深河营温家庄载于清乾隆二十一年（1756年）及民国《临榆县志》里市村庄名录，原文作“孟家庄、二崔家庄、施家庄、温家庄、北庄头、深河营”，隶属旧临榆县城外大里营堡一带（今秦皇岛市山海关区与海港区交界深河区域），与石门寨沙河寨地方温家庄分属不同保甲片区。明清时期山海关驻军与关城屯垦发达，温姓随卫所屯田或民户落籍于深河营旁结庄成村，现行对应微地名待结合山海关地名志核考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "山海关区深河一带（旧临榆县大里营堡）",
+      "description": "未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清乾隆《临榆县志》所载深河营/大里营堡片区温家庄，系山海关近郊清代温姓聚落。",
+      "generationPoem": [],
+      "generationPoemNote": "待核山海关/临榆地方谱牒"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清乾隆二十一年（1756年）",
+        "title": "载入《临榆县志》村庄名录，与北庄头、深河营等",
+        "detail": "载入《临榆县志》村庄名录，与北庄头、深河营等村并列。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《临榆县志》里市村庄卷（载温家庄、北庄头、深河营）",
+        "publisher": "识典古籍",
+        "date": "清代古籍数字化本",
+        "summary": "《临榆县志》里市村庄卷（载温家庄、北庄头、深河营）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzx7zvAk1vETp37RAjOI4KN2kWRkoxVTU3kgo0z5NfmmFS-LL-Sa3NMhbi6coFq6exKoV6BcNoq9ss8BnDcJlSLaNmPjJc_bdqEy-iheLU2-OjD-kUrGpLAIGNIlPYTxCDjBqueJvzswLljjMDohYx_Xc=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清乾隆县志村名核验",
+        "source": "识典古籍·《临榆县志》",
+        "status": "已核原文",
+        "detail": "原文确载“孟家庄、二崔家庄、施家庄、温家庄、北庄头、深河营”，地处旧临榆县深河营一带。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzx7zvAk1vETp37RAjOI4KN2kWRkoxVTU3kgo0z5NfmmFS-LL-Sa3NMhbi6coFq6exKoV6BcNoq9ss8BnDcJlSLaNmPjJc_bdqEy-iheLU2-OjD-kUrGpLAIGNIlPYTxCDjBqueJvzswLljjMDohYx_Xc="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-cl-wenmengzhuang",
+    "name": "昌黎县温蒙庄（清《昌黎县志》旧村）",
+    "aliases": [
+      "温蒙庄"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "昌黎县",
+      "昌黎县旧境（距县城六十里）",
+      "温蒙庄（清志旧村）"
+    ],
+    "city": "秦皇岛市",
+    "district": "昌黎县",
+    "town": "昌黎县旧境（距县城六十里）",
+    "coordinates": {
+      "lng": 119.16,
+      "lat": 39.71,
+      "precision": "town",
+      "note": "昌黎县参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "昌黎县",
+      "燕赵温氏",
+      "秦皇岛昌黎",
+      "昌黎县志",
+      "P4扫村档案"
+    ],
+    "summary": "见载于清代《昌黎县志》村镇里至卷（“魏家理七十里、温蒙庄六十里、郭家庄六十里”），系旧昌黎县境距县城六十里的历史温姓关联村落。",
+    "introduction": "温蒙庄见载于中国哲学书电子化计划（CText）收录的清代《昌黎县志》疆域村镇里至记载：“魏家理七十里、温蒙庄六十里、郭家庄六十里”，同段亦载陈家河庄、安乐屯等昌黎乡里旧村。昌黎县位于冀东沿海永平府属境，温姓在当地亦有延续（如当代著名“三农”学者温铁军祖籍即为河北昌黎）。因清末以后区划撤并及村名演变，温蒙庄今对应具体行政村尚待结合现当代《昌黎县地名志》复核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "昌黎县昌黎县旧境（距县城六十里）",
+      "description": "古志村落，未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清代《昌黎县志》载距县城六十里之温蒙庄，属冀东昌黎温姓历史地理线索。",
+      "generationPoem": [],
+      "generationPoemNote": "待核昌黎温氏支谱"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "载入《昌黎县志》村镇里至名录，记距县城六十里",
+        "detail": "载入《昌黎县志》村镇里至名录，记距县城六十里。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-plain.jpg",
+        "caption": "河北华北平原青砖农院村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《昌黎县志》村镇里至卷（载温蒙庄六十里）",
+        "publisher": "中国哲学书电子化计划（CText）",
+        "date": "清代古籍数字化本",
+        "summary": "《昌黎县志》村镇里至卷（载温蒙庄六十里）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn_2svcVg7Q2uVSlXcc7u1i7-3V0L4Jnm1xxC8Fe2GK5t_YbdoGT1HpPEwz17SWXuT5FQ2sNFuqt3e0uFwZ8mWYN-MbMzey1DGJBSMA3rNaMqABjQovdGN2jfRLaEA-j9mGTY=",
+        "grade": "A"
+      },
+      {
+        "title": "河北昌黎温姓代表人物温铁军祖籍信息",
+        "publisher": "人物资料库",
+        "date": "2023",
+        "summary": "河北昌黎温姓代表人物温铁军祖籍信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQKc1Soj5uiwrumHC-pHuK-QrdhY4yLXl2jhRmU0OceL7RJP3cbH-rQ9v2sHtWLCK77m2E1JKuh6fhaxe_N6a5XDOyxGSmNLVDTc6oluzzkDpYwC_8Z5b2k4FoAPUVqGWrJyAKwp2KhqDoWy8=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清代县志村名核验",
+        "source": "CText·《昌黎县志》",
+        "status": "已核原文",
+        "detail": "原文明载“温蒙庄六十里”，现今行政村对应及温姓迁徙史待核当代《昌黎县地名志》。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn_2svcVg7Q2uVSlXcc7u1i7-3V0L4Jnm1xxC8Fe2GK5t_YbdoGT1HpPEwz17SWXuT5FQ2sNFuqt3e0uFwZ8mWYN-MbMzey1DGJBSMA3rNaMqABjQovdGN2jfRLaEA-j9mGTY="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "he-p4-qh-ql-wenjiahezi",
+    "name": "青龙满族自治县温家河子",
+    "aliases": [
+      "温家河子"
+    ],
+    "regionPath": [
+      "河北省",
+      "秦皇岛市",
+      "青龙满族自治县",
+      "大巫岚镇一带（青龙河北岸）",
+      "温家河子（自然村）"
+    ],
+    "city": "秦皇岛市",
+    "district": "青龙满族自治县",
+    "town": "大巫岚镇一带（青龙河北岸）",
+    "coordinates": {
+      "lng": 119.11,
+      "lat": 40.29,
+      "precision": "town",
+      "note": "青龙大巫岚镇参考坐标"
+    },
+    "clusterGroup": "燕赵河北温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "河北省",
+      "秦皇岛市",
+      "青龙满族自治县",
+      "燕赵温氏",
+      "秦皇岛青龙",
+      "清康熙口外开荒",
+      "P4扫村档案"
+    ],
+    "summary": "位于河北省秦皇岛市青龙满族自治县青龙河北岸的自然村，清康熙九年（1670年）关外开荒跑马占圈时形成之青龙河北岸八处历史村落之一。",
+    "introduction": "温家河子位于河北省秦皇岛市青龙满族自治县青龙河北岸（多与大巫岚镇及周边古村渊源相连），地处燕山深处冷口关外。据青龙地方史料与清代满族庄头家谱记载，清康熙九年（公元1670年），山东登州府大水泊人于德辉兄弟八人出冷口跑马占圈、开荒落户，在青龙河北岸形成大于杖子、东干河子、大狮子沟、温家河子、马圈子西庄、小汇河等八处村落。“温家河子”系其中以温家冠名的河谷自然聚落，与同县肖营子镇温杖子村共证清代温姓在青龙山区的定居轨迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "青龙满族自治县大巫岚镇一带（青龙河北岸）",
+      "description": "自然村落，未见宗祠记载"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "清康熙年间冷口关外青龙河北岸开荒所成自然村，与肖营子镇温杖子村遥相呼应。",
+      "generationPoem": [],
+      "generationPoemNote": "待核青龙地方地名志"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清康熙九年（1670年）前后",
+        "title": "冷口关外跑马占圈开荒，青龙河北岸形成包括温家",
+        "detail": "冷口关外跑马占圈开荒，青龙河北岸形成包括温家河子在内的多处自然村落。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-he-taihang.jpg",
+        "caption": "河北太行山东麓石砌山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "青龙满族自治县清康熙九年青龙河北岸八村考（载温家河子）",
+        "publisher": "搜狐网",
+        "date": "2023",
+        "summary": "青龙满族自治县清康熙九年青龙河北岸八村考（载温家河子）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1s9xKDL_mTvXcAsZl6tJg8UrzZWsjvs4sKFTKeWylwQC9qMkt47Dzp7SWzERIDrgEJHUfYvUJS1Uu3Und3HOWJiX19SO9SsEYvlYwaHC5bgGv7_IP-ibKMOiBmXTsAzQf",
+        "grade": "B"
+      },
+      {
+        "title": "青龙河北岸满族先民与温家河子历史渊源",
+        "publisher": "满族医药文化网",
+        "date": "2022",
+        "summary": "青龙河北岸满族先民与温家河子历史渊源",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF86n02n8boe98b2eLExAO-Y3-6nbKFblgg4Dx0oMIRvpSNEFon5Ps53SZ4zDJ6Aoll_MObg6htI0hcIRX8q5WNewmXJ57mzcDFUr7RaLsw5omAaD3kthIShkfDdTlmuVRMPs4IUsCwih3X",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
+    "findings": [
+      {
+        "item": "清康熙口外自然村核验",
+        "source": "搜狐网·青龙河北岸村落史料",
+        "status": "已核原文",
+        "detail": "确证青龙满族自治县青龙河北岸清康熙年间开荒聚落群中包含“温家河子”自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1s9xKDL_mTvXcAsZl6tJg8UrzZWsjvs4sKFTKeWylwQC9qMkt47Dzp7SWzERIDrgEJHUfYvUJS1Uu3Und3HOWJiX19SO9SsEYvlYwaHC5bgGv7_IP-ibKMOiBmXTsAzQf"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

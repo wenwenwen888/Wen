@@ -17,10 +17,10 @@
     "district": "胶州市",
     "town": "胶东街道",
     "coordinates": {
-      "lng": 120.1,
-      "lat": 36.31,
-      "precision": "town",
-      "note": "胶州市胶东街道区域示意点，未核精确旧村址坐标，请勿用于导航。"
+      "lng": 120.0788,
+      "lat": 36.33243,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 12301936）"
     },
     "clusterGroup": "青岛胶州湾北岸温姓线索",
     "dialectGroup": "待考",
@@ -101,7 +101,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-qd-pd-tianzhuang-wenjia",
@@ -234,10 +234,10 @@
     "district": "莱西市",
     "town": "夏格庄镇",
     "coordinates": {
-      "lng": 120.436,
-      "lat": 36.734,
-      "precision": "town",
-      "note": "定位至青岛市莱西市夏格庄镇温家泊南村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 120.41381,
+      "lat": 36.66974,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家泊南村 · ID 12285254）"
     },
     "clusterGroup": "山东青岛温姓分布",
     "dialectGroup": "待考",
@@ -346,6 +346,487 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-qd-lx-dawangcheng",
+    "name": "莱西市望城街道大望城村",
+    "aliases": [
+      "大望城"
+    ],
+    "regionPath": [
+      "山东省",
+      "青岛市",
+      "莱西市",
+      "望城街道",
+      "大望城村"
+    ],
+    "city": "青岛市",
+    "district": "莱西市",
+    "town": "望城街道",
+    "coordinates": {
+      "lng": 120.521,
+      "lat": 36.823,
+      "precision": "town",
+      "note": "莱西市望城街道大望城村参考坐标"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "青岛市",
+      "莱西市",
+      "胶东温氏",
+      "青岛莱西",
+      "元末建村",
+      "陕西迁鲁",
+      "P4重点村档"
+    ],
+    "summary": "位于青岛市莱西市望城街道，地名志明载元代末年金、温、汪三姓自陕西迁此建村，因村后金代建筑望城观得名，系胶东极早的温姓开基古村。",
+    "introduction": "大望城村隶属山东省青岛市莱西市望城街道，位于莱西城区南部。据博雅地名网所录地方地名志记载，元代末年，金、温、汪三姓先民由陕西省长途迁徙至此定居建村；因村后原有金代修建的道观“望城观”，故定村名为望城，后随聚落扩展演变为大望城村。莱西地区温氏源远流长，民间谱牒记载莱西温氏流传字辈“世正立吉远广华继续长”，大望城村元末建村史料为研究元明之际西北温姓东迁胶东提供了珍贵坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱西市望城街道"
+    },
+    "lineage": {
+      "founder": "待核（元末金、温、汪三姓合建）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "元末温姓与金、汪二姓自陕西省迁居莱西望城建村，属胶东早期西来移民聚落。",
+      "generationPoem": [
+        "世",
+        "正",
+        "立",
+        "吉",
+        "远",
+        "广",
+        "华",
+        "继",
+        "续",
+        "长"
+      ],
+      "generationPoemNote": "此系公开谱牒收录之山东莱西温氏通行字辈，大望城村具体合谱情况待核。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "陕西省",
+          "dynastyOrPeriod": "元代末年",
+          "detail": "元末温姓与金、汪二姓自陕西省迁居莱西望城建村，属胶东早期西来移民聚落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "金代",
+        "title": "村后建有望城观，成为后世村名地标",
+        "detail": "村后建有望城观，成为后世村名地标。"
+      },
+      {
+        "period": "元代末年",
+        "title": "金、温、汪三姓由陕西迁来立村，初名望城",
+        "detail": "金、温、汪三姓由陕西迁来立村，初名望城。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属青岛市莱西市望城街道管辖",
+        "detail": "隶属青岛市莱西市望城街道管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-qd-lx-dawangcheng.jpg",
+        "caption": "莱西市望城街道大望城村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱西市望城街道大望城村地名由来与建村沿革",
+        "publisher": "博雅地名网",
+        "date": "2023",
+        "summary": "莱西市望城街道大望城村地名由来与建村沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3DRJswTT3MvGHnqENBnU00be3rqZ8UJNyCqfuKcPmxPy4X56YGnSAh7Z1HBn-coOrwVfOIBQr8U0H249OrI1SMS8bXSpiQNKWNwIz-oixv98akKsqM1LDfyXAHyCW6AnjMfnYodUPjzqV51yZKuMHkNWhBA==",
+        "grade": "A"
+      },
+      {
+        "title": "山东莱西温氏字辈资料收录",
+        "publisher": "家谱网",
+        "date": "2023",
+        "summary": "山东莱西温氏字辈资料收录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR1pxT10ZOmOhSTBOkHpr3oUW7gXPWJ4mizha_wGbgAjQPCfvZ6s8iXPbj6lSb5S14UPz9jDcnnHVS6_Iyut3-ZyCda-I67PkK6EOB3RroUuXC_oWrZTZLg6fGYi3x_nfMjAs27NiIt_9w",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "元末温姓建村实证",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "明载元代末年金、温、汪三姓由陕西省迁此建村，因村后金代建筑望城观得名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3DRJswTT3MvGHnqENBnU00be3rqZ8UJNyCqfuKcPmxPy4X56YGnSAh7Z1HBn-coOrwVfOIBQr8U0H249OrI1SMS8bXSpiQNKWNwIz-oixv98akKsqM1LDfyXAHyCW6AnjMfnYodUPjzqV51yZKuMHkNWhBA=="
+      },
+      {
+        "item": "莱西温氏字辈记录",
+        "source": "家谱网",
+        "status": "已核目录",
+        "detail": "载莱西温氏字辈“世正立吉远广华继续长”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR1pxT10ZOmOhSTBOkHpr3oUW7gXPWJ4mizha_wGbgAjQPCfvZ6s8iXPbj6lSb5S14UPz9jDcnnHVS6_Iyut3-ZyCda-I67PkK6EOB3RroUuXC_oWrZTZLg6fGYi3x_nfMjAs27NiIt_9w"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-qd-pd-liyuan-wenjiazhuang",
+    "name": "平度市李园街道温家庄村",
+    "aliases": [
+      "门村温家庄",
+      "温家庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "青岛市",
+      "平度市",
+      "李园街道",
+      "温家庄村"
+    ],
+    "city": "青岛市",
+    "district": "平度市",
+    "town": "李园街道",
+    "coordinates": {
+      "lng": 119.83146,
+      "lat": 36.76476,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 12285830）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "青岛市",
+      "平度市",
+      "胶东温氏",
+      "青岛平度",
+      "明崇祯迁建",
+      "原门村镇",
+      "P4重点村档"
+    ],
+    "summary": "位于青岛市平度市李园街道（原门村镇），地名志载明崇祯十年（1637年）温姓避水患迁此另建新居得名温家庄，区划沿革脉络清晰。",
+    "introduction": "温家庄村隶属山东省青岛市平度市李园街道（原属白埠公社、门村镇），邮政编码266708。据地方地名志记载，该地明代中期原由高姓立村，后遭遇水患，明崇祯十年（1637年）温姓迁至此处另建新居，遂定名“温家庄”。1976年行政区划调整时，该村与沙岭、周家庄等大队由白埠公社划归门村公社（后为门村镇）；2012年底门村镇撤销并入李园街道。其建村纪年精确至明崇祯十年，是平度市除田庄镇温家村之外又一史料翔实的明代温姓聚落。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平度市李园街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "明崇祯十年温姓因水患迁至原门村片区另建新居立村，取名温家庄，具体始迁祖名讳待核平度温氏谱牒。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明崇祯十年（1637年）",
+        "title": "温姓避水患迁此另建新居，定村名“温家庄”",
+        "detail": "温姓避水患迁此另建新居，定村名“温家庄”。"
+      },
+      {
+        "period": "1976年",
+        "title": "由白埠公社划归门村公社管辖",
+        "detail": "由白埠公社划归门村公社管辖。"
+      },
+      {
+        "period": "2012年",
+        "title": "原门村镇撤并入平度市李园街道，归李园街道管辖",
+        "detail": "原门村镇撤并入平度市李园街道，归李园街道管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-qd-pd-liyuan-wenjiazhuang.jpg",
+        "caption": "平度市李园街道温家庄村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平度市门村镇温家庄建村由来记载",
+        "publisher": "33地图地名志",
+        "date": "2022",
+        "summary": "平度市门村镇温家庄建村由来记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRvrU_yehrzDG-MRlxlxK4r7o_ja7X-ok05YvMOiVxbf4OE5BmMAy6632rNFzmrOp-0Uyt-mfm7ETeJPbRk9Fl9Rd4DhzpY4HhMxgN_GH24QDjJ0fqvRU_08G_ik4XgO72mi4tq953kX4eofuldw==",
+        "grade": "A"
+      },
+      {
+        "title": "平度市白埠公社划归门村公社区划沿革",
+        "publisher": "行政区划网",
+        "date": "2022",
+        "summary": "平度市白埠公社划归门村公社区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCzWm_9k378jdEwKVXIwmGvyHkQp01LkaQpFkxP38JbgqCW9chM_coLv3cxnvlJRvRmSE0G5GYAdgQMvNerW3Hs_i2zwguv8Z6qFfIDzKl-Y-No7oAg-VjhI8DdSWYlEdg",
+        "grade": "A"
+      },
+      {
+        "title": "平度市李园街道下辖村庄名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "平度市李园街道下辖村庄名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7qYW0DLjD-IOJD8b8RjtdpdgeGsnV7ZkGx6rxRWwMsOM5WF505nI3FI0LTzFUdofSEeiJc9uQ6LEHlQzwYZFoOiauaVA_hh7ofZh-TnQjkh5IDhg9egd_OkznVAQ5nTo6C_kOvPIY9wCf_APLnO3wtZmhvUIsSrbukNTlV55S0-Jw94WiCHz6SpWg1VRiOWNlcP3KQEaWBRpShlSrPYSNhB28AAZVkRZLkIVM-lmrtuYGb5Nc-8ExQg==",
+        "grade": "A"
+      },
+      {
+        "title": "平度市李园街道温家庄村邮编档案",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "平度市李园街道温家庄村邮编档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELh_94bfwb_y7gQDOFl0hWieG7hIFH-mk4JuWrGTO3suh-DcwO2vtqFjNxSklo_asi7700edZqvL_I-GUjlAjsGJTuArQy5VA1d1WAHtw1Mr0pjAsyw9g13D3Lq2gAiNmhTeUqYqMWked3PMh8rSLlSPVzv6jP6wo_8tRcV9nDblnxROezqajgq0bgyVulRUEQ5o50A6cGawTCz5m7VE8YIgHTzuYuxkLyTG_LEQizLCEgjm4z9tgMZyCflUY6ufdjQ2dPolLuj79iHOzA8vmxfAPYDO9Z3w2cvi5H3lu-mQhTCEycW6zr7t_oEEp4fX8GUO7AJHg=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "明崇祯十年立村实证",
+        "source": "地方地名志资料",
+        "status": "已核原文",
+        "detail": "载明代中期高姓立村，明崇祯十年（1637年）温姓因水患迁此另建新居取名温家庄。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRvrU_yehrzDG-MRlxlxK4r7o_ja7X-ok05YvMOiVxbf4OE5BmMAy6632rNFzmrOp-0Uyt-mfm7ETeJPbRk9Fl9Rd4DhzpY4HhMxgN_GH24QDjJ0fqvRU_08G_ik4XgO72mi4tq953kX4eofuldw=="
+      },
+      {
+        "item": "镇街区划演变核验",
+        "source": "行政区划网与维基百科",
+        "status": "已核原文",
+        "detail": "1976年由白埠公社划归门村公社，2012年底并入李园街道。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCzWm_9k378jdEwKVXIwmGvyHkQp01LkaQpFkxP38JbgqCW9chM_coLv3cxnvlJRvRmSE0G5GYAdgQMvNerW3Hs_i2zwguv8Z6qFfIDzKl-Y-No7oAg-VjhI8DdSWYlEdg"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-qd-pd-nanwenjia",
+    "name": "平度市云山镇南温家村",
+    "aliases": [
+      "南温村",
+      "南温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "青岛市",
+      "平度市",
+      "云山镇",
+      "南温家村"
+    ],
+    "city": "青岛市",
+    "district": "平度市",
+    "town": "云山镇",
+    "coordinates": {
+      "lng": 120.12244,
+      "lat": 36.83816,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（南温家村 · ID 12286306）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "青岛市",
+      "平度市",
+      "胶东温氏",
+      "青岛平度",
+      "云山镇",
+      "南北温家",
+      "P4扫村档案"
+    ],
+    "summary": "位于青岛市平度市东北部云山镇，与北温家村南北对峙，系官方登记行政村（区划代码370283124270），又称南温村。",
+    "introduction": "南温家村隶属山东省青岛市平度市云山镇，地处平度东北部大泽山—云山丘陵果乡带，北邻同镇北温家村，国家统计局行政区划代码370283124270，当地亦常简称为南温村。云山镇以大樱桃、果品种植闻名，南、北温家村成对分布，显示出温姓在平度东北部丘陵地带形成了一定规模的宗族聚落群，具体分村年代与祖源世系尚待查阅平度县志及当地家谱核考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平度市云山镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与相邻北温家村呈南北成对分布，属平度东北部温姓聚落群，具体分村始祖与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居成村，形成南北温家聚落格局",
+        "detail": "温姓聚居成村，形成南北温家聚落格局。"
+      },
+      {
+        "period": "当代",
+        "title": "属青岛市平度市云山镇下辖行政村，融入云山林果",
+        "detail": "属青岛市平度市云山镇下辖行政村，融入云山林果特色乡村片区。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
+        "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平度市云山镇南温家村行政区划代码（370283124270）",
+        "publisher": "便民查询网区划库",
+        "date": "2024",
+        "summary": "平度市云山镇南温家村行政区划代码（370283124270）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkPmP0dLbgUyXU3Qafht996eXeh6tFwiRzwgNgJXCv1QypWlG5CIfRIj_E9BvJ8zyh-HcUPvrQK_s333PjhxCM1VpI-I-DSx1KT5y_vOn-M23cq-kZtNQNlk8aQtAAksbobL-_DTxvbGL27zBAISRoHS7uvkVVQ==",
+        "grade": "A"
+      },
+      {
+        "title": "平度市云山镇行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "平度市云山镇行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsXXY2lWpTcVyRYYJj6ujQt6FWPL4RuCxwhqKTS3BZkX-KtG4oc0POmyP5_5QH1t7iq2wwYPhtjXVFFPVrOjpUR-nxSRMxZrOunBhZDvntZ6DuE16Vpa3icof9FUhfKesCtVUUT2AkdLxl-fcTlaZh_36CjKV0g0bK8gKebeBsQNQ3ePCVGiVD1t9lGB1m",
+        "grade": "A"
+      },
+      {
+        "title": "平度云山镇南温村相关民生报道",
+        "publisher": "青岛新闻网",
+        "date": "2023",
+        "summary": "平度云山镇南温村相关民生报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWF5HcGETll110zWCKcbEAyVbyKHtyJzrK8UTNijx1v1jauT6sULHuAyZ1plRtW-fWGZlYK6z3qkRW4GSWvpvkmcWhAgRHaa6snXDpVqCm4J4g451jbxe1WJ2vostSZPBicLglnwTpRe1Nxia0kdZoeIRxB6iO5XbbR2typMwAi4pu",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政区划代码核验",
+        "source": "便民查询网与维基百科",
+        "status": "已核原文",
+        "detail": "确认南温家村属平度市云山镇，代码370283124270，亦称南温村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkPmP0dLbgUyXU3Qafht996eXeh6tFwiRzwgNgJXCv1QypWlG5CIfRIj_E9BvJ8zyh-HcUPvrQK_s333PjhxCM1VpI-I-DSx1KT5y_vOn-M23cq-kZtNQNlk8aQtAAksbobL-_DTxvbGL27zBAISRoHS7uvkVVQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-qd-pd-beiwenjia",
+    "name": "平度市云山镇北温家村",
+    "aliases": [
+      "北温村",
+      "北温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "青岛市",
+      "平度市",
+      "云山镇",
+      "北温家村"
+    ],
+    "city": "青岛市",
+    "district": "平度市",
+    "town": "云山镇",
+    "coordinates": {
+      "lng": 120.12441,
+      "lat": 36.83841,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（北温家村 · ID 12286308）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "青岛市",
+      "平度市",
+      "胶东温氏",
+      "青岛平度",
+      "云山镇",
+      "南北温家",
+      "P4扫村档案"
+    ],
+    "summary": "位于青岛市平度市云山镇，与南温家村南北相邻，系官方登记行政村（区划代码370283124269，邮编266744），又称北温村。",
+    "introduction": "北温家村隶属山东省青岛市平度市云山镇，位于云山镇丘陵果产区，南接南温家村，国家统计局行政区划代码370283124269，邮政编码266744，俗称北温村。该村与南温家村在地理方位上紧密相连、名称成对，体现胶东地区同宗村落随人口繁衍而按南北方位分治的传统聚落形态。目前建制与地名已获多重权威区划资料核实，始迁祖及宗谱支系尚待进一步田野查考。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "平度市云山镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "与南温家村南北呼应，属平度云山镇温姓聚落群，具体分村史与字辈待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居形成北温家聚落",
+        "detail": "温姓聚居形成北温家聚落。"
+      },
+      {
+        "period": "当代",
+        "title": "隶属青岛市平度市云山镇，设北温家村村民委员会",
+        "detail": "隶属青岛市平度市云山镇，设北温家村村民委员会。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
+        "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "平度市云山镇北温家村行政区划代码（370283124269）",
+        "publisher": "便民查询网区划库",
+        "date": "2024",
+        "summary": "平度市云山镇北温家村行政区划代码（370283124269）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkPmP0dLbgUyXU3Qafht996eXeh6tFwiRzwgNgJXCv1QypWlG5CIfRIj_E9BvJ8zyh-HcUPvrQK_s333PjhxCM1VpI-I-DSx1KT5y_vOn-M23cq-kZtNQNlk8aQtAAksbobL-_DTxvbGL27zBAISRoHS7uvkVVQ==",
+        "grade": "A"
+      },
+      {
+        "title": "平度市云山镇北温村邮编档案",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "平度市云山镇北温村邮编档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxgXJirf0L98soecH1OyNbSXOCgRb6g4D9AJdR3mTHUAisZJxh-JXBGOpMgKpdKAYa5HMsj88_X-c2811zJ9VRNFaVcKXkvuVEyCaV7z4nJx0eiN2NL3hU4q9sSvASZwWWIJrTr-cIS6lJvdA3JCyAdKw34z9nj73zCK7_yckhaBKEaTA6JzKZP4znxzS970WsHVYujd5Nb5FBVfstSLiGl0daModBsLBxtBeNoulqmzRXhylMe5aIukwLBG8U135-hbC2hZt3zt1k8-K-ln_DCMkYDCJQjic=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政区划与邮编核验",
+        "source": "便民查询网与中国邮编库",
+        "status": "已核原文",
+        "detail": "确认平度市云山镇北温家村代码370283124269，邮编266744。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxgXJirf0L98soecH1OyNbSXOCgRb6g4D9AJdR3mTHUAisZJxh-JXBGOpMgKpdKAYa5HMsj88_X-c2811zJ9VRNFaVcKXkvuVEyCaV7z4nJx0eiN2NL3hU4q9sSvASZwWWIJrTr-cIS6lJvdA3JCyAdKw34z9nj73zCK7_yckhaBKEaTA6JzKZP4znxzS970WsHVYujd5Nb5FBVfstSLiGl0daModBsLBxtBeNoulqmzRXhylMe5aIukwLBG8U135-hbC2hZt3zt1k8-K-ln_DCMkYDCJQjic="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

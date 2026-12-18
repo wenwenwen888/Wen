@@ -215,5 +215,414 @@
     ],
     "verificationStatus": "clue",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "hb-p4-jm-zx-jiukou-wenxiang",
+    "name": "钟祥市旧口镇温巷村",
+    "aliases": [
+      "旧口温巷村"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "旧口镇",
+      "温巷村"
+    ],
+    "city": "荆门市",
+    "district": "钟祥市",
+    "town": "旧口镇",
+    "coordinates": {
+      "lng": 112.705,
+      "lat": 30.892,
+      "precision": "town",
+      "note": "钟祥市旧口镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "湖广温氏",
+      "湖北",
+      "荆门",
+      "钟祥",
+      "行政村"
+    ],
+    "summary": "荆门市钟祥市旧口镇下辖正式行政村“温巷村”，地处汉江东岸汉北河与天门河畔平原沃野，与同镇温岭村相望，村名直接彰显温姓街巷聚居传统。",
+    "introduction": "温巷村位于湖北省荆门市钟祥市南部旧口镇，地处汉江下游东岸、临近汉北河及天门河水系，系典型江汉平原农耕大村。该村在维基百科旧口镇行政区划、博雅地名网（村庄分类代码220）及荆楚网报道中均列为正式建制行政村。钟祥古称承天府、郢州，明清时期江西及中原移民大批入籍，境内留存有“大文天德广，兴后勇传加”等钟祥温氏字辈，旧口镇同时拥有温巷村与温岭村两大冠“温”字建制村，构成了汉江中下游极具辨识度的温氏村落双星。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "钟祥市旧口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属钟祥市旧口镇正式建制行政村，与同镇温岭村构成汉江东岸温氏冠名双村。",
+      "generationPoem": [
+        "大文天德广",
+        "兴后勇传加"
+      ],
+      "generationPoemNote": "系钟祥市温氏流传参考字辈（据家谱网），温巷村具体房支是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "设为湖北省荆门市钟祥市旧口镇下辖正式行政村温",
+        "detail": "设为湖北省荆门市钟祥市旧口镇下辖正式行政村温巷村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省钟祥市旧口镇行政区划（含温巷村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省钟祥市旧口镇行政区划（含温巷村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNee11UEbb1aekF5dkvQbAS8Pt-jskmOVC0uSqOFwerEVtracPELLlKfvABweXEnV-iKMQp-6OO5VAbKNGvQbczseiWNPehYLSecCq99gvy_lL3V_3pR4AuZiAKRrBTqVsPygGtZlaSIECHZNFdES",
+        "grade": "A"
+      },
+      {
+        "title": "钟祥市旧口镇温巷村行政区划与分类代码信息",
+        "publisher": "博雅地名网",
+        "date": "2024",
+        "summary": "钟祥市旧口镇温巷村行政区划与分类代码信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP-wx7meW73NuW2NRcXItCVLJGhf_8Fk5-X5wAGEEGfK9Av7dNvXlnGxzI9qg31OBdhx2GAPxUTquiF-FyHxervuhZ9VCTgPDbzPf-TJF_j4KCgs_Q-IPdTlKMF5pPEq3-JibiWXTdrvb1PmhZXQ==",
+        "grade": "A"
+      },
+      {
+        "title": "钟祥旧口镇温巷村汉北河沿岸村落报道",
+        "publisher": "荆楚网",
+        "date": "2024",
+        "summary": "钟祥旧口镇温巷村汉北河沿岸村落报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnVMc2VM54tdGQeQjfXvqJJy8dPd3lSXYpeGMpJnYyINVSVd150pcLOBUZ75_zIHZdkfzvEXf7e-eQF0TXTHeIquEd6NcqufRjLkVJJ5-owx-s9zkWwpfXvxSZyD_r1Svc1dBLB-usS7pFqYqGt08CbaY=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "行政村建档",
+        "source": "维基百科/博雅地名网/荆楚网",
+        "status": "已核原文",
+        "detail": "三方来源交叉确证钟祥市旧口镇下辖正式行政村温巷村，临汉北河及天门河畔。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNee11UEbb1aekF5dkvQbAS8Pt-jskmOVC0uSqOFwerEVtracPELLlKfvABweXEnV-iKMQp-6OO5VAbKNGvQbczseiWNPehYLSecCq99gvy_lL3V_3pR4AuZiAKRrBTqVsPygGtZlaSIECHZNFdES"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-jm-zx-jiukou-wenling",
+    "name": "钟祥市旧口镇温岭村",
+    "aliases": [
+      "旧口温岭村"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "旧口镇",
+      "温岭村"
+    ],
+    "city": "荆门市",
+    "district": "钟祥市",
+    "town": "旧口镇",
+    "coordinates": {
+      "lng": 112.718,
+      "lat": 30.881,
+      "precision": "town",
+      "note": "钟祥市旧口镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "湖广温氏",
+      "湖北",
+      "荆门",
+      "钟祥",
+      "行政村"
+    ],
+    "summary": "荆门市钟祥市旧口镇下辖正式行政村“温岭村”，曾获评湖北省新农村建设示范村，承担农业农村部秸秆还田监测并发展特色水产养殖，独立于天门市皂市镇温岭村。",
+    "introduction": "温岭村隶属于湖北省荆门市钟祥市旧口镇，坐落于汉江下游东岸江汉平原北部，与同镇温巷村毗邻，完全独立于已建档的湖北省天门市皂市镇温岭村。据湖北省人民政府网、农业农村部网站及维基百科记载，温岭村农业基础雄厚，曾荣获“湖北省新农村建设示范村”称号，近年来承担国家级秸秆还田生态监测并大力发展特色水产养殖与现代粮油产业。作为钟祥市南部建制完整、发展领先的冠“温”字示范行政村，温岭村在江汉平原温氏地名文化版图中占据重要位置。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "钟祥市旧口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属钟祥市旧口镇湖北省新农村建设示范村，与相邻温巷村呼应，温氏始迁世系待核。",
+      "generationPoem": [
+        "大文天德广",
+        "兴后勇传加"
+      ],
+      "generationPoemNote": "系钟祥市温氏通用参考字辈（据家谱网），该村温姓房支归属待实地核查"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "钟祥市旧口镇温岭村获评湖北省新农村建设示范村",
+        "detail": "钟祥市旧口镇温岭村获评湖北省新农村建设示范村，并开展国家级农业生态监测与水产养殖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省钟祥市旧口镇温岭村新农村建设示范村公开资料",
+        "publisher": "湖北省人民政府门户网站",
+        "date": "2024",
+        "summary": "湖北省钟祥市旧口镇温岭村新农村建设示范村公开资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKld4wO-DfNBSDbFacoZgnLpfj_Y8Tn6hoIyDQ7SIDR9r689rlshQ4_E1_j0pJNLsw-wRpxe55xk9f0Tukfe_Zo5f9a8Dqu_vsx1xGRCJ_wPKovpry098UzBSPZvtT1f6zAFjQ73khCE0yqjI0w3E-P31DHb8=",
+        "grade": "A"
+      },
+      {
+        "title": "钟祥市旧口镇温岭村特色水产与农业生产报道",
+        "publisher": "中华人民共和国农业农村部",
+        "date": "2024",
+        "summary": "钟祥市旧口镇温岭村特色水产与农业生产报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjWctsd7JH25YTxIpLmqrHQzFPDBpe6YcVH334yx2bgHv5VmwK6tIM5rxfcxFIierzQk4uhVCtbCvTZ7slehvvjhbliPt3JK6LN3Dxf3hgLCV8K30rrI0nmPIDMVvSEhDnl4CLqUzAqvGzueivJg==",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省钟祥市旧口镇行政区划（含温岭村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "湖北省钟祥市旧口镇行政区划（含温岭村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIOP7PDH0a46I9WS6uuF6tSgOk64VSGVuF9EE6u5iMOULXvo-2ovzy87Iuu3oQk0XS4JrVnoHHVYKvSJi9k6Zq0gsMI16BVlwL2r0VQS9BmtUVkV6RroWyj_GB1IpC7ISZtxjOirgjgEAY-H4PrwZ-",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "示范行政村官方实证",
+        "source": "湖北省政府网/农业农村部",
+        "status": "已核原文",
+        "detail": "省部级官网与维基百科交叉确证钟祥市旧口镇温岭村为正式行政村及湖北省新农村建设示范村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKld4wO-DfNBSDbFacoZgnLpfj_Y8Tn6hoIyDQ7SIDR9r689rlshQ4_E1_j0pJNLsw-wRpxe55xk9f0Tukfe_Zo5f9a8Dqu_vsx1xGRCJ_wPKovpry098UzBSPZvtT1f6zAFjQ73khCE0yqjI0w3E-P31DHb8="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-jm-zx-lengshui-wenjiaxiang",
+    "name": "钟祥市冷水镇田岗村温家巷",
+    "aliases": [
+      "田岗村温家巷"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "冷水镇",
+      "田岗村温家巷"
+    ],
+    "city": "荆门市",
+    "district": "钟祥市",
+    "town": "冷水镇",
+    "coordinates": {
+      "lng": 112.318,
+      "lat": 31.148,
+      "precision": "town",
+      "note": "钟祥市冷水镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "荆门市",
+      "钟祥市",
+      "湖广温氏",
+      "湖北",
+      "荆门",
+      "钟祥",
+      "自然湾巷"
+    ],
+    "summary": "荆门市钟祥市西北部冷水镇田岗村下辖自然聚落“温家巷”，收录于亿个村数据库，地处荆山余脉与汉江西岸过渡丘岗带。",
+    "introduction": "田岗村温家巷位于湖北省荆门市钟祥市西北部冷水镇，地处汉江西岸丘陵岗地、毗邻荆门东宝区与宜城市。据亿个村（yigecun.com）中国村庄数据库收录，冷水镇田岗村下辖及周边自然村落中包含名为“温家巷”的聚落片区。钟祥境内从北部的洋梓镇温峡口、双河镇温家大庙—温家坡、冷水镇田岗村温家巷，至南部的旧口镇温巷村、温岭村，形成纵贯汉江两岸的温姓地名带，显示明清以来温氏族人在钟祥多地广泛落籍繁衍，本湾具体世系待实地核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "钟祥市冷水镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属钟祥西北部冷水镇田岗村自然巷湾，具体温姓支脉世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "亿个村中国村庄数据库收录钟祥市冷水镇田岗村自",
+        "detail": "亿个村中国村庄数据库收录钟祥市冷水镇田岗村自然聚落温家巷。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省钟祥市冷水镇田岗村及周边自然地名（含温家巷）",
+        "publisher": "亿个村网",
+        "date": "2024",
+        "summary": "湖北省钟祥市冷水镇田岗村及周边自然地名（含温家巷）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsov_uyxeg7J5ZNhvfVjnVy_tm0l1FdeIOMH3lBjzQSkSvzZ89H_KIcSsP2cyRldKlF4tPZU8N6I_Y2kEmpEXCRJiJG_OfUvsUr16bKYNmabAKd3WHnuWmHjNnjFqm67aLjRSmIFF8yVcFFdTxIvdj4DBz5w==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "自然聚落建档",
+        "source": "亿个村网",
+        "status": "已核原文",
+        "detail": "亿个村村庄数据库明确载录钟祥市冷水镇田岗村周边包含“温家巷”自然村落。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsov_uyxeg7J5ZNhvfVjnVy_tm0l1FdeIOMH3lBjzQSkSvzZ89H_KIcSsP2cyRldKlF4tPZU8N6I_Y2kEmpEXCRJiJG_OfUvsUr16bKYNmabAKd3WHnuWmHjNnjFqm67aLjRSmIFF8yVcFFdTxIvdj4DBz5w=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-jm-db-pailou-wenjiaxiang",
+    "name": "荆门市东宝区牌楼镇城山村温家巷",
+    "aliases": [
+      "城山村温家巷",
+      "漳河四干渠温家巷管理段"
+    ],
+    "regionPath": [
+      "湖北省",
+      "荆门市",
+      "东宝区",
+      "牌楼镇",
+      "城山村温家巷"
+    ],
+    "city": "荆门市",
+    "district": "东宝区",
+    "town": "牌楼镇",
+    "coordinates": {
+      "lng": 112.248,
+      "lat": 31.116,
+      "precision": "town",
+      "note": "东宝区牌楼镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "荆门市",
+      "东宝区",
+      "湖广温氏",
+      "湖北",
+      "荆门",
+      "漳河水库干渠",
+      "P4扫村档案"
+    ],
+    "summary": "荆门市东宝区牌楼镇城山村下辖自然聚落“温家巷”，设有湖北省漳河水库四干渠温家巷管理段，亿个村及水利报道交叉实证。",
+    "introduction": "城山村温家巷位于湖北省荆门市东宝区东北部牌楼镇，地处荆山余脉丘陵与江汉平原交接带，与钟祥市冷水镇相距不远。据亿个村中国村庄数据库记载，牌楼镇城山村下辖自然村落中包含“温家巷”；同时据搜狐水利新闻报道，湖北省漳河工程管理局四干渠于当地专门设有“温家巷管理段”，承担周边农田灌溉与干渠输水安全管护任务。两类独立信源交叉确证了城山村温家巷的地名实体与水利节点地位，其温姓先祖迁居年代待查核东宝地方志。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "东宝区牌楼镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属荆门东宝区牌楼镇城山村自然聚落及漳河四干渠管理节点，温氏源流待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "湖北省漳河水库四干渠设立温家巷管理段，亿个村",
+        "detail": "湖北省漳河水库四干渠设立温家巷管理段，亿个村同步收录城山村温家巷。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省荆门市东宝区牌楼镇城山村及周边地名（含温家巷）",
+        "publisher": "亿个村网",
+        "date": "2024",
+        "summary": "湖北省荆门市东宝区牌楼镇城山村及周边地名（含温家巷）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-_AqX-6axdLg_pDMldSXpz9ZZC-vsoZwiaYXNayrNXoJwE4aHFF08jvIcFED_bcQNb7X230O-PlVr57fTyDO1y9oTtO5Fb7lVmN99kda22B4NH6eLBGcH4dcDlOfnDsp3JPJKC1H-oNNZkSQ0Nf0zeK8h",
+        "grade": "A"
+      },
+      {
+        "title": "湖北省漳河水库四干渠温家巷管理段水利管护报道",
+        "publisher": "搜狐网",
+        "date": "2024",
+        "summary": "湖北省漳河水库四干渠温家巷管理段水利管护报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQrn3aheG29h-xmk2W_pXh-aWhk1Uj_uc2axM_S5jtcC_LHDl-vauPLi3v6jIqE8a8HT6fqpR6W9AMefvBfjl8rjfGTSiNuX6Pe4X05IKqnDt5DrRqw1QXOgW8He_HBwA=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "聚落与水利管理段实证",
+        "source": "亿个村网/搜狐网",
+        "status": "已核原文",
+        "detail": "村庄数据库与漳河水库四干渠温家巷管理段报道双源确证东宝区牌楼镇城山村温家巷。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-_AqX-6axdLg_pDMldSXpz9ZZC-vsoZwiaYXNayrNXoJwE4aHFF08jvIcFED_bcQNb7X230O-PlVr57fTyDO1y9oTtO5Fb7lVmN99kda22B4NH6eLBGcH4dcDlOfnDsp3JPJKC1H-oNNZkSQ0Nf0zeK8h"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

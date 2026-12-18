@@ -16,10 +16,10 @@
     "district": "仙游县",
     "town": "石苍乡",
     "coordinates": {
-      "lng": 118.69,
-      "lat": 25.36,
-      "precision": "county",
-      "note": "仙游县区域示意点，未核村址，请勿用于导航。"
+      "lng": 118.75184,
+      "lat": 25.60238,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（石苍乡 · ID 1795469）"
     },
     "clusterGroup": "仙游县温姓分布",
     "dialectGroup": "待考",
@@ -81,7 +81,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "fj-p3-pt-xy-xinan",
@@ -97,10 +97,10 @@
     "district": "仙游县",
     "town": "大济镇",
     "coordinates": {
-      "lng": 118.618,
-      "lat": 25.352,
-      "precision": "town",
-      "note": "莆田市仙游县大济镇西南村镇村级示意坐标。"
+      "lng": 118.63536,
+      "lat": 25.36187,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（西南村 · ID 8574160）"
     },
     "clusterGroup": "莆仙温氏群落",
     "dialectGroup": "待考",
@@ -186,7 +186,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/fj-p3-pt-xy-xinan.jpg",
@@ -210,10 +210,10 @@
     "district": "仙游县",
     "town": "游洋镇",
     "coordinates": {
-      "lng": 118.698,
-      "lat": 25.588,
-      "precision": "town",
-      "note": "莆田市仙游县游洋镇五星村镇村级示意坐标。"
+      "lng": 118.75704,
+      "lat": 25.68605,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（五星村 · ID 1921029）"
     },
     "clusterGroup": "莆仙温氏群落",
     "dialectGroup": "待考",
@@ -278,7 +278,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/fj-p3-pt-xy-wuxing.jpg",
@@ -413,10 +413,10 @@
     "district": "秀屿区",
     "town": "埭头镇",
     "coordinates": {
-      "lng": 119.225,
-      "lat": 25.276,
-      "precision": "town",
-      "note": "莆田市秀屿区埭头镇温李村（大蚶山南麓）示意坐标。"
+      "lng": 119.2628,
+      "lat": 25.25599,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温李村 · ID 12134062）"
     },
     "clusterGroup": "莆仙温氏群落",
     "dialectGroup": "待考",
@@ -481,7 +481,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/fj-p3-pt-xy-wenli.jpg",
@@ -490,5 +490,687 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }
     ]
+  },
+  {
+    "id": "fj-p4-pt-xy-xipuwenzhai",
+    "name": "仙游县鲤南镇西埔社区温宅自然村",
+    "aliases": [
+      "西埔温宅",
+      "鲤南温宅"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "仙游县",
+      "鲤南镇",
+      "温宅自然村"
+    ],
+    "city": "莆田市",
+    "district": "仙游县",
+    "town": "鲤南镇",
+    "coordinates": {
+      "lng": 118.69,
+      "lat": 25.35,
+      "precision": "town",
+      "note": "鲤南镇西埔社区参考坐标"
+    },
+    "clusterGroup": "莆仙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "仙游县",
+      "莆仙温氏",
+      "莆田仙游",
+      "温宅自然村",
+      "鲤南镇",
+      "P4下沉村组"
+    ],
+    "summary": "温宅自然村隶属仙游县鲤南镇西埔社区，公开户籍门牌资料确证该自然村现仍居住有温姓居民，为仙游城关近郊温姓聚落。",
+    "introduction": "温宅自然村位于福建省莆田市仙游县鲤南镇西埔社区境内，地处仙游县城木兰溪南岸。仙游县温氏历史深厚，全县已有石苍高阳、大济西南、游洋五星、榜头炉畔四处知名温氏宗祠。据公开地名与户籍地址记录，鲤南镇西埔社区下辖「温宅」自然村门牌片区，且确有温姓居民（如温培忠等）世居于此，名实相符，补充了仙游城关鲤南片区的温氏聚落拼图。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "仙游县鲤南镇",
+      "description": "待核；城关近郊自然村，具体房祠待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "仙游县鲤南镇西埔社区下辖温宅自然村，确有当代温姓居民世居。",
+      "generationPoem": [],
+      "generationPoemNote": "待核鲤南西埔温宅支谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "地名与户籍门牌记录确证仙游县鲤南镇西埔社区存",
+        "detail": "地名与户籍门牌记录确证仙游县鲤南镇西埔社区存有温宅自然村及温姓居民。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "仙游县鲤南镇西埔社区温宅自然村温姓户籍地名记录",
+        "publisher": "公开门牌与地名检索资料",
+        "date": "2024",
+        "summary": "仙游县鲤南镇西埔社区温宅自然村温姓户籍地名记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNp6GitHGD3oU_9G7wWFJGFB5SfDUJebLjezyvKJnHLscqV6z8vCvp4sKJ5MOP2VWTGlt2D0od9pe0BVw17VidLCB8cpiKgssI3aDC7D0HvTlq3VqevL45jxFXyPGZ9RYSjQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "自然村名与现居温姓核证",
+        "source": "公开地名资料",
+        "status": "已核原文",
+        "detail": "证实仙游县鲤南镇西埔社区设有「温宅」自然村门牌片区并有温姓居民。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNp6GitHGD3oU_9G7wWFJGFB5SfDUJebLjezyvKJnHLscqV6z8vCvp4sKJ5MOP2VWTGlt2D0od9pe0BVw17VidLCB8cpiKgssI3aDC7D0HvTlq3VqevL45jxFXyPGZ9RYSjQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-pt-xy-dazhentou",
+    "name": "仙游县古兴化府大圳头（谱载三世温景和公迁居地）",
+    "aliases": [
+      "仙游大圳头"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "仙游县",
+      "鲤城片区（古仙游大圳头）",
+      "大圳头"
+    ],
+    "city": "莆田市",
+    "district": "仙游县",
+    "town": "鲤城片区（古仙游大圳头）",
+    "coordinates": {
+      "lng": 118.69,
+      "lat": 25.37,
+      "precision": "town",
+      "note": "仙游县参考坐标"
+    },
+    "clusterGroup": "莆仙温氏",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "仙游县",
+      "莆仙温氏",
+      "莆田仙游",
+      "温景和",
+      "六朝隋唐祖源",
+      "P4下沉村组"
+    ],
+    "summary": "《温镇族谱》记载入闽三世温景和公自福清迁居「兴化府仙游大圳头」，其子温应忠公于隋大业五年（609年）再迁将乐。",
+    "introduction": "仙游大圳头见载于《温镇族谱》与福建早期温氏源流文献，是温氏由福唐（福清）向莆仙与闽中扩散的关键中转地。谱载一世祖温一大公于六朝梁陈之际入闽居福清八祥司前，传至三世温景和公南迁「兴化府仙游大圳头」定居；景和公生二子，长子至大公官至温州通判，次子应忠公于隋大业五年（609年）西迁建州将乐，终开唐代大田温镇祖庭。大圳头古地名今在仙游具体对应村落尚待结合仙游旧志考订。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "仙游县鲤城片区（古仙游大圳头）",
+      "description": "六朝末至隋初；谱载古地名；属早期入闽温氏三世祖迁居节点。"
+    },
+    "lineage": {
+      "founder": "温景和（入闽三世）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "入闽三世温景和公迁居仙游大圳头，下传温州通判温至大与迁将乐之温应忠。",
+      "generationPoem": [],
+      "generationPoemNote": "见大田《温镇族谱》早期世系。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建福清八祥司前",
+          "dynastyOrPeriod": "六朝末至隋初（609年前）",
+          "detail": "入闽三世温景和公迁居仙游大圳头，下传温州通判温至大与迁将乐之温应忠。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "六朝末至隋初",
+        "title": "三世温景和公自福唐（福清）迁居兴化府仙游大圳",
+        "detail": "三世温景和公自福唐（福清）迁居兴化府仙游大圳头。"
+      },
+      {
+        "period": "隋大业五年（609年）",
+        "title": "景和公次子温应忠自仙游大圳头迁往建州将乐",
+        "detail": "景和公次子温应忠自仙游大圳头迁往建州将乐。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《温镇族谱》载三世温景和公迁居兴化府仙游大圳头源流",
+        "publisher": "网易新闻（文史谱牒专栏）",
+        "date": "2024",
+        "summary": "《温镇族谱》载三世温景和公迁居兴化府仙游大圳头源流",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJXYeIYGr7DFP6tleKGvT_mY-FQVyI0fwhyCL6DnHqFa-rG7wytMLsKgU0rf6jJ1rIluPkTIugQp7Kw4uUXphzSAGvQ4I8P2btBcicuWK65ZOhmHoJKmchlRyjbB7Qm9-7QOmhiQlyCVwe",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "六朝隋初迁徙谱录核证",
+        "source": "网易新闻（引《温镇族谱》）",
+        "status": "已核原文",
+        "detail": "明确记载三世景和公由福唐迁居兴化府仙游大圳头，四世应忠公隋大业五年迁将乐。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJXYeIYGr7DFP6tleKGvT_mY-FQVyI0fwhyCL6DnHqFa-rG7wytMLsKgU0rf6jJ1rIluPkTIugQp7Kw4uUXphzSAGvQ4I8P2btBcicuWK65ZOhmHoJKmchlRyjbB7Qm9-7QOmhiQlyCVwe"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-pt-xy-houwen",
+    "name": "莆田市秀屿区埭头镇后温村",
+    "aliases": [
+      "埭头后温村",
+      "后温自然村"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "埭头镇",
+      "后温村"
+    ],
+    "city": "莆田市",
+    "district": "秀屿区",
+    "town": "埭头镇",
+    "coordinates": {
+      "lng": 119.19851,
+      "lat": 25.28142,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（后温村 · ID 1980375）"
+    },
+    "clusterGroup": "莆仙沿海温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "莆仙温氏",
+      "莆田秀屿",
+      "埭头镇",
+      "行政村",
+      "P4下沉村组"
+    ],
+    "summary": "后温村为莆田市秀屿区埭头镇下辖建制行政村（邮编351166），下辖后温、元兜等自然村，毗邻同镇温李村。",
+    "introduction": "后温村隶属于福建省莆田市秀屿区埭头镇，地处大蚶山及兴化湾南岸沿海半岛，下辖后温、元兜等自然村（邮编351166）。埭头镇境内同时分布有「温李村」与「后温村」两个带「温」字的行政村，相邻的东庄镇与笏石街道亦有「西温村」、「温东村」和东华村「后温自然村」，共同构成了莆田秀屿沿海极富特色的「温」字村落群。当代后温村以水晶宝石加工等民营特色产业闻名，该村开基温氏源流与宗祠详情待进一步查考村谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "秀屿区埭头镇",
+      "description": "待核；莆田沿海宗族文化浓厚，后温村具体祠堂与族谱待实地走访。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "莆田市秀屿区埭头镇建制行政村，与温李、西温、温东组成秀屿沿海温字村落群。",
+      "generationPoem": [],
+      "generationPoemNote": "待核后温村温氏族谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为莆田市秀屿区埭头镇建制行政村，形成特色水",
+        "detail": "列为莆田市秀屿区埭头镇建制行政村，形成特色水晶珠宝加工产业。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莆田市秀屿区埭头镇后温村行政区划名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莆田市秀屿区埭头镇后温村行政区划名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQCndHayoSyMh_dukkUv5z38RNbZi1SnXwr-e_comd-WM67AC56pBj_DyEU13JNQ4sJhkItgYhjbL5tUvD2xtrurG2qbY47XhylDhwrVpvvZ6yxylFw9APgL84RYKzo-8DsYUgBUUvB4WRpN0pZYJC6brEeOUyE47hUAWygZPL6LAZcDGDRL2ArHwqplBw",
+        "grade": "A"
+      },
+      {
+        "title": "秀屿区埭头镇后温村及后温、元兜自然村邮政编码记录",
+        "publisher": "邮编库（youbianku）",
+        "date": "2024",
+        "summary": "秀屿区埭头镇后温村及后温、元兜自然村邮政编码记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhcn_czFwvhP3Omm6k30H1CJhZwot79eR9_mnDILNvKPQHvix0TJ9AL4ZyE8dUOQIwNMBZVn1dOvpgTMXkBFmlywG9DxCQc0FUA5p7Jjhu7DQerao5wTAxuXW94bCm3W8i",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "行政村与自然村双源核证",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "核实秀屿区埭头镇后温村（351166）下辖后温自然村、元兜自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhcn_czFwvhP3Omm6k30H1CJhZwot79eR9_mnDILNvKPQHvix0TJ9AL4ZyE8dUOQIwNMBZVn1dOvpgTMXkBFmlywG9DxCQc0FUA5p7Jjhu7DQerao5wTAxuXW94bCm3W8i"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-pt-xy-xiwen",
+    "name": "莆田市秀屿区东庄镇西温村",
+    "aliases": [
+      "东庄西温村"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "东庄镇",
+      "西温村"
+    ],
+    "city": "莆田市",
+    "district": "秀屿区",
+    "town": "东庄镇",
+    "coordinates": {
+      "lng": 119.06035,
+      "lat": 25.27622,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（西温村 · ID 8574023）"
+    },
+    "clusterGroup": "莆仙沿海温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "莆仙温氏",
+      "莆田秀屿",
+      "东庄镇",
+      "行政村",
+      "P4下沉村组"
+    ],
+    "summary": "西温村隶属莆田市秀屿区东庄镇，地处醴泉半岛西北部，西邻笏石街道温东村，下辖瑶后、胡下、埭头等自然村。",
+    "introduction": "西温村位于福建省莆田市秀屿区东庄镇醴泉半岛西北部（邮编351156），东邻锦山村，南邻石码村，西面紧邻笏石街道温东村，下辖瑶后、胡下、埭头等自然村。西温村与相邻的温东村成「东—西」方位对称命名，直观体现了历史上该片区曾为一处连片的「温」姓或温地大聚落，后因人丁繁衍与区划调整析分为温东、西温两村。具体温氏开基先祖及今存姓氏结构待结合东庄镇志与本村族谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "秀屿区东庄镇",
+      "description": "待核；待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "莆田市秀屿区东庄镇建制行政村，与相邻笏石温东村呈东西对称命名。",
+      "generationPoem": [],
+      "generationPoemNote": "待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为莆田市秀屿区东庄镇建制行政村（邮编351",
+        "detail": "列为莆田市秀屿区东庄镇建制行政村（邮编351156）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莆田市秀屿区东庄镇西温村行政区划与四至记载",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莆田市秀屿区东庄镇西温村行政区划与四至记载",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGq3EI_y96AzHS9vcI-Lo1bS21N_6ZAjsz4Et4dGoycsefRnCHQbHR7DU_bf9WabFxapW-80R8N2eNBjS2Wgt_rlHK3OVyc48sitRO2Bwqot-6T0TZiGkX9ZCYw4rKcLC2AAlk_ae_YRCE9a42hNYp_6Agnn1ivugCIJ5XO0xemGRWLBGPL_dixEWmuJAp",
+        "grade": "A"
+      },
+      {
+        "title": "秀屿区东庄镇西温村下辖瑶后、胡下等自然村邮编记录",
+        "publisher": "邮编库（youbianku）",
+        "date": "2024",
+        "summary": "秀屿区东庄镇西温村下辖瑶后、胡下等自然村邮编记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMOW4XFO3E7pqj2gOEyu6lmRs2mJKxMwKdxbpUGXqLbRG1eykXVwD4l1IkQSDLlW2-cvhOFYB5DuN2uBsbUnDsWswMLCDfxed_YcMYpRC4gKdbKwJ8xHoROiyYTlRG33g0pOvvLYht7PzRlo6xJWzMnbgcE5xJGdveZnX7tvARxox1b-pG-16Q3fLLt-64r0DKlRG_6AkHgrpJ988DbGwr2D3pd84s7HbHaQkcWTIXmtyGZMGF1rEJ08Av7wqeaaO9MJFeBKvJaBnwX2KXIt1gLaMqGTHA5wGXGeQTIgmj5ikV3J9hKpFy2E6nNQOjHHXSTA9C8S4nP9BnTK1yISON27-56ts=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "行政村建制与四至核证",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "核实西温村属东庄镇，西邻笏石温东村，下辖瑶后、胡下等自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGq3EI_y96AzHS9vcI-Lo1bS21N_6ZAjsz4Et4dGoycsefRnCHQbHR7DU_bf9WabFxapW-80R8N2eNBjS2Wgt_rlHK3OVyc48sitRO2Bwqot-6T0TZiGkX9ZCYw4rKcLC2AAlk_ae_YRCE9a42hNYp_6Agnn1ivugCIJ5XO0xemGRWLBGPL_dixEWmuJAp"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-pt-xy-wendong",
+    "name": "莆田市秀屿区笏石街道温东村",
+    "aliases": [
+      "笏石温东村"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "笏石街道",
+      "温东村"
+    ],
+    "city": "莆田市",
+    "district": "秀屿区",
+    "town": "笏石街道",
+    "coordinates": {
+      "lng": 119.0546,
+      "lat": 25.29182,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温东村 · ID 8574049）"
+    },
+    "clusterGroup": "莆仙沿海温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "莆仙温氏",
+      "莆田秀屿",
+      "笏石街道",
+      "行政村",
+      "P4下沉村组"
+    ],
+    "summary": "温东村属莆田市秀屿区笏石街道（原笏石镇）建制行政村，与东庄镇西温村紧密毗邻，民营商贸活跃。",
+    "introduction": "温东村隶属于福建省莆田市秀屿区笏石街道（原笏石镇），地处秀屿区政府驻地周边，东侧紧邻东庄镇西温村。作为莆田秀屿沿海「温东—西温—后温—温李」连片带「温」字村落群的重要成员，温东村当代经济与民营商贸十分活跃（当地医疗器械商会及古树保护等屡见东南网报道）。该村得名渊源与温姓开基宗谱详情尚待实地对接当地村委与宗祠理事会查证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "秀屿区笏石街道",
+      "description": "待核；待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "莆田市秀屿区笏石街道建制行政村，与东庄西温村紧密相连。",
+      "generationPoem": [],
+      "generationPoemNote": "待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "列为莆田市秀屿区笏石街道行政村，商贸与乡村建",
+        "detail": "列为莆田市秀屿区笏石街道行政村，商贸与乡村建设活跃。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莆田市秀屿区笏石街道温东村行政区划名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莆田市秀屿区笏石街道温东村行政区划名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG49pQKWN1WyeR5DnTLLwFkjNWUdlk3COp25NcPGfUktSEXM4WAtsYqirtzvqiRrL8KQYpiesQiquvKS1sdXTyEpA5nmLylLGWJqIeyVbq3Om8bktqo7e9cmSwYunCVjQ8ZD4kqF_gfc6wILEqkrXR1enZu0wceazhj",
+        "grade": "A"
+      },
+      {
+        "title": "秀屿区笏石街道温东村乡贤与民营产业报道",
+        "publisher": "东南网",
+        "date": "2024",
+        "summary": "秀屿区笏石街道温东村乡贤与民营产业报道",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqLxyxhx2I-ppRZppb6ZEvOD-F_op693CWOUbYyCqNp_zpdaQ6b9dn89l3Upfuy6DS_R2SKak6Ke_bdKiuxJZw15W_oN6rem1t9UDVGhNuqvUWh1nEQUClvD8Ll5Zf-fbzxjgBDhXTW9eBezPP",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "行政村建制与村情核证",
+        "source": "东南网",
+        "status": "已核原文",
+        "detail": "核实秀屿区笏石街道温东村行政村建制及当地乡贤商贸动态。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqLxyxhx2I-ppRZppb6ZEvOD-F_op693CWOUbYyCqNp_zpdaQ6b9dn89l3Upfuy6DS_R2SKak6Ke_bdKiuxJZw15W_oN6rem1t9UDVGhNuqvUWh1nEQUClvD8Ll5Zf-fbzxjgBDhXTW9eBezPP"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-pt-xy-donghuahouwen",
+    "name": "莆田市秀屿区笏石街道东华村后温自然村",
+    "aliases": [
+      "笏石东华后温"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "笏石街道",
+      "后温自然村"
+    ],
+    "city": "莆田市",
+    "district": "秀屿区",
+    "town": "笏石街道",
+    "coordinates": {
+      "lng": 119.19851,
+      "lat": 25.28142,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（后温 · ID 1980375）"
+    },
+    "clusterGroup": "莆仙沿海温氏",
+    "dialectGroup": "待考",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "秀屿区",
+      "莆仙温氏",
+      "莆田秀屿",
+      "笏石街道",
+      "后温自然村",
+      "P4下沉村组"
+    ],
+    "summary": "后温自然村隶属秀屿区笏石街道（原笏石镇）东华村（邮编351146），与埭头镇后温村异地同名，同属秀屿沿海温字聚落群。",
+    "introduction": "后温自然村位于福建省莆田市秀屿区笏石街道东华村境内，邮政编码351146（与埭头镇建制行政村后温村351166分属不同乡镇）。该自然村紧邻同街道的温东村，进一步印证了明清以来秀屿区笏石至东庄、埭头沿海一带存在多个以「温」字冠名的自然聚落与行政村。其具体姓氏占比与温氏支派源流尚待结合笏石地方志核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "秀屿区笏石街道",
+      "description": "待核；待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "秀屿区笏石街道东华村下辖后温自然村，与本街道温东村地理相邻。",
+      "generationPoem": [],
+      "generationPoemNote": "待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于莆田市秀屿区笏石镇东华村标准邮政地名名",
+        "detail": "收录于莆田市秀屿区笏石镇东华村标准邮政地名名录（邮编351146）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莆田市秀屿区笏石镇东华村后温自然村邮政地址记录",
+        "publisher": "邮编库（youbianku）",
+        "date": "2024",
+        "summary": "莆田市秀屿区笏石镇东华村后温自然村邮政地址记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBK3K98Lzo4bdO4MGpQhDEvSS1NKurcGsv3t9Yk2V85439leBwx7MVJiAes41WbHGX8RYWtUKCD3CHz3iu2xgKSfz2yMetQz_uKX9zfwbuUtlDjNnRAAjOFteaDWa2SCYCZWBOWtUeo4_nHc_cr31PCqSFYAFyhO18SXRImdzsbrzd8bL6-XUgNgwsJKe5JTqFc-QsvpLDnVuPMpV1OAs8",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "自然村邮编地址核证",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "核实福建省莆田市秀屿区笏石镇东华村下辖后温自然村（邮编351146）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBK3K98Lzo4bdO4MGpQhDEvSS1NKurcGsv3t9Yk2V85439leBwx7MVJiAes41WbHGX8RYWtUKCD3CHz3iu2xgKSfz2yMetQz_uKX9zfwbuUtlDjNnRAAjOFteaDWa2SCYCZWBOWtUeo4_nHc_cr31PCqSFYAFyhO18SXRImdzsbrzd8bL6-XUgNgwsJKe5JTqFc-QsvpLDnVuPMpV1OAs8"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-p4-pt-hj-houguowencuo",
+    "name": "莆田市涵江区三江口镇后郭村温厝",
+    "aliases": [
+      "三江口后郭温厝",
+      "涵江温厝"
+    ],
+    "regionPath": [
+      "福建省",
+      "莆田市",
+      "涵江区",
+      "三江口镇",
+      "温厝"
+    ],
+    "city": "莆田市",
+    "district": "涵江区",
+    "town": "三江口镇",
+    "coordinates": {
+      "lng": 119.16,
+      "lat": 25.43,
+      "precision": "town",
+      "note": "三江口镇后郭村参考坐标"
+    },
+    "clusterGroup": "莆仙沿海温氏",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "福建省",
+      "莆田市",
+      "涵江区",
+      "莆仙温氏",
+      "莆田涵江",
+      "三江口镇",
+      "温厝",
+      "P4下沉村组"
+    ],
+    "summary": "温厝位于莆田市涵江区三江口镇后郭村境内，地处兴化湾北岸水乡平原，是涵江区见载于乡村地名库的「温厝」聚落线索。",
+    "introduction": "温厝位于福建省莆田市涵江区三江口镇后郭村及周边片区。三江口镇地处木兰溪、萩芦溪入海口兴化平原水网地带，古商贸与宗族聚落林立。乡村地名库（亿个村）明确收录三江口镇后郭村境内存在「温厝」自然村片区，以典型莆仙/闽南「姓氏+厝」方式命名，填补了莆田涵江区温姓聚落地名的记录空白。该处具体温姓户数与开基源流尚待实地核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "涵江区三江口镇",
+      "description": "待核；待核。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "莆田市涵江区三江口镇后郭村下辖温厝自然地名片区。",
+      "generationPoem": [],
+      "generationPoemNote": "待核。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于莆田市涵江区三江口镇后郭村乡村地名名录",
+        "detail": "收录于莆田市涵江区三江口镇后郭村乡村地名名录。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莆田市涵江区三江口镇后郭村温厝地名记录",
+        "publisher": "亿个村（yigecun）",
+        "date": "2024",
+        "summary": "莆田市涵江区三江口镇后郭村温厝地名记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx7RCIjdZZoE7xbKAU7N-hDZhe-A5VZXutu46hT88uMuwJvoe2cjT9BVeyqHfEJvPEucP29pbfeNrB8MRDq19-2ZnkfcATwW1wOgWS8LmWIXO6Pt2u69dW7LOf5BwAzrdmH0Z3Grir9rdt11kcMuPz2V2YQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
+    "findings": [
+      {
+        "item": "自然地名收录核证",
+        "source": "亿个村",
+        "status": "已核原文",
+        "detail": "核实莆田市涵江区三江口镇后郭村及周边存有「温厝」地名。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx7RCIjdZZoE7xbKAU7N-hDZhe-A5VZXutu46hT88uMuwJvoe2cjT9BVeyqHfEJvPEucP29pbfeNrB8MRDq19-2ZnkfcATwW1wOgWS8LmWIXO6Pt2u69dW7LOf5BwAzrdmH0Z3Grir9rdt11kcMuPz2V2YQ=="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

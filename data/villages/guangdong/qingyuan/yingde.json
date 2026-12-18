@@ -356,10 +356,10 @@
     "district": "英德市",
     "town": "望埠镇",
     "coordinates": {
-      "lng": 113.47286,
-      "lat": 24.288091,
-      "precision": "town",
-      "note": "防治区参考坐标，不用于寻访或导航。"
+      "lng": 113.47629,
+      "lat": 24.58308,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 8201102）"
     },
     "clusterGroup": "待考",
     "dialectGroup": "客家民系",
@@ -450,7 +450,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-18",
     "findings": [
       {
         "item": "地名与位置",
@@ -990,10 +990,10 @@
     "district": "英德市",
     "town": "沙口镇",
     "coordinates": {
-      "lng": 113.629044,
-      "lat": 24.461559,
-      "precision": "town",
-      "note": "防治区参考坐标，不用于寻访或导航。"
+      "lng": 113.47629,
+      "lat": 24.58308,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 8201102）"
     },
     "clusterGroup": "待考",
     "dialectGroup": "待考",
@@ -1081,7 +1081,7 @@
         "status": "AI 示意"
       }
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-18",
     "verificationStatus": "partial",
     "auditGroup": "地名已核"
   },
@@ -1213,5 +1213,277 @@
     "updatedAt": "2026-12-15",
     "verificationStatus": "partial",
     "auditGroup": "地名已核"
+  },
+  {
+    "id": "gd-p4-qy-yd-bs-hy",
+    "name": "白沙镇会英村温屋村小组",
+    "aliases": [
+      "白沙会英温屋",
+      "会英村温屋组"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "英德市",
+      "白沙镇",
+      "会英村温屋"
+    ],
+    "city": "清远市",
+    "district": "英德市",
+    "town": "白沙镇",
+    "coordinates": {
+      "lng": 113.662,
+      "lat": 24.212,
+      "precision": "town",
+      "note": "英德市白沙镇会英村参考坐标"
+    },
+    "clusterGroup": "粤北清远客家温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "清远市",
+      "英德市",
+      "客家温氏",
+      "清远英德",
+      "政务公告实载",
+      "不动产登记",
+      "P4下沉村组"
+    ],
+    "summary": "英德市自然资源局不动产首次登记官方公告明确记载白沙镇会英村温屋村小组。",
+    "introduction": "温屋村小组位于广东省清远市英德市白沙镇会英村，地处英德东部山区、毗邻翁源县（与已有望埠、东华、西牛、沙口诸温屋分属不同镇）。英德市人民政府门户网站发布的自然资源局不动产首次登记公告中，正式列明“白沙镇会英村温屋村小组”。该村组填补了英德白沙镇温屋村落空白，其始迁世系待结合英东客家温氏族谱核补。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "英德市白沙镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "英德市自然资源局关于白沙镇会英村温屋村小组不动产首次登记公告",
+        "publisher": "英德市人民政府门户网站（yingde.gov.cn）",
+        "date": "2023",
+        "summary": "英德市自然资源局关于白沙镇会英村温屋村小组不动产首次登记公告",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJFgyQel_IT5FaCBUYRAwyokib7gqrWrEmv1HH_9adyM-YWTG9R8MlcrgSqO7smlzKJg1nsPTVJV_H9eo918SaZ4qwlB2-OtAUQ_vAEQcfWBnqXmdtL4tEXsKNXJ1sdubOCTa4jSnhaQRVA3J3PVVOViZBYID1Y-mYP7ipkWS6",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "官方不动产公告确证",
+        "source": "英德市人民政府门户网站",
+        "status": "已核原文",
+        "detail": "英德市自然资源局官方公告明确载明“白沙镇会英村温屋村小组”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJFgyQel_IT5FaCBUYRAwyokib7gqrWrEmv1HH_9adyM-YWTG9R8MlcrgSqO7smlzKJg1nsPTVJV_H9eo918SaZ4qwlB2-OtAUQ_vAEQcfWBnqXmdtL4tEXsKNXJ1sdubOCTa4jSnhaQRVA3J3PVVOViZBYID1Y-mYP7ipkWS6"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-qy-qx-hy-xz",
+    "name": "禾云镇新洲管理区温屋村",
+    "aliases": [
+      "禾云新洲温屋",
+      "新洲温屋村"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "清新区",
+      "禾云镇",
+      "新洲管理区温屋村"
+    ],
+    "city": "清远市",
+    "district": "清新区",
+    "town": "禾云镇",
+    "coordinates": {
+      "lng": 112.905,
+      "lat": 23.941,
+      "precision": "town",
+      "note": "清新区禾云镇新洲片区参考坐标"
+    },
+    "clusterGroup": "粤北清远客家温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "清远市",
+      "清新区",
+      "客家温氏",
+      "清远清新",
+      "邮编地名库",
+      "P4下沉村组"
+    ],
+    "summary": "清远市清新区禾云镇新洲管理区下辖温屋村，明确收录于邮编库地名目录。",
+    "introduction": "新洲管理区温屋村位于广东省清远市清新区禾云镇（清新中部滨江河谷片区，细化落实原有三坑/新洲综合线索中的具体温屋自然村）。该自然村名收录于邮编库清远市清新区禾云镇基层地址名录中，为清新区中部明确带有“温屋”专名的自然村落，其与三坑、龙颈温氏支派的世系联系尚待进一步查核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清新区禾云镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省清远市清新区禾云镇新洲管理区温屋村邮编目录",
+        "publisher": "邮编库（youbianku.cn）",
+        "date": "2024",
+        "summary": "广东省清远市清新区禾云镇新洲管理区温屋村邮编目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTtMtKar5kNso1QkULTIS_Cbz7orqBilyICGxlM3BTZJ6jLK_9oY8OnYIWIHy5F2qYOkRGzTI4R8LxDLaAGJjCoEzY-BO9bvEMkcylx0oMQvlrC--HTzKCgUfW2VrWa6i0XMrUk1SF5oZXUnHsSCZvmez31TCU57S8y9jbmH8pL4j1muoRxklB_bgdsKQKtTXoQRk0xrql_cSJSbERooQIyHoJW8aaUzZzzOrjLCr39qV22BcB9yYrUjy05fR_yo8ZklFwqXzWfBXnFfBqSHvB4oB2H1ZIAy3J245z9AlczycI2NM1eId6UdJPhQxz28IxjT3U1BHRMeov2dSYe06NgT1EbuEB1bylHEz84AvVXyIWbpiR8BAzm8EfVHB4YULa",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "邮编地名实载",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库明确收录清新区禾云镇新洲管理区温屋村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTtMtKar5kNso1QkULTIS_Cbz7orqBilyICGxlM3BTZJ6jLK_9oY8OnYIWIHy5F2qYOkRGzTI4R8LxDLaAGJjCoEzY-BO9bvEMkcylx0oMQvlrC--HTzKCgUfW2VrWa6i0XMrUk1SF5oZXUnHsSCZvmez31TCU57S8y9jbmH8pL4j1muoRxklB_bgdsKQKtTXoQRk0xrql_cSJSbERooQIyHoJW8aaUzZzzOrjLCr39qV22BcB9yYrUjy05fR_yo8ZklFwqXzWfBXnFfBqSHvB4oB2H1ZIAy3J245z9AlczycI2NM1eId6UdJPhQxz28IxjT3U1BHRMeov2dSYe06NgT1EbuEB1bylHEz84AvVXyIWbpiR8BAzm8EfVHB4YULa"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-qy-qx-lj-xw",
+    "name": "龙颈镇石马管理区姓温村",
+    "aliases": [
+      "龙颈石马姓温村",
+      "姓温村"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "清新区",
+      "龙颈镇",
+      "石马管理区姓温村"
+    ],
+    "city": "清远市",
+    "district": "清新区",
+    "town": "龙颈镇",
+    "coordinates": {
+      "lng": 112.922,
+      "lat": 23.861,
+      "precision": "town",
+      "note": "清新区龙颈镇石马片区参考坐标"
+    },
+    "clusterGroup": "粤北清远客家温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "清远市",
+      "清新区",
+      "客家温氏",
+      "清远清新",
+      "姓氏专名村",
+      "邮编地名库",
+      "P4下沉村组"
+    ],
+    "summary": "清远市清新区龙颈镇石马管理区下辖“姓温村”（邮编511860），为独立于温罗陂/温安庆围的显性姓氏村。",
+    "introduction": "姓温村位于广东省清远市清新区龙颈镇石马管理区（原石马镇，邮政编码511860），在自然村名录中独立于已有温罗陂、温安庆围。全国邮政编码地址库明确收录了“龙颈镇石马管理区姓温村”，村名直冠“姓温”，清晰反映其历史上为温姓聚居立村的特征，具体开基房支与族谱世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清新区龙颈镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省清远市清新区龙颈镇石马管理区姓温村邮编目录",
+        "publisher": "邮编库（youbianku.cn）",
+        "date": "2024",
+        "summary": "广东省清远市清新区龙颈镇石马管理区姓温村邮编目录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk4fjNCrJDvNUgRIdJJoASZQwbZSaLYWWvy3wI1njhhPz3S5uGB26t6H5CSD8SSXoCYLZeQIVw21LlIP7LvKmgM3yqfJIhblCYUXjF4Ugp77UetEqTL_auGoAzUeADh3C5YItLLPQAg5l-VfJw5ZEoUk1BIRfsugkMQ2vnaeGqsJmRWwrsGQqIcYuXi1X_C_3t1teuzsquiRpL_BuSNk4XneS2h1_AJP8DLonL8Vu_p-JyxDvDBVMH1Nr2CKVeUXRphZKyDn_nDUZ3H5gr6M4aiD2S6H46EqL_U2of2JTy0Ux-TQEtNFv8WnLn0wxVE6uYLj6k_2pFW54aSAPzBCh2nQDpx8NyDtYNfJTIHZmlPUjc1Tr9FnzbgwIk1vr1ofnt",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "邮编库显性姓氏村",
+        "source": "邮编库",
+        "status": "已核原文",
+        "detail": "邮编库明确收录清新区龙颈镇石马管理区姓温村（邮编511860）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk4fjNCrJDvNUgRIdJJoASZQwbZSaLYWWvy3wI1njhhPz3S5uGB26t6H5CSD8SSXoCYLZeQIVw21LlIP7LvKmgM3yqfJIhblCYUXjF4Ugp77UetEqTL_auGoAzUeADh3C5YItLLPQAg5l-VfJw5ZEoUk1BIRfsugkMQ2vnaeGqsJmRWwrsGQqIcYuXi1X_C_3t1teuzsquiRpL_BuSNk4XneS2h1_AJP8DLonL8Vu_p-JyxDvDBVMH1Nr2CKVeUXRphZKyDn_nDUZ3H5gr6M4aiD2S6H46EqL_U2of2JTy0Ux-TQEtNFv8WnLn0wxVE6uYLj6k_2pFW54aSAPzBCh2nQDpx8NyDtYNfJTIHZmlPUjc1Tr9FnzbgwIk1vr1ofnt"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

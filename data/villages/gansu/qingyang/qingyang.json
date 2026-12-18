@@ -21,10 +21,10 @@
     "district": "华池县",
     "town": "悦乐镇",
     "coordinates": {
-      "lng": 107.9107,
-      "lat": 36.2657,
-      "precision": "town",
-      "note": "甘肃省庆阳市华池县悦乐镇温台村（原温台乡）片区参考坐标，请勿用于精确导航。"
+      "lng": 107.90748,
+      "lat": 36.36476,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温台 · ID 7518405）"
     },
     "clusterGroup": "陇东庆平温氏群落",
     "dialectGroup": "待考",
@@ -124,7 +124,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gs-p3-qy-hc-wt.jpg",
@@ -153,10 +153,10 @@
     "district": "华池县",
     "town": "悦乐镇",
     "coordinates": {
-      "lng": 107.925,
-      "lat": 36.272,
-      "precision": "town",
-      "note": "甘肃省庆阳市华池县悦乐镇鸭洼村（鸭儿洼村）片区示意点，请勿用于精确导航。"
+      "lng": 107.91143,
+      "lat": 36.39415,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（鸭洼 · ID 7518446）"
     },
     "clusterGroup": "陇东庆平温氏群落",
     "dialectGroup": "待考",
@@ -232,7 +232,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gs-p3-qy-hc-yw.jpg",
@@ -379,10 +379,10 @@
     "district": "环县",
     "town": "耿湾乡",
     "coordinates": {
-      "lng": 107.115,
-      "lat": 36.935,
-      "precision": "town",
-      "note": "甘肃省庆阳市环县耿湾乡温家掌自然村落示意点，请勿用于精确导航。"
+      "lng": 107.1399,
+      "lat": 36.8688,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家掌 · ID 7519052）"
     },
     "clusterGroup": "陇东庆平温氏群落",
     "dialectGroup": "待考",
@@ -462,7 +462,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gs-p3-qy-hx-wjz.jpg",
@@ -471,5 +471,555 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.6 制图）"
       }
     ]
+  },
+  {
+    "id": "gs-p4-qy-qc-wenjiashan",
+    "name": "庆城县白马铺镇温家山",
+    "regionPath": [
+      "甘肃省",
+      "庆阳市",
+      "庆城县",
+      "白马铺镇",
+      "温家山"
+    ],
+    "city": "庆阳市",
+    "district": "庆城县",
+    "town": "白马铺镇",
+    "coordinates": {
+      "lng": 107.795345,
+      "lat": 35.841222,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "庆阳市",
+      "庆城县",
+      "秦陇温氏",
+      "甘肃",
+      "庆阳",
+      "庆城破零",
+      "陇东温氏"
+    ],
+    "summary": "位于甘肃省庆阳市庆城县白马铺镇，据民政部国家地名信息库记载，因此地温氏人居住较多而得名，为当地有据可查的温姓聚落。",
+    "introduction": "庆城县白马铺镇温家山地处甘肃省庆阳市庆城县白马铺镇（东经107.7953°、北纬35.8412°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码62102120213450000008，地名类别：山）。据地名库原文记载，因此地温氏人居住较多而得名。历史沿革方面，约定俗成、群众惯用、沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "庆城县白马铺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃庆阳庆城县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，约定俗成、群众惯用、沿",
+        "detail": "据国家地名信息库记载，约定俗成、群众惯用、沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62102120213450000008），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省庆阳市庆城县温家山（代码62102120213450000008）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省庆阳市庆城县温家山（代码62102120213450000008）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=68b334785726c1bfa2f08efa8b990408&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：因此地温氏人居住较多而得名。；地名来历：因当地地名和姓氏命名。；历史沿革：约定俗成、群众惯用、沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=68b334785726c1bfa2f08efa8b990408&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-qy-hs-wenjiashan",
+    "name": "合水县西华池镇温家山",
+    "regionPath": [
+      "甘肃省",
+      "庆阳市",
+      "合水县",
+      "西华池镇",
+      "温家山"
+    ],
+    "city": "庆阳市",
+    "district": "合水县",
+    "town": "西华池镇",
+    "coordinates": {
+      "lng": 108.008182,
+      "lat": 35.778944,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "庆阳市",
+      "合水县",
+      "秦陇温氏",
+      "甘肃",
+      "庆阳",
+      "合水破零",
+      "陇东温氏"
+    ],
+    "summary": "位于甘肃省庆阳市合水县西华池镇，据民政部国家地名信息库记载，温姓人家在此建村繁衍生息，根据地形，故得名，为当地有据可查的温姓聚落。",
+    "introduction": "合水县西华池镇温家山地处甘肃省庆阳市合水县西华池镇（东经108.0082°、北纬35.7789°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码62102410013450000015，地名类别：山）。据地名库原文记载，温姓人家在此建村繁衍生息，根据地形，故得名。历史沿革方面，约定俗成、群众惯用，自得名起，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "合水县西华池镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃庆阳合水县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，约定俗成、群众惯用，自",
+        "detail": "据国家地名信息库记载，约定俗成、群众惯用，自得名起，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62102410013450000015），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省庆阳市合水县温家山（代码62102410013450000015）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省庆阳市合水县温家山（代码62102410013450000015）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=bcb521e518496b93262f6c075c2328f4&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温姓人家在此建村繁衍生息，根据地形，故得名。；地名来历：根据其地形地貌而命名。；历史沿革：约定俗成、群众惯用，自得名起，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=bcb521e518496b93262f6c075c2328f4&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-qy-nx-wenjiashan",
+    "name": "宁县和盛镇温家山",
+    "regionPath": [
+      "甘肃省",
+      "庆阳市",
+      "宁县",
+      "和盛镇",
+      "温家山"
+    ],
+    "city": "庆阳市",
+    "district": "宁县",
+    "town": "和盛镇",
+    "coordinates": {
+      "lng": 107.71189,
+      "lat": 35.468794,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "庆阳市",
+      "宁县",
+      "秦陇温氏",
+      "甘肃",
+      "庆阳",
+      "宁县破零",
+      "陇东温氏"
+    ],
+    "summary": "位于甘肃省庆阳市宁县和盛镇，据民政部国家地名信息库记载，以前有三户温姓人在此居住而得名，为当地有据可查的温姓聚落。",
+    "introduction": "宁县和盛镇温家山地处甘肃省庆阳市宁县和盛镇（东经107.7119°、北纬35.4688°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码62102610413450000075，地名类别：山）。据地名库原文记载，以前有三户温姓人在此居住而得名。历史沿革方面，约定俗成，群众惯用，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁县和盛镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃庆阳宁县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，约定俗成，群众惯用，沿",
+        "detail": "据国家地名信息库记载，约定俗成，群众惯用，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62102610413450000075），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省庆阳市宁县温家山（代码62102610413450000075）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省庆阳市宁县温家山（代码62102610413450000075）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=529610ec49e7d35022c6741be740669e&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：以前有三户温姓人在此居住而得名。；地名来历：根据姓氏命名。；历史沿革：约定俗成，群众惯用，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=529610ec49e7d35022c6741be740669e&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-qy-zy-wenjiashan",
+    "name": "镇原县新集镇温家山",
+    "regionPath": [
+      "甘肃省",
+      "庆阳市",
+      "镇原县",
+      "新集镇",
+      "温家山"
+    ],
+    "city": "庆阳市",
+    "district": "镇原县",
+    "town": "新集镇",
+    "coordinates": {
+      "lng": 107.376729,
+      "lat": 35.835297,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "庆阳市",
+      "镇原县",
+      "秦陇温氏",
+      "甘肃",
+      "庆阳",
+      "镇原破零",
+      "陇东温氏"
+    ],
+    "summary": "位于甘肃省庆阳市镇原县新集镇，据民政部国家地名信息库记载，温姓村民在此居住，又地处山地，故称温家山，为当地有据可查的温姓聚落。",
+    "introduction": "镇原县新集镇温家山地处甘肃省庆阳市镇原县新集镇（东经107.3767°、北纬35.8353°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码62102720713420000021，地名类别：山谷、谷地）。据地名库原文记载，温姓村民在此居住，又地处山地，故称温家山。历史沿革方面，约定俗成，群众惯用，自得名起，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "镇原县新集镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃庆阳镇原县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "近现代",
+        "title": "据国家地名信息库记载，约定俗成，群众惯用，自",
+        "detail": "据国家地名信息库记载，约定俗成，群众惯用，自得名起，沿用至今。"
+      },
+      {
+        "period": "当代",
+        "title": "收录于中华人民共和国民政部《中国·国家地名信",
+        "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码62102720713420000021），村名沿用至今。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "中国·国家地名信息库：甘肃省庆阳市镇原县温家山（代码62102720713420000021）",
+        "publisher": "中华人民共和国民政部（中国·国家地名信息库）",
+        "date": "2026",
+        "summary": "中国·国家地名信息库：甘肃省庆阳市镇原县温家山（代码62102720713420000021）",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=18c209d21998ec7e8e1d64db0effdc53&url=9095%2Fstname%2FdetailsPub",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "国家地名库村落建档",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名含义：温姓村民在此居住，又地处山地，故称温家山。；地名来历：当地村民根据自己姓氏和地形地貌取名。；历史沿革：约定俗成，群众惯用，自得名起，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=18c209d21998ec7e8e1d64db0effdc53&url=9095%2Fstname%2FdetailsPub"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-qy-hc-wenjiazui",
+    "name": "华池县悦乐镇温家咀",
+    "regionPath": [
+      "甘肃省",
+      "庆阳市",
+      "华池县",
+      "悦乐镇",
+      "温家咀"
+    ],
+    "city": "庆阳市",
+    "district": "华池县",
+    "town": "悦乐镇",
+    "coordinates": {
+      "lng": 107.90822,
+      "lat": 36.4085,
+      "precision": "exact",
+      "note": "GeoNames ID 7518471 / OSM node/4793900025 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "庆阳市",
+      "华池县",
+      "秦陇温氏",
+      "甘肃",
+      "庆阳",
+      "华池新点",
+      "温台片区"
+    ],
+    "summary": "位于庆阳市华池县悦乐镇原温台乡北侧约4.9公里，GeoNames与OSM均收录自然村名“温家咀”，与温台村南北呼应。",
+    "introduction": "温家咀位于甘肃省庆阳市华池县悦乐镇原温台片区北侧（东经107.9082°、北纬36.4085°），距温台村驻地约4.9公里。GeoNames地理实体库（ID 7518471）与OpenStreetMap（node/4793900025）均将其收录为独立居民点“温家咀”（Wenjiazui），周边并分布温家梁、温家小塬等涉温姓山坡微地名，共同构成华池柔远川—温台温氏聚居片区。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "华池县悦乐镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃庆阳华池县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "GeoNames（ID 7518471）与O",
+        "detail": "GeoNames（ID 7518471）与OpenStreetMap（node/4793900025）收录华池县温家咀居民点。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Wenjiazui（华池县温家咀，ID 7518471）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiazui（华池县温家咀，ID 7518471）",
+        "url": "https://www.geonames.org/7518471/",
+        "grade": "A"
+      },
+      {
+        "title": "OpenStreetMap 地理节点：华池县温家咀（node/4793900025）",
+        "publisher": "OpenStreetMap",
+        "date": "2026",
+        "summary": "OpenStreetMap 地理节点：华池县温家咀（node/4793900025）",
+        "url": "https://www.openstreetmap.org/node/4793900025",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "双库聚落定位核验",
+        "source": "GeoNames / OpenStreetMap",
+        "status": "已核原文",
+        "detail": "确认华池县悦乐镇（原温台片区）北侧温家咀精确坐标为107.9082, 36.4085。",
+        "url": "https://www.geonames.org/7518471/"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gs-p4-qy-hx-wenjiaqu",
+    "name": "环县南湫乡温家渠",
+    "regionPath": [
+      "甘肃省",
+      "庆阳市",
+      "环县",
+      "南湫乡",
+      "温家渠"
+    ],
+    "city": "庆阳市",
+    "district": "环县",
+    "town": "南湫乡",
+    "coordinates": {
+      "lng": 106.63044,
+      "lat": 36.92266,
+      "precision": "exact",
+      "note": "GeoNames ID 7514899 实测坐标"
+    },
+    "clusterGroup": "秦陇陕甘温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "甘肃省",
+      "庆阳市",
+      "环县",
+      "秦陇温氏",
+      "甘肃",
+      "庆阳",
+      "环县新点",
+      "P4扫盲档案"
+    ],
+    "summary": "位于庆阳市环县西北部南湫乡（邻近芦家湾乡温家渠山谷），GeoNames收录自然村名“温家渠”及实测坐标，扩展了环县北部温姓聚落图谱。",
+    "introduction": "温家渠位于甘肃省庆阳市环县西北部南湫乡境内（东经106.6304°、北纬36.9227°），与已建档的环县天池乡温家湾、耿湾乡温家掌相距较远，分处环县北部不同沟壑水系。GeoNames地理实体库（ID 7514899）收录该居民点“温家渠”（Wenjiaqu），同期民政部地名库亦在环县芦家湾乡收录同名地貌“温家渠”，反映当地温姓在环县北部丘陵沟渠间定居的传统。具体始迁世系待核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "环县南湫乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属甘肃庆阳环县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "收录于GeoNames地理实体库（ID 75",
+        "detail": "收录于GeoNames地理实体库（ID 7514899），定位于环县南湫乡。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-qinlong.jpg",
+        "caption": "秦陇陕甘黄土高原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "GeoNames 地理实体记录：Wenjiaqu（环县温家渠，ID 7514899）",
+        "publisher": "GeoNames",
+        "date": "2024",
+        "summary": "GeoNames 地理实体记录：Wenjiaqu（环县温家渠，ID 7514899）",
+        "url": "https://www.geonames.org/7514899/",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 秦陇空白区县扫盲",
+    "findings": [
+      {
+        "item": "GeoNames 聚落定位核验",
+        "source": "GeoNames",
+        "status": "已核原文",
+        "detail": "GeoNames ID 7514899 收录庆阳市环县南湫乡温家渠（106.6304, 36.9227）。",
+        "url": "https://www.geonames.org/7514899/"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

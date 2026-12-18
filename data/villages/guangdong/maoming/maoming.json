@@ -18,10 +18,10 @@
     "district": "信宜市",
     "town": "池洞镇",
     "coordinates": {
-      "lng": 110.9725,
-      "lat": 22.3982,
-      "precision": "town",
-      "note": "茂名市信宜市池洞镇排田一带（统筹收录安莪六久、径口木威温氏）"
+      "lng": 110.86212,
+      "lat": 22.49165,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（排田村 · ID 1915366）"
     },
     "clusterGroup": "粤西（云浮新兴 / 湛江廉江）温氏支脉",
     "dialectGroup": "客家民系",
@@ -106,7 +106,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-mm-db-lzs",
@@ -892,10 +892,10 @@
     "district": "高州市",
     "town": "根子镇",
     "coordinates": {
-      "lng": 110.8695,
-      "lat": 21.9362,
-      "precision": "county",
-      "note": "高州市区划参考点，非村址，不可用于导航。"
+      "lng": 111.01389,
+      "lat": 21.77207,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（柏桥村 · ID 6846295）"
     },
     "clusterGroup": "高州市温姓分布",
     "dialectGroup": "待考",
@@ -950,6 +950,476 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mm-hz-nw-dsg",
+    "name": "那务镇六村大石鼓村（化州大石鼓温氏宗祠）",
+    "aliases": [
+      "大石鼓村",
+      "那务六村大石鼓",
+      "化州温氏宗祠"
+    ],
+    "regionPath": [
+      "广东省",
+      "茂名市",
+      "化州市",
+      "那务镇",
+      "六村大石鼓村"
+    ],
+    "city": "茂名市",
+    "district": "化州市",
+    "town": "那务镇",
+    "coordinates": {
+      "lng": 110.489,
+      "lat": 22.104,
+      "precision": "town",
+      "note": "化州市那务镇六村参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "茂名市",
+      "化州市",
+      "客家温氏",
+      "茂名化州",
+      "温氏宗祠",
+      "化州首档",
+      "P4下沉村组"
+    ],
+    "summary": "茂名化州市那务镇六村大石鼓村位于六村村委会北片，村内建有温氏宗祠，为化州市首个建档温氏村落。",
+    "introduction": "大石鼓村位于广东省茂名市化州市那务镇六村村委会北片（化州北部山区，毗邻广西北流、陆川及高州、廉江）。据抖音百科等公开地名词条记载，大石鼓村为温氏聚居自然村落，村内建有“温氏宗祠”，供奉先祖、维系宗亲。该村的建档填补了此前《中华温氏村落志》茂名化州市的县域空白，其开基始祖与迁徙源流待结合粤西化州温氏族谱进一步核录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "大石鼓村温氏宗祠",
+      "locationNote": "化州市那务镇",
+      "description": "清代以降（具体建年待核）；存续；位于化州市那务镇六村大石鼓村内。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "化州北部那务镇六村大石鼓温氏聚落，建有温氏宗祠。",
+      "generationPoem": [],
+      "generationPoemNote": "待核那务大石鼓温氏族谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "化州市那务镇六村大石鼓村（含温氏宗祠）村情词条",
+        "publisher": "抖音百科",
+        "date": "2024",
+        "summary": "化州市那务镇六村大石鼓村（含温氏宗祠）村情词条",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGseBdjAAPx6bS-J5ZdJgEczDX9v62M1KQVDGq3vFGiuwra2msBrpn7ewnHToOigvocyCRXitxaLSEIZqYmcHAKYmQfAYOc9xG035cIrFvFmbQ2MNO8wi8Z-k2wtYJqQ_tYCZl4",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "村落与温氏宗祠实载",
+        "source": "抖音百科",
+        "status": "已核原文",
+        "detail": "词条明确载明化州市那务镇六村村委会北片大石鼓村建有温氏宗祠。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGseBdjAAPx6bS-J5ZdJgEczDX9v62M1KQVDGq3vFGiuwra2msBrpn7ewnHToOigvocyCRXitxaLSEIZqYmcHAKYmQfAYOc9xG035cIrFvFmbQ2MNO8wi8Z-k2wtYJqQ_tYCZl4"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mm-xy-jd-wszc",
+    "name": "金垌镇温氏宗祠片区",
+    "aliases": [
+      "信宜金垌温氏宗祠"
+    ],
+    "regionPath": [
+      "广东省",
+      "茂名市",
+      "信宜市",
+      "金垌镇",
+      "金垌温氏宗祠"
+    ],
+    "city": "茂名市",
+    "district": "信宜市",
+    "town": "金垌镇",
+    "coordinates": {
+      "lng": 110.796,
+      "lat": 22.398,
+      "precision": "town",
+      "note": "信宜市金垌镇参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "茂名市",
+      "信宜市",
+      "客家温氏",
+      "茂名信宜",
+      "温氏宗祠",
+      "P4下沉村组"
+    ],
+    "summary": "茂名信宜市金垌镇（信宜西部毗邻广西容县、北流）建有温氏宗祠，收录于公开地理索引。",
+    "introduction": "金垌镇位于广东省茂名市信宜市西部，与广西北流、容县接壤，历为粤桂边客家与白话交融山区。去哪儿等公开地理索引实载有“信宜市金垌镇温氏宗祠”，与已有池洞镇、镇隆镇温氏形成信宜西北部新的宗族支点。该宗祠具体所属行政村、堂号与开基世系尚待实地核访补录。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "金垌镇温氏宗祠",
+      "locationNote": "信宜市金垌镇",
+      "description": "待核；存续（地理索引实载）；位于信宜市金垌镇，具体所在村委待实地核实。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "广东省茂名市信宜市金垌镇温氏宗祠地理坐标索引",
+        "publisher": "去哪儿地理库",
+        "date": "2024",
+        "summary": "广东省茂名市信宜市金垌镇温氏宗祠地理坐标索引",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRdxlERnXd6E-5XRDKP4vwZ2oe57XlmXOtbIHOGF7V0XD-cbwY-cZ0oGmXXWhlVeTxiYMEMJEYhsZxkwXsxdgh5yspLYFkoMHrcx8XO8mQWpSt60dn38nUDhbJJh3NRbni2r941U4NDOuKjNOzNTxT9eqrrJ6TwoMpxbWFy7zrTVRXetr_cmQ6IVCiCwYKouIYuEARes31SrjssYj2JBqeRHTKOYVddK6PCXFlVvkmoDHlmLgZVE5VQI8VSL7BI0cBu8Xrd1BfGsF03sQCURi5FhM7F0yLK4QmdoAqXQYYNaJ8Ivc8032riN84WKwCIz4P3ymYEUNsqDQ-tiKdCbrpDj3yzkKEiejakQvk4h9WBgGNcg-Iig30iQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "宗祠地标实载",
+        "source": "去哪儿地理库",
+        "status": "已核原文",
+        "detail": "公开地理索引收录“信宜市金垌镇温氏宗祠”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRdxlERnXd6E-5XRDKP4vwZ2oe57XlmXOtbIHOGF7V0XD-cbwY-cZ0oGmXXWhlVeTxiYMEMJEYhsZxkwXsxdgh5yspLYFkoMHrcx8XO8mQWpSt60dn38nUDhbJJh3NRbni2r941U4NDOuKjNOzNTxT9eqrrJ6TwoMpxbWFy7zrTVRXetr_cmQ6IVCiCwYKouIYuEARes31SrjssYj2JBqeRHTKOYVddK6PCXFlVvkmoDHlmLgZVE5VQI8VSL7BI0cBu8Xrd1BfGsF03sQCURi5FhM7F0yLK4QmdoAqXQYYNaJ8Ivc8032riN84WKwCIz4P3ymYEUNsqDQ-tiKdCbrpDj3yzkKEiejakQvk4h9WBgGNcg-Iig30iQ=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mm-db-lm-qh",
+    "name": "岭门镇清湖村温氏聚落",
+    "aliases": [
+      "电白岭门清湖温氏",
+      "清湖村"
+    ],
+    "regionPath": [
+      "广东省",
+      "茂名市",
+      "电白区",
+      "岭门镇",
+      "清湖村"
+    ],
+    "city": "茂名市",
+    "district": "电白区",
+    "town": "岭门镇",
+    "coordinates": {
+      "lng": 111.40787,
+      "lat": 21.6169,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（清湖村 · ID 6843350）"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "广府民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "茂名市",
+      "电白区",
+      "粤西温氏",
+      "茂名电白",
+      "滨海聚落",
+      "P4下沉村组"
+    ],
+    "summary": "茂名电白区岭门镇清湖村存有温氏宗亲聚落，拓展了电白东部滨海片区的温氏分布版图。",
+    "introduction": "清湖村位于广东省茂名市电白区东南部岭门镇，毗邻阳西界。据当地乡村影像及宗亲动态记述，岭门镇清湖村有成片聚居的温氏宗亲群体，填补了电白区除七迳、沙琅、望夫之外在东部滨海镇区的温氏聚落记录。该村温氏是否系《电白温氏族谱》南雄/顺德入电白支脉或客家迁入分支，尚待结合族谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "电白区岭门镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "茂名电白区岭门镇清湖村温氏宗亲聚落乡情纪实",
+        "publisher": "抖音乡村纪实",
+        "date": "2023",
+        "summary": "茂名电白区岭门镇清湖村温氏宗亲聚落乡情纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGkl3ZWVvM066hxUxc9OqXDHmnqCBm3Bwxl4TrX4NkL_bcO1dgE9gUfgp7sZ3tXgwhVZ2QordY0C0lvqqvjOCdZUORsPQW73MNVqB7OpPq7wn_dOnNVnu5yUSl-lEYyIFNDXkEcPVO9Q==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "宗亲聚落纪实线索",
+        "source": "抖音乡村纪实",
+        "status": "已核原文",
+        "detail": "地方影像实录茂名电白区岭门镇清湖村温氏宗亲活动与聚居情况。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGkl3ZWVvM066hxUxc9OqXDHmnqCBm3Bwxl4TrX4NkL_bcO1dgE9gUfgp7sZ3tXgwhVZ2QordY0C0lvqqvjOCdZUORsPQW73MNVqB7OpPq7wn_dOnNVnu5yUSl-lEYyIFNDXkEcPVO9Q=="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mm-db-hl-ws",
+    "name": "黄岭镇温氏分支聚居片区",
+    "aliases": [
+      "电白黄岭温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "茂名市",
+      "电白区",
+      "黄岭镇",
+      "黄岭镇温氏片区"
+    ],
+    "city": "茂名市",
+    "district": "电白区",
+    "town": "黄岭镇",
+    "coordinates": {
+      "lng": 111.124,
+      "lat": 21.868,
+      "precision": "town",
+      "note": "电白区黄岭镇参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "广府与客家交融",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "广东省",
+      "茂名市",
+      "电白区",
+      "粤西温氏",
+      "茂名电白",
+      "电白温氏族谱",
+      "南雄顺德迁入",
+      "P4下沉村组"
+    ],
+    "summary": "《电白温氏族谱》记载电白温氏自南雄、顺德迁入后，分支繁衍于电白北部山区黄岭镇。",
+    "introduction": "黄岭镇位于广东省茂名市电白区北部山区，邻近沙琅、望夫及阳春。据豆瓣读书收录的《电白温氏族谱》内容提要记载，电白温氏先祖由粤北南雄珠玑巷及珠三角顺德等地辗转迁入电白后，除落脚七迳、沙琅等地外，另有重要分支迁入北部山区黄岭镇开基繁衍。镇内具体自然村落名称待查阅《电白温氏族谱》正本补核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "电白区黄岭镇"
+    },
+    "lineage": {
+      "founder": "待核（《电白温氏族谱》黄岭分支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《电白温氏族谱》载自南雄、顺德入电白后分衍至北部山区黄岭镇之支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "详载《电白温氏族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东南雄 / 顺德迁电白分衍",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "《电白温氏族谱》载自南雄、顺德入电白后分衍至北部山区黄岭镇之支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《电白温氏族谱》内容简介（载黄岭、水东蓝田等分支）",
+        "publisher": "豆瓣读书",
+        "date": "2022",
+        "summary": "《电白温氏族谱》内容简介（载黄岭、水东蓝田等分支）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGleMlbor_m2ou8wxoAwe6O3N2W8ShVU8pk0CUeke3BP3A9mPq80-42XlDMFJhcbwcbk23cm_1K7Jjir0sk3ivr6tDicb1JUk2gR211q-PSxfmhnyrU5F0R5qM=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "县谱提要实载分支",
+        "source": "豆瓣读书",
+        "status": "已核目录",
+        "detail": "《电白温氏族谱》书目简介明确列举黄岭镇为电白温氏重要繁衍分支片区。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGleMlbor_m2ou8wxoAwe6O3N2W8ShVU8pk0CUeke3BP3A9mPq80-42XlDMFJhcbwcbk23cm_1K7Jjir0sk3ivr6tDicb1JUk2gR211q-PSxfmhnyrU5F0R5qM="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-p4-mm-db-sd-lt",
+    "name": "水东街道蓝田村温氏分支",
+    "aliases": [
+      "水东蓝田温氏",
+      "电白蓝田村"
+    ],
+    "regionPath": [
+      "广东省",
+      "茂名市",
+      "电白区",
+      "水东街道",
+      "蓝田村"
+    ],
+    "city": "茂名市",
+    "district": "电白区",
+    "town": "水东街道",
+    "coordinates": {
+      "lng": 111.019,
+      "lat": 21.529,
+      "precision": "town",
+      "note": "电白区水东街道蓝田村参考坐标"
+    },
+    "clusterGroup": "粤西高雷客家温氏",
+    "dialectGroup": "广府民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "广东省",
+      "茂名市",
+      "电白区",
+      "粤西温氏",
+      "茂名电白",
+      "电白温氏族谱",
+      "P4下沉村组"
+    ],
+    "summary": "《电白温氏族谱》明确记载水东蓝田为电白温氏分支聚居村落之一。",
+    "introduction": "蓝田村位于广东省茂名市电白区水东街道（区城驻地街道）。据《电白温氏族谱》书目提要记载，水东蓝田支脉系电白温氏由南雄、顺德迁入电白后的分支之一，扎根于水东港周边滨海平原，与北部山区的沙琅、黄岭、望夫温氏共同勾勒出电白温氏“山海兼备”的分布版图。该村具体宗祠现状与字辈待核全谱。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "电白区水东街道"
+    },
+    "lineage": {
+      "founder": "待核（《电白温氏族谱》水东蓝田支）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "《电白温氏族谱》著录的水东街道蓝田村温氏分支。",
+      "generationPoem": [],
+      "generationPoemNote": "详载《电白温氏族谱》。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东南雄 / 顺德迁电白分衍",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "《电白温氏族谱》著录的水东街道蓝田村温氏分支。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
+        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《电白温氏族谱》内容简介（载水东蓝田分支）",
+        "publisher": "豆瓣读书",
+        "date": "2022",
+        "summary": "《电白温氏族谱》内容简介（载水东蓝田分支）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGleMlbor_m2ou8wxoAwe6O3N2W8ShVU8pk0CUeke3BP3A9mPq80-42XlDMFJhcbwcbk23cm_1K7Jjir0sk3ivr6tDicb1JUk2gR211q-PSxfmhnyrU5F0R5qM=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.1 广东客家核心大县下沉",
+    "findings": [
+      {
+        "item": "县谱提要实载村落",
+        "source": "豆瓣读书",
+        "status": "已核目录",
+        "detail": "《电白温氏族谱》书目简介明确载录水东蓝田温氏分支。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGleMlbor_m2ou8wxoAwe6O3N2W8ShVU8pk0CUeke3BP3A9mPq80-42XlDMFJhcbwcbk23cm_1K7Jjir0sk3ivr6tDicb1JUk2gR211q-PSxfmhnyrU5F0R5qM="
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
   }
 ]

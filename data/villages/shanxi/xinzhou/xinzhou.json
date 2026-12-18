@@ -269,10 +269,10 @@
     "district": "原平市",
     "town": "同川镇",
     "coordinates": {
-      "lng": 112.788,
-      "lat": 38.742,
-      "precision": "town",
-      "note": "定位至忻州市原平市同川镇城头村片区乡镇级坐标。"
+      "lng": 112.98065,
+      "lat": 38.71101,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（城头 · ID 11455143）"
     },
     "clusterGroup": "山西忻州定襄原平温姓分布",
     "dialectGroup": "待考",
@@ -389,7 +389,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-xz-xf-wencun",
@@ -409,10 +409,10 @@
     "district": "忻府区",
     "town": "合索镇",
     "coordinates": {
-      "lng": 112.502,
-      "lat": 38.442,
-      "precision": "town",
-      "note": "定位至忻州市忻府区城西约 20 公里合索镇温村片区乡镇级坐标。"
+      "lng": 112.56773,
+      "lat": 38.51913,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温村 · ID 1912811）"
     },
     "clusterGroup": "山西忻州忻定盆地温姓分布",
     "dialectGroup": "待考",
@@ -499,7 +499,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-xz-jl-wenjiaping",
@@ -617,10 +617,10 @@
     "district": "神池县",
     "town": "八角镇",
     "coordinates": {
-      "lng": 112.142,
-      "lat": 39.218,
-      "precision": "town",
-      "note": "定位至忻州市神池县八角镇温家山村片区乡镇级坐标。"
+      "lng": 111.93657,
+      "lat": 39.09743,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家山 · ID 7519202）"
     },
     "clusterGroup": "山西忻州晋西北温姓线索",
     "dialectGroup": "待考",
@@ -697,6 +697,1272 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-xf-wenjiashan",
+    "name": "忻州市忻府区兰村乡温家山村",
+    "aliases": [
+      "兰村乡温家山村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "忻府区",
+      "兰村乡",
+      "温家山村"
+    ],
+    "city": "忻州市",
+    "district": "忻府区",
+    "town": "兰村乡",
+    "coordinates": {
+      "lng": 112.56,
+      "lat": 38.49,
+      "precision": "town",
+      "note": "兰村乡温家山村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "忻府区",
+      "忻州忻府",
+      "温姓地名村",
+      "晋北山地",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市忻府区西北部云中山麓兰村乡，系忻府区除合索镇温村外的另一处明确以温姓命名的正式建制行政村。",
+    "introduction": "温家山村隶属山西省忻州市忻府区兰村乡，坐落于忻定盆地西缘云中山麓，与同区合索镇温村相望，是忻府区境内明确的温姓地名行政村。该村依山势而建，早期因温姓族人落籍山坡垦殖遂名“温家山”。忻定盆地自元明以来为定襄回凤、原平同川等温氏大族活跃区域，兰村乡温家山村为研究忻州西山温氏分布提供了清晰坐标，村内具体谱牒世系待进一步核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "忻府区兰村乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "忻府区兰村乡温姓建制行政村，与合索镇温村及定襄、原平温氏宗支关联待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家山村为忻州市忻府区兰村乡下辖行政村",
+        "detail": "温家山村为忻州市忻府区兰村乡下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "兰村乡（忻府区）行政区划与温家山村条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "兰村乡（忻府区）行政区划与温家山村条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZXlZi-GHxdKu9AdqO79EIS2Hxm8mg-BLN_GdXPjcEKGCkjgIWS34HfCHR6pHyTm_9_aJJHvJ36kQDRa0f1KUF2N3x8YJ8vp4LZkVmXizDcLTWhkNVK54qMyQBSQDEl2fPCo8l6GlVPB1d6DjZwd25sMhxbXvshL-tC8mYb8BxJz22Xw6QI_gW3GEQE1ZL",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认忻州市忻府区兰村乡下辖温家山村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZXlZi-GHxdKu9AdqO79EIS2Hxm8mg-BLN_GdXPjcEKGCkjgIWS34HfCHR6pHyTm_9_aJJHvJ36kQDRa0f1KUF2N3x8YJ8vp4LZkVmXizDcLTWhkNVK54qMyQBSQDEl2fPCo8l6GlVPB1d6DjZwd25sMhxbXvshL-tC8mYb8BxJz22Xw6QI_gW3GEQE1ZL"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-nw-wenjiayao",
+    "name": "忻州市宁武县西马坊乡温家窑村",
+    "aliases": [
+      "西马坊乡温家窑村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "宁武县",
+      "西马坊乡",
+      "温家窑村"
+    ],
+    "city": "忻州市",
+    "district": "宁武县",
+    "town": "西马坊乡",
+    "coordinates": {
+      "lng": 112.23,
+      "lat": 39.06,
+      "precision": "town",
+      "note": "西马坊乡温家窑村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "宁武县",
+      "宁武破零",
+      "管涔山北麓",
+      "黄土窑洞村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市宁武县西马坊乡，为宁武县首个建档的温姓行政村，地处管涔山与芦芽山北麓高寒黄土高原地带。",
+    "introduction": "温家窑村隶属山西省忻州市宁武县西马坊乡，坐落于晋北宁武关西侧高寒黄土高原，填补了宁武县温氏村落档案空白。该村在行政区划中为西马坊乡正式下辖行政村，村名“温家窑”承载了晋北黄土丘陵因地制宜掘窑安居的典型民居文化与温姓开基印记。历史上宁武地处明清三关要冲，毗邻神池县温家山村、温岭村及原平温氏聚落带，具体迁入年代与源流待实地查阅族谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "宁武县西马坊乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "宁武县西马坊乡温姓建制村，毗邻神池温岭、温家山，具体宗支世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家窑村为宁武县西马坊乡下辖建制行政村",
+        "detail": "温家窑村为宁武县西马坊乡下辖建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西马坊乡（宁武县）下辖行政村名录（含温家窑村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "西马坊乡（宁武县）下辖行政村名录（含温家窑村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrIUW8AfbGzPTbFoL5Qj6139OlD2i3PL5sbiYvqags0IIkWAMI1zcFnVdVi3P2_lTTPlQSmJjh5LfDBxvoQqGxa4Ma2mR57CE-ysAyz5II4LErDYOg46TZJPN4yvtMKg30UabGqp9vyd3bMO0Z96jEMOGhxXaoD0Ol",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认忻州市宁武县西马坊乡下辖温家窑村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrIUW8AfbGzPTbFoL5Qj6139OlD2i3PL5sbiYvqags0IIkWAMI1zcFnVdVi3P2_lTTPlQSmJjh5LfDBxvoQqGxa4Ma2mR57CE-ysAyz5II4LErDYOg46TZJPN4yvtMKg30UabGqp9vyd3bMO0Z96jEMOGhxXaoD0Ol"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-sc-wenling",
+    "name": "忻州市神池县龙泉镇温岭村",
+    "aliases": [
+      "温岭村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "神池县",
+      "龙泉镇",
+      "温岭村"
+    ],
+    "city": "忻州市",
+    "district": "神池县",
+    "town": "龙泉镇",
+    "coordinates": {
+      "lng": 112.22031,
+      "lat": 39.09924,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温岭 · ID 1791463）"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "神池县",
+      "忻州神池",
+      "黄土梁岭",
+      "温姓地名村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市神池县城关龙泉镇，系神池县除八角镇温家山村外的另一处温姓地名行政村，坐落于晋北分水岭黄土高原。",
+    "introduction": "温岭村隶属山西省忻州市神池县龙泉镇，地处晋北桑干河与朱家川分水岭高寒地带，为龙泉镇下辖正式行政村。神池县境内已有八角镇温家山村建档，龙泉镇温岭村则居于县城周边，与西侧相邻宁武县西马坊乡温家窑村直线距离相近，共同构成晋北宁武—神池高原温姓山岭聚落带。当地以胡麻、莜麦等晋北杂粮农牧业为特色，村内温氏具体始迁年代尚待核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "神池县龙泉镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "神池县龙泉镇温姓建制村，与同县八角镇温家山及邻县宁武温家窑地缘紧密，族谱世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温岭村为神池县龙泉镇下辖正式行政村",
+        "detail": "温岭村为神池县龙泉镇下辖正式行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "龙泉镇（神池县）下辖行政村名录（含温岭村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "龙泉镇（神池县）下辖行政村名录（含温岭村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBoNhEqch9R6pQdNQVE0sW11zKyljzUM663EqJ6KBBSe_KQkDQ1VUmLaYlY692YrXtarxdW9FWYxnLzHpL8ujzp3e_lo_ETrnf-VB1FkoX3vn20Oau51IyLzmh7KK08DrimobWpSWa02O1Xm1xk9EB1EGNgw3uSpkJXuBTy74vhyJQYvN1CVnNpb0Ck7w=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认忻州市神池县龙泉镇下辖温岭村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBoNhEqch9R6pQdNQVE0sW11zKyljzUM663EqJ6KBBSe_KQkDQ1VUmLaYlY692YrXtarxdW9FWYxnLzHpL8ujzp3e_lo_ETrnf-VB1FkoX3vn20Oau51IyLzmh7KK08DrimobWpSWa02O1Xm1xk9EB1EGNgw3uSpkJXuBTy74vhyJQYvN1CVnNpb0Ck7w="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-hq-wenjiaping",
+    "name": "忻州市河曲县沙泉乡温家坪自然村",
+    "aliases": [
+      "河曲温家坪"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "河曲县",
+      "沙泉乡",
+      "温家坪自然村"
+    ],
+    "city": "忻州市",
+    "district": "河曲县",
+    "town": "沙泉乡",
+    "coordinates": {
+      "lng": 111.24,
+      "lat": 39.27,
+      "precision": "town",
+      "note": "沙泉乡参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "河曲县",
+      "河曲破零",
+      "晋西北黄河沿岸",
+      "自然村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市河曲县沙泉乡一带，为河曲县首个建档的温姓自然村，地处晋陕蒙交界黄河东岸黄土坪台丘陵地带。",
+    "introduction": "温家坪自然村位于山西省忻州市河曲县沙泉乡相关区域，填补了晋西北黄河沿岸河曲县温氏村落档案空白。河曲地处晋陕蒙三省区交界，黄土梁峁沟壑间平坦台地多称“坪”，该村名“温家坪”体现了晋西北温姓先民择坪台垦殖聚居的传统地貌命名习惯。该自然村见录于乡村地名名录及地方文史纪实，其具体隶属行政村及与“走西口”移民脉络的关系尚待进一步田野查核。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "河曲县沙泉乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "晋西北河曲县温姓自然村，具体始迁年代与走西口温氏迁徙关联待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "温家坪自然村见录于河曲县沙泉乡一带基层村落地",
+        "detail": "温家坪自然村见录于河曲县沙泉乡一带基层村落地名资料。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "山西省忻州市河曲县沙泉乡温家坪村落资料",
+        "publisher": "亿个村",
+        "date": "2023",
+        "summary": "山西省忻州市河曲县沙泉乡温家坪村落资料",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq9Uy3hgp-A08MmbGoOVCQ4zLvP8-gNl_gyY5zLNWUhuRRQa3xLkaF-2PhXSBBTu5cTxkwZeAgIXaHKSGsWtbYnSEmPJTkD1v4XbT74GMSKEwjjTeoyhbueLua4YHOa4hgJ2f8k0EhEaEg_B7m7YuSDVmp",
+        "grade": "A"
+      },
+      {
+        "title": "晋西北河曲县温家坪乡土纪实",
+        "publisher": "简书地方文史",
+        "date": "2021",
+        "summary": "晋西北河曲县温家坪乡土纪实",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe7MMV6pRcO-l_CuMC0ZNYgRFxj0hyU76WRvtKDEDlZH1QAtQtUkf9RgMxJe-zvYYXexEHDWNeTWjx_MFa9x15XEiLmOYHUUVtlUuQGq_2feYhC5cD0oNp8DRbOA==",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "自然村地名核实",
+        "source": "亿个村 / 地方文史",
+        "status": "已核原文",
+        "detail": "确认山西省忻州市河曲县沙泉乡一带存在温家坪自然村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq9Uy3hgp-A08MmbGoOVCQ4zLvP8-gNl_gyY5zLNWUhuRRQa3xLkaF-2PhXSBBTu5cTxkwZeAgIXaHKSGsWtbYnSEmPJTkD1v4XbT74GMSKEwjjTeoyhbueLua4YHOa4hgJ2f8k0EhEaEg_B7m7YuSDVmp"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-dx-hongdao",
+    "name": "忻州市定襄县宏道镇宏道村（同川温氏三村之一·温世贤支）",
+    "aliases": [
+      "宏道镇宏道西街",
+      "宏道温氏"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "定襄县",
+      "宏道镇",
+      "宏道村"
+    ],
+    "city": "忻州市",
+    "district": "定襄县",
+    "town": "宏道镇",
+    "coordinates": {
+      "lng": 112.92,
+      "lat": 38.58,
+      "precision": "town",
+      "note": "宏道镇宏道村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "定襄县",
+      "同川温氏三村",
+      "温世贤支",
+      "明洪武分迁",
+      "忻州定襄",
+      "P4重点村档"
+    ],
+    "summary": "位于山西省忻州市定襄县宏道镇，系元代名医温子柔长子温世贤于明洪武年间携六子迁居宏道西街所建支脉，与原平城头、东社合称“三村温姓为一家”。",
+    "introduction": "宏道村位于山西省忻州市定襄县宏道镇，地处忻定盆地东北部，紧邻原平同川地区，亦是近代抗日名将续范亭故里。在晋北赫赫有名的“同川温氏”家族史上，宏道占有举足轻重的核心地位：元代延祐年间，名医温子柔由定襄回凤村迁居崞州城头村；至明代洪武年间，家族繁衍兴盛，温子柔长子温世贤携六子迁居宏道镇西街立业，三子温世昌留守城头，四子温世隆迁居东社，自此形成跨越原平、定襄两县、民间广为传颂的“城头、东社、宏道三村温姓为一家”宗族大格局。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "定襄县宏道镇",
+      "description": "待核；明洪武年间温世贤支迁居宏道西街，旧宗祠碑刻遗存待核。"
+    },
+    "lineage": {
+      "founder": "温世贤（温子柔长子，携六子迁宏道西街）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "同川温氏三大核心祖居支脉之长房支，温世贤于明洪武年间自城头村携六子迁入宏道西街，与城头、东社三村共奉同源。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "祁县会善村 → 定襄回凤村 → 原平城头村 → 定襄宏道镇",
+          "dynastyOrPeriod": "明洪武年间",
+          "detail": "同川温氏三大核心祖居支脉之长房支，温世贤于明洪武年间自城头村携六子迁入宏道西街，与城头、东社三村共奉同源。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "元延祐年间",
+        "title": "先祖温子柔自定襄回凤村迁居崞州城头村",
+        "detail": "先祖温子柔自定襄回凤村迁居崞州城头村。"
+      },
+      {
+        "period": "明洪武年间",
+        "title": "温子柔长子温世贤携六子分迁宏道镇西街，开创宏",
+        "detail": "温子柔长子温世贤携六子分迁宏道镇西街，开创宏道温氏一脉。"
+      },
+      {
+        "period": "当代",
+        "title": "宏道村为定襄县宏道镇中心大村，“三村温姓为一",
+        "detail": "宏道村为定襄县宏道镇中心大村，“三村温姓为一家”渊源至今为宗亲传颂。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-xz-dx-hongdao.jpg",
+        "caption": "忻州市定襄县宏道镇宏道村（同川温氏三村之一·温世贤支）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "同川温氏历史源流与“三村温姓为一家”（城头、东社、宏道）考",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "同川温氏历史源流与“三村温姓为一家”（城头、东社、宏道）考",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF8uXR4RH17tS-tH2e2nKvHpMUPf_xEqKgTwXqkHxc_Tv0Hpn_XHCFILfCDfm_Mpo1HuzwAj9tx2DZ5F0a-iKjNwWRDSOZfwUqEcYMNB5VGdBpF4d0_ICjh9RZx7cKa6M=",
+        "grade": "B"
+      },
+      {
+        "title": "宏道镇（定襄县）行政区划与宏道村条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "宏道镇（定襄县）行政区划与宏道村条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYkv8578lezzctQbkiSOfZ9JC8a_tH_EFesp99D36AWDPCh6pZMuMbayZ7fzTkjO2zZW8kfIRE551HROjhlec08cQrSNSn1tEpF5l_0WwHTkAK96qK-6X7N1mdvJvM_HAao2TdibaYhBDr2Q5y5VIJ",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "同川温氏长房分迁实录",
+        "source": "搜狐网地方文史",
+        "status": "已核原文",
+        "detail": "详载明洪武年间温子柔长子温世贤携六子迁居宏道西街，成三村温姓核心支脉。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF8uXR4RH17tS-tH2e2nKvHpMUPf_xEqKgTwXqkHxc_Tv0Hpn_XHCFILfCDfm_Mpo1HuzwAj9tx2DZ5F0a-iKjNwWRDSOZfwUqEcYMNB5VGdBpF4d0_ICjh9RZx7cKa6M="
+      },
+      {
+        "item": "行政村区划确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认山西省忻州市定襄县宏道镇辖宏道村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYkv8578lezzctQbkiSOfZ9JC8a_tH_EFesp99D36AWDPCh6pZMuMbayZ7fzTkjO2zZW8kfIRE551HROjhlec08cQrSNSn1tEpF5l_0WwHTkAK96qK-6X7N1mdvJvM_HAao2TdibaYhBDr2Q5y5VIJ"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-wangdongshe",
+    "name": "忻州市原平市同川镇王东社村（王东社温氏1号宅院）",
+    "aliases": [
+      "王东社村",
+      "王东社温氏1号宅院",
+      "温玉喜宅院"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川镇",
+      "王东社村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "同川镇",
+    "coordinates": {
+      "lng": 112.9,
+      "lat": 38.7,
+      "precision": "town",
+      "note": "同川镇王东社村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "原平市级文保单位",
+      "清代温氏宅院",
+      "同川酥梨",
+      "P4重点村档"
+    ],
+    "summary": "位于原平市同川镇（原东社镇政府驻地），系同川温氏东社片区核心古村，村内清代“王东社温氏1号宅院（温玉喜宅院）”于2010年公布为原平市级文物保护单位。",
+    "introduction": "王东社村隶属山西省忻州市原平市同川镇，2021年撤并前为原东社镇政府驻地，与温东社村、朱东社村共同构成原平东山著名的东社古村群落，亦是“同川酥梨”核心产区。明代洪武年间同川温氏四子温世隆支迁居东社经商行医、大兴土木后，温氏在东社诸村蔚为望族。2010年4月15日，原平市人民政府正式将村中保存完好的清代“王东社温氏1号宅院（温玉喜宅院）”公布为原平市级文物保护单位，成为晋北同川温氏明清商儒家风的珍贵建筑实物。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "shrineName": "王东社温氏1号宅院（温玉喜宅院）",
+      "locationNote": "原平市同川镇",
+      "description": "清代；原平市级文物保护单位（2010年公布）；保存精美的清代晋北传统温氏民居宅院。"
+    },
+    "lineage": {
+      "founder": "同川温氏东社支（温世隆后裔脉络）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属元代温子柔四子温世隆迁居东社后的繁衍片区，村内现存清代市级文保单位“王东社温氏1号宅院（温玉喜宅院）”。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "定襄回凤村 → 原平城头村 → 原平东社片区",
+          "dynastyOrPeriod": "明洪武年间迁入东社片区，清代大兴宅院",
+          "detail": "属元代温子柔四子温世隆迁居东社后的繁衍片区，村内现存清代市级文保单位“王东社温氏1号宅院（温玉喜宅院）”。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明洪武年间",
+        "title": "同川温氏温世隆支迁入原平东社片区经商行医，渐",
+        "detail": "同川温氏温世隆支迁入原平东社片区经商行医，渐成大族。"
+      },
+      {
+        "period": "清代",
+        "title": "王东社村营建规制严谨的清代温氏1号宅院（温玉",
+        "detail": "王东社村营建规制严谨的清代温氏1号宅院（温玉喜宅院）。"
+      },
+      {
+        "period": "2010年4月15日",
+        "title": "“王东社温氏1号宅院”被原平市公布为市级文物",
+        "detail": "“王东社温氏1号宅院”被原平市公布为市级文物保护单位。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sx-p4-xz-yp-wangdongshe.jpg",
+        "caption": "忻州市原平市同川镇王东社村（王东社温氏1号宅院）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "原平市文物保护单位名录（含清代王东社温氏1号宅院）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "原平市文物保护单位名录（含清代王东社温氏1号宅院）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtBQpof4tt7DUs1_jOh93xkILnpHuJ8ioIJBBijFNM2phnDRa_JDGuu674VsWmV6OXBocvH7DeHfMj6EZm8mQpZGrFCP8tTxz-uz2crGDcwdi8PGpP77IqtAIyDtg5UmVmhbzCpEzJuJZn9JtbM1GF7t6rWEgvoFuFzgOP-qt4Tp4ks6tT6FrrV_-pFt4bGzKMnwXOgh3rwxp8e6yPbjTetm_SRbc=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "市级文保温氏宅院核实",
+        "source": "原平市文保单位名录",
+        "status": "已核原文",
+        "detail": "确证原平市东社（今同川镇）王东社村清代“王东社温氏1号宅院（温玉喜）”于2010年4月15日公布为市级文物保护单位。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtBQpof4tt7DUs1_jOh93xkILnpHuJ8ioIJBBijFNM2phnDRa_JDGuu674VsWmV6OXBocvH7DeHfMj6EZm8mQpZGrFCP8tTxz-uz2crGDcwdi8PGpP77IqtAIyDtg5UmVmhbzCpEzJuJZn9JtbM1GF7t6rWEgvoFuFzgOP-qt4Tp4ks6tT6FrrV_-pFt4bGzKMnwXOgh3rwxp8e6yPbjTetm_SRbc="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-zhudongshe",
+    "name": "忻州市原平市同川镇朱东社村",
+    "aliases": [
+      "朱东社村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川镇",
+      "朱东社村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "同川镇",
+    "coordinates": {
+      "lng": 112.91,
+      "lat": 38.71,
+      "precision": "town",
+      "note": "同川镇朱东社村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "东社片区",
+      "原平同川",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市原平市同川镇（原东社镇），与温东社、王东社相邻，系同川温氏源流文献明确记载的温氏分迁支村之一。",
+    "introduction": "朱东社村隶属山西省忻州市原平市同川镇（2021年由原东社镇与南白乡合并设立同川镇），地处同川酥梨核心产区，与温东社村、王东社村紧密毗邻。据原平地方姓氏源流与《东社温氏族谱》相关文献考述，元明以来同川温氏在城头、东社扎根繁衍后，族人逐步向周边村落外迁扩展，朱东社村即为明确见载的同川温氏分迁定居村落之一，体现了温氏在原平东社片区的连片聚居网络。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原平市同川镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "见载于同川温氏分迁村落序列，系原平同川温氏向东社周边扩散形成的支村。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "原平城头村 / 东社温氏主支分迁",
+          "dynastyOrPeriod": "明清时期（同川温氏分迁期）",
+          "detail": "见载于同川温氏分迁村落序列，系原平同川温氏向东社周边扩散形成的支村。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "同川温氏后裔由城头、东社主村分迁至朱东社村定",
+        "detail": "同川温氏后裔由城头、东社主村分迁至朱东社村定居。"
+      },
+      {
+        "period": "2021年5月",
+        "title": "原东社镇合并设立同川镇，朱东社村划归同川镇管",
+        "detail": "原东社镇合并设立同川镇，朱东社村划归同川镇管辖。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "原东社镇（今同川镇）下辖行政村名录（含朱东社村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "原东社镇（今同川镇）下辖行政村名录（含朱东社村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp2DaySeI0OmGyckv9NEvevdUfxoPL1_B4SCbOiRKaQnzeeDO82_krnN-z5QcKC3u-8vFR7FEaFM51L-lyYCeg3WD7s8Um0YZwr0cK27nE7AIbpclzQRY_uYuVC11M_CqUmWBdykOHnotMSx1ld7rU",
+        "grade": "A"
+      },
+      {
+        "title": "原平同川温氏家族分迁村落（含朱东社、白彪等）述略",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "原平同川温氏家族分迁村落（含朱东社、白彪等）述略",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认原东社镇（今同川镇）下辖朱东社村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp2DaySeI0OmGyckv9NEvevdUfxoPL1_B4SCbOiRKaQnzeeDO82_krnN-z5QcKC3u-8vFR7FEaFM51L-lyYCeg3WD7s8Um0YZwr0cK27nE7AIbpclzQRY_uYuVC11M_CqUmWBdykOHnotMSx1ld7rU"
+      },
+      {
+        "item": "同川温氏分迁实录",
+        "source": "搜狐网地方文史",
+        "status": "已核原文",
+        "detail": "文献明确将朱东社列为同川温氏分迁聚居支村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-baibiao",
+    "name": "忻州市原平市崞阳镇白彪村",
+    "aliases": [
+      "白彪村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "崞阳镇",
+      "白彪村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "崞阳镇",
+    "coordinates": {
+      "lng": 112.76,
+      "lat": 38.86,
+      "precision": "town",
+      "note": "崞阳镇白彪村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "古崞县城片区",
+      "原平崞阳",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市原平市崞阳镇，系明清古崞县治所崞阳镇下辖行政村，为原平地方文史明确记载的同川温氏外迁支村之一。",
+    "introduction": "白彪村隶属山西省忻州市原平市崞阳镇，位于原平北部古崞县城（崞阳古城）周边平川，为崞阳镇正式下辖行政村。据同川温氏源流考证文献记载，元代名医温子柔迁居崞州城头村后，历经明清数百年繁衍，其后裔除世居城头、东社、宏道三核心村外，向北跨入古崞县城所在崞阳镇一带定居开枝，白彪村便是明确见录的同川温氏分迁支村，与同镇西桥、上吉形成崞阳片区温氏分支节点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原平市崞阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "同川温氏自城头、东社向北分迁至古崞县城崞阳镇白彪村形成的支脉。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "原平同川温氏（城头/东社主支分迁）",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "同川温氏自城头、东社向北分迁至古崞县城崞阳镇白彪村形成的支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "同川温氏部分支脉分迁定居于崞阳镇白彪村",
+        "detail": "同川温氏部分支脉分迁定居于崞阳镇白彪村。"
+      },
+      {
+        "period": "当代",
+        "title": "白彪村为原平市崞阳镇下辖行政村",
+        "detail": "白彪村为原平市崞阳镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "崞阳镇（原平市）下辖行政村名录（含白彪村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "崞阳镇（原平市）下辖行政村名录（含白彪村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab",
+        "grade": "A"
+      },
+      {
+        "title": "原平同川温氏分迁崞阳白彪、西桥、上吉等村考述",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "原平同川温氏分迁崞阳白彪、西桥、上吉等村考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与分迁记录核实",
+        "source": "维基百科 / 搜狐网",
+        "status": "已核原文",
+        "detail": "确认崞阳镇辖白彪村，且见载于同川温氏分迁村落名录。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-xiqiao",
+    "name": "忻州市原平市崞阳镇西桥村",
+    "aliases": [
+      "西桥村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "崞阳镇",
+      "西桥村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "崞阳镇",
+    "coordinates": {
+      "lng": 112.74,
+      "lat": 38.85,
+      "precision": "town",
+      "note": "崞阳镇西桥村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "原平崞阳",
+      "分迁支村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市原平市崞阳镇，系同川温氏源流文献明确记录的崞阳片区分迁聚居支村之一，与白彪、上吉同属崞阳镇建制行政村。",
+    "introduction": "西桥村隶属山西省忻州市原平市崞阳镇，坐落于古崞阳城近郊滹沱河支流平川，是崞阳镇正式下辖行政村。根据原平同川温氏谱牒与地方文史梳理，同川温氏在明清时期除深耕东山同川三村外，陆续有支系迁往交通便利的古崞县城崞阳周边谋生耕读，西桥村与白彪村、上吉村均被明确列为同川温氏外迁聚居村落，折射出温氏沿滹沱河谷通道向雁门关南麓扩展的历史轨迹。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原平市崞阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "原平同川温氏向崞阳镇西桥村分迁形成的支脉，具体始迁房头待对谱核实。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "原平同川温氏分迁",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "原平同川温氏向崞阳镇西桥村分迁形成的支脉，具体始迁房头待对谱核实。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "同川温氏分支迁入崞阳镇西桥村繁衍定居",
+        "detail": "同川温氏分支迁入崞阳镇西桥村繁衍定居。"
+      },
+      {
+        "period": "当代",
+        "title": "西桥村为原平市崞阳镇下辖行政村",
+        "detail": "西桥村为原平市崞阳镇下辖行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "崞阳镇（原平市）下辖行政村名录（含西桥村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "崞阳镇（原平市）下辖行政村名录（含西桥村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab",
+        "grade": "A"
+      },
+      {
+        "title": "原平同川温氏分迁白彪、西桥、上吉等村考述",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "原平同川温氏分迁白彪、西桥、上吉等村考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与分迁记录核实",
+        "source": "维基百科 / 搜狐网",
+        "status": "已核原文",
+        "detail": "确认崞阳镇辖西桥村，并明确记录为同川温氏分迁支村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-shangji",
+    "name": "忻州市原平市崞阳镇上吉村",
+    "aliases": [
+      "上吉村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "崞阳镇",
+      "上吉村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "崞阳镇",
+    "coordinates": {
+      "lng": 112.78,
+      "lat": 38.87,
+      "precision": "town",
+      "note": "崞阳镇上吉村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "原平崞阳",
+      "分迁支村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市原平市崞阳镇，系同川温氏外迁谱牒文史明确记载的崞阳片区支村之一，现为崞阳镇建制行政村。",
+    "introduction": "上吉村隶属山西省忻州市原平市崞阳镇，位于原平北部崞阳古城东北平川，为崞阳镇正式下辖行政村。地方文史与同川温氏宗族源流资料明载，上吉村与白彪村、西桥村同属元代温子柔之后裔由城头、东社分迁至崞阳片区的支村节点。该村与周边村落共同构成了原平中部及北部同川温氏的扇形辐射网络，具体迁入先祖名讳与辈分字派待结合分房支谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原平市崞阳镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "同川温氏向崞阳镇上吉村分迁定居的支系，具体代际待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "原平同川温氏分迁",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "同川温氏向崞阳镇上吉村分迁定居的支系，具体代际待核。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "同川温氏支系分迁至崞阳镇上吉村落籍",
+        "detail": "同川温氏支系分迁至崞阳镇上吉村落籍。"
+      },
+      {
+        "period": "当代",
+        "title": "上吉村为原平市崞阳镇下辖建制行政村",
+        "detail": "上吉村为原平市崞阳镇下辖建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "崞阳镇（原平市）下辖行政村名录（含上吉村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "崞阳镇（原平市）下辖行政村名录（含上吉村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab",
+        "grade": "A"
+      },
+      {
+        "title": "原平同川温氏分迁白彪、西桥、上吉等村考述",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "原平同川温氏分迁白彪、西桥、上吉等村考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村与分迁记录核实",
+        "source": "维基百科 / 搜狐网",
+        "status": "已核原文",
+        "detail": "确认崞阳镇辖上吉村，且载入同川温氏分迁支村列表。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-xiachangle",
+    "name": "忻州市原平市苏龙口镇下长乐村",
+    "aliases": [
+      "下长乐村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "苏龙口镇",
+      "下长乐村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "苏龙口镇",
+    "coordinates": {
+      "lng": 112.86402,
+      "lat": 38.91395,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（下长乐 · ID 1790788）"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "原平苏龙口",
+      "分迁支村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市原平市苏龙口镇，地处同川镇与崞阳镇之间的滹沱河东岸平川，为同川温氏文献明确记载的温氏分迁支村。",
+    "introduction": "下长乐村隶属山西省忻州市原平市苏龙口镇，坐落于滹沱河东岸、原平东山同川通往崞阳古城之间的平川要冲，是苏龙口镇下辖正式行政村。据同川温氏源流考述，明清时期温氏族人由城头、东社沿同川河谷向外迁徙，一部分落籍于苏龙口镇下长乐村，成为连接同川老聚落与崞阳新支脉的中间枢纽村落。该村农业条件优越，历史人文底蕴深厚，温氏具体分房世系待对谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原平市苏龙口镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "同川温氏由东山老村向苏龙口平川分迁形成的支村，位于同川至崞阳走廊中段。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "原平同川温氏分迁",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "同川温氏由东山老村向苏龙口平川分迁形成的支村，位于同川至崞阳走廊中段。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "同川温氏后裔分迁定居于苏龙口镇下长乐村",
+        "detail": "同川温氏后裔分迁定居于苏龙口镇下长乐村。"
+      },
+      {
+        "period": "当代",
+        "title": "下长乐村为原平市苏龙口镇建制行政村",
+        "detail": "下长乐村为原平市苏龙口镇建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "苏龙口镇（原平市）下辖行政村名录（含下长乐村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "苏龙口镇（原平市）下辖行政村名录（含下长乐村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIX20CspD0631m_p6N_elqlg5TyCbdZQZ_XGRogSL0cQbVCVIQk1aT-rwZfvRokAA3bQ7lxR18qterEEXJStuYvUX-9ryoM8Z76myh3_1yC2CbmiHrqF9R5J33TFKdm767BtmXUadJmBKoFflCwO6b5Yp0U7oehDWs",
+        "grade": "A"
+      },
+      {
+        "title": "原平同川温氏分迁下长乐、前沙城等村考述",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "原平同川温氏分迁下长乐、前沙城等村考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认原平市苏龙口镇下辖下长乐村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIX20CspD0631m_p6N_elqlg5TyCbdZQZ_XGRogSL0cQbVCVIQk1aT-rwZfvRokAA3bQ7lxR18qterEEXJStuYvUX-9ryoM8Z76myh3_1yC2CbmiHrqF9R5J33TFKdm767BtmXUadJmBKoFflCwO6b5Yp0U7oehDWs"
+      },
+      {
+        "item": "同川温氏分迁实录",
+        "source": "搜狐网地方文史",
+        "status": "已核原文",
+        "detail": "明确记载苏龙口镇下长乐村为同川温氏分迁支村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sx-p4-xz-yp-qianshacheng",
+    "name": "忻州市原平市西镇乡前沙城村",
+    "aliases": [
+      "前沙城村"
+    ],
+    "regionPath": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "西镇乡",
+      "前沙城村"
+    ],
+    "city": "忻州市",
+    "district": "原平市",
+    "town": "西镇乡",
+    "coordinates": {
+      "lng": 112.66,
+      "lat": 38.75,
+      "precision": "town",
+      "note": "西镇乡前沙城村参考坐标"
+    },
+    "clusterGroup": "忻州原平同川温氏大聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山西省",
+      "忻州市",
+      "原平市",
+      "同川温氏",
+      "原平西镇",
+      "分迁支村",
+      "P4扫村档案"
+    ],
+    "summary": "位于山西省忻州市原平市西镇乡，地处滹沱河西岸平川，为同川温氏源流文献明确记载的西向渡河分迁支村，系西镇乡建制行政村。",
+    "introduction": "前沙城村隶属山西省忻州市原平市西镇乡，坐落于原平市城区西北方向、滹沱河西岸平川地带，为西镇乡正式下辖行政村。据同川温氏宗族源流考述，同川温氏除在滹沱河东岸城头、东社及崞阳、苏龙口繁衍外，亦有一支跨过滹沱河西迁至西镇乡前沙城村定居，拓展了原平温氏在河西片区的聚落版图。前沙城村具体温氏迁入始祖与续谱脉络待结合《东社温氏族谱》进一步核查。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "原平市西镇乡"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "同川温氏跨滹沱河西迁至西镇乡前沙城村形成的支村，具体世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "原平同川温氏分迁",
+          "dynastyOrPeriod": "明清时期",
+          "detail": "同川温氏跨滹沱河西迁至西镇乡前沙城村形成的支村，具体世系待核。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "同川温氏支脉跨滹沱河西迁，定居于西镇乡前沙城",
+        "detail": "同川温氏支脉跨滹沱河西迁，定居于西镇乡前沙城村。"
+      },
+      {
+        "period": "当代",
+        "title": "前沙城村为原平市西镇乡建制行政村",
+        "detail": "前沙城村为原平市西镇乡建制行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sx-loess.jpg",
+        "caption": "山西黄土高原沟壑窑洞山村区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "西镇乡（原平市）下辖行政村名录（含前沙城村）",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "西镇乡（原平市）下辖行政村名录（含前沙城村）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYcE52qSFAoP2Z9CdNLhel_5m09iZpvw80Rbl4KFPEN3lIytVpJ1flF03cVVdlBf39bImASb5CLybNJMg1hlQpxESMalyq1jK2cugG_6lWzv2b2tMgxFzsncjAikcRIJcOFu_h7XnUsx9Xm-S174Yx",
+        "grade": "A"
+      },
+      {
+        "title": "原平同川温氏分迁下长乐、前沙城等村考述",
+        "publisher": "搜狐网地方文史",
+        "date": "2021",
+        "summary": "原平同川温氏分迁下长乐、前沙城等村考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制确认",
+        "source": "维基百科",
+        "status": "已核原文",
+        "detail": "确认原平市西镇乡下辖前沙城村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYcE52qSFAoP2Z9CdNLhel_5m09iZpvw80Rbl4KFPEN3lIytVpJ1flF03cVVdlBf39bImASb5CLybNJMg1hlQpxESMalyq1jK2cugG_6lWzv2b2tMgxFzsncjAikcRIJcOFu_h7XnUsx9Xm-S174Yx"
+      },
+      {
+        "item": "同川温氏分迁实录",
+        "source": "搜狐网地方文史",
+        "status": "已核原文",
+        "detail": "明确记载西镇乡前沙城村为同川温氏分迁支村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

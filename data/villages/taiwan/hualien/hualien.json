@@ -321,5 +321,618 @@
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
       }
     ]
+  },
+  {
+    "id": "tw-p4-hl-sf-zhili",
+    "name": "花莲县寿丰乡广东陆丰温志礼公派下聚落",
+    "aliases": [
+      "花蓮縣壽豐鄉溫志禮公派下",
+      "壽豐陸豐溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "花莲县",
+      "寿丰乡",
+      "寿丰乡",
+      "寿丰温志礼公派下"
+    ],
+    "city": "花莲县",
+    "district": "寿丰乡",
+    "town": "寿丰乡",
+    "coordinates": {
+      "lng": 121.5108,
+      "lat": 23.8705,
+      "precision": "town",
+      "note": "台湾省花莲县寿丰乡乡治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "花莲县",
+      "寿丰乡",
+      "陆丰温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国59年温玄烟抄《广东陆丰温氏族谱》，广东惠州府陆丰县贵和公后裔、来台祖温志礼公派下由新竹二次东迁花莲寿丰乡，绵延二十五世。",
+    "introduction": "寿丰乡位于台湾省花莲县花东纵谷北段，日治中期以降吸引大批新竹、苗栗客家农家东移拓荒，成为东台湾核心客庄之一。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0015586，美国犹他家谱学会编号1088638）所收民国59年（1970）温玄烟抄本《广东陆丰温氏族谱》著录：本支原籍广东省惠州府陆丰县钉𧊅蔴坑，尊入粤祖贵和公、来台祖志礼公，传衍25世，涵盖新竹县市并延伸定居于花莲县寿丰乡，与1975年《温姓大族谱》“志礼公渡台祖派下世系表”完全互证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "寿丰乡寿丰乡"
+    },
+    "lineage": {
+      "founder": "温志礼（来台祖，上溯入粤祖贵和公）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东陆丰贵和公—来台祖志礼公支脉由新竹东迁花莲寿丰乡之二次移民客庄聚落。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省惠州府陆丰县钉𧊅蔴坑（经新竹东迁花莲）",
+          "dynastyOrPeriod": "清代渡台、日治至战后东迁寿丰",
+          "detail": "广东陆丰贵和公—来台祖志礼公支脉由新竹东迁花莲寿丰乡之二次移民客庄聚落。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1970年（民国59年）",
+        "title": "温玄烟手抄《广东陆丰温氏族谱》，记25世，含",
+        "detail": "温玄烟手抄《广东陆丰温氏族谱》，记25世，含花莲县寿丰乡与新竹县市。"
+      },
+      {
+        "period": "1978年10月20日",
+        "title": "由美国犹他家谱学会微缩入藏台湾国家图书馆（n",
+        "detail": "由美国犹他家谱学会微缩入藏台湾国家图书馆（nclfamily0015586）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《广东陆丰温氏族谱》（nclfamily0015586，花莲县寿丰乡温志礼公派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1970",
+        "summary": "台湾地区家谱联合目录：《广东陆丰温氏族谱》（nclfamily0015586，花莲县寿丰乡温志礼公派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ddfc1c81461c4b929431722c91af3b17fDI2NjM30.aswo2__I0JvoUei911jXcmsE9eol8fEbprh6rxzPRKs_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      },
+      {
+        "title": "《温姓大族谱》目次（载志礼公渡台祖派下世系表）",
+        "publisher": "澎湖县图书馆/国立公共资讯图书馆族谱数据库",
+        "date": "1975",
+        "summary": "《温姓大族谱》目次（载志礼公渡台祖派下世系表）",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "寿丰陆丰温志礼公族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0015586明载温玄烟抄，入粤祖贵和公、来台祖志礼公，25世，包含地区花莲县寿丰乡、新竹县市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ddfc1c81461c4b929431722c91af3b17fDI2NjM30.aswo2__I0JvoUei911jXcmsE9eol8fEbprh6rxzPRKs_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-hl-gf-jiulang",
+    "name": "花莲县光复乡宁化石壁温九郎与陆丰温昌春派下聚落",
+    "aliases": [
+      "花蓮縣光復鄉溫氏",
+      "光復鄉溫昌春與溫九郎派下"
+    ],
+    "regionPath": [
+      "台湾省",
+      "花莲县",
+      "光复乡",
+      "光复乡",
+      "光复乡温氏聚落"
+    ],
+    "city": "花莲县",
+    "district": "光复乡",
+    "town": "光复乡",
+    "coordinates": {
+      "lng": 121.4234,
+      "lat": 23.6665,
+      "precision": "town",
+      "note": "台湾省花莲县光复乡乡治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "花莲县",
+      "光复乡",
+      "宁化石壁",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "台湾国家图书馆同收两部民国74年花莲县光复乡温氏谱档：一部溯福建宁化石壁村始祖温九郎（1至15世），一部为广东惠州陆丰始祖温昌春《温氏户籍誊本》。",
+    "introduction": "光复乡地处台湾省花莲县花东纵谷中段马太鞍溪流域，以制糖与纵谷农耕著称，汇聚闽粤客籍二次移民。据台湾国家图书馆“台湾地区家谱联合目录数据库”同时著录的两份民国74年（1985）光复乡档案（由林美嫔、游秀兰面访，美国犹他家谱学会编号1436699、1436700）：其一《温氏族谱》（nclfamily0017715）上溯福建宁化县石壁村始祖温九郎，记1至15世代；其二《温氏户籍誊本》（nclfamily0017746）录原籍广东省惠州府陆丰县始祖温昌春。双档确证花莲光复乡存在多支客家温氏定居繁衍。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "光复乡光复乡"
+    },
+    "lineage": {
+      "founder": "温九郎（宁化石壁渊源始祖）、温昌春（陆丰支始祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "花莲光复乡并存宁化石壁温九郎系与广东陆丰温昌春系两支客家温氏。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "福建省宁化县石壁村；广东省惠州府陆丰县",
+          "dynastyOrPeriod": "日治至战后二次东迁光复乡",
+          "detail": "花莲光复乡并存宁化石壁温九郎系与广东陆丰温昌春系两支客家温氏。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年11月（民国74年）",
+        "title": "林美嫔、游秀兰于花莲县光复乡面访微缩《温氏族",
+        "detail": "林美嫔、游秀兰于花莲县光复乡面访微缩《温氏族谱》与《温氏户籍誊本》入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0017715，花莲县光复乡温九郎派）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0017715，花莲县光复乡温九郎派）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=0054daa0754245d699044761fce0cf14fDI4NzY20.qbwWckwyKr_wG4nWS__qt_GI6IkQuIybcDE_gP2Yp2g_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      },
+      {
+        "title": "台湾地区家谱联合目录：《温氏户籍誊本》（nclfamily0017746，花莲县光复乡陆丰温昌春派）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏户籍誊本》（nclfamily0017746，花莲县光复乡陆丰温昌春派）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=c3eaf842e78d48cab9f0b9813e81969bfDI4Nzk30.oIWeC6Nsp3fG1fT9rFm1VQ0BprQALaK5l036368qUzg_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "光复乡宁化石壁温九郎族谱",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0017715载始祖温九郎、原籍宁化县石壁村、1~15世代、花莲县光复乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=0054daa0754245d699044761fce0cf14fDI4NzY20.qbwWckwyKr_wG4nWS__qt_GI6IkQuIybcDE_gP2Yp2g_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "光复乡陆丰温昌春户籍誊本",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0017746载始祖温昌春、原籍广东惠州府陆丰县、花莲县光复乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=c3eaf842e78d48cab9f0b9813e81969bfDI4Nzk30.oIWeC6Nsp3fG1fT9rFm1VQ0BprQALaK5l036368qUzg_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-hl-rs-rendong",
+    "name": "花莲县瑞穗乡广东陆丰温仁东派下聚落",
+    "aliases": [
+      "花蓮縣瑞穗鄉溫仁東派下",
+      "瑞穗陸豐溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "花莲县",
+      "瑞穗乡",
+      "瑞穗乡",
+      "瑞穗温仁东派下"
+    ],
+    "city": "花莲县",
+    "district": "瑞穗乡",
+    "town": "瑞穗乡",
+    "coordinates": {
+      "lng": 121.3765,
+      "lat": 23.4974,
+      "precision": "town",
+      "note": "台湾省花莲县瑞穗乡乡治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "花莲县",
+      "瑞穗乡",
+      "陆丰温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "据台湾国家图书馆藏民国74年《温氏族谱》（nclfamily0019696）著录，原籍广东惠州府陆丰县吉康都柏树甲横岭阁十七世温仁东派下定居花莲县瑞穗乡，传至二十五世。",
+    "introduction": "瑞穗乡位于台湾省花莲县中南段秀姑峦溪中游，北接光复、南毗玉里，素为花东纵谷客家移民开垦农牧与茶业重镇。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0019696，美国犹他家谱学会编号1496349）收录之民国74年（1985）瑞穗乡《温氏族谱》著录，本支原籍广东省惠州府陆丰县吉康都柏树甲横岭阁，始祖温仁东，谱记第17至25世代共九代世系，见证桃竹苗陆丰横岭阁温氏沿花东纵谷一路南下瑞穗落户的迁徙链条。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "瑞穗乡瑞穗乡"
+    },
+    "lineage": {
+      "founder": "温仁东（17世起录）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东陆丰吉康都横岭阁温仁东派下东迁花莲瑞穗乡支脉，记17至25世代。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省惠州府陆丰县吉康都柏树甲横岭阁",
+          "dynastyOrPeriod": "清代渡台、日治至战后移居瑞穗",
+          "detail": "广东陆丰吉康都横岭阁温仁东派下东迁花莲瑞穗乡支脉，记17至25世代。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年（民国74年）",
+        "title": "林美嫔于花莲县瑞穗乡面访微缩《温氏族谱》入藏",
+        "detail": "林美嫔于花莲县瑞穗乡面访微缩《温氏族谱》入藏台湾国家图书馆（nclfamily0019696）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0019696，花莲县瑞穗乡温仁东派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0019696，花莲县瑞穗乡温仁东派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=8317ba6547a14097a6a0a1bd97481a2afDMwNzQ30.FvWIJdtD8_E6H_KadNLrUHLk9E0dZdbvEgMavXzuSzw_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "瑞穗陆丰温仁东族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0019696载始祖温仁东、原籍广东陆丰县吉康都柏树甲横岭阁、17~25世代、花莲县瑞穗乡。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=8317ba6547a14097a6a0a1bd97481a2afDMwNzQ30.FvWIJdtD8_E6H_KadNLrUHLk9E0dZdbvEgMavXzuSzw_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-hl-fl-shenruo",
+    "name": "花莲县凤林镇十九世温神若派下太原堂聚落",
+    "aliases": [
+      "花蓮縣鳳林鎮溫神若派下",
+      "鳳林溫神若支"
+    ],
+    "regionPath": [
+      "台湾省",
+      "花莲县",
+      "凤林镇",
+      "凤林镇",
+      "凤林温神若派下"
+    ],
+    "city": "花莲县",
+    "district": "凤林镇",
+    "town": "凤林镇",
+    "coordinates": {
+      "lng": 121.4488,
+      "lat": 23.7466,
+      "precision": "town",
+      "note": "台湾省花莲县凤林镇镇治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "花莲县",
+      "凤林镇",
+      "客家小镇",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "花莲凤林镇为东台湾著名客庄小镇，除现有建档的温贵长公派下外，台湾国家图书馆另收民国74年凤林镇《温氏族谱》，载十九世祖温神若派下（19至28世）。",
+    "introduction": "凤林镇地处花莲县花东纵谷中北段，素有“花莲客家第一大镇”之称。除前已建档之温贵长公派下聚落与祖塔外，据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0017365，美国犹他家谱学会编号1436648）典藏之民国74年（1985）凤林镇《温氏族谱》著录，本支尊第19世祖温神若为始祖，原籍注记广东省城内及福建省岸前城武（应系梅县岩前城武沿写），谱记19至28世代共十代世系，证实凤林客庄实由多支不同始祖派下温氏汇聚而成。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "凤林镇凤林镇"
+    },
+    "lineage": {
+      "founder": "温神若（19世祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "花莲凤林镇十九世温神若派下支脉，与同镇温贵长公派下并立。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东梅县岩前城武（谱记广东省城内、福建省岸前城武）",
+          "dynastyOrPeriod": "日治至战后移居凤林（19至28世代）",
+          "detail": "花莲凤林镇十九世温神若派下支脉，与同镇温贵长公派下并立。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年10月（民国74年）",
+        "title": "郑淑玲于花莲县凤林镇面访微缩温神若派《温氏族",
+        "detail": "郑淑玲于花莲县凤林镇面访微缩温神若派《温氏族谱》入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0017365，花莲县凤林镇温神若派下）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏族谱》（nclfamily0017365，花莲县凤林镇温神若派下）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=65b1c90f2de14f06973a981e90184f7afDI4NDE20.u2cpaDSXqXZZ7zfsfp3182kcCEEiK4ax5N3nBOwzJcQ_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "凤林温神若派族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "登录号nclfamily0017365载始祖温神若、19~28世代、包含地区花莲县凤林镇。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=65b1c90f2de14f06973a981e90184f7afDI4NDE20.u2cpaDSXqXZZ7zfsfp3182kcCEEiK4ax5N3nBOwzJcQ_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-hl-wr-ciyakang",
+    "name": "花莲县万荣乡西林村支亚干（Ciyakang）温姓家族聚落",
+    "aliases": [
+      "花蓮縣萬榮鄉西林村支亞干溫姓家族",
+      "支亞干12鄰溫家",
+      "Ciyakang"
+    ],
+    "regionPath": [
+      "台湾省",
+      "花莲县",
+      "万荣乡",
+      "西林村",
+      "支亚干12邻温姓家族"
+    ],
+    "city": "花莲县",
+    "district": "万荣乡",
+    "town": "西林村",
+    "coordinates": {
+      "lng": 121.4252,
+      "lat": 23.8065,
+      "precision": "town",
+      "note": "台湾省花莲县万荣乡西林村支亚干部落参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "花莲县",
+      "万荣乡",
+      "支亚干部落",
+      "国家文化记忆库",
+      "P4扫盲档案"
+    ],
+    "summary": "位于花莲县万荣乡西林村支亚干（Ciyakang）部落第12邻，台湾国家文化记忆库口述部落志确载来自木瓜溪（Mkmqi）之温姓家族迁居清水溪畔支亚干繁衍生息。",
+    "introduction": "支亚干部落（Ciyakang）坐落于台湾省花莲县万荣乡西林村，北依支亚干溪、南傍清水溪（Yayung Qeyjing），为花东纵谷西侧中央山脉山麓的太鲁阁族传统大部落。据台湾文化部“国家文化记忆库”典藏之部落口述文献《十二月：Ciyakang Yayung Qeyjing-夏趣清水溪》（典藏号222387）明确记载：支亚干部落尾端第12邻虽户数不多，但汇聚多个迁居家族，包括“来自木瓜溪-Mkmqi的温姓家族”与卓姓、赖姓家族，早年居于清水溪流域并依清水溪为猎场，日治规划后迁居现今支亚干大道，见证了花莲原住民社群中“温”姓家族的在地扎根史。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "万荣乡西林村"
+    },
+    "lineage": {
+      "founder": "待核（自木瓜溪Mkmqi迁入支亚干之温姓家族）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "花莲万荣乡西林村支亚干部落12邻太鲁阁族温姓家族聚居点（属战后改从汉姓之原住民温氏家族）。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "花莲县木瓜溪流域（Mkmqi）",
+          "dynastyOrPeriod": "日治时期迁居支亚干大道延续至今",
+          "detail": "花莲万荣乡西林村支亚干部落12邻太鲁阁族温姓家族聚居点（属战后改从汉姓之原住民温氏家族）。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "日治时期",
+        "title": "原居木瓜溪（Mkmqi）之温姓家族迁至支亚干",
+        "detail": "原居木瓜溪（Mkmqi）之温姓家族迁至支亚干清水溪流域，后于日治规划下定居支亚干大道12邻。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "国家文化记忆库：十二月 Ciyakang Yayung Qeyjing-夏趣清水溪（载支亚干12邻温姓家族）",
+        "publisher": "台湾文化部国家文化记忆库",
+        "date": "2020",
+        "summary": "国家文化记忆库：十二月 Ciyakang Yayung Qeyjing-夏趣清水溪（载支亚干12邻温姓家族）",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=222387",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "支亚干12邻温姓家族口述实录",
+        "source": "台湾国家文化记忆库",
+        "status": "已核原文",
+        "detail": "原文载支亚干部落12邻聚居“来自木瓜溪-Mkmqi的温姓家族”。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=222387"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "tw-p4-hl-yl-hengling",
+    "name": "花莲县玉里镇广东陆丰横岭阁温氏大族谱支脉",
+    "aliases": [
+      "花蓮縣玉里鎮陸豐溫氏",
+      "玉里橫嶺閣溫氏"
+    ],
+    "regionPath": [
+      "台湾省",
+      "花莲县",
+      "玉里镇",
+      "玉里镇",
+      "玉里陆丰横岭阁温氏"
+    ],
+    "city": "花莲县",
+    "district": "玉里镇",
+    "town": "玉里镇",
+    "coordinates": {
+      "lng": 121.3164,
+      "lat": 23.3365,
+      "precision": "town",
+      "note": "台湾省花莲县玉里镇镇治参考坐标"
+    },
+    "clusterGroup": "台湾渡台温氏",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "台湾省",
+      "花莲县",
+      "玉里镇",
+      "陆丰温氏",
+      "国家图书馆家谱",
+      "P4扫盲档案"
+    ],
+    "summary": "花莲南端玉里镇除大禹里温家菸楼外，台湾国家图书馆连藏两部民国74年玉里《温氏大族谱》与《简略族谱》，确载广东陆丰吉溪乡横岭阁及下沙横山岭阁温氏东迁玉里。",
+    "introduction": "玉里镇（旧称璞石阁）位于台湾省花莲县南端秀姑峦溪冲积平原，为花东纵谷南部最大客庄重镇。除前已建档的大禹里温家菸楼故事馆外，台湾国家图书馆“台湾地区家谱联合目录数据库”同藏两部玉里镇陆丰温氏谱册（编号019《温氏大族谱》、编号020《简略族谱（温氏）》），分别清晰标明原籍为“广东省惠州府陆丰县吉溪乡柏树甲横岭阁”与“广东省惠州府陆丰县下沙横山岭阁”，实证粤东陆丰两支温氏由西部客庄东迁玉里平原开垦定居的宗族源流。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "玉里镇玉里镇"
+    },
+    "lineage": {
+      "founder": "待核（陆丰横岭阁／下沙横山岭阁东迁玉里先祖）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "广东陆丰吉溪乡横岭阁与下沙横山岭阁温氏东迁花莲玉里镇支脉。",
+      "generationPoem": [],
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省惠州府陆丰县吉溪乡柏树甲横岭阁、下沙横山岭阁",
+          "dynastyOrPeriod": "日治至战后东迁玉里",
+          "detail": "广东陆丰吉溪乡横岭阁与下沙横山岭阁温氏东迁花莲玉里镇支脉。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1985年（民国74年）",
+        "title": "于花莲县玉里镇微缩《温氏大族谱》及《简略族谱",
+        "detail": "于花莲县玉里镇微缩《温氏大族谱》及《简略族谱（温氏）》入藏台湾国家图书馆。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "台湾地区家谱联合目录：《温氏大族谱》（花莲县玉里镇陆丰横岭阁支）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《温氏大族谱》（花莲县玉里镇陆丰横岭阁支）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=42a26094e45b49869ba171a7ca7f5b7efDI5MDY20.2GnMp_qmuL7tgH92PHBti5Emsfa9EbHScGz_CdNsK4U_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      },
+      {
+        "title": "台湾地区家谱联合目录：《简略族谱(温氏)》（花莲县玉里镇陆丰下沙横山岭阁支）",
+        "publisher": "台湾国家图书馆",
+        "date": "1985",
+        "summary": "台湾地区家谱联合目录：《简略族谱(温氏)》（花莲县玉里镇陆丰下沙横山岭阁支）",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2ceb31b614534028a2a30aa653e9173dfDI5MTAy0.HJjKHNbIrqCBV5ouymCledPawsP9GPtuxUeTHsB3psM_&page=&SourceID=3&HasImage=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
+    "findings": [
+      {
+        "item": "玉里陆丰横岭阁温氏族谱核实",
+        "source": "台湾国家图书馆台湾家谱联合目录",
+        "status": "已核原文",
+        "detail": "国图目录载两部玉里镇陆丰温氏族谱，原籍分载吉溪乡柏树甲横岭阁与下沙横山岭阁。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=42a26094e45b49869ba171a7ca7f5b7efDI5MDY20.2GnMp_qmuL7tgH92PHBti5Emsfa9EbHScGz_CdNsK4U_&page=&SourceID=3&HasImage="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]

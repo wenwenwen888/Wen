@@ -18,10 +18,10 @@
     "district": "嘉鱼县",
     "town": "官桥镇",
     "coordinates": {
-      "lng": 114.083,
-      "lat": 29.937,
-      "precision": "town",
-      "note": "咸宁市嘉鱼县官桥镇跑马岭村区域示意坐标，精确至自然村落与温家凉亭坐标待实地测绘。"
+      "lng": 113.9337,
+      "lat": 29.88752,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家 · ID 8513567）"
     },
     "clusterGroup": "鄂南咸宁嘉鱼温氏聚落与古建线索",
     "dialectGroup": "待考",
@@ -132,6 +132,317 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xn-cb-zhonghuopu-shanxiawenjia",
+    "name": "咸宁市赤壁市中伙铺镇中伙村山下温家",
+    "aliases": [
+      "山下温家"
+    ],
+    "regionPath": [
+      "湖北省",
+      "咸宁市",
+      "赤壁市",
+      "中伙铺镇",
+      "中伙村山下温家"
+    ],
+    "city": "咸宁市",
+    "district": "赤壁市",
+    "town": "中伙铺镇",
+    "coordinates": {
+      "lng": 113.998,
+      "lat": 29.744,
+      "precision": "town",
+      "note": "赤壁市中伙铺镇参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "湖北省",
+      "咸宁市",
+      "赤壁市",
+      "湖广温氏",
+      "湖北",
+      "咸宁",
+      "赤壁",
+      "自然湾组"
+    ],
+    "summary": "咸宁市赤壁市中伙铺镇中伙村下辖自然湾组“山下温家”，紧邻前面田家与京广高铁沿线，中国移动基站数据与 GeoView 国际地理库交叉确证。",
+    "introduction": "山下温家位于湖北省咸宁市赤壁市东北部中伙铺镇中伙村，地处幕阜山北麓丘陵与陆水河谷交汇走廊，毗邻京广高铁及传统驿道重镇中伙铺。据中国移动湖北公司基站及地理站点数据与 GeoView（geoview.info）国际地理数据库双重实证，中伙铺镇中伙村下辖有“山下温家”自然村落，与相邻的“前面田家”依山并列。该自然湾是咸宁市继嘉鱼县官桥镇跑马岭村温家之外又一精准落地至行政村级的实体温姓湾落，其具体户数与迁入渊源待实地查证。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "赤壁市中伙铺镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属咸宁赤壁市中伙铺镇中伙村依山自然湾落，温氏具体迁入年代与房支待核。",
+      "generationPoem": [
+        "天守志儒进",
+        "朝国福洪成",
+        "克希美玉良田",
+        "润德明震远方"
+      ],
+      "generationPoemNote": "系中国家谱网收录咸宁市温氏通用字辈，赤壁山下温家是否同用待核"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "中国移动站点公示及 GeoView 数据库双",
+        "detail": "中国移动站点公示及 GeoView 数据库双重收录赤壁市中伙铺镇中伙村山下温家。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "赤壁市中伙铺镇中伙村山下温家通信站点地理记录",
+        "publisher": "中国移动湖北公司",
+        "date": "2024",
+        "summary": "赤壁市中伙铺镇中伙村山下温家通信站点地理记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYExxCPn597lNIq8gU7m0dNt6jzLpr8Rap-LjvlrHo8VvLmDJ5IhthcuqR4WphicYJG_WyXM1NkbK57ntOodg7ul6Y19Rz_WIx9mdYKXVkvKy1zhWpKxsKM1Xo1F-SKaSMfkFM9m6na1xVNqj88PkU-PbZDXI6aTzvhRY1xgdraJAdfU4zVg==",
+        "grade": "A"
+      },
+      {
+        "title": "Shanxia Wenjia（湖北咸宁赤壁）地理点位条目",
+        "publisher": "GeoView地理信息库",
+        "date": "2024",
+        "summary": "Shanxia Wenjia（湖北咸宁赤壁）地理点位条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB3CBoGCHLi7AExaRgF7L7Ox1glBGB0ooIPXboc7656Gb10G1FSrmsh0GIjFqEHK7FuFdwRAuPtJGhmAwn-JMoCccDmhuVsAxdmfdEsJz78j5V2v7JaWAab76yEcawGhAuoH3-fC8=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "双源地理实证",
+        "source": "中国移动/GeoView",
+        "status": "已核原文",
+        "detail": "中国移动站点与 GeoView 国际地理库交叉确证咸宁赤壁市中伙铺镇中伙村下辖自然湾组“山下温家”。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYExxCPn597lNIq8gU7m0dNt6jzLpr8Rap-LjvlrHo8VvLmDJ5IhthcuqR4WphicYJG_WyXM1NkbK57ntOodg7ul6Y19Rz_WIx9mdYKXVkvKy1zhWpKxsKM1Xo1F-SKaSMfkFM9m6na1xVNqj88PkU-PbZDXI6aTzvhRY1xgdraJAdfU4zVg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xn-cy-wenqianyue",
+    "name": "咸宁市崇阳县城西七里（《湖北通志》唐温迁约墓古迹）",
+    "aliases": [
+      "崇阳温迁约墓古迹"
+    ],
+    "regionPath": [
+      "湖北省",
+      "咸宁市",
+      "崇阳县",
+      "天城镇西郊（旧县城西七里）",
+      "崇阳县西七里温迁约墓古迹"
+    ],
+    "city": "咸宁市",
+    "district": "崇阳县",
+    "town": "天城镇西郊（旧县城西七里）",
+    "coordinates": {
+      "lng": 114.002,
+      "lat": 29.555,
+      "precision": "town",
+      "note": "崇阳县天城镇西郊（旧县城西七里）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "咸宁市",
+      "崇阳县",
+      "湖广温氏",
+      "湖北",
+      "咸宁",
+      "崇阳",
+      "湖北通志"
+    ],
+    "summary": "清嘉庆九年《湖北通志》卷十八载录“唐温迁约墓在崇阳县西七里”，系鄂南幕阜山区见于官修省志的最早温姓历史人物古迹线索之一。",
+    "introduction": "崇阳县位于湖北省东南部咸宁市境、幕阜山北麓隽水河畔，地扼湘鄂赣三省通衢。据中国哲学书电子化计划（ctext.org）收录的清嘉庆九年（1804年）吴熊光修刊本《湖北通志》卷十八古迹陵墓相关条目，原文载有“唐温迁约墓在崇阳县西七里”的珍贵历史记载（古籍电子化偶存异体或校勘差异，待核清刻原版）。此外，《湖北通志》卷七十六、七十九列女传亦载多位鄂地温氏节妇。该方志古迹为考察唐代以来温氏在鄂南隽水流域的早期活动提供了重要文献坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "崇阳县天城镇西郊（旧县城西七里）"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属清修《湖北通志》记载的鄂南崇阳唐代温姓历史古迹线索，现存遗址及后裔聚落待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "唐代",
+        "title": "史载温迁约墓葬于崇阳县城西七里",
+        "detail": "史载温迁约墓葬于崇阳县城西七里。"
+      },
+      {
+        "period": "清嘉庆九年（1804）",
+        "title": "官修《湖北通志》卷十八载录“唐温迁约墓在崇阳",
+        "detail": "官修《湖北通志》卷十八载录“唐温迁约墓在崇阳县西七里”。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "清嘉庆《湖北通志》卷十八（载崇阳县西七里唐温迁约墓）",
+        "publisher": "中国哲学书电子化计划(ctext.org)",
+        "date": "1804",
+        "summary": "清嘉庆《湖北通志》卷十八（载崇阳县西七里唐温迁约墓）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIffynvDDG5QC1q0DTlOP-iEnvW-eXZA-EPRWo-eCaoAI4IB0S6LLAhXP8JhDz_RB9QkN018QlXCgxwduy1aInCnrAH7VYP6sM35pb1_P8Bco5JL8DoSVrIV2MKZ8MUiOm5UMT-I6vsqrXrVGS",
+        "grade": "A"
+      },
+      {
+        "title": "清嘉庆《湖北通志》卷七十六列女传温氏记录",
+        "publisher": "中国哲学书电子化计划(ctext.org)",
+        "date": "1804",
+        "summary": "清嘉庆《湖北通志》卷七十六列女传温氏记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYMTHl6u4Vc7-DO9TwN94o5j6UfeYhC3ka4TQfVcZYcgWbANlgfCJNQjgmjYUo2mMC3exhQ5mhpTsIDo5J6lntXQ1huO7ByrrOiS4qM4ogz9pjnvKV4k4Lw8lmza0_M5pmZ0Aq30E4oiR18eUf",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "官修省志古迹",
+        "source": "中国哲学书电子化计划《湖北通志》",
+        "status": "已核原文",
+        "detail": "清嘉庆《湖北通志》卷十八明确载“唐温迁约墓在崇阳县西七里”，古迹现状待实地复核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIffynvDDG5QC1q0DTlOP-iEnvW-eXZA-EPRWo-eCaoAI4IB0S6LLAhXP8JhDz_RB9QkN018QlXCgxwduy1aInCnrAH7VYP6sM35pb1_P8Bco5JL8DoSVrIV2MKZ8MUiOm5UMT-I6vsqrXrVGS"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "hb-p4-xn-xn-xianning-wenshi",
+    "name": "咸宁市鄂南温氏支脉（二十二字字辈支）",
+    "aliases": [
+      "咸宁温氏支脉"
+    ],
+    "regionPath": [
+      "湖北省",
+      "咸宁市",
+      "咸安区（及通城、崇阳、通山、嘉鱼片区）",
+      "乡镇待考",
+      "咸宁市温氏字辈分布片区"
+    ],
+    "city": "咸宁市",
+    "district": "咸安区（及通城、崇阳、通山、嘉鱼片区）",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 114.322,
+      "lat": 29.841,
+      "precision": "town",
+      "note": "咸安区（及通城、崇阳、通山、嘉鱼片区）参考坐标"
+    },
+    "clusterGroup": "湖广湘鄂温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "湖北省",
+      "咸宁市",
+      "咸安区（及通城、崇阳、通山、嘉鱼片区）",
+      "湖广温氏",
+      "湖北",
+      "咸宁",
+      "鄂南",
+      "二十二字字辈"
+    ],
+    "summary": "中国家谱网收录的鄂南咸宁市温氏宗族支脉，流传二十二字字辈“天守志儒进，朝国福洪成，克希美玉良田，润德明震远方”，分布涵盖咸安及通城、崇阳、通山等地。",
+    "introduction": "咸宁市地处湖北省东南部幕阜山北麓，南邻湖南岳阳平江、江西九江修水，明清以来承接大量赣北与湘东移民。据中国家谱网（jiapu.tv）收录的湖北省各市温氏字辈档案，咸宁地区保存有一套自成体系的二十二字派语：“天守志儒进，朝国福洪成，克希美玉良田，润德明震远方”，主要分布于咸安区及通城、崇阳、通山、嘉鱼等县市。该派语为鄂南幕阜山区散居与小聚居温氏宗亲提供了清晰的同宗辨识坐标，各县具体对应村湾尚待对接当地民间谱书。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "咸安区（及通城、崇阳、通山、嘉鱼片区）乡镇待考"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属鄂南幕阜山区咸宁市温氏支脉，保存二十二字字辈，各县具体村湾待核。",
+      "generationPoem": [
+        "天守志儒进",
+        "朝国福洪成",
+        "克希美玉良田",
+        "润德明震远方"
+      ],
+      "generationPoemNote": "据中国家谱网收录湖北省咸宁市温氏字辈原文"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "中国家谱网收录咸宁市温氏二十二字字辈文献",
+        "detail": "中国家谱网收录咸宁市温氏二十二字字辈文献。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-hubei-river.jpg",
+        "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "湖北省咸宁市温氏字辈档案记录",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "湖北省咸宁市温氏字辈档案记录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "grade": "B"
+      },
+      {
+        "title": "咸宁各县温氏字辈分布说明",
+        "publisher": "中国家谱网",
+        "date": "2024",
+        "summary": "咸宁各县温氏字辈分布说明",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmBSDq71kFXfmzvL1TfShfpBX5iNg6IdZazTL-BU4208I4EnHB1N6krTDq7tmYpmvuzpxo62_oAVRug55qMAW-roLmTXed30-r93YrvSWJ986pGKBT4Whysuy57ueAf2w=",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
+    "findings": [
+      {
+        "item": "字辈目录实证",
+        "source": "中国家谱网",
+        "status": "已核原文",
+        "detail": "核实咸宁市温氏二十二字字辈诗，涉及咸安、通城、崇阳、通山、嘉鱼等地，具体村落待核。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU="
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-18"
   }
 ]

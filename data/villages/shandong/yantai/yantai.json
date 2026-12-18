@@ -16,10 +16,10 @@
     "district": "招远市",
     "town": "阜山镇",
     "coordinates": {
-      "lng": 120.4,
-      "lat": 37.36,
-      "precision": "county",
-      "note": "招远市区域示意点，未核村址，请勿用于导航。"
+      "lng": 120.55771,
+      "lat": 37.39848,
+      "precision": "town",
+      "note": "GeoNames 镇域标准坐标（阜山镇 · ID 8576863）"
     },
     "clusterGroup": "招远市温姓分布",
     "dialectGroup": "待考",
@@ -102,7 +102,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-yt-hzwj",
@@ -122,10 +122,10 @@
     "district": "招远市",
     "town": "温泉街道",
     "coordinates": {
-      "lng": 120.43,
-      "lat": 37.36,
-      "precision": "town",
-      "note": "招远市温泉街道区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 120.40915,
+      "lat": 37.39717,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（横掌温家村 · ID 12289149）"
     },
     "clusterGroup": "胶东招远温氏母村群",
     "dialectGroup": "待考",
@@ -244,7 +244,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-yt-skwj",
@@ -264,10 +264,10 @@
     "district": "招远市",
     "town": "梦芝街道",
     "coordinates": {
-      "lng": 120.38,
-      "lat": 37.36,
-      "precision": "town",
-      "note": "招远市梦芝街道区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 120.36998,
+      "lat": 37.3839,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（山口温家村 · ID 12289094）"
     },
     "clusterGroup": "胶东招远温氏母村群",
     "dialectGroup": "待考",
@@ -381,7 +381,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-yt-zy-qishan-wenjia",
@@ -402,10 +402,10 @@
     "district": "招远市",
     "town": "齐山镇",
     "coordinates": {
-      "lng": 120.468,
-      "lat": 37.245,
-      "precision": "town",
-      "note": "定位至烟台市招远市齐山镇温家村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 120.32134,
+      "lat": 37.27057,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12288587）"
     },
     "clusterGroup": "山东烟台温姓分布",
     "dialectGroup": "待考",
@@ -482,7 +482,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-yt-zy-fushan-dongwenjiazhuang",
@@ -502,10 +502,10 @@
     "district": "招远市",
     "town": "阜山镇",
     "coordinates": {
-      "lng": 120.538,
-      "lat": 37.392,
-      "precision": "town",
-      "note": "定位至烟台市招远市阜山镇东温家庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 120.5285,
+      "lat": 37.354,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（东温家庄村 · ID 12288956）"
     },
     "clusterGroup": "山东烟台温姓分布",
     "dialectGroup": "待考",
@@ -582,6 +582,603 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-yt-lk-huangchengji",
+    "name": "龙口市石良镇黄城集村",
+    "aliases": [
+      "黄城集",
+      "古黄县城址"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "龙口市",
+      "石良镇",
+      "黄城集村"
+    ],
+    "city": "烟台市",
+    "district": "龙口市",
+    "town": "石良镇",
+    "coordinates": {
+      "lng": 120.66756,
+      "lat": 37.62651,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（黄城集村 · ID 1807557）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "龙口市",
+      "胶东温氏",
+      "烟台龙口",
+      "温姓大姓",
+      "古城遗址",
+      "P4重点村档"
+    ],
+    "summary": "位于烟台市龙口市石良镇北端，坐落秦代黄县古城遗址之上，全村温姓约159户为当地主要大姓之一，亦为表演艺术家温玉娟故里。",
+    "introduction": "黄城集村隶属山东省烟台市龙口市石良镇，东与蓬莱区接壤，自古为胶东农贸重镇。据地方志与考古文献记载，秦始皇统一后曾于此置黄县城，东魏武定年间修中郎城，明永乐年间兴集，因村址依托古黄城遗址而得名黄城集，村内至今保存秦代古城址遗存。该村为多姓聚居大村，据村情姓氏统计，温姓户数约159户，与于、周、张、王、初、姜等姓同为村内主体大姓，并走出著名表演艺术家温玉娟等乡贤人物。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "龙口市石良镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "温姓为黄城集村重要大姓之一，全村温姓约159户，与邻近招远温氏同处胶东北部温姓活跃带，始迁世系与字辈待查龙口谱牒。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "秦代",
+        "title": "秦置黄县城于此，形成早期城邑聚落遗址",
+        "detail": "秦置黄县城于此，形成早期城邑聚落遗址。"
+      },
+      {
+        "period": "明永乐年间",
+        "title": "依托古黄城故地设集市，定名黄城集",
+        "detail": "依托古黄城故地设集市，定名黄城集。"
+      },
+      {
+        "period": "当代",
+        "title": "全村温姓发展至约159户，成为当地主要姓氏之",
+        "detail": "全村温姓发展至约159户，成为当地主要姓氏之一。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-yt-lk-huangchengji.jpg",
+        "caption": "龙口市石良镇黄城集村风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "黄城集村概况与姓氏人口统计",
+        "publisher": "快懂百科",
+        "date": "2024",
+        "summary": "黄城集村概况与姓氏人口统计",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4dy8Vcsfd03eVYrqrdyyYfA1ilva35wysviJtbMO5NRQEPAUa2TQRZacdXBLapmehqXMGn1NsjKJ_Y3eKhy34BqtfsnuKiaVwfcNbbQJOZKYM-Ab1xt2yU-FY0Is7ddkA0GmA",
+        "grade": "A"
+      },
+      {
+        "title": "表演艺术家温玉娟乡籍与龙口石良黄城集村记述",
+        "publisher": "地方文化网",
+        "date": "2023",
+        "summary": "表演艺术家温玉娟乡籍与龙口石良黄城集村记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ppKg5w7OUKmL8gPAMbSAqLI0dYkod12AS5t8NnkgftRpP1KhlhXFWppjq-L6_m2-KMXKwrFinVC9Ye-yvfag7nLxLlRhh5Gi_dw28XKHWO0jG1artKb_h2s13oqOvJVQtg==",
+        "grade": "B"
+      },
+      {
+        "title": "石良镇行政区划与古黄城遗址条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "石良镇行政区划与古黄城遗址条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6pLrMUZwLxe3xfGyy7QJp8ywRRqTAsyiiw56Xo0MJ1gLitQlE7PzShVGIa66t65c3T74VEsDaCNgATlO4en37XjOolaep7X6te6t7j93IpxtvqNUSjC-SiUjPGShjNHUeWAKPhG6NoOnwuZmCXL-t",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "温姓户数与大姓地位",
+        "source": "快懂百科村情资料",
+        "status": "已核原文",
+        "detail": "载黄城集村系多姓大村，温姓约159户，属村中主要大姓之一。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4dy8Vcsfd03eVYrqrdyyYfA1ilva35wysviJtbMO5NRQEPAUa2TQRZacdXBLapmehqXMGn1NsjKJ_Y3eKhy34BqtfsnuKiaVwfcNbbQJOZKYM-Ab1xt2yU-FY0Is7ddkA0GmA"
+      },
+      {
+        "item": "历史人物乡籍佐证",
+        "source": "地方文化网",
+        "status": "已核原文",
+        "detail": "记载温玉娟出生于龙口市石良镇黄城集村，印证当地温氏聚居传统。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ppKg5w7OUKmL8gPAMbSAqLI0dYkod12AS5t8NnkgftRpP1KhlhXFWppjq-L6_m2-KMXKwrFinVC9Ye-yvfag7nLxLlRhh5Gi_dw28XKHWO0jG1artKb_h2s13oqOvJVQtg=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-yt-zy-beiguandong",
+    "name": "招远市温泉街道北关东村（温家胡同）",
+    "aliases": [
+      "北关东村",
+      "温家胡同"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "温泉街道",
+      "北关东村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "温泉街道",
+    "coordinates": {
+      "lng": 120.39948,
+      "lat": 37.36778,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（北关东 · ID 12289024）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "胶东温氏",
+      "烟台招远",
+      "山口温家支脉",
+      "明永乐迁居",
+      "P4重点村档"
+    ],
+    "summary": "位于烟台市招远市温泉街道老城区北关一带，明永乐年间由山口温家温姓析出入居形成“温家胡同”，系招远望族温氏向城关发展的重要实证。",
+    "introduction": "北关东村位于山东省烟台市招远市城关北侧（今属温泉街道辖区），系招远市区传统老村与历史街巷片区。据《招远市志》与地方文史记载，招远温氏早在元代至正年间即迁入山口温家、横掌温家立村，明正统年间更出进士温濡，为招远望族；明代永乐年间，山口温家支脉温姓族人迁居城北北关东村，聚族而居形成著名的“温家胡同”。随着当代城镇改造，原村落已融入招远城区街道社区，但温家胡同的老地名与宗支记忆仍为研究招远温氏城关扩散的重要坐标。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "招远市温泉街道"
+    },
+    "lineage": {
+      "founder": "待核（山口温家析出支脉）",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "属元至正年间迁入招远的山口温家支脉，明永乐年间入居北关东村形成温家胡同；据《招远市志》统计招远全境温姓人口近万人。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "招远市梦芝街道山口温家村",
+          "dynastyOrPeriod": "明永乐年间",
+          "detail": "属元至正年间迁入招远的山口温家支脉，明永乐年间入居北关东村形成温家胡同；据《招远市志》统计招远全境温姓人口近万人。"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "元至正年间",
+        "title": "招远温氏先祖迁入山口温家与横掌温家开基",
+        "detail": "招远温氏先祖迁入山口温家与横掌温家开基。"
+      },
+      {
+        "period": "明永乐年间",
+        "title": "温姓族人由山口温家迁入北关东村，聚居成“温家",
+        "detail": "温姓族人由山口温家迁入北关东村，聚居成“温家胡同”。"
+      },
+      {
+        "period": "当代",
+        "title": "北关东村并入招远市温泉街道城市社区建设体系",
+        "detail": "北关东村并入招远市温泉街道城市社区建设体系。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/sd-p4-yt-zy-beiguandong.jpg",
+        "caption": "招远市温泉街道北关东村（温家胡同）风貌示意（AI 写实，非现场实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.2 重点村独立配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "招远北关东村与温家胡同老地名沿革记述",
+        "publisher": "搜狐地方文史",
+        "date": "2022",
+        "summary": "招远北关东村与温家胡同老地名沿革记述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtk-b0-qhXp7Dp-lR70448q26E_TLwXp2iBiZsXfPDJaHFGQUsfdyoWlEDYvHaStObjVR_ZZ0o_27QFF8lEseIIAZSm-YxZoupndXcGVtrHAXjGZAC1jytBZF19A==",
+        "grade": "B"
+      },
+      {
+        "title": "《招远市志》温姓望族源流与明代进士温濡考述",
+        "publisher": "网易号地方志",
+        "date": "2023",
+        "summary": "《招远市志》温姓望族源流与明代进士温濡考述",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAyNgLVJgX3BS6mioktoHVOS0jOticWj8QpWWNloD6ETOVxFnrKmcBYWs9cRNX6AzBUSqTgrzFCBlGsag6NSra3ony2wS2QbruQGJjV3iBi3WF1oHUoPEx9opAvdCnYH_FzmxbSSl9ia6H",
+        "grade": "A"
+      },
+      {
+        "title": "招远市温泉街道行政区划条目",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "招远市温泉街道行政区划条目",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNaimCyueeHbUX6tFOzv3m9BUzYJk2F0U5rWTklnnUvHbNEXG6OILTrWZ-WnFlpCiTlIgdFXRJX57-Ze6-xgMYGJl3E1Eerl3epsqp7McvLss1CpVhLEg_wd-JUPm5nfRcf7LlASWZip7AookZVeFyWk5cRpfHY_DPJPkkL-V-tV6PBQs7XtLCLhkDVp8aIhoACqazZE=",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "温家胡同明代迁居史实",
+        "source": "地方文史资料",
+        "status": "已核原文",
+        "detail": "记载明永乐年间温姓自山口温家迁入北关东村，聚居形成温家胡同。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtk-b0-qhXp7Dp-lR70448q26E_TLwXp2iBiZsXfPDJaHFGQUsfdyoWlEDYvHaStObjVR_ZZ0o_27QFF8lEseIIAZSm-YxZoupndXcGVtrHAXjGZAC1jytBZF19A=="
+      },
+      {
+        "item": "招远温氏总脉佐证",
+        "source": "《招远市志》摘录",
+        "status": "已核原文",
+        "detail": "载招远温氏元至正迁入山口、横掌二村并向周边析出，明正统出进士温濡。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAyNgLVJgX3BS6mioktoHVOS0jOticWj8QpWWNloD6ETOVxFnrKmcBYWs9cRNX6AzBUSqTgrzFCBlGsag6NSra3ony2wS2QbruQGJjV3iBi3WF1oHUoPEx9opAvdCnYH_FzmxbSSl9ia6H"
+      }
+    ],
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-yt-zy-wenjiazhuang",
+    "name": "招远市温泉街道温家庄村",
+    "aliases": [
+      "温家庄"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "温泉街道",
+      "温家庄村"
+    ],
+    "city": "烟台市",
+    "district": "招远市",
+    "town": "温泉街道",
+    "coordinates": {
+      "lng": 120.40968,
+      "lat": 37.4031,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 12289169）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "招远市",
+      "胶东温氏",
+      "烟台招远",
+      "温泉街道",
+      "P4扫村档案"
+    ],
+    "summary": "位于烟台市招远市温泉街道，与横掌温家村毗邻并列的独立行政村（区划代码370685004228），属招远核心温姓聚居带。",
+    "introduction": "温家庄村隶属山东省烟台市招远市温泉街道办事处，地处招远城东温泉街道片区，与同街道的横掌温家村、横掌刘家村等相邻，为独立建制行政村（国家统计局城乡划分代码370685004228，邮政编码265406）。据招远地方志记载，当地温姓多源于元代至正年间迁入山口温家、横掌温家后的繁衍析出，温家庄村即坐落于横掌温氏核心分布带内，历史上曾属原玲珑镇管辖，区划调整后归入温泉街道。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "招远市温泉街道"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "紧邻横掌温家村，应与元末明初招远温氏繁衍析出支脉密切相关，具体分村世系待核当地村志。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓聚居形成温家庄聚落，隶属招远县辖境",
+        "detail": "温姓聚居形成温家庄聚落，隶属招远县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "区划调整后归招远市温泉街道管辖，列为独立行政",
+        "detail": "区划调整后归招远市温泉街道管辖，列为独立行政村委会。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
+        "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "招远市温泉街道下辖村委会名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "招远市温泉街道下辖村委会名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNaimCyueeHbUX6tFOzv3m9BUzYJk2F0U5rWTklnnUvHbNEXG6OILTrWZ-WnFlpCiTlIgdFXRJX57-Ze6-xgMYGJl3E1Eerl3epsqp7McvLss1CpVhLEg_wd-JUPm5nfRcf7LlASWZip7AookZVeFyWk5cRpfHY_DPJPkkL-V-tV6PBQs7XtLCLhkDVp8aIhoACqazZE=",
+        "grade": "A"
+      },
+      {
+        "title": "温家庄村村民委员会行政区划代码（370685004228）",
+        "publisher": "行政区划代码查询系统",
+        "date": "2024",
+        "summary": "温家庄村村民委员会行政区划代码（370685004228）",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsYsGKAF4XoUfEOufNqcVJIKEZB1nvQd_AzpZAF18LRy8D_0Tox82PwW0aoJCdZGXx90Ofj2SKrpyKpqEXR3v9UXOqETeSWB7PmQ52N4xwJIt7gXLQEnjIn6E=",
+        "grade": "A"
+      },
+      {
+        "title": "招远市温家庄村邮编与区划信息",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "招远市温家庄村邮编与区划信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_2lucRjI4Q0AQDb65tIx5uq77NuG829h3Xg0A61iBDsWKJpajYnZUmYe-57GgiQlzFk9RrhxNzZvJUe0qTLIevodm-zTTTxHG9wuSfxUZXXJ0_c-49qMT-cgMJ6cEhCwPO6m0HmwZThOesI7IJiysXKB2y0asdZD93O72uzUWMDmh7oKMu9ALMxJoAXcU8zb4QlYbeXkOwv-_EyniZHT5eP40PQTi-nzGblU1d50hUK6X-kbNaHh8ZeAZuO3o9jim3cDwQNpiINqVmNK6l0uTquZz2e8VTvCuT6V3tCuecvGBbvaJcrulBNJu1cdHVfleDY3XIZBccifF7jCNCiZ8egilhA==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "独立行政村核验",
+        "source": "维基百科温泉街道条目",
+        "status": "已核原文",
+        "detail": "温泉街道下辖行政村同时列有横掌温家村与温家庄村，确认系两处独立行政村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNaimCyueeHbUX6tFOzv3m9BUzYJk2F0U5rWTklnnUvHbNEXG6OILTrWZ-WnFlpCiTlIgdFXRJX57-Ze6-xgMYGJl3E1Eerl3epsqp7McvLss1CpVhLEg_wd-JUPm5nfRcf7LlASWZip7AookZVeFyWk5cRpfHY_DPJPkkL-V-tV6PBQs7XtLCLhkDVp8aIhoACqazZE="
+      },
+      {
+        "item": "区划代码核验",
+        "source": "行政区划代码查询系统",
+        "status": "已核原文",
+        "detail": "核验温家庄村村民委员会代码为370685004228。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsYsGKAF4XoUfEOufNqcVJIKEZB1nvQd_AzpZAF18LRy8D_0Tox82PwW0aoJCdZGXx90Ofj2SKrpyKpqEXR3v9UXOqETeSWB7PmQ52N4xwJIt7gXLQEnjIn6E="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-yt-lz-wenjia",
+    "name": "莱州市夏邱镇温家村",
+    "aliases": [
+      "夏邱温家村"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "莱州市",
+      "夏邱镇",
+      "温家村"
+    ],
+    "city": "烟台市",
+    "district": "莱州市",
+    "town": "夏邱镇",
+    "coordinates": {
+      "lng": 119.90063,
+      "lat": 37.02784,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12287390）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "莱州市",
+      "胶东温氏",
+      "烟台莱州",
+      "莱州夏邱",
+      "P4扫村档案"
+    ],
+    "summary": "位于烟台市莱州市夏邱镇，系夏邱镇下辖行政村，紧邻新温家村，为莱州南部石材与农耕带上的传统温姓命名村落。",
+    "introduction": "温家村隶属山东省烟台市莱州市夏邱镇，位于莱州城区南部丘陵平原过渡地带，紧邻同镇的新温家村。作为明清莱州府附郭掖县（今莱州市）辖区内的温姓命名行政村，该村与胶东西部招远、平度、昌邑的温氏聚落共同构成环莱州湾温姓分布带。烟台市公开政务与行政区划名录均明确载录夏邱镇温家村村民委员会，但该村具体始迁祖名讳、入村年代及字辈排次尚待查阅《莱州市地名志》与村中旧谱核实。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱州市夏邱镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "莱州市夏邱镇传统温姓命名村落，与相邻新温家村同源关联，具体立村年代与族谱世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明清时期",
+        "title": "温姓定居成村，隶属莱州府掖县辖境",
+        "detail": "温姓定居成村，隶属莱州府掖县辖境。"
+      },
+      {
+        "period": "当代",
+        "title": "属烟台市莱州市夏邱镇管辖，设温家村村民委员会",
+        "detail": "属烟台市莱州市夏邱镇管辖，设温家村村民委员会。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
+        "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱州市夏邱镇下辖行政村名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莱州市夏邱镇下辖行政村名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ",
+        "grade": "A"
+      },
+      {
+        "title": "莱州市夏邱镇温家村相关政务公开信息",
+        "publisher": "烟台市人民政府网",
+        "date": "2023",
+        "summary": "莱州市夏邱镇温家村相关政务公开信息",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2GlTDHVtK_WGaXBogOzQn3hhWDLlUQbbOwPbQGZIFKLgXFZ3nDz8NP1BSkw6_ox_xC-ThZQV5ohv-18C2dAW2LrVGnTTUxpro1B1c61mbsDOACFO14OgCd3Tqbxy5qZ3_Gnd-c36O7BCSrjGWJN4yYLE_lFeIG-nncLnBiJwMkCAT3jjQAzd-EBRLiihyj5RLPyZnCUIDlj2KM7kFkj3R6ZAy3xp9zg7od1R1tc1wEJW_0S9RCX8S_MhNBCkYljPU2GexSAm2VMPKnz_mPcxmry-N6g==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科夏邱镇条目",
+        "status": "已核原文",
+        "detail": "夏邱镇下辖行政村列表明确收录温家村与新温家村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ"
+      },
+      {
+        "item": "官方政务佐证",
+        "source": "烟台市人民政府网",
+        "status": "已核原文",
+        "detail": "烟台政务信息明确指向莱州市夏邱镇温家村。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2GlTDHVtK_WGaXBogOzQn3hhWDLlUQbbOwPbQGZIFKLgXFZ3nDz8NP1BSkw6_ox_xC-ThZQV5ohv-18C2dAW2LrVGnTTUxpro1B1c61mbsDOACFO14OgCd3Tqbxy5qZ3_Gnd-c36O7BCSrjGWJN4yYLE_lFeIG-nncLnBiJwMkCAT3jjQAzd-EBRLiihyj5RLPyZnCUIDlj2KM7kFkj3R6ZAy3xp9zg7od1R1tc1wEJW_0S9RCX8S_MhNBCkYljPU2GexSAm2VMPKnz_mPcxmry-N6g=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "sd-p4-yt-lz-xinwenjia",
+    "name": "莱州市夏邱镇新温家村",
+    "aliases": [
+      "新温家"
+    ],
+    "regionPath": [
+      "山东省",
+      "烟台市",
+      "莱州市",
+      "夏邱镇",
+      "新温家村"
+    ],
+    "city": "烟台市",
+    "district": "莱州市",
+    "town": "夏邱镇",
+    "coordinates": {
+      "lng": 119.89632,
+      "lat": 37.04271,
+      "precision": "exact",
+      "note": "GeoNames 中国标准地名库村级实测坐标（新温家村 · ID 12287477）"
+    },
+    "clusterGroup": "胶东温氏聚落",
+    "dialectGroup": "待考",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "山东省",
+      "烟台市",
+      "莱州市",
+      "胶东温氏",
+      "烟台莱州",
+      "莱州夏邱",
+      "P4扫村档案"
+    ],
+    "summary": "位于烟台市莱州市夏邱镇，系与温家村相邻分立的独立行政村（邮编261433），反映莱州夏邱温氏聚落的人口扩展。",
+    "introduction": "新温家村隶属山东省烟台市莱州市夏邱镇，邮政编码261433，紧邻同镇的温家村。从胶东农村村落命名规律看，“新温家村”通常系原温家村人口繁衍后择近处新辟庄基分立而成，现为独立建制行政村，列入行政区划网与全国统计区划名录。该村地处莱州石材与粮果产区，目前公开文献确认其行政建制与区划归属，具体分立年份及宗族字辈信息待核当地地名志。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "莱州市夏邱镇"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "位于夏邱镇温家村近旁，呈现胶东温氏村落繁衍分立形态，具体分村年代与世系待核。",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "清代至民国",
+        "title": "因聚落发展形成新温家村地名",
+        "detail": "因聚落发展形成新温家村地名。"
+      },
+      {
+        "period": "当代",
+        "title": "属烟台市莱州市夏邱镇下辖独立行政村",
+        "detail": "属烟台市莱州市夏邱镇下辖独立行政村。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
+        "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.2 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "莱州市夏邱镇行政区划与村居名录",
+        "publisher": "维基百科",
+        "date": "2024",
+        "summary": "莱州市夏邱镇行政区划与村居名录",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ",
+        "grade": "A"
+      },
+      {
+        "title": "莱州市夏邱镇区划沿革",
+        "publisher": "行政区划网",
+        "date": "2022",
+        "summary": "莱州市夏邱镇区划沿革",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG44mh3uq6oD_iO7D7V9JgipZZ-uIWapH5jOpakLzTVNPJpkVEHOpNwjWCSUUrSfKoXX66HKLgYXgc3dTliG8S031QWAZ9RImsWJFbWQZ63ZIjl71I6wLhg2SIIg0cMDjHxsA==",
+        "grade": "A"
+      },
+      {
+        "title": "莱州市夏邱镇新温家村邮编档案",
+        "publisher": "中国邮编库",
+        "date": "2024",
+        "summary": "莱州市夏邱镇新温家村邮编档案",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHySed07-xkfvIL38gYtonVbO-RpNmYeBKk9w5hZhZFr3KRCCQrVCDAjaHcE-SLpjaL7GIPH60lvJxT90hRKv-MFvnef02dpHyUeOGItHOBs4UrIUmoW7n1yrTcPfYKg5qokvU8Lm4WXNkhTqaib-10FMmjF7lil-czLEJJOr1LqEu_1AoxUOd57ZEe52EsHWTJQVj0aLMSDE_rL1E75FNReQjtc_Zq5kQlskAm7ozO2PFeVMQTHaZifooUzYkh14oJuS8M_QJCfnCQ-U7u7XxWcVXBBRz2i4cGyng5B3CZc7SMPehU2A0ywmG-YOfCqmKFo3kEJgw8PqAMkQ==",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "P4.2 山东温姓大省逐县扫村",
+    "findings": [
+      {
+        "item": "行政村建制核验",
+        "source": "维基百科夏邱镇条目",
+        "status": "已核原文",
+        "detail": "夏邱镇行政村名录载有新温家村，与温家村并列。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ"
+      },
+      {
+        "item": "邮编与地名核验",
+        "source": "中国邮编库",
+        "status": "已核原文",
+        "detail": "收录山东省烟台市莱州市夏邱镇新温家村（邮编261433）。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHySed07-xkfvIL38gYtonVbO-RpNmYeBKk9w5hZhZFr3KRCCQrVCDAjaHcE-SLpjaL7GIPH60lvJxT90hRKv-MFvnef02dpHyUeOGItHOBs4UrIUmoW7n1yrTcPfYKg5qokvU8Lm4WXNkhTqaib-10FMmjF7lil-czLEJJOr1LqEu_1AoxUOd57ZEe52EsHWTJQVj0aLMSDE_rL1E75FNReQjtc_Zq5kQlskAm7ozO2PFeVMQTHaZifooUzYkh14oJuS8M_QJCfnCQ-U7u7XxWcVXBBRz2i4cGyng5B3CZc7SMPehU2A0ywmG-YOfCqmKFo3kEJgw8PqAMkQ=="
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-18"
   }
 ]
