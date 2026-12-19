@@ -1384,10 +1384,18 @@
         "grade": "A",
         "url": "https://www.sohu.com/a/1088202326_100116740",
         "originalExcerpt": "报道金星村打造桂花里榕树公园成为村民休憩交流空间，并与连安、连塘串点成线推进乡村风貌整治。"
+      },
+      {
+        "title": "清远市清城区人民政府（源潭镇河长制名单通知） · 回龙村（金星村 · 温氏宗祠）",
+        "publisher": "清远市清城区人民政府（源潭镇河长制名单通知）",
+        "date": "2026-12-19",
+        "summary": "清城区人民政府官方文件核实清城区源潭镇下辖金星村民委员会行政建制（大燕河段流经金星村委）。",
+        "url": "https://www.qingcheng.gov.cn/xxgk/fggw/bmwj/content/post_1942167.html",
+        "grade": "A"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-15",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "地名与归属",
@@ -1430,6 +1438,20 @@
         "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
         "source": "站内图片核对",
         "status": "AI 示意"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "清远市清城区人民政府（源潭镇河长制名单通知）",
+        "status": "已核原文",
+        "detail": "清城区人民政府官方文件核实清城区源潭镇下辖金星村民委员会行政建制（大燕河段流经金星村委）。",
+        "url": "https://www.qingcheng.gov.cn/xxgk/fggw/bmwj/content/post_1942167.html"
+      },
+      {
+        "item": "宗祠考证",
+        "source": "蕉谱网宗祠地理库（回龙村温氏宗祠条目）",
+        "status": "二手资料待核",
+        "detail": "公开宗祠地理数据库著录“温氏宗祠”位于广东省清远市清城区源潭镇金星村委会回龙村29号，可作为实地核查门额、祠碑及不可移动文物登记之精确门牌线索。",
+        "url": "https://www.jiaopuwang.com/hall/29fb6d7a-c433-491a-bf71-6fbe650a6e8d"
       }
     ],
     "auditGroup": "待核线索"
@@ -1696,10 +1718,18 @@
         "grade": "A",
         "url": "http://www.qingcheng.gov.cn/zjqc/lsrw/index_2.html",
         "originalExcerpt": "明确记载黄坑村委会马头岗有温姓、案前村周边有王、廖、蔡、温姓。"
+      },
+      {
+        "title": "清远市清城区人民政府（东城和凤城片区排涝工程公告） · 马头岗村 · 案前村（黄坑片区）",
+        "publisher": "清远市清城区人民政府（东城和凤城片区排涝工程公告）",
+        "date": "2026-12-19",
+        "summary": "清城区人民政府官方公告核实东城街道“黄坑”地理片区（含黄坑电排站等市政工程坐标），与旧档黄坑片区建制相符；其下马头岗、案前自然村温姓聚居情况尚待核对《清远县志》自然村姓氏表原件。",
+        "url": "https://www.qingcheng.gov.cn/xxgk/tzgg2/content/post_2058623.html",
+        "grade": "A"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-15",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "地名与归属",
@@ -1749,6 +1779,13 @@
         "source": "《清远县志》第三章目录",
         "url": "https://lscangku.com/book_detail?id=27251",
         "status": "待查原页"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "清远市清城区人民政府（东城和凤城片区排涝工程公告）",
+        "status": "已核原文",
+        "detail": "清城区人民政府官方公告核实东城街道“黄坑”地理片区（含黄坑电排站等市政工程坐标），与旧档黄坑片区建制相符；其下马头岗、案前自然村温姓聚居情况尚待核对《清远县志》自然村姓氏表原件。",
+        "url": "https://www.qingcheng.gov.cn/xxgk/tzgg2/content/post_2058623.html"
       }
     ],
     "auditGroup": "待核线索"

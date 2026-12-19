@@ -344,10 +344,18 @@
         "grade": "A",
         "url": "http://www.fogang.gov.cn/",
         "originalExcerpt": "明确水头镇为佛冈县温姓重要聚居地。"
+      },
+      {
+        "title": "佛冈县人民政府门户网站（水头镇桂元村政务公告） · 水头镇温氏聚居片区",
+        "publisher": "佛冈县人民政府门户网站（水头镇桂元村政务公告）",
+        "date": "2026-12-19",
+        "summary": "佛冈县人民政府官网官方公告核实佛冈县水头镇下辖桂元村委会行政建制（原档线索指向水头镇桂元、仓边片区）；该片区温氏聚居实况及始迁祖世系尚待进一步查阅《佛冈县志》姓氏源流原页。",
+        "url": "https://www.fogang.gov.cn/ywdt/gggs/tzgg/content/post_2198701.html",
+        "grade": "A"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-15",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "地名与归属",
@@ -397,6 +405,13 @@
         "source": "《佛冈县志》姓氏分布及部分姓氏源流",
         "url": "https://lscangku.com/book_detail?id=48237",
         "status": "待查原页"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "佛冈县人民政府门户网站（水头镇桂元村政务公告）",
+        "status": "已核原文",
+        "detail": "佛冈县人民政府官网官方公告核实佛冈县水头镇下辖桂元村委会行政建制（原档线索指向水头镇桂元、仓边片区）；该片区温氏聚居实况及始迁祖世系尚待进一步查阅《佛冈县志》姓氏源流原页。",
+        "url": "https://www.fogang.gov.cn/ywdt/gggs/tzgg/content/post_2198701.html"
       }
     ],
     "auditGroup": "待核线索"

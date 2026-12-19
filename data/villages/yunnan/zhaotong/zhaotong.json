@@ -807,6 +807,14 @@
         "summary": "确认瓜娃村委会隶属云南省昭通市镇雄县泼机镇。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%B3%BC%E6%9C%BA%E9%95%87"
+      },
+      {
+        "title": "云南人大网 · 镇雄县泼机镇瓜娃村温家坡",
+        "publisher": "云南人大网",
+        "date": "2026-12-19",
+        "summary": "直接核实云南人大网刊载《中共云南省委 云南省人民政府关于表彰全省脱贫攻坚先进个人和先进集体的决定》，明确列载“镇雄县泼机镇瓜娃村村民委员会”建制属实；该村片区传统地名“温家坡”及温姓渊源仍待实地踏查。",
+        "url": "https://www.ynrd.gov.cn/html/2021/szyw2025_0501/4034813.html?show=2025new",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -816,11 +824,18 @@
         "status": "二手资料待核",
         "detail": "确认镇雄县泼机镇瓜娃村一带存在传统地名“温家坡”，温姓源流待实地查访。",
         "url": "https://wxmaogong.com/list_2/49.html"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "云南人大网",
+        "status": "已核原文",
+        "detail": "直接核实云南人大网刊载《中共云南省委 云南省人民政府关于表彰全省脱贫攻坚先进个人和先进集体的决定》，明确列载“镇雄县泼机镇瓜娃村村民委员会”建制属实；该村片区传统地名“温家坡”及温姓渊源仍待实地踏查。",
+        "url": "https://www.ynrd.gov.cn/html/2021/szyw2025_0501/4034813.html?show=2025new"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/yn-p3-zt-zx-wjp.jpg",

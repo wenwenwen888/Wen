@@ -1,12 +1,13 @@
 import { NingduGenealogy } from '../components/NingduGenealogy';
 import { FamilyTree } from '../components/FamilyTree';
-import { normalizeText, poemIndex } from '../search.js';
+import { findSharedPoemRuns, normalizeText, poemIndex } from '../search.js';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import * as echarts from 'echarts';
 import {
   ArrowRight,
   BookOpen,
+  Compass,
   GitBranch,
   Lock,
   Maximize2,
@@ -15,6 +16,7 @@ import {
   RotateCcw,
   Search,
   Sparkles,
+  Users,
   X,
   ZoomIn,
   ZoomOut,
@@ -25,8 +27,15 @@ export const LineagePage: React.FC = () => {
   const { lineageData, villages, historyData, theme } = useApp();
   const chartContainerRef = useRef<HTMLDivElement | null>(null);
   const [poemQuery, setPoemQuery] = useState('');
+  const [poemTab, setPoemTab] = useState<'villages' | 'kinship' | 'branches'>('villages');
+  const [poemProvince, setPoemProvince] = useState('全部');
+  const [villagePoemLimit, setVillagePoemLimit] = useState(12);
+  const [kinshipSourceLabel, setKinshipSourceLabel] = useState('');
   const [onlyWithPoem, setOnlyWithPoem] = useState(true);
   const [showAllBranches, setShowAllBranches] = useState(false);
+  const [routeQuery, setRouteQuery] = useState('');
+  const [routeProvince, setRouteProvince] = useState('全部');
+  const [routeLimit, setRouteLimit] = useState(12);
   const [graphScope, setGraphScope] = useState<'national' | 'guangdong' | 'all'>('national');
   const [nodeSearch, setNodeSearch] = useState('');
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
@@ -289,30 +298,154 @@ export const LineagePage: React.FC = () => {
   }, [visibleNodes, visibleEdges, theme, effectiveRoam]);
 
   const query = normalizeText(poemQuery);
+  const villageById = useMemo(() => new Map(villages.map((v) => [v.id, v])), [villages]);
+
   const totalBranchesWithPoem = useMemo(
-    () => lineageData.branches.filter((b) => b.generationPoem.length > 0).length,
+    () => lineageData.branches.filter((b) => (b.generationPoem?.length ?? 0) > 0).length,
     [lineageData.branches]
   );
-  const villagePoems = villages.filter(v =>
-    !v.lineage.branchId && v.lineage.generationPoem?.length &&
-    (!query || poemIndex(v.lineage.generationPoem, query) >= 0)
+
+  // 全库所有带字辈的村落（含已归属支脉和未归属支脉，彻底打通 P6 新挖出的 282+ 村字辈）
+  const allVillagesWithPoem = useMemo(
+    () => villages.filter((v) => Array.isArray(v.lineage?.generationPoem) && v.lineage.generationPoem.length > 0),
+    [villages]
   );
-  const matchedBranches = lineageData.branches.filter(b => {
+
+  const poemProvinceStats = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const v of allVillagesWithPoem) {
+      const p = v.regionPath?.[0] || '其他';
+      counts.set(p, (counts.get(p) || 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, [allVillagesWithPoem]);
+
+  const filteredVillagePoems = useMemo(() => {
+    return allVillagesWithPoem.filter((v) => {
+      if (poemProvince !== '全部' && (v.regionPath?.[0] || '') !== poemProvince) return false;
+      if (!query) return true;
+      return (
+        poemIndex(v.lineage.generationPoem, query) >= 0 ||
+        normalizeText(v.name).includes(query) ||
+        normalizeText(v.regionPath?.join('') || '').includes(query) ||
+        normalizeText(v.ancestralHall?.hallName || '').includes(query) ||
+        normalizeText(v.ancestralHall?.shrineName || '').includes(query) ||
+        normalizeText(v.lineage?.founder || '').includes(query)
+      );
+    });
+  }, [allVillagesWithPoem, poemProvince, query]);
+
+  // 跨省同宗智能比对：基于输入字辈（或选定村落字辈）检索全国连续子串重合（>=2字）或单字精确命中
+  const kinshipMatches = useMemo(() => {
+    if (!query) return [];
+    const results: Array<{
+      village: (typeof villages)[number];
+      exactIndex: number;
+      runs: Array<{ text: string; indexInB: number; length: number }>;
+      bestLen: number;
+      totalMatchedChars: number;
+      hallOrFounderHit: boolean;
+    }> = [];
+
+    for (const v of allVillagesWithPoem) {
+      const poem = v.lineage.generationPoem || [];
+      const exactIndex = poemIndex(poem, query);
+      const runs =
+        exactIndex >= 0
+          ? [{ text: query, indexInB: exactIndex, length: query.length }]
+          : query.length >= 2
+            ? findSharedPoemRuns(Array.from(query), poem, 2)
+            : [];
+      const hallOrFounderHit =
+        query.length >= 2 &&
+        (normalizeText(v.ancestralHall?.shrineName || '').includes(query) ||
+          normalizeText(v.ancestralHall?.hallName || '').includes(query) ||
+          normalizeText(v.lineage?.founder || '').includes(query));
+
+      if (exactIndex >= 0 || runs.length > 0 || hallOrFounderHit) {
+        const bestLen = exactIndex >= 0 ? query.length : runs[0]?.length || 0;
+        const totalMatchedChars = runs.reduce((acc, r) => acc + r.length, 0);
+        results.push({ village: v, exactIndex, runs, bestLen, totalMatchedChars, hallOrFounderHit });
+      }
+    }
+
+    return results.sort((a, b) => {
+      if ((a.exactIndex >= 0) !== (b.exactIndex >= 0)) return a.exactIndex >= 0 ? -1 : 1;
+      if (b.bestLen !== a.bestLen) return b.bestLen - a.bestLen;
+      if (b.totalMatchedChars !== a.totalMatchedChars) return b.totalMatchedChars - a.totalMatchedChars;
+      return (a.village.regionPath?.[0] || '').localeCompare(b.village.regionPath?.[0] || '', 'zh-CN');
+    });
+  }, [allVillagesWithPoem, query]);
+
+  const kinshipProvinceSummary = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const item of kinshipMatches) {
+      const p = item.village.regionPath?.[0] || '其他';
+      counts.set(p, (counts.get(p) || 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, [kinshipMatches]);
+
+  const startKinshipCompare = useCallback((poemChars: string[], sourceLabel: string) => {
+    setPoemQuery(poemChars.join(''));
+    setKinshipSourceLabel(sourceLabel);
+    setPoemTab('kinship');
+    document.getElementById('lineage-poem')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, []);
+
+  const matchedBranches = lineageData.branches.filter((b) => {
+    const bPoem = b.generationPoem || [];
     if (query) {
       return (
-        poemIndex(b.generationPoem, query) >= 0 ||
-        villages.some(v => v.lineage.branchId === b.id && poemIndex(v.lineage.generationPoem, query) >= 0)
+        poemIndex(bPoem, query) >= 0 ||
+        normalizeText(b.name).includes(query) ||
+        normalizeText(b.hallName || '').includes(query) ||
+        normalizeText(b.baseAncestor || '').includes(query) ||
+        villages.some((v) => v.lineage.branchId === b.id && poemIndex(v.lineage.generationPoem, query) >= 0)
       );
     }
-    return onlyWithPoem ? b.generationPoem.length > 0 : true;
+    return onlyWithPoem ? bPoem.length > 0 : true;
   });
-  const displayedBranches = query || showAllBranches ? matchedBranches : matchedBranches.slice(0, 18);
+  const displayedBranches = query || showAllBranches ? matchedBranches : matchedBranches.slice(0, 12);
 
   const routeNodes = useMemo(
     () => new Map(lineageData.graphNodes.map((n) => [n.id, n])),
     [lineageData.graphNodes]
   );
-  const routes = lineageData.graphEdges.filter(edge => edge.reference);
+  const routes = useMemo(() => {
+    return lineageData.graphEdges
+      .filter((edge) => edge.reference && routeNodes.has(edge.source) && routeNodes.has(edge.target))
+      .map((edge) => {
+        const from = routeNodes.get(edge.source)!;
+        const to = routeNodes.get(edge.target)!;
+        const targetVillage = to.villageId ? villageById.get(to.villageId) : undefined;
+        const province = targetVillage?.regionPath?.[0] || '跨省干线';
+        return { edge, from, to, province };
+      });
+  }, [lineageData.graphEdges, routeNodes, villageById]);
+
+  const routeProvinceStats = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const r of routes) counts.set(r.province, (counts.get(r.province) || 0) + 1);
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, [routes]);
+
+  const filteredRoutes = useMemo(() => {
+    const rq = normalizeText(routeQuery);
+    return routes.filter(({ edge, from, to, province }) => {
+      if (routeProvince !== '全部' && province !== routeProvince) return false;
+      if (!rq) return true;
+      return (
+        normalizeText(from.name).includes(rq) ||
+        normalizeText(to.name).includes(rq) ||
+        normalizeText(edge.label || '').includes(rq) ||
+        normalizeText(edge.detail || '').includes(rq) ||
+        normalizeText(edge.reference || '').includes(rq) ||
+        normalizeText(edge.era || '').includes(rq) ||
+        normalizeText(province).includes(rq)
+      );
+    });
+  }, [routes, routeProvince, routeQuery]);
   const selectedNode = lineageData.graphNodes.find((n) => n.id === selectedNodeId);
   const selectedUpstream = useMemo(
     () =>
@@ -643,71 +776,159 @@ export const LineagePage: React.FC = () => {
         </section>
 
         <section id="routes" className="anchor-section exhibit-card mt-5 rounded-2xl p-4 sm:p-6">
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 className="font-serif text-xl font-bold text-ink">迁徙记录与出处（{routes.length} 条）</h2>
-            <span className="text-xs text-ink-muted">实线为公开村情明载，虚线为二手/口述/待核</span>
-          </div>
-          <p className="mt-1.5 text-xs leading-relaxed text-ink-muted sm:text-sm">
-            箭头仅表示地缘迁徙方向，不推定亲属关系；点击条目可展开详情与原始出处。
-          </p>
-          <div className="mt-4 space-y-2.5">
-            {routes.map(edge => {
-              const from = routeNodes.get(edge.source)!;
-              const to = routeNodes.get(edge.target)!;
-              const place = (n: typeof from) =>
-                n.villageId ? (
-                  <Link className="font-medium text-accent underline" to={'/villages/' + n.villageId}>
-                    {n.name}
-                  </Link>
-                ) : (
-                  <span className="font-medium text-ink">{n.name}</span>
-                );
-              return (
-                <details
-                  key={edge.source + '/' + edge.target}
-                  className="group rounded-xl border border-borderc bg-canvas/60 px-3.5 py-2.5 text-sm transition open:border-accent/50 open:bg-surface"
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink sm:text-xl">
+                <Compass className="h-5 w-5 text-accent" />
+                <span>跨省迁徙记录与原始出处（{routes.length} 条）</span>
+              </h2>
+              <p className="mt-1 text-xs leading-relaxed text-ink-muted">
+                箭头仅表示地缘迁徙方向，不推定亲属关系；可按省份或关键词筛选，点击条目展开原始文献与出处链接。
+              </p>
+            </div>
+            <div className="relative w-full sm:w-72">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
+              <input
+                type="text"
+                value={routeQuery}
+                onChange={(e) => {
+                  setRouteQuery(e.target.value);
+                  setRouteLimit(12);
+                }}
+                placeholder="搜迁出地/村名/朝代，如：洪洞、石壁、明初"
+                className="w-full rounded-lg border border-borderc bg-canvas py-1.5 pl-9 pr-8 text-xs text-ink focus:border-accent focus:outline-none sm:text-sm"
+              />
+              {routeQuery && (
+                <button
+                  type="button"
+                  onClick={() => setRouteQuery('')}
+                  aria-label="清空迁徙记录搜索"
+                  className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
                 >
-                  <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 leading-relaxed">
-                    <span className="font-medium text-ink">
-                      {from.name} <span className="mx-1 text-accent">→</span> {to.name}
-                    </span>
-                    <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px]">
-                      {edge.era && (
-                        <span className="rounded-full bg-accent-soft px-2 py-0.5 font-medium text-accent">
-                          {edge.era}
-                        </span>
-                      )}
-                      {edge.status && (
-                        <span className="rounded-full border border-borderc bg-surface px-2 py-0.5 text-ink-muted">
-                          {edge.status}
-                        </span>
-                      )}
-                    </span>
-                  </summary>
-                  <div className="mt-2.5 border-t border-borderc pt-2.5 text-xs leading-relaxed">
-                    <p className="text-ink-muted">{edge.detail || edge.label}</p>
-                    <p className="mt-1.5">
-                      关联节点：{place(from)} → {place(to)}
-                    </p>
-                    <div className="mt-1.5">
-                      出处：
-                      {edge.url ? (
-                        <a className="text-accent underline" href={edge.url} target="_blank" rel="noreferrer">
-                          {edge.reference} ↗
-                        </a>
-                      ) : (
-                        <span className="text-ink-muted">{edge.reference}</span>
-                      )}
-                    </div>
-                  </div>
-                </details>
-              );
-            })}
+                  <X className="h-3.5 w-3.5 shrink-0" />
+                </button>
+              )}
+            </div>
           </div>
+
+          <div className="no-scrollbar mt-3 flex items-center gap-1.5 overflow-x-auto pb-1 text-xs">
+            <button
+              type="button"
+              onClick={() => {
+                setRouteProvince('全部');
+                setRouteLimit(12);
+              }}
+              className={`shrink-0 rounded-full border px-2.5 py-1 font-medium transition ${
+                routeProvince === '全部'
+                  ? 'border-accent bg-accent text-white'
+                  : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+              }`}
+            >
+              全部（{routes.length}）
+            </button>
+            {routeProvinceStats.map(([prov, count]) => (
+              <button
+                key={prov}
+                type="button"
+                onClick={() => {
+                  setRouteProvince(prov);
+                  setRouteLimit(12);
+                }}
+                className={`shrink-0 rounded-full border px-2.5 py-1 transition ${
+                  routeProvince === prov
+                    ? 'border-accent bg-accent text-white'
+                    : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                }`}
+              >
+                {prov.replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '')}（{count}）
+              </button>
+            ))}
+          </div>
+
+          <div className="mt-3.5 space-y-2.5">
+            {filteredRoutes.length === 0 ? (
+              <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-xs text-ink-muted">
+                当前筛选下暂无匹配的迁徙记录，请切换省份或清空关键词。
+              </div>
+            ) : (
+              filteredRoutes.slice(0, routeLimit).map(({ edge, from, to, province }) => {
+                const place = (n: typeof from) =>
+                  n.villageId ? (
+                    <Link className="font-medium text-accent underline" to={'/villages/' + n.villageId}>
+                      {n.name}
+                    </Link>
+                  ) : (
+                    <span className="font-medium text-ink">{n.name}</span>
+                  );
+                return (
+                  <details
+                    key={edge.source + '/' + edge.target}
+                    className="group rounded-xl border border-borderc bg-canvas/60 px-3.5 py-2.5 text-sm transition open:border-accent/50 open:bg-surface"
+                  >
+                    <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 leading-relaxed">
+                      <span className="font-medium text-ink">
+                        <span className="mr-1.5 rounded bg-surface-muted px-1.5 py-0.5 text-[10px] font-normal text-ink-muted">
+                          {province.replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '')}
+                        </span>
+                        {from.name} <span className="mx-1 text-accent">→</span> {to.name}
+                      </span>
+                      <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px]">
+                        {edge.era && (
+                          <span className="rounded-full bg-accent-soft px-2 py-0.5 font-medium text-accent">
+                            {edge.era}
+                          </span>
+                        )}
+                        {edge.status && (
+                          <span className="rounded-full border border-borderc bg-surface px-2 py-0.5 text-ink-muted">
+                            {edge.status}
+                          </span>
+                        )}
+                      </span>
+                    </summary>
+                    <div className="mt-2.5 border-t border-borderc pt-2.5 text-xs leading-relaxed">
+                      <p className="text-ink-muted">{edge.detail || edge.label}</p>
+                      <p className="mt-1.5">
+                        关联节点：{place(from)} → {place(to)}
+                      </p>
+                      <div className="mt-1.5">
+                        出处：
+                        {edge.url ? (
+                          <a className="text-accent underline" href={edge.url} target="_blank" rel="noreferrer">
+                            {edge.reference} ↗
+                          </a>
+                        ) : (
+                          <span className="text-ink-muted">{edge.reference}</span>
+                        )}
+                      </div>
+                    </div>
+                  </details>
+                );
+              })
+            )}
+          </div>
+
+          {filteredRoutes.length > routeLimit && (
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+              <button
+                type="button"
+                onClick={() => setRouteLimit((n) => n + 24)}
+                className="rounded-full border border-accent bg-surface px-4 py-1.5 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
+              >
+                再展开 24 条（剩余 {filteredRoutes.length - routeLimit} 条）
+              </button>
+              <button
+                type="button"
+                onClick={() => setRouteLimit(filteredRoutes.length)}
+                className="rounded-full border border-borderc bg-canvas px-4 py-1.5 text-xs text-ink-muted transition hover:border-accent hover:text-accent"
+              >
+                展开全部 {filteredRoutes.length} 条
+              </button>
+            </div>
+          )}
         </section>
         <FamilyTree />
         <NingduGenealogy />
-        {/* 2. 字辈反查工具 */}
+        {/* 2. 全国字辈反查与跨省同宗智能比对中心 */}
         <section
           id="lineage-poem"
           className="anchor-section exhibit-card mt-6 rounded-2xl p-4 sm:mt-8 sm:p-6 lg:p-7"
@@ -716,10 +937,11 @@ export const LineagePage: React.FC = () => {
             <div>
               <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink sm:text-xl">
                 <Sparkles className="h-5 w-5 text-accent" />
-                <span>全国跨省辈分排序（字辈）对照与反查库</span>
+                <span>全国跨省字辈反查与同宗智能比对库</span>
               </h2>
               <p className="mt-1 text-xs text-ink-muted">
-                全库已整理 {lineageData.branches.length} 条支脉（含 {totalBranchesWithPoem} 套公开支脉字辈及 {villagePoems.length} 处独立村档派行）。输入连续字辈按原顺序查找，单字命中仅供参考。
+                全库已收录 <strong className="text-ink">{allVillagesWithPoem.length}</strong> 处村落字辈、
+                <strong className="text-ink">{totalBranchesWithPoem}</strong> 套支脉派行（覆盖 {poemProvinceStats.length} 个省级行政区）。支持繁简体检索、连续字辈跨省同宗比对与堂号始祖反查。
               </p>
             </div>
 
@@ -728,14 +950,21 @@ export const LineagePage: React.FC = () => {
               <input
                 type="text"
                 value={poemQuery}
-                onChange={(e) => setPoemQuery(e.target.value)}
-                placeholder="输入辈分字，如：必福景 / 世运登熙 / 永定登科"
+                onChange={(e) => {
+                  setPoemQuery(e.target.value);
+                  setKinshipSourceLabel('');
+                  setVillagePoemLimit(12);
+                }}
+                placeholder="输入自家字辈/堂号/始祖，如：必福景、三公堂"
                 className="w-full rounded-lg border border-borderc bg-canvas py-2 pl-9 pr-9 text-sm text-ink focus:border-accent focus:outline-none"
               />
               {poemQuery && (
                 <button
                   type="button"
-                  onClick={() => setPoemQuery('')}
+                  onClick={() => {
+                    setPoemQuery('');
+                    setKinshipSourceLabel('');
+                  }}
                   aria-label="清空字辈搜索"
                   className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
                 >
@@ -745,14 +974,62 @@ export const LineagePage: React.FC = () => {
             </div>
           </div>
 
+          {/* 3 模式切换栏 */}
+          <div className="mt-4 flex flex-wrap items-center gap-2 border-b border-borderc pb-3 text-xs">
+            <button
+              type="button"
+              onClick={() => setPoemTab('villages')}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-medium transition ${
+                poemTab === 'villages'
+                  ? 'border-accent bg-accent text-white shadow-sm'
+                  : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+              }`}
+            >
+              <BookOpen className="h-3.5 w-3.5 shrink-0" />
+              <span>村档字辈库（{filteredVillagePoems.length}）</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setPoemTab('kinship')}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-medium transition ${
+                poemTab === 'kinship'
+                  ? 'border-accent bg-accent text-white shadow-sm'
+                  : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+              }`}
+            >
+              <Users className="h-3.5 w-3.5 shrink-0" />
+              <span>
+                跨省同宗智能比对{query ? `（命中 ${kinshipMatches.length} 村）` : ''}
+              </span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setPoemTab('branches')}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-medium transition ${
+                poemTab === 'branches'
+                  ? 'border-accent bg-accent text-white shadow-sm'
+                  : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+              }`}
+            >
+              <GitBranch className="h-3.5 w-3.5 shrink-0" />
+              <span>支脉字辈库（{matchedBranches.length}）</span>
+            </button>
+          </div>
+
+          {/* 快捷派语速查 */}
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs">
             <div className="flex flex-wrap items-center gap-1.5">
-              <span className="text-ink-muted">跨省常用派语速查：</span>
-              {['必福景', '世运登熙', '永定登科', '崇仁承祖训', '文明开景运', '玉秀文凤冠'].map((sample) => (
+              <span className="text-ink-muted">常用字辈速查：</span>
+              {['必福景', '世运登熙', '永定登科', '国泰民安', '文章华国', '光宗耀祖', '克昌厥后', '仁义礼智'].map((sample) => (
                 <button
                   key={sample}
                   type="button"
-                  onClick={() => setPoemQuery(poemQuery === sample ? '' : sample)}
+                  onClick={() => {
+                    const next = poemQuery === sample ? '' : sample;
+                    setPoemQuery(next);
+                    setKinshipSourceLabel('');
+                    if (next) setPoemTab('kinship');
+                  }}
                   className={`rounded-full border px-2.5 py-0.5 transition ${
                     poemQuery === sample
                       ? 'border-accent bg-accent text-white'
@@ -765,14 +1042,18 @@ export const LineagePage: React.FC = () => {
               {poemQuery && (
                 <button
                   type="button"
-                  onClick={() => setPoemQuery('')}
+                  onClick={() => {
+                    setPoemQuery('');
+                    setKinshipSourceLabel('');
+                  }}
                   className="rounded-full px-2 py-0.5 text-accent underline"
                 >
                   清空
                 </button>
               )}
             </div>
-            {!query && (
+
+            {poemTab === 'branches' && !query && (
               <div className="inline-flex items-center gap-1.5">
                 <button
                   type="button"
@@ -806,126 +1087,382 @@ export const LineagePage: React.FC = () => {
             )}
           </div>
 
-          <div className="mt-5 space-y-4 sm:mt-6 sm:space-y-5">
-            {villagePoems.map(v => {
-              const chars = v.lineage.generationPoem!;
-              const start = poemIndex(chars, query);
-              return (
-                <article key={v.id} className="rounded-xl border border-borderc bg-canvas p-4">
-                  <Link className="font-medium text-accent hover:underline" to={`/villages/${v.id}#sec-poem`}>{v.name} · 村档派行</Link>
-                  <p className="my-2 font-serif text-lg tracking-widest">
-                    {chars.map((ch, i) => start >= 0 && i >= start && i < start + query.length
-                      ? <mark key={i} className="bg-amber-200 text-stone-900">{ch}</mark> : ch)}
-                  </p>
-                  <small className="text-ink-muted">{v.lineage.generationPoemNote}</small>
-                </article>
-              );
-            })}
-            {matchedBranches.length === 0 && villagePoems.length === 0 ? (
-              <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
-                暂未在温氏字辈库中匹配到「{poemQuery}」。可缩短字数后重试。
-              </div>
-            ) : (
-              displayedBranches.map((branch) => {
-                const start = poemIndex(branch.generationPoem, query);
-              const relatedVillages = villages.filter(v => v.lineage.branchId === branch.id &&
-                (!query || poemIndex(v.lineage.generationPoem, query) >= 0));
-                return (
-                  <div
-                    key={branch.id}
-                    className="rounded-xl border border-borderc bg-canvas/70 p-4 sm:p-5"
+          {/* 模式 1：村档字辈库（282+ 村全覆盖 + 省份筛选 + 一键跨省找同宗） */}
+          {poemTab === 'villages' && (
+            <div className="mt-4">
+              <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-2 text-xs">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPoemProvince('全部');
+                    setVillagePoemLimit(12);
+                  }}
+                  className={`shrink-0 rounded-full border px-2.5 py-1 font-medium transition ${
+                    poemProvince === '全部'
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  全国（{allVillagesWithPoem.length}）
+                </button>
+                {poemProvinceStats.map(([prov, count]) => (
+                  <button
+                    key={prov}
+                    type="button"
+                    onClick={() => {
+                      setPoemProvince(prov);
+                      setVillagePoemLimit(12);
+                    }}
+                    className={`shrink-0 rounded-full border px-2.5 py-1 transition ${
+                      poemProvince === prov
+                        ? 'border-accent bg-accent text-white'
+                        : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                    }`}
                   >
+                    {prov.replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '')}（{count}）
+                  </button>
+                ))}
+              </div>
+
+              {filteredVillagePoems.length === 0 ? (
+                <div className="mt-4 rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
+                  暂未在村档字辈库中匹配到「{poemQuery}」。可切换到「跨省同宗智能比对」按连续子串模糊比对，或缩短字数重试。
+                </div>
+              ) : (
+                <div className="mt-4 grid gap-3.5 md:grid-cols-2">
+                  {filteredVillagePoems.slice(0, villagePoemLimit).map((v) => {
+                    const chars = v.lineage.generationPoem!;
+                    const start = poemIndex(chars, query);
+                    const provShort = (v.regionPath?.[0] || '').replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '');
+                    return (
+                      <article
+                        key={v.id}
+                        className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/70 p-4 transition hover:border-accent/50"
+                      >
+                        <div>
+                          <div className="flex flex-wrap items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              <Link
+                                className="font-serif text-base font-bold text-ink transition hover:text-accent hover:underline"
+                                to={`/villages/${v.id}#sec-poem`}
+                              >
+                                {v.name}
+                              </Link>
+                              <p className="mt-0.5 text-[11px] text-ink-muted">
+                                {provShort} · {v.city} · {v.district} · {v.town}
+                              </p>
+                            </div>
+                            <span className="shrink-0 rounded bg-surface px-2 py-0.5 text-[11px] font-medium text-accent">
+                              {v.ancestralHall?.shrineName || v.ancestralHall?.hallName || '太原堂'}
+                            </span>
+                          </div>
+
+                          {(v.lineage?.founder || v.lineage?.generationNumber) && (
+                            <p className="mt-1.5 text-[11px] text-ink-muted">
+                              {v.lineage?.founder ? `始祖/先祖：${v.lineage.founder}` : ''}
+                              {v.lineage?.founder && v.lineage?.generationNumber ? ' · ' : ''}
+                              {v.lineage?.generationNumber ? `世次：${v.lineage.generationNumber}` : ''}
+                            </p>
+                          )}
+
+                          <div className="mt-3 flex flex-wrap gap-1">
+                            {chars.map((ch, i) => {
+                              const hit = start >= 0 && i >= start && i < start + query.length;
+                              return (
+                                <span
+                                  key={`${v.id}-${i}`}
+                                  className={`inline-flex h-7 w-7 items-center justify-center rounded-md border font-serif text-xs font-bold ${
+                                    hit
+                                      ? 'scale-105 border-accent bg-accent text-white shadow-sm'
+                                      : 'border-borderc bg-surface text-ink'
+                                  }`}
+                                >
+                                  {ch}
+                                </span>
+                              );
+                            })}
+                          </div>
+
+                          {v.lineage.generationPoemNote && (
+                            <p className="mt-2 line-clamp-2 text-[11px] leading-relaxed text-ink-muted">
+                              {v.lineage.generationPoemNote}
+                            </p>
+                          )}
+                        </div>
+
+                        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-borderc pt-2.5 text-xs">
+                          <button
+                            type="button"
+                            onClick={() => startKinshipCompare(chars, `${provShort} ${v.name}`)}
+                            className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                          >
+                            <Users className="h-3 w-3 shrink-0" />
+                            <span>以此字辈找全国同宗</span>
+                          </button>
+                          <Link
+                            to={`/villages/${v.id}#sec-poem`}
+                            className="inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
+                          >
+                            <span>查看村档考证</span>
+                            <ArrowRight className="h-3 w-3 shrink-0" />
+                          </Link>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              )}
+
+              {filteredVillagePoems.length > villagePoemLimit && (
+                <div className="mt-5 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setVillagePoemLimit((n) => n + 24)}
+                    className="rounded-full border border-accent bg-surface px-5 py-2 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
+                  >
+                    加载更多村档字辈（剩余 {filteredVillagePoems.length - villagePoemLimit} 村）
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* 模式 2：跨省同宗智能比对 */}
+          {poemTab === 'kinship' && (
+            <div className="mt-4">
+              {!query ? (
+                <div className="rounded-xl border border-dashed border-borderc bg-canvas/80 p-6 text-center">
+                  <Users className="mx-auto h-7 w-7 text-accent/70" />
+                  <p className="mt-2 font-serif text-sm font-bold text-ink">输入您家族的 2 个及以上连续辈分字，自动比对全国 34 省温氏村落</p>
+                  <p className="mt-1 text-xs text-ink-muted">
+                    也支持输入堂号/开基祖（如「三公堂」「六龙堂」「温九郎」），或点击上方常用字辈、任意村落的「以此字辈找全国同宗」。
+                  </p>
+                </div>
+              ) : kinshipMatches.length === 0 ? (
+                <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
+                  暂未在全库 {allVillagesWithPoem.length} 处村档字辈中发现与「{poemQuery}」连续重合的记录。建议尝试拆分输入核心 2-4 字。
+                </div>
+              ) : (
+                <div className="space-y-4">
+                  {/* 跨省分布摘要 */}
+                  <div className="rounded-xl border border-accent/30 bg-accent-soft/50 p-3.5 text-xs">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex items-center gap-2">
-                        <span
-                          className="h-3 w-3 shrink-0 rounded-full"
-                          style={{ backgroundColor: branch.color }}
-                        />
-                        <h3 className="font-serif text-base font-bold text-ink sm:text-lg">
-                          {branch.name}{query && (start >= 0 ? ' · 派行第' + (start + 1) + '字起' : ' · 仅村档匹配')}
-                        </h3>
-                      </div>
-                      <span className="rounded bg-surface px-2.5 py-0.5 text-xs font-medium text-accent">
-                        堂号：{branch.hallName}
+                      <span className="font-medium text-ink">
+                        {kinshipSourceLabel ? `以「${kinshipSourceLabel}」字辈跨省比对：` : `检索「${poemQuery}」：`}
+                        共命中 <strong className="text-accent">{kinshipProvinceSummary.length} 个省区</strong>、
+                        <strong className="text-accent">{kinshipMatches.length} 座村落</strong>
+                      </span>
+                      <span className="text-[11px] text-ink-muted">
+                        注：字辈或堂号重合仅作寻根核谱线索，不等同于已证实同宗世系
                       </span>
                     </div>
+                    <div className="mt-2 flex flex-wrap gap-1.5">
+                      {kinshipProvinceSummary.map(([prov, count]) => (
+                        <span
+                          key={prov}
+                          className="rounded-full border border-accent/30 bg-surface px-2.5 py-0.5 text-[11px] font-medium text-ink"
+                        >
+                          {prov.replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '')}（{count}）
+                        </span>
+                      ))}
+                    </div>
+                  </div>
 
-                    <p className="mt-2 text-xs font-medium text-accent-secondary">
-                      迁徙路径：{branch.originRoute}
-                    </p>
-                    <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">{branch.summary}</p>
-                    <p className="mt-1 text-xs text-ink">
-                      <span className="text-ink-muted">起算基准祖：</span>
-                      {branch.baseAncestor}
-                    </p>
+                  {/* 比对结果列表 */}
+                  <div className="grid gap-3.5 md:grid-cols-2">
+                    {kinshipMatches.slice(0, 36).map(({ village: v, exactIndex, runs, hallOrFounderHit }) => {
+                      const chars = v.lineage.generationPoem || [];
+                      const highlightIndices = new Set<number>();
+                      for (const r of runs) {
+                        for (let k = r.indexInB; k < r.indexInB + r.length; k++) highlightIndices.add(k);
+                      }
+                      const provShort = (v.regionPath?.[0] || '').replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '');
+                      return (
+                        <article key={v.id} className="rounded-xl border border-borderc bg-canvas/70 p-4">
+                          <div className="flex flex-wrap items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              <Link
+                                to={`/villages/${v.id}#sec-poem`}
+                                className="font-serif text-base font-bold text-ink transition hover:text-accent hover:underline"
+                              >
+                                {v.name}
+                              </Link>
+                              <p className="mt-0.5 text-[11px] text-ink-muted">
+                                {provShort} · {v.city} · {v.district} · {v.town}
+                              </p>
+                            </div>
+                            <span className="shrink-0 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                              {exactIndex >= 0
+                                ? `整段命中 · 第${exactIndex + 1}字起`
+                                : runs.length > 0
+                                  ? `连续重合 ${runs[0].length} 字：${runs.slice(0, 2).map((r) => r.text).join('、')}`
+                                  : hallOrFounderHit
+                                    ? '堂号/始祖命中'
+                                    : '相关线索'}
+                            </span>
+                          </div>
 
-                    {branch.generationPoem.length > 0 ? (
-                      <div className="mt-4">
-                        <div className="flex flex-wrap gap-1.5">
-                          {branch.generationPoem.map((ch, idx) => {
-                            const hit = start >= 0 && idx >= start && idx < start + query.length;
-                            return (
+                          <div className="mt-2.5 flex flex-wrap gap-1">
+                            {chars.map((ch, idx) => (
                               <span
-                                key={`${branch.id}-${ch}-${idx}`}
-                                className={`inline-flex h-8 w-8 items-center justify-center rounded-lg border font-serif text-xs font-bold transition sm:h-9 sm:w-9 sm:text-sm ${
-                                  hit
-                                    ? 'scale-105 border-accent bg-accent text-white shadow'
+                                key={`${v.id}-k-${idx}`}
+                                className={`inline-flex h-7 w-7 items-center justify-center rounded-md border font-serif text-xs font-bold ${
+                                  highlightIndices.has(idx)
+                                    ? 'scale-105 border-accent bg-accent text-white shadow-sm'
                                     : 'border-borderc bg-surface text-ink'
                                 }`}
                               >
                                 {ch}
                               </span>
-                            );
-                          })}
-                        </div>
-                        <p className="mt-2 text-[11px] text-ink-muted">{branch.poemSourceNote}</p>
-                      </div>
-                    ) : (
-                      <p className="mt-3 text-xs italic text-ink-muted">{branch.poemSourceNote}</p>
-                    )}
+                            ))}
+                          </div>
 
-                    {relatedVillages.length > 0 && (
-                      <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-borderc pt-3 text-xs">
-                        <span className="text-ink-muted">
-                          关联村落（{relatedVillages.length}）：
-                        </span>
-                        {relatedVillages.slice(0, 10).map((v) => (
-                          <Link
-                            key={v.id}
-                            to={`/villages/${v.id}`}
-                            className="rounded-full border border-borderc bg-surface px-2.5 py-0.5 font-medium text-ink transition hover:border-accent hover:text-accent"
-                          >
-                            {v.name}
-                          </Link>
-                        ))}
-                        {relatedVillages.length > 10 && (
-                          <Link
-                            to={`/villages?branch=${encodeURIComponent(branch.id)}`}
-                            className="inline-flex items-center gap-0.5 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent transition hover:bg-accent hover:text-white"
-                          >
-                            <span>查看全部 {relatedVillages.length} 处 →</span>
-                          </Link>
-                        )}
-                      </div>
-                    )}
+                          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-ink-muted">
+                            <span>
+                              堂号：{v.ancestralHall?.shrineName || v.ancestralHall?.hallName || '太原堂'}
+                              {v.lineage?.founder ? ` · 始祖：${v.lineage.founder}` : ''}
+                            </span>
+                            <Link
+                              to={`/villages/${v.id}#sec-poem`}
+                              className="inline-flex items-center gap-0.5 font-medium text-accent hover:underline"
+                            >
+                              <span>查详情</span>
+                              <ArrowRight className="h-3 w-3 shrink-0" />
+                            </Link>
+                          </div>
+                        </article>
+                      );
+                    })}
                   </div>
-                );
-              })
-            )}
-            {!query && matchedBranches.length > 18 && (
-              <div className="pt-2 text-center">
-                <button
-                  type="button"
-                  onClick={() => setShowAllBranches((v) => !v)}
-                  className="rounded-full border border-accent bg-surface px-5 py-2 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
-                >
-                  {showAllBranches
-                    ? '收起至前 18 条支脉'
-                    : `展开查看其余 ${matchedBranches.length - 18} 条支脉（共 ${matchedBranches.length} 条）`}
-                </button>
-              </div>
-            )}
-          </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* 模式 3：支脉字辈库 */}
+          {poemTab === 'branches' && (
+            <div className="mt-5 space-y-4 sm:mt-6 sm:space-y-5">
+              {matchedBranches.length === 0 ? (
+                <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
+                  暂未在支脉字辈库中匹配到「{poemQuery}」。可切换到「村档字辈库」或「跨省同宗智能比对」。
+                </div>
+              ) : (
+                displayedBranches.map((branch) => {
+                  const bPoem = branch.generationPoem || [];
+                  const start = poemIndex(bPoem, query);
+                  const relatedVillages = villages.filter(
+                    (v) =>
+                      v.lineage.branchId === branch.id &&
+                      (!query || poemIndex(v.lineage.generationPoem, query) >= 0)
+                  );
+                  return (
+                    <div
+                      key={branch.id}
+                      className="rounded-xl border border-borderc bg-canvas/70 p-4 sm:p-5"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <span
+                            className="h-3 w-3 shrink-0 rounded-full"
+                            style={{ backgroundColor: branch.color }}
+                          />
+                          <h3 className="font-serif text-base font-bold text-ink sm:text-lg">
+                            {branch.name}
+                            {query && (start >= 0 ? ' · 派行第' + (start + 1) + '字起' : ' · 关联匹配')}
+                          </h3>
+                        </div>
+                        <span className="rounded bg-surface px-2.5 py-0.5 text-xs font-medium text-accent">
+                          堂号：{branch.hallName}
+                        </span>
+                      </div>
+
+                      <p className="mt-2 text-xs font-medium text-accent-secondary">
+                        迁徙路径：{branch.originRoute}
+                      </p>
+                      <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">{branch.summary}</p>
+                      <p className="mt-1 text-xs text-ink">
+                        <span className="text-ink-muted">起算基准祖：</span>
+                        {branch.baseAncestor}
+                      </p>
+
+                      {bPoem.length > 0 ? (
+                        <div className="mt-4">
+                          <div className="flex flex-wrap gap-1.5">
+                            {bPoem.map((ch, idx) => {
+                              const hit = start >= 0 && idx >= start && idx < start + query.length;
+                              return (
+                                <span
+                                  key={`${branch.id}-${ch}-${idx}`}
+                                  className={`inline-flex h-8 w-8 items-center justify-center rounded-lg border font-serif text-xs font-bold transition sm:h-9 sm:w-9 sm:text-sm ${
+                                    hit
+                                      ? 'scale-105 border-accent bg-accent text-white shadow'
+                                      : 'border-borderc bg-surface text-ink'
+                                  }`}
+                                >
+                                  {ch}
+                                </span>
+                              );
+                            })}
+                          </div>
+                          <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+                            <p className="text-[11px] text-ink-muted">{branch.poemSourceNote}</p>
+                            <button
+                              type="button"
+                              onClick={() => startKinshipCompare(bPoem, branch.name)}
+                              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                            >
+                              <Users className="h-3 w-3 shrink-0" />
+                              <span>跨省比对同宗村落</span>
+                            </button>
+                          </div>
+                        </div>
+                      ) : (
+                        <p className="mt-3 text-xs italic text-ink-muted">{branch.poemSourceNote}</p>
+                      )}
+
+                      {relatedVillages.length > 0 && (
+                        <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-borderc pt-3 text-xs">
+                          <span className="text-ink-muted">
+                            关联村落（{relatedVillages.length}）：
+                          </span>
+                          {relatedVillages.slice(0, 10).map((v) => (
+                            <Link
+                              key={v.id}
+                              to={`/villages/${v.id}`}
+                              className="rounded-full border border-borderc bg-surface px-2.5 py-0.5 font-medium text-ink transition hover:border-accent hover:text-accent"
+                            >
+                              {v.name}
+                            </Link>
+                          ))}
+                          {relatedVillages.length > 10 && (
+                            <Link
+                              to={`/villages?branch=${encodeURIComponent(branch.id)}`}
+                              className="inline-flex items-center gap-0.5 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent transition hover:bg-accent hover:text-white"
+                            >
+                              <span>查看全部 {relatedVillages.length} 处 →</span>
+                            </Link>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })
+              )}
+              {!query && matchedBranches.length > 12 && (
+                <div className="pt-2 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setShowAllBranches((v) => !v)}
+                    className="rounded-full border border-accent bg-surface px-5 py-2 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
+                  >
+                    {showAllBranches
+                      ? '收起至前 12 条支脉'
+                      : `展开查看其余 ${matchedBranches.length - 12} 条支脉（共 ${matchedBranches.length} 条）`}
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
         </section>
 
         {/* 3. 宗族文化白话小词典展区 */}

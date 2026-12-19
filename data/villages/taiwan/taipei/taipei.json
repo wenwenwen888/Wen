@@ -65,6 +65,11 @@
         "period": "1940年代以后",
         "title": "温送珍于台北南昌路创立大源商号",
         "detail": "深耕大台北商界并长期资助台北与南庄客家文化公益。"
+      },
+      {
+        "period": "1975年",
+        "title": "《温姓大族谱》在台编印并获国家图书馆数位典藏",
+        "detail": "1975年《温姓大族谱》（共709页）出版，汇编台湾温氏源流、宗亲人事索引及各支世系表，现藏台湾国家图书馆华文电子书库及澎湖县文化局数位资料库。"
       }
     ],
     "newsAndSources": [
@@ -89,6 +94,30 @@
         "summary": "详述苗栗南庄温送珍赴台北南昌路创业及推动大台北客家与公益事业历程。",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%BA%AB%E9%80%81%E7%8F%8D",
         "grade": "B"
+      },
+      {
+        "title": "台湾客家委员会全球资讯网 · 台北市《温氏世系图》与北台客属温氏宗亲文献据点（臺北溫氏宗親文獻）",
+        "publisher": "台湾客家委员会全球资讯网",
+        "date": "2026-12-19",
+        "summary": "核实台湾客委会官方新闻稿《温送珍推广客家文化 杨长镇代总统颁发褒扬令》原文：温送珍（1925—2021）生于苗栗南庄，15岁北上台北市并在南昌路经营日用百货行，长期凝聚台北客属社群，参与1988年台北义民祭与还我母语运动、1992年发起宝岛客家电台，2009年获客委会客家贡献奖终",
+        "url": "https://www.hakka.gov.tw/chhakka/app/data/view?module=hotnews&id=25&serno=43384",
+        "grade": "B"
+      },
+      {
+        "title": "澎湖县政府文化局·澎湖记忆数位资料库（《温姓大族谱》） · 台北市《温氏世系图》与北台客属温氏宗亲文献据点（臺北溫氏宗親文獻）",
+        "publisher": "澎湖县政府文化局·澎湖记忆数位资料库（《温姓大族谱》）",
+        "date": "2026-12-19",
+        "summary": "核实官方数位典藏资料库著录原文，典藏1975年出版《温姓大族谱》（1册、共709页），目录含题辞序言、宗亲人事索引表及台湾温氏源流世系。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
+        "grade": "B"
+      },
+      {
+        "title": "国家图书馆·台湾华文电子书库 · 台北市《温氏世系图》与北台客属温氏宗亲文献据点（臺北溫氏宗親文獻）",
+        "publisher": "国家图书馆·台湾华文电子书库",
+        "date": "2026-12-19",
+        "summary": "核实台湾国家图书馆华文电子书库在线典藏1975年《温姓大族谱》（编号 PHHCC-R046094）全本电子影像，可公开查考北台及全岛温氏各支世系文献。",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094/reader",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -98,11 +127,32 @@
         "status": "待核线索",
         "url": "http://www.guanshutang.com/NationalCondition/GenealogySurnameList?param=OLIxtg%2FfCAc%3D",
         "detail": "确认台北市无传统单姓村落或实体大宗祠，仅以1941年谱牒与近代南昌路客属社群作为 clue 留档。"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "台湾客家委员会全球资讯网",
+        "status": "已核原文",
+        "detail": "核实台湾客委会官方新闻稿《温送珍推广客家文化 杨长镇代总统颁发褒扬令》原文：温送珍（1925—2021）生于苗栗南庄，15岁北上台北市并在南昌路经营日用百货行，长期凝聚台北客属社群，参与1988年台北义民祭与还我母语运动、1992年发起宝岛客家电台，2009年获客委会客家贡献奖终身贡献奖，2021年获颁总统府褒扬令。",
+        "url": "https://www.hakka.gov.tw/chhakka/app/data/view?module=hotnews&id=25&serno=43384"
+      },
+      {
+        "item": "世系考证",
+        "source": "澎湖县政府文化局·澎湖记忆数位资料库（《温姓大族谱》）",
+        "status": "已核原文",
+        "detail": "核实官方数位典藏资料库著录原文，典藏1975年出版《温姓大族谱》（1册、共709页），目录含题辞序言、宗亲人事索引表及台湾温氏源流世系。",
+        "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20"
+      },
+      {
+        "item": "世系考证",
+        "source": "国家图书馆·台湾华文电子书库",
+        "status": "已核原文",
+        "detail": "核实台湾国家图书馆华文电子书库在线典藏1975年《温姓大族谱》（编号 PHHCC-R046094）全本电子影像，可公开查考北台及全岛温氏各支世系文献。",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094/reader"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/tw-p3-tp-zz-twh.jpg",

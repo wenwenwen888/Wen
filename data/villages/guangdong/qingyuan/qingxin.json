@@ -640,10 +640,18 @@
         "grade": "B",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "originalExcerpt": "记载高田与太平一带温氏完整 40 字辈分诗。"
+      },
+      {
+        "title": "清远市清城区人民政府（《革命老区》地方史志专栏） · 粗石村（原高田镇片区）",
+        "publisher": "清远市清城区人民政府（《革命老区》地方史志专栏）",
+        "date": "2026-12-19",
+        "summary": "官方史志专栏原文载明原高田片区现多属飞来峡镇，其中飞来峡文洞含“粗石坑”革命老区自然村；提示旧档“原高田镇粗石村”归入清新区太平镇之沿革须与今清城区飞来峡镇高田/文洞粗石坑作区划对照辨析。",
+        "url": "https://www.qingcheng.gov.cn/zjqc/lsrw/content/post_136001.html",
+        "grade": "A"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-15",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "地名与归属",
@@ -693,6 +701,13 @@
         "source": "《清远县志》第三章旧镇索引",
         "url": "https://lscangku.com/book_detail?id=27251",
         "status": "待查原页"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "清远市清城区人民政府（《革命老区》地方史志专栏）",
+        "status": "已核原文",
+        "detail": "官方史志专栏原文载明原高田片区现多属飞来峡镇，其中飞来峡文洞含“粗石坑”革命老区自然村；提示旧档“原高田镇粗石村”归入清新区太平镇之沿革须与今清城区飞来峡镇高田/文洞粗石坑作区划对照辨析。",
+        "url": "https://www.qingcheng.gov.cn/zjqc/lsrw/content/post_136001.html"
       }
     ],
     "auditGroup": "待核线索"
@@ -980,10 +995,18 @@
         "grade": "C",
         "url": "https://www.qingxin.gov.cn/zjqx/qxgk/xzqy/",
         "originalExcerpt": "收录温罗陂、温安庆围、温上营下、温下新、温屋等历史地名。"
+      },
+      {
+        "title": "清远市清新区人民政府门户网站（龙颈镇石马部门公开文件） · 温罗陂 · 温安庆围（原石马龙颈片区）",
+        "publisher": "清远市清新区人民政府门户网站（龙颈镇石马部门公开文件）",
+        "date": "2026-12-19",
+        "summary": "清新区政府官网公开文件实证原石马镇已并入今清远市清新区龙颈镇石马片区（存龙颈镇石马卫生院、石马村、石马社区建制）；温罗陂、温安庆围二自然村温姓分布仍待查阅《清远县志》原页及《全粤村情·清新区卷》核实。",
+        "url": "https://www.qingxin.gov.cn/zwgk/czxx/bmyjs/content/post_2066780.html",
+        "grade": "A"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-15",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "地名与归属",
@@ -1040,6 +1063,13 @@
         "detail": "清新区卷第五册收录龙颈镇318个村的简介，待查温罗陂、温安庆围等地名。书目不证明具体村名及姓氏。",
         "source": "《全粤村情》清新区卷第五册 · Google 图书书目",
         "url": "https://books.google.com/books?id=L7rUzgEACAAJ"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "清远市清新区人民政府门户网站（龙颈镇石马部门公开文件）",
+        "status": "已核原文",
+        "detail": "清新区政府官网公开文件实证原石马镇已并入今清远市清新区龙颈镇石马片区（存龙颈镇石马卫生院、石马村、石马社区建制）；温罗陂、温安庆围二自然村温姓分布仍待查阅《清远县志》原页及《全粤村情·清新区卷》核实。",
+        "url": "https://www.qingxin.gov.cn/zwgk/czxx/bmyjs/content/post_2066780.html"
       }
     ],
     "auditGroup": "待核线索"

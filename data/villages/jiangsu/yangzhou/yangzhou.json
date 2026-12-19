@@ -209,11 +209,25 @@
         "status": "待核线索",
         "url": "https://gaoyou.yangzhou.gov.cn/zwgk/fdzdgknr/zfwj/szfwj/art/2026/art_ca475b81447a4a4a92667d26e4efef63.html",
         "detail": "确证三垛镇存在温严东路/温严公路及兴联村（原严吉村），但「温」端是否另属三垛镇内温姓自然村抑或直指甘垛温家，尚待核查地名志。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "江苏政务服务网（高邮市三垛镇兴联村）",
+        "status": "已核原文",
+        "detail": "核实江苏政务服务网官方页面原文，载明三垛镇兴联村便民服务站办公地址为‘兴联村（原严吉村）温严路边’，坐实温严路与原严吉村（今兴联村）的空间对应关系。",
+        "url": "https://gysd.jszwfw.gov.cn/art/2018/6/12/art_155641_3201.html"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "高邮市人民政府（扬州市人民政府网）",
+        "status": "已核原文",
+        "detail": "核实《市政府关于同意对三垛镇有关道路进行命名、更名、销名及调整起止点的批复》原文：第37号‘温严东路’东西走向长约1380米，东起乔三司北路、西至耿庭庄，‘因该路属于温严公路东段’；第38号‘温严中路’东西走向长约760米。",
+        "url": "https://gaoyou.yangzhou.gov.cn/zwgk/fdzdgknr/zfwj/szfwj/art/2026/art_ca475b81447a4a4a92667d26e4efef63.html"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/js-p3-yz-gy-wenyanlu.jpg",

@@ -1437,6 +1437,14 @@
         "summary": "确认清水县新城乡下辖杨河村等行政村。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%9F%8E%E4%B9%A1_(%E6%B8%85%E6%B0%B4%E5%8E%BF)"
+      },
+      {
+        "title": "天水市邮政管理局（甘肃省邮政管理局官网） · 清水县新城乡杨河村温家沟",
+        "publisher": "天水市邮政管理局（甘肃省邮政管理局官网）",
+        "date": "2026-12-19",
+        "summary": "直接核实2025年1月《天水市邮政管理局关于清水县2025年快递进村相关事宜的公告》，明确列载甘肃省天水市清水县新城乡下辖建制村包含杨河村（属该乡8个邮政兜底建制村之一）；杨河村境内自然地片“温家沟”及温姓现存户数尚待实地复核。",
+        "url": "https://gs.spb.gov.cn/gssyzglj/c103820/c103823/202501/cbee609fb6344532a7c0409f0d2b4dfa.shtml",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -1446,11 +1454,18 @@
         "status": "二手转引待核",
         "detail": "收录杨河村温家沟自然村/地片名称，现存温姓户数与建村年代待田野核实。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=F929725C38A66F42"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "天水市邮政管理局（甘肃省邮政管理局官网）",
+        "status": "已核原文",
+        "detail": "直接核实2025年1月《天水市邮政管理局关于清水县2025年快递进村相关事宜的公告》，明确列载甘肃省天水市清水县新城乡下辖建制村包含杨河村（属该乡8个邮政兜底建制村之一）；杨河村境内自然地片“温家沟”及温姓现存户数尚待实地复核。",
+        "url": "https://gs.spb.gov.cn/gssyzglj/c103820/c103823/202501/cbee609fb6344532a7c0409f0d2b4dfa.shtml"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/gs-p3-ts-qs-yhwjg.jpg",

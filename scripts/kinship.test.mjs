@@ -91,13 +91,16 @@ test('姓名支持字、繁体检索，不推断同名关系',()=>{
   assert(!matchesPerson(p,'温肇基'))
 })
 
-import { normalizeText } from '../src/search.js'
+import { normalizeText, findSharedPoemRuns } from '../src/search.js'
 import { readFileSync, readdirSync } from 'node:fs'
 
-test('港澳台地名和温姓繁简检索',()=>{
-  for(const [a,b] of [['臺灣高樹鄉鹽樹村','台湾高树乡盐树村'],['樟樹灘溫氏','樟树滩温氏'],['美濃九芎林','美浓九芎林']]){
+test('港澳台地名和温姓繁简检索与跨省字辈连续重合比对',()=>{
+  for(const [a,b] of [['臺灣高樹鄉鹽樹村','台湾高树乡盐树村'],['樟樹灘溫氏','樟树滩温氏'],['美濃九芎林','美浓九芎林'],['國泰民安萬世榮華','国泰民安万世荣华']]){
     assert.equal(normalizeText(a),b)
   }
+  const runs = findSharedPoemRuns(['國','家','文','章','華','國'], ['世','代','文','章','华','国','安'], 2)
+  assert.equal(runs[0]?.text, '文章华国')
+  assert.equal(runs[0]?.indexInB, 2)
 })
 
 test('全国地区索引可逐级定位档案，待补地区没有误计档案',()=>{

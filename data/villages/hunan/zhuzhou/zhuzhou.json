@@ -112,6 +112,14 @@
         "summary": "攸县等裔合修太原堂温氏族谱文献目录",
         "url": "https://www.xianzhipdf.com/post/203.html",
         "grade": "A"
+      },
+      {
+        "title": "清《钦定古今图书集成·方舆汇编·职方典》第156册（维基文库） · 攸县永平乡温氏支脉聚落（湘赣合修宗谱载）",
+        "publisher": "清《钦定古今图书集成·方舆汇编·职方典》第156册（维基文库）",
+        "date": "2026-12-19",
+        "summary": "直接核实清代官修《钦定古今图书集成》原文，确认明清时期湖南攸县确设“永平乡”历史行政乡制（原典载攸县“东林寺：在永平乡。圆明大师开建，知县张潜重修”、“资福寺，去县十里，在永平乡。勇禅师立，洪武二十九年重修”），与湘赣合修《温氏族谱》所载“攸县永平乡”历史区划相吻合；今属乡镇与温",
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_156_(1700-1725).djvu/26",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -129,10 +137,17 @@
         "status": "已核目录",
         "detail": "谱署忠武堂及太原堂，尊唐代宁都温誗公，破零株洲市温氏谱牒聚落记载。",
         "url": "http://www.wangzujiapu.com/page151?product_id=78361"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "清《钦定古今图书集成·方舆汇编·职方典》第156册（维基文库）",
+        "status": "已核原文",
+        "detail": "直接核实清代官修《钦定古今图书集成》原文，确认明清时期湖南攸县确设“永平乡”历史行政乡制（原典载攸县“东林寺：在永平乡。圆明大师开建，知县张潜重修”、“资福寺，去县十里，在永平乡。勇禅师立，洪武二十九年重修”），与湘赣合修《温氏族谱》所载“攸县永平乡”历史区划相吻合；今属乡镇与温姓聚落待核原谱。",
+        "url": "https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_156_(1700-1725).djvu/26"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hn-p4-zz-ll-zuoquan-wenjiadawu",
@@ -192,6 +207,11 @@
         "period": "当代",
         "title": "Mapcarta / OSM 地理数据库收录",
         "detail": "Mapcarta / OSM 地理数据库收录醴陵仙霞/左权周边聚落 Wenjia Dawu。"
+      },
+      {
+        "period": "2015年",
+        "title": "原仙霞镇与新阳乡合并设立左权镇",
+        "detail": "湖南省株洲市醴陵市在2015年乡镇区划调整中将原新阳乡和仙霞镇合并，设立左权镇。"
       }
     ],
     "images": [
@@ -218,6 +238,22 @@
         "summary": "湘东醴陵与衡山交界太原堂温氏谱牒线索",
         "url": "https://www.yunjiapu.com/c/pdf?orderway=desc&page=4",
         "grade": "B"
+      },
+      {
+        "title": "红网 · 醴陵市左权镇（原仙霞镇）温家大屋",
+        "publisher": "红网",
+        "date": "2026-12-19",
+        "summary": "直接核实红网2017年2月6日《雷锋镇、思聪乡……湖南竟然有那么多“名人镇”》报道，确证醴陵市于2015年乡镇区划调整中将新阳乡和仙霞镇合并设立左权镇；另据地方基层应急演练公开报道，左权镇仙霞村实设有“文家大屋组”，原开源地图拼音 Wenjia Dawu 极可能为“文家大屋”而非",
+        "url": "https://moment.rednet.cn/rednetcms/news/20170206/728723.html",
+        "grade": "B"
+      },
+      {
+        "title": "湖南省水利厅 · 醴陵市左权镇（原仙霞镇）温家大屋",
+        "publisher": "湖南省水利厅",
+        "date": "2026-12-19",
+        "summary": "直接核实湖南省水利厅2016年10月13日《对省政协十一届四次会议第0620号提案的答复》（湘水提〔2016〕057号），确证醴陵市左权镇及仙霞河流域之官方区划地名。",
+        "url": "https://slt.hunan.gov.cn/slt/xxgk/jyta/zxta/201610/t20161013_3434724.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -228,9 +264,23 @@
         "status": "待核",
         "detail": "开源地图标注株洲醴陵左权镇（原仙霞镇）附近聚落 Wenjia Dawu，拼音存在温家/文家二解，需实地复核。",
         "url": "https://mapcarta.com/16206340"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "红网",
+        "status": "已核原文",
+        "detail": "直接核实红网2017年2月6日《雷锋镇、思聪乡……湖南竟然有那么多“名人镇”》报道，确证醴陵市于2015年乡镇区划调整中将新阳乡和仙霞镇合并设立左权镇；另据地方基层应急演练公开报道，左权镇仙霞村实设有“文家大屋组”，原开源地图拼音 Wenjia Dawu 极可能为“文家大屋”而非“温家大屋”，特作存疑辨误待实地复核。",
+        "url": "https://moment.rednet.cn/rednetcms/news/20170206/728723.html"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "湖南省水利厅",
+        "status": "已核原文",
+        "detail": "直接核实湖南省水利厅2016年10月13日《对省政协十一届四次会议第0620号提案的答复》（湘水提〔2016〕057号），确证醴陵市左权镇及仙霞河流域之官方区划地名。",
+        "url": "https://slt.hunan.gov.cn/slt/xxgk/jyta/zxta/201610/t20161013_3434724.html"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   }
 ]

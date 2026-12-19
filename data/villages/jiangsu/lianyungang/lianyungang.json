@@ -392,6 +392,22 @@
         "summary": "收录伊东村下辖上温庄、下温庄两处自然村落。",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=6FD182B1AFA96F11",
         "grade": "C"
+      },
+      {
+        "title": "国家税务总局江苏省税务局 · 伊东·上温庄",
+        "publisher": "国家税务总局江苏省税务局",
+        "date": "2026-12-19",
+        "summary": "直接核验国家税务总局江苏省税务局官方公示Excel文件原文，明确记载经营地址‘连云港市灌云县东王集镇伊东村上温庄18-2号’，以一手政务档案补全永久链接并坐实上温庄隶属灌云县东王集镇伊东村。",
+        "url": "https://jiangsu.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=7aaf537d3e5b4c229ef07667f38a09d9.xlsx",
+        "grade": "A"
+      },
+      {
+        "title": "国家税务总局江苏省税务局 · 伊东·上温庄",
+        "publisher": "国家税务总局江苏省税务局",
+        "date": "2026-12-19",
+        "summary": "直接核验江苏省税务局另一批次官方公示Excel文件原文，确载‘江苏省连云港市灌云县东王集镇上温庄45号’，交叉印证东王集镇伊东村上温庄之实存门牌与自然村地名。",
+        "url": "https://jiangsu.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=fddf1139b8784c4c86bb06d93498c1bb.xlsx",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -400,11 +416,25 @@
         "source": "国家税务总局江苏省税务局",
         "status": "公开网页核证",
         "detail": "江苏省税务局多条公示直接出现「灌云县东王集镇伊东村上温庄」，确证为灌云县实存温姓自然村。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "国家税务总局江苏省税务局",
+        "status": "已核原文",
+        "detail": "直接核验国家税务总局江苏省税务局官方公示Excel文件原文，明确记载经营地址‘连云港市灌云县东王集镇伊东村上温庄18-2号’，以一手政务档案补全永久链接并坐实上温庄隶属灌云县东王集镇伊东村。",
+        "url": "https://jiangsu.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=7aaf537d3e5b4c229ef07667f38a09d9.xlsx"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "国家税务总局江苏省税务局",
+        "status": "已核原文",
+        "detail": "直接核验江苏省税务局另一批次官方公示Excel文件原文，确载‘江苏省连云港市灌云县东王集镇上温庄45号’，交叉印证东王集镇伊东村上温庄之实存门牌与自然村地名。",
+        "url": "https://jiangsu.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=fddf1139b8784c4c86bb06d93498c1bb.xlsx"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/js-p3-lyg-gyun-shangwenzhuang.jpg",

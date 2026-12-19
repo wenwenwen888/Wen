@@ -856,6 +856,14 @@
         "summary": "明确记载陆丰陂洋镇南埔村存在温氏十三郎派下聚落及其区域宗族关联。",
         "url": "https://cloud.hakka.gov.tw/site/hakka/public/attachment/422617575271.pdf",
         "grade": "A"
+      },
+      {
+        "title": "陆丰市人民政府门户网站（陂洋镇地理位置概况） · 陂洋南埔村（十三郎派下温氏）",
+        "publisher": "陆丰市人民政府门户网站（陂洋镇地理位置概况）",
+        "date": "2026-12-19",
+        "summary": "陆丰市政府官网原文核实：陂洋镇位于陆丰市东北部，东接惠来县，北依陆河县、普宁市，总面积176平方公里，辖14个村（居）委会、74个自然村，其现行行政村名录中并无“南埔村”建制。",
+        "url": "https://www.lufengshi.gov.cn/lfspyz/jdgk/dlwz/content/post_907157.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · 粤东深度补录",
@@ -866,10 +874,24 @@
         "status": "已核学术文献",
         "url": "https://cloud.hakka.gov.tw/site/hakka/public/attachment/422617575271.pdf",
         "detail": "补齐陆丰东北部陆惠交界客家山区陂洋镇温氏派系坐标。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "陆丰市人民政府门户网站（陂洋镇地理位置概况）",
+        "status": "已核原文",
+        "detail": "陆丰市政府官网原文核实：陂洋镇位于陆丰市东北部，东接惠来县，北依陆河县、普宁市，总面积176平方公里，辖14个村（居）委会、74个自然村，其现行行政村名录中并无“南埔村”建制。",
+        "url": "https://www.lufengshi.gov.cn/lfspyz/jdgk/dlwz/content/post_907157.html"
+      },
+      {
+        "item": "迁徙考证",
+        "source": "台湾客家委员会公开学术调查报告（《表2-5、世居家族样本原乡祖籍分布》）",
+        "status": "已核原文",
+        "detail": "直接核对原PDF双栏排版《表2-5》发现重要原文勘误：左栏第28号为“萧（特扬派下阿辉支系），原乡祖籍陆丰市陂洋镇，北埔世居地南埔村”；右栏第60号为“温（十三郎派下），原乡祖籍惠来县葵潭镇，北埔世居地南兴村”。原档系跨栏误读所致——“南埔村”实为台湾新竹县北埔乡世居村名，而温氏十三郎派下原乡应归属惠来县葵潭镇。",
+        "url": "https://cloud.hakka.gov.tw/site/hakka/public/attachment/422617575271.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-sw-lh-xt-hk",
@@ -940,6 +962,14 @@
         "url": "https://wap.dm.ttdm.cn/list/3/xintianzhengecunshequlishiyange.html",
         "grade": "C",
         "summary": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。"
+      },
+      {
+        "title": "汕尾市人民政府门户网站（红色旅游专栏） · 陆河县新田镇湖坑村",
+        "publisher": "汕尾市人民政府门户网站（红色旅游专栏）",
+        "date": "2026-12-19",
+        "summary": "汕尾市人民政府官网报道原文核实陆河县新田镇下辖湖坑村行政建制（村内建有陆河红色文化馆，属激石溪革命老区省定红色村）；清嘉庆二十一年（1816年）温姓迁入线索仍待核查《陆河县志》及本村族谱。",
+        "url": "https://www.shanwei.gov.cn/shanwei/swly/hsly/content/post_1096048.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · 村史与地名复核",
@@ -950,10 +980,17 @@
         "status": "地名汇编待核",
         "url": "https://wap.dm.ttdm.cn/list/3/xintianzhengecunshequlishiyange.html",
         "detail": "据新田镇地名汇编，湖坑早有多姓居住，清嘉庆二十一年（1816年）有温姓先人在此落脚。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "汕尾市人民政府门户网站（红色旅游专栏）",
+        "status": "已核原文",
+        "detail": "汕尾市人民政府官网报道原文核实陆河县新田镇下辖湖坑村行政建制（村内建有陆河红色文化馆，属激石溪革命老区省定红色村）；清嘉庆二十一年（1816年）温姓迁入线索仍待核查《陆河县志》及本村族谱。",
+        "url": "https://www.shanwei.gov.cn/shanwei/swly/hsly/content/post_1096048.html"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-sw-lh-xt-lx",
