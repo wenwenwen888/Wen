@@ -321,8 +321,8 @@
     },
     "lineage": {
       "founder": "待考",
-      "generationNumber": null,
-      "generationBase": "待考",
+      "generationNumber": 5,
+      "generationBase": "滨州市市级非物质文化遗产《温氏面塑》在阳信县温店镇祖传五代，第五代代表传承人温明英（1964年生，俗称“面人温”）以温店镇为核心传承地。",
       "branchId": "",
       "branchName": "鲁北滨州阳信温店待考支",
       "generationPoem": [],
@@ -342,6 +342,11 @@
         "period": "当代",
         "title": "阳信县温店镇政府驻地行政村",
         "detail": "作为温店镇人民政府驻地独立设村委，与镇内温家村并列存在。"
+      },
+      {
+        "period": "清末至当代",
+        "title": "阳信温店《温氏面塑》祖传五代入选市级非遗",
+        "detail": "阳信县温店镇《温氏面塑》历五代相传，第五代传承人温明英（俗称“面人温”）作品《杨门女将》获首届中国民间艺术精品博览会荣誉并入选滨州市级非物质文化遗产。"
       }
     ],
     "images": [
@@ -376,6 +381,22 @@
         "summary": "标准地名代码 37162210222200000058（农村居民点）；来历：该村为温姓人立村，村民多开店谋生，故名温店村。；含义：明永乐年间，温姓人由河北省武邑、枣强一带迁此，于东西交通大道旁，开店营生，取名温店，沿用至今。；沿革：明永乐年间立村。1912年-1931年归属崇德区",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=51c33462abadaf4a2370fca31c4da3a8&year=0",
         "grade": "A"
+      },
+      {
+        "title": "阳信温店村非遗面塑传承人温明英乡村守艺纪实",
+        "publisher": "天健网",
+        "date": "2026-12-19",
+        "summary": "报道滨州市阳信县温店镇温店村温明英面塑非遗传承。",
+        "url": "https://wenti.runsky.com/content/2022-11/25/content_6215388.html",
+        "grade": "A"
+      },
+      {
+        "title": "市级非遗《温氏面塑》祖传第五代传承人温明英（面人温）档案",
+        "publisher": "班墨空间",
+        "date": "2026-12-19",
+        "summary": "详述阳信县温店镇《温氏面塑》五代传承脉络与国家级获奖成就。",
+        "url": "https://banmo.com/renwu/3201.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -407,10 +428,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=51c33462abadaf4a2370fca31c4da3a8&year=0",
         "detail": "明永乐年间，温姓人由河北省武邑、枣强一带迁此，于东西交通大道旁，开店营生，取名温店，沿用至今"
+      },
+      {
+        "item": "温姓居住",
+        "source": "天健网《扎根阳信的乡村非遗传承人》",
+        "status": "已核原文",
+        "detail": "报道阳信县温店镇温店村面塑艺人温明英世代守护民间非遗技艺，印证温店镇温氏家族长期聚居与文化传承。",
+        "url": "https://wenti.runsky.com/content/2022-11/25/content_6215388.html"
+      },
+      {
+        "item": "世系",
+        "source": "班墨空间《非物质文化遗产传承人面人温》",
+        "status": "二手资料待核",
+        "detail": "载温明英（1964年生于滨州市阳信县温店镇张圣还村，俗称“面人温”）为市级非遗《温氏面塑》祖传第五代传承人，师承王玓、陈明远，作品《杨门女将》获全国民间艺术精品博览会荣誉。",
+        "url": "https://banmo.com/renwu/3201.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-bz-hm-huji-wenjia",

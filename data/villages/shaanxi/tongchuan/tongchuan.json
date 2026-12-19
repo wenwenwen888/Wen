@@ -33,10 +33,11 @@
       "locationNote": "铜川市耀州区（古京兆华原境内）"
     },
     "lineage": {
-      "founder": "待考（唐末五代华原温韬见诸正史）",
+      "founder": "温韬（唐末五代京兆华原人，史载本姓温，曾改名李彦韬、温昭图、李绍冲）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": ""
+      "branchName": "",
+      "generationBase": "《旧五代史·卷七十三·温韬传》与《新五代史·卷四十·温韬传》明载其为“京兆华原（今陕西铜川市耀州区）人”，乃唐末五代关中渭北华原温姓见于正史之最著名坐标。"
     },
     "migrations": {
       "from": [],
@@ -47,6 +48,11 @@
         "year": "唐末五代（10世纪初）",
         "title": "京兆华原温韬见载史籍",
         "detail": "华原人温韬活跃于关中耀州、富平一带，印证唐五代温姓已在今铜川耀州生息。"
+      },
+      {
+        "period": "唐天复年间（901—904年）至五代后梁、后唐",
+        "title": "岐王李茂贞升华原为耀州、京兆华原人温韬镇耀州七年",
+        "detail": "《旧五代史·卷七十三》载华原人温韬依附岐王李茂贞，李茂贞升华原县为耀州任其为刺史、节度使；温韬在镇七年发掘境内关中唐陵（惟乾陵免），后唐时被郭崇韬斥为“劫陵贼”诛死。"
       }
     ],
     "newsAndSources": [
@@ -63,6 +69,22 @@
         "summary": "铜川耀州（古华原）历史人物温韬考述",
         "grade": "B",
         "url": "https://history.ifeng.com/c/8g8CfGaqWzv"
+      },
+      {
+        "title": "《旧五代史·卷七十三·温韬传》正史原文",
+        "publisher": "识典古籍",
+        "date": "2023-01-01",
+        "summary": "记载唐末五代京兆华原（今铜川耀州）人温韬割据耀州与盗掘唐陵正史原文。",
+        "url": "https://www.shidianguji.com/book/LS0018/chapter/LS0018_383",
+        "grade": "A"
+      },
+      {
+        "title": "五代京兆华原人温韬与耀州建置史略",
+        "publisher": "维基百科",
+        "date": "2024-01-01",
+        "summary": "汇总两《五代史》温韬条目及华原升耀州、后梁改崇州之建置变迁。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E9%9F%AC",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -72,11 +94,25 @@
         "status": "已核原文",
         "detail": "已核正史载温韬为京兆华原（今铜川耀州）人；同步彻底排查铜川四区县行政村名录，确认无公开可核“温家”村并排除山西原平古铜川县王东社村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E9%A0%86%E7%BE%A9%E8%BB%8D%E7%AF%80%E5%BA%A6%E4%BD%BF"
+      },
+      {
+        "item": "世系",
+        "source": "识典古籍《旧五代史·卷七十三·温韬传》原文",
+        "status": "已核原文",
+        "detail": "正史原文载“温韬，京兆华原人也”，详述华原升耀州建置沿革及温韬镇守耀州七年盗掘关中唐陵之始末。",
+        "url": "https://www.shidianguji.com/book/LS0018/chapter/LS0018_383"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基百科《温韬》与耀州古华原建置考",
+        "status": "二手资料待核",
+        "detail": "汇辑《旧五代史》《新五代史》温韬传与唐末华原县升置耀州（今铜川市耀州区）之地理对应。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E9%9F%AC"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/sn-p3-tc-yz-huayuan-wenshi.jpg",

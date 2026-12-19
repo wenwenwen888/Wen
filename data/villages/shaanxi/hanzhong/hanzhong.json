@@ -53,6 +53,11 @@
         "year": "当代",
         "title": "文物普查与媒体公开登载",
         "detail": "《华商报》等陕西官媒报道崖墓调查时明确标注西乡县私渡镇四柏村温家湾坐标。"
+      },
+      {
+        "period": "明清时期",
+        "title": "西乡私渡、骆家坝川陕古道与湖广填陕川移民潮",
+        "detail": "私渡镇因汉江支流水运渡口得名，与邻近明清入川古驿道骆家坝镇（古称惊军坝）同处米仓山川陕要冲，清代湖广、江西移民沿河入山垦荒，温姓择湾立居成四柏村温家湾。"
       }
     ],
     "newsAndSources": [
@@ -69,6 +74,22 @@
         "summary": "陕南汉中温家湾崖墓与自然村落考述",
         "grade": "B",
         "url": "https://news.hsw.cn/system/2025/0724/1860095.shtml"
+      },
+      {
+        "title": "陕西省汉中市西乡县私渡镇行政区划沿革",
+        "publisher": "维基百科",
+        "date": "2024-01-01",
+        "summary": "著录西乡县私渡镇及下辖四柏村等行政区划代码与沿革。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E7%A7%81%E6%B8%A1%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "西乡牧马河源头川陕古驿道与古镇历史考察",
+        "publisher": "新浪陕西",
+        "date": "2018-01-30",
+        "summary": "梳理西乡米仓山川陕古道、水运商埠及明清入川移民历史地理背景。",
+        "url": "https://sx.sina.cn/news/gedi/2018-01-30/detail-ifyqyqni5109009.d.html",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -78,11 +99,25 @@
         "status": "公开网页核证",
         "detail": "已核华商新闻网及华商网文物普查报道，精准核实温家湾崖墓位于汉中西乡县私渡镇四柏村（同时排查镇巴县并无独立“温家湾”行政村）。",
         "url": "http://hsb.hspress.net/system/2025/0724/232900.shtml"
+      },
+      {
+        "item": "村名区划",
+        "source": "西乡县私渡镇行政建制与下辖四柏村区划志",
+        "status": "二手资料待核",
+        "detail": "确认陕西省汉中市西乡县私渡镇建制沿革及下辖四柏村等行政村区划归属。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E7%A7%81%E6%B8%A1%E9%95%87"
+      },
+      {
+        "item": "迁徙",
+        "source": "新浪陕西《西乡米仓山川陕古驿道与明清商贸移民记》",
+        "status": "二手资料待核",
+        "detail": "记述西乡南部牧马河流域及米仓山古驿道作为陕西入川茶马盐运通道与明清移民聚落走廊的历史格局。",
+        "url": "https://sx.sina.cn/news/gedi/2018-01-30/detail-ifyqyqni5109009.d.html"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/sn-p3-hz-xx-sidu-wenjiawan.jpg",
@@ -850,6 +885,11 @@
         "period": "当代",
         "title": "收录于中华人民共和国民政部《中国·国家地名信",
         "detail": "收录于中华人民共和国民政部《中国·国家地名信息库》（代码61072810122200000179），村名沿用至今。"
+      },
+      {
+        "period": "三国蜀汉章武元年（221年）与清嘉庆七年（1802年）",
+        "title": "渔渡坝为南乡县旧址、清设定远厅与湖广棚民大巴山开垦",
+        "detail": "三国蜀汉章武元年析城固南部置南乡县，县治即设今镇巴县渔渡镇渔渡坝归仁山古城堡；清嘉庆七年（1802年）析西乡南部置定远厅（今镇巴县），清乾隆嘉庆间湖广、川粤赣棚民大量入大巴山垦荒种茶，温姓建宅聚居成九家榜村温家院子。"
       }
     ],
     "images": [
@@ -868,6 +908,14 @@
         "summary": "中国·国家地名信息库：陕西省汉中市镇巴县温家院子（代码61072810122200000179）",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=362f1052f280c84055091eaebe696493&url=9095%2Fstname%2FdetailsPub",
         "grade": "A"
+      },
+      {
+        "title": "镇巴县建置史：三国南乡县渔渡坝旧址与清定远厅湖广移民",
+        "publisher": "维基百科",
+        "date": "2024-01-01",
+        "summary": "记载渔渡镇作为镇巴建县之始及清代湖广填四川/大巴山棚民移民背景。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%95%87%E5%B7%B4%E5%8E%BF",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 秦陇空白区县扫盲",
@@ -878,10 +926,17 @@
         "status": "已核原文",
         "detail": "地名含义：温姓在此建房成院，故名。；地名来历：以姓氏和建筑物得名。；历史沿革：1958年隶属九家榜大队，1984年隶属九家榜村。自得名，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=362f1052f280c84055091eaebe696493&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "迁徙",
+        "source": "镇巴县建置沿革志（南乡县渔渡坝旧址与清定远厅移民）",
+        "status": "二手资料待核",
+        "detail": "明确渔渡镇渔渡坝为三国蜀汉章武元年（221年）南乡县旧址，及清嘉庆七年（1802年）置定远厅后川陕楚边境大规模湖广、江西、两广移民入大巴山垦荒历史。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%95%87%E5%B7%B4%E5%8E%BF"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sn-p4-hz-zb-bashan-wjyz",

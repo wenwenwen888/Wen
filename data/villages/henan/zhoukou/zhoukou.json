@@ -492,6 +492,11 @@
         "period": "当代",
         "title": "东斗仓今属扶沟县包屯镇斗仓村，邻近任庄村周边",
         "detail": "东斗仓今属扶沟县包屯镇斗仓村，邻近任庄村周边仍延续“温庄”自然村名。"
+      },
+      {
+        "period": "清代",
+        "title": "清王德瑛纂《扶沟县志》卷三明载“东斗仓地方·温家庄”",
+        "detail": "清代《扶沟县志》卷三疆域坊里将“温家庄”与“任家庄”（今包屯镇任庄村）同列东斗仓地方十二村，证实今任庄村温庄自然村明清古名即温家庄。"
       }
     ],
     "images": [
@@ -526,6 +531,14 @@
         "summary": "扶沟县包屯镇行政区划（含斗仓村、任庄村）",
         "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%85%E5%B1%AF%E9%95%87",
         "grade": "A"
+      },
+      {
+        "title": "清王德瑛纂《扶沟县志》卷三（东斗仓地方温家庄）",
+        "publisher": "识典古籍",
+        "date": "1893-01-01",
+        "summary": "识典古籍原文实录清代《扶沟县志》东斗仓地方所领任家庄、温家庄等村名。",
+        "url": "https://www.shidianguji.com/book/NLG312001059949/chapter/1l3gmp8auept5",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
@@ -543,9 +556,23 @@
         "status": "已核原文",
         "detail": "包屯镇任庄村周边地点明确列有“温庄”，且东斗仓即今包屯镇斗仓村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFezPT5HKfESf8BSTjEGKc4wxh2ZtegaJlsReoHbxzDRbdcZIX2MznJ8O_hfRKlghcemMclCPrf-PwJtRat0hhUJhOG_O7XI_Km6ycLb9JoeYurw_vRh9lrkOtWlfmvYvZan02lDk07v5BgDQuiYfEwgpRnGIB0"
+      },
+      {
+        "item": "村名区划",
+        "source": "识典古籍·清王德瑛纂《扶沟县志》卷三",
+        "status": "已核原文",
+        "detail": "古籍原文实录：“东斗仓地方：斗仓、陈家冈、张家楼、中张冈、陈家庄、朱家口、小冈、梁家庄、任家庄、白亭城、张家庄、温家庄”，确证温家庄与任家庄（今任庄村）清代同隶东斗仓地方。",
+        "url": "https://www.shidianguji.com/book/NLG312001059949/chapter/1l3gmp8auept5"
+      },
+      {
+        "item": "村名区划",
+        "source": "中国哲学书电子化计划（CText）·清《扶沟县志》卷三",
+        "status": "已核原文",
+        "detail": "与CText古籍善本互证清代东斗仓地方辖任家庄、温家庄等村名原文。",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=284929"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

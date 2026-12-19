@@ -133,7 +133,7 @@
       "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
     },
     "lineage": {
-      "founder": "待考",
+      "founder": "明代于土崖下打窑定居之温姓两户先祖",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
@@ -170,6 +170,11 @@
         "period": "1961年",
         "title": "建制沿革",
         "detail": "属马圈人民公社管辖"
+      },
+      {
+        "period": "清代",
+        "title": "清《宣化府志》卷十·乡都户口志确载“温家窑”",
+        "detail": "清代《宣化府志》卷十乡都户口志宣化县南路村堡名录原文确载“温家窑”，实证宣府镇南路温姓窑居村落的明清官修方志建置。"
       }
     ],
     "images": [
@@ -204,6 +209,14 @@
         "summary": "标准地名代码 13072110122200000049（农村居民点）；来历：明代建村，名温家窑。因姓氏得名。；含义：明代建村，因温姓人最早来此建窑定居建村，得名温家窑。1982年为避免与王家湾乡温家窑重复，更名为温家夭。2016年复称为温家窑。；沿革：明代建村，名温家窑。解放初期",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e959c6ac956798821d1c30c41039cba2&year=0",
         "grade": "A"
+      },
+      {
+        "title": "清《宣化府志》卷十·乡都户口志（载宣化南路“温家窑”）",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "古籍府志原文记录宣化县南路温家窑村堡建置。",
+        "url": "https://www.shidianguji.com/book/HY4825/chapter/1ksh8yu2cetcr",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -235,10 +248,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e959c6ac956798821d1c30c41039cba2&year=0",
         "detail": "明代建村，因温姓人最早来此建窑定居建村，得名温家窑"
+      },
+      {
+        "item": "村名区划",
+        "source": "识典古籍《宣化府志》卷之十（乡都户口志）",
+        "status": "已核原文",
+        "detail": "清《宣化府志》卷十宣化县南路村庄堡寨原文确载“温家窑”，与明代温姓两户在土崖打窑定居之地名渊源相互印证。",
+        "url": "https://www.shidianguji.com/book/HY4825/chapter/1ksh8yu2cetcr"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "he-p3-zjk-kb-wenjiaying",

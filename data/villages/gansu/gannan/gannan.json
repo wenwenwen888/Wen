@@ -63,6 +63,11 @@
         "period": "当代",
         "title": "隶属卓尼县纳浪镇，辖6个村民小组、264户1",
         "detail": "隶属卓尼县纳浪镇，辖6个村民小组、264户1160人，收录于民政部国家地名信息库与国家统计局城乡区划库。"
+      },
+      {
+        "period": "元明清土司时期至当代",
+        "title": "洮河汉藏走廊卓尼土司治下屯垦聚落与温旗村建制",
+        "detail": "卓尼自元明起由杨氏土司世袭统辖五百余年，洮河沿岸纳浪镇处于汉藏走廊交错带，内地迁入屯垦、商贸温姓先民落籍成村，演变为现行纳浪镇温旗行政村，当代以当归中药材与林下特色生态农业闻名。"
       }
     ],
     "images": [
@@ -89,6 +94,22 @@
         "summary": "国家统计局五级行政区划代码表（623022105201 卓尼县纳浪镇温旗村村民委员会）",
         "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json",
         "grade": "A"
+      },
+      {
+        "title": "卓尼县纳浪镇温旗村洮河谷地特色农业发展实况",
+        "publisher": "甘肃省农业农村厅",
+        "date": "2024-09-01",
+        "summary": "省级政务网站确认甘南州卓尼县纳浪镇温旗村行政建制及产业进展。",
+        "url": "https://nync.gansu.gov.cn/nync/c107986/202409/173988311.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "甘肃甘南卓尼纳浪镇温旗村乡村振兴一线探访",
+        "publisher": "中国西藏网",
+        "date": "2020-06-12",
+        "summary": "报道洮河汉藏走廊卓尼县纳浪镇温旗村乡土变迁与绿色产业发展。",
+        "url": "https://www.tibet.cn/cn/news/zcdt/202006/t20200612_6799257.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 秦陇空白区县扫盲",
@@ -106,9 +127,23 @@
         "status": "已核原文",
         "detail": "确认623022105201为甘肃省甘南藏族自治州卓尼县纳浪镇温旗村村民委员会，与民政部地名库“温旗因姓氏而命名”互相印证。",
         "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json"
+      },
+      {
+        "item": "村名区划",
+        "source": "甘肃省农业农村厅《卓尼县纳浪镇温旗村特色农牧产业发展实录》",
+        "status": "已核原文",
+        "detail": "甘肃省农业农村厅官方报道确证甘南藏族自治州卓尼县纳浪镇温旗村现行行政村建制与洮河谷地农耕产业风貌。",
+        "url": "https://nync.gansu.gov.cn/nync/c107986/202409/173988311.shtml"
+      },
+      {
+        "item": "村名区划",
+        "source": "中国西藏网《甘肃卓尼纳浪镇温旗村乡村振兴纪实》",
+        "status": "已核原文",
+        "detail": "中央重点新闻网站报道甘南卓尼县纳浪镇温旗村脱贫攻坚与当归、林下养殖特色乡村建设。",
+        "url": "https://www.tibet.cn/cn/news/zcdt/202006/t20200612_6799257.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

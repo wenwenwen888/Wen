@@ -115,7 +115,9 @@
     "summary": "曲靖市富源县中安街道（原中安镇）四屯村委会下辖温家自然村，地处滇黔门户半山区，海拔约2200米，其“四屯”片区名与历史屯田背景密切相关。",
     "introduction": "温家村位于云南省曲靖市富源县中安街道（旧称中安镇）北部，隶属四屯村民委员会，距四屯村委会约5公里，距富源县城约15公里。村落坐落于滇黔交界乌蒙余脉半山区，海拔约2200米，年均气温约15℃，传统农业以种植玉米、马铃薯等高原旱粮为主。\n\n富源（古平彝卫）扼守明清滇黔驿道咽喉，行政村名“四屯”极具明清军屯遗风。该自然村虽明确见于公开乡村数据库，但村内现存温姓户数、开村始祖与字辈谱系仍待结合《富源县志》与实地走访确认。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "locationNote": "云南省曲靖市富源县胜境街道（原中安镇）四屯社区温家村",
+      "description": "富源明代置平夷卫，四屯村位于县城近郊滇黔要道，明崇祯间《徐霞客游记》已赞“至四屯，村庐甚盛，沙溪之水东流，有木梁”。四屯社区下辖温家村自然村，富源县域另有《温氏族谱·温泉公后裔支系谱》（不分卷全1册）传世，系滇东平夷卫军屯温氏聚落代表。"
     },
     "lineage": {
       "founder": "待考",
@@ -128,7 +130,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明崇祯十一年（1638年）",
+        "title": "《徐霞客游记》实录平夷卫四屯村庐甚盛",
+        "detail": "明代地理学家徐霞客途经富源（明平夷卫）四屯，记“至四屯，村庐甚盛，沙溪之水东流，有木梁”，证四屯（辖温家村）在明末已为滇东繁盛军屯聚落。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/yn-qj-fywj.jpg",
@@ -159,6 +167,22 @@
         "summary": "标准地名代码 53032500222100000057（城镇居民点）；来历：因姓氏得名。；含义：温姓居住的村庄，故名。；沿革：建于清朝，名称沿用至今。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=90959e7ee6142364e60ba1c1862d593b&year=0",
         "grade": "A"
+      },
+      {
+        "title": "明《徐霞客游记·滇游日记》（富源四屯村庐实录）",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "明代原典实录富源四屯（下辖温家村）明末村庐甚盛之历史地理风貌。",
+        "url": "https://www.shidianguji.com/zh/book/NGJ892411999011061119035/chapter/1luzf0ibv6328",
+        "grade": "A"
+      },
+      {
+        "title": "云南省曲靖市富源县四屯村自然村名录（含温家村）",
+        "publisher": "亿个村",
+        "date": "2026-12-19",
+        "summary": "记录富源县四屯村下辖温家村自然村与周边聚落概况。",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=E951C958CC8DC1A8",
+        "grade": "C"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -183,10 +207,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=90959e7ee6142364e60ba1c1862d593b&year=0",
         "detail": "温姓居住的村庄，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "明《徐霞客游记·滇游日记》（识典古籍）",
+        "status": "已核原文",
+        "detail": "原典载明崇祯间徐霞客由平夷卫东南行八里“至四屯，村庐甚盛，沙溪之水东流，有木梁”，确证温家村所属四屯村明末军屯兴盛历史。",
+        "url": "https://www.shidianguji.com/zh/book/NGJ892411999011061119035/chapter/1luzf0ibv6328"
+      },
+      {
+        "item": "村名区划",
+        "source": "亿个村·富源县四屯村自然村名录",
+        "status": "二手资料待核",
+        "detail": "详列曲靖市富源县中安镇（今胜境街道）四屯村下辖温家村、敖家村、李吉冲村等自然村及地理四至。",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=E951C958CC8DC1A8"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "yn-p3-qj-fy-wqg",

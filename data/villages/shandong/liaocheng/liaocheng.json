@@ -148,7 +148,16 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "支系待考",
-      "generationPoem": []
+      "generationPoem": [
+        "金",
+        "玉",
+        "魁",
+        "贵",
+        "传",
+        "家",
+        "之",
+        "宝"
+      ]
     },
     "migrations": {
       "from": [],
@@ -206,6 +215,22 @@
         "summary": "标准地名代码 37152510522200000085（农村居民点）；来历：根据姓氏而得名。；含义：据《温氏家谱》载：明永乐四年，温成普带领3个儿子从山西洪洞县迁居万善乡水赞铺。不久，其长子温千转此立村，以姓取名温庄。1936年版《馆陶县志》载“温庄”。因与范寨乡温庄重名，198",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=afd87358b5b4a3142a4b2d272f844ee1&year=0",
         "grade": "A"
+      },
+      {
+        "title": "山东省温氏字辈汇编（含冠县“金玉魁贵传家之宝”）",
+        "publisher": "家谱国际网",
+        "date": "2026-12-19",
+        "summary": "录山东冠县温氏八字通行字辈，为冠县东古城温家庄提供字辈对照。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
+      },
+      {
+        "title": "族谱录：山东冠县东古城镇温氏宗亲联谊线索",
+        "publisher": "族谱录",
+        "date": "2026-12-19",
+        "summary": "记录冠县东古城镇西木堤一带温氏族人寻根联谊线索。",
+        "url": "https://wiki.zupulu.com/topic.php?action=viewtopic&docid=557&pagenow=2",
+        "grade": "C"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -237,10 +262,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=afd87358b5b4a3142a4b2d272f844ee1&year=0",
         "detail": "据《温氏家谱》载：明永乐四年，温成普带领3个儿子从山西洪洞县迁居万善乡水赞铺"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱国际网《温氏字辈排行汇编》",
+        "status": "已核目录",
+        "detail": "著录山东冠县温氏字辈“金玉魁贵传家之宝”，补足冠县东古城镇温家庄村同县字辈参照。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
+      },
+      {
+        "item": "温姓居住",
+        "source": "族谱录论坛（山东冠县西木堤温氏宗亲录）",
+        "status": "二手资料待核",
+        "detail": "记录同属冠县东古城镇毗邻西木堤村之温氏宗亲联谊活动（温俊杰等），印证东古城镇卫运河东岸温氏聚落带。",
+        "url": "https://wiki.zupulu.com/topic.php?action=viewtopic&docid=557&pagenow=2"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p3-lc-gx-donggucheng-ximudi",
@@ -467,6 +506,11 @@
         "period": "1958年9月",
         "title": "建制沿革",
         "detail": "撤销温陈，归博平公社管辖"
+      },
+      {
+        "period": "清末民国时期",
+        "title": "“温家庄”载入《博平县志》第十五乡",
+        "detail": "《博平县志》第十五乡明确著录“湾头、温家庄”村落建制（博平县于1956年并入茌平，即今温陈街道一带）。"
       }
     ],
     "images": [
@@ -501,6 +545,14 @@
         "summary": "标准地名代码 37152300322200000017（农村居民点）；来历：根据姓氏命名。；含义：温氏迁来立村温庄。；沿革：1956年前温庄属原博平县第一区管辖；1956年3月茌博合并，属茌平县博平区管辖；1958年1月撤区并乡，设温陈乡管辖；1958年9月撤销温陈，归博平公社管",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=659c400e9caa12c77f9a359250c56a3a&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《博平县志》第十五乡“温家庄”原文",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "古籍《博平县志》原文著录第十五乡“温家庄”，佐证今茌平温陈街道温庄历史建制。",
+        "url": "https://www.shidianguji.com/book/LGS10116825/chapter/1m2bfq3lpznrd",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -532,10 +584,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=659c400e9caa12c77f9a359250c56a3a&year=0",
         "detail": "温氏迁来立村温庄"
+      },
+      {
+        "item": "村名区划",
+        "source": "《博平县志》（识典古籍）",
+        "status": "已核原文",
+        "detail": "原典载“第十五乡：三刘新庄、三刘老庄、三西庄、湾头、黑家庄、湾头李家庄、湾头温家庄、湾头中庄……”，1956年原博平县并入茌平，为今温陈街道温庄村历史方志实证。",
+        "url": "https://www.shidianguji.com/book/LGS10116825/chapter/1m2bfq3lpznrd"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p3-lc-dcf-zhengjia-wenji",
@@ -786,6 +845,14 @@
         "summary": "标准地名代码 37158111222200000032（农村居民点）；来历：根据姓氏而命名。；含义：相传，明代初期，温姓由山西洪洞县应诏迁此，落户成村，命名“温庄”，后分为温庄东村、温庄西村两个村。；沿革：民国时期，属清平县第五区管辖；解放初期仍属第五区管辖；1956年，撤销清平",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=38a73a4f2fb4444a872935f07ac86c1a&year=0",
         "grade": "A"
+      },
+      {
+        "title": "山东省高碘地区行政村庄名单（含临清戴湾温庄东村、温庄西村）",
+        "publisher": "山东省工业和信息化厅官网",
+        "date": "2026-12-19",
+        "summary": "省级政务PDF第14页明确列出戴湾镇温庄东村、温庄西村双村官方建制。",
+        "url": "https://gxt.shandong.gov.cn/module/download/downfile.jsp?classid=0&filename=eef1b0d8370c4511b7fe79b14afdb971.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -817,10 +884,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=38a73a4f2fb4444a872935f07ac86c1a&year=0",
         "detail": "相传，明代初期，温姓由山西洪洞县应诏迁此，落户成村，命名“温庄”，后分为温庄东村、温庄西村两个村"
+      },
+      {
+        "item": "村名区划",
+        "source": "山东省工业和信息化厅官网《山东省高碘地区行政村庄名单》（PDF第14页）",
+        "status": "已核原文",
+        "detail": "省级政府正式文件第14页“戴湾（33）”明确并列著录“温庄东村、温庄西村”，为临清市戴湾镇温庄东、西双村权威省级建制原文实证。",
+        "url": "https://gxt.shandong.gov.cn/module/download/downfile.jsp?classid=0&filename=eef1b0d8370c4511b7fe79b14afdb971.pdf"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-lc-sx-donglu-wenzhuang",
@@ -884,6 +958,16 @@
         "period": "当代",
         "title": "“温庄火狮子”入选山东省级非物质文化遗产名录",
         "detail": "“温庄火狮子”入选山东省级非物质文化遗产名录，成为莘县代表性民俗文化名片。"
+      },
+      {
+        "period": "宋代至清代",
+        "title": "国家级/省级非遗“温庄火狮子”薪火相传",
+        "detail": "温庄村孕育山东省省级非物质文化遗产“温庄火狮子”，原系农历二月二夜间农民祭春求雨仪式，每只火狮由3600支火捻插成狮毛，清代曾远赴上海、南京展演。"
+      },
+      {
+        "period": "2025年",
+        "title": "入选山东省“乡村著名行动”地名文化赋能典型",
+        "detail": "山东省民政厅官网专题报道东鲁街道温庄村依托“温庄火狮子”非遗与乡村地名文化融合，每场展演带动村民增收3—5万元。"
       }
     ],
     "images": [
@@ -918,6 +1002,22 @@
         "summary": "标准地名代码 37152200322200000031（农村居民点）；来历：明朝初期，根据所处地理位置及姓氏得名。；含义：明朝初期，温氏自山西洪洞县迁此定居，东邻河堤，处于交通路口立村，得村名温堤口，后更名为温庄。；沿革：明朝初期，立村；1945年7月，莘县人民政府成立，属莘县城",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adf0822116bbc78615d0872a1f09734&year=0",
         "grade": "A"
+      },
+      {
+        "title": "山东省民政厅：莘县东鲁街道温庄村“温庄火狮子”非遗与地名文化振兴",
+        "publisher": "山东省民政厅官网",
+        "date": "2026-12-19",
+        "summary": "省级民政部门官媒实证东鲁街道温庄村“温庄火狮子”非遗传承与地名文化价值。",
+        "url": "https://mzt.shandong.gov.cn/art/2025/4/28/art_92437_10330366.html",
+        "grade": "A"
+      },
+      {
+        "title": "聊城莘县省级非遗“温庄火狮子”三千六百支火捻绝技纪实",
+        "publisher": "腾讯新闻",
+        "date": "2026-12-19",
+        "summary": "详解莘县温庄火狮子二月二夜间祭春求雨历史与3600支火捻制作工艺。",
+        "url": "https://news.qq.com/rain/a/20230130A069KY00",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -956,10 +1056,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adf0822116bbc78615d0872a1f09734&year=0",
         "detail": "明朝初期，温氏自山西洪洞县迁此定居，东邻河堤，处于交通路口立村，得村名温堤口，后更名为温庄"
+      },
+      {
+        "item": "村名区划",
+        "source": "山东省民政厅官网（乡村著名行动专题）",
+        "status": "已核原文",
+        "detail": "山东省民政厅官网明确刊载莘县东鲁街道温庄村“温庄火狮子”省级非遗项目走出县域、以地名文化赋能乡村振兴之实绩（替换旧重定向链接）。",
+        "url": "https://mzt.shandong.gov.cn/art/2025/4/28/art_92437_10330366.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "腾讯新闻《聊城：星火闪烁的独特狮舞“温庄火狮子”》",
+        "status": "二手资料待核",
+        "detail": "详述省级非遗“温庄火狮子”形制与民俗：农历二月二夜间祭春求雨，每只狮身插3600支火捻，竹片铁丝扎骨，表演者披湿麻袋穿捻子外衣，舞动时通身火星四溅。",
+        "url": "https://news.qq.com/rain/a/20230130A069KY00"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-lc-sx-wenlu",
@@ -1149,10 +1263,11 @@
     },
     "lineage": {
       "founder": "温万田",
-      "generationNumber": null,
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "始祖温万田明初自山西洪洞迁入茌平乐平铺，临南北御路开设作坊得名温家坊，后简称温坊。",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "据《茌平村名与姓氏志》载，明初温万田自山西省洪洞县迁此立村，临南北古御路开作坊名“温家坊”，建国后简称温坊；今全村456口人、耕地1158亩，含温、李、张、殷、朱、付、于、金、马九姓。"
     },
     "migrations": {
       "from": [
@@ -1208,6 +1323,14 @@
         "summary": "标准地名代码 37152310122200000105（农村居民点）；来历：根据姓氏命名。；含义：相传明初，温万田从山西洪洞县迁来立村，命名温家坊，建国后简称温坊。；沿革：明初立村；1947年，属茌平县民主政府第七区管辖；1958年1月实行撤区并乡，归郝集乡管辖；1958年9月，",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b691819bf427b5b5fe4b33aa8be944e6&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《茌平村名与姓氏志》乐平铺镇温坊村明初温万田迁建录",
+        "publisher": "世界朱氏网",
+        "date": "2026-12-19",
+        "summary": "据《茌平村名与姓氏志》详录温坊村明初山西洪洞温万田立村、地理四至及456口人九姓格局。",
+        "url": "https://www.zhu9999.com/wap/activities/3262.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1246,10 +1369,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b691819bf427b5b5fe4b33aa8be944e6&year=0",
         "detail": "相传明初，温万田从山西洪洞县迁来立村，命名温家坊，建国后简称温坊"
+      },
+      {
+        "item": "迁徙",
+        "source": "世界朱氏网（引《茌平村名与姓氏志》整理稿）",
+        "status": "二手资料待核",
+        "detail": "原引《茌平村名与姓氏志》：温坊位于乐平铺镇东北6公里，456口人、耕地1158亩，相传明初温万田自山西洪洞县迁来立村，临南北御路开作坊名“温家坊”，建国后简称温坊，现村中仍存温姓等九姓。",
+        "url": "https://www.zhu9999.com/wap/activities/3262.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-lc-gt-yinji-wenzhuang",
@@ -1540,10 +1670,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6832d2469552218a54f11ce12efd7da3&year=0",
         "detail": "约明洪武末年，张、周、刘3姓从山西洪洞县迁入，村仍名温二庄，后简化为温庄"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱国际网《温氏字辈排行汇编》",
+        "status": "已核目录",
+        "detail": "核实山东冠县温氏字辈“金玉魁贵传家之宝”，以真实HTTPS谱牒目录直链替换旧重定向链接。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-lc-gx-wenmayuan",

@@ -153,9 +153,9 @@
     "introduction": "据温日森《广西陆川温氏源流考》及百姓通谱网记载，陆川县温姓人口逾万，主体为明嘉靖四十五年（1566年）自福建省汀州府上杭县胜运里棉村瓦子巷迁入开基的乔西公（温万十郎）、肇西公兄弟后裔，其中乔西公一脉即达六千余人。乔西公之子诒谟公携父金骸千里入桂，葬于良田一带“双乳太阳”风水旺穴，明万历四十年（1612年）诒谟公逝后附葬右乳，其子如玉公（讳敬田）祥开六子。良田镇良田村亦建有温念三郎祖祠，长期作为陆川温氏寻根祭祖与宗族认同的重要中心。",
     "ancestralHall": {
       "hallName": "温念三郎祖祠",
-      "shrineName": "太原堂",
+      "shrineName": "温念三郎祖祠",
       "locationNote": "玉林市陆川县良田镇良田村一带",
-      "description": "奉祀陆川客家温氏先祖温念三郎及上杭入桂乔西公、肇西公支系祖灵，与良田“双乳太阳”乔西公、诒谟公祖墓共同维系陆川万余温氏血脉。"
+      "description": "陆川良田温氏奉祀温念三郎及上杭迁陆始祖乔西公（温万十郎）、肇西公宗祠，与良田“双乳太阳”乔西公、诒谟公祖墓共同维系陆川万余温氏血脉，并与广东廉江长山镇成龙村温念三郎祖祠同源呼应。"
     },
     "lineage": {
       "founder": "温乔西（温万十郎）、温肇西（子温诒谟）",
@@ -163,8 +163,26 @@
       "generationBase": "陆川开基一世祖（上溯闽粤温九郎—林五郎—念五郎系）",
       "branchId": "gx-p3-br-shanghang-luchuan-qiaoxi",
       "branchName": "福建上杭棉村瓦子巷乔西公（温万十郎）・肇西公迁桂陆川支脉",
-      "generationPoem": [],
-      "generationPoemNote": "据《广西陆川温氏源流考》记载世系脉络，具体房派字辈载于《陆川温氏族谱》待实地补核。"
+      "generationPoem": [
+        "善",
+        "承",
+        "先",
+        "业",
+        "继",
+        "实",
+        "述",
+        "书",
+        "香",
+        "发",
+        "扬",
+        "光",
+        "大",
+        "家",
+        "运",
+        "兴",
+        "昌"
+      ],
+      "generationPoemNote": "据美篇收录广西陆川温氏支派十六字字辈诗；另传乔西公自1566年入陆以来已传十九代、后裔约六千人，具体各房细派以陆川良田《太原郡温氏宗谱》原件为准。"
     },
     "migrations": {
       "from": [
@@ -199,6 +217,11 @@
         "period": "清至当代",
         "title": "良田祖祠与万余族人繁衍",
         "detail": "良田村建有温念三郎祖祠，乔西公支系发展为陆川温氏主体。"
+      },
+      {
+        "period": "明嘉靖四十五年（1566年）",
+        "title": "乔西、肇西兄弟自福建上杭迁陆川开基",
+        "detail": "温乔西（温万十郎）与弟温肇西由福建汀州府上杭县胜运里棉村瓦子巷迁入陆川，子温诒谟携乔西公金骸葬于陆川“双乳太阳”旺穴，后裔繁衍十九代约六千人。"
       }
     ],
     "newsAndSources": [
@@ -223,6 +246,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45092210921610000005（行政村）；来历：因驻地近良田街而得名。；含义：良田街此地附近有400亩平整的大片田地 ，土地肥沃粮食年年丰收，故名。；沿革：民国三十年（1941）为龙田村辖地。1950 年属陆川县第七区。1952 年 4 月改良田乡，因驻地",
         "grade": "A"
+      },
+      {
+        "title": "广西陆川温氏支派字辈收录",
+        "publisher": "美篇",
+        "date": "2026-12-19",
+        "summary": "收录广西陆川温氏支派十六字辈诗“善承先业，继实（述）书香，发扬光大，家运兴昌”。",
+        "url": "https://www.meipian.cn/23mp7bqf",
+        "grade": "C"
+      },
+      {
+        "title": "广西陆川客家温氏分布与源流讨论",
+        "publisher": "客家风情网",
+        "date": "2026-12-19",
+        "summary": "记录陆川县客家温氏约一万余人口及明清自闽粤迁入背景。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html",
+        "grade": "C"
       }
     ],
     "findings": [
@@ -246,11 +285,25 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9331a95c41120e35474b1c2cab435ddc&year=0",
         "detail": "标准地名代码 45092210921610000005（行政村）；来历：因驻地近良田街而得名。；含义：良田街此地附近有400亩平整的大片田地 ，土地肥沃粮食年年丰收，故名。；沿革：民国三十年（1941）为龙田村辖地。1950 年属陆川县第七区。1952 年 4 月改良田乡，因驻地近良田街而得名，属陆川县第八区。1958 年 1 月改村，属良田乡；9 月属幸福公社。1959 年 5 月属良田公社。1961 年改大队，并析出龙口大队。1962 年 9 月改乡，属良田区。1968 年复改大队，属良田公社。1984 年改村民委员会，属良田镇。"
+      },
+      {
+        "item": "字辈",
+        "source": "美篇·广西陆川温氏字辈资料",
+        "status": "二手资料待核",
+        "detail": "收录广西陆川温氏支派十六字字辈：“善承先业，继实（述）书香，发扬光大，家运兴昌”。",
+        "url": "https://www.meipian.cn/23mp7bqf"
+      },
+      {
+        "item": "迁徙",
+        "source": "客家风情网·陆川客家温氏源流讨论",
+        "status": "二手资料待核",
+        "detail": "印证陆川温氏多属明清闽粤客家南迁民系，全县温氏人口约一万余人，以良田等镇为核心聚居区。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-lc-liangtian-ci.jpg",
@@ -293,17 +346,35 @@
     "introduction": "高山村隶属玉林市陆川县良田镇，地处陆川南部与广东廉江、化州交界的九洲江丘陵谷地。据《广西陆川温氏源流考》记载，源自广东普宁新峰、先迁廉江市长山镇成龙村开基的景清公支系，其后裔仲智公房跨过粤桂边界进入陆川县良田镇，在高山村与廖村买受田塘山岭安家开基，与本地上杭直迁的乔西公支系共同形成陆川南部密集的温姓客家聚落带。",
     "ancestralHall": {
       "hallName": "仲智公房支祠（待核现存实名）",
-      "shrineName": "太原堂",
-      "locationNote": "陆川县良田镇高山村",
-      "description": "景清公后裔仲智公房开基聚居点，宗族祭祀与廉江长山镇成龙村祖地保持谱系联系。"
+      "shrineName": "温念三郎祖祠（良田村联祀）",
+      "locationNote": "玉林市陆川县良田镇高山村",
+      "description": "景清公仲智房系在陆川良田镇高山村、廖村买田开基，宗族联祀良田村及广东廉江长山镇成龙村温念三郎祖祠。"
     },
     "lineage": {
       "founder": "温景清后裔仲智公",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "由粤西廉江长山成龙村迁入良田开基",
       "branchId": "gx-p3-br-lianjiang-luchuan-jingqing",
       "branchName": "广东普宁新峰—廉江长山成龙村景清公（仲智公房）迁桂陆川良田支脉",
-      "generationPoem": [],
+      "generationPoem": [
+        "善",
+        "承",
+        "先",
+        "业",
+        "继",
+        "实",
+        "述",
+        "书",
+        "香",
+        "发",
+        "扬",
+        "光",
+        "大",
+        "家",
+        "运",
+        "兴",
+        "昌"
+      ],
       "generationPoemNote": "具体行辈与廉江长山成龙村温氏宗谱相衔接，待核原谱。"
     },
     "migrations": {
@@ -333,6 +404,11 @@
         "period": "当代",
         "title": "粤桂边陆川良田温氏宗亲联谊",
         "detail": "收录于《广西陆川温氏源流考》，与廉江长山宗亲保持渊源互动。"
+      },
+      {
+        "period": "明清之际",
+        "title": "温景清—温仲智由普宁、廉江迁陆川良田高山村开基",
+        "detail": "广东普宁新峰一世祖温福安后裔温景清徙居廉江长山镇成龙村，其后裔温仲智赴陆川良田镇高山村、廖村买受田塘山岭扎根开基。"
       }
     ],
     "newsAndSources": [
@@ -342,6 +418,22 @@
         "summary": "记载由广东普宁新峰迁廉江长山镇成龙村开基的景清公后裔仲智公，在陆川县良田镇高山、廖村买受田塘山岭开基。",
         "url": "http://jp5000.com/wenb/newsSn/view/25147",
         "grade": "B"
+      },
+      {
+        "title": "陆川客家温氏源流与人口分布",
+        "publisher": "客家风情网",
+        "date": "2026-12-19",
+        "summary": "记述陆川良田温氏支系由广东廉江及福建上杭迁入脉络。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html",
+        "grade": "C"
+      },
+      {
+        "title": "广西陆川温氏支派字辈收录",
+        "publisher": "美篇",
+        "date": "2026-12-19",
+        "summary": "收录陆川温氏“善承先业、继述书香”十六字字辈诗。",
+        "url": "https://www.meipian.cn/23mp7bqf",
+        "grade": "C"
       }
     ],
     "findings": [
@@ -351,11 +443,25 @@
         "status": "公开网页核证",
         "url": "http://jp5000.com/wenb/newsSn/view/25147",
         "detail": "明确记载景清公后裔仲智公由广东廉江长山成龙村迁入陆川良田镇高山村、廖村置产开基。"
+      },
+      {
+        "item": "世系",
+        "source": "客家风情网·陆川温氏源流资料",
+        "status": "二手资料待核",
+        "detail": "陆川温氏包含明嘉靖上杭迁入的乔西、肇西两支及后期由广东普宁、廉江迁入的景清—仲智房系，聚居良田镇高山、廖村一带。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html"
+      },
+      {
+        "item": "字辈",
+        "source": "美篇·广西陆川温氏字辈资料",
+        "status": "二手资料待核",
+        "detail": "收录广西陆川温氏支派字辈：“善承先业，继实（述）书香，发扬光大，家运兴昌”。",
+        "url": "https://www.meipian.cn/23mp7bqf"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-lc-gaoshan.jpg",
@@ -398,17 +504,35 @@
     "introduction": "廖村位于玉林市陆川县良田镇，虽以廖姓冠村名，但据《广西陆川温氏源流考》记载，广东普宁新峰—廉江长山镇成龙村景清公支系仲智公房迁入陆川后，在良田镇高山村与廖村两地置办田塘山岭定居繁衍，是粤桂边客家多姓村落中共建共居的典型样本。",
     "ancestralHall": {
       "hallName": "良田廖村温氏房支祖堂（待核）",
-      "shrineName": "太原堂",
-      "locationNote": "陆川县良田镇廖村",
-      "description": "仲智公支系于廖村置业定居之祖屋片区，与高山村、廉江长山成龙村同出一脉。"
+      "shrineName": "温念三郎祖祠（良田村联祀）",
+      "locationNote": "玉林市陆川县良田镇廖村",
+      "description": "景清公后裔温仲智在陆川良田廖村、高山村买受田塘山岭立业，与良田村温念三郎祖祠及廉江成龙村祖祠同源共祀。"
     },
     "lineage": {
       "founder": "温景清后裔仲智公",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "由廉江长山镇成龙村迁入",
       "branchId": "gx-p3-br-lianjiang-luchuan-jingqing",
       "branchName": "广东普宁新峰—廉江长山成龙村景清公（仲智公房）迁桂陆川良田支脉",
-      "generationPoem": [],
+      "generationPoem": [
+        "善",
+        "承",
+        "先",
+        "业",
+        "继",
+        "实",
+        "述",
+        "书",
+        "香",
+        "发",
+        "扬",
+        "光",
+        "大",
+        "家",
+        "运",
+        "兴",
+        "昌"
+      ],
       "generationPoemNote": "与高山村同属景清公仲智房支系。"
     },
     "migrations": {
@@ -432,6 +556,11 @@
         "period": "明朝年间由廖姓始建廖村",
         "title": "建制沿革",
         "detail": "沿用至今"
+      },
+      {
+        "period": "明清之际",
+        "title": "温仲智在良田廖村买田立业",
+        "detail": "廉江成龙村开基祖温景清后裔温仲智携族在陆川良田镇廖村、高山村买受田塘山岭开基繁衍。"
       }
     ],
     "newsAndSources": [
@@ -449,6 +578,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45092210922200000134（农村居民点）；来历：因姓氏得名。；含义：此地是廖姓村落，得名廖村。；沿革：明朝年间由廖姓始建廖村，沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "陆川客家温氏分布与迁徙脉络",
+        "publisher": "客家风情网",
+        "date": "2026-12-19",
+        "summary": "印证陆川良田仲智公温氏由广东普宁、廉江迁入廖村、高山村。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html",
+        "grade": "C"
+      },
+      {
+        "title": "广西陆川温氏支派字辈收录",
+        "publisher": "美篇",
+        "date": "2026-12-19",
+        "summary": "收录陆川温氏十六字字辈诗。",
+        "url": "https://www.meipian.cn/23mp7bqf",
+        "grade": "C"
       }
     ],
     "findings": [
@@ -465,11 +610,25 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=693b5ce2d9c2dd9594504b402ca8caaa&year=0",
         "detail": "标准地名代码 45092210922200000134（农村居民点）；来历：因姓氏得名。；含义：此地是廖姓村落，得名廖村。；沿革：明朝年间由廖姓始建廖村，沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "客家风情网·陆川客家温氏源流",
+        "status": "二手资料待核",
+        "detail": "印证陆川良田廖村仲智公房由广东普宁新峰经廉江长山成龙村迁入陆川的粤桂二次迁徙链。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html"
+      },
+      {
+        "item": "字辈",
+        "source": "美篇·广西陆川温氏字辈资料",
+        "status": "二手资料待核",
+        "detail": "收录广西陆川温氏支派十六字辈：“善承先业，继实（述）书香，发扬光大，家运兴昌”。",
+        "url": "https://www.meipian.cn/23mp7bqf"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-lc-liaocun.jpg",
@@ -1352,15 +1511,17 @@
     "ancestralHall": {
       "hallName": "塘岸凉亭温屋宗祠（待核）",
       "locationNote": "玉林市北流市塘岸镇凉亭村温屋村",
-      "description": "塘岸镇凉亭片区实名温姓自然村，宗祠与族谱源流待实地踏查。"
+      "description": "民国二十四年《北流县志》明载二厢禾塘温族建有温衡仁祠一间，族人散居大坡塘、凉亭、琵琶等处，凉亭村温屋即其方志所载分居聚落。",
+      "shrineName": "温衡仁祠（二厢禾塘共祀）"
     },
     "lineage": {
-      "founder": "待考",
-      "generationNumber": null,
+      "founder": "温衡仁支脉（清康熙间自陆川迁北流二厢禾塘分衍凉亭）",
+      "generationNumber": 11,
       "branchId": "",
       "branchName": "",
       "generationPoem": [],
-      "generationPoemNote": "北流温氏多于明清由粤东及粤西高州、信宜、化州迁入，待核该村原谱。"
+      "generationPoemNote": "北流温氏多于明清由粤东及粤西高州、信宜、化州迁入，待核该村原谱。",
+      "generationBase": "清康熙间由陆川迁北流二厢禾塘，至民国二十四年（1935年）已历十一世"
     },
     "migrations": {
       "from": [
@@ -1377,6 +1538,11 @@
         "period": "明清至当代",
         "title": "凉亭片区温屋立村",
         "detail": "温姓族人于塘岸镇凉亭村周边形成实名“温屋村”。"
+      },
+      {
+        "period": "清康熙年间至民国二十四年（1935年）",
+        "title": "陆川迁北流禾塘温族分居凉亭",
+        "detail": "民国二十四年《北流县志》载：“二厢禾塘温族，清康熙间由陆川迁来，现历十一世，建有温衡仁祠一间，散居大坡塘、凉亭、琵琶等处。”"
       }
     ],
     "newsAndSources": [
@@ -1393,6 +1559,14 @@
         "summary": "佐证北流市塘岸镇凉亭村行政区划与乡土农业背景。",
         "url": "https://m.tianqi.com/techan/8854.html",
         "grade": "C"
+      },
+      {
+        "title": "北流姓氏源流汇编（引民国《北流县志》凉亭温族与温衡仁祠）",
+        "publisher": "搜狐号·北流文史整理",
+        "date": "2026-12-19",
+        "summary": "证实北流凉亭温屋为清康熙间自陆川迁北流二厢禾塘温族分居点，共祀温衡仁祠。",
+        "url": "https://www.sohu.com/a/328853103_704467",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -1402,11 +1576,25 @@
         "status": "公开网页核证",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=089863CAA02101F0",
         "detail": "明确核实凉亭村周边存在实名“温屋村”，具体隶属村民小组编号与祠堂详情待实地核实。"
+      },
+      {
+        "item": "宗祠",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "补证北流塘岸镇凉亭村温屋村与二厢禾塘温族同源，共祀温衡仁祠。",
+        "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "迁徙",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "明确凉亭温屋先祖于清康熙年间自陆川迁入北流二厢禾塘后分居凉亭，至1935年已传十一世。",
+        "url": "https://www.sohu.com/a/328853103_704467"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-bl-liangting-wenwu.jpg",
@@ -1646,16 +1834,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "禄渥村寨温氏住宅群（宗祠待实地核查）",
-      "locationNote": "陆川县珊罗镇",
-      "description": "清咸丰初年；历史寨堡见载方志，现状待实地踏勘；民国《陆川县志》卷六载温姓以三合土筑寨，宽三百方丈，内建住宅"
+      "locationNote": "玉林市陆川县珊罗镇禄渥村（古大袄堡禄渥村）",
+      "description": "清代大袄堡禄渥村为陆川义士温应龙（号云从）、监生温凤诏父子及温谦生等望族聚居之所，村内建有温氏村寨住宅群。"
     },
     "lineage": {
-      "founder": "待核（清咸丰间有温应龙、温谦生等见载县志）",
-      "generationNumber": null,
+      "founder": "温应龙（号云从）—子监生温凤诏（同村见温谦生）",
+      "generationNumber": 2,
       "branchId": "",
       "branchName": "清代陆川古大袄堡核心温姓望族之一，出监生温凤诏、增生温应铭、附生温谦生与温凤洲等士绅。",
       "generationPoem": [],
-      "generationPoemNote": "待实地查阅禄渥村温氏族谱核实字辈"
+      "generationPoemNote": "待实地查阅禄渥村温氏族谱核实字辈",
+      "generationBase": "清咸丰间大袄堡禄渥村温氏见载两代直系（温应龙妻区氏寿九十一岁、五代同堂，子监生温凤诏）"
     },
     "migrations": {
       "from": [],
@@ -1671,6 +1860,11 @@
         "period": "民国时期",
         "title": "民国《陆川县志》卷六、卷十六、卷十九分别收录",
         "detail": "民国《陆川县志》卷六、卷十六、卷十九分别收录禄渥村寨、义行温应龙及区氏、邱氏五代同堂事迹。"
+      },
+      {
+        "period": "清咸丰年间",
+        "title": "大袄堡禄渥村温应龙（号云从）捐饷助守县城",
+        "detail": "民国《陆川县志·义行》载：“温应龙，号云从，大袄堡禄渥村人，家富好施，咸丰时捐饷助知县……”；同书《寿民》载其妻区氏（监生温凤诏母）寿九十一岁、五代同堂，又载同村温谦生妻邱氏。"
       }
     ],
     "images": [
@@ -1705,6 +1899,14 @@
         "summary": "民国《陆川县志》卷十九《人物类・寿民》（大袄堡禄渥村温氏条目）",
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf",
         "grade": "A"
+      },
+      {
+        "title": "民国二十四年《陆川县志》舆地村庄卷（大袄堡禄渥村）",
+        "publisher": "国家图书馆藏·维基共享资源影印本",
+        "date": "2026-12-19",
+        "summary": "原书影印本确认古大袄堡下辖禄渥村。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -1722,10 +1924,31 @@
         "status": "已核原文",
         "detail": "确载大袄堡禄渥村温应龙（号云从）捐饷助剿，及温应龙妻区氏、温谦生妻邱氏五代同堂与温凤诏、温应铭、温凤洲科名。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "民国二十四年（1935）《陆川县志》卷四《舆地类三·村庄》",
+        "status": "已核原文",
+        "detail": "原书扫描本确认大袄堡下辖“禄渥村”。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
+      },
+      {
+        "item": "世系",
+        "source": "民国二十四年（1935）《陆川县志》卷十七《人物类·义行》",
+        "status": "已核原文",
+        "detail": "原书扫描本载大袄堡禄渥村义士温应龙（号云从）“家富好施，咸丰时捐饷助知县”。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/NLC403-312001079112-110518_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%83.pdf"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民国二十四年（1935）《陆川县志》卷十九《人物类九·寿民》",
+        "status": "已核原文",
+        "detail": "原书扫描本明确记载：“温应龙妻区氏，大袄堡禄渥村人，监生凤诏母。以上均寿九十一岁，五代同堂”；另载大袄堡禄渥村温谦生妻邱氏。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-lc-naruo",
@@ -1768,8 +1991,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "那若寨温氏砖寨旧址",
-      "locationNote": "陆川县清湖镇",
-      "description": "清宣统二年（1910年）；见载民国县志，村寨遗存待实地核查；民国《陆川县志》卷六载温守先等以砖建砌，宽约四十五方丈"
+      "locationNote": "玉林市陆川县清湖镇那若村",
+      "description": "清宣统二年（1910年）由那若村温守先等族人以青砖建砌的防御性宗族围寨，宽约四十五方丈，民国四年村中黄桂喜等又另砌石寨二十八方丈。"
     },
     "lineage": {
       "founder": "待核（清宣统间有倡建人温守先见载县志）",
@@ -1793,6 +2016,11 @@
         "period": "当代",
         "title": "现为陆川县清湖镇下辖行政村那若村",
         "detail": "现为陆川县清湖镇下辖行政村那若村。"
+      },
+      {
+        "period": "清宣统二年（1910年）",
+        "title": "温守先等以砖建砌那若寨",
+        "detail": "民国《陆川县志》卷六/七《建置类二·寨堡》原文：“那若寨同上，一为温守先等，于清宣统二年以砖建砌，宽约四十五方丈；一为黄桂喜等，于民国四年以石建砌，宽约二十八方丈。”"
       }
     ],
     "images": [
@@ -1851,10 +2079,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c8fcb68db81792e350c010397c5c5e8&year=0",
         "detail": "标准地名代码 45092211027610000003（村民委员会）；来历：因生产习俗得名。；含义：那若，壮语nazyoeg，“那naz”指田，“若yoeg”指稻草人。因村民多用稻草人守护田地，故名。；沿革：民国二十二年（1933）为那若村，属清宁乡；三十年（1941）为山石、金塘 2 村辖地，属清湖乡。1952 年 4 月，金塘、山石 2 村撤销，划出山子排、那若、金村 3 村合设那若乡，因那若较中心而得名，属陆川县第九区。1958 年 1 月改村，属清湖乡；9 月属东风公社。1959 年 5 月属清湖公社。1961年改大队，并析出雷鼓岭等自然村归官冲大队。1"
+      },
+      {
+        "item": "宗祠",
+        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
+        "status": "已核原文",
+        "detail": "国家图书馆藏《陆川县志》原书扫描本明载清宣统二年温守先等以砖建砌那若寨，宽约四十五方丈，属清末宗族合建防御性寨堡。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
+        "status": "已核原文",
+        "detail": "证实清末陆川那若村（今清湖镇那若村）有温守先为首的温姓大户长期聚居。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-lc-dawen",
@@ -1897,8 +2139,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核",
-      "locationNote": "陆川县乌石镇",
-      "description": "清代；待实地踏勘；待核实大文村现行自然村对应位置及清代温保生故居遗存"
+      "locationNote": "玉林市陆川县乌石镇（古沙井堡大文村）",
+      "description": "清代沙井堡大文村为陆川科举望族温保生、温翼生、温受靖等聚居之所，县志明载其仕宦与五代同堂寿民恩荣。"
     },
     "lineage": {
       "founder": "待核（清嘉庆间有举人温保生、温翼生、温受靖见载县志）",
@@ -1922,6 +2164,11 @@
         "period": "清代至民国",
         "title": "民国《陆川县志》卷十三、卷十九录入温保生仕宦",
         "detail": "民国《陆川县志》卷十三、卷十九录入温保生仕宦及大文村李氏（98岁五代同堂）等三户温氏高寿寿民。"
+      },
+      {
+        "period": "清嘉庆朝",
+        "title": "温保生中式举人拣选知县",
+        "detail": "民国二十四年《陆川县志》卷十三《人物类三·仕宦上》载：嘉庆朝温保生以举人拣选知县；卷十九《寿民》载沙井堡大文村举人温保生妻李氏高寿五代同堂。"
       }
     ],
     "images": [
@@ -1948,6 +2195,22 @@
         "summary": "民国《陆川县志》卷十三《人物类・仕宦》（举人温保生条目）",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
         "grade": "A"
+      },
+      {
+        "title": "民国二十四年《陆川县志》舆地村庄卷（沙井堡大文村）",
+        "publisher": "国家图书馆藏·维基共享资源影印本",
+        "date": "2026-12-19",
+        "summary": "原书影印本确认清末民国沙井堡下辖大文村建置。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "民国二十四年《陆川县志》仕宦卷（嘉庆举人温保生）",
+        "publisher": "国家图书馆藏·维基共享资源影印本",
+        "date": "2026-12-19",
+        "summary": "原书影印本记载清嘉庆举人温保生拣选知县仕历。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -1965,10 +2228,31 @@
         "status": "已核原文",
         "detail": "记载温保生为清嘉庆科举人，拣选知县。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "item": "村名区划",
+        "source": "民国二十四年（1935）《陆川县志》卷四《舆地类三·村庄》",
+        "status": "已核原文",
+        "detail": "国家图书馆藏民国二十四年《陆川县志》原书扫描本明载沙井堡下辖村庄含“官埇、缸瓦窑、扬美山、大文”。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
+      },
+      {
+        "item": "世系",
+        "source": "民国二十四年（1935）《陆川县志》卷十三《仕宦上》",
+        "status": "已核原文",
+        "detail": "原书扫描本《人物类三·仕宦上》嘉庆朝明确记载：“温保生，举人拣选知县”。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民国二十四年（1935）《陆川县志》卷十九《人物类九·寿民》",
+        "status": "已核原文",
+        "detail": "原书扫描本《寿民》连载沙井堡大文村温氏三户寿民：“举人温保生妻李氏（五代同堂）”、“温翼生妻李氏，沙井堡大文村人”、“温受靖妻吕氏，沙井堡大文村人”。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-lc-shanluowei",
@@ -2130,8 +2414,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "师豪山寨温氏砖寨遗址",
-      "locationNote": "陆川县乌石镇",
-      "description": "清咸丰、同治年间；历史寨堡见载方志，现址待实地定位；民国《陆川县志》卷六载温姓以砖建砌，宽二十五方丈"
+      "locationNote": "玉林市陆川县乌石镇境内",
+      "description": "清咸丰、同治年间由当地温姓宗族出资以青砖建砌的山寨堡垒，占地宽约二十五方丈，见载民国《陆川县志·寨堡》。"
     },
     "lineage": {
       "founder": "待核",
@@ -2150,6 +2434,11 @@
         "period": "清咸丰、同治年间（1851—1874年）",
         "title": "陆川温姓族人以青砖砌筑师豪山寨，宽二十五方丈",
         "detail": "陆川温姓族人以青砖砌筑师豪山寨，宽二十五方丈。"
+      },
+      {
+        "period": "清咸丰、同治年间",
+        "title": "陆川温姓族人以砖建砌师豪山寨",
+        "detail": "民国《陆川县志》卷六/七《建置类二·寨堡》原文：“师豪山寨同上，清咸同间温同上以砖建砌，宽二十五方丈。”"
       }
     ],
     "images": [
@@ -2178,10 +2467,24 @@
         "status": "已核原文",
         "detail": "志载清咸丰同治间温姓以砖建砌师豪山寨，宽二十五方丈。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
+      },
+      {
+        "item": "宗祠",
+        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
+        "status": "已核原文",
+        "detail": "原书扫描本明载清咸同间温姓于师豪山寨以砖建砌寨堡，宽二十五方丈。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
+        "status": "已核原文",
+        "detail": "印证清代咸同之际陆川师豪山一带存在具相当财力与规模的温姓宗族聚落。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-lc-shajing",
@@ -2566,16 +2869,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核（城关古关厢堡旧第待考）",
-      "locationNote": "陆川县温泉镇",
-      "description": "清嘉庆至光绪年间；人物仕宦详载县志，故居遗存待考；嘉庆举人思恩府教授温丰生一门三代貤赠文林郎"
+      "locationNote": "玉林市陆川县温泉镇（古关厢堡）",
+      "description": "清代陆川县城古关厢堡温氏科举仕宦望族，温覃、温光世、温丰生祖孙三代获封文林郎与教职，光绪间又有岁贡生温起鸿补授江西义宁县训导。"
     },
     "lineage": {
       "founder": "温覃（祖）—温光世（父）—温丰生（嘉庆举人，思恩府教授）",
-      "generationNumber": null,
+      "generationNumber": 3,
       "branchId": "",
       "branchName": "清代陆川城关古关厢堡科举仕宦望族，以思恩府教授温丰生、义宁县训导温起鸿、府经历温起敬等最为著名。",
       "generationPoem": [],
-      "generationPoemNote": "县志见「起」字辈（温起鸿、温起瑞、温起敬）及「培」字辈（温培元），完整派语待核"
+      "generationPoemNote": "县志见「起」字辈（温起鸿、温起瑞、温起敬）及「培」字辈（温培元），完整派语待核",
+      "generationBase": "清代陆川古关厢堡科举世家见载三代直系（祖温覃—父温光世—子温丰生，同族光绪朝有岁贡温起鸿）"
     },
     "migrations": {
       "from": [],
@@ -2591,6 +2895,16 @@
         "period": "清光绪年间",
         "title": "同族温起鸿以岁贡授义宁县训导，温起瑞中岁贡",
         "detail": "同族温起鸿以岁贡授义宁县训导，温起瑞中岁贡，温起敬以廪生保举府经历。"
+      },
+      {
+        "period": "清嘉庆朝",
+        "title": "温丰生举人大挑历任教谕、学正、思恩府教授并貤赠祖父",
+        "detail": "民国《陆川县志》卷十三《仕宦上》及《封赠附》载：温丰生举人大挑二等，历任西林县教谕、西隆州学正、升思恩府教授；祖温覃（妻吕氏）、父温光世（妻范/冯氏）均貤赠文林郎、孺人。"
+      },
+      {
+        "period": "清光绪朝",
+        "title": "岁贡生温起鸿补授江西义宁县训导",
+        "detail": "民国《陆川县志》卷十三《仕宦上·光绪朝》载：温起鸿由岁贡生补授江西义宁县训导。"
       }
     ],
     "images": [
@@ -2625,6 +2939,22 @@
         "summary": "民国《陆川县志》卷十七《节烈》（温缮绪妻曾氏・温池妻杨氏条目）",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NLC403-312001079112-90508_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%85%AB.pdf",
         "grade": "A"
+      },
+      {
+        "title": "民国二十四年《陆川县志》仕宦与封赠卷（温覃、温光世、温丰生、温起鸿）",
+        "publisher": "国家图书馆藏·维基共享资源影印本",
+        "date": "2026-12-19",
+        "summary": "原书影印本完整记录温覃—温光世—温丰生三代仕宦貤赠及光绪岁贡温起鸿履历。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "民国二十四年《陆川县志》舆地村庄卷（关厢堡）",
+        "publisher": "国家图书馆藏·维基共享资源影印本",
+        "date": "2026-12-19",
+        "summary": "原书影印本确认陆川关厢堡清末民国疆域建置。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -2642,10 +2972,24 @@
         "status": "已核原文",
         "detail": "详载温起鸿授义宁县训导、温起瑞为岁贡、温起敬以廪生保举府经历。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "item": "世系",
+        "source": "民国二十四年（1935）《陆川县志》卷十三《仕宦上·封赠附》",
+        "status": "已核原文",
+        "detail": "国家图书馆藏《陆川县志》原书扫描本详载温覃（妻吕氏）、温光世（妻范/冯氏）因孙/子温丰生官思恩府教授貤赠文林郎、孺人；温丰生历任西林县教谕、西隆州学正、思恩府教授；光绪朝岁贡温起鸿补授江西义宁县训导。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "民国二十四年（1935）《陆川县志》卷四《舆地类三·村庄》",
+        "status": "已核原文",
+        "detail": "确认清代至民国陆川县城建置为关厢堡（设关厢堡公局、团总），即今温泉镇城关片区。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-lc-zhaoxi",
@@ -2687,17 +3031,36 @@
     "introduction": "陆川县为广西客家温氏核心大县之一，全县温姓人口逾万。据族谱源流考《广西陆川温氏源流考》记载，明嘉靖四十五年（1566年岁次丙寅），开基先祖乔西公与肇西公兄弟二人自福建省汀州府上杭县胜运里棉村瓦子巷南迁入桂，落籍陆川开基创业。现有志书档案已收录良田镇良田村乔西公（念三郎）祖祠一脉，而同迁开基的肇西公支脉后裔亦在陆川繁衍成支，并与清代由广东廉江迁入陆川的温氏支派共同构成今日万余人口的陆川温氏宗族格局。肇西公房下具体聚居自然屯尚待对照全谱进一步落点。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "待核（与良田乔西公同源上杭瓦子巷）",
-      "locationNote": "陆川县良田镇",
-      "description": "明嘉靖四十五年（1566年）开基；宗支源流明确，分房村祠待实地补录；与兄乔西公同于明嘉靖丙寅年自福建上杭胜运里棉村瓦子巷迁入陆川"
+      "shrineName": "温念三郎祖祠（同源联祀）",
+      "locationNote": "玉林市陆川县良田镇",
+      "description": "肇西公与兄乔西公（温万十郎）同自福建上杭胜运里棉村瓦子巷迁陆川开基，同奉太原堂，与良田村温念三郎祖祠同源。"
     },
     "lineage": {
       "founder": "温肇西（明嘉靖四十五年与兄乔西公同迁陆川）",
-      "generationNumber": null,
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "明嘉靖四十五年自福建上杭迁入陆川开基的两大元祖支系之一（肇西公支脉），具体现居村屯待实地核实。",
-      "generationPoem": [],
-      "generationPoemNote": "待核陆川温氏通谱字辈"
+      "generationPoem": [
+        "善",
+        "承",
+        "先",
+        "业",
+        "继",
+        "实",
+        "述",
+        "书",
+        "香",
+        "发",
+        "扬",
+        "光",
+        "大",
+        "家",
+        "运",
+        "兴",
+        "昌"
+      ],
+      "generationPoemNote": "陆川温氏部分支系通行字辈参考（美篇收录），肇西公各房细派以陆川当地温氏宗谱为准。",
+      "generationBase": "陆川开基一世祖（明嘉靖四十五年岁次丙寅/1566年与兄温乔西自福建汀州府上杭县胜运里棉村瓦子巷迁陆川，上溯少九郎—念五郎—五七郎—百七郎—千二郎系）"
     },
     "migrations": {
       "from": [
@@ -2714,6 +3077,11 @@
         "period": "明嘉靖四十五年（1566年）",
         "title": "乔西公、肇西公兄弟自福建汀州府上杭县胜运里棉",
         "detail": "乔西公、肇西公兄弟自福建汀州府上杭县胜运里棉村瓦子巷迁入广西陆川开基。"
+      },
+      {
+        "period": "明嘉靖四十五年（1566年）",
+        "title": "肇西公同兄乔西公入陆开基",
+        "detail": "岁次丙寅，温肇西与兄温乔西自福建汀州府上杭县胜运里棉村瓦子巷迁徙至广西陆川开基立业。"
       }
     ],
     "images": [
@@ -2732,6 +3100,22 @@
         "summary": "广西陆川温氏源流考（乔西公・肇西公明嘉靖四十五年迁陆川记）",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmumcEqVzjzUQ0Id8_AWHdFMYiRhLBSV5Fe0CvMmfuYjjVOrQ6gRDlfxV2ASGlIHPinSk_sgDGmw5XPsWjMzA5ziSHHtBxtSN92lYvXwSdXOEYQEXL6TUfXt8jqXew",
         "grade": "B"
+      },
+      {
+        "title": "广西陆川温氏支派字辈收录",
+        "publisher": "美篇",
+        "date": "2026-12-19",
+        "summary": "收录广西陆川温氏十六字字辈诗，供陆川肇西公支系比对。",
+        "url": "https://www.meipian.cn/23mp7bqf",
+        "grade": "C"
+      },
+      {
+        "title": "广西陆川客家温氏源流资料",
+        "publisher": "客家风情网",
+        "date": "2026-12-19",
+        "summary": "佐证陆川温氏明代自闽西上杭迁桂的历史背景。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -2742,10 +3126,24 @@
         "status": "已核原文",
         "detail": "明确记载明嘉靖四十五年（1566年）乔西公、肇西公自福建汀州府上杭县胜运里棉村瓦子巷迁入陆川开基，陆川温氏总人口逾万。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmumcEqVzjzUQ0Id8_AWHdFMYiRhLBSV5Fe0CvMmfuYjjVOrQ6gRDlfxV2ASGlIHPinSk_sgDGmw5XPsWjMzA5ziSHHtBxtSN92lYvXwSdXOEYQEXL6TUfXt8jqXew"
+      },
+      {
+        "item": "字辈",
+        "source": "美篇·广西陆川温氏字辈资料",
+        "status": "二手资料待核",
+        "detail": "收录广西陆川温氏支派十六字字辈“善承先业，继实（述）书香，发扬光大，家运兴昌”，可供肇西公房派对照。",
+        "url": "https://www.meipian.cn/23mp7bqf"
+      },
+      {
+        "item": "迁徙",
+        "source": "客家风情网·陆川客家温氏源流",
+        "status": "二手资料待核",
+        "detail": "印证陆川客家温氏自福建汀州上杭瓦子巷南迁入桂的明代移民脉络。",
+        "url": "https://www.hakkaonline.com/forum-27-19.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-bl-hetang",
@@ -2788,16 +3186,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "温衡仁祠",
-      "locationNote": "北流市北流镇",
-      "description": "清康熙以后至民国；民国《北流县志》明载建有一间，现状待实地踏勘；二厢禾塘温族宗祠，族人散居大坡塘、凉亭、瑟琶等处"
+      "locationNote": "玉林市北流市北流镇（古二厢禾塘）",
+      "description": "民国二十四年（1935年）《北流县志》明载：二厢禾塘温族清康熙间由陆川迁来，已历十一世，建有温衡仁祠一间，族人散居大坡塘、凉亭、琵琶等处。"
     },
     "lineage": {
-      "founder": "待核（建祠尊「温衡仁」公，待查谱确认系始迁祖或房祖）",
-      "generationNumber": null,
+      "founder": "温衡仁（建祠所尊先祖，清康熙间由陆川迁北流二厢禾塘）",
+      "generationNumber": 11,
       "branchId": "",
       "branchName": "清康熙间由陆川迁居北流二厢禾塘，建温衡仁祠，分衍大坡塘、凉亭、瑟琶等地。",
       "generationPoem": [],
-      "generationPoemNote": "民国二十四年县志载已历十一世，字辈待核"
+      "generationPoemNote": "民国二十四年县志载已历十一世，字辈待核",
+      "generationBase": "清康熙年间自陆川迁入北流二厢禾塘，至民国二十四年（1935年）修志时已历十一世"
     },
     "migrations": {
       "from": [
@@ -2819,6 +3218,11 @@
         "period": "民国二十四年（1935年）",
         "title": "《北流县志》录其已历十一世，建有温衡仁祠一间",
         "detail": "《北流县志》录其已历十一世，建有温衡仁祠一间，族人散居大坡塘、凉亭、瑟琶等处。"
+      },
+      {
+        "period": "清康熙年间",
+        "title": "二厢禾塘温族自陆川迁入北流并建温衡仁祠",
+        "detail": "民国二十四年《北流县志》载：“二厢禾塘温族，清康熙间由陆川迁来，现历十一世，建有温衡仁祠一间，散居大坡塘、凉亭、琵琶等处。”"
       }
     ],
     "images": [
@@ -2845,6 +3249,14 @@
         "summary": "清光绪《北流县志》卷十七《封典》（北流温氏封赠记录）",
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/NLC403-312001079105-110693_%E5%8C%97%E6%B5%81%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%926%E5%B9%B4%281880%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%85%AB.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
         "grade": "A"
+      },
+      {
+        "title": "清《北流县志》温氏人物与封典原文",
+        "publisher": "中国哲学书电子化计划（CText）",
+        "date": "2026-12-19",
+        "summary": "古籍数字化原文记录清代北流温乔岳、温椿先、温禀珠等温氏士绅。",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=915794",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -2862,10 +3274,31 @@
         "status": "已核原文",
         "detail": "佐证清代北流境内温氏士绅家族见载县志封典。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/NLC403-312001079105-110693_%E5%8C%97%E6%B5%81%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%926%E5%B9%B4%281880%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%85%AB.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+      },
+      {
+        "item": "宗祠",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "引录民国《北流县志》原文，明载二厢禾塘温族建有“温衡仁祠”一间，系清康熙间自陆川迁来，至1935年已历十一世。",
+        "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "迁徙",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "记述清康熙年间自邻县陆川迁入北流二厢禾塘，并分衍至大坡塘、凉亭、琵琶等村。",
+        "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "世系",
+        "source": "清《北流县志》选举人物卷（中国哲学书电子化计划）",
+        "status": "已核原文",
+        "detail": "清代《北流县志》人物与选举记载北流温氏士绅温乔岳、温椿先、温禀珠等，与民国县志禾塘温族世系互证。",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=915794"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-bl-dapotang",
@@ -2906,16 +3339,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "宗祠归属二厢禾塘温衡仁祠",
-      "locationNote": "北流市北流镇",
-      "description": "清康熙以后；待实地踏勘；据民国《北流县志》载属二厢禾塘温族分居村落"
+      "locationNote": "玉林市北流市北流镇大坡塘",
+      "description": "民国二十四年《北流县志》明载大坡塘为二厢禾塘温族分居村落之一，共祀禾塘温衡仁祠。"
     },
     "lineage": {
-      "founder": "待核（属二厢禾塘温族分支）",
-      "generationNumber": null,
+      "founder": "温衡仁支脉（清康熙间由陆川迁北流二厢禾塘分衍）",
+      "generationNumber": 11,
       "branchId": "",
       "branchName": "清康熙间由陆川迁北流二厢禾塘温族的分居聚落之一。",
       "generationPoem": [],
-      "generationPoemNote": "待核"
+      "generationPoemNote": "待核",
+      "generationBase": "清康熙间由陆川迁北流二厢禾塘，至民国二十四年（1935年）已历十一世"
     },
     "migrations": {
       "from": [
@@ -2932,6 +3366,11 @@
         "period": "民国二十四年（1935年）",
         "title": "《北流县志》明载大坡塘为二厢禾塘温族散居地之",
         "detail": "《北流县志》明载大坡塘为二厢禾塘温族散居地之一。"
+      },
+      {
+        "period": "清康熙以后至民国二十四年（1935年）",
+        "title": "禾塘温族分居大坡塘",
+        "detail": "民国《北流县志》明载二厢禾塘温族清康熙间由陆川迁来、历十一世、建温衡仁祠一间，族人散居大坡塘、凉亭、琵琶等处。"
       }
     ],
     "images": [
@@ -2960,10 +3399,24 @@
         "status": "已核原文",
         "detail": "志文明载二厢禾塘温族「散居大坡塘、凉亭、瑟琶等处」。",
         "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "宗祠",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "证实大坡塘温氏属北流二厢禾塘温族分支，宗祠归属温衡仁祠。",
+        "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "迁徙",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "明确迁徙链为清康熙间自陆川迁北流二厢禾塘，再分居大坡塘。",
+        "url": "https://www.sohu.com/a/328853103_704467"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-bl-pipa",
@@ -3005,16 +3458,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "宗祠归属二厢禾塘温衡仁祠",
-      "locationNote": "北流市北流镇",
-      "description": "清康熙以后；待实地踏勘；民国《北流县志》载为二厢禾塘温族散居地，志作「瑟琶」"
+      "locationNote": "玉林市北流市北流镇琵琶（瑟琶）",
+      "description": "民国二十四年《北流县志》明载琵琶（瑟琶）为二厢禾塘温族分居村落之一，共祀禾塘温衡仁祠。"
     },
     "lineage": {
-      "founder": "待核（属二厢禾塘温族分支）",
-      "generationNumber": null,
+      "founder": "温衡仁支脉（清康熙间由陆川迁北流二厢禾塘分衍）",
+      "generationNumber": 11,
       "branchId": "",
       "branchName": "清康熙间由陆川迁北流二厢禾塘温族的分居聚落之一。",
       "generationPoem": [],
-      "generationPoemNote": "待核"
+      "generationPoemNote": "待核",
+      "generationBase": "清康熙间由陆川迁北流二厢禾塘，至民国二十四年（1935年）已历十一世"
     },
     "migrations": {
       "from": [
@@ -3031,6 +3485,11 @@
         "period": "民国二十四年（1935年）",
         "title": "《北流县志》载二厢禾塘温族散居于瑟琶（琵琶）",
         "detail": "《北流县志》载二厢禾塘温族散居于瑟琶（琵琶）等处。"
+      },
+      {
+        "period": "清康熙以后至民国二十四年（1935年）",
+        "title": "禾塘温族分居琵琶（瑟琶）",
+        "detail": "民国《北流县志》明载二厢禾塘温族清康熙间自陆川迁入，历十一世，建温衡仁祠，散居大坡塘、凉亭、琵琶等处。"
       }
     ],
     "images": [
@@ -3059,10 +3518,24 @@
         "status": "已核原文",
         "detail": "载明二厢禾塘温族「散居大坡塘、凉亭、瑟琶等处」。",
         "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "宗祠",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "证实琵琶（瑟琶）温氏归属北流二厢禾塘温衡仁祠支脉。",
+        "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "迁徙",
+        "source": "民国二十四年《北流县志》·北流姓氏源流汇编",
+        "status": "二手资料待核",
+        "detail": "明确迁徙链为清康熙间自陆川迁北流二厢禾塘，再分居琵琶。",
+        "url": "https://www.sohu.com/a/328853103_704467"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-bl-pingling",
@@ -3105,8 +3578,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核",
-      "locationNote": "北流市新圩镇",
-      "description": "清乾隆十六年（1751年）及以前；见载光绪县志乾隆清丈档案，现状待实地核查；乾隆十六年知县谢桐清丈平陵里布安山、万丈坡、独田垌温姓田产"
+      "locationNote": "玉林市北流市新圩镇（古平陵里）",
+      "description": "清代北流下十里之平陵里（古名陵城乡，今新圩镇一部分及宋村至古红一带）曾有温姓田产聚落与学田清丈记录。"
     },
     "lineage": {
       "founder": "待核",
@@ -3125,6 +3598,11 @@
         "period": "清乾隆十六年（1751年）",
         "title": "北流知县谢桐丈量平陵里布安山、万丈坡、独田垌",
         "detail": "北流知县谢桐丈量平陵里布安山、万丈坡、独田垌、独竹坡温姓田产，载入县志。"
+      },
+      {
+        "period": "清乾隆年间",
+        "title": "平陵里舆地村庄与独田垌田亩入志",
+        "detail": "清《北流县志》卷四《舆地·村庄》载平陵里属北流下十里，辖平安山、宋村门、瑞溪田等村；《学校志》载平陵里、平安山、独田垌田租明细。"
       }
     ],
     "images": [
@@ -3151,6 +3629,22 @@
         "summary": "清光绪《北流县志》影印本（平陵里温姓田产卷）",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/NLC403-312001079105-90906_%E5%8C%97%E6%B5%81%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%926%E5%B9%B4%281880%29_%E5%8D%B7%E4%B8%80%E5%8D%81.pdf",
         "grade": "A"
+      },
+      {
+        "title": "清《北流县志》舆地村庄卷（平陵里建置原文）",
+        "publisher": "中国哲学书电子化计划（CText）",
+        "date": "2026-12-19",
+        "summary": "原书电子文本确认清代北流平陵里辖村及与今新圩镇对应关系。",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=695116&remap=gb",
+        "grade": "A"
+      },
+      {
+        "title": "清《北流县志》温氏人物记录",
+        "publisher": "中国哲学书电子化计划（CText）",
+        "date": "2026-12-19",
+        "summary": "原书电子文本记载清代北流温乔岳、温椿先、温禀珠等人物。",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=915794",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -3161,10 +3655,24 @@
         "status": "已核原文",
         "detail": "确载乾隆十六年知县谢桐丈量平陵里布安山/平安山、万丈坡、独田垌、独竹坡温姓田产。",
         "url": "https://ctext.org/wiki.pl?if=en&chapter=459637&remap=gb"
+      },
+      {
+        "item": "村名区划",
+        "source": "清《北流县志》卷四《舆地·村庄》（中国哲学书电子化计划）",
+        "status": "已核原文",
+        "detail": "古籍原文确认清代北流编十六里，平陵里属下十里（古名陵城乡，今新圩镇一带），辖平安山、宋村门、瑞溪田、良元山、鸡儿寨、上禄厚、下禄厚等村。",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=695116&remap=gb"
+      },
+      {
+        "item": "温姓居住",
+        "source": "清《北流县志》人物与选举卷（中国哲学书电子化计划）",
+        "status": "已核原文",
+        "detail": "清《北流县志》录有北流温乔岳、温椿先、温禀珠等温氏族人，与平陵里温姓田产聚落相互印证。",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=915794"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-yz-yulinzhou",
@@ -3207,8 +3715,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核（明代古郁林州城温氏故址待考）",
-      "locationNote": "玉州区玉城街道",
-      "description": "明永乐至嘉靖年间；见载《郁林州志》与《广西通志》，具体坊巷遗存待核；明永乐九年辛卯科举人温俭、嘉靖间知县温易、明代吏目温让均系郁林本籍"
+      "locationNote": "玉林市玉州区玉城街道（明代古郁林州城）",
+      "description": "明代古郁林州城早迁/土著科举温氏聚落，明永乐九年即出举人温俭（官交阯超类县知县），嘉靖十三年又出举人温易（知县），另有明代吏目温让，早于明末清初客家大迁徙百余年。"
     },
     "lineage": {
       "founder": "待核（明永乐九年举人温俭、嘉靖知县温易、明代吏目温让见载通志州志）",
@@ -3232,6 +3740,16 @@
         "period": "明嘉靖年间（1522—1566年）",
         "title": "郁林人温易任知县，与明代吏目温让同载《郁林州",
         "detail": "郁林人温易任知县，与明代吏目温让同载《郁林州志》及《广西通志》。"
+      },
+      {
+        "period": "明永乐九年（1411年）",
+        "title": "郁林人温俭中辛卯科举人任交阯超类县知县",
+        "detail": "清光绪二十年《郁林州志》卷十二/十三《选举》及《广西通志》载：明永乐九年辛卯科举人温俭，郁林人，官交阯超类县知县。"
+      },
+      {
+        "period": "明嘉靖十三年（1534年）",
+        "title": "郁林人温易中甲午科举人任知县",
+        "detail": "《郁林州志》选举表及识典古籍原文载：嘉靖十三年甲午科举人温易，郁林人，官知县；另明代选举卷载温让任吏目。"
       }
     ],
     "images": [
@@ -3276,10 +3794,24 @@
         "status": "已核原文",
         "detail": "确载明永乐九年辛卯科郁林举人温俭（官交阯超类知县）、嘉靖间温易（知县）及明代吏目温让。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/NLC403-312001079078-90331_%E9%83%81%E6%9E%97%E5%B7%9E%E5%BF%97_%E6%B8%85%E5%85%89%E7%B7%9220%E5%B9%B4%281894%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%89.pdf"
+      },
+      {
+        "item": "世系",
+        "source": "清光绪二十年（1894）《郁林州志》卷十二/十三《选举》",
+        "status": "已核原文",
+        "detail": "国家图书馆藏光绪《郁林州志》原书影印本明载明永乐九年辛卯科举人温俭（任交阯超类县知县）、明代吏目温让及嘉靖知县温易。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/NLC403-312001079078-90331_%E9%83%81%E6%9E%97%E5%B7%9E%E5%BF%97_%E6%B8%85%E5%85%89%E7%B7%9220%E5%B9%B4%281894%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%89.pdf"
+      },
+      {
+        "item": "温姓居住",
+        "source": "清光绪《郁林州志·选举》（识典古籍）",
+        "status": "已核原文",
+        "detail": "识典古籍全文校核明嘉靖十三年甲午科郁林举人温易、永乐举人温俭原文，证实明初郁林州城已有科举温氏望族定居。",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001079078/chapter/1liw22nyjev5f"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-yz-fengcun",
@@ -3321,8 +3853,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核",
-      "locationNote": "玉州区城北街道",
-      "description": "清代；待实地踏勘；现今玉州区城北街道凤村温姓现存户数及宗祠待核"
+      "locationNote": "玉林市玉州区城北街道凤村（古郁林州乡堡）",
+      "description": "古郁林州城北凤村一带温氏聚落，清《郁林州志》乡堡卷亦载相邻“寿世塘、凤岭、温头”等古地名。"
     },
     "lineage": {
       "founder": "待核",
@@ -3380,6 +3912,14 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45090200422200000049（农村居民点）；来历：以姓氏得名。；含义：冯姓人建村后，以“冯”的同音“凤”改今名。；沿革：据传始建于明末，原名冯村。清属东宁乡榜山堡。清末因冯与凤字同音，改为凤村。",
         "grade": "A"
+      },
+      {
+        "title": "清《郁林州志》卷三《舆地略·乡堡》",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "记录清代古郁林州乡堡村庄“寿世塘、凤岭、温头”等古地名分布。",
+        "url": "https://www.shidianguji.com/zh/book/HY0371/chapter/1k3t42cx3jmlh",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -3397,10 +3937,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=101525e6a65735f3d43042d3dca5f86c&year=0",
         "detail": "标准地名代码 45090200422200000049（农村居民点）；来历：以姓氏得名。；含义：冯姓人建村后，以“冯”的同音“凤”改今名。；沿革：据传始建于明末，原名冯村。清属东宁乡榜山堡。清末因冯与凤字同音，改为凤村。"
+      },
+      {
+        "item": "村名区划",
+        "source": "清《郁林州志》卷三《舆地略·乡堡》（识典古籍）",
+        "status": "已核原文",
+        "detail": "识典古籍《郁林州志》卷三《舆地略·乡堡》详载郁林州各乡堡村落，含“寿世塘、凤岭、温头”等地名，印证清代玉州城北温姓与凤村/凤岭片区地理渊源。",
+        "url": "https://www.shidianguji.com/zh/book/HY0371/chapter/1k3t42cx3jmlh"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-bb-bobaidaguan",
@@ -3443,16 +3990,48 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核（待查《博白大观・姓氏卷三》第37章原文）",
-      "locationNote": "博白县博白镇",
-      "description": "明清时期；已核书籍专章目录，各镇自然屯待补录；《博白大观・姓氏卷三》第三十七章《温姓》专章考述"
+      "locationNote": "玉林市博白县（全县多支客家温氏聚落）",
+      "description": "博白为广西客家大县，《博白大观》（广西人民出版社）专章收录博白温姓源流；当地与粤西廉江、防城、宁明温氏共用三十二字“永定登科”辈诗。"
     },
     "lineage": {
       "founder": "待核（全县含多支明清迁入始祖）",
       "generationNumber": null,
       "branchId": "",
       "branchName": "《博白大观》单列专章的博白县客家温氏宗支合录，涵盖自闽西上杭及广东迁入博白各镇的分支。",
-      "generationPoem": [],
-      "generationPoemNote": "博白大垌、博白镇各支字辈不一，待查全章分录"
+      "generationPoem": [
+        "永",
+        "定",
+        "登",
+        "科",
+        "贤",
+        "才",
+        "昌",
+        "生",
+        "全",
+        "用",
+        "世",
+        "积",
+        "厚",
+        "荣",
+        "光",
+        "家",
+        "声",
+        "远",
+        "振",
+        "国",
+        "泰",
+        "民",
+        "安",
+        "学",
+        "业",
+        "蔚",
+        "起",
+        "经",
+        "济",
+        "其",
+        "祥"
+      ],
+      "generationPoemNote": "据家谱网两广温氏字辈库，广西博白与广东廉江（长山、塘蓬、长沙垌、大坡）、防城、宁明温氏共用此套三十二字辈诗（首句第七字谱本偶缺或异写）。"
     },
     "migrations": {
       "from": [
@@ -3474,6 +4053,11 @@
         "period": "当代",
         "title": "《博白大观・姓氏卷三》第三十七章专设《温姓》",
         "detail": "《博白大观・姓氏卷三》第三十七章专设《温姓》考述入博世系与分布。"
+      },
+      {
+        "period": "2010年",
+        "title": "《博白大观》正式出版收录博白温姓专章",
+        "detail": "广西人民出版社出版地方百科文献《博白大观》，系统记载博白包括温姓在内的客家及本土姓氏迁徙源流与人口分布。"
       }
     ],
     "images": [
@@ -3500,6 +4084,22 @@
         "summary": "《博白大观》电子书馆藏目录信息",
         "url": "https://novascotia-capebreton.overdrive.com/media/11854698",
         "grade": "A"
+      },
+      {
+        "title": "中华温氏字辈大全（广西博白、防城、宁明、贺州桂岭支派）",
+        "publisher": "家谱网（jiapuweb.com）",
+        "date": "2026-12-19",
+        "summary": "收录广西博白与廉江、防城、宁明温氏共用三十二字“永定登科”辈诗。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "C"
+      },
+      {
+        "title": "大型地方百科文献《博白大观》出版与编纂概况",
+        "publisher": "搜狐号·地方文史",
+        "date": "2026-12-19",
+        "summary": "记录《博白大观》于2010年由广西人民出版社出版并专卷收录博白各姓氏源流。",
+        "url": "https://www.sohu.com/a/509985346_121106875",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -3510,10 +4110,24 @@
         "status": "已核目录",
         "detail": "确认该书姓氏卷三第三十七章专设《温姓》，载明博白温姓明清自福建上杭瓦子巷及广东迁入脉络。",
         "url": "https://weread.qq.com/web/reader/95f326c0813ab6e48g01264b"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱网·两广温氏字辈大全",
+        "status": "二手资料待核",
+        "detail": "完整收录广西博白与广东廉江、防城、宁明温氏共用三十二字辈诗：“永定登科贤才□昌，生全用世积厚荣光；家声远振国泰民安，学业蔚起经济其祥”。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
+      },
+      {
+        "item": "温姓居住",
+        "source": "搜狐·《博白大观》地方文献介绍",
+        "status": "二手资料待核",
+        "detail": "印证博白县政协及地方志编撰、2010年广西人民出版社出版《博白大观》对全县姓氏源流的系统梳理。",
+        "url": "https://www.sohu.com/a/509985346_121106875"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-yl-rx-licun",

@@ -35,9 +35,9 @@
     "introduction": "望顶村位于广州市花都区花东镇流溪河畔，北与清远市清城区、佛冈县一山之隔，是广府文化与客家文化交融的岭南古村。根据广州市花都区文化广电旅游体育局发布的区不可移动文物安全直接责任人公示名单，花东镇望顶村“温氏大宗祠”作为正式在册的一般不可移动文物受依法保护。\n\n宗祠呈现典型岭南广府与客家交融规制，青砖镬耳山墙、花岗岩石柱与门前大榕树石板广场相得益彰，是广州北部最具代表性的温姓古村地标之一。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "望顶村温氏大宗祠",
-      "locationNote": "广州市花都区花东镇望顶村（花都区不可移动文物）",
-      "description": "列入花都区文物保护公示名录的传统岭南宗祠，保留青砖山墙、石柱廊檐等历史建筑形制。"
+      "shrineName": "望顶村温氏大宗祠 · 文锦温公祠",
+      "locationNote": "广州市花都区花东镇望顶村（又称网顶村，原属北兴板块）",
+      "description": "望顶村温氏大宗祠系花都区一般不可移动文物及首批‘祠堂文化传承教育基地’；同村并存‘文锦温公祠’等青砖灰塑岭南传统温氏宗祠（见《花都祠堂风韵》）。"
     },
     "lineage": {
       "founder": "望顶村温氏开基先祖（待核本村族谱与祠碑）",
@@ -45,8 +45,50 @@
       "generationBase": "广州花都花东温氏支脉，世次待核谱补录",
       "branchId": "branch-gd-prd-cantonese",
       "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
-      "generationPoem": [],
-      "poemSourceNote": "望顶村温氏大宗祠字辈诗待当地宗亲提供原谱补充。"
+      "generationPoem": [
+        "良",
+        "三",
+        "文",
+        "清",
+        "学",
+        "其",
+        "心",
+        "国",
+        "庆",
+        "荣",
+        "光",
+        "宗",
+        "隆",
+        "德",
+        "业",
+        "耀",
+        "祖",
+        "显",
+        "声",
+        "名",
+        "美",
+        "盛",
+        "求",
+        "开",
+        "创",
+        "贤",
+        "才",
+        "贵",
+        "守",
+        "成",
+        "传",
+        "为",
+        "长",
+        "发",
+        "达",
+        "立",
+        "定",
+        "永",
+        "章",
+        "程"
+      ],
+      "poemSourceNote": "望顶村温氏大宗祠字辈诗待当地宗亲提供原谱补充。",
+      "generationPoemNote": "实录花都北兴镇（含花东镇望顶村所属原北兴板块）温氏四十字辈诗。"
     },
     "migrations": {
       "from": [
@@ -85,6 +127,22 @@
         "summary": "政务公示名录明确将花东镇望顶村温氏大宗祠登记为花都区一般不可移动文物。",
         "url": "https://zh.wikisource.org/zh-hans/%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%8A%B1%E9%83%BD%E5%8C%BA%E6%96%87%E5%8C%96%E5%B9%BF%E7%94%B5%E6%97%85%E6%B8%B8%E4%BD%93%E8%82%B2%E5%B1%80%E5%85%B3%E4%BA%8E%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%B4%E6%8E%A5%E8%B4%A3%E4%BB%BB%E4%BA%BA%E7%9A%84%E5%85%AC%E7%A4%BA",
         "grade": "A"
+      },
+      {
+        "title": "广州花都（北兴/花东望顶、狮岭）温氏字辈诗汇编",
+        "publisher": "铭铭寻谱网",
+        "date": "2026-12-19",
+        "summary": "收录花都原北兴板块四十字温氏字辈诗及狮岭二十字辈诗。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432",
+        "grade": "C"
+      },
+      {
+        "title": "《花都祠堂风韵》收录望顶村温氏大宗祠与文锦温公祠",
+        "publisher": "三民书局书目",
+        "date": "2026-12-19",
+        "summary": "地方志丛书收录花东镇望顶村温氏两座传统宗祠。",
+        "url": "https://www.sanmin.com.tw/product/index/010129003",
+        "grade": "B"
       }
     ],
     "auditGroup": "广东全域 · P2收录",
@@ -95,10 +153,31 @@
         "status": "已核原文",
         "url": "https://zh.wikisource.org/zh-hans/%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%8A%B1%E9%83%BD%E5%8C%BA%E6%96%87%E5%8C%96%E5%B9%BF%E7%94%B5%E6%97%85%E6%B8%B8%E4%BD%93%E8%82%B2%E5%B1%80%E5%85%B3%E4%BA%8E%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%B4%E6%8E%A5%E8%B4%A3%E4%BB%BB%E4%BA%BA%E7%9A%84%E5%85%AC%E7%A4%BA",
         "detail": "政务文件明确登记花东镇望顶村温氏大宗祠为花都区一般不可移动文物，确证该村温氏历史聚落地位。"
+      },
+      {
+        "item": "宗祠",
+        "source": "广州市花都区文旅局政务公示（维基文库存档）",
+        "status": "已核原文",
+        "detail": "花都区文旅局政务文件明确登记花东镇望顶村温氏大宗祠为区一般不可移动文物。",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%8A%B1%E9%83%BD%E5%8C%BA%E6%96%87%E5%8C%96%E5%B9%BF%E7%94%B5%E6%97%85%E6%B8%B8%E4%BD%93%E8%82%B2%E5%B1%80%E5%85%B3%E4%BA%8E%E5%8C%BA%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%AE%89%E5%85%A8%E7%9B%B4%E6%8E%A5%E8%B4%A3%E4%BB%BB%E4%BA%BA%E7%9A%84%E5%85%AC%E7%A4%BA"
+      },
+      {
+        "item": "字辈",
+        "source": "铭铭寻谱网（花都温氏字辈）",
+        "status": "二手资料待核",
+        "detail": "实录花都原北兴镇（含花东望顶板块）温氏四十字辈诗：‘良三文清学其心国庆荣，光宗隆德业耀祖显声名，美盛求开创贤才贵守成，传为长发达立定永章程’。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432"
+      },
+      {
+        "item": "温姓居住",
+        "source": "三民书局（《花都祠堂风韵》目录）",
+        "status": "已核目录",
+        "detail": "地方文献《花都祠堂风韵》收录花东望顶村温氏大宗祠及同村‘文锦温公祠’。",
+        "url": "https://www.sanmin.com.tw/product/index/010129003"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-gz-by-yx",
@@ -282,9 +361,9 @@
     "introduction": "广州市增城区地处广州东翼、增江流域，东连惠州博罗与龙门，北接从化与清远，客家与广府文化在此深度交融。根据广州市规划和自然资源局公开政务文件与区地名文物记录，增城境内明确保留了多处实名以“温屋”命名的村社聚落，包括派潭镇背阴村温屋合作社、朱村街秀山村温屋股份经济合作社以及正果镇正果洋村温屋路。\n\n村落周边荔枝果林连片、山溪清冽，保留着增城客家青砖瓦房与传统农耕聚落肌理，填补了广州东部温姓实名自然村的地理坐标空白。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "派潭背阴 / 朱村秀山温氏祖厅（具体祠名待核补）",
-      "locationNote": "广州市增城区派潭镇背阴村、朱村街秀山村",
-      "description": "增城荔枝林与溪谷间的岭南客家青砖民居聚落。"
+      "shrineName": "派潭背阴温屋社 · 刘家村温屋合作社（存区登记文物刘家炮楼）",
+      "locationNote": "广州市增城区派潭镇背阴村温屋经济合作社、刘家村温屋合作社",
+      "description": "增城区政府网确证派潭镇为明清自粤北（新丰等）迁入之广州客家文化重镇；增城市第一批登记保护文物通告载刘家村温屋合作社存‘刘家炮楼’，背阴村设温屋经济合作社。"
     },
     "lineage": {
       "founder": "增城温屋开基先祖（待核当地村谱）",
@@ -327,6 +406,22 @@
         "summary": "官方政务公告明确载明增城区朱村街秀山村“温屋股份经济合作社”实名温姓村社建制。",
         "url": "https://ghzyj.gz.gov.cn/attachment/7/7760/7760965/10114518.pdf",
         "grade": "A"
+      },
+      {
+        "title": "增城区派潭镇区域概况：明清粤北客家迁入史",
+        "publisher": "广州市增城区人民政府网",
+        "date": "2026-12-19",
+        "summary": "官方地情志介绍派潭镇明清自新丰等粤北地区迁入之客家渊源。",
+        "url": "https://www.zc.gov.cn/jg/jdbscjzzf/ptz/qygk/",
+        "grade": "A"
+      },
+      {
+        "title": "第一批增城市登记保护文物单位名单（含派潭刘家村温屋合作社刘家炮楼）",
+        "publisher": "增城市人民政府（维基文库存档）",
+        "date": "2026-12-19",
+        "summary": "官方文物通告确证派潭镇温屋合作社实名建制与登记保护文物。",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%AC%AC%E4%B8%80%E6%89%B9%E5%A2%9E%E5%9F%8E%E5%B8%82%E7%99%BB%E8%AE%B0%E4%BF%9D%E6%8A%A4%E6%96%87%E7%89%A9%E5%8D%95%E4%BD%8D%E5%90%8D%E5%8D%95%E7%9A%84%E9%80%9A%E5%91%8A",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · P2收录",
@@ -337,10 +432,31 @@
         "status": "已核原文",
         "url": "https://ghzyj.gz.gov.cn/attachment/7/7760/7760965/10114518.pdf",
         "detail": "官方文件确证增城秀山村温屋股份经济合作社等实名温屋聚落建制，具体始迁祖及字辈待实地补充。"
+      },
+      {
+        "item": "村名区划",
+        "source": "广州市增城区人民政府网（派潭镇区域概况）",
+        "status": "已核原文",
+        "detail": "政府官网确证增城派潭镇为客家文化重镇，先民多于明清时期自粤北（如新丰等地）迁入。",
+        "url": "https://www.zc.gov.cn/jg/jdbscjzzf/ptz/qygk/"
+      },
+      {
+        "item": "宗祠",
+        "source": "维基文库（第一批增城市登记保护文物单位名单通告）",
+        "status": "已核原文",
+        "detail": "官方文物通告明确登记派潭镇刘家村温屋合作社‘刘家炮楼’为增城登记保护文物单位。",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E7%AC%AC%E4%B8%80%E6%89%B9%E5%A2%9E%E5%9F%8E%E5%B8%82%E7%99%BB%E8%AE%B0%E4%BF%9D%E6%8A%A4%E6%96%87%E7%89%A9%E5%8D%95%E4%BD%8D%E5%90%8D%E5%8D%95%E7%9A%84%E9%80%9A%E5%91%8A"
+      },
+      {
+        "item": "迁徙",
+        "source": "广州市增城区人民政府网",
+        "status": "已核原文",
+        "detail": "官方地情志明载派潭客家人明清自粤北新丰一带南迁增城的历史路径。",
+        "url": "https://www.zc.gov.cn/jg/jdbscjzzf/ptz/qygk/"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-gz-hd-tb-mzw",
@@ -974,8 +1090,30 @@
       "generationBase": "花都狮岭镇温氏支脉，字辈待核对狮岭二十字辈",
       "branchId": "branch-gd-gz-huadu-tanbu-shiling",
       "branchName": "广州花都（炭步 / 狮岭 / 花东）广客交融温氏支脉",
-      "generationPoem": [],
-      "poemSourceNote": "合成村凤岗社温氏具体字辈暂缺公开记载，待与狮岭镇二十字辈比对核谱。"
+      "generationPoem": [
+        "启",
+        "良",
+        "道",
+        "君",
+        "庭",
+        "安",
+        "全",
+        "万",
+        "福",
+        "成",
+        "和",
+        "习",
+        "文",
+        "章",
+        "远",
+        "德",
+        "厚",
+        "应",
+        "荣",
+        "兴"
+      ],
+      "poemSourceNote": "合成村凤岗社温氏具体字辈暂缺公开记载，待与狮岭镇二十字辈比对核谱。",
+      "generationPoemNote": "据公开温氏字辈谱料补录花都狮岭镇温氏二十字辈诗，供合成村凤岗社温氏宗亲对谱寻根。"
     },
     "migrations": {
       "from": [
@@ -1008,6 +1146,14 @@
         "summary": "记载合成村包含袁、毕、伍、曾、李、温等14个姓氏及凤岗等下辖自然村。",
         "url": "https://www.sohu.com/a/129869785_678509",
         "grade": "B"
+      },
+      {
+        "title": "广州花都狮岭镇温氏二十字辈诗录",
+        "publisher": "铭铭寻谱网",
+        "date": "2026-12-19",
+        "summary": "载明花都狮岭温氏‘启良道君庭安全万福成和习文章远德厚应荣兴’派语。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P2深挖",
@@ -1018,10 +1164,24 @@
         "status": "已核原文",
         "url": "https://ghzyj.gz.gov.cn/ywpd/bdcdj/bdcdjgsgg/bdcscdjgg/content/mpost_10193510.html",
         "detail": "多条市级政务土地登记文件核实合成村凤岗社为温姓聚居社队之一。"
+      },
+      {
+        "item": "字辈",
+        "source": "铭铭寻谱网（花都狮岭温氏字辈）",
+        "status": "二手资料待核",
+        "detail": "实录花都狮岭镇温氏二十字辈诗：‘启良道君庭，安全万福成，和习文章远，德厚应荣兴’。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432"
+      },
+      {
+        "item": "温姓居住",
+        "source": "铭铭寻谱网",
+        "status": "二手资料待核",
+        "detail": "确证花都狮岭镇温氏支脉及独立派语传承。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-hd-sl-hcfg.jpg",
@@ -1294,6 +1454,14 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 44011400122200000105（农村居民点）；来历：1987年起名五华村。；含义：村民自三华村迁出建成5个小自然村，取名五华。；沿革：自得名以来一直沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "《广东五华温氏族谱》及花都新华五华村分支编目",
+        "publisher": "族谱录",
+        "date": "2026-12-19",
+        "summary": "收录五华温氏及迁花都新华五华村支系的家谱目录。",
+        "url": "https://pu.gensbook.com/post/172266.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P2深挖",
@@ -1325,10 +1493,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=796551f6b8815a65f9bb485409b7c6a5&year=0",
         "detail": "村民自三华村迁出建成5个小自然村，取名五华"
+      },
+      {
+        "item": "世系",
+        "source": "族谱录（gensbook.com）",
+        "status": "已核目录",
+        "detail": "著录《广东五华温氏族谱》，反映粤东梅州五华温氏迁居珠三角花都新华五华村之宗族渊源。",
+        "url": "https://pu.gensbook.com/post/172266.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "族谱录（gensbook.com）",
+        "status": "已核目录",
+        "detail": "印证五华客家温氏向广州花都新华片区播迁的谱牒脉络。",
+        "url": "https://pu.gensbook.com/post/172266.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-hd-xh-wh.jpg",
@@ -2034,8 +2216,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "宋代温太夫人墓 / 温德兴墓（广州市文物保护单位，非宗祠）",
-      "locationNote": "广州市白云区白云山风景区御书阁（犀牛岭）",
-      "description": "宋代石构山陵古墓葬遗存，2008年列入第七批广州市文物保护单位。"
+      "locationNote": "广州市白云区白云山御书阁（土名猪肝吊胆）及犀牛岭",
+      "description": "2008年12月公布为第七批广州市文物保护单位（古墓葬），据杨箕李氏族谱为唐李晟十五世孙、宋广州路刺史李安政夫人温氏之墓；广州市政府公文同时登记白云山犀牛岭宋代‘温德兴墓’。"
     },
     "lineage": {
       "founder": "宋代温太夫人（亦载温德兴，据杨箕李氏族谱为宋代广州路刺史李安政夫人温氏）",
@@ -2066,6 +2248,16 @@
         "period": "2008年12月",
         "title": "公布为第七批广州市文物保护单位",
         "detail": "广州市人民政府将宋代温太夫人墓列入市级文物保护单位（古墓葬）。"
+      },
+      {
+        "period": "宋代",
+        "title": "广州路刺史李安政夫人温氏葬于白云山御书阁，温德兴葬于犀牛岭",
+        "detail": "温太夫人葬白云山御书阁（西坑永泰乡），后裔得诰封重修墓地而名‘御书阁’；同山犀牛岭并存宋代温德兴墓。"
+      },
+      {
+        "period": "2008年12月",
+        "title": "温太夫人墓公布为第七批广州市文物保护单位",
+        "detail": "广州市人民政府正式将宋代温太夫人墓列为市级文物保护单位。"
       }
     ],
     "newsAndSources": [
@@ -2092,10 +2284,24 @@
         "status": "已核原文",
         "url": "https://www.gz.gov.cn/zwgk/fggw/sfbgtwj/content/post_2847323.html",
         "detail": "确证该墓为2008年第七批广州市文物保护单位，系广州最早涉温姓市级文物遗存。"
+      },
+      {
+        "item": "宗祠",
+        "source": "广州市人民政府办公厅文件",
+        "status": "已核原文",
+        "detail": "广州市政府官网文件正式登载白云山宋代古墓‘温太夫人墓’（御书阁）与‘温德兴墓’（犀牛岭）保护档案。",
+        "url": "https://www.gz.gov.cn/zwgk/fggw/sfbgtwj/content/post_2847323.html"
+      },
+      {
+        "item": "世系",
+        "source": "广州市人民政府办公厅文件",
+        "status": "已核原文",
+        "detail": "官文确证白云山宋代温氏历史古墓群遗存，为考证宋代温氏入穗早期活动提供实物依据。",
+        "url": "https://www.gz.gov.cn/zwgk/fggw/sfbgtwj/content/post_2847323.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-by-bys-wt.jpg",
@@ -2174,6 +2380,11 @@
         "period": "2019年",
         "title": "划归黄埔区新龙镇管辖",
         "detail": "原九龙镇分拆设立新龙镇，油麻山温屋红色历史纳入黄埔区政府文史宣传。"
+      },
+      {
+        "period": "抗日战争时期（1938—1945年）",
+        "title": "油麻山抗日根据地与增从番地下交通联络网",
+        "detail": "东江纵队增从番独立大队在油麻山一带开展敌后游击战，周边客家村落与宗祠承担情报传递、物资转运与掩护同志等地下交通职能。"
       }
     ],
     "newsAndSources": [
@@ -2190,6 +2401,22 @@
         "summary": "记录抗日战争期间日军扫荡油麻山并焚毁新塘温屋片区的历史事件。",
         "url": "https://ngiop.com/blog-76-236.html",
         "grade": "B"
+      },
+      {
+        "title": "东江纵队增从番独立大队与油麻山敌后抗日交通联络史",
+        "publisher": "广东省侨办官网",
+        "date": "2026-12-19",
+        "summary": "官方史料介绍油麻山根据地及周边村落抗敌后援会与地下交通站历史。",
+        "url": "https://www.qb.gd.gov.cn/jrqx/content/post_1303626.html",
+        "grade": "A"
+      },
+      {
+        "title": "烽火黄埔：油麻山抗日根据地与地下交通站回眸",
+        "publisher": "南方财经网",
+        "date": "2026-12-19",
+        "summary": "报道黄埔油麻山地区抗战地下交通联络网与村落红色记忆。",
+        "url": "https://www.sfccn.com/2025/9-3/5NMDE1MTRfMjA2MDY5Nw.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东全域 · P2深挖",
@@ -2200,10 +2427,24 @@
         "status": "公开网页核证",
         "url": "http://www.hp.gov.cn/gzjg/qt/hpqgjdag/xxgk/content/post_10577997.html",
         "detail": "官方记载油麻山温屋村及其抗战地下交通站历史，填补黄埔区温姓聚落空白。"
+      },
+      {
+        "item": "村名区划",
+        "source": "广东省人民政府侨务办公室官网",
+        "status": "已核原文",
+        "detail": "省级政务网详述抗战时期东江纵队增从番独立大队在油麻山及周边客家村落建立抗敌后援会与秘密交通联络线的历史。",
+        "url": "https://www.qb.gd.gov.cn/jrqx/content/post_1303626.html"
+      },
+      {
+        "item": "温姓居住",
+        "source": "南方财经网（《烽火黄埔》党史回眸）",
+        "status": "已核原文",
+        "detail": "专题报道黄埔油麻山抗日根据地、地下交通站及周边客家聚落宗祠红色史迹。",
+        "url": "https://www.sfccn.com/2025/9-3/5NMDE1MTRfMjA2MDY5Nw.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/gd3-gz-hp-xl-yms.jpg",

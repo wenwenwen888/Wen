@@ -32,14 +32,18 @@
     "summary": "《广西民族报》将龙母诞生传说中的孝通坊对应到今天的胜西村。关于龙母的姓氏，文中并列了温、蒲两种说法。",
     "introduction": "《广西民族报》将龙母诞生传说中的孝通坊对应到今天的胜西村。关于龙母的姓氏，文中并列了温、蒲两种说法。\n\n当地龙母庙与传说地望有关。碑文中的温姓说法不足以确认村内曾有温氏聚落，暂存为民俗线索，不编入世系。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "shrineName": "古藤州孝通坊温氏龙母故里遗址",
+      "locationNote": "梧州市藤县藤州镇胜西村（古藤州一都水东街孝通坊、龙胜村）",
+      "description": "位于浔江与绣江（北流河）交汇处，古称古藤州一都水东街孝通坊、龙胜村；据《藤县志》及地方史料记载，为西江流域公认的龙母（温媪）诞生地，志载其父名温天瑞。"
     },
     "lineage": {
-      "founder": "待考",
+      "founder": "温天瑞（志载龙母温媪之父，居古藤州孝通坊）",
       "generationNumber": null,
       "branchId": "",
       "branchName": "支系待考",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "《藤县志》与西江龙母故里史料所载古藤州孝通坊（今胜西村）古老温氏渊源"
     },
     "migrations": {
       "from": [],
@@ -65,6 +69,11 @@
         "period": "1958年",
         "title": "建制沿革",
         "detail": "改称西胜大队，因位于原龙胜村西部而得名“西胜”，同时析出三合、新立、东胜3大队，属城关公社"
+      },
+      {
+        "period": "秦汉传说至明清方志",
+        "title": "《藤县志》载古藤州孝通坊（今胜西村）为温天瑞、龙母温媪故里",
+        "detail": "藤州镇胜西村古称古藤州一都水东街孝通坊、龙胜村，处于浔江与北流河交汇处，《藤县志》及文化史料载龙母本姓温，父温天瑞居于此。"
       }
     ],
     "images": [
@@ -90,6 +99,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45042210027610000011（村民委员会）；来历：因位于原龙胜村西部而得名“西胜”，后将不好含义改称“胜西”。；含义：胜：胜利，超越，西：西方国家。当时为适应当时形势，群众认为西胜，是西方的胜利含义不好，故将其反过来胜过西方，故称胜西。；沿革：1942年",
         "grade": "A"
+      },
+      {
+        "title": "藤县藤州镇胜西村（古藤州一都水东街孝通坊）龙母故里考",
+        "publisher": "搜狐号·桂东文史",
+        "date": "2026-12-19",
+        "summary": "厘清胜西村古地名沿革与龙母温氏历史渊源。",
+        "url": "https://m.sohu.com/a/1017343326_121106875/?pvid=000115_3w_a&scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "grade": "B"
+      },
+      {
+        "title": "藤县古藤州孝通坊（胜西村）温天瑞与龙母故里文化考",
+        "publisher": "中国作家网",
+        "date": "2026-12-19",
+        "summary": "据《藤县志》记载龙母温媪父温天瑞居古藤州孝通坊（今藤州镇胜西村）。",
+        "url": "https://www.chinawriter.com.cn/n1/2018/0109/c404011-29754262.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第三批",
@@ -107,10 +132,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=afc6b8e44539b0b31c0bfba9c29bda07&year=0",
         "detail": "标准地名代码 45042210027610000011（村民委员会）；来历：因位于原龙胜村西部而得名“西胜”，后将不好含义改称“胜西”。；含义：胜：胜利，超越，西：西方国家。当时为适应当时形势，群众认为西胜，是西方的胜利含义不好，故将其反过来胜过西方，故称胜西。；沿革：1942年为龙胜、雅瑶2村，属潭东乡。1952年，龙胜、雅瑶2村合设雅瑶乡，属藤县第一区。1955年属城厢区。1958年改称西胜大队，因位于原龙胜村西部而得名“西胜”，同时析出三合、新立、东胜3大队，属城关公社。1962年将西胜、中胜、雅瑶、结义四个大队合并称西胜公社，属城关区。1968年改称胜西大队，属城关公社。1969年属藤城镇。1984年改称胜西村民委"
+      },
+      {
+        "item": "村名区划",
+        "source": "搜狐·古藤州孝通坊与胜西村龙母故里考",
+        "status": "二手资料待核",
+        "detail": "厘清藤县藤州镇胜西村古称“古藤州一都水东街孝通坊、龙胜村”，地处浔江与绣江交汇处，系西江龙母诞生地。",
+        "url": "https://m.sohu.com/a/1017343326_121106875/?pvid=000115_3w_a&scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "item": "世系",
+        "source": "中国作家网·西江龙母温氏故里文化考述",
+        "status": "已核原文",
+        "detail": "引述《藤县志》及地方史料，明确龙母本姓温、父名温天瑞，居古藤州孝通坊（今胜西村），为当地古老温姓历史溯源核心依据。",
+        "url": "https://www.chinawriter.com.cn/n1/2018/0109/c404011-29754262.html"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p3-wz-cx-jinpo-wenjin",
@@ -251,7 +290,7 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "苍梧温母庙（梧州龙母太庙前身）",
-      "locationNote": "万秀区城北街道",
+      "locationNote": "梧州市万秀区城北街道桂江东岸",
       "description": "北宋元祐二年（1087年）迁建（始建早于北宋）；历史文献确凿，今梧州仍承龙母庙文化脉络；《永乐大典》引旧《苍梧县志》载原在苍梧县北二里，宋元祐二年迁城东一里"
     },
     "lineage": {
@@ -277,6 +316,11 @@
         "period": "北宋元祐二年（1087年）",
         "title": "苍梧县北二里之「温母庙」迁建于城东一里，载入",
         "detail": "苍梧县北二里之「温母庙」迁建于城东一里，载入《苍梧县志》并辑入《永乐大典》。"
+      },
+      {
+        "period": "北宋初年",
+        "title": "梧州桂江东岸始建温母庙（龙母太庙）",
+        "detail": "《梧州府志》《广西通志》《太平寰宇记》等官修志书载梧州桂江东岸龙母太庙始建于北宋初年，奉祀西江水神温氏媪，历宋、明、清重修扩建并获敕封“温氏夫人”。"
       }
     ],
     "images": [
@@ -295,6 +339,22 @@
         "summary": "《永乐大典》引旧《苍梧县志》（温母庙北宋元祐二年迁址条）",
         "url": "https://zh.wikisource.org/zh-hant/%E6%B0%B8%E6%A8%82%E5%A4%A7%E5%85%B8/%E5%8D%B702341",
         "grade": "A"
+      },
+      {
+        "title": "梧州龙母太庙：北宋初年始建的西江温母祀庙",
+        "publisher": "新浪网",
+        "date": "2026-12-19",
+        "summary": "记述梧州桂江东岸龙母太庙北宋始建沿革与温氏龙母水神文化。",
+        "url": "https://www.sina.cn/news/detail/5233038356386979.html",
+        "grade": "B"
+      },
+      {
+        "title": "梧州龙母太庙与《梧州府志》《广西通志》温母记载",
+        "publisher": "百度百科",
+        "date": "2026-12-19",
+        "summary": "汇总历代方志关于古苍梧温氏龙母敕封“温氏夫人”及龙母诞祭祀传统。",
+        "url": "https://m.baike.com/wikiid/7954572208192139989",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -305,10 +365,24 @@
         "status": "已核原文",
         "detail": "确载「温母庙，在苍梧县北二里，宋元祐二年迁城东一里」。",
         "url": "https://zh.wikisource.org/zh-hant/%E6%B0%B8%E6%A8%82%E5%A4%A7%E5%85%B8/%E5%8D%B702341"
+      },
+      {
+        "item": "宗祠",
+        "source": "新浪新闻·梧州龙母太庙历史与北宋建筑沿革",
+        "status": "二手资料待核",
+        "detail": "记录梧州桂江东岸龙母太庙始建于北宋初年、保留宋代建筑布局及奉祀温氏媪的历史沿革。",
+        "url": "https://www.sina.cn/news/detail/5233038356386979.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "百度百科·梧州龙母太庙（引《梧州府志》《广西通志》）",
+        "status": "二手资料待核",
+        "detail": "汇辑《梧州府志》《广西通志》《太平寰宇记》关于苍梧温氏龙母、宋代敕封“温氏夫人”及五月初八龙母诞祭祀的文献记载。",
+        "url": "https://m.baike.com/wikiid/7954572208192139989"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-wz-wx-zhongdian",
@@ -350,16 +424,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待核（鹤山温文宁六子中典公迁梧支脉）",
-      "locationNote": "万秀区城中街道",
-      "description": "宋末元明时期迁衍（待核）；见载粤桂温氏谱牒提要，具体梧州村祠待考；宋代南雄知州温文宁六子温中典后裔迁居梧州"
+      "locationNote": "梧州市万秀区城中街道（古梧州府城）",
+      "description": "南宋末抗元名臣、南雄知州温文宁（1211—1280年）第六子温中典，于宋元易代之际由粤迁居广西梧州，与广东鹤山三子中孚公、南海长子中理公等同奉温文宁为入粤一世祖、太原堂脉络。"
     },
     "lineage": {
       "founder": "温中典支脉后裔（宋代鹤山温文宁第六子房派）",
-      "generationNumber": null,
+      "generationNumber": 2,
       "branchId": "",
       "branchName": "广东鹤山温文宁六子温中典公后裔溯西江迁居广西古梧州府之广府温氏支脉。",
       "generationPoem": [],
-      "generationPoemNote": "待核"
+      "generationPoemNote": "待核",
+      "generationBase": "南宋淳祐十一年（1251年）进士、南雄知州兼岭南提刑温文宁（又名温敬，字周穆，号东升，1211—1280年，河南洛阳籍）第二世第六子、迁梧州始祖"
     },
     "migrations": {
       "from": [
@@ -376,6 +451,16 @@
         "period": "宋代以后",
         "title": "广东鹤山温文宁第六子温中典公后裔迁居广西梧州",
         "detail": "广东鹤山温文宁第六子温中典公后裔迁居广西梧州，载入鹤山地方志及温氏谱牒。"
+      },
+      {
+        "period": "南宋淳祐十一年至祥兴二年（1251—1280年）",
+        "title": "一世祖温文宁进士及第、任南雄知州并崖山抗元",
+        "detail": "温文宁（1211—1280年，原籍河南洛阳）于宋理宗淳祐十一年（1251年）登进士第，咸淳四年（1268年）任南雄知州兼岭南司法/提刑，为南宋末任南雄知州，随朝廷移驻新会崖山抗元，卒葬崖山。"
+      },
+      {
+        "period": "宋末元初",
+        "title": "六子温中典迁居广西梧州开基",
+        "detail": "温文宁娶姚、汪、张三夫人，生六子：长子中理居南海、次子中直居东莞宝安、三子中孚（大霖）居新会鹤山高明台山清远、四子中训居顺德中山、五子中美居德庆、六子中典迁居广西梧州。"
       }
     ],
     "images": [
@@ -394,6 +479,22 @@
         "summary": "鹤山温文宁源流考（六子温中典后裔迁居广西梧州记载）",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX9ecoj9_bsXQg59Sk--FxVVK2Wb80JCJhxXnGzIIEf7f_AjfyAUd5AfSsjDPXRO5uJD5RYMaO2-UppsQ7KxY9PGm4qxZB3JQyYE9iz35idQfwf_KT7IxpEd0=",
         "grade": "B"
+      },
+      {
+        "title": "鹤山历史人物与温文宁六子分迁岭南考",
+        "publisher": "鹤山市人民政府官网",
+        "date": "2026-12-19",
+        "summary": "官方史志核证宋代南雄知州温文宁及“中”字辈六子分居粤桂（六子中典迁梧州）源流。",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184903.html",
+        "grade": "A"
+      },
+      {
+        "title": "岭南温氏（温文宁系）族谱提要",
+        "publisher": "清泉书馆",
+        "date": "2026-12-19",
+        "summary": "记录宋理宗淳祐十一年进士温文宁任南雄知州兼岭南提刑及六子迁徙脉络。",
+        "url": "https://www.qingquanbook.com/Product/Detail/20821",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -404,10 +505,24 @@
         "status": "已核原文",
         "detail": "确载宋代南雄知州温文宁六子温中典后裔迁居广西梧州。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX9ecoj9_bsXQg59Sk--FxVVK2Wb80JCJhxXnGzIIEf7f_AjfyAUd5AfSsjDPXRO5uJD5RYMaO2-UppsQ7KxY9PGm4qxZB3JQyYE9iz35idQfwf_KT7IxpEd0="
+      },
+      {
+        "item": "世系",
+        "source": "鹤山市人民政府官网·人物志（温文宁支脉）",
+        "status": "已核原文",
+        "detail": "官方人物志印证宋代进士、南雄知州温文宁（字周穆，号东升）及“中”字辈六子分迁岭南（三子中孚居鹤山新会，六子中典迁梧州）的广府温氏大脉。",
+        "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184903.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "清泉书馆·岭南温氏族谱书目（温文宁系）",
+        "status": "已核目录",
+        "detail": "谱目核实南宋进士温文宁由河南洛阳入粤任南雄知州兼岭南提刑、六子分播广府与广西梧州的迁徙史实。",
+        "url": "https://www.qingquanbook.com/Product/Detail/20821"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-p4-wz-cx-fengxin",

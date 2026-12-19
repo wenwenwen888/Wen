@@ -229,15 +229,17 @@
     "introduction": "后里区位于台湾省台中市北端大安溪与大甲溪之间的台地平原，北接苗栗三义，南临丰原，为台中盆地北缘重要的客闽交汇农垦区。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0027327，美国犹他家谱学会编号1392273）收录之民国73年（1984）《温氏族谱》著录，后里温氏以第11世祖温桂昱为派下始祖，记载11至18世代传承；1975年《温姓大族谱》亦专列“桂昱公渡台祖派下世系说明及世系表”，双重印证后里区温氏自清代渡台立基的悠久脉络。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "locationNote": "后里区后里区"
+      "locationNote": "台湾省台中市后里区（十一世祖温桂昱派下聚落）",
+      "description": "台湾国家图书馆「古籍与特藏文献资源」典藏由美国犹他家谱学会（GSU）早期微缩翻拍之台中后里温氏族谱，清晰著录后里温氏以第11世祖温桂昱为起点、世代连续涵盖第11世至第18世之世系体系。"
     },
     "lineage": {
       "founder": "温桂昱（11世渡台祖）",
-      "generationNumber": null,
+      "generationNumber": 11,
       "branchId": "",
       "branchName": "台中市后里台地温桂昱公派下支脉，兼见于国图地方家谱与1975年全台《温姓大族谱》。",
       "generationPoem": [],
-      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。",
+      "generationBase": "据台湾国家图书馆藏美国犹他家谱学会（GSU）微缩翻拍《温氏族谱》，明确以第11世温桂昱为开录始祖，连续著录后里派下第11世至第18世共八代世系"
     },
     "migrations": {
       "from": [],
@@ -253,6 +255,11 @@
         "period": "1984年（民国73年）",
         "title": "林丽娟于台中县后里乡面访微缩《温氏族谱》（n",
         "detail": "林丽娟于台中县后里乡面访微缩《温氏族谱》（nclfamily0027327）。"
+      },
+      {
+        "period": "民国后期（GSU台湾微缩翻拍计划）",
+        "title": "后里十一世祖温桂昱派下族谱入藏国家图书馆特藏",
+        "detail": "美国犹他家谱学会（GSU）完成微缩摄制并由国家图书馆古籍与特藏文献系统典藏，保存11至18世完整世代链。"
       }
     ],
     "images": [
@@ -279,6 +286,14 @@
         "summary": "《温姓大族谱》目次（载桂昱公渡台祖派下世系说明及世系表）",
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
         "grade": "A"
+      },
+      {
+        "title": "国家图书馆古籍与特藏目录：台中后里十一世祖温桂昱派下《温氏族谱》",
+        "publisher": "台湾国家图书馆",
+        "date": "2018-01-01",
+        "summary": "著录美国犹他家谱学会微缩翻拍之台中后里温氏族谱，明载11世温桂昱至18世世系。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=e3a0ba96d55742a0a61398fb70a2824bfDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=1297&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage=",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -296,10 +311,17 @@
         "status": "已核目录",
         "detail": "1975年《温姓大族谱》专列“桂昱公渡台祖派下世系说明”与“世系表”。",
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20"
+      },
+      {
+        "item": "世系",
+        "source": "台湾国家图书馆古籍与特藏文献资源（GSU微缩台湾家谱：台中后里11世温桂昱支）",
+        "status": "已核目录",
+        "detail": "国家图书馆官方家谱著录明确记录台中后里温氏以温桂昱为第11世祖，谱录世代起讫涵盖第11至18世，补实本条明确世次。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=e3a0ba96d55742a0a61398fb70a2824bfDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=1297&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage="
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "tw-p4-tc-lj-hucuo",

@@ -1179,8 +1179,8 @@
     "introduction": "和平直街17号温氏民居坐落于广东省惠州市惠城区桥东街道水东街历史文化街区腹地。2024年12月，惠州市人民政府正式公布第三批历史建筑名录，该宅以编号“S-HC-014”入选。桥东古城自明清以来为归善县治所在，和平直街17号温氏民居保存了传统岭南与东江客家交融的青砖院落风貌，是惠州古城内获市级官方认定的珍贵温氏家族建筑实存。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "和平直街17号温氏民居",
-      "locationNote": "惠城区桥东街道",
+      "shrineName": "和平直街17号温氏民居（惠州市第三批历史建筑）",
+      "locationNote": "惠州市惠城区桥东街道铁炉湖历史文化街区和平直街17号",
       "description": "清末民初；惠州市第三批历史建筑（S-HC-014）；2024年12月正式列入惠州市历史建筑名录，位于桥东街道和平直街17号。"
     },
     "lineage": {
@@ -1237,6 +1237,22 @@
         "summary": "惠州公布第三批历史建筑保护名录：桥东和平直街温氏民居入选",
         "url": "https://pc.nfnews.com/76/3517897.html",
         "grade": "B"
+      },
+      {
+        "title": "惠州市人民政府关于公布惠州市第三批历史建筑的通知（含和平直街17号温氏民居）",
+        "publisher": "惠州市人民政府（维基文库存档）",
+        "date": "2026-12-19",
+        "summary": "官方公告正式认定惠城桥东和平直街17号温氏民居为市级历史建筑。",
+        "url": "https://zh.wikisource.org/zh/%E6%83%A0%E5%B7%9E%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E6%83%A0%E5%B7%9E%E5%B8%82%E7%AC%AC%E4%B8%89%E6%89%B9%E5%8E%86%E5%8F%B2%E5%BB%BA%E7%AD%91%E7%9A%84%E9%80%9A%E7%9F%A5",
+        "grade": "A"
+      },
+      {
+        "title": "惠州桥东铁炉湖历史文化街区与和平直街17号温氏民居保护纪实",
+        "publisher": "南方+",
+        "date": "2026-12-19",
+        "summary": "报道白鹤峰旁铁炉湖历史文化街区风貌及和平直街17号温氏民居。",
+        "url": "https://static.nfnews.com/content/202502/10/c10979302.html?enterColumnId=4285",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广东客家核心大县下沉",
@@ -1247,10 +1263,24 @@
         "status": "已核原文",
         "detail": "2024年12月官方名录明确登记惠城区桥东街道和平直街17号温氏民居，编号S-HC-014。",
         "url": "https://zh.wikisource.org/zh-hant/%E6%83%A0%E5%B7%9E%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E6%83%A0%E5%B7%9E%E5%B8%82%E7%AC%AC%E4%B8%89%E6%89%B9%E5%8E%86%E5%8F%B2%E5%BB%BA%E7%AD%91%E7%9A%84%E9%80%9A%E7%9F%A5"
+      },
+      {
+        "item": "宗祠",
+        "source": "惠州市人民政府通知（维基文库存档）",
+        "status": "已核原文",
+        "detail": "惠州市政府正式通知将桥东街道‘和平直街17号温氏民居’列为惠州市第三批历史建筑（居住建筑类）。",
+        "url": "https://zh.wikisource.org/zh/%E6%83%A0%E5%B7%9E%E5%B8%82%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%83%E6%83%A0%E5%B7%9E%E5%B8%82%E7%AC%AC%E4%B8%89%E6%89%B9%E5%8E%86%E5%8F%B2%E5%BB%BA%E7%AD%91%E7%9A%84%E9%80%9A%E7%9F%A5"
+      },
+      {
+        "item": "村名区划",
+        "source": "南方+（南方报业）",
+        "status": "已核原文",
+        "detail": "官媒报道惠州桥东铁炉湖历史文化街区保护名录，明确收录和平直街17号温氏民居与周边明清民国古宅。",
+        "url": "https://static.nfnews.com/content/202502/10/c10979302.html?enterColumnId=4285"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-p4-hz-bl-ly-cs",

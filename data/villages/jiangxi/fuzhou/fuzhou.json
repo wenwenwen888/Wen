@@ -246,12 +246,12 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "广昌太原堂温氏支祠（待考）",
-      "locationNote": "广昌县塘坊镇横山村及周边乡镇",
-      "description": "承石城温坊太原堂渊源，具体宗祠建筑现存状况待实地踏勘。"
+      "locationNote": "抚州市广昌县塘坊镇横山村（旧谱作下横山）",
+      "description": "广昌横山温氏系石城温同保第八子温元兴公播迁开基之核心聚落，与同县驿前、尖峰东坪温氏同宗。"
     },
     "lineage": {
       "founder": "元兴公支派后裔",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "石城温同保派下分支",
       "branchId": "branch-jx-guangchang-taiyuan",
       "branchName": "广昌太原堂温氏支系",
@@ -281,6 +281,11 @@
         "period": "2016年",
         "title": "塘坊撤乡设镇",
         "detail": "横山村随原塘坊乡改设广昌县塘坊镇管辖。"
+      },
+      {
+        "period": "五代至宋初",
+        "title": "温同保第八子温元兴播迁广昌下横山开基",
+        "detail": "据石城、宁化及广昌温氏谱系源流，温同保第八子温元兴由石城、宁化一带迁居城背隘前、广昌驿前、下横山（今塘坊镇横山村）等地开基。"
       }
     ],
     "newsAndSources": [
@@ -312,6 +317,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 36103020621610000005（行政村）；来历：因辖区地片名而得名。；含义：村委会所在地片名横山，故名。；沿革：苏区时属大株区横山乡。1931年属广昌县。1933年属赤水县。1949年前夕属株溪乡横山保。1949年后初属白水区大株乡。1950年属尖峰区北坑",
         "grade": "A"
+      },
+      {
+        "title": "石城温同保九子分宗及第八子温元兴迁广昌考",
+        "publisher": "客家风情网",
+        "date": "2026-12-19",
+        "summary": "梳理温同保九子排行及温元兴迁徙广昌下横山世系。",
+        "url": "https://www.hakkaonline.com/thread-67886-1-1.html",
+        "grade": "C"
+      },
+      {
+        "title": "族谱网：石城太原温氏九子（元兴公）世系概览",
+        "publisher": "族谱网",
+        "date": "2026-12-19",
+        "summary": "明确温元兴居温同保二世（第八子）之世系位置。",
+        "url": "https://www.zupu.cn/zhpk/56672",
+        "grade": "C"
       }
     ],
     "findings": [
@@ -335,11 +356,25 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=300d66afa250003cf8c016e8f12c1431&year=0",
         "detail": "标准地名代码 36103020621610000005（行政村）；来历：因辖区地片名而得名。；含义：村委会所在地片名横山，故名。；沿革：苏区时属大株区横山乡。1931年属广昌县。1933年属赤水县。1949年前夕属株溪乡横山保。1949年后初属白水区大株乡。1950年属尖峰区北坑乡。1951年属新民乡。1952年立横山乡，均属大株区。1956年属赤水区大株乡。1957年属大株区。1958年成立横山大队，初属大株公社，9月并属塘坊公社。1961年属大株公社。1968年属塘坊公社。1984年撤社"
+      },
+      {
+        "item": "迁徙",
+        "source": "客家风情网《石城温同保九子分宗迁徙录》",
+        "status": "二手资料待核",
+        "detail": "记载温同保生九子，第八子温元兴一支衍居广昌等地。",
+        "url": "https://www.hakkaonline.com/thread-67886-1-1.html"
+      },
+      {
+        "item": "世系",
+        "source": "族谱网《温同保九子世系考》",
+        "status": "二手资料待核",
+        "detail": "印证温元兴作为石城温同保二世（第八子）之明确世次定位。",
+        "url": "https://www.zupu.cn/zhpk/56672"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/jx-p3-fz-gc-hengshan.jpg",

@@ -174,6 +174,11 @@
         "period": "当代",
         "title": "平度市田庄镇千人规模温姓行政村",
         "detail": "属青岛市平度市田庄镇西北部建制行政村，拥有耕地2686亩、居民386户、总人口1098人。"
+      },
+      {
+        "period": "明洪武二年（1369年）",
+        "title": "始迁祖温子成立村温家",
+        "detail": "明洪武二年温子成自四川成都府大槐树迁居平度西部田庄西北立村，东邻孟家、西靠张舍苍村、南连后柳坡，以姓氏定名温家村。"
       }
     ],
     "images": [
@@ -208,6 +213,14 @@
         "summary": "标准地名代码 37028311222200000007（农村居民点）；来历：明永乐二年（1404），根据建村人姓氏命名。；含义：明永乐二年（1404），温泰由四川省成都迁徒此地建村，以姓取村名，现温姓人口繁衍到25代，村主姓为温姓、刘姓、王姓、孙姓等。；沿革：明永乐二年（1404",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a2ae9bb3251aaf08991cd8f07433dd9&year=0",
         "grade": "A"
+      },
+      {
+        "title": "平度市田庄镇温家村地名志：明洪武二年温子成迁此立村",
+        "publisher": "超赞地名网",
+        "date": "2026-12-19",
+        "summary": "详载田庄镇温家村始迁祖温子成明洪武二年自四川成都府迁鲁立村及地理四至。",
+        "url": "https://www.isgoodgood.com/shandong/qingdao/wenjia-266000-e-iguevm.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -239,10 +252,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a2ae9bb3251aaf08991cd8f07433dd9&year=0",
         "detail": "明永乐二年（1404），温泰由四川省成都迁徒此地建村，以姓取村名，现温姓人口繁衍到25代，村主姓为温姓、刘姓、王姓、孙姓等"
+      },
+      {
+        "item": "迁徙",
+        "source": "超赞地名网《平度市田庄镇温家村概况》（地名志HTTPS直链）",
+        "status": "二手资料待核",
+        "detail": "原文载：“明洪武二年，温子成从四川成都府大槐树迁来立村，因他的姓氏取名温家，沿用至今。位于平度西部，田庄西北，东邻孟家，西靠张舍苍村，南连后柳坡。”补全精准地理四至与HTTPS直链。",
+        "url": "https://www.isgoodgood.com/shandong/qingdao/wenjia-266000-e-iguevm.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p3-qd-lx-xiagezhuang-wenjiabo",
@@ -464,7 +484,7 @@
         "续",
         "长"
       ],
-      "generationPoemNote": "此系公开谱牒收录之山东莱西温氏通行字辈，大望城村具体合谱情况待核。"
+      "generationPoemNote": "据家谱国际网著录之山东莱西温氏十字通行字辈；大望城村系元末金、温、汪三姓自陕西迁建望城观下，具体分派合谱待查。"
     },
     "migrations": {
       "from": [
@@ -556,10 +576,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d453757df4543649e0fb4cd4147b6da3&year=0",
         "detail": "金、温、汪三姓由陕西省迁此建村，因村后有金代建筑望城观，观后有土埠，立土埠上可见古城里西门垛城，故名望城"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱国际网《山东省温氏字辈》",
+        "status": "已核目录",
+        "detail": "明确收录山东莱西温氏字辈“世正立吉远广华继续长”，并同步以稳定HTTPS直链替代旧档重定向链接。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-qd-pd-liyuan-wenjiazhuang",

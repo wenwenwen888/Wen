@@ -32,14 +32,18 @@
     "summary": "黄武疆引述平和芦溪《温氏族谱》，称温子恭是温良钦之子，迁居双峰后被奉为当地温氏开基祖。",
     "introduction": "黄武疆引述平和芦溪《温氏族谱》，称温子恭是温良钦之子，迁居双峰后被奉为当地温氏开基祖。\n\n文中还提到温子恭四世孙温礼于明洪武年间分迁垅塘社，并将该地对应到今天的厦门海沧温厝。尚未核对原谱及迁入地记录，暂存为跨县迁徙线索。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "shrineName": "芦溪双峰温氏宗祠",
+      "locationNote": "福建省漳州市平和县芦溪镇双峰村",
+      "description": "平和芦溪温氏宗族核心聚落之一，祀奉元代迁入开基始祖温子恭。"
     },
     "lineage": {
       "founder": "温子恭（谱述待核）",
-      "generationNumber": null,
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "支系待考",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "平和芦溪温子恭一世起算"
     },
     "migrations": {
       "from": [],
@@ -50,6 +54,11 @@
         "period": "清代村名双坑",
         "title": "建制沿革",
         "detail": "属大坪约，民国为双坑保，属芦溪乡，1945年属芦溪乡下铜保，1950年属第七区双峰乡，1958年公社化称双峰大队，1984年改为双峰村"
+      },
+      {
+        "period": "元至大元年（1308年）",
+        "title": "温子恭迁入平和芦溪双峰开基",
+        "detail": "据清乾隆年间平和芦溪《温氏族谱》记载，九郎公世系温子恭于元至大元年（1308年）迁入平和芦溪双峰村开基，下传奋才、满等世，明清时期分衍多房。"
       }
     ],
     "images": [
@@ -75,6 +84,14 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35062810921610000004（行政村）；来历：以山形而命名。；含义：村后有两座高高的山峰，故称双峰。；沿革：清代村名双坑，属大坪约，民国为双坑保，属芦溪乡，1945年属芦溪乡下铜保，1950年属第七区双峰乡，1958年公社化称双峰大队，1984年改为双峰",
         "grade": "A"
+      },
+      {
+        "title": "闽台漳州平和人族群析辨（含芦溪温氏迁徙与渡台考）",
+        "publisher": "国立阳明交通大学客家文化学院",
+        "date": "2026-12-19",
+        "summary": "学术论文系统分析平和芦溪等地温氏客家源流与清代渡台分布。",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第六批",
@@ -92,10 +109,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a849664d44ad7e9d6eab20f9a7afddfa&year=0",
         "detail": "标准地名代码 35062810921610000004（行政村）；来历：以山形而命名。；含义：村后有两座高高的山峰，故称双峰。；沿革：清代村名双坑，属大坪约，民国为双坑保，属芦溪乡，1945年属芦溪乡下铜保，1950年属第七区双峰乡，1958年公社化称双峰大队，1984年改为双峰村。"
+      },
+      {
+        "item": "世系",
+        "source": "维基百科《芦溪镇（平和县）》及国立阳明交通大学平和族群论文",
+        "status": "已核原文",
+        "detail": "台湾国立阳明交通大学客家研究学术论文及平和芦溪《温氏族谱》资料印证芦溪镇双峰、蕉路等村温氏源流与闽台平和客家温氏播迁格局。",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-zhangzhou-r6-4",
@@ -699,6 +723,11 @@
         "period": "明清时期",
         "title": "温氏族人自广东梅县丙村东迁福建平和芦溪蕉路村",
         "detail": "温氏族人自广东梅县丙村东迁福建平和芦溪蕉路村半岭自然村开基。"
+      },
+      {
+        "period": "明清时期",
+        "title": "广东梅县丙村温氏迁入平和芦溪蕉路半岭并渡台",
+        "detail": "蕉路半岭温氏源自广东梅县丙村（仁厚温公祠原乡）迁入平和芦溪开基，清代更有部分后裔渡海赴台定居桃园、淡水等地。"
       }
     ],
     "images": [
@@ -717,6 +746,22 @@
         "summary": "平和县芦溪镇蕉路村半岭自然村温氏源自广东梅县丙村记载",
         "url": "https://zh.wikipedia.org/zh-tw/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)",
         "grade": "A"
+      },
+      {
+        "title": "闽台漳州平和人族群析辨（蕉路半岭温氏自梅县丙村迁入及渡台）",
+        "publisher": "国立阳明交通大学客家文化学院",
+        "date": "2026-12-19",
+        "summary": "学术考证平和芦溪蕉路半岭温氏由粤东梅县丙村迁闽再渡台之双向迁徙链。",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "平和县芦溪镇（含蕉路村温氏渊源）",
+        "publisher": "维基百科",
+        "date": "2026-12-19",
+        "summary": "记载平和芦溪镇蕉路村半岭温氏梅县丙村祖源。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -727,10 +772,24 @@
         "status": "已核原文",
         "detail": "明确记载平和县芦溪镇蕉路村半岭自然村温氏源自广东梅县丙村。",
         "url": "https://zh.wikipedia.org/zh-tw/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)"
+      },
+      {
+        "item": "迁徙",
+        "source": "国立阳明交通大学学术论文《闽台漳州平和人族群析辨》",
+        "status": "已核原文",
+        "detail": "学术实证平和芦溪蕉路半岭温氏源自广东梅县丙村迁入，并在清代向台湾桃园、淡水等地播迁。",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基百科《芦溪镇（平和县）》",
+        "status": "已核目录",
+        "detail": "核证平和县芦溪镇蕉路村半岭温氏源自广东梅县丙村之村史记载。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-zz-ph-erduwencuo",

@@ -412,11 +412,11 @@
       "hallName": "太原堂",
       "shrineName": "五福温氏宗祠（共尊霄南大霖公一脉，各自然村房祠名待现场核补）",
       "locationNote": "江门市鹤山市龙口镇五福村委会（庙嘴、楼阁坊、元岗等自然村）",
-      "description": "广府五邑传统青砖青瓦宗祠与坊巷群落，与同镇霄南大霖温公祠同源共祭。"
+      "description": "五福村温氏占全村约80%，与同镇霄南大霖温公祠同源共祭；大霖温公祠两进夹天井两廊、灰塑博古脊，获鹤山及江门市文旅部门建档保护。"
     },
     "lineage": {
       "founder": "霄乡大霖公（温中孚）派下元至大年间迁五福开基始祖",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "以南宋进士温文宁（温敬）为一世、三子温中孚（大霖）为二世，元至大年间自霄乡分迁五福",
       "branchId": "branch-gd-wuyi-jiangmen-zhaoqing",
       "branchName": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
@@ -452,6 +452,16 @@
         "period": "民国元年（1912年）",
         "title": "五乡定名“五福”",
         "detail": "合五条大村并取吉祥幸福之意更名五福乡，沿用至今为龙口镇五福村委会。"
+      },
+      {
+        "period": "元至大年间（1308—1311年）",
+        "title": "大霖公派下自霄乡分迁龙口五福村",
+        "detail": "二世祖温中孚（大霖公）后裔自龙口霄乡分支迁入五乡（民国元年改名五福村），温氏繁衍至占全村人口约八成。"
+      },
+      {
+        "period": "1986年",
+        "title": "编印《广东省鹤山市温氏族谱》",
+        "detail": "系统整理龙口霄南、五福、青文及古劳、宅梧等村温文宁—大霖公派下世系。"
       }
     ],
     "images": [
@@ -476,6 +486,30 @@
         "summary": "记载鹤山温氏万余人口尊太原堂，入粤始祖温文宁（讳敬）三子温中孚后裔分居龙口青文、五福、霄乡及古劳、宅梧。",
         "url": "http://www.wutongzi.com/a/123814.html",
         "grade": "B"
+      },
+      {
+        "title": "江门市文旅局：鹤山龙口大霖温公祠文保建档",
+        "publisher": "江门市人民政府网",
+        "date": "2026-12-19",
+        "summary": "政务公开鹤山龙口大霖温公祠文物建筑信息。",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857913.html",
+        "grade": "A"
+      },
+      {
+        "title": "鹤山市政府网：大霖温公祠与温文宁—大霖公世系",
+        "publisher": "鹤山市人民政府网",
+        "date": "2026-12-19",
+        "summary": "记述鹤山龙口温氏二世祖温大霖建基渊源。",
+        "url": "https://www.heshan.gov.cn/zjhs/lyhs/msgj/content/post_1859421.html",
+        "grade": "A"
+      },
+      {
+        "title": "《广东省鹤山市温氏族谱》书目",
+        "publisher": "家谱网",
+        "date": "2026-12-19",
+        "summary": "载录1986年鹤山龙口五福、霄南温氏合修族谱目录。",
+        "url": "https://www.jiapu.tv/iskl/018359.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P3深化",
@@ -486,10 +520,31 @@
         "status": "已核摘录",
         "url": "http://www.tcmap.com.cn/guangdong/heshan_longkouzhen_wufucun.html",
         "detail": "明确记载五福村原称五乡，民国元年改名五福，元至大年间由霄乡大霖分支迁入，温氏占全村人口约80%，辖庙嘴、楼阁坊、元岗等村。"
+      },
+      {
+        "item": "宗祠",
+        "source": "江门市文化广电旅游体育局",
+        "status": "已核原文",
+        "detail": "江门市文旅局政务公开确证龙口镇大霖温公祠作为鹤山大霖公各支（含五福村）共尊宗祠之地位。",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857913.html"
+      },
+      {
+        "item": "世系",
+        "source": "鹤山市人民政府网",
+        "status": "已核原文",
+        "detail": "官方记载一世祖温文宁（南雄知州）与二世祖大霖公（温中孚）入鹤开基世次。",
+        "url": "https://www.heshan.gov.cn/zjhs/lyhs/msgj/content/post_1859421.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "家谱网（《广东省鹤山市温氏族谱》）",
+        "status": "已核目录",
+        "detail": "收录1986年《广东省鹤山市温氏族谱》，印证龙口五福村自霄乡大霖公分支迁入源流。",
+        "url": "https://www.jiapu.tv/iskl/018359.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-jm-hs-yx",
@@ -675,13 +730,13 @@
     "introduction": "古劳镇位于江门市鹤山市东北部、西江南岸，以星罗棋布的桑基鱼塘和“围墩”水乡景观闻名岭南。据鹤山温氏族谱及地方姓氏分布文献记载，鹤山市万余名温姓人口虽分居多镇但同出一源，均尊南宋淳祐十一年（1251年）进士、南雄知州温文宁（讳敬，字周穆，号东升，1211—1280年）为入粤始祖、三子温中孚（号大霖）为分支先祖；其中古劳镇温姓主要聚居分布于连城村委会江头村（大江头村）、维墩（围墩）以及双桥村等传统水乡村落。\n\n古劳不仅是岭南水乡农渔之乡，明清时期更因西江水运形成繁华茶市。据鹤山市人民政府官网公开地方史料记载，清代古劳茶行街商贾云集，其中即有温姓茶商“同珍茶庄”温长等活跃于水乡商贸史册，折射出古劳温氏依水而居、农商并举的深厚底蕴。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "古劳江头/双桥温氏祖厅（具体祠名待实地补录）",
-      "locationNote": "江门市鹤山市古劳镇连城村委会江头村、维墩、双桥村",
-      "description": "典型珠三角西江围墩水乡青砖民居、石桥埠头与桑基鱼塘风貌。"
+      "shrineName": "大霖温公祠（龙口霄南 · 鹤山古劳/龙口温氏共尊二世祖祠）",
+      "locationNote": "江门市鹤山市古劳镇江头、维墩、双桥村（共尊龙口霄南大霖温公祠）",
+      "description": "古劳镇江头、维墩、双桥温氏与龙口霄南、五福同出一源，共尊二世祖祠大霖温公祠（两进夹天井两廊、硬山顶、人字山墙、灰塑博古脊，系典型广府温氏古宗祠）。"
     },
     "lineage": {
       "founder": "南宋进士温文宁（温敬）公—三子温中孚（大霖）公派下迁古劳支脉",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "以南宋入粤始祖温文宁（温敬）为一世、三子温中孚为二世分迁古劳",
       "branchId": "branch-gd-wuyi-jiangmen-zhaoqing",
       "branchName": "五邑西江（江门鹤山霄南 / 新会 / 肇庆鼎湖广宁）支脉",
@@ -711,6 +766,16 @@
         "period": "清代",
         "title": "古劳茶行街见温姓茶商“同珍茶庄”温长",
         "detail": "鹤山市政府官网茶史档案记录温姓先商参与清代古劳茶叶水运商贸。"
+      },
+      {
+        "period": "南宋淳祐十一年（1251年）—景炎元年（1276年）",
+        "title": "一世祖温文宁登进士、任南雄知州并赴崖山抗元",
+        "detail": "河南洛阳籍温敬（字周穆，号文宁，1211—1280）淳祐十一年中进士，咸淳间任南宋末任南雄知州，1276年随朝廷移新会崖山抗元殉国。"
+      },
+      {
+        "period": "元至元十八年（约1281年）",
+        "title": "二世祖温中孚（大霖公）由新会白石迁鹤山霄乡开基",
+        "detail": "温文宁三子温中孚（字师/师尧，号大霖）迁居龙口霄乡，育五子有德、有亮、有光、有业、有淑，后裔分迁古劳江头、维墩、双桥等地。"
       }
     ],
     "images": [
@@ -735,6 +800,30 @@
         "summary": "政务史料记录清代古劳茶行商号中包含温姓先商“同珍茶庄”温长等。",
         "url": "https://www.heshan.gov.cn/jmhsglz/gkmlpt/content/3/3294/post_3294156.html",
         "grade": "A"
+      },
+      {
+        "title": "鹤山名胜古迹：大霖温公祠与南宋知州温文宁入鹤渊源",
+        "publisher": "鹤山市人民政府网",
+        "date": "2026-12-19",
+        "summary": "官方介绍大霖温公祠建筑规制及鹤山温氏开基二世祖大霖公史迹。",
+        "url": "https://www.heshan.gov.cn/zjhs/lyhs/msgj/content/post_1859421.html",
+        "grade": "A"
+      },
+      {
+        "title": "江门市文旅局政务公开：大霖温公祠保护档案",
+        "publisher": "江门市人民政府网",
+        "date": "2026-12-19",
+        "summary": "官方文件记载大霖温公祠历史保护与宗族源流。",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857913.html",
+        "grade": "A"
+      },
+      {
+        "title": "《广东省鹤山市温氏族谱》（1986年版）编目",
+        "publisher": "家谱网",
+        "date": "2026-12-19",
+        "summary": "著录鹤山古劳、龙口五福、霄南温氏统谱信息。",
+        "url": "https://www.jiapu.tv/iskl/018359.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P3深化",
@@ -745,10 +834,31 @@
         "status": "已核摘录",
         "url": "http://www.wutongzi.com/a/123814.html",
         "detail": "确认古劳镇温氏主要分布在连城江头村、维墩与双桥村，同属温文宁—温中孚太原堂一脉。"
+      },
+      {
+        "item": "宗祠",
+        "source": "鹤山市人民政府网",
+        "status": "已核原文",
+        "detail": "官方名胜古迹志详载大霖温公祠两进夹天井两廊、硬山顶灰塑博古脊建筑形制及温文宁南雄知州、大霖公开基鹤山渊源。",
+        "url": "https://www.heshan.gov.cn/zjhs/lyhs/msgj/content/post_1859421.html"
+      },
+      {
+        "item": "世系",
+        "source": "江门市文化广电旅游体育局政务公开",
+        "status": "已核原文",
+        "detail": "市级文旅政务文件确证鹤山大霖温公祠及温文宁—温中孚（大霖公）世系传承。",
+        "url": "https://www.jiangmen.gov.cn/jmwgj/gkmlpt/content/2/2857/post_2857913.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "家谱网（《广东省鹤山市温氏族谱》目录）",
+        "status": "已核目录",
+        "detail": "著录1986年编印《广东省鹤山市温氏族谱》，收录鹤山龙口、古劳、宅梧超万名温氏族人同出温中孚（大霖）一脉之分迁谱系。",
+        "url": "https://www.jiapu.tv/iskl/018359.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-jm-hs-zw",

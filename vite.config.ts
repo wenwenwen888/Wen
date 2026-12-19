@@ -315,7 +315,11 @@ export default defineConfig({
             id.includes('/data/villages/shandong/') ||
             id.includes('/data/villages/henan/') ||
             id.includes('/data/villages/shanxi/') ||
-            id.includes('/data/villages/hebei/') ||
+            id.includes('/data/villages/hebei/')
+          ) {
+            return 'villages-north-plains';
+          }
+          if (
             id.includes('/data/villages/beijing/') ||
             id.includes('/data/villages/tianjin/') ||
             id.includes('/data/villages/liaoning/') ||
@@ -323,7 +327,7 @@ export default defineConfig({
             id.includes('/data/villages/heilongjiang/') ||
             id.includes('/data/villages/neimenggu/')
           ) {
-            return 'villages-north';
+            return 'villages-northeast';
           }
           if (
             id.includes('/data/villages/zhejiang/') ||

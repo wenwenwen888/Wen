@@ -462,6 +462,11 @@
         "period": "民国时期",
         "title": "双载《呼兰县志》与《绥化县志》",
         "detail": "两部民国方志水路行程与疆域篇均详载“过孙家船口、温家船口，抵大成玉屯，入兰西县境”。"
+      },
+      {
+        "period": "民国十九年（1930年）",
+        "title": "《呼兰县志》与《绥化县志》双志精确丈量温家船口水运里程",
+        "detail": "民国《呼兰县志》卷一《山川·呼兰河》载呼兰河“又西南流，过孙家船、温家船口，抵大成玉屯，入兰西县境”；民国《绥化县志》卷九精确记水路渡口间距：“洪家船口，温家船口十五里；温家船口，刘海楼船口三十五里”，证实温家船口为清末民初绥化—兰西界呼兰河干流重要水运航标与摆渡聚落。"
       }
     ],
     "newsAndSources": [
@@ -485,6 +490,14 @@
         "summary": "提供《呼兰县志》卷四关于呼兰河水运与温家船口、大成玉屯的原始影印页佐证。",
         "grade": "A",
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/NLC403-312001080190-90872_%E5%91%BC%E8%98%AD%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B19%E5%B9%B4%281930%29_%E5%8D%B7%E4%B8%80.pdf"
+      },
+      {
+        "title": "《（民国）呼兰县志》卷一山川志·呼兰河温家船口数字化原文",
+        "publisher": "识典古籍",
+        "date": "1930-01-01",
+        "summary": "数字化古籍全文互证呼兰河干流温家船口水运节点地位。",
+        "url": "https://www.shidianguji.com/zh/book/DBFZ0040/chapter/1m9l5yhqxwch6",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -500,11 +513,32 @@
         "source": "P3.7 吉黑专项组备注",
         "status": "待实地核查",
         "detail": "温家船口旧渡口对应当代北林区具体乡镇村名及周边温姓后人分布待实地踏勘核定。"
+      },
+      {
+        "item": "村名区划",
+        "source": "国家图书馆藏民国十九年（1930年）《呼兰县志》卷一影印本",
+        "status": "已核原文",
+        "detail": "卷一《山川·呼兰河》原文明载呼兰河西南流“过孙家船、温家船口，抵大成玉屯，入兰西县境”。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/NLC403-312001080190-90872_%E5%91%BC%E8%98%AD%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B19%E5%B9%B4%281930%29_%E5%8D%B7%E4%B8%80.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "识典古籍《（民国）绥化县志》卷九船口里程原文",
+        "status": "已核原文",
+        "detail": "原文明载呼兰河水运渡口间距：“孙家船口，赵白毛船口二十里；赵白毛船口，洪家船口十五里；洪家船口，温家船口十五里；温家船口，刘海楼船口三十五里”，精确定位温家船口历史坐标。",
+        "url": "https://www.shidianguji.com/book/DBFZ0084/chapter/1m0qd7km5njn6"
+      },
+      {
+        "item": "迁徙",
+        "source": "识典古籍《（民国）呼兰县志》卷一数字化原文",
+        "status": "已核原文",
+        "detail": "互证清末民初呼兰河水运商旅沿线设渡立口之聚落分布与温姓渡口地名渊源。",
+        "url": "https://www.shidianguji.com/zh/book/DBFZ0040/chapter/1m9l5yhqxwch6"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/hl-p3-sh-bl-wenjiachuankou.jpg",

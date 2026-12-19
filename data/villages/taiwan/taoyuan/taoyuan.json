@@ -287,9 +287,9 @@
     "introduction": "观音区位于桃园市西北部沿海台地，清代以来为粤籍客民农耕陂塘区。大堀里（旧称大堀村/下大堀庄）境内保留传统聚落地名「温屋」（邻近大富路35巷一带），见证早期温姓宗族聚居筑屋的历史格局。同时，观音区新富路一段设有经法院登记立案之「社团法人桃园市温氏俊明公派下宗亲会」，奉来台开基祖俊明公为始祖，致力于编纂宗谱、祭祀祖先与凝聚观音、新屋、中坜交界一带温氏宗亲。",
     "ancestralHall": {
       "hallName": "大堀里温屋公厅 / 温氏俊明公派下宗亲会",
-      "shrineName": "太原堂",
+      "shrineName": "桃园市观音区大堀里温屋公厅暨温氏俊明公派下宗亲会",
       "locationNote": "桃园市观音区大堀里大富路一带及新富路一段",
-      "description": "兼具传统客庄血缘聚落「温屋」与现代社团法人「桃园市温氏俊明公派下宗亲会」双重组织基础。"
+      "description": "桃园观音区大堀里长期为温屋聚居地，设有大堀里温屋公厅及温氏俊明公派下宗亲会；至当代大堀里基层自治与社区营造亦仍由当地温氏族人主导，见2022年（民国111年）中央选举委员会桃园市观音区大堀里选举公报官方档案。"
     },
     "lineage": {
       "founder": "温俊明（俊明公，观音派下开基祖）",
@@ -319,6 +319,11 @@
         "period": "现代",
         "title": "成立社团法人桃园市温氏俊明公派下宗亲会",
         "detail": "于桃园市观音区新富路一段完成法人登记，系统传承俊明公祖德与宗谱。"
+      },
+      {
+        "period": "2022年（民国111年）",
+        "title": "大堀里地方选举公报印证温氏宗族当代基层深耕",
+        "detail": "中央选举委员会民国111年桃园市观音区大堀里里长选举公报实录温氏族人长期担任大堀里里长及大堀社区发展协会理事长，见证温屋聚落当代延续力。"
       }
     ],
     "newsAndSources": [
@@ -335,6 +340,14 @@
         "summary": "记载观音区大堀里大富路35巷一带传统聚落地名「温屋」。",
         "url": "https://taiwanjiedao.openalfa.com/%E8%A1%97%E9%81%93/%E5%A4%A7%E5%AF%8C%E8%B7%AF35%E5%B7%B78%E5%BC%84-%E6%BA%AB%E5%B1%8B-%E5%A4%A7%E5%A0%80%E9%87%8C-%E8%A7%80%E9%9F%B3%E5%8D%80",
         "grade": "B"
+      },
+      {
+        "title": "民国111年桃园市观音区大堀里里长选举公报",
+        "publisher": "台湾中央选举委员会",
+        "date": "2022-11-01",
+        "summary": "官方选举公报佐证观音大堀里温氏在当地里政与社区发展协会之长期传承。",
+        "url": "https://eebulletin.cec.gov.tw/111/04%E6%A1%83%E5%9C%92%E5%B8%82/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%A7%80%E9%9F%B3%E5%8D%80/%E6%A1%83%E5%9C%92%E5%B8%82%E8%A7%80%E9%9F%B3%E5%8D%80%E5%A4%A7%E5%A0%80%E9%87%8C.pdf",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -344,11 +357,18 @@
         "status": "公开网页核证",
         "url": "https://www.judicial.gov.tw/tw/cp-144-1582675-4862c-1.html",
         "detail": "确认观音区大堀里温屋聚落与观音区俊明公派下法人宗亲会，填补观音区空白。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "台湾中央选举委员会《民国111年桃园市观音区大堀里里长选举公报》",
+        "status": "已核原文",
+        "detail": "官方选举公报直接证实观音区大堀里温姓长期主理社区发展协会与里政，与大堀里温屋传统聚落相互印证。",
+        "url": "https://eebulletin.cec.gov.tw/111/04%E6%A1%83%E5%9C%92%E5%B8%82/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%A7%80%E9%9F%B3%E5%8D%80/%E6%A1%83%E5%9C%92%E5%B8%82%E8%A7%80%E9%9F%B3%E5%8D%80%E5%A4%A7%E5%A0%80%E9%87%8C.pdf"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/tw-p3-ty-gy-dh.jpg",
@@ -392,9 +412,9 @@
     "introduction": "据《温姓大族谱》及宗亲会文献记载，温氏渡台先祖玉英公原籍广东省惠州府陆丰县，于清代渡海来台开垦桃园杨梅一带。杨梅区田心里建有「玉英公派下公厅」与祖墓佳城，与已入库的瑞原里分属不同村里与派下体系。战后及当代，玉英公派下后裔以杨梅和平路一带为据点，依法登记成立全国性「社团法人台湾温氏玉英公派下宗亲会」，统合全台各地玉英公派下子孙祭祀、修谱与宗谊联结。",
     "ancestralHall": {
       "hallName": "温氏玉英公派下公厅与佳城",
-      "shrineName": "太原堂",
+      "shrineName": "桃园市杨梅区田心里温氏玉英公派下公厅暨派下佳城",
       "locationNote": "桃园市杨梅区田心里（法人宗亲会主事务所位于杨梅和平路一带）",
-      "description": "杨梅陆丰系温氏核心派下公厅与祖塔佳城，亦为全台玉英公派下宗亲会联结中枢。"
+      "description": "据台湾国家图书馆特藏《玉英公派温氏10大房族谱资料》（1974年，4册）及1975年《温姓大族谱》，杨梅田心里建有「玉英公派下公厅」与「玉英公派下佳城」，系广东惠州府陆丰县吉溪乡柏树甲横岭阁（今水唇镇横岭脚）13世温心日之孙、15世来台祖温玉英（配罗氏、张氏）派下十大房总祀枢纽。"
     },
     "lineage": {
       "founder": "温玉英（玉英公，约15世渡台）",
@@ -436,6 +456,16 @@
         "period": "现代",
         "title": "成立社团法人台湾温氏玉英公派下宗亲会",
         "detail": "在司法院完成全国性宗亲社团法人登记，常态化办理祭祖联谊。"
+      },
+      {
+        "period": "1974年（民国六十三年）",
+        "title": "《玉英公派温氏10大房族谱资料》（四册）编成",
+        "detail": "由温泉水、黄汉钦调查编纂四册，完整记录陆丰横岭阁13世温心日至15世来台祖温玉英派下十大房13至24世世系与人像，并藏于台湾国家图书馆特藏。"
+      },
+      {
+        "period": "1975年（民国六十四年）",
+        "title": "杨梅田心里玉英公派下公厅与佳城载入《温姓大族谱》",
+        "detail": "《温姓大族谱》〈宗祠、祖堂、佳城〉著录「桃园县杨梅镇田心里玉英公派下公厅」及「玉英公派下佳城」。"
       }
     ],
     "newsAndSources": [
@@ -460,6 +490,30 @@
         "summary": "记载玉英公派下源自广东陆丰县、渡台聚居桃园杨梅并编修族谱之渊源。",
         "url": "https://bj.crntt.com/crn-webapp/cbspub/secDetail.jsp?bookid=70563&secid=70593",
         "grade": "B"
+      },
+      {
+        "title": "国家图书馆古籍与特藏目录：《玉英公派温氏10大房族谱资料》（4册，1974年）",
+        "publisher": "台湾国家图书馆",
+        "date": "1974-01-01",
+        "summary": "官方家谱特藏著录13世温心日、15世来台祖温玉英（配罗氏、张氏）十大房13至24世世系。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ff47de9fd8d743a0a0a7fd91c38acc03fDMxNTAy0.pGrBOXXNos2Oy3NJ3E21XwTBFqQQWcdvncX3nT9CURA_&page=609&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage=",
+        "grade": "A"
+      },
+      {
+        "title": "根书网：《玉英公派温氏10大房族谱资料》四册卷目",
+        "publisher": "根书网",
+        "date": "2020-01-01",
+        "summary": "记录杨梅玉英公派温氏十大房世系与原乡广东陆丰横岭阁渊源。",
+        "url": "https://pu.gensbook.com/post/29229.html",
+        "grade": "B"
+      },
+      {
+        "title": "《温姓大族谱》（载桃园杨梅田心里玉英公派下公厅与佳城）",
+        "publisher": "台湾国家图书馆（台湾华文电子书库）",
+        "date": "1975-01-01",
+        "summary": "国图电子书库著录桃园杨梅田心里玉英公派下公厅及佳城篇目。",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094/reader",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -469,11 +523,32 @@
         "status": "公开网页核证",
         "url": "https://www.judicial.gov.tw/tw/cp-144-1222767-478ac-1.html",
         "detail": "确认玉英公派下公厅坐落田心里、法人宗亲会设于杨梅和平路，与已入库杨梅瑞原里完全独立。"
+      },
+      {
+        "item": "世系",
+        "source": "台湾国家图书馆古籍与特藏文献资源《玉英公派温氏10大房族谱资料》（1974年，4册）",
+        "status": "已核目录",
+        "detail": "国家图书馆特藏著录民国63年温泉水、黄汉钦编4册《玉英公派温氏10大房族谱资料》，确证13世始祖温心日、15世来台祖温玉英（配罗氏、张氏）及13至24世世系分布桃园杨梅、苗栗与彰化。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ff47de9fd8d743a0a0a7fd91c38acc03fDMxNTAy0.pGrBOXXNos2Oy3NJ3E21XwTBFqQQWcdvncX3nT9CURA_&page=609&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage="
+      },
+      {
+        "item": "世系",
+        "source": "根书网《玉英公派温氏10大房族谱资料》谱目提要",
+        "status": "已核目录",
+        "detail": "著录玉英公派下十大房族谱四册卷目，互证广东陆丰县吉溪乡柏树甲横岭阁原乡地望与温心日—温玉英世系。",
+        "url": "https://pu.gensbook.com/post/29229.html"
+      },
+      {
+        "item": "宗祠",
+        "source": "国家图书馆台湾华文电子书库《温姓大族谱》（1975年，709页）",
+        "status": "已核目录",
+        "detail": "著录「桃园县杨梅镇田心里玉英公派下公厅」与「玉英公派下佳城」。",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094/reader"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/tw-p3-ty-ym-tx.jpg",
@@ -516,9 +591,9 @@
     "introduction": "三湖里位于桃园市杨梅区西部，与新竹县湖口乡毗邻，属杨梅伯公冈、头湖、二湖、三湖浅山客家农垦带。据台湾《温姓大族谱》记载，杨梅三湖里设有温氏「文春公派下佳城」，为当地文春公一系客属温氏清明挂纸祭扫与宗亲聚会之所，地理上与新竹湖口波罗村瑞临公派下遥相呼应。",
     "ancestralHall": {
       "hallName": "温氏文春公派下佳城",
-      "shrineName": "太原堂",
-      "locationNote": "桃园市杨梅区三湖里",
-      "description": "杨梅西部浅山三湖里温氏文春公派下家族佳城，维系杨梅与湖口交界温氏宗亲。"
+      "shrineName": "桃园市杨梅区三湖里温氏文春公派下佳城",
+      "locationNote": "台湾省桃园市杨梅区三湖里（邻接瑞原里）",
+      "description": "据1975年《温姓大族谱》及根书网《温氏文春公派族谱》目录，杨梅三湖里建有「文春公派下佳城」，系清代渡台祖温文春派下在桃园杨梅三湖里、瑞原里一带繁衍之宗族祀产与祖墓据点。"
     },
     "lineage": {
       "founder": "温文春（文春公）",
@@ -548,6 +623,11 @@
         "period": "1975年",
         "title": "载入《温姓大族谱》",
         "detail": "《温姓大族谱》收录杨梅三湖里文春公派下佳城。"
+      },
+      {
+        "period": "1975年（民国六十四年）",
+        "title": "杨梅三湖里文春公派下佳城载入《温姓大族谱》",
+        "detail": "《温姓大族谱》〈宗祠、祖堂、佳城〉专章著录「桃园县杨梅镇三湖里文春公派下佳城」。"
       }
     ],
     "newsAndSources": [
@@ -565,6 +645,22 @@
         "summary": "确认文春公为杨梅区三湖里温氏重要派下先祖。",
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
         "grade": "A"
+      },
+      {
+        "title": "《温姓大族谱》（载桃园杨梅三湖里文春公派下佳城）",
+        "publisher": "台湾国家图书馆（台湾华文电子书库）",
+        "date": "1975-01-01",
+        "summary": "国图电子书著录桃园杨梅三湖里温氏文春公派下佳城。",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094/reader",
+        "grade": "A"
+      },
+      {
+        "title": "根书网：桃园杨梅《温氏文春公派族谱》谱目",
+        "publisher": "根书网",
+        "date": "2020-01-01",
+        "summary": "著录桃园杨梅三湖里、瑞原里温氏文春公派族谱条目。",
+        "url": "https://pu.gensbook.com/tags-506_43.html",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -574,11 +670,25 @@
         "status": "公开网页核证",
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
         "detail": "确认三湖里文春公派下独立于已入库杨梅瑞原里及田心里玉英公派下。"
+      },
+      {
+        "item": "宗祠",
+        "source": "国家图书馆台湾华文电子书库《温姓大族谱》（1975年，709页）",
+        "status": "已核目录",
+        "detail": "国图电子书全文著录「桃园县杨梅镇三湖里文春公派下佳城」。",
+        "url": "https://taiwanebook.ncl.edu.tw/zh-tw/book/PHHCC-R046094/reader"
+      },
+      {
+        "item": "世系",
+        "source": "根书网《温氏文春公派族谱》目录索引",
+        "status": "已核目录",
+        "detail": "家谱目录著录桃园杨梅《温氏文春公派族谱》，互证文春公派下世居杨梅三湖里与瑞原里脉络。",
+        "url": "https://pu.gensbook.com/tags-506_43.html"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/tw-p3-ty-ym-sh.jpg",

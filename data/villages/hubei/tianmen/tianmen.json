@@ -180,14 +180,17 @@
     "introduction": "温家滩位于湖北省天门市（明清称竟陵县）东南部沉湖湖滨地带，介于明清江西移民后裔聚居的“上彭”与“下刘”（如老西湾村一带）之间，独立于已建档的天门市皂市镇温岭村。据天门地方文史网站大天门网、湖北日报及江汉平原民俗文献详实记载，明末清初天门沉湖彭、刘两大宗族因争夺数千亩肥沃湖滩长期械斗兴讼。双方族长共同推举居于温家滩、德望素著的温姓秀才兼经馆先生温子渡出面公断；温子渡在温家滩茅屋主持调解，以巧妙公允的“跑马划界”之法重新划定田界，一举平息世代宗族干戈，其佳话至今在天门、汉川沉湖湖区广为传颂。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "locationNote": "天门市沉湖片区（旧竟陵县湖区）"
+      "locationNote": "湖北省天门市沉湖片区（明清旧竟陵县湖区老西湾西边温家滩）",
+      "shrineName": "沉湖老西湾西温家滩（明末清初竟陵秀才温子渡茅屋调解处故址）",
+      "description": "明清易代之际，天门（古竟陵）沉湖江西移民彭、刘两大宗族因争夺萎缩湖田爆发长期械斗，周边十大姓族长共推居住于老西湾西边温家滩的诗书秀才温子渡在茅屋居中划界调解，平息旷日界争。沉湖民间广传童谣：“子渡子渡，生于小族。若不是上彭下刘，岂不荡荡湖也。”"
     },
     "lineage": {
       "founder": "历史代表人物温子渡（明末清初竟陵名士秀才）",
       "generationNumber": null,
       "branchId": "",
       "branchName": "属江汉平原古竟陵县沉湖滨水历史聚落，以明末清初温子渡“跑马划界”乡土公断佳话闻名遐迩。",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "明清之际江西填湖广移民背景下居竟陵沉湖老西湾西边温家滩之诗书温氏小族代表"
     },
     "migrations": {
       "from": [],
@@ -203,6 +206,11 @@
         "period": "当代",
         "title": "天门地方文史与省级媒体多次追述沉湖温家滩与温",
         "detail": "天门地方文史与省级媒体多次追述沉湖温家滩与温子渡公断历史记忆。"
+      },
+      {
+        "period": "明末清初",
+        "title": "竟陵秀才温子渡在温家滩调解沉湖彭、刘湖田界争",
+        "detail": "受沉湖周边十大姓族长推举，温子渡于老西湾西温家滩茅屋召集各方划界息争，留下“子渡子渡，生于小族”地方童谣与湖区治理佳话。"
       }
     ],
     "images": [
@@ -237,6 +245,14 @@
         "summary": "温子渡调解沉湖彭刘两族田界传说记述",
         "url": "https://view.inews.qq.com/a/20230606A0ALBP00",
         "grade": "B"
+      },
+      {
+        "title": "天门市皂市镇（含温岭村）古镇历史与区划概况",
+        "publisher": "天门市人民政府",
+        "date": "2021-04-22",
+        "summary": "官方公布天门皂市镇建制沿革及温岭村地理坐标。",
+        "url": "https://www.tianmen.gov.cn/zwgk/bmhxzxxgkml/xzbcy/zsz/zfxxgk/fdzdgknr/jgzn/bdgk/202104/t20210422_3484826.shtml",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -247,9 +263,23 @@
         "status": "已核原文",
         "detail": "详实记载明末清初天门沉湖温家滩秀才温子渡公正调解彭、刘两族湖田争端并“跑马划界”的地方史事。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw-aNYqvYNCcVYONo3X8a1yCDmeLDti7KrC4n7mAWY0niHagFRLptVt-0pI0h1iFwqcSAoZaGG6suIliY8ku_qunhoukjaYofCtLV3dNpGPkxuoib26OqrJsVt3HSQKN2vyiwSyRMYcqiTpK1Tv7xLygQdZxA7ZEtejz0="
+      },
+      {
+        "item": "温姓居住",
+        "source": "腾讯新闻天门地方文史《明清天门沉湖彭刘之争与温家滩温子渡考》",
+        "status": "二手资料待核",
+        "detail": "详述明清之际竟陵沉湖湖田萎缩引发的彭、刘械斗及温家滩名士温子渡居中调解之地方文史与童谣原文，补正旧条目缺失直链问题。",
+        "url": "https://view.inews.qq.com/a/20230606A0ALBP00"
+      },
+      {
+        "item": "村名区划",
+        "source": "天门市人民政府官网《天门皂市古镇（含温岭村）历史概况》",
+        "status": "已核原文",
+        "detail": "市政府官网记载古竟陵（天门）东北皂市古镇（原李场并入，下辖温岭村）历史沿革，与沉湖温家滩共构天门温氏地理双标。",
+        "url": "https://www.tianmen.gov.cn/zwgk/bmhxzxxgkml/xzbcy/zsz/zfxxgk/fdzdgknr/jgzn/bdgk/202104/t20210422_3484826.shtml"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

@@ -446,16 +446,17 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "宋温两堂香火（明代杨屋地故居）",
-      "locationNote": "浦北县小江街道",
-      "description": "明嘉靖、万历年间；见载浦北小江族谱，后裔世承两堂香火；明代温伯三郎、吴妙英夫妇招婿宋余千，后裔兼祧宋温两堂"
+      "locationNote": "钦州市浦北县小江街道（古廉州府合浦县高仰司蓬三一冬杨屋地）",
+      "description": "明代温伯三郎与妻吴妙英居廉州府合浦县高仰司蓬三一冬杨屋地，招广东惠州籍宋余千（字惟善）入赘娶女温妙仙，临终嘱“只许侍奉宋、温两堂香火，不许拜扫旱塘地领坟墓”，后裔宋琮等迁浦北小江，开创近代著名“上江宋”望族。"
     },
     "lineage": {
       "founder": "温伯三郎（妻吴妙英，女温妙仙，婿宋余千）",
-      "generationNumber": null,
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "明代浦北县小江古高仰司蓬三一冬温伯三郎旧居支脉，以「宋温两堂香火」延续四百余年。",
       "generationPoem": [],
-      "generationPoemNote": "后裔入宋氏宗谱兼承「宋温两堂香火」"
+      "generationPoemNote": "后裔入宋氏宗谱兼承「宋温两堂香火」",
+      "generationBase": "明代古合浦县高仰司蓬三一冬（杨屋地）温伯三郎一世，与宋余千合祀宋温两堂香火"
     },
     "migrations": {
       "from": [
@@ -472,6 +473,11 @@
         "period": "明嘉靖、万历年间",
         "title": "廉州府合浦县高仰司蓬三一冬（杨屋地）温伯三郎",
         "detail": "廉州府合浦县高仰司蓬三一冬（杨屋地）温伯三郎招广东宋余千为婿，立约世奉「宋温两堂香火」。"
+      },
+      {
+        "period": "明代",
+        "title": "温伯三郎招宋余千入赘并立宋温两堂香火遗嘱",
+        "detail": "原籍广东惠州府、经博白迁合浦高仰司蓬三一冬（杨屋地）的宋余千（字惟善）入赘温伯三郎家娶温妙仙，承奉宋温两堂香火；后裔传至宋琮等迁浦北小江，成为近代“上江宋”望族。"
       }
     ],
     "images": [
@@ -508,9 +514,23 @@
         "status": "已核原文",
         "detail": "确载明代廉州府合浦县高仰司蓬三一冬（土名杨屋地）温伯三郎、妻吴妙英招广东宋余千娶独女温妙仙，世承「宋温两堂香火」。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2cLN1XO4M_zdq__BGcfiXjGthZxmYKbf3WGb8t3DviuUYfUqVzsYXMN-IWGYwTPAImGi_pJO0SWuiS5OvufgGkuDhDKjHkT8GZwRXRVsJMDNYxI09IPjx_pj80sNAvN9Zv-pbLLHRZDaY8Qk_SPA="
+      },
+      {
+        "item": "宗祠",
+        "source": "今日头条·广西浦北“上江宋”家族渊源考",
+        "status": "二手资料待核",
+        "detail": "详载温伯三郎临终遗嘱：“只许侍奉宋、温两堂香火，不许拜扫两老同葬在旱塘地领之坟墓”，形成数百年宋温双堂奉祀传统。",
+        "url": "https://www.toutiao.com/article/6442155666801967362/"
+      },
+      {
+        "item": "世系",
+        "source": "今日头条·广西浦北“上江宋”家族渊源考",
+        "status": "二手资料待核",
+        "detail": "明晰温伯三郎—妻吴妙英—女温妙仙—赘婿宋余千（字惟善）—后裔宋琮迁浦北小江的明代联姻世系。",
+        "url": "https://www.toutiao.com/article/6442155666801967362/"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

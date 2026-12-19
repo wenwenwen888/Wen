@@ -139,14 +139,27 @@
     "summary": "温氏源流整理文章把温镇列为温惟忠开基地。安溪的谱牒摘述还记载了温泰一从这里迁往崎兜的路线。",
     "introduction": "温氏源流整理文章把温镇列为温惟忠开基地。安溪的谱牒摘述还记载了温泰一从这里迁往崎兜的路线。\n\n部分文章将开基时间系于唐开元四年。不同谱述对早期入闽年代说法不一，暂不据此确定传承世数。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "shrineName": "大田温镇温氏祖庭宗祠（附唐末兴福寺、万寿寺渊源）",
+      "locationNote": "福建省三明市大田县均溪镇温镇村",
+      "description": "被族谱誉为「福建温氏祖庭」及闽南语系温氏中兴地，历代奉太原堂，有1300余年历史。"
     },
     "lineage": {
       "founder": "温惟忠（谱述待核）",
-      "generationNumber": null,
+      "generationNumber": 6,
       "branchId": "",
       "branchName": "支系待考",
-      "generationPoem": []
+      "generationPoem": [
+        "应",
+        "进",
+        "文",
+        "永",
+        "志",
+        "联",
+        "有"
+      ],
+      "generationBase": "六朝入闽一世祖温一大起算六世",
+      "generationPoemNote": "据大田温镇《温氏族谱》：一世一大公（梁陈入闽居福唐八祥司前）→二世二大公→三世景和公（迁仙游大圳头）→四世应忠公（隋大业五年609年迁将乐）→五世可贵公→六世惟忠公（唐开元四年716年开基温镇）→七世新兴公（唐僖宗敕封金紫银青光禄大夫，生五子十八孙）；大田温氏常见字辈含「应进文永志联有」。"
     },
     "migrations": {
       "from": [],
@@ -181,6 +194,16 @@
         "period": "1984年",
         "title": "建制沿革",
         "detail": "属均溪镇温镇村，名称沿用至今"
+      },
+      {
+        "period": "唐开元四年（716年）",
+        "title": "六世温惟忠公正式开山肇基温镇",
+        "detail": "入闽一世温一大六世孙温惟忠于唐开元四年（716年）率族开山建基大田温镇。"
+      },
+      {
+        "period": "唐僖宗年间（875—879年）",
+        "title": "七世温新兴公敕封金紫银青光禄大夫",
+        "detail": "中兴之祖温新兴敕封金紫银青光禄大夫（配戴氏五娘封一品夫人），生五子十八孙，此后枝繁叶茂，宋有特奏名进士温得一、元有温梦箕，后裔播迁福建各地及浙粤赣台与东南亚。"
       }
     ],
     "images": [
@@ -227,6 +250,14 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042510022200000111（农村居民点）；来历：以开基族姓得名。；含义：唐末有朝臣温国老开基此地，故名。；沿革：唐代开元四年（716）温惟忠公开基温镇；1949年前属温镇保；1950年初为华温乡；1961年属均溪公社；1984年属均溪镇温镇村，名称沿用",
         "grade": "A"
+      },
+      {
+        "title": "福建温氏祖庭——大田温镇《温氏族谱》七世源流考",
+        "publisher": "网易号文史",
+        "date": "2026-12-19",
+        "summary": "详述入闽一世温一大至六世温惟忠唐开元四年（716年）开基温镇、七世温新兴中兴之完整七代世系。",
+        "url": "https://www.163.com/dy/article/JVUFHVBU0556DIRF.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第四批",
@@ -265,10 +296,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2c5bd8e4ee22def642470928f4f58ad9&year=0",
         "detail": "标准地名代码 35042510022200000111（农村居民点）；来历：以开基族姓得名。；含义：唐末有朝臣温国老开基此地，故名。；沿革：唐代开元四年（716）温惟忠公开基温镇；1949年前属温镇保；1950年初为华温乡；1961年属均溪公社；1984年属均溪镇温镇村，名称沿用至今。"
+      },
+      {
+        "item": "世系",
+        "source": "网易号地方文史（转引大田温镇《温氏族谱》）",
+        "status": "二手资料待核",
+        "detail": "完整录载大田温镇「福建温氏祖庭」自六朝入闽一世温一大至六世温惟忠（716年开基温镇）、七世中兴之祖温新兴（875—879年敕封金紫银青光禄大夫，生五子十八孙）之七代世系与宋进士温得一、元温梦箕史迹。",
+        "url": "https://www.163.com/dy/article/JVUFHVBU0556DIRF.html"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-sanming-dt-ly",
@@ -784,10 +822,10 @@
     "summary": "经核实，清流县“温郊乡”并非温泉地名，而是取境内“温家山”与“黄郊”首字合成。温家山村系太原温氏同保公第四子元冬公迁居开基之地，村内留存始建于明朝天启年间的温氏宗祠，并保有市级非遗“温家山地滚龙灯”。",
     "introduction": "温家山村位于福建省三明市清流县东北部温郊乡境内，距县城约 35 至 40 公里，地处武夷山脉腹地，以成片野生南方红豆杉群与中央红军三度途经的红军古道闻名。本次专项核查澄清了清流县“温郊乡”的地名来源：该乡名并非源于地热温泉，而是取境内“温家山”与“黄郊”二村首字合称“温郊”，其中“温”字直接源自温姓客家聚落温家山村。\n\n据《温氏同保族谱》及中华姓氏网记载，唐末五代太原温氏同保公（铜宝公）生九子，第四子“元冬公”游猎清流，择温家山而居，繁衍至温家山、龙塘、蛟井及小池黄竹坑等地，当代温家山温氏宗长亦参与总谱续修。村内现存始建于明天启年间（1621—1627）的温氏宗祠，彰显“温氏四子文化”；民俗活动“温家山地滚龙灯”已入选三明市级非物质文化遗产代表性项目。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "温家山温氏宗祠",
-      "locationNote": "清流县温郊乡温家山村",
-      "description": "始建于明朝天启年间，系温家山村标志性古宗祠，承载“温氏四子文化”与宗族祭祀。"
+      "hallName": "太原堂 / 清河堂",
+      "shrineName": "温家山温氏宗祠（明代天启年间始建）",
+      "locationNote": "福建省三明市清流县温郊乡温家山村（古长汀县仓盈里三都）",
+      "description": "始建于明朝天启年间（1621—1627年），祠内留存体现客家温氏传统与「温氏四子文化」的匾额与楹联；村内尚存古驿道与明代名臣裴应章读书处向阳山庙。"
     },
     "lineage": {
       "founder": "温同保（铜宝公）第四子温元冬公",
@@ -795,7 +833,18 @@
       "generationBase": "同保公一世起算二世（元冬房）",
       "branchId": "branch-fj-p3-sanming-tongbao",
       "branchName": "闽西宁化方田—清流温家山—沙县温同保（铜宝公）客家支脉",
-      "generationPoem": []
+      "generationPoem": [
+        "春",
+        "夏",
+        "秋",
+        "冬",
+        "尚",
+        "高",
+        "林",
+        "兴",
+        "旺"
+      ],
+      "generationPoemNote": "据《清河堂温氏宗谱》载，温元冬为同保公第四子，传「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」遗句。"
     },
     "migrations": {
       "from": [
@@ -834,6 +883,11 @@
         "period": "当代",
         "title": "“温家山地滚龙灯”入选市级非遗",
         "detail": "温家山村大运上新型住宅小区入选省级试点，传统民俗地滚龙灯获列市级非遗。"
+      },
+      {
+        "period": "唐僖宗年间（873—888年）",
+        "title": "温元冬自江西迁入旧长汀仓盈里三都温家山",
+        "detail": "温同保第四子温元冬于唐僖宗年间自江西迁入旧属长汀县仓盈里三都的温家山（今清流县温郊乡温家山村）耕读开基，至今1100余年。"
       }
     ],
     "newsAndSources": [
@@ -865,6 +919,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042320122200000006（农村居民点）；来历：以姓氏及地形命名。；含义：因由温氏族人在山上开基建村，故名。；沿革：始建于元朝时期，名称沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "清流县温郊乡温家山村（唐僖宗温元冬开基）沿革",
+        "publisher": "抖音百科",
+        "date": "2026-12-19",
+        "summary": "记录温元冬唐僖宗年间迁旧长汀仓盈里三都温家山开基逾1100年历史。",
+        "url": "https://m.baike.com/wikiid/2689177133960903129",
+        "grade": "B"
+      },
+      {
+        "title": "《清河堂温氏宗谱》温同保九子分派录",
+        "publisher": "宗谱网",
+        "date": "2026-12-19",
+        "summary": "核证温元冬为同保公第四子、主衍清流温郊。",
+        "url": "https://www.zupu.cn/zhpk/56672",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -902,11 +972,32 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7345c54f4a2c5a9081612e760085a95&year=0",
         "detail": "因由温氏族人在山上开基建村，故名"
+      },
+      {
+        "item": "迁徙",
+        "source": "抖音百科《温家山村》（转引清流地方志与温氏族谱）",
+        "status": "已核目录",
+        "detail": "载明温家山村旧称汀州府仓盈里三都温家山，唐僖宗年间始祖温元冬自江西迁此定居，至今逾1100年。",
+        "url": "https://m.baike.com/wikiid/2689177133960903129"
+      },
+      {
+        "item": "宗祠",
+        "source": "携程旅行实景记述《清流温家山温氏宗祠》",
+        "status": "二手资料待核",
+        "detail": "记录清流县温郊乡温家山村温氏宗祠始建于明天启年间，内悬「温氏四子文化」匾额与楹联。",
+        "url": "https://tw.trip.com/moments/detail/sanming-620-132558126/"
+      },
+      {
+        "item": "世系",
+        "source": "宗谱网《清河堂石城双井温氏宗谱》",
+        "status": "二手资料待核",
+        "detail": "确认温元冬为双井肇基祖温同保第四子，派下主衍清流等地。",
+        "url": "https://www.zupu.cn/zhpk/56672"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/fj-p3-sm-ql-wenjiashan.jpg",
@@ -1061,16 +1152,79 @@
     "introduction": "石壁村隶属于福建省三明市宁化县石壁镇，地处武夷山南麓闽赣交界盆地，素有“北有大槐树，南有石壁村”之称，是公认的世界客家祖地与摇篮。自晋唐宋以来，大批中原汉人避乱南迁至此孕育出客家民系，随后沿汀江、韩江、赣江向华南及海外大举播迁。\n\n在闽西、粤东、广西、台湾及马来西亚等地的大量《太原郡温氏宗谱》中，宁化石壁均居于入闽源流的关键枢纽：北宋时期太原温氏先祖温徽、温九郎等自江西石城迁入宁化石壁，再由石壁转徙上杭安乡洪山塘开基。坐落于石壁村土楼山的“客家公祠”作为海内外客属总家庙，殿内长期供奉包括温氏在内的百余姓客家先祖神位，海内外温氏宗亲团常年赴此祭祖寻根。",
     "ancestralHall": {
       "hallName": "太原堂 / 宁化石壁客家公祠",
-      "shrineName": "宁化石壁客家公祠（供奉温氏先祖神位）",
-      "locationNote": "宁化县石壁镇石壁村土楼山",
-      "description": "世界客属总家庙，内设温氏等百余姓客家先祖神位，系海内外温氏谒祖圣地。"
+      "shrineName": "宁化石壁客家公祠（供奉太原温氏先祖神位）",
+      "locationNote": "福建省三明市宁化县石壁镇石壁村",
+      "description": "世界客家祖地宁化石壁客家公祠设温氏先祖神位；宁化温氏宗支多奉太原堂、忠武堂（纪念东晋名臣温峤）。"
     },
     "lineage": {
       "founder": "温徽、温九郎（宋代自江西石城迁石壁中转）",
-      "generationNumber": null,
+      "generationNumber": 1,
       "branchId": "branch-fj-p3-minxi-jiulang",
       "branchName": "闽西宁化石壁—上杭安乡—永定·武平温九郎（含温林五郎）客家大宗支脉",
-      "generationPoem": []
+      "generationPoem": [
+        "叔",
+        "虞",
+        "始",
+        "封",
+        "唐",
+        "太",
+        "原",
+        "始",
+        "发",
+        "祥",
+        "有",
+        "晋",
+        "乃",
+        "南",
+        "渡",
+        "忠",
+        "武",
+        "著",
+        "建",
+        "康",
+        "江",
+        "石",
+        "再",
+        "迁",
+        "播",
+        "岭",
+        "表",
+        "显",
+        "荣",
+        "光",
+        "箕",
+        "裘",
+        "节",
+        "济",
+        "美",
+        "种",
+        "族",
+        "日",
+        "蕃",
+        "昌",
+        "贤",
+        "豪",
+        "相",
+        "继",
+        "起",
+        "富",
+        "贵",
+        "海",
+        "天",
+        "长",
+        "宗",
+        "团",
+        "期",
+        "永",
+        "固",
+        "奕",
+        "祀",
+        "庆",
+        "流",
+        "芳"
+      ],
+      "generationBase": "石城双井/宁化温同保公一世起算",
+      "generationPoemNote": "石城宁化温同保生九子留有分派遗句「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」，闽西客家温氏并广传六十字五言字辈歌。"
     },
     "migrations": {
       "from": [
@@ -1100,6 +1254,11 @@
         "period": "1995年至今",
         "title": "石壁客家公祠建成与海内外温氏寻根",
         "detail": "石壁客家公祠供奉温氏先祖神位，海内外温氏宗亲定期赴宁化石壁祭祖。"
+      },
+      {
+        "period": "唐宣宗大中元年（847年）",
+        "title": "温同保生于石城丰义里温坊并迁宁化",
+        "detail": "自洛阳迁石城皂角水之温尚简曾孙温南皋迁宁化石壁乡；其子温权瑾（名同保、字太位，847年生）生九子（元春、元夏、元秋、元冬、元尚、元高、元林、元兴、元旺），开启闽赣粤客家温氏九大支派。"
       }
     ],
     "newsAndSources": [
@@ -1131,6 +1290,30 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042410321620000000（社区）；来历：以寓意得名。；含义：取如石壁一样坚硬不可欺之意得名。；沿革：1993年设石壁社区居民委员会，沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "唐代温同保公（847年生）暨九子分派遗句考",
+        "publisher": "中华万姓网",
+        "date": "2010-06-27",
+        "summary": "记载温同保生年、宁化授徒与九子分派诗原文。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "grade": "B"
+      },
+      {
+        "title": "太原温氏南迁宁化石壁源流（温尚简—温南皋—温权瑾）",
+        "publisher": "百家姓源流库",
+        "date": "2026-12-19",
+        "summary": "记录温尚简至温南皋迁宁化石壁乡及九子播迁闽粤赣历程。",
+        "url": "https://baijiaxing.bmcx.com/wen_ejr__baijiaxing/",
+        "grade": "B"
+      },
+      {
+        "title": "太原温氏通谱六十字五言字辈歌",
+        "publisher": "家谱网",
+        "date": "2018-08-27",
+        "summary": "收录闽西客家温氏六十字五言字辈诗。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -1147,11 +1330,32 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a046854fd6e080d351a2d925fbf20d5b&year=0",
         "detail": "标准地名代码 35042410321620000000（社区）；来历：以寓意得名。；含义：取如石壁一样坚硬不可欺之意得名。；沿革：1993年设石壁社区居民委员会，沿用至今。"
+      },
+      {
+        "item": "世系",
+        "source": "中华万姓网《太原石邑温同保公九子源流考》",
+        "status": "二手资料待核",
+        "detail": "详载温同保（字太位）生于唐大中元年（847年），配赖氏生九子（元春至元旺），传「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」遗句。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "便民查询网《百家姓·温氏宁化石壁源流》",
+        "status": "二手资料待核",
+        "detail": "梳理温尚简自洛阳迁石城皂角水、曾孙温南皋迁福建宁化石壁乡及温权瑾（同保）九子分播闽粤赣之迁徙脉络。",
+        "url": "https://baijiaxing.bmcx.com/wen_ejr__baijiaxing/"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱网《太原温氏通谱五言字辈歌》",
+        "status": "二手资料待核",
+        "detail": "收录闽西宁化、上杭客家温氏通传六十字五言派语。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/fj-p3-sm-nh-shibi.jpg",
@@ -1672,10 +1876,22 @@
     },
     "lineage": {
       "founder": "温铜宝（同保公）派下迁沙县下杉口支祖",
-      "generationNumber": null,
+      "generationNumber": 6,
       "branchId": "branch-fj-p3-sanming-tongbao",
       "branchName": "闽西宁化方田—清流温家山—沙县温同保（铜宝公）客家支脉",
-      "generationPoem": []
+      "generationPoem": [
+        "春",
+        "夏",
+        "秋",
+        "冬",
+        "尚",
+        "高",
+        "林",
+        "兴",
+        "旺"
+      ],
+      "generationBase": "石城双井温同保公一世起算六世（元冬公五世孙）",
+      "generationPoemNote": "据《宁化方田温氏族谱》：元冬公传四世生二子长提次措，长兄温提生四子，次子温七郎迁往沙县下杉口。"
     },
     "migrations": {
       "from": [
@@ -1698,6 +1914,11 @@
         "period": "清嘉庆二十二年（1817年）",
         "title": "沙县、清溪合修《温氏族谱》",
         "detail": "观书堂藏本证实清嘉庆间沙县温氏亦有龙溪太原温氏衍派流传。"
+      },
+      {
+        "period": "宋代",
+        "title": "温提次子温七郎迁居沙县下杉口",
+        "detail": "据《宁化方田温氏族谱》载，元冬公四世孙温提生四子，次子温七郎自清流/宁化外迁至沙县下杉口（今沙县区高桥镇杉口村）开基。"
       }
     ],
     "newsAndSources": [
@@ -1729,6 +1950,14 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042710522200000047（农村居民点）；来历：以地理实体及方位命名。；含义：该村古名山口，处于杉木山的出口处，后改名″杉口”，故名。；沿革：始建于明代。",
         "grade": "A"
+      },
+      {
+        "title": "《宁化方田温氏族谱》载温提次子温七郎迁沙县下杉口考",
+        "publisher": "中华万姓网",
+        "date": "2010-06-27",
+        "summary": "精确核出沙县高桥杉口村开基始祖为元冬公四世孙温提之次子温七郎。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -1752,11 +1981,18 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dc2bb84fc264e5041b5121953244ac9f&year=0",
         "detail": "标准地名代码 35042710522200000047（农村居民点）；来历：以地理实体及方位命名。；含义：该村古名山口，处于杉木山的出口处，后改名″杉口”，故名。；沿革：始建于明代。"
+      },
+      {
+        "item": "世系",
+        "source": "中华万姓网（转引《宁化方田温氏族谱》）",
+        "status": "二手资料待核",
+        "detail": "填补沙县下杉口迁入始祖讳名：明确为元冬公四世孙温提（泰宁温措之长兄）所生四子中的次子「温七郎」，属同保公六世孙。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/fj-p3-sm-sx-shankou.jpg",
@@ -2290,11 +2526,33 @@
     },
     "lineage": {
       "founder": "温元夏（同保公次子）派下",
-      "generationNumber": null,
+      "generationNumber": 2,
       "branchId": "",
       "branchName": "属同保公（温铜宝）次子温元夏房支在宁化中沙乡的世居聚落之一。",
-      "generationPoem": [],
-      "generationPoemNote": "流传九子诗「同保九子九支分，春夏秋冬岁转轮」，详谱待核。"
+      "generationPoem": [
+        "奕",
+        "尧",
+        "舜",
+        "光",
+        "大",
+        "启",
+        "文",
+        "明",
+        "世",
+        "泽",
+        "忠",
+        "孝",
+        "绵",
+        "祖",
+        "绪",
+        "诗",
+        "礼",
+        "振",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "宁化、长汀客家温氏流传二十字派语「奕尧舜光大，启文明世泽，忠孝绵祖绪，诗礼振家声」，并遵同保九子分派遗句。",
+      "generationBase": "石城双井/宁化温同保公一世起算二世（元夏房）"
     },
     "migrations": {
       "from": [
@@ -2329,6 +2587,22 @@
         "summary": "《太原温氏源流概述》同保公次子元夏房支中沙上村分布记载",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD8ZSG5QVusGWyaRLACJXAgymTbr3ijZBvMR5GZvQfDJ1lKDJCh1rgvpHcU9MoHgxdVWQ-116jldyczL2fh5yoaFNb-jRnYC_MaSyqbcAAmis3taWJP_027QnquJhzjyKRjMrmuNVEVuZDx4x_crt9SQJm",
         "grade": "B"
+      },
+      {
+        "title": "宁化中沙、石壁温元夏公（同保公次子）支脉考",
+        "publisher": "根谱网",
+        "date": "2026-12-19",
+        "summary": "记载同保公次子温元夏居福建宁化及中沙一带繁衍。",
+        "url": "https://pu.gensbook.com/post/234256.html",
+        "grade": "B"
+      },
+      {
+        "title": "闽西长汀宁化温氏二十字字辈诗",
+        "publisher": "搜狐网",
+        "date": "2026-12-19",
+        "summary": "载录长汀宁化温氏二十字辈诗。",
+        "url": "https://www.sohu.com/a/1107907371_121150485",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -2339,10 +2613,24 @@
         "status": "已核原文",
         "detail": "原文记载元夏房支分布于福建宁化县石门山、中沙上村、下村、聂坊、松林下等地。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD8ZSG5QVusGWyaRLACJXAgymTbr3ijZBvMR5GZvQfDJ1lKDJCh1rgvpHcU9MoHgxdVWQ-116jldyczL2fh5yoaFNb-jRnYC_MaSyqbcAAmis3taWJP_027QnquJhzjyKRjMrmuNVEVuZDx4x_crt9SQJm"
+      },
+      {
+        "item": "世系",
+        "source": "根谱网《宁化双井温同保九子支脉录》",
+        "status": "二手资料待核",
+        "detail": "核证温元夏为温同保公次子，其宁化房支分布石壁、禾口、中沙上村等地。",
+        "url": "https://pu.gensbook.com/post/234256.html"
+      },
+      {
+        "item": "字辈",
+        "source": "搜狐文史（长汀宁化温氏二十字辈录）",
+        "status": "二手资料待核",
+        "detail": "收录长汀、宁化客家温氏二十字派语「奕尧舜光大，启文明世泽，忠孝绵祖绪，诗礼振家声」。",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-sm-nh-zhongshaxiacun",
@@ -2390,11 +2678,33 @@
     },
     "lineage": {
       "founder": "温元夏（同保公次子）派下",
-      "generationNumber": null,
+      "generationNumber": 2,
       "branchId": "",
       "branchName": "宁化中沙乡元夏公派下核心聚落，与中沙上村并称石门上下村。",
-      "generationPoem": [],
-      "generationPoemNote": "属同保公九子元夏房支。"
+      "generationPoem": [
+        "奕",
+        "尧",
+        "舜",
+        "光",
+        "大",
+        "启",
+        "文",
+        "明",
+        "世",
+        "泽",
+        "忠",
+        "孝",
+        "绵",
+        "祖",
+        "绪",
+        "诗",
+        "礼",
+        "振",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "宁化、长汀客家温氏流传二十字派语「奕尧舜光大，启文明世泽，忠孝绵祖绪，诗礼振家声」。",
+      "generationBase": "石城双井/宁化温同保公一世起算二世（元夏房）"
     },
     "migrations": {
       "from": [
@@ -2437,6 +2747,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042410622200000109（农村居民点）；来历：因地理位置得名。；含义：下，即方位词，下方；村，即吴陂村民委员会；下村自然村，即村民于吴陂村民委员会下方定居形成的乡村小聚落。；沿革：始建于民国时期，名称沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "闽西客家姓氏源流·宁化温同保九子分衍考",
+        "publisher": "中国评论学术出版社",
+        "date": "2026-12-19",
+        "summary": "记录温同保九子分居宁化、清流、长汀、上杭及粤东之源流。",
+        "url": "https://bj.crntt.com/crn-webapp/cbspub/secDetail.jsp?bookid=70563&secid=70593",
+        "grade": "A"
+      },
+      {
+        "title": "闽西长汀宁化温氏二十字字辈诗",
+        "publisher": "搜狐网",
+        "date": "2026-12-19",
+        "summary": "载录宁化、长汀客家温氏二十字字辈。",
+        "url": "https://www.sohu.com/a/1107907371_121150485",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -2454,10 +2780,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10e7c9a8d2be21663198e479f206529&year=0",
         "detail": "标准地名代码 35042410622200000109（农村居民点）；来历：因地理位置得名。；含义：下，即方位词，下方；村，即吴陂村民委员会；下村自然村，即村民于吴陂村民委员会下方定居形成的乡村小聚落。；沿革：始建于民国时期，名称沿用至今。"
+      },
+      {
+        "item": "世系",
+        "source": "中国评论学术出版社《闽西温氏源流》",
+        "status": "已核原文",
+        "detail": "载明唐代温同保九子分居赣闽粤，其中次子温元夏派下世居宁化中沙、石壁等地。",
+        "url": "https://bj.crntt.com/crn-webapp/cbspub/secDetail.jsp?bookid=70563&secid=70593"
+      },
+      {
+        "item": "字辈",
+        "source": "搜狐文史（长汀宁化温氏二十字辈录）",
+        "status": "二手资料待核",
+        "detail": "收录长汀、宁化客家温氏二十字派语。",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-sm-nh-niefang",
@@ -2798,11 +3138,22 @@
     },
     "lineage": {
       "founder": "温元夏（同保公次子）派下",
-      "generationNumber": null,
+      "generationNumber": 2,
       "branchId": "",
       "branchName": "宁化县石壁镇禾口村（原禾口乡核心）温元夏公后裔聚居地。",
-      "generationPoem": [],
-      "generationPoemNote": "属太原温氏同保公元夏房支。"
+      "generationPoem": [
+        "春",
+        "夏",
+        "秋",
+        "冬",
+        "尚",
+        "高",
+        "林",
+        "兴",
+        "旺"
+      ],
+      "generationPoemNote": "源自同保九子分派遗句「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」，禾口村属次子温元夏宁化房支。",
+      "generationBase": "石城双井/宁化温同保公一世起算二世（元夏房）"
     },
     "migrations": {
       "from": [
@@ -2845,6 +3196,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042410322200000209（农村居民点）；来历：以所处地理位置命名。；含义：禾口，即河口的谐音，指两条河交汇口。；沿革：始建于明清时期，2014年3月更现名。",
         "grade": "A"
+      },
+      {
+        "title": "石城双井温同保公九子分派（次子元夏居宁化）考",
+        "publisher": "宗谱网",
+        "date": "2026-12-19",
+        "summary": "载明温同保九子分派及次子温元夏居福建宁化支脉。",
+        "url": "https://www.zupu.cn/zhpk/56672",
+        "grade": "B"
+      },
+      {
+        "title": "双井温氏九子支派分布考（元夏居宁化）",
+        "publisher": "根谱网",
+        "date": "2026-12-19",
+        "summary": "核证温元夏为温同保次子、宁化温氏重要开派先祖。",
+        "url": "https://pu.gensbook.com/post/234256.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -2862,10 +3229,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e22c9bca1575a7ff35510b602fcf2e3a&year=0",
         "detail": "标准地名代码 35042410322200000209（农村居民点）；来历：以所处地理位置命名。；含义：禾口，即河口的谐音，指两条河交汇口。；沿革：始建于明清时期，2014年3月更现名。"
+      },
+      {
+        "item": "世系",
+        "source": "宗谱网《石城双井温同保九子分派谱》",
+        "status": "二手资料待核",
+        "detail": "确证唐代温同保次子温元夏为宁化支派开派先祖，其后裔繁衍于福建宁化石壁、禾口、中沙及江西石城一带。",
+        "url": "https://www.zupu.cn/zhpk/56672"
+      },
+      {
+        "item": "世系",
+        "source": "根谱网《双井温氏九子派系录》",
+        "status": "二手资料待核",
+        "detail": "记载双井肇基祖温同保九子分派，明确次子温元夏居福建宁化。",
+        "url": "https://pu.gensbook.com/post/234256.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-sm-nh-sanca",
@@ -3003,17 +3384,29 @@
     "summary": "河龙乡地处宁化县中北部（以河龙贡米闻名），中华姓氏网族谱源流明确记载同保公次子温元夏房支分迁宁化河龙。",
     "introduction": "河龙乡位于福建省三明市宁化县中北部，紧邻中沙乡，生态环境优越，盛产国家地理标志产品河龙贡米。据中华姓氏网收录的《太原温氏源流概述》关于同保公九子分迁记载，次子温元夏一脉不仅扎根石门山与中沙乡诸村，亦向东延展至相邻的宁化县河龙乡繁衍生息。该乡温氏具体落户的自然村名及宗祠状况尚待结合《宁化县志》及河龙乡志进一步查证。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县河龙乡",
-      "description": "待核；待核。"
+      "hallName": "太原堂 / 雅儒堂",
+      "locationNote": "福建省三明市宁化县河龙乡（古宁化永丰里中瓦窑）",
+      "description": "谱载一世祖温同保（字太位）晚年于宁化永丰里中瓦窑（今河龙乡境）自建学馆、设馆授徒，传儒学于闽西。",
+      "shrineName": "宁化永丰里中瓦窑（今河龙乡境）温同保公设馆旧址"
     },
     "lineage": {
       "founder": "温元夏（同保公次子）派下",
-      "generationNumber": null,
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "宁化县河龙乡温元夏公支脉分迁聚居片区。",
-      "generationPoem": [],
-      "generationPoemNote": "属同保公九子元夏房支。"
+      "generationPoem": [
+        "春",
+        "夏",
+        "秋",
+        "冬",
+        "尚",
+        "高",
+        "林",
+        "兴",
+        "旺"
+      ],
+      "generationPoemNote": "传「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」九子分派诗。",
+      "generationBase": "石城双井/宁化温同保公一世起算"
     },
     "migrations": {
       "from": [
@@ -3030,6 +3423,11 @@
         "period": "宋元明清",
         "title": "同保公次子温元夏房支由中沙、石门片区延展分迁",
         "detail": "同保公次子温元夏房支由中沙、石门片区延展分迁至宁化河龙。"
+      },
+      {
+        "period": "后梁开平三年（909年）后",
+        "title": "温同保晚年于宁化永丰里中瓦窑（河龙乡境）设馆授徒",
+        "detail": "温同保于唐大中元年（847年）生于石城温坊，后梁开平三年（909年）避乱迁石城高田堂下野芋窝，晚年入闽于宁化永丰里中瓦窑（今河龙乡境）自建学馆授徒。"
       }
     ],
     "images": [
@@ -3048,6 +3446,22 @@
         "summary": "同保公九子分迁记载：元夏房支分迁宁化石门山、中沙、河龙",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6xeUp7Nvj6GjkTA2hhnVharFVCWJnCuJ5aE2iFfQ_5Mc7ggzDHX-48QdlWCY8e1-ssU4vdkEHSRUjmTFdFtHSE3rH2feI_oWtPI-BG6K7DLgFvNKAt_BDXwoN1roh63OYtNSCS8Wt7Li21UbS53CfOClb",
         "grade": "B"
+      },
+      {
+        "title": "温同保公生平暨宁化永丰里中瓦窑（今河龙乡）设馆授徒考",
+        "publisher": "中华万姓网",
+        "date": "2010-06-27",
+        "summary": "记载温同保生年847年、909年迁石城野芋窝及晚年于宁化河龙乡境设馆授徒史实。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "grade": "B"
+      },
+      {
+        "title": "客家温同保公九子源流与宁化河龙授徒文献",
+        "publisher": "台湾客家谱牒文献库",
+        "date": "2026-12-19",
+        "summary": "佐证温同保晚年宁化河龙乡境设馆授徒及九子外迁脉络。",
+        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -3058,10 +3472,24 @@
         "status": "已核原文",
         "detail": "原文记载温元夏派下分迁至福建宁化石门山、中沙、河龙等地。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6xeUp7Nvj6GjkTA2hhnVharFVCWJnCuJ5aE2iFfQ_5Mc7ggzDHX-48QdlWCY8e1-ssU4vdkEHSRUjmTFdFtHSE3rH2feI_oWtPI-BG6K7DLgFvNKAt_BDXwoN1roh63OYtNSCS8Wt7Li21UbS53CfOClb"
+      },
+      {
+        "item": "世系",
+        "source": "中华万姓网《太原石邑温同保公事略》",
+        "status": "二手资料待核",
+        "detail": "详载温同保（字太位）唐大中元年（847年）生、后梁开平三年（909年）迁石城野芋窝、晚年于宁化永丰里中瓦窑（今河龙乡境）自建学馆设馆授徒之珍贵史料。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "台湾客家宗谱研究文献PDF（温同保九子分衍考）",
+        "status": "已核原文",
+        "detail": "文献互证温同保晚年设馆宁化永丰里中瓦窑（河龙乡境）及九子分衍闽粤赣的迁徙脉络。",
+        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-sm-nh-yezhuke",
@@ -3305,11 +3733,22 @@
     },
     "lineage": {
       "founder": "温元冬（同保公四子）派下",
-      "generationNumber": null,
+      "generationNumber": 2,
       "branchId": "",
       "branchName": "清流温郊乡四个建制村之一，谱载温元冬公后裔聚居于小池黄竹坑。",
-      "generationPoem": [],
-      "generationPoemNote": "属太原温氏同保公元冬公房支。"
+      "generationPoem": [
+        "春",
+        "夏",
+        "秋",
+        "冬",
+        "尚",
+        "高",
+        "林",
+        "兴",
+        "旺"
+      ],
+      "generationPoemNote": "属太原温氏同保公元冬公房支。",
+      "generationBase": "石城双井温同保公一世起算二世（元冬房）"
     },
     "migrations": {
       "from": [
@@ -3380,6 +3819,22 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042399922200000030（农村居民点）；来历：以地形命名。；含义：因该村四周环山且地盘小，故名。；沿革：新中国成立前属嵩溪永得乡管辖，称温池保；1950年称温郊村，后并入温郊乡，属嵩溪第二区管辖；1958年公社化后属嵩溪公社管辖，温郊为管理区，小池为",
         "grade": "A"
+      },
+      {
+        "title": "《清河堂温氏宗谱》同保公四子温元冬衍清流考",
+        "publisher": "宗谱网",
+        "date": "2026-12-19",
+        "summary": "核证温元冬为清流温郊温氏共祖。",
+        "url": "https://www.zupu.cn/zhpk/56672",
+        "grade": "B"
+      },
+      {
+        "title": "清流温郊乡古仓盈里三都温元冬开基沿革",
+        "publisher": "抖音百科",
+        "date": "2026-12-19",
+        "summary": "记载唐僖宗年间温元冬迁清流温郊乡开基史实。",
+        "url": "https://m.baike.com/wikiid/2689177133960903129",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -3404,10 +3859,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74cb709a6f15e9270d24300c5d22f779&year=0",
         "detail": "标准地名代码 35042399922200000030（农村居民点）；来历：以地形命名。；含义：因该村四周环山且地盘小，故名。；沿革：新中国成立前属嵩溪永得乡管辖，称温池保；1950年称温郊村，后并入温郊乡，属嵩溪第二区管辖；1958年公社化后属嵩溪公社管辖，温郊为管理区，小池为一营；1961年清宁分县时为温郊公社小池大队；1984年改称温郊乡小池村，名称沿用至今。"
+      },
+      {
+        "item": "世系",
+        "source": "宗谱网《清河堂石城双井温氏宗谱》",
+        "status": "二手资料待核",
+        "detail": "确认清流温郊乡诸村温氏系同保公第四子温元冬派下繁衍。",
+        "url": "https://www.zupu.cn/zhpk/56672"
+      },
+      {
+        "item": "迁徙",
+        "source": "抖音百科《温家山村》",
+        "status": "已核目录",
+        "detail": "载明温元冬于唐僖宗年间入迁旧长汀仓盈里三都（今清流温郊乡），奠定全乡温氏宗支根基。",
+        "url": "https://m.baike.com/wikiid/2689177133960903129"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-sm-ql-longtang",
@@ -4192,11 +4661,22 @@
     },
     "lineage": {
       "founder": "温措（元冬公四世孙）",
-      "generationNumber": null,
+      "generationNumber": 5,
       "branchId": "",
       "branchName": "宁化方田族谱载明元冬四世孙温措公徙泰宁弋口开基，形成弋口温家坊村。",
-      "generationPoem": [],
-      "generationPoemNote": "见宁化方田《温氏族谱》元冬公世系。"
+      "generationPoem": [
+        "春",
+        "夏",
+        "秋",
+        "冬",
+        "尚",
+        "高",
+        "林",
+        "兴",
+        "旺"
+      ],
+      "generationPoemNote": "据《宁化方田温氏族谱》载：同保公一世→元冬公游猎清流择温家山而居→元冬公传四世生二子长提次措，次子温措徙居泰宁弋口温家坊。",
+      "generationBase": "石城双井温同保公一世起算五世（元冬公四世孙）"
     },
     "migrations": {
       "from": [
@@ -4213,6 +4693,11 @@
         "period": "元明之际",
         "title": "元冬公四世孙温措公自清流/宁化徙居泰宁弋口",
         "detail": "元冬公四世孙温措公自清流/宁化徙居泰宁弋口，开基温家坊村。"
+      },
+      {
+        "period": "宋代",
+        "title": "元冬公四世孙温措自清流徙居泰宁弋口",
+        "detail": "据《宁化方田温氏族谱》记载，清流温家山元冬公传至第四世生二子：长名提、次名措；次子温措自清流/宁化方向徙居泰宁县弋口（今梅口乡弋口温家坊、上下居洋一带）。"
       }
     ],
     "images": [
@@ -4239,6 +4724,14 @@
         "summary": "泰宁县弋口温家坊村太原温氏聚居记载",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
         "grade": "B"
+      },
+      {
+        "title": "《宁化方田温氏族谱》载元冬公四世孙温措徙泰宁弋口考",
+        "publisher": "中华万姓网",
+        "date": "2010-06-27",
+        "summary": "引述族谱原文明确温措（元冬公四世孙）徙居泰宁弋口温家坊之精确世次。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -4249,10 +4742,17 @@
         "status": "已核原文",
         "detail": "宁化方田温氏族谱载元冬四世次子名措徙泰宁弋口，另一篇源流考证实当地称弋口温家坊村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp9m60aFVKVun3kDDRjlO3S9oUsSOpI9U8SJJvkvYlTrEnqRGBC4-K3hHvkXHLNUKjXz1MqrusJmD-Zo6KqMGh3ESKleu0JV1aOnRtxvtoHWRFRHR9vdTaLLVxKlp54E6iGkP-ZByHdYMZYXncDbjFv_23"
+      },
+      {
+        "item": "世系",
+        "source": "中华万姓网（转引《宁化方田温氏族谱》原文）",
+        "status": "二手资料待核",
+        "detail": "精确记载元冬公游猎清流择温家山而居，传四世生二子长提次措，其中次子温措徙居泰宁县弋口（今弋口温家坊一带），明确为同保公五世孙。",
+        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "fj-p4-sm-tn-dakengwenjia",

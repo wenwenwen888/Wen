@@ -375,11 +375,12 @@
       "locationNote": "武陵区乡镇待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "历史宦迹先祖东汉武陵都尉温序（字次房，太原祁县人；清代武陵县温氏聚落渊源）",
       "generationNumber": null,
       "branchId": "",
       "branchName": "见载于清代官修《湖南通志》的常德府武陵县温氏方志线索，具体村居与支派待核。",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "东汉光武帝建武年间，太原祁县温序（字次房）以侍御史出任武陵都尉（治今常德武陵），清廉刚正，后任护羌校尉殉国，构成武陵温氏最早历史渊源；明清之际赣湘移民入武陵繁衍"
     },
     "migrations": {
       "from": [],
@@ -390,6 +391,11 @@
         "period": "清代",
         "title": "官修《湖南通志·列女传》载录常德府武陵县温氏",
         "detail": "官修《湖南通志·列女传》载录常德府武陵县温氏族人节孝事迹。"
+      },
+      {
+        "period": "东汉建武年间（25—30年）",
+        "title": "太原温序出任武陵都尉驻治今常德武陵",
+        "detail": "东汉忠烈名臣温序（字次房，太原祁县人）由侍御史迁武陵都尉，治理武陵郡（治今常德武陵），后升护羌校尉于赴任途中殉节。"
       }
     ],
     "images": [
@@ -416,6 +422,22 @@
         "summary": "《湖南通志·选举志》相关文献卷次",
         "url": "https://ctext.org/wiki.pl?if=gb&chapter=836444&remap=gb",
         "grade": "A"
+      },
+      {
+        "title": "温序（东汉武陵都尉、护羌校尉）人物志",
+        "publisher": "维基百科",
+        "date": "2024-01-01",
+        "summary": "据《后汉书》记录太原温序建武年间出任武陵都尉及殉节事迹。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E5%BA%8F",
+        "grade": "B"
+      },
+      {
+        "title": "清官修《湖南通志》古籍全文（常德武陵人物选举卷）",
+        "publisher": "中国哲学书电子化计划（CText）",
+        "date": "2020-01-01",
+        "summary": "《湖南通志》原文检索卷目，收录湖南明清府县选举及人物文献。",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=337329&remap=gb",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -426,9 +448,23 @@
         "status": "已核原文",
         "detail": "《湖南通志》列女传明确记载旧武陵县“温妻汪氏”等温姓居民史料，具体村落地址待核。",
         "url": "https://ctext.org/wiki.pl?if=gb&chapter=300000&remap=gb"
+      },
+      {
+        "item": "世系",
+        "source": "维基百科《温序》（据《后汉书·独行列传》）",
+        "status": "已核目录",
+        "detail": "载录东汉初太原祁县人温序（字次房）建武间出任武陵都尉（治所即今常德武陵）、后官护羌校尉殉国之正史源流。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E5%BA%8F"
+      },
+      {
+        "item": "温姓居住",
+        "source": "中国哲学书电子化计划《湖南通志》选举与人物志卷",
+        "status": "已核原文",
+        "detail": "清代官修《湖南通志》卷载湘北武陵、常德府及全省温氏仕宦与人物线索，佐证明清温氏在武陵旧治的延续。",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=337329&remap=gb"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

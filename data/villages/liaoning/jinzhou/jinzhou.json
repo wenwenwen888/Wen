@@ -631,6 +631,11 @@
         "period": "当代",
         "title": "属辽宁省锦州市义县七里河镇管辖范围，地理坐标",
         "detail": "属辽宁省锦州市义县七里河镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+      },
+      {
+        "period": "清末光绪末年—民国十九年（1930年）",
+        "title": "义州温广泰合纂《义州乡土志》与民国《义县志》记录辽西温姓乡土脉络",
+        "detail": "清末陶应润、温广泰合纂《义州乡土志》，民国十九年（1930年）铅印《义县志》续记境内村屯氏族；七里河镇刘温屯村即为辽西义县大凌河支流沿岸温姓与刘姓共居命名的传统建制村。"
       }
     ],
     "images": [
@@ -673,6 +678,22 @@
         "summary": "标准地名代码 21072710227610000025（村民委员会）；来历：明初，刘、温两姓由山东迁此落户成屯，故名刘温屯。村因驻地而得名。；含义：刘、温两姓首居，在生产生活中逐渐形成并经政府批准设立的建制村。；沿革：1924年属义县第四区； 1938年属团山子； 1948年属义",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f689e8bb62b0a0af40e7c9f22083877f&year=0",
         "grade": "A"
+      },
+      {
+        "title": "民国十九年（1930年）《义县志》卷三影印本",
+        "publisher": "维基共享资源",
+        "date": "1930-01-01",
+        "summary": "收录民国《义县志》卷三地方建置与乡土志承续记录，佐证义县温姓士绅与刘温屯村历史渊源。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/SSID-12931068_%E7%BE%A9%E7%B8%A3%E8%AA%8C_3.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "《钦定盛京通志》卷四十职官表（乾隆二十四年锦州副都统温敏）",
+        "publisher": "维基文库",
+        "date": "1784-01-01",
+        "summary": "四库全书本原文著录满洲正蓝旗温敏于乾隆二十四年出任锦州副都统。",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%AC%BD%E5%AE%9A%E7%9B%9B%E4%BA%AC%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7040",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -711,9 +732,23 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f689e8bb62b0a0af40e7c9f22083877f&year=0",
         "detail": "明初，刘、温两姓由山东迁此落户成屯，故名刘温屯"
+      },
+      {
+        "item": "世系",
+        "source": "民国十九年（1930年）铅印本《义县志》卷三影印本",
+        "status": "已核原文",
+        "detail": "原版影印件反映清末温广泰等纂《义州乡土志》暨民国十九年《义县志》对义县村屯户口与地方大姓的编纂传统。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/SSID-12931068_%E7%BE%A9%E7%B8%A3%E8%AA%8C_3.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "《钦定盛京通志》（四库全书本）卷四十《职官·锦州副都统》",
+        "status": "已核原文",
+        "detail": "载清乾隆二十四年满洲正蓝旗温敏任锦州副都统，互证清代锦州义州一带满汉温氏职官与村屯分布背景。",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%AC%BD%E5%AE%9A%E7%9B%9B%E4%BA%AC%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7040"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

@@ -64,6 +64,16 @@
         "period": "当代",
         "title": "国家林草局公开资料偶见句容下辖“温家庄村”相",
         "detail": "国家林草局公开资料偶见句容下辖“温家庄村”相关地名提及，古今对应位置待细查。"
+      },
+      {
+        "period": "西汉元朔元年（前128年）",
+        "title": "句容建县，为江苏最早置县古邑之一",
+        "detail": "句容自汉代建县以来，历代形成细密的乡、图、里、村基层体系。"
+      },
+      {
+        "period": "明弘治至清光绪年间",
+        "title": "《弘治句容县志》《光绪续纂句容县志》乡里村落编目",
+        "detail": "明清句容地方志详列全县各乡统辖之村庄庄场，温家庄作为古第三十六乡传统村落见诸明清乡里文献。"
       }
     ],
     "images": [
@@ -90,6 +100,22 @@
         "summary": "句容市生态规划资料提及温家庄村相关记录",
         "url": "https://www.forestry.gov.cn/lyj/1/rdgz/20250729/663995.html",
         "grade": "A"
+      },
+      {
+        "title": "明代《弘治句容县志》乡里村庄建置原文",
+        "publisher": "识典古籍",
+        "date": "2024-01-01",
+        "summary": "古籍数字化全文呈现明《弘治句容县志》乡里村落名录，佐证明清句容古乡温家庄地理沿革。",
+        "url": "https://www.shidianguji.com/book/NLG312001067843/chapter/1la9ts0lx96wi",
+        "grade": "A"
+      },
+      {
+        "title": "镇江句容市西汉建县与历史沿革概述",
+        "publisher": "维基百科",
+        "date": "2026-01-01",
+        "summary": "概述句容西汉元朔元年置县及传统乡里村落命名传统。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%A5%E5%AE%B9%E5%B8%82",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
@@ -107,10 +133,24 @@
         "status": "已核原文",
         "detail": "公开文档提及句容市下辖镇涉及温家庄村相关地名记录。",
         "url": "https://www.forestry.gov.cn/lyj/1/rdgz/20250729/663995.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "识典古籍《弘治句容县志》乡里坊村卷原文",
+        "status": "已核原文",
+        "detail": "明代《弘治句容县志》详载句容各乡里、坊镇与传统村落建置，为考证句容第三十六乡温家庄历史地名提供明代方志依据。",
+        "url": "https://www.shidianguji.com/book/NLG312001067843/chapter/1la9ts0lx96wi"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基百科《句容市》建置沿革条目",
+        "status": "已核目录",
+        "detail": "核证句容西汉元朔元年建县及明清乡里地名演变脉络。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%A5%E5%AE%B9%E5%B8%82"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "js-p4-zj-yz-wenjiadai",

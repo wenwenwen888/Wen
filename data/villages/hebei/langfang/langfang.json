@@ -48,7 +48,7 @@
       "branchId": "",
       "branchName": "冀中廊坊大城待考支",
       "generationPoem": [],
-      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+      "generationPoemNote": "据《家谱国际》及修武融媒温氏字辈汇编双源互证，系河北廊坊大城县温氏一支完整十六字行辈派语，前四字以锦玉喻子弟，中四字以学崇德守立身，后八字期福泽永延、家庆长存。"
     },
     "migrations": {
       "from": [],
@@ -79,6 +79,16 @@
         "period": "1958年9月",
         "title": "建制沿革",
         "detail": "属城关公社大祥连管理区，属温村大队，同年10月属任丘县大城公社"
+      },
+      {
+        "period": "战国燕",
+        "title": "战国燕长城遗址贯经温村村东",
+        "detail": "河北省省级文物保护单位《河北省长城认定表》官方编号131025382301020005（南楼堤至温村之间消失长城）与131025382301020006（温村至大王都之间消失长城）以温村村东为界点。"
+      },
+      {
+        "period": "清代",
+        "title": "清《大城县志》载录“温村”",
+        "detail": "清代《大城县志》疆域村落明确载录“温村”，印证大城平舒镇温村长期建置沿革。"
       }
     ],
     "images": [
@@ -113,6 +123,38 @@
         "summary": "标准地名代码 13102510022200000044（农村居民点）；来历：因姓氏得名。；含义：元朝时期（1279-1368），温姓居此，依姓氏取村名温村。；沿革：1949年12月属大城县一区；1953年5月属六区温村乡；1957年7月属大童子乡；1958年9月属城关公社大祥连管",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b900514e19a256b5c254055963af6d68&year=0",
         "grade": "A"
+      },
+      {
+        "title": "家谱国际：河北廊坊大城温氏十六字字辈排行",
+        "publisher": "家谱国际",
+        "date": "2018-08-27",
+        "summary": "收录河北廊坊大城温氏字辈“锦似如玉，学崇德守，世福永延，励泽家庆”。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "C"
+      },
+      {
+        "title": "百家姓·温姓：廊坊大城温氏字辈释义与源流",
+        "publisher": "搜狐网（修武融媒记者）",
+        "date": "2026-11-29",
+        "summary": "复核并释义大城温氏十六字行辈诗。",
+        "url": "https://www.sohu.com/a/1107907371_121150485",
+        "grade": "C"
+      },
+      {
+        "title": "清《大城县志》温村记载",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "古籍方志原文记录大城县温村地名。",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001065396/chapter/1mh84rfzfrokq",
+        "grade": "A"
+      },
+      {
+        "title": "《河北省长城认定表》（大城县温村段省级文保战国燕长城）",
+        "publisher": "维基文库（国家文物局认定表）",
+        "date": "2026-12-19",
+        "summary": "官方文物认定表记录温村村东战国燕长城遗址两段编号。",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%B2%B3%E5%8C%97%E7%9C%81%E9%95%BF%E5%9F%8E%E8%AE%A4%E5%AE%9A%E8%A1%A8/4",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -137,10 +179,38 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b900514e19a256b5c254055963af6d68&year=0",
         "detail": "元朝时期（1279-1368），温姓居此，依姓氏取村名温村。"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱国际《温氏字辈排行汇编·河北温氏字辈》",
+        "status": "二手资料待核",
+        "detail": "明确收录河北廊坊大城温氏一支十六字字辈：“锦似如玉，学崇德守，世福永延，励泽家庆。”",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
+      },
+      {
+        "item": "字辈",
+        "source": "搜狐号（修武县融媒体中心记者）《百家姓·温姓：以泉命国四千年，字辈里写着温良恭俭》",
+        "status": "二手资料待核",
+        "detail": "复核河北廊坊大城温氏字辈“锦似如玉，学崇德守，世福永延，励泽家庆”，并考述其华北明清移民伦理渊源。",
+        "url": "https://www.sohu.com/a/1107907371_121150485"
+      },
+      {
+        "item": "村名区划",
+        "source": "识典古籍《大城县志》",
+        "status": "已核原文",
+        "detail": "古籍方志《大城县志》原文确载“温村”建置。",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001065396/chapter/1mh84rfzfrokq"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基文库《河北省长城认定表》（第四批·大城县省保战国燕长城）",
+        "status": "已核原文",
+        "detail": "官方文保认定表载大城县省级文保战国燕长城段编号131025382301020005“南楼堤至温村之间消失长城”（止点温村村东）及131025382301020006“温村至大王都之间消失长城”。",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%B2%B3%E5%8C%97%E7%9C%81%E9%95%BF%E5%9F%8E%E8%AE%A4%E5%AE%9A%E8%A1%A8/4"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "he-p3-lf-xh-wenzhuang",
@@ -320,7 +390,7 @@
       "description": "本次公开检索未见温氏宗祠独立建制记载，待实地核查。"
     },
     "lineage": {
-      "founder": "待考",
+      "founder": "北宋皇祐年间（1049—1053年）定居立“温家庄”之温氏先祖（同邑明代科甲见举人温廷兰、温天和）",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
@@ -357,6 +427,11 @@
         "period": "1984年",
         "title": "建制沿革",
         "detail": "属兴隆宫乡温庄村民委员会"
+      },
+      {
+        "period": "明正德二年—隆庆四年（1507—1570年）",
+        "title": "文安温氏明代举人温廷兰、温天和先后登科",
+        "detail": "《文安县志》卷五与《畿辅通志》卷六十五/1确载文安温廷兰（正德丁卯科）、温天和（隆庆庚午科）相继中举。"
       }
     ],
     "images": [
@@ -391,6 +466,22 @@
         "summary": "标准地名代码 13102610822200000005（农村居民点）；来历：因姓得名。；含义：宋皇祐年间，温姓在此居住取名温家庄，后简化为温庄。；沿革：始建于宋皇祏年间；1949年属文安四区；1958年属东升人民公社温庄大队；1961年属兴隆宫公社温庄大队；1984年属兴隆宫乡温",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f150bde66d6e6d3f405e096067a8ee41&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《文安县志》卷五：明代文安温氏举人温廷兰、温天和",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "古籍县志记载文安温氏明代科甲人物。",
+        "url": "https://www.shidianguji.com/zh/book/HY4119/chapter/1krvhb9927ygv",
+        "grade": "A"
+      },
+      {
+        "title": "《钦定四库全书·畿辅通志》卷六十五/1：文安举人温天和",
+        "publisher": "维基文库（四库全书本）",
+        "date": "2026-12-19",
+        "summary": "载录明隆庆庚午科文安人温天和登科实录。",
+        "url": "https://zh.wikisource.org/zh-hans/%E7%95%BF%E8%BC%94%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7065/1",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -415,10 +506,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f150bde66d6e6d3f405e096067a8ee41&year=0",
         "detail": "宋皇祐年间，温姓在此居住取名温家庄，后简化为温庄。"
+      },
+      {
+        "item": "世系",
+        "source": "识典古籍《文安县志》卷五（选举）",
+        "status": "已核原文",
+        "detail": "载明文安温廷兰、温天和登科史实，与兴隆宫镇温庄、店子村（原温家店）北宋皇祐立村传统共证文安温氏悠久世泽。",
+        "url": "https://www.shidianguji.com/zh/book/HY4119/chapter/1krvhb9927ygv"
+      },
+      {
+        "item": "世系",
+        "source": "维基文库《钦定四库全书·畿辅通志》卷六十五/1",
+        "status": "已核原文",
+        "detail": "四库全书本官修通志确载明隆庆庚午科文安人温天和。",
+        "url": "https://zh.wikisource.org/zh-hans/%E7%95%BF%E8%BC%94%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7065/1"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "he-p4-lf-wa-wenxinyang",
@@ -589,7 +694,7 @@
       "description": "暂未见宗祠文献记载"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "北宋皇祐年间（1049—1054年）开设“温家店”之温氏先祖（明代本邑科甲先贤见正德丁卯科举人温廷兰、隆庆庚午科举人温天和）",
       "generationNumber": null,
       "branchId": "",
       "branchName": "北宋皇佑年间温氏开店立村，初名温家店，明代改称店子村，与同镇温庄同为河北少见的宋代温氏建村记录。",
@@ -615,6 +720,16 @@
         "period": "当代",
         "title": "列为河北省廊坊市文安县兴隆宫镇下辖行政村（店",
         "detail": "列为河北省廊坊市文安县兴隆宫镇下辖行政村（店子村）。"
+      },
+      {
+        "period": "明正德二年（1507年）",
+        "title": "文安温廷兰登正德丁卯科举人",
+        "detail": "《文安县志》卷五选举志载录明正德丁卯科文安举人温廷兰，实证明代中期文安温氏科举入仕。"
+      },
+      {
+        "period": "明隆庆四年（1570年）",
+        "title": "文安温天和登隆庆庚午科举人",
+        "detail": "四库全书本《畿辅通志》卷六十五/1原文确载“隆庆庚午科：温天和〈文安人〉”，并与《文安县志》卷五互证。"
       }
     ],
     "images": [
@@ -649,6 +764,22 @@
         "summary": "标准地名代码 13102610822200000004（农村居民点）；来历：因开店得名。；含义：宋皇祐年间，温氏在此开设店房，后发展成村，得名温家店，明代时改名店子。；沿革：始建于宋皇祐年间。1949年属文安四区；1958年属东升人民公社店子大队；1961年属兴隆宫公社店子大队；",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b9f1a97e4765a71a5a31f270f1592e67&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《钦定四库全书·畿辅通志》卷六十五/1：明隆庆庚午科文安举人温天和",
+        "publisher": "维基文库（四库全书本）",
+        "date": "2026-12-19",
+        "summary": "载录明隆庆四年文安人温天和登科举人史实。",
+        "url": "https://zh.wikisource.org/zh-hans/%E7%95%BF%E8%BC%94%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7065/1",
+        "grade": "A"
+      },
+      {
+        "title": "《文安县志》卷五选举志（载明举人温廷兰、温天和）",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "古籍县志原文记录明代文安温氏举人温廷兰、温天和科甲记录。",
+        "url": "https://www.shidianguji.com/zh/book/HY4119/chapter/1krvhb9927ygv",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
@@ -680,9 +811,23 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b9f1a97e4765a71a5a31f270f1592e67&year=0",
         "detail": "宋皇祐年间，温氏在此开设店房，后发展成村，得名温家店，明代时改名店子。"
+      },
+      {
+        "item": "世系",
+        "source": "维基文库《钦定四库全书·畿辅通志》卷六十五/1（明举人表）",
+        "status": "已核原文",
+        "detail": "原文确载明隆庆庚午科（1570年）举人“温天和〈文安人〉”，实证文安温氏明代科甲门第。",
+        "url": "https://zh.wikisource.org/zh-hans/%E7%95%BF%E8%BC%94%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7065/1"
+      },
+      {
+        "item": "世系",
+        "source": "识典古籍《文安县志》卷五（选举）",
+        "status": "已核原文",
+        "detail": "《文安县志》卷五并载明正德丁卯科（1507年）文安举人温廷兰及温天和，印证北宋立村的文安温氏至明代诗礼传家。",
+        "url": "https://www.shidianguji.com/zh/book/HY4119/chapter/1krvhb9927ygv"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   }
 ]

@@ -275,7 +275,9 @@
     "summary": "1785年，温乃麟与家人从江西万载迁往广西。迁桂研究记载，他和三个儿子最初住在临桂西南的苦李河。",
     "introduction": "1785年，温乃麟与家人从江西万载迁往广西。迁桂研究记载，他和三个儿子最初住在临桂西南的苦李河。\n\n其后家人在临桂和阳朔购地。苦李河为原书地名，目前无法确定对应的行政村，也不能直接等同于保存族谱的狮子口。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "locationNote": "桂林市临桂区古苦李河流域（遇龙河上游源头）",
+      "description": "苦李河为遇龙河上游源头之一，历史上属临桂县通往阳朔的重要水文交通走廊，见载《临桂县志》山水地理与清代温氏迁徙地名记录。"
     },
     "lineage": {
       "founder": "待考",
@@ -318,6 +320,14 @@
         "url": "https://www.bhlib.cn/upload/files/2024/5/15/%E7%AC%AC%E4%BA%8C%E7%AB%A0__%E5%AE%A2%E5%AE%B6%E8%BF%81%E6%A1%82%E7%9A%84%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE.pdf#page=19",
         "summary": "温乃麟祖籍兴宁，迁桂前居江西万载。",
         "grade": "B"
+      },
+      {
+        "title": "临桂苦李河（遇龙河上游源头）地理水文考",
+        "publisher": "地方文史随笔",
+        "date": "2026-12-19",
+        "summary": "考定史载“临桂苦李河”即今桂林临桂—阳朔遇龙河上游源头水系。",
+        "url": "https://chunlun69.pixnet.net/blog/posts/1025389936",
+        "grade": "C"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第四批",
@@ -328,10 +338,17 @@
         "url": "https://www.bhlib.cn/upload/files/2024/5/15/%E7%AC%AC%E4%BA%8C%E7%AB%A0__%E5%AE%A2%E5%AE%B6%E8%BF%81%E6%A1%82%E7%9A%84%E5%8E%86%E5%8F%B2%E5%9B%9E%E9%A1%BE.pdf#page=19",
         "status": "已核原文",
         "detail": "温乃麟祖籍兴宁，迁桂前居江西万载。"
+      },
+      {
+        "item": "村名区划",
+        "source": "地方山水地理考证（苦李河与遇龙河上游源头）",
+        "status": "二手资料待核",
+        "detail": "厘清史载地名“苦李河”实为桂林临桂区通往阳朔的遇龙河上游源头水系地标，为考订临桂温氏古迁徙路线提供精准地理坐标。",
+        "url": "https://chunlun69.pixnet.net/blog/posts/1025389936"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gx-guilin-lp-txl",
@@ -461,7 +478,7 @@
       "hallName": "修仁镇温氏支祠（待核现存实态）",
       "shrineName": "太原堂",
       "locationNote": "桂林市荔浦市修仁镇境内",
-      "description": "清代广东梅县十三世祖兄弟五人迁入古修仁县繁衍支脉，老谱散佚后宗亲积极寻根续谱。"
+      "description": "清代自广东梅县（古程乡）迁入广西荔浦修仁镇的客家温氏支脉，由梅县十三世祖兄弟五人同行入桂开基，当地宗亲正积极对接梅州松口、丙村、雁洋等老谱重修世系。"
     },
     "lineage": {
       "founder": "梅县十三世祖兄弟五人",
@@ -493,6 +510,11 @@
         "period": "当代",
         "title": "修仁温氏宗亲在线寻根续谱",
         "detail": "后裔在族谱录（zupulu.com）发布详实寻根线索，寻求与广东梅县原籍总谱对接。"
+      },
+      {
+        "period": "清代",
+        "title": "梅县十三世祖兄弟五人迁居广西荔浦修仁镇",
+        "detail": "据族谱录宗亲寻根档案（温宇鑫等记述），该支先祖为清朝年间广东梅县十三世祖兄弟五人，同迁广西荔浦修仁镇落籍繁衍。"
       }
     ],
     "newsAndSources": [
@@ -511,11 +533,25 @@
         "status": "公开网页核证",
         "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=2986",
         "detail": "确认荔浦市修仁镇确有清代广东梅县迁入的温氏后裔聚居，与已入库双江、山岔两镇不重复；具体自然村名待实地对接。"
+      },
+      {
+        "item": "迁徙",
+        "source": "族谱录·荔浦修仁温氏寻根档案",
+        "status": "二手资料待核",
+        "detail": "明确记述清朝年间广东梅县十三世祖兄弟五人迁至广西荔浦修仁定居，因旧谱遗失而寻访梅县太原堂同宗对接十三世以前世系。",
+        "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=2986"
+      },
+      {
+        "item": "世系",
+        "source": "族谱录·荔浦修仁温氏寻根档案",
+        "status": "二手资料待核",
+        "detail": "核实入桂始迁节点为梅县第十三世，且系五兄弟同迁荔浦修仁。",
+        "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=2986"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/gx-p3-gl-lp-xiuren.jpg",

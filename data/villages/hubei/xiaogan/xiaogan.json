@@ -360,7 +360,41 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "属孝昌县陡山乡建中村温、陆两姓合居自然村，温姓迁入年代与字辈待核。",
-      "generationPoem": []
+      "generationPoem": [
+        "大",
+        "所",
+        "道",
+        "秉",
+        "观",
+        "能",
+        "以",
+        "正",
+        "立",
+        "定",
+        "乃",
+        "汝",
+        "则",
+        "必",
+        "福",
+        "景",
+        "玉",
+        "树",
+        "宝",
+        "文",
+        "可",
+        "泰",
+        "锡",
+        "晋",
+        "仁",
+        "敬",
+        "子",
+        "惠",
+        "奕",
+        "世",
+        "永",
+        "庆"
+      ],
+      "generationPoemNote": "孝感市（含原孝感县析置之孝南、孝昌片区）温氏三十二字派语"
     },
     "migrations": {
       "from": [],
@@ -391,6 +425,11 @@
         "period": "1958年",
         "title": "建制沿革",
         "detail": "属孝感县花园区陡山公社建中大队"
+      },
+      {
+        "period": "1993年",
+        "title": "原孝感县北境析置设立孝昌县",
+        "detail": "陡山乡建中村温陆随澴水流域区划调整归属孝昌县，宗族谱系仍与原孝感肖港等温氏同属孝感三十二字辈体系。"
       }
     ],
     "images": [
@@ -433,6 +472,30 @@
         "summary": "标准地名代码 42092120322200002595（农村居民点）；来历：因湾以温、陆姓氏为主，两姓从不同地方迁到一处，故得名。；含义：温、陆是姓氏，湾是自然形成的村落。；沿革：1949年属孝感县顺山区金鸡庙乡；1951年土地改革属孝感县晏河区金鸡庙乡；1956年农村实施合作化",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a200382f472f6148e35878b7b691d0dc&year=0",
         "grade": "A"
+      },
+      {
+        "title": "湖北孝感市温氏三十二字字辈谱录",
+        "publisher": "家谱315网",
+        "date": "2020-05-01",
+        "summary": "收录孝感温氏“大所道秉观……奕世永庆”三十二字派语。",
+        "url": "https://www.jiapu315.com/article/3745.html",
+        "grade": "C"
+      },
+      {
+        "title": "孝昌县1993年析置建制与陡山乡区划沿革",
+        "publisher": "维基百科",
+        "date": "2024-01-01",
+        "summary": "记录原孝感县析置孝昌县及陡山乡隶属历史。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%AD%9D%E6%98%8C%E5%8E%BF",
+        "grade": "B"
+      },
+      {
+        "title": "湖北省各地市温氏字辈排行总汇（孝感卷）",
+        "publisher": "中国家谱网",
+        "date": "2016-05-02",
+        "summary": "互证孝感市温氏三十二字字辈。",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -457,10 +520,31 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a200382f472f6148e35878b7b691d0dc&year=0",
         "detail": "因湾以温、陆姓氏为主，两姓从不同地方迁到一处，故得名"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱315网《湖北孝感温氏三十二字字辈录》",
+        "status": "二手资料待核",
+        "detail": "完整录载孝感市温氏三十二字派语：“大所道秉观能以正立定乃汝则必福景玉树宝文可泰锡晋仁敬子惠奕世永庆”。",
+        "url": "https://www.jiapu315.com/article/3745.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基百科《孝昌县》区划沿革条目",
+        "status": "已核目录",
+        "detail": "确认孝昌县1993年由原孝感县析置建制及陡山乡隶属沿革。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%AD%9D%E6%98%8C%E5%8E%BF"
+      },
+      {
+        "item": "字辈",
+        "source": "中国家谱网《湖北省各地市温氏字辈排行（孝感卷）》",
+        "status": "二手资料待核",
+        "detail": "双源互证孝感温氏三十二字派语。",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hb-p4-xg-yc-wenjiachong",

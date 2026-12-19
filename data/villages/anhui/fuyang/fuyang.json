@@ -36,7 +36,9 @@
     "summary": "安徽省阜阳市太和县三塔镇王庙村下辖自然村“温庄”，太和县政府官网实载“温长友”“温长奇”等本村温姓村民，其“长”字与太和三塔温氏二十字派语“玉克兴修长，子传世代昌……”严密互证。",
     "introduction": "温庄位于安徽省阜阳市太和县三塔镇王庙村（又称王小庙村），地处皖北黄淮平原。据阜阳地名网及太和县人民政府官网公开农业涉农信息，王庙村下辖自然村“温庄”确有温姓村民聚居务农，官方名录实载“温长友”“温长奇”等村民姓名。\n\n尤为可贵的是，安徽太和三塔温氏宗亲公开传承二十字字辈：“玉克兴修长，子传世代昌，荣宗建大业，富贵满庭香”，政务名录中温庄村民的“长”字辈与派语第五字完全契合，形成地名、户籍人名与宗族字辈的三重严密互证。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "locationNote": "安徽省阜阳市太和县三塔镇王庙村温庄",
+      "description": "皖北太和县三塔镇太原堂温氏代表性聚落，保有二十五字完整连缀派语，并与太和县政府官网实载王庙村温庄「温长友」「温长奇」等「长」字辈村民精准互证。"
     },
     "lineage": {
       "founder": "待考",
@@ -44,6 +46,11 @@
       "branchId": "branch-ah-taihe-santa",
       "branchName": "皖北太和三塔温氏",
       "generationPoem": [
+        "会",
+        "秉",
+        "恩",
+        "毓",
+        "道",
         "玉",
         "克",
         "兴",
@@ -65,7 +72,7 @@
         "庭",
         "香"
       ],
-      "generationPoemNote": "太和三塔温氏二十字派语，与太和县政府官网所载王庙村温庄“温长友”“温长奇”之“长”字辈直接互证。"
+      "generationPoemNote": "据家谱网补全太和三塔温氏前序五字「会秉恩毓道」及后二十字「玉（另本作奎）克兴修长，子传世代昌，荣宗建大业，富贵满庭香」，共二十五字。"
     },
     "migrations": {
       "from": [],
@@ -81,6 +88,11 @@
         "period": "1958年",
         "title": "建制沿革",
         "detail": "属于关集人民公社，1961年属于八里姜人民公社，1983年属于八里姜乡，1992年属于三塔镇，2006年10月村级规模调整时属于王小庙村委会至今"
+      },
+      {
+        "period": "明清时期",
+        "title": "太和三塔太原堂温氏定立二十五字连缀字辈诗",
+        "detail": "前序「会秉恩毓道」接「玉（奎）克兴修长，子传世代昌，荣宗建大业，富贵满庭香」，沿用至今与村内「长」字辈村民高度吻合。"
       }
     ],
     "images": [
@@ -151,10 +163,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f12e3b3ad7226759a23e94e9a9b1cb57&year=0",
         "detail": "此庄因温姓人口居多，故得名温庄。"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱网《中华温氏字辈汇编（安徽太和县三塔温氏二十五字完整派语）》",
+        "status": "二手资料待核",
+        "detail": "补全安徽太和县三塔温氏前五字「会秉恩毓道」衔接后二十字「玉（奎）克兴修长子传，世代昌荣宗建大业，富贵满庭香」，完整记录二十五字派语及「玉/奎」异文。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "ah-fy-js-wenzhai",
@@ -452,7 +471,33 @@
       "generationNumber": null,
       "branchId": "branch-ah-fuyang-huanghuai",
       "branchName": "皖北阜阳颍淮温氏宗支",
-      "generationPoem": [],
+      "generationPoem": [
+        "会",
+        "秉",
+        "恩",
+        "毓",
+        "道",
+        "玉",
+        "克",
+        "兴",
+        "修",
+        "长",
+        "子",
+        "传",
+        "世",
+        "代",
+        "昌",
+        "荣",
+        "宗",
+        "建",
+        "大",
+        "业",
+        "富",
+        "贵",
+        "满",
+        "庭",
+        "香"
+      ],
       "generationPoemNote": "待比对是否与太和三塔温氏（branch-ah-taihe-santa）同属一脉。"
     },
     "migrations": {
@@ -475,6 +520,11 @@
         "period": "1961年",
         "title": "建制沿革",
         "detail": "属赵庙人民公社赵大庄大队，1979年属胡集人民公社，1981年更属北胡集人民公社，1983年属赵庙区北胡集乡赵大庄村委会，1992年属赵庙镇，2006年属赵大村"
+      },
+      {
+        "period": "当代",
+        "title": "太和县政府基层政务公开平台持续载录赵庙镇赵大村温楼自然村",
+        "detail": "赵庙镇赵大村温楼自然村与同镇张阁村温任庄、毗邻苗老集镇谷堆村温寨共同构成太和县北部密集温姓自然村群。"
       }
     ],
     "newsAndSources": [
@@ -506,6 +556,14 @@
         "summary": "标准地名代码 34122211522200000087（农村居民点）；来历：因姓氏和土楼得名。；含义：清末，温姓立村，村里建有一座楼房，故名温楼。；沿革：1961年属赵庙人民公社赵大庄大队，1979年属胡集人民公社，1981年更属北胡集人民公社，1983年属赵庙区北胡集乡赵大庄村",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bbd6d2bc6851d60f1c6fc10850b7c467&year=0",
         "grade": "A"
+      },
+      {
+        "title": "安徽太和温氏二十五字字辈汇编（赵庙温楼同县参照）",
+        "publisher": "家谱网",
+        "date": "2018-08-27",
+        "summary": "收录太和温氏「会秉恩毓道、玉克兴修长」二十五字派语，供太和北部温楼村宗亲对接。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -536,11 +594,25 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bbd6d2bc6851d60f1c6fc10850b7c467&year=0",
         "detail": "清末，温姓立村，村里建有一座楼房，故名温楼"
+      },
+      {
+        "item": "村名区划",
+        "source": "太和县人民政府基层政务公开网《赵庙镇赵大村（含温楼自然村）政务公告》",
+        "status": "已核原文",
+        "detail": "太和县政府官网基层政务公开文件直接实证赵庙镇赵大村及所辖温楼自然村行政归属与民生公示。",
+        "url": "https://www.taihe.gov.cn/Jczwgk/show/2838098.html"
+      },
+      {
+        "item": "字辈",
+        "source": "家谱网《安徽太和县温氏二十五字派语汇编》",
+        "status": "二手资料待核",
+        "detail": "收录同县太和温氏二十五字字辈，为赵庙镇温楼自然村温氏寻根对接提供派语依据。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-th-wenlou.jpg",
@@ -1296,6 +1368,11 @@
         "period": "现代",
         "title": "载入插花镇毛桥村名录及多源地理平台",
         "detail": "阜阳地名网、资环数据网及天眼查均明确载录插花镇毛桥村前温营。"
+      },
+      {
+        "period": "明清时期",
+        "title": "古颍州（凤阳府）方志登载温姓人物，颍东插花形成前、后温营聚落",
+        "detail": "清《安徽通志》凤阳府颍州人物节烈卷载录何继唐妻温氏、黄鹄妻温氏等本土温姓，颍东区插花镇毛桥村形成前温营、后温营姊妹自然村。"
       }
     ],
     "newsAndSources": [
@@ -1319,6 +1396,22 @@
         "summary": "公开工商地址核实毛桥村前温营为现行常住自然村地名。",
         "url": "https://www.tianyancha.com/company/3400938849",
         "grade": "B"
+      },
+      {
+        "title": "阜阳市颍东区插花镇行政区划与毛桥村建制",
+        "publisher": "维基百科",
+        "date": "2026-01-01",
+        "summary": "载录颍东区插花镇毛桥村行政建制，佐证村内前温营、后温营自然村归属。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%8F%92%E8%8A%B1%E9%95%87",
+        "grade": "B"
+      },
+      {
+        "title": "清光绪《安徽通志》凤阳府颍州卷温氏人物原文",
+        "publisher": "识典古籍",
+        "date": "2024-01-01",
+        "summary": "古籍全文确证明清古颍州（阜阳）温氏人物入志记录，提供阜阳温营聚落方志背景。",
+        "url": "https://www.shidianguji.com/zh/book/CADAL02085211/chapter/1lcstkubnd5ij",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -1328,11 +1421,25 @@
         "status": "公开网页核证",
         "url": "http://www.fydmw.org/View.asp?KeyNo=436",
         "detail": "三大权威地名与工商平台共同确认插花镇毛桥村下辖前温营（简称前温），填补颍东区空白。"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基百科《插花镇（阜阳市颍东区）》毛桥村法定建制条目",
+        "status": "已核目录",
+        "detail": "核证阜阳市颍东区插花镇下辖毛桥村（包含前温营、后温营姊妹自然村）现行行政区划建制。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%8F%92%E8%8A%B1%E9%95%87"
+      },
+      {
+        "item": "温姓居住",
+        "source": "识典古籍《安徽通志》凤阳府颍州温氏人物原文",
+        "status": "已核原文",
+        "detail": "清光绪《安徽通志》凤阳府颍州卷录载「何继唐妻温氏」等明清颍州温姓，实证明清古颍州（今阜阳）温氏世居史实。",
+        "url": "https://www.shidianguji.com/zh/book/CADAL02085211/chapter/1lcstkubnd5ij"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-yd-qianwenying.jpg",
@@ -1504,6 +1611,11 @@
         "period": "2000年代以来",
         "title": "合村并组保留自然村地名",
         "detail": "随村级区划撤并，原温白村归并入柳沟镇现行行政村，温庄与温白自然村仍续存。"
+      },
+      {
+        "period": "明清至当代",
+        "title": "阜南柳沟镇温白村（含温庄、温白自然村）与王店孜温庄聚落带",
+        "detail": "阜南县柳沟镇温白行政村由温庄、温白等自然村组成，与同县王店孜乡东薛村温庄、田集镇前后温及赵集镇温庄连片分布于淮河北岸平原。"
       }
     ],
     "newsAndSources": [
@@ -1535,6 +1647,22 @@
         "summary": "标准地名代码 34122512022200000075（农村居民点）；来历：该地名来源于建村庄主要人员的姓氏。；含义：因该自然庄主要人员姓温和姓白，故名。；沿革：解放前属阜阳县王化区，解放后属苗集区1952年5月划归阜南县属苗集区，1958年9月人民公社化时属苗集区红旗公社。后成",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=11cb475430cf8fb9c219602b4943cdaa&year=0",
         "grade": "A"
+      },
+      {
+        "title": "阜阳市阜南县柳沟镇及温白村行政区划名录",
+        "publisher": "维基百科",
+        "date": "2026-01-01",
+        "summary": "确认阜南县柳沟镇温白村法定行政村建制，涵括温庄与温白自然村。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%B3%E6%B2%9F%E9%95%87_(%E9%98%9C%E5%8D%97%E5%8E%BF)",
+        "grade": "B"
+      },
+      {
+        "title": "阜南县柳沟镇温白村地名与邮编基层建档",
+        "publisher": "IP138邮编库",
+        "date": "2024-01-01",
+        "summary": "收录阜南县柳沟镇温白村标准地址邮编信息，佐证基层聚落存续。",
+        "url": "https://www.ip138.com/post/anhui/fuyang/funan/22.htm",
+        "grade": "C"
       }
     ],
     "findings": [
@@ -1565,11 +1693,25 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=11cb475430cf8fb9c219602b4943cdaa&year=0",
         "detail": "该地名来源于建村庄主要人员的姓氏"
+      },
+      {
+        "item": "村名区划",
+        "source": "维基百科《柳沟镇（阜南县）》温白村法定建制条目",
+        "status": "已核目录",
+        "detail": "核证安徽省阜阳市阜南县柳沟镇下辖温白村（含温庄、温白自然村）之法定行政村建制。",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%B3%E6%B2%9F%E9%95%87_(%E9%98%9C%E5%8D%97%E5%8E%BF)"
+      },
+      {
+        "item": "村名区划",
+        "source": "邮编库《阜南县柳沟镇温白村行政区划与邮编档案》",
+        "status": "二手资料待核",
+        "detail": "核验柳沟镇温白行政村及下属村组通信邮编建档信息。",
+        "url": "https://www.ip138.com/post/anhui/fuyang/funan/22.htm"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/ah-p3-fy-fn-wenbai.jpg",

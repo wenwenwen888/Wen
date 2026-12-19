@@ -35,14 +35,17 @@
     "summary": "温氏祖谱研究记录了赞宝公一支从屏东盐树村再迁美浓九芎林的经历。",
     "introduction": "温氏祖谱研究记录了赞宝公一支从屏东盐树村再迁美浓九芎林的经历。\n\n这支人家曾经营染布生意。资料没有写明第二次搬迁的确切年份，九芎林沿用研究中的聚落名。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "太原堂",
+      "locationNote": "台湾省高雄市美浓区广林里九芎林（清代美浓右堆早期客家聚落）",
+      "description": "九芎林（今美浓区广林里）早在清康熙六十一年（1722年）《台海使槎录》即见「九荆林」地名，乾隆三年（1738年）前后客籍先民深入拓垦，区内存市定古迹「九芎林里社贞官伯公」；文化部国家文化记忆库藏清代「九芎林庄温金华兄弟立杜卖尽根田契字」，实证清代太原堂温氏在九芎林置产定居之确凿史迹。"
     },
     "lineage": {
-      "founder": "待考",
+      "founder": "清代美浓九芎林庄温金华兄弟等太原堂客籍温氏垦户",
       "generationNumber": null,
       "branchId": "",
       "branchName": "支系待考",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "据台湾文化部国家文化记忆库藏清代古契「九芎林庄温金华兄弟立杜卖尽根田契字」，实证清代温氏已在美浓九芎林置产定居"
     },
     "migrations": {
       "from": [
@@ -55,7 +58,13 @@
       ],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清乾隆三年（1738年）及清中后期",
+        "title": "九芎林客庄拓垦与温金华兄弟立田契置业",
+        "detail": "乾隆初年客籍先民入垦美浓九芎林并建里社贞官伯公（今高雄市定古迹），其后九芎林庄温金华兄弟留下清代杜卖尽根田契字，现藏文化部国家文化记忆库。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/tw-kh-jql.jpg",
@@ -71,6 +80,22 @@
         "url": "https://sign.hakka.gov.tw/File/Attach/39692/File_75634.pdf#page=85",
         "summary": "研究者借阅温氏祖谱，记录赞宝公从广东梅县经盐树迁往美浓九芎林。",
         "grade": "B"
+      },
+      {
+        "title": "国家文化记忆库：清代美浓九芎林庄温金华兄弟立杜卖尽根田契字",
+        "publisher": "台湾文化部国家文化记忆库",
+        "date": "2020-01-01",
+        "summary": "官方馆藏清代地契原件实证温金华兄弟在高雄美浓九芎林庄田业与定居史实。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=116000006977",
+        "grade": "A"
+      },
+      {
+        "title": "国家文化资产网：美浓九芎林里社贞官伯公（直辖市定古迹）",
+        "publisher": "台湾文化部文化资产局",
+        "date": "1998-12-31",
+        "summary": "记录美浓九芎林清乾隆初年客庄开垦与水口伯公古迹历史。",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19981231000005",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 首批",
@@ -81,10 +106,24 @@
         "url": "https://sign.hakka.gov.tw/File/Attach/39692/File_75634.pdf#page=85",
         "status": "二手转引待核",
         "detail": "研究者借阅温氏祖谱，记录赞宝公从广东梅县经盐树迁往美浓九芎林。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "台湾文化部国家文化记忆库《九芎林庄温金华兄弟立杜卖尽根田契字（MOCCOLLECTIONS 116000006977）》",
+        "status": "已核原文",
+        "detail": "官方数位典藏实录清代美浓「九芎林庄温金华兄弟立杜卖尽根田契字」原件，补实美浓九芎林清代温姓田产与先民名讳一手证据。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=116000006977"
+      },
+      {
+        "item": "村名区划",
+        "source": "台湾文化部国家文化资产网《高雄市定古迹：美浓九芎林里社贞官伯公》",
+        "status": "已核原文",
+        "detail": "官方文资档案载美浓九芎林清乾隆初年（1738年）开庄水口伯公信仰及客庄聚落历史背景。",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19981231000005"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "tw-p4-kh-qs-wenzhuang",

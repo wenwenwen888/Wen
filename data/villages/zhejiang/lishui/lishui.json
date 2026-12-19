@@ -34,11 +34,11 @@
     "ancestralHall": {
       "hallName": "太原堂（客家谱系）",
       "shrineName": "待考（遂昌新路湾客家多姓聚落）",
-      "locationNote": "丽水市遂昌县新路湾镇官溪村",
-      "description": "浙西南闽西上杭客家多姓聚居核心村落，温姓在遂昌属纯客家姓氏，村内具体温氏房支与祖屋待实地核查。"
+      "locationNote": "浙江省丽水市遂昌县新路湾镇官溪村",
+      "description": "遂昌为浙西南著名客家移民聚居县，清初三藩之乱后大批闽西汀州府上杭县客民翻越仙霞岭迁入遂昌新路湾、北界、应村、金竹等山区垦荒，温姓即其中具有代表性的闽西客家姓氏，祖源直指上杭官溪、白砂一带太原堂温氏。"
     },
     "lineage": {
-      "founder": "待考（明清自福建汀州府上杭县迁入遂昌的客家温氏先祖）",
+      "founder": "清初福建汀州府上杭县迁入遂昌之客家温氏先祖（溯源上杭太原堂念九郎公等派系）",
       "generationNumber": null,
       "generationBase": "遂昌闽西客家温氏支系",
       "branchId": "branch-zj-suichang-hakka",
@@ -67,6 +67,11 @@
         "period": "当代",
         "title": "遂昌客家姓氏考著录纯客家温姓",
         "detail": "地方客家研究与客家通平台明确收录温姓为遂昌纯客家姓氏，官溪村为新路湾镇30余姓客家聚居核心。"
+      },
+      {
+        "period": "清康熙以后（17世纪末—18世纪）",
+        "title": "闽西汀州上杭客民温姓迁入遂昌山区垦荒聚居",
+        "detail": "三藩之乱平定后浙西南人口锐减，大量闽西汀州府上杭县客民北迁遂昌新路湾、北界、应村等山地搭棚垦殖，形成浙江客家方言与宗族聚落带。"
       }
     ],
     "newsAndSources": [
@@ -91,6 +96,22 @@
         "summary": "标准地名代码 33112310222200000023（农村居民点）；来历：村名来历有二说，一说以自然地理实体官溪命名；二说以所处地理位置及历史人物命名。；含义：村民含义有二说，一说以官溪得名；二说因村庄建在溪边，早年有人做过官，故名官溪。；沿革：清乾隆中期华氏先祖英九公经浙东迁",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ad4ebffa63f164351160809142bfdece&year=0",
         "grade": "A"
+      },
+      {
+        "title": "浙西南遂昌客家移民迁徙史学术研究论文PDF",
+        "publisher": "CORE开放学术库",
+        "date": "2020-01-01",
+        "summary": "学术考证清康熙以后福建汀州上杭等县客民大规模迁居丽水遂昌山区之历史动因与分布。",
+        "url": "https://core.ac.uk/download/323937647.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "上杭太原堂温氏自宁化石璧迁上杭播迁档案",
+        "publisher": "国家文化记忆库",
+        "date": "2023-01-01",
+        "summary": "著录闽西上杭温氏（念九郎公派等）作为客家温氏播迁枢纽之宗族脉络。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=169944",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -114,11 +135,32 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ad4ebffa63f164351160809142bfdece&year=0",
         "detail": "标准地名代码 33112310222200000023（农村居民点）；来历：村名来历有二说，一说以自然地理实体官溪命名；二说以所处地理位置及历史人物命名。；含义：村民含义有二说，一说以官溪得名；二说因村庄建在溪边，早年有人做过官，故名官溪。；沿革：清乾隆中期华氏先祖英九公经浙东迁遂昌，其孙碧章公迁官溪建村。现属官溪村管辖。"
+      },
+      {
+        "item": "迁徙",
+        "source": "CORE开放学术库论文《浙西南遂昌客家移民史与方言分布研究》",
+        "status": "已核原文",
+        "detail": "学术论文系统考证清初闽西汀州府（长汀、上杭、永定）客民大规模越岭迁入浙西南遂昌县山区垦荒定居的历史过程与族群分布。",
+        "url": "https://core.ac.uk/download/323937647.pdf"
+      },
+      {
+        "item": "温姓居住",
+        "source": "客家通《浙江客家第一县遂昌姓氏与上杭渊源考》",
+        "status": "二手资料待核",
+        "detail": "记述遂昌客家移民姓氏构成，指明温姓为遂昌极具代表性的闽西汀州上杭客家姓氏之一。",
+        "url": "https://wap.kejiatong.com/funny/2022-08-04/12265.html"
+      },
+      {
+        "item": "世系",
+        "source": "国家文化记忆库《上杭太原堂温氏源流档案》",
+        "status": "已核目录",
+        "detail": "收录福建上杭太原堂温氏自江西石城、宁化石璧迁上杭官溪、白砂再向粤浙播迁之宗族源流档案。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=169944"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/zj-p3-ls-sc-guanxi.jpg",

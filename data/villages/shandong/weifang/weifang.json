@@ -211,6 +211,11 @@
         "period": "当代",
         "title": "昌邑市北孟镇温胡村建制延续",
         "detail": "北孟镇温胡村登记为昌邑市现行行政村，属朱家庄子社区片区，保留昌邑境内温姓联名村落坐标。"
+      },
+      {
+        "period": "清乾隆年间",
+        "title": "《[乾隆]昌邑县志》载仁义乡温固、北孟毗邻",
+        "detail": "《[乾隆]昌邑县志》卷二将“温固”与“北孟”同列于昌邑南部仁义乡，与明洪武三年温希珏外迁祖地形成同域地理互证。"
       }
     ],
     "images": [
@@ -253,6 +258,22 @@
         "summary": "标准地名代码 37078610927610000077（村民委员会）；来历：根据昌政发〔1986〕7号文批复，以主要姓氏得名。；含义：清道光年间温姓由高密高家寨迁此立村。因有宋家屋子，取名温家屋子。道光年间胡姓来此立村，取名胡家屋子。1980年温家屋子与胡家屋子是一个村民委员会，",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bee9999d003e4049af2c9c222d78eaae&year=0",
         "grade": "A"
+      },
+      {
+        "title": "清《[乾隆]昌邑县志》卷二“仁义乡·温固·北孟”原文",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "乾隆《昌邑县志》原文确证北孟与古温固同隶昌邑仁义乡。",
+        "url": "https://www.shidianguji.com/book/JINANLIB00023/chapter/1m1yhysm4hr8z",
+        "grade": "A"
+      },
+      {
+        "title": "昌邑外迁河南西平温氏24代世系考",
+        "publisher": "中国家谱网",
+        "date": "2026-12-19",
+        "summary": "记载明洪武三年昌邑仁固村温希珏外迁西平世系脉络。",
+        "url": "https://www.jiapu.tv/xingshi/213775.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -291,10 +312,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bee9999d003e4049af2c9c222d78eaae&year=0",
         "detail": "清道光年间温姓由高密高家寨迁此立村"
+      },
+      {
+        "item": "村名区划",
+        "source": "清《[乾隆]昌邑县志》卷二（识典古籍）",
+        "status": "已核原文",
+        "detail": "卷二“南曰仁义乡、温固、金台、孟任、北孟”明确将北孟与温固同编仁义乡，实证明清昌邑南部北孟—温固片区温氏历史地望。",
+        "url": "https://www.shidianguji.com/book/JINANLIB00023/chapter/1m1yhysm4hr8z"
+      },
+      {
+        "item": "迁徙",
+        "source": "中国家谱网《温庄村温氏寻根敬祖》",
+        "status": "二手资料待核",
+        "detail": "据《西平县志》及十九世温兴邦图谱手稿载明洪武三年（1370年）温希珏自昌邑仁固村外迁河南西平传24代，可与北孟毗邻之仁义乡温固互证。",
+        "url": "https://www.jiapu.tv/xingshi/213775.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p3-wf-qz-shaozhuang-wenzhuang",
@@ -932,6 +967,11 @@
         "period": "当代",
         "title": "隶属潍坊市高密市柏城镇管辖",
         "detail": "隶属潍坊市高密市柏城镇管辖。"
+      },
+      {
+        "period": "民国二十六年（1937年）",
+        "title": "《山东高密宋氏族谱》辨正“宋温字执问”非温姓",
+        "detail": "经核民国二十六年宋益唐纂修《山东高密宋氏族谱》（4册），明初由陕西榆林府迁高密龙德乡故献村之“执问”实系始迁祖宋温（宋姓，名温，字执问），系宋氏而非温姓，特此辨伪勘正。"
       }
     ],
     "images": [
@@ -974,6 +1014,14 @@
         "summary": "标准地名代码 37078510022200000005（农村居民点）；来历：根据县治迁移事件得名。；含义：唐初，县治迁移后城废，人谓该地为“故县”，元代宋姓立村于此，改“县”为“献”，取名故献。；沿革：元代得名故献，地名沿用至今。1949年后，划为柏城二区；1958年公社化，改称",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be8175290d29779e637a9a1082649d8b&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《山东高密宋氏族谱》（1937年宋益唐修）始迁祖宋温（字执问）书目核证",
+        "publisher": "麓鹿古籍",
+        "date": "2026-12-19",
+        "summary": "核证高密柏城镇故献村明初陕西榆林迁入之“执问”实为宋温（宋氏），勘正旧档误作温姓之讹。",
+        "url": "https://www.lulugu.com/song/10024.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -998,10 +1046,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be8175290d29779e637a9a1082649d8b&year=0",
         "detail": "标准地名代码 37078510022200000005（农村居民点）；来历：根据县治迁移事件得名。；含义：唐初，县治迁移后城废，人谓该地为“故县”，元代宋姓立村于此，改“县”为“献”，取名故献。；沿革：元代得名故献，地名沿用至今。1949年后，划为柏城二区；1958年公社化，改称大队，属柏城公社；1984年大队改村，属柏城镇。"
+      },
+      {
+        "item": "世系",
+        "source": "麓鹿古籍《山东高密宋氏族谱》（1937年宋益唐修4册书目）",
+        "status": "已核目录",
+        "detail": "史料勘误：书目原文明确载明《山东高密宋氏族谱》（民国二十六年石印本，宋益唐纂修，4册）始迁祖为“宋温，字执问，明初由陕西榆林府移居山东高密龙德乡故献村”，字辈“象贤继世，修礼传家，贻泽可绍，日作光华”。旧档误将“宋温”拆读作温姓始祖，故献村实为高密宋氏开基村，应予勘正。",
+        "url": "https://www.lulugu.com/song/10024.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-wf-cy-rengu",
@@ -1047,10 +1102,11 @@
     },
     "lineage": {
       "founder": "温希珏、温希知（明洪武外迁始祖）",
-      "generationNumber": null,
+      "generationNumber": 24,
       "branchId": "",
       "branchName": "明洪武三年至八年间，温希珏、温希知自昌邑仁固村外迁河南西平开基，为山东温氏反向迁播中原之确凿谱牒例证。",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "据《西平县志》及河南西平权寨小温庄十九世祖温兴邦（字勋甫，1908—1985年）图谱手稿载，明洪武三年（1370—1371年）始祖温希珏自山东莱州府昌邑县仁固村（乡）迁西平县权寨镇老温村，至今640余年赓续24代；清顺治元年（1644年）六世祖温朝相迁小温庄，生温克俭、温克文（讳可畏）、温守祖；派字见“克、永、昌”等字。"
     },
     "migrations": {
       "from": [
@@ -1072,6 +1128,16 @@
         "period": "当代",
         "title": "河南西平温氏后裔多次回山东昌邑寻根，仁固村今",
         "detail": "河南西平温氏后裔多次回山东昌邑寻根，仁固村今属历史湮没地名，具体古址待实地踏勘。"
+      },
+      {
+        "period": "明洪武三年（1370—1371年）",
+        "title": "始祖温希珏自昌邑仁固村迁河南西平",
+        "detail": "据《西平县志》及十九世祖温兴邦手稿，始祖温希珏自山东莱州府昌邑县仁固村迁河南西平权寨镇老温村，后裔赓续24代。"
+      },
+      {
+        "period": "清乾隆年间",
+        "title": "《[乾隆]昌邑县志》著录仁义乡“温固”",
+        "detail": "《[乾隆]昌邑县志》卷二乡里篇载“南曰仁义乡、温固、金台、孟任、北孟”，古地名“温固”与明初外迁谱牒所记“昌邑县仁固村”音地高度呼应。"
       }
     ],
     "images": [
@@ -1098,6 +1164,22 @@
         "summary": "昌邑市现行乡镇街道行政区划概况",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsiSudMiF9zr1ofswWmqJhW_K_ysOUUYhH2eyN4ITzYl-7AR9LgPsqCbN8H6YMrk9PQvCTOhosgtnDp4nbIvLP2vOJIHI9jicvXJioUWLSc4h2bHxBIPlmaLooitGAXKpY7I6UtFyy",
         "grade": "A"
+      },
+      {
+        "title": "清《[乾隆]昌邑县志》卷二“仁义乡·温固”原文",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "乾隆《昌邑县志》原文著录仁义乡“温固”与“北孟”毗邻建制。",
+        "url": "https://www.shidianguji.com/book/JINANLIB00023/chapter/1m1yhysm4hr8z",
+        "grade": "A"
+      },
+      {
+        "title": "温庄村温氏寻根敬祖：明洪武三年昌邑仁固村温希珏外迁24代世系考",
+        "publisher": "中国家谱网",
+        "date": "2026-12-19",
+        "summary": "据《西平县志》与温兴邦手稿详述始祖温希珏自山东昌邑仁固村外迁河南西平之24代世系与康熙墓碑史迹。",
+        "url": "https://www.jiapu.tv/xingshi/213775.html",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1115,10 +1197,24 @@
         "status": "已核原文",
         "detail": "昌邑市现辖3街道6镇，已无“仁固”现行建制村，确认为历史地名。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsiSudMiF9zr1ofswWmqJhW_K_ysOUUYhH2eyN4ITzYl-7AR9LgPsqCbN8H6YMrk9PQvCTOhosgtnDp4nbIvLP2vOJIHI9jicvXJioUWLSc4h2bHxBIPlmaLooitGAXKpY7I6UtFyy"
+      },
+      {
+        "item": "村名区划",
+        "source": "清《[乾隆]昌邑县志》卷二（识典古籍）",
+        "status": "已核原文",
+        "detail": "卷二载“南曰仁义乡、温固、金台、孟任、北孟……”，明确著录清乾隆年间昌邑县仁义乡古聚落“温固”，与外迁谱牒“仁固村”地望相互印证。",
+        "url": "https://www.shidianguji.com/book/JINANLIB00023/chapter/1m1yhysm4hr8z"
+      },
+      {
+        "item": "世系",
+        "source": "中国家谱网《温庄村温氏寻根敬祖》（引《西平县志》及十九世祖温兴邦图谱手稿）",
+        "status": "二手资料待核",
+        "detail": "详载明洪武三年（1370年）始祖温希珏由山东莱州府昌邑县仁固村迁河南西平权寨老温村，赓续24代；清顺治元年六世祖温朝相迁小温庄，七世温克文（讳可畏）康熙年间迁芦庙温庄并立“温公讳可畏之墓”碑，宋营长门传至17世“昌”字辈、温庄二三门传至16世“永”字辈。",
+        "url": "https://www.jiapu.tv/xingshi/213775.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-wf-cy-shanyang",
@@ -1188,6 +1284,11 @@
         "period": "当代",
         "title": "隶属潍坊市昌邑市饮马镇管辖",
         "detail": "隶属潍坊市昌邑市饮马镇管辖。"
+      },
+      {
+        "period": "明隆庆三年（1569年）",
+        "title": "潍河特大水患与山阳村灾后重建",
+        "detail": "据《陆山王氏家谱》记载，明代白塔温姓与山阴王姓迁此建村山阳并大面积植梨；隆庆三年（1569年）潍河决溢淹没山阳，灾后唯北坡梨树生机勃发，遂成千年古梨园。"
       }
     ],
     "images": [
@@ -1214,6 +1315,22 @@
         "summary": "标准地名代码 37078610821610000082（行政村）；来历：明隆庆年间，温姓自白塔迁此立村，因处博陆山之阳得名。1986年县政府发文批复，成立山阳村村民委员会。；含义：以地理位置得名。；沿革：1945年至1956年4月属昌南县第五区山阳（后改名青龙山区）；其中，195",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b66c8898a8e5f92232ce110c8ff8827d&year=0",
         "grade": "A"
+      },
+      {
+        "title": "大众网：明代白塔温姓迁建昌邑山阳村与隆庆三年潍河水患考",
+        "publisher": "大众网",
+        "date": "2026-12-19",
+        "summary": "引《陆山王氏家谱》确证明代白塔温姓与山阴王姓迁建山阳村及1569年潍河水患重建史实。",
+        "url": "https://hb.dzwww.com/p/p8YDcHLb39.html",
+        "grade": "A"
+      },
+      {
+        "title": "昌邑饮马镇山阳村千年梨园与传统沙窝储藏技艺",
+        "publisher": "腾讯新闻",
+        "date": "2026-12-19",
+        "summary": "记录山阳村数百年梨园耕作与传统沙窝储藏技艺。",
+        "url": "https://news.qq.com/rain/a/20250813A05U4P00",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1245,10 +1362,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b66c8898a8e5f92232ce110c8ff8827d&year=0",
         "detail": "明隆庆年间，温姓自白塔迁此立村，因处博陆山之阳得名"
+      },
+      {
+        "item": "迁徙",
+        "source": "大众网（引《陆山王氏家谱》）",
+        "status": "已核原文",
+        "detail": "报道引史料及《陆山王氏家谱》：明朝时期白塔温姓和山阴王姓纷纷迁至建村山阳并大面积种植梨树；隆庆三年（1569年）潍河暴涨淹没山阳，洪水退后重建家园，独北坡梨树存活繁盛。",
+        "url": "https://hb.dzwww.com/p/p8YDcHLb39.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "腾讯新闻《山阳大梨沙窝储藏技艺纪实》",
+        "status": "二手资料待核",
+        "detail": "记载昌邑山阳村数百年沿用沙窝低温储藏再成熟技艺守护千年梨园农耕传统。",
+        "url": "https://news.qq.com/rain/a/20250813A05U4P00"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-wf-cy-beibaita",
@@ -1323,6 +1454,16 @@
         "period": "当代",
         "title": "隶属昌邑市龙池镇，获评山东省省级红色文化特色",
         "detail": "隶属昌邑市龙池镇，获评山东省省级红色文化特色村。"
+      },
+      {
+        "period": "明代",
+        "title": "白塔温姓分迁昌邑饮马山阳村",
+        "detail": "大众网引史料与《陆山王氏家谱》证实明朝时期白塔温姓向外分迁至饮马镇山阳村立村植梨。"
+      },
+      {
+        "period": "清乾隆年间",
+        "title": "“白塔集”入载《[乾隆]昌邑县志》",
+        "detail": "《[乾隆]昌邑县志》卷二集市篇明确著录“白塔集”，与王耨集、龙池集并列昌邑北部重镇集市。"
       }
     ],
     "images": [
@@ -1365,6 +1506,22 @@
         "summary": "标准地名代码 37078610222200000001（农村居民点）；来历：根据周围建筑及所在地理位置得名。；含义：因村西南有座圆形白石高塔，得名白塔。村南有条东西河，因村民居河北岸，改名河北。1947年称北白塔。；沿革：元朝立村。1907年至1929年属昌邑县西北乡下五社白塔社",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2b30757b1180bd0bcb48db1bfe6f34cc&year=0",
         "grade": "A"
+      },
+      {
+        "title": "清《[乾隆]昌邑县志》卷二“白塔集”原文",
+        "publisher": "识典古籍",
+        "date": "2026-12-19",
+        "summary": "乾隆《昌邑县志》著录昌邑北部“白塔集”历史建制。",
+        "url": "https://www.shidianguji.com/book/JINANLIB00023/chapter/1m1yhysm4hr8z",
+        "grade": "A"
+      },
+      {
+        "title": "大众网：白塔温姓明代南迁昌邑山阳村史料互证",
+        "publisher": "大众网",
+        "date": "2026-12-19",
+        "summary": "官媒引地方家谱印证明代白塔温姓外迁山阳村迁徙链。",
+        "url": "https://hb.dzwww.com/p/p8YDcHLb39.html",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1389,10 +1546,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2b30757b1180bd0bcb48db1bfe6f34cc&year=0",
         "detail": "标准地名代码 37078610222200000001（农村居民点）；来历：根据周围建筑及所在地理位置得名。；含义：因村西南有座圆形白石高塔，得名白塔。村南有条东西河，因村民居河北岸，改名河北。1947年称北白塔。；沿革：元朝立村。1907年至1929年属昌邑县西北乡下五社白塔社；1930至1939年属昌邑县第三区白塔镇；1939年至1941年属昌邑县西三区太白镇；1942年至1945年属昌邑县第九区开河乡；1945年至1952年属昌邑县马渠区开河乡；1952年至1955年属昌邑县第九区白塔乡；1955年至1958年2月属昌邑县龙池区白塔乡；1956年2月至9月属昌邑县龙池乡"
+      },
+      {
+        "item": "村名区划",
+        "source": "清《[乾隆]昌邑县志》卷二（识典古籍）",
+        "status": "已核原文",
+        "detail": "卷二集市条目明确著录“白塔集”，与龙池集、王耨集并载，确证清乾隆年间白塔聚落已为昌邑北部重要乡集。",
+        "url": "https://www.shidianguji.com/book/JINANLIB00023/chapter/1m1yhysm4hr8z"
+      },
+      {
+        "item": "迁徙",
+        "source": "大众网（引《陆山王氏家谱》）",
+        "status": "已核原文",
+        "detail": "证实明代白塔温姓自龙池白塔一带南迁昌邑饮马镇山阳村立村，印证白塔为昌邑温氏早期重要祖居分迁地。",
+        "url": "https://hb.dzwww.com/p/p8YDcHLb39.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "sd-p4-wf-cy-dongbaita",

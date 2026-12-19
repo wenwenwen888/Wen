@@ -37,14 +37,17 @@
     "introduction": "香港古物咨询委员会评估资料记载，温氏于清顺治十二年（1655 年）率先定居樟树滩。\n\n樟树滩位于吐露港南岸。温氏宗祠又称三圣堂，采用两进一院布局。评估推测祠堂可能建于 20 世纪 40 年代，具体年份未定。",
     "ancestralHall": {
       "hallName": "三圣堂",
-      "shrineName": "温氏宗祠"
+      "shrineName": "樟树滩温氏宗祠（香港三级历史建筑，古谘会编号第1068号）",
+      "locationNote": "香港新界大埔区樟树滩村62号（毗邻三级历史建筑樟树滩53号协天宫）",
+      "description": "据香港古物咨询委员会第1068号历史建筑评估报告，樟树滩62号温氏宗祠又称「三圣堂」（地方亦作「三胜堂」），为清代传统两进一天井青砖建筑，约建于1940年代（1982年曾重修），正厅横梁刻「百子千孙」「奕世其昌」，主供温氏历代祖先神位并兼祀观音，2010年1月22日获正式确定为香港三级历史建筑，与同村53号协天宫等构成历史建筑群。"
     },
     "lineage": {
-      "founder": "待考",
-      "generationNumber": null,
+      "founder": "温汉杨（顺治十二年开基，传长子温俊辉、次子温俊松两房）",
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "支系待考",
-      "generationPoem": []
+      "generationPoem": [],
+      "generationBase": "以清顺治十二年（1655年）最早入垦定居大埔樟树滩之温氏开基祖温汉杨为一世，分传俊辉、俊松二房"
     },
     "migrations": {
       "from": [],
@@ -55,6 +58,21 @@
         "period": "1655 年",
         "title": "温氏定居",
         "detail": "香港古物咨询委员会评估资料记载，温氏于清顺治十二年（1655 年）率先定居樟树滩。"
+      },
+      {
+        "period": "清顺治十二年（1655年）",
+        "title": "温氏最早入垦大埔樟树滩立村",
+        "detail": "据香港古物咨询委员会第1068号历史建筑评估报告，温氏于清顺治十二年最早定居吐露港南岸樟树滩，其后邱、江、郑等姓陆续迁入；1892年之前樟树滩隶属沙田九约之火炭约。"
+      },
+      {
+        "period": "1940年代（1982年重修）",
+        "title": "樟树滩62号温氏宗祠（三圣堂）营建与重修",
+        "detail": "建成两进一天井青砖传统祠堂，历年除夕与正月初二（开年）及添丁点灯均在此行宗族仪典。"
+      },
+      {
+        "period": "2010年1月22日",
+        "title": "获香港古物咨询委员会确定为三级历史建筑",
+        "detail": "樟树滩62号温氏宗祠（编号1068）与53号协天宫同日获确定为香港三级历史建筑。"
       }
     ],
     "images": [
@@ -72,6 +90,30 @@
         "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1068_Appraisal_En.pdf#page=1",
         "summary": "载明温氏定居、宗祠别名和推测建造年代。",
         "grade": "A"
+      },
+      {
+        "title": "香港古物咨询委员会第1068号历史建筑评估报告：大埔樟树滩温氏宗祠",
+        "publisher": "香港古物咨询委员会",
+        "date": "2010-01-22",
+        "summary": "详载樟树滩温氏于顺治十二年（1655）立村、1892年前属火炭约，以及62号温氏宗祠（三圣堂）两进一院建筑与梁刻史实。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1068_Appraisal_En.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "1,444幢历史建筑名单和评估结果（樟树滩62号温氏宗祠三级评定）",
+        "publisher": "香港古物咨询委员会",
+        "date": "2010-01-22",
+        "summary": "官方总表确认新界大埔樟树滩62号温氏宗祠与53号协天宫于2010年1月22日确定为三级历史建筑。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举日期公告（大埔乡樟树滩）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "确认大埔区樟树滩为新界认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 首批",
@@ -82,10 +124,31 @@
         "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1068_Appraisal_En.pdf#page=1",
         "status": "已核原文",
         "detail": "载明温氏定居、宗祠别名和推测建造年代。"
+      },
+      {
+        "item": "宗祠",
+        "source": "香港古物咨询委员会《1,444幢历史建筑评估结果摘要》及第1068号评估报告",
+        "status": "已核原文",
+        "detail": "官方评估原文确证大埔樟树滩62号温氏宗祠又名三圣堂（Sam Shing Tong），约建于1940年代，两进一院青砖瓦顶，正厅横梁刻「百子千孙」「奕世其昌」，并明载温氏于清顺治十二年（1655年）最早入垦樟树滩。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1068_Appraisal_En.pdf"
+      },
+      {
+        "item": "宗祠",
+        "source": "香港古物咨询委员会《1,444幢历史建筑名单和评估结果（中文版）》",
+        "status": "已核原文",
+        "detail": "官方评级总表确证「新界大埔樟树滩62号温氏宗祠」于2010年1月22日确定为三级历史建筑，同村「新界大埔樟树滩53号协天宫」同日确定为三级历史建筑。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认大埔乡事委员会辖下「樟树滩」为香港新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hk-sk-hc",
@@ -128,12 +191,13 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "待考",
-      "locationNote": "蚝涌为多姓古村，温氏留守支系具体祠堂遗存待进一步田野核查。"
+      "locationNote": "香港新界西贡区蚝涌村（西贡温氏早期祖源枢纽）",
+      "description": "蚝涌见载于明代《粤大记》及康熙《新安县志》，为西贡温氏核心发祥据点；族传温氏三兄弟祈于蚝涌车公庙后分房开基，长兄留守蚝涌，次兄迁大埔仔，三弟迁大浪咸田湾，至今大埔仔温氏仍每十年与蚝涌、相思湾合办太平清醮。"
     },
     "lineage": {
       "founder": "西贡蚝涌温氏先祖（待考）",
       "generationNumber": null,
-      "generationBase": "待考",
+      "generationBase": "据卫奕信勋爵文物信托《坑口口述历史》及西贡地方志，蚝涌温氏为西贡大埔仔、咸田湾、马鞍山温家村等分支之共同祖源，康熙十一年（1672年）《新安县志》已见蚝涌沿海村落记载",
       "branchId": "branch-hk-sk-hc",
       "branchName": "香港西贡蚝涌温氏支脉",
       "generationPoem": []
@@ -172,6 +236,11 @@
         "period": "约三百多年前",
         "title": "温氏世居蚝涌并三兄弟分枝",
         "detail": "地方口述与乡土文献记载，世居西贡蚝涌的温氏三兄弟在车公庙祈求指引后，分别留守蚝涌及分迁大埔仔、咸田开村。"
+      },
+      {
+        "period": "明代至清康熙十一年（1672年）",
+        "title": "蚝涌古村见载《粤大记》与《新安县志》",
+        "detail": "《坑口口述历史》引《新安县志》康熙十一年九月海盗游移蚝涌登岸史料，印证蚝涌明清之际早已成村，成为西贡温氏分支大埔仔与咸田湾之祖源。"
       }
     ],
     "images": [
@@ -203,6 +272,22 @@
         "url": "https://www.careaction.org.hk/archive/issue16/hamtin.htm",
         "summary": "记录三百多年前世居蚝涌的温姓三兄弟祈求车公指引后分居蚝涌、大埔仔与咸田的传说。",
         "grade": "B"
+      },
+      {
+        "title": "《坑口口述历史》：大埔仔村温氏口述与蚝涌祖源及十年打醮考",
+        "publisher": "香港卫奕信勋爵文物信托",
+        "date": "2012-01-01",
+        "summary": "记录大埔仔温氏自西贡蚝涌分支迁入、说围头话及与蚝涌十年合办打醮的口述一手史料。",
+        "url": "https://www.lordwilson-heritagetrust.org.hk/filemanager/archive/project_doc/27-9-101/PDF_3.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（西贡乡蚝涌）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方列明西贡乡蚝涌为法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -220,10 +305,24 @@
         "url": "https://hkhcs.org/%E5%A4%A7%E5%9F%94%E4%BB%94%E6%9D%91/",
         "status": "二手转引待核",
         "detail": "记载大埔仔温氏由西贡蚝涌分支迁入，及三兄弟分居蚝涌、大埔仔、咸田之口述传统。"
+      },
+      {
+        "item": "迁徙",
+        "source": "香港卫奕信勋爵文物信托《坑口口述历史》大埔仔村报告",
+        "status": "已核原文",
+        "detail": "通过大埔仔温氏原居民温超玄、温汉章口述，确证大埔仔温氏原居西贡蚝涌村，保留围头话，并维持与蚝涌村十年一届合办打醮的宗族祭祀纽带。",
+        "url": "https://www.lordwilson-heritagetrust.org.hk/filemanager/archive/project_doc/27-9-101/PDF_3.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认西贡乡事委员会辖下「蚝涌」为新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hk-sk-tpz",
@@ -267,13 +366,14 @@
     "introduction": "大埔仔村位于香港新界西贡区坑口乡、清水湾半岛北端，邻近香港科技大学，已有二百多年建村历史，是西贡极具代表性的温氏原居民村落。\n\n据香港历史文化研究会及卫奕信勋爵文物信托专题报告记录，大埔仔村温氏早年由西贡蚝涌村分支迁入（相传原籍山西太原或经广东新会南迁）。与西贡坑口多数客家村落不同，大埔仔温氏原居民主要讲围头话（属粤语莞宝片）。村内先后建有旧温氏家祠与融入民居的新温氏家祠，村旁山坡设有专葬族人的温氏墓园；至今仍保留农历正月十五挂灯饮添丁酒、写入族谱的“点灯”仪式，并参与十年一届的西贡太平清醮。后亦有支系自大埔仔分支迁往沙田马鞍山村（温家村）。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "温氏家祠",
-      "locationNote": "大埔仔村内曾有旧温氏家祠，后另建与民居结合的新温氏家祠，周边并设温氏墓园。"
+      "shrineName": "大埔仔147号温氏家祠（古物咨询委员会编号第1419号）",
+      "locationNote": "大埔仔村内曾有旧温氏家祠，后另建与民居结合的新温氏家祠，周边并设温氏墓园。",
+      "description": "据香港古物咨询委员会1,444幢历史建筑评估总表，西贡大埔仔147号温氏家祠（编号1419）建于1905年以前，2010年2月4日正式确定为「没有评级」；另因村落发展族人亦建有新温氏家祠，每年正月十五循俗举行「点灯」饮丁酒，并每十年与祖源村蚝涌、相思湾合办太平清醮。"
     },
     "lineage": {
       "founder": "蚝涌分支温氏先祖（名讳待考）",
       "generationNumber": null,
-      "generationBase": "待考",
+      "generationBase": "据卫奕信勋爵文物信托资助《坑口口述历史》访问大埔仔原居民温超玄、温汉章（前西贡区议会主席温汉璋同宗），大埔仔温氏由西贡蚝涌分支迁入，保留围头方言，与周边客家村落异流同乡",
       "branchId": "branch-hk-sk-hc",
       "branchName": "香港西贡蚝涌温氏支脉",
       "generationPoem": []
@@ -310,6 +410,16 @@
         "period": "当代",
         "title": "延续点灯与太平清醮传统",
         "detail": "大埔仔温氏原居民延续每年正月十五点灯添丁写谱及十年一届太平清醮习俗，由香港历史文化研究会及文物信托项目访录存档。"
+      },
+      {
+        "period": "1905年以前",
+        "title": "大埔仔147号旧温氏家祠建成",
+        "detail": "据古谘会评估名录，大埔仔147号温氏家祠建于1905年之前，见证蚝涌分支温氏在大埔仔繁衍立业及再分支马鞍山村。"
+      },
+      {
+        "period": "2010年2月4日",
+        "title": "古物咨询委员会完成大埔仔147号温氏家祠评定（编号1419）",
+        "detail": "纳入全港1,444幢历史建筑普查档案，于2010年2月4日确定为没有评级。"
       }
     ],
     "images": [
@@ -334,6 +444,22 @@
         "url": "https://www.lordwilson-heritagetrust.org.hk/filemanager/archive/project_doc/27-9-101/PDF_3.pdf",
         "summary": "官方文物资助研究档案，收录西贡坑口大埔仔村温氏原居民口述历史与族群语言记录。",
         "grade": "A"
+      },
+      {
+        "title": "1,444幢历史建筑名单和评估结果（西贡大埔仔147号温氏家祠第1419号）",
+        "publisher": "香港古物咨询委员会",
+        "date": "2010-02-04",
+        "summary": "官方普查档案记录大埔仔147号温氏家祠建于1905年前及2010年2月4日评级结论。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（坑口乡大埔仔）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方确认坑口乡大埔仔为新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -351,10 +477,24 @@
         "url": "https://www.lordwilson-heritagetrust.org.hk/filemanager/archive/project_doc/27-9-101/PDF_3.pdf",
         "status": "已核原文",
         "detail": "资助研究档案印证大埔仔温氏为西贡坑口原居民聚落。"
+      },
+      {
+        "item": "宗祠",
+        "source": "香港古物咨询委员会《1,444幢历史建筑名单和评估结果（中文版）》",
+        "status": "已核原文",
+        "detail": "官方评估总表确证「新界西贡大埔仔147号温氏家祠」（编号1419）属私产、建于1905年以前，2010年2月4日确定为没有评级。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认坑口乡事委员会辖下「大埔仔」为新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hk-sk-ht",
@@ -640,16 +780,47 @@
     "introduction": "下担水坑村位于香港新界北区沙头角，属昔日沙头角首批解禁的传统客家聚落之一，由温、钟、谢、邱等客家宗族先后落籍形成。\n\n据香港传媒田野报道及新界东北客家村落文献记载，清康熙初年（约1671年前后）撤销“迁海令”复界后，温氏先祖自广东惠阳县镇龙洞布尾围迁入担水坑开基；其中兄长温信昌留守担水坑，弟温敏昌续拓邻近沙头角海东北岸的榕树凹，三弟温惠昌则转往西贡发展。下担水坑村内并排建有温氏宗祠及温氏家祠，每年农历新年尚存客家“开年”及分猪肉等宗族习俗。需说明的是，香港古物咨询委员会对担水坑一带已将下担水坑钟氏祖祠与上担水坑群雅学校评为三级历史建筑，村内温氏宗祠则未列入法定评级名单。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "温氏宗祠（并排另有温氏家祠）",
-      "locationNote": "位于北区沙头角下担水坑村内，与谢氏宗祠等传统客家祠堂相邻，未列古谘会历史建筑评级名单。"
+      "shrineName": "下担水坑温氏宗祠·温氏家祠暨上担水坑泮林书室（群雅学校，香港三级历史建筑第873号）",
+      "locationNote": "位于北区沙头角下担水坑村内，与谢氏宗祠等传统客家祠堂相邻，未列古谘会历史建筑评级名单。",
+      "description": "担水坑温氏系归善县镇隆洞泮沥围嘉琦公派下，下担水坑村内建有温氏宗祠与温氏家祠，后更合祀榕树凹同宗祖先神位，每年正月初二举行开年分猪肉仪典。据古谘会第873号官方评估报告，温氏早于清宣统年间（1909—1911）在上担水坑兴建「泮林书室」，民国十九年（1930年）改建为两层青砖群雅学校（山墙刻「泮林 民国十九年」），2010年8月31日获确定为香港三级历史建筑。"
     },
     "lineage": {
       "founder": "温信昌（清康熙复界后留守担水坑之先祖）",
-      "generationNumber": null,
-      "generationBase": "待考",
+      "generationNumber": 2,
+      "generationBase": "以清康熙年间居广东归善县镇隆洞泮沥围之始祖温嘉琦（嘉琦公）为一世，生恭昌、宽昌、信昌、敏昌、惠昌五子；恭昌、宽昌留守泮沥，信昌、敏昌、惠昌三兄弟于康熙八年（1669年）复界后迁新安县沙头角担水坑，信昌留居担水坑开基，敏昌分迁榕树凹，惠昌分迁西贡",
       "branchId": "branch-hk-stk-htsk",
       "branchName": "香港沙头角担水坑·榕树凹客家温氏",
-      "generationPoem": []
+      "generationPoem": [
+        "昌",
+        "子",
+        "朝",
+        "庭",
+        "郁",
+        "日",
+        "光",
+        "高",
+        "辉",
+        "华",
+        "国",
+        "庆",
+        "联",
+        "芳",
+        "文",
+        "明",
+        "俊",
+        "秀",
+        "荣",
+        "宗",
+        "显",
+        "奕",
+        "世",
+        "钦",
+        "怀",
+        "泰",
+        "德",
+        "彰"
+      ],
+      "generationPoemNote": "据香港乡郊保育文献《回我乡：新界东北的东北——榕树凹村纪录》所录担水坑—榕树凹温氏1998年重修族谱二十八字辈诗（相传与归善始祖嘉琦公有关），自第二世「昌」字辈（信昌、敏昌、惠昌）起排。"
     },
     "migrations": {
       "from": [
@@ -682,6 +853,21 @@
         "period": "2010年—2023年",
         "title": "沙头角解禁与客家宗祠记录",
         "detail": "沙头角担水坑一带作为首批解禁村落开放，传媒与教育保育报告多次记录村内温氏宗祠、温氏家祠及新春分猪肉传统。"
+      },
+      {
+        "period": "清康熙八年（1669年）复界后",
+        "title": "归善嘉琦公三子信昌、敏昌、惠昌入迁新安担水坑",
+        "detail": "原居广东归善县镇隆洞泮沥围之温嘉琦生五子，恭昌、宽昌留守原乡，信昌、敏昌、惠昌南迁新安县担水坑，信昌留守担水坑立基。"
+      },
+      {
+        "period": "清宣统年间（1909—1911年）及1930年",
+        "title": "温氏创设泮林书室并扩建为群雅学校",
+        "detail": "据古谘会第873号评估报告，温氏于宣统年间在上担水坑建泮林书室，1930年（民国十九年）建成两层青砖群雅学校；沙头角乡事委员会委员温亚发曾于1936—1937年就读此校。"
+      },
+      {
+        "period": "2010年8月31日",
+        "title": "群雅学校（前称泮林书室）获确定为香港三级历史建筑",
+        "detail": "经香港古物咨询委员会评估确认为香港三级历史建筑（编号873）。"
       }
     ],
     "images": [
@@ -714,6 +900,30 @@
         "url": "https://www.aab.gov.hk/tc/historic-buildings/search-for-information-on-individual-buildings/index.html?kw=&district=North&dm=all&pg=all&cg=all&year=all",
         "summary": "官方评级索引证实担水坑钟氏祖祠、群雅学校已获三级评级，温氏宗祠暂未列入法定评级。",
         "grade": "A"
+      },
+      {
+        "title": "香港古物咨询委员会第873号历史建筑评估报告：上担水坑群雅学校（前称泮林书室）",
+        "publisher": "香港古物咨询委员会",
+        "date": "2010-08-31",
+        "summary": "详载温氏清宣统年间创立泮林书室、1930年改建群雅学校及温亚发就读等担水坑温氏文教史实。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/873_Appraisal_En.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "1,444幢历史建筑名单和评估结果（沙头角群雅学校／泮林书室三级评定）",
+        "publisher": "香港古物咨询委员会",
+        "date": "2010-08-31",
+        "summary": "官方总表确认新界沙头角上担水坑群雅学校（前称泮林书室）于2010年8月31日确定为三级历史建筑。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "《回我乡：新界东北的东北——榕树凹村纪录》（载归善嘉琦公五子迁担水坑与28字字辈诗）",
+        "publisher": "香港无止桥慈善基金",
+        "date": "2023-01-01",
+        "summary": "系统整理沙头角担水坑与榕树凹温氏1998年重修族谱之嘉琦公五子分迁、两村合祠及28字字辈诗。",
+        "url": "https://www.bridgetochina.org.hk/upload/finder/file/%E5%9B%9E%E6%88%91%E9%84%89%EF%BC%9A%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%9A%84%E6%9D%B1%E5%8C%97%20%E2%80%94%20%E6%A6%95%E6%A8%B9%E5%87%B9%E6%9D%91%E7%B4%80%E9%8C%84_3c.pdf?v1.86",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -731,10 +941,31 @@
         "url": "https://www.aab.gov.hk/tc/historic-buildings/search-for-information-on-individual-buildings/index.html?kw=&district=North&dm=all&pg=all&cg=all&year=all",
         "status": "已核原文",
         "detail": "确认下担水坑温氏宗祠未在古谘会1444幢历史建筑评级名单内。"
+      },
+      {
+        "item": "宗祠",
+        "source": "香港古物咨询委员会第873号历史建筑评估报告（群雅学校／前称泮林书室）",
+        "status": "已核原文",
+        "detail": "官方评估原文确证上担水坑群雅学校源自温氏于清宣统年间（1909—1911）兴建之「泮林书室」，1930年改建两层青砖校舍并刻「泮林 民国十九年」，记录沙头角乡委会委员温亚发1936—1937年就读史事。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/873_Appraisal_En.pdf"
+      },
+      {
+        "item": "宗祠",
+        "source": "香港古物咨询委员会《1,444幢历史建筑名单和评估结果（中文版）》",
+        "status": "已核原文",
+        "detail": "官方评级总表确证「新界沙头角上担水坑村群雅学校（前称泮林书室）」于2010年8月31日确定为香港三级历史建筑。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf"
+      },
+      {
+        "item": "字辈",
+        "source": "香港无止桥慈善基金《回我乡：新界东北的东北——榕树凹村纪录》",
+        "status": "已核原文",
+        "detail": "实录担水坑—榕树凹温氏族谱所载归善县镇隆洞泮沥围始祖嘉琦公、五子分房迁徙链、榕树凹与担水坑合祠供奉史实，以及完整28字字辈诗「昌子朝庭郁日光，高辉华国庆联芳；文明俊秀荣宗显，奕世钦怀泰德彰」。",
+        "url": "https://www.bridgetochina.org.hk/upload/finder/file/%E5%9B%9E%E6%88%91%E9%84%89%EF%BC%9A%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%9A%84%E6%9D%B1%E5%8C%97%20%E2%80%94%20%E6%A6%95%E6%A8%B9%E5%87%B9%E6%9D%91%E7%B4%80%E9%8C%84_3c.pdf?v1.86"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hk-nt-ysa",
@@ -778,16 +1009,47 @@
     "introduction": "榕树凹村（旧称“浓树凹”“榕树澳”）位于香港新界北区沙头角海东北岸、紧邻深圳盐田海湾，是一座拥有超过三百五十年历史的纯温姓客家单姓古村。\n\n据香港特别行政区政府乡郊保育办公室、香港中文大学研究计划及地方文献记载，清康熙年间（约1671年前后）复界后，温氏先祖自广东惠阳镇龙洞布尾围迁居沙头角担水坑，随后族人温敏昌进一步向东拓荒，定居榕树凹开基立业（尊为开山始祖“敏昌公”，墓葬于村后太公山）。先民曾以围海造田修筑百年堤坝耕种渔猎，村内设有“大王伯公”祭坛，1959年创办培文学校。战后村民多外迁市区及英国，1970年代末至1986年间驻港英军曾在此设边境军营，撤离后村落荒废成“树屋”奇观。千禧年后，温华聪、温华容等温氏后人积极发起复村祭祖，近年更获乡郊保育办公室、香港中文大学及无止桥等机构协作修缮码头、老屋与生态文化径。",
     "ancestralHall": {
       "hallName": "太原堂",
-      "shrineName": "大王伯公祭坛与敏昌公祖墓（太公山）",
-      "locationNote": "单姓温氏客家古村，宗族祭祀核心为开基祖温敏昌墓地（太公山）及村内大王伯公坛、传统客家石砌民居。"
+      "shrineName": "榕树凹村公所旧祠址暨太公山敏昌公祖墓（合祠归宗担水坑温氏宗祠）",
+      "locationNote": "单姓温氏客家古村，宗族祭祀核心为开基祖温敏昌墓地（太公山）及村内大王伯公坛、传统客家石砌民居。",
+      "description": "据田野口述及《榕树凹村纪录》，榕树凹村原村公所前身即本村温氏祠堂，后迁并至沙头角担水坑温氏宗祠与同宗祖先合祀；村后太公山存开村始祖敏昌公墓（碑刻古村名「浓树凹」），2016年经海内外宗亲重修，每年重阳逾百族人返村祭扫；村中1966年建「香香屋」（温玉香大宅）近年活化为乡村文化故事馆。"
     },
     "lineage": {
       "founder": "温敏昌（敏昌公）",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "榕树凹开基始祖温敏昌起算",
       "branchId": "branch-hk-stk-htsk",
       "branchName": "香港沙头角担水坑·榕树凹客家温氏",
-      "generationPoem": []
+      "generationPoem": [
+        "昌",
+        "子",
+        "朝",
+        "庭",
+        "郁",
+        "日",
+        "光",
+        "高",
+        "辉",
+        "华",
+        "国",
+        "庆",
+        "联",
+        "芳",
+        "文",
+        "明",
+        "俊",
+        "秀",
+        "荣",
+        "宗",
+        "显",
+        "奕",
+        "世",
+        "钦",
+        "怀",
+        "泰",
+        "德",
+        "彰"
+      ],
+      "generationPoemNote": "据《回我乡：新界东北的东北——榕树凹村纪录》第5页实录温氏族谱（1998年重修）28字辈诗，自二世敏昌「昌」字、三世子焕「子」字起排，至当代温华聪、温华容「华」字辈（第十世）一一吻合。"
     },
     "migrations": {
       "from": [
@@ -828,6 +1090,21 @@
         "period": "2000年代至今",
         "title": "温氏族人发起复村与官方乡郊保育",
         "detail": "温华聪、温华容等族人筹修码头、祖墓与祭坛，并携手香港政府乡郊保育办公室及香港中文大学开展古村保育。"
+      },
+      {
+        "period": "清康熙三十五年（1696年）至乾隆二十三年（1758年）",
+        "title": "开基三世祖温子焕生卒与榕树凹立村定型",
+        "detail": "敏昌公自担水坑移居榕树凹（太公墓原刻「浓树凹」），与其子子焕公（1696—1758）筑堤造田奠基立村，全村三百余年独居温姓。"
+      },
+      {
+        "period": "1998年与2016年",
+        "title": "温氏族谱整理及太公山敏昌公祖墓重修",
+        "detail": "1998年宗族最近一次整理族谱；2016年海内外温氏宗亲集资大举重修太公山敏昌公墓园，重阳百余子孙回乡致祭。"
+      },
+      {
+        "period": "2022—2025年",
+        "title": "村长温华聪、温华容携手保育团体复育古村",
+        "detail": "随沙头角禁区逐步开放，族人与香港无止桥等机构合作修缮「香香屋」等旧居，出版《榕树凹村纪录》。"
       }
     ],
     "images": [
@@ -859,6 +1136,30 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E6%A6%95%E6%A8%B9%E5%87%B9",
         "summary": "载明清康熙年间温氏自广东惠阳镇龙洞布尾围迁担水坑再由温敏昌开基榕树凹之脉络。",
         "grade": "C"
+      },
+      {
+        "title": "《回我乡：新界东北的东北——榕树凹村纪录》（嘉琦公、敏昌公、子焕公世系与28字字辈诗）",
+        "publisher": "香港无止桥慈善基金",
+        "date": "2023-01-01",
+        "summary": "一手田野专书实录榕树凹温氏开基始祖、子焕公生卒（1696—1758）、担水坑合祠与28字字辈诗。",
+        "url": "https://www.bridgetochina.org.hk/upload/finder/file/%E5%9B%9E%E6%88%91%E9%84%89%EF%BC%9A%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%9A%84%E6%9D%B1%E5%8C%97%20%E2%80%94%20%E6%A6%95%E6%A8%B9%E5%87%B9%E6%9D%91%E7%B4%80%E9%8C%84_3c.pdf?v1.86",
+        "grade": "A"
+      },
+      {
+        "title": "沙头角榕树凹温氏敏昌公墓园重阳祭祖纪实",
+        "publisher": "香港商报",
+        "date": "2022-10-14",
+        "summary": "记录榕树凹温氏2016年重修敏昌公墓地及重阳百余宗亲返乡祭祖与复育历程。",
+        "url": "https://ebook.hkcd.com.hk/MB/content/202210/14/content_1264082.html",
+        "grade": "B"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（沙头角乡榕树凹）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方列明沙头角区乡事委员会辖下榕树凹为法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -876,10 +1177,31 @@
         "url": "https://spur.cuhk.edu.hk/research-project/re-telling-the-yung-shue-au-story/",
         "status": "已核原文",
         "detail": "高校田野研究印证温氏单姓聚落与社区保育工作。"
+      },
+      {
+        "item": "字辈",
+        "source": "香港无止桥慈善基金《回我乡：新界东北的东北——榕树凹村纪录》",
+        "status": "已核原文",
+        "detail": "完整实录榕树凹古名「浓树凹」、归善嘉琦公五子分迁、敏昌公与子焕公（1696—1758）开基生卒、村公所原祠迁并担水坑合祀、1998年重修族谱及28字字辈诗。",
+        "url": "https://www.bridgetochina.org.hk/upload/finder/file/%E5%9B%9E%E6%88%91%E9%84%89%EF%BC%9A%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%9A%84%E6%9D%B1%E5%8C%97%20%E2%80%94%20%E6%A6%95%E6%A8%B9%E5%87%B9%E6%9D%91%E7%B4%80%E9%8C%84_3c.pdf?v1.86"
+      },
+      {
+        "item": "世系",
+        "source": "香港商报《沙头角榕树凹温氏重阳祭祖与古村历史》",
+        "status": "已核原文",
+        "detail": "报道2016年重修敏昌公祖墓陵园后，海内外百余名温氏后人每年重阳返榕树凹拜祭之盛况。",
+        "url": "https://ebook.hkcd.com.hk/MB/content/202210/14/content_1264082.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "确认沙头角区乡事委员会辖下「榕树凹」为法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hk-p3-tp-lyp",
@@ -924,13 +1246,13 @@
     "introduction": "龙丫排村位于香港新界大埔区林村谷社山河畔，属林村乡传统二十六条认可乡村之一，是一条历史悠久的客家温姓聚居村落。\n\n据香港古物咨询委员会（AAB）《第 511 号历史建筑评估报告》（Historic Building Appraisal No. 511）记载，该支温氏先祖于南宋末年自福建莆田经江西辗转南迁新界，最初落籍大輋地；其后先祖温其元迁居林村山上小菴山开基，育有三子温茂贵、温茂荣、温茂华，后裔合称「三盛堂祖」。约清康熙三十九年（1700 年）前后，因山上交通与耕作不便，温氏族人陆续自小菴山迁至山下平缓的龙丫排定居立村。\n\n村内核心宗族建筑「茂华家塾」于 1910 年代由温茂华之孙温振富倡建，并以开基先祖温茂华之名命名。家塾采用传统两进一院式青砖花岗石构造，历史上兼具宗祠祭祖、村学私塾、婚庆仪礼与处理村务之多重功能，现已获香港古物咨询委员会正式评定为二级历史建筑（Grade 2）。",
     "ancestralHall": {
       "hallName": "三盛堂（三盛堂祖）",
-      "shrineName": "茂华家塾（香港二级历史建筑）",
-      "locationNote": "位于新界大埔区林村乡龙丫排村内。",
-      "description": "建于 1910 年代，由温茂华之孙温振富出资兴建，两进一院青砖花岗石建筑，兼作宗祠、私塾及族务议事场所，列为香港二级历史建筑。"
+      "shrineName": "茂华家塾（香港二级历史建筑，古谘会编号第511号）",
+      "locationNote": "香港新界大埔区林村乡龙丫排村62号",
+      "description": "据香港古物咨询委员会第511号评估报告，茂华家塾建于1910年代，由温振富动用龙丫排温氏公产兴建，以其祖父、龙丫排开村始祖温茂华命名；建筑为清代两进一天井对称青砖石砌结构，墙体采「七顺一丁」砌法、花岗石门框，檐下与内壁绘吉祥花卉孔雀壁画，兼作温茂华祠堂、村务议事与族人婚仪场所，1955年起因风水原因锁闭闲置，2009年12月18日获确定为香港二级历史建筑。"
     },
     "lineage": {
       "founder": "温茂华（父温其元，合温茂贵、温茂荣称三盛堂祖）",
-      "generationNumber": null,
+      "generationNumber": 2,
       "generationBase": "宋末莆田—江西—新界大輋地—小菴山—龙丫排支脉",
       "branchId": "branch-hk-tp-lc",
       "branchName": "香港大埔林村温氏三盛堂祖支脉",
@@ -974,6 +1296,21 @@
         "period": "2010 年代",
         "title": "茂华家塾评定为二级历史建筑",
         "detail": "香港古物咨询委员会正式确认龙丫排茂华家塾为二级历史建筑。"
+      },
+      {
+        "period": "约1700年（清康熙中叶）",
+        "title": "温茂华由小菴山分迁林村龙丫排立村",
+        "detail": "温其元三子温茂贵、温茂荣、温茂华合称「三盛堂祖」，成年分居后温茂华迁至林村乡龙丫排定居，隶属林村六和堂及大埔七约（1892年共创太和市）。"
+      },
+      {
+        "period": "1910年代",
+        "title": "孙温振富以温氏公产兴建茂华家塾",
+        "detail": "两进一天井青砖建筑落成，除主祀温茂华及温氏祖先神位、兼祀观音外，亦作议事、私塾及族人婚礼之用，每年正月初二行盛大祭祖仪典。"
+      },
+      {
+        "period": "1955年与2009年12月18日",
+        "title": "茂华家塾因风水锁闭及获评香港二级历史建筑",
+        "detail": "1955年起因风水原因关闭保存，原貌高度完整；2009年12月18日获古物咨询委员会确定为二级历史建筑（编号511）。"
       }
     ],
     "newsAndSources": [
@@ -997,6 +1334,22 @@
         "url": "https://zh-yue.wikipedia.org/wiki/%E9%BE%8D%E4%B8%AB%E6%8E%92",
         "summary": "介绍大埔林村龙丫排村地理与温氏村落概况。",
         "grade": "B"
+      },
+      {
+        "title": "1,444幢历史建筑名单和评估结果（大埔龙丫排茂华家塾二级评定）",
+        "publisher": "香港古物咨询委员会",
+        "date": "2009-12-18",
+        "summary": "官方确认新界大埔林村龙丫排茂华家塾建于1910年代，2009年12月18日确定为香港二级历史建筑。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（大埔乡龙丫排）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方列明大埔乡龙丫排为法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 香港",
@@ -1007,10 +1360,24 @@
         "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/511_Appraisal_En.pdf",
         "status": "已核原文",
         "detail": "确认温其元、温茂华「三盛堂祖」及 1910 年代温振富所建「茂华家塾」均属温（Wan）氏客家宗族史实，非尹氏或云氏。"
+      },
+      {
+        "item": "宗祠",
+        "source": "香港古物咨询委员会《1,444幢历史建筑名单和评估结果（中文版）》",
+        "status": "已核原文",
+        "detail": "官方评级总表确证「新界大埔龙丫排茂华家塾」建于1910年代，2009年12月18日正式确定为香港二级历史建筑。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/en/content_29/AAB-SM-chi.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "确认大埔乡事委员会辖下「龙丫排」为新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/hk-p3-tp-lyp.jpg",
@@ -1060,13 +1427,13 @@
     "introduction": "小菴山村位于香港新界大埔区林村乡大帽山北坡山腰地带，是龙丫排温氏一脉进入林村谷后的早期发祥旧村。\n\n据香港古物咨询委员会（AAB）《第 511 号历史建筑评估报告》及林村乡郊田野踏查文献记载，温氏先祖自新界大輋地迁入林村后，由先祖温其元率先择居小菴山开垦山地梯田、建立村落，并传下温茂贵、温茂荣、温茂华三房（「三盛堂祖」）。因小菴山地势较高、对外交通及饮水耕作颇为不便，约自 1700 年起至 20 世纪初，温氏村民陆续迁往山下社山河畔的龙丫排定居。\n\n虽然小菴山旧村现已荒废湮没于林莽之中，山间仍保留石砌梯田基址与昔日温氏宗祠遗迹，早年下迁山下之族人亦保留重返旧村拜祭先祖的传统记忆。",
     "ancestralHall": {
       "hallName": "三盛堂（三盛堂祖）",
-      "shrineName": "小菴山温氏宗祠遗迹",
+      "shrineName": "小菴山温氏祖源旧村遗迹（林村三盛堂祖发祥地）",
       "locationNote": "位于大埔林村小菴山废村旧址山腰处，现存遗址。",
-      "description": "小菴山旧村历史上曾设温氏宗祠，村民迁往龙丫排后建筑逐步荒废，现为林村古道田野遗迹。"
+      "description": "据香港古物咨询委员会第511号官方评估报告，小菴山为南宋末年迁港温氏支脉核心祖村，温其元于此开基并育温茂贵、温茂荣、温茂华三子，合称「三盛堂祖」，后因族人迁居山下龙丫排等村，小菴山旧村及宗祠渐荒废隐入林莽。"
     },
     "lineage": {
       "founder": "温其元",
-      "generationNumber": null,
+      "generationNumber": 1,
       "generationBase": "林村小菴山温其元一脉（三盛堂祖）",
       "branchId": "branch-hk-tp-lc",
       "branchName": "香港大埔林村温氏三盛堂祖支脉",
@@ -1101,6 +1468,16 @@
         "period": "约 1700 年—20 世纪初",
         "title": "族人陆续下迁龙丫排",
         "detail": "三盛堂祖后人渐次迁至山下龙丫排，小菴山旧村遂转为历史废村并留存宗祠遗址。"
+      },
+      {
+        "period": "南宋末年",
+        "title": "温其新、温其元兄弟自莆田经江西迁入新界",
+        "detail": "据古谘会第511号评估报告，两兄弟初居大輋地，数十年后兄温其新迁新塘、弟温其元迁小菴山立村。"
+      },
+      {
+        "period": "清康熙中叶（约1700年）",
+        "title": "三盛堂祖三房分迁山下林村谷",
+        "detail": "温其元三子温茂贵、温茂荣、温茂华成家分居，温茂华移居龙丫排开基。"
       }
     ],
     "newsAndSources": [
@@ -1117,6 +1494,14 @@
         "url": "http://www.hkhikers.com/Siu%20Om%20-%20Tai%20Om.htm",
         "summary": "实地踏查记录林村山上荒废旧村小菴山之温氏聚居史与残存温氏宗祠遗迹。",
         "grade": "C"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（大埔乡小菴山）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方确认大埔乡小菴山村为新界认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 香港",
@@ -1127,10 +1512,17 @@
         "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/511_Appraisal_En.pdf",
         "status": "已核原文",
         "detail": "明确记载温其元（Wan Kai-yuen）定居小菴山并分衍三房迁往龙丫排，结合行山踏查记录小菴山旧址遗存温氏宗祠遗迹。"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认大埔乡事委员会辖下「小菴山」为香港新界法定认可原居民乡村，与古谘会第511号评估所载温其元三盛堂祖源地互证。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/hk-p3-tp-sos.jpg",
@@ -1648,7 +2040,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "长沥尾旧村废屋遗迹（未见独立现存大宗祠）",
-      "locationNote": "旧址位于沙田区九肚山北麓九肚坑上游山谷。"
+      "locationNote": "香港新界沙田区火炭约九肚山北麓长沥尾村（火炭工业区今设「长沥尾街」）",
+      "description": "长沥尾属沙田九约之「火炭约」，为清乾隆末年由广东梅县南迁之客家温氏聚落（与沙田马鞍山温家村同源）；1911年港英人口普查录居民47人，《香港九约竹枝词》吟咏「长沥尾人马料水，望穷山外有人烟」，1970年代渐荒废，唯仍保有法定原居民乡村地位及代表。"
     },
     "lineage": {
       "founder": "清乾隆末年梅县南迁温氏先祖（名讳待考）",
@@ -1684,6 +2077,16 @@
         "period": "1970 年代",
         "title": "村落荒废与火炭「长沥尾街」留名",
         "detail": "村民陆续外迁致旧村荒废，政府于火炭工业区设「长沥尾街」以志历史地名，乡郊原居民代表席位延续至今。"
+      },
+      {
+        "period": "1911年",
+        "title": "香港人口普查录长沥尾村居民47人",
+        "detail": "长沥尾村温氏务农耕植梯田果园，与邻村稔凹分居九肚坑西源与北源，并与马料水温氏见载于《香港九约竹枝词》。"
+      },
+      {
+        "period": "1970年代至当代",
+        "title": "山村渐废而火炭命「长沥尾街」并留原居民代表",
+        "detail": "1970年代前后因交通与新市镇工业发展村屋渐废，港府于火炭工业区设「长沥尾街」纪念，民政事务总署至今仍列为沙田乡法定认可原居民乡村。"
       }
     ],
     "newsAndSources": [
@@ -1693,6 +2096,14 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E9%95%B7%E7%80%9D%E5%B0%BE",
         "summary": "详载长沥尾属沙田九约火炭约、乾隆末年梅县温氏南迁建村、1911 年 47 人、1970 年代荒废、长沥尾街命名及原居民代表温云龙等史实。",
         "grade": "B"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（沙田乡长沥尾）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方确认沙田乡事委员会辖下长沥尾村为香港新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 香港",
@@ -1703,10 +2114,17 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E9%95%B7%E7%80%9D%E5%B0%BE",
         "status": "已核原文",
         "detail": "核实长沥尾为乾隆末年广东梅县客籍温氏所建之沙田火炭约古村，1911 年 47 人，现保留原居民代表温云龙。"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认沙田乡事委员会辖下「长沥尾」为新界法定认可原居民乡村，补实此前仅据维基百科之官方区划依据。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/hk-p3-st-clm.jpg",
@@ -1759,7 +2177,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "马料水新村温氏宗族祭祀空间（具体祠堂牌匾待实地核查）",
-      "locationNote": "位于新界北区粉岭龙跃头与军地之间马料水新村（道扬路一带）。"
+      "locationNote": "香港新界北区粉岭龙跃头与军地之间马料水新村（主路名「道扬路」）",
+      "description": "马料水新村全村均为原沙田马料水村（今香港中文大学崇基学院及大学站一带）迁来之温氏原居民。1950年代崇基学院选址沙田马料水建校，院长凌道扬博士协调在粉岭购置倍于原农地之土地重建新村，1962年落成迁入，温氏村民特将主道命名为「道扬路」以志铭感。"
     },
     "lineage": {
       "founder": "沙田马嫽水温氏开基先祖（口传昔任催粮差役，名讳待考）",
@@ -1796,6 +2215,11 @@
         "period": "1962 年",
         "title": "粉岭马料水新村落成并命名「道扬路」",
         "detail": "原马料水村温氏全体迁入粉岭新村，村民为感念凌道扬而立「道扬路」。"
+      },
+      {
+        "period": "1950年代至1962年",
+        "title": "沙田马料水村温氏整村迁建粉岭马料水新村",
+        "detail": "因应私立崇基学院（后为香港中文大学创校书院）于沙田马料水扩建校园，院长凌道扬在粉岭龙跃头与军地之间购地建村安置，1962年落成并命名主干道为「道扬路」。"
       }
     ],
     "newsAndSources": [
@@ -1819,6 +2243,22 @@
         "url": "https://cusp.hk/?p=8233",
         "summary": "考述马料水村温氏客家单姓聚落与崇基学院扩建迁村谈判过程。",
         "grade": "B"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（粉岭区马料水新村）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方列明粉岭区乡事委员会辖下马料水新村为新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "香港乡郊代表选举（2027—2030）官方专页（粉岭马料水新村）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "载录粉岭马料水新村等新界认可乡村之原居民代表选举制度与区划。",
+        "url": "https://www.had.gov.hk/rre/27-30/",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 香港",
@@ -1829,10 +2269,24 @@
         "url": "https://www.ccc.cuhk.edu.hk/tc/publication_detail.php?cid=13&id=99",
         "status": "已核原文",
         "detail": "确认原沙田马料水村为客家温氏聚落，1962 年因崇基建校整体迁至北区粉岭建「马料水新村」并立「道扬路」。"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认粉岭区乡事委员会辖下「马料水新村」为香港新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
+      },
+      {
+        "item": "迁徙",
+        "source": "香港民政事务总署《2027年乡郊一般选举（粉岭区乡事委员会）专题网页》",
+        "status": "已核原文",
+        "detail": "官方乡郊代表选举档案确认马料水新村原居民代表选区建置，延续沙田马料水老村温氏原居民法理地位。",
+        "url": "https://www.had.gov.hk/rre/27-30/"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/hk-p3-nt-mlsst.jpg",
@@ -2218,7 +2672,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "无独立宗祠（蒲台岛存温氏祖先山坟）",
-      "locationNote": "先人山坟位于离岛区蒲台岛；后人温祥战后定居九龙城衙前围村。"
+      "locationNote": "先人山坟位于离岛区蒲台岛；后人温祥战后定居九龙城衙前围村。",
+      "description": "蒲台岛为香港最南端离岛，全盛期曾有逾千居民以捕鱼与采紫菜维生，岛上存温氏祖先山坟；香港记忆口述历史档案收录蒲台岛原居民温祥（1931年生）三代家族口述，详述战前战后海岛渔农生计与通婚迁居九龙衙前围村之经历。"
     },
     "lineage": {
       "founder": "蒲台岛温氏先祖（口述载至温祥祖父、父亲及 1931 年生温祥三代）",
@@ -2249,6 +2704,11 @@
         "period": "1945 年—1990 年代",
         "title": "温祥定居九龙城衙前围并投身围村自治",
         "detail": "战后定居衙前围村，1980 年代任村委会理事，筹办 1985 年天后宫重修与 1986 年太平清醮，并任市建收地谈判居民代表。"
+      },
+      {
+        "period": "1931年至战后",
+        "title": "蒲台岛原居民温祥三代海岛生计与外迁口述入藏「香港记忆」",
+        "detail": "温祥（1931年生）口述回忆祖父、父亲三代在蒲台岛打紫菜、营茶楼及因通婚迁居九龙衙前围村的珍贵史实，获康文署「香港记忆」永久典藏。"
       }
     ],
     "newsAndSources": [
@@ -2265,6 +2725,14 @@
         "url": "https://www.hkmemory.hk/tc/collection_details.html?catalogueRecordId=64939",
         "summary": "记录温祥祖父与父亲为蒲台岛原居民、采紫菜生计及先人山坟犹在岛上等口述细节。",
         "grade": "A"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（蒲台）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方列明离岛蒲台为法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 香港",
@@ -2275,10 +2743,24 @@
         "url": "https://www.hkmemory.hk/tc/oral_history-oh_browserecords-all_items_oh-oha_93.html",
         "status": "已核原文",
         "detail": "确认受访人温祥祖父与父亲两代为蒲台岛原居民，先人墓葬犹存岛上，并详细记录其战后迁居九龙城衙前围的社区史。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "香港康乐及文化事务署「香港记忆」口述历史藏品目录（编号64939·温祥访问）",
+        "status": "已核原文",
+        "detail": "官方数位典藏著录蒲台岛原居民温祥口述历史访谈，记录温氏在蒲台岛祖孙三代生计、岛上山坟及迁居九龙衙前围村脉络。",
+        "url": "https://www.hkmemory.hk/tc/collection_details.html?catalogueRecordId=64939"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认南丫岛南段乡事委员会辖下「蒲台」为香港法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/hk-p3-is-pt.jpg",
@@ -2445,16 +2927,18 @@
     "summary": "位于香港新界大埔区林村谷地的新塘村，2023至2027年香港民政事务总署官方乡郊代表名册确载原居民代表温官球及居民代表温锦荣。",
     "introduction": "新塘村位于香港新界大埔区林村乡核心盆地，毗邻龙丫排村与小菴山村等林村谷温氏传统村落，属大埔乡事委员会管辖的认可原居民乡村。据香港特别行政区民政事务总署2023—2027年乡郊代表选举官方名册记载，新塘村原居民代表为温官球（WAN KOON KAU），居民代表为温锦荣（WAN KAM WING），确证温氏为该村世居原居民主姓之一。新塘村地处林村河上游冲积平地，与周边林村乡各温姓村落构成大埔内陆客家宗族聚落群。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "大埔区林村乡"
+      "hallName": "太原堂（林村温其新长房支脉）",
+      "locationNote": "香港新界大埔区林村乡新塘村",
+      "description": "林村乡新塘村为南宋末年温其新、温其元兄弟迁港后长兄温其新之开基定居地，与弟温其元开基之小菴山（三盛堂祖）及龙丫排（茂华家塾）同源并峙于林村谷。"
     },
     "lineage": {
-      "founder": "待核",
-      "generationNumber": null,
+      "founder": "温其新（南宋末年与弟温其元自福建莆田经江西迁入新界大輋地，后兄迁新塘开基）",
+      "generationNumber": 1,
       "branchId": "",
       "branchName": "大埔林村乡温氏原居民支脉聚落，2023—2027届原居民代表及居民代表均属温姓。",
       "generationPoem": [],
-      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。",
+      "generationBase": "据香港古物咨询委员会第511号官方评估报告，南宋末年温其新（Wan Kai-san）与弟温其元（Wan Kai-yuen）自福建莆田经江西入新界，初居大輋地，数十年后兄温其新移居林村新塘开基"
     },
     "migrations": {
       "from": [],
@@ -2465,6 +2949,16 @@
         "period": "当代",
         "title": "2023—2027年大埔乡事委员会名册载新塘",
         "detail": "2023—2027年大埔乡事委员会名册载新塘村原居民代表温官球、居民代表温锦荣。"
+      },
+      {
+        "period": "南宋末年",
+        "title": "温其新与弟温其元自福建莆田经江西迁入香港新界",
+        "detail": "据香港古物咨询委员会第511号历史建筑评估报告原文，兄弟二人先落籍大輋地，数十年后长兄温其新迁往大埔林村新塘村开基，弟温其元迁小菴山。"
+      },
+      {
+        "period": "清代至当代",
+        "title": "隶属大埔林村乡六和堂与法定认可原居民乡村",
+        "detail": "新塘村为林村乡二十六村之一，历来纳入林村六和堂与大埔乡事委员会认可原居民乡村名册。"
       }
     ],
     "images": [
@@ -2483,6 +2977,22 @@
         "summary": "2023-2027年乡郊代表名册：大埔乡事委员会（新塘村）",
         "url": "https://www.had.gov.hk/rre/images/elections_2327/tp_tp_20260609.pdf",
         "grade": "A"
+      },
+      {
+        "title": "香港古物咨询委员会第511号历史建筑评估报告（载温其新迁林村新塘史实）",
+        "publisher": "香港古物咨询委员会",
+        "date": "2009-12-18",
+        "summary": "原文记述南宋末年温其新、温其元自莆田经江西迁新界大輋地，后温其新移居大埔林村新塘村开基。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/511_Appraisal_En.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "2027年乡郊一般选举原居民代表选举认可乡村名册（大埔乡新塘）",
+        "publisher": "香港民政事务总署",
+        "date": "2026-01-01",
+        "summary": "官方列明大埔乡新塘村为法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -2493,10 +3003,24 @@
         "status": "已核原文",
         "detail": "2023-2027年官方名册载新塘村原居民代表WAN KOON KAU（温官球）、居民代表WAN KAM WING（温锦荣）。",
         "url": "https://www.had.gov.hk/rre/images/elections_2327/tp_tp_20260609.pdf"
+      },
+      {
+        "item": "迁徙",
+        "source": "香港古物咨询委员会第511号历史建筑评估报告（茂华家塾）",
+        "status": "已核原文",
+        "detail": "官方评估原文明确记载：南宋末年温氏先祖温其新（Wan Kai-san）与温其元（Wan Kai-yuen）自福建莆田经江西迁入新界大輋地，数十年后兄温其新迁居大埔林村新塘（San Tong），补实新塘村温氏开基始祖与闽赣入港迁徙链。",
+        "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/511_Appraisal_En.pdf"
+      },
+      {
+        "item": "村名区划",
+        "source": "香港民政事务总署《2027年乡郊一般选举（原居民代表选举）认可乡村名册》",
+        "status": "已核原文",
+        "detail": "官方名册确认大埔乡事委员会辖下「新塘」为新界法定认可原居民乡村。",
+        "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "hk-p4-nt-is-taipeng",

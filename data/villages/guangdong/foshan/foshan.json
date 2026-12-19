@@ -149,7 +149,7 @@
     },
     "lineage": {
       "founder": "温金木（北宋建中靖国元年1101年叠滘开村先民，与许胜娣合称“温许二公”）",
-      "generationNumber": null,
+      "generationNumber": 1,
       "generationBase": "北宋佛山南海叠滘水乡最早开拓先民，后世多姓合居，今叠滘温氏后裔世系待考",
       "branchId": "branch-gd-prd-cantonese",
       "branchName": "珠三角广府与滨海（花都 / 顺德 / 深圳）温氏支脉",
@@ -176,6 +176,11 @@
         "period": "明清至当代",
         "title": "叠滘演化为水乡名镇并传颂“温许二公”开村记忆",
         "detail": "叠北庆云村临海庙及南海官方文史报道持续传承北宋温、许二公开基叠滘的乡土记忆。"
+      },
+      {
+        "period": "北宋建中靖国元年（1101年）",
+        "title": "温金木筑‘温墩’开村叠滘",
+        "detail": "据《叠滘村史馆》及南方网史料，北宋建中靖国元年温金木在汾水沙滩以垦殖、饲鸭、捕鱼为生并筑沙丘‘温墩’，后与许胜娣合尊为叠滘开村先祖‘温许二公’。"
       }
     ],
     "newsAndSources": [
@@ -202,10 +207,24 @@
         "status": "已核原文",
         "url": "https://news.southcn.com/m/node_b3bc5d2454/a588a61923.shtml",
         "detail": "多篇佛山与省级官媒确证北宋温金木为南海叠滘最早开村先民，补齐佛山南海区温氏早期历史空白。"
+      },
+      {
+        "item": "世系",
+        "source": "南方网（叠滘村史馆史料报道）",
+        "status": "已核原文",
+        "detail": "官媒详载北宋徽宗建中靖国元年（1101年）温金木于汾水沙滩筑‘温墩’垦殖，与许胜娣共称叠滘开村先祖‘温许二公’。",
+        "url": "https://news.southcn.com/m/node_b3bc5d2454/a588a61923.shtml"
+      },
+      {
+        "item": "村名区划",
+        "source": "南方网",
+        "status": "已核原文",
+        "detail": "确证佛山南海桂城叠滘（古称叠水、双溪、叠溪）最早地标‘温墩’因开村先民温金木得名。",
+        "url": "https://news.southcn.com/m/node_b3bc5d2454/a588a61923.shtml"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/gd3-fs-nh-gc-dj.jpg",
