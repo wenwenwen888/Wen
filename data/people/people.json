@@ -4,6 +4,7 @@
       "id": "bingxi",
       "name": "秉習公",
       "villageId": "gd-qy-qc-lt-jtl",
+      "role": "清城龙塘井头寮宗祠奉祀先祖",
       "note": "与秉習温公祠相关。是否为开基祖待考。",
       "source": "井头寮宗亲口述",
       "status": "待核"
@@ -12,6 +13,8 @@
       "id": "yilin",
       "name": "以霖公",
       "villageId": "gd-qy-qc-lt-jtl",
+      "relatedVillageId": "gd-qy-qc-lt-hs",
+      "role": "秉習公曾孙 · 合胜以霖温公祠先祖",
       "note": "与秉習公之间两代名讳待考。",
       "source": "井头寮宗亲口述",
       "status": "待核"
@@ -20,7 +23,7 @@
       "id": "wen-nangang",
       "name": "温南纲",
       "villageId": "gd-qy-yd-hyd",
-      "role": "谱目所列始祖",
+      "role": "清远井塘谱目所列始祖",
       "aliases": [
         "念五",
         "温南纲公"
@@ -55,6 +58,540 @@
       "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
       "status": "已核目录 · 世系待核",
       "url": "https://www.jiapudata.com/jiapu/19779.html"
+    },
+    {
+      "id": "wen-gong",
+      "name": "温恭",
+      "aliases": [
+        "温仲让"
+      ],
+      "villageId": "js-p3-nj-gl-wenqiaomudi",
+      "relatedVillageId": "sx-jz-qx-huishan",
+      "role": "东晋太原温氏南渡前祖 · 济南太守",
+      "note": "字仲让，太原祁县人，仕晋为济南太守。据2001年南京幕府山郭家山M12出土东晋泰和六年（371年）《温式之墓志》铭文确载四世金石世系之首。",
+      "source": "台湾大学历史学系《温式之墓志》研究 / 南京市博物总馆",
+      "status": "已核原文",
+      "url": "https://homepage.ntu.edu.tw/~history/public_html/newsletter/public_html/09newsletter/05/newsletter5_10.pdf"
+    },
+    {
+      "id": "wen-dan",
+      "name": "温襜",
+      "aliases": [
+        "温少卿"
+      ],
+      "villageId": "js-p3-nj-gl-wenqiaomudi",
+      "relatedVillageId": "sx-jz-qx-huishan",
+      "role": "晋河东太守 · 温峤之父",
+      "note": "字少卿，济南太守温恭之子，官河东太守。南京郭家山M12出土《温式之墓志》铭文确载其父子传承。",
+      "source": "台湾大学历史学系《温式之墓志》研究",
+      "status": "已核原文",
+      "url": "https://homepage.ntu.edu.tw/~history/public_html/newsletter/public_html/09newsletter/05/newsletter5_10.pdf"
+    },
+    {
+      "id": "wen-qiao",
+      "name": "温峤",
+      "aliases": [
+        "温泰真",
+        "温忠武公",
+        "始安忠武公"
+      ],
+      "villageId": "js-p3-nj-gl-wenqiaomudi",
+      "relatedVillageId": "sx-jz-qx-huishan",
+      "role": "东晋名臣 · 始安忠武公 · 南渡核心先贤",
+      "note": "字泰真，太原祁县人，河东太守温襜之子，使持节侍中大将军始安忠武公。2001年南京幕府山郭家山考古出土M9温峤砖志与M12《温式之墓志》，金石铁证太原温氏衣冠南渡江左。",
+      "source": "南京市博物总馆官网 / 台湾大学历史学系《温式之墓志》研究",
+      "status": "已核原文",
+      "url": "https://njmuseumadmin.com/en/Article/show_kg/id/65"
+    },
+    {
+      "id": "wen-fangzhi",
+      "name": "温放之",
+      "aliases": [
+        "温弘祖"
+      ],
+      "villageId": "js-p3-nj-gl-wenqiaomudi",
+      "role": "东晋始安忠武公温峤长子",
+      "note": "字弘祖，温峤长子，见载于南京郭家山M12出土《温式之墓志》与《晋书·温峤传》。",
+      "source": "台湾大学历史学系《温式之墓志》研究",
+      "status": "已核原文",
+      "url": "https://homepage.ntu.edu.tw/~history/public_html/newsletter/public_html/09newsletter/05/newsletter5_10.pdf"
+    },
+    {
+      "id": "wen-shizhi",
+      "name": "温式之",
+      "aliases": [
+        "温穆祖",
+        "新建县侯"
+      ],
+      "villageId": "js-p3-nj-gl-wenqiaomudi",
+      "role": "东晋散骑常侍新建县侯 · 温峤次子",
+      "note": "字穆祖，温峤次子。2001年南京郭家山M12出土东晋泰和六年（371年）《温式之墓志》（宽30.4×高55.2厘米，碑阳碑阴各10行）原石详录四世世系。",
+      "source": "台湾大学历史学系《温式之墓志》研究",
+      "status": "已核原文",
+      "url": "https://homepage.ntu.edu.tw/~history/public_html/newsletter/public_html/09newsletter/05/newsletter5_10.pdf"
+    },
+    {
+      "id": "wen-junyou",
+      "name": "温君悠",
+      "aliases": [
+        "温君攸"
+      ],
+      "villageId": "sx-jz-qx-huishan",
+      "relatedVillageId": "sn-p3-xy-lq-yanyu-wenyanbo",
+      "role": "北齐文林馆学士 · 隋泗州司马 · 唐“一门三公”之父",
+      "note": "太原祁县人。《旧唐书·卷六十一》载其为北齐文林馆学士、隋泗州司马，生三子温大雅、温彦博、温大有，开启盛唐太原温氏“三公堂”鼎盛格局。",
+      "source": "维基文库《旧唐书·卷六十一·温大雅附温彦博传》",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B761"
+    },
+    {
+      "id": "wen-daya",
+      "name": "温大雅",
+      "aliases": [
+        "温彦弘",
+        "黎国公"
+      ],
+      "villageId": "sx-jz-qx-huishan",
+      "relatedVillageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐初礼部尚书 · 黎国公（一门三公长兄）",
+      "note": "字彦弘，太原祁县人，温君悠长子，撰《大唐创业起居注》。据河南博物院藏《温邈墓志铭》与济源左山《温佶神道碑》，其后裔在河朔济源形成确凿八世金石世系。",
+      "source": "维基文库《旧唐书·卷六十一》 / 河南博物院官网",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B761"
+    },
+    {
+      "id": "wen-yanbo",
+      "name": "温彦博",
+      "aliases": [
+        "温大临",
+        "虞恭公"
+      ],
+      "villageId": "sn-p3-xy-lq-yanyu-wenyanbo",
+      "relatedVillageId": "sx-jz-qx-huishan",
+      "role": "唐尚书右仆射 · 虞恭公 · 昭陵陪葬功臣",
+      "note": "字大临，温君悠次子。唐贞观十一年（637年）陪葬昭陵（今陕西礼泉烟霞镇岩峪村），墓碑由岑文本撰文、欧阳询八十一岁书丹，原石现藏昭陵博物馆。",
+      "source": "故宫博物院《宋拓唐虞恭公温彦博碑》 / 《旧唐书·卷六十一》",
+      "status": "已核原文",
+      "url": "https://www.dpm.org.cn/collection/impres/228414.html"
+    },
+    {
+      "id": "wen-dayou",
+      "name": "温大有",
+      "aliases": [
+        "温彦将",
+        "清河郡公"
+      ],
+      "villageId": "sx-jz-qx-huishan",
+      "relatedVillageId": "sn-p3-xy-lq-yanyu-wenyanbo",
+      "role": "唐中书侍郎 · 清河郡公（一门三公季弟）",
+      "note": "字彦将，温君悠三子，与兄温大雅、温彦博同仕唐高祖、太宗朝，世称太原温氏“一门三公”。",
+      "source": "维基文库《旧唐书·卷六十一·温大雅附温大有传》",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B761"
+    },
+    {
+      "id": "wen-zhen",
+      "name": "温振",
+      "villageId": "sn-p3-xy-lq-yanyu-wenyanbo",
+      "role": "虞恭公温彦博长子",
+      "note": "《旧唐书·卷六十一》载其为尚书右仆射温彦博之子，官至太子舍人。",
+      "source": "维基文库《旧唐书·卷六十一》",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B761"
+    },
+    {
+      "id": "wen-ting",
+      "name": "温挺",
+      "villageId": "sn-p3-xy-lq-yanyu-wenyanbo",
+      "role": "虞恭公温彦博次子 · 唐驸马都尉",
+      "note": "《旧唐书·卷六十一》载其为温彦博子，尚唐高祖女千金公主，历官延州刺史。",
+      "source": "维基文库《旧唐书·卷六十一》",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B761"
+    },
+    {
+      "id": "wen-wuyin",
+      "name": "温无隐",
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐温大雅之子（左山金石世系第二世）",
+      "note": "河南博物院专题考释《温邈墓志铭》与《温佶神道碑》确载：温大雅生温无隐。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-jinchong",
+      "name": "温晋冲",
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐温大雅孙（左山金石世系第三世）",
+      "note": "据河南博物院《温邈墓志铭》与《温佶神道碑》考释，温无隐生温晋冲。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-renli",
+      "name": "温仁礼",
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐温大雅曾孙（左山金石世系第四世）",
+      "note": "据河南博物院《温邈墓志铭》与《温佶神道碑》考释，温晋冲生温仁礼。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-jingqian",
+      "name": "温景倩",
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐温大雅玄孙 · 温佶之父（第五世）",
+      "note": "据河南博物院《温邈墓志铭》与《温佶神道碑》考释，温仁礼生温景倩，为温佶之父。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-ji",
+      "name": "温佶",
+      "aliases": [
+        "温府君"
+      ],
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐代《温佶神道碑》墓主（温大雅六世）",
+      "note": "温景倩之子。唐大和七年立《温佶神道碑》（牛僧孺撰文、裴潾书丹，高473×宽126厘米）屹立于河南济源坡头镇左山村东，现为济源市文物保护单位。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-miao",
+      "name": "温邈",
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐左补阙 · 温佶之子（温氏三虎之一）",
+      "note": "温佶之子。1997年济源出土李珏撰《唐故征君左补阙温先生墓志铭并序》，与《温佶神道碑》互证温大雅至温邈、温造、温逊八世确凿世系。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-zao",
+      "name": "温造",
+      "aliases": [
+        "温简舆"
+      ],
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐礼部尚书、御史大夫 · 温佶之子（温氏三虎之一）",
+      "note": "字简舆，温佶之子，与兄温邈、弟温逊并称河朔“温氏三虎”，见载于《温佶神道碑》与两唐书本传。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-xun-tang",
+      "name": "温逊",
+      "villageId": "ha-p3-jy-pt-zuoshan",
+      "role": "唐温佶之子（温氏三虎之一）",
+      "note": "温佶之子，与温邈、温造同载于河南博物院所释《温邈墓志铭》及《温佶神道碑》。",
+      "source": "河南博物院官网《温邈墓志》专题研究",
+      "status": "已核原文",
+      "url": "https://www.chnmus.net/content/redirect?id=512151365004586945"
+    },
+    {
+      "id": "wen-wenning",
+      "name": "温文宁",
+      "aliases": [
+        "温周穆",
+        "温东升"
+      ],
+      "villageId": "gd-jm-hs-wf",
+      "relatedVillageId": "gx-p4-wz-wx-zhongdian",
+      "role": "宋代进士 · 南雄知州 · 广府鹤山温氏大始祖",
+      "note": "字周穆，号东升。鹤山市人民政府人物志确载其为宋代进士、南雄知州，“中”字辈六子分迁岭南（三子中孚居鹤山新会，六子中典后裔迁广西梧州）。",
+      "source": "鹤山市人民政府官网 · 人物志（温文宁支脉）",
+      "status": "已核原文",
+      "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184903.html"
+    },
+    {
+      "id": "wen-zhongfu",
+      "name": "温中孚",
+      "villageId": "gd-jm-hs-wf",
+      "role": "宋温文宁三子 · 鹤山新会房祖",
+      "note": "鹤山市人民政府官网人物志载其为宋南雄知州温文宁第三子，留居鹤山新会一带，开广府五邑温氏繁盛支脉。",
+      "source": "鹤山市人民政府官网 · 人物志（温文宁支脉）",
+      "status": "已核原文",
+      "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184903.html"
+    },
+    {
+      "id": "wen-zhongdian",
+      "name": "温中典",
+      "villageId": "gx-p4-wz-wx-zhongdian",
+      "relatedVillageId": "gd-jm-hs-wf",
+      "role": "宋温文宁六子 · 迁广西梧州房祖",
+      "note": "鹤山市人民政府官网人物志载其为宋南雄知州温文宁第六子，后裔西迁广西古梧州府一带繁衍。",
+      "source": "鹤山市人民政府官网 · 人物志（温文宁支脉）",
+      "status": "已核原文",
+      "url": "https://www.heshan.gov.cn/zjhs/rwhs%EF%BC%88ygd%EF%BC%89/content/post_184903.html"
+    },
+    {
+      "id": "wen-zhongmei",
+      "name": "温中美",
+      "aliases": [
+        "温伯玉"
+      ],
+      "villageId": "gd-zq-dq-tql",
+      "role": "元初德庆潭泉里始迁祖",
+      "note": "字伯玉。据家谱馆藏《德庆县城潭泉里温氏家谱》提要，元代初年自广东新会白石桥迁入德庆州城潭泉里开基。",
+      "source": "家谱馆《德庆县城潭泉里温氏家谱》编目",
+      "status": "已核目录",
+      "url": "https://jiapulib.com/jiapu/43270"
+    },
+    {
+      "id": "wen-ruzhang",
+      "name": "温如璋（宁都长房）",
+      "aliases": [
+        "温姬"
+      ],
+      "villageId": "jx-gz-nd-111011",
+      "relatedVillageId": "jx-gz-nd-111013",
+      "role": "江西宁都温氏四房 · 长子房祖",
+      "note": "一名姬。城西六修谱目列为宁都温氏长房，下辖田头镇车头村、白沙村等地，鹅湖谱目另记后裔有迁广东长乐说法（与福建海沧明代进士温如璋非同一人）。",
+      "source": "宁都城西六修《温氏族谱》书目（jiapulib.com）",
+      "status": "已核目录",
+      "url": "https://jiapulib.com/jiapu/13637"
+    },
+    {
+      "id": "wen-rugui",
+      "name": "温如珪",
+      "aliases": [
+        "温睦"
+      ],
+      "villageId": "jx-gz-nd-104006",
+      "relatedVillageId": "jx-gz-nd-111012",
+      "role": "江西宁都温氏四房 · 次子房祖",
+      "note": "一名睦。鹅湖十修与虎溪谱目均将本支上溯至如珪，关联赖村镇虎井村与田头镇松山村。",
+      "source": "鹅湖十修《温氏族谱》书目（zupu.cn）",
+      "status": "已核目录",
+      "url": "https://www.zupu.cn/zhpk/129376"
+    },
+    {
+      "id": "wen-ruyu",
+      "name": "温如玉",
+      "aliases": [
+        "温粹"
+      ],
+      "villageId": "jx-ganzhou-nd-df",
+      "relatedVillageId": "jx-gz-nd-100015",
+      "role": "江西宁都温氏四房 · 三子房祖",
+      "note": "一名粹。大富八郎十修谱目奉如玉起算一世，关联宁都竹笮镇大富村与翠微街道七里村。",
+      "source": "宁都大富八郎十修谱目（yunjiapu.com）",
+      "status": "已核目录",
+      "url": "https://www.yunjiapu.com/index.php/goods/detail/843286.html"
+    },
+    {
+      "id": "wen-rujin",
+      "name": "温如金",
+      "aliases": [
+        "温坚"
+      ],
+      "villageId": "jx-ganzhou-nd-hf",
+      "relatedVillageId": "jx-gz-nd-111004",
+      "role": "江西宁都温氏四房 · 四子房祖",
+      "note": "一名坚。璜溪七修谱目奉如金为支祖，对应田头镇璜坊村及田头村片区。",
+      "source": "宁都璜溪七修《温氏族谱》书目（jiapulib.com）",
+      "status": "已核目录",
+      "url": "https://jiapulib.com/jiapu/13613"
+    },
+    {
+      "id": "wen-tianxing",
+      "name": "温天兴",
+      "aliases": [
+        "温曰兴",
+        "清江公"
+      ],
+      "villageId": "zj-p4-wz-ra-tangxia",
+      "relatedVillageId": "zj-p4-wz-yq-qingjiang",
+      "role": "浙南瑞安碗窑始祖温大珠之父（清江公）",
+      "note": "名曰兴，号清江。据1899年清光绪二十五年重修《太原郡温氏宗谱》编目，其子温大珠由福建罗源小获徙居浙江瑞安三十八都碗窑，后世讹“清江公”与乐清清江镇混淆，已辨明。",
+      "source": "中华家谱数据库《1899年太原郡温氏宗谱》编目",
+      "status": "已核目录",
+      "url": "https://cnjiapu.com/detail/28022"
+    },
+    {
+      "id": "wen-dazhu",
+      "name": "温大珠",
+      "aliases": [
+        "温一珠",
+        "温珍吾"
+      ],
+      "villageId": "zj-p4-wz-ra-tangxia",
+      "role": "浙江瑞安碗窑太原郡温氏始迁祖",
+      "note": "一名一珠，字珍吾，清江公温天兴之子。据1899年及1963年《太原郡温氏宗谱》提要，自福建福州罗源小获迁居浙江瑞安三十八都碗窑，后裔播迁平阳、泰顺、乐清、玉环及福鼎。",
+      "source": "华人寻根网《1963年太原郡温氏宗谱》馆藏提要",
+      "status": "已核目录",
+      "url": "https://jiapulib.com/jiapu/12848"
+    },
+    {
+      "id": "wen-zhongzhang",
+      "name": "温仲章",
+      "aliases": [
+        "温文觉"
+      ],
+      "villageId": "zj-p4-wz-ts-kengdou",
+      "relatedVillageId": "zj-p4-wz-yq-linjiashan",
+      "role": "瑞安碗窑派五世 · 林家山与泰顺坑兜派祖",
+      "note": "讳文觉，瑞安碗窑大珠公五世孙。1899年《太原郡温氏宗谱》编目确载其生三子：温原妙、温原发、温原攀，分别分迁福鼎桐山林家山与泰顺坑兜。",
+      "source": "中华家谱数据库《1899年太原郡温氏宗谱》编目",
+      "status": "已核目录",
+      "url": "https://cnjiapu.com/detail/28022"
+    },
+    {
+      "id": "wen-yuanmiao",
+      "name": "温原妙",
+      "aliases": [
+        "温鼎友"
+      ],
+      "villageId": "zj-p4-wz-yq-linjiashan",
+      "relatedVillageId": "zj-p4-wz-ts-kengdou",
+      "role": "瑞安碗窑六世 · 迁福建福鼎桐山十二都林家山始祖",
+      "note": "字鼎友，五世温仲章长子。1899年《太原郡温氏宗谱》编目载其移居桐山十二都林家山（经《古今图书集成》核证属福建福鼎）。",
+      "source": "中华家谱数据库《1899年太原郡温氏宗谱》编目",
+      "status": "已核目录",
+      "url": "https://cnjiapu.com/detail/28022"
+    },
+    {
+      "id": "wen-yuanfa",
+      "name": "温原发",
+      "aliases": [
+        "温鼎福"
+      ],
+      "villageId": "zj-p4-wz-ts-kengdou",
+      "role": "瑞安碗窑六世 · 迁泰顺六都二堡坑兜始祖",
+      "note": "字鼎福，五世温仲章次子。1899年《太原郡温氏宗谱》与族谱网条目互证其移居浙江泰顺六都二堡坑兠（今西旸镇坑兜村）。",
+      "source": "族谱网《太原郡温氏宗谱》泰顺坑兜条目",
+      "status": "已核原文",
+      "url": "https://m.zupu.cn/zhpk/129255"
+    },
+    {
+      "id": "wen-yuanpan",
+      "name": "温原攀",
+      "aliases": [
+        "温鼎珍"
+      ],
+      "villageId": "zj-p4-wz-ts-kengdou",
+      "role": "瑞安碗窑六世 · 温仲章三子",
+      "note": "字鼎珍，五世温仲章三子，与兄温原妙、温原发同载于1899年《太原郡温氏宗谱》编目。",
+      "source": "家谱八六《太原郡温氏宗谱》目录",
+      "status": "已核目录",
+      "url": "https://www.jiapu86.com/x001e826w.html"
+    },
+    {
+      "id": "wen-zanbao",
+      "name": "温赞宝",
+      "aliases": [
+        "赞宝公"
+      ],
+      "villageId": "tw-pt-ys",
+      "relatedVillageId": "tw-kh-jql",
+      "role": "清末由广东梅县渡台屏东盐树村先祖",
+      "note": "台湾客家委员会云端典藏论文（高雄师范大学客家文化研究所 PDF 第85、121页）确载，赞宝公清末自广东梅县渡台初居屏东高树乡盐树村。",
+      "source": "台湾客家委员会全球资讯网（高雄师范大学研究论文 PDF）",
+      "status": "已核原文",
+      "url": "https://www.hakka.gov.tw/File/Attach/39692/File_75634.pdf"
+    },
+    {
+      "id": "wen-dazhan",
+      "name": "温大展",
+      "villageId": "tw-kh-jql",
+      "relatedVillageId": "tw-pt-ys",
+      "role": "温赞宝之子 · 盐树转迁高雄美浓九芎林开拓者",
+      "note": "台湾客家委员会研究论文 PDF 第85、121页确载其为赞宝公之子，由屏东盐树村转迁高雄美浓九芎林经营蓝染，见证粤东—六堆—美浓客家迁徙链。",
+      "source": "台湾客家委员会全球资讯网（高雄师范大学研究论文 PDF）",
+      "status": "已核原文",
+      "url": "https://www.hakka.gov.tw/File/Attach/39692/File_75634.pdf"
+    },
+    {
+      "id": "wen-xingzhai",
+      "name": "温兴斋",
+      "villageId": "sn-xy-sy-sanyuan-wenshi",
+      "role": "宋末元初山西洪洞迁陕西三原始迁祖",
+      "note": "1938年温良儒编修《关中温氏族谱》载温兴斋自山西洪洞迁居陕西三原，成为关中温氏核心祖源之一。",
+      "source": "族谱库《关中温氏族谱》提要",
+      "status": "已核原文",
+      "url": "https://www.lulugu.com/wen-2/93500.html"
+    },
+    {
+      "id": "wen-chun",
+      "name": "温纯",
+      "aliases": [
+        "温希文",
+        "温恭毅公"
+      ],
+      "villageId": "sn-xy-sy-sanyuan-wenshi",
+      "role": "明代左都御史 · 陕西三原名臣",
+      "note": "字希文，明嘉靖进士，官至都察院左都御史，卒赠少保、谥恭毅，三原留有文峰木塔、古龙桥及县西北三里温纯墓方志记载（与始迁祖温兴斋之间具体世次待核原谱）。",
+      "source": "维基百科 / 维基文库《明史·温纯传》",
+      "status": "已核原文",
+      "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94"
+    },
+    {
+      "id": "wen-jiaxiang",
+      "name": "温加祥",
+      "villageId": "cq-hc-cj-wjc",
+      "relatedVillageId": "cq-p3-dz-lg-wjx",
+      "role": "清代湖南桂阳入川插业大足、迁合州始迁祖",
+      "note": "民国十年张森楷总纂《民国新修合川县志·卷九·士族上》明载：“温氏，湖南郴州桂阳县，祖加祥入川插业大足县，旋复迁合州。”",
+      "source": "维基文库《民国新修合川县志·卷九》",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%B0%91%E5%9C%8B%E6%96%B0%E8%84%A9%E5%90%88%E5%B7%9D%E7%B8%A3%E5%BF%97/%E5%8D%B79"
+    },
+    {
+      "id": "wen-keru",
+      "name": "温可儒",
+      "aliases": [
+        "温浩龙"
+      ],
+      "villageId": "cq-p4-hc-hyc-tzk",
+      "relatedVillageId": "cq-hc-cj-wjc",
+      "role": "清代合州太学生 · 兴学义渡乡贤",
+      "note": "字浩龙，合州摊子磡温氏裔孙（与始迁祖温加祥具体代距待查家谱）。《民国新修合川县志·卷九》记其捐租助里仁乡学、设龙洞沱义渡及七十寿焚券六千千钏。",
+      "source": "维基文库《民国新修合川县志·卷九》",
+      "status": "已核原文",
+      "url": "https://zh.wikisource.org/zh-hans/%E6%B0%91%E5%9C%8B%E6%96%B0%E8%84%A9%E5%90%88%E5%B7%9D%E7%B8%A3%E5%BF%97/%E5%8D%B79"
+    },
+    {
+      "id": "wen-rushi",
+      "name": "温汝适",
+      "villageId": "bj-p3-xc-sdhg",
+      "relatedVillageId": "gd-fs-sd-ls",
+      "role": "清嘉庆兵部右侍郎 · 购建北京顺德会馆主导者",
+      "note": "广东顺德龙山温氏。北京市西城区人民政府官网与文史文献互证，清嘉庆年间温汝适联合同乡购朱彝尊古藤书屋改建北京海柏胡同16号顺德会馆。",
+      "source": "北京市西城区人民政府官网",
+      "status": "已核原文",
+      "url": "https://www.bjxch.gov.cn/xcfw/whfw/xxxq/pnidpv958347.html"
+    },
+    {
+      "id": "wen-su",
+      "name": "温肃",
+      "aliases": [
+        "温毅夫"
+      ],
+      "villageId": "bj-p3-xc-cset",
+      "relatedVillageId": "gd-fs-sd-ls",
+      "role": "晚清末科进士 · 南书房行走（广东顺德人）",
+      "note": "字毅夫，广东顺德龙山人。顺德图书馆文献确证其寓居北京宣南顺德会馆与椿树二条胡同片区。",
+      "source": "顺德图书馆人物文献",
+      "status": "已核原文",
+      "url": "https://www.sdlib.com.cn/home/article/detail/id/767.html"
+    },
+    {
+      "id": "wen-yuanning",
+      "name": "温源宁",
+      "villageId": "bj-p3-hd-qhy",
+      "relatedVillageId": "gd-sw-lf-ntxxw",
+      "role": "近代著名学者 · 清华/北大教授 · 《天下月刊》主编",
+      "note": "广东陆丰南塘新兴寨人。清华大学官网校史证实其1929—1933年执教清华大学西洋文学系，与钱锺书结下深厚师生情谊，并曾任教北大红楼及主持上海《天下月刊》。",
+      "source": "清华大学官网校史文献",
+      "status": "已核原文",
+      "url": "https://www.tsinghua.edu.cn/info/2032/79034.htm"
     }
   ],
   "relations": [
@@ -64,6 +601,258 @@
       "kind": "greatGrandson",
       "source": "井头寮宗亲口述",
       "status": "待核"
+    },
+    {
+      "from": "wen-gong",
+      "to": "wen-dan",
+      "kind": "fatherSon",
+      "source": "东晋泰和六年（371年）《温式之墓志》（台大历史系考释）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-dan",
+      "to": "wen-qiao",
+      "kind": "fatherSon",
+      "source": "东晋泰和六年（371年）《温式之墓志》（台大历史系考释）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-qiao",
+      "to": "wen-fangzhi",
+      "kind": "fatherSon",
+      "source": "东晋泰和六年（371年）《温式之墓志》（台大历史系考释）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-qiao",
+      "to": "wen-shizhi",
+      "kind": "fatherSon",
+      "source": "东晋泰和六年（371年）《温式之墓志》（台大历史系考释）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-fangzhi",
+      "to": "wen-shizhi",
+      "kind": "brothers",
+      "source": "东晋泰和六年（371年）《温式之墓志》（台大历史系考释）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-junyou",
+      "to": "wen-daya",
+      "kind": "fatherSon",
+      "source": "《旧唐书·卷六十一·温大雅传》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-junyou",
+      "to": "wen-yanbo",
+      "kind": "fatherSon",
+      "source": "《旧唐书·卷六十一·温大雅附温彦博传》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-junyou",
+      "to": "wen-dayou",
+      "kind": "fatherSon",
+      "source": "《旧唐书·卷六十一·温大雅附温大有传》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-daya",
+      "to": "wen-yanbo",
+      "kind": "brothers",
+      "source": "《旧唐书·卷六十一》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-yanbo",
+      "to": "wen-dayou",
+      "kind": "brothers",
+      "source": "《旧唐书·卷六十一》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-yanbo",
+      "to": "wen-zhen",
+      "kind": "fatherSon",
+      "source": "《旧唐书·卷六十一》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-yanbo",
+      "to": "wen-ting",
+      "kind": "fatherSon",
+      "source": "《旧唐书·卷六十一》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-zhen",
+      "to": "wen-ting",
+      "kind": "brothers",
+      "source": "《旧唐书·卷六十一》",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-daya",
+      "to": "wen-wuyin",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-wuyin",
+      "to": "wen-jinchong",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-jinchong",
+      "to": "wen-renli",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-renli",
+      "to": "wen-jingqian",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-jingqian",
+      "to": "wen-ji",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-ji",
+      "to": "wen-miao",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-ji",
+      "to": "wen-zao",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-ji",
+      "to": "wen-xun-tang",
+      "kind": "fatherSon",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-miao",
+      "to": "wen-zao",
+      "kind": "brothers",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-zao",
+      "to": "wen-xun-tang",
+      "kind": "brothers",
+      "source": "河南博物院《温邈墓志铭》与《温佶神道碑》专题研究",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-wenning",
+      "to": "wen-zhongfu",
+      "kind": "fatherSon",
+      "source": "鹤山市人民政府官网人物志（温文宁支脉）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-wenning",
+      "to": "wen-zhongdian",
+      "kind": "fatherSon",
+      "source": "鹤山市人民政府官网人物志（温文宁支脉）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-zhongfu",
+      "to": "wen-zhongdian",
+      "kind": "brothers",
+      "source": "鹤山市人民政府官网人物志（温文宁支脉）",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-ruzhang",
+      "to": "wen-rugui",
+      "kind": "brothers",
+      "source": "宁都城西六修、鹅湖十修谱目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-rugui",
+      "to": "wen-ruyu",
+      "kind": "brothers",
+      "source": "宁都鹅湖十修、大富十修谱目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-ruyu",
+      "to": "wen-rujin",
+      "kind": "brothers",
+      "source": "宁都大富十修、璜溪七修谱目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-tianxing",
+      "to": "wen-dazhu",
+      "kind": "fatherSon",
+      "source": "1899年《太原郡温氏宗谱》编目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-zhongzhang",
+      "to": "wen-yuanmiao",
+      "kind": "fatherSon",
+      "source": "1899年《太原郡温氏宗谱》编目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-zhongzhang",
+      "to": "wen-yuanfa",
+      "kind": "fatherSon",
+      "source": "1899年《太原郡温氏宗谱》编目 / 族谱网",
+      "status": "已核原文"
+    },
+    {
+      "from": "wen-zhongzhang",
+      "to": "wen-yuanpan",
+      "kind": "fatherSon",
+      "source": "1899年《太原郡温氏宗谱》编目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-yuanmiao",
+      "to": "wen-yuanfa",
+      "kind": "brothers",
+      "source": "1899年《太原郡温氏宗谱》编目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-yuanfa",
+      "to": "wen-yuanpan",
+      "kind": "brothers",
+      "source": "1899年《太原郡温氏宗谱》编目",
+      "status": "已核目录"
+    },
+    {
+      "from": "wen-zanbao",
+      "to": "wen-dazhan",
+      "kind": "fatherSon",
+      "source": "台湾客家委员会全球资讯网（高雄师范大学研究论文 PDF）",
+      "status": "已核原文"
     }
   ]
 }
