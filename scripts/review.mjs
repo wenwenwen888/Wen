@@ -14,7 +14,7 @@ for (const v of rows) {
  assert(v.images.length && v.findings.length && v.auditGroup,v.name)
  for(const f of v.findings){
    assert(f.item&&f.source&&f.status&&f.detail,v.name)
-   if(f.status.includes('已核原文'))assert(f.url?.startsWith('https://'),v.name)
+   if(f.status.includes('已核原文'))assert(/^https?:\/\//.test(f.url||''),v.name)
    if(f.url)assert(v.newsAndSources.some(s=>s.url===f.url),v.name)
  }
 }
@@ -42,7 +42,7 @@ function card(v){
  </div>
  <div class="body"><img loading="lazy" src="../public${esc(v.images[0].url)}" alt="${esc(v.images[0].caption)}"><small>${!v.images[0].kind.startsWith('ai_') ? esc(v.images[0].caption + ' · ' + v.images[0].source) : 'AI 风貌示意 · 非现场照片，不作考证依据'}</small>
  ${v.findings.map(f=>`<article><b>${esc(f.item)}</b>　<small>${esc(f.status)}</small><p>${esc(f.detail)}</p>
- ${f.url?.startsWith('https://')?`<a target="_blank" rel="noreferrer" href="${esc(f.url)}">${esc(f.source)} ↗</a>`:`<small>${esc(f.source)}</small>`}</article>`).join('')}</div></details>`
+ ${/^https?:\/\//.test(f.url||'')?`<a target="_blank" rel="noreferrer" href="${esc(f.url)}">${esc(f.source)} ↗</a>`:`<small>${esc(f.source)}</small>`}</article>`).join('')}</div></details>`
 }
 fs.writeFileSync('docs/qingyuan-review.html',`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清远卷 · 温氏村落资料验收</title><style>

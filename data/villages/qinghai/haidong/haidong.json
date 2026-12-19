@@ -160,7 +160,7 @@
         "url": "https://www.qhnews.com/newscenter/system/2023/11/21/030120501.shtml"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19"
   },
   {
@@ -217,7 +217,23 @@
       ],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "河湟移民历史背景核证",
+        "detail": "明代军民屯垦历史背景。"
+      },
+      {
+        "period": "2026年",
+        "title": "村史沿革",
+        "detail": "2026年12月，全青海省唯一确凿的实名“温家”建制行政村为海东市互助土族自治县丹麻镇温家村。"
+      },
+      {
+        "period": "明洪武",
+        "title": "村史沿革",
+        "detail": "明洪武、永乐年间西宁卫、碾伯卫军民屯垦（民间多传“祖籍南京珠丝巷”）及明清晋陕甘商贸避荒移民，基层温姓多零散杂居于各乡镇村社且以民间手抄谱传承。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/qh-hh-survey.jpg",
@@ -252,7 +268,7 @@
         "detail": "确认河湟谷地明代军民屯垦历史背景；除互助丹麻温家村外，其余县区暂未见实名温姓行政村。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
   },
   {
@@ -370,7 +386,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 青海",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -656,7 +672,7 @@
         "detail": "这里最早居住的人姓温，故名温家湾。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   }
 ]

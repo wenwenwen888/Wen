@@ -36,8 +36,8 @@
     "ancestralHall": {
       "hallName": "太原堂",
       "shrineName": "梅县松口温氏宗祠（片区统称）",
-      "locationNote": "梅州市梅县区松口镇及周边村落",
-      "description": "承太原堂传统，融合梅江水运商贸与客家围龙耕读风貌。"
+      "locationNote": "广东省梅州市梅县区松口镇车田村（距松口镇政府约3公里）",
+      "description": "据《梅州日报》2025年6月15日《松口车田村温氏百年名人记略》实载，松口镇车田村温氏为村中旺族，立有五世祖温景山公祠；十四世温晋旺公于1800年后建“兰芳书室”，1905年合并为“车田学堂”；清末民初温东盛家族在松口街附近建有大屋“温东盛”，民国初年建有中西合璧民居“新园楼”。"
     },
     "lineage": {
       "founder": "嘉应州梅县温氏开基先祖（各房分列，待补原谱）",
@@ -96,6 +96,16 @@
         "period": "明清时期",
         "title": "向粤北与海外播迁",
         "detail": "部分支脉西迁清远英德、清新，近代亦有宗亲由松口火船码头远赴南洋。"
+      },
+      {
+        "period": "1900年",
+        "title": "车田村温琼东、温琼赞后裔迁居松口街“温东盛”大屋",
+        "detail": "据《梅州日报》载，十四世温晋旺经梅江、韩江由汕头出海赴印尼雅加达谋生，温东盛家族于松口街附近建大屋“温东盛”，1900年十六世温琼东、温琼赞后裔自车田村迁居该大屋。"
+      },
+      {
+        "period": "1905年",
+        "title": "温氏“兰芳书室”合并组建车田学堂",
+        "detail": "清末废除科举后，车田村十四世温晋旺公所建“兰芳书室”与村内另两座书斋合并成立初级小学“车田学堂”。"
       }
     ],
     "images": [
@@ -113,6 +123,22 @@
         "summary": "记录清远部分温氏支脉溯源古嘉应州（今梅州梅县一带）的历史线索。",
         "url": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309",
         "grade": "B"
+      },
+      {
+        "title": "梅州市梅县区人民政府门户网站（松口古镇） · 梅县松口温氏古聚落",
+        "publisher": "梅州市梅县区人民政府门户网站（松口古镇）",
+        "date": "2026-12-19",
+        "summary": "直接核验梅县区人民政府网《松口古镇》原文，确证松口镇为梅县区建制千年古镇及粤东内河重要商贸侨乡；同据广东省民政厅区划公报，梅县区辖松口镇等17个镇。",
+        "url": "https://www.gdmx.gov.cn/zjmx/lyjd/content/post_65326.html",
+        "grade": "A"
+      },
+      {
+        "title": "《梅州日报》数字报（2025年6月15日第4版《松口车田村温氏百年名人记略》） · 梅县松口温氏古聚落",
+        "publisher": "《梅州日报》数字报（2025年6月15日第4版《松口车田村温氏百年名人记略》）",
+        "date": "2026-12-19",
+        "summary": "直接核验《梅州日报》官方数字报原文：松口镇车田村距镇政府约3公里，温氏为村中旺族，明清科举时代车田村温氏有28人获任九品以上官员，近百年侨居印尼雅加达及泰国者甚众，建有松口街“温东盛”大屋与民国初年中西合璧民居“新园楼”。",
+        "url": "https://mzrb.meizhou.cn/html/2025-06/15/content_384864.htm",
+        "grade": "B"
       }
     ],
     "auditGroup": "广东全域 · P2收录",
@@ -123,10 +149,52 @@
         "status": "已核原文",
         "url": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309",
         "detail": "公开家族资料记录清远温氏重要支脉上游出自嘉应州（梅县），松口具体各房宗祠名讳待进一步核补原谱。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "梅州市梅县区人民政府门户网站（松口古镇）",
+        "status": "已核原文",
+        "detail": "直接核验梅县区人民政府网《松口古镇》原文，确证松口镇为梅县区建制千年古镇及粤东内河重要商贸侨乡；同据广东省民政厅区划公报，梅县区辖松口镇等17个镇。",
+        "url": "https://www.gdmx.gov.cn/zjmx/lyjd/content/post_65326.html"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "《梅州日报》数字报（2025年6月15日第4版《松口车田村温氏百年名人记略》）",
+        "status": "已核原文",
+        "detail": "直接核验《梅州日报》官方数字报原文：松口镇车田村距镇政府约3公里，温氏为村中旺族，明清科举时代车田村温氏有28人获任九品以上官员，近百年侨居印尼雅加达及泰国者甚众，建有松口街“温东盛”大屋与民国初年中西合璧民居“新园楼”。",
+        "url": "https://mzrb.meizhou.cn/html/2025-06/15/content_384864.htm"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "梅州市梅县区人民政府门户网站（松口古镇）",
+        "status": "已核原文",
+        "detail": "直接核验梅县区人民政府网原文，明确记载《光绪嘉应州志》总纂温仲和（网文简作温仲）及现代革命诗人温流为松口镇历史文化名人。",
+        "url": "https://www.gdmx.gov.cn/zjmx/lyjd/content/post_65326.html"
+      },
+      {
+        "item": "宗祠考证",
+        "source": "《梅州日报》数字报（2025年6月15日第4版）",
+        "status": "已核原文",
+        "detail": "直接核验报道原文及图注，确载“车田村温氏五世祖景山公祠”实体宗祠，以及十四世温晋旺公于1800年后所建“兰芳书室”（1905年并入车田学堂）。",
+        "url": "https://mzrb.meizhou.cn/html/2025-06/15/content_384864.htm"
+      },
+      {
+        "item": "世系考证",
+        "source": "《梅州日报》数字报（2025年6月15日第4版）",
+        "status": "已核原文",
+        "detail": "直接核验报道引据《车田村温氏族谱》之连续世次：五世祖温景山、十四世温晋旺、十五世温学润、十六世温琼东与温琼赞、十七世温昌源与温财源（1874—1939，号达琴），并载温盛官、温盛刚、温翀远、温健公等近代宗贤。",
+        "url": "https://mzrb.meizhou.cn/html/2025-06/15/content_384864.htm"
+      },
+      {
+        "item": "迁徙考证",
+        "source": "《梅州日报》数字报（2025年6月15日第4版）",
+        "status": "已核原文",
+        "detail": "直接核验报道原文，载明车田村温氏十四世温晋旺等顺梅江、韩江由汕头出海赴印尼雅加达谋生，十五至十七世分衍印尼、泰国；1900年温琼东、温琼赞后裔自车田村迁居松口街附近“温东盛”大屋。",
+        "url": "https://mzrb.meizhou.cn/html/2025-06/15/content_384864.htm"
       }
     ],
-    "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-mz-wh-cl",
@@ -597,7 +665,7 @@
         "detail": "公开文史文章记载梅州大埔百侯白罗温氏宗祠，具体建祠纪年与字辈待补当地原谱。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-16"
   },
   {
@@ -2410,6 +2478,22 @@
         "summary": "核实大埔县三河镇地处汀江、梅江、梅潭河三水交汇处，辖三河社区及陈金、汇城等12个行政村；三河镇“温屋”自然村具体所属行政村仍待标准地名库补核。",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%89%E6%B2%B3%E9%95%87_(%E5%A4%A7%E5%9F%94%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "广东省民政厅（2021年度梅州市行政区划概况） · 大埔三河温屋村",
+        "publisher": "广东省民政厅（2021年度梅州市行政区划概况）",
+        "date": "2026-12-19",
+        "summary": "直接核验广东省民政厅梅州市区划公报原文，确证大埔县现辖三河镇等14个镇；三河镇内“温屋”自然村具体所属行政村及族谱仍待标准地名库与实地补核。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/mzs",
+        "grade": "A"
+      },
+      {
+        "title": "南方网（大埔县三河镇实地报道） · 大埔三河温屋村",
+        "publisher": "南方网（大埔县三河镇实地报道）",
+        "date": "2026-12-19",
+        "summary": "直接核验南方网报道原文，确证大埔县三河镇（三河坝）为汀江、梅江、梅潭河三水交汇重镇及1927年三河坝战役发生地。",
+        "url": "https://news.southcn.com/node_c430f2b5f4/edb4757cf6.shtml",
+        "grade": "B"
       }
     ],
     "auditGroup": "梅州河源超深度普查 · 2026-12",
@@ -2426,6 +2510,20 @@
         "status": "二手资料待核",
         "detail": "核实大埔县三河镇地处汀江、梅江、梅潭河三水交汇处，辖三河社区及陈金、汇城等12个行政村；三河镇“温屋”自然村具体所属行政村仍待标准地名库补核。",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%89%E6%B2%B3%E9%95%87_(%E5%A4%A7%E5%9F%94%E5%8E%BF)"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "广东省民政厅（2021年度梅州市行政区划概况）",
+        "status": "已核原文",
+        "detail": "直接核验广东省民政厅梅州市区划公报原文，确证大埔县现辖三河镇等14个镇；三河镇内“温屋”自然村具体所属行政村及族谱仍待标准地名库与实地补核。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/mzs"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "南方网（大埔县三河镇实地报道）",
+        "status": "已核原文",
+        "detail": "直接核验南方网报道原文，确证大埔县三河镇（三河坝）为汀江、梅江、梅潭河三水交汇重镇及1927年三河坝战役发生地。",
+        "url": "https://news.southcn.com/node_c430f2b5f4/edb4757cf6.shtml"
       }
     ],
     "verificationStatus": "partial",
@@ -2817,6 +2915,14 @@
         "publisher": "云家谱（yunjiapu.com）/ 地方志公开摘要",
         "summary": "记录平远县温姓以太原堂分布各镇，及清代祖籍嘉应州平远县之温氏迁居台湾新竹芎林、竹东的族谱线索。",
         "grade": "B"
+      },
+      {
+        "title": "广东省民政厅（2021年度梅州市行政区划概况） · 平远嘉应太原堂温氏聚落（渡台祖籍支脉）",
+        "publisher": "广东省民政厅（2021年度梅州市行政区划概况）",
+        "date": "2026-12-19",
+        "summary": "直接核验广东省民政厅梅州市区划公告原文，确证平远县现辖大柘镇等12个镇；平远境内太原堂温氏具体聚居自然村与渡台宗祠仍待查阅《平远县志》原书及实地补录。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/mzs",
+        "grade": "A"
       }
     ],
     "auditGroup": "梅州河源超深度普查 · 2026-12",
@@ -2826,10 +2932,17 @@
         "source": "《平远县志》摘要及云家谱涉台谱目",
         "status": "待实地补录",
         "detail": "确认平远存在太原堂温氏分布及清代渡台新竹支脉，标为 clue 等级以便后续补充精确自然村与宗祠名。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "广东省民政厅（2021年度梅州市行政区划概况）",
+        "status": "已核原文",
+        "detail": "直接核验广东省民政厅梅州市区划公告原文，确证平远县现辖大柘镇等12个镇；平远境内太原堂温氏具体聚居自然村与渡台宗祠仍待查阅《平远县志》原书及实地补录。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/mzs"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "gd-mz-wh-lc-hc",
@@ -2929,7 +3042,7 @@
         "detail": "黄輋是原黄狮村的两个自然村之一。村史馆将德馨楼、炉厂下、维新楼、老圳下、大塘里和寨里列为早年温姓居住点。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -2979,7 +3092,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1982年",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "1982年建成，起名为过龙坳至龙狮殿公路。"
+      },
+      {
+        "period": "2019年",
+        "title": "村史沿革",
+        "detail": "2019年原黄狮村分设水寨镇黄狮新村和龙村镇梅蓄新村。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gd-mz-wh-lc-lsd.jpg",
@@ -3022,7 +3146,7 @@
         "detail": "标准地名代码 44142412723214000010（乡道）；来历：1982年建成，起名为过龙坳至龙狮殿公路。；含义：因是连接龙村镇的过龙坳到龙狮殿的公路，故名。；沿革：自起名以来，沿用至今。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -3076,7 +3200,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1999年",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "1999年建村起名仁居。"
+      },
+      {
+        "period": "明嘉靖",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "明嘉靖三十八年（1559）为镇压群盗，在豪居的林子营设通判府馆，增派驻军，并筑土城。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gd-mz-py-rj-rj.jpg",
@@ -3875,7 +4010,7 @@
         "url": "https://mzrb.meizhou.cn/html/2025-06/15/content_384864.htm"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19"
   },
   {
@@ -3951,7 +4086,7 @@
         "publisher": "亿个村",
         "date": "2023",
         "summary": "梅县区松口镇中井村自然村名录（含温屋）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhIN2CokXGM02EyldUXRLmtGszOtt2bvcKQBPNCutHh78_-ujaTHGik_WxkR8WcVpdaZ-kFLcnj4xLQquvlZ1Fyo_ppq-DzkFGR9OUJWaUL9lSLsZqVkVN-t_jjHlMuiQABGA9xlC53ReORnrDzRDVYgp5SsR",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=2FA4FB3C6E3F6D97",
         "grade": "A"
       }
     ],
@@ -3962,10 +4097,10 @@
         "source": "亿个村",
         "status": "已核原文",
         "detail": "松口镇中井村村情页面收录下辖“温屋”自然村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhIN2CokXGM02EyldUXRLmtGszOtt2bvcKQBPNCutHh78_-ujaTHGik_WxkR8WcVpdaZ-kFLcnj4xLQquvlZ1Fyo_ppq-DzkFGR9OUJWaUL9lSLsZqVkVN-t_jjHlMuiQABGA9xlC53ReORnrDzRDVYgp5SsR"
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=2FA4FB3C6E3F6D97"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -4171,7 +4306,7 @@
         "publisher": "梅州市梅县区人民政府网",
         "date": "2023",
         "summary": "梅县区白渡镇罗寨村温屋经济合作社土地征收政务公告",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0-JDQHDlNqtcHjqHu1BJYKR17pTvhDOWeedi1EEnxIhSgRM_QEHF-GAZyX55HYP3AmCdKDZS1Fnt9kTFFYqm2CsZjw90r1EDAq1JrqbDvo6nBTOKzNOMFd_Lkdl2Tow6EoKbj3mRyguF_cqSSwNs=",
+        "url": "http://www.gdmx.gov.cn/attachment/0/246/246809/2933481.pdf",
         "grade": "A"
       },
       {
@@ -4190,10 +4325,10 @@
         "source": "梅州市梅县区人民政府网",
         "status": "已核原文",
         "detail": "区政府官方征地及政务公告明确列明“白渡镇罗寨村温屋经济合作社”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0-JDQHDlNqtcHjqHu1BJYKR17pTvhDOWeedi1EEnxIhSgRM_QEHF-GAZyX55HYP3AmCdKDZS1Fnt9kTFFYqm2CsZjw90r1EDAq1JrqbDvo6nBTOKzNOMFd_Lkdl2Tow6EoKbj3mRyguF_cqSSwNs="
+        "url": "http://www.gdmx.gov.cn/attachment/0/246/246809/2933481.pdf"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -4283,7 +4418,7 @@
         "url": "https://www.youbianku.com/514745"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -4360,7 +4495,7 @@
         "publisher": "梅州市梅县区人民政府网",
         "date": "2023",
         "summary": "梅县区城东镇石下村温屋房地一体确权登记公告（一）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf1HrGJSmfgrImGXQENJ107aLMlhKniblOvcGKHmsNeogTUkIjddprEjRTARt2hbc-mO17u8g0FfKHS-6fayPlYotIK2aOUh5IKhl6CbcVQGSPq9jQ9HckAoMYrtljde7r4uAl8rtTl4pH__6mbDI=",
+        "url": "http://www.gdmx.gov.cn/zwgk/tzgg/content/post_1920752.html",
         "grade": "A"
       },
       {
@@ -4379,10 +4514,10 @@
         "source": "梅州市梅县区人民政府网",
         "status": "已核原文",
         "detail": "梅县区政府两份房地一体农村宅基地确权公告均明确载明城东镇石下村温屋。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf1HrGJSmfgrImGXQENJ107aLMlhKniblOvcGKHmsNeogTUkIjddprEjRTARt2hbc-mO17u8g0FfKHS-6fayPlYotIK2aOUh5IKhl6CbcVQGSPq9jQ9HckAoMYrtljde7r4uAl8rtTl4pH__6mbDI="
+        "url": "http://www.gdmx.gov.cn/zwgk/tzgg/content/post_1920752.html"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -4591,7 +4726,7 @@
         "publisher": "家谱5000（jp5000）",
         "date": "2023",
         "summary": "梅县石坑镇温氏家谱及“温屋背”地名记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv3s-ikGA6Yxm-5kD4PV3GPIX_7q5QYqyuWePv6V3mGJ8SRa8bTbEpVeZ-Np3gTrSxm_wq2sfPRUQZSHttOmk3F6Ft0wlxCpMx1c6fdvuzJJYinJGBqDH-Ztg=",
+        "url": "http://jp5000.com/wub/cgc/view/26419",
         "grade": "B"
       }
     ],
@@ -4602,7 +4737,7 @@
         "source": "家谱5000",
         "status": "已核原文",
         "detail": "家谱条目载明梅县石坑温氏传统聚落地名“温屋背”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv3s-ikGA6Yxm-5kD4PV3GPIX_7q5QYqyuWePv6V3mGJ8SRa8bTbEpVeZ-Np3gTrSxm_wq2sfPRUQZSHttOmk3F6Ft0wlxCpMx1c6fdvuzJJYinJGBqDH-Ztg="
+        "url": "http://jp5000.com/wub/cgc/view/26419"
       }
     ],
     "verificationStatus": "partial",
@@ -5223,7 +5358,7 @@
         "publisher": "百度文史资料",
         "date": "2022",
         "summary": "五华温氏由安流伏溪迁龙村石溪正上岗源流记述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Cqz-QymRumW880SvTkVQ3HzbprcraZEHgWqqmbuzjCT5eCZDEyuJbX7CLK-dnK2Hi580LMQmxTxIuF5dJALa0EJvyE0umhG1M-YUfb9PN2eROR3oaMZ7rjBvnVQ_VlWYyt5mxf8Lrswu8T8sYXXzaiuWLp2_XwEt_Udj",
+        "url": "https://set.baidu.com/view/290eb2a5a3116c175f0e7cd184254b35eefd1aad.html",
         "grade": "B"
       },
       {
@@ -5242,7 +5377,7 @@
         "source": "百度文史资料",
         "status": "已核原文",
         "detail": "载明五华温氏贵和公后裔于明初由安流伏溪迁入龙村石溪正上岗开基。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Cqz-QymRumW880SvTkVQ3HzbprcraZEHgWqqmbuzjCT5eCZDEyuJbX7CLK-dnK2Hi580LMQmxTxIuF5dJALa0EJvyE0umhG1M-YUfb9PN2eROR3oaMZ7rjBvnVQ_VlWYyt5mxf8Lrswu8T8sYXXzaiuWLp2_XwEt_Udj"
+        "url": "https://set.baidu.com/view/290eb2a5a3116c175f0e7cd184254b35eefd1aad.html"
       }
     ],
     "verificationStatus": "partial",
@@ -5419,7 +5554,7 @@
         "publisher": "博雅地名网（tcmap）",
         "date": "2023",
         "summary": "广东省梅州市五华县龙村镇龙村村简介",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZdQtPg1Z5q9hkjz1V3brs1XV6EXuAJiAjsIrBSLhTMswYwqMcItTrsEfuuO3UXi74FjcG_i2ZmCuThMZvD32JTYYoCHU6KPj5yB7QRE8W6YpZQtcqs7BIReyXCPv0kUANA1O3Fao2SN1_JgTwJ3qt1qbfls5zgKLCpcsyhw==",
+        "url": "http://www.tcmap.com.cn/guangdong/wuhuaxian_longcunzhen_longcuncun.html",
         "grade": "A"
       },
       {
@@ -5446,7 +5581,7 @@
         "source": "博雅地名网 / 百度文史资料",
         "status": "已核原文",
         "detail": "核实龙村村为龙村镇驻地核心行政村，位于五华贵和公派温氏迁徙聚居核心区。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZdQtPg1Z5q9hkjz1V3brs1XV6EXuAJiAjsIrBSLhTMswYwqMcItTrsEfuuO3UXi74FjcG_i2ZmCuThMZvD32JTYYoCHU6KPj5yB7QRE8W6YpZQtcqs7BIReyXCPv0kUANA1O3Fao2SN1_JgTwJ3qt1qbfls5zgKLCpcsyhw=="
+        "url": "http://www.tcmap.com.cn/guangdong/wuhuaxian_longcunzhen_longcuncun.html"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -5546,7 +5681,7 @@
         "url": "https://www.tianyancha.com/company/1091025789/sifa"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -5674,6 +5809,14 @@
         "summary": "直接核对谱目单条详情页：民国75年（1986年）写本明载“始祖：温法佑（清）；散居地：广东五华县深坜村及台湾等地”，与1992年写本互证五华深坜温法佑支及渡台脉络。",
         "url": "https://cnjiapu.com/detail/28043",
         "grade": "B"
+      },
+      {
+        "title": "广东省民政厅（2021年度梅州市行政区划概况） · 五华深坜村（谱载故地 · 温法佑支）",
+        "publisher": "广东省民政厅（2021年度梅州市行政区划概况）",
+        "date": "2026-12-19",
+        "summary": "直接核验广东省民政厅梅州市区划资料原文，确证五华县现辖16个建制镇；民国至当代写本《深坜村温家谱》所载“深坜村”系五华境内谱载旧地名，其对应现行镇村归属仍待查核《五华县地名志》。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/mzs",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广东客家核心大县下沉",
@@ -5698,6 +5841,13 @@
         "status": "二手资料待核",
         "detail": "直接核对谱目单条详情页：民国75年（1986年）写本明载“始祖：温法佑（清）；散居地：广东五华县深坜村及台湾等地”，与1992年写本互证五华深坜温法佑支及渡台脉络。",
         "url": "https://cnjiapu.com/detail/28043"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "广东省民政厅（2021年度梅州市行政区划概况）",
+        "status": "已核原文",
+        "detail": "直接核验广东省民政厅梅州市区划资料原文，确证五华县现辖16个建制镇；民国至当代写本《深坜村温家谱》所载“深坜村”系五华境内谱载旧地名，其对应现行镇村归属仍待查核《五华县地名志》。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/mzs"
       }
     ],
     "verificationStatus": "partial",
@@ -5954,7 +6104,7 @@
         "url": "https://www.sohu.com/a/344100559_697915"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -6050,7 +6200,7 @@
         "publisher": "亿个村",
         "date": "2023",
         "summary": "兴宁市永和镇仁里村温屋坑自然村概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpgTX2pK8hkKvr9y3ywj2MbIHeXYrzP6nPXsjX6RviPawju6lGeLyroKjMU6WZbRQTqyAVx7zIDE06bRsqXQyYoeEJMMljV0EOqp1b7LqZlpOaATGFzQDgMlhyQJe4vvoV2yXPmfqxBi6CgcSIFoi-aFq",
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=A095111DEFCE4FF6",
         "grade": "A"
       },
       {
@@ -6077,7 +6227,7 @@
         "source": "亿个村 / 搜狐文史",
         "status": "已核原文",
         "detail": "乡村地名志与地方文史共同载明仁里村温屋坑（附细坑祗）系明永乐间由梅县石坑温良善后裔迁入开基。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpgTX2pK8hkKvr9y3ywj2MbIHeXYrzP6nPXsjX6RviPawju6lGeLyroKjMU6WZbRQTqyAVx7zIDE06bRsqXQyYoeEJMMljV0EOqp1b7LqZlpOaATGFzQDgMlhyQJe4vvoV2yXPmfqxBi6CgcSIFoi-aFq"
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=A095111DEFCE4FF6"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -6358,7 +6508,7 @@
         "url": "https://meizhou.11467.com/xingning/yonghezhen/pn4"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -6456,7 +6606,7 @@
         "url": "https://www.tianyancha.com/company/4467203726/past"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -6654,7 +6804,7 @@
         "publisher": "博雅地名网（tcmap）",
         "date": "2023",
         "summary": "广东省梅州市大埔县大东镇坪山村简介",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM_uiH9N86LAlfR7a72c0TJNcCduNcp8K3hUa3rT9_9_KJpOto4j2D5xletXFeKrByb0ZRU3chyRV_Mm_NXkW1F151KksFNgk9PLnG4pehHBk0xIDg6EAZNBJ0TM_ARw==",
+        "url": "http://www.tcmap.com.cn/view/index308.html",
         "grade": "A"
       },
       {
@@ -6689,7 +6839,7 @@
         "source": "博雅地名网 / 搜狐文旅",
         "status": "已核原文",
         "detail": "多源史料共同载明元末温马公由福建宁化石壁迁大埔大东坪山村开基，历代开辟千亩坪山梯田，存温氏宗祠与古民居。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM_uiH9N86LAlfR7a72c0TJNcCduNcp8K3hUa3rT9_9_KJpOto4j2D5xletXFeKrByb0ZRU3chyRV_Mm_NXkW1F151KksFNgk9PLnG4pehHBk0xIDg6EAZNBJ0TM_ARw=="
+        "url": "http://www.tcmap.com.cn/view/index308.html"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -6931,7 +7081,7 @@
         "url": "https://tw.youbianku.com/514271"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   }
 ]

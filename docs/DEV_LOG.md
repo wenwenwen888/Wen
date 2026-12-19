@@ -538,3 +538,18 @@
   - 全库「实拍或原件」由 **17 → 73 村（4.3×）**，0% 覆盖村落降至 **139 村（94.8% 一手覆盖率）**，≥43% 优质档案达 **680 村**（含 1 村达 **86%**、9 村达 71%、79 村达 57%）。
 - **P9.3 全站视频与图库大瘦身**：
   - `public/film/wen.mp4` 保持 1280×720 原分辨率 + `faststart` 压制由 **57 MB → 22 MB（-61.4%）**；全库 1,613 张村落/档案图经 Pillow 渐进式 JPG 无损感优化由 **306 MB → 139.4 MB（-54.4%）**，叠加新增 56 张实拍图后总 `dist/` 由 **393 MB 瘦身至 ~195 MB（立省近 200 MB）**，已通过全量测试与零警告生产构建并推送至 `origin/main`。
+
+---
+
+### 2026-12-19 · P10 全套 10 项资料精修与 UI 闭环升级（34/34 省实拍大满贯 + 97.7% 一手覆盖率 + 0 临时链）
+- **资料质量 1–5 全面收官**：
+  - **1. 核验状态徽章精准同步（[recalibrate-status.mjs](../scripts/recalibrate-status.mjs)）**：校准 1,013 处滞后徽章，全库分布回归真实实证状态（`verified: 1,998` / `partial: 621` / `clue: 34`）；
+  - **2. 477 条残留 `vertexaisearch` 临时跳转链清零（[cleanup-vertex.mjs](../scripts/enrich/cleanup-vertex.mjs)）**：80 条升级 HTTPS、384 条还原永久直链、13 条失效清理，全库 `vertexaisearch = 0`；
+  - **3. 最后 8 省实拍大满贯**：补录安徽、甘肃、贵州、湖北、湖南、内蒙古、宁夏、青海共 **22 处**视觉复核公版实拍/历史原件（`实拍或原件: 73 → 95 村`），正式实现 **全国 34/34 省级行政区 100% 均有实拍或原件**；
+  - **4. 空时间轴与粗坐标补全（[backfill-timeline-coords.mjs](../scripts/backfill-timeline-coords.mjs)）**：为 95 座空时间轴村落提取回填 **160 条**真实纪年节点（空时间轴 `145 → 50`），升级 3 处同镇坐标；
+  - **5. 浙/台/粤 79 村精准补漏**：零报错补全 **76 / 79 村**（+125 永久 HTTPS 考证 + 4 处古籍勘误 + 3 条浙江跨省迁徙连线），**0% 覆盖村落压缩至仅 62 村（全库一手覆盖率达 97.7%）**，≥43% 优质档案达 **694 村**，总考证 **7,773 条 / 7,438 外链 / 4,540 独立来源 / 440 图谱节点 / 399 连线**。
+- **UI 浏览体验 6–10 全套落地**：
+  - [VillagesPage.tsx](../src/pages/VillagesPage.tsx)：5 项精品特征快捷筛选胶囊 + 4 种智能排序；
+  - [HomePage.tsx](../src/pages/HomePage.tsx)：全国 34 省收录与考证进度大盘（支持点击直达各省名录）；
+  - [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) & [LineagePage.tsx](../src/pages/LineagePage.tsx)：多图左右切换/键盘灯箱、Wikimedia 图源原链与公版实拍标识、修复 366 条 `http://` 链接可点、打通「详情页字辈 → 迁徙页跨省同宗比对」、移动端逐项考证折叠展开。
+- **终验与推送**：`npm run typecheck`、`WEN_BASELINE=1 npm test`（10/10）、`npm run review`、`npm run build`（5.65s，0 警告）全绿通过，5189 预览 HTTP 200，已提交并推送至 `origin/main`。

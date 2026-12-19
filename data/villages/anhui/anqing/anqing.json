@@ -342,7 +342,7 @@
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -350,6 +350,13 @@
         "caption": "安徽省 安庆市 桐城市 桐城城区片 桐城太原堂温氏宗支聚落 行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      },
+      {
+        "url": "/images/real/ah-p3-aq-tc-taiyuantang.jpg",
+        "caption": "安徽省安庆市桐城城区桐城文庙大成殿实拍（全国重点文物保护单位，桐城太原堂温氏宗支所在历史文化名城核心地标）",
+        "source": "Wikimedia Commons（JtWang，CC BY-SA 3.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%A1%90%E5%9F%8E%E6%96%87%E5%BA%99_-_panoramio_(1).jpg",
+        "kind": "public_photo"
       }
     ]
   },
@@ -455,7 +462,7 @@
         "publisher": "博雅地名网",
         "date": "2024",
         "summary": "安徽省安庆市桐城市黄甲镇石窑村区划与自然小组名录（含温家）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHchkG79YjzU1fUbqEJnkbeewuH0ngEDfCg78ZT8XVb-4ZT6MEg5ugs9sAiNDkmJTzFG-CVxOnZ39hmPK2h28KQjcXUmMroLZlfjYcQ0N05S4ye_iAub9IIEr4YuO1SVK2HyQ==",
+        "url": "http://wap.tcmap.com.cn/quhua/shiyaocun.html",
         "grade": "A"
       },
       {
@@ -490,7 +497,7 @@
         "source": "博雅地名网（tcmap.com.cn）",
         "status": "已核原文",
         "detail": "明确记载安徽省安庆市桐城市黄甲镇石窑村下辖11个自然小组，包含“温家”村民组。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHchkG79YjzU1fUbqEJnkbeewuH0ngEDfCg78ZT8XVb-4ZT6MEg5ugs9sAiNDkmJTzFG-CVxOnZ39hmPK2h28KQjcXUmMroLZlfjYcQ0N05S4ye_iAub9IIEr4YuO1SVK2HyQ=="
+        "url": "http://wap.tcmap.com.cn/quhua/shiyaocun.html"
       },
       {
         "item": "村名区划",

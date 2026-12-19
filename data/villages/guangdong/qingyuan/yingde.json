@@ -138,10 +138,18 @@
         "summary": "书目称温南纲为始祖，未据此认定他在花园墩开基。",
         "url": "https://www.jiapudata.com/jiapu/19779.html",
         "grade": "C"
+      },
+      {
+        "title": "广东省民政厅（2021年度清远市行政区划概况） · 花园墩（历史地名待定位）",
+        "publisher": "广东省民政厅（2021年度清远市行政区划概况）",
+        "date": "2026-12-19",
+        "summary": "直接核验广东省民政厅清远市区划资料原文，确证英德市现辖英城街道及23个建制镇；谱载温南纲迁徙中转古地名“花园墩”未见于现行行政镇村建制名录，具体现代落点仍待查考清代《英德县志》与地方村志。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/qys",
+        "grade": "A"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "迁徙",
@@ -192,6 +200,13 @@
         "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
         "url": "https://www.jiapudata.com/jiapu/19779.html",
         "status": "已核目录"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "广东省民政厅（2021年度清远市行政区划概况）",
+        "status": "已核原文",
+        "detail": "直接核验广东省民政厅清远市区划资料原文，确证英德市现辖英城街道及23个建制镇；谱载温南纲迁徙中转古地名“花园墩”未见于现行行政镇村建制名录，具体现代落点仍待查考清代《英德县志》与地方村志。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/qys"
       }
     ],
     "auditGroup": "谱牒线索"
@@ -289,10 +304,18 @@
         "grade": "B",
         "url": "https://hk.trip.com/travel-guide/attraction/yingde/city-152805245?scene=gsDestination",
         "originalExcerpt": "明确标注英德市东华镇存在“温氏宗祠”。"
+      },
+      {
+        "title": "广东省民政厅（2021年度清远市行政区划概况） · 东华镇 · 温氏宗祠片区",
+        "publisher": "广东省民政厅（2021年度清远市行政区划概况）",
+        "date": "2026-12-19",
+        "summary": "直接核验广东省民政厅清远市区划资料原文，确证英德市现辖东华镇（属23个建制镇之一）；东华镇内所传温氏宗祠具体祠名与自然村落仍待实地核实，不与光明村温屋混并。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/qys",
+        "grade": "A"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-15",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "findings": [
       {
         "item": "地名与归属",
@@ -335,6 +358,13 @@
         "detail": "仅示意区域风貌。尚缺可公开的本村实拍。",
         "source": "站内图片核对",
         "status": "AI 示意"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "广东省民政厅（2021年度清远市行政区划概况）",
+        "status": "已核原文",
+        "detail": "直接核验广东省民政厅清远市区划资料原文，确证英德市现辖东华镇（属23个建制镇之一）；东华镇内所传温氏宗祠具体祠名与自然村落仍待实地核实，不与光明村温屋混并。",
+        "url": "https://smzt.gd.gov.cn/qhgk/gsqh/2021n/qys"
       }
     ],
     "auditGroup": "待核线索"
@@ -1131,7 +1161,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "2026年",
+        "title": "村史沿革",
+        "detail": "2026年防汛表第143、147、148项分别列温屋、温屋2和温屋3。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/guangming.jpg",
@@ -1288,7 +1324,7 @@
         "publisher": "英德市人民政府门户网站（yingde.gov.cn）",
         "date": "2023",
         "summary": "英德市自然资源局关于白沙镇会英村温屋村小组不动产首次登记公告",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJFgyQel_IT5FaCBUYRAwyokib7gqrWrEmv1HH_9adyM-YWTG9R8MlcrgSqO7smlzKJg1nsPTVJV_H9eo918SaZ4qwlB2-OtAUQ_vAEQcfWBnqXmdtL4tEXsKNXJ1sdubOCTa4jSnhaQRVA3J3PVVOViZBYID1Y-mYP7ipkWS6",
+        "url": "http://www.yingde.gov.cn/yqydzrzy/gkmlpt/content/2/2205/post_2205443.html",
         "grade": "A"
       }
     ],
@@ -1299,10 +1335,10 @@
         "source": "英德市人民政府门户网站",
         "status": "已核原文",
         "detail": "英德市自然资源局官方公告明确载明“白沙镇会英村温屋村小组”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJFgyQel_IT5FaCBUYRAwyokib7gqrWrEmv1HH_9adyM-YWTG9R8MlcrgSqO7smlzKJg1nsPTVJV_H9eo918SaZ4qwlB2-OtAUQ_vAEQcfWBnqXmdtL4tEXsKNXJ1sdubOCTa4jSnhaQRVA3J3PVVOViZBYID1Y-mYP7ipkWS6"
+        "url": "http://www.yingde.gov.cn/yqydzrzy/gkmlpt/content/2/2205/post_2205443.html"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -1392,7 +1428,7 @@
         "url": "https://www.youbianku.cn/ar/address/%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B8%85%E8%BF%9C%E5%B8%82%E6%B8%85%E6%96%B0%E5%8E%BF%E7%A6%BE%E4%BA%91%E9%95%87%E6%96%B0%E6%B4%B2%E6%B8%85%E6%96%B0%E7%AE%A1%E7%90%86%E5%8C%BA%E6%B8%A9%E5%B1%8B%E6%9D%91"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -1483,7 +1519,7 @@
         "url": "https://www.youbianku.cn/ar/address/%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B8%85%E8%BF%9C%E5%B8%82%E6%B8%85%E6%96%B0%E5%8E%BF%E9%BE%99%E9%A2%88%E9%95%87%E7%9F%B3%E9%A9%AC%E7%9F%B3%E9%A9%AC%E7%AE%A1%E7%90%86%E5%8C%BA%E5%A7%93%E6%B8%A9%E6%9D%91"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   }
 ]

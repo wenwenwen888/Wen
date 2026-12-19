@@ -277,7 +277,7 @@
         "url": "https://m.baike.com/wikiid/3896397201445843453"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19"
   },
   {
@@ -385,7 +385,7 @@
         "detail": "姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -499,7 +499,7 @@
         "detail": "有一户姓温的人到此定居，故名温屋村"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -549,7 +549,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清康熙",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "清康熙年间（1661-1722），名称沿用至今。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gx-bh-wj-wwn.jpg",
@@ -606,7 +612,7 @@
         "detail": "从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -803,7 +809,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -935,7 +941,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -1067,7 +1073,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -1165,7 +1171,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17",
     "images": [
       {

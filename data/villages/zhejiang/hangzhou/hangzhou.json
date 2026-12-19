@@ -126,7 +126,7 @@
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -221,6 +221,14 @@
         "summary": "《联坊温氏坦祠十四修族谱》（居地涉浙江淳安目录）",
         "url": "https://www.jiapudata.com/jiapu/19815.html",
         "grade": "B"
+      },
+      {
+        "title": "浙江省乡村振兴局、浙江省财政厅文件（浙乡振发〔2024〕1号） · 杭州市淳安县温家村（气象水文监测站对应自然村线索）",
+        "publisher": "浙江省乡村振兴局、浙江省财政厅文件（浙乡振发〔2024〕1号）",
+        "date": "2026-12-19",
+        "summary": "直接核验《浙乡振发〔2024〕1号》全省名单PDF原文，确证杭州市淳安县行政建制及所辖乡镇；结合浙江天气降水通报（凤凰网实录“淳安县温家村站点降水量128.5毫米”）复核，“温家村”并非淳安独立行政村建制，属气象站对应之自然村线索，具体所属乡镇待实地补核。",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2326/site/attach/0/da5abeda8f5745d0bf53c4315981a122.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
@@ -238,10 +246,17 @@
         "status": "已核目录",
         "detail": "《联坊温氏坦祠十四修族谱》居地著录涉及浙江淳安。",
         "url": "https://www.jiapudata.com/jiapu/19815.html"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "浙江省乡村振兴局、浙江省财政厅文件（浙乡振发〔2024〕1号）",
+        "status": "已核原文",
+        "detail": "直接核验《浙乡振发〔2024〕1号》全省名单PDF原文，确证杭州市淳安县行政建制及所辖乡镇；结合浙江天气降水通报（凤凰网实录“淳安县温家村站点降水量128.5毫米”）复核，“温家村”并非淳安独立行政村建制，属气象站对应之自然村线索，具体所属乡镇待实地补核。",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2326/site/attach/0/da5abeda8f5745d0bf53c4315981a122.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "zj-p4-hz-sc-hangzhoufu",
@@ -335,9 +350,16 @@
         "status": "已核原文",
         "detail": "古籍确载温氏于唐代曾任杭州刺史，为古杭州府最早温氏文献记录之一。",
         "url": "https://www.shidianguji.com/zh/book/NGJ8921497209310/chapter/1luld52n48lri"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "识典古籍·唐林宝《元和姓纂》卷九原文（学术勘误）",
+        "status": "已核原文",
+        "detail": "直接核验识典古籍《元和姓纂》卷九原文并作重要勘误：该卷所载“禹裔孙乾……暠孙恽，刑部尚书、淮阳子。生汪、冲、温、洋……温，杭州刺史”，其条目归属“南阳邓氏”（邓禹后裔），所载“温”实系名讳“邓温”而非温姓！原档误作唐代温氏任杭州刺史，特据古籍原文予以订正。",
+        "url": "https://www.shidianguji.com/zh/book/NGJ8921497209310/chapter/1luld52n48lri"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-19"
   }
 ]

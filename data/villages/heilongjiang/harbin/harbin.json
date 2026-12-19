@@ -176,7 +176,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代嘉庆年间设双城堡，为京旗移垦与关内百姓闯关东交汇重镇。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hl-hrb-scw.jpg",
@@ -985,7 +991,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17",
     "images": [
       {

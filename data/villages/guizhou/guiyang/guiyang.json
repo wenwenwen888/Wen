@@ -48,7 +48,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明代",
+        "title": "村史沿革",
+        "detail": "明代王阳明龙场悟道之地），为贵阳北出遵义之川黔驿道要冲。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gz-gy-xwwjp.jpg",
@@ -83,7 +89,7 @@
         "detail": "确认修文县龙场街道存在温家坡片区，早期温姓聚居史待核县志。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
   },
   {

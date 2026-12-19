@@ -179,7 +179,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代柳条边外重要农耕垦区。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/jl-sp-ls.jpg",
@@ -229,7 +235,7 @@
         "detail": "因此屯居住的温姓人数较多，故名。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -665,7 +671,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 吉林",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {

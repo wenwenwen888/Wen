@@ -47,7 +47,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代满族、锡伯族旗人屯居之所，又接纳了大量跨越渤海自山东胶东“闯关东”迁入的汉族移民。"
+      },
+      {
+        "period": "东汉",
+        "title": "村史沿革",
+        "detail": "东汉族或满族温佳氏改姓）尚待查核当地村志与家谱。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/ln-dl-wjt.jpg",
@@ -82,7 +93,7 @@
         "detail": "确认瓦房店市杨家满族乡下辖吴沙村行政村建制，温家屯为其下辖自然屯。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
   },
   {
@@ -865,7 +876,7 @@
         "detail": "温氏人家居住的屯子。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -989,7 +1000,7 @@
         "detail": "温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {

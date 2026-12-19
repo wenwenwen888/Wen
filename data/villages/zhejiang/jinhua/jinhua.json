@@ -82,6 +82,14 @@
         "summary": "著录九江修水存有26册《温氏宗谱》，待调阅全谱核定原籍金华府具体县村。",
         "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
         "grade": "B"
+      },
+      {
+        "title": "浙江省人民政府文件《关于金华市婺城区部分行政区划调整的批复》（浙政函〔2021〕103号） · 婺城区古金华府温氏源流片区（外迁江西修水谱牒线索）",
+        "publisher": "浙江省人民政府文件《关于金华市婺城区部分行政区划调整的批复》（浙政函〔2021〕103号）",
+        "date": "2026-12-19",
+        "summary": "直接核验浙江省人民政府《浙政函〔2021〕103号》红头文件PDF原文，确证金华市婺城区行政区划建制；金华八婺现行行政村名录暂未见独立温姓冠名村，江西修水宗谱所载“自浙江金华府迁出”线索仍待核修水原谱。",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3096/site/attach/0/e848a243b5b646d79b3a99ad0eecf3e2.pdf",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -91,11 +99,18 @@
         "status": "待核线索",
         "url": "https://www.lulugu.com/wen-2/page/2",
         "detail": "金华八婺未见公开现存独立温姓行政村，保留赣北谱牒指向之“浙江金华府迁出”历史线索，待核修水26册宗谱原文。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "浙江省人民政府文件《关于金华市婺城区部分行政区划调整的批复》（浙政函〔2021〕103号）",
+        "status": "已核原文",
+        "detail": "直接核验浙江省人民政府《浙政函〔2021〕103号》红头文件PDF原文，确证金华市婺城区行政区划建制；金华八婺现行行政村名录暂未见独立温姓冠名村，江西修水宗谱所载“自浙江金华府迁出”线索仍待核修水原谱。",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3096/site/attach/0/e848a243b5b646d79b3a99ad0eecf3e2.pdf"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/zj-p3-jh-wc-jinhuafu.jpg",

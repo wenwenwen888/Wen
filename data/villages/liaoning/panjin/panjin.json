@@ -47,7 +47,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清末",
+        "title": "村史沿革",
+        "detail": "清末民初辽河口围垦移民，尚待查阅《大洼县志》核实。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/ln-pj-wjb.jpg",
@@ -89,7 +95,7 @@
         "detail": "核实唐家镇隶属盘锦市大洼区及周边姓氏村群分布。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17"
   },
   {

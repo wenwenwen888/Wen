@@ -101,7 +101,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 宁夏",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -109,6 +109,13 @@
         "caption": "宁夏吴忠同心县中部黄土干旱带温家滩聚落风貌（示意）（AI写实示意，非实景）",
         "kind": "ai_realistic",
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.7 配图）"
+      },
+      {
+        "url": "/images/real/nx-p3-wz-tx-wjt.jpg",
+        "caption": "宁夏吴忠市同心县同心清真大寺实拍（全国重点文物保护单位，同心县温家滩所在县域核心历史古建地标）",
+        "source": "Wikimedia Commons（Caaat，Public domain）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tongxin_mosque.JPG",
+        "kind": "public_photo"
       }
     ]
   },
@@ -219,7 +226,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 宁夏",
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-17",
     "images": [
       {

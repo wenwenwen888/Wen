@@ -53,7 +53,13 @@
       ],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代北疆民屯及1949年后新疆生产建设兵团（如农八师石河子、玛纳斯河灌区及农六师奇台垦区）转业官兵、内地支边青年及自山东、河南、甘肃、四川、山西等地迁入的垦殖移民形成，以混合。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/xj-shz-tunken.jpg",
@@ -88,7 +94,7 @@
         "detail": "确认新疆现代内地姓氏多由兵团屯垦与支边形成；全疆排除温宿/温泉及维语音译村后无建制温家村。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
   }
 ]

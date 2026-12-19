@@ -20,10 +20,10 @@
     "district": "高树乡",
     "town": "高树乡",
     "coordinates": {
-      "lng": 120.6,
-      "lat": 22.83,
-      "precision": "county",
-      "note": "高树乡区域示意点，未核村址，请勿用于导航。"
+      "lng": 120.63029,
+      "lat": 22.77288,
+      "precision": "town",
+      "note": "高树乡镇域参考坐标（据同镇已校村档校准）"
     },
     "clusterGroup": "高树乡温姓分布",
     "dialectGroup": "待考",
@@ -371,11 +371,25 @@
         "status": "公开网页核证",
         "url": "https://cloud.hakka.gov.tw/Attachment/1/852103471.pdf",
         "detail": "确证万峦乡为六堆温氏最早且最具声势的「温半庄」开基据点，填补万峦乡空白。"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "行政院客家委员会奖助硕士论文《万峦乡客家聚落尝会之研究》（黄建德，2004年，页104、165）",
+        "status": "已核原文",
+        "detail": "直接核验行政院客委会奖助硕士论文PDF第104页原文：“最早开垦的住民为温姓及张姓，尤其温姓最多，故万峦庄早期有‘温半庄’之称。这两姓的族人于开垦稍有成果时，把土地卖给较晚来的林、钟、黄、李等人士”，并于第165页实载李北树、北魁、北纶兄弟向温姓、张姓购得今仙人井附近土地建筑伙房。",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/852103471.pdf"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "行政院客家委员会奖助硕士论文《万峦乡客家聚落尝会之研究》（黄建德，2004年）",
+        "status": "已核原文",
+        "detail": "直接核验论文原文，确载万峦庄垦民沿水路扩展至头沟水、二沟水、三沟水、四沟水、五沟水等周边诸庄，合称“万峦十三庄”，即清代六堆军事组织中的“先锋堆”。",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/852103471.pdf"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/tw-p3-pt-wl-wl.jpg",
@@ -695,7 +709,7 @@
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -1118,10 +1132,24 @@
         "status": "已核原文",
         "detail": "乾隆三十七年卖杜绝契载明赤山洋埔仔墘“温宅田”转手契约。",
         "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018006"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "台湾文化部国家文化记忆库（国史馆台湾文献馆藏·乾隆18年谢容老立卖尽绝契）",
+        "status": "已核原文",
+        "detail": "直接核验文化部国家文化记忆库原文：西元1753年（清乾隆18年）谢容老将承父阄分坐落“赤山洋”之佃田1段共2坵、年配正供粟1石，以银31两卖与“温宅上”，温宅买受后成为新田主并承纳官府正供。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018153"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "台湾文化部国家文化记忆库（国史馆台湾文献馆藏·乾隆37年吴宠立卖杜绝契）",
+        "status": "已核原文",
+        "detail": "直接核验国家文化记忆库原文：西元1772年（清乾隆37年）道爷庄吴宠立卖杜绝契明载“有明买温宅田，杜卖物所在地点击落赤山洋埔仔墘”，时价员银74大员，以两通清乾隆古契坐实屏东万峦赤山洋埔仔墘温宅田业旧址。",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018006"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "tw-p4-pt-ps-dahu",

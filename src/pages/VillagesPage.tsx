@@ -1,23 +1,29 @@
 import peopleDb from '../../data/people/people.json';
-import { hallMatches } from '../coverage.js';
+import { coverage, hallMatches } from '../coverage.js';
 import { matchesPerson, normalizeText, poemIndex } from '../search.js';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import Fuse from 'fuse.js';
 import {
   ArrowLeft,
+  ArrowUpDown,
+  Camera,
   ChevronDown,
   ChevronUp,
   Compass,
   FilePlus2,
   Filter,
+  Landmark,
   LayoutGrid,
   Map as MapIcon,
   MapPin,
   RotateCcw,
   Satellite,
+  ScrollText,
   Search,
+  Sparkles,
   SplitSquareHorizontal,
+  Users,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
@@ -29,6 +35,16 @@ import type { Village } from '../types/wen';
 
 type ViewMode = 'split' | 'map' | 'list';
 type MapEngine = 'offline' | 'amap';
+type FeatureFilter = '' | 'real_photo' | 'poem' | 'hall' | 'high_cov' | 'people';
+type SortBy = 'default' | 'coverage_desc' | 'findings_desc' | 'real_first';
+
+const FEATURE_LABELS: Record<Exclude<FeatureFilter, ''>, string> = {
+  real_photo: '有公版实拍/原件',
+  poem: '有字辈派行',
+  hall: '有专属宗祠',
+  high_cov: '高丰度（≥43%）',
+  people: '关联实证人物',
+};
 
 export const VillagesPage: React.FC = () => {
   const { isLocalEditable, villages: allVillages, lineageData, regionIndex } = useApp();
@@ -49,7 +65,66 @@ export const VillagesPage: React.FC = () => {
   const [selectedBranch, setSelectedBranch] = useState(searchParams.get('branch') || '');
   const [auditGroup, setAuditGroup] = useState('');
   const [selectedDialect, setSelectedDialect] = useState('');
+  const [featureFilter, setFeatureFilter] = useState<FeatureFilter>(
+    () => (searchParams.get('feature') as FeatureFilter) || ''
+  );
+  const [sortBy, setSortBy] = useState<SortBy>('default');
   const [query, setQuery] = useState(searchParams.get('q') || '');
+
+  // 预计算当前省/全国村落特征指标（快速支撑精选胶囊统计与多维排序）
+  const personVillageIds = useMemo(() => {
+    const set = new Set<string>();
+    for (const p of peopleDb.people) {
+      if (p.villageId) set.add(p.villageId);
+      if (p.relatedVillageId) set.add(p.relatedVillageId);
+    }
+    return set;
+  }, []);
+
+  const villageMetaMap = useMemo(() => {
+    const map = new Map<
+      string,
+      {
+        score: number;
+        hasRealPhoto: boolean;
+        hasPoem: boolean;
+        hasHall: boolean;
+        hasPerson: boolean;
+        findingsCount: number;
+      }
+    >();
+    for (const v of allVillages) {
+      const cov = coverage(v);
+      const shrine = (v.ancestralHall?.shrineName || '').trim();
+      const hallName = (v.ancestralHall?.hallName || '').trim();
+      const hasHall =
+        (shrine.length > 0 && !/待核|待查|暂无/.test(shrine)) ||
+        (hallName.length > 0 && hallName !== '太原堂' && !/待核|待查|暂无/.test(hallName));
+      map.set(v.id, {
+        score: cov.score ?? -1,
+        hasRealPhoto: cov.complete.includes('实拍或原件'),
+        hasPoem: Array.isArray(v.lineage?.generationPoem) && v.lineage.generationPoem.length > 0,
+        hasHall,
+        hasPerson: personVillageIds.has(v.id),
+        findingsCount: v.findings?.length || 0,
+      });
+    }
+    return map;
+  }, [allVillages, personVillageIds]);
+
+  const featureCounts = useMemo(() => {
+    const counts = { real_photo: 0, poem: 0, hall: 0, high_cov: 0, people: 0 };
+    for (const v of villages) {
+      const m = villageMetaMap.get(v.id);
+      if (!m) continue;
+      if (m.hasRealPhoto) counts.real_photo++;
+      if (m.hasPoem) counts.poem++;
+      if (m.hasHall) counts.hall++;
+      if (m.score >= 43) counts.high_cov++;
+      if (m.hasPerson) counts.people++;
+    }
+    return counts;
+  }, [villages, villageMetaMap]);
   const [viewMode, setViewMode] = useState<ViewMode>('split');
   const [mapEngine, setMapEngine] = useState<MapEngine>('offline');
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
@@ -163,7 +238,7 @@ export const VillagesPage: React.FC = () => {
       base = Array.from(mergedMap.values());
     }
 
-    return base.filter((v) => {
+    const filtered = base.filter((v) => {
       if (selectedCity && getVillageCity(v) !== selectedCity) return false;
       if (selectedDistrict && v.district !== selectedDistrict) return false;
       if (selectedTown && v.town !== selectedTown) return false;
@@ -171,7 +246,36 @@ export const VillagesPage: React.FC = () => {
       if (selectedBranch && v.lineage.branchId !== selectedBranch) return false;
       if (auditGroup && v.auditGroup !== auditGroup) return false;
       if (selectedDialect && v.dialectGroup !== selectedDialect) return false;
+      if (featureFilter) {
+        const m = villageMetaMap.get(v.id);
+        if (!m) return false;
+        if (featureFilter === 'real_photo' && !m.hasRealPhoto) return false;
+        if (featureFilter === 'poem' && !m.hasPoem) return false;
+        if (featureFilter === 'hall' && !m.hasHall) return false;
+        if (featureFilter === 'high_cov' && m.score < 43) return false;
+        if (featureFilter === 'people' && !m.hasPerson) return false;
+      }
       return true;
+    });
+
+    if (sortBy === 'default') return filtered;
+    return [...filtered].sort((a, b) => {
+      const ma = villageMetaMap.get(a.id);
+      const mb = villageMetaMap.get(b.id);
+      if (sortBy === 'coverage_desc') {
+        const d = (mb?.score ?? -1) - (ma?.score ?? -1);
+        return d !== 0 ? d : (mb?.findingsCount ?? 0) - (ma?.findingsCount ?? 0);
+      }
+      if (sortBy === 'findings_desc') {
+        const d = (mb?.findingsCount ?? 0) - (ma?.findingsCount ?? 0);
+        return d !== 0 ? d : (mb?.score ?? -1) - (ma?.score ?? -1);
+      }
+      if (sortBy === 'real_first') {
+        const r = Number(Boolean(mb?.hasRealPhoto)) - Number(Boolean(ma?.hasRealPhoto));
+        if (r !== 0) return r;
+        return (mb?.score ?? -1) - (ma?.score ?? -1);
+      }
+      return 0;
     });
   }, [
     villages,
@@ -184,6 +288,9 @@ export const VillagesPage: React.FC = () => {
     selectedBranch,
     selectedDialect,
     auditGroup,
+    featureFilter,
+    sortBy,
+    villageMetaMap,
   ]);
 
   const activeFilterCount = [
@@ -194,6 +301,7 @@ export const VillagesPage: React.FC = () => {
     selectedBranch,
     selectedDialect,
     auditGroup,
+    featureFilter,
     query.trim(),
   ].filter(Boolean).length;
 
@@ -242,6 +350,8 @@ export const VillagesPage: React.FC = () => {
     setSelectedBranch('');
     setSelectedDialect('');
     setAuditGroup('');
+    setFeatureFilter('');
+    setSortBy('default');
     setQuery('');
     setSearchParams({}, { replace: true });
   };
@@ -702,6 +812,77 @@ export const VillagesPage: React.FC = () => {
                 <option value="潮汕与客家交融">潮汕与客家交融</option>
               </select>
             </div>
+          </div>
+        </div>
+
+        {/* 精品特征快捷筛选 + 智能排序条（移动端与桌面端常驻） */}
+        <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2.5">
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 text-xs">
+            {(
+              [
+                { id: 'real_photo', label: '实拍/原件', count: featureCounts.real_photo, Icon: Camera },
+                { id: 'poem', label: '有字辈', count: featureCounts.poem, Icon: ScrollText },
+                { id: 'hall', label: '有专属宗祠', count: featureCounts.hall, Icon: Landmark },
+                { id: 'high_cov', label: '高丰度 ≥43%', count: featureCounts.high_cov, Icon: Sparkles },
+                { id: 'people', label: '关联人物', count: featureCounts.people, Icon: Users },
+              ] as const
+            ).map(({ id, label, count, Icon }) => {
+              const active = featureFilter === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => {
+                    const next = active ? '' : id;
+                    setFeatureFilter(next);
+                    const params = new URLSearchParams(searchParams);
+                    if (next) params.set('feature', next);
+                    else params.delete('feature');
+                    setSearchParams(params, { replace: true });
+                  }}
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-3 py-1 font-medium transition ${
+                    active
+                      ? 'border-accent bg-accent text-white shadow-sm'
+                      : 'border-borderc bg-surface text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  <Icon className="h-3.5 w-3.5 shrink-0" />
+                  <span>{label}</span>
+                  <span className={`tabular-nums text-[11px] ${active ? 'text-white/85' : 'text-ink-muted'}`}>
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+            {featureFilter && (
+              <button
+                type="button"
+                onClick={() => {
+                  setFeatureFilter('');
+                  const params = new URLSearchParams(searchParams);
+                  params.delete('feature');
+                  setSearchParams(params, { replace: true });
+                }}
+                className="shrink-0 rounded-full px-2 py-1 text-xs font-medium text-accent hover:underline"
+              >
+                清除特征 ({FEATURE_LABELS[featureFilter]})
+              </button>
+            )}
+          </div>
+
+          <div className="inline-flex shrink-0 items-center gap-1.5 text-xs">
+            <ArrowUpDown className="h-3.5 w-3.5 shrink-0 text-ink-muted" />
+            <select
+              aria-label="排序方式"
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as SortBy)}
+              className="rounded-lg border border-borderc bg-surface px-2.5 py-1 text-xs font-medium text-ink focus:border-accent focus:outline-none"
+            >
+              <option value="default">默认排序</option>
+              <option value="coverage_desc">材料覆盖率从高到低</option>
+              <option value="findings_desc">考证条数从多到少</option>
+              <option value="real_first">优先显示公版实拍</option>
+            </select>
           </div>
         </div>
 

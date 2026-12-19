@@ -80,6 +80,14 @@
         "summary": "官方地政段名确证「柳营段温厝廍小段」坐落于台南市柳营区，纠正部分网络误指新北金山之错讹。",
         "url": "https://liouying.tainan.gov.tw/News_Content.aspx?n=27857&s=7952927",
         "grade": "A"
+      },
+      {
+        "title": "经济部水利署电子报（德元埤水库专题） · 柳营区温厝廍聚落（臺南柳營溫厝廍）",
+        "publisher": "经济部水利署电子报（德元埤水库专题）",
+        "date": "2026-12-19",
+        "summary": "直接核验经济部水利署官方电子报原文，确认柳营德元埤水库系拦截“温厝廍溪”水源兴筑，印证台南柳营温厝廍地名与水系空间实存。",
+        "url": "https://www.wra.gov.tw/epaper/Article_Detail.aspx?s=1502&n=30173",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -89,11 +97,25 @@
         "status": "公开网页核证",
         "url": "https://liouying.tainan.gov.tw/News_Content.aspx?n=27857&s=7952927",
         "detail": "成功破冰台南市空白，以官方地政「柳营段温厝廍小段」确证台南柳营温姓糖廍聚落地名，并澄清新北金山误混。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "台南市柳营区公所官方网站（农路改善工程公告）",
+        "status": "已核原文",
+        "detail": "直接核验台南市柳营区公所官方公告原文，确载工程地段名“台南市柳营段温厝廍小段335-5等地号”；同站另载“112年度柳营农地重划区柳营段温厝廍小段741-3地号”公告（s=8581926），双件官文坐实“温厝廍”官方地籍小段名。",
+        "url": "https://liouying.tainan.gov.tw/News_Content.aspx?n=27857&s=7952927"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "经济部水利署电子报（德元埤水库专题）",
+        "status": "已核原文",
+        "detail": "直接核验经济部水利署官方电子报原文，确认柳营德元埤水库系拦截“温厝廍溪”水源兴筑，印证台南柳营温厝廍地名与水系空间实存。",
+        "url": "https://www.wra.gov.tw/epaper/Article_Detail.aspx?s=1502&n=30173"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/ai/villages/tw-p3-tn-ly-wcb.jpg",

@@ -135,7 +135,7 @@
         "detail": "清光绪年间建村"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -616,7 +616,7 @@
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -792,7 +792,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清雍正",
+        "title": "村史沿革",
+        "detail": "清雍正改土归流后由川、黔、湘、赣大批移民涌入开垦。"
+      }
+    ],
     "newsAndSources": [
       {
         "title": "镇雄泼机瓜娃温家坡地方谱牒地名记载",
@@ -1115,7 +1121,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代设巧家厅，为东川铜矿北运泸州、宜宾的重要水陆枢纽，历代赣、湘、川、黔移民络绎不绝。"
+      }
+    ],
     "newsAndSources": [
       {
         "title": "云南温氏字辈与地名分布汇编（含昭通、巧家）",

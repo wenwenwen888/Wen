@@ -143,7 +143,7 @@
         "detail": "传大坪于明天启年间（1621～1627）由黎氏迁建在大坪地上，故名"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -240,10 +240,10 @@
     "district": "港北区",
     "town": "大圩镇",
     "coordinates": {
-      "lng": 109.59481,
-      "lat": 23.107677,
-      "precision": "county",
-      "note": "港北区区域示意点，未核村址，请勿用于导航。"
+      "lng": 109.78744,
+      "lat": 23.15944,
+      "precision": "town",
+      "note": "大圩镇镇域参考坐标（据同镇已校村档校准）"
     },
     "clusterGroup": "港北区温姓分布",
     "dialectGroup": "待考",
@@ -269,7 +269,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清乾隆",
+        "title": "温姓与迁徙",
+        "detail": "清乾隆年间赖氏先人到贵县永福村上社屯定居，早于同村温姓客家一代。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gx-guigang-r6-1.jpg",
@@ -311,7 +317,7 @@
         "status": "已核原文"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
   },
   {
@@ -527,7 +533,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -777,7 +783,7 @@
         "publisher": "贵港太平天国文化网（ggtptg.com）",
         "date": "2021",
         "summary": "贵港太平天国研究专题：赐谷村客家大姓温氏与土客冲突",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr-1sTTHPHJV7GCvyFAZOTd21XHSDlP_l9rq3ZynH5CAsV0bjtTGABUy6THP-FIMukiWc88_FMqz6DuHLtZpI2FlFTDzl-f48twbxaea3n8jR-kImCJT4nGU1bDooetIz8HFko-bvywvUMT20Q",
+        "url": "http://www.ggtptg.com/index.php?m=article&a=show&id=602",
         "grade": "B"
       },
       {
@@ -804,7 +810,7 @@
         "source": "同治《浔州府志》・光绪《贵县志》・贵港太平天国研究网",
         "status": "已核原文",
         "detail": "确载贵县赐谷村（今庆丰镇西谷村）为清代客家温、丘、王大姓聚居村，1850年温阿玉事件引发贵县土客大械斗。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr-1sTTHPHJV7GCvyFAZOTd21XHSDlP_l9rq3ZynH5CAsV0bjtTGABUy6THP-FIMukiWc88_FMqz6DuHLtZpI2FlFTDzl-f48twbxaea3n8jR-kImCJT4nGU1bDooetIz8HFko-bvywvUMT20Q"
+        "url": "http://www.ggtptg.com/index.php?m=article&a=show&id=602"
       },
       {
         "item": "温姓居住",
@@ -1393,7 +1399,7 @@
         "url": "https://m.sohu.com/a/915691834_121123833"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {

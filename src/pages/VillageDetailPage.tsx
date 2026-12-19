@@ -1,7 +1,7 @@
 import { FamilyTree } from '../components/FamilyTree';
 import {coverage,relatedRecords} from '../coverage.js';
 import peopleDb from '../../data/people/people.json';
-import React, { useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -9,6 +9,11 @@ import {
   BookOpen,
   Building2,
   Calendar,
+  Camera,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
   ExternalLink,
   FileEdit,
   GitBranch,
@@ -20,6 +25,7 @@ import {
   Newspaper,
   Satellite,
   ScrollText,
+  Users,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
@@ -30,16 +36,43 @@ import {
   VerificationBadge,
 } from '../components/StatusBadges';
 import { buildAmapNavigationUrl, getVillageCity, shortCityName } from '../utils/region';
-import type { MediaAsset } from '../types/wen';
 
 export const VillageDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
   const { isLocalEditable, villages, lineageData, openGlossary } = useApp();
-  const [lightboxImage, setLightboxImage] = useState<MediaAsset | null>(null);
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const [showAllFindings, setShowAllFindings] = useState(false);
   const [detailMapTab, setDetailMapTab] = useState<'offline' | 'amap'>('offline');
 
   const village = villages.find((v) => v.id === id);
+
+  useEffect(() => {
+    setLightboxIndex(null);
+    setShowAllFindings(false);
+  }, [id]);
+
+  const imagesCount = village?.images.length ?? 0;
+  useEffect(() => {
+    if (lightboxIndex === null || imagesCount === 0) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightboxIndex(null);
+      else if (e.key === 'ArrowLeft' && imagesCount > 1) {
+        setLightboxIndex((prev) => (prev === null ? null : (prev - 1 + imagesCount) % imagesCount));
+      } else if (e.key === 'ArrowRight' && imagesCount > 1) {
+        setLightboxIndex((prev) => (prev === null ? null : (prev + 1) % imagesCount));
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lightboxIndex, imagesCount]);
+
+  const sortedFindings = useMemo(() => {
+    const list = village?.findings ?? [];
+    const isPri = (status = '') =>
+      /已核原文|已核实|公开网页核证|公开资料有据/.test(status) && !/待核|线索|二手|目录/.test(status);
+    return [...list].sort((a, b) => Number(isPri(b.status)) - Number(isPri(a.status)));
+  }, [village?.findings]);
 
   if (!village) {
     return (
@@ -403,14 +436,14 @@ export const VillageDetailPage: React.FC = () => {
                 </div>
               </section>
             )}
-            {village.findings?.length ? (
+            {sortedFindings.length ? (
               <div className="mt-4 rounded-xl border border-borderc bg-canvas p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h3 className="font-bold text-accent">逐项考证（{village.findings.length} 项）</h3>
-                  <span className="text-[11px] text-ink-muted">已核仅限所列事项，未列证据均待复核</span>
+                  <h3 className="font-bold text-accent">逐项考证（{sortedFindings.length} 项）</h3>
+                  <span className="text-[11px] text-ink-muted">优先展示一手原文，未列证据均待复核</span>
                 </div>
                 <div className="mt-3 space-y-2.5">
-                  {village.findings.map((f, fIdx) => {
+                  {(showAllFindings ? sortedFindings : sortedFindings.slice(0, 4)).map((f, fIdx) => {
                     const isPrimary = /已核原文|已核实|公开网页核证|公开资料有据/.test(f.status || '') && !/待核|线索|二手|目录/.test(f.status || '');
                     return (
                       <div
@@ -432,20 +465,54 @@ export const VillageDetailPage: React.FC = () => {
                           </span>
                         </div>
                         <div className="mt-1 text-xs text-ink-muted">
-                          来源：{f.url?.startsWith('https://') ? (
-                            <a href={f.url} target="_blank" rel="noreferrer" className="break-all text-accent underline">{f.source} ↗</a>
-                          ) : f.source}
+                          来源：
+                          {/^https?:\/\//.test(f.url || '') ? (
+                            <a href={f.url} target="_blank" rel="noreferrer" className="break-all text-accent underline">
+                              {f.source} ↗
+                            </a>
+                          ) : (
+                            f.source
+                          )}
                         </div>
                         <p className="mt-1.5 text-sm leading-relaxed text-ink">{f.detail}</p>
-                        {village.images.filter(img => img.subject?.trim() === f.item.trim()).map(img => (
-                          <button key={img.url} type="button" className="mr-2 mt-1.5 text-xs font-medium text-accent underline" onClick={() => setLightboxImage(img)}>
-                            查看图片 · {img.caption}
-                          </button>
-                        ))}
+                        {village.images
+                          .map((img, imgIdx) => ({ img, imgIdx }))
+                          .filter(({ img }) => img.subject?.trim() === f.item.trim())
+                          .map(({ img, imgIdx }) => (
+                            <button
+                              key={img.url}
+                              type="button"
+                              className="mr-2 mt-1.5 text-xs font-medium text-accent underline"
+                              onClick={() => setLightboxIndex(imgIdx)}
+                            >
+                              查看图片 · {img.caption}
+                            </button>
+                          ))}
                       </div>
                     );
                   })}
                 </div>
+                {sortedFindings.length > 4 && (
+                  <div className="mt-3 text-center">
+                    <button
+                      type="button"
+                      onClick={() => setShowAllFindings((v) => !v)}
+                      className="inline-flex items-center gap-1 rounded-full border border-borderc bg-surface px-4 py-1.5 text-xs font-medium text-accent transition hover:border-accent"
+                    >
+                      {showAllFindings ? (
+                        <>
+                          <ChevronUp className="h-3.5 w-3.5 shrink-0" />
+                          <span>收起考证（保留前 4 项）</span>
+                        </>
+                      ) : (
+                        <>
+                          <ChevronDown className="h-3.5 w-3.5 shrink-0" />
+                          <span>展开查看其余 {sortedFindings.length - 4} 项考证（共 {sortedFindings.length} 项）</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                )}
               </div>
             ) : null}
 
@@ -588,7 +655,18 @@ export const VillageDetailPage: React.FC = () => {
                     辈分排序（字辈 / 派行）
                   </button>
                 </h3>
-                <span className="text-[11px] text-ink-muted">按顺序逐代排列</span>
+                {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
+                  <Link
+                    to={`/lineage?poem=${encodeURIComponent(village.lineage.generationPoem.join(''))}&from=${encodeURIComponent(village.name)}#lineage-poem`}
+                    className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                  >
+                    <Users className="h-3 w-3 shrink-0" />
+                    <span>以此字辈比对全国同宗</span>
+                    <ArrowRight className="h-3 w-3 shrink-0" />
+                  </Link>
+                ) : (
+                  <span className="text-[11px] text-ink-muted">按顺序逐代排列</span>
+                )}
               </div>
 
               {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
@@ -668,26 +746,58 @@ export const VillageDetailPage: React.FC = () => {
               </div>
             ) : (
               <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                {village.images.map((img, idx) => (
-                  <button
-                    key={`${img.url}-${idx}`}
-                    type="button"
-                    onClick={() => setLightboxImage(img)}
-                    className="group overflow-hidden rounded-xl border border-borderc bg-canvas text-left"
-                  >
-                    <div className="relative overflow-hidden">
-                      <img
-                        src={img.url}
-                        alt={img.caption}
-                        className="aspect-[16/10] w-full object-cover transition group-hover:scale-105"
-                      />
+                {village.images.map((img, idx) => {
+                  const isReal = ['public_photo', 'historical_doc'].includes(img.kind) && !img.url.startsWith('/images/ai/');
+                  return (
+                    <div
+                      key={`${img.url}-${idx}`}
+                      className="group flex flex-col overflow-hidden rounded-xl border border-borderc bg-canvas text-left"
+                    >
+                      <button
+                        type="button"
+                        onClick={() => setLightboxIndex(idx)}
+                        className="relative block w-full overflow-hidden text-left"
+                      >
+                        <img
+                          src={img.url}
+                          alt={img.caption}
+                          loading="lazy"
+                          className="aspect-[16/10] w-full object-cover transition group-hover:scale-105"
+                        />
+                      </button>
+                      <div className="flex flex-1 flex-col p-3">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span
+                            className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-medium ${
+                              isReal
+                                ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
+                                : 'bg-surface-muted text-ink-muted'
+                            }`}
+                          >
+                            {isReal && <Camera className="h-2.5 w-2.5 shrink-0" />}
+                            <span>{img.kind === 'historical_doc' ? '历史原件' : isReal ? '公版实拍' : 'AI 风貌示意'}</span>
+                          </span>
+                          <span className="text-xs font-medium text-ink">{img.caption}</span>
+                        </div>
+                        <div className="mt-1 text-[11px] text-ink-muted">
+                          来源：{img.source}
+                          {img.subject ? ` · ${img.subject}` : ''}
+                        </div>
+                        {img.sourceUrl && /^https?:\/\//.test(img.sourceUrl) && (
+                          <a
+                            href={img.sourceUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
+                          >
+                            <span>查看公开图源档案</span>
+                            <ExternalLink className="h-3 w-3 shrink-0" />
+                          </a>
+                        )}
+                      </div>
                     </div>
-                    <div className="p-3">
-                      <div className="text-xs font-medium text-ink">{img.caption}</div>
-                      <div className="mt-0.5 text-[11px] text-ink-muted">来源：{img.source}{img.subject && ' · '+img.subject}</div>
-                    </div>
-                  </button>
-                ))}
+                  );
+                })}
               </div>
             )}
           </section>
@@ -790,36 +900,91 @@ export const VillageDetailPage: React.FC = () => {
       </div>
       </div>
 
-      {/* 图片灯箱 */}
-      {lightboxImage && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
-          onClick={() => setLightboxImage(null)}
-        >
+      {/* 图片灯箱（支持多图左右切换与原链直达） */}
+      {lightboxIndex !== null && village.images[lightboxIndex] && (() => {
+        const currentImg = village.images[lightboxIndex];
+        const total = village.images.length;
+        const isReal = ['public_photo', 'historical_doc'].includes(currentImg.kind) && !currentImg.url.startsWith('/images/ai/');
+        return (
           <div
-            className="relative max-w-4xl overflow-hidden rounded-xl bg-surface p-3"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 sm:p-5"
+            onClick={() => setLightboxIndex(null)}
           >
-            <button
-              type="button"
-              onClick={() => setLightboxImage(null)}
-              className="absolute right-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white transition hover:bg-black/80"
-              aria-label="关闭大图"
+            <div
+              className="relative w-full max-w-4xl overflow-hidden rounded-xl bg-surface p-3 sm:p-4"
+              onClick={(e) => e.stopPropagation()}
             >
-              <X className="h-5 w-5 shrink-0" />
-            </button>
-            <img
-              src={lightboxImage.url}
-              alt={lightboxImage.caption}
-              className="max-h-[75vh] w-full rounded-lg object-contain"
-            />
-            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs">
-              <span className="font-medium text-ink">{lightboxImage.caption}</span>
-              <span className="text-ink-muted">来源：{lightboxImage.source}</span>
+              <button
+                type="button"
+                onClick={() => setLightboxIndex(null)}
+                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white transition hover:bg-black/85"
+                aria-label="关闭大图"
+              >
+                <X className="h-5 w-5 shrink-0" />
+              </button>
+
+              <div className="relative flex items-center justify-center">
+                {total > 1 && (
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex((lightboxIndex - 1 + total) % total)}
+                    aria-label="上一张"
+                    className="absolute left-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
+                  >
+                    <ChevronLeft className="h-5 w-5 shrink-0" />
+                  </button>
+                )}
+                <img
+                  src={currentImg.url}
+                  alt={currentImg.caption}
+                  className="max-h-[72vh] w-full rounded-lg bg-black/10 object-contain"
+                />
+                {total > 1 && (
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex((lightboxIndex + 1) % total)}
+                    aria-label="下一张"
+                    className="absolute right-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
+                  >
+                    <ChevronRight className="h-5 w-5 shrink-0" />
+                  </button>
+                )}
+              </div>
+
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs">
+                <div className="flex flex-wrap items-center gap-2">
+                  {total > 1 && (
+                    <span className="rounded-full bg-surface-muted px-2 py-0.5 font-mono text-[11px] font-semibold text-ink">
+                      {lightboxIndex + 1} / {total}
+                    </span>
+                  )}
+                  <span
+                    className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
+                      isReal ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-surface-muted text-ink-muted'
+                    }`}
+                  >
+                    {currentImg.kind === 'historical_doc' ? '历史原件' : isReal ? '公版实拍' : 'AI 风貌示意'}
+                  </span>
+                  <span className="font-medium text-ink">{currentImg.caption}</span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2 text-ink-muted">
+                  <span>来源：{currentImg.source}</span>
+                  {currentImg.sourceUrl && /^https?:\/\//.test(currentImg.sourceUrl) && (
+                    <a
+                      href={currentImg.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-0.5 font-medium text-accent underline"
+                    >
+                      <span>原图档案 ↗</span>
+                    </a>
+                  )}
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
     </div>
   );
 };

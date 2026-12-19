@@ -1,8 +1,11 @@
-import React from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   BookOpen,
+  Camera,
+  ChevronDown,
+  ChevronUp,
   Compass,
   GitBranch,
   Landmark,
@@ -11,15 +14,60 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
 
 
 export const HomePage: React.FC = () => {
   const { historyData, villages, lineageData, openGlossary } = useApp();
+  const [showAllProvinces, setShowAllProvinces] = useState(false);
 
   const coveredProvinces = Array.from(new Set(villages.map((v) => v.regionPath[0])));
   const coveredCitiesCount = new Set(villages.map((v) => `${v.regionPath[0]}/${v.regionPath[1]}`)).size;
   const totalFindingsCount = villages.reduce((sum, v) => sum + (v.findings?.length || 0), 0);
+
+  const provinceBoard = useMemo(() => {
+    const map = new Map<
+      string,
+      {
+        province: string;
+        shortName: string;
+        total: number;
+        covered: number;
+        realPhotoCount: number;
+        poemCount: number;
+      }
+    >();
+    for (const v of villages) {
+      const prov = v.regionPath[0] || '其他';
+      if (!map.has(prov)) {
+        map.set(prov, {
+          province: prov,
+          shortName: prov.replace(/特别行政区$|维吾尔自治区$|壮族自治区$|回族自治区$|自治区$|[省市]$/, ''),
+          total: 0,
+          covered: 0,
+          realPhotoCount: 0,
+          poemCount: 0,
+        });
+      }
+      const row = map.get(prov)!;
+      row.total++;
+      const cov = coverage(v);
+      if (cov.score === null || cov.score > 0) row.covered++;
+      if (cov.complete.includes('实拍或原件')) row.realPhotoCount++;
+      if (Array.isArray(v.lineage?.generationPoem) && v.lineage.generationPoem.length > 0) row.poemCount++;
+    }
+    return [...map.values()].sort((a, b) => b.total - a.total);
+  }, [villages]);
+
+  const totalRealPhotoVillages = useMemo(
+    () => provinceBoard.reduce((s, r) => s + r.realPhotoCount, 0),
+    [provinceBoard]
+  );
+  const totalRealPhotoProvs = useMemo(
+    () => provinceBoard.filter((r) => r.realPhotoCount > 0).length,
+    [provinceBoard]
+  );
   const featuredIds = [
     'gd-qy-qc-lt-jtl',
     'fj-ly-zg',
@@ -391,6 +439,97 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* 展厅三点五：全国 34 省收录与覆盖进度大盘 */}
+      <section id="gallery-provinces" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
+        <div className="exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
+          <div className="flex flex-wrap items-end justify-between gap-3 border-b border-borderc pb-4">
+            <div>
+              <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+                National Survey · 全国普查大盘
+              </div>
+              <h2 className="mt-1 font-serif text-xl font-bold text-ink sm:text-2xl">
+                全国 {provinceBoard.length} 个省级行政区收录与考证进度
+              </h2>
+              <p className="mt-1 text-xs text-ink-muted">
+                已收录 {villages.length} 处村档 · {totalRealPhotoVillages} 处含公版实拍/文物原件（覆盖 {totalRealPhotoProvs} 省区）· 点击任意省份直达村落名录与地图
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <Link
+                to="/villages?feature=real_photo"
+                className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-3 py-1 font-medium text-accent transition hover:bg-accent hover:text-white"
+              >
+                <Camera className="h-3.5 w-3.5 shrink-0" />
+                <span>只看实拍/原件（{totalRealPhotoVillages}）</span>
+              </Link>
+              <Link
+                to="/villages?feature=poem"
+                className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-3 py-1 font-medium text-ink transition hover:border-accent hover:text-accent"
+              >
+                <ScrollText className="h-3.5 w-3.5 shrink-0 text-accent" />
+                <span>有字辈村落</span>
+              </Link>
+            </div>
+          </div>
+
+          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+            {(showAllProvinces ? provinceBoard : provinceBoard.slice(0, 12)).map((row) => {
+              const rate = row.total > 0 ? Math.round((row.covered / row.total) * 100) : 0;
+              return (
+                <Link
+                  key={row.province}
+                  to={`/villages?province=${encodeURIComponent(row.province)}`}
+                  className="group rounded-xl border border-borderc bg-canvas/75 p-3 transition hover:border-accent hover:bg-surface"
+                >
+                  <div className="flex items-baseline justify-between gap-1">
+                    <span className="font-serif text-sm font-bold text-ink group-hover:text-accent">
+                      {row.shortName}
+                    </span>
+                    <span className="text-xs font-semibold tabular-nums text-accent">
+                      {row.total} 村
+                    </span>
+                  </div>
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-surface-muted">
+                    <div
+                      className="h-full rounded-full bg-accent/80 transition-all"
+                      style={{ width: `${rate}%` }}
+                    />
+                  </div>
+                  <div className="mt-1.5 flex items-center justify-between text-[10px] text-ink-muted">
+                    <span>一手 {rate}%</span>
+                    <span className="truncate">
+                      {row.realPhotoCount > 0 ? `实拍 ${row.realPhotoCount}` : row.poemCount > 0 ? `字辈 ${row.poemCount}` : '已建档'}
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+
+          {provinceBoard.length > 12 && (
+            <div className="mt-4 text-center">
+              <button
+                type="button"
+                onClick={() => setShowAllProvinces((v) => !v)}
+                className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-4 py-1.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent"
+              >
+                {showAllProvinces ? (
+                  <>
+                    <ChevronUp className="h-3.5 w-3.5 shrink-0" />
+                    <span>收起至前 12 个温姓重点省区</span>
+                  </>
+                ) : (
+                  <>
+                    <ChevronDown className="h-3.5 w-3.5 shrink-0" />
+                    <span>展开查看全部 {provinceBoard.length} 个省区市（含港澳台）</span>
+                  </>
+                )}
+              </button>
+            </div>
+          )}
         </div>
       </section>
 

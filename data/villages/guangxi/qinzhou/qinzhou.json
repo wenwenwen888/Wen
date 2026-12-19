@@ -47,7 +47,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清光绪",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "清光绪二十五年（1899）设立至今。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gx-qz-pb-ww.jpg",
@@ -111,7 +117,7 @@
         "detail": "该村住户均姓温，故名温屋。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -206,7 +212,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -300,7 +306,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -409,7 +415,7 @@
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -517,7 +523,7 @@
         "publisher": "广西族谱文化网（gzpwh.com）",
         "date": "2023",
         "summary": "广西浦北小江明代蓬三一冬（杨屋地）温伯三郎谱牒史料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2cLN1XO4M_zdq__BGcfiXjGthZxmYKbf3WGb8t3DviuUYfUqVzsYXMN-IWGYwTPAImGi_pJO0SWuiS5OvufgGkuDhDKjHkT8GZwRXRVsJMDNYxI09IPjx_pj80sNAvN9Zv-pbLLHRZDaY8Qk_SPA=",
+        "url": "http://www.gzpwh.com/portal.php?mod=view&aid=16664&page=1",
         "grade": "B"
       }
     ],
@@ -528,7 +534,7 @@
         "source": "浦北小江宋氏族谱（gzpwh.com / toutiao.com）",
         "status": "已核原文",
         "detail": "确载明代廉州府合浦县高仰司蓬三一冬（土名杨屋地）温伯三郎、妻吴妙英招广东宋余千娶独女温妙仙，世承「宋温两堂香火」。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2cLN1XO4M_zdq__BGcfiXjGthZxmYKbf3WGb8t3DviuUYfUqVzsYXMN-IWGYwTPAImGi_pJO0SWuiS5OvufgGkuDhDKjHkT8GZwRXRVsJMDNYxI09IPjx_pj80sNAvN9Zv-pbLLHRZDaY8Qk_SPA="
+        "url": "http://www.gzpwh.com/portal.php?mod=view&aid=16664&page=1"
       },
       {
         "item": "宗祠",

@@ -114,7 +114,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -196,6 +196,13 @@
         "caption": "包头市土默特右旗美岱召镇温家村风貌示意（AI 写实，非现场实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
+      },
+      {
+        "url": "/images/real/nm-p4-bt-tyq-wenjiacun.jpg",
+        "caption": "内蒙古包头市土默特右旗美岱召镇美岱召琉璃殿实拍（全国重点文物保护单位，紧邻阴山南麓美岱召镇温家村）",
+        "source": "Wikimedia Commons（三猎，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E5%B2%B1%E5%8F%AC%E7%90%89%E7%92%83%E6%AE%BF2.jpg",
+        "kind": "public_photo"
       }
     ],
     "newsAndSources": [
@@ -255,7 +262,7 @@
         "detail": "根据定居人姓名而取名"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -387,7 +394,7 @@
         "detail": "清朝末年建村，有温姓人家在此居住，故得名"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   }
 ]

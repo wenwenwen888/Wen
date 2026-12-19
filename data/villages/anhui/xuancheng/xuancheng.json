@@ -294,7 +294,7 @@
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -432,7 +432,7 @@
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -545,6 +545,13 @@
         "caption": "宣城市广德市桃州镇·广德温氏宗祠「源远堂」风貌示意（AI 写实，非现场实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
+      },
+      {
+        "url": "/images/real/ah-p4-xc-gd-yuanyuantang.jpg",
+        "caption": "安徽省宣城市广德市桃州镇天寿寺塔院大门及国保碑实拍（北宋天寿寺塔，全国重点文物保护单位，广德州城温氏「源远堂」宗祠所在古城片区地标）",
+        "source": "Wikimedia Commons（深鸣，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AF%BF%E5%AF%BA%E5%A1%94%E9%99%A2.jpg",
+        "kind": "public_photo"
       }
     ],
     "newsAndSources": [

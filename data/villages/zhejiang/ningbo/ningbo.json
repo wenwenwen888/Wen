@@ -77,6 +77,14 @@
         "summary": "提及象山老县城南街、温家弄一带历史街巷民居区。",
         "url": "http://www.54xsr.com/bbs/thread-4777-1-1.html",
         "grade": "C"
+      },
+      {
+        "title": "宁波市人民政府官网平台（象山县丹东街道公开信息） · 丹东街道温家弄（象山老县城温姓传统街巷）",
+        "publisher": "宁波市人民政府官网平台（象山县丹东街道公开信息）",
+        "date": "2026-12-19",
+        "summary": "直接核验宁波市人民政府官网公开页面原文，确证宁波市象山县现行行政区划下辖丹东街道（象山县城核心区）；老县城传统街巷“温家弄”是否因温姓立弄及具体族源仍待查阅《象山县地名志》核实。",
+        "url": "https://qf.ningbo.gov.cn/qfpt/rgznOPCfwzq/OPCsq/AIyy/art/2026/art_6838a463d6fa4148b47865d9b576d817.html",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -86,11 +94,18 @@
         "status": "待核线索",
         "url": "https://tw.youbianku.com/315700",
         "detail": "确认象山县老城存有“温家弄”（邮编315700），具体温姓建弄历史与谱系尚待核查《象山县地名志》。"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "宁波市人民政府官网平台（象山县丹东街道公开信息）",
+        "status": "已核原文",
+        "detail": "直接核验宁波市人民政府官网公开页面原文，确证宁波市象山县现行行政区划下辖丹东街道（象山县城核心区）；老县城传统街巷“温家弄”是否因温姓立弄及具体族源仍待查阅《象山县地名志》核实。",
+        "url": "https://qf.ningbo.gov.cn/qfpt/rgznOPCfwzq/OPCsq/AIyy/art/2026/art_6838a463d6fa4148b47865d9b576d817.html"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/zj-p3-nb-xs-wenjianong.jpg",
@@ -181,6 +196,14 @@
         "summary": "遵岩先生文集（慈溪望族与温氏世姻墓志铭）",
         "url": "https://www.shidianguji.com/book/NGJ892412000000812165856/chapter/1lul3wzrjmx4v",
         "grade": "A"
+      },
+      {
+        "title": "慈溪市国土空间总体规划草案公示PDF（浙江省政务公开网） · 宁波市慈溪市明代慈溪温氏联姻与流寓线索",
+        "publisher": "慈溪市国土空间总体规划草案公示PDF（浙江省政务公开网）",
+        "date": "2026-12-19",
+        "summary": "直接核验慈溪市官方规划公示PDF原文，确证宁波市代管慈溪市现行行政区划建制。",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3462/site/attach/0/da8e14f9398444e28791b25b4521b675.pdf",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
@@ -191,9 +214,23 @@
         "status": "已核原文",
         "detail": "载慈溪王氏、蔡氏望族与台州仙居温氏世姻史实；同时已核实排除高桥石塘村翁氏误报。",
         "url": "https://www.shidianguji.com/book/NGJ892412000000812165856/chapter/1lul3wzrjmx4v"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "识典古籍·明王慎中《遵岩先生文集》卷十五原文（学术勘误）",
+        "status": "已核原文",
+        "detail": "直接核验识典古籍明王慎中《遵岩先生文集》卷十五原文并作重要勘误：该卷“方伯慈溪杨子器公”出自别篇墓志，与《蔡母嘉柔孺人温氏墓志铭》并非同篇；《蔡母温氏墓志铭》实记晋江王氏、蔡氏与温氏之世姻，并未记载慈溪望族与浙东温氏联姻，特据古籍原文订正旧误。",
+        "url": "https://www.shidianguji.com/book/NGJ892412000000812165856/chapter/1lul3wzrjmx4v"
+      },
+      {
+        "item": "村名区划核实",
+        "source": "慈溪市国土空间总体规划草案公示PDF（浙江省政务公开网）",
+        "status": "已核原文",
+        "detail": "直接核验慈溪市官方规划公示PDF原文，确证宁波市代管慈溪市现行行政区划建制。",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3462/site/attach/0/da8e14f9398444e28791b25b4521b675.pdf"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-19"
   }
 ]

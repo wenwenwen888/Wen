@@ -143,7 +143,7 @@
         "detail": "该地地处山间弯曲平地，道光年间湖南常德温姓迁居至此，故名温家湾"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -200,7 +200,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "2022年",
+        "title": "村名区划核实",
+        "detail": "2022年长江生态环境保护民主监督调研》报道，明载“恩施市六角亭街道办事处连珠大桥三江汇流处（清江、巴公溪、高井河）”，官方定位巴公溪水系汇入清江之具体区位。"
+      },
+      {
+        "period": "2020年",
+        "title": "村名区划核实",
+        "detail": "2020年7月17日恩施暴雨内涝交通管制通报实名记载“巴公溪温家湾和绕城高速连接处该路段已经封闭”，互证巴公溪沿线确有“温家湾”地片（另恩施市白果乡金龙坝村亦设有同名“温家湾组”，。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-es-enshi-bajiao-bagongxi-wenjiawan.jpg",
@@ -336,6 +347,13 @@
         "caption": "湖北省 恩施土家族苗族自治州 恩施市 小渡船街道 恩施市小渡船街道南门外温家沟（抗战老地名） 行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
+      },
+      {
+        "url": "/images/real/hb-p3-es-enshi-xiaoduchuan-nanmen-wenjiagou.jpg",
+        "caption": "湖北省恩施州恩施市土司城传统建筑群实拍（坐落于恩施老城片区，毗邻小渡船街道南门外温家沟历史地片）",
+        "source": "Wikimedia Commons（Fxqf，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enshitusicheng.jpg",
+        "kind": "public_photo"
       }
     ],
     "newsAndSources": [
@@ -378,7 +396,7 @@
         "detail": "确认小渡船街道为恩施市城区核心街道。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
   },
   {
@@ -637,7 +655,7 @@
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19"
   },
   {
@@ -1466,7 +1484,7 @@
         "detail": "乾隆年间，温青山先祖从湖南迁徙至此坡地定居，故名"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   }
 ]

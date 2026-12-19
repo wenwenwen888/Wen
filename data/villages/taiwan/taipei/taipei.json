@@ -151,7 +151,7 @@
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -348,10 +348,24 @@
         "status": "已核原文",
         "detail": "登录号nclfamily0016940明载编者温桓正、始祖温太纶、原籍广东长乐县水口寨本务楼太原堂、台北市。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=525d9adf6a8b48888692a6cdb0e210cdfDI3OTkx0.IudoPtoNskVlcTyHKI7HBlZSe8VCMrO85wP9zHcpIIU_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "世系考证",
+        "source": "台湾国家图书馆台湾家谱联合目录（nclfamily0016940《太原堂温氏祖谱》）",
+        "status": "已核原文",
+        "detail": "直接核验台湾国家图书馆详目原文：登录号nclfamily0016940、GSU编号1411464《太原堂温氏祖谱》（民国74年、温桓正提供、赵振绩面访），明载始祖温太纶、世代1~6世代、包含地区台北市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=525d9adf6a8b48888692a6cdb0e210cdfDI3OTkx0.IudoPtoNskVlcTyHKI7HBlZSe8VCMrO85wP9zHcpIIU_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "迁徙考证",
+        "source": "台湾国家图书馆台湾家谱联合目录（nclfamily0016940《太原堂温氏祖谱》）",
+        "status": "已核原文",
+        "detail": "直接核验国图详目原文，精确记录该支原籍为“广东省顶斜长乐县水口寨本务楼太原堂”，后裔播迁台北市。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=525d9adf6a8b48888692a6cdb0e210cdfDI3OTkx0.IudoPtoNskVlcTyHKI7HBlZSe8VCMrO85wP9zHcpIIU_&page=&SourceID=3&HasImage="
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "tw-p4-tp-tp-fuchu",
@@ -732,7 +746,7 @@
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=b4b267130d3744d08a714b2b3913c1d5fDM0MjY50.Yi8ZYAv8_tW_bXbE5OFN4GywTzGoU0uY57FjVtURDB8_&page=&SourceID=3&HasImage="
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   }
 ]

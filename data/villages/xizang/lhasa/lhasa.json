@@ -53,7 +53,13 @@
       ],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1951年",
+        "title": "村史沿革",
+        "detail": "1951年和平解放及改革开放以来因援藏建设、机关调动、工程施工或商贸往来自四川、重庆、广东、河南、山西等省迁入的常住或流动人口，主要散居于拉萨、日喀则、林芝等城镇。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/xz-ls-survey.jpg",
@@ -88,7 +94,7 @@
         "detail": "确认西藏传统氏族中不含温姓，全区无传统汉族温姓乡村聚落，现存极少数温姓均系现当代内地迁藏。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
   },
   {

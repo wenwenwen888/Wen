@@ -47,7 +47,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代放垦以来大批直隶、山东移民迁入开荒，早期多搭简易棚屋定居，形成大量“某家窝铺（窝堡）”地名。"
+      },
+      {
+        "period": "清末",
+        "title": "村情纪要",
+        "detail": "清末民国关内移民搭棚垦荒建村特征。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/ln-fx-wjw.jpg",
@@ -82,7 +93,7 @@
         "detail": "确认阜新蒙古族自治县建设镇区划建制，温家窝铺为其境内自然屯（曾设温家窝铺小学）。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -354,7 +365,7 @@
         "detail": "姓温的人家居住的屯落。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -487,7 +498,7 @@
         "detail": "标准地名代码 21092112222200000037（农村居民点）；来历：据传曾经有一位叫“温头”的人在此居住，至此沿用。；含义：以此人得名。曾经有一位叫“温头”的人在此居住，至此沿用。；沿革：1958年归七家子大队，分南北两屯即为四，五小队，南为五小队，北为四小队。1961年归七家子大队第四五小队。1981年归七家子村，第四、五小组，2011年至今为八家子镇七家子村四、五组。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   }
 ]

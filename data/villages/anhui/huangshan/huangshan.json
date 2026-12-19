@@ -111,7 +111,7 @@
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -119,6 +119,13 @@
         "caption": "安徽省 黄山市 歙县 歙县古境片 徽州·歙县余干温氏迁徙支脉线索 行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.3 制图）"
+      },
+      {
+        "url": "/images/real/ah-p3-hs-sx-yuganwen.jpg",
+        "caption": "安徽省黄山市歙县徽州古城许国石坊实拍（明万历十二年建八脚石牌坊，全国重点文物保护单位，古徽州歙县历史地标）",
+        "source": "Wikimedia Commons（邹璞，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%BE%BD%E5%B7%9E%E8%AE%B8%E5%9B%BD%E7%9F%B3%E5%9D%8A_01.jpg",
+        "kind": "public_photo"
       }
     ]
   }

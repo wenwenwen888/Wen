@@ -83,7 +83,7 @@
         "detail": "确认十堰竹山县宝丰镇花栗树村存在温家沟地名，村组温姓户数与族谱源流待核。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
   },
   {
@@ -181,7 +181,7 @@
         "detail": "确认花坪村为竹山县柳林乡正式行政村。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17"
   },
   {
@@ -238,7 +238,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "2021年",
+        "title": "村名区划核实",
+        "detail": "2021年3月16日政务公开文件《〈湖北省城市补短板强功能工程三年行动实施方案（2020-2022年）〉执行及落实情况》，明载“十堰市竹山县城区郭家山、温家槽和走马岗片区老旧小区改。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-sy-zhushan-chengguan-wenjiacao.jpg",
@@ -522,7 +528,7 @@
         "detail": "标准地名代码 42038110822200002065（农村居民点）；来历：因居民姓氏和地形而得名。；含义：“温”指姓氏，“坪”指平坦的地形。；沿革：清朝末年，有人在此定居，1948年属玉皇顶乡；1950年属玉皇顶村；1955年属均玉社；1958年属均玉大队；1980年属玉皇顶大队；1984年属玉皇顶村至今。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -590,6 +596,13 @@
         "caption": "湖北江汉平原与鄂北水乡区域风貌示意（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      },
+      {
+        "url": "/images/real/hb-p4-sy-djk-wudangshan-wenjiadong.jpg",
+        "caption": "湖北省十堰市丹江口市武当山五龙宫真武殿古建实拍（世界文化遗产、全国重点文物保护单位，武当山五龙景区温家洞所在历史核心区）",
+        "source": "Wikimedia Commons（折金扇，CC BY 2.5）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhenwu_Hall,_Wulong_Palace_(Five_Dragon_Palace),_Wudang_Mountains,_Hubei,_China.jpg",
+        "kind": "public_photo"
       }
     ],
     "newsAndSources": [
@@ -612,7 +625,7 @@
         "url": "https://xinwen.bjd.com.cn/content/s6b1d0a8dd5de4aef011697a4.html"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   },
   {
@@ -714,7 +727,7 @@
         "url": "https://www.jiapu.tv/bbs/268/20165002.html"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   }
 ]

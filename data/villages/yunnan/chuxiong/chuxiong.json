@@ -253,7 +253,7 @@
         "detail": "因地处小河边，原住户姓温而得名。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -305,7 +305,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1982年",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "1982年第一次全国地名普查录入沿用至今。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/yn-cx-mdwj.jpg",
@@ -369,7 +375,7 @@
         "detail": "建国前建村，1982年第一次全国地名普查录入沿用至今"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -475,7 +481,7 @@
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18",
     "images": [
       {
@@ -600,7 +606,7 @@
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {
@@ -928,7 +934,7 @@
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
-    "verificationStatus": "clue",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -1069,7 +1075,7 @@
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-19",
     "images": [
       {

@@ -112,7 +112,7 @@
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 贵州",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {
@@ -278,6 +278,13 @@
         "caption": "安龙县栖凤街道西郊温家坡喀斯特坡地与石刻风貌意象（AI写实示意，非实景）",
         "kind": "ai_realistic",
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.6 配图）"
+      },
+      {
+        "url": "/images/real/gz-p3-qxn-al-wenjiapo.jpg",
+        "caption": "贵州省黔西南州安龙县栖凤街道明十八先生墓石坊实拍（全国重点文物保护单位，与西郊温家坡同属安龙古城核心文保片区）",
+        "source": "Wikimedia Commons（Kcx36，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E5%8D%81%E5%85%AB%E5%85%88%E7%94%9F%E5%A2%93_2026-08-05_01.jpg",
+        "kind": "public_photo"
       }
     ]
   },

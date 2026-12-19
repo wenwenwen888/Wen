@@ -54,6 +54,7 @@ export interface MediaAsset {
   caption: string;
   kind: ImageKind;
   source: string;
+  sourceUrl?: string;
 }
 
 export interface NewsAndSource {

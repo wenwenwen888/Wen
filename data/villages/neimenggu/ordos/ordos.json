@@ -49,7 +49,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1949年",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "1949年解放后，正式成立了温家梁生产队，1983年由温家梁生产队改名为温家梁社，2005年撤乡并镇后，隶属于纳林陶亥镇管辖，沿用至今。"
+      },
+      {
+        "period": "清代",
+        "title": "村史沿革",
+        "detail": "清代以来走西口陕北、晋西农户迁入鄂尔多斯开垦，多以首垦姓氏结合地形命名“温家梁”。"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/nm-eeds-wjl.jpg",
@@ -113,7 +124,7 @@
         "detail": "温家梁社,由于温姓人口较多，地势较高，故得名。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -781,7 +792,7 @@
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-17",
     "images": [
       {

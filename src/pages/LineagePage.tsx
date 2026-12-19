@@ -2,7 +2,7 @@ import { NingduGenealogy } from '../components/NingduGenealogy';
 import { FamilyTree } from '../components/FamilyTree';
 import { findSharedPoemRuns, normalizeText, poemIndex } from '../search.js';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import * as echarts from 'echarts';
 import {
   ArrowRight,
@@ -25,12 +25,28 @@ import { useApp } from '../context/AppContext';
 
 export const LineagePage: React.FC = () => {
   const { lineageData, villages, historyData, theme } = useApp();
+  const [searchParams] = useSearchParams();
   const chartContainerRef = useRef<HTMLDivElement | null>(null);
-  const [poemQuery, setPoemQuery] = useState('');
-  const [poemTab, setPoemTab] = useState<'villages' | 'kinship' | 'branches'>('villages');
+  const [poemQuery, setPoemQuery] = useState(() => searchParams.get('poem') || '');
+  const [poemTab, setPoemTab] = useState<'villages' | 'kinship' | 'branches'>(() =>
+    searchParams.get('poem') ? 'kinship' : 'villages'
+  );
   const [poemProvince, setPoemProvince] = useState('全部');
   const [villagePoemLimit, setVillagePoemLimit] = useState(12);
-  const [kinshipSourceLabel, setKinshipSourceLabel] = useState('');
+  const [kinshipSourceLabel, setKinshipSourceLabel] = useState(() => searchParams.get('from') || '');
+
+  useEffect(() => {
+    const paramPoem = searchParams.get('poem');
+    if (paramPoem) {
+      setPoemQuery(paramPoem);
+      setKinshipSourceLabel(searchParams.get('from') || '');
+      setPoemTab('kinship');
+      const timer = window.setTimeout(() => {
+        document.getElementById('lineage-poem')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 120);
+      return () => window.clearTimeout(timer);
+    }
+  }, [searchParams]);
   const [onlyWithPoem, setOnlyWithPoem] = useState(true);
   const [showAllBranches, setShowAllBranches] = useState(false);
   const [routeQuery, setRouteQuery] = useState('');

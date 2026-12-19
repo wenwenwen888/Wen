@@ -206,7 +206,7 @@
         "detail": "报道明确提及汕尾陆河县水唇镇横岭阁村温氏宗祠，始祖名讳及字辈有待进一步查证族谱。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-16"
   },
   {
@@ -764,7 +764,7 @@
         "detail": "标准地名代码 44158110922200000095（农村居民点）；来历：古时建村，起名下葫村。；含义：因村地形似葫芦，村在下部，故名下葫。；沿革：自起名后沿用至今。"
       }
     ],
-    "verificationStatus": "partial",
+    "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
   },
   {
@@ -1039,7 +1039,23 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清雍正",
+        "title": "国家标准地名建档与来历核实",
+        "detail": "清雍正年间，罗姓迁此建村并起名联新村。"
+      },
+      {
+        "period": "明万历",
+        "title": "村史沿革",
+        "detail": "明万历年间的纪年指蓝姓，不是温姓。"
+      },
+      {
+        "period": "1974年",
+        "title": "村史沿革",
+        "detail": "1974年从联安大队划出。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gd-sw-lh-xt-lx.jpg",
@@ -1082,7 +1098,7 @@
         "detail": "标准地名代码 44152310322200000038（农村居民点）；来历：清雍正年间，罗姓迁此建村并起名联新村。；含义：因是当时新建的村寨，故名。；沿革：自起名后沿用至今。"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   }
 ]

@@ -88,6 +88,22 @@
         "summary": "记录当代活跃于彰化市地方政经与公职领域的彰化温氏家族脉络。",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A9%E5%9C%8B%E9%8A%98",
         "grade": "B"
+      },
+      {
+        "title": "彰化县议会全球资讯网（第一选区议员名录） · 彰化县（彰化平原）温活派下垦区（彰化南靖溫活支）",
+        "publisher": "彰化县议会全球资讯网（第一选区议员名录）",
+        "date": "2026-12-19",
+        "summary": "直接核验彰化县议会官方网站议员公开资料原文，确载第一选区（彰化市）县议员温芝桦籍设彰化县彰化市，印证当代彰化市温氏地方宗族脉络。",
+        "url": "https://www.chcc.gov.tw/member/details.aspx?Parser=99,6,40,,,,125",
+        "grade": "B"
+      },
+      {
+        "title": "台湾国家图书馆古籍与特藏文献资源《玉英公派温氏10大房族谱资料》 · 彰化县（彰化平原）温活派下垦区（彰化南靖溫活支）",
+        "publisher": "台湾国家图书馆古籍与特藏文献资源《玉英公派温氏10大房族谱资料》",
+        "date": "2026-12-19",
+        "summary": "直接核验台湾国家图书馆馆藏目录原文：民国63年（1974）调查《玉英公派温氏10大房族谱资料》明确著录包含地区涵盖“彰化县”（与桃园县杨梅镇、苗栗县并列），载13世始祖温心日、15世来台祖温玉英，原籍广东惠州府陆丰县吉溪乡柏树甲横岭阁；至原档所称雍正间南靖温活入垦彰化之说仍待调阅",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ff47de9fd8d743a0a0a7fd91c38acc03fDMxNTAy0.pGrBOXXNos2Oy3NJ3E21XwTBFqQQWcdvncX3nT9CURA_&page=609&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage=",
+        "grade": "B"
       }
     ],
     "findings": [
@@ -97,11 +113,25 @@
         "status": "公开网页核证",
         "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
         "detail": "破冰彰化县空白，同时经排查剔除彰化福兴乡「粘厝庄」（女真完颜氏后裔，非温姓）。"
+      },
+      {
+        "item": "温姓居住核实",
+        "source": "彰化县议会全球资讯网（第一选区议员名录）",
+        "status": "已核原文",
+        "detail": "直接核验彰化县议会官方网站议员公开资料原文，确载第一选区（彰化市）县议员温芝桦籍设彰化县彰化市，印证当代彰化市温氏地方宗族脉络。",
+        "url": "https://www.chcc.gov.tw/member/details.aspx?Parser=99,6,40,,,,125"
+      },
+      {
+        "item": "世系考证",
+        "source": "台湾国家图书馆古籍与特藏文献资源《玉英公派温氏10大房族谱资料》",
+        "status": "已核原文",
+        "detail": "直接核验台湾国家图书馆馆藏目录原文：民国63年（1974）调查《玉英公派温氏10大房族谱资料》明确著录包含地区涵盖“彰化县”（与桃园县杨梅镇、苗栗县并列），载13世始祖温心日、15世来台祖温玉英，原籍广东惠州府陆丰县吉溪乡柏树甲横岭阁；至原档所称雍正间南靖温活入垦彰化之说仍待调阅原谱互核。",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ff47de9fd8d743a0a0a7fd91c38acc03fDMxNTAy0.pGrBOXXNos2Oy3NJ3E21XwTBFqQQWcdvncX3nT9CURA_&page=609&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage="
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
-    "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-19",
     "images": [
       {
         "url": "/images/archive/tw-p3-ch-ch-ch.jpg",
@@ -208,7 +238,7 @@
         "url": "https://data.gov.tw/dataset/53677"
       }
     ],
-    "verificationStatus": "clue",
+    "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
   }
 ]
