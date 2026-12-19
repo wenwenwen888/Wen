@@ -16,10 +16,10 @@
     "district": "桂平市",
     "town": "紫荆镇",
     "coordinates": {
-      "lng": 110.01379,
-      "lat": 23.6437,
-      "precision": "town",
-      "note": "GeoNames 镇域标准坐标（紫荆镇 · ID 8625302）"
+      "lng": 110.026679,
+      "lat": 23.681241,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（大坪村，代码 45088111821610000004）"
     },
     "clusterGroup": "桂平市温姓分布",
     "dialectGroup": "待考",
@@ -58,6 +58,26 @@
         "period": "清乾隆末年",
         "title": "温氏迁入桂平大坪",
         "detail": "《客家迁桂的历史回顾》记述，乾隆末年，温氏从广东嘉应州迁到桂平大坪村。"
+      },
+      {
+        "period": "1951年",
+        "title": "建制沿革",
+        "detail": "设大坪乡，属桂平县第十五区"
+      },
+      {
+        "period": "1987年",
+        "title": "建制沿革",
+        "detail": "改村公所"
+      },
+      {
+        "period": "1995年",
+        "title": "建制沿革",
+        "detail": "复改大坪村民委员会"
+      },
+      {
+        "period": "2020年",
+        "title": "建制沿革",
+        "detail": "改大坪村村民委员会"
       }
     ],
     "images": [
@@ -82,6 +102,14 @@
         "url": "https://cn.govopendata.com/caipanwenshu/2013/08/19/6e398bbf-4552-48f1-82bc-9ba7453f121f/",
         "summary": "文书可核紫荆镇大坪村这一地名。",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 桂平市紫荆镇大坪村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=307e3b34d4504ec539ca3e53b6e769c6&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45088111821610000004（行政村）；来历：因驻地大坪得名。；含义：传大坪于明天启年间（1621～1627）由黎氏迁建在大坪地上，故名。；沿革：清末民初属大宣二里辖地。1951年设大坪乡，属桂平县第十五区。1952 年属桂平县第十六区。1955 年属紫",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第四批",
@@ -99,6 +127,20 @@
         "url": "https://cn.govopendata.com/caipanwenshu/2013/08/19/6e398bbf-4552-48f1-82bc-9ba7453f121f/",
         "status": "已核原文",
         "detail": "文书可核紫荆镇大坪村这一地名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=307e3b34d4504ec539ca3e53b6e769c6&year=0",
+        "detail": "标准地名代码 45088111821610000004（行政村）；来历：因驻地大坪得名。；含义：传大坪于明天启年间（1621～1627）由黎氏迁建在大坪地上，故名。；沿革：清末民初属大宣二里辖地。1951年设大坪乡，属桂平县第十五区。1952 年属桂平县第十六区。1955 年属紫荆区。1958 年改大队，属紫荆公社。1962 年改公社，属紫荆区。1966 年复改大队，属紫荆公社。1984 年改大坪村民委员会，属紫荆乡。1987年改村公所。1993 年属紫荆镇。1995年复改大坪村民委员会。2020年改大坪村村民委员会。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=307e3b34d4504ec539ca3e53b6e769c6&year=0",
+        "detail": "传大坪于明天启年间（1621～1627）由黎氏迁建在大坪地上，故名"
       }
     ],
     "verificationStatus": "partial",
@@ -287,10 +329,10 @@
       "大仁村温屋屯"
     ],
     "coordinates": {
-      "lng": 109.7582,
-      "lat": 23.1985,
-      "precision": "town",
-      "note": "采用贵港市港北区大圩镇中心（WGS-84）参考坐标，严格区别于已入库的大圩镇永福村上社屯"
+      "lng": 109.788768,
+      "lat": 23.160878,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋屯，代码 45080210122200000111）"
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -353,6 +395,14 @@
         "summary": "工商登记地址明确载明“广西贵港市港北区大圩镇大仁村温屋屯”。",
         "url": "https://www.tianyancha.com/company/3124440028",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大仁村温屋屯",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=981a5a5888ccf85bb7fdeffba1e45f2c&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45080210122200000111（农村居民点）；来历：以姓氏得名。；含义：“温屋”是指温氏家族的房屋。因是温姓人最初在此定居建房，故名温屋屯。；沿革：该村于清康熙1663年温屋姓人在此定居得名，沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -362,11 +412,32 @@
         "status": "已核原文",
         "url": "https://www.jianyu360.cn/jycms/a_gs_450800/0201_0.html",
         "detail": "确认贵港市港北区大圩镇大仁村温屋屯为真实在册自然屯，且与已入库永福村上社屯分属不同村委。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=981a5a5888ccf85bb7fdeffba1e45f2c&year=0",
+        "detail": "标准地名代码 45080210122200000111（农村居民点）；来历：以姓氏得名。；含义：“温屋”是指温氏家族的房屋。因是温姓人最初在此定居建房，故名温屋屯。；沿革：该村于清康熙1663年温屋姓人在此定居得名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=981a5a5888ccf85bb7fdeffba1e45f2c&year=0",
+        "detail": "“温屋”是指温氏家族的房屋。因是温姓人最初在此定居建房，故名温屋屯。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=981a5a5888ccf85bb7fdeffba1e45f2c&year=0",
+        "detail": "因是温姓人最初在此定居建房，故名温屋屯"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gx-p3-gg-gb-daren-wenwutun.jpg",
@@ -482,10 +553,10 @@
       "上渡村温屋屯"
     ],
     "coordinates": {
-      "lng": 110.4018,
-      "lat": 23.5117,
-      "precision": "town",
-      "note": "采用平南县上渡街道（原上渡镇）中心（WGS-84）参考坐标"
+      "lng": 110.453145,
+      "lat": 23.448292,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋屯，代码 45082111022200000058）"
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -547,6 +618,14 @@
         "summary": "核实上渡街道原为上渡镇，于2017年底撤镇设街道，隶属贵港市平南县。",
         "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%8A%E6%B8%A1%E9%8E%AE?oldformat=true",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 上渡村温屋屯",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7d5f55676f26b3fb0a172d6ab3e96c6&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45082111022200000058（农村居民点）；来历：根据居民姓氏取名。；含义：该村从原大垇村分出，因村民绝大多数姓温，故得名“温屋”。；沿革：清末建村，原属大垇村，解放后分出成立温屋屯，沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -556,11 +635,32 @@
         "status": "公开网页核证",
         "url": "http://gx.people.com.cn/BIG5/n2/2021/0331/c371614-34651857.html",
         "detail": "人民网报道确凿记录平南县上渡街道上渡村温屋屯，实现贵港平南县温氏实名聚落破零。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7d5f55676f26b3fb0a172d6ab3e96c6&year=0",
+        "detail": "标准地名代码 45082111022200000058（农村居民点）；来历：根据居民姓氏取名。；含义：该村从原大垇村分出，因村民绝大多数姓温，故得名“温屋”。；沿革：清末建村，原属大垇村，解放后分出成立温屋屯，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7d5f55676f26b3fb0a172d6ab3e96c6&year=0",
+        "detail": "该村从原大垇村分出，因村民绝大多数姓温，故得名“温屋”。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7d5f55676f26b3fb0a172d6ab3e96c6&year=0",
+        "detail": "清末建村，原属大垇村，解放后分出成立温屋屯，沿用至今"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-gg-pn-shangdu-wenwutun.jpg",
@@ -664,7 +764,7 @@
         "publisher": "网易历史专栏（引《浔州府志》与太平天国文献）",
         "date": "2022",
         "summary": "同治《浔州府志》与太平天国史料：贵县赐谷村温姓与土客大械斗考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9DP0JtmF-qopMKczl92KgnXvPn_0NODzOae-4Eq4b31t7XFKaeg2_enDa6tg_6McvbQ7BRVLgjcnOoLvrik3O-iqJm3ogfK5d2sBM-X6yOT8y8cj1SOnqbzPG36kMysTzafhTr8u6jNYH",
+        "url": "https://www.163.com/dy/article/JMGJA6CO05566FH1.html",
         "grade": "A"
       },
       {
@@ -680,7 +780,7 @@
         "publisher": "中国哲学书电子化计划（ctext.org）",
         "date": "清光绪",
         "summary": "清光绪《贵县志》（赐谷村及北山土客风俗记载）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdkHl9CGCiNo_VX1ASSG1A8pFCfUfMSZefX_3h4h9msBi2MluDi_p2-BM3DxFxmYH-AeEGE7fZyrjdl2llHt3uo9IBVAv8stuRFScXqmvrW19ADaCvzu0zLeuKm_f5tLgE0dw=",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=504851",
         "grade": "A"
       }
     ],
@@ -773,7 +873,7 @@
         "publisher": "中国哲学书电子化计划（ctext.org）",
         "date": "清光绪",
         "summary": "清光绪《贵县志》卷首《采访名录》（郭北里附生温卓然）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOTaOWhAB6i130N1WoRei0FPer9NXzZ61s2lxq2OVmIZINZrdjF1a7LKubQHnVyrIuNlcLCH1AJHP9-Xc6femQjsOWojnlMI-m2snz2vhuPCDhsqG65eXKOhXGuaFUACCqMEr-E2itwR2nK9BO",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=220056&remap=gb",
         "grade": "A"
       },
       {
@@ -781,7 +881,7 @@
         "publisher": "维基共享资源（光绪贵县志影印本）",
         "date": "清光绪",
         "summary": "清光绪《贵县志》卷四《兵防》（温卓然团练事迹）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx15J-Ku2pGNQFjDDCfwEttVh0lkcn88SOXtnSDkDFyoKJUcujJcgDvpeGqcH9pkoJDKJ-lwsSimSPGPbco0RzWcW6CNsh_cWLPCWioH1i2DaZet-0upf3zfdtgnYW5Ztq8z9Pbjk3b8fsQqloIhKmAFKWdOc5COxUv4xJU1Ux8PPduiz1ltnG48D9CvS4aooAScVlSA4HA_xYWPVEk1OCd_MzFpJ0rp3E_k7MGgVV_UP9nFnG_5Dyg5NgP85ZLQcgjhS0P1nOrmgACvWIOkp7sIXgxHe_NWaxzCO0G46BFQ==",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/NLC403-312001079119-111164_%E8%B2%B4%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
         "grade": "A"
       }
     ],
@@ -792,7 +892,7 @@
         "source": "清光绪《贵县志》卷首、卷四",
         "status": "已核原文",
         "detail": "确载贵县郭北里县学附生温卓然（字立轩），参修《贵县志》并办地方团练。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOTaOWhAB6i130N1WoRei0FPer9NXzZ61s2lxq2OVmIZINZrdjF1a7LKubQHnVyrIuNlcLCH1AJHP9-Xc6femQjsOWojnlMI-m2snz2vhuPCDhsqG65eXKOhXGuaFUACCqMEr-E2itwR2nK9BO"
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=220056&remap=gb"
       }
     ],
     "verificationStatus": "verified",
@@ -816,10 +916,10 @@
     "district": "桂平市",
     "town": "蒙圩镇",
     "coordinates": {
-      "lng": 110.02,
-      "lat": 23.34,
-      "precision": "town",
-      "note": "蒙圩镇蒙圩村参考坐标"
+      "lng": 109.989609,
+      "lat": 23.319062,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（蒙圩，代码 45088111722100000002）"
     },
     "clusterGroup": "西江流域温氏",
     "dialectGroup": "广府与客家交融",
@@ -880,7 +980,7 @@
         "publisher": "维基共享资源（民国桂平县志影印本）",
         "date": "民国九年",
         "summary": "民国九年《桂平县志》卷四二《选举表》（赵里蒙墟温葆和条目）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1w7YNpljp54niLvMyl_c9ovWATCe5Rj3jpiU9KYDcqfkIQf2aNPLlhKVNleaEh7R8A4jc5aojMqFubrvLNq9cmBxg-PuNAFQdEIB3xSUWqMraLQJdLNrbGS8rjxj4fA8vMH1RtclWBWEne0QVX6cekScPwsrbdln84nAqq-_zGXI7j6VW6XmoeF9HyuYyNKNem52LBXa_3OBzNY_l-c-eTInKnOyi8PZ21ueDJ5FB7ctgE9RBVjQs-DUtE5ysSGEG5W4tbV2ES3-xtjoXfJ4Oahz6m1tdl7ODUr7daBYW7WBID5ZfSMmweeEo3yo0fOkhvvI2Y-X0xrk=",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/NLC403-312001079148-90689_%E6%A1%82%E5%B9%B3%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B9%E5%B9%B4%281920%29_%E5%8D%B7%E5%9B%9B%E5%8D%81%E4%B8%89.pdf",
         "grade": "A"
       },
       {
@@ -888,7 +988,7 @@
         "publisher": "抗日战争纪念网（krzzjn.com）",
         "date": "2020",
         "summary": "1944年桂平蒙圩惨案遗址史料（蒙圩村温家菜园水塘）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrYj-El62cZKWYbHFA_EE2ksE9ulenO0HYGUrWzC9QdHbVVgg8ZaR3RA3wz3aVGQD6ZVtEnf3sMJ-rMwIfcoz-7AVARmajJFDnph_iA4upHIa7avStkDdPBpXOxwpe",
+        "url": "https://m.krzzjn.com/show-608-96083.html",
         "grade": "A"
       },
       {
@@ -896,7 +996,15 @@
         "publisher": "抖音百科（baike.com）",
         "date": "2023",
         "summary": "桂平南山寺清宣统二年温葆和《重游南山诗》题刻考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyP2ZF2ZwntU1342u10b_0YcuKzOQY8wUTYIfKmLWGGplSv8xcufUmtg7SJOFGvZ6hIIdcYt_LPhGQM1kMCrAKAkeEpkhqOkEZyzu10hk0nLnM3QkHPQgxbtxdxriPmEhrQKc9",
+        "url": "https://m.baike.com/wikiid/8170335917616100318",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 贵港市桂平市蒙圩镇蒙圩村（古赵里蒙墟・温葆和故里与温家菜园）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=82e228a73dba3580fe59c59bcecc318&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45088111722100000002（城镇居民点）；来历：因姓氏得名。；含义：传由蒙氏在此设铺交易，后渐成圩集，故名。；沿革：元至顺年间（1330～1333）建村，沿用至今。",
         "grade": "A"
       }
     ],
@@ -907,14 +1015,21 @@
         "source": "民国《桂平县志》卷四二及南山寺摩崖史料",
         "status": "已核原文",
         "detail": "确载光绪间赵里蒙墟温葆和，并有宣统二年桂平南山寺《重游南山诗》题刻传世。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1w7YNpljp54niLvMyl_c9ovWATCe5Rj3jpiU9KYDcqfkIQf2aNPLlhKVNleaEh7R8A4jc5aojMqFubrvLNq9cmBxg-PuNAFQdEIB3xSUWqMraLQJdLNrbGS8rjxj4fA8vMH1RtclWBWEne0QVX6cekScPwsrbdln84nAqq-_zGXI7j6VW6XmoeF9HyuYyNKNem52LBXa_3OBzNY_l-c-eTInKnOyi8PZ21ueDJ5FB7ctgE9RBVjQs-DUtE5ysSGEG5W4tbV2ES3-xtjoXfJ4Oahz6m1tdl7ODUr7daBYW7WBID5ZfSMmweeEo3yo0fOkhvvI2Y-X0xrk="
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/NLC403-312001079148-90689_%E6%A1%82%E5%B9%B3%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B9%E5%B9%B4%281920%29_%E5%8D%B7%E5%9B%9B%E5%8D%81%E4%B8%89.pdf"
       },
       {
         "item": "蒙圩村温家菜园历史地名",
         "source": "抗日战争纪念网（桂平蒙圩史料）",
         "status": "已核原文",
         "detail": "1944年10月抗战史料明载蒙圩村「温家菜园」水塘边地名。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrYj-El62cZKWYbHFA_EE2ksE9ulenO0HYGUrWzC9QdHbVVgg8ZaR3RA3wz3aVGQD6ZVtEnf3sMJ-rMwIfcoz-7AVARmajJFDnph_iA4upHIa7avStkDdPBpXOxwpe"
+        "url": "https://m.krzzjn.com/show-608-96083.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=82e228a73dba3580fe59c59bcecc318&year=0",
+        "detail": "标准地名代码 45088111722100000002（城镇居民点）；来历：因姓氏得名。；含义：传由蒙氏在此设铺交易，后渐成圩集，故名。；沿革：元至顺年间（1330～1333）建村，沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1001,7 +1116,7 @@
         "publisher": "维基共享资源（民国桂平县志影印本）",
         "date": "民国九年",
         "summary": "民国九年《桂平县志》卷十六《亭阁坊表》（崇姜里温氏昇平人瑞坊）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOk_06xim7EvMEIkPpG_5-GQf_TQsxRPJCvGVFOvo6Hz_0Z9iQnWXTWhwibztF4BhV3UvbKO5v5_iNFgPHLDXZ5HfEcNHcrUU3sN9TkBNuZfbnhfau0mmqaf72PyYtIVDflRreiF-pgWjYeuFFUd3Bkp_CW2NSgVR7fjkecwfpI-a-uPIeFLOf6HnDFvKHiSmPSD6WT9wAi7meXdjbTKvNrL-1fz-nLVimxgLmTLT_1owuUhslb1Oxxf0iWU8sc2stAKAPBCYMRoXZxK6oBhnD8bFOVSQf2BkDw5ZLM1WCTBYsPPsx-g_XzJh9crQUWFbb1w_JlRX1F-c",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC403-312001079148-110516_%E6%A1%82%E5%B9%B3%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B9%E5%B9%B4%281920%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%83.pdf",
         "grade": "A"
       }
     ],
@@ -1012,7 +1127,7 @@
         "source": "民国九年《桂平县志》卷十六《亭阁坊表》",
         "status": "已核原文",
         "detail": "确载崇姜里「温氏建昇平人瑞坊」。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOk_06xim7EvMEIkPpG_5-GQf_TQsxRPJCvGVFOvo6Hz_0Z9iQnWXTWhwibztF4BhV3UvbKO5v5_iNFgPHLDXZ5HfEcNHcrUU3sN9TkBNuZfbnhfau0mmqaf72PyYtIVDflRreiF-pgWjYeuFFUd3Bkp_CW2NSgVR7fjkecwfpI-a-uPIeFLOf6HnDFvKHiSmPSD6WT9wAi7meXdjbTKvNrL-1fz-nLVimxgLmTLT_1owuUhslb1Oxxf0iWU8sc2stAKAPBCYMRoXZxK6oBhnD8bFOVSQf2BkDw5ZLM1WCTBYsPPsx-g_XzJh9crQUWFbb1w_JlRX1F-c"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/NLC403-312001079148-110516_%E6%A1%82%E5%B9%B3%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B9%E5%B9%B4%281920%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%83.pdf"
       }
     ],
     "verificationStatus": "verified",
@@ -1093,7 +1208,7 @@
         "publisher": "搜狐网转平南供电局公告（sohu.com）",
         "date": "2020",
         "summary": "平南供电局计划停电范围通知（载上渡街道下石温屋・六菜塘）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_6dAcOJE2UkfBxbV1Qcsku8VJL3fQONQW8W5V4E0iWH98yyiEeR7R0edbjBpglBRdF9Gx5EPGNsSFlgl6jx8-IJu5gzXadYA49U9YIrDDLZG5XSjzDpwHlV4Cy-EE",
+        "url": "https://m.sohu.com/a/915691834_121123833",
         "grade": "A"
       },
       {
@@ -1101,7 +1216,7 @@
         "publisher": "维基百科（wikipedia.org）",
         "date": "2024",
         "summary": "平南县上渡街道下石村行政区划条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3axMxO6Phsm569QnkxVTVGfl6MKgEX-ghvO8V5BlI3Qaa1ADdkQB3A6CHv-qANkZFB6yZU1rSvm4QfJhJRDpTqSAclGB6XU8UFRBywixcktAhfF5P3V2F6_Eu3Ffo4qTkgCvvYcVNt2BZqIPX6wy_yj5-uGWn83031hLA2GYK",
+        "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%8A%E6%B8%A1%E9%8E%AE?oldformat=true",
         "grade": "A"
       }
     ],
@@ -1112,7 +1227,7 @@
         "source": "平南供电局计划停电通知",
         "status": "已核原文",
         "detail": "明确载明平南县上渡街道「下石温屋」，与六菜塘、大拥塘相邻，属下石村辖自然屯。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_6dAcOJE2UkfBxbV1Qcsku8VJL3fQONQW8W5V4E0iWH98yyiEeR7R0edbjBpglBRdF9Gx5EPGNsSFlgl6jx8-IJu5gzXadYA49U9YIrDDLZG5XSjzDpwHlV4Cy-EE"
+        "url": "https://m.sohu.com/a/915691834_121123833"
       }
     ],
     "verificationStatus": "verified",
@@ -1193,7 +1308,7 @@
         "publisher": "搜狐网转平南供电局公告（sohu.com）",
         "date": "2020",
         "summary": "平南供电局六陈镇计划停电范围通知（涉及温屋片区）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY1F97D8AeMJPNorKkER7y7VttG_evGXdgC-_FxTX4I5TvG_lmCZssYxLl1gynWlyLSpkJLAsH3UBLPppGeVOkfug6djiygZkcz2ROK9qVI2MfUGVO88ug4aLyM5f",
+        "url": "https://m.sohu.com/a/915691834_121123833",
         "grade": "A"
       }
     ],
@@ -1204,7 +1319,7 @@
         "source": "平南供电局停电公告",
         "status": "已核原文",
         "detail": "停电范围公告明确提及平南县六陈镇温屋片区，所属具体行政村待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY1F97D8AeMJPNorKkER7y7VttG_evGXdgC-_FxTX4I5TvG_lmCZssYxLl1gynWlyLSpkJLAsH3UBLPppGeVOkfug6djiygZkcz2ROK9qVI2MfUGVO88ug4aLyM5f"
+        "url": "https://m.sohu.com/a/915691834_121123833"
       }
     ],
     "verificationStatus": "clue",
@@ -1292,7 +1407,7 @@
         "publisher": "维基共享资源（光绪平南县志影印本）",
         "date": "清光绪",
         "summary": "清光绪《平南县志》（县北小陈村龙母庙祀端溪温氏媪条目）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCuInTv60SJ9Lno-NlRClwbdnGWOEfWr9xl2NRnqvZ0bsN85fQ8Uo14o1hBzlgpIyunWo20Y4bMyQxEzWrhYxbov3aeMhIFiv7HvrOGqpPzxZgImbv-PEONDNMmiTLpdok64Wh6yWXXRhzBsrS3TeGiB1dov595Op9DJTPtNZOBQA6ZsDYW64_pGKe0d9uCaoYeZPZ0jTH58mraK-vaSHHrpqZA0gw-PfF2kYGUhkQ1UQfyRG9k53DoeutIdhUVFSer4UEeTR4nCBwFMGmx6QOe2G8-u505PvFSqZzLoGrCYbwa6nq5xgSC5cvraPf8380SUrDP5TppitZ6vTbddFmlhFYbwg3tUVIq3gZnG6Ap4IBdy-i6EsvcTiXz_D8HBke0_NpXBgrj5Fthcm1XzDMSecQOZUi_gkN-6o=",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NLC403-312001079093-110732_%E5%B9%B3%E5%8D%97%E7%B8%A3%E8%AA%8C_%E6%B8%85%E9%81%93%E5%85%8915%E5%B9%B4%281835%29_%E5%8D%B7%E4%B8%83.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
         "grade": "A"
       },
       {
@@ -1300,7 +1415,7 @@
         "publisher": "中国哲学书电子化计划（ctext.org）",
         "date": "清光绪",
         "summary": "清光绪《平南县志》（龙母井・小陈村龙母庙校本）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG02g8bwaYSSPclmbK3DoyuwIe0d3prmg_DcuLVFIxg0CqAyfcHxxnnIVC1gYzMNdz58FjGj200ORZHDTIaLwGPg6wsUK25yZQfk-bDbID8IWzkbu9__OX9e9HZ2WFd08Hjr-95",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=933723",
         "grade": "A"
       }
     ],
@@ -1311,7 +1426,7 @@
         "source": "清光绪《平南县志》",
         "status": "已核原文",
         "detail": "确载「龙母庙在县北小陈村，祀端溪温氏媪，道光五年署知县余清标率绅士重修」及「龙母井，县北十里小陈村」。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG02g8bwaYSSPclmbK3DoyuwIe0d3prmg_DcuLVFIxg0CqAyfcHxxnnIVC1gYzMNdz58FjGj200ORZHDTIaLwGPg6wsUK25yZQfk-bDbID8IWzkbu9__OX9e9HZ2WFd08Hjr-95"
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=933723"
       }
     ],
     "verificationStatus": "verified",

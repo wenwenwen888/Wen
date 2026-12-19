@@ -294,10 +294,10 @@
       "新农村温家窑屯"
     ],
     "coordinates": {
-      "lng": 126.35,
-      "lat": 45.64,
-      "precision": "town",
-      "note": "采用哈尔滨市道里区新农镇（哈尔滨机场高速温家窑出口/收费站周边，WGS-84，约126.35°E, 45.64°N）参考坐标，请勿用于精确导航。"
+      "lng": 126.33262,
+      "lat": 45.633197,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家窑，代码 23010210322200000016）"
     },
     "clusterGroup": "黑龙江松嫩平原温姓聚落",
     "dialectGroup": "待考",
@@ -376,6 +376,14 @@
         "summary": "载明新农镇地处道里区西南部，中心坐标约东经126°21′、北纬45°38′。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%96%B0%E5%86%9C%E9%95%87_(%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82)"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 道里区新农镇新农村温家窑屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23010210322200000016（农村居民点）；来历：1700年以姓氏命名为温家窑。；含义：温世龙在此建窑烧小泥盆。；沿革：1700年命名为温家窑，名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74212b1352e1f362a772b8df7395cd3a&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -391,11 +399,25 @@
         "source": "P3.7 吉黑专项组备注",
         "status": "待实地核查",
         "detail": "温家窑屯早期开窑先祖姓名、山东/河北原籍及现居温姓户数待入村访谈补充。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74212b1352e1f362a772b8df7395cd3a&year=0",
+        "detail": "标准地名代码 23010210322200000016（农村居民点）；来历：1700年以姓氏命名为温家窑。；含义：温世龙在此建窑烧小泥盆。；沿革：1700年命名为温家窑，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74212b1352e1f362a772b8df7395cd3a&year=0",
+        "detail": "温世龙在此建窑烧小泥盆。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/hl-p3-hrb-dl-wenjiayao.jpg",
@@ -420,10 +442,10 @@
       "温家店"
     ],
     "coordinates": {
-      "lng": 126.525,
-      "lat": 45.325,
-      "precision": "town",
-      "note": "采用哈尔滨市双城区东部东官镇驻地（WGS-84）参考坐标，与已入库的双城镇光明村温家屯（双城北站）相距二十余公里，请勿用于精确导航。"
+      "lng": 126.568665,
+      "lat": 45.428943,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家店，代码 23011310622200000016）"
     },
     "clusterGroup": "黑龙江松嫩平原温姓聚落",
     "dialectGroup": "待考",
@@ -495,6 +517,14 @@
         "summary": "收录黑龙江省哈尔滨市双城区东官镇温家店，分类为“村庄级地名”。",
         "grade": "B",
         "url": "https://www.poi86.com/poi/amap/street/5998/2.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 双城区东官镇温家店",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23011310622200000016（农村居民点）；来历：1911年以姓氏和店铺命名为温家店。；含义：温庆祥大户在此地开一个大车店。；沿革：1911年命名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b2e7efedbc7e58b060384d3c2871be77&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -510,11 +540,25 @@
         "source": "P3.7 吉黑专项组备注",
         "status": "待实地核查",
         "detail": "温家店所属现行行政村委员会、开店始祖名讳及字辈待田野调研核补。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b2e7efedbc7e58b060384d3c2871be77&year=0",
+        "detail": "标准地名代码 23011310622200000016（农村居民点）；来历：1911年以姓氏和店铺命名为温家店。；含义：温庆祥大户在此地开一个大车店。；沿革：1911年命名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b2e7efedbc7e58b060384d3c2871be77&year=0",
+        "detail": "温庆祥大户在此地开一个大车店。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/hl-p3-hrb-sc-wenjiadian.jpg",
@@ -607,6 +651,14 @@
         "summary": "载明宾西镇位于宾县最西部，坐标约东经127°07′、北纬45°45′。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%BE%E8%A5%BF%E9%95%87"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宾县宾西镇温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23012510222200000035（农村居民点）；来历：1845年以姓氏命名为温家屯。；含义：最早有一户姓温的人家在此建屯。；沿革：1845年命名为温家屯，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b926c84cb4989cb859b076fb38e6c8bc&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -622,6 +674,20 @@
         "source": "P3.7 吉黑专项组备注",
         "status": "待实地核查",
         "detail": "宾西镇温家屯现属具体村委会及屯内温姓家族世系待现场走访核实。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b926c84cb4989cb859b076fb38e6c8bc&year=0",
+        "detail": "标准地名代码 23012510222200000035（农村居民点）；来历：1845年以姓氏命名为温家屯。；含义：最早有一户姓温的人家在此建屯。；沿革：1845年命名为温家屯，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b926c84cb4989cb859b076fb38e6c8bc&year=0",
+        "detail": "最早有一户姓温的人家在此建屯。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",

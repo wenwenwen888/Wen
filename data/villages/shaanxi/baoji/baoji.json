@@ -16,10 +16,10 @@
     "district": "岐山县",
     "town": "凤鸣镇",
     "coordinates": {
-      "lng": 107.624,
-      "lat": 34.443,
-      "precision": "town",
-      "note": "定位至宝鸡市岐山县凤鸣镇温家村片区乡镇级坐标。"
+      "lng": 107.576237,
+      "lat": 34.408386,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村，代码 61032311122200000165）"
     },
     "clusterGroup": "陕西宝鸡关中西部温姓线索",
     "dialectGroup": "待考",
@@ -51,7 +51,23 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明代村名温家村",
+        "title": "建制沿革",
+        "detail": "属阳遂乡安化里"
+      },
+      {
+        "period": "清代乾隆",
+        "title": "建制沿革",
+        "detail": "《岐山县志》记作温家磑"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "后又为温家村"
+      }
+    ],
     "newsAndSources": [
       {
         "title": "陕西省宝鸡市岐山县凤鸣镇温家村区划邮编记录",
@@ -68,6 +84,14 @@
         "summary": "确认温家村隶属宝鸡市岐山县凤鸣镇管辖。",
         "url": "http://www.33map.net/Article/shanxis/baoji/6506.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 凤鸣镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61032311122200000165（农村居民点）；来历：明代相传北宋朝（公元1100年），曾有姓温氏族居住建村，故以姓氏取名“温家村”。清代，据说该村当时有一姓磑的人做过大官，死后埋在村旁；加之村中住户原多姓温，故当时取名温家磑。；含义：该名称指温姓村民聚居于",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bccddea03e9ffaf4d2e8cee843f2ec81&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -78,10 +102,31 @@
         "status": "已核原文",
         "url": "https://www.ip138.com/post/shanxi/baoji/122.htm",
         "detail": "确认宝鸡市岐山县凤鸣镇温家村为实名行政村，温姓具体宗谱与聚居比例待实地复核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bccddea03e9ffaf4d2e8cee843f2ec81&year=0",
+        "detail": "标准地名代码 61032311122200000165（农村居民点）；来历：明代相传北宋朝（公元1100年），曾有姓温氏族居住建村，故以姓氏取名“温家村”。清代，据说该村当时有一姓磑的人做过大官，死后埋在村旁；加之村中住户原多姓温，故当时取名温家磑。；含义：该名称指温姓村民聚居于此形成的村庄。；沿革：明代村名温家村，属阳遂乡安化里。清代乾隆《岐山县志》记作温家磑。1949年后又为温家村。沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bccddea03e9ffaf4d2e8cee843f2ec81&year=0",
+        "detail": "该名称指温姓村民聚居于此形成的村庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bccddea03e9ffaf4d2e8cee843f2ec81&year=0",
+        "detail": "明代相传北宋朝（公元1100年），曾有姓温氏族居住建村，故以姓氏取名“温家村”"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-bj-qs-wenjiacun.jpg",
@@ -295,10 +340,10 @@
     "district": "岐山县",
     "town": "蔡家坡镇",
     "coordinates": {
-      "lng": 107.618,
-      "lat": 34.312,
-      "precision": "town",
-      "note": "位于宝鸡市岐山县蔡家坡镇（原五丈原镇片区）温星村与温家湾塬一带，区别于凤鸣镇温家村"
+      "lng": 107.610693,
+      "lat": 34.25825,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（岐山县蔡家坡镇五丈原社区温星小学，代码 61032311227300000037）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -351,6 +396,14 @@
         "summary": "岐山县温家湾遗址及温家湾塬地貌考述",
         "grade": "B",
         "url": "http://ddwu.net/dwu/forum.php?mod=viewthread&tid=1983"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温星村（温家湾片区）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61032311227300000037（事业单位）；来历：因所在行政区域及行业职能而得名。；含义：岐山县教育局批准设立的义务制教育学校，是适龄儿童接受初级阶段教育的场所。；沿革：学校始建于解放初（1952年）的温星村高家、温家祠堂，上世纪70年代初在温星村西原半坡",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1063cbe9e3a673d88fdaf073a046021f&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -360,11 +413,25 @@
         "status": "已核原文",
         "detail": "已核岐山县蔡家坡镇温星村行政建制及周边温家湾塬、温家湾遗址记录，与凤鸣镇温家村无重复；村中温姓户数待核。",
         "url": "https://zh.wikipedia.org/zh-cn/%E8%94%A1%E5%AE%B6%E5%9D%A1%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1063cbe9e3a673d88fdaf073a046021f&year=0",
+        "detail": "标准地名代码 61032311227300000037（事业单位）；来历：因所在行政区域及行业职能而得名。；含义：岐山县教育局批准设立的义务制教育学校，是适龄儿童接受初级阶段教育的场所。；沿革：学校始建于解放初（1952年）的温星村高家、温家祠堂，上世纪70年代初在温星村西原半坡建成全日制六年制完全小学，1983年6月五丈原公社改设为镇，更名为岐山县五丈原镇温星小学。2004年因原址处于滑坡地段迁建到现址。2011年6月五丈原镇撤并入蔡家坡镇，更名为岐山县蔡家坡镇五丈原社区温星小学，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1063cbe9e3a673d88fdaf073a046021f&year=0",
+        "detail": "岐山县教育局批准设立的义务制教育学校，是适龄儿童接受初级阶段教育的场所。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-bj-qs-wenxing-wenjiawan.jpg",

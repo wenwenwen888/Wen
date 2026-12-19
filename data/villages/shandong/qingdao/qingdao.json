@@ -121,10 +121,10 @@
     "district": "平度市",
     "town": "田庄镇",
     "coordinates": {
-      "lng": 119.865,
-      "lat": 36.855,
-      "precision": "town",
-      "note": "定位至青岛市平度市田庄镇西北部温家村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 119.713206,
+      "lat": 36.8257,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 37028311222200000007）"
     },
     "clusterGroup": "山东青岛温姓分布",
     "dialectGroup": "待考",
@@ -200,6 +200,14 @@
         "summary": "复核平度市田庄镇温家村行政级别与明洪武二年温子成立村由来。",
         "url": "http://www.tcmap.com.cn/shandong/pingdushi_tianzhuangzhen_wenjiacun_info.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 田庄镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37028311222200000007（农村居民点）；来历：明永乐二年（1404），根据建村人姓氏命名。；含义：明永乐二年（1404），温泰由四川省成都迁徒此地建村，以姓取村名，现温姓人口繁衍到25代，村主姓为温姓、刘姓、王姓、孙姓等。；沿革：明永乐二年（1404",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a2ae9bb3251aaf08991cd8f07433dd9&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -210,10 +218,31 @@
         "status": "公开网页核证",
         "url": "http://www.tcmap.com.cn/shandong/pingdushi_tianzhuangzhen_wenjiacun_info.html",
         "detail": "确认青岛市平度市田庄镇温家村由明洪武二年温子成迁建，四至清楚，现386户1098人。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a2ae9bb3251aaf08991cd8f07433dd9&year=0",
+        "detail": "标准地名代码 37028311222200000007（农村居民点）；来历：明永乐二年（1404），根据建村人姓氏命名。；含义：明永乐二年（1404），温泰由四川省成都迁徒此地建村，以姓取村名，现温姓人口繁衍到25代，村主姓为温姓、刘姓、王姓、孙姓等。；沿革：明永乐二年（1404），得名温家，沿用至今。温家村清时属莱州府平度州宁公乡矫家庄社，1931年区划为平度县第五区矫戈庄乡温家村，1941年冬区划为第五区孙正镇温家村，1941年平度分三县（平北、平南、平西），温家村区划为平西县田庄区温家村。2012年乡镇合并后，现属田庄镇管理。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a2ae9bb3251aaf08991cd8f07433dd9&year=0",
+        "detail": "明永乐二年（1404），温泰由四川省成都迁徒此地建村，以姓取村名，现温姓人口繁衍到25代，村主姓为温姓、刘姓、王姓、孙姓等。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a2ae9bb3251aaf08991cd8f07433dd9&year=0",
+        "detail": "明永乐二年（1404），温泰由四川省成都迁徒此地建村，以姓取村名，现温姓人口繁衍到25代，村主姓为温姓、刘姓、王姓、孙姓等"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-qd-lx-xiagezhuang-wenjiabo",
@@ -326,6 +355,14 @@
         "summary": "收录山东莱西温氏传统十字字辈「世正立吉远广华继续长」。",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 夏格庄镇温家泊南村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37028510222200000019（农村居民点）；来历：明宣德年间，根据建村人姓氏以及村所在地理位置命名。；含义：温姓从山西小云南迁此建村，因村在沼泽地之南，故而取名温家泊南。；沿革：明宣德年间，温姓迁此建村，取名温家泊南。1956年属莱西县夏格庄区，1958",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cb0af7634144f82d21b89a3ae91de11b&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -343,6 +380,27 @@
         "status": "已核原文",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "detail": "核实山东莱西温氏字辈「世正立吉远广华继续长」。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cb0af7634144f82d21b89a3ae91de11b&year=0",
+        "detail": "标准地名代码 37028510222200000019（农村居民点）；来历：明宣德年间，根据建村人姓氏以及村所在地理位置命名。；含义：温姓从山西小云南迁此建村，因村在沼泽地之南，故而取名温家泊南。；沿革：明宣德年间，温姓迁此建村，取名温家泊南。1956年属莱西县夏格庄区，1958年公社化后，属泊南耕作区。1984年撤人民公社属夏格庄镇。2020年，温家泊南村归泊南村村民委员会管辖。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cb0af7634144f82d21b89a3ae91de11b&year=0",
+        "detail": "温姓从山西小云南迁此建村，因村在沼泽地之南，故而取名温家泊南。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cb0af7634144f82d21b89a3ae91de11b&year=0",
+        "detail": "温姓从山西小云南迁此建村，因村在沼泽地之南，故而取名温家泊南"
       }
     ],
     "verificationStatus": "partial",
@@ -365,10 +423,10 @@
     "district": "莱西市",
     "town": "望城街道",
     "coordinates": {
-      "lng": 120.521,
-      "lat": 36.823,
-      "precision": "town",
-      "note": "莱西市望城街道大望城村参考坐标"
+      "lng": 120.514326,
+      "lat": 36.814377,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（大望城村，代码 37028500222200000001）"
     },
     "clusterGroup": "胶东温氏聚落",
     "dialectGroup": "待考",
@@ -457,8 +515,16 @@
         "publisher": "家谱网",
         "date": "2023",
         "summary": "山东莱西温氏字辈资料收录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR1pxT10ZOmOhSTBOkHpr3oUW7gXPWJ4mizha_wGbgAjQPCfvZ6s8iXPbj6lSb5S14UPz9jDcnnHVS6_Iyut3-ZyCda-I67PkK6EOB3RroUuXC_oWrZTZLg6fGYi3x_nfMjAs27NiIt_9w",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莱西市望城街道大望城村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37028500222200000001（农村居民点）；来历：元代末年，根据人文地理实体得名。；含义：金、温、汪三姓由陕西省迁此建村，因村后有金代建筑望城观，观后有土埠，立土埠上可见古城里西门垛城，故名望城。后因村前又建一望城村，遂改称大望城。；沿革：元代末年建村。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d453757df4543649e0fb4cd4147b6da3&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -475,7 +541,21 @@
         "source": "家谱网",
         "status": "已核目录",
         "detail": "载莱西温氏字辈“世正立吉远广华继续长”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR1pxT10ZOmOhSTBOkHpr3oUW7gXPWJ4mizha_wGbgAjQPCfvZ6s8iXPbj6lSb5S14UPz9jDcnnHVS6_Iyut3-ZyCda-I67PkK6EOB3RroUuXC_oWrZTZLg6fGYi3x_nfMjAs27NiIt_9w"
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d453757df4543649e0fb4cd4147b6da3&year=0",
+        "detail": "标准地名代码 37028500222200000001（农村居民点）；来历：元代末年，根据人文地理实体得名。；含义：金、温、汪三姓由陕西省迁此建村，因村后有金代建筑望城观，观后有土埠，立土埠上可见古城里西门垛城，故名望城。后因村前又建一望城村，遂改称大望城。；沿革：元代末年建村。1959年，属莱阳县水集人民公社。1962年属莱西县望城人民公社。2012年属望城街道。2020年，大望城村归林泉庄新村村民委员会管辖。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d453757df4543649e0fb4cd4147b6da3&year=0",
+        "detail": "金、温、汪三姓由陕西省迁此建村，因村后有金代建筑望城观，观后有土埠，立土埠上可见古城里西门垛城，故名望城"
       }
     ],
     "verificationStatus": "verified",
@@ -581,7 +661,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "平度市李园街道下辖村庄名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7qYW0DLjD-IOJD8b8RjtdpdgeGsnV7ZkGx6rxRWwMsOM5WF505nI3FI0LTzFUdofSEeiJc9uQ6LEHlQzwYZFoOiauaVA_hh7ofZh-TnQjkh5IDhg9egd_OkznVAQ5nTo6C_kOvPIY9wCf_APLnO3wtZmhvUIsSrbukNTlV55S0-Jw94WiCHz6SpWg1VRiOWNlcP3KQEaWBRpShlSrPYSNhB28AAZVkRZLkIVM-lmrtuYGb5Nc-8ExQg==",
+        "url": "https://zh.wikipedia.org/zh-cn/Template:%E9%9D%92%E5%B2%9B%E5%B8%82%E5%B9%B3%E5%BA%A6%E5%B8%82%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%92",
         "grade": "A"
       },
       {
@@ -589,7 +669,15 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "平度市李园街道温家庄村邮编档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELh_94bfwb_y7gQDOFl0hWieG7hIFH-mk4JuWrGTO3suh-DcwO2vtqFjNxSklo_asi7700edZqvL_I-GUjlAjsGJTuArQy5VA1d1WAHtw1Mr0pjAsyw9g13D3Lq2gAiNmhTeUqYqMWked3PMh8rSLlSPVzv6jP6wo_8tRcV9nDblnxROezqajgq0bgyVulRUEQ5o50A6cGawTCz5m7VE8YIgHTzuYuxkLyTG_LEQizLCEgjm4z9tgMZyCflUY6ufdjQ2dPolLuj79iHOzA8vmxfAPYDO9Z3w2cvi5H3lu-mQhTCEycW6zr7t_oEEp4fX8GUO7AJHg=",
+        "url": "https://www.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E9%9D%92%E5%B2%9B%E5%B8%82%E5%B9%B3%E5%BA%A6%E5%B8%82%E6%9D%8E%E5%9B%AD%E8%A1%97%E9%81%93%E6%B8%A9%E5%AE%B6%E5%BA%84%E6%9D%91143%E5%8F%B7",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 平度市李园街道温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37028300222200000011（农村居民点）；来历：明崇祯年间，因全村人都是温姓，因此取名温家庄。；含义：明洪武年间，温太由四川迁来同周姓傍河共建村落，因常遭水患，于明崇祯年间，温姓迁出另建新居，取名温家庄。；沿革：明崇祯年间，得名温家庄，沿用至今。清末属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58790d47e70b60e67ba84972696e631a&year=0",
         "grade": "A"
       }
     ],
@@ -608,6 +696,27 @@
         "status": "已核原文",
         "detail": "1976年由白埠公社划归门村公社，2012年底并入李园街道。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCzWm_9k378jdEwKVXIwmGvyHkQp01LkaQpFkxP38JbgqCW9chM_coLv3cxnvlJRvRmSE0G5GYAdgQMvNerW3Hs_i2zwguv8Z6qFfIDzKl-Y-No7oAg-VjhI8DdSWYlEdg"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58790d47e70b60e67ba84972696e631a&year=0",
+        "detail": "标准地名代码 37028300222200000011（农村居民点）；来历：明崇祯年间，因全村人都是温姓，因此取名温家庄。；含义：明洪武年间，温太由四川迁来同周姓傍河共建村落，因常遭水患，于明崇祯年间，温姓迁出另建新居，取名温家庄。；沿革：明崇祯年间，得名温家庄，沿用至今。清末属平度州门村乡白埠社，1931年属平度县第六区后寨乡，1935年属平度县第六区白埠镇，1945年属平南县白埠区，1953年属蓼兰县第十区，1956年属平度县白埠区，1958年2月属白埠乡，1958年秋属白埠人民公社，1976年属门村人民公社，1984年属门村乡，1994年属原门村镇，2012年12月属平度市李园街道。20"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58790d47e70b60e67ba84972696e631a&year=0",
+        "detail": "明洪武年间，温太由四川迁来同周姓傍河共建村落，因常遭水患，于明崇祯年间，温姓迁出另建新居，取名温家庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58790d47e70b60e67ba84972696e631a&year=0",
+        "detail": "明洪武年间，温太由四川迁来同周姓傍河共建村落，因常遭水患，于明崇祯年间，温姓迁出另建新居，取名温家庄"
       }
     ],
     "verificationStatus": "verified",
@@ -692,7 +801,7 @@
         "publisher": "便民查询网区划库",
         "date": "2024",
         "summary": "平度市云山镇南温家村行政区划代码（370283124270）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkPmP0dLbgUyXU3Qafht996eXeh6tFwiRzwgNgJXCv1QypWlG5CIfRIj_E9BvJ8zyh-HcUPvrQK_s333PjhxCM1VpI-I-DSx1KT5y_vOn-M23cq-kZtNQNlk8aQtAAksbobL-_DTxvbGL27zBAISRoHS7uvkVVQ==",
+        "url": "https://xingzhengquhua.bmcx.com/370283124000_2010__xingzhengquhua/",
         "grade": "A"
       },
       {
@@ -700,7 +809,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "平度市云山镇行政区划条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsXXY2lWpTcVyRYYJj6ujQt6FWPL4RuCxwhqKTS3BZkX-KtG4oc0POmyP5_5QH1t7iq2wwYPhtjXVFFPVrOjpUR-nxSRMxZrOunBhZDvntZ6DuE16Vpa3icof9FUhfKesCtVUUT2AkdLxl-fcTlaZh_36CjKV0g0bK8gKebeBsQNQ3ePCVGiVD1t9lGB1m",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BA%91%E5%B1%B1%E9%95%87_(%E5%B9%B3%E5%BA%A6%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -708,8 +817,16 @@
         "publisher": "青岛新闻网",
         "date": "2023",
         "summary": "平度云山镇南温村相关民生报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWF5HcGETll110zWCKcbEAyVbyKHtyJzrK8UTNijx1v1jauT6sULHuAyZ1plRtW-fWGZlYK6z3qkRW4GSWvpvkmcWhAgRHaa6snXDpVqCm4J4g451jbxe1WJ2vostSZPBicLglnwTpRe1Nxia0kdZoeIRxB6iO5XbbR2typMwAi4pu",
+        "url": "https://epaper.qingdaonews.com/qdwb/html/2020-04/29/content_18598_3305669.htm",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 平度市云山镇南温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37028312522200000068（农村居民点）；来历：1671年，根据所处方位及建村人姓氏得名。；含义：清康熙十年（1671），温五、温风至此居住，以姓氏取名温家。后为区别同名村，冠加方位，故名南温家、北温家；沿革：1671年，得名南温家，沿用至今。清时属平",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9725cdced87a92953eba3cb361ddc66d&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -719,7 +836,28 @@
         "source": "便民查询网与维基百科",
         "status": "已核原文",
         "detail": "确认南温家村属平度市云山镇，代码370283124270，亦称南温村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkPmP0dLbgUyXU3Qafht996eXeh6tFwiRzwgNgJXCv1QypWlG5CIfRIj_E9BvJ8zyh-HcUPvrQK_s333PjhxCM1VpI-I-DSx1KT5y_vOn-M23cq-kZtNQNlk8aQtAAksbobL-_DTxvbGL27zBAISRoHS7uvkVVQ=="
+        "url": "https://xingzhengquhua.bmcx.com/370283124000_2010__xingzhengquhua/"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9725cdced87a92953eba3cb361ddc66d&year=0",
+        "detail": "标准地名代码 37028312522200000068（农村居民点）；来历：1671年，根据所处方位及建村人姓氏得名。；含义：清康熙十年（1671），温五、温风至此居住，以姓氏取名温家。后为区别同名村，冠加方位，故名南温家、北温家；沿革：1671年，得名南温家，沿用至今。清时属平度州云山乡尹福社；1931年属平度县第三区温家乡；1935年属平度县第三区崔召镇；1941年9月平度分三县时，属第第三区崔召镇；1945年1月平度分四县时，属平度县洪山区；1949年为平度县洪山区；1958年初撤区建乡后属洪山乡辖；1976年全县区划调整属洪山公社辖地；1984年撤社建乡属洪山乡辖区未动。1989年平"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9725cdced87a92953eba3cb361ddc66d&year=0",
+        "detail": "清康熙十年（1671），温五、温风至此居住，以姓氏取名温家。后为区别同名村，冠加方位，故名南温家、北温家"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9725cdced87a92953eba3cb361ddc66d&year=0",
+        "detail": "1671年，根据所处方位及建村人姓氏得名"
       }
     ],
     "verificationStatus": "verified",
@@ -804,7 +942,7 @@
         "publisher": "便民查询网区划库",
         "date": "2024",
         "summary": "平度市云山镇北温家村行政区划代码（370283124269）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkPmP0dLbgUyXU3Qafht996eXeh6tFwiRzwgNgJXCv1QypWlG5CIfRIj_E9BvJ8zyh-HcUPvrQK_s333PjhxCM1VpI-I-DSx1KT5y_vOn-M23cq-kZtNQNlk8aQtAAksbobL-_DTxvbGL27zBAISRoHS7uvkVVQ==",
+        "url": "https://xingzhengquhua.bmcx.com/370283124000_2010__xingzhengquhua/",
         "grade": "A"
       },
       {
@@ -812,7 +950,15 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "平度市云山镇北温村邮编档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxgXJirf0L98soecH1OyNbSXOCgRb6g4D9AJdR3mTHUAisZJxh-JXBGOpMgKpdKAYa5HMsj88_X-c2811zJ9VRNFaVcKXkvuVEyCaV7z4nJx0eiN2NL3hU4q9sSvASZwWWIJrTr-cIS6lJvdA3JCyAdKw34z9nj73zCK7_yckhaBKEaTA6JzKZP4znxzS970WsHVYujd5Nb5FBVfstSLiGl0daModBsLBxtBeNoulqmzRXhylMe5aIukwLBG8U135-hbC2hZt3zt1k8-K-ln_DCMkYDCJQjic=",
+        "url": "https://www.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E9%9D%92%E5%B2%9B%E5%B8%82%E5%B9%B3%E5%BA%A6%E5%B8%82%E4%BA%91%E5%B1%B1%E9%95%87%E5%8C%97%E6%B8%A9%E6%9D%91",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 平度市云山镇北温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37028312522200000067（农村居民点）；来历：1671年，根据所处方位及建村人姓氏得名。；含义：清康熙十年（1671），温五、温风至此居住，以姓氏取名温家。后为区别同名村，冠加方位，故名南温家、北温家。；沿革：1671年，得名北温家，沿用至今。清时属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7cfa787b5b5069e6c468ec9dcffbf27&year=0",
         "grade": "A"
       }
     ],
@@ -823,7 +969,28 @@
         "source": "便民查询网与中国邮编库",
         "status": "已核原文",
         "detail": "确认平度市云山镇北温家村代码370283124269，邮编266744。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxgXJirf0L98soecH1OyNbSXOCgRb6g4D9AJdR3mTHUAisZJxh-JXBGOpMgKpdKAYa5HMsj88_X-c2811zJ9VRNFaVcKXkvuVEyCaV7z4nJx0eiN2NL3hU4q9sSvASZwWWIJrTr-cIS6lJvdA3JCyAdKw34z9nj73zCK7_yckhaBKEaTA6JzKZP4znxzS970WsHVYujd5Nb5FBVfstSLiGl0daModBsLBxtBeNoulqmzRXhylMe5aIukwLBG8U135-hbC2hZt3zt1k8-K-ln_DCMkYDCJQjic="
+        "url": "https://www.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E9%9D%92%E5%B2%9B%E5%B8%82%E5%B9%B3%E5%BA%A6%E5%B8%82%E4%BA%91%E5%B1%B1%E9%95%87%E5%8C%97%E6%B8%A9%E6%9D%91"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7cfa787b5b5069e6c468ec9dcffbf27&year=0",
+        "detail": "标准地名代码 37028312522200000067（农村居民点）；来历：1671年，根据所处方位及建村人姓氏得名。；含义：清康熙十年（1671），温五、温风至此居住，以姓氏取名温家。后为区别同名村，冠加方位，故名南温家、北温家。；沿革：1671年，得名北温家，沿用至今。清时属平度州云山乡尹福社；1931年属平度县第三区温家乡；1935年属平度县第三区崔召镇；1941年9月平度分三县时，属第第三区崔召镇；1945年1月平度分四县时，属平度县洪山区；1949年为平度1671年，得名北温家，沿用至今。县洪山区；1958年初撤区建乡后属洪山乡辖；1976年全县区划调整属洪山公社辖地；1984年撤社"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7cfa787b5b5069e6c468ec9dcffbf27&year=0",
+        "detail": "清康熙十年（1671），温五、温风至此居住，以姓氏取名温家。后为区别同名村，冠加方位，故名南温家、北温家。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7cfa787b5b5069e6c468ec9dcffbf27&year=0",
+        "detail": "1671年，根据所处方位及建村人姓氏得名"
       }
     ],
     "verificationStatus": "verified",

@@ -17,10 +17,10 @@
     "district": "滦平县",
     "town": "付营子镇",
     "coordinates": {
-      "lng": 117.13,
-      "lat": 40.76,
-      "precision": "town",
-      "note": "承德市滦平县付营子镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.706415,
+      "lat": 40.813516,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家台，代码 13082420422200000075）"
     },
     "clusterGroup": "冀北承德燕山腹地温姓线索",
     "dialectGroup": "待考",
@@ -52,6 +52,21 @@
         "period": "当代",
         "title": "燕山荒山立体林果产业转型",
         "detail": "付营子镇温家台村发展珍珠油杏、西梅与林下苍术种植实现山村振兴。"
+      },
+      {
+        "period": "1942年",
+        "title": "建制沿革",
+        "detail": "建村，1948年解放，属滦平县第二区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属“先进”人民公社温家台大队，1959年5月行政区划变动，划归承德市"
+      },
+      {
+        "period": "1965年5月",
+        "title": "建制沿革",
+        "detail": "行政区变更，又划归滦平县，属付营子公社温家台大队，1983年属付营子乡温家台村，1993年并乡扩镇合并村属付营子乡温家台村，2015年9月撤乡设镇属付营子镇温家"
       }
     ],
     "images": [
@@ -76,6 +91,14 @@
         "summary": "核实付营子镇温家台村燕山山地地貌与当代乡村振兴实践。",
         "url": "https://hqtime.huanqiu.com/article/4D30AkFriWf",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 滦平县付营子镇温家台村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13082420422200000075（农村居民点）；来历：1942年，因姓氏和地势得名。；含义：据查，在清朝乾隆年间，温姓由山东逃荒到此地落户，以开荒种地谋生，逐渐形成村落，此村落原称松柏沟门，在1942年伪满聚家，将部落修在一个高台上，以温姓和高台取村落名，称",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=faf777e9f50192f4d81282ebe6997fd2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -93,10 +116,31 @@
         "url": "https://hqtime.huanqiu.com/article/4D30AkFriWf",
         "status": "已核原文",
         "detail": "核实温家台村山地特征与林果发展现状，早期温氏建村年代待考。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=faf777e9f50192f4d81282ebe6997fd2&year=0",
+        "detail": "标准地名代码 13082420422200000075（农村居民点）；来历：1942年，因姓氏和地势得名。；含义：据查，在清朝乾隆年间，温姓由山东逃荒到此地落户，以开荒种地谋生，逐渐形成村落，此村落原称松柏沟门，在1942年伪满聚家，将部落修在一个高台上，以温姓和高台取村落名，称温家台。；沿革：1942年建村，1948年解放，属滦平县第二区。1958年属“先进”人民公社温家台大队，1959年5月行政区划变动，划归承德市。1965年5月行政区变更，又划归滦平县，属付营子公社温家台大队，1983年属付营子乡温家台村，1993年并乡扩镇合并村属付营子乡温家台村，2015年9月撤乡设镇属付营子镇温家台村管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=faf777e9f50192f4d81282ebe6997fd2&year=0",
+        "detail": "据查，在清朝乾隆年间，温姓由山东逃荒到此地落户，以开荒种地谋生，逐渐形成村落，此村落原称松柏沟门，在1942年伪满聚家，将部落修在一个高台上，以温姓和高台取村落名，称温家台。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=faf777e9f50192f4d81282ebe6997fd2&year=0",
+        "detail": "据查，在清朝乾隆年间，温姓由山东逃荒到此地落户，以开荒种地谋生，逐渐形成村落，此村落原称松柏沟门，在1942年伪满聚家，将部落修在一个高台上，以温姓和高台取村落名，称温家台"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-cd-sq-wenjiagou",
@@ -117,10 +161,10 @@
     "district": "双桥区",
     "town": "石洞子沟街道",
     "coordinates": {
-      "lng": 117.932,
-      "lat": 40.968,
-      "precision": "town",
-      "note": "定位至承德市双桥区石洞子沟街道温家沟社区片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 117.927811,
+      "lat": 40.97046,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家沟社区，代码 13080200621620000001）"
     },
     "clusterGroup": "河北承德温姓分布",
     "dialectGroup": "待考",
@@ -189,6 +233,14 @@
         "summary": "确认温家沟社区隶属河北省承德市双桥区石洞子沟街道办事处，区划代码130802006001。",
         "url": "http://www.xzqh.org/show/china/2021/13/130802.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 石洞子沟街道温家沟社区（老承德温家沟历史片区）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13080200621620000001（社区）；来历：1977年经政府批准设置温家沟居民委员会。2014年经过第二次地名普查，对地名名称进行统一标准化，更名为温家沟社区居民委员会。该社区为温家沟社区居民委员会所在地。；含义：该社区驻地温家沟得名，故得名温家沟社区。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52f7933d97133327905c0f61cfa1090&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -206,10 +258,24 @@
         "status": "公开网页核证",
         "url": "http://www.xzqh.org/show/china/2021/13/130802.html",
         "detail": "确认温家沟现属承德市双桥区石洞子沟街道温家沟社区（130802006001）。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52f7933d97133327905c0f61cfa1090&year=0",
+        "detail": "标准地名代码 13080200621620000001（社区）；来历：1977年经政府批准设置温家沟居民委员会。2014年经过第二次地名普查，对地名名称进行统一标准化，更名为温家沟社区居民委员会。该社区为温家沟社区居民委员会所在地。；含义：该社区驻地温家沟得名，故得名温家沟社区。为温家沟社区居民委员会所在地。；沿革：1977年成立至今。2014年经过第二次地名普查，对地名名称进行统一标准化，更名为温家沟社区居民委员会。2021年10月，经双桥区政府第十一届三次常务会议研究决定，原温家沟社区、广电路社区合并，组建新的温家沟社区居民委员会。该社区为温家沟社区居民委员会所在地。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52f7933d97133327905c0f61cfa1090&year=0",
+        "detail": "该社区驻地温家沟得名，故得名温家沟社区。为温家沟社区居民委员会所在地。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p4-cd-kc-wenjiagou",
@@ -286,7 +352,7 @@
         "publisher": "新浪网",
         "date": "2022",
         "summary": "宽城塌山乡温家沟口与清河源沿线报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsU8_epGI9RIOu8lMA9Sy0PjHalqapx5VdKf25APmiCVpkqbYqRiwj4oNOtnkt-UStbvl3MAWYEPkz4PvruO__B8H40EGaBQ0pvhBTxnNPgIFtOSHNpJLRta4=",
+        "url": "https://www.sina.cn/media/1825322585",
         "grade": "B"
       },
       {
@@ -294,7 +360,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "宽城满族自治县塌山乡行政区划概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI-0o5Y734czDhUxvPhlrmQKgB5UVarCkn8yAdQb95b03iIlaaviaCvJBQgHrBTgCSUzSPZWa26P8IMlPwEtbdV_dInBiz9S8PoFjWZfqksGS9VvtjT4WoXdKbUYSJF2fWXre-RzvgqOpARXFSgAOavZYAK3pkWe5YSmPhky0kP0JUHb_kuizGmyK3dqExHC_qEwDE",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%BD%E5%9F%8E%E6%BB%A1%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF",
         "grade": "A"
       }
     ],
@@ -305,7 +371,7 @@
         "source": "新浪网·宽城塌山乡清河源报道",
         "status": "已核原文",
         "detail": "证实河北省承德市宽城满族自治县塌山乡境内存在温家沟口自然地标及山谷片区。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsU8_epGI9RIOu8lMA9Sy0PjHalqapx5VdKf25APmiCVpkqbYqRiwj4oNOtnkt-UStbvl3MAWYEPkz4PvruO__B8H40EGaBQ0pvhBTxnNPgIFtOSHNpJLRta4="
+        "url": "https://www.sina.cn/media/1825322585"
       }
     ],
     "verificationStatus": "partial",
@@ -385,7 +451,7 @@
         "publisher": "幽燕西洋历史地理博客",
         "date": "2023",
         "summary": "热河与直隶丰宁地区历史村落与堂口分布名录（载丰宁温家庄）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS3lJ32BBHKK71qZlOs2IUnvCdvVmY5BlaQ9as2MQw3Vky33L7O1JgNnSBFgxs_NslmrDEprCDHSdCZcGv0ZyUgzFypcLuWbxnWYMDRnLHJoBwSh0gZEbYgWeVNLpIVfgRQLakJI5W9I3LVe5UUeRcxnwRwaDKBrE6AJe3B_nILY8KbA4Fm_v9zmI0WvoAY5YJH92F-FZUP44s4XKALJhVRSEipZckY6yg_p49au5yGm-Yal_BMp9cSNSZTw==",
+        "url": "https://yuyencia.wordpress.com/2019/01/19/%E7%87%95%E5%9C%B0%E7%9B%B4%E9%9A%B6%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82%E5%88%86%E5%B8%83/",
         "grade": "A"
       }
     ],
@@ -396,7 +462,7 @@
         "source": "幽燕西洋·丰宁历史村落分布名录",
         "status": "已核目录",
         "detail": "档案明确记载承德丰宁境内存在“温家庄”村落（与凤山、何营同列），现行自然村对应待核《丰宁地名志》。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS3lJ32BBHKK71qZlOs2IUnvCdvVmY5BlaQ9as2MQw3Vky33L7O1JgNnSBFgxs_NslmrDEprCDHSdCZcGv0ZyUgzFypcLuWbxnWYMDRnLHJoBwSh0gZEbYgWeVNLpIVfgRQLakJI5W9I3LVe5UUeRcxnwRwaDKBrE6AJe3B_nILY8KbA4Fm_v9zmI0WvoAY5YJH92F-FZUP44s4XKALJhVRSEipZckY6yg_p49au5yGm-Yal_BMp9cSNSZTw=="
+        "url": "https://yuyencia.wordpress.com/2019/01/19/%E7%87%95%E5%9C%B0%E7%9B%B4%E9%9A%B6%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82%E5%88%86%E5%B8%83/"
       }
     ],
     "verificationStatus": "clue",

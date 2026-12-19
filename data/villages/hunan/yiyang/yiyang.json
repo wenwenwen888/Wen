@@ -17,10 +17,10 @@
     "district": "赫山区",
     "town": "龙光桥街道",
     "coordinates": {
-      "lng": 112.435,
-      "lat": 28.532,
-      "precision": "town",
-      "note": "益阳市赫山区龙光桥街道区域示意坐标。"
+      "lng": 112.536854,
+      "lat": 28.572342,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家湾，代码 43090320322200000315）"
     },
     "clusterGroup": "湘北资江下游益阳温姓线索",
     "dialectGroup": "待考",
@@ -70,6 +70,14 @@
         "summary": "载明高岭村隶属益阳市赫山区龙光桥街道（原龙光桥镇）。",
         "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E5%85%89%E6%A1%A5%E8%A1%97%E9%81%93",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 赫山区龙光桥街道高岭村温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43090320322200000315（农村居民点）；来历：根据温姓而命名。；含义：此地居住的都是温姓人家。；沿革：得名沿用至今，位于赫山区笔架山乡凤凰湖村。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b42919d830d45c7d66bb31556439e110&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -80,10 +88,24 @@
         "url": "http://yyjt.yiyang.gov.cn/uploadfiles/202507/2025071617292083017.pdf",
         "status": "政府公开文件确认地名",
         "detail": "益阳市政府公开文书确认龙光桥高岭村温家湾村民组存在，温姓宗族渊源待核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b42919d830d45c7d66bb31556439e110&year=0",
+        "detail": "标准地名代码 43090320322200000315（农村居民点）；来历：根据温姓而命名。；含义：此地居住的都是温姓人家。；沿革：得名沿用至今，位于赫山区笔架山乡凤凰湖村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b42919d830d45c7d66bb31556439e110&year=0",
+        "detail": "此地居住的都是温姓人家。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-yy-tj-santangjie-wenjiawan",
@@ -189,10 +211,10 @@
     "district": "安化县",
     "town": "东坪镇",
     "coordinates": {
-      "lng": 111.218,
-      "lat": 28.372,
-      "precision": "town",
-      "note": "益阳市安化县东坪镇（原木子乡并入）中心示意坐标，原温家村片区精确点位待测。"
+      "lng": 111.21022,
+      "lat": 28.472236,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 43092310022200001091）"
     },
     "clusterGroup": "湘中资水（益阳—安化）温姓聚落",
     "dialectGroup": "待考",
@@ -266,6 +288,14 @@
         "summary": "引述湖南安化清代《温氏族谱》源流记载，印证安化温氏深厚历史底蕴。",
         "url": "https://m.voc.com.cn/xhn/news/202506/29664462.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 安化县东坪镇（原木子乡）温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43092310022200001091（农村居民点）；来历：因姓氏聚居而得名。；含义：因该地原有一姓温的人家居住，故取名温家。；沿革：1958年公社化时，属温家大队；1984年人民公社改乡，属温家村；2008年建制村合并，属芒东村；2016年建制村合并，属任坪村；",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=49aefa5bc8f07aecb135b8496e545cab&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -283,10 +313,24 @@
         "url": "https://m.voc.com.cn/xhn/news/202506/29664462.html",
         "status": "公开网页核证",
         "detail": "官媒报道引述安化清代《温氏族谱》记载，证实安化县历代有温氏聚居修谱。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=49aefa5bc8f07aecb135b8496e545cab&year=0",
+        "detail": "标准地名代码 43092310022200001091（农村居民点）；来历：因姓氏聚居而得名。；含义：因该地原有一姓温的人家居住，故取名温家。；沿革：1958年公社化时，属温家大队；1984年人民公社改乡，属温家村；2008年建制村合并，属芒东村；2016年建制村合并，属任坪村；该名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=49aefa5bc8f07aecb135b8496e545cab&year=0",
+        "detail": "因该地原有一姓温的人家居住，故取名温家。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-yy-ah-dafu-wenjialing",
@@ -404,10 +448,10 @@
     "district": "赫山区",
     "town": "笔架山乡",
     "coordinates": {
-      "lng": 112.482,
-      "lat": 28.538,
-      "precision": "town",
-      "note": "益阳市赫山区笔架山乡（原凤凰湖乡片区）示意坐标，原温家垸村精确点位待测。"
+      "lng": 112.539587,
+      "lat": 28.576839,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家垸，代码 43090320322200000233）"
     },
     "clusterGroup": "湘中资水（益阳—安化）温姓聚落",
     "dialectGroup": "待考",
@@ -474,6 +518,14 @@
         "summary": "核实原凤凰湖乡（含温家垸村）已撤销并入益阳市赫山区笔架山乡。",
         "url": "http://www.xzqh.org/show/china/2004/43/430903.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 赫山区笔架山乡（原凤凰湖乡）温家垸村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43090320322200000233（农村居民点）；来历：根据温姓而命名。；含义：此地四周被堤包围，居住的都是温姓人家。；沿革：得名沿用至今。位于赫山区笔架山乡凤凰湖村，2008年行政区划调整时，由姚家湖村与水竹园村合并为黄军用湖村；2016年区划调整，合村并镇",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fe1a966394a788c0fe8ea233349c3f69&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -491,10 +543,24 @@
         "url": "http://www.xzqh.org/show/china/2004/43/430903.html",
         "status": "公开网页核证",
         "detail": "核实原凤凰湖乡整体并入益阳市赫山区笔架山乡。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fe1a966394a788c0fe8ea233349c3f69&year=0",
+        "detail": "标准地名代码 43090320322200000233（农村居民点）；来历：根据温姓而命名。；含义：此地四周被堤包围，居住的都是温姓人家。；沿革：得名沿用至今。位于赫山区笔架山乡凤凰湖村，2008年行政区划调整时，由姚家湖村与水竹园村合并为黄军用湖村；2016年区划调整，合村并镇，将原黄家湖村和温高垸村合并为凤凰湖村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fe1a966394a788c0fe8ea233349c3f69&year=0",
+        "detail": "此地四周被堤包围，居住的都是温姓人家。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-yy-tj-daligang-wenjiagongwu",
@@ -767,7 +833,7 @@
         "publisher": "华声在线",
         "date": "2024",
         "summary": "湖南安化清代《温氏族谱》源流与梅山姓氏考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZtLc1FAgiEk9VXotAq15hqL-5czJ0NkbssUFRmCv00Yazw-VY4G5RV4dkt95-DuOX9fd4OAbnRNcmapS6h34PN6mO88ehAS2gfRJ85Afau_oB43e1vxj01mBfDfUM2ROPocPUS5TMBQ==",
+        "url": "https://m.voc.com.cn/xhn/news/202506/29664462.html",
         "grade": "B"
       },
       {
@@ -775,7 +841,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖南太原堂温氏宗谱目录资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1KFvRQG37EuEKPah2Pjbwtr208pPXTT6GMHXlRtUOyDBZaKQjv2EJB-RWwNd93iYSYmTKbwI2D9e2wQwfwubS7vsjjNDoPu32iKrWEfeW0Q==",
+        "url": "https://www.jiapu.tv/x/268/",
         "grade": "B"
       }
     ],
@@ -786,7 +852,7 @@
         "source": "华声在线/中国家谱网",
         "status": "已核原文",
         "detail": "确认安化存清代《温氏族谱》文献记载，溯源唐叔虞封河内温邑，与本地黄、蒋、张等族毗邻通婚。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZtLc1FAgiEk9VXotAq15hqL-5czJ0NkbssUFRmCv00Yazw-VY4G5RV4dkt95-DuOX9fd4OAbnRNcmapS6h34PN6mO88ehAS2gfRJ85Afau_oB43e1vxj01mBfDfUM2ROPocPUS5TMBQ=="
+        "url": "https://m.voc.com.cn/xhn/news/202506/29664462.html"
       }
     ],
     "verificationStatus": "partial",
@@ -866,7 +932,7 @@
         "publisher": "地方农业旅游信息网",
         "date": "2024",
         "summary": "桃江县沾溪镇伍家洲温家冲水库乡村生态旅游概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtbRoOpWqnwcLaJTZysFJLhi7gjqQhYXfyGOmsZ3X3fQHn-BgcKyr4cwbBEOIaBz539m5m68ZZlobP7pfyxKXCsMDE_IT5lFzxYPNQDObbSe6zF0hQa4p2Le4cQZgZQXbbKj3Agg==",
+        "url": "https://hunan.010b.com/m/info/detail/13474.html",
         "grade": "B"
       },
       {
@@ -874,7 +940,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省桃江县沾溪镇行政区划（含伍家洲村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpR03JGLCsWm9i4S-iUW2i5FEaigh4-RDSNFT3WgTOaYp3qsnONytPPoyPDZmcSu7Hr5tQ87Go6UE2b9jrTOOVFzBeEhepapRmtb3luY7OXCppw1j2fIpn7tFGWU98xekGEkjFBWvZeeCqkAFE9nM=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B2%BE%E6%BA%AA%E9%95%87",
         "grade": "A"
       }
     ],
@@ -885,7 +951,7 @@
         "source": "地方农旅网/维基百科",
         "status": "已核原文",
         "detail": "确认桃江县沾溪镇伍家洲村境内存在自然冲谷“温家冲”及“温家冲水库”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtbRoOpWqnwcLaJTZysFJLhi7gjqQhYXfyGOmsZ3X3fQHn-BgcKyr4cwbBEOIaBz539m5m68ZZlobP7pfyxKXCsMDE_IT5lFzxYPNQDObbSe6zF0hQa4p2Le4cQZgZQXbbKj3Agg=="
+        "url": "https://hunan.010b.com/m/info/detail/13474.html"
       }
     ],
     "verificationStatus": "verified",
@@ -974,7 +1040,7 @@
         "publisher": "桃江县人民政府门户网站",
         "date": "2021-12-03",
         "summary": "桃江籍二等功革命烈士温涛（大栗港镇红金村）魂归故里报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0AOlcoyRQEHbU3iZYxyJ7BgadEE0vdMF91_V8Xocr_5DOON6Pz2oH_y1gEmxdkXiT__G1ZXvIXN556R6RNl4x-FSdWqUWgzKJWbQwRws7W67_6l7xq-R-CUmfSSBZeiYh2TdzGc9Dxz-C0Sdwjw==",
+        "url": "https://taojiang.gov.cn/24397/24407/content_1492776.html",
         "grade": "A"
       },
       {
@@ -982,8 +1048,16 @@
         "publisher": "华声在线",
         "date": "2021-12",
         "summary": "边境牺牲烈士温涛生平与故里追思报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4lleOUQZ8n0DnZlCL6tkTCWYzZ01Fv86GPRS_vyTlWCYRTnS3FPeXWfBZpDLQCezPKcXZ8O97poEed8KxcCXYMgVNFM552P7L_sq6CyM1daGQ_ZURT8OConcK7hNVvGel7ZBpDoST",
+        "url": "https://m.voc.com.cn/xhn/news/202304/16889795.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 桃江县大栗港镇红金村（温涛烈士故里）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43092210427610000011（村民委员会）；来历：红金村是2016年合并，金盆村是由三个村在2008年合并。；含义：由原来的红岩咀村和金盆村两村开头子取名。；沿革：红金村是由红岩咀村和金盆村在2016年合并而成，金盆村是由红云村，马灯村，金盆村在2008",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a9577c3832e3dba0bf78d11a9e9205f2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -993,14 +1067,21 @@
         "source": "桃江县人民政府网",
         "status": "已核原文",
         "detail": "官方明确记载革命烈士温涛系湖南省益阳市桃江县大栗港镇红金村人，生前荣立二等功，2020年11月牺牲。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0AOlcoyRQEHbU3iZYxyJ7BgadEE0vdMF91_V8Xocr_5DOON6Pz2oH_y1gEmxdkXiT__G1ZXvIXN556R6RNl4x-FSdWqUWgzKJWbQwRws7W67_6l7xq-R-CUmfSSBZeiYh2TdzGc9Dxz-C0Sdwjw=="
+        "url": "https://taojiang.gov.cn/24397/24407/content_1492776.html"
       },
       {
         "item": "英烈安葬报道",
         "source": "华声在线",
         "status": "已核原文",
         "detail": "2021年12月3日温涛烈士骨灰魂归桃江安葬，家乡各界自发迎送纪念。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4lleOUQZ8n0DnZlCL6tkTCWYzZ01Fv86GPRS_vyTlWCYRTnS3FPeXWfBZpDLQCezPKcXZ8O97poEed8KxcCXYMgVNFM552P7L_sq6CyM1daGQ_ZURT8OConcK7hNVvGel7ZBpDoST"
+        "url": "https://m.voc.com.cn/xhn/news/202304/16889795.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a9577c3832e3dba0bf78d11a9e9205f2&year=0",
+        "detail": "标准地名代码 43092210427610000011（村民委员会）；来历：红金村是2016年合并，金盆村是由三个村在2008年合并。；含义：由原来的红岩咀村和金盆村两村开头子取名。；沿革：红金村是由红岩咀村和金盆村在2016年合并而成，金盆村是由红云村，马灯村，金盆村在2008年合并而成。"
       }
     ],
     "verificationStatus": "verified",

@@ -6,7 +6,7 @@ import { matchesPerson } from '../search.js'
 import db from '../../data/people/people.json'
 
 const field = 'rounded-lg border border-borderc bg-canvas p-2 min-w-0 w-full text-sm'
-const action = 'rounded-lg bg-accent px-3 py-2 text-sm text-white'
+const action = 'inline-flex min-h-[40px] items-center justify-center rounded-lg bg-accent px-3 py-2 text-sm font-medium text-white transition hover:opacity-95'
 const initial = db as Family
 
 export function FamilyTree({villageId}: {villageId?:string}) {

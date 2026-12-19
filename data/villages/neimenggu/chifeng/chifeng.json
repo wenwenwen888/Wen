@@ -18,10 +18,10 @@
     "district": "宁城县",
     "town": "必斯营子镇",
     "coordinates": {
-      "lng": 119.0044,
-      "lat": 41.4747,
-      "precision": "town",
-      "note": "内蒙古赤峰市宁城县必斯营子镇温杖子村片区参考坐标，请勿用于精确导航。"
+      "lng": 118.921941,
+      "lat": 41.323307,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温杖子，代码 15042911122200000040）"
     },
     "clusterGroup": "蒙东赤峰—科尔沁放垦温姓聚落",
     "dialectGroup": "待考",
@@ -101,6 +101,14 @@
         "summary": "载明温杖子村 12 位统计用区划代码 150429112219、城乡分类代码 220。",
         "grade": "B",
         "url": "http://www.bprg.cn/Info.asp?dm=150429112219220"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宁城县必斯营子镇温杖子村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15042911122200000040（农村居民点）；来历：因移借姓氏得名。；含义：“杖子”也写作障子，指用芦苇、秫秸或木头制成的屏障。因温姓人家在此始居，且用杖子围院墙，故名。；沿革：清雍正年间形成村落。1947年属宁城县第九区。1958年初属石佛公社温杖子大队",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db28d568e345b29fe1ce125690bfb9fd&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -110,11 +118,25 @@
         "status": "已核原文",
         "detail": "宁城县政府网、朝阳市政府网与 150429112219 统计区划代码三重互证，确证宁城必斯营子镇温杖子村为赤峰市确凿建制行政村。",
         "url": "https://www.ningchengxian.gov.cn/zjnc/xzjj/201704/t20170406_1113911.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db28d568e345b29fe1ce125690bfb9fd&year=0",
+        "detail": "标准地名代码 15042911122200000040（农村居民点）；来历：因移借姓氏得名。；含义：“杖子”也写作障子，指用芦苇、秫秸或木头制成的屏障。因温姓人家在此始居，且用杖子围院墙，故名。；沿革：清雍正年间形成村落。1947年属宁城县第九区。1958年初属石佛公社温杖子大队。1958年11月属山头公社温杖子大队。1963年复属石佛公社温杖子大队。1966年9月属青山公社温杖子大队。1983年属石佛乡温杖子村。2006年属必斯营子乡温杖子村。2013年11月属必斯营子镇温杖子村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db28d568e345b29fe1ce125690bfb9fd&year=0",
+        "detail": "“杖子”也写作障子，指用芦苇、秫秸或木头制成的屏障。因温姓人家在此始居，且用杖子围院墙，故名。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/nm-p3-cf-nc-wzz.jpg",
@@ -260,10 +282,10 @@
     "district": "林西县",
     "town": "新林镇",
     "coordinates": {
-      "lng": 118.0603,
-      "lat": 43.9475,
-      "precision": "town",
-      "note": "内蒙古赤峰市林西县新林镇温家营子村片区参考坐标，请勿用于精确导航。"
+      "lng": 118.0303,
+      "lat": 43.95579,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家营子，代码 15042410222200000015）"
     },
     "clusterGroup": "蒙东赤峰—科尔沁放垦温姓聚落",
     "dialectGroup": "待考",
@@ -343,6 +365,14 @@
         "summary": "载明林西县新林镇坐标（118.06°E, 43.95°N）及建制概况。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E6%9E%97%E9%95%87_(%E6%9E%97%E8%A5%BF%E5%8E%BF)"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 林西县新林镇温家营子村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2afb662e02618f7b4f2fcaa0bee5375e&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 15042410222200000015（农村居民点）；来历：以姓氏命名。；含义：意为由姓温的人家始居于此形成的村落。；沿革：民国五年（1916年）建村，解放后属林西县第五区。1958年属新林镇公社七一大队。1984年新林镇公社改建为新林镇，七一大队改建为七一村民委",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -352,11 +382,32 @@
         "status": "已核原文",
         "detail": "《林西县志》早期垦务记载与当代新林镇温家营子村通信项目记录首尾呼应，证实该村系清末巴林放垦留存至今的温姓营子聚落。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E6%9E%97%E8%A5%BF%E7%B8%A3%E5%BF%97_-_%E6%B0%91%E5%9C%8B%E5%8D%81%E4%B9%9D%E5%B9%B4_%281930%29.pdf"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2afb662e02618f7b4f2fcaa0bee5375e&year=0",
+        "detail": "标准地名代码 15042410222200000015（农村居民点）；来历：以姓氏命名。；含义：意为由姓温的人家始居于此形成的村落。；沿革：民国五年（1916年）建村，解放后属林西县第五区。1958年属新林镇公社七一大队。1984年新林镇公社改建为新林镇，七一大队改建为七一村民委员会，属新林镇七一村民委员会。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2afb662e02618f7b4f2fcaa0bee5375e&year=0",
+        "detail": "意为由姓温的人家始居于此形成的村落。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2afb662e02618f7b4f2fcaa0bee5375e&year=0",
+        "detail": "民国五年（1916年）建村，解放后属林西县第五区"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/nm-p3-cf-lx-wjy.jpg",
@@ -384,10 +435,10 @@
     "district": "松山区",
     "town": "初头朗镇",
     "coordinates": {
-      "lng": 118.54,
-      "lat": 42.36,
-      "precision": "town",
-      "note": "内蒙古赤峰市松山区初头朗镇牤牛山村温家地片区参考坐标，请勿用于精确导航。"
+      "lng": 118.522568,
+      "lat": 42.339453,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家地，代码 15040410122200000063）"
     },
     "clusterGroup": "蒙东赤峰—科尔沁放垦温姓聚落",
     "dialectGroup": "待考",
@@ -462,6 +513,14 @@
         "summary": "旁证松山区初头朗镇温家地地名之地理实存。",
         "grade": "B",
         "url": "https://hj.chncgri.cn/cn/article/pdf/preview/774707e8-d5e7-4812-93dd-7cc99bd1e92d.pdf"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 松山区初头朗镇牤牛山村温家地",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15040410122200000063（农村居民点）；来历：清道光年间立村，因姓氏而得名。；含义：因温家在此始居种地，故名。；沿革：清道光年间立村，1958年建大队，隶属于初头朗人民公社牤牛山大队管辖；1984年改建为村委会，隶属于初头朗镇忙牛山村民委员会管辖至今",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c309c31111e758c08c49a678552f3a58&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -471,11 +530,32 @@
         "status": "已核原文",
         "detail": "松山区官网与赤峰市政府网互证初头朗镇牤牛山村（150404101206）下辖温家地自然村，并存温家地西青铜遗址。",
         "url": "https://www.ssq.gov.cn/jczwgk/jczwgk_zfbm/jczwgk_wtj/jczwgk_wtj_ggwhfw/jczwgk_wtj_ggwhfw_ssqk/202504/t20250417_2576650.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c309c31111e758c08c49a678552f3a58&year=0",
+        "detail": "标准地名代码 15040410122200000063（农村居民点）；来历：清道光年间立村，因姓氏而得名。；含义：因温家在此始居种地，故名。；沿革：清道光年间立村，1958年建大队，隶属于初头朗人民公社牤牛山大队管辖；1984年改建为村委会，隶属于初头朗镇忙牛山村民委员会管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c309c31111e758c08c49a678552f3a58&year=0",
+        "detail": "因温家在此始居种地，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c309c31111e758c08c49a678552f3a58&year=0",
+        "detail": "清道光年间立村，因姓氏而得名"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/nm-p3-cf-ss-wjd.jpg",
@@ -692,6 +772,14 @@
         "summary": "OpenStreetMap 地名要素记录：翁牛特旗温家沟",
         "url": "https://www.openstreetmap.org/node/8333158151",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 赤峰市翁牛特旗五分地镇温家沟",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15042610222200000023（农村居民点）；来历：以建村人姓氏命名。；含义：姓温的人家在此建村而得名。；沿革：清乾隆年间（1736-1795）建村，1958年归张家营子大队管辖。1984年归张家营子村民委员会管辖。2006年归官仓村民委员会管辖，沿用至今",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e17d2c5e606b41b98b267970aed38c4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -702,6 +790,27 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于内蒙古自治区赤峰市翁牛特旗五分地镇一带，经纬度 (118.80589, 43.038986)。",
         "url": "https://www.openstreetmap.org/node/8333158151"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e17d2c5e606b41b98b267970aed38c4&year=0",
+        "detail": "标准地名代码 15042610222200000023（农村居民点）；来历：以建村人姓氏命名。；含义：姓温的人家在此建村而得名。；沿革：清乾隆年间（1736-1795）建村，1958年归张家营子大队管辖。1984年归张家营子村民委员会管辖。2006年归官仓村民委员会管辖，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e17d2c5e606b41b98b267970aed38c4&year=0",
+        "detail": "姓温的人家在此建村而得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e17d2c5e606b41b98b267970aed38c4&year=0",
+        "detail": "姓温的人家在此建村而得名"
       }
     ],
     "verificationStatus": "partial",
@@ -795,6 +904,14 @@
         "summary": "OpenStreetMap 地名要素记录：敖汉旗温家窝铺",
         "url": "https://www.openstreetmap.org/node/8430847447",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 赤峰市敖汉旗牛古吐镇温家窝铺",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15043020122200000086（农村居民点）；来历：因姓氏及建筑特征而得名。；含义：山东温家来此搭窝铺始居，渐成村落，故得名。；沿革：1740年建村，1946年初属于新东县牛古吐区。1948年3月新惠、新东两县合并，隶属于新惠县第十一区。1955年7月仍为",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f7b678178b9aafff50d8d251b0939103&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -805,6 +922,27 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家窝铺”，位于内蒙古自治区赤峰市敖汉旗牛古吐镇一带，经纬度 (120.321128, 42.468825)。",
         "url": "https://www.openstreetmap.org/node/8430847447"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f7b678178b9aafff50d8d251b0939103&year=0",
+        "detail": "标准地名代码 15043020122200000086（农村居民点）；来历：因姓氏及建筑特征而得名。；含义：山东温家来此搭窝铺始居，渐成村落，故得名。；沿革：1740年建村，1946年初属于新东县牛古吐区。1948年3月新惠、新东两县合并，隶属于新惠县第十一区。1955年7月仍为牛古吐区。1956年区下设乡。1958 年建牛古吐公社，同时建贺也哈达大队，隶于属牛古吐公社贺也哈达大队。1966年更名为东风公社，隶属于东风公社贺也哈达大队。1972年恢复原名，隶属于牛古吐公社贺也哈达大队。1973年贺也哈达大队分为两"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f7b678178b9aafff50d8d251b0939103&year=0",
+        "detail": "山东温家来此搭窝铺始居，渐成村落，故得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f7b678178b9aafff50d8d251b0939103&year=0",
+        "detail": "1740年建村，1946年初属于新东县牛古吐区"
       }
     ],
     "verificationStatus": "partial",
@@ -1008,6 +1146,14 @@
         "summary": "OpenStreetMap 相邻自然村：下温家营子",
         "url": "https://www.openstreetmap.org/node/9464949267",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 赤峰市宁城县右北平镇上温家营子",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15042910522200000086（农村居民点）；来历：因住户姓氏和地理位置得名。；含义：“营子”是蒙古人对村庄的称呼，在此指聚集区域的自然村落。因在三道沟的上边，温姓人在此居住，故名。；沿革：清嘉庆年间形成村落。1947年属于宁城县第三区。1958年属大双庙",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ae3db02553b630eac07c74d3938f393c&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -1018,6 +1164,20 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“上温家营子”，位于内蒙古自治区赤峰市宁城县右北平镇一带，经纬度 (118.798837, 41.439967)。",
         "url": "https://www.openstreetmap.org/node/9464950915"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ae3db02553b630eac07c74d3938f393c&year=0",
+        "detail": "标准地名代码 15042910522200000086（农村居民点）；来历：因住户姓氏和地理位置得名。；含义：“营子”是蒙古人对村庄的称呼，在此指聚集区域的自然村落。因在三道沟的上边，温姓人在此居住，故名。；沿革：清嘉庆年间形成村落。1947年属于宁城县第三区。1958年属大双庙公社孙家营子大队。1962年属甸子公社孙家营子大队。1966年甸子公社更名东胜公社，属东胜公社孙家营子大队。1968年复属甸子公社孙家营子大队。1983年孙家营子大队改建孙家营子村，属甸子乡。2006年9月属甸子镇孙家营子村。2018年6月属右北平镇孙家营子村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ae3db02553b630eac07c74d3938f393c&year=0",
+        "detail": "“营子”是蒙古人对村庄的称呼，在此指聚集区域的自然村落。因在三道沟的上边，温姓人在此居住，故名。"
       }
     ],
     "verificationStatus": "partial",
@@ -1110,6 +1270,14 @@
         "summary": "OpenStreetMap 地名要素记录：宁城县温杖子",
         "url": "https://www.openstreetmap.org/node/9464949440",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 赤峰市宁城县右北平镇温杖子",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15042911122200000040（农村居民点）；来历：因移借姓氏得名。；含义：“杖子”也写作障子，指用芦苇、秫秸或木头制成的屏障。因温姓人家在此始居，且用杖子围院墙，故名。；沿革：清雍正年间形成村落。1947年属宁城县第九区。1958年初属石佛公社温杖子大队",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db28d568e345b29fe1ce125690bfb9fd&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -1120,6 +1288,20 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温杖子”，位于内蒙古自治区赤峰市宁城县右北平镇一带，经纬度 (118.861526, 41.353035)。",
         "url": "https://www.openstreetmap.org/node/9464949440"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db28d568e345b29fe1ce125690bfb9fd&year=0",
+        "detail": "标准地名代码 15042911122200000040（农村居民点）；来历：因移借姓氏得名。；含义：“杖子”也写作障子，指用芦苇、秫秸或木头制成的屏障。因温姓人家在此始居，且用杖子围院墙，故名。；沿革：清雍正年间形成村落。1947年属宁城县第九区。1958年初属石佛公社温杖子大队。1958年11月属山头公社温杖子大队。1963年复属石佛公社温杖子大队。1966年9月属青山公社温杖子大队。1983年属石佛乡温杖子村。2006年属必斯营子乡温杖子村。2013年11月属必斯营子镇温杖子村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db28d568e345b29fe1ce125690bfb9fd&year=0",
+        "detail": "“杖子”也写作障子，指用芦苇、秫秸或木头制成的屏障。因温姓人家在此始居，且用杖子围院墙，故名。"
       }
     ],
     "verificationStatus": "partial",

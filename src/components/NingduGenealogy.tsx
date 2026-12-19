@@ -15,18 +15,22 @@ export function NingduGenealogy() {
       <div className="my-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
         {survey.branches.map((b, i) => (
           <button type="button" key={b.name} aria-pressed={index === i} onClick={() => setIndex(i)}
-            className="rounded-xl border border-borderc bg-canvas p-3 text-left text-ink aria-pressed:bg-accent aria-pressed:text-white">
-            <span className="block text-xs">{b.order} · 温{b.alias}</span>
+            className="rounded-xl border border-borderc bg-canvas p-3 text-left text-ink transition hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-white">
+            <span className="block text-xs opacity-80">{b.order} · 温{b.alias}</span>
             <span className="mt-1 block font-serif text-lg font-semibold">温{b.name}</span>
           </button>
         ))}
       </div>
-      <div aria-live="polite" className="rounded-xl bg-canvas p-4 text-sm leading-relaxed">
+      <div aria-live="polite" className="rounded-xl border border-borderc bg-canvas p-4 text-sm leading-relaxed">
         <h3 className="font-semibold text-ink">温誗之{branch.order} · 温{branch.name}</h3>
         <p className="my-2 text-ink">{branch.note}</p>
         <p className="text-xs text-ink-muted">可对读的村档 · 同名地和登记记录不能单独证明房属</p>
-        <div className="mt-2 flex flex-wrap gap-3">
-          {branch.villages.map(([id, label]) => <Link key={id} className="text-accent underline" to={'/villages/'+id}>{label} ›</Link>)}
+        <div className="mt-2.5 flex flex-wrap gap-1.5">
+          {branch.villages.map(([id, label]) => (
+            <Link key={id} className="inline-flex items-center rounded-full border border-borderc bg-surface px-2.5 py-0.5 text-xs font-medium text-accent transition hover:border-accent hover:bg-accent hover:text-white" to={'/villages/'+id}>
+              {label} ›
+            </Link>
+          ))}
         </div>
       </div>
       <h3 className="mt-5 font-semibold text-ink">查找九个谱局，从哪些卷册入手？</h3>

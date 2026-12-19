@@ -129,10 +129,10 @@
     "district": "石门县",
     "town": "白云镇",
     "coordinates": {
-      "lng": 111.215,
-      "lat": 29.665,
-      "precision": "town",
-      "note": "石门县白云镇政府驻地及鹤山村一带示意坐标，原温家溪村片区精确坐标待核。"
+      "lng": 111.053168,
+      "lat": 29.644964,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家溪，代码 43072620222200000218）"
     },
     "clusterGroup": "湘北常德沅澧温姓聚落",
     "dialectGroup": "待考",
@@ -199,6 +199,14 @@
         "summary": "记载常德市石门县白云镇（原白云乡）辖温家溪村并入鹤山村之区划演变。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BD%E4%BA%91%E9%95%87_(%E7%9F%B3%E9%97%A8%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 石门县白云镇温家溪村（今并入鹤山村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43072620222200000218（农村居民点）；来历：根据当时当地居住人的姓氏命名。；含义：温氏家族，居住溪沟边，而得名。；沿革：历史传承，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4a6af370200edae43fd26e4f9a30dd1&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -216,10 +224,24 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BD%E4%BA%91%E9%95%87_(%E7%9F%B3%E9%97%A8%E5%8E%BF)",
         "status": "公开网页核证",
         "detail": "确认现归属石门县白云镇鹤山村管辖。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4a6af370200edae43fd26e4f9a30dd1&year=0",
+        "detail": "标准地名代码 43072620222200000218（农村居民点）；来历：根据当时当地居住人的姓氏命名。；含义：温氏家族，居住溪沟边，而得名。；沿革：历史传承，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4a6af370200edae43fd26e4f9a30dd1&year=0",
+        "detail": "温氏家族，居住溪沟边，而得名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p4-cd-lx-wenjialing",
@@ -384,7 +406,7 @@
         "publisher": "中国哲学书电子化计划(ctext.org)",
         "date": "清代",
         "summary": "《湖南通志·人物志·列女传》（武陵县温氏记录）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHECFufFp7k1ll6_gPT6HQIGfQNR14lHEAq7XWRnI-UzlHTZKhfyLtV8g7gHy2ybPWzJ6UWWu09wDpZxkKEIWSYiTOuAQSWiDRWSMcfFn_c8-csaVwYq8gbhyubVwfhwqJMW79UihDJNVudTY7L",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=300000&remap=gb",
         "grade": "A"
       },
       {
@@ -392,7 +414,7 @@
         "publisher": "中国哲学书电子化计划(ctext.org)",
         "date": "清代",
         "summary": "《湖南通志·选举志》相关文献卷次",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkse5FBi76i6jQR2FPFMNx7vEbwMa0AblcAxSJ9Z1ttGxvbcRdIGZEW0ACjofYsZOiMb3wf9dgfuFPJd_RIQU9j4VaK1ngdIyvAFPmdTBhdhSRWuoHFbuuf87wmELrhG_15OrFqDbNHMgLcNbb",
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=836444&remap=gb",
         "grade": "A"
       }
     ],
@@ -403,7 +425,7 @@
         "source": "中国哲学书电子化计划《湖南通志》",
         "status": "已核原文",
         "detail": "《湖南通志》列女传明确记载旧武陵县“温妻汪氏”等温姓居民史料，具体村落地址待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHECFufFp7k1ll6_gPT6HQIGfQNR14lHEAq7XWRnI-UzlHTZKhfyLtV8g7gHy2ybPWzJ6UWWu09wDpZxkKEIWSYiTOuAQSWiDRWSMcfFn_c8-csaVwYq8gbhyubVwfhwqJMW79UihDJNVudTY7L"
+        "url": "https://ctext.org/wiki.pl?if=gb&chapter=300000&remap=gb"
       }
     ],
     "verificationStatus": "partial",

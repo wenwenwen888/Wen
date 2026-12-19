@@ -11,6 +11,10 @@
     "check:data": "node scripts/check.mjs",
     "mobile": "npm run build && node scripts/serve.mjs",
     "review:mobile": "node scripts/mobile.mjs",
+    "enrich": "node scripts/enrich/run.mjs",
+    "enrich:sample": "node scripts/enrich/run.mjs --sample 30 --run-id p50-sample",
+    "enrich:apply": "node scripts/enrich/apply.mjs",
+    "enrich:redirects": "node scripts/enrich/resolve-redirects.mjs",
     "build": "tsc -b && vite build && node scripts/build-review.mjs",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview"

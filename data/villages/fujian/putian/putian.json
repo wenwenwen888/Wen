@@ -16,10 +16,10 @@
     "district": "仙游县",
     "town": "石苍乡",
     "coordinates": {
-      "lng": 118.75184,
-      "lat": 25.60238,
-      "precision": "town",
-      "note": "GeoNames 镇域标准坐标（石苍乡 · ID 1795469）"
+      "lng": 118.727537,
+      "lat": 25.659819,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（高阳村，代码 35032220222200000049）"
     },
     "clusterGroup": "仙游县温姓分布",
     "dialectGroup": "待考",
@@ -51,6 +51,16 @@
         "period": "1943 年",
         "title": "省委机关在高阳活动",
         "detail": "高阳村温氏宗祠始建于清雍正年间，1943 年曾作中共福建省委驻地。"
+      },
+      {
+        "period": "宋太平兴国五年（980）属兴化县永",
+        "title": "建制沿革",
+        "detail": "贵乡兴泰里，明正统十三年（1448）属仙游县兴泰里，民国时期属浔阳乡，1949年9月至1952年2月属第十区（古邑）称高阳乡"
+      },
+      {
+        "period": "1952年3月",
+        "title": "建制沿革",
+        "detail": "至1958年8月属第十四区（石苍），1958年9月至1961年12月属麦斜人民公社，1962年1月起属石苍人民公社，称高阳大队，1984年11月成立高阳村，属石"
       }
     ],
     "images": [
@@ -68,6 +78,14 @@
         "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/201809/t20180930_4523957.htm",
         "summary": "列明乡村、始建年代、修缮和革命旧址沿革。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 仙游县石苍乡高阳村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ccd39720931149b60b2e4c9c0a7aa359&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35032220222200000049（农村居民点）；来历：以自然地理实体命名。；含义：高阳村，原名高坪，宋朝时期山高路陡，上有一片平地，而取名高坪，俗称“高坪顶”，明朝时期起因山高阳光充足，太阳直射正面，故名。；沿革：宋太平兴国五年（980）属兴化县永贵乡兴泰里",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 首批",
@@ -78,6 +96,13 @@
         "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/201809/t20180930_4523957.htm",
         "status": "公开资料有据",
         "detail": "列明乡村、始建年代、修缮和革命旧址沿革。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ccd39720931149b60b2e4c9c0a7aa359&year=0",
+        "detail": "标准地名代码 35032220222200000049（农村居民点）；来历：以自然地理实体命名。；含义：高阳村，原名高坪，宋朝时期山高路陡，上有一片平地，而取名高坪，俗称“高坪顶”，明朝时期起因山高阳光充足，太阳直射正面，故名。；沿革：宋太平兴国五年（980）属兴化县永贵乡兴泰里，明正统十三年（1448）属仙游县兴泰里，民国时期属浔阳乡，1949年9月至1952年2月属第十区（古邑）称高阳乡。1952年3月至1958年8月属第十四区（石苍），1958年9月至1961年12月属麦斜人民公社，1962年1月起属石苍人民公社，称高阳大队，1984年11月成立高阳村，属石苍乡。"
       }
     ],
     "verificationStatus": "partial",
@@ -166,6 +191,14 @@
         "summary": "记载大济镇西南村温氏祠堂始建于明嘉靖癸亥年（1563），占地约 1200 平方米。",
         "url": "http://www.guanshutang.com/Surname?key=%E6%BA%AB",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 仙游县大济镇西南村（明嘉靖温氏祠堂）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bbfb2ec7da8cb6dbc360bff57e979278&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35032299922200000004（农村居民点）；来历：以其所处方位命名。；含义：早年，村民于大山西南麓定居形成的自然村落。；沿革：迁入，始祖温国珍；吴氏于明弘治四年（1491），晋江罗溪迁入，始祖吴时进。清朝时期属仙游善化里；民国时属善化镇管辖下的西湖保、西",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -182,6 +215,13 @@
         "status": "公开网页核证",
         "url": "http://www.guanshutang.com/Surname?key=%E6%BA%AB",
         "detail": "确证西南村温氏祠堂始建于明嘉靖癸亥年（1563），占地约 1200 平方米。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bbfb2ec7da8cb6dbc360bff57e979278&year=0",
+        "detail": "标准地名代码 35032299922200000004（农村居民点）；来历：以其所处方位命名。；含义：早年，村民于大山西南麓定居形成的自然村落。；沿革：迁入，始祖温国珍；吴氏于明弘治四年（1491），晋江罗溪迁入，始祖吴时进。清朝时期属仙游善化里；民国时属善化镇管辖下的西湖保、西台保；中华人民共和国成立初期属六区，称西湖乡、西台乡；1950年属大济四区；1955年由小乡并大乡，与现有的三会，后林、东井、阮里合并为“三会乡”；1956年拆区并乡，成立黎星社属城关区；1958年底改为生产大队；1961年改称西南"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
@@ -452,6 +492,26 @@
         "period": "明清时期",
         "title": "大蚶山南麓围埭垦荒成温李村",
         "detail": "温姓与李姓先民在埭头沿海修筑石头厝、围埭造田，形成温李村。"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "至1955年9月属22区（埭头）温李乡"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "属埭头区温李乡"
+      },
+      {
+        "period": "1957年",
+        "title": "建制沿革",
+        "detail": "属埭头乡温李"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "与湖东村合称温李大队，属埭头公社温李大队"
       }
     ],
     "newsAndSources": [
@@ -468,6 +528,14 @@
         "summary": "确证秀屿区埭头镇同时下辖温李村与翁厝村，分属温李双姓村与六桂翁氏村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%AD%E5%A4%B4%E9%95%87_(%E8%8E%86%E7%94%B0%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 秀屿区埭头镇温李村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1c940b585686a9ad09cbc3768456c96a&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35030510522200000227（农村居民点）；来历：由两个地名合并构成新地名。；含义：即指取其辖区内温厝自然村与利厝头自然村（当地谐音“李厝头”）名的首字命名的自然村落，故名。；沿革：1950年至1955年9月属22区（埭头）温李乡。1956年属埭头区温李",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -477,6 +545,13 @@
         "status": "已核原文",
         "url": "https://www.fjut.edu.cn/2015/0409/c6878a13025/page.htm",
         "detail": "确证埭头镇温李村与翁厝村并立、建筑保留石头厝格局，具体温姓开基谱待实地复核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1c940b585686a9ad09cbc3768456c96a&year=0",
+        "detail": "标准地名代码 35030510522200000227（农村居民点）；来历：由两个地名合并构成新地名。；含义：即指取其辖区内温厝自然村与利厝头自然村（当地谐音“李厝头”）名的首字命名的自然村落，故名。；沿革：1950年至1955年9月属22区（埭头）温李乡。1956年属埭头区温李乡。1957年属埭头乡温李。1958年，与湖东村合称温李大队，属埭头公社温李大队。1961年属埭头公社温李大队。1984年改称温李村，2002年属秀屿区埭头镇。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
@@ -509,10 +584,10 @@
     "district": "仙游县",
     "town": "鲤南镇",
     "coordinates": {
-      "lng": 118.69,
-      "lat": 25.35,
-      "precision": "town",
-      "note": "鲤南镇西埔社区参考坐标"
+      "lng": 118.704454,
+      "lat": 25.3454,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温宅，代码 35032211322200000044）"
     },
     "clusterGroup": "莆仙温氏",
     "dialectGroup": "待考",
@@ -569,6 +644,14 @@
         "summary": "仙游县鲤南镇西埔社区温宅自然村温姓户籍地名记录",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNp6GitHGD3oU_9G7wWFJGFB5SfDUJebLjezyvKJnHLscqV6z8vCvp4sKJ5MOP2VWTGlt2D0od9pe0BVw17VidLCB8cpiKgssI3aDC7D0HvTlq3VqevL45jxFXyPGZ9RYSjQ==",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 仙游县鲤南镇西埔社区温宅自然村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8f76f77530a8dd65217ee47921e9837d&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35032211322200000044（农村居民点）；来历：以村民姓氏命名。；含义：该自然村村民大多姓“温”。；沿革：始建于清朝时期，先祖于300多年前由该县大济上坂村温氏（八世祖）开族迁居西埔，后繁衍为西埔温氏，遂成西埔温宅村落。今属鲤南镇西埔社区。",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -579,6 +662,27 @@
         "status": "已核原文",
         "detail": "证实仙游县鲤南镇西埔社区设有「温宅」自然村门牌片区并有温姓居民。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNp6GitHGD3oU_9G7wWFJGFB5SfDUJebLjezyvKJnHLscqV6z8vCvp4sKJ5MOP2VWTGlt2D0od9pe0BVw17VidLCB8cpiKgssI3aDC7D0HvTlq3VqevL45jxFXyPGZ9RYSjQ=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8f76f77530a8dd65217ee47921e9837d&year=0",
+        "detail": "标准地名代码 35032211322200000044（农村居民点）；来历：以村民姓氏命名。；含义：该自然村村民大多姓“温”。；沿革：始建于清朝时期，先祖于300多年前由该县大济上坂村温氏（八世祖）开族迁居西埔，后繁衍为西埔温氏，遂成西埔温宅村落。今属鲤南镇西埔社区。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8f76f77530a8dd65217ee47921e9837d&year=0",
+        "detail": "该自然村村民大多姓“温”。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8f76f77530a8dd65217ee47921e9837d&year=0",
+        "detail": "始建于清朝时期，先祖于300多年前由该县大济上坂村温氏（八世祖）开族迁居西埔，后繁衍为西埔温氏，遂成西埔温宅村落"
       }
     ],
     "verificationStatus": "verified",
@@ -670,7 +774,7 @@
         "publisher": "网易新闻（文史谱牒专栏）",
         "date": "2024",
         "summary": "《温镇族谱》载三世温景和公迁居兴化府仙游大圳头源流",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJXYeIYGr7DFP6tleKGvT_mY-FQVyI0fwhyCL6DnHqFa-rG7wytMLsKgU0rf6jJ1rIluPkTIugQp7Kw4uUXphzSAGvQ4I8P2btBcicuWK65ZOhmHoJKmchlRyjbB7Qm9-7QOmhiQlyCVwe",
+        "url": "https://www.163.com/dy/article/JVUFHVBU0556DIRF.html",
         "grade": "B"
       }
     ],
@@ -681,7 +785,7 @@
         "source": "网易新闻（引《温镇族谱》）",
         "status": "已核原文",
         "detail": "明确记载三世景和公由福唐迁居兴化府仙游大圳头，四世应忠公隋大业五年迁将乐。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJXYeIYGr7DFP6tleKGvT_mY-FQVyI0fwhyCL6DnHqFa-rG7wytMLsKgU0rf6jJ1rIluPkTIugQp7Kw4uUXphzSAGvQ4I8P2btBcicuWK65ZOhmHoJKmchlRyjbB7Qm9-7QOmhiQlyCVwe"
+        "url": "https://www.163.com/dy/article/JVUFHVBU0556DIRF.html"
       }
     ],
     "verificationStatus": "clue",
@@ -763,7 +867,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "莆田市秀屿区埭头镇后温村行政区划名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQCndHayoSyMh_dukkUv5z38RNbZi1SnXwr-e_comd-WM67AC56pBj_DyEU13JNQ4sJhkItgYhjbL5tUvD2xtrurG2qbY47XhylDhwrVpvvZ6yxylFw9APgL84RYKzo-8DsYUgBUUvB4WRpN0pZYJC6brEeOUyE47hUAWygZPL6LAZcDGDRL2ArHwqplBw",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%AD%E5%A4%B4%E9%95%87_(%E8%8E%86%E7%94%B0%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -771,7 +875,15 @@
         "publisher": "邮编库（youbianku）",
         "date": "2024",
         "summary": "秀屿区埭头镇后温村及后温、元兜自然村邮政编码记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhcn_czFwvhP3Omm6k30H1CJhZwot79eR9_mnDILNvKPQHvix0TJ9AL4ZyE8dUOQIwNMBZVn1dOvpgTMXkBFmlywG9DxCQc0FUA5p7Jjhu7DQerao5wTAxuXW94bCm3W8i",
+        "url": "https://www.youbianku.com/Category%3A351166",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莆田市秀屿区埭头镇后温村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10591367ef151d2afdcd2de7d3af4a4b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35030510522200000217（农村居民点）；来历：因气候而得名。；含义：因开基先祖于明朝时期时自东峤镇香珠村搬迁至背靠大海，四季恒温的地方定居而命名。；沿革：始建于明朝时期，位于后温村委会驻地旁。",
         "grade": "A"
       }
     ],
@@ -782,7 +894,21 @@
         "source": "邮编库",
         "status": "已核原文",
         "detail": "核实秀屿区埭头镇后温村（351166）下辖后温自然村、元兜自然村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhcn_czFwvhP3Omm6k30H1CJhZwot79eR9_mnDILNvKPQHvix0TJ9AL4ZyE8dUOQIwNMBZVn1dOvpgTMXkBFmlywG9DxCQc0FUA5p7Jjhu7DQerao5wTAxuXW94bCm3W8i"
+        "url": "https://www.youbianku.com/Category%3A351166"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10591367ef151d2afdcd2de7d3af4a4b&year=0",
+        "detail": "标准地名代码 35030510522200000217（农村居民点）；来历：因气候而得名。；含义：因开基先祖于明朝时期时自东峤镇香珠村搬迁至背靠大海，四季恒温的地方定居而命名。；沿革：始建于明朝时期，位于后温村委会驻地旁。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10591367ef151d2afdcd2de7d3af4a4b&year=0",
+        "detail": "因开基先祖于明朝时期时自东峤镇香珠村搬迁至背靠大海，四季恒温的地方定居而命名"
       }
     ],
     "verificationStatus": "partial",
@@ -863,7 +989,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "莆田市秀屿区东庄镇西温村行政区划与四至记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGq3EI_y96AzHS9vcI-Lo1bS21N_6ZAjsz4Et4dGoycsefRnCHQbHR7DU_bf9WabFxapW-80R8N2eNBjS2Wgt_rlHK3OVyc48sitRO2Bwqot-6T0TZiGkX9ZCYw4rKcLC2AAlk_ae_YRCE9a42hNYp_6Agnn1ivugCIJ5XO0xemGRWLBGPL_dixEWmuJAp",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E5%BA%84%E9%95%87_(%E8%8E%86%E7%94%B0%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -871,7 +997,15 @@
         "publisher": "邮编库（youbianku）",
         "date": "2024",
         "summary": "秀屿区东庄镇西温村下辖瑶后、胡下等自然村邮编记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMOW4XFO3E7pqj2gOEyu6lmRs2mJKxMwKdxbpUGXqLbRG1eykXVwD4l1IkQSDLlW2-cvhOFYB5DuN2uBsbUnDsWswMLCDfxed_YcMYpRC4gKdbKwJ8xHoROiyYTlRG33g0pOvvLYht7PzRlo6xJWzMnbgcE5xJGdveZnX7tvARxox1b-pG-16Q3fLLt-64r0DKlRG_6AkHgrpJ988DbGwr2D3pd84s7HbHaQkcWTIXmtyGZMGF1rEJ08Av7wqeaaO9MJFeBKvJaBnwX2KXIt1gLaMqGTHA5wGXGeQTIgmj5ikV3J9hKpFy2E6nNQOjHHXSTA9C8S4nP9BnTK1yISON27-56ts=",
+        "url": "https://www.youbianku.com/%E7%A6%8F%E5%BB%BA%E7%9C%81%E8%8E%86%E7%94%B0%E5%B8%82%E7%A7%80%E5%B1%BF%E5%8C%BA%E4%B8%9C%E5%BA%84%E9%95%87%E8%A5%BF%E6%B8%A9%E6%9D%91%E8%83%A1%E4%B8%8B%E8%87%AA%E7%84%B6%E6%9D%91",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莆田市秀屿区东庄镇西温村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=88811b88ae9b43a3ee64cf542700e87a&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35030510122200000077（农村居民点）；来历：因地理位置和自然气候特征命名。；含义：因该自然村西面临海，四季温暖，故名。；沿革：始建于明朝时期，1958年称西温生产大队，2002年至今属莆田市秀屿区东庄镇西温村。",
         "grade": "A"
       }
     ],
@@ -882,7 +1016,14 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "核实西温村属东庄镇，西邻笏石温东村，下辖瑶后、胡下等自然村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGq3EI_y96AzHS9vcI-Lo1bS21N_6ZAjsz4Et4dGoycsefRnCHQbHR7DU_bf9WabFxapW-80R8N2eNBjS2Wgt_rlHK3OVyc48sitRO2Bwqot-6T0TZiGkX9ZCYw4rKcLC2AAlk_ae_YRCE9a42hNYp_6Agnn1ivugCIJ5XO0xemGRWLBGPL_dixEWmuJAp"
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E5%BA%84%E9%95%87_(%E8%8E%86%E7%94%B0%E5%B8%82)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=88811b88ae9b43a3ee64cf542700e87a&year=0",
+        "detail": "标准地名代码 35030510122200000077（农村居民点）；来历：因地理位置和自然气候特征命名。；含义：因该自然村西面临海，四季温暖，故名。；沿革：始建于明朝时期，1958年称西温生产大队，2002年至今属莆田市秀屿区东庄镇西温村。"
       }
     ],
     "verificationStatus": "partial",
@@ -947,6 +1088,26 @@
         "period": "当代",
         "title": "列为莆田市秀屿区笏石街道行政村，商贸与乡村建",
         "detail": "列为莆田市秀屿区笏石街道行政村，商贸与乡村建设活跃。"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "属五区东许乡"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "属笏石区东许乡"
+      },
+      {
+        "period": "1954年",
+        "title": "建制沿革",
+        "detail": "-1955年属16区温东乡"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "属笏石区"
       }
     ],
     "images": [
@@ -963,7 +1124,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "莆田市秀屿区笏石街道温东村行政区划名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG49pQKWN1WyeR5DnTLLwFkjNWUdlk3COp25NcPGfUktSEXM4WAtsYqirtzvqiRrL8KQYpiesQiquvKS1sdXTyEpA5nmLylLGWJqIeyVbq3Om8bktqo7e9cmSwYunCVjQ8ZD4kqF_gfc6wILEqkrXR1enZu0wceazhj",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%AC%8F%E7%9F%B3%E8%A1%97%E9%81%93",
         "grade": "A"
       },
       {
@@ -971,8 +1132,16 @@
         "publisher": "东南网",
         "date": "2024",
         "summary": "秀屿区笏石街道温东村乡贤与民营产业报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqLxyxhx2I-ppRZppb6ZEvOD-F_op693CWOUbYyCqNp_zpdaQ6b9dn89l3Upfuy6DS_R2SKak6Ke_bdKiuxJZw15W_oN6rem1t9UDVGhNuqvUWh1nEQUClvD8Ll5Zf-fbzxjgBDhXTW9eBezPP",
+        "url": "https://pt.fjsen.com/xw/2014-12/20/content_15428328.htm",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莆田市秀屿区笏石街道温东村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6c61226a513ac42763df8dcf3d6c7c9&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35030599922200000013（农村居民点）；来历：因两个自然村各取一字而得名。；含义：取温厝、东许两个自然村名各一字命名的自然村落。；沿革：1950年属五区东许乡；1952年属笏石区东许乡；1954年-1955年属16区温东乡；1956年属笏石区；195",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -982,7 +1151,14 @@
         "source": "东南网",
         "status": "已核原文",
         "detail": "核实秀屿区笏石街道温东村行政村建制及当地乡贤商贸动态。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqLxyxhx2I-ppRZppb6ZEvOD-F_op693CWOUbYyCqNp_zpdaQ6b9dn89l3Upfuy6DS_R2SKak6Ke_bdKiuxJZw15W_oN6rem1t9UDVGhNuqvUWh1nEQUClvD8Ll5Zf-fbzxjgBDhXTW9eBezPP"
+        "url": "https://pt.fjsen.com/xw/2014-12/20/content_15428328.htm"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6c61226a513ac42763df8dcf3d6c7c9&year=0",
+        "detail": "标准地名代码 35030599922200000013（农村居民点）；来历：因两个自然村各取一字而得名。；含义：取温厝、东许两个自然村名各一字命名的自然村落。；沿革：1950年属五区东许乡；1952年属笏石区东许乡；1954年-1955年属16区温东乡；1956年属笏石区；1957年属笏石乡温东高级社；1958年属笏石公社温东大队；1961年-1965年属大崙公社温东大队；1966年属笏石公社温东大队；1984年为笏石镇温东村。"
       }
     ],
     "verificationStatus": "partial",
@@ -1063,7 +1239,15 @@
         "publisher": "邮编库（youbianku）",
         "date": "2024",
         "summary": "莆田市秀屿区笏石镇东华村后温自然村邮政地址记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBK3K98Lzo4bdO4MGpQhDEvSS1NKurcGsv3t9Yk2V85439leBwx7MVJiAes41WbHGX8RYWtUKCD3CHz3iu2xgKSfz2yMetQz_uKX9zfwbuUtlDjNnRAAjOFteaDWa2SCYCZWBOWtUeo4_nHc_cr31PCqSFYAFyhO18SXRImdzsbrzd8bL6-XUgNgwsJKe5JTqFc-QsvpLDnVuPMpV1OAs8",
+        "url": "https://tw.youbianku.com/%E7%A6%8F%E5%BB%BA%E7%9C%81%E8%8E%86%E7%94%B0%E5%B8%82%E7%A7%80%E5%B1%BF%E5%8C%BA",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莆田市秀屿区笏石街道东华村后温自然村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10591367ef151d2afdcd2de7d3af4a4b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35030510522200000217（农村居民点）；来历：因气候而得名。；含义：因开基先祖于明朝时期时自东峤镇香珠村搬迁至背靠大海，四季恒温的地方定居而命名。；沿革：始建于明朝时期，位于后温村委会驻地旁。",
         "grade": "A"
       }
     ],
@@ -1074,7 +1258,21 @@
         "source": "邮编库",
         "status": "已核原文",
         "detail": "核实福建省莆田市秀屿区笏石镇东华村下辖后温自然村（邮编351146）。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBK3K98Lzo4bdO4MGpQhDEvSS1NKurcGsv3t9Yk2V85439leBwx7MVJiAes41WbHGX8RYWtUKCD3CHz3iu2xgKSfz2yMetQz_uKX9zfwbuUtlDjNnRAAjOFteaDWa2SCYCZWBOWtUeo4_nHc_cr31PCqSFYAFyhO18SXRImdzsbrzd8bL6-XUgNgwsJKe5JTqFc-QsvpLDnVuPMpV1OAs8"
+        "url": "https://tw.youbianku.com/%E7%A6%8F%E5%BB%BA%E7%9C%81%E8%8E%86%E7%94%B0%E5%B8%82%E7%A7%80%E5%B1%BF%E5%8C%BA"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10591367ef151d2afdcd2de7d3af4a4b&year=0",
+        "detail": "标准地名代码 35030510522200000217（农村居民点）；来历：因气候而得名。；含义：因开基先祖于明朝时期时自东峤镇香珠村搬迁至背靠大海，四季恒温的地方定居而命名。；沿革：始建于明朝时期，位于后温村委会驻地旁。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10591367ef151d2afdcd2de7d3af4a4b&year=0",
+        "detail": "因开基先祖于明朝时期时自东峤镇香珠村搬迁至背靠大海，四季恒温的地方定居而命名"
       }
     ],
     "verificationStatus": "clue",
@@ -1098,10 +1296,10 @@
     "district": "涵江区",
     "town": "三江口镇",
     "coordinates": {
-      "lng": 119.16,
-      "lat": 25.43,
-      "precision": "town",
-      "note": "三江口镇后郭村参考坐标"
+      "lng": 119.145126,
+      "lat": 25.46989,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温厝，代码 35030310022200000042）"
     },
     "clusterGroup": "莆仙沿海温氏",
     "dialectGroup": "待考",
@@ -1158,6 +1356,14 @@
         "summary": "莆田市涵江区三江口镇后郭村温厝地名记录",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx7RCIjdZZoE7xbKAU7N-hDZhe-A5VZXutu46hT88uMuwJvoe2cjT9BVeyqHfEJvPEucP29pbfeNrB8MRDq19-2ZnkfcATwW1wOgWS8LmWIXO6Pt2u69dW7LOf5BwAzrdmH0Z3Grir9rdt11kcMuPz2V2YQ==",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莆田市涵江区三江口镇后郭村温厝",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d712cb67faa810ef9dfb72fa12bdce42&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35030310022200000042（农村居民点）；来历：以姓氏命名。；含义：因该自然村古时为温姓族人在此居住，后瘟疫流行，温姓灭亡，之后江口农山姓杨族人搬迁来此居住。取名温厝即为纪念温姓族人，故名。；沿革：始建于宋朝时期，1993年至今属莆田市涵江区三江口镇后",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -1168,6 +1374,27 @@
         "status": "已核原文",
         "detail": "核实莆田市涵江区三江口镇后郭村及周边存有「温厝」地名。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx7RCIjdZZoE7xbKAU7N-hDZhe-A5VZXutu46hT88uMuwJvoe2cjT9BVeyqHfEJvPEucP29pbfeNrB8MRDq19-2ZnkfcATwW1wOgWS8LmWIXO6Pt2u69dW7LOf5BwAzrdmH0Z3Grir9rdt11kcMuPz2V2YQ=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d712cb67faa810ef9dfb72fa12bdce42&year=0",
+        "detail": "标准地名代码 35030310022200000042（农村居民点）；来历：以姓氏命名。；含义：因该自然村古时为温姓族人在此居住，后瘟疫流行，温姓灭亡，之后江口农山姓杨族人搬迁来此居住。取名温厝即为纪念温姓族人，故名。；沿革：始建于宋朝时期，1993年至今属莆田市涵江区三江口镇后郭村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d712cb67faa810ef9dfb72fa12bdce42&year=0",
+        "detail": "因该自然村古时为温姓族人在此居住，后瘟疫流行，温姓灭亡，之后江口农山姓杨族人搬迁来此居住。取名温厝即为纪念温姓族人，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d712cb67faa810ef9dfb72fa12bdce42&year=0",
+        "detail": "因该自然村古时为温姓族人在此居住，后瘟疫流行，温姓灭亡，之后江口农山姓杨族人搬迁来此居住"
       }
     ],
     "verificationStatus": "clue",

@@ -555,6 +555,14 @@
         "summary": "GeoNames 中国地名数据库条目：温家堡子",
         "url": "https://www.geonames.org/7404355",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 鞍山市岫岩满族自治县偏岭镇温家堡子",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 21032310422200000044（农村居民点）；来历：清初迁居于此，形成居民点，因温姓居多而得名。；含义：此地有温姓百姓在此定居，故以其姓氏命名，称温家堡子。；沿革：解放初期形成居民点，名字一直沿用。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3cbca4ea30fb03c96614ad2a2fc8fc4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -565,6 +573,27 @@
         "status": "已核原文",
         "detail": "GeoNames 中国地名库（CN）收录居民点“温家堡子”，坐标 (123.64285, 40.44313)，与岫岩满族自治县偏岭镇空间方位吻合。",
         "url": "https://www.geonames.org/7404355"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3cbca4ea30fb03c96614ad2a2fc8fc4&year=0",
+        "detail": "标准地名代码 21032310422200000044（农村居民点）；来历：清初迁居于此，形成居民点，因温姓居多而得名。；含义：此地有温姓百姓在此定居，故以其姓氏命名，称温家堡子。；沿革：解放初期形成居民点，名字一直沿用。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3cbca4ea30fb03c96614ad2a2fc8fc4&year=0",
+        "detail": "此地有温姓百姓在此定居，故以其姓氏命名，称温家堡子。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3cbca4ea30fb03c96614ad2a2fc8fc4&year=0",
+        "detail": "此地有温姓百姓在此定居，故以其姓氏命名，称温家堡子"
       }
     ],
     "verificationStatus": "partial",

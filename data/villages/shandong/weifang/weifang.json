@@ -17,10 +17,10 @@
     "district": "高密市",
     "town": "密水街道",
     "coordinates": {
-      "lng": 119.78,
-      "lat": 36.38,
-      "precision": "town",
-      "note": "高密市密水街道区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 119.673686,
+      "lat": 36.25078,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村，代码 37078500322200000035）"
     },
     "clusterGroup": "潍坊胶莱温姓聚落群",
     "dialectGroup": "待考",
@@ -81,6 +81,14 @@
         "summary": "核实原拒城河镇并入密水街道及温家村现行隶属。",
         "url": "http://www.xzqh.org/html/show/sd/11935.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 高密市密水街道温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078500322200000035（农村居民点）；来历：清嘉庆年间，潘姓定居于温武举墓地之侧，名温家茔，后改今名。；含义：根据地理位置有温武举墓地得名。；沿革：清嘉庆年间得名温家村，地名沿用至今。清属务本乡北王柱社；1935年改为文化乡；1948年属索家村乡；",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=333e2a1527b736f6e741659c96603da7&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -98,10 +106,31 @@
         "url": "http://www.xzqh.org/html/show/sd/11935.html",
         "status": "公开网页核证",
         "detail": "核实由原拒城河镇划归密水街道管辖。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=333e2a1527b736f6e741659c96603da7&year=0",
+        "detail": "标准地名代码 37078500322200000035（农村居民点）；来历：清嘉庆年间，潘姓定居于温武举墓地之侧，名温家茔，后改今名。；含义：根据地理位置有温武举墓地得名。；沿革：清嘉庆年间得名温家村，地名沿用至今。清属务本乡北王柱社；1935年改为文化乡；1948年属索家村乡；1951年属拒城河第9区；1958年公社化，改称大队，属拒城河公社；1984年社改乡，大队改村，属拒城河乡；1992年属拒城河镇；2007年并入密水街道。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=333e2a1527b736f6e741659c96603da7&year=0",
+        "detail": "根据地理位置有温武举墓地得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=333e2a1527b736f6e741659c96603da7&year=0",
+        "detail": "清嘉庆年间，潘姓定居于温武举墓地之侧，名温家茔，后改今名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-wf-cy-beimeng-wenhu",
@@ -216,6 +245,14 @@
         "summary": "详载始祖温希珏、温希知兄弟于明洪武年间自山东莱州府昌邑县仁固村外迁河南西平、禹州之迁徙脉络。",
         "url": "https://www.jiapu.tv/xingshi/268/",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 北孟镇温胡村（昌邑温氏源流坐标）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078610927610000077（村民委员会）；来历：根据昌政发〔1986〕7号文批复，以主要姓氏得名。；含义：清道光年间温姓由高密高家寨迁此立村。因有宋家屋子，取名温家屋子。道光年间胡姓来此立村，取名胡家屋子。1980年温家屋子与胡家屋子是一个村民委员会，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bee9999d003e4049af2c9c222d78eaae&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -233,6 +270,27 @@
         "status": "已核原文",
         "url": "https://www.jiapu.tv/xingshi/268/",
         "detail": "核实山东莱州府昌邑县仁固村/白塔庄为明洪武迁河南西平、禹州温希珏、温希知兄弟祖地，今昌邑无仁固村名，特以现存温胡村锚定昌邑源流。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bee9999d003e4049af2c9c222d78eaae&year=0",
+        "detail": "标准地名代码 37078610927610000077（村民委员会）；来历：根据昌政发〔1986〕7号文批复，以主要姓氏得名。；含义：清道光年间温姓由高密高家寨迁此立村。因有宋家屋子，取名温家屋子。道光年间胡姓来此立村，取名胡家屋子。1980年温家屋子与胡家屋子是一个村民委员会，1983年，两村合并改为温胡。；沿革：1945年9月至1950年属昌南县北孟区；1950年至1956年4月属昌南县北孟区新河乡；1956年4月至1958年9月属昌邑县北孟区，称北孟区新河乡温胡村公所；1959年至1983年属昌邑县北孟人民公社温胡大队；1983年8月至1996年12月属昌邑县（市）北孟乡（1986年3月县政府发文批复，称温胡村民委员会）；1996年12月撤乡设镇，属昌邑市北孟镇，"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bee9999d003e4049af2c9c222d78eaae&year=0",
+        "detail": "清道光年间温姓由高密高家寨迁此立村。因有宋家屋子，取名温家屋子。道光年间胡姓来此立村，取名胡家屋子。1980年温家屋子与胡家屋子是一个村民委员会，1983年，两村合并改为温胡。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bee9999d003e4049af2c9c222d78eaae&year=0",
+        "detail": "清道光年间温姓由高密高家寨迁此立村"
       }
     ],
     "verificationStatus": "partial",
@@ -256,10 +314,10 @@
     "district": "青州市",
     "town": "邵庄镇",
     "coordinates": {
-      "lng": 118.374,
-      "lat": 36.695,
-      "precision": "town",
-      "note": "定位至潍坊市青州市邵庄镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 118.384413,
+      "lat": 36.705474,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄村，代码 37078110522200000070）"
     },
     "clusterGroup": "山东潍坊温姓分布",
     "dialectGroup": "待考",
@@ -297,6 +355,26 @@
         "period": "当代",
         "title": "青州市邵庄镇建制行政村",
         "detail": "登记为山东省潍坊市青州市邵庄镇下辖现行行政村。"
+      },
+      {
+        "period": "1948年",
+        "title": "建制沿革",
+        "detail": "至1951年属普通区"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "至1957年属于益都县第九区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属普通人民公社"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "为温庄乡，后改称石家车马乡"
       }
     ],
     "images": [
@@ -323,6 +401,14 @@
         "summary": "复核山东省潍坊市青州市邵庄镇下辖温庄村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E9%82%B5%E5%BA%84%E9%95%87_(%E9%9D%92%E5%B7%9E%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 邵庄镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078110522200000070（农村居民点）；来历：根据姓氏得名。；含义：根据《李氏族谱》记载，明初李姓迁温庄东另立一村，称“温庄东”，明末，翟、韩、张姓迁入，合为一村，称温庄村。；沿革：1948年至1951年属普通区；1952年至1957年属于益都县第九",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5edd2d3ccdfd1715fad6f369f1860e68&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -333,10 +419,17 @@
         "status": "公开网页核证",
         "url": "http://www.tcmap.com.cn/shandong/qingzhou_shaozhuangzhen.html",
         "detail": "确认山东省潍坊市青州市邵庄镇温庄村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5edd2d3ccdfd1715fad6f369f1860e68&year=0",
+        "detail": "标准地名代码 37078110522200000070（农村居民点）；来历：根据姓氏得名。；含义：根据《李氏族谱》记载，明初李姓迁温庄东另立一村，称“温庄东”，明末，翟、韩、张姓迁入，合为一村，称温庄村。；沿革：1948年至1951年属普通区；1952年至1957年属于益都县第九区；1958年属普通人民公社；1984年为温庄乡，后改称石家车马乡；1991年撤石家车马乡，属普通乡；1993年撤乡改镇，属普通镇；2007年合并乡镇归属邵庄镇至今。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-wf-sg-houzhen-wenjia",
@@ -397,6 +490,26 @@
         "period": "当代",
         "title": "寿光市侯镇建制行政村",
         "detail": "登记为山东省潍坊市寿光市侯镇下辖现行行政村。"
+      },
+      {
+        "period": "1912年",
+        "title": "建制沿革",
+        "detail": "后，属寿光县第十区"
+      },
+      {
+        "period": "1948年",
+        "title": "建制沿革",
+        "detail": "属寿光县侯镇区"
+      },
+      {
+        "period": "1958年2月",
+        "title": "建制沿革",
+        "detail": "属侯镇乡"
+      },
+      {
+        "period": "1958年9月",
+        "title": "建制沿革",
+        "detail": "属侯镇人民公社"
       }
     ],
     "images": [
@@ -423,6 +536,14 @@
         "summary": "复核山东省潍坊市寿光市侯镇下辖温家村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%BE%AF%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 侯镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078310922200000060（农村居民点）；来历：明初，温氏始祖由山西洪洞县老槐树底迁来，在侯镇东北角定居立村，叫温家村，沿用至今。；含义：温为姓氏，温姓立村之意。因姓氏得名；沿革：明初立村并得名。明、清时属南皮乡。1912年后，属寿光县第十区。1948",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=91b0ec6cb0dbdfcd63435cf64e69fd00&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -433,6 +554,27 @@
         "status": "公开网页核证",
         "url": "http://www.tcmap.com.cn/shandong/shouguang_houzhen_xichaizhuangcun.html",
         "detail": "确认山东省潍坊市寿光市侯镇温家村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=91b0ec6cb0dbdfcd63435cf64e69fd00&year=0",
+        "detail": "标准地名代码 37078310922200000060（农村居民点）；来历：明初，温氏始祖由山西洪洞县老槐树底迁来，在侯镇东北角定居立村，叫温家村，沿用至今。；含义：温为姓氏，温姓立村之意。因姓氏得名；沿革：明初立村并得名。明、清时属南皮乡。1912年后，属寿光县第十区。1948年，属寿光县侯镇区。1958年2月，属侯镇乡。1958年9月，属侯镇人民公社。1984年4月，属侯镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=91b0ec6cb0dbdfcd63435cf64e69fd00&year=0",
+        "detail": "温为姓氏，温姓立村之意。因姓氏得名"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=91b0ec6cb0dbdfcd63435cf64e69fd00&year=0",
+        "detail": "明初，温氏始祖由山西洪洞县老槐树底迁来，在侯镇东北角定居立村，叫温家村，沿用至今"
       }
     ],
     "verificationStatus": "clue",
@@ -497,6 +639,21 @@
         "period": "当代",
         "title": "安丘市新安街道建制行政村",
         "detail": "登记为山东省潍坊市安丘市新安街道下辖现行行政村。"
+      },
+      {
+        "period": "1950年11月",
+        "title": "建制沿革",
+        "detail": "前，属安丘县许营区"
+      },
+      {
+        "period": "1955年9月",
+        "title": "建制沿革",
+        "detail": "复称许营区，属之"
+      },
+      {
+        "period": "1958年2月",
+        "title": "建制沿革",
+        "detail": "撤区改称许营乡，属之"
       }
     ],
     "images": [
@@ -523,6 +680,14 @@
         "summary": "复核温家坡子村隶属安丘市新安街道办事处。",
         "url": "http://www.wxno.com/shandong/anqiu-xinan",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新安街道温家坡子村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078400222100000034（城镇居民点）；来历：因姓氏得名。；含义：据考，原名坡子，明代中期温氏由韩吉迁至此地，遂冠以姓氏称温家坡子村。；沿革：1950年11月前，属安丘县许营区；1950年11月改称安丘县第六区，属之；1955年9月复称许营区，属之；",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=54f05a3c4dde9adc2f47798095debd27&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -533,6 +698,27 @@
         "status": "公开网页核证",
         "url": "http://wap.tcmap.com.cn/SHANDONG/anqiu_xinanjiedao_qiujiazhuangshequ.html",
         "detail": "确认山东省潍坊市安丘市新安街道温家坡子村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=54f05a3c4dde9adc2f47798095debd27&year=0",
+        "detail": "标准地名代码 37078400222100000034（城镇居民点）；来历：因姓氏得名。；含义：据考，原名坡子，明代中期温氏由韩吉迁至此地，遂冠以姓氏称温家坡子村。；沿革：1950年11月前，属安丘县许营区；1950年11月改称安丘县第六区，属之；1955年9月复称许营区，属之；1958年2月撤区改称许营乡，属之；是年9月成立许营公社，归许营公社管辖；1981年更名刘家尧公社，属之；1984年4月撤销公社置乡，归刘家尧乡管辖；1992年，撤乡改镇，归刘家尧镇管辖；2007年8月，撤刘家尧镇、关王镇、贾戈街道成立新安街道，归新安"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=54f05a3c4dde9adc2f47798095debd27&year=0",
+        "detail": "据考，原名坡子，明代中期温氏由韩吉迁至此地，遂冠以姓氏称温家坡子村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=54f05a3c4dde9adc2f47798095debd27&year=0",
+        "detail": "据考，原名坡子，明代中期温氏由韩吉迁至此地，遂冠以姓氏称温家坡子村"
       }
     ],
     "verificationStatus": "clue",
@@ -556,10 +742,10 @@
     "district": "诸城市",
     "town": "辛兴镇",
     "coordinates": {
-      "lng": 119.512,
-      "lat": 36.026,
-      "precision": "town",
-      "note": "定位至潍坊市诸城市辛兴镇温家屯村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 119.620274,
+      "lat": 36.089284,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屯，代码 37078211222100000002）"
     },
     "clusterGroup": "山东潍坊温姓分布",
     "dialectGroup": "待考",
@@ -597,6 +783,11 @@
         "period": "当代",
         "title": "诸城市辛兴镇建制行政村",
         "detail": "登记为山东省潍坊市诸城市辛兴镇下辖现行行政村。"
+      },
+      {
+        "period": "1955年",
+        "title": "建制沿革",
+        "detail": "改为温家屯大队，从1984年到大仁河乡，温家屯村1989年撤销大仁河乡回到辛兴镇叫温家屯至今"
       }
     ],
     "images": [
@@ -623,6 +814,14 @@
         "summary": "复核温家屯村归属诸城市辛兴镇管辖。",
         "url": "http://www.xzqh.org/html/show/sd/11886.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 辛兴镇温家屯村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078211222100000002（农村居民点）；来历：明初温姓来此立村，以姓氏取名温家屯。；含义：根据姓氏得名。；沿革：1955年改为温家屯大队，从1984年到大仁河乡，温家屯村1989年撤销大仁河乡回到辛兴镇叫温家屯至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=249d64acecfc4a1d6c08a06012e4e3c0&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -633,10 +832,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E8%BE%9B%E5%85%B4%E9%95%87_(%E8%AF%B8%E5%9F%8E%E5%B8%82)",
         "detail": "确认山东省潍坊市诸城市辛兴镇温家屯村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=249d64acecfc4a1d6c08a06012e4e3c0&year=0",
+        "detail": "标准地名代码 37078211222100000002（农村居民点）；来历：明初温姓来此立村，以姓氏取名温家屯。；含义：根据姓氏得名。；沿革：1955年改为温家屯大队，从1984年到大仁河乡，温家屯村1989年撤销大仁河乡回到辛兴镇叫温家屯至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=249d64acecfc4a1d6c08a06012e4e3c0&year=0",
+        "detail": "根据姓氏得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=249d64acecfc4a1d6c08a06012e4e3c0&year=0",
+        "detail": "明初温姓来此立村，以姓氏取名温家屯"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p4-wf-gm-guxian",
@@ -728,7 +948,7 @@
         "publisher": "云家谱网",
         "date": "2023",
         "summary": "山东高密龙德乡故献村温氏始迁祖家谱线索",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiBt6EKPyi_jrI7RklmiP0cqSK2kOgA4ZZ0taIgKtJdXWRR1DxlFz1UrGZuzZowFfZlVGulXlgiNQnFFF5GM8c6lVV7aoEa2gbLyZc9qlk93_2gajPDifIUEpPGe2bc612BJhhN3fI_bAcnYxo2g==",
+        "url": "https://www.yunjiapu.com/search.html?q=%E5%B1%B1%E4%B8%9C",
         "grade": "B"
       },
       {
@@ -736,7 +956,7 @@
         "publisher": "山东大学文史资料",
         "date": "2022",
         "summary": "高密市柏城镇故献村古县治沿革研究",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvMLK7DqdKObk11xNjf7Bt-_hGD8yEvECGfMIvSDmriC_y1yy6VBka6fPbaeSMDBRIhiM1oPQ3mUSp5YMbf43pRK8XdIAKI8u7ACe4PP55EuXVmMMqSu3LC0cLESOoUErm9Io_",
+        "url": "https://rlesa.qd.sdu.edu.cn/info/1004/1010.htm",
         "grade": "A"
       },
       {
@@ -744,7 +964,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "高密市柏城镇行政区划条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQKvCp-frqjI7RmSJiGQ-bkJLnZACkqRqyajIqjSgJSkq66KHePV-VR3SJfhVEQEVlh1H3UM3aP_eOxr6ydxzpOi_cU_OyvkEm9inlTjIN5mzkkSiveA80xRwWqAofR49dD2geecma7ymlBiZC34db",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%8F%E5%9F%8E%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 高密市柏城镇故献村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078510022200000005（农村居民点）；来历：根据县治迁移事件得名。；含义：唐初，县治迁移后城废，人谓该地为“故县”，元代宋姓立村于此，改“县”为“献”，取名故献。；沿革：元代得名故献，地名沿用至今。1949年后，划为柏城二区；1958年公社化，改称",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be8175290d29779e637a9a1082649d8b&year=0",
         "grade": "A"
       }
     ],
@@ -755,14 +983,21 @@
         "source": "云家谱网",
         "status": "已核目录",
         "detail": "载明初温氏始迁祖“温，字执问”自陕西榆林府迁居山东高密龙德乡故献村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiBt6EKPyi_jrI7RklmiP0cqSK2kOgA4ZZ0taIgKtJdXWRR1DxlFz1UrGZuzZowFfZlVGulXlgiNQnFFF5GM8c6lVV7aoEa2gbLyZc9qlk93_2gajPDifIUEpPGe2bc612BJhhN3fI_bAcnYxo2g=="
+        "url": "https://www.yunjiapu.com/search.html?q=%E5%B1%B1%E4%B8%9C"
       },
       {
         "item": "古县治与现行区划核验",
         "source": "山东大学与维基百科",
         "status": "已核原文",
         "detail": "确认故献村原名故县，系隋初至唐武德六年高密县治，今属高密市柏城镇。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQKvCp-frqjI7RmSJiGQ-bkJLnZACkqRqyajIqjSgJSkq66KHePV-VR3SJfhVEQEVlh1H3UM3aP_eOxr6ydxzpOi_cU_OyvkEm9inlTjIN5mzkkSiveA80xRwWqAofR49dD2geecma7ymlBiZC34db"
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%8F%E5%9F%8E%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be8175290d29779e637a9a1082649d8b&year=0",
+        "detail": "标准地名代码 37078510022200000005（农村居民点）；来历：根据县治迁移事件得名。；含义：唐初，县治迁移后城废，人谓该地为“故县”，元代宋姓立村于此，改“县”为“献”，取名故献。；沿革：元代得名故献，地名沿用至今。1949年后，划为柏城二区；1958年公社化，改称大队，属柏城公社；1984年大队改村，属柏城镇。"
       }
     ],
     "verificationStatus": "partial",
@@ -853,7 +1088,7 @@
         "publisher": "中国家谱网",
         "date": "2023",
         "summary": "河南西平温氏族谱与山东昌邑仁固村祖源考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhe0y8cAL0gt751h50Z2GgI5oyrW2Vy2m4dBOgiGClwAPwj1w9PmHOZPZxYTa3q7uWyoSIaGa63qYcNNBzmi4JM0F7EpVMxBUMdvRokJFHLL-JUdeSqQ==",
+        "url": "https://www.jiapu.tv/xingshi/268/",
         "grade": "B"
       },
       {
@@ -872,7 +1107,7 @@
         "source": "中国家谱网《西平县志》及族谱摘录",
         "status": "已核原文",
         "detail": "载明洪武三年至八年温希珏、温希知由山东莱州府昌邑县仁固村（乡）迁河南西平权寨老温庄等地。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhe0y8cAL0gt751h50Z2GgI5oyrW2Vy2m4dBOgiGClwAPwj1w9PmHOZPZxYTa3q7uWyoSIaGa63qYcNNBzmi4JM0F7EpVMxBUMdvRokJFHLL-JUdeSqQ=="
+        "url": "https://www.jiapu.tv/xingshi/268/"
       },
       {
         "item": "现行区划对照核验",
@@ -902,10 +1137,10 @@
     "district": "昌邑市",
     "town": "饮马镇",
     "coordinates": {
-      "lng": 119.441,
-      "lat": 36.732,
-      "precision": "town",
-      "note": "昌邑市饮马镇山阳村参考坐标"
+      "lng": 119.390717,
+      "lat": 36.663229,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（山阳村，代码 37078610821610000082）"
     },
     "clusterGroup": "胶东温氏聚落",
     "dialectGroup": "待考",
@@ -969,7 +1204,15 @@
         "publisher": "快懂百科",
         "date": "2024",
         "summary": "昌邑市饮马镇山阳村建村史与《昌邑县志》温姓迁徙记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDTEIOd4EP1wAynohYfhUaxVyD6QyJ8x3nl6d7mrsvJpKCw5meKFeoftAKr-BypA7yKfvVLZqs7aSb5uCugVzbDDwcdch96hF2Nj4Xmc2b-VcPRtHVnrBfU626009A_mCMWNEc",
+        "url": "https://m.baike.com/wikiid/3405868796445139511",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昌邑市饮马镇山阳村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078610821610000082（行政村）；来历：明隆庆年间，温姓自白塔迁此立村，因处博陆山之阳得名。1986年县政府发文批复，成立山阳村村民委员会。；含义：以地理位置得名。；沿革：1945年至1956年4月属昌南县第五区山阳（后改名青龙山区）；其中，195",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b66c8898a8e5f92232ce110c8ff8827d&year=0",
         "grade": "A"
       }
     ],
@@ -980,7 +1223,28 @@
         "source": "快懂百科引清乾隆《昌邑县志》",
         "status": "已核原文",
         "detail": "明确记载明隆庆年间温姓自白塔迁此定居，王姓由山阴迁来。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDTEIOd4EP1wAynohYfhUaxVyD6QyJ8x3nl6d7mrsvJpKCw5meKFeoftAKr-BypA7yKfvVLZqs7aSb5uCugVzbDDwcdch96hF2Nj4Xmc2b-VcPRtHVnrBfU626009A_mCMWNEc"
+        "url": "https://m.baike.com/wikiid/3405868796445139511"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b66c8898a8e5f92232ce110c8ff8827d&year=0",
+        "detail": "标准地名代码 37078610821610000082（行政村）；来历：明隆庆年间，温姓自白塔迁此立村，因处博陆山之阳得名。1986年县政府发文批复，成立山阳村村民委员会。；含义：以地理位置得名。；沿革：1945年至1956年4月属昌南县第五区山阳（后改名青龙山区）；其中，1953年前称山阳村公所；1953年建立初级社；1956年建立高级社；1956年4月至1958年2月属昌邑县饮马区陆山乡；1958年2月至1958年9月属昌邑县鳌头乡；1958年9月至1958年12月属昌邑县东升人民公社；1958年12月至1983年5月属昌邑县饮马人民公社；其中1960年"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b66c8898a8e5f92232ce110c8ff8827d&year=0",
+        "detail": "以地理位置得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b66c8898a8e5f92232ce110c8ff8827d&year=0",
+        "detail": "明隆庆年间，温姓自白塔迁此立村，因处博陆山之阳得名"
       }
     ],
     "verificationStatus": "verified",
@@ -1091,7 +1355,15 @@
         "publisher": "快懂百科",
         "date": "2024",
         "summary": "昌邑饮马镇山阳村（白塔温姓迁出佐证）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDTEIOd4EP1wAynohYfhUaxVyD6QyJ8x3nl6d7mrsvJpKCw5meKFeoftAKr-BypA7yKfvVLZqs7aSb5uCugVzbDDwcdch96hF2Nj4Xmc2b-VcPRtHVnrBfU626009A_mCMWNEc",
+        "url": "https://m.baike.com/wikiid/3405868796445139511",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昌邑市龙池镇北白塔村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078610222200000001（农村居民点）；来历：根据周围建筑及所在地理位置得名。；含义：因村西南有座圆形白石高塔，得名白塔。村南有条东西河，因村民居河北岸，改名河北。1947年称北白塔。；沿革：元朝立村。1907年至1929年属昌邑县西北乡下五社白塔社",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2b30757b1180bd0bcb48db1bfe6f34cc&year=0",
         "grade": "A"
       }
     ],
@@ -1110,6 +1382,13 @@
         "status": "已核原文",
         "detail": "确认北白塔村属昌邑市龙池镇，系渤海走廊革命老区村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFepN0qA0x4lH3ghtKmmzIi7kr9GJidRRGhQl589yuc2n5_VbAtKY11NcK6cWlQ2hwvaIv6IjKkkt-kHsDh4r8z8TCDUE2XQwHhGoxisJcopo7MICAymEisT09vEiZ9cnCQMNc9JmWto8Dc0dsmbGSAsDfanuMinAkMQA8="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2b30757b1180bd0bcb48db1bfe6f34cc&year=0",
+        "detail": "标准地名代码 37078610222200000001（农村居民点）；来历：根据周围建筑及所在地理位置得名。；含义：因村西南有座圆形白石高塔，得名白塔。村南有条东西河，因村民居河北岸，改名河北。1947年称北白塔。；沿革：元朝立村。1907年至1929年属昌邑县西北乡下五社白塔社；1930至1939年属昌邑县第三区白塔镇；1939年至1941年属昌邑县西三区太白镇；1942年至1945年属昌邑县第九区开河乡；1945年至1952年属昌邑县马渠区开河乡；1952年至1955年属昌邑县第九区白塔乡；1955年至1958年2月属昌邑县龙池区白塔乡；1956年2月至9月属昌邑县龙池乡"
       }
     ],
     "verificationStatus": "partial",
@@ -1133,10 +1412,10 @@
     "district": "昌邑市",
     "town": "龙池镇",
     "coordinates": {
-      "lng": 119.371,
-      "lat": 37.031,
-      "precision": "town",
-      "note": "昌邑市龙池镇东白塔村参考坐标"
+      "lng": 119.309654,
+      "lat": 36.94537,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（东白塔村，代码 37078610222200000029）"
     },
     "clusterGroup": "胶东温氏聚落",
     "dialectGroup": "待考",
@@ -1198,7 +1477,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "昌邑市龙池镇下辖行政村名录（含东白塔、西白塔、北白塔）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhHGGotgZFtptxxOT0urIY0lOf7fFc7PE6yJP68ZZ51bMDSpbwwY5PYNbAWT7d0JAbunjN6ZrnOrr14Pe8P4gBSGUbV9OLnEwWnzpttXL1be7N1Ad5tF-doXlTEm2P-lOqCvk7TXTvwbIUMWOsHe9zZvn5OdvjrM2jy1qupoNYdL6fKXHO6MmJ5ZmyKqoH",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B1%A0%E9%95%87_(%E6%98%8C%E9%82%91%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -1206,8 +1485,16 @@
         "publisher": "族谱寻根网",
         "date": "2022",
         "summary": "昌邑县白塔庄温姓祖籍记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6K14G6hSCDTo3opfPckwiyVZGeOIno9Zy7zKDLUmLv-ODyPFE-eGpjW_qjpfC56KhcWW3hn-zh7r7JxmEuh1pHVGDGKduf8LP-WFF6dKCSb-VO2UcNwxTzFbb3ko-Akg82gHKPjmBCA==",
+        "url": "http://name.netor.net/name/name_310_28_e16883.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昌邑市龙池镇东白塔村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078610222200000029（农村居民点）；来历：因地理位置而得名。；含义：因村西南有座圆形白石高塔，得名白塔。村北有条东西河，因村民居河南岸，改名河南。1947年称南白塔。1948年南白塔又分为东、西白塔2个行政村，此处位东，故名东白塔村。；沿革：元朝",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6109a5af1076429a410f398751e811c2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1217,7 +1504,14 @@
         "source": "维基百科与族谱寻根网",
         "status": "已核原文",
         "detail": "龙池镇下辖东白塔、西白塔、北白塔三村，合称白塔庄，系温姓祖籍记载地。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhHGGotgZFtptxxOT0urIY0lOf7fFc7PE6yJP68ZZ51bMDSpbwwY5PYNbAWT7d0JAbunjN6ZrnOrr14Pe8P4gBSGUbV9OLnEwWnzpttXL1be7N1Ad5tF-doXlTEm2P-lOqCvk7TXTvwbIUMWOsHe9zZvn5OdvjrM2jy1qupoNYdL6fKXHO6MmJ5ZmyKqoH"
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B1%A0%E9%95%87_(%E6%98%8C%E9%82%91%E5%B8%82)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6109a5af1076429a410f398751e811c2&year=0",
+        "detail": "标准地名代码 37078610222200000029（农村居民点）；来历：因地理位置而得名。；含义：因村西南有座圆形白石高塔，得名白塔。村北有条东西河，因村民居河南岸，改名河南。1947年称南白塔。1948年南白塔又分为东、西白塔2个行政村，此处位东，故名东白塔村。；沿革：元朝立村。1907年至1929年属昌邑县西北乡下五社白塔社；1930至1939年属昌邑县第三区白塔镇；1939年至1941年属昌邑县西三区太白镇；1942年至1945年属昌邑县第九区开河乡；1945年至1952年属昌邑县马渠区开河乡；1952年至1955年属昌邑县第九区白塔乡；1955年至1958年2月属昌邑县龙池区白塔乡；1958年9月属昌邑县龙池先锋人民"
       }
     ],
     "verificationStatus": "partial",
@@ -1306,7 +1600,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "昌邑市龙池镇行政区划条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhHGGotgZFtptxxOT0urIY0lOf7fFc7PE6yJP68ZZ51bMDSpbwwY5PYNbAWT7d0JAbunjN6ZrnOrr14Pe8P4gBSGUbV9OLnEwWnzpttXL1be7N1Ad5tF-doXlTEm2P-lOqCvk7TXTvwbIUMWOsHe9zZvn5OdvjrM2jy1qupoNYdL6fKXHO6MmJ5ZmyKqoH",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B1%A0%E9%95%87_(%E6%98%8C%E9%82%91%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -1314,8 +1608,16 @@
         "publisher": "族谱寻根网",
         "date": "2022",
         "summary": "昌邑县白塔庄温姓祖籍记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6K14G6hSCDTo3opfPckwiyVZGeOIno9Zy7zKDLUmLv-ODyPFE-eGpjW_qjpfC56KhcWW3hn-zh7r7JxmEuh1pHVGDGKduf8LP-WFF6dKCSb-VO2UcNwxTzFbb3ko-Akg82gHKPjmBCA==",
+        "url": "http://name.netor.net/name/name_310_28_e16883.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昌邑市龙池镇西白塔村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078610222200000028（农村居民点）；来历：因地理位置而得名。；含义：因村西南有座圆形白石高塔，得名白塔。村北有条东西河，因村民居河南岸，改名河南。1947年称南白塔。1948年南白塔又分为东、西白塔2个行政村，此处位西，故名西白塔村。；沿革：元朝",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f02db0c8792a5a1a8178e2ee67a9b308&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1325,7 +1627,14 @@
         "source": "维基百科与族谱寻根网",
         "status": "已核原文",
         "detail": "龙池镇下辖西白塔村，与东、北白塔同属历史“白塔庄”温姓源地。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhHGGotgZFtptxxOT0urIY0lOf7fFc7PE6yJP68ZZ51bMDSpbwwY5PYNbAWT7d0JAbunjN6ZrnOrr14Pe8P4gBSGUbV9OLnEwWnzpttXL1be7N1Ad5tF-doXlTEm2P-lOqCvk7TXTvwbIUMWOsHe9zZvn5OdvjrM2jy1qupoNYdL6fKXHO6MmJ5ZmyKqoH"
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B1%A0%E9%95%87_(%E6%98%8C%E9%82%91%E5%B8%82)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f02db0c8792a5a1a8178e2ee67a9b308&year=0",
+        "detail": "标准地名代码 37078610222200000028（农村居民点）；来历：因地理位置而得名。；含义：因村西南有座圆形白石高塔，得名白塔。村北有条东西河，因村民居河南岸，改名河南。1947年称南白塔。1948年南白塔又分为东、西白塔2个行政村，此处位西，故名西白塔村。；沿革：元朝立村。1907年至1929年属昌邑县西北乡下五社白塔社；1930至1939年属昌邑县第三区白塔镇；1939年至1941年属昌邑县西三区太白镇；1942年至1945年属昌邑县第九区开河乡；1945年至1952年属昌邑县马渠区开河乡；1952年至1955年属昌邑县第九区白塔乡；1955年至1958年2月属昌邑县龙池区白塔乡；1958年9月属昌邑县龙池先锋人民"
       }
     ],
     "verificationStatus": "partial",
@@ -1410,6 +1719,14 @@
         "summary": "昌邑市围子街道马家村村情与主要姓氏记载",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa_f3Xee0ap6c7BTEAEI_Bknw5tv9r_vXf9zJpu-7igoIM2hjAMAtqCtNPFyPTPkRXryAAk7D-xuOZFH7P2OrcZtEPGfOzR-hO7XkLnWaqV3CkvkPKad0WFOd6Xt1NwiZ5bQ==",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昌邑市围子街道马家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078600322200000079（农村居民点）；来历：根据姓氏马姓得名。；含义：明洪武年间，宫姓自四川迁来立村，并在桥北水沟上建石桥，得名宫家桥。马姓迁入后，人繁户盛，于1937年改名马家庄。1980年省称马家。；沿革：明朝立村。明清期间属昌邑县崇德乡二十三",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c7d3862b7ead090240180a08915fab88&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1420,6 +1737,20 @@
         "status": "已核原文",
         "detail": "村情简介明载围子街道马家村主要姓氏包含温姓。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa_f3Xee0ap6c7BTEAEI_Bknw5tv9r_vXf9zJpu-7igoIM2hjAMAtqCtNPFyPTPkRXryAAk7D-xuOZFH7P2OrcZtEPGfOzR-hO7XkLnWaqV3CkvkPKad0WFOd6Xt1NwiZ5bQ=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c7d3862b7ead090240180a08915fab88&year=0",
+        "detail": "标准地名代码 37078600322200000079（农村居民点）；来历：根据姓氏马姓得名。；含义：明洪武年间，宫姓自四川迁来立村，并在桥北水沟上建石桥，得名宫家桥。马姓迁入后，人繁户盛，于1937年改名马家庄。1980年省称马家。；沿革：明朝立村。明清期间属昌邑县崇德乡二十三社，1926年至1938年属昌邑县第五区胶西镇，1939年至1945年属昌邑县第五区南康乡，1946年至1953年属昌邑县隅庄区苑田乡，1953年属昌邑县围子区苑田乡，1983年5月至1984年3月属昌邑县围子乡，1984年3月至2010年6月属昌邑市围子镇，2010年6月撤销围子镇属昌邑市围子街道办事处。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c7d3862b7ead090240180a08915fab88&year=0",
+        "detail": "明洪武年间，宫姓自四川迁来立村，并在桥北水沟上建石桥，得名宫家桥"
       }
     ],
     "verificationStatus": "partial",
@@ -1444,10 +1775,10 @@
     "district": "潍城区",
     "town": "于河街道",
     "coordinates": {
-      "lng": 119.012,
-      "lat": 36.733,
-      "precision": "town",
-      "note": "潍城区于河街道考家村片区参考坐标"
+      "lng": 119.021508,
+      "lat": 36.735782,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（考家东村，代码 37070200522200000072）"
     },
     "clusterGroup": "胶东温氏聚落",
     "dialectGroup": "待考",
@@ -1509,7 +1840,7 @@
         "publisher": "搜狐地方文化",
         "date": "2022",
         "summary": "潍坊考家村原名“温家集”地名沿革考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnseI0dZLZJhsDzlInWsl8Tr1-v1pz11BeiEry9t_t2--0mm7D53tiYjpJA3NCJXlY33ef6jLDmgIkwWTn-o0qsvC1PiJU26eOjiRGrYqW-pQJLlRglFGnADk6ZR8=",
+        "url": "https://www.sohu.com/a/145881312_760675",
         "grade": "B"
       },
       {
@@ -1517,7 +1848,7 @@
         "publisher": "新浪地方文史",
         "date": "2023",
         "summary": "潍城考姓迁徙与温家集改名记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjuOdvDBrHadaXzsu5c0KXn1UPmhggZFb_dFo91BUPVcG8d1LRr6iGGvePl_gkHjaYSNtZYdoQfheEatBEcdCarOCc2OZrU0c_b-Ie043dEKvdsfyduWO1JhjJv2o1VwBJ4vQWkUUWVxwuKYBGgY-VEpsjNvwVOfY7mUUTy3-1",
+        "url": "https://k.sina.cn/article_6877880490_199f420aa00100nfqd.html?from=history",
         "grade": "B"
       },
       {
@@ -1525,7 +1856,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "潍城区于河街道下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4YPgs1gmpujo8GsXpz1PZa_hy6ydv34VEoqvxJvRWphfDParZ8lIEVXJoK5QAmdWDQR_s2TGjgXBwcGJLfRwS3tvDYS29hiiZW-iujEFMQXWZEL6hvXFc4dox7FvNz60MNo9rCZC9bI1bCI04l1UhBeDDVGMWcJP1",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BA%8E%E6%B2%B3%E8%A1%97%E9%81%93",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 潍城区于河街道考家东村（古名温家集）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37070200522200000072（农村居民点）；来历：因姓氏及地理位置而得名。；含义：据考氏族谱载，明初温姓在此落户，曾名温家集，明末考姓八世由平度田庄迁来， 改称考家村。后又因所处位置分为东西两个村，此村故名考家东村。；沿革：1984 年体制调整后为潍城区",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bb8451f66126e76379c0e1a15cb715e&year=0",
         "grade": "A"
       }
     ],
@@ -1536,14 +1875,35 @@
         "source": "地方文史与姓氏资料",
         "status": "已核原文",
         "detail": "载潍城区考家村明初原名“温家集”，后因考姓兴旺改称考家村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnseI0dZLZJhsDzlInWsl8Tr1-v1pz11BeiEry9t_t2--0mm7D53tiYjpJA3NCJXlY33ef6jLDmgIkwWTn-o0qsvC1PiJU26eOjiRGrYqW-pQJLlRglFGnADk6ZR8="
+        "url": "https://www.sohu.com/a/145881312_760675"
       },
       {
         "item": "现行区划核验",
         "source": "维基百科于河街道条目",
         "status": "已核原文",
         "detail": "确认考家东村、考家西村现属潍坊市潍城区于河街道。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4YPgs1gmpujo8GsXpz1PZa_hy6ydv34VEoqvxJvRWphfDParZ8lIEVXJoK5QAmdWDQR_s2TGjgXBwcGJLfRwS3tvDYS29hiiZW-iujEFMQXWZEL6hvXFc4dox7FvNz60MNo9rCZC9bI1bCI04l1UhBeDDVGMWcJP1"
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BA%8E%E6%B2%B3%E8%A1%97%E9%81%93"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bb8451f66126e76379c0e1a15cb715e&year=0",
+        "detail": "标准地名代码 37070200522200000072（农村居民点）；来历：因姓氏及地理位置而得名。；含义：据考氏族谱载，明初温姓在此落户，曾名温家集，明末考姓八世由平度田庄迁来， 改称考家村。后又因所处位置分为东西两个村，此村故名考家东村。；沿革：1984 年体制调整后为潍城区于河乡考家东村，并成立考家东村村民委员会，1992年于河撤乡改镇，称于河镇考家东村，2007年改为于河街道考家东村，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bb8451f66126e76379c0e1a15cb715e&year=0",
+        "detail": "据考氏族谱载，明初温姓在此落户，曾名温家集，明末考姓八世由平度田庄迁来， 改称考家村。后又因所处位置分为东西两个村，此村故名考家东村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bb8451f66126e76379c0e1a15cb715e&year=0",
+        "detail": "据考氏族谱载，明初温姓在此落户，曾名温家集，明末考姓八世由平度田庄迁来， 改称考家村"
       }
     ],
     "verificationStatus": "partial",
@@ -1626,7 +1986,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "青州市王府街道下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3YeHrtnTg2LoxPY0jAiqPI2Py2lbrCiEs-3U1b97oEJyZHQNSI1szU70RpqPpMQmY32j7C47A8Nwx5gn7xLRX5Bs9FlJBVmS6--hIXAhFF-8nFSc2H0VEZi_CydR9lCWbckla-c9yi1q2_LdCZAvj6eh_6AVJf_Pj7UIs_m0lDGBiGwY8fBAj_LLtK2pHsdzCaWyCEbI3",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%BA%9C%E8%A1%97%E9%81%93_(%E9%9D%92%E5%B7%9E%E5%B8%82)",
         "grade": "A"
       }
     ],
@@ -1637,7 +1997,7 @@
         "source": "维基百科王府街道条目",
         "status": "已核原文",
         "detail": "王府街道行政村名录明确收录温圈村、温南峪村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3YeHrtnTg2LoxPY0jAiqPI2Py2lbrCiEs-3U1b97oEJyZHQNSI1szU70RpqPpMQmY32j7C47A8Nwx5gn7xLRX5Bs9FlJBVmS6--hIXAhFF-8nFSc2H0VEZi_CydR9lCWbckla-c9yi1q2_LdCZAvj6eh_6AVJf_Pj7UIs_m0lDGBiGwY8fBAj_LLtK2pHsdzCaWyCEbI3"
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%BA%9C%E8%A1%97%E9%81%93_(%E9%9D%92%E5%B7%9E%E5%B8%82)"
       }
     ],
     "verificationStatus": "verified",
@@ -1722,7 +2082,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "青州市王府街道行政区划名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3YeHrtnTg2LoxPY0jAiqPI2Py2lbrCiEs-3U1b97oEJyZHQNSI1szU70RpqPpMQmY32j7C47A8Nwx5gn7xLRX5Bs9FlJBVmS6--hIXAhFF-8nFSc2H0VEZi_CydR9lCWbckla-c9yi1q2_LdCZAvj6eh_6AVJf_Pj7UIs_m0lDGBiGwY8fBAj_LLtK2pHsdzCaWyCEbI3",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%BA%9C%E8%A1%97%E9%81%93_(%E9%9D%92%E5%B7%9E%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -1731,6 +2091,14 @@
         "date": "2024",
         "summary": "青州市王府街道温家南峪村地名档案",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPiHrofKlve9yGqVUOp2aoGNhxErrkl22NNt_bLkdEZZRcxhHOq49WkZOS4IZsCNiJMi3lCL-1fSfFRBqsU0MBIZ-mFIhTrO83oIcvXxPY52U39PxcV1y9NVYUPsXy4Gjkq7BNzUqQ3Xw2qBS7vjjWMAm1",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 青州市王府街道温南峪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37078100122200000041（农村居民点）；来历：根据姓氏、所在地理位置及周围地势得名。；含义：古有温姓居住在温家园子，明初又有温姓迁此，故名温家南峪。；沿革：民国时期属益都县五里人民公社，1984年属观音乡，1991年属五里镇，2007年属王府街道。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ec6ddb44f00de2b69f423b2140b013e7&year=0",
         "grade": "A"
       }
     ],
@@ -1742,6 +2110,27 @@
         "status": "已核原文",
         "detail": "互证青州市王府街道下辖温南峪村，别称温家南峪村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPiHrofKlve9yGqVUOp2aoGNhxErrkl22NNt_bLkdEZZRcxhHOq49WkZOS4IZsCNiJMi3lCL-1fSfFRBqsU0MBIZ-mFIhTrO83oIcvXxPY52U39PxcV1y9NVYUPsXy4Gjkq7BNzUqQ3Xw2qBS7vjjWMAm1"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ec6ddb44f00de2b69f423b2140b013e7&year=0",
+        "detail": "标准地名代码 37078100122200000041（农村居民点）；来历：根据姓氏、所在地理位置及周围地势得名。；含义：古有温姓居住在温家园子，明初又有温姓迁此，故名温家南峪。；沿革：民国时期属益都县五里人民公社，1984年属观音乡，1991年属五里镇，2007年属王府街道。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ec6ddb44f00de2b69f423b2140b013e7&year=0",
+        "detail": "古有温姓居住在温家园子，明初又有温姓迁此，故名温家南峪。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ec6ddb44f00de2b69f423b2140b013e7&year=0",
+        "detail": "古有温姓居住在温家园子，明初又有温姓迁此，故名温家南峪"
       }
     ],
     "verificationStatus": "verified",

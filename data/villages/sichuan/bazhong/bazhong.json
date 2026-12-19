@@ -214,10 +214,10 @@
     "district": "巴州区",
     "town": "普查待考",
     "coordinates": {
-      "lng": 106.768,
-      "lat": 31.855,
-      "precision": "county",
-      "note": "巴中市巴州区区域示意点，具体所在乡镇村组待工商底档与实地核实，请勿用于导航。"
+      "lng": 106.771682,
+      "lat": 31.912292,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家院，代码 51190200622200000045）"
     },
     "clusterGroup": "巴中巴州川东北温姓院落线索",
     "dialectGroup": "待考",
@@ -276,6 +276,14 @@
         "summary": "核实巴中市巴州区现行行政建制。",
         "url": "https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%B7%9E%E5%8C%BA",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 巴州区温家院（院落聚落线索）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51190200622200000045（农村居民点）；来历：根据地形地貌和姓氏命名。；含义：此地有一四合院温姓人家居住于此。；沿革：温家院1952年属江北乡8村，1958年属江北公社先锋管区，1962年属江北公社8大队，1983年撤队改村属江北乡先锋寨村，1993",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a29e93273275bd8b4d86eb2d02fd4d5&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
@@ -293,10 +301,24 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E5%B7%9E%E5%8C%BA",
         "status": "已核原文",
         "detail": "确认巴州区隶属四川省巴中市。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a29e93273275bd8b4d86eb2d02fd4d5&year=0",
+        "detail": "标准地名代码 51190200622200000045（农村居民点）；来历：根据地形地貌和姓氏命名。；含义：此地有一四合院温姓人家居住于此。；沿革：温家院1952年属江北乡8村，1958年属江北公社先锋管区，1962年属江北公社8大队，1983年撤队改村属江北乡先锋寨村，1993年10月撤镇，归巴州镇管辖，2011年属江北街道先锋寨村，地名自得名以来，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a29e93273275bd8b4d86eb2d02fd4d5&year=0",
+        "detail": "此地有一四合院温姓人家居住于此。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p4-bz-pc-wjp",
@@ -380,7 +402,15 @@
         "publisher": "央广网 cnr.cn",
         "date": "当代",
         "summary": "巴中平昌西兴镇八一村温家河生态治理与乡村报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDh5ept5qlwW3Si6Epn0Kc-t0_eVw67OMplOu-zqfG_wm4NUtQ1i64sUyzAaeqS9n96Z8zaLqQLxCyrY-KfbZV4jJcFnd7UlK_wuIUB373veOmHzTWaSiit58SVN1TX2OYvnDni0C5qubJaSf31duaz-a",
+        "url": "https://sc.cnr.cn/scpd/szlb/20260708/t20260708_527697751.shtml",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省巴中市平昌县西兴镇八一村温家坪（温家坪山坪塘暨温家河）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51192310222200000058（农村居民点）；来历：以姓氏命名。；含义：因此地温姓居民居多。；沿革：隶属八一村。历史地名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1952c8e0b6bb24e217ed8201823e7b7&year=0",
         "grade": "A"
       }
     ],
@@ -398,7 +428,21 @@
         "source": "央广网 cnr.cn",
         "status": "已核原文",
         "detail": "报道流经平昌西兴镇八一村的“温家河”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDh5ept5qlwW3Si6Epn0Kc-t0_eVw67OMplOu-zqfG_wm4NUtQ1i64sUyzAaeqS9n96Z8zaLqQLxCyrY-KfbZV4jJcFnd7UlK_wuIUB373veOmHzTWaSiit58SVN1TX2OYvnDni0C5qubJaSf31duaz-a"
+        "url": "https://sc.cnr.cn/scpd/szlb/20260708/t20260708_527697751.shtml"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1952c8e0b6bb24e217ed8201823e7b7&year=0",
+        "detail": "标准地名代码 51192310222200000058（农村居民点）；来历：以姓氏命名。；含义：因此地温姓居民居多。；沿革：隶属八一村。历史地名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1952c8e0b6bb24e217ed8201823e7b7&year=0",
+        "detail": "因此地温姓居民居多。"
       }
     ],
     "verificationStatus": "verified",
@@ -421,10 +465,10 @@
     "district": "平昌县",
     "town": "岩口镇",
     "coordinates": {
-      "lng": 107.3145,
-      "lat": 31.6531,
-      "precision": "town",
-      "note": "巴中市平昌县岩口镇土坝村参考坐标"
+      "lng": 107.448911,
+      "lat": 31.62179,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家洞，代码 51192320821760000001）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -478,6 +522,14 @@
         "summary": "四川省巴中市平昌县岩口乡土坝村周边地点（含温家洞）",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnArhPaeWqDymJ_hpen_c2Cbw7f3v9z6vQqcpbc_lYoVf8yd1CNRcBbORWlXznONKc1xObR9xEa2rpQ3aWXlHngCZeNdb7qcRwlap5dyI5sJ79hP0uTlbE48ov6SwEBlC3v2uUXXAdiSrF6pQivkU3mFZZZ5A=",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省巴中市平昌县岩口镇（原岩口乡）土坝村温家洞",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51192320821760000001（地片）；来历：因此地住户姓氏得名。；含义：因此地有股山泉从洞中流出，水质较好，冬暖夏凉像温泉一样，故名。；沿革：原属于庄子村10组，于2003年，县域规划调整将原庄子村12个村民小组调整为6个组。现属于庄子村1组。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d713c7ba12cb98e7eae71aafe3b02d08&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -488,6 +540,13 @@
         "status": "已核原文",
         "detail": "明确收录平昌县岩口乡土坝村温家洞。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnArhPaeWqDymJ_hpen_c2Cbw7f3v9z6vQqcpbc_lYoVf8yd1CNRcBbORWlXznONKc1xObR9xEa2rpQ3aWXlHngCZeNdb7qcRwlap5dyI5sJ79hP0uTlbE48ov6SwEBlC3v2uUXXAdiSrF6pQivkU3mFZZZ5A="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d713c7ba12cb98e7eae71aafe3b02d08&year=0",
+        "detail": "标准地名代码 51192320821760000001（地片）；来历：因此地住户姓氏得名。；含义：因此地有股山泉从洞中流出，水质较好，冬暖夏凉像温泉一样，故名。；沿革：原属于庄子村10组，于2003年，县域规划调整将原庄子村12个村民小组调整为6个组。现属于庄子村1组。"
       }
     ],
     "verificationStatus": "verified",
@@ -746,7 +805,7 @@
         "publisher": "古籍文献库 shijie.study",
         "date": "清嘉庆",
         "summary": "《四川通志》《保宁府志》列女传（巴州人杨先春妻温氏）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxM9dsdOkPVMu1ABDuaAZ8fLd2Xm8OE2pNQ3e7vkbBIS5V2NkhxLkzYiXxRwNnuZUmr-rGBz1mT48sjeZ_NgdaoEBfeWl4OX6kC6pD_p2qv1EbBC7U1UtcZ-AJTbjcKdQycyAx5sWhmcE_OqeUFjKjukMK_tCLqaU=",
+        "url": "https://shijie.study/books/b628edde-3076-40ad-ae41-63f47930b209/33",
         "grade": "A"
       }
     ],
@@ -757,7 +816,7 @@
         "source": "《四川通志》《保宁府志》",
         "status": "已核原文",
         "detail": "原文记载“温氏，巴州人，年十六适杨先春……历节三十四年”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxM9dsdOkPVMu1ABDuaAZ8fLd2Xm8OE2pNQ3e7vkbBIS5V2NkhxLkzYiXxRwNnuZUmr-rGBz1mT48sjeZ_NgdaoEBfeWl4OX6kC6pD_p2qv1EbBC7U1UtcZ-AJTbjcKdQycyAx5sWhmcE_OqeUFjKjukMK_tCLqaU="
+        "url": "https://shijie.study/books/b628edde-3076-40ad-ae41-63f47930b209/33"
       }
     ],
     "verificationStatus": "verified",

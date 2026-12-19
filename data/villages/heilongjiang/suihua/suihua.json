@@ -17,10 +17,10 @@
     "district": "安达市",
     "town": "羊草镇",
     "coordinates": {
-      "lng": 125.468,
-      "lat": 46.272,
-      "precision": "town",
-      "note": "黑龙江省绥化市安达市羊草镇四合村区域示意点，请勿用于导航。"
+      "lng": 125.387055,
+      "lat": 46.248205,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屯，代码 23128110622200000061）"
     },
     "clusterGroup": "黑龙江松嫩草原垦区温姓聚落",
     "dialectGroup": "待考",
@@ -47,7 +47,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1934年",
+        "title": "建制沿革",
+        "detail": "建屯，称温家屯"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hl-sh-wjt.jpg",
@@ -70,6 +76,14 @@
         "summary": "核对安达市羊草镇及四合村（温家屯所属行政村）标准区划代码。",
         "url": "https://www.huiruisoft.com/district/23/231281106.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 绥化市安达市羊草镇四合村温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23128110622200000061（农村居民点）；来历：1934年以姓氏命名为温家屯。；含义：温姓开荒建屯。；沿革：1934年建屯，称温家屯。名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86481c7aa82ecd61fea31db5b29adf85&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 京津东北蒙",
@@ -87,10 +101,24 @@
         "url": "https://www.huiruisoft.com/district/23/231281106.html",
         "status": "已核原文",
         "detail": "核实羊草镇四合村现行统计用区划隶属关系。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86481c7aa82ecd61fea31db5b29adf85&year=0",
+        "detail": "标准地名代码 23128110622200000061（农村居民点）；来历：1934年以姓氏命名为温家屯。；含义：温姓开荒建屯。；沿革：1934年建屯，称温家屯。名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86481c7aa82ecd61fea31db5b29adf85&year=0",
+        "detail": "温姓开荒建屯。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hl-p3-sh-hl-wenjiatun",
@@ -107,10 +135,10 @@
       "自治村温家屯"
     ],
     "coordinates": {
-      "lng": 126.583,
-      "lat": 47.167,
-      "precision": "town",
-      "note": "采用绥化市海伦市西南部海兴镇驻地（通肯河东岸高平原，WGS-84，约东经126°35′、北纬47°10′）参考坐标，请勿用于精确导航。"
+      "lng": 126.69696,
+      "lat": 47.229284,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屯，代码 23128310422200000001）"
     },
     "clusterGroup": "黑龙江松嫩草原垦区温姓聚落",
     "dialectGroup": "待考",
@@ -175,6 +203,14 @@
         "summary": "确认自治村系绥化市海伦市海兴镇下辖标准行政村。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%B5%B7%E5%85%B4%E9%95%87"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 海伦市海兴镇自治村温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23128310422200000001（农村居民点）；来历：1920年以姓氏命名为温家屯。；含义：温姓开荒立屯。；沿革：1920年建屯，称温家屯，名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e56b3963dab86062a8279a330ab2d23d&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -190,11 +226,25 @@
         "source": "P3.7 吉黑专项组备注",
         "status": "待实地核查",
         "detail": "屯内现存温姓户数、原籍地与家谱情况待入村实地访谈。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e56b3963dab86062a8279a330ab2d23d&year=0",
+        "detail": "标准地名代码 23128310422200000001（农村居民点）；来历：1920年以姓氏命名为温家屯。；含义：温姓开荒立屯。；沿革：1920年建屯，称温家屯，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e56b3963dab86062a8279a330ab2d23d&year=0",
+        "detail": "温姓开荒立屯。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/hl-p3-sh-hl-wenjiatun.jpg",
@@ -287,6 +337,14 @@
         "summary": "载明北林区东部三河镇地处松嫩平原向丘陵过渡带及区域地理定位。",
         "grade": "B",
         "url": "https://13188632.s21i.faiusr.com/61/3/ABUIABA9GAAg87mB_wUopJOpvgE.pdf"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 北林区三河镇永德村温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23120210822200000019（农村居民点）；来历：1904年以姓氏命名为温家屯。；含义：温姓人家逃荒来此垦荒斩草，安家落户。；沿革：1904年建屯，命名为温家屯，名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6913090c970b5796f6a5f175ff9ee03&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -302,6 +360,27 @@
         "source": "P3.7 吉黑专项组备注",
         "status": "待实地核查",
         "detail": "该屯现居温姓宗亲规模、开屯始祖及原籍县村待实地走访确认。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6913090c970b5796f6a5f175ff9ee03&year=0",
+        "detail": "标准地名代码 23120210822200000019（农村居民点）；来历：1904年以姓氏命名为温家屯。；含义：温姓人家逃荒来此垦荒斩草，安家落户。；沿革：1904年建屯，命名为温家屯，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6913090c970b5796f6a5f175ff9ee03&year=0",
+        "detail": "温姓人家逃荒来此垦荒斩草，安家落户。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6913090c970b5796f6a5f175ff9ee03&year=0",
+        "detail": "温姓人家逃荒来此垦荒斩草，安家落户"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 黑龙江",
@@ -532,6 +611,14 @@
         "summary": "GeoNames 中国地名数据库条目：温家屯",
         "url": "https://www.geonames.org/11576614",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 绥化市明水县通达镇温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23122510422200000072（农村居民点）；来历：1910年以姓氏命名为温家屯。；含义：温姓开荒立屯。；沿革：1910年建屯，称温家屯。名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a52a3c1f25793bbc0c6ab6fb799a7a30&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -549,6 +636,20 @@
         "status": "已核原文",
         "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (125.702566, 47.23658)，与明水县通达镇空间方位吻合。",
         "url": "https://www.geonames.org/11576614"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a52a3c1f25793bbc0c6ab6fb799a7a30&year=0",
+        "detail": "标准地名代码 23122510422200000072（农村居民点）；来历：1910年以姓氏命名为温家屯。；含义：温姓开荒立屯。；沿革：1910年建屯，称温家屯。名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a52a3c1f25793bbc0c6ab6fb799a7a30&year=0",
+        "detail": "温姓开荒立屯。"
       }
     ],
     "verificationStatus": "verified",
@@ -642,6 +743,14 @@
         "summary": "GeoNames 中国地名数据库条目：温家屯",
         "url": "https://www.geonames.org/11580345",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 绥化市望奎县卫星镇温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 23122110222200000009（农村居民点）；来历：1908年，以姓氏命名为温家屯。；含义：温姓开荒立屯。；沿革：1908年建屯，称温家屯名称沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d5824de1047f2d5da6a448fa2b630d63&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -652,6 +761,20 @@
         "status": "已核原文",
         "detail": "GeoNames 中国地名库（CN）收录居民点“温家屯”，坐标 (126.7354, 46.74616)，与望奎县卫星镇空间方位吻合。",
         "url": "https://www.geonames.org/11580345"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d5824de1047f2d5da6a448fa2b630d63&year=0",
+        "detail": "标准地名代码 23122110222200000009（农村居民点）；来历：1908年，以姓氏命名为温家屯。；含义：温姓开荒立屯。；沿革：1908年建屯，称温家屯名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d5824de1047f2d5da6a448fa2b630d63&year=0",
+        "detail": "温姓开荒立屯。"
       }
     ],
     "verificationStatus": "partial",

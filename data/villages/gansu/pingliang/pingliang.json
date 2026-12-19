@@ -17,10 +17,10 @@
     "district": "灵台县",
     "town": "梁原乡",
     "coordinates": {
-      "lng": 107.46,
-      "lat": 35.12,
-      "precision": "town",
-      "note": "灵台县梁原乡区域示意坐标，未核温家庄村委会精确定位，请勿用于导航。"
+      "lng": 107.1203,
+      "lat": 35.16203,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家庄村，代码 62082220721610000013）"
     },
     "clusterGroup": "甘肃平凉陇东温氏",
     "dialectGroup": "待考",
@@ -48,7 +48,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "归梁原乡"
+      },
+      {
+        "period": "1962年",
+        "title": "建制沿革",
+        "detail": "设温家庄大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "社改乡时设温家庄村村民委员会"
+      },
+      {
+        "period": "2004年",
+        "title": "建制沿革",
+        "detail": "撤销杜家庵村村民委员会，并入温家庄村村民委员会，属梁原乡至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gs-pl-ltwjz.jpg",
@@ -71,6 +92,14 @@
         "summary": "交叉核实平凉市灵台县梁原乡温家庄村村民委员会存在。",
         "url": "https://cn.chinadaily.com.cn/a/202507/29/WS6888870aa310a07bb590ad01.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 灵台县梁原乡温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 62082220721610000013（行政村）；来历：以姓氏命名。；含义：因古时有姓温者居住而得名。；沿革：1949年归梁原乡。1962年设温家庄大队。1983年社改乡时设温家庄村村民委员会。2004年撤销杜家庵村村民委员会，并入温家庄村村民委员会，属梁原乡至今",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ded5d3d65a79be1134f33021ec876d2f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -81,10 +110,24 @@
         "url": "http://www.xinhuanet.com/government/20250729/f5f9c299ea25479cb7b344b6e5c01c95/c.html",
         "status": "公开网页核证",
         "detail": "确认平凉市灵台县梁原乡温家庄村为现存正式行政村，温姓族源待实地访谱。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ded5d3d65a79be1134f33021ec876d2f&year=0",
+        "detail": "标准地名代码 62082220721610000013（行政村）；来历：以姓氏命名。；含义：因古时有姓温者居住而得名。；沿革：1949年归梁原乡。1962年设温家庄大队。1983年社改乡时设温家庄村村民委员会。2004年撤销杜家庵村村民委员会，并入温家庄村村民委员会，属梁原乡至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ded5d3d65a79be1134f33021ec876d2f&year=0",
+        "detail": "因古时有姓温者居住而得名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gs-p3-pl-cx-wjg",

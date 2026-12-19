@@ -260,10 +260,10 @@
     "district": "荣县",
     "town": "双石镇",
     "coordinates": {
-      "lng": 104.3519,
-      "lat": 29.4312,
-      "precision": "town",
-      "note": "自贡市荣县双石镇金台村（原虎板村）参考坐标"
+      "lng": 104.534434,
+      "lat": 29.403897,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家岩，代码 51032110222200000227）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -323,8 +323,16 @@
         "publisher": "网易文博田野纪实 163.com",
         "date": "当代",
         "summary": "探访四川荣县双石镇金台村（原虎板村）温家岩清代摩崖造像",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHa6h3Wy8n6YNFJFaIUJra1h-DsulXY9D8HqeWJzETYNUAa2igAI0WVnTB176KV-GVJSu635Oy8ouM1QBQ3_vU2IoHAfkiwXhzKAHo9Nmiy03kSTSi02DTMHgNgZ-C48ReU3SFVGRW4q0=",
+        "url": "https://www.163.com/dy/article/L96PBHJQ0544AQ2W.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省自贡市荣县双石镇金台村（原虎板村）温家岩",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51032110222200000227（农村居民点）；来历：以姓氏得名。境内居住许多温姓人家。村民在此聚居形成的村民小聚落。；含义：温：姓氏。家：家庭。岩：岩石。；沿革：1950年隶属于金台乡红星大队，1984年金台乡红星大队更名为金台乡虎板村，1995年撤销金台",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7459a91db38e6eb7fbec7f42d8882dd3&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -334,7 +342,21 @@
         "source": "网易文博田野纪实",
         "status": "已核原文",
         "detail": "图文详载荣县双石镇金台村（原虎板村）温家岩清代四柱三门重檐歇山顶浮雕摩崖造像，为县级文保单位。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHa6h3Wy8n6YNFJFaIUJra1h-DsulXY9D8HqeWJzETYNUAa2igAI0WVnTB176KV-GVJSu635Oy8ouM1QBQ3_vU2IoHAfkiwXhzKAHo9Nmiy03kSTSi02DTMHgNgZ-C48ReU3SFVGRW4q0="
+        "url": "https://www.163.com/dy/article/L96PBHJQ0544AQ2W.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7459a91db38e6eb7fbec7f42d8882dd3&year=0",
+        "detail": "标准地名代码 51032110222200000227（农村居民点）；来历：以姓氏得名。境内居住许多温姓人家。村民在此聚居形成的村民小聚落。；含义：温：姓氏。家：家庭。岩：岩石。；沿革：1950年隶属于金台乡红星大队，1984年金台乡红星大队更名为金台乡虎板村，1995年撤销金台乡并入双石镇，金台乡虎板村更名为双石镇虎板村，为虎板村第十一村民小组，2020年4月虎板村并入金台村，与原虎板村十二组、十三组、十四组合并为金台村第二十五村民小组，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7459a91db38e6eb7fbec7f42d8882dd3&year=0",
+        "detail": "温：姓氏。家：家庭。岩：岩石。"
       }
     ],
     "verificationStatus": "verified",
@@ -358,10 +380,10 @@
     "district": "荣县",
     "town": "旭阳镇",
     "coordinates": {
-      "lng": 104.4216,
-      "lat": 29.4552,
-      "precision": "town",
-      "note": "自贡市荣县旭阳镇老城参考坐标"
+      "lng": 104.415239,
+      "lat": 29.457817,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（旭阳镇，代码 51032199921500000023）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -430,7 +452,7 @@
         "publisher": "识典古籍",
         "date": "1929",
         "summary": "《民国荣县志》列女传温氏记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNic_gtyhLSTpNaHE6sslh-xRnLhtL3o2tHArs99i3utWt7WlVIt1ABbC3I8_t6wXY1w9duLPyPNCPa2oYO-OJdh1r3hHJrZ6gawxXcV9f822kSt_lh2_cMEZxsp8U4wsMM_jBh1fn2evFUcJpegorObXvBjw7n238vWXw2sMWyw==",
+        "url": "https://www.shidianguji.com/book/7500216763485782027/chapter/1l2o54ozmxp8g",
         "grade": "A"
       },
       {
@@ -440,6 +462,14 @@
         "summary": "四川荣县温氏字辈“永尚耀良元家和世启贤”收录",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV3yxzMRpr5iIDriMUeENjVS0FWWpHX1nmtS_cFUavQ1LXMSCy_--f_SJFUdvK_ATi6utUXYJLJBKy5D09kZci-iS90JS1fJxA_FCLiaOmwtuLiM7OU7Y3MmpmtmguC81RniwnWZjv3bPMljSboSmR9KMsr5qB0Y8-EkwLbw==",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省自贡市荣县旭阳镇（《民国荣县志》温氏暨“永尚耀良元”字辈支）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51032199921500000023（乡级行政区）；来历：因所处地理位置得名。；含义：因依水而建、地处旭水河之北，水北为阳，故名旭阳。；沿革：先秦时期，相传旭阳镇为“青阳国”夜郎国”荣国”都会。自隋开皇十三年(593) 起，一直是县的治所。民国初为一区驻地，后名",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=add7beb91ff12959a1c528e35851cc2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -449,7 +479,7 @@
         "source": "《民国荣县志》",
         "status": "已核原文",
         "detail": "《民国荣县志》列女传著录荣县温氏。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNic_gtyhLSTpNaHE6sslh-xRnLhtL3o2tHArs99i3utWt7WlVIt1ABbC3I8_t6wXY1w9duLPyPNCPa2oYO-OJdh1r3hHJrZ6gawxXcV9f822kSt_lh2_cMEZxsp8U4wsMM_jBh1fn2evFUcJpegorObXvBjw7n238vWXw2sMWyw=="
+        "url": "https://www.shidianguji.com/book/7500216763485782027/chapter/1l2o54ozmxp8g"
       },
       {
         "item": "字辈实录",
@@ -457,6 +487,13 @@
         "status": "已核原文",
         "detail": "明确收录荣县温氏十字字辈“永尚耀良元，家和世启贤”。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV3yxzMRpr5iIDriMUeENjVS0FWWpHX1nmtS_cFUavQ1LXMSCy_--f_SJFUdvK_ATi6utUXYJLJBKy5D09kZci-iS90JS1fJxA_FCLiaOmwtuLiM7OU7Y3MmpmtmguC81RniwnWZjv3bPMljSboSmR9KMsr5qB0Y8-EkwLbw=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=add7beb91ff12959a1c528e35851cc2&year=0",
+        "detail": "标准地名代码 51032199921500000023（乡级行政区）；来历：因所处地理位置得名。；含义：因依水而建、地处旭水河之北，水北为阳，故名旭阳。；沿革：先秦时期，相传旭阳镇为“青阳国”夜郎国”荣国”都会。自隋开皇十三年(593) 起，一直是县的治所。民国初为一区驻地，后名中城镇。1951年分置城东、城西镇。1953年撤销城东、城西镇，合为城关区。1956年更名为城关镇。1984年12月更名为旭阳镇，名称沿用至今。\r\n2001年7月撤销富东乡、富西乡、富南乡、富北乡，并入旭阳镇。2019年9月，撤销过水镇，将"
       }
     ],
     "verificationStatus": "verified",
@@ -543,7 +580,7 @@
         "publisher": "识典古籍",
         "date": "清同治/民国",
         "summary": "《富顺县志》选举志（明天启辛酉科举人温调元）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtoK-06aSNkraKOwxu27aBRKDldJyEqudDPV5S6qLsn6BqahmR8l1uZZkx2AIbYIg6E0ykN7dCM-7h0keNFWU4OyI3WmNBMP_UQf0pYpM6JioB6FbMY2uNIoHqcmQwWYMdEzh7s0uOJHZf3gQENT8Z9R2kasG_0lVpCqsCfVRa",
+        "url": "https://www.shidianguji.com/zh/book/NLG311998005364/chapter/1l9f65lqiw93j",
         "grade": "A"
       },
       {
@@ -551,7 +588,7 @@
         "publisher": "识典古籍",
         "date": "清同治/民国",
         "summary": "《富顺县志》卷二十五（王寿昌妻温氏请旌建坊）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjLqLdFlAH1fcFcnkCOCvX6yihxvIm5A8anWBZKc4JwaZuC4gClSNjG3CGXeqgg-hUyYZvSQsLsFgwcCT3VCo2oj9hj2nsoHSrdH-2typ0L8v94g8ZLOiOJtUCARBZxV_H5nf1vN3Y_v-D2hUgxQP9QM42YFoecDL9QnvPzb0qbw==",
+        "url": "https://www.shidianguji.com/book/7502339447254417418/chapter/1l2o3jdcxn677",
         "grade": "A"
       },
       {
@@ -559,7 +596,7 @@
         "publisher": "识典古籍",
         "date": "清同治/民国",
         "summary": "《富顺县志》卷二十七（赵洪仁妻温氏请旌建坊）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE3Li17XQKbs40hq00Ikg8xrKrd85f8rTdyAEtXOVQbt7fMAQ8VOYZd3cR2ya2kvsuAkH24Ef2_ENGrqQqIgV8VlFjLxPOBmForqGziHRDdU0XokZHlDPuS1D46F6X5ssoCidDd7JThZzWn8vpV1IY4SyaMdxxLG2Ea7Cf",
+        "url": "https://www.shidianguji.com/book/NLG311998005364/chapter/1l9f66f7yj8ki",
         "grade": "A"
       }
     ],
@@ -570,14 +607,14 @@
         "source": "《富顺县志》选举志",
         "status": "已核原文",
         "detail": "明确记载明天启辛酉科举人温调元。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtoK-06aSNkraKOwxu27aBRKDldJyEqudDPV5S6qLsn6BqahmR8l1uZZkx2AIbYIg6E0ykN7dCM-7h0keNFWU4OyI3WmNBMP_UQf0pYpM6JioB6FbMY2uNIoHqcmQwWYMdEzh7s0uOJHZf3gQENT8Z9R2kasG_0lVpCqsCfVRa"
+        "url": "https://www.shidianguji.com/zh/book/NLG311998005364/chapter/1l9f65lqiw93j"
       },
       {
         "item": "双坊节孝实证",
         "source": "《富顺县志》卷二十五、二十七",
         "status": "已核原文",
         "detail": "记载王寿昌妻温氏、赵洪仁妻温氏请旌建坊。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjLqLdFlAH1fcFcnkCOCvX6yihxvIm5A8anWBZKc4JwaZuC4gClSNjG3CGXeqgg-hUyYZvSQsLsFgwcCT3VCo2oj9hj2nsoHSrdH-2typ0L8v94g8ZLOiOJtUCARBZxV_H5nf1vN3Y_v-D2hUgxQP9QM42YFoecDL9QnvPzb0qbw=="
+        "url": "https://www.shidianguji.com/book/7502339447254417418/chapter/1l2o3jdcxn677"
       }
     ],
     "verificationStatus": "verified",

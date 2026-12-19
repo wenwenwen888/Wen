@@ -103,10 +103,10 @@
     "district": "金溪县",
     "town": "秀谷镇",
     "coordinates": {
-      "lng": 116.752,
-      "lat": 27.911,
-      "precision": "town",
-      "note": "定位至金溪县秀谷镇城西片区山背温家"
+      "lng": 116.699742,
+      "lat": 27.885517,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（山背温家，代码 36102710622200000010）"
     },
     "clusterGroup": "赣中吉抚温氏群落",
     "dialectGroup": "待考",
@@ -147,6 +147,11 @@
         "period": "当代",
         "title": "山背温家载入地名库与环评监测报告",
         "detail": "金溪县城西及秀谷镇公开地理数据与环评报告多次列明“山背温家”村庄级地名。"
+      },
+      {
+        "period": "清乾隆三十五年（1770）",
+        "title": "建制沿革",
+        "detail": "温国华从广信府铅弋徙此"
       }
     ],
     "newsAndSources": [
@@ -163,6 +168,14 @@
         "summary": "交叉核实山背温家归属抚州市金溪县秀谷镇。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=CC728AC43E63C414",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 秀谷镇山背温家自然村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=33e3c30641b6b8ee63ae9665f18c51e7&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36102710622200000010（农村居民点）；来历：以地理位置和姓氏命名。；含义：清乾隆三十五年（1770），温国华从广信府铅弋徙此。因建村于山丘背得名。；沿革：清乾隆三十五年（1770），温国华从广信府铅弋徙此。历史沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -172,11 +185,25 @@
         "status": "公开网页核证",
         "url": "https://www.poi86.com/poi/amap/district/361027/7.html",
         "detail": "地理库与村庄库交叉实证金溪县秀谷镇存在“山背温家”自然村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=33e3c30641b6b8ee63ae9665f18c51e7&year=0",
+        "detail": "标准地名代码 36102710622200000010（农村居民点）；来历：以地理位置和姓氏命名。；含义：清乾隆三十五年（1770），温国华从广信府铅弋徙此。因建村于山丘背得名。；沿革：清乾隆三十五年（1770），温国华从广信府铅弋徙此。历史沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=33e3c30641b6b8ee63ae9665f18c51e7&year=0",
+        "detail": "清乾隆三十五年（1770），温国华从广信府铅弋徙此"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-fz-jx-shanbeiwenjia.jpg",
@@ -200,10 +227,10 @@
     "district": "广昌县",
     "town": "塘坊镇",
     "coordinates": {
-      "lng": 116.435,
-      "lat": 26.872,
-      "precision": "town",
-      "note": "定位至广昌县塘坊镇横山村片区"
+      "lng": 116.424232,
+      "lat": 26.662438,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（横山村，代码 36103020621610000005）"
     },
     "clusterGroup": "赣中吉抚温氏群落",
     "dialectGroup": "客家民系",
@@ -277,6 +304,14 @@
         "summary": "记录江西省广昌县温氏传统派语“传家秀典木”。",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 塘坊镇横山村（广昌温氏元兴公支系）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=300d66afa250003cf8c016e8f12c1431&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36103020621610000005（行政村）；来历：因辖区地片名而得名。；含义：村委会所在地片名横山，故名。；沿革：苏区时属大株区横山乡。1931年属广昌县。1933年属赤水县。1949年前夕属株溪乡横山保。1949年后初属白水区大株乡。1950年属尖峰区北坑",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -293,11 +328,18 @@
         "status": "公开网页核证",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "detail": "核实广昌温氏流传“传家秀典木”字辈。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=300d66afa250003cf8c016e8f12c1431&year=0",
+        "detail": "标准地名代码 36103020621610000005（行政村）；来历：因辖区地片名而得名。；含义：村委会所在地片名横山，故名。；沿革：苏区时属大株区横山乡。1931年属广昌县。1933年属赤水县。1949年前夕属株溪乡横山保。1949年后初属白水区大株乡。1950年属尖峰区北坑乡。1951年属新民乡。1952年立横山乡，均属大株区。1956年属赤水区大株乡。1957年属大株区。1958年成立横山大队，初属大株公社，9月并属塘坊公社。1961年属大株公社。1968年属塘坊公社。1984年撤社"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-fz-gc-hengshan.jpg",

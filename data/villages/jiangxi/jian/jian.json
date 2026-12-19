@@ -189,6 +189,14 @@
         "summary": "客观记录温坊村历史上因温姓立坊得名且现存弘农杨氏等多姓共居格局。",
         "url": "https://www.sohu.com/a/317774353_617763",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 藤田镇温坊村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f06ea866cd23fb9b956ca54115fb6889&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36082510122200000069（农村居民点）；来历：因姓氏得名。；含义：早期，因温姓在此建村，故名。；沿革：元代元统二年（1334），杨氏由邑内石背村迁徙定居，该地名沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -198,6 +206,27 @@
         "status": "公开网页核证",
         "url": "http://www.xzqh.org/html/show/jx/11294.html",
         "detail": "确认温坊村为藤田镇大型行政村（代码360825105211），因温姓立坊得名且今为多姓合居。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f06ea866cd23fb9b956ca54115fb6889&year=0",
+        "detail": "标准地名代码 36082510122200000069（农村居民点）；来历：因姓氏得名。；含义：早期，因温姓在此建村，故名。；沿革：元代元统二年（1334），杨氏由邑内石背村迁徙定居，该地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f06ea866cd23fb9b956ca54115fb6889&year=0",
+        "detail": "早期，因温姓在此建村，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f06ea866cd23fb9b956ca54115fb6889&year=0",
+        "detail": "元代元统二年（1334），杨氏由邑内石背村迁徙定居，该地名沿用至今"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
@@ -410,10 +439,10 @@
     "district": "泰和县",
     "town": "沙村镇",
     "coordinates": {
-      "lng": 115.072,
-      "lat": 26.678,
-      "precision": "town",
-      "note": "沙村镇参考坐标"
+      "lng": 115.067866,
+      "lat": 26.639004,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 36082610922200000105）"
     },
     "clusterGroup": "吉泰盆地温氏延展带",
     "dialectGroup": "客家民系",
@@ -450,6 +479,16 @@
         "period": "当代",
         "title": "泰和县沙村镇人民政府实施沙村村温家自然村路面",
         "detail": "泰和县沙村镇人民政府实施沙村村温家自然村路面硬化工程。"
+      },
+      {
+        "period": "明朝",
+        "title": "建制沿革",
+        "detail": "温姓开基，得名温家，温氏早殁"
+      },
+      {
+        "period": "清乾隆间（1736-1796）",
+        "title": "建制沿革",
+        "detail": "罗载应从冠朝下罗坑村迁此"
       }
     ],
     "images": [
@@ -468,6 +507,14 @@
         "summary": "泰和县沙村镇人民政府村级基础设施及温家路面硬化工程记录",
         "url": "https://www.122bid.com/users/thxsczrmzf.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 泰和县沙村镇沙村村温家自然村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7c870a24b0faf43fcf52d93499ba17f&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36082610922200000105（农村居民点）；来历：因姓氏而得名。；含义：“温家”指温氏居住的地方。；沿革：明朝，温姓开基，得名温家，温氏早殁。清乾隆间（1736-1796），罗载应从冠朝下罗坑村迁此。沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 赣南客家核心大县下沉",
@@ -478,6 +525,27 @@
         "status": "已核原文",
         "detail": "工程清单记载泰和县沙村镇沙村村温家路面硬化工程。",
         "url": "https://www.122bid.com/users/thxsczrmzf.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7c870a24b0faf43fcf52d93499ba17f&year=0",
+        "detail": "标准地名代码 36082610922200000105（农村居民点）；来历：因姓氏而得名。；含义：“温家”指温氏居住的地方。；沿革：明朝，温姓开基，得名温家，温氏早殁。清乾隆间（1736-1796），罗载应从冠朝下罗坑村迁此。沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7c870a24b0faf43fcf52d93499ba17f&year=0",
+        "detail": "“温家”指温氏居住的地方。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7c870a24b0faf43fcf52d93499ba17f&year=0",
+        "detail": "清乾隆间（1736-1796），罗载应从冠朝下罗坑村迁此"
       }
     ],
     "verificationStatus": "clue",

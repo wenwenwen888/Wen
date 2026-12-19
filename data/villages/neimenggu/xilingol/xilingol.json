@@ -17,10 +17,10 @@
     "district": "太仆寺旗",
     "town": "骆驼山镇",
     "coordinates": {
-      "lng": 115.225,
-      "lat": 42.065,
-      "precision": "town",
-      "note": "内蒙古自治区锡林郭勒盟太仆寺旗骆驼山镇楚鲁乌苏村区域示意点，请勿用于导航。"
+      "lng": 115.388772,
+      "lat": 42.12383,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家营子，代码 15252710422200000054）"
     },
     "clusterGroup": "内蒙古坝上农牧交错带温姓聚落",
     "dialectGroup": "待考",
@@ -48,7 +48,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1942年",
+        "title": "建制沿革",
+        "detail": "温姓人由河北迁来，命名温家营子，1949年后归宝昌一区，1949年归城郊合作社，1958年归头支箭公社小河套大队、2005年归宝昌镇小河套村，2012年至今永丰"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/nm-xlgl-wjy.jpg",
@@ -78,6 +84,14 @@
         "summary": "印证骆驼山镇楚鲁乌苏村与温家营子自然村区划归属及民生工程进展。",
         "url": "https://www.sohu.com/a/607417528_121106854",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 锡林郭勒盟太仆寺旗骆驼山镇温家营子村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15252710422200000054（农村居民点）；来历：以所居村民姓氏“”温命名。；含义：解放前1942年，温姓人由河北迁来居住，故得名。；沿革：1942年，温姓人由河北迁来，命名温家营子，1949年后归宝昌一区，1949年归城郊合作社，1958年归头支箭公社",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 京津东北蒙",
@@ -95,10 +109,31 @@
         "url": "https://www.tpsq.gov.cn/tpsq/mltpsq/smxz/yfz/xzgk/index.html",
         "status": "已核原文",
         "detail": "核实永丰镇与骆驼山镇毗邻关系，与通村公路招标路径相符。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "detail": "标准地名代码 15252710422200000054（农村居民点）；来历：以所居村民姓氏“”温命名。；含义：解放前1942年，温姓人由河北迁来居住，故得名。；沿革：1942年，温姓人由河北迁来，命名温家营子，1949年后归宝昌一区，1949年归城郊合作社，1958年归头支箭公社小河套大队、2005年归宝昌镇小河套村，2012年至今永丰镇小河套村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "detail": "解放前1942年，温姓人由河北迁来居住，故得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "detail": "解放前1942年，温姓人由河北迁来居住，故得名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "nm-p4-xlgl-zl-wenjiagou",
@@ -188,6 +223,14 @@
         "summary": "OpenStreetMap 地名要素记录：正蓝旗温家沟",
         "url": "https://www.openstreetmap.org/node/8448030204",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 锡林郭勒盟正蓝旗哈毕日嘎镇温家沟",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15253010222200000055（农村居民点）；来历：属于姓氏地名，姓温的村民居多命名。；含义：意为此村周围有山沟并姓温的人住的多，故得名。；沿革：1956年，隶属于南围子乡下辖的乌兰村；1984年，隶属于哈毕日嘎乡下辖的乌兰霍图勒村；2001年，隶属于哈毕",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=628ffe68ccb281861a34b2aef2fd62e3&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -198,6 +241,20 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家沟”，位于内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇一带，经纬度 (115.618986, 42.321106)。",
         "url": "https://www.openstreetmap.org/node/8448030204"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=628ffe68ccb281861a34b2aef2fd62e3&year=0",
+        "detail": "标准地名代码 15253010222200000055（农村居民点）；来历：属于姓氏地名，姓温的村民居多命名。；含义：意为此村周围有山沟并姓温的人住的多，故得名。；沿革：1956年，隶属于南围子乡下辖的乌兰村；1984年，隶属于哈毕日嘎乡下辖的乌兰霍图勒村；2001年，隶属于哈毕日嘎镇乌兰霍图勒村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=628ffe68ccb281861a34b2aef2fd62e3&year=0",
+        "detail": "意为此村周围有山沟并姓温的人住的多，故得名。"
       }
     ],
     "verificationStatus": "partial",
@@ -290,6 +347,14 @@
         "summary": "OpenStreetMap 地名要素记录：太仆寺旗温家营子",
         "url": "https://www.openstreetmap.org/node/8451903837",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 锡林郭勒盟太仆寺旗永丰镇温家营子",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15252710422200000054（农村居民点）；来历：以所居村民姓氏“”温命名。；含义：解放前1942年，温姓人由河北迁来居住，故得名。；沿革：1942年，温姓人由河北迁来，命名温家营子，1949年后归宝昌一区，1949年归城郊合作社，1958年归头支箭公社",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -300,6 +365,27 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家营子”，位于内蒙古自治区锡林郭勒盟太仆寺旗永丰镇一带，经纬度 (115.389598, 42.123122)。",
         "url": "https://www.openstreetmap.org/node/8451903837"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "detail": "标准地名代码 15252710422200000054（农村居民点）；来历：以所居村民姓氏“”温命名。；含义：解放前1942年，温姓人由河北迁来居住，故得名。；沿革：1942年，温姓人由河北迁来，命名温家营子，1949年后归宝昌一区，1949年归城郊合作社，1958年归头支箭公社小河套大队、2005年归宝昌镇小河套村，2012年至今永丰镇小河套村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "detail": "解放前1942年，温姓人由河北迁来居住，故得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
+        "detail": "解放前1942年，温姓人由河北迁来居住，故得名"
       }
     ],
     "verificationStatus": "partial",

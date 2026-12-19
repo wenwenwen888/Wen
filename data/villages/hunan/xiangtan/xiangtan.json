@@ -115,10 +115,10 @@
     "district": "湘潭县",
     "town": "射埠镇",
     "coordinates": {
-      "lng": 112.742,
-      "lat": 27.589,
-      "precision": "town",
-      "note": "湘潭县射埠镇中心示意坐标，高丰村温居圫精确坐标待核。"
+      "lng": 112.78819,
+      "lat": 27.646391,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温居圫，代码 43032110622200000434）"
     },
     "clusterGroup": "湘中长株潭温姓聚落与宗祠",
     "dialectGroup": "待考",
@@ -156,6 +156,11 @@
         "period": "当代",
         "title": "见载于湘潭政务网与村落地理名录",
         "detail": "湘潭市政府网及村落名录均收录湘潭县射埠镇高丰村“温居圫”自然地片。"
+      },
+      {
+        "period": "1941年",
+        "title": "建制沿革",
+        "detail": "始沿用名称温居圫至今"
       }
     ],
     "images": [
@@ -180,6 +185,14 @@
         "summary": "收录湘潭市湘潭县射埠镇高丰村周边自然地点“温居圫”。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=0F5BA5F4F81A566B",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 湘潭县射埠镇高丰村温居圫",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43032110622200000434（农村居民点）；来历：因此地适宜居住，故得名。；含义：此地冬暖夏凉，温暖，故得名温居圫。；沿革：1941年始沿用名称温居圫至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9f7d535028bd3e57303048e6b5fbc817&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -190,10 +203,17 @@
         "url": "http://www.xtx.gov.cn.http.80.37222e7665.a.proxy1.ipv6.xiangtan.gov.cn/7356/21670/22799/24725/content_1417357.html",
         "status": "官方/政务公开核证",
         "detail": "确认湘潭县射埠镇高丰村下存在“温居圫”自然地名，是否源于温姓聚居尚待实地复核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9f7d535028bd3e57303048e6b5fbc817&year=0",
+        "detail": "标准地名代码 43032110622200000434（农村居民点）；来历：因此地适宜居住，故得名。；含义：此地冬暖夏凉，温暖，故得名温居圫。；沿革：1941年始沿用名称温居圫至今。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p4-xt-xx-lishan-bajiang",
@@ -287,7 +307,7 @@
         "publisher": "华人寻根网",
         "date": "2000",
         "summary": "《上湘巴江温杨氏三修族谱》（2000年太原堂五册本）提要",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnsaj3cEkze481ESXiFGYfhcTi7Q8i5flNnLaaDeH9v0QVF1aG3yaLsElbcJYLxx89o862cu7xFVZK5Q9Ru4-8Hb1zpfk3dYQMBarns2EQbovVUxXIPA==",
+        "url": "https://jiapulib.com/jiapu/47180",
         "grade": "B"
       },
       {
@@ -295,7 +315,7 @@
         "publisher": "腾讯新闻/地方文史",
         "date": "2024",
         "summary": "湘乡巴江温杨氏迁徙与始迁祖温惟禄世系考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtS33wK-Rk6htn5dbDzQGHHsYdJxhqvSMpUDCOUCd0Ukzw3JQG1S2zqZpLNaMsQ9Ua1nhK3jaeeJxt_ZQ6p4C4sVG_O-DL1zXcvfGSedQJ9gcx8mMYFq2gx0QxG4hXomE=",
+        "url": "https://news.qq.com/rain/a/20230427A02P5400",
         "grade": "B"
       },
       {
@@ -303,7 +323,7 @@
         "publisher": "云家谱网",
         "date": "2024",
         "summary": "上湘巴江温杨氏族谱馆藏信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk6aHdj70BQELB52ikWaa9wB5Xu6SJ726MazHKYOrQc6oEYaK21Lf8hqbG8Q5UYmNw-bg0AVgdcmYVBlrOkh9mQSwH2xEBWnqpieL3PoUapZLRv1t1txmwtLA=",
+        "url": "https://www.yunjiapu.com/book/843409",
         "grade": "B"
       },
       {
@@ -311,7 +331,15 @@
         "publisher": "湖南省人民政府门户网站",
         "date": "2024",
         "summary": "湘乡市栗山镇巴江村行政信息参考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER3u0iLp1VZiGRNETMciFI7fe3vjnolvAWIorNrfkZND8kSy6D3hS90fo0wx5REJSYr04dilpdB-VLDqeCEH90D6S2zI7JXzPseI0J8pLZt-gL3Rdpn_-zDzw20Vp201DbGVs62W17lGv5WuLpajH9g-oN8TLnBBrJjfn06Dr1Mv27FSllJq4mXZ_9fN3F0ixSb62nZK_4IuW34Ix_MkUMhFkD2fU3mMIn1iiWLLaq4x5DwdA2ehibuh7V8k_vkJ-_CHG3zoWxlwhE6Vp7diCse4r7L8GVToUxrPxK4TBJ_Rsltmdes1g=",
+        "url": "http://zwfw-new.hunan.gov.cn/hnvirtualhall/hntownpage/jsp/cz_index.jsp?czorgid=MTMJjv2TTc2l2xVt1Iqn5A&xzorgid=e93fc3e562844bafaf6c00afef810492&areacode=430381999000&type=xndtbm",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 湘乡市栗山镇巴江村（上湘巴江温杨氏聚落）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43038110121610000017（农村居民点）；来历：根据村内河流命名。2016年，巴江村与新合村、白竹村合并设立巴江村。；含义：其境内曾有一条名叫“沙江”的小河，年久失修，河床严重淤塞，恢复极为困难，当地乡民就在沙江的一侧重新开挖了一条小新河，并取名“巴江",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be2f9502d1bba09a45a3d6026a7fb35c&year=0",
         "grade": "A"
       }
     ],
@@ -322,14 +350,21 @@
         "source": "华人寻根网",
         "status": "已核目录",
         "detail": "明确载清顺治二年（1645）始迁祖温惟禄（杨惟禄）自福建上杭县古基村迁入湘乡巴江村，堂号太原堂，2000年三修五册。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnsaj3cEkze481ESXiFGYfhcTi7Q8i5flNnLaaDeH9v0QVF1aG3yaLsElbcJYLxx89o862cu7xFVZK5Q9Ru4-8Hb1zpfk3dYQMBarns2EQbovVUxXIPA=="
+        "url": "https://jiapulib.com/jiapu/47180"
       },
       {
         "item": "宗祠建制",
         "source": "云家谱网/腾讯文史",
         "status": "已核原文",
         "detail": "记载巴江温杨氏在当地建有宗祠及支祠，1917年修木活字谱，保存“原温改杨”合宗渊源。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk6aHdj70BQELB52ikWaa9wB5Xu6SJ726MazHKYOrQc6oEYaK21Lf8hqbG8Q5UYmNw-bg0AVgdcmYVBlrOkh9mQSwH2xEBWnqpieL3PoUapZLRv1t1txmwtLA="
+        "url": "https://www.yunjiapu.com/book/843409"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be2f9502d1bba09a45a3d6026a7fb35c&year=0",
+        "detail": "标准地名代码 43038110121610000017（农村居民点）；来历：根据村内河流命名。2016年，巴江村与新合村、白竹村合并设立巴江村。；含义：其境内曾有一条名叫“沙江”的小河，年久失修，河床严重淤塞，恢复极为困难，当地乡民就在沙江的一侧重新开挖了一条小新河，并取名“巴江”，村因此得名。；沿革：1984年由巴江大队改为巴江村。2016年区划调整，合村并镇，将巴江村与新合村、白竹村调整合并设立巴江村。"
       }
     ],
     "verificationStatus": "verified",
@@ -420,7 +455,7 @@
         "publisher": "云家谱网",
         "date": "2024",
         "summary": "《上湘巴江温杨氏三修族谱》书堂支脉提要",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfKtSWnXoId_gzAUCixE7dr6PJetimWYG5RmiHEbWDtoO6k8Y1-Vy0K7kzIO1tSpvhDoEkJeSu7mQ17zIKtSLRXfXokYKuT-VA0I9JACHa-fBcYkHjBbPzVHxXhMhG6SJMtWKJ",
+        "url": "https://www.yunjiapu.com/goods/detail/332.html",
         "grade": "B"
       },
       {
@@ -428,7 +463,7 @@
         "publisher": "客家通",
         "date": "2024",
         "summary": "湘乡书堂、巴江温杨氏迁徙记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5-DVZA1XTa8a5Z358RjI2hAH6Q2JYlJFX7iE76LcbxBflKfyBzf3GvUlAIouWkujPttGWz-u-zQpbI07Z8LvebOenoo4cYiuOJDc8NXQKETAEwxruZiDbAqMpZi6B_H2g5XLrD363XA==",
+        "url": "http://tg.kejiatong.com/funny/2022-05-12/12121.html",
         "grade": "B"
       }
     ],
@@ -439,7 +474,7 @@
         "source": "云家谱网/客家通",
         "status": "已核目录",
         "detail": "族谱提要载明根脉关联江西、湖北等地后裔转徙湖南湘乡书堂、巴江等地并与温杨合修。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfKtSWnXoId_gzAUCixE7dr6PJetimWYG5RmiHEbWDtoO6k8Y1-Vy0K7kzIO1tSpvhDoEkJeSu7mQ17zIKtSLRXfXokYKuT-VA0I9JACHa-fBcYkHjBbPzVHxXhMhG6SJMtWKJ"
+        "url": "https://www.yunjiapu.com/goods/detail/332.html"
       }
     ],
     "verificationStatus": "partial",
@@ -462,10 +497,10 @@
     "district": "湘乡市",
     "town": "中沙镇",
     "coordinates": {
-      "lng": 112.164,
-      "lat": 27.603,
-      "precision": "town",
-      "note": "湘乡市中沙镇参考坐标"
+      "lng": 112.305537,
+      "lat": 27.504056,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家冲，代码 43038110222200000476）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -526,7 +561,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省湘乡市中沙镇行政区划（含龙山村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqhhOAioSTjRdrC3U_2PGxw4fUejC-638rhm4KZ4QQokYxsL226xT4gvL3Zgksvs8u_hajAiF3yK3JT4DuMuNINDcABNurUNCjK3r6TdMw_skeoq1bvKgRR5R3ZcWOSnCD2zpnPLWmh3h83Etl0_aEVMOMky2Sjj73TI3EWM93-rGRR-kzHVOF314nybxq",
+        "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E6%B2%99%E9%95%87_(%E6%B9%98%E4%B9%A1%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 湘乡市中沙镇龙山村温家冲",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43038110222200000476（农村居民点）；来历：根据姓氏而得名。；含义：温家人从前居住过的地方。；沿革：该名称自1984年得名后，一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ebbd8a5aa0cf686b1ba77775dd261c61&year=0",
         "grade": "A"
       }
     ],
@@ -538,6 +581,20 @@
         "status": "已核原文",
         "detail": "湘乡官方新闻网实名报道中沙镇龙山村开展温家冲美丽屋场建设及植树绿化活动。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcCi6edtL_fmc0z0xXsPNpXz7xsccg-_SAOIVSnSsiBBeR3DVKvqZIp_-ssmAsZLN5d0h2clbxNjw8A3v8QfhbnxvIGe88RJxsA_4LOtd7nTNEYLznkkaSqDWhDQ=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ebbd8a5aa0cf686b1ba77775dd261c61&year=0",
+        "detail": "标准地名代码 43038110222200000476（农村居民点）；来历：根据姓氏而得名。；含义：温家人从前居住过的地方。；沿革：该名称自1984年得名后，一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ebbd8a5aa0cf686b1ba77775dd261c61&year=0",
+        "detail": "温家人从前居住过的地方。"
       }
     ],
     "verificationStatus": "verified",

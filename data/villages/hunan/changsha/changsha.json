@@ -295,10 +295,10 @@
     "district": "望城区",
     "town": "白箬铺镇",
     "coordinates": {
-      "lng": 112.768,
-      "lat": 28.248,
-      "precision": "town",
-      "note": "长沙市望城区白箬铺镇中心示意坐标，排子山村温家塘组精确点位待核。"
+      "lng": 112.745958,
+      "lat": 28.207392,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（齐天庙村温家塘组，代码 43011211522200000441）"
     },
     "clusterGroup": "湘中长株潭温姓聚落与宗祠",
     "dialectGroup": "待考",
@@ -336,6 +336,11 @@
         "period": "当代",
         "title": "实名列入白箬铺镇排子山村基层地址",
         "detail": "公开服务网点地址信息明确标注“长沙市望城区白箬铺镇排子山村温家塘组”。"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属白箬公社坪田大队温家塘生产队，1984年为白箬乡排子村温家塘组，1995年白箬、友仁两乡合并为白箬铺乡排子村温家塘组，2001年为白箬铺镇排子村温家塘组，20"
       }
     ],
     "images": [
@@ -353,6 +358,14 @@
         "summary": "明确载有湖南省长沙市望城区白箬铺镇排子山村温家塘组标准基层地址。",
         "url": "http://m.cssqt.com/a/397/",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 望城区白箬铺镇排子山村温家塘组",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43011211522200000441（农村居民点）；来历：此塘历来为温氏家族管业，故名温家塘，组以此取名。；含义：温家指温氏家族，塘指池塘，组指村民小组。；沿革：1961年属白箬公社坪田大队温家塘生产队，1984年为白箬乡排子村温家塘组，1995年白箬、友仁两乡",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4b5a953d90550c2eb89586a160536b53&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -363,10 +376,24 @@
         "url": "http://m.cssqt.com/a/397/",
         "status": "公开网页核证",
         "detail": "证实长沙市望城区白箬铺镇排子山村辖有温家塘组。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4b5a953d90550c2eb89586a160536b53&year=0",
+        "detail": "标准地名代码 43011211522200000441（农村居民点）；来历：此塘历来为温氏家族管业，故名温家塘，组以此取名。；含义：温家指温氏家族，塘指池塘，组指村民小组。；沿革：1961年属白箬公社坪田大队温家塘生产队，1984年为白箬乡排子村温家塘组，1995年白箬、友仁两乡合并为白箬铺乡排子村温家塘组，2001年为白箬铺镇排子村温家塘组，2004年齐心村与排子村合并为齐天庙村温家塘组至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4b5a953d90550c2eb89586a160536b53&year=0",
+        "detail": "温家指温氏家族，塘指池塘，组指村民小组。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-cs-ly-yonghe-wenjiachong",
@@ -553,7 +580,7 @@
         "publisher": "民间族谱网",
         "date": "2024",
         "summary": "湖南宁乡宗谱文献“温家塘冲”地名记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MvjKaADRESwgZ3MN2sRELHc7tiyRwwCtdZd9WOW8yeuuxwAHkK7Bv6GwSUIK4wCujSgcBmj_LYQhbGVz7HLT5ur3VvpT9O4V5A7j4qa_CiPIs67yxBxCIvabARvQ3YiBzEm1wFP8gUr0OZiTGVVcDjqy1j0b8Z9gcSN1oJLcjecB",
+        "url": "https://mmw.mmxp5000.com/upload/mmFamily/19782/1250/11032/20220124154033.pdf",
         "grade": "B"
       },
       {
@@ -561,7 +588,7 @@
         "publisher": "识典古籍",
         "date": "2024",
         "summary": "湖南地方古籍“温家塘”相关文献检索",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5ajT-6mhgR4TMJ6weCgBoFMWoBNvpJZf4ya9EsZrgcJhWpsIgmGpElsB2HJOUrtj-fYzeLaGn-klLPWw1Vvzzw42W8l-DkyieNTiz1pkWUU5wv_fX1DRQWzgI672EUXnpDrdqS0ayPd4iIv9N8yeov9m0aYpQ",
+        "url": "https://www.shidianguji.com/zh/book/HY4610/chapter/1kskk2vm2gg8j",
         "grade": "A"
       }
     ],
@@ -572,7 +599,7 @@
         "source": "民间族谱网/识典古籍",
         "status": "已核目录",
         "detail": "长沙宁乡地方宗谱与古籍中见“温家塘冲”塘坝与小聚落地名记录，今属乡镇待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MvjKaADRESwgZ3MN2sRELHc7tiyRwwCtdZd9WOW8yeuuxwAHkK7Bv6GwSUIK4wCujSgcBmj_LYQhbGVz7HLT5ur3VvpT9O4V5A7j4qa_CiPIs67yxBxCIvabARvQ3YiBzEm1wFP8gUr0OZiTGVVcDjqy1j0b8Z9gcSN1oJLcjecB"
+        "url": "https://mmw.mmxp5000.com/upload/mmFamily/19782/1250/11032/20220124154033.pdf"
       }
     ],
     "verificationStatus": "clue",
@@ -651,7 +678,7 @@
         "publisher": "红网",
         "date": "2024",
         "summary": "宁乡市夏铎铺镇“三长制”基层治理报道（组长温建国）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOdh4yS34w_FSOpP959xdvTJVL9tV_eWD8FAG9SG_3S25zDewjYd2IWXwCmSl72AQYlsdNmIXs1_Wk6mYTb00j4nKsZTSlJf5OAYamVaBbNgc3RM1QzLYyHrpOfLARruUWYZHN_CLw6CnJ",
+        "url": "https://hn.rednet.cn/content/646941/83/15090030.html",
         "grade": "B"
       }
     ],
@@ -662,7 +689,7 @@
         "source": "红网",
         "status": "已核原文",
         "detail": "红网报道宁乡市夏铎铺镇推行三长制中村民小组长温建国服务乡邻事迹，具体行政村名待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOdh4yS34w_FSOpP959xdvTJVL9tV_eWD8FAG9SG_3S25zDewjYd2IWXwCmSl72AQYlsdNmIXs1_Wk6mYTb00j4nKsZTSlJf5OAYamVaBbNgc3RM1QzLYyHrpOfLARruUWYZHN_CLw6CnJ"
+        "url": "https://hn.rednet.cn/content/646941/83/15090030.html"
       }
     ],
     "verificationStatus": "clue",
@@ -755,7 +782,7 @@
         "publisher": "古籍家谱网",
         "date": "1902",
         "summary": "《浏阳温氏祠族谱》（清光绪二十八年忠武堂木活字本）提要",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdo6pJOMVpXf9oQM4Slyd_ehyWPdPE6ElMY8dmVgexCC3gLusAwVt0TrDnTy8htJglkLNGs4oXIheTcRF8NplvK6K5RsS9PezrajtXgDeNuQW56MaKNA3eWiva0FpaUEGFg==",
+        "url": "http://4g.jiapu.best198.com/z/2013/17032.html",
         "grade": "B"
       },
       {
@@ -763,7 +790,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖南浏阳温氏族谱馆藏目录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpgENaeebbgUmWPARBwxuItdsmFTS_RxTS0kD2l8mzOwzMUfMrF5AN8Mk6W4PcB72pUyOM3c6r3KHLJwWoIGSbAmS6X1u7VP04w6stg4PHtw==",
+        "url": "https://www.jiapu.tv/x/268/",
         "grade": "B"
       },
       {
@@ -771,7 +798,7 @@
         "publisher": "梅州网",
         "date": "2024",
         "summary": "浏阳张坊等东乡客家姓氏与宗祠文化考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvpsafRTW44gk008LgKp1gyISc1v4oCYS3dzLs9eq31CprA6r_qCiriv5L6rO4pcN1ogn_lQgvAQNcwfxiU5RiS62POPOGVEwnnMs-2O7Wy-KCrPFg5uNNrr-0iJMNpPbhxExl6k8unmpDi3pxPJ2I",
+        "url": "https://mzrb.meizhou.cn/html/2023-08/03/content_337776.htm",
         "grade": "B"
       },
       {
@@ -779,7 +806,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "浏阳东乡客家方言区乡镇分布概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtyY_-HFVUrUB-f2MCcNdi-kfaf-KjqJicgKcyiJx-aWPVUQk9mqAV53vwZA1EM-eGXDijKNK-TgJmZ4j9Zcdae1MHbIV0XCKQ-gXHFPpU35MJacEkyYnHvH3qYu8Bbpi3emHpmeoMhXwEVVe66b4=",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B5%8F%E9%98%B3%E5%B8%82",
         "grade": "A"
       }
     ],
@@ -790,14 +817,14 @@
         "source": "梅州网/中国家谱网",
         "status": "已核原文",
         "detail": "明确记载浏阳张坊镇原上洪、人溪等东乡客家片区有温氏宗亲聚居，属粤闽赣迁湘客家温氏。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvpsafRTW44gk008LgKp1gyISc1v4oCYS3dzLs9eq31CprA6r_qCiriv5L6rO4pcN1ogn_lQgvAQNcwfxiU5RiS62POPOGVEwnnMs-2O7Wy-KCrPFg5uNNrr-0iJMNpPbhxExl6k8unmpDi3pxPJ2I"
+        "url": "https://mzrb.meizhou.cn/html/2023-08/03/content_337776.htm"
       },
       {
         "item": "宗谱考证",
         "source": "古籍家谱网",
         "status": "已核目录",
         "detail": "清光绪二十八年木活字本《浏阳温氏祠族谱》忠武堂载明祠堂记、尝产记及由石城等地迁浏阳渊源。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdo6pJOMVpXf9oQM4Slyd_ehyWPdPE6ElMY8dmVgexCC3gLusAwVt0TrDnTy8htJglkLNGs4oXIheTcRF8NplvK6K5RsS9PezrajtXgDeNuQW56MaKNA3eWiva0FpaUEGFg=="
+        "url": "http://4g.jiapu.best198.com/z/2013/17032.html"
       }
     ],
     "verificationStatus": "partial",

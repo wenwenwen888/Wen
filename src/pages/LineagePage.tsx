@@ -1,15 +1,28 @@
 import { NingduGenealogy } from '../components/NingduGenealogy';
 import { FamilyTree } from '../components/FamilyTree';
 import { normalizeText, poemIndex } from '../search.js';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import * as echarts from 'echarts';
-import { BookOpen, GitBranch, Lock, Move, Search, Sparkles, ZoomIn, ZoomOut, RotateCcw } from 'lucide-react';
+import {
+  ArrowRight,
+  BookOpen,
+  GitBranch,
+  Lock,
+  Maximize2,
+  Minimize2,
+  Move,
+  RotateCcw,
+  Search,
+  Sparkles,
+  X,
+  ZoomIn,
+  ZoomOut,
+} from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 export const LineagePage: React.FC = () => {
   const { lineageData, villages, historyData, theme } = useApp();
-  const navigate = useNavigate();
   const chartContainerRef = useRef<HTMLDivElement | null>(null);
   const [poemQuery, setPoemQuery] = useState('');
   const [onlyWithPoem, setOnlyWithPoem] = useState(true);
@@ -18,8 +31,12 @@ export const LineagePage: React.FC = () => {
   const [nodeSearch, setNodeSearch] = useState('');
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [graphRoamEnabled, setGraphRoamEnabled] = useState(false);
+  const [isGraphFullscreen, setIsGraphFullscreen] = useState(false);
   const graph = useRef<echarts.ECharts | null>(null);
   const [zoom, setZoom] = useState(100);
+  const isTouchDevice =
+    typeof window !== 'undefined' &&
+    ('ontouchstart' in window || navigator.maxTouchPoints > 0 || window.innerWidth < 768);
 
   const { visibleNodes, visibleEdges } = useMemo(() => {
     const keepCategories =
@@ -48,14 +65,52 @@ export const LineagePage: React.FC = () => {
       )
       .slice(0, 12);
   }, [lineageData.graphNodes, nodeSearch]);
-  const changeZoom = (factor?: number) => {
+  const changeZoom = useCallback((factor?: number) => {
     const chart = graph.current;
     if (!chart) return;
-    const current = (chart.getOption().series as echarts.GraphSeriesOption[])[0].zoom ?? 1;
-    const next = factor ? Math.max(0.5, Math.min(4, current * factor)) : 1;
+    const current = (chart.getOption().series as echarts.GraphSeriesOption[])[0]?.zoom ?? 1;
+    const next = factor ? Math.max(0.45, Math.min(4.5, current * factor)) : 1;
     chart.setOption({ series: [{ zoom: next, ...(!factor && { center: null }) }] });
     setZoom(Math.round(next * 100));
-  };
+  }, []);
+
+  const focusNodeOnGraph = useCallback(
+    (nodeId: string) => {
+      setSelectedNodeId(nodeId);
+      const inCurrent = visibleNodes.some((n) => n.id === nodeId);
+      if (!inCurrent) {
+        setGraphScope('all');
+        return;
+      }
+      const chart = graph.current;
+      if (!chart) return;
+      const dataIndex = visibleNodes.findIndex((n) => n.id === nodeId);
+      if (dataIndex >= 0) {
+        chart.dispatchAction({ type: 'downplay', seriesIndex: 0 });
+        chart.dispatchAction({ type: 'highlight', seriesIndex: 0, dataIndex });
+        chart.dispatchAction({ type: 'showTip', seriesIndex: 0, dataIndex });
+      }
+    },
+    [visibleNodes]
+  );
+
+  // 全屏时锁定背景滚动并支持 ESC 键退出，同时触发图谱自适应尺寸
+  useEffect(() => {
+    if (!isGraphFullscreen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsGraphFullscreen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    const timer = window.setTimeout(() => graph.current?.resize(), 60);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+      window.clearTimeout(timer);
+      window.setTimeout(() => graph.current?.resize(), 60);
+    };
+  }, [isGraphFullscreen]);
 
   useEffect(() => {
     if (!chartContainerRef.current) return;
@@ -110,7 +165,7 @@ export const LineagePage: React.FC = () => {
                 <div style="font-weight:700;font-size:13px">${p.data.name}</div>
                 <div style="color:#E7D3A3;font-size:11px;margin-top:2px">${p.data.era || ''}</div>
                 <div style="margin-top:5px;line-height:1.5">${p.data.description || ''}</div>
-                ${p.data.villageId ? '<div style="margin-top:5px;color:#8ED6D6;font-size:11px">点击节点直达该村落档案 →</div>' : ''}
+                <div style="margin-top:5px;color:#8ED6D6;font-size:11px">点击节点查看详情与上下游迁徙</div>
               </div>
             `;
           }
@@ -129,12 +184,13 @@ export const LineagePage: React.FC = () => {
           layout: 'force',
           roam: false,
           draggable: false,
-          scaleLimit: { min: 0.5, max: 4 },
+          scaleLimit: { min: 0.45, max: 4.5 },
           categories,
           force: {
             repulsion: isSmall ? 260 : visibleNodes.length > 180 ? 340 : 460,
             edgeLength: isSmall ? [60, 110] : visibleNodes.length > 180 ? [80, 145] : [95, 165],
             gravity: visibleNodes.length > 180 ? 0.14 : 0.1,
+            friction: 0.25,
           },
           edgeSymbol: ['circle', 'arrow'],
           edgeSymbolSize: [4, 9],
@@ -206,11 +262,9 @@ export const LineagePage: React.FC = () => {
         dataType?: string;
         data?: { id?: string; villageId?: string };
       };
-      if (p.dataType === 'node' && p.data) {
-        setSelectedNodeId(p.data.id || null);
-        if (p.data.villageId) {
-          navigate(`/villages/${p.data.villageId}`);
-        }
+      if (p.dataType === 'node' && p.data?.id) {
+        // 单击仅选中节点并弹出底部详情与上下游导航卡，避免拖动或探索时误跳转
+        setSelectedNodeId(p.data.id);
       }
     });
 
@@ -221,11 +275,18 @@ export const LineagePage: React.FC = () => {
       graph.current = null;
       chart.dispose();
     };
-  }, [visibleNodes, visibleEdges, theme, navigate]);
+  }, [visibleNodes, visibleEdges, theme]);
+
+  // 全屏或主动解锁时开启完整缩放+拖动；非全屏时 PC 端默认支持鼠标平移画布（不锁滚轮），移动端默认滑页优先防误触
+  const effectiveRoam: boolean | 'move' = isGraphFullscreen || graphRoamEnabled
+    ? true
+    : isTouchDevice
+      ? false
+      : 'move';
 
   useEffect(() => {
-    graph.current?.setOption({ series: [{ roam: graphRoamEnabled, draggable: graphRoamEnabled }] });
-  }, [visibleNodes, visibleEdges, theme, graphRoamEnabled, navigate]);
+    graph.current?.setOption({ series: [{ roam: effectiveRoam, draggable: false }] });
+  }, [visibleNodes, visibleEdges, theme, effectiveRoam]);
 
   const query = normalizeText(poemQuery);
   const totalBranchesWithPoem = useMemo(
@@ -247,18 +308,41 @@ export const LineagePage: React.FC = () => {
   });
   const displayedBranches = query || showAllBranches ? matchedBranches : matchedBranches.slice(0, 18);
 
-  const routeNodes = new Map(lineageData.graphNodes.map(n => [n.id,n]));
+  const routeNodes = useMemo(
+    () => new Map(lineageData.graphNodes.map((n) => [n.id, n])),
+    [lineageData.graphNodes]
+  );
   const routes = lineageData.graphEdges.filter(edge => edge.reference);
   const selectedNode = lineageData.graphNodes.find((n) => n.id === selectedNodeId);
+  const selectedUpstream = useMemo(
+    () =>
+      selectedNodeId
+        ? lineageData.graphEdges
+            .filter((e) => e.target === selectedNodeId)
+            .map((e) => ({ edge: e, node: routeNodes.get(e.source) }))
+            .filter((x) => Boolean(x.node))
+        : [],
+    [selectedNodeId, lineageData.graphEdges, routeNodes]
+  );
+  const selectedDownstream = useMemo(
+    () =>
+      selectedNodeId
+        ? lineageData.graphEdges
+            .filter((e) => e.source === selectedNodeId)
+            .map((e) => ({ edge: e, node: routeNodes.get(e.target) }))
+            .filter((x) => Boolean(x.node))
+        : [],
+    [selectedNodeId, lineageData.graphEdges, routeNodes]
+  );
 
   return (
     <div className="pb-10">
       {/* 下滑吸顶：迁徙与字辈模块标题栏 */}
       <div className="sticky-subbar">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-2.5 sm:px-6">
-          <div className="flex items-center gap-1.5 font-serif text-xs font-bold text-ink sm:text-sm">
+          <div className="hidden shrink-0 items-center gap-1.5 font-serif text-xs font-bold text-ink sm:flex sm:text-sm">
             <GitBranch className="h-4 w-4 shrink-0 text-accent" />
-            <span>迁徙脉络与字辈反查</span>
+            <span className="whitespace-nowrap">迁徙脉络与字辈反查</span>
           </div>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
             {[
@@ -289,49 +373,108 @@ export const LineagePage: React.FC = () => {
           图谱保留旧档迁徙假说，连线和字辈匹配仅供寻根比对。各项核实范围见村落详情。
         </p>
 
-        {/* 1. ECharts 迁徙关系网络图 */}
+        {/* 1. ECharts 迁徙关系网络图（支持全屏操作 + 底部节点详情导航卡） */}
         <section
           id="lineage-graph"
-          className="anchor-section exhibit-card mt-5 overflow-hidden rounded-2xl sm:mt-6"
+          className={
+            isGraphFullscreen
+              ? 'fixed inset-0 z-50 flex flex-col bg-surface'
+              : 'anchor-section exhibit-card mt-5 overflow-hidden rounded-2xl sm:mt-6'
+          }
         >
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-4 py-3 sm:px-5">
-            <div>
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/80 px-3.5 py-2.5 sm:px-5 sm:py-3">
+            <div className="min-w-0">
               <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
                 温氏全国迁徙与村落关系图
               </h2>
               <p className="text-[11px] text-ink-muted">
-                当前展示 {visibleNodes.length} 个节点 / {visibleEdges.length} 条连线（全库共 {lineageData.graphNodes.length} 节点）。点村落节点直达档案，悬停连线查看朝代与出处。
+                当前 {visibleNodes.length} 节点 / {visibleEdges.length} 连线 ·{' '}
+                {isGraphFullscreen
+                  ? '全屏自由操作：单指/鼠标拖动画布，双指/滚轮缩放，点击节点查上下游'
+                  : isTouchDevice
+                    ? '点右侧「全屏操作」即可顺滑单指拖动与双指缩放'
+                    : '鼠标可直接拖动画布，点「全屏操作」可沉浸缩放探索'}
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
-              {selectedNode && (
-                <span className="hidden rounded-full bg-accent-soft px-3 py-1 text-xs font-medium text-accent sm:inline-flex">
-                  {selectedNode.name}（{selectedNode.era}）
-                </span>
-              )}
-              <div className="inline-flex items-center rounded-lg border border-borderc bg-surface text-accent">
-                <button type="button" className="p-2.5 disabled:opacity-40" aria-label="缩小关系图" disabled={zoom <= 50} onClick={() => changeZoom(0.8)}><ZoomOut size={17} /></button>
-                <output className="w-12 text-center text-xs tabular-nums">{zoom}%</output>
-                <button type="button" className="p-2.5 disabled:opacity-40" aria-label="放大关系图" disabled={zoom >= 400} onClick={() => changeZoom(1.25)}><ZoomIn size={17} /></button>
-                <button type="button" className="border-l border-borderc p-2.5" aria-label="重置关系图" onClick={() => changeZoom()}><RotateCcw size={16} /></button>
+            <div className="flex shrink-0 flex-wrap items-center gap-1.5 sm:gap-2">
+              <div className="inline-flex h-8 items-center overflow-hidden rounded-lg border border-borderc bg-surface text-accent">
+                <button
+                  type="button"
+                  className="inline-flex h-full w-8 items-center justify-center transition hover:bg-surface-muted disabled:opacity-40"
+                  aria-label="缩小关系图"
+                  disabled={zoom <= 45}
+                  onClick={() => changeZoom(0.8)}
+                >
+                  <ZoomOut className="h-4 w-4 shrink-0" />
+                </button>
+                <output className="inline-flex h-full w-11 items-center justify-center text-center text-xs font-medium tabular-nums">
+                  {zoom}%
+                </output>
+                <button
+                  type="button"
+                  className="inline-flex h-full w-8 items-center justify-center transition hover:bg-surface-muted disabled:opacity-40"
+                  aria-label="放大关系图"
+                  disabled={zoom >= 450}
+                  onClick={() => changeZoom(1.25)}
+                >
+                  <ZoomIn className="h-4 w-4 shrink-0" />
+                </button>
+                <button
+                  type="button"
+                  className="inline-flex h-full w-8 items-center justify-center border-l border-borderc transition hover:bg-surface-muted"
+                  aria-label="重置关系图"
+                  title="恢复默认居中视角"
+                  onClick={() => changeZoom()}
+                >
+                  <RotateCcw className="h-3.5 w-3.5 shrink-0" />
+                </button>
               </div>
+
+              {!isGraphFullscreen && (
+                <button
+                  type="button"
+                  aria-pressed={graphRoamEnabled}
+                  onClick={() => setGraphRoamEnabled((v) => !v)}
+                  className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2.5 text-xs font-medium transition ${
+                    graphRoamEnabled
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-borderc bg-surface text-ink hover:border-accent'
+                  }`}
+                  title={graphRoamEnabled ? '锁定缩放手势，恢复页面顺滑滚动' : '解锁单指/滚轮自由缩放'}
+                >
+                  {graphRoamEnabled ? (
+                    <Move className="h-3.5 w-3.5 shrink-0" />
+                  ) : (
+                    <Lock className="h-3.5 w-3.5 shrink-0" />
+                  )}
+                  <span className="whitespace-nowrap">
+                    {graphRoamEnabled ? '手势已开' : isTouchDevice ? '拖图' : '滚轮缩放'}
+                  </span>
+                </button>
+              )}
+
               <button
                 type="button"
-                aria-pressed={graphRoamEnabled}
-                onClick={() => setGraphRoamEnabled((v) => !v)}
-                className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-medium transition ${
-                  graphRoamEnabled
-                    ? 'border-accent bg-accent text-white'
-                    : 'border-borderc bg-surface text-ink hover:border-accent'
-                }`}
+                onClick={() => setIsGraphFullscreen((v) => !v)}
+                className="inline-flex h-8 items-center justify-center gap-1.5 rounded-lg bg-accent px-3 text-xs font-medium text-white shadow-sm transition hover:opacity-95"
               >
-                {graphRoamEnabled ? <Move className="h-3 w-3" /> : <Lock className="h-3 w-3" />}
-                <span>{graphRoamEnabled ? '锁定手势' : '解锁手势'}</span>
+                {isGraphFullscreen ? (
+                  <>
+                    <Minimize2 className="h-3.5 w-3.5 shrink-0" />
+                    <span className="whitespace-nowrap">退出全屏</span>
+                  </>
+                ) : (
+                  <>
+                    <Maximize2 className="h-3.5 w-3.5 shrink-0" />
+                    <span className="whitespace-nowrap">全屏操作</span>
+                  </>
+                )}
               </button>
             </div>
           </div>
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-canvas/60 px-4 py-2.5 sm:px-5">
-            <div className="flex flex-wrap items-center gap-1.5 text-xs">
+
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-canvas/60 px-3.5 py-2 sm:px-5 sm:py-2.5">
+            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
               {(
                 [
                   { id: 'national', label: '全国主干与跨省脉络' },
@@ -343,7 +486,7 @@ export const LineagePage: React.FC = () => {
                   key={tab.id}
                   type="button"
                   onClick={() => setGraphScope(tab.id)}
-                  className={`rounded-full border px-3 py-1 font-medium transition ${
+                  className={`shrink-0 rounded-full border px-3 py-1 font-medium transition ${
                     graphScope === tab.id
                       ? 'border-accent bg-accent text-white'
                       : 'border-borderc bg-surface text-ink hover:border-accent hover:text-accent'
@@ -359,58 +502,208 @@ export const LineagePage: React.FC = () => {
                 type="text"
                 value={nodeSearch}
                 onChange={(e) => setNodeSearch(e.target.value)}
-                placeholder="速查图谱节点（如：温峤/宁都/台湾）"
-                className="w-full rounded-lg border border-borderc bg-surface py-1.5 pl-8 pr-3 text-xs text-ink focus:border-accent focus:outline-none"
+                placeholder="速查节点（如：温峤/宁都/台湾）"
+                className="w-full rounded-lg border border-borderc bg-surface py-1.5 pl-8 pr-8 text-xs text-ink focus:border-accent focus:outline-none"
               />
-            </div>
-          </div>
-          {matchedGraphNodes.length > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5 border-b border-borderc bg-accent-soft/40 px-4 py-2 text-xs sm:px-5">
-              <span className="text-ink-muted">命中节点：</span>
-              {matchedGraphNodes.map((n) =>
-                n.villageId ? (
-                  <Link
-                    key={n.id}
-                    to={`/villages/${n.villageId}`}
-                    className="rounded-full border border-accent/30 bg-surface px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
-                  >
-                    {n.name} →
-                  </Link>
-                ) : (
-                  <span
-                    key={n.id}
-                    className="rounded-full border border-borderc bg-surface px-2.5 py-0.5 text-ink"
-                  >
-                    {n.name}（{n.era}）
-                  </span>
-                )
+              {nodeSearch && (
+                <button
+                  type="button"
+                  onClick={() => setNodeSearch('')}
+                  aria-label="清空节点搜索"
+                  className="absolute right-1.5 top-1/2 inline-flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
+                >
+                  <X className="h-3 w-3 shrink-0" />
+                </button>
               )}
             </div>
+          </div>
+
+          {matchedGraphNodes.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 border-b border-borderc bg-accent-soft/40 px-3.5 py-2 text-xs sm:px-5">
+              <span className="shrink-0 text-ink-muted">点击定位节点：</span>
+              {matchedGraphNodes.map((n) => (
+                <button
+                  key={n.id}
+                  type="button"
+                  onClick={() => focusNodeOnGraph(n.id)}
+                  className={`rounded-full border px-2.5 py-0.5 font-medium transition ${
+                    selectedNodeId === n.id
+                      ? 'border-accent bg-accent text-white'
+                      : 'border-accent/30 bg-surface text-accent hover:bg-accent hover:text-white'
+                  }`}
+                >
+                  {n.name}
+                  {n.era ? ` · ${n.era}` : ''}
+                </button>
+              ))}
+            </div>
           )}
-          <div
-            ref={chartContainerRef}
-            style={{ touchAction: graphRoamEnabled ? 'none' : 'pan-y' }}
-            className="h-[380px] w-full sm:h-[520px]"
-          />
+
+          <div className={`relative w-full ${isGraphFullscreen ? 'min-h-0 flex-1' : ''}`}>
+            <div
+              ref={chartContainerRef}
+              style={{
+                touchAction: isGraphFullscreen || graphRoamEnabled ? 'none' : 'pan-y',
+              }}
+              className={
+                isGraphFullscreen
+                  ? 'h-full w-full cursor-grab active:cursor-grabbing'
+                  : 'h-[400px] w-full cursor-grab active:cursor-grabbing sm:h-[520px]'
+              }
+            />
+
+            {/* 选中节点详情与上下游导航悬浮卡（替代误跳转） */}
+            {selectedNode && (
+              <div className="absolute inset-x-2.5 bottom-2.5 z-20 mx-auto max-w-2xl rounded-xl border border-borderc bg-surface/95 p-3 shadow-lg backdrop-blur-md sm:inset-x-4 sm:bottom-4 sm:p-4">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <h3 className="font-serif text-sm font-bold text-ink sm:text-base">
+                        {selectedNode.name}
+                      </h3>
+                      {selectedNode.era && (
+                        <span className="rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                          {selectedNode.era}
+                        </span>
+                      )}
+                      <span className="rounded-full border border-borderc bg-canvas px-2 py-0.5 text-[10px] text-ink-muted">
+                        {selectedNode.category}
+                      </span>
+                    </div>
+                    {selectedNode.description && (
+                      <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-ink-muted">
+                        {selectedNode.description}
+                      </p>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedNodeId(null)}
+                    aria-label="关闭节点详情"
+                    className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-ink-muted transition hover:bg-surface-muted hover:text-ink"
+                  >
+                    <X className="h-4 w-4 shrink-0" />
+                  </button>
+                </div>
+
+                {(selectedUpstream.length > 0 || selectedDownstream.length > 0) && (
+                  <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-borderc pt-2 text-[11px]">
+                    {selectedUpstream.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span className="text-ink-muted">上游源流：</span>
+                        {selectedUpstream.slice(0, 4).map(({ node }) =>
+                          node ? (
+                            <button
+                              key={node.id}
+                              type="button"
+                              onClick={() => focusNodeOnGraph(node.id)}
+                              className="rounded border border-borderc bg-canvas px-1.5 py-0.5 font-medium text-ink hover:border-accent hover:text-accent"
+                            >
+                              {node.name}
+                            </button>
+                          ) : null
+                        )}
+                      </div>
+                    )}
+                    {selectedDownstream.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span className="text-ink-muted">下游分迁：</span>
+                        {selectedDownstream.slice(0, 5).map(({ node }) =>
+                          node ? (
+                            <button
+                              key={node.id}
+                              type="button"
+                              onClick={() => focusNodeOnGraph(node.id)}
+                              className="rounded border border-borderc bg-canvas px-1.5 py-0.5 font-medium text-ink hover:border-accent hover:text-accent"
+                            >
+                              {node.name}
+                            </button>
+                          ) : null
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {selectedNode.villageId && (
+                  <div className="mt-2.5 flex justify-end">
+                    <Link
+                      to={`/villages/${selectedNode.villageId}`}
+                      onClick={() => setIsGraphFullscreen(false)}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3 py-1.5 text-xs font-medium text-white shadow-sm transition hover:opacity-95"
+                    >
+                      <span>查看该村落完整档案</span>
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                    </Link>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
         </section>
 
         <section id="routes" className="anchor-section exhibit-card mt-5 rounded-2xl p-4 sm:p-6">
-          <h2 className="font-serif text-xl font-bold">迁徙记录与出处</h2>
-          <p className="my-2 text-sm text-ink-muted">图中实线表示公开村情有明确记载，虚线为二手资料、口述或待核路线。箭头仅表示迁徙方向，不推定亲属关系。</p>
-          {routes.map(edge=>{
-            const from=routeNodes.get(edge.source)!
-            const to=routeNodes.get(edge.target)!
-            const place=(n:typeof from)=>n.villageId ? <Link className="text-accent underline" to={'/villages/'+n.villageId}>{n.name}</Link> : n.name
-            return <details key={edge.source+'/'+edge.target} className="border-t border-borderc py-3 text-sm">
-              <summary className="cursor-pointer leading-relaxed">
-                <span className="text-accent-secondary">{edge.era} · {edge.status}</span>
-                <span className="mt-1 block font-medium">{from.name} → {to.name}</span>
-              </summary>
-              <p className="my-2 text-ink-muted">{edge.detail || edge.label}</p>
-              <p className="my-2">{place(from)} → {place(to)}</p>
-              {edge.url ? <a className="text-accent underline" href={edge.url} target="_blank" rel="noreferrer">{edge.reference} ↗</a> : edge.reference}
-            </details>
-          })}
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-serif text-xl font-bold text-ink">迁徙记录与出处（{routes.length} 条）</h2>
+            <span className="text-xs text-ink-muted">实线为公开村情明载，虚线为二手/口述/待核</span>
+          </div>
+          <p className="mt-1.5 text-xs leading-relaxed text-ink-muted sm:text-sm">
+            箭头仅表示地缘迁徙方向，不推定亲属关系；点击条目可展开详情与原始出处。
+          </p>
+          <div className="mt-4 space-y-2.5">
+            {routes.map(edge => {
+              const from = routeNodes.get(edge.source)!;
+              const to = routeNodes.get(edge.target)!;
+              const place = (n: typeof from) =>
+                n.villageId ? (
+                  <Link className="font-medium text-accent underline" to={'/villages/' + n.villageId}>
+                    {n.name}
+                  </Link>
+                ) : (
+                  <span className="font-medium text-ink">{n.name}</span>
+                );
+              return (
+                <details
+                  key={edge.source + '/' + edge.target}
+                  className="group rounded-xl border border-borderc bg-canvas/60 px-3.5 py-2.5 text-sm transition open:border-accent/50 open:bg-surface"
+                >
+                  <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 leading-relaxed">
+                    <span className="font-medium text-ink">
+                      {from.name} <span className="mx-1 text-accent">→</span> {to.name}
+                    </span>
+                    <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px]">
+                      {edge.era && (
+                        <span className="rounded-full bg-accent-soft px-2 py-0.5 font-medium text-accent">
+                          {edge.era}
+                        </span>
+                      )}
+                      {edge.status && (
+                        <span className="rounded-full border border-borderc bg-surface px-2 py-0.5 text-ink-muted">
+                          {edge.status}
+                        </span>
+                      )}
+                    </span>
+                  </summary>
+                  <div className="mt-2.5 border-t border-borderc pt-2.5 text-xs leading-relaxed">
+                    <p className="text-ink-muted">{edge.detail || edge.label}</p>
+                    <p className="mt-1.5">
+                      关联节点：{place(from)} → {place(to)}
+                    </p>
+                    <div className="mt-1.5">
+                      出处：
+                      {edge.url ? (
+                        <a className="text-accent underline" href={edge.url} target="_blank" rel="noreferrer">
+                          {edge.reference} ↗
+                        </a>
+                      ) : (
+                        <span className="text-ink-muted">{edge.reference}</span>
+                      )}
+                    </div>
+                  </div>
+                </details>
+              );
+            })}
+          </div>
         </section>
         <FamilyTree />
         <NingduGenealogy />
@@ -437,8 +730,18 @@ export const LineagePage: React.FC = () => {
                 value={poemQuery}
                 onChange={(e) => setPoemQuery(e.target.value)}
                 placeholder="输入辈分字，如：必福景 / 世运登熙 / 永定登科"
-                className="w-full rounded-lg border border-borderc bg-canvas py-2 pl-9 pr-3 text-sm text-ink focus:border-accent focus:outline-none"
+                className="w-full rounded-lg border border-borderc bg-canvas py-2 pl-9 pr-9 text-sm text-ink focus:border-accent focus:outline-none"
               />
+              {poemQuery && (
+                <button
+                  type="button"
+                  onClick={() => setPoemQuery('')}
+                  aria-label="清空字辈搜索"
+                  className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
+                >
+                  <X className="h-3.5 w-3.5 shrink-0" />
+                </button>
+              )}
             </div>
           </div>
 
@@ -586,7 +889,7 @@ export const LineagePage: React.FC = () => {
                         <span className="text-ink-muted">
                           关联村落（{relatedVillages.length}）：
                         </span>
-                        {relatedVillages.map((v) => (
+                        {relatedVillages.slice(0, 10).map((v) => (
                           <Link
                             key={v.id}
                             to={`/villages/${v.id}`}
@@ -595,6 +898,14 @@ export const LineagePage: React.FC = () => {
                             {v.name}
                           </Link>
                         ))}
+                        {relatedVillages.length > 10 && (
+                          <Link
+                            to={`/villages?branch=${encodeURIComponent(branch.id)}`}
+                            className="inline-flex items-center gap-0.5 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent transition hover:bg-accent hover:text-white"
+                          >
+                            <span>查看全部 {relatedVillages.length} 处 →</span>
+                          </Link>
+                        )}
                       </div>
                     )}
                   </div>

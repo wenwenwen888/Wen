@@ -90,10 +90,10 @@
     "district": "铜鼓县",
     "town": "大塅镇",
     "coordinates": {
-      "lng": 114.482,
-      "lat": 28.606,
-      "precision": "town",
-      "note": "定位至铜鼓县大塅镇浒口村片区"
+      "lng": 114.507169,
+      "lat": 28.653171,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 36092610522200000188）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "客家民系",
@@ -148,6 +148,14 @@
         "summary": "官媒明确记载宜春市铜鼓县大塅镇浒口村温家坝组高标准林下种植基地。",
         "url": "https://jx.chinadaily.com.cn/a/202105/07/WS60948e7ea3101e7ce974dbfb.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大塅镇浒口村温家坝组",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30828d44b08d9ff017d95c5f2770e50&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36092610522200000188（农村居民点）；来历：因姓氏得名。；含义：温姓自广东迁此建村，故名。；沿革：清朝，温姓自广东迁此建村，已十四代，取名温家，沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -157,11 +165,32 @@
         "status": "已核原文",
         "url": "https://jx.chinadaily.com.cn/a/202105/07/WS60948e7ea3101e7ce974dbfb.html",
         "detail": "官媒报道明确指向铜鼓县大塅镇浒口村温家坝组。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30828d44b08d9ff017d95c5f2770e50&year=0",
+        "detail": "标准地名代码 36092610522200000188（农村居民点）；来历：因姓氏得名。；含义：温姓自广东迁此建村，故名。；沿革：清朝，温姓自广东迁此建村，已十四代，取名温家，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30828d44b08d9ff017d95c5f2770e50&year=0",
+        "detail": "温姓自广东迁此建村，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30828d44b08d9ff017d95c5f2770e50&year=0",
+        "detail": "温姓自广东迁此建村，故名"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/jx-p3-yc-tg-hukou-wenjiaba.jpg",

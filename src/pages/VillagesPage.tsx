@@ -1,7 +1,7 @@
 import peopleDb from '../../data/people/people.json';
 import { hallMatches } from '../coverage.js';
 import { matchesPerson, normalizeText, poemIndex } from '../search.js';
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import Fuse from 'fuse.js';
 import {
@@ -18,11 +18,12 @@ import {
   Satellite,
   Search,
   SplitSquareHorizontal,
+  X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
-import { ImageKindBadge, VerificationBadge } from '../components/StatusBadges';
+import { VerificationBadge } from '../components/StatusBadges';
 import { getVillageCity, shortCityName } from '../utils/region';
 import type { Village } from '../types/wen';
 
@@ -52,6 +53,7 @@ export const VillagesPage: React.FC = () => {
   const [viewMode, setViewMode] = useState<ViewMode>('split');
   const [mapEngine, setMapEngine] = useState<MapEngine>('offline');
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(36);
 
   const availableCities = useMemo(() => {
     return regionIndex.provinces
@@ -262,12 +264,16 @@ export const VillagesPage: React.FC = () => {
   );
   const provinceCounts = useMemo(() => {
     const map: Record<string, number> = {};
-    for (const v of villages) {
+    for (const v of allVillages) {
       const p = v.regionPath[0];
       if (p) map[p] = (map[p] || 0) + 1;
     }
     return map;
-  }, [villages]);
+  }, [allVillages]);
+
+  useEffect(() => {
+    setVisibleCount(36);
+  }, [selectedProvince, selectedCity, selectedDistrict, selectedTown, selectedBranch, selectedDialect, auditGroup, query, viewMode]);
 
   return (
     <div className="pb-10">
@@ -289,56 +295,56 @@ export const VillagesPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-1.5">
             <button
               type="button"
               onClick={() => setMobileFiltersOpen((v) => !v)}
-              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-medium lg:hidden ${
+              className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2.5 text-xs font-medium lg:hidden ${
                 mobileFiltersOpen || activeFilterCount > 0
                   ? 'border-accent bg-accent-soft text-accent'
                   : 'border-borderc bg-canvas text-ink'
               }`}
             >
-              <Filter className="h-3.5 w-3.5" />
-              <span>筛选{activeFilterCount > 0 ? `(${activeFilterCount})` : ''}</span>
+              <Filter className="h-3.5 w-3.5 shrink-0" />
+              <span className="whitespace-nowrap">筛选{activeFilterCount > 0 ? `(${activeFilterCount})` : ''}</span>
               {mobileFiltersOpen ? (
-                <ChevronUp className="h-3 w-3" />
+                <ChevronUp className="h-3 w-3 shrink-0" />
               ) : (
-                <ChevronDown className="h-3 w-3" />
+                <ChevronDown className="h-3 w-3 shrink-0" />
               )}
             </button>
 
-            <div className="inline-flex rounded-lg border border-borderc bg-canvas p-0.5 text-[11px] sm:text-xs">
+            <div className="inline-flex h-8 items-center rounded-lg border border-borderc bg-canvas p-0.5 text-[11px] sm:text-xs">
               <button
                 type="button"
                 onClick={() => setViewMode('split')}
-                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium transition sm:px-2.5 ${
+                className={`inline-flex h-full items-center justify-center gap-1 rounded-md px-2 font-medium transition sm:px-2.5 ${
                   viewMode === 'split' ? 'bg-accent text-white' : 'text-ink-muted hover:text-ink'
                 }`}
               >
-                <SplitSquareHorizontal className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">图列对照</span>
-                <span className="sm:hidden">综合</span>
+                <SplitSquareHorizontal className="h-3.5 w-3.5 shrink-0" />
+                <span className="hidden whitespace-nowrap sm:inline">图列对照</span>
+                <span className="whitespace-nowrap sm:hidden">综合</span>
               </button>
               <button
                 type="button"
                 onClick={() => setViewMode('map')}
-                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium transition sm:px-2.5 ${
+                className={`inline-flex h-full items-center justify-center gap-1 rounded-md px-2 font-medium transition sm:px-2.5 ${
                   viewMode === 'map' ? 'bg-accent text-white' : 'text-ink-muted hover:text-ink'
                 }`}
               >
-                <MapIcon className="h-3.5 w-3.5" />
-                <span>地图</span>
+                <MapIcon className="h-3.5 w-3.5 shrink-0" />
+                <span className="whitespace-nowrap">地图</span>
               </button>
               <button
                 type="button"
                 onClick={() => setViewMode('list')}
-                className={`inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium transition sm:px-2.5 ${
+                className={`inline-flex h-full items-center justify-center gap-1 rounded-md px-2 font-medium transition sm:px-2.5 ${
                   viewMode === 'list' ? 'bg-accent text-white' : 'text-ink-muted hover:text-ink'
                 }`}
               >
-                <LayoutGrid className="h-3.5 w-3.5" />
-                <span>列表</span>
+                <LayoutGrid className="h-3.5 w-3.5 shrink-0" />
+                <span className="whitespace-nowrap">列表</span>
               </button>
             </div>
           </div>
@@ -377,19 +383,54 @@ export const VillagesPage: React.FC = () => {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="搜村名（井头寮、珠玑巷、马辂、在思堂）或字辈..."
-              className="w-full rounded-xl border border-borderc bg-surface py-2.5 pl-9 pr-3 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none"
+              className="w-full rounded-xl border border-borderc bg-surface py-2.5 pl-9 pr-9 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none"
             />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery('')}
+                aria-label="清空搜索词"
+                className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
+              >
+                <X className="h-3.5 w-3.5 shrink-0" />
+              </button>
+            )}
           </div>
 
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-1">
-            {isQingyuanDrilldown ? (
+            {!selectedProvince ? (
+              <>
+                <button
+                  type="button"
+                  onClick={() => handleProvinceChange('')}
+                  className="shrink-0 rounded-full border border-accent bg-accent px-3 py-1 text-xs font-medium text-white"
+                >
+                  全国 34 省 ({allVillages.length})
+                </button>
+                {[...regionIndex.provinces]
+                  .sort((a, b) => (provinceCounts[b.name] || 0) - (provinceCounts[a.name] || 0))
+                  .map((p) => {
+                    const count = provinceCounts[p.name] || 0;
+                    return (
+                      <button
+                        key={p.name}
+                        type="button"
+                        onClick={() => handleProvinceChange(p.name)}
+                        className="shrink-0 rounded-full border border-borderc bg-surface px-3 py-1 text-xs font-medium text-ink"
+                      >
+                        {p.name.replace(/特别行政区$|维吾尔自治区$|壮族自治区$|回族自治区$|自治区$|[省市]$/, '')} · {count}
+                      </button>
+                    );
+                  })}
+              </>
+            ) : isQingyuanDrilldown ? (
               <>
                 <button
                   type="button"
                   onClick={() => handleCityChange('')}
                   className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/50 bg-accent-soft px-3 py-1 text-xs font-medium text-accent"
                 >
-                  <ArrowLeft className="h-3 w-3" />
+                  <ArrowLeft className="h-3 w-3 shrink-0" />
                   <span>返回{scope}</span>
                 </button>
                 <button
@@ -424,6 +465,14 @@ export const VillagesPage: React.FC = () => {
               </>
             ) : (
               <>
+                <button
+                  type="button"
+                  onClick={() => handleProvinceChange('')}
+                  className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/50 bg-accent-soft px-3 py-1 text-xs font-medium text-accent"
+                >
+                  <ArrowLeft className="h-3 w-3 shrink-0" />
+                  <span>全国</span>
+                </button>
                 <button
                   type="button"
                   onClick={() => handleCityChange('')}
@@ -587,18 +636,28 @@ export const VillagesPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="mt-4 grid gap-3 border-t border-borderc pt-4 md:grid-cols-12">
-            <div className="relative hidden md:col-span-5 lg:block">
+          <div className="mt-4 grid gap-3 border-t border-borderc pt-4 sm:grid-cols-2 lg:grid-cols-12">
+            <div className="relative hidden lg:col-span-4 lg:block">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
               <input
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="搜村名（井头寮、珠玑巷、马辂、在思堂）、先祖或字辈（必福景 / 世运登熙）"
-                className="w-full rounded-lg border border-borderc bg-canvas py-2 pl-9 pr-3 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none"
+                placeholder="搜村名、先祖或字辈（必福景 / 世运登熙）"
+                className="w-full rounded-lg border border-borderc bg-canvas py-2 pl-9 pr-9 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none"
               />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery('')}
+                  aria-label="清空搜索词"
+                  className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
+                >
+                  <X className="h-3.5 w-3.5 shrink-0" />
+                </button>
+              )}
             </div>
-            <div className="md:col-span-6 lg:col-span-4">
+            <div className="lg:col-span-3">
               <select
                 value={selectedBranch}
                 onChange={(e) => setSelectedBranch(e.target.value)}
@@ -612,12 +671,12 @@ export const VillagesPage: React.FC = () => {
                 ))}
               </select>
             </div>
-            <div className="md:col-span-6 lg:col-span-3">
+            <div className="lg:col-span-3">
               <select
                 value={auditGroup}
                 onChange={(e) => setAuditGroup(e.target.value)}
                 aria-label="核实范围"
-                className="mb-2 w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm"
+                className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
                 <option value="">全部核实范围</option>
                 {Array.from(new Set(villages.map((v) => v.auditGroup)))
@@ -628,12 +687,14 @@ export const VillagesPage: React.FC = () => {
                     </option>
                   ))}
               </select>
+            </div>
+            <div className="sm:col-span-2 lg:col-span-2">
               <select
                 value={selectedDialect}
                 onChange={(e) => setSelectedDialect(e.target.value)}
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
-                <option value="">按民系筛选（全部）</option>
+                <option value="">按民系筛选</option>
                 <option value="客家民系">客家民系</option>
                 <option value="广府民系">广府民系</option>
                 <option value="潮汕民系">潮汕民系</option>
@@ -843,7 +904,7 @@ export const VillagesPage: React.FC = () => {
 
           {viewMode !== 'map' && (
             <div className={viewMode === 'split' ? 'lg:col-span-5' : 'col-span-1'}>
-              <div className="mb-3 flex items-center justify-between text-xs sm:text-sm">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
                 <span className="font-medium text-ink">
                   共匹配 <strong className="text-accent">{filteredVillages.length}</strong> 处温姓村落/档案
                 </span>
@@ -857,6 +918,91 @@ export const VillagesPage: React.FC = () => {
                   </Link>
                 )}
               </div>
+
+              {activeFilterCount > 0 && (
+                <div className="mb-3 flex flex-wrap items-center gap-1.5 text-[11px]">
+                  {selectedProvince && (
+                    <button
+                      type="button"
+                      onClick={() => handleProvinceChange('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>{selectedProvince}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {selectedCity && (
+                    <button
+                      type="button"
+                      onClick={() => handleCityChange('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>{selectedCity}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {selectedDistrict && (
+                    <button
+                      type="button"
+                      onClick={() => handleDistrictChange('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>{selectedDistrict}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {selectedTown && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedTown('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>{selectedTown}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {selectedBranch && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedBranch('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>支脉：{lineageData.branches.find((b) => b.id === selectedBranch)?.name || selectedBranch}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {selectedDialect && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedDialect('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>{selectedDialect}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {auditGroup && (
+                    <button
+                      type="button"
+                      onClick={() => setAuditGroup('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>{auditGroup}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {query.trim() && (
+                    <button
+                      type="button"
+                      onClick={() => setQuery('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>关键词：{query.trim()}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                </div>
+              )}
 
               {selectedDistrict === '宁都县' && (
                 <aside className="mb-4 rounded-xl border border-borderc bg-surface p-4 text-sm leading-relaxed text-ink">
@@ -913,42 +1059,34 @@ export const VillagesPage: React.FC = () => {
                       : 'grid gap-3.5 sm:grid-cols-2 lg:max-h-[590px] lg:grid-cols-1 lg:overflow-y-auto lg:pr-1'
                   }
                 >
-                  {filteredVillages.map((v) => {
+                  {filteredVillages.slice(0, visibleCount).map((v) => {
                     const city = getVillageCity(v);
                     return (
                       <Link
                         key={v.id}
                         to={`/villages/${v.id}`}
-                        className="exhibit-card group block overflow-hidden rounded-xl hover:border-accent"
+                        className="exhibit-card group flex h-full flex-col overflow-hidden rounded-xl hover:border-accent"
                       >
                         {v.images[0] && (
-                          <div className="relative h-36 w-full overflow-hidden bg-surface-muted">
+                          <div className="relative h-36 w-full shrink-0 overflow-hidden bg-surface-muted">
                             <img
                               src={v.images[0].url}
-                              alt={v.images[0].regionalFallback ? `${city}区域风貌 AI 示意，非本村实景` : v.images[0].caption}
+                              alt={v.images[0].regionalFallback ? `${city}区域风貌示意` : v.images[0].caption}
                               loading="lazy"
                               className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                             />
-                            <div className="absolute left-2 top-2 rounded-md bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                            <div className="absolute left-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
                               {shortCityName(city)}
-                            </div>
-                            <div className="absolute right-2 top-2">
-                              {v.images[0].regionalFallback ? (
-                                <span className="rounded bg-black/70 px-2 py-1 text-[11px] text-white">区域 AI 示意</span>
-                              ) : <ImageKindBadge kind={v.images[0].kind} />}
                             </div>
                           </div>
                         )}
-                        <div className="p-3.5 sm:p-4">
-                          <div className="flex flex-wrap items-center justify-between gap-1.5">
-                            <span className="inline-flex items-center gap-1 text-[11px] font-medium text-ink-muted">
-                              <MapPin className="h-3 w-3 text-accent" />
-                              {[v.regionPath[0], shortCityName(city), v.district, v.district === v.town ? '' : v.town].filter(Boolean).join(' · ')}
+                        <div className="flex flex-1 flex-col p-3.5 sm:p-4">
+                          <div className="flex flex-wrap items-start justify-between gap-1.5">
+                            <span className="inline-flex min-w-0 items-start gap-1 text-[11px] font-medium leading-snug text-ink-muted">
+                              <MapPin className="mt-0.5 h-3 w-3 shrink-0 text-accent" />
+                              <span>{[v.regionPath[0], shortCityName(city), v.district, v.district === v.town ? '' : v.town].filter(Boolean).join(' · ')}</span>
                             </span>
-                            <div className="flex items-center gap-1.5">
-                              <span className="text-[11px] font-medium text-accent">
-                                {v.auditGroup}
-                              </span>
+                            <div className="flex shrink-0 flex-wrap items-center gap-1.5">
                               <VerificationBadge status={v.verificationStatus} />
                             </div>
                           </div>
@@ -961,11 +1099,16 @@ export const VillagesPage: React.FC = () => {
                             {v.summary}
                           </p>
 
-                          <div className="mt-3 flex flex-wrap gap-1.5">
+                          <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-3">
                             <span className="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
                               {v.dialectGroup}
                             </span>
-                            {v.tags.slice(0, 3).map((tag) => (
+                            {(v.findings?.length || 0) >= 2 && (
+                              <span className="rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-800">
+                                {v.findings?.length} 项考证
+                              </span>
+                            )}
+                            {v.tags.slice(0, 2).map((tag) => (
                               <span
                                 key={tag}
                                 className="rounded border border-borderc bg-canvas px-2 py-0.5 text-[11px] text-ink-muted"
@@ -978,6 +1121,17 @@ export const VillagesPage: React.FC = () => {
                       </Link>
                     );
                   })}
+                  {filteredVillages.length > visibleCount && (
+                    <div className={viewMode === 'list' ? 'col-span-full pt-2 text-center' : 'col-span-full py-2 text-center'}>
+                      <button
+                        type="button"
+                        onClick={() => setVisibleCount((n) => n + 36)}
+                        className="inline-flex items-center justify-center gap-1.5 rounded-full border border-accent bg-surface px-5 py-2 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
+                      >
+                        <span>加载更多（已显示 {visibleCount} / {filteredVillages.length} 处）</span>
+                      </button>
+                    </div>
+                  )}
                 </div>
               )}
             </div>

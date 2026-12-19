@@ -17,10 +17,10 @@
     "district": "永年区",
     "town": "界河店乡",
     "coordinates": {
-      "lng": 114.35,
-      "lat": 36.73,
-      "precision": "town",
-      "note": "邯郸市永年区界河店乡温窑（赵王陵北片）示意点，请勿用于导航。"
+      "lng": 114.443947,
+      "lat": 36.73941,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温窑，代码 13042920122200000006）"
     },
     "clusterGroup": "河北太行山明初大槐树温氏古村",
     "dialectGroup": "待考",
@@ -105,6 +105,14 @@
         "summary": "核实 1982 年省保温窑陵台及 2000 年第五批国保赵王陵编目。",
         "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%B5%E7%8E%8B%E9%99%B5",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 邯郸市永年区界河店乡温窑村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042920122200000006（农村居民点）；来历：以姓氏（温）得名。；含义：明朝初期温氏奉诏迁此置田产立村庄，称村名温窑。；沿革：明朝初期建村称温窑。1949年属六区所辖，1953年5月属永合会区前曹庄乡，1957年5月属七里店乡，1958年11月属永合",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=75a67cfbc440546de9d655b6961ceadb&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -122,10 +130,31 @@
         "url": "https://www.hd.gov.cn/jact/front/mailpubdetail.do?transactId=31154&sysid=1",
         "status": "已核原文",
         "detail": "政府官网核实永年区界河店乡温窑村及赵王陵核心保护区位置。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=75a67cfbc440546de9d655b6961ceadb&year=0",
+        "detail": "标准地名代码 13042920122200000006（农村居民点）；来历：以姓氏（温）得名。；含义：明朝初期温氏奉诏迁此置田产立村庄，称村名温窑。；沿革：明朝初期建村称温窑。1949年属六区所辖，1953年5月属永合会区前曹庄乡，1957年5月属七里店乡，1958年11月属永合会公社，1961年6月属北两岗公社，1983年2月属北两岗乡，1996年1月属界河店乡,2025年10月属界河店镇，至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=75a67cfbc440546de9d655b6961ceadb&year=0",
+        "detail": "明朝初期温氏奉诏迁此置田产立村庄，称村名温窑。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=75a67cfbc440546de9d655b6961ceadb&year=0",
+        "detail": "明朝初期温氏奉诏迁此置田产立村庄，称村名温窑"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-hd-cawjz",
@@ -145,10 +174,10 @@
     "district": "成安县",
     "town": "辛义乡",
     "coordinates": {
-      "lng": 114.62,
-      "lat": 36.44,
-      "precision": "town",
-      "note": "邯郸市成安县辛义乡区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 114.637449,
+      "lat": 36.397485,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家庄村，代码 13042420021610000020）"
     },
     "clusterGroup": "冀南邯郸平原温姓线索",
     "dialectGroup": "待考",
@@ -180,6 +209,26 @@
         "period": "1996 年",
         "title": "由原徐村乡划归辛义乡",
         "detail": "并乡扩镇中温家庄村与温西村等自原徐村乡划入辛义乡。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "为商城公社温家庄大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "为徐村公社温家庄大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "改为徐村乡温家庄村"
+      },
+      {
+        "period": "1996年",
+        "title": "建制沿革",
+        "detail": "徐村乡并入辛义乡，为辛义乡温家庄村至今"
       }
     ],
     "images": [
@@ -204,6 +253,14 @@
         "summary": "记载 1996 年原徐村乡温家庄、温西村划归辛义乡的历史沿革。",
         "url": "https://m.baike.com/wikiid/2958292463987195373",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 成安县辛义乡温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042420021610000020（行政村）；来历：1984年依据《中共中央、国务院关于实行政社分开建立乡政府的通知》（中发【1983】35号），经成安县人民政府批准设立。；含义：为温家庄村民委员会所在地。此村在宋朝是八个连送之一，到清朝姓温家迁于此处，取名温",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=976785dcd3b07bb9a7796a24c0c00f24&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -221,6 +278,20 @@
         "url": "https://m.baike.com/wikiid/2958292463987195373",
         "status": "已核原文",
         "detail": "确认 1996 年由原徐村乡划归辛义乡并毗邻温西村，温氏族谱待考。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=976785dcd3b07bb9a7796a24c0c00f24&year=0",
+        "detail": "标准地名代码 13042420021610000020（行政村）；来历：1984年依据《中共中央、国务院关于实行政社分开建立乡政府的通知》（中发【1983】35号），经成安县人民政府批准设立。；含义：为温家庄村民委员会所在地。此村在宋朝是八个连送之一，到清朝姓温家迁于此处，取名温家庄，沿用至今。；沿革：1958年为商城公社温家庄大队；1961年为徐村公社温家庄大队；1984年改为徐村乡温家庄村；1996年徐村乡并入辛义乡，为辛义乡温家庄村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=976785dcd3b07bb9a7796a24c0c00f24&year=0",
+        "detail": "为温家庄村民委员会所在地。此村在宋朝是八个连送之一，到清朝姓温家迁于此处，取名温家庄，沿用至今。"
       }
     ],
     "verificationStatus": "partial",
@@ -331,6 +402,14 @@
         "summary": "确认涉县索堡镇上温村存金元古建筑玉泉寺大殿，2013年列为第七批全国重点文物保护单位。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%89%E6%B3%89%E5%AF%BA_(%E6%B6%89%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 索堡镇上温村（玉泉寺大殿·温村会议旧址）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042610222200000015（农村居民点）；来历：因温泉得名。村下又建一村，此村即称上温村。；含义：据查，该村原和下温村统称温村。清嘉庆四年《涉县志》也载：“玉泉寺在温村，元至元二十六年建”。由此可知，元朝就有此村。村庄当因温泉而得名后。该村之下又建一村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=702d4761f3ffd9f81e1175c557bcddb3&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -355,6 +434,13 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%89%E6%B3%89%E5%AF%BA_(%E6%B6%89%E5%8E%BF)",
         "detail": "确认上温村存第七批国保金元木构玉泉寺大殿。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=702d4761f3ffd9f81e1175c557bcddb3&year=0",
+        "detail": "标准地名代码 13042610222200000015（农村居民点）；来历：因温泉得名。村下又建一村，此村即称上温村。；含义：据查，该村原和下温村统称温村。清嘉庆四年《涉县志》也载：“玉泉寺在温村，元至元二十六年建”。由此可知，元朝就有此村。村庄当因温泉而得名后。该村之下又建一村日下温村，此村即称上温村。；沿革：元朝建村，原称温村，村下又建一村，此村称上温村。1950年属涉县二区管辖，1958年属索堡（大）公社温村管理区上温村大队，1961年属温村人民公社上温村大队，1984年属温村乡上温村村民委员会，1996年属索堡镇上温村村民委员会管辖至今。"
       }
     ],
     "verificationStatus": "partial",
@@ -451,6 +537,14 @@
         "summary": "记载上温村与下温村原合称温村，兼记早年温姓居住说与气候温润说。",
         "url": "http://www.tcmap.com.cn/hebei/shexian_suobaozhen.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 索堡镇下温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042610222200000023（农村居民点）；来历：因温泉得名，该村在下称下温村。；含义：据查，该村原和下温村统称温村。清嘉庆四年《涉县志》也载：“玉泉寺在温村，元至元二十六年（1289）建”。由此可知，元代就有此村。相传，郜、李等姓在此居住较早。明初，又",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bf23f3ce1cfeb84c32c7d52f2f4afcb6&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -468,6 +562,20 @@
         "status": "公开网页核证",
         "url": "http://www.tcmap.com.cn/hebei/shexian_suobaozhen.html",
         "detail": "核实下温村与上温村原合称温村，兼具温姓择居说与地理温润说线索。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bf23f3ce1cfeb84c32c7d52f2f4afcb6&year=0",
+        "detail": "标准地名代码 13042610222200000023（农村居民点）；来历：因温泉得名，该村在下称下温村。；含义：据查，该村原和下温村统称温村。清嘉庆四年《涉县志》也载：“玉泉寺在温村，元至元二十六年（1289）建”。由此可知，元代就有此村。相传，郜、李等姓在此居住较早。明初，又从山西省洪洞县迁来数姓。又据清嘉庆四年《涉县志》载：“温泉在县西二十里，今淤塞。”昔人有“上温泉”之称，县志又有温泉之记载，以此推究，村庄当因温泉而得名后，该村在上温村下称下温村。；沿革：元至元二十六年（1289）建村名温村，相对于上一村得名下温村。1950年属涉县二区管辖，1958年属索堡（大）公社温村管理区下温村大队，1961年属温村人民公社下温村大队，1984年属温村乡下温村村民委员会，1996年属索堡镇下温村村民委员会管辖至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bf23f3ce1cfeb84c32c7d52f2f4afcb6&year=0",
+        "detail": "明初，又从山西省洪洞县迁来数姓"
       }
     ],
     "verificationStatus": "partial",
@@ -571,6 +679,14 @@
         "summary": "证实魏县魏城镇东南温村获评国家森林乡村并发展特色鸭梨种植。",
         "url": "https://www.forestry.gov.cn/c/www/dzbhdt/673063.jhtml",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 魏城镇东南温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13043410022200000024（城镇居民点）；来历：因该村姓氏（温）和地理位置（东南），得名东南温。；含义：东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，因位置居东，故",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4fb88e047b0849d11b4fb197504a576e&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -588,6 +704,27 @@
         "status": "已核原文",
         "url": "https://www.forestry.gov.cn/c/www/dzbhdt/673063.jhtml",
         "detail": "官方核实邯郸市魏县魏城镇东南温村现行建制及梨果生态村风貌。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4fb88e047b0849d11b4fb197504a576e&year=0",
+        "detail": "标准地名代码 13043410022200000024（城镇居民点）；来历：因该村姓氏（温）和地理位置（东南），得名东南温。；含义：东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，因位置居东，故称东南温。；沿革：历史建村，称南温，后改名为东南温；1945年解放；1947年建村公所；1954年成立农村合作社；1958年为西南温公社东南温生产大队；1984年西南温公社东南温生产大队改为西南温乡东南温村民委员会；1989年西南温乡并入魏城镇，隶属魏城镇；2017年改为魏城镇东南温居民委员会管理至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4fb88e047b0849d11b4fb197504a576e&year=0",
+        "detail": "东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，因位置居东，故称东南温。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4fb88e047b0849d11b4fb197504a576e&year=0",
+        "detail": "历史建村，称南温，后改名为东南温"
       }
     ],
     "verificationStatus": "verified",
@@ -685,6 +822,14 @@
         "summary": "证实河北省邯郸市魏县魏城镇西南温村村民委员会建制及黄河故道乡村现状。",
         "url": "https://www.sohu.com/a/1043766694_121106842?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 魏城镇西南温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13043410022200000025（城镇居民点）；来历：因该村姓氏（温）和地理位置（西南），得名西南温。；含义：东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，因位置居西，称",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7a9600aa1514b3d86f57bf831052aea3&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -702,6 +847,27 @@
         "status": "已核原文",
         "url": "https://www.sohu.com/a/1043766694_121106842?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
         "detail": "确认邯郸市魏县魏城镇西南温村村民委员会为现行行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7a9600aa1514b3d86f57bf831052aea3&year=0",
+        "detail": "标准地名代码 13043410022200000025（城镇居民点）；来历：因该村姓氏（温）和地理位置（西南），得名西南温。；含义：东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，因位置居西，称西南温。；沿革：历史建村，称南温，后改名为西南温；1945年解放；1947年建村公所；1954年成立农村合作社；1958年为西南温公社西南温生产大队；1984年西南温公社西南温生产大队改为西南温乡西南温村民委员会；1989年西南温乡并入魏城镇，隶属魏城镇；2017年属魏城镇西南温居民委员会管理至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7a9600aa1514b3d86f57bf831052aea3&year=0",
+        "detail": "东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，因位置居西，称西南温。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7a9600aa1514b3d86f57bf831052aea3&year=0",
+        "detail": "历史建村，称南温，后改名为西南温"
       }
     ],
     "verificationStatus": "verified",
@@ -767,6 +933,26 @@
         "period": "2022年",
         "title": "随原旧店乡撤乡设镇归属北高镇",
         "detail": "原旧店乡改设北高镇，温庄村调整隶属邯郸市肥乡区北高镇村民委员会序列。"
+      },
+      {
+        "period": "1948年",
+        "title": "建制沿革",
+        "detail": "属一区管辖"
+      },
+      {
+        "period": "1953年",
+        "title": "建制沿革",
+        "detail": "撤区划乡，属北高乡"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "秋属北高管理区"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属北高公社温庄大队"
       }
     ],
     "images": [
@@ -793,6 +979,14 @@
         "summary": "收录邯郸市肥乡区北高镇温庄村现行行政村信息。",
         "url": "http://wap.tcmap.com.cn/hebei/feixiangxian_jiudianxiang_wenzhuangcun.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 北高镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042820622200000023（农村居民点）；来历：根据姓氏（温氏）得名。；含义：据查，明初从山西洪洞迁来温姓在此定居，后发展为大户，故称温庄。；沿革：明代建村，为温庄；1948年属一区管辖；1953年撤区划乡，属北高乡；1958年秋属北高管理区；1961",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=574121cb9efad2f49bf31ae6d95ac3af&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -803,6 +997,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%8C%97%E9%AB%98%E9%8E%AE_(%E8%82%A5%E9%84%89%E5%8D%80)",
         "detail": "确认温庄村现隶属邯郸市肥乡区北高镇（原旧店乡2022年改设）。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=574121cb9efad2f49bf31ae6d95ac3af&year=0",
+        "detail": "标准地名代码 13042820622200000023（农村居民点）；来历：根据姓氏（温氏）得名。；含义：据查，明初从山西洪洞迁来温姓在此定居，后发展为大户，故称温庄。；沿革：明代建村，为温庄；1948年属一区管辖；1953年撤区划乡，属北高乡；1958年秋属北高管理区；1961年属北高公社温庄大队；1984年属于温庄村民委员会管理至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=574121cb9efad2f49bf31ae6d95ac3af&year=0",
+        "detail": "据查，明初从山西洪洞迁来温姓在此定居，后发展为大户，故称温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=574121cb9efad2f49bf31ae6d95ac3af&year=0",
+        "detail": "据查，明初从山西洪洞迁来温姓在此定居，后发展为大户，故称温庄"
       }
     ],
     "verificationStatus": "clue",
@@ -867,6 +1082,21 @@
         "period": "当代",
         "title": "列为河北省邯郸市成安县长巷乡下辖行政村（邮编",
         "detail": "列为河北省邯郸市成安县长巷乡下辖行政村（邮编056799）。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "公社化时，属商城公社温村大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属长巷公社温村大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "改属长巷乡温村村民委员会至今"
       }
     ],
     "images": [
@@ -891,7 +1121,15 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "河北省邯郸市成安县长巷乡温村邮编页面",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjSTT68uzn3Z92fa0SKhz5OIaU7eTLcnHL3zC1Pkql0YbfFljhh3e2toytAso4v8hKz5uHL0_r9Bp0VMR7r2u8bcZuRCaVBk6jhHHkJjCuiokwSbVEaZLsVpe1GB8O8gknUHBoN_GoOfH5xD_vJwqIgR2S5nHbvCIwIPMSIPvL6awQByoUAXjmqd1EUmZ9IG4rg6liAGShe8KX5CT43Eep88uor1a12e54YWQcU4mr3MFF9WwGIHlJ24sQTXyYy1ir6wQe66QrZaYy_tiF6Q==",
+        "url": "https://tw.youbianku.com/%E6%B2%B3%E5%8C%97%E7%9C%81%E9%82%AF%E9%83%B8%E5%B8%82%E6%88%90%E5%AE%89%E5%8E%BF%E9%95%BF%E5%B7%B7%E4%B9%A1%E6%B8%A9%E6%9D%91",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 成安县长巷乡温村村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042420422200000009（农村居民点）；来历：根据姓氏（温）命名。；含义：清朝初期这有清州至大名府的一条官道，置有“十里长亭”，后温姓建村有“十里长亭温村”之说，故名温村。；沿革：清朝初期建村时称温村。1958年公社化时，属商城公社温村大队；1961",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=21b8dba00a38bbafff1c14ca111dad1b&year=0",
         "grade": "A"
       }
     ],
@@ -903,6 +1141,27 @@
         "status": "已核原文",
         "detail": "确证温村村隶属邯郸市成安县长巷乡（邮编056799），与同县辛义乡温家庄、温西村独立并存。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNmRHz7btWXR4vCLM_Zmjo6uN7-Mp6hQ_9Yh37V_jximpk6P4hAiM9xSOE2mA455itenMzr5T4LbECn7vXWXU4ziBQZIfqbDr9R4Iu77UWmugYrqKHyNm6xPVyGYVEQcQJub04Nv6PGw=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=21b8dba00a38bbafff1c14ca111dad1b&year=0",
+        "detail": "标准地名代码 13042420422200000009（农村居民点）；来历：根据姓氏（温）命名。；含义：清朝初期这有清州至大名府的一条官道，置有“十里长亭”，后温姓建村有“十里长亭温村”之说，故名温村。；沿革：清朝初期建村时称温村。1958年公社化时，属商城公社温村大队；1961年属长巷公社温村大队；1984年改属长巷乡温村村民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=21b8dba00a38bbafff1c14ca111dad1b&year=0",
+        "detail": "清朝初期这有清州至大名府的一条官道，置有“十里长亭”，后温姓建村有“十里长亭温村”之说，故名温村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=21b8dba00a38bbafff1c14ca111dad1b&year=0",
+        "detail": "清朝初期这有清州至大名府的一条官道，置有“十里长亭”，后温姓建村有“十里长亭温村”之说，故名温村"
       }
     ],
     "verificationStatus": "verified",
@@ -966,6 +1225,26 @@
         "period": "当代",
         "title": "列为河北省邯郸市成安县辛义乡西北部下辖行政村",
         "detail": "列为河北省邯郸市成安县辛义乡西北部下辖行政村。"
+      },
+      {
+        "period": "清嘉庆年间建村",
+        "title": "建制沿革",
+        "detail": "称温西，至今未变"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属商城公社温西大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属徐村人民公社温西大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "属徐村乡温西村民委员会"
       }
     ],
     "images": [
@@ -990,7 +1269,15 @@
         "publisher": "博雅地名网",
         "date": "2024",
         "summary": "成安县辛义乡温家庄村邻村记载（邻近温西村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG2tK9WjfEUDMuICDUjJBKxwCNn5YK3kl3ShSLacQGZRmWW-YerkqiKc1sfjC6-GIZqKXUBQpVyeFInI96SH5LPEx2grUoOPtwX0NiGF3iPfTQytjwWVxldFrv8gA0wbSAymADjfSzVXsHNgY9zdLdKDKGy0nq3OY=",
+        "url": "http://www.tcmap.com.cn/hebei/chenganxian_xinyixiang_wenxicun.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 成安县辛义乡温西村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042420022200000019（农村居民点）；来历：根据所处方位（温连送西面）命名。；含义：此村为八个连送之一，清嘉庆年间该村由温连送分出，单独建村，因在温连送西面，故名温西。；沿革：清嘉庆年间建村，称温西，至今未变。1958年属商城公社温西大队；1961",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d8f3df2adf238f2e9e9f59f532578b3c&year=0",
         "grade": "A"
       }
     ],
@@ -1002,6 +1289,13 @@
         "status": "已核原文",
         "detail": "确证温西村为邯郸市成安县辛义乡西北部行政村，与同乡温家庄村紧邻并立。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEkHZzUslBW6ee2uURvMuQprD8-OJVn8j1veb0d0opL2KPBasgj9dAEVt7s8uFn4PmNSpxS7wMiZ8N2JX2qY0zoHvHWhA1uMcvlu8Velyo0_niy3Kq1O9JO0jWG6UOKBduJ9IUftsvWNo4rNaRHS7Q8uGqbfQq7_U="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d8f3df2adf238f2e9e9f59f532578b3c&year=0",
+        "detail": "标准地名代码 13042420022200000019（农村居民点）；来历：根据所处方位（温连送西面）命名。；含义：此村为八个连送之一，清嘉庆年间该村由温连送分出，单独建村，因在温连送西面，故名温西。；沿革：清嘉庆年间建村，称温西，至今未变。1958年属商城公社温西大队；1961年属徐村人民公社温西大队；1984年属徐村乡温西村民委员会；1996年徐村乡并入辛义乡，属辛义乡温西村民委员会至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1066,6 +1360,11 @@
         "period": "当代",
         "title": "由原双庙乡并入广平县胜营镇，列为胜营镇下辖行",
         "detail": "由原双庙乡并入广平县胜营镇，列为胜营镇下辖行政村（邮编057650）。"
+      },
+      {
+        "period": "1938年",
+        "title": "建制沿革",
+        "detail": "至1952年，先后属2、4、5、6、3区辖，1953年属双庙乡，1958年归属大名县魏镇公社，1962年归属广平县双庙人民公社，1984年归属双庙乡政府辖，20"
       }
     ],
     "images": [
@@ -1082,7 +1381,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "胜营镇（广平县）行政区划列表（含北温村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk74wF9drtIEOVwPOEa9gdP9x6BLOY7ld9YUdU8fVTBfE5qCK4alXEorY7R6QAvhQ4svIYNgDj05mwOdX-giRK7PbTzihE-BvgBmgBtZHNXRwes30bPE5cFnyRnXh8LrhM0_Qcx7Wp_BwH7mV60ffG",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%83%9C%E8%90%A5%E9%95%87",
         "grade": "A"
       },
       {
@@ -1090,7 +1389,15 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "河北省邯郸市广平县双庙乡北温村邮编页",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa7BBndjQDh4Blx91aYMa0xTzm64An0TbYv9XX2z78EucIhZIpTDSuUBCSDl5Wo4UHXkFrP55l2nOgDwTc7hDJKuRotXZBR-X2vQXiQPErepv8RYSHYlb2uv9sTcKCQPsrfF4VTP-vSkTVN2wbPwi3OUrKxxrA0bdL66ZhSSIeLdSocKjrM97FdI0WPSYQMbevKll2iMpDI1Rl74w-zwywEZWRjEirdAr1aSL4nxnYRtYv1cqhGaEEx8_lCzXiRHS_NGcCSqp4VKw6nhTbohWwe-78hpYPAw==",
+        "url": "https://tw.youbianku.com/%E6%B2%B3%E5%8C%97%E7%9C%81%E9%82%AF%E9%83%B8%E5%B8%82%E5%B9%BF%E5%B9%B3%E5%8E%BF%E5%8F%8C%E5%BA%99%E4%B9%A1%E5%8C%97%E6%B8%A9%E6%9D%91",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 广平县胜营镇北温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13043210222200000022（农村居民点）；来历：因姓氏（温）及地理位置（北），故名。；含义：据传，明永乐年间温氏家族从山西迁到此地建村，因南边有南温村，故名北温。；沿革：据传，明永乐年间建村命名北温。1938年至1952年，先后属2、4、5、6、3区辖",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=947d6cc515698e6492aaf8d541153088&year=0",
         "grade": "A"
       }
     ],
@@ -1101,7 +1408,28 @@
         "source": "维基百科·胜营镇行政区划及邮编库",
         "status": "已核原文",
         "detail": "确认北温村原属广平县双庙乡，现隶属邯郸市广平县胜营镇，邮编057650。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk74wF9drtIEOVwPOEa9gdP9x6BLOY7ld9YUdU8fVTBfE5qCK4alXEorY7R6QAvhQ4svIYNgDj05mwOdX-giRK7PbTzihE-BvgBmgBtZHNXRwes30bPE5cFnyRnXh8LrhM0_Qcx7Wp_BwH7mV60ffG"
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%83%9C%E8%90%A5%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=947d6cc515698e6492aaf8d541153088&year=0",
+        "detail": "标准地名代码 13043210222200000022（农村居民点）；来历：因姓氏（温）及地理位置（北），故名。；含义：据传，明永乐年间温氏家族从山西迁到此地建村，因南边有南温村，故名北温。；沿革：据传，明永乐年间建村命名北温。1938年至1952年，先后属2、4、5、6、3区辖，1953年属双庙乡，1958年归属大名县魏镇公社，1962年归属广平县双庙人民公社，1984年归属双庙乡政府辖，2010年属胜营镇至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=947d6cc515698e6492aaf8d541153088&year=0",
+        "detail": "据传，明永乐年间温氏家族从山西迁到此地建村，因南边有南温村，故名北温。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=947d6cc515698e6492aaf8d541153088&year=0",
+        "detail": "据传，明永乐年间温氏家族从山西迁到此地建村，因南边有南温村，故名北温"
       }
     ],
     "verificationStatus": "verified",
@@ -1166,6 +1494,16 @@
         "period": "当代",
         "title": "列为河北省邯郸市邱县新马头镇下辖行政村（代码",
         "detail": "列为河北省邯郸市邱县新马头镇下辖行政村（代码130430100213，邮编057450）。"
+      },
+      {
+        "period": "1956年6月",
+        "title": "建制沿革",
+        "detail": "29日，归贺堡乡，1958年8月8日随邱县并入曲周县，8月29日，撤乡建社，1961年4月29日，归贺堡人民公社，1962年3月27日，国务院批准恢复邱县建置，"
+      },
+      {
+        "period": "1996年1月",
+        "title": "建制沿革",
+        "detail": "温庄村委会属新马头镇管理至今"
       }
     ],
     "images": [
@@ -1182,7 +1520,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "新马头镇（邱县）行政区划列表（含温庄村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFZwrmIh9ZSZq1S6lCXIt04Zg7MPSi1W_Y2WujA5mhaWDvQuw-_NHvzrvhn3Iqw34eQ4h_f49Eq4JyROjPw9JOEDlCh0LA7-Deg7WiD7Z6rPF11qJPzUpDUYXHu7kbWp__gbenq19JW5Y1akvLlRSnlyLQMwr8nD36",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%96%B0%E9%A9%AC%E5%A4%B4%E9%95%87",
         "grade": "A"
       },
       {
@@ -1190,7 +1528,7 @@
         "publisher": "行政区划代码查询网（iili.cn）",
         "date": "2024",
         "summary": "河北省邯郸市邱县温庄村委会代码页（130430100213）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBA7mbssM29udISMf3bo9mHayHHeTYhtTcgRYdRIt7doVDPOZLWMuyYbvYHd4vSkv3ZE1Ja7HVdk3Vohbg86URf-Sdadep91OfpgYTK7rWFMWb658xlQ1WxHU=",
+        "url": "https://www.iili.cn/xzdm/130430100213",
         "grade": "A"
       },
       {
@@ -1198,7 +1536,15 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "河北省邯郸市邱县新马头镇温庄邮编页",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWUJgyaLHGHc8QeE6ZwSWwMEtHieWZUjWhyTVUMiTDXZbSS0d3xVpugK-_hR6TW9OJ6GL8cyYvWYdZKSS_hBmV1-71p0kb9Fn7EyQHLDxXuz4ZG6fH9bX5NX206h8ci3cweDXvPT_CH1Jcs-kpxdttww8NqciZO8JPVsRNzyNdDIZ9twkZhrx3Xbs7tml0EFwOjNM5g-v4tfMjlwWgO83rEvaBjiIGg_tagX2OssqnF-7zaAs3dCIUTWuwJHvbe-9mA4dFm2f3f335FDeuZQ==",
+        "url": "https://tw.youbianku.com/%E6%B2%B3%E5%8C%97%E7%9C%81%E9%82%AF%E9%83%B8%E5%B8%82%E9%82%B1%E5%8E%BF%E6%96%B0%E9%A9%AC%E5%A4%B4%E9%95%87%E6%B8%A9%E5%BA%84",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 邱县新马头镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13043010022200000032（农村居民点）；来历：根据姓氏（温）命名。；含义：相传，因温姓家祖先在此立庄，故名温家庄，后演变为温庄。；沿革：相传建村初，命名温家庄，后演变为温庄。1956年6月29日，归贺堡乡，1958年8月8日随邱县并入曲周县，8月29",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=408fd1ba0ed204bc0cc5c41533223a63&year=0",
         "grade": "A"
       }
     ],
@@ -1209,7 +1555,28 @@
         "source": "维基百科·新马头镇及邮编库",
         "status": "已核原文",
         "detail": "确证温庄村为邯郸市邱县新马头镇正式行政村，区划代码130430100213，邮编057450。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFZwrmIh9ZSZq1S6lCXIt04Zg7MPSi1W_Y2WujA5mhaWDvQuw-_NHvzrvhn3Iqw34eQ4h_f49Eq4JyROjPw9JOEDlCh0LA7-Deg7WiD7Z6rPF11qJPzUpDUYXHu7kbWp__gbenq19JW5Y1akvLlRSnlyLQMwr8nD36"
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%96%B0%E9%A9%AC%E5%A4%B4%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=408fd1ba0ed204bc0cc5c41533223a63&year=0",
+        "detail": "标准地名代码 13043010022200000032（农村居民点）；来历：根据姓氏（温）命名。；含义：相传，因温姓家祖先在此立庄，故名温家庄，后演变为温庄。；沿革：相传建村初，命名温家庄，后演变为温庄。1956年6月29日，归贺堡乡，1958年8月8日随邱县并入曲周县，8月29日，撤乡建社，1961年4月29日，归贺堡人民公社，1962年3月27日，国务院批准恢复邱县建置，遂为邱县贺堡公社温庄大队，1984年4月属贺堡乡温庄村委会。1996年1月，温庄村委会属新马头镇管理至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=408fd1ba0ed204bc0cc5c41533223a63&year=0",
+        "detail": "相传，因温姓家祖先在此立庄，故名温家庄，后演变为温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=408fd1ba0ed204bc0cc5c41533223a63&year=0",
+        "detail": "相传建村初，命名温家庄，后演变为温庄"
       }
     ],
     "verificationStatus": "verified",
@@ -1315,7 +1682,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "魏城镇（魏县）行政区划列表（含南温店村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4LCrgdBX2_15xiz1bQmyGdzpnyhZrPhlwh260vtOyTjWrMKSzBiHPPu8K7uGS8G28XHHyX1RHVVxrR-rWu5hRQit7RSUzCsGiRsDEpVc0zhf18_8-DredqYTLhlpynoRApKGuEEbDN7uhAtHehAE_UxzHmZyIq4z9ukz0NulrEOWnm29t",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AD%8F%E5%9F%8E%E9%95%87_(%E9%AD%8F%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 魏县魏城镇南温店村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13043410022200000026（城镇居民点）；来历：因该村姓氏（温）和地理位置（南），得名南温店。；含义：东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，得名南温店。；沿",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a92021a7a561f10812b4b2d7d62fba90&year=0",
         "grade": "A"
       }
     ],
@@ -1333,7 +1708,28 @@
         "source": "维基百科·魏城镇行政区划",
         "status": "已核原文",
         "detail": "确认南温店村为邯郸市魏县魏城镇独立行政村，与东南温、西南温三村并列。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4LCrgdBX2_15xiz1bQmyGdzpnyhZrPhlwh260vtOyTjWrMKSzBiHPPu8K7uGS8G28XHHyX1RHVVxrR-rWu5hRQit7RSUzCsGiRsDEpVc0zhf18_8-DredqYTLhlpynoRApKGuEEbDN7uhAtHehAE_UxzHmZyIq4z9ukz0NulrEOWnm29t"
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AD%8F%E5%9F%8E%E9%95%87_(%E9%AD%8F%E5%8E%BF)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a92021a7a561f10812b4b2d7d62fba90&year=0",
+        "detail": "标准地名代码 13043410022200000026（城镇居民点）；来历：因该村姓氏（温）和地理位置（南），得名南温店。；含义：东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，得名南温店。；沿革：历史建村，称南温，后改名为南温店；1945年解放；1947年建村公所；1954年成立农村合作社；1958年为西南温公社南温店生产大队；1984年西南温公社南温店生产大队改为西南温乡南温店村民委员会；1989年西南温乡并入魏城镇，隶属魏城镇；2017年改为魏城镇南温店居民委员会管理至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a92021a7a561f10812b4b2d7d62fba90&year=0",
+        "detail": "东南温、西南温、南温店三村原为一村，称南温，因温姓首居于此，为避免重名，取名南温。因去磁州路上穿过该村，村中设一旅店，宋姓从村中搬走，得名南温店。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a92021a7a561f10812b4b2d7d62fba90&year=0",
+        "detail": "历史建村，称南温，后改名为南温店"
       }
     ],
     "verificationStatus": "verified",
@@ -1431,7 +1827,15 @@
         "publisher": "涉县100网地方地名库",
         "date": "2023",
         "summary": "涉县合漳乡温和村（原温家岗）地名由来（载明成化年间山西洪洞温姓立村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmtsZu4bAH8Ut20Uj20NyuCAOggiOuukc4qDN2mTuGZPDp_vgnpbO8DWaevV29gz0I6d5CWBDzNCNLsVZQFBg4QvFS68Q5PsTLOE-FDxclqW31fo0AY5qRomRZuIOrCMiR",
+        "url": "https://www.shexian100.com/help-view-19.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 涉县合漳乡温和村（原温家岗）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042620622200000021（农村居民点）；来历：因姓氏（温）和地形特点（土岗）得名温家岗，后改名温和。；含义：据查，明成化年间（1465-1487），温姓从山西省洪洞县迁此立村。因村庄坐落在一个土岗子上，原称温家岗。1956年建立高级庄时改名为温和。；",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571ead1c43316e029641087f2c3cfb9b&year=0",
         "grade": "A"
       }
     ],
@@ -1442,7 +1846,28 @@
         "source": "涉县100网·合漳乡地名志资料",
         "status": "已核原文",
         "detail": "原文明载明成化年间（1465—1487年）温姓从山西省洪洞县迁此立村，原名温家岗，1956年建高级社改称温和村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmtsZu4bAH8Ut20Uj20NyuCAOggiOuukc4qDN2mTuGZPDp_vgnpbO8DWaevV29gz0I6d5CWBDzNCNLsVZQFBg4QvFS68Q5PsTLOE-FDxclqW31fo0AY5qRomRZuIOrCMiR"
+        "url": "https://www.shexian100.com/help-view-19.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571ead1c43316e029641087f2c3cfb9b&year=0",
+        "detail": "标准地名代码 13042620622200000021（农村居民点）；来历：因姓氏（温）和地形特点（土岗）得名温家岗，后改名温和。；含义：据查，明成化年间（1465-1487），温姓从山西省洪洞县迁此立村。因村庄坐落在一个土岗子上，原称温家岗。1956年建立高级庄时改名为温和。；沿革：明成化年间立村原称温家岗，后改称温和。1950年属涉县六区管辖，1956年建立高级庄时改名为温和。1958年属西达（大）公社合漳管理区温和大队，1961年属合漳人民公社温和大队，1984年属合漳乡温和村民委员会管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571ead1c43316e029641087f2c3cfb9b&year=0",
+        "detail": "据查，明成化年间（1465-1487），温姓从山西省洪洞县迁此立村。因村庄坐落在一个土岗子上，原称温家岗。1956年建立高级庄时改名为温和。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571ead1c43316e029641087f2c3cfb9b&year=0",
+        "detail": "据查，明成化年间（1465-1487），温姓从山西省洪洞县迁此立村"
       }
     ],
     "verificationStatus": "verified",
@@ -1548,7 +1973,7 @@
         "publisher": "新浪网地方文史",
         "date": "2022",
         "summary": "永年讲武镇小北汪村由温北汪、张北汪、郝北汪合并沿革",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd_Qx6-utxysz4y0wXWi5NNyrBIa0NLRFLch9072xqpoqijwNlWe8m7aPDHjr5QNA5TffK9L6xGXzZjjLUSqueNKi304S5oszLqqP6v_7VQYR9WCYHIcHVMfIUVb7cnT_3-YyD6i6ImSX87mwgqLqFLUY=",
+        "url": "https://blog.sina.cn/dpool/blog/s/blog_60195df00102ycrv.html",
         "grade": "B"
       },
       {
@@ -1556,7 +1981,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "讲武镇（永年区）行政区划列表（含小北汪村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcUgg4zexOb90wWTe_mHsJozmuQFgqvG2SCUEoqRipwVkM3_n6HLFU5rgdx6g92HlFJZLT7X4LtXhXvp5DaP3VEkT0oBLO0RFJvf1LCpDwhwgxcYA2ffJnvJBhz_dcfaHi0nDGKVMoavsge6U0DLk=",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%B0%B8%E5%B9%B4%E5%8C%BA",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 永年区讲武镇小北汪村（原温北汪）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13042920522200000015（农村居民点）；来历：旧时处于沼泽，水汪成片，以区别大北汪而得名。；含义：明代以前，该村叫南坎村，因村庄位于大片沼泽地的南岸上得名。明永乐年间张、温、郝等姓氏从山西迁此建立几个居民点，这里有水汪汪的沼泽地又在府城之北，故冠以姓",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13f68a90120c78624e4d4b5b3f9797dd&year=0",
         "grade": "A"
       }
     ],
@@ -1568,6 +2001,20 @@
         "status": "已核原文",
         "detail": "确证明永乐年间山西迁来之温姓立村称温北汪，民国初与张北汪、郝北汪合并为讲武镇小北汪村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6e4ORSGlCOzYtGe6v9I-rQ9ebx6XELEgVXh56IIVvwWS8DGAv6_DvTauGTssQBiWPfUNj7xaj9r6_TedVXl0Ma1RFLLTL0ArLQVAxWMDbv4MgISt_odnxgxIXUG44j9rqVAzCB_Bh_hA0-rF07g=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13f68a90120c78624e4d4b5b3f9797dd&year=0",
+        "detail": "标准地名代码 13042920522200000015（农村居民点）；来历：旧时处于沼泽，水汪成片，以区别大北汪而得名。；含义：明代以前，该村叫南坎村，因村庄位于大片沼泽地的南岸上得名。明永乐年间张、温、郝等姓氏从山西迁此建立几个居民点，这里有水汪汪的沼泽地又在府城之北，故冠以姓氏命村名为张北汪、温北汪、郝北汪三个小村，民国初合并成大村，为与大北汪区别，故更名为小北汪村，后分治小北汪一、二、三、四个行政村。；沿革：明代前建村称南坎村。明永乐年间 (1403-1424)建村称张北汪、温北汪、郝北汪，民国初期改为小北汪。1949年属五区所辖，1953年属大北汪区小北汪乡，1958年属小北汪公社，1983年属小北汪乡，1996年并乡属讲武乡，2018年2月属讲武镇。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13f68a90120c78624e4d4b5b3f9797dd&year=0",
+        "detail": "明永乐年间张、温、郝等姓氏从山西迁此建立几个居民点，这里有水汪汪的沼泽地又在府城之北，故冠以姓氏命村名为张北汪、温北汪、郝北汪三个小村，民国初合并成大村，为与大北汪区别，故更名为小北汪村，后分治小北汪一、二、三、四个行政村"
       }
     ],
     "verificationStatus": "verified",
@@ -1655,6 +2102,14 @@
         "summary": "武安市马家庄乡马家庄村地名由来（载明万历十五年马、温二姓建村）",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcl2VDurMyXniiybAugIZn87tDy9KQi9MavK0SgRhosO4u6X8BRivGccaJ9g0LLOYmYmJLRsAKYoTLdfhBdYvowrmth5T5FYPXad8MqOPV0TD4ssdu1ItIqg9GRkmD60Hynmbjh8aMexYP-axasXymM-ayze0pz9D_yKu0MPhrhLQ3",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 武安市马家庄乡马家庄村（明万历温姓参建）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13048120822200000027（农村居民点）；来历：因姓氏（马姓）得名。；含义：因明万历十五年（1587）马姓迁此建村，故名马家庄。；沿革：明万历十五年（1587）建村，取名马家庄村；1953年属马家庄乡；1958年属马家庄公社马家庄管理区；1961年属马",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8fc7cce95d0edc595bc2ae9879659f30&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
@@ -1665,6 +2120,13 @@
         "status": "已核原文",
         "detail": "原文明载“村庄始建于明朝万历十五年，马姓、温姓迁此建村，原名盘龙村，后因马姓人口最多改名马家庄”。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcl2VDurMyXniiybAugIZn87tDy9KQi9MavK0SgRhosO4u6X8BRivGccaJ9g0LLOYmYmJLRsAKYoTLdfhBdYvowrmth5T5FYPXad8MqOPV0TD4ssdu1ItIqg9GRkmD60Hynmbjh8aMexYP-axasXymM-ayze0pz9D_yKu0MPhrhLQ3"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8fc7cce95d0edc595bc2ae9879659f30&year=0",
+        "detail": "标准地名代码 13048120822200000027（农村居民点）；来历：因姓氏（马姓）得名。；含义：因明万历十五年（1587）马姓迁此建村，故名马家庄。；沿革：明万历十五年（1587）建村，取名马家庄村；1953年属马家庄乡；1958年属马家庄公社马家庄管理区；1961年属马家庄公社；1984年属马家庄乡。"
       }
     ],
     "verificationStatus": "verified",

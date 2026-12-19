@@ -546,10 +546,10 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         <button
           type="button"
           onClick={() => setShowKeyForm((v) => !v)}
-          className="rounded-lg border border-borderc bg-surface/95 p-1.5 text-ink shadow-sm backdrop-blur-sm hover:text-accent"
+          className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-borderc bg-surface/95 text-ink shadow-sm backdrop-blur-sm transition hover:text-accent"
           title="高德 Key 设置"
         >
-          <Settings2 className="h-3.5 w-3.5" />
+          <Settings2 className="h-3.5 w-3.5 shrink-0" />
         </button>
       </div>
 
@@ -602,28 +602,28 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
           <button
             type="button"
             onClick={() => setRoamEnabled((v) => !v)}
-            className={`inline-flex items-center gap-1 rounded px-2 py-1 font-medium transition ${
+            className={`inline-flex h-7 items-center justify-center gap-1 rounded px-2 font-medium transition ${
               roamEnabled ? 'bg-accent text-white' : 'bg-canvas text-ink hover:bg-surface-muted'
             }`}
           >
-            {roamEnabled ? <Move className="h-3 w-3" /> : <Lock className="h-3 w-3" />}
-            <span>{roamEnabled ? '地图拖动中' : '滑页优先'}</span>
+            {roamEnabled ? <Move className="h-3 w-3 shrink-0" /> : <Lock className="h-3 w-3 shrink-0" />}
+            <span className="whitespace-nowrap">{roamEnabled ? '地图拖动中' : '滑页优先'}</span>
           </button>
           <button
             type="button"
             onClick={() => mapInstanceRef.current?.zoomIn()}
-            className="rounded p-1 text-ink hover:bg-surface-muted"
+            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
             aria-label="放大"
           >
-            <ZoomIn className="h-3.5 w-3.5" />
+            <ZoomIn className="h-3.5 w-3.5 shrink-0" />
           </button>
           <button
             type="button"
             onClick={() => mapInstanceRef.current?.zoomOut()}
-            className="rounded p-1 text-ink hover:bg-surface-muted"
+            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
             aria-label="缩小"
           >
-            <ZoomOut className="h-3.5 w-3.5" />
+            <ZoomOut className="h-3.5 w-3.5 shrink-0" />
           </button>
           <button
             type="button"
@@ -638,10 +638,10 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
               }
               setRoamEnabled(false);
             }}
-            className="rounded p-1 text-ink hover:bg-surface-muted"
+            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
             aria-label="重置视图"
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <RotateCcw className="h-3.5 w-3.5 shrink-0" />
           </button>
         </div>
       )}

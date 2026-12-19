@@ -48,7 +48,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清朝时",
+        "title": "建制沿革",
+        "detail": "这里属集兴上半保"
+      },
+      {
+        "period": "民国时期",
+        "title": "建制沿革",
+        "detail": "1940年，为第四区（后名海沧区）金钟乡温厝保"
+      },
+      {
+        "period": "1946年5月",
+        "title": "建制沿革",
+        "detail": "属金霞乡温厝保"
+      },
+      {
+        "period": "1956年7月",
+        "title": "建制沿革",
+        "detail": "属锦里乡，1958年4月撤区并乡，此地为海沧乡管辖"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/fj-xm-wc.jpg",
@@ -71,6 +92,14 @@
         "url": "https://sft.fujian.gov.cn/zwgk/gggs/202012/t20201223_5499951.htm",
         "summary": "核对社区及街道名称。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 海沧区海沧街道温厝社区",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4640b01aa777d613d7bf36852cfd278&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35020500121620000003（社区）；来历：由海沧街道办事处，在广泛征求当地居民和驻社区单位意见的基础上提出方案，报海沧区民政局审核，由海沧区民政局核准后，报海沧区人民政府审批设立，并命名。；含义：因驻地温厝村，服务辖区居民，故名。以温姓聚居得名，曾名龙",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 首批",
@@ -88,6 +117,27 @@
         "url": "https://sft.fujian.gov.cn/zwgk/gggs/202012/t20201223_5499951.htm",
         "status": "已核原文",
         "detail": "核对社区及街道名称。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4640b01aa777d613d7bf36852cfd278&year=0",
+        "detail": "标准地名代码 35020500121620000003（社区）；来历：由海沧街道办事处，在广泛征求当地居民和驻社区单位意见的基础上提出方案，报海沧区民政局审核，由海沧区民政局核准后，报海沧区人民政府审批设立，并命名。；含义：因驻地温厝村，服务辖区居民，故名。以温姓聚居得名，曾名龙塘。约元末明初温姓迁居于此。明万历年间，裔孙温如璋中进士，官至御史。；沿革：原属海澄县三都。清朝时，这里属集兴上半保。民国时期，1940年，为第四区（后名海沧区）金钟乡温厝保。1946年5月属金霞乡温厝保。建国后废除保甲制，为第四区(海沧) 温厝乡。1956年7月属锦里乡，1958年4月撤区并乡，此地为海沧乡管辖。1958年8月，划归厦门市，属厦门市郊区海沧公社，设温厝大队。1961年10月从海沧公社析设锦里公社，辖之。1964年5"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4640b01aa777d613d7bf36852cfd278&year=0",
+        "detail": "因驻地温厝村，服务辖区居民，故名。以温姓聚居得名，曾名龙塘。约元末明初温姓迁居于此。明万历年间，裔孙温如璋中进士，官至御史。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4640b01aa777d613d7bf36852cfd278&year=0",
+        "detail": "约元末明初温姓迁居于此"
       }
     ],
     "verificationStatus": "partial",
@@ -111,10 +161,10 @@
     "district": "翔安区",
     "town": "新圩镇",
     "coordinates": {
-      "lng": 118.27,
-      "lat": 24.72,
-      "precision": "town",
-      "note": "新圩镇云头村参考坐标"
+      "lng": 118.262109,
+      "lat": 24.760519,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温溪，代码 35021310322200000654）"
     },
     "clusterGroup": "闽南厦漳泉温氏",
     "dialectGroup": "待考",
@@ -153,6 +203,26 @@
         "period": "当代",
         "title": "云头村（含温溪自然村）获评省级美丽乡村建设示",
         "detail": "云头村（含温溪自然村）获评省级美丽乡村建设示范点及革命老区基点村。"
+      },
+      {
+        "period": "清属同禾里宅吴保",
+        "title": "建制沿革",
+        "detail": "1943年属公安乡云东保"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "属第六区祥云乡"
+      },
+      {
+        "period": "1959年",
+        "title": "建制沿革",
+        "detail": "为云头大队，属新圩公社"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "属云头村，属新圩乡"
       }
     ],
     "images": [
@@ -177,8 +247,16 @@
         "publisher": "搜狐网",
         "date": "2024",
         "summary": "翔安新圩云头村（含温溪自然村）传统村落报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAWWenUFzkZGgtsB0y8A11PXMNh3k1TeIu58mRfCb8aVFU5cG_25hOZSF4n2_-bIJdK8rc59sYAgxGla33PmzDJvREjd2fsYjKmA9qWSmuNw6mFCxsTViiG3uixQ==",
+        "url": "https://www.sohu.com/a/233491385_480185",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 厦门市翔安区新圩镇云头村温溪自然村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e2e9b8adafdf3e56c6895a5e51182a15&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35021310322200000654（农村居民点）；来历：当地居民约定俗成。；含义：村前原有溪流，拦溪蓄水，方言叫墁（WEN），坝岸兼作道路，村子名墁溪，亦作蕴溪，近音简作温溪。；沿革：清属同禾里宅吴保，1943年属公安乡云东保；1950年属第六区祥云乡；195",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -189,6 +267,13 @@
         "status": "已核原文",
         "detail": "核实翔安区新圩镇云头村下辖云头、曾坝洋、同光、温溪4个自然村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkZZLERC9_0xe526Yj8VyKg3uDifKKYJRWAjMGIPhia14yfKpV3oT2cpIehboZx0fratE1hl9uxlcLh-Kf_BsTM8hcNmvrxVHKh2sQnPUBVifs88jwFA0I"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e2e9b8adafdf3e56c6895a5e51182a15&year=0",
+        "detail": "标准地名代码 35021310322200000654（农村居民点）；来历：当地居民约定俗成。；含义：村前原有溪流，拦溪蓄水，方言叫墁（WEN），坝岸兼作道路，村子名墁溪，亦作蕴溪，近音简作温溪。；沿革：清属同禾里宅吴保，1943年属公安乡云东保；1950年属第六区祥云乡；1959年为云头大队，属新圩公社；1984年属云头村，属新圩乡；1988年起属新圩镇。1997年属同安县，2003年属翔安区。"
       }
     ],
     "verificationStatus": "clue",

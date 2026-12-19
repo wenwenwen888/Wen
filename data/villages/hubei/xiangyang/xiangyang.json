@@ -17,10 +17,10 @@
     "district": "老河口市",
     "town": "洪山嘴镇",
     "coordinates": {
-      "lng": 111.745,
-      "lat": 32.452,
-      "precision": "town",
-      "note": "襄阳老河口市洪山嘴镇温家沟村区域示意坐标。"
+      "lng": 111.636746,
+      "lat": 32.602694,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家沟，代码 42068210522200000894）"
     },
     "clusterGroup": "鄂北汉江流域襄阳老河口线索",
     "dialectGroup": "待考",
@@ -47,7 +47,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明朝",
+        "title": "建制沿革",
+        "detail": "属光化县窑屋社，名为温家沟"
+      },
+      {
+        "period": "清朝",
+        "title": "建制沿革",
+        "detail": "属光化县正北乡"
+      },
+      {
+        "period": "民国七年（1918）",
+        "title": "建制沿革",
+        "detail": "属光化县北乡"
+      },
+      {
+        "period": "民国十七年（1928）",
+        "title": "建制沿革",
+        "detail": "属光化县五区（纪洪）肖湾村"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-xy-lhk-hongshanzui-wenjiagou.jpg",
@@ -63,6 +84,14 @@
         "summary": "工程路线明确记载起于小黄楝树至肖湾、止于老河口市洪山嘴镇温家沟村。",
         "url": "https://www.hbtba.com/pro/pro.php?id=4f00d1f0-c33d-4ff0-8cb5-a0f54c98d4f7",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 老河口市洪山嘴镇温家沟村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42068210522200000894（农村居民点）；来历：温姓居于山沟得名。明朝，温氏家族从山西迁定居，又因此地处于山沟，得名“温家沟”。；含义：“温家”指温姓家族；“沟”指山沟，此指村落。；沿革：明朝，属光化县窑屋社，名为温家沟；清朝，属光化县正北乡；民国初年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6055241a7ab5292d806bb849d065c578&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -73,10 +102,31 @@
         "url": "https://www.hbtba.com/pro/pro.php?id=4f00d1f0-c33d-4ff0-8cb5-a0f54c98d4f7",
         "status": "公开工程文件确认地名",
         "detail": "确认老河口市洪山嘴镇存在温家沟村（或片区村组），温姓宗族源流待核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6055241a7ab5292d806bb849d065c578&year=0",
+        "detail": "标准地名代码 42068210522200000894（农村居民点）；来历：温姓居于山沟得名。明朝，温氏家族从山西迁定居，又因此地处于山沟，得名“温家沟”。；含义：“温家”指温姓家族；“沟”指山沟，此指村落。；沿革：明朝，属光化县窑屋社，名为温家沟；清朝，属光化县正北乡；民国初年沿清制；民国七年（1918），属光化县北乡；民国十七年（1928），属光化县五区（纪洪）肖湾村；民国二十四年（1935），属光化县二区（巨兴集）肖湾保；民国三十五年（1946)，属光化县孟桥川乡（王洲）肖湾保；1948年，属光化县爱国民主政府六区（袁冲）；1949年，属光化县袁冲区；1956年，"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6055241a7ab5292d806bb849d065c578&year=0",
+        "detail": "“温家”指温姓家族；“沟”指山沟，此指村落。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6055241a7ab5292d806bb849d065c578&year=0",
+        "detail": "明朝，温氏家族从山西迁定居，又因此地处于山沟，得名“温家沟”"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-xy-xiangzhou-huangji-wengang",
@@ -96,10 +146,10 @@
     "district": "襄州区",
     "town": "黄集镇",
     "coordinates": {
-      "lng": 112.164,
-      "lat": 32.352,
-      "precision": "town",
-      "note": "襄阳市襄州区黄集镇东北部温岗村区域示意坐标，地处鄂豫两省三县交界。"
+      "lng": 112.170318,
+      "lat": 32.369486,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温岗村，代码 42060710322200002123）"
     },
     "clusterGroup": "鄂西北襄阳襄州—老河口—南漳温氏聚落群",
     "dialectGroup": "待考",
@@ -132,7 +182,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1941年",
+        "title": "建制沿革",
+        "detail": "实行新县制，属太山乡管辖"
+      },
+      {
+        "period": "1948年1月",
+        "title": "建制沿革",
+        "detail": "属第四（薛集）区管辖"
+      },
+      {
+        "period": "1951年8月",
+        "title": "建制沿革",
+        "detail": "属薛集区管辖"
+      },
+      {
+        "period": "1953年4月",
+        "title": "建制沿革",
+        "detail": "属襄阳县第六区管辖"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/hb-p3-xy-xiangzhou-huangji-wengang.jpg",
@@ -162,6 +233,14 @@
         "summary": "收录襄州区黄集镇温岗村基层村落档案。",
         "url": "http://www.yigecun.com/cityfild/listxiangimg.aspx?id=2673A3D3EBB5FD64",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 襄州区黄集镇温岗村（温家岗）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42060710322200002123（农村居民点）；来历：以姓氏及地形命名。清朝时期，温姓人家在此地岗梁上居住并逐渐繁衍成为村落，人称温岗，故而得名。；含义：温：即姓氏；岗：高起且坡度较平缓的地方；村：行政村。；沿革：1941年实行新县制，属太山乡管辖；1948",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74af3db55c675bef73916f539cf09f75&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -179,10 +258,24 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E9%BB%84%E9%9B%86%E9%95%87_(%E8%A5%84%E9%98%B3%E5%B8%82)",
         "status": "已核原文",
         "detail": "确认温岗村为襄阳市襄州区黄集镇下辖行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74af3db55c675bef73916f539cf09f75&year=0",
+        "detail": "标准地名代码 42060710322200002123（农村居民点）；来历：以姓氏及地形命名。清朝时期，温姓人家在此地岗梁上居住并逐渐繁衍成为村落，人称温岗，故而得名。；含义：温：即姓氏；岗：高起且坡度较平缓的地方；村：行政村。；沿革：1941年实行新县制，属太山乡管辖；1948年1月属第四（薛集）区管辖；1951年8月属薛集区管辖；1953年4月属襄阳县第六区管辖；1954年12复属薛集区管辖；1956年3月，薛集区撤销，属姜沟区管辖；1956年冬成立温岗高级农业合作社，属姜沟区管辖；1958年9月设立温岗大队，属耿坡乡（又称火箭公社一社）管辖；1959年1月属黄集人民公社管辖；1961"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74af3db55c675bef73916f539cf09f75&year=0",
+        "detail": "温：即姓氏；岗：高起且坡度较平缓的地方；村：行政村。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-xy-lhk-zhulinqiao-wengang",
@@ -243,6 +336,26 @@
         "period": "当代",
         "title": "温岗村建成丹渠博物馆（省级教育基地）",
         "detail": "依托引丹工程历史遗产，老河口市竹林桥镇温岗村建成丹渠博物馆并入选省级科普与爱国主义教育基地。"
+      },
+      {
+        "period": "明朝",
+        "title": "建制沿革",
+        "detail": "属光化县蒿堰社"
+      },
+      {
+        "period": "清朝",
+        "title": "建制沿革",
+        "detail": "属光化县蒿堰团"
+      },
+      {
+        "period": "民国七年（1918）",
+        "title": "建制沿革",
+        "detail": "属光化县东区"
+      },
+      {
+        "period": "民国十七年（1928）",
+        "title": "建制沿革",
+        "detail": "名温岗村，属光化县九区（巨兴集）"
       }
     ],
     "images": [
@@ -275,6 +388,14 @@
         "summary": "市政府官网确认温岗村为竹林桥镇下辖行政村及当地丘陵岗地地貌。",
         "url": "http://lhk.gov.cn/lhkgk/xzqh/201808/t20180801_1433908.shtml",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 老河口市竹林桥镇温岗村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42068210122200001296（农村居民点）；来历：以驻地村名和群众自治组织名称综合命名。明朝时期温姓已成为当地一名门旺族，选取县内一平岗制高点为居住地，得名温岗。清同治年间，为防止匪患，沿村周围修一土寨，寨内长、宽各约500米，东西各有拱形寨门。寨墙上约",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a025100269e4bafa020a17536e248d0&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -285,6 +406,20 @@
         "url": "https://news.hubeidaily.net/pc/c_2052768.html",
         "status": "已核原文",
         "detail": "确认温岗村隶属老河口市竹林桥镇，为实名建制村；温姓现住户数与谱系待进一步查证。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a025100269e4bafa020a17536e248d0&year=0",
+        "detail": "标准地名代码 42068210122200001296（农村居民点）；来历：以驻地村名和群众自治组织名称综合命名。明朝时期温姓已成为当地一名门旺族，选取县内一平岗制高点为居住地，得名温岗。清同治年间，为防止匪患，沿村周围修一土寨，寨内长、宽各约500米，东西各有拱形寨门。寨墙上约有300多个寨垛子，备13门重土炮，每门重175千克，18门小土炮，每门重50千克，寨墙外挖有寨河，宽约13米，深约10米，寨门上建有小楼，每座可睡十多人，寨内有3个土冢堆，其中一个大的建有6间瓦房的庙，两个小土冢上各有小庙，现均不存，清末民初为当地村民免遭兵匪袭扰提供了保护。；含义：“温岗村”指自然村。；沿革：明朝，属光化县蒿堰社。清朝，属光化县蒿堰团。民国初年沿清制。民国七年（1918），属光化县东区。民国十七年（1928），名温岗村，属光化县九区（巨兴集）。民国二十四年（1935），名温岗保，属光化县二区（巨兴集）。民国三十五年（1946），名称不变，属光化县巨兴乡（竹林桥）。1948年，名称不变，属光化县爱国民主政府四区（莲花堰）。1949年，名称不变，属光"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a025100269e4bafa020a17536e248d0&year=0",
+        "detail": "“温岗村”指自然村。"
       }
     ],
     "verificationStatus": "partial",
@@ -344,7 +479,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "元月南漳全境解放，属武安堰区所辖"
+      },
+      {
+        "period": "1950年4月",
+        "title": "建制沿革",
+        "detail": "武安堰区所辖农村划出设九集区至1956年，归其所辖"
+      },
+      {
+        "period": "1958年8月",
+        "title": "建制沿革",
+        "detail": "实行人民公社化，时称“永富大队”"
+      },
+      {
+        "period": "1961年4月",
+        "title": "建制沿革",
+        "detail": "人民公社仍改为区至1980年，归九集区管辖"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-xy-nanzhang-jiuji-wenjiafan.jpg",
@@ -382,6 +538,14 @@
         "summary": "央媒政务频道报道九集镇温家畈村乡村振兴与基层工作。",
         "url": "http://zw.china.com.cn/2022-08/18/content_78377247.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 南漳县九集镇温家畈村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42062410222200007090（农村居民点）；来历：因区域内重要居民点名称而得名。；含义：“温家畈”为区域内一处因温姓人家居住在大片田地间而形成的自然村落。；沿革：据《中华人民共和国政区大典》、《南漳县志》（1989年版）记载：清朝时期属武安镇辖治。民国时",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8eb7e971d9ed01765c9bb5b1fa426664&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -392,6 +556,20 @@
         "url": "https://www.hubei.gov.cn/hbfb/szsm/202610/t20261029_6042792.shtml",
         "status": "已核原文",
         "detail": "省政府官网与维基百科双向印证九集镇温家畈村（简称温畈村）建制，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8eb7e971d9ed01765c9bb5b1fa426664&year=0",
+        "detail": "标准地名代码 42062410222200007090（农村居民点）；来历：因区域内重要居民点名称而得名。；含义：“温家畈”为区域内一处因温姓人家居住在大片田地间而形成的自然村落。；沿革：据《中华人民共和国政区大典》、《南漳县志》（1989年版）记载：清朝时期属武安镇辖治。民国时期属同仁乡管辖。1949年元月南漳全境解放，属武安堰区所辖。1950年4月，武安堰区所辖农村划出设九集区至1956年，归其所辖。1958年8月实行人民公社化，时称“永富大队”。1961年4月人民公社仍改为区至1980年，归九集区管辖。1981年8月永富大队更名为温家畈"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8eb7e971d9ed01765c9bb5b1fa426664&year=0",
+        "detail": "“温家畈”为区域内一处因温姓人家居住在大片田地间而形成的自然村落。"
       }
     ],
     "verificationStatus": "partial",
@@ -414,10 +592,10 @@
     "district": "保康县",
     "town": "龙坪镇",
     "coordinates": {
-      "lng": 111.084,
-      "lat": 31.786,
-      "precision": "town",
-      "note": "襄阳市保康县西部高山乡镇龙坪镇温坪村区域示意坐标。"
+      "lng": 111.482667,
+      "lat": 31.707748,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温坪村，代码 42062699922200000259）"
     },
     "clusterGroup": "鄂西北荆山—武当山麓保康—谷城温坪聚落带",
     "dialectGroup": "待考",
@@ -450,7 +628,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清末年至民国初属南漳县西靖乡后改为",
+        "title": "建制沿革",
+        "detail": "朱砂乡管辖"
+      },
+      {
+        "period": "民国十一年至民国二十三年属南漳县第五",
+        "title": "建制沿革",
+        "detail": "区冥阳乡第十一保管辖"
+      },
+      {
+        "period": "1946年8月",
+        "title": "建制沿革",
+        "detail": "年至1949年5月属南保兴宜县第十一保管辖"
+      },
+      {
+        "period": "1951年7月",
+        "title": "建制沿革",
+        "detail": "属马良区长安乡管辖"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-xy-baokang-longping-wenping.jpg",
@@ -490,6 +689,14 @@
         "summary": "记录龙坪镇温坪村发展村集体经济项目。",
         "url": "http://nyt.hubei.gov.cn/bmdt/ztzl/zxzt/fzxxtjjj/202211/t20221108_4394961.shtml",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 保康县龙坪镇温坪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42062699922200000259（农村居民点）；来历：因姓氏而命名。原名温家坪，因温姓人家在清朝初期，逃荒至此，开荒伐木，建产立庄，繁衍子孙，逐步形成大户人家。；含义：“温”为姓氏，“坪”指平坦的场地；沿革：春秋时期属东周罗国版图；战国时期东周桓王二十年（公",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db7addc59ba05f244d46d8b6aee74935&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -507,10 +714,24 @@
         "url": "http://nyt.hubei.gov.cn/bmdt/ztzl/zxzt/fzxxtjjj/202211/t20221108_4394961.shtml",
         "status": "公开网页核证",
         "detail": "记录保康县龙坪镇温坪村集体经济建设，温姓人口占比待查县地名志。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db7addc59ba05f244d46d8b6aee74935&year=0",
+        "detail": "标准地名代码 42062699922200000259（农村居民点）；来历：因姓氏而命名。原名温家坪，因温姓人家在清朝初期，逃荒至此，开荒伐木，建产立庄，繁衍子孙，逐步形成大户人家。；含义：“温”为姓氏，“坪”指平坦的场地；沿革：春秋时期属东周罗国版图；战国时期东周桓王二十年（公元前699年）属楚领地；秦汉至南北朝时期属荆州南郡及襄阳郡中庐县管辖；西魏时期属南襄阳郡重阳县及思安县管辖；隋朝开皇十八年（公元598年）属荆州襄阳郡南漳县管辖；唐朝武德年间（公元629年）属襄州荆山县管辖；唐朝开元十八年（公元730年）至清朝末年属南漳县管辖；清末年至民国初属南漳县西靖乡后改为朱砂乡管辖；民"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db7addc59ba05f244d46d8b6aee74935&year=0",
+        "detail": "“温”为姓氏，“坪”指平坦的场地"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-xy-baokang-maliang-wenjiawan",
@@ -662,6 +883,26 @@
         "period": "民国至建国初期",
         "title": "曾设温坪乡建制",
         "detail": "地名沿革记载谷城南河流域该片区历史上曾置温坪乡，后并入南河镇存续为温坪村。"
+      },
+      {
+        "period": "1931年",
+        "title": "建制沿革",
+        "detail": "所辖区域隶属县辖温坪乡"
+      },
+      {
+        "period": "1936年",
+        "title": "建制沿革",
+        "detail": "所辖区域隶属3区温坪乡"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "建国前夕，所辖区域隶属6区"
+      },
+      {
+        "period": "1951年",
+        "title": "建制沿革",
+        "detail": "所辖区域隶属龙滩区温坪乡"
       }
     ],
     "images": [
@@ -694,6 +935,14 @@
         "summary": "记载该区域历史上曾设温坪乡，现为南河镇温坪村。",
         "url": "http://www.tcmap.com.cn/hubei/gucheng_nanhezhen.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 谷城县南河镇温坪村（原温坪乡驻地）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42062599922200000148（农村居民点）；来历：以地片名命名。；含义：“温坪”为地片名。；沿革：光绪三十四年所辖区域隶属广智区温坪村。民国初期沿用清制。1931年所辖区域隶属县辖温坪乡。1936年所辖区域隶属3区温坪乡。1949年建国前夕，所辖区域隶属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4af397e56a43e9d976821718658cf5d8&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -711,6 +960,13 @@
         "url": "http://www.tcmap.com.cn/hubei/gucheng_nanhezhen.html",
         "status": "公开网页核证",
         "detail": "记载历史上曾置温坪乡，并与荆楚网南河镇温坪村报道相互印证。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4af397e56a43e9d976821718658cf5d8&year=0",
+        "detail": "标准地名代码 42062599922200000148（农村居民点）；来历：以地片名命名。；含义：“温坪”为地片名。；沿革：光绪三十四年所辖区域隶属广智区温坪村。民国初期沿用清制。1931年所辖区域隶属县辖温坪乡。1936年所辖区域隶属3区温坪乡。1949年建国前夕，所辖区域隶属6区。1951年所辖区域隶属龙滩区温坪乡。1956年成立高级农业生产合作社时，名为温坪社，为县辖温坪乡管辖。1958年成立人民公社时改称为温坪大队。1961年归盛康区温坪公社管辖。1975年撤区并社归龙滩"
       }
     ],
     "verificationStatus": "partial",
@@ -789,7 +1045,7 @@
         "publisher": "百科词条",
         "date": "2024",
         "summary": "湖北南漳省级文保卧牛寨及周边温家寨古山寨群介绍",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECBBxefmLPvjx1120S0DJMbTNoVWdoVNR9w6m6Lg8ic8hhMHVAWr2HmrOqjqrJuWsSVBM2UC9z9adeLC5nhqDayQQtx0T5zmCf76Dwo6AtuMzCeZXlQFb4iA8HnjA3PpR3cTZm",
+        "url": "https://m.baike.com/wikiid/7772063278724164414",
         "grade": "A"
       }
     ],
@@ -800,7 +1056,7 @@
         "source": "地方文物百科",
         "status": "已核原文",
         "detail": "明确载录南漳县卧牛寨古山寨协同防御体系周边环绕有“温家寨”历史山寨。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECBBxefmLPvjx1120S0DJMbTNoVWdoVNR9w6m6Lg8ic8hhMHVAWr2HmrOqjqrJuWsSVBM2UC9z9adeLC5nhqDayQQtx0T5zmCf76Dwo6AtuMzCeZXlQFb4iA8HnjA3PpR3cTZm"
+        "url": "https://m.baike.com/wikiid/7772063278724164414"
       }
     ],
     "verificationStatus": "verified",
@@ -879,7 +1135,7 @@
         "publisher": "亿个村网",
         "date": "2024",
         "summary": "湖北省襄阳市南漳县板桥镇甘沟村周边地名（含温家耙子）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEgrRRFqLjURvGRI3RPWC8Xt6koQjc3nvUZLScFPBMzB7KHvZR5k6geYADND8FBYV7rGrd7uY0eMjEGGdAjVV0m3LTyf1qfC7Min-YtC-RD50A-CX6Yrkv-yTRl0kgDiLSZPc5-Z6nc3Vo3qEfkUpbE99yn5w=",
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=5544883E5055F67D",
         "grade": "A"
       }
     ],
@@ -890,7 +1146,7 @@
         "source": "亿个村网",
         "status": "已核原文",
         "detail": "亿个村页面明确列出南漳县板桥镇甘沟村周边自然地点包含“温家耙子”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEgrRRFqLjURvGRI3RPWC8Xt6koQjc3nvUZLScFPBMzB7KHvZR5k6geYADND8FBYV7rGrd7uY0eMjEGGdAjVV0m3LTyf1qfC7Min-YtC-RD50A-CX6Yrkv-yTRl0kgDiLSZPc5-Z6nc3Vo3qEfkUpbE99yn5w="
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=5544883E5055F67D"
       }
     ],
     "verificationStatus": "verified",
@@ -969,7 +1225,7 @@
         "publisher": "Falling Rain 地名库",
         "date": "2024",
         "summary": "湖北温家冲地理坐标条目（31.53°N, 111.65°E）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCrEGCZCm0koR2lCNjnB1JqqJRMoFTYv_cBw0KgkYJHySe_56bfLDvwqXqEOebJLEgwZaZ2IqYsVFw2QO3HWVOcfIIvnpDMYu4uuswCsXE3BpeAtRqHppT60ShJscw31sNIxkgw==",
+        "url": "http://www.fallingrain.com/world/a/28201/23478/",
         "grade": "A"
       },
       {
@@ -987,7 +1243,7 @@
         "source": "Falling Rain",
         "status": "待核",
         "detail": "收录湖北温家冲坐标北纬31.53°、东经111.65°（落于南漳与远安交界荆山区），今属行政村待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCrEGCZCm0koR2lCNjnB1JqqJRMoFTYv_cBw0KgkYJHySe_56bfLDvwqXqEOebJLEgwZaZ2IqYsVFw2QO3HWVOcfIIvnpDMYu4uuswCsXE3BpeAtRqHppT60ShJscw31sNIxkgw=="
+        "url": "http://www.fallingrain.com/world/a/28201/23478/"
       },
       {
         "item": "民政部国家地名信息库核验",
@@ -1090,7 +1346,7 @@
         "publisher": "识典古籍",
         "date": "2024",
         "summary": "湖北襄阳府地方志“温家冈”聚落古籍记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUVIL6D4WsIUWuNx1OIQ5X_J8_LPHi-EPvvocqn58jxj-jCKJ-Pc7LK1B7QeB1-Zn9JghievjLyjCrKgYSn9xDkeb_ZVE5XIOc1uRyFs6V0ZvfkNA2qFvsVQclijTMk9ebdV1-fYGNDTx7ypSrHjXFR8VSL5THBw==",
+        "url": "https://www.shidianguji.com/zh/book/NA02618/chapter/1ktiooopr5z4f",
         "grade": "A"
       }
     ],
@@ -1108,7 +1364,7 @@
         "source": "识典古籍",
         "status": "已核目录",
         "detail": "湖北地方志卫所乡档载录襄阳府一带“温家冈”传统聚落。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUVIL6D4WsIUWuNx1OIQ5X_J8_LPHi-EPvvocqn58jxj-jCKJ-Pc7LK1B7QeB1-Zn9JghievjLyjCrKgYSn9xDkeb_ZVE5XIOc1uRyFs6V0ZvfkNA2qFvsVQclijTMk9ebdV1-fYGNDTx7ypSrHjXFR8VSL5THBw=="
+        "url": "https://www.shidianguji.com/zh/book/NA02618/chapter/1ktiooopr5z4f"
       }
     ],
     "verificationStatus": "verified",
@@ -1190,7 +1446,7 @@
         "publisher": "Mapcarta",
         "date": "2024",
         "summary": "Wenjiawan（湖北省襄阳市聚落点位）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExJXzVU12KikZk868CfsXFEoEoRTOBHJ0m9X6qWSEeAwrkaEyOk-KinE3SrPcoXC_B0GGz9c5lRFMShXoYJ3tGWeweCOl_M6QG1PwBLFb5QTDQ",
+        "url": "https://mapcarta.com/29433100",
         "grade": "A"
       },
       {
@@ -1198,7 +1454,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北省襄阳市温氏字辈记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       }
     ],
@@ -1209,7 +1465,7 @@
         "source": "Mapcarta/中国家谱网",
         "status": "待核",
         "detail": "Mapcarta 收录湖北襄阳 Wenjiawan 点位，家谱网存襄阳温氏字辈，具体县镇及汉字写法待复核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExJXzVU12KikZk868CfsXFEoEoRTOBHJ0m9X6qWSEeAwrkaEyOk-KinE3SrPcoXC_B0GGz9c5lRFMShXoYJ3tGWeweCOl_M6QG1PwBLFb5QTDQ"
+        "url": "https://mapcarta.com/29433100"
       }
     ],
     "verificationStatus": "clue",

@@ -96,10 +96,10 @@
     "district": "祁阳市",
     "town": "白水镇",
     "coordinates": {
-      "lng": 112.012,
-      "lat": 26.565,
-      "precision": "town",
-      "note": "永州市祁阳市白水镇中心示意坐标，温村村精确坐标待核。"
+      "lng": 112.065698,
+      "lat": 26.417331,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温村，代码 43112110722200000480）"
     },
     "clusterGroup": "湘南永州潇湘温姓聚落",
     "dialectGroup": "待考",
@@ -137,6 +137,26 @@
         "period": "当代",
         "title": "设白水镇温村村，保留温家山地名渊源",
         "detail": "地方地名志载明该村因境内温家山得名，今为祁阳市白水镇下辖多姓合居行政村。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "解放初期属祁阳县第三区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社后属祁阳县白水人民公社"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "体制改革后属祁阳县白水区朱家桥公社温村大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "撤社设乡后属祁阳县白水区朱家桥乡温村村"
       }
     ],
     "images": [
@@ -154,6 +174,14 @@
         "summary": "记载祁阳白水镇温村村因境内温家山得名，下辖罗家、新屋、凉伞、王家等村民组。",
         "url": "http://wap.tcmap.com.cn/quhua/wencuncun485128.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 祁阳市白水镇温村村（温家山）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43112110722200000480（农村居民点）；来历：该地名来源于历史沿袭。；含义：据查王氏祖先清代在此建村，地名来源于温氏家族，故取名温村。；沿革：1949年解放初期属祁阳县第三区；1958年人民公社后属祁阳县白水人民公社；1961年体制改革后属祁阳县白水",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7799a4efc89e3d272bb241d395385d61&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -164,10 +192,31 @@
         "url": "http://wap.tcmap.com.cn/quhua/wencuncun485128.html",
         "status": "地图与地名库核证",
         "detail": "确认祁阳市白水镇辖有温村村，地名志载其因境内“温家山”而得名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7799a4efc89e3d272bb241d395385d61&year=0",
+        "detail": "标准地名代码 43112110722200000480（农村居民点）；来历：该地名来源于历史沿袭。；含义：据查王氏祖先清代在此建村，地名来源于温氏家族，故取名温村。；沿革：1949年解放初期属祁阳县第三区；1958年人民公社后属祁阳县白水人民公社；1961年体制改革后属祁阳县白水区朱家桥公社温村大队；1984年撤社设乡后属祁阳县白水区朱家桥乡温村村；1995年撤区并乡建镇后属祁阳县白水镇温村村；2015年撤乡合镇后属祁阳县白水镇温村村，后一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7799a4efc89e3d272bb241d395385d61&year=0",
+        "detail": "据查王氏祖先清代在此建村，地名来源于温氏家族，故取名温村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7799a4efc89e3d272bb241d395385d61&year=0",
+        "detail": "据查王氏祖先清代在此建村，地名来源于温氏家族，故取名温村"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-yz-qy-jinbaotang-wenjia",
@@ -187,10 +236,10 @@
     "district": "祁阳市",
     "town": "进宝塘镇",
     "coordinates": {
-      "lng": 111.985,
-      "lat": 26.462,
-      "precision": "town",
-      "note": "永州市祁阳市进宝塘镇中心示意坐标，赤梓湾村温家自然村点位待测。"
+      "lng": 112.063012,
+      "lat": 26.432017,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 43112110922200000041）"
     },
     "clusterGroup": "湘南永州潇湘温姓聚落",
     "dialectGroup": "待考",
@@ -228,6 +277,26 @@
         "period": "当代",
         "title": "实名收录于赤梓湾村周边自然村名录",
         "detail": "村落地理名录将“温家”列为祁阳进宝塘镇赤梓湾村周边姓氏聚落之一。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "解放初期属祁阳县第三区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化时属祁阳县英雄人民公社"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "公社体制改革后属祁阳县黄泥塘区河埠塘公社赤梓湾大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "撤社设乡后属祁阳县黄泥塘区河埠塘乡赤梓湾村"
       }
     ],
     "images": [
@@ -245,6 +314,14 @@
         "summary": "收录永州市祁阳进宝塘镇赤梓湾村周边包含“温家”、龚家屋、郑家冲、刘家院等姓氏自然村。",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=E268B9BAF3B8E6FF",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 祁阳市进宝塘镇赤梓湾村温家",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43112110922200000041（农村居民点）；来历：该地名来源于姓氏。；含义：因温姓人家最早在此建村，故而得名。；沿革：1949年解放初期属祁阳县第三区；1958年人民公社化时属祁阳县英雄人民公社；1961年公社体制改革后属祁阳县黄泥塘区河埠塘公社赤梓湾大",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74c5c0ed5219d3959cc7fa223cf0a1c&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -255,10 +332,31 @@
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=E268B9BAF3B8E6FF",
         "status": "地图与地名库核证",
         "detail": "确认祁阳市进宝塘镇赤梓湾村周边存有“温家”自然聚落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74c5c0ed5219d3959cc7fa223cf0a1c&year=0",
+        "detail": "标准地名代码 43112110922200000041（农村居民点）；来历：该地名来源于姓氏。；含义：因温姓人家最早在此建村，故而得名。；沿革：1949年解放初期属祁阳县第三区；1958年人民公社化时属祁阳县英雄人民公社；1961年公社体制改革后属祁阳县黄泥塘区河埠塘公社赤梓湾大队；1984年撤社设乡后属祁阳县黄泥塘区河埠塘乡赤梓湾村；1995年撤区并乡建镇后属祁阳县进宝塘镇赤梓湾村；2015年撤乡合镇后属祁阳县进宝塘镇赤梓湾村，后一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74c5c0ed5219d3959cc7fa223cf0a1c&year=0",
+        "detail": "因温姓人家最早在此建村，故而得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=74c5c0ed5219d3959cc7fa223cf0a1c&year=0",
+        "detail": "因温姓人家最早在此建村，故而得名"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-yz-xt-longquan-wenjia",
@@ -278,10 +376,10 @@
     "district": "新田县",
     "town": "龙泉街道",
     "coordinates": {
-      "lng": 112.215,
-      "lat": 25.908,
-      "precision": "town",
-      "note": "永州市新田县龙泉街道城区西缘示意坐标，田家村温家片区精确点位待测。"
+      "lng": 112.229009,
+      "lat": 25.870636,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 43112810022200000359）"
     },
     "clusterGroup": "湘南永州潇湘温姓聚落",
     "dialectGroup": "待考",
@@ -343,6 +441,14 @@
         "summary": "工程招标公告明确提及新田县龙泉街道“七里坪—温家”路段，印证温家实体地标。",
         "url": "http://www.xjgcjs.com/html/news_20261203154110.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新田县龙泉街道（原龙泉镇）田家村温家",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43112810022200000359（农村居民点）；来历：1970年搬迁至此。；含义：肥沅水库温姓移民至此而得名。；沿革：一直为此名，未曾更名。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7aa19280bd4760b999e714cd537cf247&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -353,10 +459,24 @@
         "url": "http://www.xjgcjs.com/html/news_20261203154110.html",
         "status": "公开网页核证",
         "detail": "确认永州市新田县龙泉街道田家村存有“温家”实名地段与聚落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7aa19280bd4760b999e714cd537cf247&year=0",
+        "detail": "标准地名代码 43112810022200000359（农村居民点）；来历：1970年搬迁至此。；含义：肥沅水库温姓移民至此而得名。；沿革：一直为此名，未曾更名。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7aa19280bd4760b999e714cd537cf247&year=0",
+        "detail": "肥沅水库温姓移民至此而得名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-yz-jh-jianghua-wenjia",
@@ -376,10 +496,10 @@
     "district": "江华瑶族自治县",
     "town": "乡镇待考",
     "coordinates": {
-      "lng": 111.578,
-      "lat": 25.184,
-      "precision": "county",
-      "note": "永州市江华瑶族自治县县城沱江镇示意坐标，具体自然村所属乡镇及精确坐标待核。"
+      "lng": 112.099598,
+      "lat": 24.928663,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 43112911022200000311）"
     },
     "clusterGroup": "湘南永州潇湘温姓聚落",
     "dialectGroup": "待考",
@@ -417,6 +537,11 @@
         "period": "当代",
         "title": "见录于电子地图村庄级地名索引",
         "detail": "高德地图及开源地图索引收录永州市江华瑶族自治县境内“温家”村庄级地名。"
+      },
+      {
+        "period": "清朝建居",
+        "title": "建制沿革",
+        "detail": "据调查考证，未更名"
       }
     ],
     "images": [
@@ -441,6 +566,14 @@
         "summary": "开源地理数据收录湖南永州片区“Wenjia”聚落点位。",
         "url": "https://mapcarta.com/25182608",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 江华瑶族自治县温家（自然村落）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43112911022200000311（农村居民点）；来历：清朝，温姓建居，以姓得名。；含义：温姓建居的地方。；沿革：清朝建居，据调查考证，未更名。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571b2007fad3a0c7443b5a8205aacb7f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -451,9 +584,23 @@
         "url": "https://www.amap.com/place/B02EA014C7",
         "status": "地图与地名库核证",
         "detail": "确认永州市江华瑶族自治县境内存在“温家”村庄级地名，所属具体乡镇待进一步核实。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571b2007fad3a0c7443b5a8205aacb7f&year=0",
+        "detail": "标准地名代码 43112911022200000311（农村居民点）；来历：清朝，温姓建居，以姓得名。；含义：温姓建居的地方。；沿革：清朝建居，据调查考证，未更名。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=571b2007fad3a0c7443b5a8205aacb7f&year=0",
+        "detail": "温姓建居的地方。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

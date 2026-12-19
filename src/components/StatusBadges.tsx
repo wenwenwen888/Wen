@@ -16,7 +16,7 @@ export const VerificationBadge: React.FC<{ status: VerificationStatus }> = ({ st
       className: 'bg-stone-100 text-stone-700 border-stone-300',
     },
   };
-  const item = config[status];
+  const item = config[status] || config.clue;
   return (
     <span
       className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${item.className}`}
@@ -32,7 +32,7 @@ export const SourceGradeBadge: React.FC<{ grade: SourceGrade }> = ({ grade }) =>
     B: { label: 'B 级 · 文献与报道', className: 'bg-indigo-50 text-indigo-800 border-indigo-200' },
     C: { label: 'C 级 · 民间线索参考', className: 'bg-stone-100 text-stone-700 border-stone-300' },
   };
-  const item = config[grade];
+  const item = config[grade] || config.B;
   return (
     <span
       className={`inline-flex items-center rounded border px-2 py-0.5 text-[11px] font-medium ${item.className}`}
@@ -51,7 +51,7 @@ export const ImageKindBadge: React.FC<{ kind: ImageKind }> = ({ kind }) => {
     ai_guofeng: { label: 'AI 国风插画示意', className: 'bg-black/70 text-amber-200' },
     ai_realistic: { label: 'AI 写实示意 · 非实景', className: 'bg-black/70 text-stone-100' },
   };
-  const item = map[kind];
+  const item = map[kind] || map.ai_realistic;
   return (
     <span
       className={`inline-flex items-center rounded px-2 py-0.5 text-[11px] font-medium backdrop-blur-sm ${item.className}`}

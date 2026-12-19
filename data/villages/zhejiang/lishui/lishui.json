@@ -14,10 +14,10 @@
       "官溪村"
     ],
     "coordinates": {
-      "lng": 119.354,
-      "lat": 28.618,
-      "precision": "town",
-      "note": "定位至丽水市遂昌县新路湾镇官溪村。"
+      "lng": 119.252518,
+      "lat": 28.726476,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（官溪，代码 33112310222200000023）"
     },
     "clusterGroup": "浙中浙西温氏群落",
     "dialectGroup": "客家民系",
@@ -83,6 +83,14 @@
         "summary": "佐证遂昌县地方志及客家姓氏考将温姓列为明清闽粤迁入遂昌的纯客家姓氏，主要分布于金竹镇、新路湾镇一带。",
         "url": "https://www.163.com/dy/article/HDM7DU8K05410ODW.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新路湾镇官溪村（遂昌闽西上杭客家温姓聚落）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 33112310222200000023（农村居民点）；来历：村名来历有二说，一说以自然地理实体官溪命名；二说以所处地理位置及历史人物命名。；含义：村民含义有二说，一说以官溪得名；二说因村庄建在溪边，早年有人做过官，故名官溪。；沿革：清乾隆中期华氏先祖英九公经浙东迁",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ad4ebffa63f164351160809142bfdece&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -99,11 +107,18 @@
         "status": "待核线索",
         "url": "https://www.163.com/dy/article/HDM7DU8K05410ODW.html",
         "detail": "需结合遂昌县志姓氏卷与新路湾镇村档进一步精确核实官溪村温氏现存户数与老谱。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ad4ebffa63f164351160809142bfdece&year=0",
+        "detail": "标准地名代码 33112310222200000023（农村居民点）；来历：村名来历有二说，一说以自然地理实体官溪命名；二说以所处地理位置及历史人物命名。；含义：村民含义有二说，一说以官溪得名；二说因村庄建在溪边，早年有人做过官，故名官溪。；沿革：清乾隆中期华氏先祖英九公经浙东迁遂昌，其孙碧章公迁官溪建村。现属官溪村管辖。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 浙江",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/zj-p3-ls-sc-guanxi.jpg",
@@ -404,7 +419,7 @@
         "publisher": "客家通网",
         "date": "2023",
         "summary": "浙江遂昌纯客家姓氏（含温姓）与北界迁龙游路线考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ==",
+        "url": "https://wap.kejiatong.com/funny/2022-08-04/12265.html",
         "grade": "B"
       },
       {
@@ -412,7 +427,7 @@
         "publisher": "国立阳明交通大学《全球客家研究》",
         "date": "2022",
         "summary": "遂昌北部北界与龙游南部上杭客家话同源研究",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
         "grade": "A"
       }
     ],
@@ -423,7 +438,7 @@
         "source": "客家通网遂昌客家调查",
         "status": "已核原文",
         "detail": "明确将温姓列为遂昌纯客家姓氏之一，并载客民先入遂昌北部北界、应村再迁龙游南部。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ=="
+        "url": "https://wap.kejiatong.com/funny/2022-08-04/12265.html"
       }
     ],
     "verificationStatus": "verified",
@@ -516,7 +531,7 @@
         "publisher": "客家通网",
         "date": "2023",
         "summary": "遂昌客家纯客姓温姓与迁徙网络调查",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ==",
+        "url": "https://wap.kejiatong.com/funny/2022-08-04/12265.html",
         "grade": "B"
       }
     ],
@@ -612,7 +627,7 @@
         "publisher": "网易新闻",
         "date": "2023",
         "summary": "“浙江客家第一县”遂昌客家姓氏统计（含温姓分支）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9tAG43_T3Q8e7HjdAifNsIUzayI3IEDK5_o7ugP_yJA6cn6Kv_zBFFEQIiFdkzKJ3hFPU49Vg5X8H66g_WdMfC-lCtHAV8UFiSYPJmIXL5O4x3eHNeTqYrLaXG2Oz_1D4QbtxEfNQfhIc",
+        "url": "https://www.163.com/dy/article/HDM7DU8K05410ODW.html",
         "grade": "B"
       },
       {
@@ -620,7 +635,7 @@
         "publisher": "丽水地方文化网",
         "date": "2023",
         "summary": "遂昌乌溪江及钱塘江流域客家乡镇分布志",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zjQuFhOL26sj8z1PN5gY6kBG4VnYbtrD7cxZ2YCEmfvaggfHl3O4hwd7s2HGYH60nJvfb8BFiGMYmkXUTQWHAKHNO9NS4DL-8PQjIJaubuTRqlOcdWklqsP-e_7Oeyr2JK-oYxw6ylnf",
+        "url": "http://www.lais001.com/info/Html/202282122154-1.Html",
         "grade": "B"
       }
     ],
@@ -631,7 +646,7 @@
         "source": "网易新闻遂昌客家研究",
         "status": "已核原文",
         "detail": "记载遂昌温姓属千人以下客姓分支，散居于王村口、湖山、蔡源等客家乡镇圈。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9tAG43_T3Q8e7HjdAifNsIUzayI3IEDK5_o7ugP_yJA6cn6Kv_zBFFEQIiFdkzKJ3hFPU49Vg5X8H66g_WdMfC-lCtHAV8UFiSYPJmIXL5O4x3eHNeTqYrLaXG2Oz_1D4QbtxEfNQfhIc"
+        "url": "https://www.163.com/dy/article/HDM7DU8K05410ODW.html"
       }
     ],
     "verificationStatus": "clue",
@@ -711,7 +726,7 @@
         "publisher": "浙江省人民政府网站",
         "date": "2022",
         "summary": "庆元县饮用水水源保护区及温岙支流规划公示",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBeBynpJPppEeX1GR3bxOGW_o2l6nWjNmca73ALtgmvfPuKBAPevBKe9WelbapVAbUIr9RhEY_KoIYIrejyaWphytM4ALTS8qWul4RT4ATrb6bq6WTNNuW1_Y3eO_lmUUjQOYsFcTMylXBGSVJBOfmYKx4vQ0G-zzgiTQI8190FtV9F455IzZFXt1HLxDf22jlxvWQcfZKoVAMRwyi_Tj6OBW9wv9gf1jtwb4BcxwozmP1SpsgEEPndQs6sAOfpPxSmerBGmstyeX7LyZT",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3657/site/attach/0/d6cd4f92c4104c08957f0714bb2517ca.pdf",
         "grade": "A"
       },
       {
@@ -719,7 +734,7 @@
         "publisher": "潮新闻",
         "date": "2023",
         "summary": "庆元县五大堡乡温岙中药材生态基地报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWLh6pJbrndf9oIiRHp23kFX2QubEaQIiBg_cliiwaSxuGLqx9HYVxXm-E1R1LjX2QApgzUx9NKy32Jgjb9mH-wPWqAlHu6Rq8HRgTmfJEbtklxkm6R70e37W-k33sy_Mr8w==",
+        "url": "https://tidenews.com.cn/news.html?id=2602057",
         "grade": "B"
       }
     ],
@@ -730,7 +745,7 @@
         "source": "浙江省政府网站",
         "status": "已核原文",
         "detail": "确证庆元县五大堡乡存在“温岙”地片及温岙支流，但是否因温姓得名待核地名志。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBeBynpJPppEeX1GR3bxOGW_o2l6nWjNmca73ALtgmvfPuKBAPevBKe9WelbapVAbUIr9RhEY_KoIYIrejyaWphytM4ALTS8qWul4RT4ATrb6bq6WTNNuW1_Y3eO_lmUUjQOYsFcTMylXBGSVJBOfmYKx4vQ0G-zzgiTQI8190FtV9F455IzZFXt1HLxDf22jlxvWQcfZKoVAMRwyi_Tj6OBW9wv9gf1jtwb4BcxwozmP1SpsgEEPndQs6sAOfpPxSmerBGmstyeX7LyZT"
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3657/site/attach/0/d6cd4f92c4104c08957f0714bb2517ca.pdf"
       }
     ],
     "verificationStatus": "partial",
@@ -809,7 +824,7 @@
         "publisher": "福建党史方志网",
         "date": "2022",
         "summary": "浙闽边革命根据地与龙泉小北区温坑党史文献",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQ63R2d7PQKeFKCP4AfZwPEiS0cucjH6MOpNeZojBbU-qqcDhYU9ZTJV_BMdn-6TbNQV0vvOSlnyQU3xbFhg870-lnmA2GhxhDSxnpCfw7EDlPKrBY0ivEzaBOEOg9NXRW-vFzIdZZMRd01J1RJRMKbfd51CM00I3-31G-Zr6GyM0UxrReRowLYtchB2BEAJOof7QjAd_F1yL",
+        "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E6%B5%A6%E5%9F%8E%E5%8E%BF%E5%BF%97/epub/ops/873.htm",
         "grade": "A"
       }
     ],
@@ -820,7 +835,7 @@
         "source": "福建党史方志网",
         "status": "已核原文",
         "detail": "土地革命史料确载龙泉小北区委辖有“温坑”，但是否属温姓聚落待核县志。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSQ63R2d7PQKeFKCP4AfZwPEiS0cucjH6MOpNeZojBbU-qqcDhYU9ZTJV_BMdn-6TbNQV0vvOSlnyQU3xbFhg870-lnmA2GhxhDSxnpCfw7EDlPKrBY0ivEzaBOEOg9NXRW-vFzIdZZMRd01J1RJRMKbfd51CM00I3-31G-Zr6GyM0UxrReRowLYtchB2BEAJOof7QjAd_F1yL"
+        "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E6%B5%A6%E5%9F%8E%E5%8E%BF%E5%BF%97/epub/ops/873.htm"
       }
     ],
     "verificationStatus": "clue",

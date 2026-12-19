@@ -237,10 +237,10 @@
     "district": "蒸湘区",
     "town": "蒸湘街道",
     "coordinates": {
-      "lng": 112.583,
-      "lat": 26.898,
-      "precision": "town",
-      "note": "衡阳市蒸湘区蒸湘街道区域示意点。"
+      "lng": 112.587857,
+      "lat": 26.911306,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家台社区，代码 43040800121620000001）"
     },
     "clusterGroup": "湘中衡阳城区老地名片区",
     "dialectGroup": "待考",
@@ -267,7 +267,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "2001年",
+        "title": "建制沿革",
+        "detail": "成立温家台社区，一直沿用至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hn-hy-zx-zhengxiang-wenjiatai.jpg",
@@ -290,6 +296,14 @@
         "summary": "载明温家台社区隶属衡阳市蒸湘区蒸湘街道。",
         "url": "https://zh.wikipedia.org/zh-tw/%E8%92%B8%E6%B9%98%E8%A1%97%E9%81%93",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 蒸湘区蒸湘街道温家台社区",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43040800121620000001（社区）；来历：2001年成立温家台社区。；含义：因地势高且为温姓家族聚居地而得名。；沿革：2001年成立温家台社区，一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fcd738d30cf19525a486f2915a73f08d&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -300,10 +314,24 @@
         "url": "http://www.hunan.gov.cn/hnyw/szdt/202208/t20220819_27595686.html",
         "status": "政府公开文件确认地名",
         "detail": "确认蒸湘街道温家台社区地名存在，早年温姓开基与宗谱情况尚待查《衡阳市地名志》。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fcd738d30cf19525a486f2915a73f08d&year=0",
+        "detail": "标准地名代码 43040800121620000001（社区）；来历：2001年成立温家台社区。；含义：因地势高且为温姓家族聚居地而得名。；沿革：2001年成立温家台社区，一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fcd738d30cf19525a486f2915a73f08d&year=0",
+        "detail": "因地势高且为温姓家族聚居地而得名。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-hy-hs-jiangdong-wenjiazu",
@@ -323,10 +351,10 @@
     "district": "衡山县",
     "town": "江东乡",
     "coordinates": {
-      "lng": 112.908,
-      "lat": 27.272,
-      "precision": "town",
-      "note": "衡山县江东乡中心示意坐标，江东村温家组精确点位待测。"
+      "lng": 112.581688,
+      "lat": 27.353782,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（江东村温家组，代码 43042320822200000216）"
     },
     "clusterGroup": "湘南衡山—衡阳太原堂温氏聚落",
     "dialectGroup": "待考",
@@ -388,6 +416,14 @@
         "summary": "核实江东乡及下辖江东村为衡山县现行标准行政建制。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%B1%9F%E4%B8%9C%E4%B9%A1_(%E8%A1%A1%E5%B1%B1%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 衡山县江东乡江东村温家组",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43042320822200000216（农村居民点）；来历：1984年2月，生产队改村民小组，此地命名为江东村温家组。；含义：以姓氏命名。；沿革：江东村温家组历属江东村，沿用至今未更名。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ab767001051c3a0ac4234d34ac5fe4de&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -398,10 +434,24 @@
         "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:421341",
         "status": "地图与地名库核证",
         "detail": "确认衡阳市衡山县江东乡江东村下辖温家组。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ab767001051c3a0ac4234d34ac5fe4de&year=0",
+        "detail": "标准地名代码 43042320822200000216（农村居民点）；来历：1984年2月，生产队改村民小组，此地命名为江东村温家组。；含义：以姓氏命名。；沿革：江东村温家组历属江东村，沿用至今未更名。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ab767001051c3a0ac4234d34ac5fe4de&year=0",
+        "detail": "以姓氏命名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-hy-hs-changjiang-wenjiachong",
@@ -422,10 +472,10 @@
     "district": "衡山县",
     "town": "长江镇",
     "coordinates": {
-      "lng": 112.952,
-      "lat": 27.326,
-      "precision": "town",
-      "note": "衡山县长江镇中心示意坐标，高桥村上/下温家冲精确点位待测。"
+      "lng": 112.907141,
+      "lat": 27.324542,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家冲，代码 43042310422200000091）"
     },
     "clusterGroup": "湘南衡山—衡阳太原堂温氏聚落",
     "dialectGroup": "待考",
@@ -480,6 +530,14 @@
         "summary": "收录衡阳市衡山县长江镇高桥村周边包含温家冲、上温家冲、下温家冲三处自然地名。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=00FE1A27221AF066",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 衡山县长江镇高桥村温家冲（含上、下温家冲）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43042310422200000091（农村居民点）；来历：因温姓人家聚居而得名。；含义：以姓为名。；沿革：温家冲原属高桥村，2016年3月，区划调整为高观村，沿用至今未更名。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b2bf9192b1efc80f31407b3fafb3c0e9&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -490,10 +548,24 @@
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=00FE1A27221AF066",
         "status": "地图与地名库核证",
         "detail": "确认衡山县长江镇高桥村存有温家冲、上温家冲、下温家冲连片聚落名称。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b2bf9192b1efc80f31407b3fafb3c0e9&year=0",
+        "detail": "标准地名代码 43042310422200000091（农村居民点）；来历：因温姓人家聚居而得名。；含义：以姓为名。；沿革：温家冲原属高桥村，2016年3月，区划调整为高观村，沿用至今未更名。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b2bf9192b1efc80f31407b3fafb3c0e9&year=0",
+        "detail": "以姓为名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-hy-cn-guanling-wenjiatang",
@@ -765,7 +837,7 @@
         "publisher": "抖音百科/地名词条",
         "date": "2024",
         "summary": "衡山县江东乡温家坳自然聚落地名概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiWI6UwmxjSAf_D-cHLDsbJg__IMUAttu-tZQMlrUA7TC58p_xlAAqABY2ARwrhBp4K36Qa2rs_IOTK8Eo3pf5xOL3faQYytXl8nALJXINNLX0_HgwauIfEBKGeORK9ctLE-Q=",
+        "url": "https://m.baike.com/wikiid/7162044728898776088",
         "grade": "A"
       },
       {
@@ -773,7 +845,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "衡山温氏续修族谱（太原堂）源流记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkcKYKGkJNwacqDWd5bGW-WPyAgRSPRMyHIA4i9SYMWCBSKqZB4TN_MiYe8my3bds-KUGiNItUV6dPxutoLxby2omkX6ZxFlNwYa36H3yq17k=",
+        "url": "https://www.jiapu.tv/x/268/",
         "grade": "B"
       }
     ],
@@ -784,7 +856,7 @@
         "source": "地名百科",
         "status": "已核原文",
         "detail": "确认衡山县江东乡境内存在自然村落“温家坳”，与李家岭相邻，独立于江东村温家组。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiWI6UwmxjSAf_D-cHLDsbJg__IMUAttu-tZQMlrUA7TC58p_xlAAqABY2ARwrhBp4K36Qa2rs_IOTK8Eo3pf5xOL3faQYytXl8nALJXINNLX0_HgwauIfEBKGeORK9ctLE-Q="
+        "url": "https://m.baike.com/wikiid/7162044728898776088"
       }
     ],
     "verificationStatus": "verified",
@@ -961,7 +1033,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省祁东县鸟江镇行政区划（含丁字村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwqqC8VPEGix7MWqcKScAbcQVmjjawVvzDGAGmfYQvHlgq3HasavNNKsVNx3h9_joXv30Jj4fU9jCV7fqJXnkKiKGu-GANuJHF67g1cUdqk7D3AeAGwVgmqVH3VQA5l2k5dUjtV-etBTvDaUpvtheH",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%B8%9F%E6%B1%9F%E9%95%87",
         "grade": "A"
       }
     ],
@@ -1051,7 +1123,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省衡阳县金兰镇行政区划（含金竺村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq1-sJckLb5rNEOUEk2Z07IMzL-fXn60uyY-98IB7EcUFAx7mhcCycGxdfz2nAwTEQQtpm5k0F0Tjlpq9--VL7KiuqkXRuSHj8YIxg6CBctyfaMLcESp57TdTZl0L68C_rP4cAvsgCpmno-Ze-Z_m0",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%87%91%E5%85%B0%E9%95%87",
         "grade": "A"
       },
       {
@@ -1059,7 +1131,7 @@
         "publisher": "亿个村网",
         "date": "2024",
         "summary": "衡阳地区村庄周边温姓自然地名索引",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgGBdvFq_xVcoZCPNdBfqoQsALBXA10gwkdXnhSo8sA3Da8O2HGbZcWm1lZT_uaOnUcpAba-pUlA2KWs4TOvR_mqkTmt3AgCVYD7jymUVH3jV3uXm6e5Iye2B4D5A5fTsOWVMG4NFLFMFj354DFnfPeX_aoA==",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=10908DC417F416C4",
         "grade": "A"
       }
     ],
@@ -1070,7 +1142,7 @@
         "source": "维基百科/亿个村网",
         "status": "待核",
         "detail": "确认金兰镇金竺村建制及周边涉温线索，具体温姓聚居户数与族谱源流待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq1-sJckLb5rNEOUEk2Z07IMzL-fXn60uyY-98IB7EcUFAx7mhcCycGxdfz2nAwTEQQtpm5k0F0Tjlpq9--VL7KiuqkXRuSHj8YIxg6CBctyfaMLcESp57TdTZl0L68C_rP4cAvsgCpmno-Ze-Z_m0"
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%87%91%E5%85%B0%E9%95%87"
       }
     ],
     "verificationStatus": "clue",
@@ -1149,7 +1221,7 @@
         "publisher": "携程攻略",
         "date": "2024",
         "summary": "湖南耒阳黄市镇蔡伦竹海及周边地标（含温家湾）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8uw4s5qxYdrSlpI3Hgbz_YG6G18SdjndvplHl3_fnYKRb-xFiedaaTDpzaEpH1-KX8MuWW6xJvsG_fGQkNUHhN0JdBpHrYSvcwvwJpqkiYzSCYT1HCK08aaLjTJJPw3KEMzWEv4xBVFA-SjW60oncuXY=",
+        "url": "https://tw.trip.com/moments/poi-cailun-bamboo-ocean-10759252/",
         "grade": "B"
       },
       {
@@ -1157,7 +1229,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省耒阳市行政区划与黄市镇概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXYVIeo0atZMRu5L6eoW0B_7yShGhgdx_tMrKRLoSHRh1wFz6-35NkUtJTr8n8RySv9S_eJY7D3fDodWPmyD4F7kHrhj2AzbuCLbr30FIYlTosD0hex2txoxNHNceL-iZr8oAooVQ-3Cbd1ezk8mg=",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%80%92%E9%98%B3%E5%B8%82",
         "grade": "A"
       }
     ],
@@ -1168,7 +1240,7 @@
         "source": "携程攻略/维基百科",
         "status": "已核原文",
         "detail": "确认耒阳市黄市镇蔡伦竹海耒水沿岸存在“温家湾”自然地名，具体隶属行政村及宗族渊源待实地复核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8uw4s5qxYdrSlpI3Hgbz_YG6G18SdjndvplHl3_fnYKRb-xFiedaaTDpzaEpH1-KX8MuWW6xJvsG_fGQkNUHhN0JdBpHrYSvcwvwJpqkiYzSCYT1HCK08aaLjTJJPw3KEMzWEv4xBVFA-SjW60oncuXY="
+        "url": "https://tw.trip.com/moments/poi-cailun-bamboo-ocean-10759252/"
       }
     ],
     "verificationStatus": "partial",

@@ -102,6 +102,14 @@
         "summary": "记载内黄县六村乡温邢固村温姓聚居背景及温成美、温怀兴等家族成员在大革命与抗战时期参军支前的「九枪八篮」事迹。",
         "url": "https://www.52hrtt.com/sln/n/w/info/G1786949167940",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 六村乡温邢固村（温氏祠堂）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 41052720522200000012（农村居民点）；来历：以姓氏命名。；含义：据传，明代以前，有一邢氏人家始居于此，建宅黄河故道沙丘土岗之上，高于平地，取“堌堆”之意，据地形村名称“邢堌”。后邢氏绝续，明永乐年间，温姓从山西洪洞县枣林村迁此定居，按姓氏更名温邢堌",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e76569db9c94cef152af1166c9e0dcc1&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 河南",
@@ -119,6 +127,27 @@
         "status": "已核原文",
         "url": "https://www.52hrtt.com/sln/n/w/info/G1786949167940",
         "detail": "核实温邢固村以温姓聚居为主，记录温成美、温怀兴等族人革命事迹。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e76569db9c94cef152af1166c9e0dcc1&year=0",
+        "detail": "标准地名代码 41052720522200000012（农村居民点）；来历：以姓氏命名。；含义：据传，明代以前，有一邢氏人家始居于此，建宅黄河故道沙丘土岗之上，高于平地，取“堌堆”之意，据地形村名称“邢堌”。后邢氏绝续，明永乐年间，温姓从山西洪洞县枣林村迁此定居，按姓氏更名温邢堌，后演变为温邢固，名称沿用至今。清嘉庆十一年（1806）《开州志》载有温邢固。；沿革：明代建村，属濮阳。1949年属内黄县第六区。1958年隶属六村公社温邢固生产大队。1984年隶属六村乡温邢固村民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e76569db9c94cef152af1166c9e0dcc1&year=0",
+        "detail": "据传，明代以前，有一邢氏人家始居于此，建宅黄河故道沙丘土岗之上，高于平地，取“堌堆”之意，据地形村名称“邢堌”。后邢氏绝续，明永乐年间，温姓从山西洪洞县枣林村迁此定居，按姓氏更名温邢堌，后演变为温邢固，名称沿用至今。清嘉庆十一年（1806）《开州志》载有温邢固。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e76569db9c94cef152af1166c9e0dcc1&year=0",
+        "detail": "后邢氏绝续，明永乐年间，温姓从山西洪洞县枣林村迁此定居，按姓氏更名温邢堌，后演变为温邢固，名称沿用至今"
       }
     ],
     "verificationStatus": "verified",
@@ -141,10 +170,10 @@
     "district": "滑县",
     "town": "留固镇",
     "coordinates": {
-      "lng": 114.661,
-      "lat": 35.479,
-      "precision": "town",
-      "note": "定位至安阳市滑县留固镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.729363,
+      "lat": 35.564129,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 41052610322200000050）"
     },
     "clusterGroup": "河南安阳温姓分布",
     "dialectGroup": "待考",
@@ -182,6 +211,21 @@
         "period": "当代",
         "title": "留固镇建制行政村与特色农业发展",
         "detail": "登记为滑县留固镇下辖行政村（410526103223），发展设施果蔬及红薯种植产业，多次获官媒及县政府网报道。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属留固公社温庄大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "属留固乡温庄村民委员会"
+      },
+      {
+        "period": "1988年",
+        "title": "建制沿革",
+        "detail": "属温家庄村民委员会，沿用至今"
       }
     ],
     "images": [
@@ -208,6 +252,14 @@
         "summary": "确认温庄村隶属河南省安阳市滑县留固镇，城乡区划代码410526103223。",
         "url": "http://www.tcmap.com.cn/henan/huaxian.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 留固镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 41052610322200000050（农村居民点）；来历：因姓氏得名。；含义：传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。；沿革：明代建村。1958年属留固公社温庄大队。1983年属留固乡温庄",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 河南",
@@ -225,10 +277,31 @@
         "status": "公开网页核证",
         "url": "http://www.tcmap.com.cn/henan/huaxian.html",
         "detail": "核实统计用区划代码为410526103223。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "detail": "标准地名代码 41052610322200000050（农村居民点）；来历：因姓氏得名。；含义：传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。；沿革：明代建村。1958年属留固公社温庄大队。1983年属留固乡温庄村民委员会。1988年属温家庄村民委员会，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "detail": "传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "detail": "明代建村"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ha-p3-ay-hx-baidaokou-wencun",
@@ -288,6 +361,26 @@
         "period": "当代",
         "title": "白道口镇建制行政村",
         "detail": "河南省政务服务网登记为滑县白道口镇下辖行政村（温村村委会）。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属白道口公社温村大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "属白道口乡温村村民委员会"
+      },
+      {
+        "period": "1987年",
+        "title": "建制沿革",
+        "detail": "属白道口镇温村村民委员会"
+      },
+      {
+        "period": "2020年",
+        "title": "建制沿革",
+        "detail": "属白道口镇幸福村民委员会，沿用至今"
       }
     ],
     "images": [
@@ -314,6 +407,14 @@
         "summary": "列出滑县白道口镇下辖行政村包含温村、周村、冯村等单姓村落。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BD%E9%81%93%E5%8F%A3%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 白道口镇温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 41052610222200000037（农村居民点）；来历：因姓氏而得名。；含义：传，明初，温氏人家从山西洪洞县迁居于此，取名“温村”。；沿革：明代建村。1958年属白道口公社温村大队。1983年属白道口乡温村村民委员会。1987年属白道口镇温村村民委员会。202",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=115326174724d26de3a371ab978e7022&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 河南",
@@ -324,6 +425,27 @@
         "status": "已核原文",
         "url": "https://www.hnzwfw.gov.cn/410526102241/?region=410526102241",
         "detail": "确认温村为安阳市滑县白道口镇现行行政村，属单姓村名线索，待实地核查温姓世系。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=115326174724d26de3a371ab978e7022&year=0",
+        "detail": "标准地名代码 41052610222200000037（农村居民点）；来历：因姓氏而得名。；含义：传，明初，温氏人家从山西洪洞县迁居于此，取名“温村”。；沿革：明代建村。1958年属白道口公社温村大队。1983年属白道口乡温村村民委员会。1987年属白道口镇温村村民委员会。2020年属白道口镇幸福村民委员会，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=115326174724d26de3a371ab978e7022&year=0",
+        "detail": "传，明初，温氏人家从山西洪洞县迁居于此，取名“温村”。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=115326174724d26de3a371ab978e7022&year=0",
+        "detail": "传，明初，温氏人家从山西洪洞县迁居于此，取名“温村”"
       }
     ],
     "verificationStatus": "clue",
@@ -346,10 +468,10 @@
     "district": "滑县",
     "town": "枣村乡",
     "coordinates": {
-      "lng": 114.69,
-      "lat": 35.69,
-      "precision": "town",
-      "note": "乡镇参考坐标"
+      "lng": 114.729363,
+      "lat": 35.564129,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 41052610322200000050）"
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
@@ -386,6 +508,21 @@
         "period": "当代",
         "title": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯",
         "detail": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯种苗产业基地。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属留固公社温庄大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "属留固乡温庄村民委员会"
+      },
+      {
+        "period": "1988年",
+        "title": "建制沿革",
+        "detail": "属温家庄村民委员会，沿用至今"
       }
     ],
     "images": [
@@ -402,7 +539,7 @@
         "publisher": "滑县人民政府",
         "date": "2024",
         "summary": "滑县枣村乡温庄村产业发展政务报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY6ZlLx-_1Wdqgzj4uHwzxzT9QrLqp5S1577VL8hJTJXPSqKMl2Z49ykPxM6KZONgh8lA7J_0RR1ea-ZTdgUNA_aFU0vAjN6tmlY0xYL8DRhR6ILJG9fFL_UwEWc0FRhS_PbOeZEMofQgiXAiOrmHpbkek7xkjgHyYJ0Yf7y_2U0KZg==",
+        "url": "https://www.hnhx.gov.cn/portal/xwzx/xzdt/webinfo/2023/05/1685389902781777.htm",
         "grade": "A"
       },
       {
@@ -410,7 +547,7 @@
         "publisher": "河南省政务服务网",
         "date": "2024",
         "summary": "河南政务服务网滑县枣村乡温庄村",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDrNyquUHEYFZ0uz8vQEozOd3RxX7BopXl-aH_GP2szlItdQnNLp3-WpHaORAppH3YDtDMAvkhfuivULFRfnsGcsVL_JbYKQ1cjvBYh06k5XsVf4DSsC2uD_QfHl_mQoO-MCfhWQxrwg==",
+        "url": "https://www.hnzwfw.gov.cn/410526200000/detail.html",
         "grade": "A"
       },
       {
@@ -418,7 +555,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "枣村乡下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxP8IYnz_KMrn9qEEq_gfh4Csf1ig-PpVWx8Vvgx82Cz0M_hpb-q-PAhyfRyi-D13TSUCBONffS3APqktdnOkp9gDDvuyzWqxhcREvH055QW2GphZzYuG6GUUPF8vwoDCODtxOUAMvrzXUXb_yoIk=",
+        "url": "https://zh.wikipedia.org/zh-tw/%E6%9E%A3%E6%9D%91%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 滑县枣村乡温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 41052610322200000050（农村居民点）；来历：因姓氏得名。；含义：传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。；沿革：明代建村。1958年属留固公社温庄大队。1983年属留固乡温庄",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
         "grade": "A"
       }
     ],
@@ -429,14 +574,35 @@
         "source": "滑县人民政府",
         "status": "已核原文",
         "detail": "滑县政府网明确报道枣村乡温庄村脱毒红薯种苗产业。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpY6ZlLx-_1Wdqgzj4uHwzxzT9QrLqp5S1577VL8hJTJXPSqKMl2Z49ykPxM6KZONgh8lA7J_0RR1ea-ZTdgUNA_aFU0vAjN6tmlY0xYL8DRhR6ILJG9fFL_UwEWc0FRhS_PbOeZEMofQgiXAiOrmHpbkek7xkjgHyYJ0Yf7y_2U0KZg=="
+        "url": "https://www.hnhx.gov.cn/portal/xwzx/xzdt/webinfo/2023/05/1685389902781777.htm"
       },
       {
         "item": "河南省政务服务网建制核验",
         "source": "河南省政务服务网",
         "status": "已核原文",
         "detail": "确认为安阳市滑县枣村乡下辖行政村，与留固镇温庄村相区隔。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDrNyquUHEYFZ0uz8vQEozOd3RxX7BopXl-aH_GP2szlItdQnNLp3-WpHaORAppH3YDtDMAvkhfuivULFRfnsGcsVL_JbYKQ1cjvBYh06k5XsVf4DSsC2uD_QfHl_mQoO-MCfhWQxrwg=="
+        "url": "https://www.hnzwfw.gov.cn/410526200000/detail.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "detail": "标准地名代码 41052610322200000050（农村居民点）；来历：因姓氏得名。；含义：传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。；沿革：明代建村。1958年属留固公社温庄大队。1983年属留固乡温庄村民委员会。1988年属温家庄村民委员会，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "detail": "传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
+        "detail": "明代建村"
       }
     ],
     "verificationStatus": "verified",
@@ -523,7 +689,7 @@
         "publisher": "天眼查",
         "date": "2024",
         "summary": "滑县温家庄种植农民专业合作社工商登记档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVEkAetkI3fxiAed90TeqeODX46TzP7M0erFqmF_w3cmyvtXl0lZTebfCLAeUlsYkw9wIENdcyMp64zIVyQ9xhrqO50rqVl_OBLDbzHNS4rMli4RzJNL29ZF_stymiLcPaXsjp-0GrFO3wIiZwUA==",
+        "url": "https://www.tianyancha.com/company/2318864308/jingzhuang",
         "grade": "A"
       }
     ],
@@ -541,7 +707,7 @@
         "source": "天眼查",
         "status": "已核原文",
         "detail": "登记有“滑县温家庄种植农民专业合作社”印证该自然村存续。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVEkAetkI3fxiAed90TeqeODX46TzP7M0erFqmF_w3cmyvtXl0lZTebfCLAeUlsYkw9wIENdcyMp64zIVyQ9xhrqO50rqVl_OBLDbzHNS4rMli4RzJNL29ZF_stymiLcPaXsjp-0GrFO3wIiZwUA=="
+        "url": "https://www.tianyancha.com/company/2318864308/jingzhuang"
       }
     ],
     "verificationStatus": "partial",
@@ -565,10 +731,10 @@
     "district": "林州市",
     "town": "合涧镇",
     "coordinates": {
-      "lng": 113.79,
-      "lat": 35.93,
-      "precision": "town",
-      "note": "乡镇参考坐标"
+      "lng": 113.716262,
+      "lat": 35.984253,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家掌，代码 41058110122200000099）"
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
@@ -605,6 +771,26 @@
         "period": "当代",
         "title": "作为4个自然村之一归属安阳市林州市合涧镇大付",
         "detail": "作为4个自然村之一归属安阳市林州市合涧镇大付街村管辖。"
+      },
+      {
+        "period": "1955年",
+        "title": "建制沿革",
+        "detail": "属大付街农业合作社"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属合涧公社大付街生产大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "撤社改乡，属合涧乡大付街村民委员会"
+      },
+      {
+        "period": "1988年",
+        "title": "建制沿革",
+        "detail": "撤乡设镇，属合涧镇大付街村民委员会"
       }
     ],
     "images": [
@@ -629,7 +815,15 @@
         "publisher": "亿个村地名库",
         "date": "2024",
         "summary": "林州市合涧镇庙平村周边地点（含温家掌）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGKMxjqVSubtPnmo13mblZ7OBW9T5DwbfjvuXISPREGuRJOFNBP1S__RoIIjCPwNBa2y0jkCwQVnuwfHStiihVJm4OttpLi1xW2F3KELLxvcM6ShiVny6pryxKPmaoQTPPChUddJvoKKT1CmeyIRhiGCjFOpHJpw==",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=2D727CBCBE3F979D",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 林州市合涧镇大付街村（温家掌自然村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 41058110122200000099（农村居民点）；来历：以姓氏命名。；含义：一温姓人家迁此建村得名。；沿革：1955年，属大付街农业合作社。1958年，属合涧公社大付街生产大队。1983年，撤社改乡，属合涧乡大付街村民委员会。1988年，撤乡设镇，属合涧镇大付",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0f0b1942befdbdff09f8f199b27dbc3&year=0",
         "grade": "A"
       }
     ],
@@ -647,7 +841,28 @@
         "source": "亿个村地名库",
         "status": "已核原文",
         "detail": "庙平村周边地点亦列出“温家掌”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGKMxjqVSubtPnmo13mblZ7OBW9T5DwbfjvuXISPREGuRJOFNBP1S__RoIIjCPwNBa2y0jkCwQVnuwfHStiihVJm4OttpLi1xW2F3KELLxvcM6ShiVny6pryxKPmaoQTPPChUddJvoKKT1CmeyIRhiGCjFOpHJpw=="
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=2D727CBCBE3F979D"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0f0b1942befdbdff09f8f199b27dbc3&year=0",
+        "detail": "标准地名代码 41058110122200000099（农村居民点）；来历：以姓氏命名。；含义：一温姓人家迁此建村得名。；沿革：1955年，属大付街农业合作社。1958年，属合涧公社大付街生产大队。1983年，撤社改乡，属合涧乡大付街村民委员会。1988年，撤乡设镇，属合涧镇大付街村民委员会。1994年，撤县设立林州市，属林州市合涧镇大付街村民委员会，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0f0b1942befdbdff09f8f199b27dbc3&year=0",
+        "detail": "一温姓人家迁此建村得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0f0b1942befdbdff09f8f199b27dbc3&year=0",
+        "detail": "一温姓人家迁此建村得名"
       }
     ],
     "verificationStatus": "verified",

@@ -97,10 +97,10 @@
     "district": "资兴市",
     "town": "兴宁镇",
     "coordinates": {
-      "lng": 113.418,
-      "lat": 25.952,
-      "precision": "town",
-      "note": "郴州市资兴市兴宁镇片区示意坐标，百嘉洞村温家组精确点位待测。"
+      "lng": 113.544965,
+      "lat": 26.058219,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 43108110522200000640）"
     },
     "clusterGroup": "湘南郴州（资永—桂阳）温姓聚落",
     "dialectGroup": "待考",
@@ -138,6 +138,11 @@
         "period": "近年",
         "title": "见载于资兴防汛救灾与灾后重建基层公示",
         "detail": "郴州慈善定向帮扶名录及资兴新闻网灾后重建报道均实名提及资兴市兴宁镇百嘉洞村温家组。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用至今"
       }
     ],
     "images": [
@@ -162,6 +167,14 @@
         "summary": "地方官媒报道兴宁镇百嘉洞村温家组基础设施与水利、电力台区修复情况。",
         "url": "https://www.zixingxinwen.cn/content/646843/95/14234754.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 资兴市兴宁镇百嘉洞村温家组",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43108110522200000640（农村居民点）；来历：源自于姓氏；含义：以温姓家族在此建村居住。；沿革：大约二百年前，温姓家族从兴宁移迁至此。1949年解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -172,10 +185,31 @@
         "url": "https://www.zixingxinwen.cn/content/646843/95/14234754.html",
         "status": "官方/政务公开核证",
         "detail": "确认郴州市资兴市兴宁镇百嘉洞村下辖实名村民小组“温家组”。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "detail": "标准地名代码 43108110522200000640（农村居民点）；来历：源自于姓氏；含义：以温姓家族在此建村居住。；沿革：大约二百年前，温姓家族从兴宁移迁至此。1949年解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "detail": "以温姓家族在此建村居住。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "detail": "大约二百年前，温姓家族从兴宁移迁至此"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-cz-zx-xingning-liangjiang",
@@ -195,10 +229,10 @@
     "district": "资兴市",
     "town": "兴宁镇",
     "coordinates": {
-      "lng": 113.438,
-      "lat": 25.915,
-      "precision": "town",
-      "note": "资兴市兴宁镇（原何家山乡片区）示意坐标，两江村温家组精确点位待测。"
+      "lng": 113.544965,
+      "lat": 26.058219,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 43108110522200000640）"
     },
     "clusterGroup": "湘南郴州（资永—桂阳）温姓聚落",
     "dialectGroup": "待考",
@@ -236,6 +270,11 @@
         "period": "2012年4月",
         "title": "原何家山乡两江村并入新兴宁镇",
         "detail": "资兴市实施乡镇区划调整，原何家山乡（含两江村温家组）、坪石乡与原兴宁镇合并设立新兴宁镇。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用至今"
       }
     ],
     "images": [
@@ -260,6 +299,14 @@
         "summary": "核实2012年4月原何家山乡与坪石乡、兴宁镇合并设立新兴宁镇。",
         "url": "https://zh.wikipedia.org/zh-tw/%E4%BD%95%E5%AE%B6%E5%B1%B1%E4%B9%A1",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 资兴市兴宁镇（原何家山乡）两江村温家组",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43108110522200000640（农村居民点）；来历：源自于姓氏；含义：以温姓家族在此建村居住。；沿革：大约二百年前，温姓家族从兴宁移迁至此。1949年解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -270,10 +317,31 @@
         "url": "https://www.youbianku.com/%E6%B9%96%E5%8D%97%E7%9C%81%E9%83%B4%E5%B7%9E%E5%B8%82%E8%B5%84%E5%85%B4%E5%B8%82",
         "status": "地图与地名库核证",
         "detail": "确认原何家山乡两江村温家组今隶属资兴市兴宁镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "detail": "标准地名代码 43108110522200000640（农村居民点）；来历：源自于姓氏；含义：以温姓家族在此建村居住。；沿革：大约二百年前，温姓家族从兴宁移迁至此。1949年解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "detail": "以温姓家族在此建村居住。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
+        "detail": "大约二百年前，温姓家族从兴宁移迁至此"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-cz-yz-yuxi-wenjiaao",
@@ -496,10 +564,10 @@
     "district": "汝城县",
     "town": "延寿瑶族乡",
     "coordinates": {
-      "lng": 113.525,
-      "lat": 25.492,
-      "precision": "town",
-      "note": "汝城县延寿瑶族乡参考坐标"
+      "lng": 113.529917,
+      "lat": 25.448943,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温坪，代码 43102621422200000224）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "客家民系",
@@ -552,7 +620,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省汝城县延寿瑶族乡行政区划（含温坪村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqT_OJbM4z9P9AthZLw3CS7_sFoTeE_0YtgS_0Gt-a4AwOK-uThlUKVVkO8FEtqeY0axyxOkamkK2Xi0461CmgbzntnoH62I5cTh85v5MdjOFwvLz6I6ONy17r8aM1gbOmxLTihIhGFTdolsFeyLUzQo1PRnDm3V0vKxZwEdYY7N8Q",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%BB%B6%E5%AF%BF%E7%91%B6%E6%97%8F%E4%B9%A1",
         "grade": "A"
       },
       {
@@ -560,8 +628,16 @@
         "publisher": "红网",
         "date": "2024",
         "summary": "汝城县延寿瑶族乡温坪村相关乡村报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ojIHQG8OlF-mR49AberG9O7OvK4A8KJz8ZWql5P9PNHXfTQ6VCMidsvkeOA7TljsMVfd1LPyo7U4ceZFgUe4mtXf1OlvjkVSTBF75WNfJfx5yLz3SjZyOXHunyHH7veoYAwOObA_A3k=",
+        "url": "https://hn.rednet.cn/content/2021/08/09/9761493.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 郴州市汝城县延寿瑶族乡温坪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43102621422200000224（农村居民点）；来历：以旧时两村名结合而命名。；含义：解放初期小乡韫坪，即韫牛冲、坪竹水各取一字组成，名为村名，后简写演变成温坪。；沿革：据普册记载，约1800-1820年祖辈迁居至此命名后沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52cf8ba5492c6a1c325aae1f1c4d39c4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -571,7 +647,14 @@
         "source": "维基百科/红网",
         "status": "已核原文",
         "detail": "确认湖南省郴州市汝城县延寿瑶族乡设有行政村温坪村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqT_OJbM4z9P9AthZLw3CS7_sFoTeE_0YtgS_0Gt-a4AwOK-uThlUKVVkO8FEtqeY0axyxOkamkK2Xi0461CmgbzntnoH62I5cTh85v5MdjOFwvLz6I6ONy17r8aM1gbOmxLTihIhGFTdolsFeyLUzQo1PRnDm3V0vKxZwEdYY7N8Q"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%BB%B6%E5%AF%BF%E7%91%B6%E6%97%8F%E4%B9%A1"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52cf8ba5492c6a1c325aae1f1c4d39c4&year=0",
+        "detail": "标准地名代码 43102621422200000224（农村居民点）；来历：以旧时两村名结合而命名。；含义：解放初期小乡韫坪，即韫牛冲、坪竹水各取一字组成，名为村名，后简写演变成温坪。；沿革：据普册记载，约1800-1820年祖辈迁居至此命名后沿用至今。"
       }
     ],
     "verificationStatus": "verified",

@@ -17,10 +17,10 @@
     "district": "清徐县",
     "town": "清源镇",
     "coordinates": {
-      "lng": 112.356,
-      "lat": 37.606,
-      "precision": "town",
-      "note": "定位至太原市清徐县清源镇温南社村片区乡镇级坐标。"
+      "lng": 112.365843,
+      "lat": 37.5597,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温南社，代码 14012110022200000027）"
     },
     "clusterGroup": "山西太原清徐温姓分布",
     "dialectGroup": "待考",
@@ -94,6 +94,14 @@
         "summary": "确认温南社村现行行政区划归属太原市清徐县清源镇。",
         "url": "http://www.xzqh.org/html/show/sx/24985.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 清源镇温南社村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14012110022200000027（农村居民点）；来历：清光绪八年《清源乡志》载名：温南社，该村原名南社村，解放后划乡，因柳杜乡有两个南社村，为了区别该村大部分姓温，更名为温南社。；含义：因村中居民姓氏（温）故名。\r\n温姓，出自姬姓，周武王少子唐虞叔的后代，封",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2309d1ff3a672fc1319366625e731989&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -111,10 +119,24 @@
         "status": "公开网页核证",
         "url": "http://www.tcmap.com.cn/shanxisheng/qingxuxian_qingyuanzhen_wennanshecun.html",
         "detail": "地名志明确记载该村因村民多以温姓为主而改称温南社村，2001年划归清源镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2309d1ff3a672fc1319366625e731989&year=0",
+        "detail": "标准地名代码 14012110022200000027（农村居民点）；来历：清光绪八年《清源乡志》载名：温南社，该村原名南社村，解放后划乡，因柳杜乡有两个南社村，为了区别该村大部分姓温，更名为温南社。；含义：因村中居民姓氏（温）故名。\r\n温姓，出自姬姓，周武王少子唐虞叔的后代，封于河内之温，（河南温县）后代遂以封地为姓。；沿革：温南社，清光绪年间，属清源乡中路称南社村所辖；1917年，属清源县第三区称南社村；1939年，属清徐两地民主政权四区南社村所辖；1948年6月，属清源县四区南社行政村所辖；1952年8月，属清徐县四区行政村所辖；1953年5月，属清徐县孔村乡称温南社所辖；1957年，属清徐县吴村乡高级公社利民社所辖；1958年7月；属清徐县红旗社柳杜乡利民社所辖；1959年"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2309d1ff3a672fc1319366625e731989&year=0",
+        "detail": "因村中居民姓氏（温）故名。\r\n温姓，出自姬姓，周武王少子唐虞叔的后代，封于河内之温，（河南温县）后代遂以封地为姓。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sx-ty-qx-wennanshe.jpg",
@@ -141,10 +163,10 @@
     "district": "小店区",
     "town": "西温庄乡",
     "coordinates": {
-      "lng": 112.616,
-      "lat": 37.734,
-      "precision": "town",
-      "note": "定位至太原市小店区西温庄乡西温庄村片区乡镇级坐标。"
+      "lng": 112.623801,
+      "lat": 37.727161,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（西温庄，代码 14010520022100000003）"
     },
     "clusterGroup": "山西太原盆地温姓分布",
     "dialectGroup": "待考",
@@ -182,6 +204,11 @@
         "period": "现代",
         "title": "太原市小店区西温庄乡核心建制村",
         "detail": "国家统计区划代码编列西温庄乡 140105200、西温庄村 140105200206。"
+      },
+      {
+        "period": "2014年",
+        "title": "建制沿革",
+        "detail": "改制为社区"
       }
     ],
     "images": [
@@ -208,6 +235,14 @@
         "summary": "核定西温庄村区划代码 140105200206，城乡分类代码 220。",
         "url": "https://cn.quhua.net/14/140105200206.htm",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 西温庄乡西温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14010520022100000003（城镇居民点）；来历：因历史演变而得名。；含义：西温庄、东温庄村原为一个村，称为温庄村。明代因有文姓千户，称千文镇，后改为温泉镇。明末李自成率军路过此地，镇内靳姓大家族进行反抗几乎被杀绝。部分居民迁至镇东，原名温庄的地方，由于",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=84593f6b129f88d738f9716300b84350&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -218,10 +253,17 @@
         "status": "已核原文",
         "url": "https://cn.quhua.net/14/140105200206.htm",
         "detail": "核实西温庄村隶属太原市小店区西温庄乡，补强太原市区温姓地名村落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=84593f6b129f88d738f9716300b84350&year=0",
+        "detail": "标准地名代码 14010520022100000003（城镇居民点）；来历：因历史演变而得名。；含义：西温庄、东温庄村原为一个村，称为温庄村。明代因有文姓千户，称千文镇，后改为温泉镇。明末李自成率军路过此地，镇内靳姓大家族进行反抗几乎被杀绝。部分居民迁至镇东，原名温庄的地方，由于居民增加，起名为东温庄村，旧村称西温庄村。；沿革：清《太原县志》称东、西温庄，沿用至今。隶属沿革：明清太原县王名都，民国元年（1912年）属太原县东北区和寺庄合成温寺村，七年（1918年）属太原二区为主村，二十六年（1937年）属清太徐抗日民主政府太二区，三十一年（1942年）明末建村日伪称晋泉县二区辖村，三十四年（1945年）属太原县，三十六年（1947年）太原县改晋源县武宿乡，1948年7月8日更属太原"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-ty-xd-dongwenzhuang",
@@ -240,10 +282,10 @@
     "district": "小店区",
     "town": "西温庄乡",
     "coordinates": {
-      "lng": 112.634,
-      "lat": 37.736,
-      "precision": "town",
-      "note": "定位至太原市小店区西温庄乡东温庄村片区乡镇级坐标。"
+      "lng": 112.639798,
+      "lat": 37.719511,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（东温庄，代码 14010520022200000002）"
     },
     "clusterGroup": "山西太原盆地温姓分布",
     "dialectGroup": "待考",
@@ -281,6 +323,11 @@
         "period": "现代",
         "title": "太原市小店区西温庄乡东温庄村建制",
         "detail": "国家统计区划代码明确编列东温庄村代码 140105200205。"
+      },
+      {
+        "period": "明末建村",
+        "title": "建制沿革",
+        "detail": "2014年村改居沿用至今"
       }
     ],
     "images": [
@@ -307,6 +354,14 @@
         "summary": "确认东温庄村与西温庄村同属太原市小店区西温庄乡管辖。",
         "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E6%B8%A9%E5%BA%84%E4%B9%A1",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 西温庄乡东温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14010520022200000002（城镇居民点）；来历：因历史演变而得名。；含义：西温庄、东温庄村原为一个村，称为温庄村。明代因有文姓千户，称千文镇，后改为温泉镇。明末李自成率军路过此地，镇内靳姓大家族进行反抗几乎被杀绝。部分居民迁至镇东，原名温庄的地方，由于",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cca6d14bba6dd7172fb2c7fb6ed645a5&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -317,10 +372,17 @@
         "status": "已核原文",
         "url": "https://cn.quhua.net/14/140105200205.htm",
         "detail": "核实东温庄村为太原市小店区西温庄乡法定行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cca6d14bba6dd7172fb2c7fb6ed645a5&year=0",
+        "detail": "标准地名代码 14010520022200000002（城镇居民点）；来历：因历史演变而得名。；含义：西温庄、东温庄村原为一个村，称为温庄村。明代因有文姓千户，称千文镇，后改为温泉镇。明末李自成率军路过此地，镇内靳姓大家族进行反抗几乎被杀绝。部分居民迁至镇东，原名温庄的地方，由于居民增加，起名为东温庄村。；沿革：明末建村，2014年村改居沿用至今。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-ty-xd-wenjiapu",
@@ -340,10 +402,10 @@
     "district": "小店区",
     "town": "小店街道",
     "coordinates": {
-      "lng": 112.578,
-      "lat": 37.732,
-      "precision": "town",
-      "note": "定位至太原市小店区小店街道温家堡村片区街道级坐标。"
+      "lng": 112.558818,
+      "lat": 37.695558,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家堡，代码 14010500622100000174）"
     },
     "clusterGroup": "山西太原盆地温姓分布",
     "dialectGroup": "待考",
@@ -407,6 +469,14 @@
         "summary": "记载太原小店温家堡村与侯氏等家族谱牒交织之历史线索。",
         "url": "https://www.jiapu.tv/a/iskl/019977.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 小店街道温家堡村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14010500622100000174（城镇居民点）；来历：明、清《太原县志》载温家堡村。因姓氏得名。；含义：村中老人们传说，温家堡村是因温姓得名。；沿革：明、清《太原县志》载温家堡村，沿用至今。\r\n隶属沿革：古属太原县晋安乡，明、清属太原县东桥南都，民国元年（1",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c01b2e210fd4d9260274f09aae85e0f8&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -417,10 +487,31 @@
         "status": "已核原文",
         "url": "https://cn.quhua.net/14/140105006211.htm",
         "detail": "确认温家堡村隶属太原市小店区小店街道办事处，与东/西温庄村构成小店区温姓村落组团。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c01b2e210fd4d9260274f09aae85e0f8&year=0",
+        "detail": "标准地名代码 14010500622100000174（城镇居民点）；来历：明、清《太原县志》载温家堡村。因姓氏得名。；含义：村中老人们传说，温家堡村是因温姓得名。；沿革：明、清《太原县志》载温家堡村，沿用至今。\r\n隶属沿革：古属太原县晋安乡，明、清属太原县东桥南都，民国元年（1912年）属太原县东北区，七年（1918年）属太原县北格三区，二十七年属清太徐抗日民主政府太三区，二十八年日伪称晋源县三区东蒲乡，三十四年（1945年）国民党太原县政府复原建政，设治村，1949年属晋源县人民政府二区，划入宋环行政村，1951年太原市第"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c01b2e210fd4d9260274f09aae85e0f8&year=0",
+        "detail": "村中老人们传说，温家堡村是因温姓得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c01b2e210fd4d9260274f09aae85e0f8&year=0",
+        "detail": "隶属沿革：古属太原县晋安乡，明、清属太原县东桥南都，民国元年（1912年）属太原县东北区，七年（1918年）属太原县北格三区，二十七年属清太徐抗日民主政府太三区，二十八年日伪称晋源县三区东蒲乡，三十四年（1945年）国民党太原县政府复原建政，设治村，1949年属晋源县人民政府二区，划入宋环行政村，1951年太原市第七区，1954年属小店区大村乡，1956年属小店镇建“明光”高级社，1957年属太原市郊区，1958年属郊区小店公社下属大队"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p4-ty-qx-wenliqing",
@@ -440,10 +531,10 @@
     "district": "清徐县",
     "town": "集义乡",
     "coordinates": {
-      "lng": 112.48,
-      "lat": 37.54,
-      "precision": "town",
-      "note": "集义乡温李青村参考坐标"
+      "lng": 112.567898,
+      "lat": 37.518092,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温李青，代码 14012120422200000004）"
     },
     "clusterGroup": "太原晋中温氏郡望核心",
     "dialectGroup": "待考",
@@ -513,7 +604,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "集义乡（清徐县）行政区划与温李青村条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtb2MJ2DJfYBuBpu9wLPAgOUOlpVpON1c1iDi5bTsqdFC1zZenpiF_UjRWOlVyCDC4XImTj9lGFUxJ-e9huuvah5Md49pRYjCKwe1-ePRaXqvwaMp0skYNYq8imyMJKp5Qwx-IO-P9pR7fArpczNNX",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%9B%86%E4%B9%89%E4%B9%A1",
         "grade": "A"
       },
       {
@@ -521,7 +612,7 @@
         "publisher": "云家谱",
         "date": "2023",
         "summary": "《清徐县温李青温氏家谱》（先祖温道明）目录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0q149OMfAnKMXAlkfa_vHKpJd3T-Y6d5NoEEm6ndWKhLgcI_ejKNXSGocHjc37itK122SXCzVJkz6abO9SngH-K5xKR-sw8mNeubwi_j-acSXAmYJVhO7ERdtZFN7LID8bYCwT_sEPvt42MsajeY=",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
         "grade": "B"
       },
       {
@@ -529,8 +620,16 @@
         "publisher": "抗日战争纪念网",
         "date": "2021",
         "summary": "1948年晋中战役温李青一带战史记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3A_javIGh9grmEvSzX_8FWkVNaz-sJ6ooKHS9xGdjOiLBOgCX-03MSI5OX9FWEYCJnb5ajqsFzvMpyGuGnQ4Bs4mrjHI5oeWBsi7hYRnMPFUAbjvup92pSn-E3qvZg2Gu08BZFRgnp1NDJI_oGA4ISMvPi7I59w==",
+        "url": "https://www.krzzjn.com/uploadfile/2020/0706/20200706035346183.pdf",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 太原市清徐县集义乡温李青村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14012120422200000004（农村居民点）；来历：清光绪辛已年《徐沟县志》载名：李青村，徐沟3斤铁钟上铸有桃李青名，后象峪河发洪水把桃李青冲没，房屋倒塌，村民分居三处，此处以姓温的多而得名。；含义：因村民的姓氏（温）而得名温李青。；沿革：清光绪年间得名温",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=677610308d22035975b8881fd3b68d37&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -540,21 +639,35 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认山西省太原市清徐县集义乡辖温李青村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtb2MJ2DJfYBuBpu9wLPAgOUOlpVpON1c1iDi5bTsqdFC1zZenpiF_UjRWOlVyCDC4XImTj9lGFUxJ-e9huuvah5Md49pRYjCKwe1-ePRaXqvwaMp0skYNYq8imyMJKp5Qwx-IO-P9pR7fArpczNNX"
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%9B%86%E4%B9%89%E4%B9%A1"
       },
       {
         "item": "温氏家谱先祖记录",
         "source": "云家谱",
         "status": "已核目录",
         "detail": "收录《清徐县温李青温氏家谱》，明确记载先祖温道明。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0q149OMfAnKMXAlkfa_vHKpJd3T-Y6d5NoEEm6ndWKhLgcI_ejKNXSGocHjc37itK122SXCzVJkz6abO9SngH-K5xKR-sw8mNeubwi_j-acSXAmYJVhO7ERdtZFN7LID8bYCwT_sEPvt42MsajeY="
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F"
       },
       {
         "item": "晋中战役史迹",
         "source": "抗日战争纪念网",
         "status": "已核原文",
         "detail": "记载1948年晋中战役在清徐温李青村一带的军事行动。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3A_javIGh9grmEvSzX_8FWkVNaz-sJ6ooKHS9xGdjOiLBOgCX-03MSI5OX9FWEYCJnb5ajqsFzvMpyGuGnQ4Bs4mrjHI5oeWBsi7hYRnMPFUAbjvup92pSn-E3qvZg2Gu08BZFRgnp1NDJI_oGA4ISMvPi7I59w=="
+        "url": "https://www.krzzjn.com/uploadfile/2020/0706/20200706035346183.pdf"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=677610308d22035975b8881fd3b68d37&year=0",
+        "detail": "标准地名代码 14012120422200000004（农村居民点）；来历：清光绪辛已年《徐沟县志》载名：李青村，徐沟3斤铁钟上铸有桃李青名，后象峪河发洪水把桃李青冲没，房屋倒塌，村民分居三处，此处以姓温的多而得名。；含义：因村民的姓氏（温）而得名温李青。；沿革：清光绪年间得名温李青，沿用至今。清末属徐沟县东乡所辖；民国初期1917年，属徐沟县一区所辖；1939年，抗日解放民主政府属徐沟东区所辖；民国后期1945年11月，阎锡山统治时期属徐沟县一区冯国楚王治村所辖；1948年，属代李青行政村所辖；1952年，清源、徐沟两县合并，归清徐六区所辖；1957年，合作化时属集义乡高级社团结社五社所辖；1959年，属温李青管理"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=677610308d22035975b8881fd3b68d37&year=0",
+        "detail": "因村民的姓氏（温）而得名温李青。"
       }
     ],
     "verificationStatus": "verified",
@@ -645,7 +758,7 @@
         "publisher": "腾讯网文史频道",
         "date": "2022",
         "summary": "武乡温家沟温氏自清徐徐沟镇明初迁出源流考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGliXNd0AtHxwwQQranYFyUnFMPEQ5d-mGAk23gDO-wlRf2-grxQzwxtFOHsZEbeOS1CEyAopucqRLiqSxoLsM-qAZxFRhvTtyu4yGNL2XnLO5ryoN8Qp1JE7uztZ_lxZjj",
+        "url": "https://news.qq.com/rain/a/20230420A032QM00",
         "grade": "B"
       },
       {
@@ -653,7 +766,7 @@
         "publisher": "华人寻根网（jiapulib.com）",
         "date": "2023",
         "summary": "《武乡温家沟温氏宗谱》（温廷琇编，2014年）条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAtoAg0-gmpcGyWyd-3icyQdHwxxvK4pU-Lfq9kVY_Ac5fzZBaE-YgcmSk3a-bHCrSGbtL7Je5WqJZD8ffwkJlDz5imm-r7GIhEbdveBa7TS_TEwmEnQ==",
+        "url": "https://jiapulib.com/jiapu/41450",
         "grade": "B"
       }
     ],
@@ -664,7 +777,7 @@
         "source": "腾讯网文史 / 华人寻根网",
         "status": "已核原文",
         "detail": "《武乡温家沟温氏宗谱》及宗亲考述明载明初始迁祖温海迁自清徐县徐沟镇。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGliXNd0AtHxwwQQranYFyUnFMPEQ5d-mGAk23gDO-wlRf2-grxQzwxtFOHsZEbeOS1CEyAopucqRLiqSxoLsM-qAZxFRhvTtyu4yGNL2XnLO5ryoN8Qp1JE7uztZ_lxZjj"
+        "url": "https://news.qq.com/rain/a/20230420A032QM00"
       }
     ],
     "verificationStatus": "verified",
@@ -688,10 +801,10 @@
     "district": "尖草坪区",
     "town": "向阳镇",
     "coordinates": {
-      "lng": 112.44,
-      "lat": 37.99,
-      "precision": "town",
-      "note": "向阳镇中下温村参考坐标"
+      "lng": 112.507116,
+      "lat": 37.980362,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（中下温，代码 14010810022200000011）"
     },
     "clusterGroup": "太原晋中温氏郡望核心",
     "dialectGroup": "待考",
@@ -757,7 +870,7 @@
         "publisher": "搜狐网",
         "date": "2022",
         "summary": "太原尖草坪区向阳镇中下温村省级美丽休闲乡村报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrsIxkw74DhcuiDPdUXYU4zXXnwrmpAUrjA9_shI6kOz4Y1dMNhoUqsygTW-VP4BKiFz2rp3Vq3UCYl-hs_QT-tPXhF3eYIz-y6iPO5m1z94Mrq8odFuBZEl1gU1wPOwqCb_qzM67Aj-BWeeTTK2Q5nCk-cqXsDjlphkD54aKG9X5OpiszqSM=",
+        "url": "https://www.sohu.com/a/919534324_120157034?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
         "grade": "B"
       },
       {
@@ -765,7 +878,15 @@
         "publisher": "识典古籍",
         "date": "明清旧志",
         "summary": "太原府志及《永乐大典》载县北三十里下温村文献",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiGZ1QrPx8Qv8WaVtGfRHnZGPFSkifgWuLvnTVkLFPoQsF4iTI5YmAeYsMNwt7_-kBbkC7ZLIwgVIJT3mFFMuQf4qcF9VwgALF8SGCagU2Cjgql0ElMWedN05OzgwLo3nxY7SS6oC7nzm35f6nkw6Kygku3V51SzZ",
+        "url": "https://www.shidianguji.com/zh/book/YLDD00001/chapter/1loj8jxbx0jk6",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 太原市尖草坪区向阳镇中下温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14010810022200000011（农村居民点）；来历：因取温和、清凉之意，因村位于南、北下温中间，而得名中下温。；含义：据明正德（1505-1521）年间《重建清凉寺碑》记载，时年此处地势低凹，气候炎热，居民向往温和、清凉，遂起名温村。清光绪二年（1876）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=716061eb4f45046eb9ef718cedd96f06&year=0",
         "grade": "A"
       }
     ],
@@ -783,7 +904,14 @@
         "source": "太原府志（识典古籍）",
         "status": "已核原文",
         "detail": "《永乐大典》引旧志明载太原城北三十里“下温村”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiGZ1QrPx8Qv8WaVtGfRHnZGPFSkifgWuLvnTVkLFPoQsF4iTI5YmAeYsMNwt7_-kBbkC7ZLIwgVIJT3mFFMuQf4qcF9VwgALF8SGCagU2Cjgql0ElMWedN05OzgwLo3nxY7SS6oC7nzm35f6nkw6Kygku3V51SzZ"
+        "url": "https://www.shidianguji.com/zh/book/YLDD00001/chapter/1loj8jxbx0jk6"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=716061eb4f45046eb9ef718cedd96f06&year=0",
+        "detail": "标准地名代码 14010810022200000011（农村居民点）；来历：因取温和、清凉之意，因村位于南、北下温中间，而得名中下温。；含义：据明正德（1505-1521）年间《重建清凉寺碑》记载，时年此处地势低凹，气候炎热，居民向往温和、清凉，遂起名温村。清光绪二年（1876），因遭受水灾，将村分为南、北两部分，又为了与杨兴河上游的南、北温区别，更名为南、北下温，因村位于南、北下温中间，得名中下温。；沿革：原与南下温为一村，但界限分明。1950年土地改革是分出，自立一村，取名中下温。解放初期属于阳曲县第六区，当年十月归第二区。1951年归太原市第三区。1954年归新城区。1956年并入向阳乡。1957年归太原市郊区。1958年归向阳公社。1959年归北城区。1961年改建向阳公社，仍属北城区。1963年归郊区。1970年归北郊区。1984年建向阳镇。1998年"
       }
     ],
     "verificationStatus": "verified",
@@ -806,10 +934,10 @@
     "district": "尖草坪区",
     "town": "向阳镇",
     "coordinates": {
-      "lng": 112.44,
-      "lat": 37.98,
-      "precision": "town",
-      "note": "向阳镇南下温村参考坐标"
+      "lng": 112.508956,
+      "lat": 37.97629,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（南下温，代码 14010810022200000004）"
     },
     "clusterGroup": "太原晋中温氏郡望核心",
     "dialectGroup": "待考",
@@ -844,6 +972,26 @@
         "period": "当代",
         "title": "南下温村为太原市尖草坪区向阳镇下辖建制行政村",
         "detail": "南下温村为太原市尖草坪区向阳镇下辖建制行政村。"
+      },
+      {
+        "period": "1951年",
+        "title": "建制沿革",
+        "detail": "归太原市第三区"
+      },
+      {
+        "period": "1954年",
+        "title": "建制沿革",
+        "detail": "归新城区"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "并入向阳乡"
+      },
+      {
+        "period": "1957年",
+        "title": "建制沿革",
+        "detail": "归太原市郊区"
       }
     ],
     "images": [
@@ -860,7 +1008,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "向阳镇（太原市尖草坪区）下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%91%E9%98%B3%E9%95%87_(%E5%A4%AA%E5%8E%9F%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 太原市尖草坪区向阳镇南下温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14010810022200000004（农村居民点）；来历：因意为温和、清凉之意，又因分为南北两处，区别于杨兴河上游的南、北温，位居南面，而得名南下温。；含义：据明正德（1505-1521）年间《重建清凉寺碑》记载，时年此处地势低凹，气候炎热，居民向往温和、清凉，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e59c0719cbef7461c23ea3e080949040&year=0",
         "grade": "A"
       }
     ],
@@ -871,7 +1027,14 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认尖草坪区向阳镇下辖南下温村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%91%E9%98%B3%E9%95%87_(%E5%A4%AA%E5%8E%9F%E5%B8%82)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e59c0719cbef7461c23ea3e080949040&year=0",
+        "detail": "标准地名代码 14010810022200000004（农村居民点）；来历：因意为温和、清凉之意，又因分为南北两处，区别于杨兴河上游的南、北温，位居南面，而得名南下温。；含义：据明正德（1505-1521）年间《重建清凉寺碑》记载，时年此处地势低凹，气候炎热，居民向往温和、清凉，遂起名温村。清光绪二年（1876），因遭受水灾，将村分为南、北两部分，又为了与杨兴河上游的南、北温区别，更名为南、北下温，居南者为南下温。；沿革：解放初期属于阳曲县第六区，当年十月归第二区。1951年归太原市第三区。1954年归新城区。1956年并入向阳乡。1957年归太原市郊区。1958年归向阳公社。1959年归北城区。1961年改建向阳公社，仍属北城区。1963年归郊区。1970年归北郊区。1984年建向阳镇。1998年归尖草坪区。"
       }
     ],
     "verificationStatus": "partial",
@@ -894,10 +1057,10 @@
     "district": "尖草坪区",
     "town": "向阳镇",
     "coordinates": {
-      "lng": 112.44,
-      "lat": 38,
-      "precision": "town",
-      "note": "向阳镇北下温村参考坐标"
+      "lng": 112.509334,
+      "lat": 37.984288,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（北下温，代码 14010810022200000001）"
     },
     "clusterGroup": "太原晋中温氏郡望核心",
     "dialectGroup": "待考",
@@ -932,6 +1095,26 @@
         "period": "当代",
         "title": "北下温村为太原市尖草坪区向阳镇下辖建制行政村",
         "detail": "北下温村为太原市尖草坪区向阳镇下辖建制行政村。"
+      },
+      {
+        "period": "1951年",
+        "title": "建制沿革",
+        "detail": "从阳曲县划入"
+      },
+      {
+        "period": "1954年",
+        "title": "建制沿革",
+        "detail": "归新城区"
+      },
+      {
+        "period": "1957年",
+        "title": "建制沿革",
+        "detail": "归太原市郊区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "建向阳公社"
       }
     ],
     "images": [
@@ -948,7 +1131,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "向阳镇（太原市尖草坪区）下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%91%E9%98%B3%E9%95%87_(%E5%A4%AA%E5%8E%9F%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 太原市尖草坪区向阳镇北下温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14010810022200000001（农村居民点）；来历：因取温和、清凉之意，又因分为南北两处，区别于杨兴河上游的南、北温，位居北面而得名。；含义：据明正德（1505-1521）年间《重建清凉寺碑》记载，时年此处地势低凹，气候炎热，居民向往温和、清凉，遂起名温村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=435e802b52a199471577be3ad20e3bf&year=0",
         "grade": "A"
       }
     ],
@@ -959,7 +1150,14 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认尖草坪区向阳镇下辖北下温村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbKgY6RVVu6LHWyDcTBz62-8dZOvpY_0S6CmEWhnx0Af8a4UW0G1Shm-lm4X3atOaL-d1uoPTF55pCKRpwrjhW85a0E3C0zRpaiJQC34WUD7KFW0IuR41ChSg6eo1h0WisQ_khdcgWkyrydbWbyW-DFBYliy_qxkT0CALa9UMqqQMQhr8g8Ok69kUxM0X"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%91%E9%98%B3%E9%95%87_(%E5%A4%AA%E5%8E%9F%E5%B8%82)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=435e802b52a199471577be3ad20e3bf&year=0",
+        "detail": "标准地名代码 14010810022200000001（农村居民点）；来历：因取温和、清凉之意，又因分为南北两处，区别于杨兴河上游的南、北温，位居北面而得名。；含义：据明正德（1505-1521）年间《重建清凉寺碑》记载，时年此处地势低凹，气候炎热，居民向往温和、清凉，遂起名温村。清光绪二年（1876），因遭受水灾，将村分为南、北两部分，又为了与杨兴河上游的南、北温区别，更名为南、北下温，居北者为北下温。；沿革：清朝后期属西北乡兰伏六都。民国期间属第五区（区公所驻柏板）。太原解放前属阳曲县第六区，当年十月归第二区。1951年从阳曲县划入。1954年归新城区。1957年归太原市郊区。1958年建向阳公社。1959年归北城区。1963年归郊区。1970年归北郊区。1984年建向阳镇。1998年归尖草坪区。"
       }
     ],
     "verificationStatus": "partial",

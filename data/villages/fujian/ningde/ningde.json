@@ -73,6 +73,14 @@
         "summary": "记录温岩村 1982 年析置里楼大队及与燕坑、岭坑等村毗邻概况。",
         "url": "http://wap.tcmap.com.cn/fujian/fuan_muyunzuxiang_liloucun.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 福安市穆云畲族乡温岩村（含温洋自然村 · 闽东待核线索）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f4bc64bdc33f191ce49e9688833a167c&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35098120322200000093（农村居民点）；来历：因其气候而得名。；含义：村内有一小片泽田，气候比较温暖，故称。；沿革：清末以前始建，1958年改为温岩大队，1984年始建，名称沿用至今。隶属于温岩村委会。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -89,6 +97,13 @@
         "status": "待核线索",
         "url": "http://wap.tcmap.com.cn/fujian/fuan_muyunzuxiang_liloucun.html",
         "detail": "村名由温洋、白岩合称，是否关联温姓先民开基尚待查阅《福安市地名志》核证。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f4bc64bdc33f191ce49e9688833a167c&year=0",
+        "detail": "标准地名代码 35098120322200000093（农村居民点）；来历：因其气候而得名。；含义：村内有一小片泽田，气候比较温暖，故称。；沿革：清末以前始建，1958年改为温岩大队，1984年始建，名称沿用至今。隶属于温岩村委会。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
@@ -121,10 +136,10 @@
     "district": "福安市",
     "town": "甘棠镇",
     "coordinates": {
-      "lng": 119.58,
-      "lat": 26.86,
-      "precision": "town",
-      "note": "甘棠镇南塘村参考坐标"
+      "lng": 119.629029,
+      "lat": 26.907972,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温厝村，代码 35098110722200000005）"
     },
     "clusterGroup": "闽东福安温氏",
     "dialectGroup": "待考",
@@ -163,6 +178,21 @@
         "period": "当代",
         "title": "列为福安市甘棠镇南塘村下辖温厝自然村",
         "detail": "列为福安市甘棠镇南塘村下辖温厝自然村。"
+      },
+      {
+        "period": "明朝始建",
+        "title": "建制沿革",
+        "detail": "1950年初属甘棠区南塘乡"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属南塘大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "属南塘村委会，名称沿用至今"
       }
     ],
     "images": [
@@ -187,8 +217,16 @@
         "publisher": "今日福安（fa-today）",
         "date": "2024",
         "summary": "福安市甘棠镇南塘村温厝自然村本地报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Lp7znee65KHk8kTqqfILd4oQfP8gC_FJ7FK8PCme3J_P0BPhkY2LPROk7hJb3zWoyKJwEOZm8m5Yu3j1rpl4wE8XfVLgjgd_T5mkQ6EdFU1w9gm1pxhD8V66I4ZnPi0rhPSRpjwzkCl8Ycc=",
+        "url": "https://www.fa-today.com/article/slfres1fpsrdjale.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宁德市福安市甘棠镇南塘村温厝自然村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=68da754f0acf9fc5c710daa1acc60642&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 35098110722200000005（农村居民点）；来历：因其姓氏而得名。；含义：因温氏始居，故名。；沿革：明朝始建，1950年初属甘棠区南塘乡；1958年属南塘大队；1984年属南塘村委会，名称沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
@@ -205,7 +243,21 @@
         "source": "今日福安",
         "status": "已核原文",
         "detail": "福安本地媒体印证甘棠镇南塘村温厝自然村建制。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Lp7znee65KHk8kTqqfILd4oQfP8gC_FJ7FK8PCme3J_P0BPhkY2LPROk7hJb3zWoyKJwEOZm8m5Yu3j1rpl4wE8XfVLgjgd_T5mkQ6EdFU1w9gm1pxhD8V66I4ZnPi0rhPSRpjwzkCl8Ycc="
+        "url": "https://www.fa-today.com/article/slfres1fpsrdjale.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=68da754f0acf9fc5c710daa1acc60642&year=0",
+        "detail": "标准地名代码 35098110722200000005（农村居民点）；来历：因其姓氏而得名。；含义：因温氏始居，故名。；沿革：明朝始建，1950年初属甘棠区南塘乡；1958年属南塘大队；1984年属南塘村委会，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=68da754f0acf9fc5c710daa1acc60642&year=0",
+        "detail": "因温氏始居，故名。"
       }
     ],
     "verificationStatus": "verified",

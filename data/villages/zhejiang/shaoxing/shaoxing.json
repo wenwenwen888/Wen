@@ -17,10 +17,10 @@
     "district": "上虞区",
     "town": "崧厦街道",
     "coordinates": {
-      "lng": 120.798,
-      "lat": 30.128,
-      "precision": "town",
-      "note": "绍兴市上虞区崧厦街道祝温村片区示意坐标，请勿用于精确导航。"
+      "lng": 120.807365,
+      "lat": 30.114395,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（祝温村，代码 33060400722200000020）"
     },
     "clusterGroup": "浙东越地水乡温姓聚落",
     "dialectGroup": "待考",
@@ -82,6 +82,14 @@
         "summary": "记录2006年4月由祝马村、温泾村、后桑村合并命名为祝温村。",
         "url": "http://www.tcmap.com.cn/zhejiangsheng/shangyu_xiazhen_zhuwencun.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 绍兴市上虞区崧厦街道祝温村（原温泾村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 33060400722200000020（农村居民点）；来历：因其寓意而命名。；含义：取祝马、温泾两村名首字，得祝温村。；沿革：2006年4月由祝马、后桑、温泾三村合并成祝温村。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52e22c41b26b0987f268a4d62271331d&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -92,10 +100,17 @@
         "url": "https://epaper.gmw.cn/gmrb/html/2014-08/26/nw.D110000gmrb_20140826_1-04.htm",
         "status": "已核原文",
         "detail": "证实祝温村于2006年4月由原祝马、温泾、后桑三村合并定名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=52e22c41b26b0987f268a4d62271331d&year=0",
+        "detail": "标准地名代码 33060400722200000020（农村居民点）；来历：因其寓意而命名。；含义：取祝马、温泾两村名首字，得祝温村。；沿革：2006年4月由祝马、后桑、温泾三村合并成祝温村。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "zj-p4-sx-yc-wenjiawan",
@@ -171,7 +186,7 @@
         "publisher": "浙江省人民政府网站",
         "date": "2022",
         "summary": "绍兴市越城区东浦、斗门片区水系及温家湾湖规划公示",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM9zTFqbuNZzwxu9gFEpIvOrLwcZ4LY7iN-JkWzamTNOeGlk16n3Vlb2iXf87AvrsnTQuDkd8_MhtZHXRXY6nSvKZbxo9HRaQN6VBGYJu5jJWya7YTvTrR_G5b3RS1Sq4NFevrm8igWYB1ZaodOdn2nTLZ0HgH1BtDCR-jAprwbkAsjIbmNgFdY_QbtdQp4B1BPzlejS3xEThb4W_Ib0wDaAfIDlx4tmDZyyZDM7_3Bnjm2sI4x7-h",
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3028/site/picture/new/new77313.pdf",
         "grade": "A"
       }
     ],
@@ -182,7 +197,7 @@
         "source": "浙江省政府网站",
         "status": "已核原文",
         "detail": "官方水系规划确载越城区东浦、斗门交界存“温家湾湖”，温姓渊源待实地核查方志。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM9zTFqbuNZzwxu9gFEpIvOrLwcZ4LY7iN-JkWzamTNOeGlk16n3Vlb2iXf87AvrsnTQuDkd8_MhtZHXRXY6nSvKZbxo9HRaQN6VBGYJu5jJWya7YTvTrR_G5b3RS1Sq4NFevrm8igWYB1ZaodOdn2nTLZ0HgH1BtDCR-jAprwbkAsjIbmNgFdY_QbtdQp4B1BPzlejS3xEThb4W_Ib0wDaAfIDlx4tmDZyyZDM7_3Bnjm2sI4x7-h"
+        "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3028/site/picture/new/new77313.pdf"
       }
     ],
     "verificationStatus": "clue",

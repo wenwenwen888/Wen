@@ -196,7 +196,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1996年",
+        "title": "建制沿革",
+        "detail": "属毛坝镇"
+      },
+      {
+        "period": "1999年",
+        "title": "建制沿革",
+        "detail": "并仓房村"
+      }
+    ],
     "newsAndSources": [
       {
         "title": "紫阳县毛坝镇温家坪村特色产业与乡村振兴政务报道",
@@ -221,6 +232,14 @@
         "summary": "确认温家坪村隶属陕西省安康市紫阳县毛坝镇。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%AF%9B%E5%9D%9D%E9%95%87_(%E7%B4%AB%E9%98%B3%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 毛坝镇温家坪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61092411227610000012（村民委员会）；来历：清朝时期，由于此地温姓较多，山势平坦，由此而取名温家坪。；含义：以其历史地理实体概况内容而命名。；沿革：解放后设红旗村，1963年至1982年为红旗大队，1984年置温家坪村，属新联乡；1996年属毛坝镇",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93db2e78b472aa5d690e5f1011f23493&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -231,6 +250,20 @@
         "status": "已核原文",
         "url": "https://zx.ankang.gov.cn/Content-2538708.html",
         "detail": "确认安康市紫阳县毛坝镇温家坪村实体建制及村情，属秦巴山区多姓合居含温姓村落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93db2e78b472aa5d690e5f1011f23493&year=0",
+        "detail": "标准地名代码 61092411227610000012（村民委员会）；来历：清朝时期，由于此地温姓较多，山势平坦，由此而取名温家坪。；含义：以其历史地理实体概况内容而命名。；沿革：解放后设红旗村，1963年至1982年为红旗大队，1984年置温家坪村，属新联乡；1996年属毛坝镇；1999年并仓房村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93db2e78b472aa5d690e5f1011f23493&year=0",
+        "detail": "以其历史地理实体概况内容而命名。"
       }
     ],
     "verificationStatus": "partial",

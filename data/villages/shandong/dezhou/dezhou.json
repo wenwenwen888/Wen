@@ -121,6 +121,14 @@
         "summary": "核实北营社区隶属于山东省德州市德城区新湖街道。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%96%B0%E6%B9%96%E8%A1%97%E9%81%93_(%E5%BE%B7%E5%B7%9E%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 德州市德城区新湖街道北营社区（苏禄王墓守陵温氏）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37140200121620000022（社区）；来历：2021年德城区人民政府更名为北营社区。；含义：因社区位于北营而得名。；沿革：2021年德城区人民政府更名为北营社区。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13f001a1e1e0a708a8053a9455e28549&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -145,6 +153,13 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E6%96%B0%E6%B9%96%E8%A1%97%E9%81%93_(%E5%BE%B7%E5%B7%9E%E5%B8%82)",
         "status": "已核原文",
         "detail": "确认北营社区属山东省德州市德城区新湖街道。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13f001a1e1e0a708a8053a9455e28549&year=0",
+        "detail": "标准地名代码 37140200121620000022（社区）；来历：2021年德城区人民政府更名为北营社区。；含义：因社区位于北营而得名。；沿革：2021年德城区人民政府更名为北营社区。"
       }
     ],
     "verificationStatus": "verified",
@@ -169,10 +184,10 @@
     "district": "德城区",
     "town": "长河街道",
     "coordinates": {
-      "lng": 116.388,
-      "lat": 37.435,
-      "precision": "town",
-      "note": "定位至德州市德城区（天衢新区代管）长河街道小温庄社区片区街道级坐标，精确址位待实地采集。"
+      "lng": 116.360234,
+      "lat": 37.436094,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（小温社区，代码 37140200722100000003）"
     },
     "clusterGroup": "山东德州温姓分布",
     "dialectGroup": "待考",
@@ -242,6 +257,14 @@
         "summary": "确认小温庄社区隶属德州市长河街道办事处辖区。",
         "url": "http://www.tcmap.com.cn/shandong/dezhou_jingjijishukaifaqu.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 长河街道小温庄社区",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=aa923894d6edb451bb631794b2f4c9af&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 37140200722100000003（城镇居民点）；来历：因姓氏得名。；含义：位于乡政府驻地西南一点七千米，“温”姓居此最早，故名“小温庄”后因霍乱、病使多人丧生，明永乐年间，迁来唐、郭、孙三姓。后因城市建设，原址重建更名小温社区。；沿革：1964年，划归陵县，",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -252,10 +275,17 @@
         "status": "已核原文",
         "url": "https://iapp.dztv.tv/share/YS0xNzktMzQ1OTQzNzA.html",
         "detail": "确认德州长河街道小温庄社区具有600多年历史，区别于已有新湖街道北营社区苏禄王守陵温氏。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=aa923894d6edb451bb631794b2f4c9af&year=0",
+        "detail": "标准地名代码 37140200722100000003（城镇居民点）；来历：因姓氏得名。；含义：位于乡政府驻地西南一点七千米，“温”姓居此最早，故名“小温庄”后因霍乱、病使多人丧生，明永乐年间，迁来唐、郭、孙三姓。后因城市建设，原址重建更名小温社区。；沿革：1964年，划归陵县，1965年，隶属陵县曹村社，1973年复划德州市，隶属于德州市曹村公社，1984年归属于宋官屯乡小温庄村委会，1998年归属于宋官屯镇，2003年隶属于德城区新城办事处，2008年隶属长河街道办事处一直沿用至今。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-dz-lc-mizhen-wenjia",
@@ -317,6 +347,16 @@
         "period": "当代",
         "title": "陵城区糜镇建制行政村",
         "detail": "登记为山东省德州市陵城区糜镇下辖现行行政村。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "建大队，因驻温家故名温家大队，时属边镇公社，1964年划归于集公社，1984年改建村民委员会"
+      },
+      {
+        "period": "2014年",
+        "title": "建制沿革",
+        "detail": "陵县撤县设区隶属德州市陵城区于集乡管辖，沿用至今"
       }
     ],
     "images": [
@@ -343,6 +383,14 @@
         "summary": "复核山东省德州市陵城区糜镇下辖温家村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%B3%9C%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 糜镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37140320022200000026（农村居民点）；来历：因姓氏而得名。；含义：明朝永乐四年（1406），刘姓从山东寿光县（现寿光市）迁此重建村落，因当时村西有一土地庙，庙内有一棵松柏树，树上有一口钟，钟上刻字以温姓铸钟，故命村名为“温家”村。；沿革：1958年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=82a8426d9820d554a9e3903efa56be72&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -353,6 +401,27 @@
         "status": "公开网页核证",
         "url": "http://wap.tcmap.com.cn/SHANDONG/lingxian_zhen_yuanjiacun.html",
         "detail": "确认山东省德州市陵城区糜镇温家村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=82a8426d9820d554a9e3903efa56be72&year=0",
+        "detail": "标准地名代码 37140320022200000026（农村居民点）；来历：因姓氏而得名。；含义：明朝永乐四年（1406），刘姓从山东寿光县（现寿光市）迁此重建村落，因当时村西有一土地庙，庙内有一棵松柏树，树上有一口钟，钟上刻字以温姓铸钟，故命村名为“温家”村。；沿革：1958年建大队，因驻温家故名温家大队，时属边镇公社，1964年划归于集公社，1984年改建村民委员会。2014年陵县撤县设区隶属德州市陵城区于集乡管辖，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=82a8426d9820d554a9e3903efa56be72&year=0",
+        "detail": "明朝永乐四年（1406），刘姓从山东寿光县（现寿光市）迁此重建村落，因当时村西有一土地庙，庙内有一棵松柏树，树上有一口钟，钟上刻字以温姓铸钟，故命村名为“温家”村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=82a8426d9820d554a9e3903efa56be72&year=0",
+        "detail": "明朝永乐四年（1406），刘姓从山东寿光县（现寿光市）迁此重建村落，因当时村西有一土地庙，庙内有一棵松柏树，树上有一口钟，钟上刻字以温姓铸钟，故命村名为“温家”村"
       }
     ],
     "verificationStatus": "clue",
@@ -418,6 +487,11 @@
         "period": "当代",
         "title": "武城县四女寺镇建制行政村",
         "detail": "登记为山东省德州市武城县四女寺镇下辖现行行政村。"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "前属于腾庄社区，1965年属于张官寺公社，1982年属于蔡村公社，1984年属于蔡村乡，2000属于郝王庄镇，2011年属于四女寺镇至今"
       }
     ],
     "images": [
@@ -444,6 +518,14 @@
         "summary": "核实温庄村为武城县四女寺镇下辖57个行政村之一。",
         "url": "https://www.clc86.com/regions/371428107/",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四女寺镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37142810622200000042（农村居民点）；来历：因姓氏而得名。；含义：相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。；沿革：1956年前属于腾庄社区，1965年属于张官寺公",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -454,6 +536,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%9B%9B%E5%A5%B3%E5%AF%BA%E9%95%87",
         "detail": "确认山东省德州市武城县四女寺镇温庄村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "detail": "标准地名代码 37142810622200000042（农村居民点）；来历：因姓氏而得名。；含义：相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。；沿革：1956年前属于腾庄社区，1965年属于张官寺公社，1982年属于蔡村公社，1984年属于蔡村乡，2000属于郝王庄镇，2011年属于四女寺镇至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "detail": "相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "detail": "相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村"
       }
     ],
     "verificationStatus": "clue",
@@ -543,7 +646,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "夏津县苏留庄镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR165I4grbSDhNRiA3OHqZdYzbjuNv-VkNjyRLm1O8AVAmy_jWs4yJ1LJPh79Lcy6XxqqZAaeQbju9xzmMVTLG4zhHc0oWj8kg1-TcCjMxeW0eEqDmqk6NIFb9WrWwiomnN7KLydgIV_jT_DM7f2yBNeBB34VthFbr",
+        "url": "https://zh.wikipedia.org/zh-tw/%E8%8B%8F%E7%95%99%E5%BA%84%E9%95%87",
         "grade": "A"
       },
       {
@@ -551,7 +654,7 @@
         "publisher": "德州市纪委监委网站",
         "date": "2022",
         "summary": "嘉庆八年夏津温辛庄百姓捐建朱公祠史料记述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtInV3xU4WysrNd32zcJviR6VeWLHdmEdJL5p-vagQWtoBKZKnAOujKGpu7W66XURT5PlpAePi5bGcYxiODNLl6LoIgydfwoH5hR3S39_LfzBfnBg_qEfTDE7ImgogKj6F7_M51-Mc3ZP8PFmi1tkWYg==",
+        "url": "https://dzjj.dezhou.gov.cn/n14025665/c49582477/content.html",
         "grade": "A"
       },
       {
@@ -560,6 +663,14 @@
         "date": "2023",
         "summary": "夏津黄河故道森林公园温辛庄村古桑生态报道",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xvtDz2auI2PJ3h7NqNZOj0F__xBBiAzNSXAZahUD3MqCTtIHsFx26y20bgC7csCcFglzabv4cggT9eXzJcp580k3KwjJBqeaYCXLw7RWn0apW_9gWZNuatXB-C4j2YGT3_UMPWk7Xfcpi2jxZyxKqlXkFY1xwA==",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 夏津县苏留庄镇温辛庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37142710122200000039（农村居民点）；来历：以姓氏而得名。；含义：明洪武年间（1368-1398），始祖温氏由山西洪洞县大槐树村迁此建村。由于当时的始祖姓温，便定于温家辛庄。后来随着搬迁的各姓人多，改名为温辛庄。；沿革：1958年建队属苏留庄公社。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e35374df547f96a8cbd0333c5d42fef&year=0",
         "grade": "A"
       }
     ],
@@ -570,7 +681,7 @@
         "source": "德州市纪委监委网站",
         "status": "已核原文",
         "detail": "载清嘉庆八年（1803年）温辛庄百姓自发捐款修建第二座朱公祠。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtInV3xU4WysrNd32zcJviR6VeWLHdmEdJL5p-vagQWtoBKZKnAOujKGpu7W66XURT5PlpAePi5bGcYxiODNLl6LoIgydfwoH5hR3S39_LfzBfnBg_qEfTDE7ImgogKj6F7_M51-Mc3ZP8PFmi1tkWYg=="
+        "url": "https://dzjj.dezhou.gov.cn/n14025665/c49582477/content.html"
       },
       {
         "item": "黄河故道古桑村落核验",
@@ -578,6 +689,27 @@
         "status": "已核原文",
         "detail": "确认夏津县苏留庄镇温辛庄村地处黄河故道森林公园古桑树群腹地。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xvtDz2auI2PJ3h7NqNZOj0F__xBBiAzNSXAZahUD3MqCTtIHsFx26y20bgC7csCcFglzabv4cggT9eXzJcp580k3KwjJBqeaYCXLw7RWn0apW_9gWZNuatXB-C4j2YGT3_UMPWk7Xfcpi2jxZyxKqlXkFY1xwA=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e35374df547f96a8cbd0333c5d42fef&year=0",
+        "detail": "标准地名代码 37142710122200000039（农村居民点）；来历：以姓氏而得名。；含义：明洪武年间（1368-1398），始祖温氏由山西洪洞县大槐树村迁此建村。由于当时的始祖姓温，便定于温家辛庄。后来随着搬迁的各姓人多，改名为温辛庄。；沿革：1958年建队属苏留庄公社。1965年划分社后，属后屯公社。1984年改为后屯乡，2000年4月后屯乡撤销，为苏留庄镇管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e35374df547f96a8cbd0333c5d42fef&year=0",
+        "detail": "明洪武年间（1368-1398），始祖温氏由山西洪洞县大槐树村迁此建村。由于当时的始祖姓温，便定于温家辛庄。后来随着搬迁的各姓人多，改名为温辛庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4e35374df547f96a8cbd0333c5d42fef&year=0",
+        "detail": "明洪武年间（1368-1398），始祖温氏由山西洪洞县大槐树村迁此建村"
       }
     ],
     "verificationStatus": "verified",
@@ -660,7 +792,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "陵城区于集乡下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzUKUNE8E5s9xINxkJ2h_aJqlno2b7z0hX3JRsSky4ZSQE3mtbhiGu7AfKxkus_Hih57WBL5Jd3UJMtctAKVMyb_0m7iOjNo7BRRW4Dsa51RkonZHO39BzlVStWFFaLTtXlMMg83ZCWOstO7l_Pf-cvqWIEjeQfJomtTNiNdr7bqu2u7-isMygg_9Fa54=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BA%8E%E9%9B%86%E4%B9%A1_(%E5%BE%B7%E5%B7%9E%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -703,10 +835,10 @@
     "district": "禹城市",
     "town": "伦镇",
     "coordinates": {
-      "lng": 116.561,
-      "lat": 36.832,
-      "precision": "town",
-      "note": "禹城市伦镇温屯村参考坐标"
+      "lng": 116.528297,
+      "lat": 36.778039,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屯村，代码 37148210022200000065）"
     },
     "clusterGroup": "鲁西北平原温氏聚落",
     "dialectGroup": "待考",
@@ -772,7 +904,15 @@
         "publisher": "博雅地名网",
         "date": "2023",
         "summary": "禹城市伦镇温屯村地名档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgEeT-MWSbvtYqmrqAb_MKH_kkIWpLGj_tor1g-zg0W4ehusUCbrJImOPKO4kreJmXX66f4LfmDPTbBOMpPNKBsBEQp4JvoC5YwmPi9rdZ5Qpd8lTZtFkvcXf-CmAIIeFAdL8=",
+        "url": "http://www.tcmap.com.cn/shandong/yucheng.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 禹城市伦镇温屯村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37148210022200000065（农村居民点）；来历：因姓氏而得名。；含义：明崇祯三年（1630），温大明从青州诸城温家老庄迁此建村定居，以姓氏命村名为“温屯”村。；沿革：明清时期属济南府。1912年属齐河县三区。1945年属齐禹县。1958年属袁营乡。19",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f8b2618472ac5e6b0590cbf52d9de131&year=0",
         "grade": "A"
       }
     ],
@@ -784,6 +924,27 @@
         "status": "已核原文",
         "detail": "互证禹城市伦镇下辖温屯村（原属袁营乡）。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkXo5nq_IzQO3njwBhAjEyABqQKUFomg5zMq5cL4KwJhK6N0bEq7EbaUjrsa3trz1l5eI8i-x_wWKvcIcN79mv-srMz8t2hAbrJxXrtuZKo6ciUbkwnkiaqiJNi0xktkZAgyFakNV7TX8sw8sAx_PDlbgN5w=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f8b2618472ac5e6b0590cbf52d9de131&year=0",
+        "detail": "标准地名代码 37148210022200000065（农村居民点）；来历：因姓氏而得名。；含义：明崇祯三年（1630），温大明从青州诸城温家老庄迁此建村定居，以姓氏命村名为“温屯”村。；沿革：明清时期属济南府。1912年属齐河县三区。1945年属齐禹县。1958年属袁营乡。1958年属伦镇公社。1965年属袁营公社。1984年属袁营乡。2000年属伦镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f8b2618472ac5e6b0590cbf52d9de131&year=0",
+        "detail": "明崇祯三年（1630），温大明从青州诸城温家老庄迁此建村定居，以姓氏命村名为“温屯”村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f8b2618472ac5e6b0590cbf52d9de131&year=0",
+        "detail": "明崇祯三年（1630），温大明从青州诸城温家老庄迁此建村定居，以姓氏命村名为“温屯”村"
       }
     ],
     "verificationStatus": "verified",
@@ -806,10 +967,10 @@
     "district": "武城县",
     "town": "郝王庄镇",
     "coordinates": {
-      "lng": 116.162,
-      "lat": 37.271,
-      "precision": "town",
-      "note": "武城县郝王庄镇温庄村参考坐标"
+      "lng": 116.245085,
+      "lat": 37.347199,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄村，代码 37142810622200000042）"
     },
     "clusterGroup": "鲁西北平原温氏聚落",
     "dialectGroup": "待考",
@@ -866,7 +1027,7 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "德州市武城县郝王庄镇温庄村邮编档案（253314）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFph70lODATvmLQCVrQDgsK6c8jl2Z4Am7hJfei-OVK6Cc0qW_VcahBnRWHmXb876S6UzMWEMTgjQ5mQom_TkofDkVinA8smnBeleeFJ9AZSd98kpxwKlkBE-hNMdwdmw8IsTmer9EqWcxOPU35b_tH51m9ClJ4o8YO9mDtEOnyI8OO4rhkwKK1U8fyWIy1HRGXW20nGVGW9KjG5PlU7x22RZvM3TpWZ7U02TrG-gu-QGxqWCRMZTtFFt2P0BnGbqCaP4W-EbUGOPX-0MlVtsMfub7n2XYG0EQOIeFtvbNemg==",
+        "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E5%BE%B7%E5%B7%9E%E5%B8%82%E6%AD%A6%E5%9F%8E%E5%8E%BF%E9%83%9D%E7%8E%8B%E5%BA%84%E9%95%87%E6%B8%A9%E5%BA%84%E6%9D%91",
         "grade": "A"
       },
       {
@@ -874,7 +1035,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "武城县郝王庄镇行政区划条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5afOFJlpJaMqxn1OwRo_i8rDb6RsyVQWmYNrXu7fTMGAVPjaAmBHN6sXZzdLX4PeMdS7WJro-9CcLVMK_nfzD2Me0uQ-miIGoiLjXyBsnrAR33C2-cwXYa7Ew3swCTrscku0GHMwjGoBXecJ-wOM9NG_FCqPLeUHV",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%83%9D%E7%8E%8B%E5%BA%84%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 武城县郝王庄镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37142810622200000042（农村居民点）；来历：因姓氏而得名。；含义：相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。；沿革：1956年前属于腾庄社区，1965年属于张官寺公",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
         "grade": "A"
       }
     ],
@@ -885,7 +1054,28 @@
         "source": "中国邮编库与维基百科",
         "status": "已核原文",
         "detail": "确认德州市武城县郝王庄镇辖有温庄村（邮编253314），有别于四女寺镇温庄村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFph70lODATvmLQCVrQDgsK6c8jl2Z4Am7hJfei-OVK6Cc0qW_VcahBnRWHmXb876S6UzMWEMTgjQ5mQom_TkofDkVinA8smnBeleeFJ9AZSd98kpxwKlkBE-hNMdwdmw8IsTmer9EqWcxOPU35b_tH51m9ClJ4o8YO9mDtEOnyI8OO4rhkwKK1U8fyWIy1HRGXW20nGVGW9KjG5PlU7x22RZvM3TpWZ7U02TrG-gu-QGxqWCRMZTtFFt2P0BnGbqCaP4W-EbUGOPX-0MlVtsMfub7n2XYG0EQOIeFtvbNemg=="
+        "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E5%BE%B7%E5%B7%9E%E5%B8%82%E6%AD%A6%E5%9F%8E%E5%8E%BF%E9%83%9D%E7%8E%8B%E5%BA%84%E9%95%87%E6%B8%A9%E5%BA%84%E6%9D%91"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "detail": "标准地名代码 37142810622200000042（农村居民点）；来历：因姓氏而得名。；含义：相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。；沿革：1956年前属于腾庄社区，1965年属于张官寺公社，1982年属于蔡村公社，1984年属于蔡村乡，2000属于郝王庄镇，2011年属于四女寺镇至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "detail": "相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
+        "detail": "相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村"
       }
     ],
     "verificationStatus": "verified",

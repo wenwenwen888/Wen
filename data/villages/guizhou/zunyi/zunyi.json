@@ -94,10 +94,10 @@
       "伞水村温家河组"
     ],
     "coordinates": {
-      "lng": 107.2531,
-      "lat": 27.8886,
-      "precision": "town",
-      "note": "采用遵义市绥阳县郑场镇中心区（WGS-84，东经107°15′11″、北纬27°53′19″）参考坐标，覆盖辖下伞水村温家河村民组"
+      "lng": 107.195954,
+      "lat": 27.862674,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家河，代码 52032310122200000053）"
     },
     "clusterGroup": "黔北遵铜温氏群落",
     "dialectGroup": "待考",
@@ -169,6 +169,14 @@
         "summary": "载明绥阳县郑场镇下辖伞水村建制及镇区坐标（北纬27°53′19″、东经107°15′11″）。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E9%83%91%E5%9C%BA%E9%95%87_(%E7%BB%A5%E9%98%B3%E5%8E%BF)"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 绥阳县郑场镇伞水村温家河组",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 52032310122200000053（农村居民点）；来历：以地理位置及姓氏命名。；含义：该地地处河两岸，温姓人家聚居于此，故名。；沿革：历史沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a6940c1ddc6cc954beacf3dab6db0ab8&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -184,11 +192,25 @@
         "source": "P3.6 贵州专项组核查备注",
         "status": "待实地核查",
         "detail": "需实地走访伞水村温家河组，核实组内现存温姓户数、祖坟碑刻与支系字辈。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a6940c1ddc6cc954beacf3dab6db0ab8&year=0",
+        "detail": "标准地名代码 52032310122200000053（农村居民点）；来历：以地理位置及姓氏命名。；含义：该地地处河两岸，温姓人家聚居于此，故名。；沿革：历史沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a6940c1ddc6cc954beacf3dab6db0ab8&year=0",
+        "detail": "该地地处河两岸，温姓人家聚居于此，故名。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 贵州",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gz-p3-zy-sy-wenjiahe.jpg",

@@ -14,10 +14,10 @@
       "温村（温村垱）"
     ],
     "coordinates": {
-      "lng": 119.2255,
-      "lat": 30.9386,
-      "precision": "town",
-      "note": "誓节镇中心参考坐标（苏村村位于誓节镇西南方、张家湾水库南岸，誓七线穿村而过）"
+      "lng": 119.17333,
+      "lat": 30.901112,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温村档，代码 34182210222200000377）"
     },
     "clusterGroup": "皖南徽宣温氏群落",
     "dialectGroup": "待考",
@@ -87,6 +87,14 @@
         "summary": "介绍苏村村位于誓节镇西南方、张家湾水库南岸，由原苏村、溪口、八家、腰山四村合并而成，面积23.1平方公里。",
         "url": "https://www.guangde.gov.cn/OpennessContent/show/486437.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温村（温村垱）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34182210222200000377（农村居民点）；来历：以境内主要事件而得名。；含义：因其原名文村档，后发生过瘟疫而改名，又因温与瘟通音，故得此名。；沿革：曾用名为文村档、温村垱,现改为温村档。1961年6月属苏村公社溪口大队。1983年6月属苏村乡溪口村。2",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cdc5c278fcf4052dff1b9941ed6aba73&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -96,11 +104,18 @@
         "status": "已核原文",
         "url": "https://www.guangde.gov.cn/OpennessContent/show/3305284.html",
         "detail": "多份广德市政府公开政务明细证实“苏村村温村”“苏村村温村垱”为誓节镇现存自然村组，属宣城市重要温姓地名实证。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cdc5c278fcf4052dff1b9941ed6aba73&year=0",
+        "detail": "标准地名代码 34182210222200000377（农村居民点）；来历：以境内主要事件而得名。；含义：因其原名文村档，后发生过瘟疫而改名，又因温与瘟通音，故得此名。；沿革：曾用名为文村档、温村垱,现改为温村档。1961年6月属苏村公社溪口大队。1983年6月属苏村乡溪口村。2001年11月属誓节镇溪口村。2003年12月并入苏村村。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-xc-gd-wencundang.jpg",
@@ -125,10 +140,10 @@
       "温家湾"
     ],
     "coordinates": {
-      "lng": 119.1693,
-      "lat": 30.7063,
-      "precision": "town",
-      "note": "广德市杨滩镇镇区中心参考坐标（温家湾为杨滩镇村道李温路 C6N6341822 终点自然村组）"
+      "lng": 119.110445,
+      "lat": 30.758469,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家冲，代码 34182210522200000107）"
     },
     "clusterGroup": "皖南徽宣温氏群落",
     "dialectGroup": "待考",
@@ -169,6 +184,26 @@
         "period": "当代",
         "title": "建成四级村道李温路",
         "detail": "杨滩镇修筑并纳入日常养护体系的 C6N6341822 李温路连接李家湾与温家湾，显著改善山湾聚落对外交通。"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属月湾公社龚村大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "属月湾乡龚村村"
+      },
+      {
+        "period": "2004年",
+        "title": "建制沿革",
+        "detail": "属月湾乡大塘村"
+      },
+      {
+        "period": "2005年",
+        "title": "建制沿革",
+        "detail": "属杨滩乡大塘村"
       }
     ],
     "newsAndSources": [
@@ -185,6 +220,14 @@
         "summary": "介绍杨滩镇地处宣、宁、广三县市交界，生态竹海与桐河源乡村面貌。",
         "url": "https://www.guangde.gov.cn/OpennessContent/show/482455.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34182210522200000107（农村居民点）；来历：以其姓氏聚集地和地势特征而得名。；含义：因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。；沿革：1961年属月湾公社龚村大队；1983年属月湾乡龚村村；2004年属月湾乡大塘村；2005年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -194,11 +237,25 @@
         "status": "已核原文",
         "url": "https://ggzyjy.xuancheng.gov.cn/TPBidder_xcnew/epointtemp/editor/uploadfile/20261211112614835.pdf",
         "detail": "宣城市政府网农村公路档案直接列出杨滩镇 C6N6341822 李温路连通李家湾与温家湾，确证该山湾自然村存在。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "detail": "标准地名代码 34182210522200000107（农村居民点）；来历：以其姓氏聚集地和地势特征而得名。；含义：因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。；沿革：1961年属月湾公社龚村大队；1983年属月湾乡龚村村；2004年属月湾乡大塘村；2005年属杨滩乡大塘村；2015年属杨滩镇大塘村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "detail": "因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-xc-gd-wenjiawan.jpg",
@@ -223,10 +280,10 @@
       "温家冲"
     ],
     "coordinates": {
-      "lng": 119.1725,
-      "lat": 30.7091,
-      "precision": "town",
-      "note": "杨滩镇辖区参考坐标（邻近杨滩镇温家湾片区，公开工程文件亦见“温家冲-黄家洼”路段记载）"
+      "lng": 119.110445,
+      "lat": 30.758469,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家冲，代码 34182210522200000107）"
     },
     "clusterGroup": "皖南徽宣温氏群落",
     "dialectGroup": "待考",
@@ -265,6 +322,26 @@
         "period": "当代",
         "title": "见载于宣城交通工程及地方村组检索",
         "detail": "宣城市政府网工程招标路段“温家冲—黄家洼”及杨滩镇地名线索均提及温家冲。"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属月湾公社龚村大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "属月湾乡龚村村"
+      },
+      {
+        "period": "2004年",
+        "title": "建制沿革",
+        "detail": "属月湾乡大塘村"
+      },
+      {
+        "period": "2005年",
+        "title": "建制沿革",
+        "detail": "属杨滩乡大塘村"
       }
     ],
     "newsAndSources": [
@@ -281,6 +358,14 @@
         "summary": "记载广德市杨滩镇一带存在温家冲小地名/村民组。",
         "url": "https://www.sttcq.com/td/16/165553.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家冲",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34182210522200000107（农村居民点）；来历：以其姓氏聚集地和地势特征而得名。；含义：因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。；沿革：1961年属月湾公社龚村大队；1983年属月湾乡龚村村；2004年属月湾乡大塘村；2005年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -290,11 +375,25 @@
         "status": "待核线索",
         "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=145b9062-0833-41bd-a89f-342903653fec&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a",
         "detail": "政务工程公告出现“温家冲—黄家洼”地名，地方线索指向广德杨滩，精确归属行政村及现住温姓人口待实地复核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "detail": "标准地名代码 34182210522200000107（农村居民点）；来历：以其姓氏聚集地和地势特征而得名。；含义：因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。；沿革：1961年属月湾公社龚村大队；1983年属月湾乡龚村村；2004年属月湾乡大塘村；2005年属杨滩乡大塘村；2015年属杨滩镇大塘村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "detail": "因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-xc-gd-wenjiachong.jpg",
@@ -403,7 +502,7 @@
         "publisher": "搜狐网地方文史",
         "date": "2023",
         "summary": "晚清广德望族温繁勋与温氏宗祠“源远堂”、寿萱斋史事考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB4nY3YbmAyBgWZfLatsK30cAWcbvf0qOlcKsqmpfRsyyvGPXb8BfRgUVfk2wZst3y5wEkfm8lvS4qA4O7hFFCaFhKbalubcx2MxI-Ce43nErbY47t9EUOgI-YAekC5IM=",
+        "url": "https://www.sohu.com/a/711494492_121723375",
         "grade": "B"
       },
       {
@@ -411,7 +510,7 @@
         "publisher": "搜狐网",
         "date": "2023",
         "summary": "安徽温氏客籍支派与广德温氏源远堂史料综述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg1a2iQDzIn_LfFPp5d03CVfqq9J2gO_TldnPp-tsUSQBKAsTyXRdeai-DGRafvWO5t6RqTBTmTgt9ZcY35c2UHTuu7-IWcfNf_KOLlum-MSzkQeRGe-3SbVzVsPH5rw==",
+        "url": "https://www.sohu.com/a/711494492_121723375",
         "grade": "B"
       }
     ],
@@ -422,7 +521,7 @@
         "source": "搜狐网地方文史",
         "status": "已核原文",
         "detail": "详载广东嘉应州温繁勋（1841年生）辞安吉典史后落籍广德州城西，建宅立温氏宗祠“源远堂”及“寿萱斋”大药房。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB4nY3YbmAyBgWZfLatsK30cAWcbvf0qOlcKsqmpfRsyyvGPXb8BfRgUVfk2wZst3y5wEkfm8lvS4qA4O7hFFCaFhKbalubcx2MxI-Ce43nErbY47t9EUOgI-YAekC5IM="
+        "url": "https://www.sohu.com/a/711494492_121723375"
       }
     ],
     "verificationStatus": "verified",
@@ -504,7 +603,7 @@
         "publisher": "宣城市人民政府网",
         "date": "2023",
         "summary": "宣城市农村生活污水处理一体化设施特许经营项目公告（含四合镇温村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpGiygdrUxc_mRe2-Vigilo7P1GltCiGT1231_Vcpz92wMeW6i0mXzGvVSKlicWSU9TpjBs67eCtNIO45C7mBZWxHAWwBrxvBCUyuy0Lyj-rZNgCfnagYIbygFwCtWOuInaS9rfw4wF8Cg9Y7Dqk6S2_A1HQBorfKxAPFP0z7M-eFH-C4Ew-zAY3UwfCFcC_XqDdjJ3L9GotviAriNwsP1Y2RoAyUZzIpAY-_-oEqiZAigDAusZCtTS7__EOQRwfha81DgdtGtAwecEFN8jN7OpLki9SV9xxYafoDtUryXUtQdGdpozS4zH1RaKGEDoHAlh1pdX-CnXEEE_ZeHnbei-bM3",
+        "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=03ed4789-5002-4382-8c29-8d56bb97e74e&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a",
         "grade": "A"
       },
       {
@@ -512,7 +611,7 @@
         "publisher": "宣城市人民政府网",
         "date": "2024",
         "summary": "广德市四合镇镇村环境整治项目公示（含温村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_K9bkkTdfZSaYMa7JTIa-aAUeWtqliCRKuMcV9LcHwqG9pmgHvb92S8DZtqBspKNx_4qIx_mzngS2r56f1LNjRNpY6y1DSwwYEZ4QY8BK-tz2gu3y3d9lNid4YbO9oosfgc_c8NlLvoNBMnoUwAaNbhuSl1Akmv0IbxEuEBeBi0TbE4I1UMXYcjJiDxpWthXolUxAqtU3_YrV6HtVkpanUE3jNPJr1_LncCKEeZjrDu6CLbYzS-WBRtV7dLV3iYhzxqY3YS6Etu7R_FLQGsPiaUieIMi2kxRysRIsDoGzwTjgIVqBD3wLM0UmEb5AyXODPggZskHgFA6IrKwSJgcp0bo=",
+        "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=03ed4789-5002-4382-8c29-8d56bb97e74e&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a",
         "grade": "A"
       }
     ],
@@ -523,7 +622,7 @@
         "source": "宣城市人民政府网（xuancheng.gov.cn）",
         "status": "已核原文",
         "detail": "政务公开农村污水处理工程清单明确列出广德市四合镇“温村”自然村节点。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpGiygdrUxc_mRe2-Vigilo7P1GltCiGT1231_Vcpz92wMeW6i0mXzGvVSKlicWSU9TpjBs67eCtNIO45C7mBZWxHAWwBrxvBCUyuy0Lyj-rZNgCfnagYIbygFwCtWOuInaS9rfw4wF8Cg9Y7Dqk6S2_A1HQBorfKxAPFP0z7M-eFH-C4Ew-zAY3UwfCFcC_XqDdjJ3L9GotviAriNwsP1Y2RoAyUZzIpAY-_-oEqiZAigDAusZCtTS7__EOQRwfha81DgdtGtAwecEFN8jN7OpLki9SV9xxYafoDtUryXUtQdGdpozS4zH1RaKGEDoHAlh1pdX-CnXEEE_ZeHnbei-bM3"
+        "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=03ed4789-5002-4382-8c29-8d56bb97e74e&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a"
       }
     ],
     "verificationStatus": "verified",

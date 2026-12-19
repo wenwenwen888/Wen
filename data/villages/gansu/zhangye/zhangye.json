@@ -18,10 +18,10 @@
     "district": "临泽县",
     "town": "鸭暖镇",
     "coordinates": {
-      "lng": 100.195,
-      "lat": 39.155,
-      "precision": "town",
-      "note": "甘肃省张掖市临泽县鸭暖镇昭武村（汉张掖郡昭武县故址）参考坐标，请勿用于精确导航。"
+      "lng": 100.244634,
+      "lat": 39.266542,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（昭武村，代码 62072310621610000008）"
     },
     "clusterGroup": "河西走廊温氏群落",
     "dialectGroup": "待考",
@@ -108,6 +108,14 @@
         "summary": "梳理《汉书》《隋书》《新唐书》关于临泽昭武城与昭武九姓康国王族温姓之记载。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%98%AD%E6%AD%A6%E4%B9%9D%E5%A7%93%E5%9B%BD?oldformat=true"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 临泽县鸭暖镇昭武村（古昭武城·月氏温姓历史祖源地）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 62072310621610000008（行政村）；来历：于1983年改设村委会命名。；含义：因古昭武县名或古昭武堡子而得名。；沿革：1956年建高级农业生产合作社，便以昭武为社名。1958年为蓼泉人民公社昭武大队，1962年为鸭暖公社昭武大队，1983年将4月改大",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b8da4bb3edf62532a19f7b317e57b7ea&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -117,11 +125,18 @@
         "status": "已核原文",
         "detail": "张掖市政府官网与中国甘肃网确证临泽鸭暖古昭武城为正史记载的祁连山北月氏温姓历史祖居地，破冰张掖市。",
         "url": "https://www.zhangye.gov.cn/szb/dzdt/njbz/201509/t20150921_51869.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b8da4bb3edf62532a19f7b317e57b7ea&year=0",
+        "detail": "标准地名代码 62072310621610000008（行政村）；来历：于1983年改设村委会命名。；含义：因古昭武县名或古昭武堡子而得名。；沿革：1956年建高级农业生产合作社，便以昭武为社名。1958年为蓼泉人民公社昭武大队，1962年为鸭暖公社昭武大队，1983年将4月改大队为村，分为昭武一村、昭武二村、昭武三村，1983年11月三个村合并为昭武村。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gs-p3-zy-lz-zw.jpg",

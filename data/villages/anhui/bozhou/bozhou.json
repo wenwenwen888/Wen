@@ -18,10 +18,10 @@
     "district": "涡阳县",
     "town": "石弓镇",
     "coordinates": {
-      "lng": 116.058,
-      "lat": 33.662,
-      "precision": "town",
-      "note": "亳州市涡阳县石弓镇温庄村片区示意坐标，请勿用于精确导航。"
+      "lng": 116.389318,
+      "lat": 33.692686,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄村村民委员会，代码 34162111127610000008）"
     },
     "clusterGroup": "皖北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -90,6 +90,14 @@
         "summary": "核对石弓镇温庄村现行行政隶属。",
         "url": "https://zh.wikipedia.org/wiki/Template:PRC_admin/data/34/16/21/111/210",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 亳州市涡阳县石弓镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34162111127610000008（村民委员会）；来历：根据涡政秘【2005】34号，《关于同意石弓镇撤并村方案的批复》，同意温庄村、陆湾村、前后寨村合并设立温庄村村民委员会。；含义：因村民委员会驻地温庄，并负责辖区内村务管理工作而得名。；沿革：1979年属温",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8255978c7094f03e829f17ba38e5e3bc&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -100,10 +108,17 @@
         "url": "http://www.bzdmw.com.cn/view.asp?keyno=400",
         "status": "公开网页核证",
         "detail": "确认涡阳县石弓镇温庄村原为温庄小乡，现为标准行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8255978c7094f03e829f17ba38e5e3bc&year=0",
+        "detail": "标准地名代码 34162111127610000008（村民委员会）；来历：根据涡政秘【2005】34号，《关于同意石弓镇撤并村方案的批复》，同意温庄村、陆湾村、前后寨村合并设立温庄村村民委员会。；含义：因村民委员会驻地温庄，并负责辖区内村务管理工作而得名。；沿革：1979年属温庄公社，1983年属温庄乡，1992年撤乡并镇属石弓镇，2005年庄村、陆湾村、前后寨村合并设立温庄村村民委员会。地名沿用至今。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ah-bz-qc-wenzhuang",
@@ -123,10 +138,10 @@
     "district": "谯城区",
     "town": "十九里镇",
     "coordinates": {
-      "lng": 115.805,
-      "lat": 33.788,
-      "precision": "town",
-      "note": "亳州市谯城区十九里镇温庄行政村片区示意坐标，请勿用于精确导航。"
+      "lng": 115.814762,
+      "lat": 33.747818,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 34160220122200000103）"
     },
     "clusterGroup": "皖北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -158,6 +173,11 @@
         "period": "2000年",
         "title": "划归亳州市谯城区十九里镇",
         "detail": "原县级亳州市改设地级亳州市谯城区，十九里镇温庄行政村随属至今。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会，地名沿用至今"
       }
     ],
     "images": [
@@ -182,6 +202,14 @@
         "summary": "核对2000年撤市设区后十九里镇归属亳州市谯城区。",
         "url": "https://zh.wikipedia.org/zh-cn/%E8%B0%AF%E5%9F%8E%E5%8C%BA",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 亳州市谯城区十九里镇温庄行政村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34160220122200000103（农村居民点）；来历：以居住地居民姓氏而得名。；含义：因村内温姓居民较多，故取名为温庄。；沿革：1958年属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -192,10 +220,24 @@
         "url": "https://www.ip138.com/post/anhui/bozhou/qiaocheng/41.htm",
         "status": "已核原文",
         "detail": "确认亳州市谯城区十九里镇设有温庄行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "detail": "标准地名代码 34160220122200000103（农村居民点）；来历：以居住地居民姓氏而得名。；含义：因村内温姓居民较多，故取名为温庄。；沿革：1958年属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "detail": "因村内温姓居民较多，故取名为温庄。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ah-p3-bz-qc-wenmiao",
@@ -212,10 +254,10 @@
       "温庙"
     ],
     "coordinates": {
-      "lng": 115.6578,
-      "lat": 33.942,
-      "precision": "town",
-      "note": "亳州市谯城区魏岗镇中心参考坐标（温庙属魏岗镇王井行政村下辖自然村）"
+      "lng": 115.64026,
+      "lat": 33.963904,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庙，代码 34160210422200000110）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -256,6 +298,11 @@
         "period": "现代",
         "title": "录入《亳州市乡镇地名集》",
         "detail": "亳州地名网与资环数据网均明确载录谯城区魏岗镇王井村下辖自然村温庙。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属魏岗人民公社，1983年改社为乡属魏岗乡王井村村民委员会，1992年撤区并乡属魏岗镇王井村村民委员会，地名沿用至今"
       }
     ],
     "newsAndSources": [
@@ -272,6 +319,14 @@
         "summary": "GIS 乡村名录同步收录魏岗镇自然村温庙。",
         "url": "http://www.maps4gis.com/xiangzhen/cun/19.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温庙（王井村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34160210422200000110（农村居民点）；来历：以姓氏和临近地物而得名。；含义：由于该地温姓居民较多且村中曾有座小庙，故得名温庙。；沿革：1958年属魏岗人民公社，1983年改社为乡属魏岗乡王井村村民委员会，1992年撤区并乡属魏岗镇王井村村民委员会，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be057be338b3d4eb90dc0b702643e721&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -281,11 +336,25 @@
         "status": "公开网页核证",
         "url": "http://bzdmw.org/View.asp?keyno=428",
         "detail": "《亳州地名网》原文列明魏岗镇王井村辖温庙自然村，资环数据网同步印证。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be057be338b3d4eb90dc0b702643e721&year=0",
+        "detail": "标准地名代码 34160210422200000110（农村居民点）；来历：以姓氏和临近地物而得名。；含义：由于该地温姓居民较多且村中曾有座小庙，故得名温庙。；沿革：1958年属魏岗人民公社，1983年改社为乡属魏岗乡王井村村民委员会，1992年撤区并乡属魏岗镇王井村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=be057be338b3d4eb90dc0b702643e721&year=0",
+        "detail": "由于该地温姓居民较多且村中曾有座小庙，故得名温庙。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ah-p3-bz-qc-wenmiao.jpg",
@@ -310,10 +379,10 @@
       "温楼"
     ],
     "coordinates": {
-      "lng": 115.8732,
-      "lat": 33.9066,
-      "precision": "town",
-      "note": "亳州市谯城区五马镇中心参考坐标（温楼属五马镇八里行政村下辖自然村）"
+      "lng": 115.882432,
+      "lat": 33.880347,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温楼，代码 34160210822200000009）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -354,6 +423,11 @@
         "period": "现代",
         "title": "载入五马镇八里村地名集",
         "detail": "《亳州地名网》明确登记五马镇八里村辖自然村温楼。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属五马人民公社，1969年属五马大公社，1979年属五马区五马乡大李大队，1992年撤乡划镇后属大李村，2007年并村后属八里村村民委员会，地名沿用至今"
       }
     ],
     "newsAndSources": [
@@ -362,6 +436,14 @@
         "publisher": "亳州地名网（bzdmw.org）",
         "summary": "原文载录五马镇八里村下辖自然村列表包含温楼。",
         "url": "http://bzdmw.org/View.asp?keyno=433",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温楼（八里村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34160210822200000009（农村居民点）；来历：以居民姓氏和临近地物而得名。；含义：因以前有一户温姓居民在此建造一座楼，故名温楼。；沿革：1958年属五马人民公社，1969年属五马大公社，1979年属五马区五马乡大李大队，1992年撤乡划镇后属大李村，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=55ccd72a89c7f8c4e8c5731651d6e579&year=0",
         "grade": "A"
       }
     ],
@@ -372,11 +454,25 @@
         "status": "公开网页核证",
         "url": "http://bzdmw.org/View.asp?keyno=433",
         "detail": "《亳州地名网》五马镇八里村条目明确列载自然村温楼，归属清晰确凿。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=55ccd72a89c7f8c4e8c5731651d6e579&year=0",
+        "detail": "标准地名代码 34160210822200000009（农村居民点）；来历：以居民姓氏和临近地物而得名。；含义：因以前有一户温姓居民在此建造一座楼，故名温楼。；沿革：1958年属五马人民公社，1969年属五马大公社，1979年属五马区五马乡大李大队，1992年撤乡划镇后属大李村，2007年并村后属八里村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=55ccd72a89c7f8c4e8c5731651d6e579&year=0",
+        "detail": "因以前有一户温姓居民在此建造一座楼，故名温楼。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-bz-qc-wenlou.jpg",
@@ -401,10 +497,10 @@
       "温集"
     ],
     "coordinates": {
-      "lng": 115.88,
-      "lat": 33.9784,
-      "precision": "town",
-      "note": "亳州市谯城区颜集镇中心参考坐标（温集位于颜集镇曹寺村一带，设有温集街、温集桥及温集119供电线路）"
+      "lng": 115.985455,
+      "lat": 33.939179,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温集，代码 34160210722200000124）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -445,6 +541,11 @@
         "period": "近代—现代",
         "title": "形成温集街市与温集桥节点",
         "detail": "颜集镇曹寺村一带围绕温集街、温集桥发展为乡村商贸集镇点，并配建温集119供电线路。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属五马人民公社，1983年改社为乡属颜集乡和李集乡，1992年撤区并乡属颜集乡，1995年设镇属颜集镇草寺村村民委员会，地名沿用至今"
       }
     ],
     "newsAndSources": [
@@ -468,6 +569,14 @@
         "summary": "电网停电检修公告载明颜集镇区域建有“温集119线”配电线路。",
         "url": "https://zx.sina.cn/push/blackout/2021-11-15/detail-iktzscyy5687657.d.html?vt=4",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温集（曹寺村温集街）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34160210722200000124（农村居民点）；来历：以姓氏和临近地物而得名。；含义：由于该庄温姓人士居多，且该庄有集市贸易，故名温集。；沿革：1958年属五马人民公社，1983年改社为乡属颜集乡和李集乡，1992年撤区并乡属颜集乡，1995年设镇属颜集镇草",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fe72b0a66a9c7b4f33819e6c3e5ac013&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -477,11 +586,25 @@
         "status": "公开网页核证",
         "url": "https://www.tianyancha.com/company/549202522",
         "detail": "商户注册地址、农网线路及地方村情共同证实颜集镇曹寺村一带存在温集与温集街聚落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fe72b0a66a9c7b4f33819e6c3e5ac013&year=0",
+        "detail": "标准地名代码 34160210722200000124（农村居民点）；来历：以姓氏和临近地物而得名。；含义：由于该庄温姓人士居多，且该庄有集市贸易，故名温集。；沿革：1958年属五马人民公社，1983年改社为乡属颜集乡和李集乡，1992年撤区并乡属颜集乡，1995年设镇属颜集镇草寺村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fe72b0a66a9c7b4f33819e6c3e5ac013&year=0",
+        "detail": "由于该庄温姓人士居多，且该庄有集市贸易，故名温集。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-bz-qc-wenji.jpg",
@@ -506,10 +629,10 @@
       "大温"
     ],
     "coordinates": {
-      "lng": 115.8812,
-      "lat": 33.2138,
-      "precision": "town",
-      "note": "亳州市利辛县巩店镇中心参考坐标（大温属巩店镇大李村委会下辖自然村）"
+      "lng": 115.849092,
+      "lat": 33.188713,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（大温庄，代码 34162310822200000139）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -571,6 +694,14 @@
         "summary": "进一步确认巩店镇所辖自然庄包含大温、温韩。",
         "url": "http://www.bzdmw.org/View.asp?keyno=320",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大温（大李村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34162310822200000139（农村居民点）；来历：以村民姓氏和规模大小得名。；含义：村内有大小两个温姓居民点，因该村面积相对较大，当地居民约定俗成称为大温庄。；沿革：1962年前隶属于巩店人民公社车寨生产大队，1962年至1968年隶属于巩店人民公社大李",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=48e6b8602483713b93537810257bc942&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -580,11 +711,25 @@
         "status": "公开网页核证",
         "url": "http://www.bzdmw.org/View.asp?keyno=320",
         "detail": "《亳州地名网》原文证实巩店镇大李村委会下辖“大温”自然村，成功补齐利辛县空白。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=48e6b8602483713b93537810257bc942&year=0",
+        "detail": "标准地名代码 34162310822200000139（农村居民点）；来历：以村民姓氏和规模大小得名。；含义：村内有大小两个温姓居民点，因该村面积相对较大，当地居民约定俗成称为大温庄。；沿革：1962年前隶属于巩店人民公社车寨生产大队，1962年至1968年隶属于巩店人民公社大李生产大队，1969年至1974年隶属于王人区巩店人民公社车寨生产大队，1975年至1980年隶属于王人区王店人民公社大李村，1980年至1992年隶属于王人区王店乡大李村，属于巩店镇大李村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=48e6b8602483713b93537810257bc942&year=0",
+        "detail": "村内有大小两个温姓居民点，因该村面积相对较大，当地居民约定俗成称为大温庄。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-bz-lx-dawen.jpg",
@@ -609,10 +754,10 @@
       "温韩"
     ],
     "coordinates": {
-      "lng": 115.8855,
-      "lat": 33.2155,
-      "precision": "town",
-      "note": "利辛县巩店镇片区参考坐标（与大温同属大李村委会下辖自然村）"
+      "lng": 115.856506,
+      "lat": 33.184466,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温韩庄，代码 34162310822200000049）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -653,6 +798,11 @@
         "period": "现代",
         "title": "与大温同录入大李村自然村名录",
         "detail": "《亳州地名网》载明利辛县巩店镇大李村委会下辖温韩自然村。"
+      },
+      {
+        "period": "1962年",
+        "title": "建制沿革",
+        "detail": "前隶属于巩店人民公社车寨生产大队，1962年至1968年隶属于巩店人民公社大李生产大队，1969年至1974年隶属于王人区巩店人民公社车寨生产大队，1975年至"
       }
     ],
     "newsAndSources": [
@@ -661,6 +811,14 @@
         "publisher": "亳州地名网（bzdmw.org）",
         "summary": "原文载录巩店镇大李村委会下辖自然村温韩与大温。",
         "url": "http://www.bzdmw.org/View.asp?keyno=320",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温韩（大李村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34162310822200000049（农村居民点）；来历：以村民姓氏得名。；含义：该村为温姓和韩姓居民聚集区，约定俗成称为温韩庄。；沿革：1962年前隶属于巩店人民公社车寨生产大队，1962年至1968年隶属于巩店人民公社大李生产大队，1969年至1974年隶属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d81af2be1604c0ebc90a3bd1e6998502&year=0",
         "grade": "A"
       }
     ],
@@ -671,11 +829,25 @@
         "status": "公开网页核证",
         "url": "http://www.bzdmw.org/View.asp?keyno=320",
         "detail": "确认利辛县巩店镇大李村下辖温韩自然村，属典型温、韩双姓合居村落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d81af2be1604c0ebc90a3bd1e6998502&year=0",
+        "detail": "标准地名代码 34162310822200000049（农村居民点）；来历：以村民姓氏得名。；含义：该村为温姓和韩姓居民聚集区，约定俗成称为温韩庄。；沿革：1962年前隶属于巩店人民公社车寨生产大队，1962年至1968年隶属于巩店人民公社大李生产大队，1969年至1974年隶属于王人区巩店人民公社车寨生产大队，1975年至1980年隶属于王人区王店人民公社大李村，1980年至1992年隶属于王人区王店乡大李村，1992年撤乡并镇隶属于巩店镇大李村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d81af2be1604c0ebc90a3bd1e6998502&year=0",
+        "detail": "该村为温姓和韩姓居民聚集区，约定俗成称为温韩庄。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-bz-lx-wenhan.jpg",
@@ -795,10 +967,10 @@
     "district": "谯城区",
     "town": "十九里镇",
     "coordinates": {
-      "lng": 115.818,
-      "lat": 33.754,
-      "precision": "town",
-      "note": "亳州市谯城区十九里镇姜屯村参考坐标"
+      "lng": 115.814762,
+      "lat": 33.747818,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 34160220122200000103）"
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
@@ -837,6 +1009,11 @@
         "period": "当代",
         "title": "中国发展网报道著录亳州市谯城区十九里镇姜屯村",
         "detail": "中国发展网报道著录亳州市谯城区十九里镇姜屯村温庄自然村及地方传说。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会，地名沿用至今"
       }
     ],
     "images": [
@@ -853,8 +1030,16 @@
         "publisher": "中国发展网",
         "date": "2023",
         "summary": "亳州市谯城区十九里镇姜屯村温庄自然村与地方风物报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZeaqZ_of2ax7ODnqJ2QHkdRMRVoEp3HRV6xkbXrlA0R-osUO-FN3EvQ7FvNvBFoRODcgbQHRU59fmK16m7Y6ajyHaqyhzrk-iEO2nojp4DFNiZqf2EIli1iUmy-Vlfak1SKhLcp_qq3B3QUPDIArruajZMVk3jlUxa8hBNPh9N8OJNh9yhnPGnyUUQ==",
+        "url": "https://search.chinadevelopment.com.cn/index.php?q=%E6%9D%A5%E6%9C%89&m=&f=_all&s=&p=9",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 亳州市谯城区十九里镇姜屯行政村温庄自然村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34160220122200000103（农村居民点）；来历：以居住地居民姓氏而得名。；含义：因村内温姓居民较多，故取名为温庄。；沿革：1958年属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
@@ -864,7 +1049,21 @@
         "source": "中国发展网（chinadevelopment.com.cn）",
         "status": "已核原文",
         "detail": "明确报道亳州市谯城区十九里镇姜屯行政村下辖“温庄自然村”及华佗百药园民间传说。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZeaqZ_of2ax7ODnqJ2QHkdRMRVoEp3HRV6xkbXrlA0R-osUO-FN3EvQ7FvNvBFoRODcgbQHRU59fmK16m7Y6ajyHaqyhzrk-iEO2nojp4DFNiZqf2EIli1iUmy-Vlfak1SKhLcp_qq3B3QUPDIArruajZMVk3jlUxa8hBNPh9N8OJNh9yhnPGnyUUQ=="
+        "url": "https://search.chinadevelopment.com.cn/index.php?q=%E6%9D%A5%E6%9C%89&m=&f=_all&s=&p=9"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "detail": "标准地名代码 34160220122200000103（农村居民点）；来历：以居住地居民姓氏而得名。；含义：因村内温姓居民较多，故取名为温庄。；沿革：1958年属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "detail": "因村内温姓居民较多，故取名为温庄。"
       }
     ],
     "verificationStatus": "verified",
@@ -888,10 +1087,10 @@
     "district": "谯城区",
     "town": "赵桥乡",
     "coordinates": {
-      "lng": 115.691,
-      "lat": 33.839,
-      "precision": "town",
-      "note": "亳州市谯城区赵桥乡卢张庄村参考坐标"
+      "lng": 115.814762,
+      "lat": 33.747818,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 34160220122200000103）"
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
@@ -930,6 +1129,11 @@
         "period": "当代",
         "title": "中国亳州信息网基层资讯明确记载赵桥乡卢张庄行",
         "detail": "中国亳州信息网基层资讯明确记载赵桥乡卢张庄行政村温庄自然村。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会，地名沿用至今"
       }
     ],
     "images": [
@@ -954,8 +1158,16 @@
         "publisher": "中国亳州信息网",
         "date": "2023",
         "summary": "谯城区赵桥乡温庄自然村报道（辅助记录）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF5MkNIGlyGjzAM_kbNWfT2Z9livOAWTnj7CkiXT8XagMa8a0D0xcbwtyPCzTrhTu4LPkd1mK4vQGybCaD-5ku8HP2PKDFF3pvqNlsYcorgLT2MuRzeG-vie40QsLbdFk=",
+        "url": "http://www.zgbzxxw.com/View.asp?KeyNo=1344",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 亳州市谯城区赵桥乡卢张庄行政村温庄自然村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34160220122200000103（农村居民点）；来历：以居住地居民姓氏而得名。；含义：因村内温姓居民较多，故取名为温庄。；沿革：1958年属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
@@ -966,6 +1178,20 @@
         "status": "已核原文",
         "detail": "明确记载安徽省亳州市谯城区赵桥乡卢张庄行政村下辖“温庄自然村”。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7XgnBIuNZlzGYToxG40N2Jjx18kRHG9wzJqQSIwK9xUQornB7diuthVSENFaisTBSz28SNVUkuUvTFsT3tm9kn6HFDGMTnmbfzJaC1Oh6AKIKrzJlwbUJ8f-JhJm5g7k="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "detail": "标准地名代码 34160220122200000103（农村居民点）；来历：以居住地居民姓氏而得名。；含义：因村内温姓居民较多，故取名为温庄。；沿革：1958年属赵桥乡人民公社，1983年改社为乡后属十河区溜集乡，1992年撤区并乡后属赵桥乡，2007年并村后属卢张庄村村民委员会，地名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36fcf5db0ac949ee6c285e3fb33fed20&year=0",
+        "detail": "因村内温姓居民较多，故取名为温庄。"
       }
     ],
     "verificationStatus": "verified",

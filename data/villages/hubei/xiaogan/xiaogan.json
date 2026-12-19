@@ -17,10 +17,10 @@
     "district": "安陆市",
     "town": "孛畈镇",
     "coordinates": {
-      "lng": 113.572,
-      "lat": 31.345,
-      "precision": "town",
-      "note": "孝感安陆市孛畈镇曹棚村区域示意坐标。"
+      "lng": 113.582088,
+      "lat": 31.359383,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家塆，代码 42098210722200002419）"
     },
     "clusterGroup": "鄂中北孝感安陆—孝昌温家塆线索",
     "dialectGroup": "待考",
@@ -47,7 +47,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "民国时期属均和乡",
+        "title": "建制沿革",
+        "detail": "烟九乡、碧东乡辖"
+      },
+      {
+        "period": "1949年10月",
+        "title": "建制沿革",
+        "detail": "属烟店区辖"
+      },
+      {
+        "period": "1952年10月",
+        "title": "建制沿革",
+        "detail": "属安陆县第五区长岗乡长岗村辖"
+      },
+      {
+        "period": "1954年8月",
+        "title": "建制沿革",
+        "detail": "属青龙区长岗乡长岗村辖"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-xg-al-beifan-wenjiawan.jpg",
@@ -70,6 +91,14 @@
         "summary": "确认曹棚村隶属湖北省孝感市安陆市孛畈镇。",
         "url": "https://zh.wikipedia.org/zh-tw/%E5%AD%9B%E7%95%88%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 安陆市孛畈镇曹棚村温家塆",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42098210722200002419（农村居民点）；来历：以姓氏命名。；含义：“温家”指温姓居民，“塆”指村庄。；沿革：民国时期属均和乡、烟九乡、碧东乡辖。1949年10月属烟店区辖。1952年10月属安陆县第五区长岗乡长岗村辖。1954年8月属青龙区长岗乡长岗",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30e821cfb497a6baa597d0b8ed99631d&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -80,10 +109,24 @@
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=7EBDA91FCC34D9A8",
         "status": "二手地名线索待核",
         "detail": "记录安陆市孛畈镇曹棚村温家塆，温姓聚居情况与族谱待核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30e821cfb497a6baa597d0b8ed99631d&year=0",
+        "detail": "标准地名代码 42098210722200002419（农村居民点）；来历：以姓氏命名。；含义：“温家”指温姓居民，“塆”指村庄。；沿革：民国时期属均和乡、烟九乡、碧东乡辖。1949年10月属烟店区辖。1952年10月属安陆县第五区长岗乡长岗村辖。1954年8月属青龙区长岗乡长岗村辖。1956年长岗乡并入烟店乡，属安陆县第五区烟店乡长岗村辖。1958年9月属红旗人民公社烟店管理区长岗大队辖。1958年12月，属青龙人民公社烟店管理区长岗大队辖。1961年4月属青龙区烟店人民公社长岗大队管辖。1"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30e821cfb497a6baa597d0b8ed99631d&year=0",
+        "detail": "“温家”指温姓居民，“塆”指村庄。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-xg-xc-zougang-wenjiawan",
@@ -245,7 +288,7 @@
         "publisher": "乡村地名信息网",
         "date": "2024",
         "summary": "湖北省孝感市孝南区肖港镇温家湾地名记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVkuxsXDZBvWMbDW5AsWBTz0diHskL6ntOpGxO8JqTwPJaMNNJ9qWgWCbGtuhKFXZizNxfRC7R9AvbD-WyE5c07dhknNxq2QxRjFmGn0uSkJss-ZvKxD9Zj5gz",
+        "url": "https://m.sttcq.com/td/18/180249.html",
         "grade": "A"
       },
       {
@@ -253,7 +296,7 @@
         "publisher": "街道查询网",
         "date": "2024",
         "summary": "孝感市孝南区肖港镇行政区划概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0smG_xjVuM2uwk-eCOrO9cLMTns26pDRwSjjOIVy1hoVEEUByYi7iZjzFuvrx8tKK2Mi0sxATOV5tRw7jLZVjt9fKb8Qpw0vKPmIRC4Hrhb-li1k30cGR7NdNn6ZtvdJ4EwieurvpooBA0Cj_rrNGkwl1Na3Y38JOPZER",
+        "url": "https://www.jiedaochaxun.com/xiaoganshi/qu/%E5%AD%9D%E5%8D%97%E5%8C%BA",
         "grade": "A"
       }
     ],
@@ -264,7 +307,7 @@
         "source": "乡村地名信息网",
         "status": "已核原文",
         "detail": "确证孝感市孝南区肖港镇辖区内存在自然村湾“温家湾”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVkuxsXDZBvWMbDW5AsWBTz0diHskL6ntOpGxO8JqTwPJaMNNJ9qWgWCbGtuhKFXZizNxfRC7R9AvbD-WyE5c07dhknNxq2QxRjFmGn0uSkJss-ZvKxD9Zj5gz"
+        "url": "https://m.sttcq.com/td/18/180249.html"
       }
     ],
     "verificationStatus": "verified",
@@ -288,10 +331,10 @@
     "district": "孝昌县",
     "town": "陡山乡",
     "coordinates": {
-      "lng": 113.972,
-      "lat": 31.186,
-      "precision": "town",
-      "note": "孝昌县陡山乡参考坐标"
+      "lng": 114.008678,
+      "lat": 31.161326,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温陆湾，代码 42092120322200002595）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -328,6 +371,26 @@
         "period": "当代",
         "title": "亿个村数据库及博雅地名网收录孝昌县陡山乡建中",
         "detail": "亿个村数据库及博雅地名网收录孝昌县陡山乡建中村自然村温陆。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属孝感县顺山区金鸡庙乡"
+      },
+      {
+        "period": "1951年",
+        "title": "建制沿革",
+        "detail": "土地改革属孝感县晏河区金鸡庙乡"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "农村实施合作化，农村建设由个体转为集体，属孝感县花园区建中社"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属孝感县花园区陡山公社建中大队"
       }
     ],
     "images": [
@@ -344,7 +407,7 @@
         "publisher": "亿个村网",
         "date": "2024",
         "summary": "湖北省孝昌县陡山乡建中村自然村温陆信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJLBK3Q-hNRoQOYJv1Inc7AxnvkFskp0AZ-UjjU3Y4SDk2fwB0PmsjI2ZhsmKRZzTUPijtK9RExxvfeRYacoKpH3sK6aZd54b4q90qhkfeH3JevWo2JrVwB6WoNGgqj8BsDz8kpXhsTdAcs7RprPB_oDg1y4Es",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=84384F2593E67E36",
         "grade": "A"
       },
       {
@@ -352,7 +415,7 @@
         "publisher": "博雅地名网",
         "date": "2024",
         "summary": "孝昌县陡山乡建中村历史沿革概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTTRh4yC9fmQXTCI5Wc-uwGURKZSUXvLi74a30jM6t5AcEwzNTrhlcMJbbGFx9f725BpFwGbjVt8Q7B8VveBe_ubtXrSrebvWKFdR_RNcNGdcp8xO9DaJtDQ64-fbPZNLrHPlb1kQLE9pt8VdH8bVHmIXedNfsiEyYYOHRK9Xx",
+        "url": "http://www.tcmap.com.cn/hubei/xiaochangxian_doushanxiang_jianzhongcun.html",
         "grade": "A"
       },
       {
@@ -360,7 +423,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省孝昌县陡山乡行政区划",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8UV1wijaTP3F61rCYG_0ceo1SwwBycdWRX_h3XCG29fLsg9dadzfO8AV_gmOpJvUeBCKIcBkFIICWiepKiov1AbPJzXP12vEe6GNxxEkmeG_dbyQ7KuJrspLiUzgzuS0tckcf-r1AtC55yapslkU=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%99%A1%E5%B1%B1%E4%B9%A1",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 孝感市孝昌县陡山乡建中村温陆",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42092120322200002595（农村居民点）；来历：因湾以温、陆姓氏为主，两姓从不同地方迁到一处，故得名。；含义：温、陆是姓氏，湾是自然形成的村落。；沿革：1949年属孝感县顺山区金鸡庙乡；1951年土地改革属孝感县晏河区金鸡庙乡；1956年农村实施合作化",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a200382f472f6148e35878b7b691d0dc&year=0",
         "grade": "A"
       }
     ],
@@ -371,7 +442,21 @@
         "source": "亿个村网/博雅地名网",
         "status": "已核原文",
         "detail": "确认孝感市孝昌县陡山乡建中村下辖自然村“温陆（温陆湾）”，系温、陆两姓聚居自然村落。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJLBK3Q-hNRoQOYJv1Inc7AxnvkFskp0AZ-UjjU3Y4SDk2fwB0PmsjI2ZhsmKRZzTUPijtK9RExxvfeRYacoKpH3sK6aZd54b4q90qhkfeH3JevWo2JrVwB6WoNGgqj8BsDz8kpXhsTdAcs7RprPB_oDg1y4Es"
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=84384F2593E67E36"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a200382f472f6148e35878b7b691d0dc&year=0",
+        "detail": "标准地名代码 42092120322200002595（农村居民点）；来历：因湾以温、陆姓氏为主，两姓从不同地方迁到一处，故得名。；含义：温、陆是姓氏，湾是自然形成的村落。；沿革：1949年属孝感县顺山区金鸡庙乡；1951年土地改革属孝感县晏河区金鸡庙乡；1956年农村实施合作化，农村建设由个体转为集体，属孝感县花园区建中社；1958年属孝感县花园区陡山公社建中大队；1975年撤区并社，属孝感县陡山公社建中大队，1984年属孝感市（县级）陡山乡建中村民委员会，简称建中村；1993年孝昌建县，属孝昌县陡山乡建中村五组。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a200382f472f6148e35878b7b691d0dc&year=0",
+        "detail": "因湾以温、陆姓氏为主，两姓从不同地方迁到一处，故得名"
       }
     ],
     "verificationStatus": "verified",
@@ -458,7 +543,7 @@
         "publisher": "宗谱网",
         "date": "2024",
         "summary": "湖北应城一带“温家冲”宗谱地名记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0u-BqpYSrBf049uBexmjs_3TS8TnfIBGCpQO_aXZhPOMQaGIZ3sJpIf6uVnPaTjiP8T9GbhM3N682kM_STtJFWEOeKkPlAEaO64u7Wbr00LjbTCwBwJJb59YApxNbj-gW4J99rlje8lLc8neh3RDQqlmDWswN6vkrfUytuAT26qQ2IU9GHqqi41iETyqmLE4=",
+        "url": "http://www.zongpu.com/uploads/pdf/20211216/1639638731_DPF24%E6%B0%B4%E5%8D%B0%E5%8E%8B.pdf",
         "grade": "B"
       },
       {
@@ -466,7 +551,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省应城市行政区划概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1Uq1zBb62F8Vdr1lxJI4cCmHnCWrSQ3xtzaziljjr3EhyJB7ogW1Im0c61PzXqQly933UiVz-ZkXAOShPBGJPyPCrGym18RkPkv_509bLtxorxgiindDY0atRb1z_RWcl_FI3IjR6U52ZENkiXbeN",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%BA%94%E5%9F%8E%E5%B8%82",
         "grade": "A"
       }
     ],
@@ -477,7 +562,7 @@
         "source": "宗谱网",
         "status": "已核目录",
         "detail": "宗谱数据库载及湖北应城“温家冲”地名，具体今属乡镇村组待实地复核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0u-BqpYSrBf049uBexmjs_3TS8TnfIBGCpQO_aXZhPOMQaGIZ3sJpIf6uVnPaTjiP8T9GbhM3N682kM_STtJFWEOeKkPlAEaO64u7Wbr00LjbTCwBwJJb59YApxNbj-gW4J99rlje8lLc8neh3RDQqlmDWswN6vkrfUytuAT26qQ2IU9GHqqi41iETyqmLE4="
+        "url": "http://www.zongpu.com/uploads/pdf/20211216/1639638731_DPF24%E6%B0%B4%E5%8D%B0%E5%8E%8B.pdf"
       }
     ],
     "verificationStatus": "clue",

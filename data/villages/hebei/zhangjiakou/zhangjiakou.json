@@ -150,6 +150,26 @@
         "period": "当代",
         "title": "王家湾乡温家窑村独立区划代码核证",
         "detail": "登记为张家口市宣化区王家湾乡下辖温家窑村（130705205217），发展山地乡村振兴光伏产业。"
+      },
+      {
+        "period": "明代建村",
+        "title": "建制沿革",
+        "detail": "名温家窑"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "属马圈乡管辖"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属深井人民公社管辖"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属马圈人民公社管辖"
       }
     ],
     "images": [
@@ -176,6 +196,14 @@
         "summary": "确认温家窑村隶属河北省张家口市宣化区王家湾乡。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%AE%B6%E6%B9%BE%E4%B9%A1",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 王家湾乡温家窑村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13072110122200000049（农村居民点）；来历：明代建村，名温家窑。因姓氏得名。；含义：明代建村，因温姓人最早来此建窑定居建村，得名温家窑。1982年为避免与王家湾乡温家窑重复，更名为温家夭。2016年复称为温家窑。；沿革：明代建村，名温家窑。解放初期",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e959c6ac956798821d1c30c41039cba2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -186,6 +214,27 @@
         "status": "公开网页核证",
         "url": "http://www.xzqh.org/show/china/2023/13/130705.html",
         "detail": "确认宣化区王家湾乡温家窑村代码130705205217，严格区别于既有深井镇温家堡（130705101223）。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e959c6ac956798821d1c30c41039cba2&year=0",
+        "detail": "标准地名代码 13072110122200000049（农村居民点）；来历：明代建村，名温家窑。因姓氏得名。；含义：明代建村，因温姓人最早来此建窑定居建村，得名温家窑。1982年为避免与王家湾乡温家窑重复，更名为温家夭。2016年复称为温家窑。；沿革：明代建村，名温家窑。解放初期属五区。1956年属马圈乡管辖。1958年属深井人民公社管辖。1961年属马圈人民公社管辖。1982年更名为温家夭。1984年属马圈乡温家夭村村民委员会管辖。1996年2月属深井镇温家夭村村民委员会管辖。2016年复称温家窑，属深井镇温家窑村村民委员会管辖。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e959c6ac956798821d1c30c41039cba2&year=0",
+        "detail": "明代建村，因温姓人最早来此建窑定居建村，得名温家窑。1982年为避免与王家湾乡温家窑重复，更名为温家夭。2016年复称为温家窑。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e959c6ac956798821d1c30c41039cba2&year=0",
+        "detail": "明代建村，因温姓人最早来此建窑定居建村，得名温家窑"
       }
     ],
     "verificationStatus": "clue",
@@ -209,10 +258,10 @@
     "district": "康保县",
     "town": "二号卜乡",
     "coordinates": {
-      "lng": 114.668,
-      "lat": 41.762,
-      "precision": "town",
-      "note": "定位至张家口市康保县二号卜乡温家营村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.343653,
+      "lat": 41.658692,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家营，代码 13072320322200000029）"
     },
     "clusterGroup": "河北张家口温姓分布",
     "dialectGroup": "待考",
@@ -251,6 +300,11 @@
         "period": "当代",
         "title": "二号卜乡温家营村标准区划代码核证",
         "detail": "登记为张家口市康保县二号卜乡下辖温家营村民委员会，区划代码130723203218。"
+      },
+      {
+        "period": "1923年",
+        "title": "建制沿革",
+        "detail": "建村，名温家营"
       }
     ],
     "images": [
@@ -277,6 +331,14 @@
         "summary": "核实康保县二号卜乡温家营村民委员会12位统计用区划代码130723203218。",
         "url": "https://tool.51yww.com/shm/20/130723203222.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 二号卜乡温家营村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13072320322200000029（农村居民点）；来历：1923年建村，名温家营。以建村人姓氏（温）得名。；含义：1923年尚义县温玉到此建村，取名温家营。；沿革：1923年建村，名温家营。解放初属康保县四区，1958年属邓油坊公社温家营大队，1961年属二号",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f2e85483f4ce8ff3629d973eb4b7e31&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -287,10 +349,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%BA%8C%E5%8F%B7%E5%8D%9C%E4%B9%A1",
         "detail": "确认张家口市康保县二号卜乡下辖温家营村民委员会（130723203218）。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f2e85483f4ce8ff3629d973eb4b7e31&year=0",
+        "detail": "标准地名代码 13072320322200000029（农村居民点）；来历：1923年建村，名温家营。以建村人姓氏（温）得名。；含义：1923年尚义县温玉到此建村，取名温家营。；沿革：1923年建村，名温家营。解放初属康保县四区，1958年属邓油坊公社温家营大队，1961年属二号卜公社温家营大队，1984年属二号卜乡温家营村民委员会。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f2e85483f4ce8ff3629d973eb4b7e31&year=0",
+        "detail": "1923年尚义县温玉到此建村，取名温家营。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f2e85483f4ce8ff3629d973eb4b7e31&year=0",
+        "detail": "1923年尚义县温玉到此建村，取名温家营"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-p3-zjk-cc-wenjiadian",
@@ -352,6 +435,26 @@
         "period": "当代",
         "title": "后城镇温家店村标准区划代码核证",
         "detail": "登记为张家口市赤城县后城镇下辖温家店村民委员会，区划代码130732107214。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属察哈尔省察南专区赤城县第八区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属胜利公社"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属后城公社温家店大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "属后城乡温家店村民委员会"
       }
     ],
     "images": [
@@ -370,6 +473,14 @@
         "summary": "确认温家店村民委员会隶属河北省张家口市赤城县后城镇，统计用区划代码130732107214。",
         "url": "https://xingzhengquhua.bmcx.com/130732107214__xingzhengquhua/",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 后城镇温家店村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13073210722200000074（农村居民点）；来历：因姓氏得名温家店。；含义：相传，因过去姓温的人在此开过店，故得名温家店。；沿革：历史沿用至今；1949年属察哈尔省察南专区赤城县第八区；1958年属胜利公社；1961年属后城公社温家店大队；1984年属后",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8d306760d5aa9f298d1c93d69179d53f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -380,6 +491,20 @@
         "status": "已核原文",
         "url": "https://xingzhengquhua.bmcx.com/130732107214__xingzhengquhua/",
         "detail": "确认张家口市赤城县后城镇温家店村民委员会区划代码为130732107214。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8d306760d5aa9f298d1c93d69179d53f&year=0",
+        "detail": "标准地名代码 13073210722200000074（农村居民点）；来历：因姓氏得名温家店。；含义：相传，因过去姓温的人在此开过店，故得名温家店。；沿革：历史沿用至今；1949年属察哈尔省察南专区赤城县第八区；1958年属胜利公社；1961年属后城公社温家店大队；1984年属后城乡温家店村民委员会；1994年属后城镇温家店村民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8d306760d5aa9f298d1c93d69179d53f&year=0",
+        "detail": "相传，因过去姓温的人在此开过店，故得名温家店。"
       }
     ],
     "verificationStatus": "clue",
@@ -443,6 +568,26 @@
         "period": "当代",
         "title": "列为河北省张家口市万全区北新屯乡下辖行政村（",
         "detail": "列为河北省张家口市万全区北新屯乡下辖行政村（邮编076261）。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属万全县第三区"
+      },
+      {
+        "period": "1953年",
+        "title": "建制沿革",
+        "detail": "属北新屯乡"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "为万全人民公社北新屯生产大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "为北新屯人民公社温北沟生产大队"
       }
     ],
     "images": [
@@ -459,7 +604,7 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "河北省张家口市万全区北新屯乡温北沟村委会邮编页",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjVaFmnMCbxUYdcMV3f_vWt4VLSPmds_g3ogFt8d7ah5YSDyOgS7HDIv3i4fLxKvPiW-6rM_iy08gHPPm44RTL_ZMdypSrXVALoeSbw3-sMVIU3ztL1Z0wf8ibc7JfZ1VA8v36XXlxpf9BbTrUv6tQz5NBzqjUdIqMAvBreDckbWWJg9ZkWkkviA8nOp8I4VsLZFQxmRpUBk4m7B4ePDk62zN4tc8oBLSxFeu8JYz9g32MgQbjk0yUg1dgn96n8JY0kq5QCC2hCIXV3fsOAqWuqqeFIxvamM9QoVtcAK01iX6DQhBa_ygb1D1Kkgj2e5irzbWZ8jO4xMuc4_4fMjMpRb4Nxw==",
+        "url": "https://tw.youbianku.com/%E6%B2%B3%E5%8C%97%E7%9C%81%E5%BC%A0%E5%AE%B6%E5%8F%A3%E5%B8%82%E4%B8%87%E5%85%A8%E5%8C%BA%E5%8C%97%E6%96%B0%E5%B1%AF%E4%B9%A1%E6%B8%A9%E5%8C%97%E6%B2%9F%E6%9D%91%E5%A7%94%E4%BC%9A",
         "grade": "A"
       },
       {
@@ -467,7 +612,15 @@
         "publisher": "博雅地名网",
         "date": "2024",
         "summary": "万全区北新屯乡温北沟村及邻村方位资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDYner8sYF87iuEsB_wKsp824u1ZOVQuIpHiRTpB3jJJFmxWVbAQa2NKxAO-aMv96kdxhuQhZVQAhfezC5kO6aENuKdVugbUdncXEM1MkodA0UoL7-Gzt1F3az8yXOPJr-7frG4pmUK5PjHjgdMsF9jPUD",
+        "url": "http://www.tcmap.com.cn/hebei/wanquanxian_beixintunxiang.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 万全区北新屯乡温北沟村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13072920121610000020（行政村）；来历：1984年设立温北沟村民委员会，因驻地得名。；含义：清雍正六年（1728），先祖温氏由山西到此开荒定居，因地处北山沟，故称温北沟。；沿革：1949年属万全县第三区。1953年属北新屯乡。1958年为万全人民公",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3f87cc4d8185b72bfa3bd25725929e&year=0",
         "grade": "A"
       }
     ],
@@ -478,7 +631,28 @@
         "source": "邮编库及博雅地名网·万全区温北沟村",
         "status": "已核原文",
         "detail": "确认温北沟村为河北省张家口市万全区北新屯乡下辖行政村，邮编076261。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjVaFmnMCbxUYdcMV3f_vWt4VLSPmds_g3ogFt8d7ah5YSDyOgS7HDIv3i4fLxKvPiW-6rM_iy08gHPPm44RTL_ZMdypSrXVALoeSbw3-sMVIU3ztL1Z0wf8ibc7JfZ1VA8v36XXlxpf9BbTrUv6tQz5NBzqjUdIqMAvBreDckbWWJg9ZkWkkviA8nOp8I4VsLZFQxmRpUBk4m7B4ePDk62zN4tc8oBLSxFeu8JYz9g32MgQbjk0yUg1dgn96n8JY0kq5QCC2hCIXV3fsOAqWuqqeFIxvamM9QoVtcAK01iX6DQhBa_ygb1D1Kkgj2e5irzbWZ8jO4xMuc4_4fMjMpRb4Nxw=="
+        "url": "https://tw.youbianku.com/%E6%B2%B3%E5%8C%97%E7%9C%81%E5%BC%A0%E5%AE%B6%E5%8F%A3%E5%B8%82%E4%B8%87%E5%85%A8%E5%8C%BA%E5%8C%97%E6%96%B0%E5%B1%AF%E4%B9%A1%E6%B8%A9%E5%8C%97%E6%B2%9F%E6%9D%91%E5%A7%94%E4%BC%9A"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3f87cc4d8185b72bfa3bd25725929e&year=0",
+        "detail": "标准地名代码 13072920121610000020（行政村）；来历：1984年设立温北沟村民委员会，因驻地得名。；含义：清雍正六年（1728），先祖温氏由山西到此开荒定居，因地处北山沟，故称温北沟。；沿革：1949年属万全县第三区。1953年属北新屯乡。1958年为万全人民公社北新屯生产大队。1961年为北新屯人民公社温北沟生产大队。1984年为北新屯乡温北沟村民委员会。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3f87cc4d8185b72bfa3bd25725929e&year=0",
+        "detail": "清雍正六年（1728），先祖温氏由山西到此开荒定居，因地处北山沟，故称温北沟。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3f87cc4d8185b72bfa3bd25725929e&year=0",
+        "detail": "清雍正六年（1728），先祖温氏由山西到此开荒定居，因地处北山沟，故称温北沟"
       }
     ],
     "verificationStatus": "verified",
@@ -559,7 +733,7 @@
         "publisher": "公开工程备案文档（Scribd）",
         "date": "2022",
         "summary": "赤城县炮梁乡温家沟村及矿区工程备案资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpsReN8UMMhYe2xWajcIXrpBAfLK8yvIx4EeCR9HTnyddetaskAHXK9jQbo2TjI6bFmBj6kbAxagCBq0HsLWohvHG3h67Xbtk5aIrE-7Kuch0LDHazjqTlECuwt2v6tW9_fhFWEMChbfWVtx_ipYpMmhQXEkVzzMl9g0zcxYzuDYrRM3FQnW0w00ZFYpFsW0-oMioTb_MXx3z9b4hhKfQTVtzopusV3gPuzuBbphMoFn_IRouz4ztVO4xrhTiGemncF856GY8xTvecMvMZ6IMcp6laZjZ7Z1rjNb9Lekp4dz1XPwoNqrO9Mmn3QEydGSWRvLAuobcCyc8Cfio2IsfMKTtzcr_5TdksSFeyzfMoNMo3VpO7",
+        "url": "https://www.scribd.com/document/1008565323/20230531%E6%B2%B3%E5%8C%97%E7%9C%81%E5%B0%BE%E7%9F%BF%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BF%A1%E6%81%AF%E5%8F%8A%E6%94%BF%E5%BA%9C%E5%8C%85%E4%BF%9D%E4%BA%BA%E5%91%98%E5%90%8D%E5%8D%95",
         "grade": "A"
       },
       {
@@ -567,7 +741,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "赤城县行政区划列表（含炮梁乡）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4w3nYEhM_8uTtEXUPO03LTd0G6adfO6mL-VLr3kKpKUmKZIfx8IbExm_lzNFHcdTnyUY52O0ppE7OhgFSecZ11_1r9ps7hGyJ-fuE-0vwByQD1cQ4lFUrk58QNdQ_FTFlgcz-j_8778IXbyLwnefS",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%A4%E5%9F%8E%E5%8E%BF",
         "grade": "A"
       }
     ],
@@ -578,7 +752,7 @@
         "source": "公开工程备案资料及维基百科赤城县条目",
         "status": "已核原文",
         "detail": "确认张家口市赤城县炮梁乡境内存在温家沟村地名，区别于后城镇温家店村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpsReN8UMMhYe2xWajcIXrpBAfLK8yvIx4EeCR9HTnyddetaskAHXK9jQbo2TjI6bFmBj6kbAxagCBq0HsLWohvHG3h67Xbtk5aIrE-7Kuch0LDHazjqTlECuwt2v6tW9_fhFWEMChbfWVtx_ipYpMmhQXEkVzzMl9g0zcxYzuDYrRM3FQnW0w00ZFYpFsW0-oMioTb_MXx3z9b4hhKfQTVtzopusV3gPuzuBbphMoFn_IRouz4ztVO4xrhTiGemncF856GY8xTvecMvMZ6IMcp6laZjZ7Z1rjNb9Lekp4dz1XPwoNqrO9Mmn3QEydGSWRvLAuobcCyc8Cfio2IsfMKTtzcr_5TdksSFeyzfMoNMo3VpO7"
+        "url": "https://www.scribd.com/document/1008565323/20230531%E6%B2%B3%E5%8C%97%E7%9C%81%E5%B0%BE%E7%9F%BF%E5%BA%93%E5%9F%BA%E6%9C%AC%E4%BF%A1%E6%81%AF%E5%8F%8A%E6%94%BF%E5%BA%9C%E5%8C%85%E4%BF%9D%E4%BA%BA%E5%91%98%E5%90%8D%E5%8D%95"
       }
     ],
     "verificationStatus": "partial",
@@ -658,7 +832,7 @@
         "publisher": "幽燕西洋历史地理博客",
         "date": "2023",
         "summary": "旧西湾子教区历史村落分布名录（载温家庄）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDaLFntGXpTHJVtBt_8jBpwOqSK8mIxSusT90uTY7fSRZ2ZxbvvLx88k_87GKYzg4KmzDQg4yLaehMvJ6mcqfRejCVpYIAeB8N0EAZ022zOG4ruXXEhbOWyURKUKHO3noi75KYLv09lj5c6lqXu96bXWGRr0GvSSj6ga8Uj8Y=",
+        "url": "https://yuyencia.wordpress.com/tag/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82/",
         "grade": "A"
       },
       {
@@ -666,7 +840,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "西湾子镇（崇礼区）历史沿革条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs2HM4bJwxzTLOEuGy2LBhBfuQynYF5KlSm6VSu4JRs7E5AAy5bD72Fk0OfIDbi0HUXoELftbiDDtzct7LrVXupckSqyAyj7YENR39tPT0oh0OtS6-SEX_xmHBtQMO8GqqYOxdj848q9h6FMM45jFv",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%B4%87%E7%A4%BC%E5%8C%BA",
         "grade": "A"
       }
     ],
@@ -677,7 +851,7 @@
         "source": "幽燕西洋·西湾子教区历史村落名录",
         "status": "已核目录",
         "detail": "确认历史档案记录旧西湾子教区所属温家庄村落，现今对应自然村待核《崇礼县地名志》。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDaLFntGXpTHJVtBt_8jBpwOqSK8mIxSusT90uTY7fSRZ2ZxbvvLx88k_87GKYzg4KmzDQg4yLaehMvJ6mcqfRejCVpYIAeB8N0EAZ022zOG4ruXXEhbOWyURKUKHO3noi75KYLv09lj5c6lqXu96bXWGRr0GvSSj6ga8Uj8Y="
+        "url": "https://yuyencia.wordpress.com/tag/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82/"
       }
     ],
     "verificationStatus": "clue",

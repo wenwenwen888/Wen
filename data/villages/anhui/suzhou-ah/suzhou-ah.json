@@ -17,10 +17,10 @@
     "district": "砀山县",
     "town": "赵屯镇",
     "coordinates": {
-      "lng": 116.252,
-      "lat": 34.432,
-      "precision": "town",
-      "note": "宿州市砀山县赵屯镇温庄村片区示意坐标，请勿用于精确导航。"
+      "lng": 116.267501,
+      "lat": 34.389911,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 34132111822200000060）"
     },
     "clusterGroup": "皖北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -53,6 +53,11 @@
         "period": "当代",
         "title": "央媒与司法部官网报道村情",
         "detail": "人民网及司法部官网先后报道砀山县赵屯镇温庄村小麦机收及基层普法实践。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "初属薛口公社，1953年实行乡制，属薛口乡，1958年属陈庄公社温庄大队，1978年属薛口公社温庄大队，1985年撤乡置镇，属赵屯镇黄庄寨村民委员会"
       }
     ],
     "images": [
@@ -77,6 +82,14 @@
         "summary": "央媒报道证实砀山县赵屯镇温庄村为当地实名乡村生产节点。",
         "url": "http://vip.people.com.cn/albumsDetail?aid=1679171&pid=12152329",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宿州市砀山县赵屯镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34132111822200000060（农村居民点）；来历：因其姓氏而命名。；含义：民国初年，温姓迁居在此，故得此名。；沿革：1949年初属薛口公社，1953年实行乡制，属薛口乡，1958年属陈庄公社温庄大队，1978年属薛口公社温庄大队，1985年撤乡置镇，属赵",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6694621159429f2a0da8b4ce82b2cb73&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -87,10 +100,31 @@
         "url": "http://legalinfo.moj.gov.cn/zhfxfzzx/fzzxtzgg/202403/t20240321_496429.html",
         "status": "公开网页核证",
         "detail": "司法部官网与人民网双重核验砀山县赵屯镇温庄村地名存在。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6694621159429f2a0da8b4ce82b2cb73&year=0",
+        "detail": "标准地名代码 34132111822200000060（农村居民点）；来历：因其姓氏而命名。；含义：民国初年，温姓迁居在此，故得此名。；沿革：1949年初属薛口公社，1953年实行乡制，属薛口乡，1958年属陈庄公社温庄大队，1978年属薛口公社温庄大队，1985年撤乡置镇，属赵屯镇黄庄寨村民委员会。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6694621159429f2a0da8b4ce82b2cb73&year=0",
+        "detail": "民国初年，温姓迁居在此，故得此名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6694621159429f2a0da8b4ce82b2cb73&year=0",
+        "detail": "民国初年，温姓迁居在此，故得此名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ah-p4-sz-xx-wenliuzhuang",
@@ -110,10 +144,10 @@
     "district": "萧县",
     "town": "赵庄镇",
     "coordinates": {
-      "lng": 116.862,
-      "lat": 34.432,
-      "precision": "town",
-      "note": "宿州市萧县赵庄镇赵庄村参考坐标"
+      "lng": 116.711259,
+      "lat": 34.216944,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温刘庄，代码 34132210822200000145）"
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
@@ -152,6 +186,11 @@
         "period": "当代",
         "title": "载入博雅地名网宿州市萧县赵庄镇赵庄村下辖自然",
         "detail": "载入博雅地名网宿州市萧县赵庄镇赵庄村下辖自然村名录。"
+      },
+      {
+        "period": "1980年",
+        "title": "建制沿革",
+        "detail": "至1992年属前韦大队，1992年至今属赵庄镇赵庄村"
       }
     ],
     "images": [
@@ -176,7 +215,15 @@
         "publisher": "博雅地名网",
         "date": "2024",
         "summary": "萧县赵庄镇赵庄村面积人口与自然村详录（含温刘庄）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh2o8a3fcR9suttkKbBl5XVbGw-p-vRCLac69LUkbHmgPQMwY9FqUqAKR9rROV55QbEJi62sWrc9E3QLauGHsrajqI1EGr0SkYPvjrKOeNSEeYAsIj5pQJVtAgfv__kDlxP4nxfGZDdNCwn-dHh_8Fr4Cazzj6RIlNU2AQJ3epfb-S",
+        "url": "http://wap.tcmap.com.cn/anhui/xiaoxian_zhaozhuangzhen_zhaozhuangcun_info.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宿州市萧县赵庄镇赵庄村温刘庄自然村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34132210822200000145（农村居民点）；来历：以姓氏命名为温刘庄。；含义：因该村以温刘两姓村民居多，故名。；沿革：1980年至1992年属前韦大队，1992年至今属赵庄镇赵庄村。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c342dbd25196843d58da568f2a95a077&year=0",
         "grade": "A"
       }
     ],
@@ -188,6 +235,13 @@
         "status": "已核原文",
         "detail": "明确记载萧县赵庄镇赵庄村辖赵庄、韩庄、盛屯、陈堂寺、王庄、温刘庄6个自然村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbt-p1X-LTHOrytdPRLl8bvonpJwD2nr19u6inAc4G1YgH-yju32uMEi2ba7xe5gC5okEnj3lY9fPl5x0dCA4JFVHqrDwWwDoW4RjJ1TS-q2J6IsP8TD0a6j7NcHQIGhME3gwbQBU_S-jc5RmZ5N9DQduV1EbxQAJj3g9H2NKCs34Zlw=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c342dbd25196843d58da568f2a95a077&year=0",
+        "detail": "标准地名代码 34132210822200000145（农村居民点）；来历：以姓氏命名为温刘庄。；含义：因该村以温刘两姓村民居多，故名。；沿革：1980年至1992年属前韦大队，1992年至今属赵庄镇赵庄村。"
       }
     ],
     "verificationStatus": "verified",
@@ -270,7 +324,7 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "安徽省宿州市灵璧县九顶镇京渠村温楼庄邮编地址档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoZY6_If8RBNEmWA8ftkWot5T8WCHuBprvbcy9RaymyWzllQUp4f6FvOJIUMHMRqTNEzWa9IXE75TQshf6dMNBnEzO-WY0mviWnEQ4yu91EEOYA4_hheppcOtVPGlGdAK3H98IJe_PuECty3IrXyvywGcCSIWjulB9MCn77yKVvhfr3trwWKWJJ5HaZC1FNtyC93tTS3uGtC8bUWMNTjAX",
+        "url": "https://tw.youbianku.com/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%BF%E5%B7%9E%E5%B8%82%E7%81%B5%E7%92%A7%E5%8E%BF",
         "grade": "A"
       },
       {
@@ -278,7 +332,7 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "宿州市灵璧县九顶镇冠山村温楼庄邮编互证记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbv3AEc1s48jsjeY5nMHlCFi6KSPe4lzyFMXY2JJD3fdOdSJWN2CyVlEyiYer2FIXEBhm6R-mjPO55j4X4tm1hTB5D6Rto6TdD4ig4EJlnGBvcFXcORxOOoyMFMnaYyVIi-1XO9ntnW5n-sxhLXzb6zsq-FQj8jAO-gI-WsI6J2GMAxfz7VfnAlmgjtJAFdgx9jULUjhiazglpCjE_cmFo",
+        "url": "https://tw.youbianku.com/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%BF%E5%B7%9E%E5%B8%82%E7%81%B5%E7%92%A7%E5%8E%BF",
         "grade": "A"
       }
     ],
@@ -289,7 +343,7 @@
         "source": "邮编库（youbianku.com）",
         "status": "已核原文",
         "detail": "明确登记“安徽省宿州市灵璧县九顶镇京渠村温楼庄”，邮编234221。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoZY6_If8RBNEmWA8ftkWot5T8WCHuBprvbcy9RaymyWzllQUp4f6FvOJIUMHMRqTNEzWa9IXE75TQshf6dMNBnEzO-WY0mviWnEQ4yu91EEOYA4_hheppcOtVPGlGdAK3H98IJe_PuECty3IrXyvywGcCSIWjulB9MCn77yKVvhfr3trwWKWJJ5HaZC1FNtyC93tTS3uGtC8bUWMNTjAX"
+        "url": "https://tw.youbianku.com/%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%BF%E5%B7%9E%E5%B8%82%E7%81%B5%E7%92%A7%E5%8E%BF"
       }
     ],
     "verificationStatus": "verified",
@@ -379,7 +433,7 @@
         "publisher": "亿个村地名库",
         "date": "2024",
         "summary": "宿州市埇桥区支河乡王塘村周边自然村详表",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-OQLESrEZj5w0y_PqN89MoWEZCSiXFF0SAyvpr5oW-JpxAu56ISpaOl4EOJkTxyse2VRkxIsZN0Nwmo3cmkDSLsO6axFQoqZDndbvtJ4C4ld0TkuNYdC5t-HdUcSRioMN1ZoqcY7rDZQFBaS5wdglzoGYVA==",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=09BD18B06AAB427F",
         "grade": "A"
       }
     ],

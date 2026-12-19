@@ -134,10 +134,10 @@
     "district": "石首市",
     "town": "新厂镇",
     "coordinates": {
-      "lng": 112.318,
-      "lat": 29.852,
-      "precision": "town",
-      "note": "荆州市石首市西北部荆江沿岸新厂镇万家剅村周边区域示意坐标。"
+      "lng": 112.403368,
+      "lat": 29.836503,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家台，代码 42108110022200001026）"
     },
     "clusterGroup": "江汉—荆江平原荆州石首—江陵温姓聚落线索",
     "dialectGroup": "待考",
@@ -170,7 +170,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属陀杨树乡，1958年属星星大队，1980年属万家剅大队，1984年属万家剅村至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-jz-shishou-xinchang-wenjiatai.jpg",
@@ -193,6 +199,14 @@
         "summary": "确认万家剅村隶属湖北省荆州市石首市新厂镇。",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8E%82%E9%95%87_(%E7%9F%B3%E9%A6%96%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 石首市新厂镇万家剅村温家台",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42108110022200001026（农村居民点）；来历：此地地势较高，并且居住温姓人家较多，故名。；含义：“温家”指温姓人家，“台”指地势较高的地方。；沿革：1949年属陀杨树乡，1958年属星星大队，1980年属万家剅大队，1984年属万家剅村至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f1700df68430a03bf2b82794ff18de98&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -210,10 +224,24 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8E%82%E9%95%87_(%E7%9F%B3%E9%A6%96%E5%B8%82)",
         "status": "已核原文",
         "detail": "确认万家剅村隶属荆州市石首市新厂镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f1700df68430a03bf2b82794ff18de98&year=0",
+        "detail": "标准地名代码 42108110022200001026（农村居民点）；来历：此地地势较高，并且居住温姓人家较多，故名。；含义：“温家”指温姓人家，“台”指地势较高的地方。；沿革：1949年属陀杨树乡，1958年属星星大队，1980年属万家剅大队，1984年属万家剅村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f1700df68430a03bf2b82794ff18de98&year=0",
+        "detail": "“温家”指温姓人家，“台”指地势较高的地方。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-jz-jiangling-wenjiapu",
@@ -398,7 +426,7 @@
         "publisher": "POI数据网(poi86.com)",
         "date": "2024",
         "summary": "湖北省荆州市江陵县温家埠（村庄级地名）POI数据",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Vf1Yu5hiL3kb0DCBYYGkZ_8gkj2UqqTx5ogt93v4pTUP7AMlNuNE5XlTTa6ixAhK6SYmywGgSEQ7-psrou8Elq6J4hVsogyRrdW2ev4O1V4cgq_xc3cFyz4XHQ6_xMJ9",
+        "url": "https://www.poi86.com/poi/amap/3606125.html",
         "grade": "A"
       },
       {
@@ -406,7 +434,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北省荆州市温氏字辈谱牒资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       }
     ],
@@ -417,7 +445,7 @@
         "source": "POI数据网",
         "status": "已核原文",
         "detail": "poi86.com 确证湖北省荆州市江陵县存在村庄级普通地名“温家埠”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Vf1Yu5hiL3kb0DCBYYGkZ_8gkj2UqqTx5ogt93v4pTUP7AMlNuNE5XlTTa6ixAhK6SYmywGgSEQ7-psrou8Elq6J4hVsogyRrdW2ev4O1V4cgq_xc3cFyz4XHQ6_xMJ9"
+        "url": "https://www.poi86.com/poi/amap/3606125.html"
       }
     ],
     "verificationStatus": "verified",

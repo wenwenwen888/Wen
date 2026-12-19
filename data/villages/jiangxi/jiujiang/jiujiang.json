@@ -95,6 +95,14 @@
         "summary": "著录26卷忠孝堂《温氏宗谱》纂修信息。",
         "url": "https://news.qq.com/rain/a/20230628A03Q2600",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宁州镇高沙村忠孝堂温氏聚落",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7b61aed4c2083d849c1e3d151945e8ff&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36042411622200000186（农村居民点）；来历：因所在地地形地貌而得名。；含义：此地村前有一片沙丘，堆沙很高，故名。；沿革：韩姓由福建莆田县迁此定居，沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -104,6 +112,20 @@
         "status": "公开网页核证",
         "url": "https://www.lulugu.com/wenshijiapu-2",
         "detail": "核实该谱确属修水县，始迁祖温守纪明代定居宁州镇高沙村，三子分衍十二支。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7b61aed4c2083d849c1e3d151945e8ff&year=0",
+        "detail": "标准地名代码 36042411622200000186（农村居民点）；来历：因所在地地形地貌而得名。；含义：此地村前有一片沙丘，堆沙很高，故名。；沿革：韩姓由福建莆田县迁此定居，沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7b61aed4c2083d849c1e3d151945e8ff&year=0",
+        "detail": "韩姓由福建莆田县迁此定居，沿用至今"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
@@ -132,10 +154,10 @@
     "district": "瑞昌市",
     "town": "横港镇",
     "coordinates": {
-      "lng": 115.517,
-      "lat": 29.591,
-      "precision": "town",
-      "note": "定位至瑞昌市横港镇繁荣村尖山温片区"
+      "lng": 115.467634,
+      "lat": 29.551948,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（尖山温，代码 36048110422200000032）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "待考",
@@ -216,6 +238,14 @@
         "summary": "收录九江、瑞昌与湖北广济共用字辈“邦基周盛世，景运育英才，文采辉云汉，宏图起镜台”。",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 横港镇繁荣村尖山温村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77db6522eba3e740a18ee554611be687&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36048110422200000032（农村居民点）；来历：因姓氏和地理环境而得名。；含义：因温姓建村在尖山的南麓，故名。；沿革：明永乐三年（1405），温伯渊由武宁温芳源迁此，该地名自得名沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -232,11 +262,32 @@
         "status": "公开网页核证",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "detail": "核实瑞昌与湖北广济温氏共用二十字派语。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77db6522eba3e740a18ee554611be687&year=0",
+        "detail": "标准地名代码 36048110422200000032（农村居民点）；来历：因姓氏和地理环境而得名。；含义：因温姓建村在尖山的南麓，故名。；沿革：明永乐三年（1405），温伯渊由武宁温芳源迁此，该地名自得名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77db6522eba3e740a18ee554611be687&year=0",
+        "detail": "因温姓建村在尖山的南麓，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77db6522eba3e740a18ee554611be687&year=0",
+        "detail": "明永乐三年（1405），温伯渊由武宁温芳源迁此，该地名自得名沿用至今"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/jx-p3-jj-rc-jianshanwen.jpg",

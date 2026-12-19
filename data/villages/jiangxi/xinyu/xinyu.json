@@ -13,10 +13,10 @@
     "district": "渝水区",
     "town": "水北镇",
     "coordinates": {
-      "lng": 115.058,
-      "lat": 27.971,
-      "precision": "town",
-      "note": "定位至新余市渝水区水北镇潭江村S221省道沿线"
+      "lng": 115.015793,
+      "lat": 28.018119,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 36050210222200000090）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "待考",
@@ -73,6 +73,14 @@
         "summary": "再次交叉印证渝水区水北镇潭江村委下辖温家村小组。",
         "url": "https://c.m.163.com/news/a/JPTUSTJM05566QP8.html?spss=expand",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 水北镇潭江村温家村小组",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f0c2783efb65e395a0058814cd381e75&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36050210222200000090（农村居民点）；来历：以该自然村内村民姓氏命名。；含义：因该自然村村民大多姓温，故名温家。；沿革：据《潭江温氏族谱》记载，吉祥于清朝康熙四十九年，由广东湖洲府应嘉州石坑(今梅县）迁至于此。得名后沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -82,11 +90,25 @@
         "status": "公开网页核证",
         "url": "https://www.163.com/dy/article/JPTUSTJM05566QP8.html",
         "detail": "核实温家村小组隶属水北镇潭江村，紧邻S221省道西侧，系以温姓为主的血缘村落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f0c2783efb65e395a0058814cd381e75&year=0",
+        "detail": "标准地名代码 36050210222200000090（农村居民点）；来历：以该自然村内村民姓氏命名。；含义：因该自然村村民大多姓温，故名温家。；沿革：据《潭江温氏族谱》记载，吉祥于清朝康熙四十九年，由广东湖洲府应嘉州石坑(今梅县）迁至于此。得名后沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f0c2783efb65e395a0058814cd381e75&year=0",
+        "detail": "因该自然村村民大多姓温，故名温家。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/jx-p3-xy-ys-tanjiang-wenjia.jpg",

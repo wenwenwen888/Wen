@@ -16,10 +16,10 @@
     "district": "康乐县",
     "town": "康丰乡",
     "coordinates": {
-      "lng": 103.67,
-      "lat": 35.33,
-      "precision": "town",
-      "note": "康乐县康丰乡区域示意坐标，未核温家村委会精确位置，请勿用于导航。"
+      "lng": 103.646659,
+      "lat": 35.386303,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 62292220022200000039）"
     },
     "clusterGroup": "甘肃临夏洮河温氏",
     "dialectGroup": "待考",
@@ -47,7 +47,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1984年5月",
+        "title": "建制沿革",
+        "detail": "更名为康丰乡温家村温家社至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gs-lx-klwj.jpg",
@@ -70,6 +76,14 @@
         "summary": "交叉确认康乐县康丰乡辖温家村、景古镇辖温家河村。",
         "url": "http://www.xzqh.org/html/show/gs/38185.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 康乐县康丰乡温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 62292220022200000039（农村居民点）；来历：以姓氏而命名。；含义：因地理位置在温家村，故命名为温家自然村。；沿革：解放后，属康丰人民公社温家大队。1984年5月更名为康丰乡温家村温家社至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e843e39d7074a9b9e5067a3b7f38940f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -80,10 +94,24 @@
         "url": "http://www.xzqh.org/html/show/gs/38185.html",
         "status": "区划已核",
         "detail": "确认临夏州康乐县康丰乡温家村为现存行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e843e39d7074a9b9e5067a3b7f38940f&year=0",
+        "detail": "标准地名代码 62292220022200000039（农村居民点）；来历：以姓氏而命名。；含义：因地理位置在温家村，故命名为温家自然村。；沿革：解放后，属康丰人民公社温家大队。1984年5月更名为康丰乡温家村温家社至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e843e39d7074a9b9e5067a3b7f38940f&year=0",
+        "detail": "因地理位置在温家村，故命名为温家自然村。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gs-lx-klwjh",
@@ -157,6 +185,14 @@
         "summary": "央媒实名报道临夏州康乐县景古镇温家河村。",
         "url": "http://gs.people.com.cn/n2/2023/0918/c403224-40574934.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 康乐县景古镇温家河村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 62292211222200000096（农村居民点）；来历：温家河是以姓氏命名的。；含义：据调查，旧时大族温氏家族居住的地方，又因地处河谷，故沿以姓氏为地名。；沿革：解放前后一直叫温家河。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=160736370ab551baeff5dcfac2a37ca3&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -167,6 +203,20 @@
         "url": "https://ydyl.gansu.gov.cn/gsydyl/gjjl/llssl/202502/t20250219_25416.html",
         "status": "已核原文政务公开",
         "detail": "确认临夏州康乐县景古镇温家河村为现存行政村，温姓族源待查县志。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=160736370ab551baeff5dcfac2a37ca3&year=0",
+        "detail": "标准地名代码 62292211222200000096（农村居民点）；来历：温家河是以姓氏命名的。；含义：据调查，旧时大族温氏家族居住的地方，又因地处河谷，故沿以姓氏为地名。；沿革：解放前后一直叫温家河。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=160736370ab551baeff5dcfac2a37ca3&year=0",
+        "detail": "据调查，旧时大族温氏家族居住的地方，又因地处河谷，故沿以姓氏为地名。"
       }
     ],
     "verificationStatus": "partial",

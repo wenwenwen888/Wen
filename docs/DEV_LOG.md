@@ -429,3 +429,68 @@
 - **Vite 六大区静态分包优化**：
   - 修改 [vite.config.ts](../vite.config.ts) 将 `villages-national` 拆分为 `villages-guangdong` / `villages-hakka-core` / `villages-north` / `villages-east` / `villages-central-west` / `villages-hmt` 六大区域静态块，彻底消除构建大块告警。
 - **全量校验、构建与 GitHub 推送**：`npm run typecheck`、`WEN_BASELINE=1 npm test`（10/10 单测 + 2,653 档案 / 318 节点 / 277 连线）、`npm run review`、`npm run build` 全绿零告警通过，5189 正式版预览实测 HTTP 200，P4.1–P4.5 全部成果统一提交并推送 GitHub `main` 分支。
+
+---
+
+### 2026-12-18 · P5.0 本地自动化材料补全工具基座、覆盖率口径核校与直链还原
+- **覆盖率评分口径核校（[coverage.js](../src/coverage.js)）**：
+  - 严格坚守「二手/目录/待核/线索/口述/AI 示意图不计直接证据得分」原则，将早期仅认清远固定词条的等值匹配升级为全国通用语义匹配（同步补充单测至 [kinship.test.mjs](../scripts/kinship.test.mjs)），消除全国阶段 1,600+ 条已有原文链接却被误算为 `0%` 的假性低分（0% 村落从 2,538 回归真实的 901 条，14% 达 1,328 条，29%+ 达 420 条）。
+- **批量还原 1,078 条临时跳转链接（[resolve-redirects.mjs](../scripts/enrich/resolve-redirects.mjs)）**：
+  - 并发解析全库 1,078 条 `vertexaisearch` 临时跳转 URL，成功解析 **1,071 条（99.4%）**（798 条 `https://` + 273 条 `http://`），正式回写 **148 个文件 / 592 条村档 / 1,624 处永久直链引用**（对仅支持 `http://` 且关联「已核原文」校验的链接保守留原以确保合规）。
+- **本地 0 额度自动化材料补全套件（`scripts/enrich/`）**：
+  - 搭建完成模块：[data.mjs](../scripts/enrich/lib/data.mjs)、[mca.mjs](../scripts/enrich/lib/mca.mjs)、[wikimedia.mjs](../scripts/enrich/lib/wikimedia.mjs)、[extractor.mjs](../scripts/enrich/lib/extractor.mjs)、[run.mjs](../scripts/enrich/run.mjs)、[review-html.mjs](../scripts/enrich/review-html.mjs)、[apply.mjs](../scripts/enrich/apply.mjs) 与使用说明 [README.md](../scripts/enrich/README.md)；
+  - 默认纯 0 额度运行（单线程慢速查询民政部《中国·国家地名信息库》+ 维基文库/百科 API + 规则抽取，支持随时中断与 `--resume` 断点续传，绝不脏写原库，结果输出至 `data/enrichment-queue/` 并生成可视化审阅网页）；同时预留 `--use-api` + `--max-api-calls` 插件接口（支持 `.env.enrich` 配置 Gemini Grounding 或 Bocha/Serper + DeepSeek/Ollama）；
+  - 完成 30 村零额度实机抽样试跑（命中 10/30，含 8 条国家地名库高置信原文、4 条官方温姓实证、2 条迁徙来历、9 处坐标升级与 5 条维基线索），试跑发现并当场修复了「复合自然村名剥离」与「`“温”姓` 引号匹配」两项规则优化；安全合并 8 条高置信国家地名库实证（+13 考证项、+8 精确坐标升级、+4 沿革节点）。
+- **验证与构建**：`npm run typecheck`、`WEN_BASELINE=1 npm test`（10/10 通过）、`npm run review`（4,026 考证项 / 3,697 有链接）、`npm run build`（6.65s，0 告警）全绿通过，5189 正式版预览 HTTP 200 实时生效。
+
+---
+
+### 2026-12-18 · P5.1 华南客家核心零额度入库 + 全站 Icon 对齐与 PC/移动端 UI 专项优化
+- **P5.1 自动化补全验收与安全合并**：
+  - 核查终端 `p51-hakka` 已 100% 跑完 **776 / 776 条**（0 报错、0 AI 额度）：国家地名库命中 **463 条（59.7%）**，含高置信 399 条、官方温姓实证 133 条、迁徙来历 160 条、维基文库/百科线索 246 条。
+  - 在 [apply.mjs](../scripts/enrich/apply.mjs) 与 [mca.mjs](../scripts/enrich/lib/mca.mjs) 新增严格跨县拦截与 18km 坐标防误配校验，剔除 79 条同县异镇同名自然村留待人工审阅，安全合入 **320 条村档**（新增 **493 条**国家地名库原文考证、**156 处**精确坐标升级、**281 条**建制沿革节点）；同时修复了 `apply.mjs` 写入 `newsAndSources`（`publisher/summary/grade`）与 `timeline`（`detail`）的字段映射并回洗全部 328 条记录。
+- **全站 Icon 对齐、居中与 PC/移动端 UI 专项优化**：
+  - **全局图标防挤压与按钮等高居中**：在 [index.css](../src/index.css) 为 `svg.lucide` 兜底 `flex-shrink: 0; display: block`，修复 [Layout.tsx](../src/components/Layout.tsx) 顶栏主题/字号/词典/汉堡菜单按钮等高对齐、[GlossaryModal.tsx](../src/components/GlossaryModal.tsx) 与 [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) 弹窗/灯箱关闭按钮居中、[RegionClusterMap.tsx](../src/components/RegionClusterMap.tsx) / [AmapVillageMap.tsx](../src/components/AmapVillageMap.tsx) / [LineagePage.tsx](../src/pages/LineagePage.tsx) 地图与图谱工具栏缩放/手势按钮等高对齐、[FamilyTree.tsx](../src/components/FamilyTree.tsx) 人物按钮防高度抖动。
+  - **PC 端与移动端核心布局修复**：
+    - [VillagesPage.tsx](../src/pages/VillagesPage.tsx)：新增 `36 条/批` 渐进加载，彻底解决全库 2,653 张卡片同时渲染导致的 PC/手机卡顿；修复移动端全国模式下横向胶囊条误塞 318 个地市的问题，改为全国 34 省 → 省内地市 → 清远 8 区县逐级切换；修复 PC 端筛选第二行右侧双下拉竖排不齐，改回 4 列整齐一行。
+    - [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)：时间轴圆点改为 `-left-[calc(1.25rem+1px)] -translate-x-1/2`，在标准与大字模式下均严格居中在竖线上；美化顶部 `auditGroup` 胶囊标签、「材料覆盖」进度条卡片与「逐项考证」条目排版；强化 [StatusBadges.tsx](../src/components/StatusBadges.tsx) 容错。
+    - [HomePage.tsx](../src/pages/HomePage.tsx) & [LineagePage.tsx](../src/pages/LineagePage.tsx)：对齐首页 4 张数据概览卡与精选村落卡片多行地址 `MapPin` 图标；修复移动端迁徙页吸顶栏标题被挤折行问题；更新页脚与阶段文案。
+
+---
+
+### 2026-12-18 · 迁徙图谱全屏交互重构 + P5.2 华北中原 334 村零额度入库
+- **迁徙图谱与全国地图全屏操作重构**：
+  - [LineagePage.tsx](../src/pages/LineagePage.tsx)：新增兼容 iOS/Android/PC 的「全屏操作 / 退出全屏」沉浸模式（全屏自动开启自由拖动与缩放，支持 ESC 退出）；非全屏 PC 端默认允许鼠标直接拖动画布且不锁滚轮；点击节点改为弹出底部「节点详情与上下游跳转卡」替代误跳转；节点速查支持图谱内直接高亮定位；全站搜索框补齐一键清空 `×` 按钮。
+  - [RegionClusterMap.tsx](../src/components/RegionClusterMap.tsx) 新增「全屏」模式；[Layout.tsx](../src/components/Layout.tsx) 新增浮动「返回顶部」按钮；[VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) 加固长链接换行与同市村落标题防挤压。
+- **P5.2 华北中原（鲁/豫/晋/冀）全量扫描与入库**：
+  - `p52-north` 零额度跑完 **422 / 422 条**（耗时 1h11m，0 报错）：命中 **362 条（86%）**，国家地名库命中 **350 条（83%，高置信 345 条）**、官方温姓实证 **231 条（55%）**、官方迁徙来历 **211 条（50%）**、维基线索 **243 条（58%）**。
+  - 加固 [extractor.mjs](../scripts/enrich/lib/extractor.mjs) 与 [apply.mjs](../scripts/enrich/apply.mjs) 始祖提取泛称过滤（拦截 `温姓居民/温姓人家`），严格防误配过滤 11 条后安全合并 **334 条村档**（+759 官方考证、+110 精确坐标升级、+515 沿革节点、+1 实证始祖 `温全`）。
+
+---
+
+### 2026-12-18 · 全站移除图片右上角 AI 角标、UI 精修 + P5.3 巴蜀湖广华东 167 村入库
+- **图片右上角 AI 浮层清除与全站 UI 精修**：
+  - 彻底移除 [HomePage.tsx](../src/pages/HomePage.tsx)、[VillagesPage.tsx](../src/pages/VillagesPage.tsx)、[VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) 全部 4 处图片右上角 AI 黑标，统一改由图注文字标注来源；
+  - 首页精选村落升级为 3 列图文展签卡片，村落列表卡片统一底部齐平，详情页新增移动端单行横滑面包屑、首屏「材料覆盖」快捷胶囊与等宽字辈碑刻方阵，迁徙页大支脉关联村落超 10 处自动折叠，宁都四房改用胶囊标签。
+- **P5.3 巴蜀湖广华东（川/渝/湘/鄂/浙/苏/皖）全量扫描与入库**：
+  - `p53-central-east` 零额度跑完 **544 / 544 条**（耗时 1h27m，0 报错）：命中 **237 条（44%）**，国家地名库命中 **215 条（高置信 192 条）**、官方温姓实证 **137 条**、迁徙来历 **49 条**、维基线索 **86 条**；
+  - 严格防误配过滤 25 条后安全合并 **167 条村档**（+307 官方原文考证、+126 精确坐标升级、+195 沿革节点），全库考证项跃升至 **5,585 条**。
+
+---
+
+### 2026-12-18 · 移动端底部原生 Tab 栏深度 UI 精修 + P5.4 其余 19 省区市 156 村入库
+- **全站深度 UI 精修**：
+  - [Layout.tsx](../src/components/Layout.tsx) 新增移动端底部 4 栏固定 Tab 导航栏（起源展厅 / 全国村落 / 迁徙字辈 / 文化词典，适配安全区）；[HomePage.tsx](../src/pages/HomePage.tsx) 英雄区增加博物馆柔和顶光渐变与 4 格实时动态统计；[VillagesPage.tsx](../src/pages/VillagesPage.tsx) 新增可逐个删除的已选筛选胶囊条与 `N 项考证` 徽标；[VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) 统一四大节标题图标、逐项考证左色条分级与底部快捷返回栏；[LineagePage.tsx](../src/pages/LineagePage.tsx) 美化迁徙出处折叠卡片。
+- **P5.4 其余 19 省区市（陕/甘/云/贵/东北/京津蒙/青宁新藏/港澳台/琼沪）全量扫描与入库**：
+  - `p54-other19` 零额度跑完 **545 / 545 条**（耗时 1h09m，0 报错）：命中 **213 条（大陆实村命中 48%）**，国家地名库命中 **194 条（高置信 175 条）**、官方温姓实证 **167 条**、迁徙来历 **60 条**、维基线索 **85 条**；
+  - 严格防误配过滤 19 条后安全合并 **156 条村档**（+337 官方原文考证、+66 精确坐标升级、+67 沿革节点），全库考证项跃升至 **5,922 条**。
+
+---
+
+### 2026-12-18 · P5.5 江西宁都 192 村精准入库与 P5 零额度全国自动补全全面收官
+- **P5.5 江西宁都专题扫描与入库**：
+  - `p55-ningdu` 零额度跑完 **220 / 220 条**（耗时 39m，0 报错）：国家地名库高置信命中 **215 条（98%）**、迁徙来历 61 条、维基线索 214 条；严格防误配过滤 23 条后安全合并 **192 条村档**（+243 官方原文考证、+192 处精确村级坐标升级、+400 条建制沿革节点）。
+- **P5.0–P5.5 零额度全库收官总览**：
+  - 全库 2,653 条档案零额度自动扫完，累计安全合并 **1,177 村**（另有 157 条同名异镇村落与数百条维基方志线索留存审阅页供人工复核）；
+  - 核心跃升：考证项 `4,013 → 6,165`（+2,152）、带直链考证 `3,684 → 5,836`、国家地名库原文覆盖 `134 → 1,311 村`、精确村级坐标 `885 → 1,543 村`（+658）、官方温姓实证 `493 → 988 村`、官方迁徙实证 `132 → 606 村`、覆盖率 ≥43% 村档 `29 → 452 村`；
+  - `WEN_BASELINE=1 npm test`（10/10）、`npm run review`、`npm run build`（6.73s，0 警告）全绿通过，5189 正式版预览实时生效。

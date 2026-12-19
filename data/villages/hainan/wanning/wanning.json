@@ -455,10 +455,10 @@
     "district": "万宁市",
     "town": "万城镇",
     "coordinates": {
-      "lng": 110.414,
-      "lat": 18.803,
-      "precision": "town",
-      "note": "海南省万宁市万城镇东山岭景区门口东山村参考坐标"
+      "lng": 110.379055,
+      "lat": 18.848602,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（东山村，代码 46900610422200000082）"
     },
     "clusterGroup": "海南琼崖温氏",
     "dialectGroup": "待考",
@@ -514,6 +514,14 @@
         "summary": "海南温氏宗亲联谊会2023年清明祭扫定元公墓公告（载东山村温氏宗亲与东山岭祖墓）",
         "url": "https://www.meipian.cn/1zjklann",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 海南省万宁市万城镇东山村（东山岭定元公墓与温氏宗亲聚落）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 46900610422200000082（农村居民点）；来历：由当地村民约定俗成，称为东山村。；含义：该村由原万城东山村温姓村民迁居此地，故而得名。；沿革：历史沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f75410d2b162dd5ef0d23a86cc063180&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -524,6 +532,27 @@
         "status": "已核原文",
         "detail": "公告载各地宗亲于东山岭景区门口东山村集结，同当地温氏宗亲赴东山岭祭扫定元公墓。",
         "url": "https://www.meipian.cn/1zjklann"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f75410d2b162dd5ef0d23a86cc063180&year=0",
+        "detail": "标准地名代码 46900610422200000082（农村居民点）；来历：由当地村民约定俗成，称为东山村。；含义：该村由原万城东山村温姓村民迁居此地，故而得名。；沿革：历史沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f75410d2b162dd5ef0d23a86cc063180&year=0",
+        "detail": "该村由原万城东山村温姓村民迁居此地，故而得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f75410d2b162dd5ef0d23a86cc063180&year=0",
+        "detail": "该村由原万城东山村温姓村民迁居此地，故而得名"
       }
     ],
     "verificationStatus": "verified",

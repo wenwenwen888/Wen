@@ -45,7 +45,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1942年",
+        "title": "建制沿革",
+        "detail": "为龙胜、雅瑶2村，属潭东乡"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "龙胜、雅瑶2村合设雅瑶乡，属藤县第一区"
+      },
+      {
+        "period": "1955年",
+        "title": "建制沿革",
+        "detail": "属城厢区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "改称西胜大队，因位于原龙胜村西部而得名“西胜”，同时析出三合、新立、东胜3大队，属城关公社"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gx-wz-tx-sx.jpg",
@@ -61,6 +82,14 @@
         "url": "https://www.guangximinzubao.cn/szb/html/2020-05/01/content_35379.htm",
         "summary": "报道引述碑记，也说明姓氏说法不一。",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 藤县藤州镇胜西村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=afc6b8e44539b0b31c0bfba9c29bda07&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45042210027610000011（村民委员会）；来历：因位于原龙胜村西部而得名“西胜”，后将不好含义改称“胜西”。；含义：胜：胜利，超越，西：西方国家。当时为适应当时形势，群众认为西胜，是西方的胜利含义不好，故将其反过来胜过西方，故称胜西。；沿革：1942年",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第三批",
@@ -71,6 +100,13 @@
         "url": "https://www.guangximinzubao.cn/szb/html/2020-05/01/content_35379.htm",
         "status": "二手资料待核",
         "detail": "报道引述碑记，也说明姓氏说法不一。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=afc6b8e44539b0b31c0bfba9c29bda07&year=0",
+        "detail": "标准地名代码 45042210027610000011（村民委员会）；来历：因位于原龙胜村西部而得名“西胜”，后将不好含义改称“胜西”。；含义：胜：胜利，超越，西：西方国家。当时为适应当时形势，群众认为西胜，是西方的胜利含义不好，故将其反过来胜过西方，故称胜西。；沿革：1942年为龙胜、雅瑶2村，属潭东乡。1952年，龙胜、雅瑶2村合设雅瑶乡，属藤县第一区。1955年属城厢区。1958年改称西胜大队，因位于原龙胜村西部而得名“西胜”，同时析出三合、新立、东胜3大队，属城关公社。1962年将西胜、中胜、雅瑶、结义四个大队合并称西胜公社，属城关区。1968年改称胜西大队，属城关公社。1969年属藤城镇。1984年改称胜西村民委"
       }
     ],
     "verificationStatus": "clue",
@@ -257,7 +293,7 @@
         "publisher": "维基文库（wikisource.org）",
         "date": "明永乐",
         "summary": "《永乐大典》引旧《苍梧县志》（温母庙北宋元祐二年迁址条）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNj4JNc3eSVFnA_UWNK4C-O6oqYxowGPo3_i5u8UNdxoY1mcvdFLxZN230Hol3SxBWEmDUgQOQ-MDDDI_SbbSKHFBOq_U8THYcedNE6oYZuiKJheEGccGZ71vqn4tCKi4E8_7kjrDnd33vvIXslG20B9fSSVUaePh6oy6fsdQk3KM1jLTkmZ_4k5QH",
+        "url": "https://zh.wikisource.org/zh-hant/%E6%B0%B8%E6%A8%82%E5%A4%A7%E5%85%B8/%E5%8D%B702341",
         "grade": "A"
       }
     ],
@@ -268,7 +304,7 @@
         "source": "《永乐大典》引旧《苍梧县志》",
         "status": "已核原文",
         "detail": "确载「温母庙，在苍梧县北二里，宋元祐二年迁城东一里」。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNj4JNc3eSVFnA_UWNK4C-O6oqYxowGPo3_i5u8UNdxoY1mcvdFLxZN230Hol3SxBWEmDUgQOQ-MDDDI_SbbSKHFBOq_U8THYcedNE6oYZuiKJheEGccGZ71vqn4tCKi4E8_7kjrDnd33vvIXslG20B9fSSVUaePh6oy6fsdQk3KM1jLTkmZ_4k5QH"
+        "url": "https://zh.wikisource.org/zh-hant/%E6%B0%B8%E6%A8%82%E5%A4%A7%E5%85%B8/%E5%8D%B702341"
       }
     ],
     "verificationStatus": "verified",
@@ -432,6 +468,11 @@
         "period": "当代",
         "title": "公开司法新闻报道证实岑溪市安平镇凤新村存在温",
         "detail": "公开司法新闻报道证实岑溪市安平镇凤新村存在温姓村民及清明祭扫祖坟习俗。"
+      },
+      {
+        "period": "清同治年间（1873）建村",
+        "title": "建制沿革",
+        "detail": "沿用至今"
       }
     ],
     "images": [
@@ -448,8 +489,16 @@
         "publisher": "搜狐网司法资讯（sohu.com）",
         "date": "2021",
         "summary": "岑溪市安平镇凤新村温姓村民祭扫祖坟相关报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd4bmSKlUF9LYPm0zr1vllJNiQIO0UrD-sTPe1-FqAvuyOYNsSFr0AaHWq037XTnF5CpClD-4k2lsS_JQZ_-XlbtrxFTu3bZFMdsvs1bnsdCmsJyQi7dWOfbKlaeiGukw=",
+        "url": "https://www.sohu.com/a/936246078_121123736",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 梧州市岑溪市安平镇凤新村（温姓祭祖聚落线索）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=850da9c21b69df99067bfbf7b26a1b7f&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45048111322200000019（农村居民点）；来历：以良好寓意取名。；含义：高姓族人在此定居，地理先生说这里是凤凰地，命名凤岭，1956年，重新组织农村合作社，故定名凤新村。；沿革：清同治年间（1873）建村，沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
@@ -459,7 +508,14 @@
         "source": "公开司法新闻报道",
         "status": "已核原文",
         "detail": "证实梧州市岑溪市安平镇凤新村有温姓村民在当地祭扫祖坟。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd4bmSKlUF9LYPm0zr1vllJNiQIO0UrD-sTPe1-FqAvuyOYNsSFr0AaHWq037XTnF5CpClD-4k2lsS_JQZ_-XlbtrxFTu3bZFMdsvs1bnsdCmsJyQi7dWOfbKlaeiGukw="
+        "url": "https://www.sohu.com/a/936246078_121123736"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=850da9c21b69df99067bfbf7b26a1b7f&year=0",
+        "detail": "标准地名代码 45048111322200000019（农村居民点）；来历：以良好寓意取名。；含义：高姓族人在此定居，地理先生说这里是凤凰地，命名凤岭，1956年，重新组织农村合作社，故定名凤新村。；沿革：清同治年间（1873）建村，沿用至今。"
       }
     ],
     "verificationStatus": "partial",

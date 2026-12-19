@@ -16,10 +16,10 @@
     "district": "招远市",
     "town": "阜山镇",
     "coordinates": {
-      "lng": 120.55771,
-      "lat": 37.39848,
-      "precision": "town",
-      "note": "GeoNames 镇域标准坐标（阜山镇 · ID 8576863）"
+      "lng": 120.550182,
+      "lat": 37.464601,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（九曲蒋家村，代码 37068510922200000005）"
     },
     "clusterGroup": "招远市温姓分布",
     "dialectGroup": "待考",
@@ -58,6 +58,26 @@
         "period": "2010 年",
         "title": "因工作落户",
         "detail": "《九曲蒋家村志》记载，2010 年有一户温姓家庭从玲珑镇寨子村落户九曲蒋家。"
+      },
+      {
+        "period": "1941年",
+        "title": "建制沿革",
+        "detail": "至1945年属招北行署二区"
+      },
+      {
+        "period": "1946年",
+        "title": "建制沿革",
+        "detail": "至1949年属招北县阜山区"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "至1951年属招远县阜山区"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "至1955年属招远县第十区"
       }
     ],
     "images": [
@@ -82,6 +102,14 @@
         "url": "https://shandong-chorography.org/database/c6b/section/3/article/20/",
         "summary": "核对镇属与位置。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 招远市阜山镇九曲蒋家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068510922200000005（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：明朝中期，蒋姓由大蒋家迁此居住，因地处九曲涧附近，故名九曲蒋家。；沿革：民国至1940年属于招远县第二区阜山乡。1941年至1945年属招北行署二区。1946年至194",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fb4bf2b3622c40919848d961cfad2f54&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 首批",
@@ -99,6 +127,20 @@
         "url": "https://shandong-chorography.org/database/c6b/section/3/article/20/",
         "status": "已核原文",
         "detail": "核对镇属与位置。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fb4bf2b3622c40919848d961cfad2f54&year=0",
+        "detail": "标准地名代码 37068510922200000005（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：明朝中期，蒋姓由大蒋家迁此居住，因地处九曲涧附近，故名九曲蒋家。；沿革：民国至1940年属于招远县第二区阜山乡。1941年至1945年属招北行署二区。1946年至1949年属招北县阜山区。1950年至1951年属招远县阜山区。1952年至1955年属招远县第十区。1959年至1983年属招远县阜山公社。1984年至1994年5月属栾家河乡。1994年6月至今属阜山镇。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fb4bf2b3622c40919848d961cfad2f54&year=0",
+        "detail": "明朝中期，蒋姓由大蒋家迁此居住，因地处九曲涧附近，故名九曲蒋家"
       }
     ],
     "verificationStatus": "partial",
@@ -217,6 +259,14 @@
         "summary": "核实横掌温家村隶属山东省烟台市招远市温泉街道。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 招远市温泉街道横掌温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068500422100000009（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：元朝时期，温氏二世祖兄弟三人负父灵，由四川成都府大柳树村迁出，卜居此地，故名横掌温家因处横掌河畔，简称温家。村名沿袭。1980年地名普查因与奇山镇温家重名，经政府批准，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f6109b7d560acbcc79253b07424a3cce&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -241,6 +291,27 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)",
         "status": "已核原文",
         "detail": "确认属山东省烟台市招远市温泉街道。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f6109b7d560acbcc79253b07424a3cce&year=0",
+        "detail": "标准地名代码 37068500422100000009（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：元朝时期，温氏二世祖兄弟三人负父灵，由四川成都府大柳树村迁出，卜居此地，故名横掌温家因处横掌河畔，简称温家。村名沿袭。1980年地名普查因与奇山镇温家重名，经政府批准，恢复原名。；沿革：元朝时期，温氏二世祖兄弟三人负父灵，由四川成都府大柳树村迁出，卜居此地，故名横掌温家。2004年划归温泉街道，后沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f6109b7d560acbcc79253b07424a3cce&year=0",
+        "detail": "元朝时期，温氏二世祖兄弟三人负父灵，由四川成都府大柳树村迁出，卜居此地，故名横掌温家因处横掌河畔，简称温家。村名沿袭。1980年地名普查因与奇山镇温家重名，经政府批准，恢复原名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f6109b7d560acbcc79253b07424a3cce&year=0",
+        "detail": "元朝时期，温氏二世祖兄弟三人负父灵，由四川成都府大柳树村迁出，卜居此地，故名横掌温家因处横掌河畔，简称温家"
       }
     ],
     "verificationStatus": "verified",
@@ -354,6 +425,14 @@
         "summary": "核实山口温家村隶属招远市梦芝街道。",
         "url": "https://www.shm.com.cn/szb/ytwb/paper/pc/attachment/202602/06/550f0737-0ae5-4e03-8585-563597a69834.pdf",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 招远市梦芝街道山口温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068500322100000012（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：元至正年间建村，因居金山东行岭脉和丘陵交汇的山口处，故名山口温家。；沿革：1941年至1949年属招远县第一区；1950年至1958年10月属于招远县城关镇；1958年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95ad5fd6f1d972e9172a8eb02a516228&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -378,6 +457,27 @@
         "url": "https://www.shm.com.cn/szb/ytwb/paper/pc/attachment/202602/06/550f0737-0ae5-4e03-8585-563597a69834.pdf",
         "status": "已核原文",
         "detail": "核实隶属烟台市招远市梦芝街道。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95ad5fd6f1d972e9172a8eb02a516228&year=0",
+        "detail": "标准地名代码 37068500322100000012（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：元至正年间建村，因居金山东行岭脉和丘陵交汇的山口处，故名山口温家。；沿革：1941年至1949年属招远县第一区；1950年至1958年10月属于招远县城关镇；1958年11月至至1980年属招远县城关人民公社；1981年至1984年2月属招远县城关镇；1984年3月至1999年属招城镇；1999年2月属梦芝街道办事处，村名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95ad5fd6f1d972e9172a8eb02a516228&year=0",
+        "detail": "元至正年间建村，因居金山东行岭脉和丘陵交汇的山口处，故名山口温家。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95ad5fd6f1d972e9172a8eb02a516228&year=0",
+        "detail": "元至正年间建村，因居金山东行岭脉和丘陵交汇的山口处，故名山口温家"
       }
     ],
     "verificationStatus": "verified",
@@ -443,6 +543,26 @@
         "period": "当代",
         "title": "招远市齐山镇现行建制行政村",
         "detail": "登记为招远市齐山镇温家村（代码370685110231），招远市政府地名公告收录村内「正行路」。"
+      },
+      {
+        "period": "1940年",
+        "title": "建制沿革",
+        "detail": "至1950年属南招县第四区"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "至1958年属招远县华山区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "至1980年属招远县华山人民公社"
+      },
+      {
+        "period": "1981年",
+        "title": "建制沿革",
+        "detail": "至1983年属招远县道头人民公社"
       }
     ],
     "images": [
@@ -469,6 +589,14 @@
         "summary": "核实招远市齐山镇温家村标准行政区划代码为370685110231。",
         "url": "https://duocet.ibiodiversity.cn/index.php?title=%E6%8B%9B%E8%BF%9C%E5%B8%82",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 齐山镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068511021610000058（行政村）；来历：根据所在行政区域及行业性质命名。；含义：清乾隆年间，温姓由本市山口温家迁此定居，取名温家，村名沿用至今。；沿革：清乾隆年间建村；1940年至1950年属南招县第四区；1950年至1958年属招远县华山区；19",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77b934a26906390d2c9b161886452da9&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -479,6 +607,27 @@
         "status": "已核原文",
         "url": "https://www.zhaoyuan.gov.cn/col/col100080/art/2026/art_4c7f68b52cd14721881fbdfe27c5a3ef.html?type=4JnkXemNbirDhO2Om8bBC",
         "detail": "确认山东省烟台市招远市齐山镇温家村（370685110231）为现行建制行政村，区别于已有横掌温家、山口温家。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77b934a26906390d2c9b161886452da9&year=0",
+        "detail": "标准地名代码 37068511021610000058（行政村）；来历：根据所在行政区域及行业性质命名。；含义：清乾隆年间，温姓由本市山口温家迁此定居，取名温家，村名沿用至今。；沿革：清乾隆年间建村；1940年至1950年属南招县第四区；1950年至1958年属招远县华山区；1958年至1980年属招远县华山人民公社；1981年至1983年属招远县道头人民公社；1984年3月体制调整后将生产大队更改为村民委员会。1984年至2000年属招远市道头镇；2001年至今属招远市齐山镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77b934a26906390d2c9b161886452da9&year=0",
+        "detail": "清乾隆年间，温姓由本市山口温家迁此定居，取名温家，村名沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=77b934a26906390d2c9b161886452da9&year=0",
+        "detail": "清乾隆年间，温姓由本市山口温家迁此定居，取名温家，村名沿用至今"
       }
     ],
     "verificationStatus": "partial",
@@ -543,6 +692,26 @@
         "period": "当代",
         "title": "招远市阜山镇建制行政村",
         "detail": "登记为山东省烟台市招远市阜山镇东温家庄村（代码370685109240）。"
+      },
+      {
+        "period": "1941年",
+        "title": "建制沿革",
+        "detail": "至1945年属招远县二区"
+      },
+      {
+        "period": "1946年",
+        "title": "建制沿革",
+        "detail": "至1951年招远县磨山区"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "至1955年属招远县第十一区"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "至1958年属招远县磨山区"
       }
     ],
     "images": [
@@ -569,6 +738,14 @@
         "summary": "复核东温家庄村隶属烟台市招远市阜山镇。",
         "url": "https://www.yigecun.com/lelist/listcun.aspx?id=96A07946F6D2D1D7",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 阜山镇东温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068510922200000040（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：清道光年间建村，原名温家庄，1980年，地名普查与大秦家温家庄重名，经政府批准，更名东温家庄。；沿革：民国至1940年属于招远县第二区磨山区；1941年至1945年属招",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e9276669d7a066d9ef9faaa49ed9cd3c&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -579,6 +756,27 @@
         "status": "已核原文",
         "url": "https://duocet.ibiodiversity.cn/index.php?title=%E6%8B%9B%E8%BF%9C%E5%B8%82",
         "detail": "确认山东省烟台市招远市阜山镇东温家庄村（370685109240）为独立建制行政村，区别于已有招远三村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e9276669d7a066d9ef9faaa49ed9cd3c&year=0",
+        "detail": "标准地名代码 37068510922200000040（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：清道光年间建村，原名温家庄，1980年，地名普查与大秦家温家庄重名，经政府批准，更名东温家庄。；沿革：民国至1940年属于招远县第二区磨山区；1941年至1945年属招远县二区；1946年至1951年招远县磨山区；1952年至1955年属招远县第十一区；1956年至1958年属招远县磨山区；1959年至1983年属招远县磨山公社；1984年至1985年属南院乡；1988年至2001年属南院镇；2001年划归阜山镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e9276669d7a066d9ef9faaa49ed9cd3c&year=0",
+        "detail": "清道光年间建村，原名温家庄，1980年，地名普查与大秦家温家庄重名，经政府批准，更名东温家庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e9276669d7a066d9ef9faaa49ed9cd3c&year=0",
+        "detail": "清道光年间建村，原名温家庄，1980年，地名普查与大秦家温家庄重名，经政府批准，更名东温家庄"
       }
     ],
     "verificationStatus": "clue",
@@ -668,7 +866,7 @@
         "publisher": "快懂百科",
         "date": "2024",
         "summary": "黄城集村概况与姓氏人口统计",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4dy8Vcsfd03eVYrqrdyyYfA1ilva35wysviJtbMO5NRQEPAUa2TQRZacdXBLapmehqXMGn1NsjKJ_Y3eKhy34BqtfsnuKiaVwfcNbbQJOZKYM-Ab1xt2yU-FY0Is7ddkA0GmA",
+        "url": "https://m.baike.com/wikiid/7835752267003850924",
         "grade": "A"
       },
       {
@@ -676,7 +874,7 @@
         "publisher": "地方文化网",
         "date": "2023",
         "summary": "表演艺术家温玉娟乡籍与龙口石良黄城集村记述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ppKg5w7OUKmL8gPAMbSAqLI0dYkod12AS5t8NnkgftRpP1KhlhXFWppjq-L6_m2-KMXKwrFinVC9Ye-yvfag7nLxLlRhh5Gi_dw28XKHWO0jG1artKb_h2s13oqOvJVQtg==",
+        "url": "https://mren.dswenhua.com/view/MTM0ODI=.html",
         "grade": "B"
       },
       {
@@ -684,7 +882,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "石良镇行政区划与古黄城遗址条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6pLrMUZwLxe3xfGyy7QJp8ywRRqTAsyiiw56Xo0MJ1gLitQlE7PzShVGIa66t65c3T74VEsDaCNgATlO4en37XjOolaep7X6te6t7j93IpxtvqNUSjC-SiUjPGShjNHUeWAKPhG6NoOnwuZmCXL-t",
+        "url": "https://zh.wikipedia.org/zh-tw/%E7%9F%B3%E8%89%AF%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 龙口市石良镇黄城集村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068110822200000010（农村居民点）；来历：以古郡县得名。；含义：相传元朝末年，初、刘、战、郭4姓人由云南、贵州迁来建村。初建村为4个小村，谱书载：“南有刘家洼，北有初家城，战家东河荒，西有郭家营”。明永乐年间设集，因村址为故黄城所在处，群众习称黄",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a7633d813ec7079026142524e479e6fc&year=0",
         "grade": "A"
       }
     ],
@@ -695,14 +901,21 @@
         "source": "快懂百科村情资料",
         "status": "已核原文",
         "detail": "载黄城集村系多姓大村，温姓约159户，属村中主要大姓之一。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4dy8Vcsfd03eVYrqrdyyYfA1ilva35wysviJtbMO5NRQEPAUa2TQRZacdXBLapmehqXMGn1NsjKJ_Y3eKhy34BqtfsnuKiaVwfcNbbQJOZKYM-Ab1xt2yU-FY0Is7ddkA0GmA"
+        "url": "https://m.baike.com/wikiid/7835752267003850924"
       },
       {
         "item": "历史人物乡籍佐证",
         "source": "地方文化网",
         "status": "已核原文",
         "detail": "记载温玉娟出生于龙口市石良镇黄城集村，印证当地温氏聚居传统。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ppKg5w7OUKmL8gPAMbSAqLI0dYkod12AS5t8NnkgftRpP1KhlhXFWppjq-L6_m2-KMXKwrFinVC9Ye-yvfag7nLxLlRhh5Gi_dw28XKHWO0jG1artKb_h2s13oqOvJVQtg=="
+        "url": "https://mren.dswenhua.com/view/MTM0ODI=.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a7633d813ec7079026142524e479e6fc&year=0",
+        "detail": "标准地名代码 37068110822200000010（农村居民点）；来历：以古郡县得名。；含义：相传元朝末年，初、刘、战、郭4姓人由云南、贵州迁来建村。初建村为4个小村，谱书载：“南有刘家洼，北有初家城，战家东河荒，西有郭家营”。明永乐年间设集，因村址为故黄城所在处，群众习称黄城集。；沿革：清同治十年（1871），属莱山都东黄水社；1917年，属第十区（古黄乡）东黄水社；1930年，属第三区；1943年，属第十一区（石良区）；1948年，属黄水区；1953年，属十三区（黄水）黄城集乡；1958年9月，属石良集人民公社；1959年1月黄县并入蓬莱县，属石良人民公社；1962年1月黄县恢复建制，属石良人民公社；1966年10月，属石良人民公社；19"
       }
     ],
     "verificationStatus": "verified",
@@ -798,7 +1011,7 @@
         "publisher": "搜狐地方文史",
         "date": "2022",
         "summary": "招远北关东村与温家胡同老地名沿革记述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtk-b0-qhXp7Dp-lR70448q26E_TLwXp2iBiZsXfPDJaHFGQUsfdyoWlEDYvHaStObjVR_ZZ0o_27QFF8lEseIIAZSm-YxZoupndXcGVtrHAXjGZAC1jytBZF19A==",
+        "url": "https://www.sohu.com/a/213813839_671522",
         "grade": "B"
       },
       {
@@ -806,7 +1019,7 @@
         "publisher": "网易号地方志",
         "date": "2023",
         "summary": "《招远市志》温姓望族源流与明代进士温濡考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAyNgLVJgX3BS6mioktoHVOS0jOticWj8QpWWNloD6ETOVxFnrKmcBYWs9cRNX6AzBUSqTgrzFCBlGsag6NSra3ony2wS2QbruQGJjV3iBi3WF1oHUoPEx9opAvdCnYH_FzmxbSSl9ia6H",
+        "url": "https://www.163.com/dy/article/GAOTHV810541BN3F.html",
         "grade": "A"
       },
       {
@@ -814,7 +1027,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "招远市温泉街道行政区划条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNaimCyueeHbUX6tFOzv3m9BUzYJk2F0U5rWTklnnUvHbNEXG6OILTrWZ-WnFlpCiTlIgdFXRJX57-Ze6-xgMYGJl3E1Eerl3epsqp7McvLss1CpVhLEg_wd-JUPm5nfRcf7LlASWZip7AookZVeFyWk5cRpfHY_DPJPkkL-V-tV6PBQs7XtLCLhkDVp8aIhoACqazZE=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 招远市温泉街道北关东村（温家胡同）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068500222100000008（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：明后期建村，因位于城北得名。在城北壕东西大道和城东壕外南北大道交汇处，架木桥一座，通称板桥子，桥北与北门外统称北关，该村大部分由兰家胡同、温泉胡同组成，村名又称兰家胡同",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2821d4141e9fb350cf3953d4a85693b1&year=0",
         "grade": "A"
       }
     ],
@@ -825,14 +1046,21 @@
         "source": "地方文史资料",
         "status": "已核原文",
         "detail": "记载明永乐年间温姓自山口温家迁入北关东村，聚居形成温家胡同。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtk-b0-qhXp7Dp-lR70448q26E_TLwXp2iBiZsXfPDJaHFGQUsfdyoWlEDYvHaStObjVR_ZZ0o_27QFF8lEseIIAZSm-YxZoupndXcGVtrHAXjGZAC1jytBZF19A=="
+        "url": "https://www.sohu.com/a/213813839_671522"
       },
       {
         "item": "招远温氏总脉佐证",
         "source": "《招远市志》摘录",
         "status": "已核原文",
         "detail": "载招远温氏元至正迁入山口、横掌二村并向周边析出，明正统出进士温濡。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAyNgLVJgX3BS6mioktoHVOS0jOticWj8QpWWNloD6ETOVxFnrKmcBYWs9cRNX6AzBUSqTgrzFCBlGsag6NSra3ony2wS2QbruQGJjV3iBi3WF1oHUoPEx9opAvdCnYH_FzmxbSSl9ia6H"
+        "url": "https://www.163.com/dy/article/GAOTHV810541BN3F.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2821d4141e9fb350cf3953d4a85693b1&year=0",
+        "detail": "标准地名代码 37068500222100000008（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：明后期建村，因位于城北得名。在城北壕东西大道和城东壕外南北大道交汇处，架木桥一座，通称板桥子，桥北与北门外统称北关，该村大部分由兰家胡同、温泉胡同组成，村名又称兰家胡同，民国时建区设乡，北关东村（北庄子在内）居于招远市第一区北关乡。；沿革：民国至1940年属于招远县第一区；1941年-1945年属于南招县新一区；1946年-1949年属于南招县旗山区；1950年-1951年属于招远县第十二区；1952年-1955年属于招远县第一区旗山乡；1956年-1958年属于招远县城关镇；1959年-1980年属于招远县城关公社；1981年-1993年属于招远县招城镇；1993年-1999年属于招远市招城"
       }
     ],
     "verificationStatus": "partial",
@@ -915,7 +1143,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "招远市温泉街道下辖村委会名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNaimCyueeHbUX6tFOzv3m9BUzYJk2F0U5rWTklnnUvHbNEXG6OILTrWZ-WnFlpCiTlIgdFXRJX57-Ze6-xgMYGJl3E1Eerl3epsqp7McvLss1CpVhLEg_wd-JUPm5nfRcf7LlASWZip7AookZVeFyWk5cRpfHY_DPJPkkL-V-tV6PBQs7XtLCLhkDVp8aIhoACqazZE=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)",
         "grade": "A"
       },
       {
@@ -923,7 +1151,7 @@
         "publisher": "行政区划代码查询系统",
         "date": "2024",
         "summary": "温家庄村村民委员会行政区划代码（370685004228）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsYsGKAF4XoUfEOufNqcVJIKEZB1nvQd_AzpZAF18LRy8D_0Tox82PwW0aoJCdZGXx90Ofj2SKrpyKpqEXR3v9UXOqETeSWB7PmQ52N4xwJIt7gXLQEnjIn6E=",
+        "url": "https://www.iili.cn/xzdm/370685004228",
         "grade": "A"
       },
       {
@@ -931,7 +1159,15 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "招远市温家庄村邮编与区划信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_2lucRjI4Q0AQDb65tIx5uq77NuG829h3Xg0A61iBDsWKJpajYnZUmYe-57GgiQlzFk9RrhxNzZvJUe0qTLIevodm-zTTTxHG9wuSfxUZXXJ0_c-49qMT-cgMJ6cEhCwPO6m0HmwZThOesI7IJiysXKB2y0asdZD93O72uzUWMDmh7oKMu9ALMxJoAXcU8zb4QlYbeXkOwv-_EyniZHT5eP40PQTi-nzGblU1d50hUK6X-kbNaHh8ZeAZuO3o9jim3cDwQNpiINqVmNK6l0uTquZz2e8VTvCuT6V3tCuecvGBbvaJcrulBNJu1cdHVfleDY3XIZBccifF7jCNCiZ8egilhA==",
+        "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E7%83%9F%E5%8F%B0%E5%B8%82%E6%8B%9B%E8%BF%9C%E5%B8%82%E7%BB%8F%E6%B5%8E%E6%8A%80%E6%9C%AF%E5%BC%80%E5%8F%91%E5%8C%BA%E6%B8%A9%E5%AE%B6%E5%BA%84%E6%9D%91",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 招远市温泉街道温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068500422100000026（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：清雍正年间，温德生由本市横掌温家迁此定居，取名温家庄。；沿革：2003年以前属玲珑镇，自2004年属温泉街道办事处。村名沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=feb518f2cebf646620f313a85181216d&year=0",
         "grade": "A"
       }
     ],
@@ -942,14 +1178,35 @@
         "source": "维基百科温泉街道条目",
         "status": "已核原文",
         "detail": "温泉街道下辖行政村同时列有横掌温家村与温家庄村，确认系两处独立行政村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNaimCyueeHbUX6tFOzv3m9BUzYJk2F0U5rWTklnnUvHbNEXG6OILTrWZ-WnFlpCiTlIgdFXRJX57-Ze6-xgMYGJl3E1Eerl3epsqp7McvLss1CpVhLEg_wd-JUPm5nfRcf7LlASWZip7AookZVeFyWk5cRpfHY_DPJPkkL-V-tV6PBQs7XtLCLhkDVp8aIhoACqazZE="
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E8%A1%97%E9%81%93_(%E6%8B%9B%E8%BF%9C%E5%B8%82)"
       },
       {
         "item": "区划代码核验",
         "source": "行政区划代码查询系统",
         "status": "已核原文",
         "detail": "核验温家庄村村民委员会代码为370685004228。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsYsGKAF4XoUfEOufNqcVJIKEZB1nvQd_AzpZAF18LRy8D_0Tox82PwW0aoJCdZGXx90Ofj2SKrpyKpqEXR3v9UXOqETeSWB7PmQ52N4xwJIt7gXLQEnjIn6E="
+        "url": "https://www.iili.cn/xzdm/370685004228"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=feb518f2cebf646620f313a85181216d&year=0",
+        "detail": "标准地名代码 37068500422100000026（农村居民点）；来历：由历史、姓氏和地理位置命名。；含义：清雍正年间，温德生由本市横掌温家迁此定居，取名温家庄。；沿革：2003年以前属玲珑镇，自2004年属温泉街道办事处。村名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=feb518f2cebf646620f313a85181216d&year=0",
+        "detail": "清雍正年间，温德生由本市横掌温家迁此定居，取名温家庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=feb518f2cebf646620f313a85181216d&year=0",
+        "detail": "清雍正年间，温德生由本市横掌温家迁此定居，取名温家庄"
       }
     ],
     "verificationStatus": "verified",
@@ -1032,7 +1289,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "莱州市夏邱镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E9%82%B1%E9%95%87",
         "grade": "A"
       },
       {
@@ -1040,7 +1297,7 @@
         "publisher": "烟台市人民政府网",
         "date": "2023",
         "summary": "莱州市夏邱镇温家村相关政务公开信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2GlTDHVtK_WGaXBogOzQn3hhWDLlUQbbOwPbQGZIFKLgXFZ3nDz8NP1BSkw6_ox_xC-ThZQV5ohv-18C2dAW2LrVGnTTUxpro1B1c61mbsDOACFO14OgCd3Tqbxy5qZ3_Gnd-c36O7BCSrjGWJN4yYLE_lFeIG-nncLnBiJwMkCAT3jjQAzd-EBRLiihyj5RLPyZnCUIDlj2KM7kFkj3R6ZAy3xp9zg7od1R1tc1wEJW_0S9RCX8S_MhNBCkYljPU2GexSAm2VMPKnz_mPcxmry-N6g==",
+        "url": "https://www.yantai.gov.cn/jact/front/mobile_maildetail.action?keyword=&clientType=2&startrecord=1871&iid=658215&sysid=6&perpage=10&isopen=1&pagetype=maillist",
         "grade": "A"
       }
     ],
@@ -1051,14 +1308,14 @@
         "source": "维基百科夏邱镇条目",
         "status": "已核原文",
         "detail": "夏邱镇下辖行政村列表明确收录温家村与新温家村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E9%82%B1%E9%95%87"
       },
       {
         "item": "官方政务佐证",
         "source": "烟台市人民政府网",
         "status": "已核原文",
         "detail": "烟台政务信息明确指向莱州市夏邱镇温家村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2GlTDHVtK_WGaXBogOzQn3hhWDLlUQbbOwPbQGZIFKLgXFZ3nDz8NP1BSkw6_ox_xC-ThZQV5ohv-18C2dAW2LrVGnTTUxpro1B1c61mbsDOACFO14OgCd3Tqbxy5qZ3_Gnd-c36O7BCSrjGWJN4yYLE_lFeIG-nncLnBiJwMkCAT3jjQAzd-EBRLiihyj5RLPyZnCUIDlj2KM7kFkj3R6ZAy3xp9zg7od1R1tc1wEJW_0S9RCX8S_MhNBCkYljPU2GexSAm2VMPKnz_mPcxmry-N6g=="
+        "url": "https://www.yantai.gov.cn/jact/front/mobile_maildetail.action?keyword=&clientType=2&startrecord=1871&iid=658215&sysid=6&perpage=10&isopen=1&pagetype=maillist"
       }
     ],
     "verificationStatus": "verified",
@@ -1141,7 +1398,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "莱州市夏邱镇行政区划与村居名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E9%82%B1%E9%95%87",
         "grade": "A"
       },
       {
@@ -1149,7 +1406,7 @@
         "publisher": "行政区划网",
         "date": "2022",
         "summary": "莱州市夏邱镇区划沿革",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG44mh3uq6oD_iO7D7V9JgipZZ-uIWapH5jOpakLzTVNPJpkVEHOpNwjWCSUUrSfKoXX66HKLgYXgc3dTliG8S031QWAZ9RImsWJFbWQZ63ZIjl71I6wLhg2SIIg0cMDjHxsA==",
+        "url": "https://www.xzqh.org/html/show/sd/12262.html",
         "grade": "A"
       },
       {
@@ -1157,7 +1414,15 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "莱州市夏邱镇新温家村邮编档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHySed07-xkfvIL38gYtonVbO-RpNmYeBKk9w5hZhZFr3KRCCQrVCDAjaHcE-SLpjaL7GIPH60lvJxT90hRKv-MFvnef02dpHyUeOGItHOBs4UrIUmoW7n1yrTcPfYKg5qokvU8Lm4WXNkhTqaib-10FMmjF7lil-czLEJJOr1LqEu_1AoxUOd57ZEe52EsHWTJQVj0aLMSDE_rL1E75FNReQjtc_Zq5kQlskAm7ozO2PFeVMQTHaZifooUzYkh14oJuS8M_QJCfnCQ-U7u7XxWcVXBBRz2i4cGyng5B3CZc7SMPehU2A0ywmG-YOfCqmKFo3kEJgw8PqAMkQ==",
+        "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E7%83%9F%E5%8F%B0%E5%B8%82%E8%8E%B1%E5%B7%9E%E5%B8%82%E5%A4%8F%E9%82%B1%E9%95%87%E7%87%95%E7%AA%9D%E8%92%8B%E5%AE%B6%E6%9D%91%E5%A7%94%E4%BC%9A",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 莱州市夏邱镇新温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37068311022200000022（农村居民点）；来历：因是新建的温姓村得名。；含义：1960年兴修留驾水库时，温家（今夏邱镇温家）为便于耕种水库北岸之地，迁出部分居民在此建村，取名新温家。；沿革：1960年立村。1984年属夏邱镇辖，至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=35676747f485ed023c723535f1cba1ce&year=0",
         "grade": "A"
       }
     ],
@@ -1168,14 +1433,35 @@
         "source": "维基百科夏邱镇条目",
         "status": "已核原文",
         "detail": "夏邱镇行政村名录载有新温家村，与温家村并列。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKLGmP38wlLKgUv3OB5Uy9b_7zd01H31XeBCX_mBoavrQIM8pPJqdTKM5Fx9ZfdqTPPjPXViQghcFMEAdxtn83qXXmuFOQW-m0NgtZc1JXNoBrB3TO9y00kc1nSbcuV3balxIgc3318rkc0MJOonkZ"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E9%82%B1%E9%95%87"
       },
       {
         "item": "邮编与地名核验",
         "source": "中国邮编库",
         "status": "已核原文",
         "detail": "收录山东省烟台市莱州市夏邱镇新温家村（邮编261433）。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHySed07-xkfvIL38gYtonVbO-RpNmYeBKk9w5hZhZFr3KRCCQrVCDAjaHcE-SLpjaL7GIPH60lvJxT90hRKv-MFvnef02dpHyUeOGItHOBs4UrIUmoW7n1yrTcPfYKg5qokvU8Lm4WXNkhTqaib-10FMmjF7lil-czLEJJOr1LqEu_1AoxUOd57ZEe52EsHWTJQVj0aLMSDE_rL1E75FNReQjtc_Zq5kQlskAm7ozO2PFeVMQTHaZifooUzYkh14oJuS8M_QJCfnCQ-U7u7XxWcVXBBRz2i4cGyng5B3CZc7SMPehU2A0ywmG-YOfCqmKFo3kEJgw8PqAMkQ=="
+        "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E7%83%9F%E5%8F%B0%E5%B8%82%E8%8E%B1%E5%B7%9E%E5%B8%82%E5%A4%8F%E9%82%B1%E9%95%87%E7%87%95%E7%AA%9D%E8%92%8B%E5%AE%B6%E6%9D%91%E5%A7%94%E4%BC%9A"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=35676747f485ed023c723535f1cba1ce&year=0",
+        "detail": "标准地名代码 37068311022200000022（农村居民点）；来历：因是新建的温姓村得名。；含义：1960年兴修留驾水库时，温家（今夏邱镇温家）为便于耕种水库北岸之地，迁出部分居民在此建村，取名新温家。；沿革：1960年立村。1984年属夏邱镇辖，至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=35676747f485ed023c723535f1cba1ce&year=0",
+        "detail": "1960年兴修留驾水库时，温家（今夏邱镇温家）为便于耕种水库北岸之地，迁出部分居民在此建村，取名新温家。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=35676747f485ed023c723535f1cba1ce&year=0",
+        "detail": "1960年兴修留驾水库时，温家（今夏邱镇温家）为便于耕种水库北岸之地，迁出部分居民在此建村，取名新温家"
       }
     ],
     "verificationStatus": "verified",

@@ -17,10 +17,10 @@
     "district": "洞口县",
     "town": "醪田镇",
     "coordinates": {
-      "lng": 110.678,
-      "lat": 27.143,
-      "precision": "town",
-      "note": "洞口县醪田镇区域示意坐标，村委会精确经纬度待测绘。"
+      "lng": 110.793676,
+      "lat": 27.220706,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村竹山院子，代码 43052510822200000271）"
     },
     "clusterGroup": "湘西南邵阳洞口温姓村落",
     "dialectGroup": "待考",
@@ -47,7 +47,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "后，属明家，1958年人民公社化时，属花桥人民公社，设立明家大队，1961年，恢复区，镇建制，属山门区花桥公社，1975年1月撤区并大队变更为温家村，1987年"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hn-sy-dk-laotian-wenjiacun.jpg",
@@ -77,6 +83,14 @@
         "summary": "确认温家村为洞口县醪田镇正式建制行政村。",
         "url": "http://www.xzqh.org/html/show/hn/36767.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 洞口县醪田镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43052510822200000271（农村居民点）；来历：因此种植有很多的竹子而得名。；含义：温家村指村名，竹山指竹子的山林，院子指院落。；沿革：1952年后，属明家，1958年人民公社化时，属花桥人民公社，设立明家大队，1961年，恢复区，镇建制，属山门区花桥",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d314d1068f54f32a42340c267a97363&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -87,10 +101,24 @@
         "url": "http://www.89790.cn/Info.asp?dm=430525108201220",
         "status": "行政区划名录确认",
         "detail": "确认湖南省邵阳市洞口县醪田镇温家村为正式行政村（430525108201），温姓族谱与祠堂情况待实地补核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d314d1068f54f32a42340c267a97363&year=0",
+        "detail": "标准地名代码 43052510822200000271（农村居民点）；来历：因此种植有很多的竹子而得名。；含义：温家村指村名，竹山指竹子的山林，院子指院落。；沿革：1952年后，属明家，1958年人民公社化时，属花桥人民公社，设立明家大队，1961年，恢复区，镇建制，属山门区花桥公社，1975年1月撤区并大队变更为温家村，1987年区，乡体制改革后，属醪田乡，2001年调整乡镇行政区划，属醪田乡，2016年，与明家村合并为文明村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d314d1068f54f32a42340c267a97363&year=0",
+        "detail": "温家村指村名，竹山指竹子的山林，院子指院落。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-sy-sd-shetianqiao-wenjiatang",
@@ -411,10 +439,10 @@
     "district": "新邵县",
     "town": "严塘镇",
     "coordinates": {
-      "lng": 111.552,
-      "lat": 27.362,
-      "precision": "town",
-      "note": "邵阳市新邵县严塘镇白水洞—花亭子一带示意坐标，温家院子精确点位待测。"
+      "lng": 111.41019,
+      "lat": 27.353402,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家院子，代码 43052210022200000194）"
     },
     "clusterGroup": "湘西南宝庆（邵阳）温姓聚落",
     "dialectGroup": "待考",
@@ -476,6 +504,14 @@
         "summary": "载有新邵县严塘镇温家院子位置线索，毗邻白水洞景区。",
         "url": "https://tw.trip.com/travel-guide/attraction/xinshao/courtyard-of-family-wen-83272844?poiType=3",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新邵县严塘镇花亭子村温家院子",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43052210022200000194（农村居民点）；来历：该院以温姓居住而得名温家院。；含义：以姓氏命名的院落。；沿革：历史流传，一直沿用至今2016年禾树村和双桥村合并，改为赤水村，居民点不变。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c5280cd102973a33849caed6503e0c1f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
@@ -486,10 +522,24 @@
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=386E95B68F95687C",
         "status": "地图与地名库核证",
         "detail": "确认新邵县严塘镇花亭子村存有传统聚居地名“温家院子”。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c5280cd102973a33849caed6503e0c1f&year=0",
+        "detail": "标准地名代码 43052210022200000194（农村居民点）；来历：该院以温姓居住而得名温家院。；含义：以姓氏命名的院落。；沿革：历史流传，一直沿用至今2016年禾树村和双桥村合并，改为赤水村，居民点不变。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c5280cd102973a33849caed6503e0c1f&year=0",
+        "detail": "以姓氏命名的院落。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p3-sy-xs-yantang-wenjialong",
@@ -790,10 +840,10 @@
     "district": "隆回县",
     "town": "六都寨镇",
     "coordinates": {
-      "lng": 110.975,
-      "lat": 27.326,
-      "precision": "town",
-      "note": "隆回县六都寨镇参考坐标"
+      "lng": 110.932515,
+      "lat": 27.342103,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温冲，代码 43052410522200000647）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -851,7 +901,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省隆回县六都寨镇行政区划（含温冲村/金龙温冲村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqS-17e8DJO7CUURnZQwYaP-vQlolY3HG2rztqlcnuuDmATkosucRct0eN8oL2neaxl47nMcjmpKp6BX4jrbjOZ35cs1ZogUH9ws7DT6a9csqIIty8QlA7XfQd52m7gfj1v3M_NGC9sogViAq0hVi_OyD9Yo1j7zez",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%85%AD%E9%83%BD%E5%AF%A8%E9%95%87",
         "grade": "A"
       },
       {
@@ -859,7 +909,7 @@
         "publisher": "行政区划网",
         "date": "2024",
         "summary": "隆回县六都寨镇温冲村区划代码记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCkBN_8jKy5ngJBYzTB3gNKn-RkWK7_0K4kdNsQQK48INSntcQWMUb6tEHm8Yb957sOwbLOKpxUsD1NGafhC9zbIFTnQefCUqYmdYVgfOJaAVQ5YkrmgVh9Y2cF70=",
+        "url": "http://xzqh.org/html/show/hn/36803.html",
         "grade": "A"
       },
       {
@@ -869,6 +919,14 @@
         "summary": "武冈、隆回地方族谱“下温冲”地名考证",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgEt92LfN7APDC8KVw1x37KkO2ZU6-XMhDLosDINgz8jG5drX6XhWNfxsBRF2949oDEe4Hko6BFdKW1263E87caP4i-PWZn2BGa8viKhmBUawtcpp3jYAW4mDS77th5oFYB9l2j1fj",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 隆回县六都寨镇温冲村（今金龙温冲村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 43052410522200000647（农村居民点）；来历：根据居民姓氏得名。；含义：因解放前一大户温氏居民在此，且地势为山冲，故而得名。；沿革：1949年解放初期时属隆回县2区；1953年8月；实行乡制；属明德乡神冲村；1958年人民公社化时属六都寨人民公社丁山",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40d37cb8f2bde4f133e14232280e2060&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -878,7 +936,7 @@
         "source": "维基百科/行政区划网",
         "status": "已核原文",
         "detail": "确认邵阳市隆回县六都寨镇下辖正式行政村温冲村（今称金龙温冲村）。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqS-17e8DJO7CUURnZQwYaP-vQlolY3HG2rztqlcnuuDmATkosucRct0eN8oL2neaxl47nMcjmpKp6BX4jrbjOZ35cs1ZogUH9ws7DT6a9csqIIty8QlA7XfQd52m7gfj1v3M_NGC9sogViAq0hVi_OyD9Yo1j7zez"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%85%AD%E9%83%BD%E5%AF%A8%E9%95%87"
       },
       {
         "item": "谱载古地名",
@@ -886,6 +944,20 @@
         "status": "已核原文",
         "detail": "武冈、隆回周边宗谱明确载录“温冲”“下温冲”传统山冲聚落地名。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgEt92LfN7APDC8KVw1x37KkO2ZU6-XMhDLosDINgz8jG5drX6XhWNfxsBRF2949oDEe4Hko6BFdKW1263E87caP4i-PWZn2BGa8viKhmBUawtcpp3jYAW4mDS77th5oFYB9l2j1fj"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40d37cb8f2bde4f133e14232280e2060&year=0",
+        "detail": "标准地名代码 43052410522200000647（农村居民点）；来历：根据居民姓氏得名。；含义：因解放前一大户温氏居民在此，且地势为山冲，故而得名。；沿革：1949年解放初期时属隆回县2区；1953年8月；实行乡制；属明德乡神冲村；1958年人民公社化时属六都寨人民公社丁山大队温冲中队；1963年属丁山人民公社温冲大队；1984年撤社设乡时属丁山乡温冲村；1995年属六都寨镇温冲村，2016年属金龙温冲村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40d37cb8f2bde4f133e14232280e2060&year=0",
+        "detail": "因解放前一大户温氏居民在此，且地势为山冲，故而得名。"
       }
     ],
     "verificationStatus": "verified",
@@ -964,7 +1036,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省武冈市大甸镇行政区划（含小温村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHljvfg2gI37TSW6htO9PeGN5GLAyuRmEQhYrWgM6rfw28pOk2nc3nsrh32Zc688jBy9wYZmVnsIJqoZnDyH5bvfwUKOw9993zgSFajNhuJ--3sjkCxlA4L9KI8Y1fZ4D0n5mgmZ8_GS6-W7yvEfIrr",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E7%94%B8%E9%95%87",
         "grade": "A"
       },
       {
@@ -972,7 +1044,7 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "武冈市大甸镇小温村邮政编码与村组记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsCP12GjgvZ9nnT5eG6T0q7ta6XaXxozWU9Cp1AB8mhhk2cYREVnjM2M0m8wILtloalmn2UJP9VecZHnsQxgfROT9R2osssqd06ZbYp18G4ymDgyf_HIP4TbAQiG0LmFRg2FkedwhuiyGgz6Oh0RNWcOWmDUJl86f9CMKOdtBwhy1j47wcFTQ7YoYiR8_4fWtdzLd_Ra13R8nOqzO3I0Vo9_Xu_IspdMlt0i94GhEP0v9iyl9huzQk29YpICB5hIFP9_camDPTaayUxCKNC6ZT-NF9uWKdz8awIwPZR2ayeep4k3sbLQA5g0A=",
+        "url": "https://tw.youbianku.com/%E6%B9%96%E5%8D%97%E7%9C%81%E9%82%B5%E9%98%B3%E5%B8%82%E6%AD%A6%E5%86%88%E5%B8%82%E5%8F%B8%E9%A9%AC%E5%86%B2%E9%95%87%E5%B0%8F%E6%B8%A9%E6%9D%913%E7%BB%84",
         "grade": "A"
       },
       {
@@ -980,7 +1052,7 @@
         "publisher": "IP138区划库",
         "date": "2024",
         "summary": "湖南省武冈市大甸镇小温村区划信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG15EgmRd0i7ma8Mz_xoYrizyb4_MiFBFgMO6yemMkjkdWk-WIbJOEoakuob1CrOeaQUUnUgEi4kvojC-oawDO4vEUkdFjBDPRQXWdSQ87LK1b4Q-H5ECTgaJV1jL1N4erAdH0EuPgoXz3txGDA",
+        "url": "https://www.ip138.com/post/hunan/shaoyang/wugang/19.htm",
         "grade": "A"
       }
     ],
@@ -991,7 +1063,7 @@
         "source": "维基百科/邮编库/IP138",
         "status": "已核原文",
         "detail": "三方行政区划与邮编数据库交叉印证邵阳市武冈市大甸镇下辖正式行政村小温村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHljvfg2gI37TSW6htO9PeGN5GLAyuRmEQhYrWgM6rfw28pOk2nc3nsrh32Zc688jBy9wYZmVnsIJqoZnDyH5bvfwUKOw9993zgSFajNhuJ--3sjkCxlA4L9KI8Y1fZ4D0n5mgmZ8_GS6-W7yvEfIrr"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E7%94%B8%E9%95%87"
       }
     ],
     "verificationStatus": "verified",
@@ -1070,7 +1142,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖南省新宁县白沙镇行政区划（含温头村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgURoLuUaFN8oxWPfQ3oczx_58YsVlz3zqOoIutqV3IFLjrYx6YzajaqPSARUn23Wb_RR4KVXKNQTJmxGa-Q0dCZDf1WpazgJUVsf1-JG1FtjxL4vWnOpFyzjnAFdkrMlJNAuVD-I5p3Im2C1aZ7NvVk75D4Zky5-tCOrKuVldPttyhSwAb4Rb9zWwBsN0",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BD%E6%B2%99%E9%95%87_(%E6%96%B0%E5%AE%81%E5%8E%BF)",
         "grade": "A"
       }
     ],
@@ -1081,7 +1153,7 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认邵阳市新宁县白沙镇正式下辖行政村温头村，与白沙社区、三渡村相邻。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgURoLuUaFN8oxWPfQ3oczx_58YsVlz3zqOoIutqV3IFLjrYx6YzajaqPSARUn23Wb_RR4KVXKNQTJmxGa-Q0dCZDf1WpazgJUVsf1-JG1FtjxL4vWnOpFyzjnAFdkrMlJNAuVD-I5p3Im2C1aZ7NvVk75D4Zky5-tCOrKuVldPttyhSwAb4Rb9zWwBsN0"
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%99%BD%E6%B2%99%E9%95%87_(%E6%96%B0%E5%AE%81%E5%8E%BF)"
       }
     ],
     "verificationStatus": "verified",

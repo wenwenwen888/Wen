@@ -17,10 +17,10 @@
     "district": "会东县",
     "town": "堵格镇",
     "coordinates": {
-      "lng": 102.705,
-      "lat": 26.582,
-      "precision": "town",
-      "note": "凉山州会东县堵格镇（原坪塘乡）区域示意点，请勿用于导航。"
+      "lng": 102.616309,
+      "lat": 26.799419,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村子，代码 51342610222200000039）"
     },
     "clusterGroup": "凉山会东金沙江干热河谷温姓自然村",
     "dialectGroup": "待考",
@@ -91,6 +91,14 @@
         "summary": "交叉核证三坪村温家村右线大桥工程选址与地名。",
         "url": "http://www.sccjlq.com/index.php/include/plugin/checkcode.php?mod=article&act=articleDetails&mark=yxbd&id=576",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 堵格镇三坪村温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51342610222200000039（农村居民点）；来历：以姓氏得名。；含义：因温姓人家在此居住，故名。；沿革：建县前，属会理县鱼格乡。1952年属坪塘乡。1958年属坪塘公社。1966年属上游公社。1981年属坪塘公社。1984年属坪塘乡。2013年4月撤乡建",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c3565e6f20499bb825dad256ddd0cfe2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
@@ -108,9 +116,23 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%9A%E4%B8%9C%E5%8E%BF",
         "status": "已核原文",
         "detail": "确认原坪塘乡于2013年并入凉山州会东县堵格镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c3565e6f20499bb825dad256ddd0cfe2&year=0",
+        "detail": "标准地名代码 51342610222200000039（农村居民点）；来历：以姓氏得名。；含义：因温姓人家在此居住，故名。；沿革：建县前，属会理县鱼格乡。1952年属坪塘乡。1958年属坪塘公社。1966年属上游公社。1981年属坪塘公社。1984年属坪塘乡。2013年4月撤乡建镇后属堵格镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c3565e6f20499bb825dad256ddd0cfe2&year=0",
+        "detail": "因温姓人家在此居住，故名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

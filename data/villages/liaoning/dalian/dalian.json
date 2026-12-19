@@ -100,10 +100,10 @@
       "温家村"
     ],
     "coordinates": {
-      "lng": 121.662,
-      "lat": 39.822,
-      "precision": "town",
-      "note": "采用大连市瓦房店市北部渤海沿岸土城乡温家村（统计用区划代码210281203207，WGS-84）参考坐标，完全独立于既有瓦房店杨家满族乡吴沙村温家屯（ln-dl-wjt）"
+      "lng": 121.722865,
+      "lat": 39.672058,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屯，代码 21028121222200000040）"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
@@ -175,6 +175,14 @@
         "summary": "官方行政区划数据库确认瓦房店市土城乡下辖温家村委会。",
         "grade": "B",
         "url": "http://www.xzqh.org/show/china/2022/21/210281.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 瓦房店市土城乡温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 21028121222200000040（农村居民点）；来历：因温氏人家在这里居住而得名。；含义：温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。；沿革：自1945年使用该名称至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -190,11 +198,25 @@
         "source": "P3.7 辽宁专项组核查备注",
         "status": "待实地核查",
         "detail": "需赴土城乡温家村采集村史、碑刻及胶东迁辽温氏家谱。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
+        "detail": "标准地名代码 21028121222200000040（农村居民点）；来历：因温氏人家在这里居住而得名。；含义：温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。；沿革：自1945年使用该名称至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
+        "detail": "温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ln-p3-dl-wfd-tcwjc.jpg",
@@ -530,6 +552,14 @@
         "summary": "佐证向应街道历史行政区划调整及下辖村屯架构。",
         "grade": "B",
         "url": "http://www.xzqh.org/html/show/ln/25923.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 金州区向应街道温家沟（小黑山脚下自然屯）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 21021301822200000017（农村居民点）；来历：清乾隆年间，温姓居此建屯，且位于山沟处，故得名温家沟。；含义：因姓氏和地理位置命名，温姓先居此建屯。；沿革：清乾隆年间建立该屯落，自命名后一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cec8ec8e40af7098ce97b7e540b3ab6a&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -545,6 +575,20 @@
         "source": "P3.7 辽宁专项组核查备注",
         "status": "待实地核查",
         "detail": "需赴向应街道小黑山北麓实地查清温家沟所属村委会与早年温姓开村口述史。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cec8ec8e40af7098ce97b7e540b3ab6a&year=0",
+        "detail": "标准地名代码 21021301822200000017（农村居民点）；来历：清乾隆年间，温姓居此建屯，且位于山沟处，故得名温家沟。；含义：因姓氏和地理位置命名，温姓先居此建屯。；沿革：清乾隆年间建立该屯落，自命名后一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cec8ec8e40af7098ce97b7e540b3ab6a&year=0",
+        "detail": "因姓氏和地理位置命名，温姓先居此建屯。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
@@ -656,6 +700,14 @@
         "summary": "GeoNames 中国地名数据库条目：温楼村",
         "url": "https://www.geonames.org/11827397",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大连市庄河市鞍子山乡温楼村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 21028320427610000013（村民委员会）；来历：依据温楼庙而取村名。；含义：该村有一座温楼庙。；沿革：1957年前归青堆子区管辖，其中1956年1月并区划乡，归小潮沟乡五一社管辖，1961年7月划归鞍子山人民公社，并改名为温楼大队，1983年9月改名为",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=83feca67c5be5ecfa2616ec691f3393d&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -680,6 +732,13 @@
         "status": "已核原文",
         "detail": "GeoNames 中国地名库（CN）收录居民点“温楼村”，坐标 (123.313396, 39.882632)，与庄河市鞍子山乡空间方位吻合。",
         "url": "https://www.geonames.org/11827397"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=83feca67c5be5ecfa2616ec691f3393d&year=0",
+        "detail": "标准地名代码 21028320427610000013（村民委员会）；来历：依据温楼庙而取村名。；含义：该村有一座温楼庙。；沿革：1957年前归青堆子区管辖，其中1956年1月并区划乡，归小潮沟乡五一社管辖，1961年7月划归鞍子山人民公社，并改名为温楼大队，1983年9月改名为温楼村。2003年与台山村合并至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -772,6 +831,14 @@
         "summary": "OpenStreetMap 地名要素记录：庄河市温家屯",
         "url": "https://www.openstreetmap.org/node/9250475210",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大连市庄河市塔岭镇温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 21028310122200001704（农村居民点）；来历：根据温姓命名。；含义：温氏人家居住的屯子。；沿革：1945年称为温家屯，1958年成立温家屯生产队，1983年改称为温家屯。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bab38d938a94b0c061c1b901205d7ea4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -782,6 +849,20 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家屯”，位于辽宁省大连市庄河市塔岭镇一带，经纬度 (123.243947, 39.842216)。",
         "url": "https://www.openstreetmap.org/node/9250475210"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bab38d938a94b0c061c1b901205d7ea4&year=0",
+        "detail": "标准地名代码 21028310122200001704（农村居民点）；来历：根据温姓命名。；含义：温氏人家居住的屯子。；沿革：1945年称为温家屯，1958年成立温家屯生产队，1983年改称为温家屯。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bab38d938a94b0c061c1b901205d7ea4&year=0",
+        "detail": "温氏人家居住的屯子。"
       }
     ],
     "verificationStatus": "partial",
@@ -874,6 +955,14 @@
         "summary": "GeoNames 中国地名数据库条目：温家沟",
         "url": "https://www.geonames.org/11478815",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大连市瓦房店市驼山乡温家沟",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 21028121222200000040（农村居民点）；来历：因温氏人家在这里居住而得名。；含义：温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。；沿革：自1945年使用该名称至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -884,6 +973,20 @@
         "status": "已核原文",
         "detail": "GeoNames 中国地名库（CN）收录居民点“温家沟”，坐标 (121.583, 39.771)，与瓦房店市驼山乡空间方位吻合。",
         "url": "https://www.geonames.org/11478815"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
+        "detail": "标准地名代码 21028121222200000040（农村居民点）；来历：因温氏人家在这里居住而得名。；含义：温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。；沿革：自1945年使用该名称至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
+        "detail": "温氏家族在这里居住，从事农业种植，繁衍生息，人口增多，故叫温家屯。"
       }
     ],
     "verificationStatus": "partial",

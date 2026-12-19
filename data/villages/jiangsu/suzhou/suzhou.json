@@ -17,10 +17,10 @@
     "district": "常熟市",
     "town": "莫城街道",
     "coordinates": {
-      "lng": 120.742,
-      "lat": 31.608,
-      "precision": "town",
-      "note": "苏州市常熟市莫城街道原湖村温家浜片区示意坐标，请勿用于精确导航。"
+      "lng": 120.722437,
+      "lat": 31.586859,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家浜，代码 32058110022200000488）"
     },
     "clusterGroup": "苏南吴地水乡温姓聚落",
     "dialectGroup": "待考",
@@ -77,6 +77,14 @@
         "summary": "记录温家浜片区道路建设与农宅规划归并变迁。",
         "url": "https://www.changshu.gov.cn/zgcs/gongshi/202504/efeffd618c97485b8873a365f65aa156/files/a29e931760094fd3ad5d2db7013aa563.pdf",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 苏州市常熟市莫城街道湖村·温家浜",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 32058110022200000488（农村居民点）；来历：自聚落形成后，约定俗称。；含义：以居民点旁边的温家浜河而得名。；沿革：历史沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8e77ba17f59202fd3030674418ccf9e8&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -87,10 +95,24 @@
         "url": "https://www.changshu.gov.cn/zgcs/c100303/202607/fb1958b5e40b4c64a7fcdb0f3acb6bb2.shtml",
         "status": "已核原文",
         "detail": "常熟市政府官网证实莫城街道（原莫城镇）湖村六组温家浜自然村建制。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8e77ba17f59202fd3030674418ccf9e8&year=0",
+        "detail": "标准地名代码 32058110022200000488（农村居民点）；来历：自聚落形成后，约定俗称。；含义：以居民点旁边的温家浜河而得名。；沿革：历史沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8e77ba17f59202fd3030674418ccf9e8&year=0",
+        "detail": "以居民点旁边的温家浜河而得名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "js-sz-cs-wenjianong",
@@ -452,10 +474,10 @@
     "district": "昆山市",
     "town": "巴城镇",
     "coordinates": {
-      "lng": 120.892,
-      "lat": 31.435,
-      "precision": "town",
-      "note": "苏州市昆山市巴城镇茅沙塘村参考坐标"
+      "lng": 120.890149,
+      "lat": 31.459299,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（南温焦泾，代码 32058310222200000211）"
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
@@ -512,6 +534,14 @@
         "summary": "苏州市昆山市巴城镇茅沙塘村区划及自然村名录",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 苏州市昆山市巴城镇茅沙塘村南温焦泾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 32058310222200000211（农村居民点）；来历：约定俗称，1983年6月，经第一次全国地名普查认定。；含义：因很早以前境内有温焦泾河，且在河的南岸，故名。；沿革：自1983年6月第一次全国地名普查认定后，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=49ae0293e2cc1f75c14c996e343e4749&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
@@ -522,6 +552,13 @@
         "status": "已核原文",
         "detail": "确认昆山市巴城镇茅沙塘村下辖“南温焦泾”自然村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=49ae0293e2cc1f75c14c996e343e4749&year=0",
+        "detail": "标准地名代码 32058310222200000211（农村居民点）；来历：约定俗称，1983年6月，经第一次全国地名普查认定。；含义：因很早以前境内有温焦泾河，且在河的南岸，故名。；沿革：自1983年6月第一次全国地名普查认定后，沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -544,10 +581,10 @@
     "district": "昆山市",
     "town": "巴城镇",
     "coordinates": {
-      "lng": 120.893,
-      "lat": 31.438,
-      "precision": "town",
-      "note": "苏州市昆山市巴城镇茅沙塘村北温焦泾参考坐标"
+      "lng": 120.897398,
+      "lat": 31.457869,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（北温焦泾，代码 32058310222200000020）"
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
@@ -604,6 +641,14 @@
         "summary": "苏州市昆山市巴城镇茅沙塘村区划及自然村名录",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 苏州市昆山市巴城镇茅沙塘村北温焦泾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 32058310222200000020（农村居民点）；来历：约定俗称，1983年6月，经第一次全国地名普查认定。；含义：因很早以前境内有温焦泾河，且在河的北岸而得名。；沿革：自1983年6月第一次全国地名普查认定后，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dd7709e2232abf1b7c5b0c417d414f13&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
@@ -614,6 +659,13 @@
         "status": "已核原文",
         "detail": "确认昆山市巴城镇茅沙塘村下辖“北温焦泾”自然村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ylmrdReld3rXPW8XZGrV_YczFiEDmpBOAj1utX3NQwNYFyvHIgiyYZBIZ8vhikxsmsKgMOcKmD4LtDSTX4s8ho91pEMGtSMM6Yell8vQf-woeZmqYSNH4Zb90f2u-msPfittuuVvbALtOQoNADANJcfy9IOZzQGYvej5"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dd7709e2232abf1b7c5b0c417d414f13&year=0",
+        "detail": "标准地名代码 32058310222200000020（农村居民点）；来历：约定俗称，1983年6月，经第一次全国地名普查认定。；含义：因很早以前境内有温焦泾河，且在河的北岸而得名。；沿革：自1983年6月第一次全国地名普查认定后，沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -695,7 +747,7 @@
         "publisher": "识典古籍",
         "date": "明代",
         "summary": "明张国维《吴中水利全书》卷五著录江南“温浜”原文",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfPZgkRpW2PNL_bAzdBq9u7nmO6_BGeFLumCEiYW9lQ5Pra8ziBtWVvxnJzAL75KOsObSWHJNS7JlFqcYxmmtdip6bCO0nEpypXzLp64RzwEQ-fws7W2JLh2DRriWznpNlPPfwQXKp78hC9x3m-3RPQ7Xy",
+        "url": "https://www.shidianguji.com/book/SK1034/chapter/1l9kqtyno738z",
         "grade": "A"
       }
     ],
@@ -706,7 +758,7 @@
         "source": "《吴中水利全书》/ 识典古籍",
         "status": "已核原文",
         "detail": "卷五吴中圩田浜港名录中明确著录“温浜”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfPZgkRpW2PNL_bAzdBq9u7nmO6_BGeFLumCEiYW9lQ5Pra8ziBtWVvxnJzAL75KOsObSWHJNS7JlFqcYxmmtdip6bCO0nEpypXzLp64RzwEQ-fws7W2JLh2DRriWznpNlPPfwQXKp78hC9x3m-3RPQ7Xy"
+        "url": "https://www.shidianguji.com/book/SK1034/chapter/1l9kqtyno738z"
       }
     ],
     "verificationStatus": "partial",

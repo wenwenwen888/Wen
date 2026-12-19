@@ -17,10 +17,10 @@
     "district": "曹县",
     "town": "孙老家镇",
     "coordinates": {
-      "lng": 115.654,
-      "lat": 34.725,
-      "precision": "town",
-      "note": "定位至菏泽市曹县孙老家镇温楼村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 115.71931,
+      "lat": 34.785875,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温楼村，代码 37172111122200000052）"
     },
     "clusterGroup": "山东菏泽温姓分布",
     "dialectGroup": "待考",
@@ -90,6 +90,14 @@
         "summary": "记录抗战时期八路军第344旅在曹县温楼村一带的军事历史事件。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%8E%E7%B6%93%E9%87%8E",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 孙老家镇温楼村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172111122200000052（农村居民点）；来历：根据姓氏得名。；含义：传说明朝末年，温氏自山西洪洞迁此因建村而得名。；沿革：1955年成立安六初级社，1956年与刘楼袁张庄、温楼、三官庙、马沙窝、东安六、西安六、安庄、北张庄等九个村联合，组名袁张庄高级",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=34559e85d71ebab159d74f8e8e6e92f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -107,10 +115,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%8E%E7%B6%93%E9%87%8E",
         "detail": "复核抗战时期曹县温楼村在鲁西南历史事件中的地理坐标。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=34559e85d71ebab159d74f8e8e6e92f&year=0",
+        "detail": "标准地名代码 37172111122200000052（农村居民点）；来历：根据姓氏得名。；含义：传说明朝末年，温氏自山西洪洞迁此因建村而得名。；沿革：1955年成立安六初级社，1956年与刘楼袁张庄、温楼、三官庙、马沙窝、东安六、西安六、安庄、北张庄等九个村联合，组名袁张庄高级社，1958年9月公社化时，属袁张庄大队，1961年体制调整时，自立大队，以驻地命名袁张庄大队，温楼生产大队。1984年3月体制调整后，将生产大队变更为行政村，并成立袁张庄村村民委员会，温楼自然村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=34559e85d71ebab159d74f8e8e6e92f&year=0",
+        "detail": "传说明朝末年，温氏自山西洪洞迁此因建村而得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=34559e85d71ebab159d74f8e8e6e92f&year=0",
+        "detail": "传说明朝末年，温氏自山西洪洞迁此因建村而得名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-hz-yc-yangzhuangji-wenzhuang",
@@ -130,10 +159,10 @@
     "district": "郓城县",
     "town": "杨庄集镇",
     "coordinates": {
-      "lng": 115.968,
-      "lat": 35.512,
-      "precision": "town",
-      "note": "定位至菏泽市郓城县杨庄集镇温庄村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.024629,
+      "lat": 35.63346,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 37172510222200000056）"
     },
     "clusterGroup": "山东菏泽温姓分布",
     "dialectGroup": "待考",
@@ -172,6 +201,26 @@
         "period": "当代",
         "title": "郓城县杨庄集镇建制行政村",
         "detail": "登记为山东省菏泽市郓城县杨庄集镇下辖现行行政村。"
+      },
+      {
+        "period": "清末属郓城县狄西里",
+        "title": "建制沿革",
+        "detail": "1928年隶郓城县二区长庚乡"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属常庄公社"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "属杨庄集公社"
+      },
+      {
+        "period": "1962年",
+        "title": "建制沿革",
+        "detail": "将其他3村分出，温庄大队名称未改"
       }
     ],
     "images": [
@@ -198,6 +247,14 @@
         "summary": "交叉复核杨庄集镇温庄村行政隶属关系。",
         "url": "https://www.ip138.com/post/shandong/heze/yuncheng/49.htm",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 杨庄集镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172510222200000056（农村居民点）；来历：明万历年间，根据姓氏得名。；含义：据《温氏族谱》载，明万历年间（1573-1619），温氏、王氏、周氏、共同从本县城东狄家店（今吴店）迁此立村，当时温氏人多故取村名为温庄。；沿革：清末属郓城县狄西里，19",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d2bdc9ce3ded9e63f8cbc54ff99ea931&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -208,10 +265,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%A8%E5%BA%84%E9%9B%86%E9%95%87",
         "detail": "确认山东省菏泽市郓城县杨庄集镇温庄村为现行建制行政村，温姓族谱待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d2bdc9ce3ded9e63f8cbc54ff99ea931&year=0",
+        "detail": "标准地名代码 37172510222200000056（农村居民点）；来历：明万历年间，根据姓氏得名。；含义：据《温氏族谱》载，明万历年间（1573-1619），温氏、王氏、周氏、共同从本县城东狄家店（今吴店）迁此立村，当时温氏人多故取村名为温庄。；沿革：清末属郓城县狄西里，1928年隶郓城县二区长庚乡。1940-1957年归郓城县二区。1958年属常庄公社。1961年属杨庄集公社。1962年将其他3村分出，温庄大队名称未改。1984年撤社建杨庄集乡。成立温庄村民委员会，1994 年撤销杨庄集乡，设立杨庄集镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d2bdc9ce3ded9e63f8cbc54ff99ea931&year=0",
+        "detail": "据《温氏族谱》载，明万历年间（1573-1619），温氏、王氏、周氏、共同从本县城东狄家店（今吴店）迁此立村，当时温氏人多故取村名为温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d2bdc9ce3ded9e63f8cbc54ff99ea931&year=0",
+        "detail": "据《温氏族谱》载，明万历年间（1573-1619），温氏、王氏、周氏、共同从本县城东狄家店（今吴店）迁此立村，当时温氏人多故取村名为温庄"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-hz-sx-zhongxing-wenzhuang",
@@ -273,6 +351,26 @@
         "period": "当代",
         "title": "单县终兴镇建制行政村",
         "detail": "登记为山东省菏泽市单县终兴镇下辖现行行政村。"
+      },
+      {
+        "period": "1953年",
+        "title": "建制沿革",
+        "detail": "属单县八区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属张集公社，归属温庄大队"
+      },
+      {
+        "period": "1978年",
+        "title": "建制沿革",
+        "detail": "划规为马楼乡政府管辖"
+      },
+      {
+        "period": "2001年2月",
+        "title": "建制沿革",
+        "detail": "随马楼乡整体划归终兴镇，温庄大队变更为温庄行政村，隶属于温庄行政村，同时成立了温庄自然村至今"
       }
     ],
     "images": [
@@ -299,6 +397,14 @@
         "summary": "复核山东省菏泽市单县终兴镇下辖温庄村建制。",
         "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=99CC999B1F9A8B98",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 终兴镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172210322200000170（农村居民点）；来历：根据姓氏命名。；含义：明成化十九年，温氏自本县城东温庄迁到此地建房落户，沿用旧名，得名温庄。；沿革：1953年属单县八区。1958年属张集公社，归属温庄大队。1978年划规为马楼乡政府管辖。2001年2月",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff82717d15fb39c5568dee17e8d2326&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -309,6 +415,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%BB%88%E5%85%B4%E9%95%87",
         "detail": "确认山东省菏泽市单县终兴镇温庄村为现行建制行政村，具体温姓源流待实地查谱。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff82717d15fb39c5568dee17e8d2326&year=0",
+        "detail": "标准地名代码 37172210322200000170（农村居民点）；来历：根据姓氏命名。；含义：明成化十九年，温氏自本县城东温庄迁到此地建房落户，沿用旧名，得名温庄。；沿革：1953年属单县八区。1958年属张集公社，归属温庄大队。1978年划规为马楼乡政府管辖。2001年2月，随马楼乡整体划归终兴镇，温庄大队变更为温庄行政村，隶属于温庄行政村，同时成立了温庄自然村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff82717d15fb39c5568dee17e8d2326&year=0",
+        "detail": "明成化十九年，温氏自本县城东温庄迁到此地建房落户，沿用旧名，得名温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff82717d15fb39c5568dee17e8d2326&year=0",
+        "detail": "明成化十九年，温氏自本县城东温庄迁到此地建房落户，沿用旧名，得名温庄"
       }
     ],
     "verificationStatus": "clue",
@@ -374,6 +501,21 @@
         "period": "当代",
         "title": "巨野县麒麟镇建制行政村",
         "detail": "登记为山东省菏泽市巨野县麒麟镇下辖现行行政村。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "撤区并乡，属夏官屯乡"
+      },
+      {
+        "period": "1958年9月",
+        "title": "建制沿革",
+        "detail": "属夏官屯人民公社"
+      },
+      {
+        "period": "1959年6月",
+        "title": "建制沿革",
+        "detail": "属菏泽专区"
       }
     ],
     "images": [
@@ -400,6 +542,14 @@
         "summary": "复核巨野县麒麟镇温庄村为现行建制行政村。",
         "url": "http://wap.tcmap.com.cn/SHANDONG/juyexian_zhen_wenzhuangcun.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 麒麟镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172410722200000064（农村居民点）；来历：明洪武年间，根据姓氏得名。；含义：据《温氏族谱》记载，温氏于洪武年间从山西洪洞县迁现址定居立村，以姓氏称村名为温庄。；沿革：建国初期属湖西专区巨野县夏官屯乡；1958年撤区并乡，属夏官屯乡；1958年9月",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c1c69a58ad1587b91799f0c80138586&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -410,6 +560,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E9%BA%92%E9%BA%9F%E9%95%87_(%E5%B7%A8%E9%87%8E%E5%8E%BF)",
         "detail": "确认温庄村准确隶属山东省菏泽市巨野县麒麟镇，具体温姓源流待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c1c69a58ad1587b91799f0c80138586&year=0",
+        "detail": "标准地名代码 37172410722200000064（农村居民点）；来历：明洪武年间，根据姓氏得名。；含义：据《温氏族谱》记载，温氏于洪武年间从山西洪洞县迁现址定居立村，以姓氏称村名为温庄。；沿革：建国初期属湖西专区巨野县夏官屯乡；1958年撤区并乡，属夏官屯乡；1958年9月属夏官屯人民公社；1958年9月，属济宁专区；1959年6月，属菏泽专区；1983年实行乡镇制，将温庄变更为行政村，内含温庄一个自然村，属夏官屯乡；1996年乡改镇，属麒麟镇至今；2013年根据《巨野县人民政府关于同意开发区管委会等18镇区办村委会规模调整方案的批复》（巨政字〔2"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c1c69a58ad1587b91799f0c80138586&year=0",
+        "detail": "据《温氏族谱》记载，温氏于洪武年间从山西洪洞县迁现址定居立村，以姓氏称村名为温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c1c69a58ad1587b91799f0c80138586&year=0",
+        "detail": "据《温氏族谱》记载，温氏于洪武年间从山西洪洞县迁现址定居立村，以姓氏称村名为温庄"
       }
     ],
     "verificationStatus": "clue",
@@ -433,10 +604,10 @@
     "district": "东明县",
     "town": "焦园乡",
     "coordinates": {
-      "lng": 115.058,
-      "lat": 35.448,
-      "precision": "town",
-      "note": "定位至菏泽市东明县焦园乡温寨村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 114.871772,
+      "lat": 35.052058,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温寨，代码 37172820522200000042）"
     },
     "clusterGroup": "山东菏泽温姓分布",
     "dialectGroup": "待考",
@@ -476,6 +647,11 @@
         "period": "当代",
         "title": "东明县焦园乡建制行政村",
         "detail": "登记为山东省菏泽市东明县焦园乡下辖现行行政村。"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "至1954年属东明县第十区，1958年属东明县三春公社，1961年属三春集区荆岗公社，1962年属焦园公社，1984年改属焦园乡至今"
       }
     ],
     "images": [
@@ -502,6 +678,14 @@
         "summary": "复核山东省菏泽市东明县焦园乡下辖温寨村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%84%A6%E5%9B%AD%E4%B9%A1",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 焦园乡温寨村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172820522200000042（农村居民点）；来历：元大德年间建村，根据姓氏得名。；含义：温寨村系元大德年间，由温氏祖上从山西洪洞移民所建，以姓氏命名为温寨，原村位于现村西北2千米处。1933年因黄河河道东移，全村落河，东迁到现址，仍用温寨村名。；沿革：1",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95f8e66bed6cf3f5e1ee651446e0a59a&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -512,10 +696,31 @@
         "status": "已核原文",
         "url": "https://www.xzqh.org/html/show/sd/11678.html",
         "detail": "确认山东省菏泽市东明县焦园乡温寨村为现行建制行政村，温姓开基史待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95f8e66bed6cf3f5e1ee651446e0a59a&year=0",
+        "detail": "标准地名代码 37172820522200000042（农村居民点）；来历：元大德年间建村，根据姓氏得名。；含义：温寨村系元大德年间，由温氏祖上从山西洪洞移民所建，以姓氏命名为温寨，原村位于现村西北2千米处。1933年因黄河河道东移，全村落河，东迁到现址，仍用温寨村名。；沿革：1952年至1954年属东明县第十区，1958年属东明县三春公社，1961年属三春集区荆岗公社，1962年属焦园公社，1984年改属焦园乡至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95f8e66bed6cf3f5e1ee651446e0a59a&year=0",
+        "detail": "温寨村系元大德年间，由温氏祖上从山西洪洞移民所建，以姓氏命名为温寨，原村位于现村西北2千米处。1933年因黄河河道东移，全村落河，东迁到现址，仍用温寨村名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95f8e66bed6cf3f5e1ee651446e0a59a&year=0",
+        "detail": "元大德年间建村，根据姓氏得名"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p4-hz-cx-qinghe-wenzhuang",
@@ -535,10 +740,10 @@
     "district": "曹县",
     "town": "青菏街道",
     "coordinates": {
-      "lng": 115.512,
-      "lat": 34.812,
-      "precision": "town",
-      "note": "曹县青菏街道温庄村参考坐标"
+      "lng": 115.552995,
+      "lat": 34.881314,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 37172100122200000019）"
     },
     "clusterGroup": "鲁西南温氏聚落",
     "dialectGroup": "待考",
@@ -595,7 +800,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "曹县青菏街道下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv52V6hQm8icvKKobgKEM2yuNvt_2AhivtKvKyXeVLlfPWw67SEBY-58dIWO86OAxeZS3Db3mSF6opo9v5oS3NgChnk8408ieHzxEtFoN3VaWKIw3knlVkvCJfweH_IGpcIFxr95iEhPX-oJJUYsVWOcac1bYMO5Q=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%9D%92%E8%8F%8F%E8%A1%97%E9%81%93",
         "grade": "A"
       },
       {
@@ -604,6 +809,14 @@
         "date": "2023",
         "summary": "曹县青菏街道温庄村相关政务公示",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPIh12O-LM1z5vLBmkgY_LSNwvwRKoyCvDRe8d0wXzOYCGtUncTDoqamNciFgCHNkgoa8kTp_pHjjGgwkHRoDR3zZE8Pf-1UaekUzJGFbaVQKM8OrXrsWOTGMiTuQJpQXAWyiKNTmI67CXUZlNyIP_pl3rjRvSW0sI7C9t3zXU5aYakFdHjlNPvQ_3mFyQ_6ZWjwejEjEAolwuTw==",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 曹县青菏街道温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172100122200000019（农村居民点）；来历：明朝根据姓氏得名。；含义：明朝温姓来此定居并建村，以姓氏命名，故为温庄。；沿革：1955年统称温庄村，1955年成立高级社，经上级批准，实行行政合一属于普连集区管辖，1958年公社化后，又命名温庄大队，属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6fbcaaa3d471ef5678b3799d0eaa33d&year=0",
         "grade": "A"
       }
     ],
@@ -615,6 +828,27 @@
         "status": "已核原文",
         "detail": "互证菏泽市曹县青菏街道下辖温庄村（原属莘冢集乡）。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPIh12O-LM1z5vLBmkgY_LSNwvwRKoyCvDRe8d0wXzOYCGtUncTDoqamNciFgCHNkgoa8kTp_pHjjGgwkHRoDR3zZE8Pf-1UaekUzJGFbaVQKM8OrXrsWOTGMiTuQJpQXAWyiKNTmI67CXUZlNyIP_pl3rjRvSW0sI7C9t3zXU5aYakFdHjlNPvQ_3mFyQ_6ZWjwejEjEAolwuTw=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6fbcaaa3d471ef5678b3799d0eaa33d&year=0",
+        "detail": "标准地名代码 37172100122200000019（农村居民点）；来历：明朝根据姓氏得名。；含义：明朝温姓来此定居并建村，以姓氏命名，故为温庄。；沿革：1955年统称温庄村，1955年成立高级社，经上级批准，实行行政合一属于普连集区管辖，1958年公社化后，又命名温庄大队，属于曹县普连集公社，1982年撤销公社改乡，属于温庄乡，1994年撤乡设镇，温庄乡并属普连集镇管辖，2004年经上级批准，划归县工业园区管辖，2009年划归青菏街道办事处管辖，属温庄村民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6fbcaaa3d471ef5678b3799d0eaa33d&year=0",
+        "detail": "明朝温姓来此定居并建村，以姓氏命名，故为温庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b6fbcaaa3d471ef5678b3799d0eaa33d&year=0",
+        "detail": "明朝温姓来此定居并建村，以姓氏命名，故为温庄"
       }
     ],
     "verificationStatus": "verified",
@@ -697,7 +931,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "曹县朱洪庙镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDootHEB_wbzsisd9hZcDOaXkbcRxWjnLzUdQz3NqmZbyDJqSfGDUiGtBM7pXJzh-cRdRy4-CGTNkde02M9zJzbT6EhqVzzb7RIjgNBQPUfpeaCV9LMvGAgUUNSISAWwb1etxijmgZ7F3DZ1XOI7HILKo85q4a4JgB",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%9C%B1%E6%B4%AA%E5%BA%99%E9%95%87",
         "grade": "A"
       },
       {
@@ -705,7 +939,7 @@
         "publisher": "行政区划网",
         "date": "2022",
         "summary": "曹县朱洪庙镇行政区划沿革",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM534Ndh7im4y-TrN6lz4LCEjSVvuyZeQFBCPtpEyo3I_fP9KfqchP8Xg5peETOufINyY7JH7VI0ykUWDma75aNmKmzG49DAnHefdnHktUru38H68kM1BOZU63MCgGNkOePA==",
+        "url": "https://www.xzqh.org/html/show/sd/29278.html",
         "grade": "A"
       }
     ],
@@ -716,7 +950,7 @@
         "source": "维基百科与行政区划网",
         "status": "已核原文",
         "detail": "互证菏泽市曹县朱洪庙镇下辖温庄村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDootHEB_wbzsisd9hZcDOaXkbcRxWjnLzUdQz3NqmZbyDJqSfGDUiGtBM7pXJzh-cRdRy4-CGTNkde02M9zJzbT6EhqVzzb7RIjgNBQPUfpeaCV9LMvGAgUUNSISAWwb1etxijmgZ7F3DZ1XOI7HILKo85q4a4JgB"
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%9C%B1%E6%B4%AA%E5%BA%99%E9%95%87"
       }
     ],
     "verificationStatus": "verified",
@@ -801,7 +1035,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "牡丹区佃户屯街道下辖社区与村居名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFdQhI5YY0buCIyCZ62HqI-1-JmifMzLNYbjc7jy_OxPTte2mpmb0fV9HbLMC5nfhsonPerCz_j38YWWBQJvSi5rYb2Kx6PCiwABvwSbnIixfqiTGIHU1FK9UP8aA1KbyxNSd5ntVLap2_svMk4DcCiclnz7Rsm_DLoqSaC_Nt_4w=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E4%BD%83%E6%88%B7%E5%B1%AF%E8%A1%97%E9%81%93",
         "grade": "A"
       },
       {
@@ -810,6 +1044,14 @@
         "date": "2023",
         "summary": "菏泽市牡丹区佃户屯街道温堂社区档案",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAdwg-MAFa1pEdtmnCkAfzsGwfRL07NppiPAI5vY3CK6zVWS8EtbO7C5x-q7xCPgN9-ULbQ9iXAlKoSJD8nZ5vBMDkrvAMHYGYE-06J8am1qZMF-pMRRK39KNNSFny-Gx0aAhS_yjGHHXcJosExViItG7FGmyNxkHk2AmZx2GtBaU",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 牡丹区佃户屯街道温堂社区",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37170201321620000025（社区）；来历：因村民委员会驻地得名。；含义：我李氏史载于明初由山西洪洞迁来曹州城西葮密寨，后又移红马，半华台，最后至香炉寺，始安居址，七世祖李得林分支到邑水岸温堂村附温氏而居是永久居址。；沿革：1955年成立温堂初级社，19",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1f45c5cfda79bec0fb3481299702802a&year=0",
         "grade": "A"
       }
     ],
@@ -821,6 +1063,27 @@
         "status": "已核原文",
         "detail": "确认牡丹区佃户屯街道下辖温堂社区（原温堂村）。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAdwg-MAFa1pEdtmnCkAfzsGwfRL07NppiPAI5vY3CK6zVWS8EtbO7C5x-q7xCPgN9-ULbQ9iXAlKoSJD8nZ5vBMDkrvAMHYGYE-06J8am1qZMF-pMRRK39KNNSFny-Gx0aAhS_yjGHHXcJosExViItG7FGmyNxkHk2AmZx2GtBaU"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1f45c5cfda79bec0fb3481299702802a&year=0",
+        "detail": "标准地名代码 37170201321620000025（社区）；来历：因村民委员会驻地得名。；含义：我李氏史载于明初由山西洪洞迁来曹州城西葮密寨，后又移红马，半华台，最后至香炉寺，始安居址，七世祖李得林分支到邑水岸温堂村附温氏而居是永久居址。；沿革：1955年成立温堂初级社，1956年组成温堂高级社，1958年公社化时，自立大队，以驻地命名温堂大队，1984年体制调整后将生产大队变更为行政村，后来调整为社区并成立温堂社区居民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1f45c5cfda79bec0fb3481299702802a&year=0",
+        "detail": "我李氏史载于明初由山西洪洞迁来曹州城西葮密寨，后又移红马，半华台，最后至香炉寺，始安居址，七世祖李得林分支到邑水岸温堂村附温氏而居是永久居址。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1f45c5cfda79bec0fb3481299702802a&year=0",
+        "detail": "我李氏史载于明初由山西洪洞迁来曹州城西葮密寨，后又移红马，半华台，最后至香炉寺，始安居址，七世祖李得林分支到邑水岸温堂村附温氏而居是永久居址"
       }
     ],
     "verificationStatus": "verified",
@@ -903,7 +1166,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "鄄城县红船镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFIZ10R1WRn3DuRnwjSOm1nG3KKKyI_9yc7VZYXo9vPuq--Ko8OSY6IQ4GY0o_PBKX6SCV5kXUGom63skzRb9mx2frZneDn3Xy_ZpvTVPVAiAu6-MR4uG-35MasaPpy7NcEjv2FLfF3ZSuAiAii7TH",
+        "url": "https://zh.wikipedia.org/zh-cn/%E7%BA%A2%E8%88%B9%E9%95%87",
         "grade": "A"
       },
       {
@@ -912,6 +1175,14 @@
         "date": "2023",
         "summary": "鄄城县红船镇温刘黄村地名档案",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeN5fQA1FX678Sl10tmI0-Nuy2NRzLi27Id1YORS7qSwYW0a-FpH11rmOVKoxkTb28S1oq9ktcWeZVr8X9K6Fj_4F8Y-DKf9Vgt68waehrolnh0Xi3bZXyEJIQehgWJEDPuXWZaEg6gVEjN6haDtqAJG1rQVfdDahU9FNys329ckF9qg==",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 鄄城县红船镇温刘黄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37172610227610000022（村民委员会）；来历：因村委会管辖辖黄庄、东黄庄、刘庄、温庄四个自然村，村名组合而得名。；含义：四个地理方位紧密相连的自然村温庄、刘庄、老黄庄、圣寺黄庄组成一个行政村，各去村庄首字形成，取名温刘黄村村民委员会名称。；沿革：19",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7c7889be980c0a98d564149317bd2280&year=0",
         "grade": "A"
       }
     ],
@@ -923,6 +1194,13 @@
         "status": "已核原文",
         "detail": "互证菏泽市鄄城县红船镇下辖温刘黄村。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeN5fQA1FX678Sl10tmI0-Nuy2NRzLi27Id1YORS7qSwYW0a-FpH11rmOVKoxkTb28S1oq9ktcWeZVr8X9K6Fj_4F8Y-DKf9Vgt68waehrolnh0Xi3bZXyEJIQehgWJEDPuXWZaEg6gVEjN6haDtqAJG1rQVfdDahU9FNys329ckF9qg=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7c7889be980c0a98d564149317bd2280&year=0",
+        "detail": "标准地名代码 37172610227610000022（村民委员会）；来历：因村委会管辖辖黄庄、东黄庄、刘庄、温庄四个自然村，村名组合而得名。；含义：四个地理方位紧密相连的自然村温庄、刘庄、老黄庄、圣寺黄庄组成一个行政村，各去村庄首字形成，取名温刘黄村村民委员会名称。；沿革：1955年成立高级社。由黄庄、温庄、刘庄几村合一成立刘庄高级社。属引马区管辖。1958年公社化后，于王庄、李庄、苗庄、黄庄、刘庄等十三庄合并大队，称红西大队，属引马公社管辖。1979年1月，单独建红船公社，红西大队归属红船公社，1983年红船撤社改镇，1978年大队改村，老大队解散。以自然村为行政村有黄庄行政村、温刘庄行政村。1991年黄庄、温刘两个行政村合"
       }
     ],
     "verificationStatus": "verified",

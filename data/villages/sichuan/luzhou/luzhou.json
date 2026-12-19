@@ -268,10 +268,10 @@
     "district": "泸县",
     "town": "玉蟾街道",
     "coordinates": {
-      "lng": 105.3818,
-      "lat": 29.1514,
-      "precision": "town",
-      "note": "泸州市泸县玉蟾街道参考坐标"
+      "lng": 105.376809,
+      "lat": 29.153056,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（玉蟾街道，代码 51052100121500000000）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -334,7 +334,7 @@
         "publisher": "县志大全 xianzhidaquan.com",
         "date": "1938/当代整理",
         "summary": "民国二十七年《泸县志》提要（总纂温翰桢）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXyi5gaqIegrV3ZXdljILPiofV5I6_rXqrf_ePJX7M1DPoFZqdKP9ZMS_GJE5tt6yR0UVMMe_DlKL2qWSvcTXMCFDfbha6GjAxF3E8nXdJ7s_pogzvATyiFypQBvfPbHzgSi-xL6G4lsg=",
+        "url": "https://www.xianzhidaquan.com/m/article.php?id=2483",
         "grade": "A"
       },
       {
@@ -342,8 +342,16 @@
         "publisher": "中国白酒金三角文史网 baijiutriangle.com",
         "date": "当代",
         "summary": "泸州温氏文史与清光绪举人温翰桢生平纪略",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Z7l5rAyL7OsNv576uKYjFoSKlOL2F2Rq6el8HgaDeIvGvmNJOBIEWpIKPRoQTO6nSSYgOl2j-scQN7ALlqjfH1yYLvP_f35STTYJSxKNaovh-UMxyQlRb_2vnqnRkkW9oP5JL3mfmxwvs0eh_67kglVed1JtpiJeCDz0svnJcii2SArKAWQ6ugNloec=",
+        "url": "https://www.baijiutriangle.com/post/zhang-shi-zhao-yu-wen-xiao-quan-bei-jiao-xiang-fen/",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省泸州市泸县玉蟾街道（民国《泸县志》总纂温翰桢暨泸州温氏文脉）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51052100121500000000（乡级行政区）；来历：以自然地理实体得名。；含义：因境内有川南明珠玉蟾山，故名。；沿革：2014年4月，福集镇析出部分区域，设立玉蟾街道，辖原福集镇的祥和、怡园、清溪、朝阳、西苑、康桥、建设、工矿、清平、龙桥10个社区和九曲河",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=757d6c9ef69782899f2182fd0f499787&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -353,7 +361,14 @@
         "source": "民国二十七年《泸县志》提要",
         "status": "已核原文",
         "detail": "明确记载清光绪举人、民国众议院议员温翰桢（字筱泉）总纂《泸县志》，打破泸县零记录。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXyi5gaqIegrV3ZXdljILPiofV5I6_rXqrf_ePJX7M1DPoFZqdKP9ZMS_GJE5tt6yR0UVMMe_DlKL2qWSvcTXMCFDfbha6GjAxF3E8nXdJ7s_pogzvATyiFypQBvfPbHzgSi-xL6G4lsg="
+        "url": "https://www.xianzhidaquan.com/m/article.php?id=2483"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=757d6c9ef69782899f2182fd0f499787&year=0",
+        "detail": "标准地名代码 51052100121500000000（乡级行政区）；来历：以自然地理实体得名。；含义：因境内有川南明珠玉蟾山，故名。；沿革：2014年4月，福集镇析出部分区域，设立玉蟾街道，辖原福集镇的祥和、怡园、清溪、朝阳、西苑、康桥、建设、工矿、清平、龙桥10个社区和九曲河、代桥、水竹林、小马滩、古二井、玉蟾、白龙塔、神龙、龙朝、黄金、龙华、马溪河12个村所属行政区域。"
       }
     ],
     "verificationStatus": "verified",

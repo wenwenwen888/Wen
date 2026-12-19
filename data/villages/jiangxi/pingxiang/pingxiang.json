@@ -13,10 +13,10 @@
     "district": "安源区",
     "town": "青山镇",
     "coordinates": {
-      "lng": 113.802,
-      "lat": 27.614,
-      "precision": "town",
-      "note": "定位至萍乡市安源区青山镇温盘村片区"
+      "lng": 113.776794,
+      "lat": 27.691144,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温盘村村民委员会，代码 36030210327610000010）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "待考",
@@ -57,6 +57,26 @@
         "period": "当代",
         "title": "载入江西省征地区片综合地价行政村名录",
         "detail": "省市政府官方文件明确将温盘村列为萍乡市安源区青山镇下辖行政村。"
+      },
+      {
+        "period": "1949年8月",
+        "title": "建制沿革",
+        "detail": "前属鸣盛乡第七保"
+      },
+      {
+        "period": "1950年8月",
+        "title": "建制沿革",
+        "detail": "后为湘东区温盘乡"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "为第九区温盘乡"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "复为湘东区温盘乡"
       }
     ],
     "newsAndSources": [
@@ -73,6 +93,14 @@
         "summary": "核实温盘村隶属安源区青山镇，与青山村、葡萄村、大城村、高枧村等相邻。",
         "url": "http://m.yigecun.com/lelist/listcun.aspx?id=A1A5347ED2C55BA2",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 青山镇温盘村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ded97c0f7523659e7d7fec27c1bb1eda&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36030210327610000010（村民委员会）；来历：因驻地得名。；含义：因该组织是村民自我管理、自我教育的基层群众性组织，以境内温盘地片得名。；沿革：1949年8月前属鸣盛乡第七保。1950年8月后为湘东区温盘乡。1952年为第九区温盘乡。1956年复为湘",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -82,11 +110,18 @@
         "status": "公开网页核证",
         "url": "http://www.quannan.gov.cn/qnxxxgk/zrzyv/202408/5a69e4d580994fde94e0c79747c7b80b/files/3ddef30a38fa4cc3aa9d4829522a7425.pdf",
         "detail": "官方区片地价文件中准确列明安源区青山镇温盘村（注意区别于毗邻高坑镇）。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ded97c0f7523659e7d7fec27c1bb1eda&year=0",
+        "detail": "标准地名代码 36030210327610000010（村民委员会）；来历：因驻地得名。；含义：因该组织是村民自我管理、自我教育的基层群众性组织，以境内温盘地片得名。；沿革：1949年8月前属鸣盛乡第七保。1950年8月后为湘东区温盘乡。1952年为第九区温盘乡。1956年复为湘东区温盘乡。1958年为湘东公社火源大队。1962年为大城公社温盘大队。1966年属湘东公社。1969年划归青山镇。1984年3月改称温盘村村民委员会至今。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/jx-p3-px-ay-wenpan.jpg",
@@ -200,10 +235,10 @@
     "district": "湘东区",
     "town": "老关镇",
     "coordinates": {
-      "lng": 113.658,
-      "lat": 27.628,
-      "precision": "town",
-      "note": "定位至萍乡市湘东区老关镇檀梓村片区"
+      "lng": 113.657664,
+      "lat": 27.640949,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家坊，代码 36031310222200000110）"
     },
     "clusterGroup": "赣北赣东赣西温氏群落",
     "dialectGroup": "待考",
@@ -244,6 +279,16 @@
         "period": "当代",
         "title": "檀梓村温家坊组载入乡村项目备案公示",
         "detail": "湘东区老关镇檀梓村温家坊组见于地方乡村建设与分布式光伏公开备案信息。"
+      },
+      {
+        "period": "清雍正庚戌年间",
+        "title": "建制沿革",
+        "detail": "张永科携眷由长沙府浏阳徙此定居"
+      },
+      {
+        "period": "2003年",
+        "title": "建制沿革",
+        "detail": "撤乡并村，属檀梓村民委员会"
       }
     ],
     "newsAndSources": [
@@ -253,6 +298,14 @@
         "summary": "实证老关镇檀梓村下辖村民小组“温家坊组”。",
         "url": "https://jiangxi.bidchance.com/tsp_360300_90_10_130009_20.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 老关镇檀梓村温家坊组",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86894da25853454b6f3aed3ed12617e&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 36031310222200000110（农村居民点）；来历：根据姓氏得名。；含义：该村原以温姓为主，温姓在此创业后，人口不断增加，建有成片房屋，故名温家坊。；沿革：清雍正庚戌年间，张永科携眷由长沙府浏阳徙此定居。2003年撤乡并村，属檀梓村民委员会。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -262,11 +315,32 @@
         "status": "公开网页核证",
         "url": "https://jiangxi.bidchance.com/tsp_360300_90_10_130009_20.html",
         "detail": "公开备案信息明确列明湘东区老关镇檀梓村温家坊组。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86894da25853454b6f3aed3ed12617e&year=0",
+        "detail": "标准地名代码 36031310222200000110（农村居民点）；来历：根据姓氏得名。；含义：该村原以温姓为主，温姓在此创业后，人口不断增加，建有成片房屋，故名温家坊。；沿革：清雍正庚戌年间，张永科携眷由长沙府浏阳徙此定居。2003年撤乡并村，属檀梓村民委员会。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86894da25853454b6f3aed3ed12617e&year=0",
+        "detail": "该村原以温姓为主，温姓在此创业后，人口不断增加，建有成片房屋，故名温家坊。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=86894da25853454b6f3aed3ed12617e&year=0",
+        "detail": "清雍正庚戌年间，张永科携眷由长沙府浏阳徙此定居"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/jx-p3-px-xd-tanzi-wenjiafang.jpg",

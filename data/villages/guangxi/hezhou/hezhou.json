@@ -390,7 +390,7 @@
         "publisher": "搜狐网客家文史（sohu.com）",
         "date": "2020",
         "summary": "贺州钟山西湾客家人分布考（观音岩・车田头赖姓与温姓大姓）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNxlwp9PFpSUYYZKIXxQxb5x7jUVGbpcyMoipveO4D5-vHoZymZQsA0KJ33YKXxWHyJJdIS4vTAYNVCYm9bZqqrD7qwmmRhSZ12jTzf77zFOLQzTT",
+        "url": "https://m.sohu.com/n/469511007/",
         "grade": "B"
       },
       {
@@ -398,7 +398,15 @@
         "publisher": "客家通（kejiatong.com）",
         "date": "2021",
         "summary": "广西桂东贺州客家大姓聚落源流（西湾观音岩・车田头温姓）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ==",
+        "url": "https://wap.kejiatong.com/funny/2022-09-28/12612.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 贺州市平桂区西湾街道观音岩自然村（桂东客家温姓大姓村）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2193271956c92c88276702609c14c71e&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45110200422200000013（农村居民点）；来历：以岩洞而得名。；含义：观音：指观音菩萨；岩：指岩洞。因观音岩山上的岩洞名，故名。；沿革：清乾隆中期始称观音岩，1995年设立观音岩村至今。",
         "grade": "A"
       }
     ],
@@ -409,7 +417,14 @@
         "source": "客家通及桂东客家文史资料",
         "status": "已核原文",
         "detail": "明确记载原钟山县西湾镇（今平桂区西湾街道）观音岩、车田头客家人约2500人，其中赖姓和温姓为当地大姓。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ=="
+        "url": "https://wap.kejiatong.com/funny/2022-09-28/12612.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2193271956c92c88276702609c14c71e&year=0",
+        "detail": "标准地名代码 45110200422200000013（农村居民点）；来历：以岩洞而得名。；含义：观音：指观音菩萨；岩：指岩洞。因观音岩山上的岩洞名，故名。；沿革：清乾隆中期始称观音岩，1995年设立观音岩村至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -433,10 +448,10 @@
     "district": "平桂区",
     "town": "西湾街道",
     "coordinates": {
-      "lng": 111.45,
-      "lat": 24.48,
-      "precision": "town",
-      "note": "平桂区西湾街道车田头参考坐标"
+      "lng": 111.479123,
+      "lat": 24.458551,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（车田头村，代码 45110200422200000019）"
     },
     "clusterGroup": "桂东客家温氏",
     "dialectGroup": "客家民系",
@@ -481,6 +496,11 @@
         "period": "清代至今",
         "title": "客家温姓、赖姓聚居于原钟山县西湾镇（今平桂区",
         "detail": "客家温姓、赖姓聚居于原钟山县西湾镇（今平桂区西湾街道）车田头村。"
+      },
+      {
+        "period": "清朝初年（1644）西湾黄姓",
+        "title": "建制沿革",
+        "detail": "王姓、刘姓人家迁入此地居住至今"
       }
     ],
     "images": [
@@ -497,7 +517,7 @@
         "publisher": "搜狐网客家文史（sohu.com）",
         "date": "2020",
         "summary": "贺州钟山西湾客家人分布考（车田头・观音岩赖姓与温姓大姓）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNxlwp9PFpSUYYZKIXxQxb5x7jUVGbpcyMoipveO4D5-vHoZymZQsA0KJ33YKXxWHyJJdIS4vTAYNVCYm9bZqqrD7qwmmRhSZ12jTzf77zFOLQzTT",
+        "url": "https://m.sohu.com/n/469511007/",
         "grade": "B"
       },
       {
@@ -505,7 +525,15 @@
         "publisher": "客家通（kejiatong.com）",
         "date": "2021",
         "summary": "广西桂东贺州客家大姓聚落源流（西湾车田头温姓）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ==",
+        "url": "https://wap.kejiatong.com/funny/2022-09-28/12612.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 贺州市平桂区西湾街道车田头自然村（桂东客家温姓大姓村）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4afe243df58036693163a5b8586e362c&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45110200422200000019（农村居民点）；来历：以用具取名。；含义：因当地村民用大水车浇灌水田，故名。；沿革：清朝初年（1644）西湾黄姓、王姓、刘姓人家迁入此地居住至今。",
         "grade": "A"
       }
     ],
@@ -516,7 +544,14 @@
         "source": "客家通及桂东客家文史资料",
         "status": "已核原文",
         "detail": "明确记载西湾镇车田头、观音岩客家人约2500人，赖姓与温姓为当地大姓。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYaF0_azdFBN5m5dmwQo6waM-lPgBeSU112ITcu3JyRsXTfOvniCtgx9GUSDpmnL5t15d_HZU46RPcGWxJPftih__IbbdDk9r2aRJFwsfqIwucgAPNq6W2q4Hui-NiOP_9F4dmf1rb2TkdQ=="
+        "url": "https://wap.kejiatong.com/funny/2022-09-28/12612.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4afe243df58036693163a5b8586e362c&year=0",
+        "detail": "标准地名代码 45110200422200000019（农村居民点）；来历：以用具取名。；含义：因当地村民用大水车浇灌水田，故名。；沿革：清朝初年（1644）西湾黄姓、王姓、刘姓人家迁入此地居住至今。"
       }
     ],
     "verificationStatus": "verified",

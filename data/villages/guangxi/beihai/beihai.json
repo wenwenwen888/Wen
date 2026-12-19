@@ -111,10 +111,10 @@
     "district": "合浦县",
     "town": "西场镇",
     "coordinates": {
-      "lng": 109.21,
-      "lat": 21.66,
-      "precision": "county",
-      "note": "合浦县区域示意点，未核村址，请勿用于导航。"
+      "lng": 109.491212,
+      "lat": 21.809853,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -140,7 +140,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清朝雍正年间（1723-1735）",
+        "title": "建制沿革",
+        "detail": "有此村，名称至今不变"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gx-bh-xc-ww.jpg",
@@ -156,6 +162,14 @@
         "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=36",
         "summary": "第 36 页记述位置、人口和村名由来。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 合浦县西场镇温屋",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第二批",
@@ -166,10 +180,31 @@
         "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=36",
         "status": "已核原文",
         "detail": "第 36 页记述位置、人口和村名由来。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-bh-xc-lwd",
@@ -190,10 +225,10 @@
     "district": "合浦县",
     "town": "西场镇",
     "coordinates": {
-      "lng": 109.21,
-      "lat": 21.66,
-      "precision": "county",
-      "note": "合浦县区域示意点，未核村址，请勿用于导航。"
+      "lng": 108.929006,
+      "lat": 21.699659,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（老温垌村，代码 45052110222200000104）"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -235,6 +270,14 @@
         "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=45",
         "summary": "第 45 页老温大队、老温垌两条互相印证驻地和村名。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 合浦县西场镇老温垌",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f0d226443e080382b94f5feedca7335&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052110222200000104（农村居民点）；来历：因以居住地村民姓氏、地理特征而得名。；含义：姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村。；沿革：于清朝乾隆五年（1740）建村，名称沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第二批",
@@ -245,10 +288,31 @@
         "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=45",
         "status": "已核原文",
         "detail": "第 45 页老温大队、老温垌两条互相印证驻地和村名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f0d226443e080382b94f5feedca7335&year=0",
+        "detail": "标准地名代码 45052110222200000104（农村居民点）；来历：因以居住地村民姓氏、地理特征而得名。；含义：姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村。；沿革：于清朝乾隆五年（1740）建村，名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f0d226443e080382b94f5feedca7335&year=0",
+        "detail": "姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f0d226443e080382b94f5feedca7335&year=0",
+        "detail": "姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-bh-sw-ww",
@@ -269,10 +333,10 @@
     "district": "合浦县",
     "town": "石湾镇",
     "coordinates": {
-      "lng": 109.21,
-      "lat": 21.66,
-      "precision": "county",
-      "note": "合浦县区域示意点，未核村址，请勿用于导航。"
+      "lng": 109.491212,
+      "lat": 21.809853,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -298,7 +362,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清朝雍正年间（1723-1735）",
+        "title": "建制沿革",
+        "detail": "有此村，名称至今不变"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gx-bh-sw-ww.jpg",
@@ -314,6 +384,14 @@
         "url": "https://bhlib.cn/d/file/2019-10-06/eca18e34803435c4f3dc3de1d24d0bad.pdf#page=31",
         "summary": "第 31 页温屋条记述地名由来、方向和调查人口。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 合浦县石湾镇温屋",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第二批",
@@ -324,10 +402,31 @@
         "url": "https://bhlib.cn/d/file/2019-10-06/eca18e34803435c4f3dc3de1d24d0bad.pdf#page=31",
         "status": "已核原文",
         "detail": "第 31 页温屋条记述地名由来、方向和调查人口。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-bh-wj-wwn",
@@ -347,10 +446,10 @@
     "district": "合浦县",
     "town": "乌家镇",
     "coordinates": {
-      "lng": 109.21,
-      "lat": 21.66,
-      "precision": "county",
-      "note": "合浦县区域示意点，未核村址，请勿用于导航。"
+      "lng": 108.987301,
+      "lat": 21.729198,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋囊村，代码 45052110422200000045）"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -392,6 +491,14 @@
         "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf#page=16",
         "summary": "第 16 页载有居民姓氏和低洼地形。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 合浦县乌家镇温屋囊",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=efa35ba6002235e27709ea1b94817940&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052110422200000045（农村居民点）；来历：因居住地村民的姓氏、地形特征而得名。；含义：从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）。；沿革：该村于清康熙年间（1661-1722），名称沿用至今",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第二批",
@@ -402,10 +509,31 @@
         "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf#page=16",
         "status": "已核原文",
         "detail": "第 16 页载有居民姓氏和低洼地形。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=efa35ba6002235e27709ea1b94817940&year=0",
+        "detail": "标准地名代码 45052110422200000045（农村居民点）；来历：因居住地村民的姓氏、地形特征而得名。；含义：从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）。；沿革：该村于清康熙年间（1661-1722），名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=efa35ba6002235e27709ea1b94817940&year=0",
+        "detail": "从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=efa35ba6002235e27709ea1b94817940&year=0",
+        "detail": "从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gx-bh-fc-fcx",
@@ -502,10 +630,10 @@
       "红碑城村温屋村"
     ],
     "coordinates": {
-      "lng": 109.3323,
-      "lat": 21.7497,
-      "precision": "town",
-      "note": "采用合浦县石康镇中心（WGS-84）参考坐标，严格区别于已入库的白沙/西场/石湾/乌家/福成6处"
+      "lng": 109.491212,
+      "lat": 21.809853,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -546,6 +674,11 @@
         "period": "明清至当代",
         "title": "红碑城温屋村延续",
         "detail": "作为合浦县石康镇红碑城村下辖自然村载入公开乡村地名名录。"
+      },
+      {
+        "period": "清朝雍正年间（1723-1735）",
+        "title": "建制沿革",
+        "detail": "有此村，名称至今不变"
       }
     ],
     "newsAndSources": [
@@ -555,6 +688,14 @@
         "summary": "明确记载北海市合浦县石康镇红碑城村委员会辖区内包含自然村“温屋村”。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=4892C9966E98BE7E",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 红碑城村温屋村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -564,11 +705,32 @@
         "status": "公开网页核证",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=4892C9966E98BE7E",
         "detail": "确认合浦县石康镇红碑城村下辖实名“温屋村”，与已入库合浦5处分属不同乡镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gx-p3-bh-hp-hongbeicheng-wenwu.jpg",
@@ -593,10 +755,10 @@
       "石城村温屋岭"
     ],
     "coordinates": {
-      "lng": 109.4241,
-      "lat": 21.8355,
-      "precision": "town",
-      "note": "采用合浦县常乐镇中心（WGS-84）参考坐标，核实石城温屋岭归属常乐镇石城村委"
+      "lng": 109.434823,
+      "lat": 21.845134,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋岭村，代码 45052111222200000241）"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -637,6 +799,11 @@
         "period": "清至当代",
         "title": "石城温屋岭立村与延续",
         "detail": "作为常乐镇石城村委自然村见诸合浦地方网、电力线路环评及乡村名录。"
+      },
+      {
+        "period": "清朝乾隆年间（1736-1795）",
+        "title": "建制沿革",
+        "detail": "起有此村，至今不变"
       }
     ],
     "newsAndSources": [
@@ -653,6 +820,14 @@
         "summary": "核实石城村隶属北海市合浦县常乐镇管辖。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=58248540C7DF2AA9",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 石城村温屋岭",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6912cd418203693a1b82693c10b8b9ca&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052111222200000241（农村居民点）；来历：根据村庄座落地势特征及村民姓氏而得名。；含义：有三户姓温人家到一山岭下面大幅平坦高坡定居，故名温屋岭村。；沿革：清朝乾隆年间（1736-1795）起有此村，至今不变。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -662,11 +837,32 @@
         "status": "公开网页核证",
         "url": "https://www.hepu123.com/forum.php?mod=viewthread&tid=633059",
         "detail": "确认“石城温屋岭”隶属合浦县常乐镇石城村委，与已入库石湾、西场、白沙、乌家各村互不重叠。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6912cd418203693a1b82693c10b8b9ca&year=0",
+        "detail": "标准地名代码 45052111222200000241（农村居民点）；来历：根据村庄座落地势特征及村民姓氏而得名。；含义：有三户姓温人家到一山岭下面大幅平坦高坡定居，故名温屋岭村。；沿革：清朝乾隆年间（1736-1795）起有此村，至今不变。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6912cd418203693a1b82693c10b8b9ca&year=0",
+        "detail": "有三户姓温人家到一山岭下面大幅平坦高坡定居，故名温屋岭村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6912cd418203693a1b82693c10b8b9ca&year=0",
+        "detail": "有三户姓温人家到一山岭下面大幅平坦高坡定居，故名温屋岭村"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-bh-hp-shicheng-wenwuling.jpg",
@@ -691,10 +887,10 @@
       "平洋村温屋"
     ],
     "coordinates": {
-      "lng": 109.4241,
-      "lat": 21.8355,
-      "precision": "town",
-      "note": "采用合浦县常乐镇中心（WGS-84）参考坐标"
+      "lng": 109.491212,
+      "lat": 21.809853,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
@@ -735,6 +931,11 @@
         "period": "明清至当代",
         "title": "平洋村温屋聚落存续",
         "detail": "与赵屋、书房屋并列载入合浦县常乐镇平洋村地名名录。"
+      },
+      {
+        "period": "清朝雍正年间（1723-1735）",
+        "title": "建制沿革",
+        "detail": "有此村，名称至今不变"
       }
     ],
     "newsAndSources": [
@@ -751,6 +952,14 @@
         "summary": "核实平洋村为北海市合浦县常乐镇下辖行政村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%B8%E4%B9%90%E9%95%87_(%E5%90%88%E6%B5%A6%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 平洋村温屋",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -760,11 +969,32 @@
         "status": "公开网页核证",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=A3C9F61E9ED970D2",
         "detail": "证实合浦县常乐镇平洋村下辖“温屋”自然村，与石城村温屋岭分属不同行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "有一户姓温的人到此定居，故名温屋村"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-bh-hp-pingyang-wenwu.jpg",
@@ -965,7 +1195,7 @@
         "publisher": "云家谱（yunjiapu.com）",
         "date": "2023",
         "summary": "清嘉庆写本《温氏族谱（温宗礼支系）》提要（四世温子寿迁合浦东塘乡）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcK2TKyf0jEvek8OZ_82LJTvHuE0D82KKtSYxOVefb6VFy4TxqNQGlFOyJSQpUdRjAvCGU4u9BWATeegEdL1lJXeilbIIZj98Xxpz1c_rZ-7TCTVFb7fn0d8l_yXc=",
+        "url": "https://www.yunjiapu.com/index.php/u/332",
         "grade": "B"
       },
       {
@@ -973,7 +1203,7 @@
         "publisher": "中华寻根网/谱牒库（gensbook.com）",
         "date": "2023",
         "summary": "《温氏族谱（温宗礼支系）》书目及外迁合浦记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG43RgNi0gKVA5lONNfiPHF5E_bS7jhnezJMFQEq26mfOFgZIsoAU1Mzec-l16FOwaqAV_P-Q0NEztXErr8SKwO_k3T4pGKdJLIf9T2j5vcYDlMJiGi2UF7fn8Rk2Df",
+        "url": "https://pu.gensbook.com/post/234226.html",
         "grade": "B"
       }
     ],
@@ -984,7 +1214,7 @@
         "source": "清嘉庆写本《温氏族谱（温宗礼支系）》",
         "status": "已核原文",
         "detail": "确载宁化石壁迁梅始祖温宗礼（念一郎）第四世温子寿迁居合浦县东塘乡。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcK2TKyf0jEvek8OZ_82LJTvHuE0D82KKtSYxOVefb6VFy4TxqNQGlFOyJSQpUdRjAvCGU4u9BWATeegEdL1lJXeilbIIZj98Xxpz1c_rZ-7TCTVFb7fn0d8l_yXc="
+        "url": "https://www.yunjiapu.com/index.php/u/332"
       }
     ],
     "verificationStatus": "verified",

@@ -55,6 +55,11 @@
         "period": "当代",
         "title": "保留温家河村建制",
         "detail": "国家统计局城乡区划代码及行政区划文献载为三台县建平镇温家河村民委员会（510722127208）。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "我国全面开展人民公社化运动，人民公社化时设立建平公社八大队 ，1981年全国第一次地名普查时更改为温家河生产大队 ，1984年撤掉温家河生产大队 ，设温家河村"
       }
     ],
     "images": [
@@ -86,6 +91,14 @@
         "summary": "交叉佐证三台县建平镇温家河村地理方位。",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=CDCAE6A34A537591",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 建平镇温家河村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51072212722200000307（农村居民点）；来历：根据水系特征命名。；含义：有一条河流（温家河）穿过境内，村名遂借取河流为名。；沿革：1958年，我国全面开展人民公社化运动，人民公社化时设立建平公社八大队 ，1981年全国第一次地名普查时更改为温家河生产",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13d73a0de6fef6bc789362fb60f03275&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
@@ -103,6 +116,20 @@
         "url": "https://xingzhengquhua.bmcx.com/510722127208_2014__xingzhengquhua/",
         "status": "已核原文",
         "detail": "确认温家河村民委员会统计区划代码为 510722127208。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13d73a0de6fef6bc789362fb60f03275&year=0",
+        "detail": "标准地名代码 51072212722200000307（农村居民点）；来历：根据水系特征命名。；含义：有一条河流（温家河）穿过境内，村名遂借取河流为名。；沿革：1958年，我国全面开展人民公社化运动，人民公社化时设立建平公社八大队 ，1981年全国第一次地名普查时更改为温家河生产大队 ，1984年撤掉温家河生产大队 ，设温家河村 。 2020.5.15根据《关于潼川镇等33个乡镇村级建制调整改革方案的批复 》（三府函[2020]27号  ）与凉水村和唐桥村合并，设温家河村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13d73a0de6fef6bc789362fb60f03275&year=0",
+        "detail": "有一条河流（温家河）穿过境内，村名遂借取河流为名。"
       }
     ],
     "verificationStatus": "verified",
@@ -284,7 +311,7 @@
         "publisher": "识典古籍",
         "date": "清同治",
         "summary": "《同治直隶绵州志》选举考（绵州温均、温增、温圻、温敦）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGhhSgAtv7Fl6xCZsYSU1XCBK6GzUgCQtX4Jlt9dkVCDCVG2UkfMM6QJ4MlYGGudQ8qI8fO_VIBb4u0nRTjgSA4DREnzpwaW1vlkxdfFiwUxbZ74V-18WcwDrUQVHbK3NyRlqFrGM_I2MJXrqaj8QSwTIFK3nLtrsSbZcfeNep5w==",
+        "url": "https://www.shidianguji.com/book/7507279100709437466/chapter/1lgyrze7ds1l6",
         "grade": "A"
       }
     ],
@@ -295,7 +322,7 @@
         "source": "《同治直隶绵州志》选举考",
         "status": "已核原文",
         "detail": "集中记载绵州温均、温增、温圻、温敦四人，呈显明“土”字旁同辈命名序列。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGhhSgAtv7Fl6xCZsYSU1XCBK6GzUgCQtX4Jlt9dkVCDCVG2UkfMM6QJ4MlYGGudQ8qI8fO_VIBb4u0nRTjgSA4DREnzpwaW1vlkxdfFiwUxbZ74V-18WcwDrUQVHbK3NyRlqFrGM_I2MJXrqaj8QSwTIFK3nLtrsSbZcfeNep5w=="
+        "url": "https://www.shidianguji.com/book/7507279100709437466/chapter/1lgyrze7ds1l6"
       }
     ],
     "verificationStatus": "verified",
@@ -318,10 +345,10 @@
     "district": "盐亭县",
     "town": "凤灵街道",
     "coordinates": {
-      "lng": 105.3902,
-      "lat": 31.2232,
-      "precision": "town",
-      "note": "绵阳市盐亭县凤灵街道参考坐标"
+      "lng": 105.393349,
+      "lat": 31.22782,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（凤灵街道，代码 51072399921500000001）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -357,6 +384,16 @@
         "period": "清代",
         "title": "《盐亭县志》卷一著录温颖",
         "detail": "《盐亭县志》卷一著录温颖。"
+      },
+      {
+        "period": "2016年10月",
+        "title": "建制沿革",
+        "detail": "31日，析云溪镇和巨龙镇部分区域，设立凤灵街道"
+      },
+      {
+        "period": "2019年12月",
+        "title": "建制沿革",
+        "detail": "25日，将凤灵街道弥江社区、复兴村划归云溪镇管辖"
       }
     ],
     "images": [
@@ -373,7 +410,15 @@
         "publisher": "识典古籍",
         "date": "清代",
         "summary": "《盐亭县志》卷一（温颖）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxqUysT0hy2N-8oO76j91tJYbWK_yNN5pvXbpTZ4wOC7fsiPr2Xc0u7-RgUgPcdM-KWss7hf5sqFwjjArGLPrcuQp_jrC0HwP-S5rLsG0wRxZfflz84xr9VJFARHwKOQxX0ZvPoW0rNw3RtZe2FYQGLdX-Ag==",
+        "url": "https://www.shidianguji.com/book/NA03091/chapter/1ktawbg5754c4",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省绵阳市盐亭县凤灵街道（《盐亭县志》温颖脉络）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51072399921500000001（乡级行政区）；来历：以建筑物得名。；含义：因旧时域内有一座凤凰山，山脚下有一座凤灵寺，故名。；沿革：2016年10月31日，析云溪镇和巨龙镇部分区域，设立凤灵街道。2019年12月25日，将凤灵街道弥江社区、复兴村划归云溪镇",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d6096d00725d45e07bfa6f844b44771&year=0",
         "grade": "A"
       }
     ],
@@ -384,7 +429,14 @@
         "source": "《盐亭县志》卷一",
         "status": "已核原文",
         "detail": "卷一著录温颖，实现盐亭县破零。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxqUysT0hy2N-8oO76j91tJYbWK_yNN5pvXbpTZ4wOC7fsiPr2Xc0u7-RgUgPcdM-KWss7hf5sqFwjjArGLPrcuQp_jrC0HwP-S5rLsG0wRxZfflz84xr9VJFARHwKOQxX0ZvPoW0rNw3RtZe2FYQGLdX-Ag=="
+        "url": "https://www.shidianguji.com/book/NA03091/chapter/1ktawbg5754c4"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d6096d00725d45e07bfa6f844b44771&year=0",
+        "detail": "标准地名代码 51072399921500000001（乡级行政区）；来历：以建筑物得名。；含义：因旧时域内有一座凤凰山，山脚下有一座凤灵寺，故名。；沿革：2016年10月31日，析云溪镇和巨龙镇部分区域，设立凤灵街道。2019年12月25日，将凤灵街道弥江社区、复兴村划归云溪镇管辖。"
       }
     ],
     "verificationStatus": "clue",

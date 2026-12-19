@@ -17,10 +17,10 @@
     "district": "凤台县",
     "town": "丁集镇",
     "coordinates": {
-      "lng": 116.565,
-      "lat": 32.728,
-      "precision": "town",
-      "note": "淮南市凤台县丁集镇前郭村温庄片区示意坐标，请勿用于精确导航。"
+      "lng": 116.678395,
+      "lat": 32.746045,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 34042110822200000090）"
     },
     "clusterGroup": "皖北黄淮温庄聚落",
     "dialectGroup": "待考",
@@ -69,6 +69,14 @@
         "summary": "工程招标公告明确记载淮南市凤台县丁集镇前郭村温庄二队村组名称。",
         "url": "https://www.122bid.com/view/161/aFpHXaEBni4p5U9X7wYX.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 淮南市凤台县丁集镇前郭村温庄",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34042110822200000090（农村居民点）；来历：以其姓氏聚集地而得名。；含义：因该村以温姓居民在始居于此，故得名。；沿革：原属刘集乡高潮大队，1963年属新集大队，1983年属新集村。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=20902b3149002aa3cae550630253b9c2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -79,10 +87,24 @@
         "url": "https://www.122bid.com/view/161/aFpHXaEBni4p5U9X7wYX.html",
         "status": "线索待复核",
         "detail": "确认凤台县丁集镇前郭村辖温庄二队，温姓居民与宗谱待实地复查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=20902b3149002aa3cae550630253b9c2&year=0",
+        "detail": "标准地名代码 34042110822200000090（农村居民点）；来历：以其姓氏聚集地而得名。；含义：因该村以温姓居民在始居于此，故得名。；沿革：原属刘集乡高潮大队，1963年属新集大队，1983年属新集村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=20902b3149002aa3cae550630253b9c2&year=0",
+        "detail": "因该村以温姓居民在始居于此，故得名。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "ah-p3-hn-sx-wenzhuang",
@@ -258,7 +280,7 @@
         "publisher": "智联招聘公开登记",
         "date": "2024",
         "summary": "安徽省淮南市凤台县丁集镇郭徐村温庄西队地址记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnIiMVJPGlVZov02i3tnJbT2O1JewKff_IdULIZW58zYmIookdp4iG5BwdVn6wdZ9FHH8nwJEo7n_jItR9sZCnEy2HggPzIOhWwI47YScUzmfoh7nPRlK1ildvquS-bmRmdoxOTryXA30=",
+        "url": "https://m.zhaopin.com/company/92341S0575FBFSZL09.htm",
         "grade": "B"
       },
       {
@@ -266,7 +288,7 @@
         "publisher": "122招投标网",
         "date": "2024",
         "summary": "凤台县丁集镇前郭村温庄二队工程招标互证信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjKiV4we0QlFKZKo4I9MTfvQ2FagKIZR6iDBmawKQiqAu91Gqy_gd_h7CcP5CaBcDZSvm1Q5yqbeBwOuptN9FMoBbwSqEshBeYfJPjFMmRWonI4wmMN_i99RqqMUnszsNsGcDEm7gdhwm1sL2U5Q==",
+        "url": "https://www.122bid.com/view/161/cLJYgKEBMqitpwL5dt8S.html",
         "grade": "B"
       }
     ],
@@ -277,7 +299,7 @@
         "source": "智联招聘 / 122招投标网",
         "status": "已核原文",
         "detail": "确认丁集镇除既有前郭村温庄（二队）外，另在郭徐行政村下辖“温庄西队”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnIiMVJPGlVZov02i3tnJbT2O1JewKff_IdULIZW58zYmIookdp4iG5BwdVn6wdZ9FHH8nwJEo7n_jItR9sZCnEy2HggPzIOhWwI47YScUzmfoh7nPRlK1ildvquS-bmRmdoxOTryXA30="
+        "url": "https://m.zhaopin.com/company/92341S0575FBFSZL09.htm"
       }
     ],
     "verificationStatus": "verified",

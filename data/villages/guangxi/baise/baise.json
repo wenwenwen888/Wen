@@ -17,10 +17,10 @@
     "district": "凌云县",
     "town": "玉洪瑶族乡",
     "coordinates": {
-      "lng": 106.45,
-      "lat": 24.48,
-      "precision": "town",
-      "note": "凌云县玉洪瑶族乡乐里村参考坐标"
+      "lng": 106.428104,
+      "lat": 24.550953,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家坳屯，代码 45102720522200000047）"
     },
     "clusterGroup": "桂中桂西北温氏",
     "dialectGroup": "待考",
@@ -59,6 +59,11 @@
         "period": "当代",
         "title": "官方道路建设招标公告列明实施「凌云县玉洪瑶族",
         "detail": "官方道路建设招标公告列明实施「凌云县玉洪瑶族乡乐里村温家坳-龙后-麻田道路硬化工程」。"
+      },
+      {
+        "period": "清朝末期建屯",
+        "title": "建制沿革",
+        "detail": "称温家坳沿用至今"
       }
     ],
     "images": [
@@ -83,7 +88,15 @@
         "publisher": "dgMarket 公共采购网（dgmarket.com）",
         "date": "2022",
         "summary": "广西凌云县玉洪乡乐里村温家坳道路工程国际招标信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbQdyK1TBTridN9gDp2z-y2OWLWtMdda4TR5taOUlaxRo-Ge3p0CA-hJ_ex-5F2iVYJKEyKw-GkSyqP0Bm2i0-ML3g04HyjL9o_WSmdO6Tex9nIz8z7iH083kWj2o=",
+        "url": "https://ee.dgmarket.com/tender/114035287",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 百色市凌云县玉洪瑶族乡乐里村温家坳",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=76d21ee3df9274d71ac8d4178c62d163&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45102720522200000047（农村居民点）；来历：据说以前有一温姓家族居住于此山坳，后迁往别处，后来人居住于此地，就取名为温家坳。；含义：温家指温姓人家，坳是山坳。；沿革：清朝末期建屯，称温家坳沿用至今。",
         "grade": "A"
       }
     ],
@@ -95,6 +108,20 @@
         "status": "已核原文",
         "detail": "明确载录「凌云县玉洪瑶族乡乐里村温家坳-龙后-麻田道路硬化工程」，证实桂西北百色确有温家坳自然屯。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWnfA9dqrDr2kOUgvAzx-_7gmuxKKgiWhRsfgUoTBvyKb-QV9jz4h39i3WWokVdVPVusO4LtiGIxAU90p2qS4KQNxOovJVZsJfLepXp-nfq4nvYMhu82ZVMrG5IKk3YotWlJmvqw_MGRTZrI="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=76d21ee3df9274d71ac8d4178c62d163&year=0",
+        "detail": "标准地名代码 45102720522200000047（农村居民点）；来历：据说以前有一温姓家族居住于此山坳，后迁往别处，后来人居住于此地，就取名为温家坳。；含义：温家指温姓人家，坳是山坳。；沿革：清朝末期建屯，称温家坳沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=76d21ee3df9274d71ac8d4178c62d163&year=0",
+        "detail": "温家指温姓人家，坳是山坳。"
       }
     ],
     "verificationStatus": "verified",

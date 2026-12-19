@@ -16,10 +16,10 @@
     "district": "互助土族自治县",
     "town": "丹麻镇",
     "coordinates": {
-      "lng": 102.07,
-      "lat": 36.85,
-      "precision": "town",
-      "note": "互助县丹麻镇温家村区域示意坐标，未核新村精确点位，请勿用于导航。"
+      "lng": 102.093347,
+      "lat": 36.766005,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 63022310122200000047）"
     },
     "clusterGroup": "青海河湟温氏",
     "dialectGroup": "待考",
@@ -84,6 +84,14 @@
         "summary": "报道温家村冷凉蔬菜基地及供港蔬菜产业发展实况。",
         "url": "http://www.qhnews.com/newscenter/system/2023/11/21/030120501.shtml",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 互助土族自治县丹麻镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 63022310122200000047（农村居民点）；来历：因姓氏而得名。；含义：清朝年间哈拉直沟乡一姓温人氏来这里居住，故得名为温家。；沿革：自命名起沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=11b49f478662bfb27924113ba2e58a53&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -101,10 +109,24 @@
         "url": "http://news.china.com.cn/2018-12/16/content_74281554.htm",
         "status": "公开网页核证",
         "detail": "确认温家村易地搬迁及种植、土族盘绣等乡村发展情况，温姓谱牒待进村访查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=11b49f478662bfb27924113ba2e58a53&year=0",
+        "detail": "标准地名代码 63022310122200000047（农村居民点）；来历：因姓氏而得名。；含义：清朝年间哈拉直沟乡一姓温人氏来这里居住，故得名为温家。；沿革：自命名起沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=11b49f478662bfb27924113ba2e58a53&year=0",
+        "detail": "清朝年间哈拉直沟乡一姓温人氏来这里居住，故得名为温家。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "qh-hh-survey",
@@ -530,6 +552,14 @@
         "summary": "OpenStreetMap 地名要素记录：互助土族自治县温家湾",
         "url": "https://www.openstreetmap.org/node/9287281024",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 海东市互助土族自治县丹麻镇泽林村温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 63022310122200000057（农村居民点）；来历：以姓氏而得名。；含义：这里最早居住的人姓温，故名温家湾。；沿革：2001年5月份撤乡建镇，属丹麻镇至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4c2e1245f19de1d8915870df57709672&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -540,6 +570,20 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家湾”，位于青海省海东市互助土族自治县丹麻镇一带，经纬度 (102.127564, 36.85989)。",
         "url": "https://www.openstreetmap.org/node/9287281024"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4c2e1245f19de1d8915870df57709672&year=0",
+        "detail": "标准地名代码 63022310122200000057（农村居民点）；来历：以姓氏而得名。；含义：这里最早居住的人姓温，故名温家湾。；沿革：2001年5月份撤乡建镇，属丹麻镇至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4c2e1245f19de1d8915870df57709672&year=0",
+        "detail": "这里最早居住的人姓温，故名温家湾。"
       }
     ],
     "verificationStatus": "partial",

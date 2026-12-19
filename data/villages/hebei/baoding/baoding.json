@@ -17,10 +17,10 @@
     "district": "曲阳县",
     "town": "齐村镇",
     "coordinates": {
-      "lng": 114.56,
-      "lat": 38.74,
-      "precision": "town",
-      "note": "保定市曲阳县齐村镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 114.430876,
+      "lat": 38.71637,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家庄村，代码 13063420921610000014）"
     },
     "clusterGroup": "保定太行山麓温姓聚落群",
     "dialectGroup": "待考",
@@ -82,6 +82,14 @@
         "summary": "核实温家庄村隶属河北省保定市曲阳县齐村镇。",
         "url": "https://zh.wikipedia.org/zh-tw/%E9%BD%90%E6%9D%91%E9%95%87_(%E6%9B%B2%E9%98%B3%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 曲阳县齐村镇温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13063420921610000014（行政村）；来历：1984年设立温家庄村民委员会。；含义：清康熙年间建村。因温姓立村。故名温家庄。因村民委员会驻地在温家庄村，负责村务管理工作，故得名温家庄村民委员会。；沿革：1950年属曲阳第五区，1958年（定曲和县称定县",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58c1479c4c46606746da7e1e22f28189&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -99,10 +107,31 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E9%BD%90%E6%9D%91%E9%95%87_(%E6%9B%B2%E9%98%B3%E5%8E%BF)",
         "status": "已核原文",
         "detail": "核实隶属河北省保定市曲阳县齐村镇，温氏宗谱待考。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58c1479c4c46606746da7e1e22f28189&year=0",
+        "detail": "标准地名代码 13063420921610000014（行政村）；来历：1984年设立温家庄村民委员会。；含义：清康熙年间建村。因温姓立村。故名温家庄。因村民委员会驻地在温家庄村，负责村务管理工作，故得名温家庄村民委员会。；沿革：1950年属曲阳第五区，1958年（定曲和县称定县）称定县产德人民公社温家庄大队，1961年称曲阳县齐村人民公社温家庄大队，1984年更名为温家庄村民委员会，2016年撤乡设镇更名为齐村镇温家庄村民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58c1479c4c46606746da7e1e22f28189&year=0",
+        "detail": "清康熙年间建村。因温姓立村。故名温家庄。因村民委员会驻地在温家庄村，负责村务管理工作，故得名温家庄村民委员会。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=58c1479c4c46606746da7e1e22f28189&year=0",
+        "detail": "清康熙年间建村"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "he-bd-txwjz",
@@ -187,6 +216,14 @@
         "summary": "核实温家庄曾设乡后并入河北省保定市唐县北罗镇。",
         "url": "http://xzqh.org/html/show/he/2710.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 唐县北罗镇温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13062710321610000011（行政村）；来历：1984年设立温家庄村村民委员会。该村为温家庄村民委员会所在地。；含义：明崇祯十三年（1640年）建村，因温姓几家始居唐河边，而得名温家庄。因村民委员会驻地在温家庄村，为温家庄村民委员会所在地。；沿革：194",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b428400c4bd81324ae62d0fc0ac277af&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -204,6 +241,27 @@
         "url": "http://xzqh.org/html/show/he/2710.html",
         "status": "公开网页核证",
         "detail": "确认原设温家庄乡，现隶属保定市唐县北罗镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b428400c4bd81324ae62d0fc0ac277af&year=0",
+        "detail": "标准地名代码 13062710321610000011（行政村）；来历：1984年设立温家庄村村民委员会。该村为温家庄村民委员会所在地。；含义：明崇祯十三年（1640年）建村，因温姓几家始居唐河边，而得名温家庄。因村民委员会驻地在温家庄村，为温家庄村民委员会所在地。；沿革：1949年10月前属唐县五区管辖，1958年公社化时属北罗公社，为田堡庄管理区，1962年1月为温家庄公社温家庄大队，1984年1月为温家庄乡温家庄村村民委员会，1996年区划调整后为北罗镇温家庄村村民委员会所在地至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b428400c4bd81324ae62d0fc0ac277af&year=0",
+        "detail": "明崇祯十三年（1640年）建村，因温姓几家始居唐河边，而得名温家庄。因村民委员会驻地在温家庄村，为温家庄村民委员会所在地。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b428400c4bd81324ae62d0fc0ac277af&year=0",
+        "detail": "明崇祯十三年（1640年）建村，因温姓几家始居唐河边，而得名温家庄"
       }
     ],
     "verificationStatus": "partial",
@@ -268,6 +326,26 @@
         "period": "当代",
         "title": "高碑店市东盛街道建制村确认",
         "detail": "登记为保定市高碑店市东盛街道下辖温家屯村民委员会。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属新城县二区"
+      },
+      {
+        "period": "1962年",
+        "title": "建制沿革",
+        "detail": "隶属新城县张八屯人民公社钱家营大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "隶属张八屯钱家营村民委员会"
+      },
+      {
+        "period": "1996年",
+        "title": "建制沿革",
+        "detail": "隶属东盛办事处温家屯村民委员会管辖至今"
       }
     ],
     "images": [
@@ -294,6 +372,14 @@
         "summary": "核实保定市高碑店市东盛街道温家屯村村民委员会建制。",
         "url": "https://www.huiruisoft.com/district/13/130684003.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 东盛街道温家屯村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13068400321610000003（行政村）；来历：1984年根据《中共中央国务院关于政社分开建乡政府的通知》设立温家屯村民委员会。；含义：因该村民委员会位于温家屯，主要负责该村的村务工作，故得名温家屯村民委员会。；沿革：1949年属新城县二区；1962年隶属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=81465e2b04ff3d406ac7f314f491fce&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -304,6 +390,20 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E7%9B%9B%E8%A1%97%E9%81%93_(%E9%AB%98%E7%A2%91%E5%BA%97%E5%B8%82)",
         "detail": "确认保定市高碑店市东盛街道下辖温家屯村民委员会。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=81465e2b04ff3d406ac7f314f491fce&year=0",
+        "detail": "标准地名代码 13068400321610000003（行政村）；来历：1984年根据《中共中央国务院关于政社分开建乡政府的通知》设立温家屯村民委员会。；含义：因该村民委员会位于温家屯，主要负责该村的村务工作，故得名温家屯村民委员会。；沿革：1949年属新城县二区；1962年隶属新城县张八屯人民公社钱家营大队；1984年隶属张八屯钱家营村民委员会；1996年隶属东盛办事处温家屯村民委员会管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=81465e2b04ff3d406ac7f314f491fce&year=0",
+        "detail": "因该村民委员会位于温家屯，主要负责该村的村务工作，故得名温家屯村民委员会。"
       }
     ],
     "verificationStatus": "clue",
@@ -368,6 +468,16 @@
         "period": "当代",
         "title": "竞秀区大马坊乡建制行政村确认",
         "detail": "登记为保定市竞秀区大马坊乡下辖温屯村民委员会（现由保定高新区托管）。"
+      },
+      {
+        "period": "1999年1月",
+        "title": "建制沿革",
+        "detail": "归保定市新市区名为大马坊乡温屯村"
+      },
+      {
+        "period": "2008年",
+        "title": "建制沿革",
+        "detail": "划归高新区托管名为大马坊乡温屯村至今"
       }
     ],
     "images": [
@@ -394,6 +504,14 @@
         "summary": "证实温屯村隶属保定市竞秀区（130602）大马坊乡。",
         "url": "https://www.xzqh.org/html/show/he/1079.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大马坊乡温屯村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13060220522200000007（农村居民点）；来历：明洪武十三年（1380）建村，温氏奉召从山西小新州迁此定居。；含义：根据其姓氏，故得名温屯。；沿革：该村名始于明洪武十三年（1380），历史沿用至今。（原为满城县要庄乡温屯村；1999年1月归保定市新市区",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5cf67d02b0b1388fff336be56d62811&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -404,6 +522,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E9%A9%AC%E5%9D%8A%E4%B9%A1",
         "detail": "确认保定市竞秀区大马坊乡下辖温屯村民委员会。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5cf67d02b0b1388fff336be56d62811&year=0",
+        "detail": "标准地名代码 13060220522200000007（农村居民点）；来历：明洪武十三年（1380）建村，温氏奉召从山西小新州迁此定居。；含义：根据其姓氏，故得名温屯。；沿革：该村名始于明洪武十三年（1380），历史沿用至今。（原为满城县要庄乡温屯村；1999年1月归保定市新市区名为大马坊乡温屯村；2008年划归高新区托管名为大马坊乡温屯村至今。）"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5cf67d02b0b1388fff336be56d62811&year=0",
+        "detail": "根据其姓氏，故得名温屯。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5cf67d02b0b1388fff336be56d62811&year=0",
+        "detail": "明洪武十三年（1380）建村，温氏奉召从山西小新州迁此定居"
       }
     ],
     "verificationStatus": "clue",
@@ -469,6 +608,26 @@
         "period": "当代",
         "title": "义安镇建制行政村代码核证",
         "detail": "登记为保定市涞水县义安镇下辖温辛庄村，统计用区划代码130623102207。"
+      },
+      {
+        "period": "1949年10月",
+        "title": "建制沿革",
+        "detail": "属涞水县第一区管辖"
+      },
+      {
+        "period": "1958年8月",
+        "title": "建制沿革",
+        "detail": "为西义安人民公社温辛庄大队"
+      },
+      {
+        "period": "1962年1月",
+        "title": "建制沿革",
+        "detail": "为北义安人民公社温辛庄大队"
+      },
+      {
+        "period": "1984年1月",
+        "title": "建制沿革",
+        "detail": "为北义安乡温辛庄村民委员会"
       }
     ],
     "images": [
@@ -495,6 +654,14 @@
         "summary": "核实涞水县义安镇温辛庄村12位统计用区划代码为130623102207。",
         "url": "http://www.33map.net/Article/hebei/baoding/3739.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 义安镇温辛庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13062310221610000018（行政村）；来历：1984年根据《中共中央国务院关于政社分开建乡政府的通知》设立温辛庄村民委员会。；含义：辽金（1115-1234）时期建村，原名为新庄，后因温姓为大户，清代改称温新庄，逐演称为温辛庄至今。村委会驻地温辛庄，因",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1fe4a1f4879d5ae6d653d87db07bd2eb&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 河北",
@@ -505,6 +672,27 @@
         "status": "公开网页核证",
         "url": "http://www.33map.net/Article/hebei/baoding/3739.html",
         "detail": "确认保定市涞水县义安镇温辛庄村统计代码为130623102207。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1fe4a1f4879d5ae6d653d87db07bd2eb&year=0",
+        "detail": "标准地名代码 13062310221610000018（行政村）；来历：1984年根据《中共中央国务院关于政社分开建乡政府的通知》设立温辛庄村民委员会。；含义：辽金（1115-1234）时期建村，原名为新庄，后因温姓为大户，清代改称温新庄，逐演称为温辛庄至今。村委会驻地温辛庄，因负责该村的村务工作，取名温辛庄村民委员会。；沿革：1949年10月属涞水县第一区管辖；1958年8月为西义安人民公社温辛庄大队；1962年1月为北义安人民公社温辛庄大队；1984年1月为北义安乡温辛庄村民委员会；1993年7月为义安镇温辛庄村民委员会至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1fe4a1f4879d5ae6d653d87db07bd2eb&year=0",
+        "detail": "辽金（1115-1234）时期建村，原名为新庄，后因温姓为大户，清代改称温新庄，逐演称为温辛庄至今。村委会驻地温辛庄，因负责该村的村务工作，取名温辛庄村民委员会。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1fe4a1f4879d5ae6d653d87db07bd2eb&year=0",
+        "detail": "辽金（1115-1234）时期建村，原名为新庄，后因温姓为大户，清代改称温新庄，逐演称为温辛庄至今"
       }
     ],
     "verificationStatus": "clue",
@@ -568,6 +756,21 @@
         "period": "当代",
         "title": "列为河北省保定市高碑店市肖官营镇下辖行政村（",
         "detail": "列为河北省保定市高碑店市肖官营镇下辖行政村（温家佐村）。"
+      },
+      {
+        "period": "1948年",
+        "title": "建制沿革",
+        "detail": "解放隶属肖官营区"
+      },
+      {
+        "period": "1957年",
+        "title": "建制沿革",
+        "detail": "撤区并乡隶属肖官营乡"
+      },
+      {
+        "period": "1965年",
+        "title": "建制沿革",
+        "detail": "撤社建镇隶属车屯乡，1996年撤销车屯乡并入肖官营镇"
       }
     ],
     "images": [
@@ -584,7 +787,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "肖官营镇（高碑店市）行政区划名录（含温家佐村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTgigDiACLfc8sZRivMxE0kKDeGY0LppNz9PKBcZWqTDZGRKrjT8BHsjOCCqXVks3Z-P1Zu0M632VG-PJ3lXrIvM4tNWWYuM_TXAG4XzXjDrU4ZLim4NSEtGQ5TPPvu_v9S67JV7o_YYo2nT4C07dsvOYwdh_cGY=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%82%96%E5%AE%98%E8%90%A5%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 高碑店市肖官营镇温家佐村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13068420022200000030（农村居民点）；来历：以姓氏而得名。；含义：明朝燕王扫北后，温氏由山西洪洞县迁此定居立庄，以姓氏取村名温家佐。；沿革：温家佐始建于明朝，历史沿用至今；1948年解放隶属肖官营区；1957年撤区并乡隶属肖官营乡；1965年撤社建",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bebf53cb99d6d83cca3696992f0ab7fb&year=0",
         "grade": "A"
       }
     ],
@@ -595,7 +806,28 @@
         "source": "维基百科·肖官营镇行政区划",
         "status": "已核原文",
         "detail": "确认温家佐村为河北省保定市高碑店市肖官营镇正式下辖行政村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTgigDiACLfc8sZRivMxE0kKDeGY0LppNz9PKBcZWqTDZGRKrjT8BHsjOCCqXVks3Z-P1Zu0M632VG-PJ3lXrIvM4tNWWYuM_TXAG4XzXjDrU4ZLim4NSEtGQ5TPPvu_v9S67JV7o_YYo2nT4C07dsvOYwdh_cGY="
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%82%96%E5%AE%98%E8%90%A5%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bebf53cb99d6d83cca3696992f0ab7fb&year=0",
+        "detail": "标准地名代码 13068420022200000030（农村居民点）；来历：以姓氏而得名。；含义：明朝燕王扫北后，温氏由山西洪洞县迁此定居立庄，以姓氏取村名温家佐。；沿革：温家佐始建于明朝，历史沿用至今；1948年解放隶属肖官营区；1957年撤区并乡隶属肖官营乡；1965年撤社建镇隶属车屯乡，1996年撤销车屯乡并入肖官营镇； 隶属肖官营镇温家佐村民委员会管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bebf53cb99d6d83cca3696992f0ab7fb&year=0",
+        "detail": "明朝燕王扫北后，温氏由山西洪洞县迁此定居立庄，以姓氏取村名温家佐。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bebf53cb99d6d83cca3696992f0ab7fb&year=0",
+        "detail": "明朝燕王扫北后，温氏由山西洪洞县迁此定居立庄，以姓氏取村名温家佐"
       }
     ],
     "verificationStatus": "verified",
@@ -681,7 +913,7 @@
         "publisher": "搜狐网地方文史",
         "date": "2023",
         "summary": "定兴县定兴镇侯村营村及南地村名由来考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAV-IBuPPXt3KPWS-m0wl9yNj9UdvkbNZhcttWkmkpjtDeVQHtg0Y2efsbnvdc0PFid3bTqhsSQBIpZtXsZZYpmXReaOPlKUvmQSogMIGwZYsllQHKdrlutYc8XOY=",
+        "url": "https://www.sohu.com/a/298348885_680871",
         "grade": "B"
       }
     ],
@@ -692,7 +924,7 @@
         "source": "定兴县地名由来资料",
         "status": "已核原文",
         "detail": "载明清道光年间（1821—1850年）温、张、肖三户迁居定兴镇侯村营村之南形成“南地”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAV-IBuPPXt3KPWS-m0wl9yNj9UdvkbNZhcttWkmkpjtDeVQHtg0Y2efsbnvdc0PFid3bTqhsSQBIpZtXsZZYpmXReaOPlKUvmQSogMIGwZYsllQHKdrlutYc8XOY="
+        "url": "https://www.sohu.com/a/298348885_680871"
       }
     ],
     "verificationStatus": "verified",
@@ -784,7 +1016,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "温敬铭词条（载出生于河北蠡县西北街）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLtMTVIhxWQzdacbfa9dUSFIfURmkiSXwMikOy2g9dFXmyfcSeXxTnF8Atp-6tFYjjSFaVaDQvLP9SGyDMhF64SyqJHRqQfxuhW-LIB25rUURloQOoVu_rWbuCYwME1SU0YeunnKFzHy5y9rt8_gE=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%95%AC%E9%93%AD",
         "grade": "A"
       },
       {
@@ -792,8 +1024,16 @@
         "publisher": "搜狐网",
         "date": "2023",
         "summary": "蠡县传统武术戳脚温家流派与温敬铭事略",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Nzx3rZ-M-szektttMQlk-YL_R_hSbNqB9kzl5bVa11dAzTKCdweFlGl7dnbyYoOMiSUaVwIIlbFmvzwXYiJVfxpnLP7OYzr_x4rdz0bSvgh54SbhPAww7qoEP-77A==",
+        "url": "https://www.sohu.com/a/778276775_120064101",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 蠡县蠡吾镇西北街（温家戳脚故里）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 13063510022200000003（农村居民点）；来历：因地理方位（西北）而得名。；含义：据查，在1962年城内划分四个街，因此街位于城西北故起名西北街。；沿革：1962年分为行政村得名西北街沿用至今。（1962年3月，城内大队分为东北街、东南街、西北街、西南",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8eb6d4d07b0fe49a8928d817bee900ac&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
@@ -803,14 +1043,21 @@
         "source": "维基百科·温敬铭词条",
         "status": "已核原文",
         "detail": "确证武术名家温敬铭出生于河北省保定市蠡县县城（蠡吾镇）西北街。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLtMTVIhxWQzdacbfa9dUSFIfURmkiSXwMikOy2g9dFXmyfcSeXxTnF8Atp-6tFYjjSFaVaDQvLP9SGyDMhF64SyqJHRqQfxuhW-LIB25rUURloQOoVu_rWbuCYwME1SU0YeunnKFzHy5y9rt8_gE="
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%95%AC%E9%93%AD"
       },
       {
         "item": "戳脚温家流派核验",
         "source": "搜狐网·蠡县武术文化资料",
         "status": "已核原文",
         "detail": "确认蠡县戳脚存在“温家流派（枝子门）”，温敬铭为其代表性宗师。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9Nzx3rZ-M-szektttMQlk-YL_R_hSbNqB9kzl5bVa11dAzTKCdweFlGl7dnbyYoOMiSUaVwIIlbFmvzwXYiJVfxpnLP7OYzr_x4rdz0bSvgh54SbhPAww7qoEP-77A=="
+        "url": "https://www.sohu.com/a/778276775_120064101"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8eb6d4d07b0fe49a8928d817bee900ac&year=0",
+        "detail": "标准地名代码 13063510022200000003（农村居民点）；来历：因地理方位（西北）而得名。；含义：据查，在1962年城内划分四个街，因此街位于城西北故起名西北街。；沿革：1962年分为行政村得名西北街沿用至今。（1962年3月，城内大队分为东北街、东南街、西北街、西南街4个大队。1984年改西北街大队管理委员会为西北街村民委员会，属蠡吾镇管辖。1996年撤乡并镇，属蠡吾镇管辖至今。）"
       }
     ],
     "verificationStatus": "verified",
@@ -890,7 +1137,7 @@
         "publisher": "中央研究院历史语言研究所典藏目录",
         "date": "2020",
         "summary": "北京图书馆舆图要录（载《勘估唐河刷清苑县下游温家桥一带淤塞段落图说》）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBB3cFPLVO3ydpKvoJX_QVZR-6v5es0LsJuwmxunRQzHnYc1-bGiVrZ35F5YDmkYaRrVVi1JPbGHUFwgzJZj54wOZr9XHzaTd6swegdBenv4bXBHI7D5tiNC4VksmAumyIBA1kChzIZnMvMxriyt4Gog0xScOCmY7KrW9xPta87GUW6cay7n2QXmtG-lbKqg==",
+        "url": "https://ccts.sinica.edu.tw/catalog/searches.php?FormName=Search&FormAction=search&s_topic",
         "grade": "A"
       }
     ],
@@ -901,7 +1148,7 @@
         "source": "中央研究院典藏·《北京图书馆舆图要录》",
         "status": "已核目录",
         "detail": "确认清代直隶清苑县唐河下游存在“温家桥”河段与桥梁地名，现行对应自然村待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBB3cFPLVO3ydpKvoJX_QVZR-6v5es0LsJuwmxunRQzHnYc1-bGiVrZ35F5YDmkYaRrVVi1JPbGHUFwgzJZj54wOZr9XHzaTd6swegdBenv4bXBHI7D5tiNC4VksmAumyIBA1kChzIZnMvMxriyt4Gog0xScOCmY7KrW9xPta87GUW6cay7n2QXmtG-lbKqg=="
+        "url": "https://ccts.sinica.edu.tw/catalog/searches.php?FormName=Search&FormAction=search&s_topic"
       }
     ],
     "verificationStatus": "clue",
@@ -987,7 +1234,7 @@
         "publisher": "便民查询网姓氏库",
         "date": "2023",
         "summary": "回回姓氏考及保定温安两姓回族渊源考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvoLPXxB_c0vnZOR_6ihwQF9PLcDSr8gNwgFYP0ujKkmYZ5DnO-lRLG9xTyw5ifB3av4Cbtlp90p09INBoWUXkZEtSnlq9UiwRDYDFLTxgjjQTwQ0JSUKvzsj8lS3G7j-Cy92mZ90=",
+        "url": "https://baijiaxing.bmcx.com/wen_ejr__baijiaxing/",
         "grade": "B"
       },
       {
@@ -995,7 +1242,7 @@
         "publisher": "搜狐网",
         "date": "2022",
         "summary": "河北保定与山东德州回族温氏、安氏同源考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHboPo3TeXSChjU2QydllbJAITrnDSlCHEB9QTK1OFwMHhissmkIDfm6Wj-tptWqITr3VfmHGh2S4KhEJv7cuKVRjrAVtSHcnp9NM6mbnABZsJ1ksde1UeEnxH9gBc=",
+        "url": "https://www.sohu.com/a/204849565_760675",
         "grade": "B"
       }
     ],
@@ -1006,7 +1253,7 @@
         "source": "《回回姓氏考》及《温安家乘要录》引文",
         "status": "已核原文",
         "detail": "确认河北保定地区存在“安温两家不分”的回族温姓群体，并与山东德州温安二姓同源。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvoLPXxB_c0vnZOR_6ihwQF9PLcDSr8gNwgFYP0ujKkmYZ5DnO-lRLG9xTyw5ifB3av4Cbtlp90p09INBoWUXkZEtSnlq9UiwRDYDFLTxgjjQTwQ0JSUKvzsj8lS3G7j-Cy92mZ90="
+        "url": "https://baijiaxing.bmcx.com/wen_ejr__baijiaxing/"
       }
     ],
     "verificationStatus": "partial",

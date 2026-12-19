@@ -57,6 +57,11 @@
         "period": "明朝时期",
         "title": "温氏家族择山湾建村得名温家湾",
         "detail": "据地名志记载，明代温氏先祖在今吴堡县张家山镇山湾处择地建村居住，定名温家湾。"
+      },
+      {
+        "period": "明朝建村",
+        "title": "建制沿革",
+        "detail": "1958年成立温家湾大队，1984年成立温家湾村村民委员会后，一直沿用至今"
       }
     ],
     "newsAndSources": [
@@ -75,6 +80,14 @@
         "summary": "确认温家湾村隶属陕西省榆林市吴堡县张家山镇。",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%BC%A0%E5%AE%B6%E5%B1%B1%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 张家山镇温家湾村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61082910527610000013（村民委员会）；来历：以姓氏、地形地貌、村委会驻地及其职能而命名。；含义：明朝温氏在此山湾处建村居住，故以姓氏以及地貌特征取村名“温家湾”。；沿革：明朝建村，1958年成立温家湾大队，1984年成立温家湾村村民委员会后，一直沿",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9877f15d4c584e99234d221ba24d20ec&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -92,6 +105,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%BC%A0%E5%AE%B6%E5%B1%B1%E9%95%87",
         "detail": "确认温家湾村属榆林市吴堡县张家山镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9877f15d4c584e99234d221ba24d20ec&year=0",
+        "detail": "标准地名代码 61082910527610000013（村民委员会）；来历：以姓氏、地形地貌、村委会驻地及其职能而命名。；含义：明朝温氏在此山湾处建村居住，故以姓氏以及地貌特征取村名“温家湾”。；沿革：明朝建村，1958年成立温家湾大队，1984年成立温家湾村村民委员会后，一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9877f15d4c584e99234d221ba24d20ec&year=0",
+        "detail": "明朝温氏在此山湾处建村居住，故以姓氏以及地貌特征取村名“温家湾”。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9877f15d4c584e99234d221ba24d20ec&year=0",
+        "detail": "明朝温氏在此山湾处建村居住，故以姓氏以及地貌特征取村名“温家湾”"
       }
     ],
     "verificationStatus": "verified",
@@ -122,10 +156,10 @@
     "district": "子洲县",
     "town": "电市镇",
     "coordinates": {
-      "lng": 109.756,
-      "lat": 37.542,
-      "precision": "town",
-      "note": "定位至榆林市子洲县电市镇温家沟村片区乡镇级坐标。"
+      "lng": 109.812501,
+      "lat": 37.644167,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家沟村，代码 61083110821610000040）"
     },
     "clusterGroup": "陕西榆林陕北温姓分布",
     "dialectGroup": "待考",
@@ -158,7 +192,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1958年8月",
+        "title": "建制沿革",
+        "detail": "实行公社化，以驻地名称命名为温家沟生产大队，1983年10月，中共中央，国务院联合发出《关于实行行政社分开建立乡政府的通知》，要求实行政社分开，恢复乡、建设人民"
+      }
+    ],
     "newsAndSources": [
       {
         "title": "子洲县电市镇温家沟村红色历史人物报道",
@@ -175,6 +215,14 @@
         "summary": "核实温家沟村为陕西省榆林市子洲县电市镇下辖行政村。",
         "url": "https://zh.wikipedia.org/zh/Template:PRC_admin/data/61/08/31/108/215",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 电市镇温家沟村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61083110821610000040（农村居民点）；来历：以村委会驻地名称而得名。；含义：因位于温家沟，故名。；沿革：1958年8月，实行公社化，以驻地名称命名为温家沟生产大队，1983年10月，中共中央，国务院联合发出《关于实行行政社分开建立乡政府的通知》，要",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c440db1c90bc0ee0766984c5e3b2f45c&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -185,10 +233,24 @@
         "status": "公开网页核证",
         "url": "http://szb.ylrb.com/html/2026/20260530/20260530_006/20260530_006_01_6431.html",
         "detail": "确认子洲县电市镇温家沟村为实名行政村，村内温姓实际聚居史待实地复核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c440db1c90bc0ee0766984c5e3b2f45c&year=0",
+        "detail": "标准地名代码 61083110821610000040（农村居民点）；来历：以村委会驻地名称而得名。；含义：因位于温家沟，故名。；沿革：1958年8月，实行公社化，以驻地名称命名为温家沟生产大队，1983年10月，中共中央，国务院联合发出《关于实行行政社分开建立乡政府的通知》，要求实行政社分开，恢复乡、建设人民政府，同时，生产大队更名为村，撤销生产大队管理委员会，选举产生村民委员会，1984年，撤销温家沟生产大队，设立温家沟村村民委员会。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c440db1c90bc0ee0766984c5e3b2f45c&year=0",
+        "detail": "因位于温家沟，故名。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-yl-zz-wenjiagou.jpg",
@@ -274,6 +336,14 @@
         "summary": "府谷县清水镇温家峁村农村污水处理项目采购公告",
         "grade": "A",
         "url": "http://www.ccgp-shaanxi.gov.cn/freecms/site/shaanxi/ggxx/info/2024/8a69c45493adc0c80193ba35fab63502.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家峁村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61082210822200000027（农村居民点）；来历：该村位于一座大山的上部，地方方言为山峁，又因为该村最开始居住姓温的人，所以命名为温家峁。；含义：因该村地处山峁上，且温姓始居于此，故得名温家峁。；沿革：1637年得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=48dda50402f01ac67a5a3adf0780f9d3&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -283,6 +353,20 @@
         "status": "公开网页核证",
         "detail": "已核陕西省政府采购网与行政区划条目，确认府谷县清水镇温家峁村为法定行政村，并核实排除并不存在的“温家圪捞”正式村名。",
         "url": "http://www.ccgp-shaanxi.gov.cn/freecms/site/shaanxi/ggxx/info/2024/8a69c45493adc0c80193ba35fab63502.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=48dda50402f01ac67a5a3adf0780f9d3&year=0",
+        "detail": "标准地名代码 61082210822200000027（农村居民点）；来历：该村位于一座大山的上部，地方方言为山峁，又因为该村最开始居住姓温的人，所以命名为温家峁。；含义：因该村地处山峁上，且温姓始居于此，故得名温家峁。；沿革：1637年得名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=48dda50402f01ac67a5a3adf0780f9d3&year=0",
+        "detail": "因该村地处山峁上，且温姓始居于此，故得名温家峁。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
@@ -311,10 +395,10 @@
     "district": "府谷县",
     "town": "田家寨镇",
     "coordinates": {
-      "lng": 110.752,
-      "lat": 39.138,
-      "precision": "town",
-      "note": "位于榆林市府谷县田家寨镇境内，按镇域方位标定"
+      "lng": 110.811095,
+      "lat": 39.000825,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家畔，代码 61082211622200000076）"
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
@@ -354,6 +438,14 @@
         "summary": "府谷县田家寨镇温家畔村生产道路硬化及村组道路提升工程公告",
         "grade": "B",
         "url": "https://www.122bid.com/rili/latest_61_2023-12-16.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家畔村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61082211622200000076（农村居民点）；来历：该村原由温姓人家住在一个畔上，故得名温家畔。；含义：因此村地处一个畔上，由温姓人氏居，故而取名为温家畔。；沿革：1875年得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=353a2e3d8f14fc53d17acdfcbf2278ad&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -363,11 +455,25 @@
         "status": "已核原文",
         "detail": "已核工程招标公告确认榆林市府谷县田家寨镇存在温家畔村，与清水镇温家峁、新民镇温家渠同属府谷温姓村群。",
         "url": "https://www.122bid.com/rili/latest_61_2023-12-16.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=353a2e3d8f14fc53d17acdfcbf2278ad&year=0",
+        "detail": "标准地名代码 61082211622200000076（农村居民点）；来历：该村原由温姓人家住在一个畔上，故得名温家畔。；含义：因此村地处一个畔上，由温姓人氏居，故而取名为温家畔。；沿革：1875年得名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=353a2e3d8f14fc53d17acdfcbf2278ad&year=0",
+        "detail": "因此村地处一个畔上，由温姓人氏居，故而取名为温家畔。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-yl-fg-wenjiapan.jpg",
@@ -652,6 +758,14 @@
         "summary": "1937年神府特区第二次工农兵代表大会在温家川召开史料",
         "grade": "B",
         "url": "https://www.yldsyjs.com/uploads/20130613115658984zgylls.pdf"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家川村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61082110722200000048（农村居民点）；来历：以居民姓氏及地形而得名。；含义：明朝600年（1401），温氏祖先甲杰西洪洞县大槐树移民至此，以地貌特诊，故起名温家川村。；沿革：温家川村1401年建村得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ca405cf37211a87a44871fcce53209d2&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -661,11 +775,32 @@
         "status": "公开网页核证",
         "detail": "已核人民网、榆林党史研究室及行政区划资料，确认神木贺家川镇温家川村集法定行政村、神府县治红色旧址与黄河国家级水文站三重权威实证于一身。",
         "url": "http://politics.people.com.cn/n1/2019/0926/c1001-31374087.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ca405cf37211a87a44871fcce53209d2&year=0",
+        "detail": "标准地名代码 61082110722200000048（农村居民点）；来历：以居民姓氏及地形而得名。；含义：明朝600年（1401），温氏祖先甲杰西洪洞县大槐树移民至此，以地貌特诊，故起名温家川村。；沿革：温家川村1401年建村得名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ca405cf37211a87a44871fcce53209d2&year=0",
+        "detail": "明朝600年（1401），温氏祖先甲杰西洪洞县大槐树移民至此，以地貌特诊，故起名温家川村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ca405cf37211a87a44871fcce53209d2&year=0",
+        "detail": "温家川村1401年建村得名，沿用至今"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-yl-sm-wenjiachuan.jpg",
@@ -689,10 +824,10 @@
     "district": "神木市",
     "town": "贺家川镇",
     "coordinates": {
-      "lng": 110.768,
-      "lat": 38.425,
-      "precision": "town",
-      "note": "位于榆林市神木市贺家川镇境内，紧邻温家川村，神府特区政府展览馆所在地"
+      "lng": 110.746088,
+      "lat": 38.421154,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（贺家川镇温路家村村委会，代码 61088110727610000005）"
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
@@ -725,6 +860,11 @@
         "year": "现代",
         "title": "建成神府特区政府展览馆并发展红枣文旅",
         "detail": "成为神木市贺家川镇红枣主产行政村及爱国主义红色教育阵地。"
+      },
+      {
+        "period": "1990年",
+        "title": "建制沿革",
+        "detail": "成立贺家川镇温路家村村委会，沿用至今"
       }
     ],
     "newsAndSources": [
@@ -741,6 +881,14 @@
         "summary": "神木贺家川镇温路家村红枣产业与农文旅融合报道",
         "grade": "B",
         "url": "https://m.ylrb.com/2/2xsq/smx/921098.shtml"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温路家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61088110727610000005（村民委员会）；来历：以其所在位置和职能命名。；含义：贺家川镇温路家村的村委会。；沿革：1990年成立贺家川镇温路家村村委会，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2c5ab2425f59dca461c851ec605449da&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -750,11 +898,18 @@
         "status": "已核原文",
         "detail": "已核榆林市政府网与《榆林日报》报道，确认神木市贺家川镇温路家村为法定行政村及神府特区政府展览馆所在地。",
         "url": "https://www.yl.gov.cn/ywdt/qxdt/202508/t20250819_2029132.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2c5ab2425f59dca461c851ec605449da&year=0",
+        "detail": "标准地名代码 61088110727610000005（村民委员会）；来历：以其所在位置和职能命名。；含义：贺家川镇温路家村的村委会。；沿革：1990年成立贺家川镇温路家村村委会，沿用至今。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-yl-sm-wenlujia.jpg",
@@ -778,10 +933,10 @@
     "district": "子洲县",
     "town": "砖庙镇",
     "coordinates": {
-      "lng": 109.855,
-      "lat": 37.482,
-      "precision": "town",
-      "note": "位于榆林市子洲县砖庙镇境内，按砖庙镇方位标定，区别于已入库电市镇温家沟村"
+      "lng": 109.795584,
+      "lat": 37.433795,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家梁，代码 61083110922200000036）"
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
@@ -821,6 +976,14 @@
         "summary": "陕西省榆林市子洲县砖庙镇温家梁村落普查名录",
         "grade": "B",
         "url": "http://www.maps4gis.com/xiangzhen/cun/31285.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家梁（砖庙镇）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61083110922200000036（农村居民点）；来历：以姓氏及地形而得名。；含义：因温姓于山梁处建村，故名。；沿革：自清中叶建村得名“温家梁”沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93de2f958191d9549a1d30857ec9ab15&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -830,11 +993,32 @@
         "status": "公开网页核证",
         "detail": "已核资环数据网子洲县砖庙镇村名录确认存在“温家梁”，与电市镇温家沟分属不同镇，具体族谱及温姓户数待核。",
         "url": "http://www.maps4gis.com/xiangzhen/cun/31285.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93de2f958191d9549a1d30857ec9ab15&year=0",
+        "detail": "标准地名代码 61083110922200000036（农村居民点）；来历：以姓氏及地形而得名。；含义：因温姓于山梁处建村，故名。；沿革：自清中叶建村得名“温家梁”沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93de2f958191d9549a1d30857ec9ab15&year=0",
+        "detail": "因温姓于山梁处建村，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=93de2f958191d9549a1d30857ec9ab15&year=0",
+        "detail": "因温姓于山梁处建村，故名"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-yl-zz-wenjialiang.jpg",
@@ -1376,6 +1560,11 @@
         "period": "当代",
         "title": "由温家畔与李家河上两自然村合并建制为府谷镇温",
         "detail": "由温家畔与李家河上两自然村合并建制为府谷镇温李河村委会（代码610822100214）。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "建立，属原高石崖公社，1982年属府谷镇，沿用至今"
       }
     ],
     "images": [
@@ -1402,6 +1591,14 @@
         "summary": "GeoNames 地理实体记录：Wenlihe（府谷温李河，ID 11085428）",
         "url": "https://www.geonames.org/11085428/",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 府谷县府谷镇温李河村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61082210027610000021（村民委员会）；来历：因该村是村委会驻地，所以命名为温李河村村民委员会。；含义：该村地名是由温家畔和李家河上俩个自然村村民合并而来，命名温李河，又因为该村是村委会驻地，所以命名为温李河村村民委员会。；沿革：1958年建立，属原",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c9b266003ee724768a034ec885b639b4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 秦陇空白区县扫盲",
@@ -1412,6 +1609,20 @@
         "status": "已核原文",
         "detail": "国家统计局代码610822100214确认为府谷镇温李河村委会，GeoNames ID 11085428 定位坐标为111.0111, 39.0653。",
         "url": "https://www.geonames.org/11085428/"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c9b266003ee724768a034ec885b639b4&year=0",
+        "detail": "标准地名代码 61082210027610000021（村民委员会）；来历：因该村是村委会驻地，所以命名为温李河村村民委员会。；含义：该村地名是由温家畔和李家河上俩个自然村村民合并而来，命名温李河，又因为该村是村委会驻地，所以命名为温李河村村民委员会。；沿革：1958年建立，属原高石崖公社，1982年属府谷镇，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c9b266003ee724768a034ec885b639b4&year=0",
+        "detail": "该村地名是由温家畔和李家河上俩个自然村村民合并而来，命名温李河，又因为该村是村委会驻地，所以命名为温李河村村民委员会。"
       }
     ],
     "verificationStatus": "verified",
@@ -1431,10 +1642,10 @@
     "district": "府谷县",
     "town": "新民镇",
     "coordinates": {
-      "lng": 110.745,
-      "lat": 39.115,
-      "precision": "town",
-      "note": "府谷县新民镇参考坐标"
+      "lng": 110.674107,
+      "lat": 39.081697,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄则，代码 61082210522200000002）"
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
@@ -1494,6 +1705,14 @@
         "summary": "国家统计局五级行政区划代码表（610822105209 府谷县新民镇温庄则村委会）",
         "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 府谷县新民镇温庄则村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61082210522200000002（农村居民点）；来历：该村村内大多数居民姓温，所以命名为温庄子，后规范化地名，更名为温庄则。；含义：由于温姓聚居而得名温庄子，后更名为温庄则。；沿革：1908年得名，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=844090307e7af3f9f0bfe781aa12a507&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 秦陇空白区县扫盲",
@@ -1504,6 +1723,20 @@
         "status": "已核原文",
         "detail": "国家统计局代码610822105209确认为府谷县新民镇温庄则村委会。",
         "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/villages.json"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=844090307e7af3f9f0bfe781aa12a507&year=0",
+        "detail": "标准地名代码 61082210522200000002（农村居民点）；来历：该村村内大多数居民姓温，所以命名为温庄子，后规范化地名，更名为温庄则。；含义：由于温姓聚居而得名温庄子，后更名为温庄则。；沿革：1908年得名，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=844090307e7af3f9f0bfe781aa12a507&year=0",
+        "detail": "由于温姓聚居而得名温庄子，后更名为温庄则。"
       }
     ],
     "verificationStatus": "verified",

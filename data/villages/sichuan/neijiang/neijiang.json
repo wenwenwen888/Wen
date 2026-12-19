@@ -134,10 +134,10 @@
     "district": "市中区",
     "town": "凌家镇",
     "coordinates": {
-      "lng": 104.938,
-      "lat": 29.532,
-      "precision": "town",
-      "note": "内江市市中区凌家镇区域示意点，精确祠堂旧址坐标待实地核实，请勿用于导航。"
+      "lng": 104.889906,
+      "lat": 29.474768,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（青杠坡村，代码 51100299922200000100）"
     },
     "clusterGroup": "内江市中区粤东五华贵和公支脉",
     "dialectGroup": "客家民系",
@@ -211,6 +211,14 @@
         "summary": "核实内江市市中区凌家镇下辖青杠坡村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%87%8C%E5%AE%B6%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 凌家镇青杠坡村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51100299922200000100（农村居民点）；来历：根据植被命名。；含义：此地山坡上种有许多青杠树，村命名时，以树名为名。；沿革：原为二大队，1982年地名普查时命名青棡坡大队，1984年改大队为村。2020年5月通过村级建制调整，根据市中区人民政府文件（",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b01bfb708211a1371d63f1fdb534cc7d&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 川渝",
@@ -228,10 +236,17 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E5%87%8C%E5%AE%B6%E9%95%87",
         "status": "已核原文",
         "detail": "核实内江市市中区凌家镇现辖青杠坡村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b01bfb708211a1371d63f1fdb534cc7d&year=0",
+        "detail": "标准地名代码 51100299922200000100（农村居民点）；来历：根据植被命名。；含义：此地山坡上种有许多青杠树，村命名时，以树名为名。；沿革：原为二大队，1982年地名普查时命名青棡坡大队，1984年改大队为村。2020年5月通过村级建制调整，根据市中区人民政府文件（内市区府发【2020】40号）要求，凌家镇青杠坡村与小湾子村合并，撤销小湾子村，取名青杠坡村，办公驻地原青杠坡村。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-nj-wy-wjb",
@@ -383,10 +398,10 @@
     "district": "市中区",
     "town": "朝阳镇",
     "coordinates": {
-      "lng": 104.922,
-      "lat": 29.465,
-      "precision": "town",
-      "note": "内江市市中区朝阳镇区域示意点，请勿用于导航。"
+      "lng": 104.843395,
+      "lat": 29.480003,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家，代码 51100210222200000230）"
     },
     "clusterGroup": "内江市中区温姓自然村坝",
     "dialectGroup": "待考",
@@ -445,6 +460,14 @@
         "summary": "收录内江市市中区朝阳镇张家场社区周边实名自然地点“温家坝”。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=40853E4F8852D25C",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 朝阳镇张家场社区温家坝",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51100210222200000230（农村居民点）；来历：根据姓氏命名。；含义：早前曾有温姓人家在此地居住，故名。；沿革：历史沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1cefbb7ea13dc1b89e73c9f0c752c60b&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
@@ -462,10 +485,24 @@
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=40853E4F8852D25C",
         "status": "公开网页核证",
         "detail": "核证朝阳镇张家场社区周边存在“温家坝”自然地名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1cefbb7ea13dc1b89e73c9f0c752c60b&year=0",
+        "detail": "标准地名代码 51100210222200000230（农村居民点）；来历：根据姓氏命名。；含义：早前曾有温姓人家在此地居住，故名。；沿革：历史沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1cefbb7ea13dc1b89e73c9f0c752c60b&year=0",
+        "detail": "早前曾有温姓人家在此地居住，故名。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-nj-zz-wjg",
@@ -587,10 +624,10 @@
     "district": "资中县",
     "town": "金李井镇",
     "coordinates": {
-      "lng": 104.7695,
-      "lat": 29.7492,
-      "precision": "town",
-      "note": "内江市资中县金李井镇老君村参考坐标"
+      "lng": 104.694138,
+      "lat": 29.765907,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屋基，代码 51102510422200000092）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "客家民系",
@@ -656,8 +693,16 @@
         "publisher": "河婆网 hepo.org",
         "date": "当代",
         "summary": "清咸丰九年内江资中《温氏族谱》与广东五华贵和公入川考证",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g==",
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省内江市资中县金李井镇老君村温家屋基",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51102510422200000092（农村居民点）；来历：根据建筑和姓氏取名。；含义：此地房屋早为温姓人家修建。；沿革：历史已存在，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0b49c4d4e0653e2716ea2feabb2e4dd&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -674,7 +719,21 @@
         "source": "清咸丰九年内江《温氏族谱》考证",
         "status": "已核原文",
         "detail": "印证清代资中系广东五华贵和公后裔入川核心聚居县。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g=="
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0b49c4d4e0653e2716ea2feabb2e4dd&year=0",
+        "detail": "标准地名代码 51102510422200000092（农村居民点）；来历：根据建筑和姓氏取名。；含义：此地房屋早为温姓人家修建。；沿革：历史已存在，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0b49c4d4e0653e2716ea2feabb2e4dd&year=0",
+        "detail": "此地房屋早为温姓人家修建。"
       }
     ],
     "verificationStatus": "verified",
@@ -752,7 +811,7 @@
         "publisher": "中国哲学书电子化计划 ctext.org",
         "date": "清光绪",
         "summary": "《光绪资州直隶州志》列女志（温新华女、谢廷楷妻温氏）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE_nQ3U-OZbv3jPLludfEGS0wUrWQZrV9mGz3N2tHWy2BWT-Nj1HAK2WexJauvrsM6mhXIqEc2T1qQ8q6LPS8omd0kF3K2j3Gr3OJ_MzTRLtNnBjzgZRrJ-RC4KIc5DudmvlPvjJb2wAyHnqYcUg==",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=2497527&remap=gb",
         "grade": "A"
       }
     ],
@@ -763,7 +822,7 @@
         "source": "《光绪资州直隶州志》",
         "status": "已核原文",
         "detail": "原文明确记载“温氏，谢廷楷妻，温新华女，生子家修”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE_nQ3U-OZbv3jPLludfEGS0wUrWQZrV9mGz3N2tHWy2BWT-Nj1HAK2WexJauvrsM6mhXIqEc2T1qQ8q6LPS8omd0kF3K2j3Gr3OJ_MzTRLtNnBjzgZRrJ-RC4KIc5DudmvlPvjJb2wAyHnqYcUg=="
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=2497527&remap=gb"
       }
     ],
     "verificationStatus": "verified",
@@ -843,7 +902,7 @@
         "publisher": "识典古籍",
         "date": "清嘉庆",
         "summary": "《嘉庆威远县志》水利卷（五云山温玉有筒车一架）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDOgFqpGeyZ8sjBNCPuFWf-iboYs1PNOZ6olaSYlJogidxbWdM1tIfepIBRLQpf8vHkvAnJnQl37RFvCu02UihhKlcarfkpAH2TMGsoe57nnvyJI292SvqdCAUzurGtx1DtyyIVsd_RjjR7dasw==",
+        "url": "https://www.shidianguji.com/mid-page/7524448991209603082",
         "grade": "A"
       }
     ],
@@ -854,7 +913,7 @@
         "source": "《嘉庆威远县志》",
         "status": "已核原文",
         "detail": "原文明确记载“五云山温玉有筒车一架”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDOgFqpGeyZ8sjBNCPuFWf-iboYs1PNOZ6olaSYlJogidxbWdM1tIfepIBRLQpf8vHkvAnJnQl37RFvCu02UihhKlcarfkpAH2TMGsoe57nnvyJI292SvqdCAUzurGtx1DtyyIVsd_RjjR7dasw=="
+        "url": "https://www.shidianguji.com/mid-page/7524448991209603082"
       }
     ],
     "verificationStatus": "verified",
@@ -878,10 +937,10 @@
     "district": "隆昌市",
     "town": "古湖街道",
     "coordinates": {
-      "lng": 105.2873,
-      "lat": 29.3396,
-      "precision": "town",
-      "note": "内江市隆昌市古湖街道参考坐标"
+      "lng": 105.276393,
+      "lat": 29.341212,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（古湖街道，代码 51102899921500000016）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "客家民系",
@@ -945,7 +1004,7 @@
         "publisher": "识典古籍",
         "date": "清道光",
         "summary": "《道光隆昌县志》卷三十一列女传（吕伯仁妻温氏）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxldG5w9LFlQS-mC_IwGeJ1-ajsg695qIVEa-PReiaEoorUk-fGF0avRnf0OxfnNl4f0FiM2464wyopaFtUk-bK58BHxKHTlswz8XBrwGz8xJ3JhlnypkGU0XCFzP5XOLl1I9j5WERhdiRKaqns2tM3NzKrb6OA4rdudsZWVbuK-Pm",
+        "url": "https://www.shidianguji.com/zh/book/7522875061275983935/chapter/1ldzpvdrwrrjm",
         "grade": "A"
       },
       {
@@ -953,8 +1012,16 @@
         "publisher": "河婆网 hepo.org",
         "date": "当代",
         "summary": "清咸丰九年内江《温氏族谱》五华贵和公后裔迁隆昌考证",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g==",
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省内江市隆昌市古湖街道（《道光隆昌县志》温氏暨五华贵和公迁隆昌支脉）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51102899921500000016（乡级行政区）；来历：以自然地理实体得名。；含义：根据辖区人工湖泊“古宇湖”的简称“古湖”而得名。；沿革：2009年2月18日，设立古湖街道，辖原金鹅镇的巨星、明星、罗星、群星、恒星、金星、红卫、卫星、建设、春光、望城、飞泉、",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f7efe7d3eb2f1a88b1a07b4dfdfc9c53&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -964,14 +1031,21 @@
         "source": "《道光隆昌县志》卷三十一",
         "status": "已核原文",
         "detail": "载隆昌吕伯仁妻温氏事舅姑以孝闻。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxldG5w9LFlQS-mC_IwGeJ1-ajsg695qIVEa-PReiaEoorUk-fGF0avRnf0OxfnNl4f0FiM2464wyopaFtUk-bK58BHxKHTlswz8XBrwGz8xJ3JhlnypkGU0XCFzP5XOLl1I9j5WERhdiRKaqns2tM3NzKrb6OA4rdudsZWVbuK-Pm"
+        "url": "https://www.shidianguji.com/zh/book/7522875061275983935/chapter/1ldzpvdrwrrjm"
       },
       {
         "item": "迁川谱牒实证",
         "source": "清咸丰九年内江《温氏族谱》",
         "status": "已核原文",
         "detail": "明载广东五华贵和公后裔大量迁居四川隆昌，打破隆昌零记录。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzuWLU7bMteuH_2H4ADv20hFa3aKpb-iE0DvvfHU99fT2AiJhOepVywMMVGpqDpMoLs45AGjEAzmN5A6uwTPDiEw7FYGbRsk5edinjpbbYlg33NuT_5deejeYmxLiWRfcjd1-SIbuGtEUD6g=="
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f7efe7d3eb2f1a88b1a07b4dfdfc9c53&year=0",
+        "detail": "标准地名代码 51102899921500000016（乡级行政区）；来历：以自然地理实体得名。；含义：根据辖区人工湖泊“古宇湖”的简称“古湖”而得名。；沿革：2009年2月18日，设立古湖街道，辖原金鹅镇的巨星、明星、罗星、群星、恒星、金星、红卫、卫星、建设、春光、望城、飞泉、古宇、工农、上游等15个村及大东街、游园路、文庙坝、春光路、北门口、康复西路、跃进街、张拱桥、金华路等9个社区所属行政区域。"
       }
     ],
     "verificationStatus": "verified",

@@ -392,10 +392,10 @@
     "district": "丹江口市",
     "town": "石鼓镇",
     "coordinates": {
-      "lng": 111.522,
-      "lat": 32.785,
-      "precision": "town",
-      "note": "十堰市丹江口市北部石鼓镇温坪村区域示意坐标，紧邻鄂豫边界。"
+      "lng": 111.44077,
+      "lat": 32.702425,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温坪，代码 42038110822200002065）"
     },
     "clusterGroup": "鄂西北秦巴山十堰竹山—丹江口温姓聚落带",
     "dialectGroup": "待考",
@@ -428,7 +428,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "清朝末年",
+        "title": "建制沿革",
+        "detail": "有人在此定居，1948年属玉皇顶乡"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "属玉皇顶村"
+      },
+      {
+        "period": "1955年",
+        "title": "建制沿革",
+        "detail": "属均玉社"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属均玉大队"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-sy-danjiangkou-shigu-wenping.jpg",
@@ -452,6 +473,14 @@
         "summary": "省级政务公示实名核证丹江口市石鼓镇温坪村。",
         "url": "http://nyt.hubei.gov.cn/bmdt/ztzl/wqzt/njgjbtzl/sys/djks/202103/t20210329_3427594.shtml",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 丹江口市石鼓镇温坪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42038110822200002065（农村居民点）；来历：因居民姓氏和地形而得名。；含义：“温”指姓氏，“坪”指平坦的地形。；沿革：清朝末年，有人在此定居，1948年属玉皇顶乡；1950年属玉皇顶村；1955年属均玉社；1958年属均玉大队；1980年属玉皇顶大",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=50d75a3ed342ed84572ef64238487bf7&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -469,10 +498,17 @@
         "url": "http://nyt.hubei.gov.cn/bmdt/ztzl/wqzt/njgjbtzl/sys/djks/202103/t20210329_3427594.shtml",
         "status": "公开网页核证",
         "detail": "农机补贴政务信息确证丹江口市石鼓镇温坪村，温姓户数待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=50d75a3ed342ed84572ef64238487bf7&year=0",
+        "detail": "标准地名代码 42038110822200002065（农村居民点）；来历：因居民姓氏和地形而得名。；含义：“温”指姓氏，“坪”指平坦的地形。；沿革：清朝末年，有人在此定居，1948年属玉皇顶乡；1950年属玉皇顶村；1955年属均玉社；1958年属均玉大队；1980年属玉皇顶大队；1984年属玉皇顶村至今。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p4-sy-djk-wudangshan-wenjiadong",
@@ -547,7 +583,7 @@
         "publisher": "京报网",
         "date": "2024",
         "summary": "武当山五龙景区深山古地名“温家洞”相关记述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4W9GLoxrg06aIBT0to2IuyBTFrznyvHA36OebZg_EhDZVEHyIAROnMdrnQvuV7Pl8hJUAqXW4c_tWp2HypiZyvvROWQKaiZ26a0MumqZHCBQgl_URaRhr_k-5Ub2ChZB3j8zWesJQKA8zBFFEyoofFLH3xCn5",
+        "url": "https://xinwen.bjd.com.cn/content/s6b1d0a8dd5de4aef011697a4.html",
         "grade": "B"
       }
     ],
@@ -558,7 +594,7 @@
         "source": "京报网",
         "status": "已核原文",
         "detail": "确认十堰丹江口武当山五龙景区深山存在民间口传小地名“温家洞”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4W9GLoxrg06aIBT0to2IuyBTFrznyvHA36OebZg_EhDZVEHyIAROnMdrnQvuV7Pl8hJUAqXW4c_tWp2HypiZyvvROWQKaiZ26a0MumqZHCBQgl_URaRhr_k-5Ub2ChZB3j8zWesJQKA8zBFFEyoofFLH3xCn5"
+        "url": "https://xinwen.bjd.com.cn/content/s6b1d0a8dd5de4aef011697a4.html"
       }
     ],
     "verificationStatus": "clue",
@@ -641,7 +677,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北省十堰市温氏字辈资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       },
       {
@@ -649,7 +685,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "十堰及鄂西北地区温氏字辈与分布概述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmBSDq71kFXfmzvL1TfShfpBX5iNg6IdZazTL-BU4208I4EnHB1N6krTDq7tmYpmvuzpxo62_oAVRug55qMAW-roLmTXed30-r93YrvSWJ986pGKBT4Whysuy57ueAf2w=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       }
     ],
@@ -660,7 +696,7 @@
         "source": "中国家谱网",
         "status": "已核原文",
         "detail": "收录十堰市温氏字辈“庭祥国家丁，鼎金象辉高”，分布涉及丹江口、房县、竹山等地，具体村组待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU="
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html"
       }
     ],
     "verificationStatus": "clue",

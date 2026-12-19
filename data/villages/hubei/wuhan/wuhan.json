@@ -17,10 +17,10 @@
     "district": "新洲区",
     "town": "凤凰镇",
     "coordinates": {
-      "lng": 114.762,
-      "lat": 30.938,
-      "precision": "town",
-      "note": "武汉市新洲区凤凰镇郭家岗村区域示意坐标。"
+      "lng": 114.728386,
+      "lat": 30.888161,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家湾，代码 42011700522200000215）"
     },
     "clusterGroup": "武汉新洲（旧黄冈西北）温家湾群",
     "dialectGroup": "待考",
@@ -48,7 +48,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明永乐年间始有居民",
+        "title": "建制沿革",
+        "detail": "后形成居民点"
+      },
+      {
+        "period": "明朝至清中期属庶安乡管辖",
+        "title": "建制沿革",
+        "detail": "光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/hb-wh-xz-fenghuang-wenjiawan.jpg",
@@ -71,6 +82,14 @@
         "summary": "确认郭家岗村隶属武汉市新洲区凤凰镇。",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%87%A4%E5%87%B0%E9%95%87_(%E6%AD%A6%E6%B1%89%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新洲区凤凰镇郭家岗村温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -81,10 +100,31 @@
         "url": "https://www.whxinzhou.gov.cn/xxgk_29/xxgkml/gysyjs/jy/202606/t20260625_2790902.shtml",
         "status": "政府公开文件确认地名",
         "detail": "确认凤凰镇郭家岗村设有温家湾9组，现今温姓户数及是否属清河堂待查谱。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944年）属西安乡管辖，1949年成立西峰乡隶属该乡为温家湾，1953年为互助组初级社六大队温家湾，1958年为得胜公社六大队温家湾，1974年为"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "温家指温姓家族，湾指农村居民点。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-wh-xz-liji-wenjiawan",
@@ -104,10 +144,10 @@
     "district": "新洲区",
     "town": "李集街道",
     "coordinates": {
-      "lng": 114.664,
-      "lat": 30.861,
-      "precision": "town",
-      "note": "武汉市新洲区李集街道建群村区域示意坐标。"
+      "lng": 114.728386,
+      "lat": 30.888161,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家湾，代码 42011700522200000215）"
     },
     "clusterGroup": "武汉新洲（旧黄冈西北）温家湾群",
     "dialectGroup": "待考",
@@ -135,7 +175,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明永乐年间始有居民",
+        "title": "建制沿革",
+        "detail": "后形成居民点"
+      },
+      {
+        "period": "明朝至清中期属庶安乡管辖",
+        "title": "建制沿革",
+        "detail": "光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-wh-xz-liji-wenjiawan.jpg",
@@ -158,6 +209,14 @@
         "summary": "确认建群村隶属武汉市新洲区李集街道。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%8E%E9%9B%86%E8%A1%97%E9%81%93_(%E6%AD%A6%E6%B1%89%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新洲区李集街道建群村温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 湘鄂",
@@ -168,10 +227,31 @@
         "url": "https://ybj.wuhan.gov.cn/bsfw/ddyycx/202610/P020261015517118270426.pdf",
         "status": "政府公开文件确认地名",
         "detail": "确认新洲区李集街道建群村设有温家湾，温姓族谱渊源待核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944年）属西安乡管辖，1949年成立西峰乡隶属该乡为温家湾，1953年为互助组初级社六大队温家湾，1958年为得胜公社六大队温家湾，1974年为"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "温家指温姓家族，湾指农村居民点。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-wh-xinzhou-cangbu-fangyuan-wenjiawan",
@@ -191,10 +271,10 @@
     "district": "新洲区",
     "town": "仓埠街道",
     "coordinates": {
-      "lng": 114.578,
-      "lat": 30.788,
-      "precision": "town",
-      "note": "武汉市新洲区西南部仓埠街道（长江新区托管）方院村区域示意坐标。"
+      "lng": 114.728386,
+      "lat": 30.888161,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家湾，代码 42011700522200000215）"
     },
     "clusterGroup": "鄂东武汉新洲举水—倒水流域温家湾聚落群",
     "dialectGroup": "待考",
@@ -227,7 +307,18 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "明永乐年间始有居民",
+        "title": "建制沿革",
+        "detail": "后形成居民点"
+      },
+      {
+        "period": "明朝至清中期属庶安乡管辖",
+        "title": "建制沿革",
+        "detail": "光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-wh-xinzhou-cangbu-fangyuan-wenjiawan.jpg",
@@ -257,6 +348,14 @@
         "summary": "确认方院村隶属湖北省武汉市新洲区仓埠街道。",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%BB%93%E5%9F%A0%E8%A1%97%E9%81%93",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新洲区仓埠街道方院村温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -274,10 +373,31 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E4%BB%93%E5%9F%A0%E8%A1%97%E9%81%93",
         "status": "已核原文",
         "detail": "确认方院村为新洲区仓埠街道下辖正式行政村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944年）属西安乡管辖，1949年成立西峰乡隶属该乡为温家湾，1953年为互助组初级社六大队温家湾，1958年为得胜公社六大队温家湾，1974年为"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "温家指温姓家族，湾指农村居民点。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
+        "detail": "明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-wh-xinzhou-fenghuang-guanshengzhai-wenjiazui",
@@ -298,10 +418,10 @@
     "district": "新洲区",
     "town": "凤凰镇",
     "coordinates": {
-      "lng": 114.748,
-      "lat": 30.976,
-      "precision": "town",
-      "note": "武汉市新洲区西北部凤凰镇关圣寨村区域示意坐标，位于举水河西岸。"
+      "lng": 114.712169,
+      "lat": 30.96236,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家咀，代码 42011710222200000736）"
     },
     "clusterGroup": "鄂东武汉新洲举水—倒水流域温家湾聚落群",
     "dialectGroup": "待考",
@@ -379,6 +499,14 @@
         "summary": "确认关圣寨村与郭家岗村分属凤凰镇不同建制行政村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%87%A4%E5%87%B0%E9%95%87_(%E6%AD%A6%E6%B1%89%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 新洲区凤凰镇关圣寨村温家咀",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42011710222200000736（农村居民点）；来历：明洪武年间，温姓先祖自江西迁居至黄冈，后世分两支，一支定居温家凹，另一支定居于此，以房屋建于位于山咀旁，故而得名。；含义：温意指居民姓氏，咀意指山咀。；沿革：明、清属黄冈县管辖，光绪七年（1881）属庶安",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5493303384250c0f068bcf01e6aa3006&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -396,10 +524,31 @@
         "url": "http://www.kqbio.com/view/449.html",
         "status": "公开网页核证",
         "detail": "企业公开地址进一步确证关圣寨村温家咀自然湾地名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5493303384250c0f068bcf01e6aa3006&year=0",
+        "detail": "标准地名代码 42011710222200000736（农村居民点）；来历：明洪武年间，温姓先祖自江西迁居至黄冈，后世分两支，一支定居温家凹，另一支定居于此，以房屋建于位于山咀旁，故而得名。；含义：温意指居民姓氏，咀意指山咀。；沿革：明、清属黄冈县管辖，光绪七年（1881）属庶安乡三店分区管辖，民国八年（1919）属第四区（新洲）三店联保管辖，1949年为陈田乡关圣寨温家咀，1958年为民主公社二大队3小队，1975年为民主公社关圣寨大队3小队，1986年为凤凰镇关圣寨村3小组。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5493303384250c0f068bcf01e6aa3006&year=0",
+        "detail": "温意指居民姓氏，咀意指山咀。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5493303384250c0f068bcf01e6aa3006&year=0",
+        "detail": "明洪武年间，温姓先祖自江西迁居至黄冈，后世分两支，一支定居温家凹，另一支定居于此，以房屋建于位于山咀旁，故而得名"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p4-wh-cd-caidian-wenwan",
@@ -475,7 +624,7 @@
         "publisher": "邮编库",
         "date": "2024",
         "summary": "湖北省武汉市蔡甸区蔡甸街五星村温湾邮政地址目录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPzNqIFI5OBqRgwD8yhmgA6NffxvduivKDQWCFJkv8Ik-zWHfVZwhZPrtdhVtsENmOP3kehGc760WIrnKYydBgXxqxkb0R2V4DlnHEgpYd-UJ2NDeStDn389mgDRthlZ7u2wKA3to97po=",
+        "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:430100",
         "grade": "A"
       },
       {
@@ -483,7 +632,7 @@
         "publisher": "邮编库中国站",
         "date": "2024",
         "summary": "武汉市蔡甸街道五星村温湾投递区划记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESRP9jrXkaMIs8yYljOzpZNcyBCElE6_GLR6pDwQT4VGKTGmFAaus_lYQIc_roHeQnjw3nEeP0XC-oGFwa-8GmCUmesT_jvA_ebBC8bn3rTo642kiEjViBZsk5gjBKr41gqvMGRvX2_2GTEXuxOcW58nmedzy2GcMQbTJEYsd1K0N_YCJMxUEAHgiouwvtgpziV0euVwh-GO_OVTFcVS9S88sxhhxnDSj3sQ==",
+        "url": "https://www.youbianku.cn/en/area/%E6%B9%96%E5%8C%97%E7%9C%81%E6%AD%A6%E6%B1%89%E5%B8%82%E8%94%A1%E7%94%B8%E5%8C%BA-0",
         "grade": "A"
       }
     ],
@@ -494,7 +643,7 @@
         "source": "邮编库",
         "status": "已核原文",
         "detail": "邮编数据库清晰载录“湖北省武汉市蔡甸区蔡甸街五星村温湾”，邮编430100。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPzNqIFI5OBqRgwD8yhmgA6NffxvduivKDQWCFJkv8Ik-zWHfVZwhZPrtdhVtsENmOP3kehGc760WIrnKYydBgXxqxkb0R2V4DlnHEgpYd-UJ2NDeStDn389mgDRthlZ7u2wKA3to97po="
+        "url": "https://www.youbianku.com/%E5%88%86%E7%B1%BB:430100"
       }
     ],
     "verificationStatus": "verified",
@@ -579,7 +728,7 @@
         "publisher": "中国新闻网",
         "date": "2024",
         "summary": "武汉黄陂温家岗杨楼子榨坊传统手工榨油技艺报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuqSgDZXaB-TI9mpvGSKS5KeO3Op67HK9AeIG8dWfwv-Xw4kCLZgcOg7WiAgfkyuWlECdxnknkiFip0qg-UlDbJ2AVp3wVp-zmE9EBAxgLMtjRHEzAtLY6v4uWdRZvbahyXa5VVv0wsD2LgIQpY4=",
+        "url": "https://www.chinanews.com.cn/cul/2012/01-11/3596201.shtml",
         "grade": "B"
       },
       {
@@ -587,7 +736,7 @@
         "publisher": "百科词条",
         "date": "2024",
         "summary": "黄陂南乡温家岗与杨楼子榨坊民俗史料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWO_vSEUGLvUEnkJJFM6lSv5Dqco0m9xIKzvxJY7C_QKIUD5ucFXpo8LhuYfasRgvz6_j_QP1cEnWmzuKOIz99gzYXPlKnY03i6W7EGzoCyJwPXqrJFm0r53u-LqghRZ7HWSKN",
+        "url": "https://m.baike.com/wikiid/7725336674442603452",
         "grade": "A"
       }
     ],
@@ -598,7 +747,7 @@
         "source": "中国新闻网",
         "status": "已核原文",
         "detail": "权威媒体与地方民俗资料确证黄陂盘龙城叶店旧南乡“温家岗”系传统聚落及手工榨油非遗发源地。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuqSgDZXaB-TI9mpvGSKS5KeO3Op67HK9AeIG8dWfwv-Xw4kCLZgcOg7WiAgfkyuWlECdxnknkiFip0qg-UlDbJ2AVp3wVp-zmE9EBAxgLMtjRHEzAtLY6v4uWdRZvbahyXa5VVv0wsD2LgIQpY4="
+        "url": "https://www.chinanews.com.cn/cul/2012/01-11/3596201.shtml"
       }
     ],
     "verificationStatus": "verified",
@@ -700,7 +849,7 @@
         "publisher": "云家谱网",
         "date": "2024",
         "summary": "武汉市新洲区汪集街道温清臣《温氏宗谱》与字辈记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_C9futW8OsjHOdbVlm8ua3OZJ_KsLV1fXpi6oFiQ9aV3bhMk5d-B4SSJsSKBDPtOAyWZz1T7HGob7Gh37xmUmxOA1EWfv_Fjfu9JMFl_4qMa3fgoYF0Am5A=",
+        "url": "https://www.yunjiapu.com/book/708865",
         "grade": "B"
       },
       {
@@ -708,7 +857,7 @@
         "publisher": "云家谱网",
         "date": "2024",
         "summary": "新洲汪集温幼纂修《温氏宗谱》提要",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbC2Y2KL-m5mpJFtXZ5k-H6HV9D4mDmmOpTwlmrPVf7BWpnl1KYSczM3hJ_EZOYlCAQMaML_tuGHpGLz_cI4EN3hgOKamhApBPKFMbzkimf73GgmhghWGPsbeSfYe7dRxV16AYYfM=",
+        "url": "https://www.yunjiapu.com/?book=928367&kind=goods",
         "grade": "B"
       },
       {
@@ -716,7 +865,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北黄冈—新洲温氏字辈汇总",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       }
     ],
@@ -727,7 +876,7 @@
         "source": "云家谱网",
         "status": "已核原文",
         "detail": "确认新洲区汪集街道温清臣、温幼纂修《温氏宗谱》及完整三十余字字辈，与黄冈清河堂温国献支同源。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_C9futW8OsjHOdbVlm8ua3OZJ_KsLV1fXpi6oFiQ9aV3bhMk5d-B4SSJsSKBDPtOAyWZz1T7HGob7Gh37xmUmxOA1EWfv_Fjfu9JMFl_4qMa3fgoYF0Am5A="
+        "url": "https://www.yunjiapu.com/book/708865"
       }
     ],
     "verificationStatus": "verified",
@@ -751,10 +900,10 @@
     "district": "新洲区",
     "town": "凤凰镇",
     "coordinates": {
-      "lng": 114.778,
-      "lat": 30.946,
-      "precision": "town",
-      "note": "新洲区凤凰镇参考坐标"
+      "lng": 114.703984,
+      "lat": 30.952319,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家凹，代码 42011710222200000735）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -833,7 +982,7 @@
         "publisher": "人民网",
         "date": "2024",
         "summary": "武汉新洲凤凰镇温家凹湾军民共建乌龙茶乡纪实",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf3tq3Euj4KH7MLC_vv-0nXVj_SJFZ5EQLHxXgEwsPMtdndHDcUyeXnXSuZ2NwwIFCiiwOfmfAF3_NZNfNlD-6jH8gvAlJp4cXThaelQ07nFgZ7yKEmcXLjmqX6vW50YZQtvqzkfGg3xJiYsPVBg==",
+        "url": "http://cpc.people.com.cn/n/2013/0201/c64104-20405564.html",
         "grade": "A"
       },
       {
@@ -841,7 +990,7 @@
         "publisher": "武汉市新洲区人民政府网",
         "date": "2024",
         "summary": "新洲区凤凰镇关圣寨村温家凹（8组）政务公开名单",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXPubQ0X6762lICMozDJcDSmCe_wFiUFD-lLf3J5DVO0Gu9mNtFHjdsI_Yz6yWof8lq8NTg0S8NV9kXYnjSNXgT0VTiZl38hxo8HVgglZHcCvxHps9niEO5xMRnc5mGNlQ84wnh4UpX32iq-dDFGuD3V_3S1isW5zQBYC_J_ZlIV4XHPjOfGV1DhK-RgymTR_ovnOx",
+        "url": "https://www.whxinzhou.gov.cn/xxgk_29/xxgkml/gysyjs/shjz/shfl/202607/P020260709421931966993.pdf",
         "grade": "A"
       },
       {
@@ -849,7 +998,15 @@
         "publisher": "中国移动湖北公司",
         "date": "2024",
         "summary": "新洲区关圣村温家凹无线网基站电磁环境公示",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3WJDU22LMuajQW6IUcG0-QBx0ZtuxUP1WkEw1-NK0FzwKQO64I32V7th0UQVUM7iyOX2QaKDJkxNXvokZ0JsukPvPbw-fDceTDPNaX5YG5P9fA5czWvEZLtQfxR0OlJ-WIeMwm0h4oIV6mo4ky7f7z_3TeSUc1UlB2g325BYgbFR0sXmSIA==",
+        "url": "https://www.10086.cn/uploadBaseDir/content/pdf/20241227/20241227160634083GX4.pdf",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 武汉市新洲区凤凰镇关圣寨村温家凹湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42011710222200000735（农村居民点）；来历：明朝年间，温姓先祖自江西迁居至黄冈，后世分居至此，于山间平地山建房时有“世外桃源”之称，以居民姓氏及地形得名。；含义：温意指居民姓氏；凹意指山凹，山间的平地。；沿革：明、清属黄冈县管辖，光绪七年（1881",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5d1379db9a54a8b8d52d34452e3a70e4&year=0",
         "grade": "A"
       }
     ],
@@ -860,7 +1017,7 @@
         "source": "新洲区政府网/中国移动",
         "status": "已核原文",
         "detail": "区政府公开文件与中国移动基站公示交叉确认凤凰镇关圣寨村温家凹（8组）及温杰祥、温辉利等温姓村民。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXPubQ0X6762lICMozDJcDSmCe_wFiUFD-lLf3J5DVO0Gu9mNtFHjdsI_Yz6yWof8lq8NTg0S8NV9kXYnjSNXgT0VTiZl38hxo8HVgglZHcCvxHps9niEO5xMRnc5mGNlQ84wnh4UpX32iq-dDFGuD3V_3S1isW5zQBYC_J_ZlIV4XHPjOfGV1DhK-RgymTR_ovnOx"
+        "url": "https://www.whxinzhou.gov.cn/xxgk_29/xxgkml/gysyjs/shjz/shfl/202607/P020260709421931966993.pdf"
       },
       {
         "item": "军民帮扶与茶村振兴",
@@ -868,6 +1025,27 @@
         "status": "已核原文",
         "detail": "详实报道老兵定点帮扶新洲凤凰镇温家凹湾修路、改善饮水与发展乌龙茶产业历程。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcBmNTfHsvAH093_dnkDt5nhpyFT8fP338ny5X9wh2yovKWifSUWZCInwold5xVaCDnH5Il1cdDiVAhPf2XMpY9DHjd23lqLTXw4Norvawhl8gl4iJQOl7T_j5GfnlnNWPO62PGHyQywcOhzUwFMkulcIiBZylu08vWagRbgOWiBjyF5nGI1FEXXV6sIZDqs7CAfpDqZgHUZr2abbjLlk8QgD-6n13kOE4tA=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5d1379db9a54a8b8d52d34452e3a70e4&year=0",
+        "detail": "标准地名代码 42011710222200000735（农村居民点）；来历：明朝年间，温姓先祖自江西迁居至黄冈，后世分居至此，于山间平地山建房时有“世外桃源”之称，以居民姓氏及地形得名。；含义：温意指居民姓氏；凹意指山凹，山间的平地。；沿革：明、清属黄冈县管辖，光绪七年（1881）属庶安乡三店分区管辖，民国八年（1919）属第四区（新洲）三店联保管辖，1949年为陈田乡关圣寨温家凹，1958年为民主公社二大队7、8、9小队，1975年为民主公社关圣寨大队7、8、9小队，1986年为凤凰镇关圣寨村7、8、9小组。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5d1379db9a54a8b8d52d34452e3a70e4&year=0",
+        "detail": "温意指居民姓氏；凹意指山凹，山间的平地。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5d1379db9a54a8b8d52d34452e3a70e4&year=0",
+        "detail": "明朝年间，温姓先祖自江西迁居至黄冈，后世分居至此，于山间平地山建房时有“世外桃源”之称，以居民姓氏及地形得名"
       }
     ],
     "verificationStatus": "verified",
@@ -890,10 +1068,10 @@
     "district": "新洲区",
     "town": "凤凰镇",
     "coordinates": {
-      "lng": 114.792,
-      "lat": 30.929,
-      "precision": "town",
-      "note": "新洲区凤凰镇参考坐标"
+      "lng": 114.726015,
+      "lat": 30.926757,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（雷家寨村村民委员会，代码 42011710227610000116）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -930,6 +1108,11 @@
         "period": "当代",
         "title": "武汉市新洲区人民政府网公开文件实证凤凰镇雷家",
         "detail": "武汉市新洲区人民政府网公开文件实证凤凰镇雷家寨村居住温姓村民。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "为花园乡雷家寨，1956年为凤凰区民主乡第六高级合作市，1958年为民主公社六大队，1975年为民主公社雷家寨大队，1986年为凤凰镇雷家寨村"
       }
     ],
     "images": [
@@ -946,7 +1129,15 @@
         "publisher": "武汉市新洲区人民政府网",
         "date": "2024",
         "summary": "新洲区凤凰镇雷家寨村温姓村民相关政务公开名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe8LLSVY-FxGAvtFKjvFfWZFN2EETpRDopiZrksTQOgxMg6lzhOIagkbWyBD3-uziKlvWbIIWGEfvIsGpMHwfP-u49zJqSYcrSS2N2A7DBuJWM9RjHLFO7_rkO0thGY9KeuZBjZ4paoAsOfhXkeL1GzukMTcHlot_crIkRsu9UlYcuoZMz9eOc26wzbwCVEg==",
+        "url": "https://www.whxinzhou.gov.cn/xxgk_29/xxgkml/czzj/zxzjgk/202005/P020200528037172179719.PDF",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 武汉市新洲区凤凰镇雷家寨村（温姓聚居户）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42011710227610000116（村民委员会）；来历：以村驻地居民点雷家寨湾而取名雷家寨村。；含义：雷家寨意指雷家寨湾，村民委员会指群众自治组织。；沿革：1949年为花园乡雷家寨，1956年为凤凰区民主乡第六高级合作市，1958年为民主公社六大队，1975年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0bb8f9b37f7034ed39aed329e4726e7&year=0",
         "grade": "A"
       }
     ],
@@ -957,7 +1148,14 @@
         "source": "新洲区人民政府网",
         "status": "已核原文",
         "detail": "凤凰镇村务及民生公开文件证实雷家寨村内有温姓村民常住分布。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe8LLSVY-FxGAvtFKjvFfWZFN2EETpRDopiZrksTQOgxMg6lzhOIagkbWyBD3-uziKlvWbIIWGEfvIsGpMHwfP-u49zJqSYcrSS2N2A7DBuJWM9RjHLFO7_rkO0thGY9KeuZBjZ4paoAsOfhXkeL1GzukMTcHlot_crIkRsu9UlYcuoZMz9eOc26wzbwCVEg=="
+        "url": "https://www.whxinzhou.gov.cn/xxgk_29/xxgkml/czzj/zxzjgk/202005/P020200528037172179719.PDF"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0bb8f9b37f7034ed39aed329e4726e7&year=0",
+        "detail": "标准地名代码 42011710227610000116（村民委员会）；来历：以村驻地居民点雷家寨湾而取名雷家寨村。；含义：雷家寨意指雷家寨湾，村民委员会指群众自治组织。；沿革：1949年为花园乡雷家寨，1956年为凤凰区民主乡第六高级合作市，1958年为民主公社六大队，1975年为民主公社雷家寨大队，1986年为凤凰镇雷家寨村。"
       }
     ],
     "verificationStatus": "verified",
@@ -1042,7 +1240,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北武汉市温氏字辈汇总记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       },
       {
@@ -1050,7 +1248,7 @@
         "publisher": "云家谱网",
         "date": "2024",
         "summary": "武汉地区温氏宗族派语资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTMcK-ypECbKrLmzvXSvn-tlGGdtI1sBmIy_wK8y9se37LcVm36g6rEYjMvPtvJmryNF5h3s1pgDjLVvy2aRjcMhSmYn0pWy6iIwcNOYNZeoyVXsVzLOHfk5OLqsh2bXjKPR0LDaCxUNS74UIQ3_k=",
+        "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
         "grade": "B"
       }
     ],
@@ -1061,7 +1259,7 @@
         "source": "中国家谱网/云家谱网",
         "status": "已核原文",
         "detail": "双谱库核实武汉温氏字辈“殿大友庆贺，颖润建邦廷，忠孝传家宝，宗耀永泽昌”，具体区村待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVrReyScpvxem0Ke1r43JjyW542xUGGrJe2o3Gz51ukQh8csEcMb9F7oj9V3M1GzzOJetgYrbFe1gfItyDy9s-xZrFx1FSBAr8Zi6eIdF1iib5Ac7LHDP0YCirhDgdUU="
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html"
       }
     ],
     "verificationStatus": "clue",

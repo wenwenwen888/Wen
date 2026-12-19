@@ -817,6 +817,14 @@
         "summary": "确证下路村委会下辖温村，并与营仔共用“上清新肇玉，广裕其德明，文章成锦秀，永世达朝庭”二十字辈。",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 横山镇下路村温村（九洲江分叉口温氏聚落）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d7075c42b37bcb9bc65c06c0f351787&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 44088110922200000175（农村居民点）；来历：明末清初由温氏祖先起名为温村。；含义：因温氏先祖以姓建村，故名。；沿革：明末清初经，温氏祖先迁至此建村，现名一直沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东粤西四市 · 深度普查",
@@ -827,10 +835,31 @@
         "status": "已核实",
         "url": "https://www.lianjiang.gov.cn/",
         "detail": "确认横山镇下路村委会温村精确建制，并厘清廉江南北两套截然不同的温氏字辈体系。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d7075c42b37bcb9bc65c06c0f351787&year=0",
+        "detail": "标准地名代码 44088110922200000175（农村居民点）；来历：明末清初由温氏祖先起名为温村。；含义：因温氏先祖以姓建村，故名。；沿革：明末清初经，温氏祖先迁至此建村，现名一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d7075c42b37bcb9bc65c06c0f351787&year=0",
+        "detail": "因温氏先祖以姓建村，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d7075c42b37bcb9bc65c06c0f351787&year=0",
+        "detail": "因温氏先祖以姓建村，故名"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-zj-lj-yz",
@@ -1154,6 +1183,14 @@
         "summary": "明确确证大温村隶属雷州市客路镇深坑村委会，与沈塘镇温宅村并存为雷州北部含温古村。",
         "url": "https://www.sohu.com/",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 客路镇深坑村大温村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3479dff8b135096bd414bcf84e0bed61&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 44088210422200000102（农村居民点）；来历：1854年由村民取名为大温村。；含义：因取大家生活温饱，共同富裕之意，故名。；沿革：从1854年取名，一直沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东粤西四市 · 深度普查",
@@ -1164,10 +1201,17 @@
         "status": "已核实",
         "url": "https://www.sohu.com/",
         "detail": "厘清大温村隶属客路镇深坑村委，与沈塘镇温宅村委会互不混淆。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3479dff8b135096bd414bcf84e0bed61&year=0",
+        "detail": "标准地名代码 44088210422200000102（农村居民点）；来历：1854年由村民取名为大温村。；含义：因取大家生活温饱，共同富裕之意，故名。；沿革：从1854年取名，一直沿用至今。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-zj-sx-wn",
@@ -1187,10 +1231,10 @@
     "district": "遂溪县",
     "town": "草潭镇",
     "coordinates": {
-      "lng": 109.8524,
-      "lat": 21.2585,
-      "precision": "town",
-      "note": "湛江市遂溪县草潭镇（原下六镇）泉水村委会温南村（邮编 524382）"
+      "lng": 109.835565,
+      "lat": 21.302078,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温南村，代码 44082311322200000098）"
     },
     "clusterGroup": "粤西（云浮新兴 / 湛江廉江）温氏支脉",
     "dialectGroup": "待考",
@@ -1262,6 +1306,14 @@
         "summary": "明确登记遂溪县原下六镇（今草潭镇）泉水村委会下辖温南村。",
         "url": "https://www.youbianku.com/",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 草潭镇泉水村温南村（原下六镇）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f5b3b2c001588a042d089365163a9b49&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 44082311322200000098（农村居民点）；来历：清朝时期建村，原属温村；1904年因人口增多，又分为两条村，本村在温村的南边，故名。；含义：因村前田坑形弯当地话“弯”与“温”谐音而得名温村，后因人口增多，又分为两条村，本村在温村的南边，故名。；沿革：清",
+        "grade": "A"
       }
     ],
     "auditGroup": "广东粤西四市 · 深度普查",
@@ -1272,10 +1324,17 @@
         "status": "待实地核谱",
         "url": "https://www.suixi.gov.cn/",
         "detail": "行政建制准确核实，该村是否为温姓聚居村及与古志“温处村”之关系待田野调查确认。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f5b3b2c001588a042d089365163a9b49&year=0",
+        "detail": "标准地名代码 44082311322200000098（农村居民点）；来历：清朝时期建村，原属温村；1904年因人口增多，又分为两条村，本村在温村的南边，故名。；含义：因村前田坑形弯当地话“弯”与“温”谐音而得名温村，后因人口增多，又分为两条村，本村在温村的南边，故名。；沿革：清朝时期建村，原属温村，1904年分村为温南村，取名沿用至今。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gd-zj-wc-hp",
@@ -1472,7 +1531,7 @@
         "publisher": "家谱网（jiapuweb）",
         "date": "2023",
         "summary": "湛江廉江温念三郎派各村分布与字辈汇编",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
       }
     ],
@@ -1581,7 +1640,7 @@
         "publisher": "维基文库（转引官方文物名录）",
         "date": "2023",
         "summary": "廉江市不可移动文物名录（载石岭镇塘甲村碑波村古建筑与石桥）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaCKo-y07LuDiwa-2XRgevLU3_i7hpK5KX690_LARwzmHwEe5lYBmyrakcbspt9F-_zQ4UIkgS7CgsPClwbr5GgqObQAplOyAFOO_-W04QfnRD_kpqESmSfDB8NOsw1FCvJMhvwjSNN-Xbcl2OAMZavO13MfaEfh2Nepy4MHuPuQt3HvggRjgL8zMR02oPHOF9qFH20MD5kVyUCkJfIqzuNhuqsmV7FOG-bTF7-lgOqEfOHb5Ifr5GGzcG0Gb0IbBmf_lhEwtzhGyHZqt3Y8CuIiOqUudvXef6B2l0ryvKvHuRBZWVcXBC10CwOkpIf7cvveezEi_E0mUC87FposUykLKWqedtVKvgFu-vYwDmdXO7d8s1fREuJfsJCOkD4nFJpnRdnMOzRA==",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%BB%89%E6%B1%9F%E5%B8%82%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%85%A8%E5%9B%BD%E6%96%87%E7%89%A9%E6%99%AE%E6%9F%A5%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%90%8D%E5%BD%95%E8%A1%A8%E5%85%AC%E7%A4%BA",
         "grade": "A"
       },
       {
@@ -1589,7 +1648,7 @@
         "publisher": "家谱网（jiapuweb）",
         "date": "2023",
         "summary": "湛江廉江石岭碑波、凉伞树下、林松温念三郎派字辈表",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
       }
     ],
@@ -1600,7 +1659,7 @@
         "source": "廉江市不可移动文物名录 / 家谱网",
         "status": "已核原文",
         "detail": "文物名录核实石岭镇塘甲村碑波村古建筑及石桥遗存，家谱网核实其属温念三郎派聚居村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaCKo-y07LuDiwa-2XRgevLU3_i7hpK5KX690_LARwzmHwEe5lYBmyrakcbspt9F-_zQ4UIkgS7CgsPClwbr5GgqObQAplOyAFOO_-W04QfnRD_kpqESmSfDB8NOsw1FCvJMhvwjSNN-Xbcl2OAMZavO13MfaEfh2Nepy4MHuPuQt3HvggRjgL8zMR02oPHOF9qFH20MD5kVyUCkJfIqzuNhuqsmV7FOG-bTF7-lgOqEfOHb5Ifr5GGzcG0Gb0IbBmf_lhEwtzhGyHZqt3Y8CuIiOqUudvXef6B2l0ryvKvHuRBZWVcXBC10CwOkpIf7cvveezEi_E0mUC87FposUykLKWqedtVKvgFu-vYwDmdXO7d8s1fREuJfsJCOkD4nFJpnRdnMOzRA=="
+        "url": "https://zh.wikisource.org/zh-hans/%E5%BB%89%E6%B1%9F%E5%B8%82%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%85%A8%E5%9B%BD%E6%96%87%E7%89%A9%E6%99%AE%E6%9F%A5%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%90%8D%E5%BD%95%E8%A1%A8%E5%85%AC%E7%A4%BA"
       }
     ],
     "verificationStatus": "verified",
@@ -1692,7 +1751,7 @@
         "publisher": "家谱网（jiapuweb）",
         "date": "2023",
         "summary": "湛江廉江石岭凉伞树下等村温念三郎派字辈分布",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
       }
     ],
@@ -1703,7 +1762,7 @@
         "source": "家谱网",
         "status": "已核原文",
         "detail": "明确列举廉江石岭镇凉伞树下村为温念三郎派聚居自然村并附字辈。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw=="
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "verificationStatus": "partial",
@@ -1727,10 +1786,10 @@
     "district": "廉江市",
     "town": "石岭镇",
     "coordinates": {
-      "lng": 110.244,
-      "lat": 21.729,
-      "precision": "town",
-      "note": "廉江市石岭镇参考坐标"
+      "lng": 110.136672,
+      "lat": 21.733194,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（林松，代码 44088111522200000171）"
     },
     "clusterGroup": "粤西高雷客家温氏",
     "dialectGroup": "客家民系",
@@ -1779,6 +1838,11 @@
         "period": "当代",
         "title": "村落或自然村名录收录于地方公开档案与村镇资料",
         "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      },
+      {
+        "period": "清朝末期先祖从和寮镇搬迁至此建村取",
+        "title": "建制沿革",
+        "detail": "名，一直沿用至今"
       }
     ],
     "images": [
@@ -1795,8 +1859,16 @@
         "publisher": "家谱网（jiapuweb）",
         "date": "2023",
         "summary": "湛江廉江石岭林松等村温念三郎派字辈分布",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw==",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 石岭镇林松村（温念三郎派）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1733253a8fcb43c0ea7e8f76c8332b28&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 44088111522200000171（农村居民点）；来历：清朝末期由祖先起名为林松。；含义：因村后有一片松林，故名。；沿革：清朝末期先祖从和寮镇搬迁至此建村取名，一直沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广东客家核心大县下沉",
@@ -1806,7 +1878,21 @@
         "source": "家谱网",
         "status": "已核原文",
         "detail": "明确列举廉江石岭镇林松村为温念三郎派聚居自然村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMLion1KnkjrLuYs7gnKNop_YbaUcfmiHCr95Rn0C2M_rUwDNwKgrmix5HozRkRnogBZLjiufdlfonv37VqVK4S7br9V40cV4bQXMJ9WE4uJigjzZTHVBJNht-dPW8EqOLmSfd5B6QlVI0qw=="
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1733253a8fcb43c0ea7e8f76c8332b28&year=0",
+        "detail": "标准地名代码 44088111522200000171（农村居民点）；来历：清朝末期由祖先起名为林松。；含义：因村后有一片松林，故名。；沿革：清朝末期先祖从和寮镇搬迁至此建村取名，一直沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1733253a8fcb43c0ea7e8f76c8332b28&year=0",
+        "detail": "清朝末期先祖从和寮镇搬迁至此建村取名，一直沿用至今"
       }
     ],
     "verificationStatus": "partial",
@@ -1830,10 +1916,10 @@
     "district": "廉江市",
     "town": "城北街道",
     "coordinates": {
-      "lng": 110.289,
-      "lat": 21.638,
-      "precision": "town",
-      "note": "廉江市城北街道角湖垌村参考坐标"
+      "lng": 110.294841,
+      "lat": 21.618939,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温山村，代码 44088100222200000014）"
     },
     "clusterGroup": "粤西高雷客家温氏",
     "dialectGroup": "客家民系",
@@ -1869,6 +1955,11 @@
         "period": "当代",
         "title": "村落或自然村名录收录于地方公开档案与村镇资料",
         "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
+      },
+      {
+        "period": "清朝乾隆年间",
+        "title": "建制沿革",
+        "detail": "先祖从上县村搬迁至此建村并取名，一直沿用至今"
       }
     ],
     "images": [
@@ -1885,7 +1976,15 @@
         "publisher": "天眼查",
         "date": "2024",
         "summary": "廉江市城北街道角湖垌村温山经济合作社登记信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzfsuW3dn-xmOAYNDm6VlWKg4fERw4XzUB2IViqr8CBwlbINPRhc8Ygk5xvYcYkDm_oTCwM70Qo1m9FCg59hzRcz-Zp0AGIrnItt0OdBRr07TykdnYCs4rjtwuX2pwpu_D",
+        "url": "https://m.tianyancha.com/company/4466056706",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 城北街道角湖垌村温山（温山经济合作社）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9c8824698eabafcb24830fcc38b91b4b&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 44088100222200000014（农村居民点）；来历：清朝初期由先祖在此建村，取名为温山村。；含义：因本村原名为稳山村，后更名为温山村。；沿革：清朝乾隆年间，先祖从上县村搬迁至此建村并取名，一直沿用至今。",
         "grade": "A"
       }
     ],
@@ -1896,7 +1995,21 @@
         "source": "天眼查",
         "status": "已核原文",
         "detail": "实载廉江市农业农村局登记的“廉江市城北街道角湖垌村温山经济合作社”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzfsuW3dn-xmOAYNDm6VlWKg4fERw4XzUB2IViqr8CBwlbINPRhc8Ygk5xvYcYkDm_oTCwM70Qo1m9FCg59hzRcz-Zp0AGIrnItt0OdBRr07TykdnYCs4rjtwuX2pwpu_D"
+        "url": "https://m.tianyancha.com/company/4466056706"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9c8824698eabafcb24830fcc38b91b4b&year=0",
+        "detail": "标准地名代码 44088100222200000014（农村居民点）；来历：清朝初期由先祖在此建村，取名为温山村。；含义：因本村原名为稳山村，后更名为温山村。；沿革：清朝乾隆年间，先祖从上县村搬迁至此建村并取名，一直沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9c8824698eabafcb24830fcc38b91b4b&year=0",
+        "detail": "清朝乾隆年间，先祖从上县村搬迁至此建村并取名，一直沿用至今"
       }
     ],
     "verificationStatus": "clue",

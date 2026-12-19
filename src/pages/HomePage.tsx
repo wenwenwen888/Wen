@@ -11,13 +11,15 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { ImageKindBadge, VerificationBadge } from '../components/StatusBadges';
+import { VerificationBadge } from '../components/StatusBadges';
 
 
 export const HomePage: React.FC = () => {
   const { historyData, villages, lineageData, openGlossary } = useApp();
 
   const coveredProvinces = Array.from(new Set(villages.map((v) => v.regionPath[0])));
+  const coveredCitiesCount = new Set(villages.map((v) => `${v.regionPath[0]}/${v.regionPath[1]}`)).size;
+  const totalFindingsCount = villages.reduce((sum, v) => sum + (v.findings?.length || 0), 0);
   const featuredIds = [
     'gd-qy-qc-lt-jtl',
     'fj-ly-zg',
@@ -33,7 +35,13 @@ export const HomePage: React.FC = () => {
   return (
     <div className="pb-12">
       {/* 博物馆展厅英雄区 */}
-      <section className="border-b border-borderc bg-surface">
+      <section
+        className="border-b border-borderc bg-surface"
+        style={{
+          backgroundImage:
+            'radial-gradient(circle at 88% 12%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 46%)',
+        }}
+      >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10 lg:py-14">
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-6">
@@ -81,9 +89,6 @@ export const HomePage: React.FC = () => {
                     alt={historyData.hero.coverImage.caption}
                     className="aspect-[16/10] w-full object-cover"
                   />
-                  <div className="absolute right-3 top-3">
-                    <ImageKindBadge kind={historyData.hero.coverImage.kind} />
-                  </div>
                 </div>
                 <figcaption className="flex flex-wrap items-center justify-between gap-2 px-2 pb-1 pt-3 text-xs text-ink-muted">
                   <span>{historyData.hero.coverImage.caption}</span>
@@ -94,31 +99,32 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* 展厅数据概览条 */}
-          <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:grid-cols-4">
+            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">当前收录温姓村落/聚落</div>
-              <div className="mt-1 font-serif text-2xl font-bold text-accent">
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
                 {villages.length} <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </div>
-            <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
-              <div className="text-xs text-ink-muted">已收录省级地区</div>
-              <div className="mt-1 font-serif text-2xl font-bold text-ink">
+            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
+              <div className="text-xs text-ink-muted">已覆盖省 / 地市</div>
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink">
                 {coveredProvinces.length}{' '}
-                <span className="text-sm font-normal text-ink-muted">/ 34 个地区</span>
+                <span className="text-sm font-normal text-ink-muted">省 · {coveredCitiesCount} 市</span>
               </div>
             </div>
-            <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
+            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">已梳理主要迁徙支脉</div>
-              <div className="mt-1 font-serif text-2xl font-bold text-ink">
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink">
                 {lineageData.branches.length}{' '}
                 <span className="text-sm font-normal text-ink-muted">支</span>
               </div>
             </div>
-            <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
-              <div className="text-xs text-ink-muted">当前建设阶段</div>
-              <div className="mt-1 text-sm font-semibold text-accent-secondary">
-                全国普查 · 第六批
+            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
+              <div className="text-xs text-ink-muted">逐条史料考证记录</div>
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary">
+                {totalFindingsCount.toLocaleString()}{' '}
+                <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
             </div>
           </div>
@@ -303,19 +309,19 @@ export const HomePage: React.FC = () => {
           Gallery 02 · 历史演变
         </div>
         <h2 className="mt-1.5 font-serif text-2xl font-bold text-ink sm:text-3xl">
-          从先秦古温邑到岭南清远：温姓三千年演变时间轴
+          从先秦古温邑到播迁四海：温姓三千年演变时间轴
         </h2>
 
         <div className="mt-8 space-y-6">
           {historyData.timeline.map((epoch, index) => (
             <div
               key={epoch.id}
-              className="exhibit-card overflow-hidden rounded-2xl p-6 sm:p-7"
+              className="exhibit-card overflow-hidden rounded-2xl p-5 sm:p-7"
             >
               <div className="grid items-center gap-6 lg:grid-cols-12">
                 <div className={epoch.illustration ? 'lg:col-span-7' : 'lg:col-span-12'}>
-                  <div className="flex flex-wrap items-center gap-3">
-                    <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-accent text-xs font-bold text-white">
+                  <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+                    <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent text-xs font-bold leading-none text-white">
                       {index + 1}
                     </span>
                     <span className="font-serif text-lg font-bold text-ink">{epoch.era}</span>
@@ -344,9 +350,6 @@ export const HomePage: React.FC = () => {
                           alt={epoch.illustration.caption}
                           className="aspect-[16/10] w-full object-cover"
                         />
-                        <div className="absolute right-2.5 top-2.5">
-                          <ImageKindBadge kind={epoch.illustration.kind} />
-                        </div>
                       </div>
                       <figcaption className="px-1.5 pt-2 text-[11px] text-ink-muted">
                         {epoch.illustration.caption}
@@ -372,9 +375,11 @@ export const HomePage: React.FC = () => {
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {historyData.figures.map((fig) => (
             <div key={fig.name} className="exhibit-card flex flex-col rounded-xl p-5">
-              <div className="flex items-baseline justify-between gap-2">
+              <div className="flex items-center justify-between gap-2">
                 <h3 className="font-serif text-lg font-bold text-ink">{fig.name}</h3>
-                <span className="text-[11px] text-ink-muted">{fig.era}</span>
+                <span className="shrink-0 whitespace-nowrap rounded-full border border-borderc bg-canvas px-2 py-0.5 text-[11px] text-ink-muted">
+                  {fig.era}
+                </span>
               </div>
               <div className="mt-1 text-xs font-medium text-accent">{fig.title}</div>
               <p className="mt-3 text-xs leading-relaxed text-ink-muted">{fig.brief}</p>
@@ -409,35 +414,50 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
 
-        <div className="mt-6 grid gap-5 md:grid-cols-2">
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {featuredVillages.map((v) => (
             <Link
               key={v.id}
               to={`/villages/${v.id}`}
-              className="exhibit-card group flex flex-col rounded-xl p-5 hover:border-accent"
+              className="exhibit-card group flex flex-col overflow-hidden rounded-xl hover:border-accent"
             >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1 text-xs text-ink-muted">
-                  <MapPin className="h-3.5 w-3.5 text-accent" />
-                  {v.regionPath.filter((s,i,a) => s !== a[i-1]).join(' / ')}
-                </span>
-                <VerificationBadge status={v.verificationStatus} />
-              </div>
+              {v.images[0] && (
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
+                  <img
+                    src={v.images[0].url}
+                    alt={v.images[0].caption}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                  />
+                  <div className="absolute left-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">
+                    {v.regionPath[0].replace(/特别行政区$|维吾尔自治区$|壮族自治区$|回族自治区$|自治区$|[省市]$/, '')}
+                  </div>
+                </div>
+              )}
+              <div className="flex flex-1 flex-col p-4 sm:p-5">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <span className="inline-flex min-w-0 items-start gap-1.5 text-xs text-ink-muted">
+                    <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" />
+                    <span className="leading-snug">{v.regionPath.filter((s,i,a) => s !== a[i-1]).slice(0, 4).join(' / ')}</span>
+                  </span>
+                  <VerificationBadge status={v.verificationStatus} />
+                </div>
 
-              <h3 className="mt-3 font-serif text-xl font-bold text-ink group-hover:text-accent">
-                {v.name}
-              </h3>
+                <h3 className="mt-2.5 font-serif text-lg font-bold text-ink group-hover:text-accent sm:text-xl">
+                  {v.name}
+                </h3>
 
-              <p className="mt-2 text-sm leading-relaxed text-ink-muted">{v.summary}</p>
+                <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-ink-muted sm:text-sm">{v.summary}</p>
 
-              <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-borderc pt-3 text-xs">
-                <span className="inline-flex items-center gap-1 text-accent-secondary">
-                  <ScrollText className="h-3.5 w-3.5" />
-                  {v.lineage.branchName}
-                </span>
-                <span className="font-medium text-accent group-hover:translate-x-0.5">
-                  查阅村落档案 →
-                </span>
+                <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-borderc pt-3 text-xs">
+                  <span className="inline-flex min-w-0 items-center gap-1.5 text-accent-secondary">
+                    <ScrollText className="h-3.5 w-3.5 shrink-0" />
+                    <span className="truncate">{v.lineage.branchName}</span>
+                  </span>
+                  <span className="inline-flex shrink-0 items-center gap-1 font-medium text-accent transition group-hover:translate-x-0.5">
+                    查阅档案 →
+                  </span>
+                </div>
               </div>
             </Link>
           ))}

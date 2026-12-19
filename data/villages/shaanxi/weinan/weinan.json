@@ -13,10 +13,10 @@
     "district": "华州区",
     "town": "华州街道",
     "coordinates": {
-      "lng": 109.768,
-      "lat": 34.508,
-      "precision": "town",
-      "note": "位于渭南市华州区华州街道辖区内（史称温家巷/露泽院西村一带），按华州街道驻地及村域方位标定"
+      "lng": 109.752864,
+      "lat": 34.516589,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温巷村，代码 61052110022100000049）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -82,6 +82,14 @@
         "summary": "渭华起义革命烈士温济厚传略（华县露泽院西村/温家巷）",
         "grade": "B",
         "url": "https://www.jcqzw.com/xxyd/dsbl/202506/t20250603_1148875.shtml"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温巷村（温家巷）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61052110022100000049（城镇居民点）；来历：以姓氏而得名。；含义：温姓人家最早居住故名。；沿革：清朝年间得名；1949年属城关市；1950年属城关乡；1958年属东风人民公社温家巷大队；1965年属城关镇；1981年属城关镇温家巷大队；2001年属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8007b3b1ae2b110e874cc09f4880efcd&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -91,11 +99,25 @@
         "status": "公开网页核证",
         "detail": "已核华州街道温巷村（旧温家巷）行政建制及渭华起义烈士温济厚、同村温志德与温曹氏史料，确认渭南华州确有历史深厚的温姓聚落。",
         "url": "http://www.fzjdv.com/m/view.php?aid=27745"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8007b3b1ae2b110e874cc09f4880efcd&year=0",
+        "detail": "标准地名代码 61052110022100000049（城镇居民点）；来历：以姓氏而得名。；含义：温姓人家最早居住故名。；沿革：清朝年间得名；1949年属城关市；1950年属城关乡；1958年属东风人民公社温家巷大队；1965年属城关镇；1981年属城关镇温家巷大队；2001年属华州镇温巷村委会；2014年撤杨巷村委会、温巷村委会并入西关村委会，属华州镇西关村委会，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8007b3b1ae2b110e874cc09f4880efcd&year=0",
+        "detail": "温姓人家最早居住故名。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sn-p3-wn-hz-wenxiang.jpg",
@@ -119,10 +141,10 @@
     "district": "富平县",
     "town": "庄里镇",
     "coordinates": {
-      "lng": 109.062,
-      "lat": 34.864,
-      "precision": "town",
-      "note": "位于渭南市富平县庄里镇（原庄里试验区）杨家村辖区内、唐代宗元陵附近，按庄里镇北区方位标定"
+      "lng": 109.091112,
+      "lat": 34.884006,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家壕，代码 61052810122200000065）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -184,6 +206,14 @@
         "summary": "富平温家壕唐陵守陵后裔民间史料记述",
         "grade": "B",
         "url": "https://big5.baiyunpiaopiao.com/html/sanwen/youxiu/120251.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家壕自然村（杨家村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61052810122200000065（农村居民点）；来历：以地理位置及姓氏而得名。；含义：地处壕沟，温姓家族居住最早，故名。；沿革：1958年，属长春公社杨家大队。1968年，属杨家大队革委会。1977年，属杨家大队管委会。1984年，属杨家村村民委员会，村名沿",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d204d92019d9d43328cff3ab2bb4070&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -193,11 +223,25 @@
         "status": "已核原文",
         "detail": "已核官媒报道确认富平县庄里镇杨家村辖温家壕自然村，且多篇唐陵实地踏查文史以温家壕为唐元陵北侧坐标地名。",
         "url": "https://m.ylrb.com/2/2sjtcgjtz/xxqg21365/850695.shtml"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d204d92019d9d43328cff3ab2bb4070&year=0",
+        "detail": "标准地名代码 61052810122200000065（农村居民点）；来历：以地理位置及姓氏而得名。；含义：地处壕沟，温姓家族居住最早，故名。；沿革：1958年，属长春公社杨家大队。1968年，属杨家大队革委会。1977年，属杨家大队管委会。1984年，属杨家村村民委员会，村名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3d204d92019d9d43328cff3ab2bb4070&year=0",
+        "detail": "地处壕沟，温姓家族居住最早，故名。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-wn-fp-wenjiahao.jpg",

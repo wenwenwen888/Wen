@@ -131,10 +131,10 @@
     "district": "岱岳区",
     "town": "夏张镇",
     "coordinates": {
-      "lng": 116.955,
-      "lat": 36.135,
-      "precision": "town",
-      "note": "定位至泰安市岱岳区夏张镇温家岭村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 116.928782,
+      "lat": 36.096639,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家岭，代码 37091110622200000018）"
     },
     "clusterGroup": "山东泰安温姓分布",
     "dialectGroup": "待考",
@@ -199,6 +199,14 @@
         "summary": "复核温家岭村归属泰安市岱岳区夏张镇。",
         "url": "http://www.33map.net/Article/shandong/taian/18404.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 夏张镇温家岭村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37091110622200000018（农村居民点）；来历：据庙碑记载，明朝万历年间（1573-1619年），刘氏由山西洪洞县迁此定居，初名“刘家官庄”。后温姓也从山西迁来立村，因温姓兴旺，人口多，此处地势居高改名温家岭。以姓氏和地势特点而得名。；含义：温姓人口兴",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e645d6fa2fa1860f9bc047e4df5826d5&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -209,10 +217,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%8F%E5%BC%A0%E9%95%87",
         "detail": "确认山东省泰安市岱岳区夏张镇温家岭村为现行建制行政村，温姓族谱及人口占比待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e645d6fa2fa1860f9bc047e4df5826d5&year=0",
+        "detail": "标准地名代码 37091110622200000018（农村居民点）；来历：据庙碑记载，明朝万历年间（1573-1619年），刘氏由山西洪洞县迁此定居，初名“刘家官庄”。后温姓也从山西迁来立村，因温姓兴旺，人口多，此处地势居高改名温家岭。以姓氏和地势特点而得名。；含义：温姓人口兴旺且建村在山岭，改名温家岭。；沿革：自1573年得名起，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e645d6fa2fa1860f9bc047e4df5826d5&year=0",
+        "detail": "温姓人口兴旺且建村在山岭，改名温家岭。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e645d6fa2fa1860f9bc047e4df5826d5&year=0",
+        "detail": "据庙碑记载，明朝万历年间（1573-1619年），刘氏由山西洪洞县迁此定居，初名“刘家官庄”"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p4-ta-fc-zhengdong",
@@ -303,7 +332,15 @@
         "publisher": "维基文库",
         "date": "2023",
         "summary": "《泰安市第三次全国文物普查不可移动文物名录》（正东村温氏族谱碑）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbv54aCnqXf0kYcFh3ddWjpWArr3QZr151TawyfW68WqC9lxfXXY5E0oKlwimoh3Johu-5oQtszDk6qCeYru_lmFzlF2mXGsZ5JwioX9NegDBJ0LIR_hpDpQoMZF3SV39jMFtdPEotP6aAPhXuHNT4GM4QgcASJi0RJ8XqrMoqG_2lKvVmU2IetsDtkBeL4JEw0zau0oUl-saRbOhdU0WzDUaHXDj15dMMJJvb386fRDzlbt05TUPd8fPcn8w5CYxT5Kc0NBjJmxWGAQn-CbJipBm2Vo4oHLvZOXcFC4KsJlRTqnTiMVL3vhx2vOiUBYc8Hlhs4VTsIG3ui9W_NHjEkDE3rTzQbBddNg==",
+        "url": "https://zh.wikisource.org/wiki/%E6%B3%B0%E5%AE%89%E5%B8%82%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%85%A8%E5%9B%BD%E6%96%87%E7%89%A9%E6%99%AE%E6%9F%A5%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%90%8D%E5%BD%95",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 肥城市安临站镇正东村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37098310922200000031（农村居民点）；来历：据《温氏族谱》记载：明洪武年间（1368～1698），温氏从山西洪洞县迁此建村；因坐落于张侯村东的河东岸，曾取村名“河东庄”。1961年，因其地处店子正东方向，故又以方位取现村名为“正东”。；含义：该村地",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=431df6ae4cb97b0251c60c2259b73ef8&year=0",
         "grade": "A"
       }
     ],
@@ -321,7 +358,28 @@
         "source": "维基文库《泰安市第三次全国文物普查不可移动文物名录》",
         "status": "已核原文",
         "detail": "市级三普名录明确收录肥城市“正东村温氏族谱碑”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbv54aCnqXf0kYcFh3ddWjpWArr3QZr151TawyfW68WqC9lxfXXY5E0oKlwimoh3Johu-5oQtszDk6qCeYru_lmFzlF2mXGsZ5JwioX9NegDBJ0LIR_hpDpQoMZF3SV39jMFtdPEotP6aAPhXuHNT4GM4QgcASJi0RJ8XqrMoqG_2lKvVmU2IetsDtkBeL4JEw0zau0oUl-saRbOhdU0WzDUaHXDj15dMMJJvb386fRDzlbt05TUPd8fPcn8w5CYxT5Kc0NBjJmxWGAQn-CbJipBm2Vo4oHLvZOXcFC4KsJlRTqnTiMVL3vhx2vOiUBYc8Hlhs4VTsIG3ui9W_NHjEkDE3rTzQbBddNg=="
+        "url": "https://zh.wikisource.org/wiki/%E6%B3%B0%E5%AE%89%E5%B8%82%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%85%A8%E5%9B%BD%E6%96%87%E7%89%A9%E6%99%AE%E6%9F%A5%E4%B8%8D%E5%8F%AF%E7%A7%BB%E5%8A%A8%E6%96%87%E7%89%A9%E5%90%8D%E5%BD%95"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=431df6ae4cb97b0251c60c2259b73ef8&year=0",
+        "detail": "标准地名代码 37098310922200000031（农村居民点）；来历：据《温氏族谱》记载：明洪武年间（1368～1698），温氏从山西洪洞县迁此建村；因坐落于张侯村东的河东岸，曾取村名“河东庄”。1961年，因其地处店子正东方向，故又以方位取现村名为“正东”。；含义：该村地处店子村正东方向。；沿革：始建于明洪武年间，原名河东庄。1961年更名为正东，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=431df6ae4cb97b0251c60c2259b73ef8&year=0",
+        "detail": "该村地处店子村正东方向。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=431df6ae4cb97b0251c60c2259b73ef8&year=0",
+        "detail": "据《温氏族谱》记载：明洪武年间（1368～1698），温氏从山西洪洞县迁此建村"
       }
     ],
     "verificationStatus": "verified",

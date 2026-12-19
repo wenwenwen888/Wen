@@ -17,10 +17,10 @@
     "district": "平邑县",
     "town": "柏林镇",
     "coordinates": {
-      "lng": 117.75,
-      "lat": 35.58,
-      "precision": "town",
-      "note": "临沂市平邑县柏林镇区域示意点，未核精确村址坐标，请勿用于导航。"
+      "lng": 117.763551,
+      "lat": 35.572242,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家庄，代码 37132611422200000074）"
     },
     "clusterGroup": "鲁南沂蒙山区温姓线索",
     "dialectGroup": "待考",
@@ -52,6 +52,16 @@
         "period": "2000 年 12 月",
         "title": "划归柏林镇管辖",
         "detail": "平邑县撤销羊城乡，原辖温家庄划归柏林镇。"
+      },
+      {
+        "period": "1940年6月",
+        "title": "建制沿革",
+        "detail": "属费北县保太区，1945年10月属蒙山县保太区，1952年3月划归平邑县十区保太乡，1955年11月属保太区，1958年10月属保太乡，1958年冬属红旗人民公"
+      },
+      {
+        "period": "2004年12月",
+        "title": "建制沿革",
+        "detail": "属柏林镇鑫合行政村"
       }
     ],
     "images": [
@@ -69,6 +79,14 @@
         "summary": "官方记载 2000 年 12 月撤销羊城乡后温家庄划归柏林镇管辖。",
         "url": "http://www.pingyi.gov.cn/info/1051/161977.htm",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 平邑县柏林镇温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37132611422200000074（农村居民点）；来历：以姓氏命名。；含义：清（1616）温姓迁此建村而得名温家庄。；沿革：1940年6月属费北县保太区，1945年10月属蒙山县保太区，1952年3月划归平邑县十区保太乡，1955年11月属保太区，1958年1",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=39cce83f15d6e3c46b96f3e7df2accfd&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 鲁冀",
@@ -79,10 +97,31 @@
         "url": "http://www.pingyi.gov.cn/info/1051/161977.htm",
         "status": "公开网页核证",
         "detail": "政府官网核实 2000 年 12 月原羊城乡温家庄划归柏林镇，温姓族谱待考。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=39cce83f15d6e3c46b96f3e7df2accfd&year=0",
+        "detail": "标准地名代码 37132611422200000074（农村居民点）；来历：以姓氏命名。；含义：清（1616）温姓迁此建村而得名温家庄。；沿革：1940年6月属费北县保太区，1945年10月属蒙山县保太区，1952年3月划归平邑县十区保太乡，1955年11月属保太区，1958年10月属保太乡，1958年冬属红旗人民公社，1961年5月属保太区，1971年4月属保太人民公社，1984年4月属保太区，1985年8月属魏刘庄乡，1996年10月属羊城乡，2000年12月划归柏林镇。2004年12月属柏林镇"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=39cce83f15d6e3c46b96f3e7df2accfd&year=0",
+        "detail": "清（1616）温姓迁此建村而得名温家庄。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=39cce83f15d6e3c46b96f3e7df2accfd&year=0",
+        "detail": "清（1616）温姓迁此建村而得名温家庄"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p3-ly-ll-xiangcheng-wenjiazhuang",
@@ -169,6 +208,14 @@
         "summary": "记载兰陵县向城镇温家庄村周边有柳峪村、官庄村、峰下沟村等。",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=1AF061B997BB4DB7",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 向城镇温家庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37132410822200000078（农村居民点）；来历：建于清朝乾隆年间，以姓氏命名。；含义：清朝乾隆年间，有一户温姓人家在此居住，以此得名温家庄，并沿用至今。；沿革：建于清朝乾隆年间，1950年属苍山县向城区，1958年属文峰人民公社，1971年属向城人民公",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff13b4c39703eb02aaf076ec24433ad&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -179,6 +226,20 @@
         "status": "已核原文",
         "url": "https://www.xzqh.org/html/show/sd/29607.html",
         "detail": "确认山东省临沂市兰陵县向城镇温家庄村为现行建制行政村，区别于已有平邑县柏林镇温家庄村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff13b4c39703eb02aaf076ec24433ad&year=0",
+        "detail": "标准地名代码 37132410822200000078（农村居民点）；来历：建于清朝乾隆年间，以姓氏命名。；含义：清朝乾隆年间，有一户温姓人家在此居住，以此得名温家庄，并沿用至今。；沿革：建于清朝乾隆年间，1950年属苍山县向城区，1958年属文峰人民公社，1971年属向城人民公社，1984年属向城乡，1993年起属向城镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff13b4c39703eb02aaf076ec24433ad&year=0",
+        "detail": "清朝乾隆年间，有一户温姓人家在此居住，以此得名温家庄，并沿用至今。"
       }
     ],
     "verificationStatus": "clue",
@@ -202,10 +263,10 @@
     "district": "莒南县",
     "town": "坪上镇",
     "coordinates": {
-      "lng": 119.048,
-      "lat": 35.128,
-      "precision": "town",
-      "note": "定位至临沂市莒南县坪上镇温家村片区乡镇级坐标，精确村址待实地采集。"
+      "lng": 119.086578,
+      "lat": 35.211052,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村，代码 37132711822200000002）"
     },
     "clusterGroup": "山东临沂温姓分布",
     "dialectGroup": "待考",
@@ -244,6 +305,11 @@
         "period": "当代",
         "title": "莒南县坪上镇建制行政村",
         "detail": "登记为山东省临沂市莒南县坪上镇下辖现行行政村。"
+      },
+      {
+        "period": "明崇祯年间（1628",
+        "title": "建制沿革",
+        "detail": "——1644），从山底村迁此落居"
       }
     ],
     "images": [
@@ -270,6 +336,14 @@
         "summary": "交叉复核莒南县坪上镇下辖温家村。",
         "url": "https://www.ip138.com/post/shandong/lini/junan/35.htm",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 坪上镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37132711822200000002（农村居民点）；来历：以姓氏得名。；含义：因温姓建村，得名温家村。；沿革：明崇祯年间（1628——1644），从山底村迁此落居。自得名沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1b88edad6d593754076448ade5edd066&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -280,10 +354,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%9D%AA%E4%B8%8A%E9%95%87_(%E8%8E%92%E5%8D%97%E5%8E%BF)",
         "detail": "确认山东省临沂市莒南县坪上镇温家村为现行建制行政村，具体温姓开基史待实地核查。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1b88edad6d593754076448ade5edd066&year=0",
+        "detail": "标准地名代码 37132711822200000002（农村居民点）；来历：以姓氏得名。；含义：因温姓建村，得名温家村。；沿革：明崇祯年间（1628——1644），从山底村迁此落居。自得名沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1b88edad6d593754076448ade5edd066&year=0",
+        "detail": "因温姓建村，得名温家村。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1b88edad6d593754076448ade5edd066&year=0",
+        "detail": "明崇祯年间（1628——1644），从山底村迁此落居"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sd-p4-ly-ll-chewang-wenzhuang",
@@ -362,7 +457,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "兰陵县车辋镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtD-IV5dZV3-SifGgKjB554p3xboozEVm8YKmjEZYd21abSXo167oCkEiKnZiIAS2cgpY0F8EerEvbSvisl0cyd411xtnXK9X40AIUo-N4mCylAACrI2ceiCkiJcn4rNU9dQDI1EzloQ56AbAjqJLXQtSjFYNxqy0OdbL8itffyTDykei3NCAKhZnEKUk8",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%BD%A6%E8%BE%8B%E9%95%87_(%E5%85%B0%E9%99%B5%E5%8E%BF)",
         "grade": "A"
       },
       {
@@ -370,7 +465,7 @@
         "publisher": "临沂市人民政府网",
         "date": "2023",
         "summary": "兰陵县车辋镇温庄村相关政务公开信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCuiOewm1dH4gb7KmdED79WYRMCL1OeWN5TGTR7v6xRXgzKoWTH0Kg0rGaq53oqHatGrTHRi_xzhwii5asbSJ0jV7IfmNF9Bj9BpicodUdvI0EotEBn7YbZakhbP7IY0EW1w==",
+        "url": "https://gtj.linyi.gov.cn/info/1706/186511.htm",
         "grade": "A"
       },
       {
@@ -378,7 +473,15 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "车辋镇温庄村邮编档案（277716）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzqOgYDVIjOZydOmdiVMU6gF6_L_xKU2MxEY4kFwuMUAfOJr8lTURporLNjUD6-Ex2KJZ4UNf8j0ncyS6cknv-24HUA4u2N6bIo9sKAq03bzFib0eNFwWuOXgWSh3-4wnI3tf36689pBPIVqzGgMcO6DTrHWIDP3MsEAi4hqCdAE8fooAet34E9h8sggLo5043s7_NIk_0kX8HbenoFWzvsNfCmGlFYroPljl9BPNWkF6_ZUYftFSO3m5AoT76HO9CR_unLJIWbszx40WLMYhdCvKPcsP0",
+        "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E4%B8%B4%E6%B2%82%E5%B8%82%E5%85%B0%E5%B1%B1%E5%8C%BA%E8%BD%A6%E8%BE%8B%E9%95%87%E6%B8%A9%E5%BA%84%E6%9D%91",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 兰陵县车辋镇温庄村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37132410622200000065（农村居民点）；来历：建村于明朝初年，以姓氏命名。；含义：因温姓先居于此，故名，并沿用至今。；沿革：建村于明朝初年，1950年属苍山县甘霖区，1958年初属车辋乡，后属甘霖人民公社，1971年属车辋人民公社，1984年属车辋乡",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1a2d29d54d36f97f9343d715e2d356e&year=0",
         "grade": "A"
       }
     ],
@@ -389,7 +492,28 @@
         "source": "临沂市政府网、维基百科与邮编库",
         "status": "已核原文",
         "detail": "互证兰陵县车辋镇下辖温庄村（邮编277716），有别于向城镇温家庄村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCuiOewm1dH4gb7KmdED79WYRMCL1OeWN5TGTR7v6xRXgzKoWTH0Kg0rGaq53oqHatGrTHRi_xzhwii5asbSJ0jV7IfmNF9Bj9BpicodUdvI0EotEBn7YbZakhbP7IY0EW1w=="
+        "url": "https://gtj.linyi.gov.cn/info/1706/186511.htm"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1a2d29d54d36f97f9343d715e2d356e&year=0",
+        "detail": "标准地名代码 37132410622200000065（农村居民点）；来历：建村于明朝初年，以姓氏命名。；含义：因温姓先居于此，故名，并沿用至今。；沿革：建村于明朝初年，1950年属苍山县甘霖区，1958年初属车辋乡，后属甘霖人民公社，1971年属车辋人民公社，1984年属车辋乡，1996年属车辋镇。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1a2d29d54d36f97f9343d715e2d356e&year=0",
+        "detail": "因温姓先居于此，故名，并沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1a2d29d54d36f97f9343d715e2d356e&year=0",
+        "detail": "建村于明朝初年，以姓氏命名"
       }
     ],
     "verificationStatus": "verified",
@@ -473,7 +597,7 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "沂南县苏村镇温官庄村邮编与区划信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHioR9gBFKPxqyUuOj3qwoMXwyrGXjoTCWO9s6OwauRVf4Y75X8HhvjCqGCI76Q40i4z2dR4wW8dY9FNi0wPE6LHwojN56J3dcsI_C2kVZuWk_fuh9P5Hw98qzcn6Z9-npXfPkgEUJ16A==",
+        "url": "https://www.youbianku.cn/ja/postcode/276301?page=7",
         "grade": "A"
       },
       {
@@ -481,7 +605,7 @@
         "publisher": "凤凰网山东",
         "date": "2023",
         "summary": "临沂市沂南县苏村镇温家官庄村报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE47xGP25IEwSlOsnFax0tyh5jTXvNnPcFxYvhI6ctzr-xzIUuww9WiJDsMBIRrh0sOz7l4dNYBf0IvDngxqtAO5o-HehMoN9Gp8qA0H4v2AvXruP9gjkqFL9g=",
+        "url": "https://news.ifeng.com/c/7fc4qZS14wE",
         "grade": "B"
       }
     ],
@@ -492,7 +616,7 @@
         "source": "中国邮编库与凤凰网",
         "status": "已核原文",
         "detail": "互证临沂市沂南县苏村镇下辖温官庄村（又称温家官庄村）。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHioR9gBFKPxqyUuOj3qwoMXwyrGXjoTCWO9s6OwauRVf4Y75X8HhvjCqGCI76Q40i4z2dR4wW8dY9FNi0wPE6LHwojN56J3dcsI_C2kVZuWk_fuh9P5Hw98qzcn6Z9-npXfPkgEUJ16A=="
+        "url": "https://www.youbianku.cn/ja/postcode/276301?page=7"
       }
     ],
     "verificationStatus": "verified",
@@ -576,7 +700,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "蒙阴县高都镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AB%98%E9%83%BD%E9%95%87_(%E8%92%99%E9%98%B4%E5%8E%BF)",
         "grade": "A"
       },
       {
@@ -584,7 +708,7 @@
         "publisher": "博雅地名网",
         "date": "2023",
         "summary": "蒙阴县高都镇上温村地名档案",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvN6kZgZzRl91bCfzExLXHAPDGdVIczC106DejQrDu4hSg7OS-Oz3-rVbLHQ82_4nZRoEjtF02Jku-_uLENjLzvMdrJz6rIUJOBuc6z4UAuYOOCOOOmzaG4WDkCss945VK89YGIDA-Dnn3hmVmcxoJIQHCRmKLgcW26w==",
+        "url": "http://wap.tcmap.com.cn/SHANDONG/mengyinxian_gaoduzhen_dongpocun.html",
         "grade": "A"
       },
       {
@@ -592,7 +716,15 @@
         "publisher": "中国邮编库",
         "date": "2024",
         "summary": "蒙阴县高都镇上温村邮编信息（276219）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9rWjflsgvubyB5vEphXf-29kM5q2PuVwIvm8G26wYfKmQtX6wihw5Bt_KXAudWYX78kxtHjVZZMum1tf4kI3UjA5Q7t8prn2fvn0c-xh5DXyF-os=",
+        "url": "https://tw.youbianku.com/276219",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 蒙阴县高都镇上温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37132810522200000056（农村居民点）；来历：以地理方位、姓氏、地形地貌特征命名。；含义：清宣统三年修《蒙阴县志》载有：“上温村”；传说明初文姓建村，取名文村；后因文姓无人演变为温村；清时又在其下建一村名下温村，故与其对称为上温村。；沿革：1910年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=54de69fded3519d6af9b5797fb1f329&year=0",
         "grade": "A"
       }
     ],
@@ -603,7 +735,14 @@
         "source": "维基百科、博雅地名网与邮编库",
         "status": "已核原文",
         "detail": "互证蒙阴县高都镇下辖上温村、下温村，邮编276219。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0="
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AB%98%E9%83%BD%E9%95%87_(%E8%92%99%E9%98%B4%E5%8E%BF)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=54de69fded3519d6af9b5797fb1f329&year=0",
+        "detail": "标准地名代码 37132810522200000056（农村居民点）；来历：以地理方位、姓氏、地形地貌特征命名。；含义：清宣统三年修《蒙阴县志》载有：“上温村”；传说明初文姓建村，取名文村；后因文姓无人演变为温村；清时又在其下建一村名下温村，故与其对称为上温村。；沿革：1910年（宣统二年）属西二区北复安社。1933年（民国二十二年）属第五区（旧寨），1945年属高都区（驻地东高都），1951年属六区（高都），1958年属常路公社，1962年属高都公社，1985年属高都乡，1994年属高都镇至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -687,7 +826,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "蒙阴县高都镇下辖行政村名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AB%98%E9%83%BD%E9%95%87_(%E8%92%99%E9%98%B4%E5%8E%BF)",
         "grade": "A"
       },
       {
@@ -695,7 +834,15 @@
         "publisher": "博雅地名网",
         "date": "2023",
         "summary": "蒙阴县高都镇村居地名资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvN6kZgZzRl91bCfzExLXHAPDGdVIczC106DejQrDu4hSg7OS-Oz3-rVbLHQ82_4nZRoEjtF02Jku-_uLENjLzvMdrJz6rIUJOBuc6z4UAuYOOCOOOmzaG4WDkCss945VK89YGIDA-Dnn3hmVmcxoJIQHCRmKLgcW26w==",
+        "url": "http://wap.tcmap.com.cn/SHANDONG/mengyinxian_gaoduzhen_dongpocun.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 蒙阴县高都镇下温村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 37132810522200000012（农村居民点）；来历：以附近村落名称、地理方位命名。；含义：据《王氏族谱》载，清乾隆二年王姓自章丘相公庄迁居建村，因在上温村下边而得名。；沿革：1910年（宣统二年）属西二区北复安社。1933年（民国二十二年）属第五区（旧寨）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=59621483e1ca6bea07d181fe2569d574&year=0",
         "grade": "A"
       }
     ],
@@ -706,7 +853,21 @@
         "source": "维基百科与博雅地名网",
         "status": "已核原文",
         "detail": "高都镇下辖行政村明确同时列有上温村与下温村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Igkz897nCR8BBLPNyFI9ZoLjPTTPo98As76ggWV6OpwkuHV0AIaqnrskfUfJIekTqYGIGeZYeqEW_FnTxz8HkoMwDzOqBZnOmMHQ7IkB-b9xrKxWDpwqXzXT-bZOCZ9fGaZKxzcHRo7Ck9qa8Qa-Mu1MD7Bo4SfCFM2Z6erbFq6v0cU3oi5oT4mqho0="
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AB%98%E9%83%BD%E9%95%87_(%E8%92%99%E9%98%B4%E5%8E%BF)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=59621483e1ca6bea07d181fe2569d574&year=0",
+        "detail": "标准地名代码 37132810522200000012（农村居民点）；来历：以附近村落名称、地理方位命名。；含义：据《王氏族谱》载，清乾隆二年王姓自章丘相公庄迁居建村，因在上温村下边而得名。；沿革：1910年（宣统二年）属西二区北复安社。1933年（民国二十二年）属第五区（旧寨），1945年属高都区（驻地东高都）。1951年属六区（高都），1958年属常路公社，1962年属高都公社，1985年属高都乡，1994年属高都镇至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=59621483e1ca6bea07d181fe2569d574&year=0",
+        "detail": "据《王氏族谱》载，清乾隆二年王姓自章丘相公庄迁居建村，因在上温村下边而得名"
       }
     ],
     "verificationStatus": "verified",

@@ -6,10 +6,12 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   Building2,
   Calendar,
   ExternalLink,
   FileEdit,
+  GitBranch,
   GitCommitHorizontal,
   Image as ImageIcon,
   Map as MapIcon,
@@ -24,7 +26,6 @@ import { useApp } from '../context/AppContext';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
 import {
-  ImageKindBadge,
   SourceGradeBadge,
   VerificationBadge,
 } from '../components/StatusBadges';
@@ -127,8 +128,8 @@ export const VillageDetailPage: React.FC = () => {
       </div>
 
       <div className="mx-auto max-w-7xl px-3 pt-4 sm:px-6 sm:pt-6">
-        {/* 面包屑 */}
-        <div className="flex flex-wrap items-center gap-1.5 text-xs text-ink-muted">
+        {/* 面包屑（移动端单行清爽滑动） */}
+        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto whitespace-nowrap text-xs text-ink-muted">
           <Link to="/" className="hover:text-accent">
             首页
           </Link>
@@ -158,12 +159,23 @@ export const VillageDetailPage: React.FC = () => {
         <section className="exhibit-card mt-4 overflow-hidden rounded-2xl">
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
             <div className="lg:col-span-7">
-              <div className="flex flex-wrap items-center gap-2">
-                <b>{village.auditGroup}</b><VerificationBadge status={village.verificationStatus} />
-                <span className="rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-semibold text-ink">
+                  {village.auditGroup}
+                </span>
+                <VerificationBadge status={village.verificationStatus} />
+                {materials.score !== null && (
+                  <a
+                    href="#sec-lineage"
+                    className="inline-flex items-center rounded-full border border-accent/30 bg-accent-soft/70 px-2.5 py-0.5 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                  >
+                    材料覆盖 {materials.score}%
+                  </a>
+                )}
+                <span className="inline-flex items-center rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
                   {village.dialectGroup}
                 </span>
-                <span className="rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
+                <span className="inline-flex items-center rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
                   {village.settlementType}
                 </span>
               </div>
@@ -327,7 +339,10 @@ export const VillageDetailPage: React.FC = () => {
         <div className="space-y-6 sm:space-y-8 lg:col-span-8">
           {/* 2. 村落详细介绍 */}
           <section id="sec-intro" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
-            <h2 className="font-serif text-xl font-bold text-ink">一、村落概况与风物介绍</h2>
+            <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
+              <BookOpen className="h-5 w-5 shrink-0 text-accent" />
+              <span>一、村落概况与风物介绍</span>
+            </h2>
             <p className="mt-4 whitespace-pre-line text-sm leading-loose text-ink">
               {village.introduction.split(" 原档摘记")[0]}
             </p>
@@ -343,8 +358,9 @@ export const VillageDetailPage: React.FC = () => {
           {/* 3. 祖辈迁徙与世系（重点） */}
           <section id="sec-lineage" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="font-serif text-xl font-bold text-ink">
-                二、祖辈迁徙脉络、世次与辈分排序
+              <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
+                <GitBranch className="h-5 w-5 shrink-0 text-accent" />
+                <span>二、祖辈迁徙脉络、世次与辈分排序</span>
               </h2>
               <Link to="/lineage" className="text-xs font-medium text-accent hover:underline">
                 查看全局迁徙图谱 →
@@ -353,23 +369,83 @@ export const VillageDetailPage: React.FC = () => {
             <FamilyTree key={village.id} villageId={village.id} />
             {relatedRecords(village,villages,peopleDb.people).map(other=>
               <Link className="my-3 block text-accent underline" key={other.id} to={'/villages/'+other.id}>人物与祠名关联 · 身份待核 · {other.name} ›</Link>)}
-            {materials.score!==null && <section className="my-4 rounded-xl border border-borderc p-4 text-sm">
-              <b>材料覆盖 {materials.score}% · {materials.complete.length}/7 项</b>
-              <p>有线索待核　{materials.pending.join('、')||'无'}</p>
-              <p>缺直接材料　{materials.missing.join('、')||'无'}</p>
-              <small>按原文依据和有出处的实拍或原件等权统计。口述、目录和 AI 配图不计分。</small>
-            </section>}
+            {materials.score !== null && (
+              <section className="my-4 rounded-xl border border-borderc bg-canvas/60 p-4 text-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-semibold text-ink">
+                    材料覆盖 <strong className="text-accent">{materials.score}%</strong> · {materials.complete.length}/7 项有直接依据
+                  </span>
+                  <span className="text-[11px] text-ink-muted">
+                    口述、目录、线索与 AI 配图不计分
+                  </span>
+                </div>
+                <div className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-surface-muted">
+                  <div
+                    className="h-full rounded-full bg-accent transition-all"
+                    style={{ width: `${materials.score}%` }}
+                  />
+                </div>
+                <div className="mt-3 space-y-1.5 text-xs">
+                  {materials.complete.length > 0 && (
+                    <div className="flex flex-wrap items-baseline gap-1.5">
+                      <span className="shrink-0 font-medium text-emerald-700">已有依据：</span>
+                      <span className="text-ink">{materials.complete.join('、')}</span>
+                    </div>
+                  )}
+                  <div className="flex flex-wrap items-baseline gap-1.5">
+                    <span className="shrink-0 font-medium text-amber-700">有线索待核：</span>
+                    <span className="text-ink-muted">{materials.pending.join('、') || '无'}</span>
+                  </div>
+                  <div className="flex flex-wrap items-baseline gap-1.5">
+                    <span className="shrink-0 font-medium text-ink-muted">缺直接材料：</span>
+                    <span className="text-ink-muted">{materials.missing.join('、') || '无'}</span>
+                  </div>
+                </div>
+              </section>
+            )}
             {village.findings?.length ? (
               <div className="mt-4 rounded-xl border border-borderc bg-canvas p-4">
-                <h3 className="font-bold text-accent">逐项考证</h3><p className="mt-1 text-sm text-ink-muted">已核仅限所列事项。未列证据的支脉、世系和字辈均待复核。</p>
-                {village.findings.map(f => (
-                  <div key={f.item+'-'+village.findings?.indexOf(f)} className="mt-3 border-t border-borderc pt-3">
-                    <b>{f.item}</b> <span className="text-xs text-ink-muted">{f.url?.startsWith('https://')?<a href={f.url} target="_blank" rel="noreferrer" className="text-accent underline">{f.source} ↗</a>:f.source} · {f.status}</span>
-                    <p className="mt-1 text-sm leading-relaxed">{f.detail}</p>
-                    {village.images.filter(img=>img.subject?.trim()===f.item.trim()).map(img=>
-                      <button key={img.url} className="mr-2 text-sm text-accent underline" onClick={()=>setLightboxImage(img)}>查看图片 · {img.caption}</button>)}
-                  </div>
-                ))}
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h3 className="font-bold text-accent">逐项考证（{village.findings.length} 项）</h3>
+                  <span className="text-[11px] text-ink-muted">已核仅限所列事项，未列证据均待复核</span>
+                </div>
+                <div className="mt-3 space-y-2.5">
+                  {village.findings.map((f, fIdx) => {
+                    const isPrimary = /已核原文|已核实|公开网页核证|公开资料有据/.test(f.status || '') && !/待核|线索|二手|目录/.test(f.status || '');
+                    return (
+                      <div
+                        key={`${f.item}-${fIdx}`}
+                        className={`rounded-lg border border-borderc border-l-[3px] bg-surface p-3 ${
+                          isPrimary ? 'border-l-accent' : 'border-l-amber-500/70'
+                        }`}
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-1.5">
+                          <b className="text-sm text-ink">{f.item}</b>
+                          <span
+                            className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[11px] font-medium ${
+                              isPrimary
+                                ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                                : 'border-amber-200 bg-amber-50 text-amber-800'
+                            }`}
+                          >
+                            {f.status}
+                          </span>
+                        </div>
+                        <div className="mt-1 text-xs text-ink-muted">
+                          来源：{f.url?.startsWith('https://') ? (
+                            <a href={f.url} target="_blank" rel="noreferrer" className="break-all text-accent underline">{f.source} ↗</a>
+                          ) : f.source}
+                        </div>
+                        <p className="mt-1.5 text-sm leading-relaxed text-ink">{f.detail}</p>
+                        {village.images.filter(img => img.subject?.trim() === f.item.trim()).map(img => (
+                          <button key={img.url} type="button" className="mr-2 mt-1.5 text-xs font-medium text-accent underline" onClick={() => setLightboxImage(img)}>
+                            查看图片 · {img.caption}
+                          </button>
+                        ))}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             ) : null}
 
@@ -520,14 +596,14 @@ export const VillageDetailPage: React.FC = () => {
                   {village.lineage.generationPoem.map((char, i) => (
                     <div
                       key={`${char}-${i}`}
-                      className="flex flex-col items-center rounded-lg border border-borderc bg-surface px-2.5 py-1.5 shadow-sm"
+                      className="flex min-w-[46px] flex-col items-center justify-center rounded-lg border border-borderc bg-surface px-2 py-1.5 shadow-sm"
                     >
-                      <span className="text-[10px] text-ink-muted">
+                      <span className="text-[10px] leading-tight text-ink-muted">
                         {village.lineage.poemStartGeneration
                           ? `${village.lineage.poemStartGeneration + i}世`
                           : `第${i + 1}字`}
                       </span>
-                      <span className="font-serif text-base font-bold text-ink">{char}</span>
+                      <span className="mt-0.5 font-serif text-base font-bold leading-none text-ink">{char}</span>
                     </div>
                   ))}
                 </div>
@@ -559,7 +635,7 @@ export const VillageDetailPage: React.FC = () => {
               <ol className="mt-5 space-y-5 border-l-2 border-borderc pl-5">
                 {village.timeline.map((ev, idx) => (
                   <li key={`${ev.period}-${idx}`} className="relative">
-                    <span className="absolute -left-[27px] top-1.5 h-3 w-3 rounded-full border-2 border-surface bg-accent" />
+                    <span className="absolute -left-[calc(1.25rem+1px)] top-1.5 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-surface bg-accent" />
                     <div className="text-xs font-semibold text-accent">{ev.period}</div>
                     <h3 className="mt-0.5 font-serif text-base font-bold text-ink">{ev.title}</h3>
                     <p className="mt-1 text-xs leading-relaxed text-ink-muted">{ev.detail}</p>
@@ -605,9 +681,6 @@ export const VillageDetailPage: React.FC = () => {
                         alt={img.caption}
                         className="aspect-[16/10] w-full object-cover transition group-hover:scale-105"
                       />
-                      <div className="absolute right-2 top-2">
-                        <ImageKindBadge kind={img.kind} />
-                      </div>
                     </div>
                     <div className="p-3">
                       <div className="text-xs font-medium text-ink">{img.caption}</div>
@@ -641,7 +714,7 @@ export const VillageDetailPage: React.FC = () => {
                     <SourceGradeBadge grade={src.grade} />
                     {src.date && <span className="text-[11px] text-ink-muted">{src.date}</span>}
                   </div>
-                  <h3 className="mt-2 font-semibold text-ink">
+                  <h3 className="mt-2 break-words font-semibold text-ink">
                     {src.url ? (
                       <a
                         href={src.url}
@@ -685,9 +758,9 @@ export const VillageDetailPage: React.FC = () => {
                     to={`/villages/${nv.id}`}
                     className="block rounded-xl border border-borderc bg-canvas/70 p-3 transition hover:border-accent"
                   >
-                    <div className="flex items-center justify-between">
-                      <span className="font-serif text-sm font-bold text-ink">{nv.name}</span>
-                      <span className="text-[11px] text-ink-muted">{nv.town}</span>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="min-w-0 truncate font-serif text-sm font-bold text-ink">{nv.name}</span>
+                      <span className="shrink-0 text-[11px] text-ink-muted">{nv.town}</span>
                     </div>
                     <p className="mt-1 line-clamp-2 text-[11px] text-ink-muted">{nv.summary}</p>
                   </Link>
@@ -696,6 +769,24 @@ export const VillageDetailPage: React.FC = () => {
             </section>
           )}
         </aside>
+      </div>
+
+      {/* 底部便捷返回栏 */}
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borderc bg-surface px-4 py-3.5 text-xs sm:px-6">
+        <Link
+          to={`/villages?province=${encodeURIComponent(village.regionPath[0])}&city=${encodeURIComponent(villageCity)}&district=${encodeURIComponent(village.district)}`}
+          className="inline-flex items-center gap-1.5 font-medium text-accent hover:underline"
+        >
+          <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+          <span>返回「{village.district}」全部温姓村落</span>
+        </Link>
+        <Link
+          to="/lineage"
+          className="inline-flex items-center gap-1.5 font-medium text-ink-muted hover:text-accent"
+        >
+          <span>前往迁徙图谱与字辈反查</span>
+          <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+        </Link>
       </div>
       </div>
 
@@ -712,10 +803,10 @@ export const VillageDetailPage: React.FC = () => {
             <button
               type="button"
               onClick={() => setLightboxImage(null)}
-              className="absolute right-4 top-4 rounded-full bg-black/60 p-1.5 text-white"
+              className="absolute right-4 top-4 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white transition hover:bg-black/80"
               aria-label="关闭大图"
             >
-              <X className="h-5 w-5" />
+              <X className="h-5 w-5 shrink-0" />
             </button>
             <img
               src={lightboxImage.url}

@@ -14,10 +14,10 @@
       "木料村"
     ],
     "coordinates": {
-      "lng": 109.9954,
-      "lat": 24.378,
-      "precision": "town",
-      "note": "采用鹿寨县四排镇中心（WGS-84）参考坐标，木料村（木料屯）属四排镇管辖（鹿寨官网曾与邻镇中平镇并提）"
+      "lng": 109.925529,
+      "lat": 24.363201,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（木料屯，代码 45022310622200000076）"
     },
     "clusterGroup": "桂北桂东贺桂柳温氏群落",
     "dialectGroup": "客家民系",
@@ -95,6 +95,14 @@
         "summary": "确认木料村（木料屯）归属鹿寨县四排镇及抗日斗争历史。",
         "url": "https://m.krzzjn.com/show-91-37909.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 木料村（木料屯）温氏勗谦祠堂",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1ed220b2c247a0b6a6fe45f0176a9498&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45022310622200000076（农村居民点）；来历：以姓氏得名。；含义：清咸丰年间（1851-1861）莫、廖两姓先民从广东迁此定居，取名为“莫廖村”，后因谐音改为“木料”。；沿革：始建于清咸丰年间（1851-1861），曾用名莫廖，后改为木料，名称沿用至",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -111,11 +119,25 @@
         "status": "已核原文",
         "url": "https://m.krzzjn.com/show-91-37909.html",
         "detail": "厘清木料村（木料屯）现行政归属为鹿寨县四排镇，与中平镇相邻故部分采风文章偶有连带提及。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1ed220b2c247a0b6a6fe45f0176a9498&year=0",
+        "detail": "标准地名代码 45022310622200000076（农村居民点）；来历：以姓氏得名。；含义：清咸丰年间（1851-1861）莫、廖两姓先民从广东迁此定居，取名为“莫廖村”，后因谐音改为“木料”。；沿革：始建于清咸丰年间（1851-1861），曾用名莫廖，后改为木料，名称沿用至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1ed220b2c247a0b6a6fe45f0176a9498&year=0",
+        "detail": "清咸丰年间（1851-1861）莫、廖两姓先民从广东迁此定居，取名为“莫廖村”，后因谐音改为“木料”"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/gx-p3-lz-lz-muliao.jpg",
@@ -140,10 +162,10 @@
       "大樟村温家屯"
     ],
     "coordinates": {
-      "lng": 109.4851,
-      "lat": 24.5565,
-      "precision": "town",
-      "note": "采用柳城县东泉镇中心（WGS-84）参考坐标"
+      "lng": 109.492856,
+      "lat": 24.565101,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屯，代码 45022210422200000021）"
     },
     "clusterGroup": "桂北桂东贺桂柳温氏群落",
     "dialectGroup": "客家民系",
@@ -217,6 +239,14 @@
         "summary": "报道大樟村籍抗战老兵温辉昭参加桂林保卫战并在大樟村执教30余年的生平，实锤当地温姓世居。",
         "url": "https://www.sohu.com/a/32302530_115402",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大樟村温家屯",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a066d24d0df1bdb851a346ff15eebcb&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45022210422200000021（农村居民点）；来历：因村民的姓氏而得名。；含义：约清道光五年（1825），广东华县温氏到此定居，故名。；沿革：清道光五年（1825）建屯。1931年建屯。1958年属大樟公社。1968年属大樟大队。1984年属大樟村公所。1",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -233,11 +263,32 @@
         "status": "公开网页核证",
         "url": "https://www.sohu.com/a/32302530_115402",
         "detail": "桂林保卫战老兵温辉昭世居大樟村并执教30余年，与“温家屯”地名形成双重实证。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a066d24d0df1bdb851a346ff15eebcb&year=0",
+        "detail": "标准地名代码 45022210422200000021（农村居民点）；来历：因村民的姓氏而得名。；含义：约清道光五年（1825），广东华县温氏到此定居，故名。；沿革：清道光五年（1825）建屯。1931年建屯。1958年属大樟公社。1968年属大樟大队。1984年属大樟村公所。1995年属大樟村管辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a066d24d0df1bdb851a346ff15eebcb&year=0",
+        "detail": "约清道光五年（1825），广东华县温氏到此定居，故名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a066d24d0df1bdb851a346ff15eebcb&year=0",
+        "detail": "约清道光五年（1825），广东华县温氏到此定居，故名"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-lz-lc-dazhang-wenjiatun.jpg",
@@ -323,7 +374,7 @@
         "publisher": "柳州市人民政府网站（liuzhou.gov.cn）",
         "date": "2023",
         "summary": "柳州市鹿寨县导江乡温村村政务与村情信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSM0wazb8fZTLlCFyO7kFWl6NB7ME4CISftJuH1l9DESDnxYIdn56xCAQYzkXVPiHazn2ILW37EdErijBWssIei3DQd1993XrdtYvyAkJNVmY4egBJ_K0Jz7zrX8-tUOt1PlmXIFAxSoG--393R9JHsxqV",
+        "url": "http://lzzx.liuzhou.gov.cn/tzgg/201812/t20181212_1219274.html",
         "grade": "A"
       },
       {
@@ -332,6 +383,14 @@
         "date": "2023",
         "summary": "鹿寨县导江乡温村村地名溯源（因居民多数为温姓得名）",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExQGefSYjDS-o_ZGrnJFDvs30_C_236cre4lRD4Lg1CGzEgjRTYvb-cNq_FNMSoJ07a17tmpJuWU4D1xTcquj7llfGzQK-anFy26ji4XYnM7oBAbE7eVCu8AzWDmOq8sHpt1rNoFhM5A==",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 柳州市鹿寨县导江乡温村村（温村）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=213ab7217bdb290220413d74fcc93528&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45022320322200000041（农村居民点）；来历：以物产得名。；含义：“刺”指“温”，意为此村庄周围盛长刺树。；沿革：始建于清宣统三年（1911），名称沿用至今。",
         "grade": "A"
       }
     ],
@@ -343,6 +402,13 @@
         "status": "已核原文",
         "detail": "确认温村村为鹿寨县导江乡下辖行政村，地名志明载「因村内居民多数为温姓，以姓氏命名而得名温村」。",
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExQGefSYjDS-o_ZGrnJFDvs30_C_236cre4lRD4Lg1CGzEgjRTYvb-cNq_FNMSoJ07a17tmpJuWU4D1xTcquj7llfGzQK-anFy26ji4XYnM7oBAbE7eVCu8AzWDmOq8sHpt1rNoFhM5A=="
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=213ab7217bdb290220413d74fcc93528&year=0",
+        "detail": "标准地名代码 45022320322200000041（农村居民点）；来历：以物产得名。；含义：“刺”指“温”，意为此村庄周围盛长刺树。；沿革：始建于清宣统三年（1911），名称沿用至今。"
       }
     ],
     "verificationStatus": "verified",

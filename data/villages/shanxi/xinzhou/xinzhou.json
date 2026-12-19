@@ -133,10 +133,10 @@
     "district": "原平市",
     "town": "同川镇",
     "coordinates": {
-      "lng": 112.825,
-      "lat": 38.758,
-      "precision": "town",
-      "note": "定位至忻州市原平市同川镇（原东社镇）温东社村片区乡镇级坐标。"
+      "lng": 113.002872,
+      "lat": 38.711446,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温东社，代码 14098110022200000029）"
     },
     "clusterGroup": "山西忻州定襄原平温姓分布",
     "dialectGroup": "待考",
@@ -220,6 +220,14 @@
         "summary": "确认原平市原东社镇下辖城头村、温东社村、王东社村，现已并入同川镇。",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E7%A4%BE%E9%95%87_(%E5%8E%9F%E5%B9%B3%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 同川镇温东社村（原东社镇）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110022200000029（农村居民点）；来历：该村位于铜川县遗址之东，原名东社。后人口增多，发展成三个村落;因该村温姓居多，得名温东社。；含义：为与王东社相区别，以姓氏定名为温东社。；沿革：一直沿用此名至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=eaaf0b7fe2a974d89e1e2c0a57b4dca2&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -237,10 +245,24 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%9C%E7%A4%BE%E9%95%87_(%E5%8E%9F%E5%B9%B3%E5%B8%82)",
         "detail": "核实温东社村现隶属忻州市原平市同川镇。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=eaaf0b7fe2a974d89e1e2c0a57b4dca2&year=0",
+        "detail": "标准地名代码 14098110022200000029（农村居民点）；来历：该村位于铜川县遗址之东，原名东社。后人口增多，发展成三个村落;因该村温姓居多，得名温东社。；含义：为与王东社相区别，以姓氏定名为温东社。；沿革：一直沿用此名至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=eaaf0b7fe2a974d89e1e2c0a57b4dca2&year=0",
+        "detail": "为与王东社相区别，以姓氏定名为温东社。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sx-xz-yp-wendongshe.jpg",
@@ -376,6 +398,14 @@
         "summary": "交叉著录1984年原平城头温氏家谱与2017年东社温氏族谱。",
         "url": "https://www.yunjiapu.com/book/624014",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 同川镇城头村（原平城头温氏·温仲/温子柔支）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110022200000040（农村居民点）；来历：隋代为同川县治，村东堡，张家咀，南崖等地，尚有古堡垣残存。县治废后，据村内吉祥寺碑记载，一度曾名崞州张平西村。后称城头。；含义：今之村址系古城城头，故名。；沿革：一直沿用此名至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=eb6f2dd4d0c988cd8204221f519f3e5c&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -386,6 +416,13 @@
         "status": "已核原文",
         "url": "https://jiapulib.com/jiapu/42281",
         "detail": "多谱互证元代温仲、温子柔由定襄回凤迁原平城头村，四子温世隆明洪武分迁原平东社。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=eb6f2dd4d0c988cd8204221f519f3e5c&year=0",
+        "detail": "标准地名代码 14098110022200000040（农村居民点）；来历：隋代为同川县治，村东堡，张家咀，南崖等地，尚有古堡垣残存。县治废后，据村内吉祥寺碑记载，一度曾名崞州张平西村。后称城头。；含义：今之村址系古城城头，故名。；沿革：一直沿用此名至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -486,6 +523,14 @@
         "summary": "记载温村位于忻州城西约20公里，明代以前因温姓聚居得名，村内存唐初崇明寺、戏台及明清碑刻。",
         "url": "https://kuku.baidu.com/landing/tscp_doc/7184cdbb76e820af014ca89aaa861d95",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 合索镇温村（唐崇明寺古村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14090220422200000028（农村居民点）；来历：该村最早以姓温者的较多，故名温村。；含义：因姓氏而得名。；沿革：清朝明国初年，忻县设“四乡”，该村属西九原乡管辖，民国八年（1919年）始行区村制，设六区，民国二十四年（1935年）将六区并为五区，该村属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1277b60acdce81a8bc2c16828b7765cb&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -496,6 +541,20 @@
         "status": "已核原文",
         "url": "https://kuku.baidu.com/landing/tscp_doc/7184cdbb76e820af014ca89aaa861d95",
         "detail": "确认温村明代以前因温姓聚居得名，现归忻府区合索镇，村内存唐崇明寺古建。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1277b60acdce81a8bc2c16828b7765cb&year=0",
+        "detail": "标准地名代码 14090220422200000028（农村居民点）；来历：该村最早以姓温者的较多，故名温村。；含义：因姓氏而得名。；沿革：清朝明国初年，忻县设“四乡”，该村属西九原乡管辖，民国八年（1919年）始行区村制，设六区，民国二十四年（1935年）将六区并为五区，该村属第五区管辖，建国初期仍实行区村制，该村属五辖区管辖，1958年实行社队制，该村属前进人民公社管辖，1958年至1983年该村行政区域基本未变，1984年前进人民公社改为合索乡。该村原属温村乡，2001年4月撤乡并镇后随温"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1277b60acdce81a8bc2c16828b7765cb&year=0",
+        "detail": "因姓氏而得名。"
       }
     ],
     "verificationStatus": "verified",
@@ -518,10 +577,10 @@
     "district": "静乐县",
     "town": "神峪沟乡",
     "coordinates": {
-      "lng": 111.832,
-      "lat": 38.316,
-      "precision": "town",
-      "note": "定位至忻州市静乐县神峪沟乡温家坪村片区乡镇级坐标。"
+      "lng": 111.945731,
+      "lat": 38.214232,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家坪村，代码 14092620721610000029）"
     },
     "clusterGroup": "山西忻州晋西北温姓线索",
     "dialectGroup": "待考",
@@ -585,6 +644,14 @@
         "summary": "报道静乐县温家坪村农户因地制宜发展苹果、核桃等特色林果经济。",
         "url": "http://slide.news.sina.com.cn/slide_1_86058_212552.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 神峪沟乡温家坪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14092620721610000029（行政村）；来历：因村委会设立而得名。；含义：因该村温姓氏较多，故得名温家坪，因村委会设立于温家坪村，故得名温家坪村民委员。；沿革：人民公社时期为温家坪大队，1984年成立于温家坪村民委员会，一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c2e720f8c4ff852a7968f5ba237c68f9&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -595,10 +662,24 @@
         "status": "公开网页核证",
         "url": "http://www.xzqh.org/html/show/sx/27915.html",
         "detail": "确认温家坪村隶属忻州市静乐县神峪沟乡，填补静乐县空白。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c2e720f8c4ff852a7968f5ba237c68f9&year=0",
+        "detail": "标准地名代码 14092620721610000029（行政村）；来历：因村委会设立而得名。；含义：因该村温姓氏较多，故得名温家坪，因村委会设立于温家坪村，故得名温家坪村民委员。；沿革：人民公社时期为温家坪大队，1984年成立于温家坪村民委员会，一直沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c2e720f8c4ff852a7968f5ba237c68f9&year=0",
+        "detail": "因该村温姓氏较多，故得名温家坪，因村委会设立于温家坪村，故得名温家坪村民委员。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sx-p3-xz-sc-wenjiashan",
@@ -658,6 +739,16 @@
         "period": "现代",
         "title": "神池县八角镇温家山村建制",
         "detail": "列入忻州市神池县八角镇 31 个法定行政村名录。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属红旗公社所辖，1961年增设八角公社，属八角公社所辖至今"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "建制变更为温家山村民委员会管辖"
       }
     ],
     "images": [
@@ -684,6 +775,14 @@
         "summary": "交叉收录忻州市神池县八角镇温家山村建制信息。",
         "url": "http://www.tcmap.com.cn/quhua/wenjiashancun.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 八角镇温家山村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14092710222200000021（农村居民点）；来历：以姓氏命名。；含义：该村最早由温姓于此山建村居住而得名，故名。村民经过长时间在温家山聚居而自然形成的小村落。；沿革：1958年属红旗公社所辖，1961年增设八角公社，属八角公社所辖至今。1984年建制变更",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a7b88d77c48d1ede26305bea64e86e6f&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 山西",
@@ -694,6 +793,27 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E8%A7%92%E9%95%87_(%E7%A5%9E%E6%B1%A0%E5%8E%BF)",
         "detail": "确认温家山村为神池县八角镇法定行政村，填补神池县空白。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a7b88d77c48d1ede26305bea64e86e6f&year=0",
+        "detail": "标准地名代码 14092710222200000021（农村居民点）；来历：以姓氏命名。；含义：该村最早由温姓于此山建村居住而得名，故名。村民经过长时间在温家山聚居而自然形成的小村落。；沿革：1958年属红旗公社所辖，1961年增设八角公社，属八角公社所辖至今。1984年建制变更为温家山村民委员会管辖。名称沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a7b88d77c48d1ede26305bea64e86e6f&year=0",
+        "detail": "该村最早由温姓于此山建村居住而得名，故名。村民经过长时间在温家山聚居而自然形成的小村落。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a7b88d77c48d1ede26305bea64e86e6f&year=0",
+        "detail": "该村最早由温姓于此山建村居住而得名，故名"
       }
     ],
     "verificationStatus": "partial",
@@ -716,10 +836,10 @@
     "district": "忻府区",
     "town": "兰村乡",
     "coordinates": {
-      "lng": 112.56,
-      "lat": 38.49,
-      "precision": "town",
-      "note": "兰村乡温家山村参考坐标"
+      "lng": 112.645823,
+      "lat": 38.341717,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家山，代码 14090220622200000038）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -755,6 +875,11 @@
         "period": "当代",
         "title": "温家山村为忻州市忻府区兰村乡下辖行政村",
         "detail": "温家山村为忻州市忻府区兰村乡下辖行政村。"
+      },
+      {
+        "period": "清朝明国初年",
+        "title": "建制沿革",
+        "detail": "忻县设“四乡”，该村属西九原乡管辖，民国八年（1919年）始行区村制，设六区，民国二十四年（1935年）将六区并为五区，该村属第三区管辖，建国初期仍实行区村制，"
       }
     ],
     "images": [
@@ -771,7 +896,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "兰村乡（忻府区）行政区划与温家山村条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZXlZi-GHxdKu9AdqO79EIS2Hxm8mg-BLN_GdXPjcEKGCkjgIWS34HfCHR6pHyTm_9_aJJHvJ36kQDRa0f1KUF2N3x8YJ8vp4LZkVmXizDcLTWhkNVK54qMyQBSQDEl2fPCo8l6GlVPB1d6DjZwd25sMhxbXvshL-tC8mYb8BxJz22Xw6QI_gW3GEQE1ZL",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%85%B0%E6%9D%91%E4%B9%A1_(%E5%BF%BB%E5%B7%9E%E5%B8%82)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市忻府区兰村乡温家山村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14090220622200000038（农村居民点）；来历：早年有姓温者来此山坡上定居，故名温家山。；含义：因姓氏而得名。；沿革：清朝明国初年，忻县设“四乡”，该村属西九原乡管辖，民国八年（1919年）始行区村制，设六区，民国二十四年（1935年）将六区并为五区，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dddc7c50961f16c5dcaaaa0a59c3664a&year=0",
         "grade": "A"
       }
     ],
@@ -782,7 +915,28 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认忻州市忻府区兰村乡下辖温家山村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZXlZi-GHxdKu9AdqO79EIS2Hxm8mg-BLN_GdXPjcEKGCkjgIWS34HfCHR6pHyTm_9_aJJHvJ36kQDRa0f1KUF2N3x8YJ8vp4LZkVmXizDcLTWhkNVK54qMyQBSQDEl2fPCo8l6GlVPB1d6DjZwd25sMhxbXvshL-tC8mYb8BxJz22Xw6QI_gW3GEQE1ZL"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%85%B0%E6%9D%91%E4%B9%A1_(%E5%BF%BB%E5%B7%9E%E5%B8%82)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dddc7c50961f16c5dcaaaa0a59c3664a&year=0",
+        "detail": "标准地名代码 14090220622200000038（农村居民点）；来历：早年有姓温者来此山坡上定居，故名温家山。；含义：因姓氏而得名。；沿革：清朝明国初年，忻县设“四乡”，该村属西九原乡管辖，民国八年（1919年）始行区村制，设六区，民国二十四年（1935年）将六区并为五区，该村属第三区管辖，建国初期仍实行区村制，该村属三辖区管辖，1958年实行社队制，该村属飞跃人民公社管辖，1958年至1983年该村行政区域基本未变，1984年飞跃人民公社改为兰村乡，该村属于兰村乡管辖。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dddc7c50961f16c5dcaaaa0a59c3664a&year=0",
+        "detail": "因姓氏而得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=dddc7c50961f16c5dcaaaa0a59c3664a&year=0",
+        "detail": "早年有姓温者来此山坡上定居，故名温家山"
       }
     ],
     "verificationStatus": "verified",
@@ -860,7 +1014,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "西马坊乡（宁武县）下辖行政村名录（含温家窑村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrIUW8AfbGzPTbFoL5Qj6139OlD2i3PL5sbiYvqags0IIkWAMI1zcFnVdVi3P2_lTTPlQSmJjh5LfDBxvoQqGxa4Ma2mR57CE-ysAyz5II4LErDYOg46TZJPN4yvtMKg30UabGqp9vyd3bMO0Z96jEMOGhxXaoD0Ol",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E9%A9%AC%E5%9D%8A%E4%B9%A1",
         "grade": "A"
       }
     ],
@@ -871,7 +1025,7 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认忻州市宁武县西马坊乡下辖温家窑村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrIUW8AfbGzPTbFoL5Qj6139OlD2i3PL5sbiYvqags0IIkWAMI1zcFnVdVi3P2_lTTPlQSmJjh5LfDBxvoQqGxa4Ma2mR57CE-ysAyz5II4LErDYOg46TZJPN4yvtMKg30UabGqp9vyd3bMO0Z96jEMOGhxXaoD0Ol"
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E9%A9%AC%E5%9D%8A%E4%B9%A1"
       }
     ],
     "verificationStatus": "verified",
@@ -933,6 +1087,26 @@
         "period": "当代",
         "title": "温岭村为神池县龙泉镇下辖正式行政村",
         "detail": "温岭村为神池县龙泉镇下辖正式行政村。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属一区，温岭行政村驻该村"
+      },
+      {
+        "period": "1953年",
+        "title": "建制沿革",
+        "detail": "属温岭乡，为温岭乡驻地"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属东风人民公社温岭行政村辖"
+      },
+      {
+        "period": "1959年",
+        "title": "建制沿革",
+        "detail": "划归宁武县管辖"
       }
     ],
     "images": [
@@ -949,7 +1123,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "龙泉镇（神池县）下辖行政村名录（含温岭村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBoNhEqch9R6pQdNQVE0sW11zKyljzUM663EqJ6KBBSe_KQkDQ1VUmLaYlY692YrXtarxdW9FWYxnLzHpL8ujzp3e_lo_ETrnf-VB1FkoX3vn20Oau51IyLzmh7KK08DrimobWpSWa02O1Xm1xk9EB1EGNgw3uSpkJXuBTy74vhyJQYvN1CVnNpb0Ck7w=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B3%89%E9%95%87_(%E7%A5%9E%E6%B1%A0%E5%8E%BF)",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市神池县龙泉镇温岭村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14092710022200000016（农村居民点）；来历：以历史变迁命名。；含义：该村原叫温泉寺，因岭下有一温泉，且有一寺院，后来温泉寺院相继消失，改称温岭。村民经过长时间在温岭聚居而自然形成的小村落。；沿革：1949年属一区，温岭行政村驻该村。1953年属温岭",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9b7d1a68199e46d30b4bd2f85ad0e5ef&year=0",
         "grade": "A"
       }
     ],
@@ -960,7 +1142,14 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认忻州市神池县龙泉镇下辖温岭村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBoNhEqch9R6pQdNQVE0sW11zKyljzUM663EqJ6KBBSe_KQkDQ1VUmLaYlY692YrXtarxdW9FWYxnLzHpL8ujzp3e_lo_ETrnf-VB1FkoX3vn20Oau51IyLzmh7KK08DrimobWpSWa02O1Xm1xk9EB1EGNgw3uSpkJXuBTy74vhyJQYvN1CVnNpb0Ck7w="
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B3%89%E9%95%87_(%E7%A5%9E%E6%B1%A0%E5%8E%BF)"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9b7d1a68199e46d30b4bd2f85ad0e5ef&year=0",
+        "detail": "标准地名代码 14092710022200000016（农村居民点）；来历：以历史变迁命名。；含义：该村原叫温泉寺，因岭下有一温泉，且有一寺院，后来温泉寺院相继消失，改称温岭。村民经过长时间在温岭聚居而自然形成的小村落。；沿革：1949年属一区，温岭行政村驻该村。1953年属温岭乡，为温岭乡驻地。1958年属东风人民公社温岭行政村辖。1959年划归宁武县管辖。名称沿用至今。1961年归回神池县设温岭人民公社属温岭公社所辖，为公社驻地。1984年建制变更，属温岭乡辖，为乡政府驻地，设村委会。2001年合并乡镇归龙泉镇所辖至今。名称沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1046,7 +1235,7 @@
         "publisher": "简书地方文史",
         "date": "2021",
         "summary": "晋西北河曲县温家坪乡土纪实",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe7MMV6pRcO-l_CuMC0ZNYgRFxj0hyU76WRvtKDEDlZH1QAtQtUkf9RgMxJe-zvYYXexEHDWNeTWjx_MFa9x15XEiLmOYHUUVtlUuQGq_2feYhC5cD0oNp8DRbOA==",
+        "url": "https://www3.jianshu.com/p/394c071d93da",
         "grade": "B"
       }
     ],
@@ -1081,10 +1270,10 @@
     "district": "定襄县",
     "town": "宏道镇",
     "coordinates": {
-      "lng": 112.92,
-      "lat": 38.58,
-      "precision": "town",
-      "note": "宏道镇宏道村参考坐标"
+      "lng": 113.019955,
+      "lat": 38.613927,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（宏道镇，代码 14092110221500000000）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1154,7 +1343,7 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "同川温氏历史源流与“三村温姓为一家”（城头、东社、宏道）考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF8uXR4RH17tS-tH2e2nKvHpMUPf_xEqKgTwXqkHxc_Tv0Hpn_XHCFILfCDfm_Mpo1HuzwAj9tx2DZ5F0a-iKjNwWRDSOZfwUqEcYMNB5VGdBpF4d0_ICjh9RZx7cKa6M=",
+        "url": "https://www.sohu.com/a/620495855_121124387",
         "grade": "B"
       },
       {
@@ -1162,7 +1351,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "宏道镇（定襄县）行政区划与宏道村条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYkv8578lezzctQbkiSOfZ9JC8a_tH_EFesp99D36AWDPCh6pZMuMbayZ7fzTkjO2zZW8kfIRE551HROjhlec08cQrSNSn1tEpF5l_0WwHTkAK96qK-6X7N1mdvJvM_HAao2TdibaYhBDr2Q5y5VIJ",
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%AE%8F%E9%81%93%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市定襄县宏道镇宏道村（同川温氏三村之一·温世贤支）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14092110221500000000（乡级行政区）；来历：1956年，定襄县设置宏道镇。；含义：宏道位于忻定盆地东北缘，定襄、原平、五台三县交界处，旧时写作“横道”，“传说因村前有横亘定襄、五台之大道而得名”，清光绪丙子年举人郭岚取其谐音改写为“宏道”。；沿革：",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bd85b0333b4d1190164a4a9d57083adb&year=0",
         "grade": "A"
       }
     ],
@@ -1173,14 +1370,21 @@
         "source": "搜狐网地方文史",
         "status": "已核原文",
         "detail": "详载明洪武年间温子柔长子温世贤携六子迁居宏道西街，成三村温姓核心支脉。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF8uXR4RH17tS-tH2e2nKvHpMUPf_xEqKgTwXqkHxc_Tv0Hpn_XHCFILfCDfm_Mpo1HuzwAj9tx2DZ5F0a-iKjNwWRDSOZfwUqEcYMNB5VGdBpF4d0_ICjh9RZx7cKa6M="
+        "url": "https://www.sohu.com/a/620495855_121124387"
       },
       {
         "item": "行政村区划确认",
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认山西省忻州市定襄县宏道镇辖宏道村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYkv8578lezzctQbkiSOfZ9JC8a_tH_EFesp99D36AWDPCh6pZMuMbayZ7fzTkjO2zZW8kfIRE551HROjhlec08cQrSNSn1tEpF5l_0WwHTkAK96qK-6X7N1mdvJvM_HAao2TdibaYhBDr2Q5y5VIJ"
+        "url": "https://zh.wikipedia.org/zh-tw/%E5%AE%8F%E9%81%93%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bd85b0333b4d1190164a4a9d57083adb&year=0",
+        "detail": "标准地名代码 14092110221500000000（乡级行政区）；来历：1956年，定襄县设置宏道镇。；含义：宏道位于忻定盆地东北缘，定襄、原平、五台三县交界处，旧时写作“横道”，“传说因村前有横亘定襄、五台之大道而得名”，清光绪丙子年举人郭岚取其谐音改写为“宏道”。；沿革：1949年，宏道镇境域属定襄县第六区。1956年4月，定襄县设置宏道乡。1958年9月，定襄县成立东风人民公社（宏道）。1958年12月，定襄县与忻县合并为忻定县，东风公社分为东风人民公社（宏道）和高峰人民公社（受禄）。1961年改公社。1961年8月忻县、定襄县分置后，宏道属定襄县。1984年8月，定襄县宏道公社改为宏道镇，沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1205,10 +1409,10 @@
     "district": "原平市",
     "town": "同川镇",
     "coordinates": {
-      "lng": 112.9,
-      "lat": 38.7,
-      "precision": "town",
-      "note": "同川镇王东社村参考坐标"
+      "lng": 113.00405,
+      "lat": 38.707726,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（王东社，代码 14098110022200000027）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1279,7 +1483,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "原平市文物保护单位名录（含清代王东社温氏1号宅院）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtBQpof4tt7DUs1_jOh93xkILnpHuJ8ioIJBBijFNM2phnDRa_JDGuu674VsWmV6OXBocvH7DeHfMj6EZm8mQpZGrFCP8tTxz-uz2crGDcwdi8PGpP77IqtAIyDtg5UmVmhbzCpEzJuJZn9JtbM1GF7t6rWEgvoFuFzgOP-qt4Tp4ks6tT6FrrV_-pFt4bGzKMnwXOgh3rwxp8e6yPbjTetm_SRbc=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%9F%E5%B9%B3%E5%B8%82%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市同川镇王东社村（王东社温氏1号宅院）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110022200000027（农村居民点）；来历：相传在隋朝末年，本社城头为一古城。该村位于铜川县遗址之东，原名东社。后人口增多，发展成三个村落;因该村王姓居多，得名王东社。；含义：因村人姓氏和方位而得名。；沿革：至今一直沿用此名。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5e00b9a60fd0025530a87b2280e0cfa4&year=0",
         "grade": "A"
       }
     ],
@@ -1290,7 +1502,14 @@
         "source": "原平市文保单位名录",
         "status": "已核原文",
         "detail": "确证原平市东社（今同川镇）王东社村清代“王东社温氏1号宅院（温玉喜）”于2010年4月15日公布为市级文物保护单位。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtBQpof4tt7DUs1_jOh93xkILnpHuJ8ioIJBBijFNM2phnDRa_JDGuu674VsWmV6OXBocvH7DeHfMj6EZm8mQpZGrFCP8tTxz-uz2crGDcwdi8PGpP77IqtAIyDtg5UmVmhbzCpEzJuJZn9JtbM1GF7t6rWEgvoFuFzgOP-qt4Tp4ks6tT6FrrV_-pFt4bGzKMnwXOgh3rwxp8e6yPbjTetm_SRbc="
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%9F%E5%B9%B3%E5%B8%82%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5e00b9a60fd0025530a87b2280e0cfa4&year=0",
+        "detail": "标准地名代码 14098110022200000027（农村居民点）；来历：相传在隋朝末年，本社城头为一古城。该村位于铜川县遗址之东，原名东社。后人口增多，发展成三个村落;因该村王姓居多，得名王东社。；含义：因村人姓氏和方位而得名。；沿革：至今一直沿用此名。"
       }
     ],
     "verificationStatus": "verified",
@@ -1313,10 +1532,10 @@
     "district": "原平市",
     "town": "同川镇",
     "coordinates": {
-      "lng": 112.91,
-      "lat": 38.71,
-      "precision": "town",
-      "note": "同川镇朱东社村参考坐标"
+      "lng": 113.002515,
+      "lat": 38.720586,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（朱东社，代码 14098110022200000013）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1379,7 +1598,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "原东社镇（今同川镇）下辖行政村名录（含朱东社村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp2DaySeI0OmGyckv9NEvevdUfxoPL1_B4SCbOiRKaQnzeeDO82_krnN-z5QcKC3u-8vFR7FEaFM51L-lyYCeg3WD7s8Um0YZwr0cK27nE7AIbpclzQRY_uYuVC11M_CqUmWBdykOHnotMSx1ld7rU",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%8C%E5%B7%9D%E9%95%87",
         "grade": "A"
       },
       {
@@ -1387,8 +1606,16 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "原平同川温氏家族分迁村落（含朱东社、白彪等）述略",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "url": "https://www.sohu.com/a/497631838_121124387",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市同川镇朱东社村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110022200000013（农村居民点）；来历：原名上东社，相传明朝前，有张，李，王，祁，郝，史等姓，现王，祁，史郝姓已绝。但尚有祁庭咀，史家地，郝家围等地名，据洪洞碑志与朱氏家谱云，明洪武五年，朱伯稳由山东胶州迁来，至民国初，朱氏人口占80%，故更名",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8e06bc04eb65b5c11240ddc75e33c204&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -1398,14 +1625,28 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认原东社镇（今同川镇）下辖朱东社村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp2DaySeI0OmGyckv9NEvevdUfxoPL1_B4SCbOiRKaQnzeeDO82_krnN-z5QcKC3u-8vFR7FEaFM51L-lyYCeg3WD7s8Um0YZwr0cK27nE7AIbpclzQRY_uYuVC11M_CqUmWBdykOHnotMSx1ld7rU"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%90%8C%E5%B7%9D%E9%95%87"
       },
       {
         "item": "同川温氏分迁实录",
         "source": "搜狐网地方文史",
         "status": "已核原文",
         "detail": "文献明确将朱东社列为同川温氏分迁聚居支村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+        "url": "https://www.sohu.com/a/497631838_121124387"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8e06bc04eb65b5c11240ddc75e33c204&year=0",
+        "detail": "标准地名代码 14098110022200000013（农村居民点）；来历：原名上东社，相传明朝前，有张，李，王，祁，郝，史等姓，现王，祁，史郝姓已绝。但尚有祁庭咀，史家地，郝家围等地名，据洪洞碑志与朱氏家谱云，明洪武五年，朱伯稳由山东胶州迁来，至民国初，朱氏人口占80%，故更名朱东社。；含义：因村人姓氏（朱）而得名。；沿革：一直沿用此名至今。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8e06bc04eb65b5c11240ddc75e33c204&year=0",
+        "detail": "但尚有祁庭咀，史家地，郝家围等地名，据洪洞碑志与朱氏家谱云，明洪武五年，朱伯稳由山东胶州迁来，至民国初，朱氏人口占80%，故更名朱东社"
       }
     ],
     "verificationStatus": "verified",
@@ -1428,10 +1669,10 @@
     "district": "原平市",
     "town": "崞阳镇",
     "coordinates": {
-      "lng": 112.76,
-      "lat": 38.86,
-      "precision": "town",
-      "note": "崞阳镇白彪村参考坐标"
+      "lng": 112.749801,
+      "lat": 38.860119,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（白彪，代码 14098110222200000010）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1494,7 +1735,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "崞阳镇（原平市）下辖行政村名录（含白彪村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%B4%9E%E9%98%B3%E9%95%87",
         "grade": "A"
       },
       {
@@ -1502,8 +1743,16 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "原平同川温氏分迁崞阳白彪、西桥、上吉等村考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "url": "https://www.sohu.com/a/497631838_121124387",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市崞阳镇白彪村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110222200000010（农村居民点）；来历：原名白虎村，因其村庄形状似虎得名。后居民嫌此名不好听，以彪代虎，更名白彪。；含义：因其所处地形而得名。；沿革：一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a3c3d5c9b0fc61f698a64a1a87be248&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -1513,7 +1762,14 @@
         "source": "维基百科 / 搜狐网",
         "status": "已核原文",
         "detail": "确认崞阳镇辖白彪村，且见载于同川温氏分迁村落名录。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab"
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%B4%9E%E9%98%B3%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a3c3d5c9b0fc61f698a64a1a87be248&year=0",
+        "detail": "标准地名代码 14098110222200000010（农村居民点）；来历：原名白虎村，因其村庄形状似虎得名。后居民嫌此名不好听，以彪代虎，更名白彪。；含义：因其所处地形而得名。；沿革：一直沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1536,10 +1792,10 @@
     "district": "原平市",
     "town": "崞阳镇",
     "coordinates": {
-      "lng": 112.74,
-      "lat": 38.85,
-      "precision": "town",
-      "note": "崞阳镇西桥村参考坐标"
+      "lng": 112.761851,
+      "lat": 38.893086,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（西桥，代码 14098110222200000020）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1602,7 +1858,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "崞阳镇（原平市）下辖行政村名录（含西桥村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%B4%9E%E9%98%B3%E9%95%87",
         "grade": "A"
       },
       {
@@ -1610,8 +1866,16 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "原平同川温氏分迁白彪、西桥、上吉等村考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "url": "https://www.sohu.com/a/497631838_121124387",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市崞阳镇西桥村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110222200000020（农村居民点）；来历：因位于崞阳镇北，古来宣桥西，故名。；含义：因所处方位而得名。；沿革：2019年8月，全市“并村简干”，撤销西桥村民委员会,并入上吉村民委员会。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7a788ea4b42ed9327f5293a77bce3f93&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -1621,7 +1885,14 @@
         "source": "维基百科 / 搜狐网",
         "status": "已核原文",
         "detail": "确认崞阳镇辖西桥村，并明确记录为同川温氏分迁支村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+        "url": "https://www.sohu.com/a/497631838_121124387"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7a788ea4b42ed9327f5293a77bce3f93&year=0",
+        "detail": "标准地名代码 14098110222200000020（农村居民点）；来历：因位于崞阳镇北，古来宣桥西，故名。；含义：因所处方位而得名。；沿革：2019年8月，全市“并村简干”，撤销西桥村民委员会,并入上吉村民委员会。"
       }
     ],
     "verificationStatus": "verified",
@@ -1644,10 +1915,10 @@
     "district": "原平市",
     "town": "崞阳镇",
     "coordinates": {
-      "lng": 112.78,
-      "lat": 38.87,
-      "precision": "town",
-      "note": "崞阳镇上吉村参考坐标"
+      "lng": 112.749393,
+      "lat": 38.899336,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（上吉，代码 14098110222200000018）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1710,7 +1981,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "崞阳镇（原平市）下辖行政村名录（含上吉村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKgBGGbIMA_VU3dCbynlawv6Ykq-BjK2IfLeHFFNflgnvoY3a8BHLW9r1T1zQeXTLfhuA_mGVOUro1JlL3GOARFprzGx2YgImwwu2Y1ni1L1dC6d8r6v1VYEX1YeSIhojd-ipGbRyGse4NpAbKoDab",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%B4%9E%E9%98%B3%E9%95%87",
         "grade": "A"
       },
       {
@@ -1718,8 +1989,16 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "原平同川温氏分迁白彪、西桥、上吉等村考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "url": "https://www.sohu.com/a/497631838_121124387",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市崞阳镇上吉村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110222200000018（农村居民点）；来历：原名圪搭村，约在明朝时，更名上吉。；含义：为了村名好听，取吉祥之意，故名。；沿革：一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7efd524ac39bb9619412bb4a33d07484&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -1729,7 +2008,14 @@
         "source": "维基百科 / 搜狐网",
         "status": "已核原文",
         "detail": "确认崞阳镇辖上吉村，且载入同川温氏分迁支村列表。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+        "url": "https://www.sohu.com/a/497631838_121124387"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7efd524ac39bb9619412bb4a33d07484&year=0",
+        "detail": "标准地名代码 14098110222200000018（农村居民点）；来历：原名圪搭村，约在明朝时，更名上吉。；含义：为了村名好听，取吉祥之意，故名。；沿革：一直沿用至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1818,7 +2104,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "苏龙口镇（原平市）下辖行政村名录（含下长乐村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIX20CspD0631m_p6N_elqlg5TyCbdZQZ_XGRogSL0cQbVCVIQk1aT-rwZfvRokAA3bQ7lxR18qterEEXJStuYvUX-9ryoM8Z76myh3_1yC2CbmiHrqF9R5J33TFKdm767BtmXUadJmBKoFflCwO6b5Yp0U7oehDWs",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%8B%8F%E9%BE%99%E5%8F%A3%E9%95%87",
         "grade": "A"
       },
       {
@@ -1826,8 +2112,16 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "原平同川温氏分迁下长乐、前沙城等村考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "url": "https://www.sohu.com/a/497631838_121124387",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市苏龙口镇下长乐村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098110122200000028（农村居民点）；来历：相传，明代有刘氏三人自洪洞钎赖此地定居。；含义：因意愿，取名长乐。后村分两片，该村居下，故名。；沿革：一直沿用此名至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2ad4cad3504802580882c9228479f123&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -1837,14 +2131,21 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认原平市苏龙口镇下辖下长乐村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIX20CspD0631m_p6N_elqlg5TyCbdZQZ_XGRogSL0cQbVCVIQk1aT-rwZfvRokAA3bQ7lxR18qterEEXJStuYvUX-9ryoM8Z76myh3_1yC2CbmiHrqF9R5J33TFKdm767BtmXUadJmBKoFflCwO6b5Yp0U7oehDWs"
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%8B%8F%E9%BE%99%E5%8F%A3%E9%95%87"
       },
       {
         "item": "同川温氏分迁实录",
         "source": "搜狐网地方文史",
         "status": "已核原文",
         "detail": "明确记载苏龙口镇下长乐村为同川温氏分迁支村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+        "url": "https://www.sohu.com/a/497631838_121124387"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2ad4cad3504802580882c9228479f123&year=0",
+        "detail": "标准地名代码 14098110122200000028（农村居民点）；来历：相传，明代有刘氏三人自洪洞钎赖此地定居。；含义：因意愿，取名长乐。后村分两片，该村居下，故名。；沿革：一直沿用此名至今。"
       }
     ],
     "verificationStatus": "verified",
@@ -1867,10 +2168,10 @@
     "district": "原平市",
     "town": "西镇乡",
     "coordinates": {
-      "lng": 112.66,
-      "lat": 38.75,
-      "precision": "town",
-      "note": "西镇乡前沙城村参考坐标"
+      "lng": 112.665068,
+      "lat": 38.787714,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（前沙城，代码 14098120622200000002）"
     },
     "clusterGroup": "忻州原平同川温氏大聚落",
     "dialectGroup": "待考",
@@ -1933,7 +2234,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "西镇乡（原平市）下辖行政村名录（含前沙城村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYcE52qSFAoP2Z9CdNLhel_5m09iZpvw80Rbl4KFPEN3lIytVpJ1flF03cVVdlBf39bImASb5CLybNJMg1hlQpxESMalyq1jK2cugG_6lWzv2b2tMgxFzsncjAikcRIJcOFu_h7XnUsx9Xm-S174Yx",
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E9%95%87%E4%B9%A1",
         "grade": "A"
       },
       {
@@ -1941,8 +2242,16 @@
         "publisher": "搜狐网地方文史",
         "date": "2021",
         "summary": "原平同川温氏分迁下长乐、前沙城等村考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A=",
+        "url": "https://www.sohu.com/a/497631838_121124387",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 忻州市原平市西镇乡前沙城村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 14098120622200000002（农村居民点）；来历：相传，古时此地曾有一小城，至今地第尚有砖、石等遗迹。清代曾挖出大石一块，上铭刻“沙城”二字，村名来源于此。；含义：后人口增多，村分为二，该村居西南，名前沙城。；沿革：一直沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7e91b459a6925030cde027be6bc63249&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -1952,14 +2261,21 @@
         "source": "维基百科",
         "status": "已核原文",
         "detail": "确认原平市西镇乡下辖前沙城村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYcE52qSFAoP2Z9CdNLhel_5m09iZpvw80Rbl4KFPEN3lIytVpJ1flF03cVVdlBf39bImASb5CLybNJMg1hlQpxESMalyq1jK2cugG_6lWzv2b2tMgxFzsncjAikcRIJcOFu_h7XnUsx9Xm-S174Yx"
+        "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E9%95%87%E4%B9%A1"
       },
       {
         "item": "同川温氏分迁实录",
         "source": "搜狐网地方文史",
         "status": "已核原文",
         "detail": "明确记载西镇乡前沙城村为同川温氏分迁支村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnt4fnn3cmC-TpYpcXxdt3F2nL88TehZAxo3ekRcdND6dQpQFQPZs_ThYNnA5gXB2XA4oYC3F-q-iRA5TwSHHPbmKr9WJ0sWzfwRfx2kAsegEDD7P15Mgeka62wnXf29A="
+        "url": "https://www.sohu.com/a/497631838_121124387"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7e91b459a6925030cde027be6bc63249&year=0",
+        "detail": "标准地名代码 14098120622200000002（农村居民点）；来历：相传，古时此地曾有一小城，至今地第尚有砖、石等遗迹。清代曾挖出大石一块，上铭刻“沙城”二字，村名来源于此。；含义：后人口增多，村分为二，该村居西南，名前沙城。；沿革：一直沿用至今。"
       }
     ],
     "verificationStatus": "verified",

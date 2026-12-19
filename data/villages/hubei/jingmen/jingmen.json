@@ -233,10 +233,10 @@
     "district": "钟祥市",
     "town": "旧口镇",
     "coordinates": {
-      "lng": 112.705,
-      "lat": 30.892,
-      "precision": "town",
-      "note": "钟祥市旧口镇参考坐标"
+      "lng": 112.731885,
+      "lat": 30.922401,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温巷村，代码 42088110927610000361）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -277,6 +277,26 @@
         "period": "当代",
         "title": "设为湖北省荆门市钟祥市旧口镇下辖正式行政村温",
         "detail": "设为湖北省荆门市钟祥市旧口镇下辖正式行政村温巷村。"
+      },
+      {
+        "period": "1936年",
+        "title": "建制沿革",
+        "detail": "属钟祥县二区同安乡，1941年撤区并乡属椿寿乡，1946年属励志乡"
+      },
+      {
+        "period": "1949年7月",
+        "title": "建制沿革",
+        "detail": "钟祥县人民政府成立，属贡士乡，1956年名共和社"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化时，属旧口人民公社，设立共和大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "恢复区、镇建制，属旧口区高集公社"
       }
     ],
     "images": [
@@ -293,7 +313,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省钟祥市旧口镇行政区划（含温巷村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNee11UEbb1aekF5dkvQbAS8Pt-jskmOVC0uSqOFwerEVtracPELLlKfvABweXEnV-iKMQp-6OO5VAbKNGvQbczseiWNPehYLSecCq99gvy_lL3V_3pR4AuZiAKRrBTqVsPygGtZlaSIECHZNFdES",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%97%A7%E5%8F%A3%E9%95%87",
         "grade": "A"
       },
       {
@@ -301,7 +321,7 @@
         "publisher": "博雅地名网",
         "date": "2024",
         "summary": "钟祥市旧口镇温巷村行政区划与分类代码信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP-wx7meW73NuW2NRcXItCVLJGhf_8Fk5-X5wAGEEGfK9Av7dNvXlnGxzI9qg31OBdhx2GAPxUTquiF-FyHxervuhZ9VCTgPDbzPf-TJF_j4KCgs_Q-IPdTlKMF5pPEq3-JibiWXTdrvb1PmhZXQ==",
+        "url": "http://www.tcmap.com.cn/hubei/zhongxiang_jiukouzhen.html",
         "grade": "A"
       },
       {
@@ -309,8 +329,16 @@
         "publisher": "荆楚网",
         "date": "2024",
         "summary": "钟祥旧口镇温巷村汉北河沿岸村落报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnVMc2VM54tdGQeQjfXvqJJy8dPd3lSXYpeGMpJnYyINVSVd150pcLOBUZ75_zIHZdkfzvEXf7e-eQF0TXTHeIquEd6NcqufRjLkVJJ5-owx-s9zkWwpfXvxSZyD_r1Svc1dBLB-usS7pFqYqGt08CbaY=",
+        "url": "http://news.cnhubei.com/xw/2016zt/fxjz/201607/t3655715.shtml",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 钟祥市旧口镇温巷村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42088110927610000361（行政村）；来历：以该村中心居民点名称和群众自治组织名称而综合命名。；含义：温巷：指居民点温家巷；村民委员会：指村民实行自我管理的一种群众性自治组织。；沿革：1936年属钟祥县二区同安乡，1941年撤区并乡属椿寿乡，1946年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c6a1c1c18b01e7d7a99adc296d60d739&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -320,7 +348,21 @@
         "source": "维基百科/博雅地名网/荆楚网",
         "status": "已核原文",
         "detail": "三方来源交叉确证钟祥市旧口镇下辖正式行政村温巷村，临汉北河及天门河畔。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNee11UEbb1aekF5dkvQbAS8Pt-jskmOVC0uSqOFwerEVtracPELLlKfvABweXEnV-iKMQp-6OO5VAbKNGvQbczseiWNPehYLSecCq99gvy_lL3V_3pR4AuZiAKRrBTqVsPygGtZlaSIECHZNFdES"
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%97%A7%E5%8F%A3%E9%95%87"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c6a1c1c18b01e7d7a99adc296d60d739&year=0",
+        "detail": "标准地名代码 42088110927610000361（行政村）；来历：以该村中心居民点名称和群众自治组织名称而综合命名。；含义：温巷：指居民点温家巷；村民委员会：指村民实行自我管理的一种群众性自治组织。；沿革：1936年属钟祥县二区同安乡，1941年撤区并乡属椿寿乡，1946年属励志乡；1949年7月钟祥县人民政府成立，属贡士乡，1956年名共和社；1958年人民公社化时，属旧口人民公社，设立共和大队；1961年恢复区、镇建制，属旧口区高集公社；1975年1月撤区并社，属罗集公社；1980年更名为温巷大队；1984年设区建乡，属旧口区高集乡，温巷大队变更为温巷村；"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c6a1c1c18b01e7d7a99adc296d60d739&year=0",
+        "detail": "温巷：指居民点温家巷；村民委员会：指村民实行自我管理的一种群众性自治组织。"
       }
     ],
     "verificationStatus": "verified",
@@ -343,10 +385,10 @@
     "district": "钟祥市",
     "town": "旧口镇",
     "coordinates": {
-      "lng": 112.718,
-      "lat": 30.881,
-      "precision": "town",
-      "note": "钟祥市旧口镇参考坐标"
+      "lng": 112.680129,
+      "lat": 30.900953,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温岭村村民委员会，代码 42088110927610000360）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -387,6 +429,26 @@
         "period": "当代",
         "title": "钟祥市旧口镇温岭村获评湖北省新农村建设示范村",
         "detail": "钟祥市旧口镇温岭村获评湖北省新农村建设示范村，并开展国家级农业生态监测与水产养殖。"
+      },
+      {
+        "period": "1936年",
+        "title": "建制沿革",
+        "detail": "属钟祥县二区新固乡，1941年属旧口镇，1946年属旧口镇"
+      },
+      {
+        "period": "1949年7月",
+        "title": "建制沿革",
+        "detail": "钟祥县人民政府成立，属温岭乡，1957年名双明社"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化时，属旧口人民公社，设立明一大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "恢复区、镇建制，属旧口区迎丰公社"
       }
     ],
     "images": [
@@ -403,7 +465,7 @@
         "publisher": "湖北省人民政府门户网站",
         "date": "2024",
         "summary": "湖北省钟祥市旧口镇温岭村新农村建设示范村公开资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKld4wO-DfNBSDbFacoZgnLpfj_Y8Tn6hoIyDQ7SIDR9r689rlshQ4_E1_j0pJNLsw-wRpxe55xk9f0Tukfe_Zo5f9a8Dqu_vsx1xGRCJ_wPKovpry098UzBSPZvtT1f6zAFjQ73khCE0yqjI0w3E-P31DHb8=",
+        "url": "https://www.hubei.gov.cn/zfwj/qt/201112/t20111210_1714401.shtml",
         "grade": "A"
       },
       {
@@ -411,7 +473,7 @@
         "publisher": "中华人民共和国农业农村部",
         "date": "2024",
         "summary": "钟祥市旧口镇温岭村特色水产与农业生产报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjWctsd7JH25YTxIpLmqrHQzFPDBpe6YcVH334yx2bgHv5VmwK6tIM5rxfcxFIierzQk4uhVCtbCvTZ7slehvvjhbliPt3JK6LN3Dxf3hgLCV8K30rrI0nmPIDMVvSEhDnl4CLqUzAqvGzueivJg==",
+        "url": "https://yyj.moa.gov.cn/fzgh/201904/t20190419_6208507.htm",
         "grade": "A"
       },
       {
@@ -419,7 +481,15 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省钟祥市旧口镇行政区划（含温岭村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIOP7PDH0a46I9WS6uuF6tSgOk64VSGVuF9EE6u5iMOULXvo-2ovzy87Iuu3oQk0XS4JrVnoHHVYKvSJi9k6Zq0gsMI16BVlwL2r0VQS9BmtUVkV6RroWyj_GB1IpC7ISZtxjOirgjgEAY-H4PrwZ-",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%97%A7%E5%8F%A3%E9%95%87",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 钟祥市旧口镇温岭村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42088110927610000360（村民委员会）；来历：以该村中心居民点名称和群众自治组织名称而综合命名。原为明一大队，上世纪80年代以居民点温家岭命名村名为温岭村村民委员会。；含义：温岭村：指地片名；村民委员会：指村民实行自我管理的一种群众性自治组织。；沿革",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e745a8568d39b52734fa4b9bcb0af895&year=0",
         "grade": "A"
       }
     ],
@@ -430,7 +500,21 @@
         "source": "湖北省政府网/农业农村部",
         "status": "已核原文",
         "detail": "省部级官网与维基百科交叉确证钟祥市旧口镇温岭村为正式行政村及湖北省新农村建设示范村。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKld4wO-DfNBSDbFacoZgnLpfj_Y8Tn6hoIyDQ7SIDR9r689rlshQ4_E1_j0pJNLsw-wRpxe55xk9f0Tukfe_Zo5f9a8Dqu_vsx1xGRCJ_wPKovpry098UzBSPZvtT1f6zAFjQ73khCE0yqjI0w3E-P31DHb8="
+        "url": "https://www.hubei.gov.cn/zfwj/qt/201112/t20111210_1714401.shtml"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e745a8568d39b52734fa4b9bcb0af895&year=0",
+        "detail": "标准地名代码 42088110927610000360（村民委员会）；来历：以该村中心居民点名称和群众自治组织名称而综合命名。原为明一大队，上世纪80年代以居民点温家岭命名村名为温岭村村民委员会。；含义：温岭村：指地片名；村民委员会：指村民实行自我管理的一种群众性自治组织。；沿革：1936年属钟祥县二区新固乡，1941年属旧口镇，1946年属旧口镇；1949年7月钟祥县人民政府成立，属温岭乡，1957年名双明社；1958年人民公社化时，属旧口人民公社，设立明一大队；1961年恢复区、镇建制，属旧口区迎丰公社；1975年1月撤区并社，属罗集公社；1980年更名为温岭大队；1984年设区建乡，属旧口区迎丰乡，温岭大队变更为温岭村；1987"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e745a8568d39b52734fa4b9bcb0af895&year=0",
+        "detail": "温岭村：指地片名；村民委员会：指村民实行自我管理的一种群众性自治组织。"
       }
     ],
     "verificationStatus": "verified",
@@ -509,7 +593,7 @@
         "publisher": "亿个村网",
         "date": "2024",
         "summary": "湖北省钟祥市冷水镇田岗村及周边自然地名（含温家巷）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsov_uyxeg7J5ZNhvfVjnVy_tm0l1FdeIOMH3lBjzQSkSvzZ89H_KIcSsP2cyRldKlF4tPZU8N6I_Y2kEmpEXCRJiJG_OfUvsUr16bKYNmabAKd3WHnuWmHjNnjFqm67aLjRSmIFF8yVcFFdTxIvdj4DBz5w==",
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=6633B4AFD4D7B1EB",
         "grade": "A"
       }
     ],
@@ -520,7 +604,7 @@
         "source": "亿个村网",
         "status": "已核原文",
         "detail": "亿个村村庄数据库明确载录钟祥市冷水镇田岗村周边包含“温家巷”自然村落。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsov_uyxeg7J5ZNhvfVjnVy_tm0l1FdeIOMH3lBjzQSkSvzZ89H_KIcSsP2cyRldKlF4tPZU8N6I_Y2kEmpEXCRJiJG_OfUvsUr16bKYNmabAKd3WHnuWmHjNnjFqm67aLjRSmIFF8yVcFFdTxIvdj4DBz5w=="
+        "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=6633B4AFD4D7B1EB"
       }
     ],
     "verificationStatus": "verified",
@@ -608,7 +692,7 @@
         "publisher": "搜狐网",
         "date": "2024",
         "summary": "湖北省漳河水库四干渠温家巷管理段水利管护报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQrn3aheG29h-xmk2W_pXh-aWhk1Uj_uc2axM_S5jtcC_LHDl-vauPLi3v6jIqE8a8HT6fqpR6W9AMefvBfjl8rjfGTSiNuX6Pe4X05IKqnDt5DrRqw1QXOgW8He_HBwA=",
+        "url": "https://www.sohu.com/a/799253923_121372103",
         "grade": "B"
       }
     ],

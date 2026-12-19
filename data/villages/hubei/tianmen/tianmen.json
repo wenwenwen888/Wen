@@ -17,10 +17,10 @@
     "district": "天门市",
     "town": "皂市镇",
     "coordinates": {
-      "lng": 113.318,
-      "lat": 30.778,
-      "precision": "town",
-      "note": "湖北省直管市天门市东北部皂市镇（原李场镇片区）温岭村示意坐标。"
+      "lng": 113.283892,
+      "lat": 30.853795,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温岭村，代码 42900699922200000258）"
     },
     "clusterGroup": "江汉平原北缘天门温字行政村线索",
     "dialectGroup": "待考",
@@ -58,6 +58,26 @@
         "period": "2001年",
         "title": "随原李场镇并入皂市镇",
         "detail": "天门市乡镇区划调整，原李场镇并入皂市镇，温岭村归属皂市镇管辖。"
+      },
+      {
+        "period": "1949年6月",
+        "title": "建制沿革",
+        "detail": "由解放区京应县划归天门县属皂市区"
+      },
+      {
+        "period": "1955年",
+        "title": "建制沿革",
+        "detail": "属合丰区同兴乡，为温岭初级农业合作社"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属合丰人民公社同兴管理区温岭大队"
+      },
+      {
+        "period": "1975年1月",
+        "title": "建制沿革",
+        "detail": "撤区并社，属单列的李场公社"
       }
     ],
     "images": [
@@ -90,6 +110,14 @@
         "summary": "确认温岭村与何岭村等同属天门市皂市镇。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%9A%82%E5%B8%82%E9%95%87_(%E5%A4%A9%E9%97%A8%E5%B8%82)",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 天门市皂市镇温岭村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42900699922200000258（农村居民点）；来历：以姓氏与地势命名。；含义：”指姓氏，“岭”指岗岭。；沿革：该村所辖范围于明清期间已有自然村落形成。嘉庆九年（1804年）属天门县官城乡兴仁里笑城畈团。道光元年（1821年）属官城村官一里笑城畈团。民国35",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4ae74bd396e66b561d2aeb24517e219b&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -100,10 +128,17 @@
         "url": "https://www.tianmen.gov.cn/zwgk/bmhxzxxgkml/xzbcy/zsz/zfxxgk/fdzdgknr/jgzn/bdgk/202502/t20250225_5554240.shtml",
         "status": "已核原文",
         "detail": "天门市政府官网确认温岭村隶属皂市镇，是否源于温姓待查《天门市地名志》。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4ae74bd396e66b561d2aeb24517e219b&year=0",
+        "detail": "标准地名代码 42900699922200000258（农村居民点）；来历：以姓氏与地势命名。；含义：”指姓氏，“岭”指岗岭。；沿革：该村所辖范围于明清期间已有自然村落形成。嘉庆九年（1804年）属天门县官城乡兴仁里笑城畈团。道光元年（1821年）属官城村官一里笑城畈团。民国35年（1946年）为四区（皂市区）。民国36年（1947年）6月属平等乡所辖。1949年6月由解放区京应县划归天门县属皂市区。1955年属合丰区同兴乡，为温岭初级农业合作社。1958年属合丰人民公社同兴管理区温岭大队"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p4-tm-tm-chenhu-wenjiatan",
@@ -192,7 +227,7 @@
         "publisher": "湖北日报",
         "date": "2024",
         "summary": "江汉平原古竟陵（天门）沉湖文史沿革报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPgeRWyeDR9ZFWDh3q72i1bninHZH4RkRKbdXB-IzxOOQoiA5b3LqrfUduOnEpPCJqaB4wk2s9OwncC7rVIf-JTPrb-MOrN87N4yBgi1m4I8nBAuFpzdTDBcbwxUyIqbE7Yg==",
+        "url": "https://news.hubeidaily.net/pc/c_3918509.html",
         "grade": "A"
       },
       {
@@ -200,7 +235,7 @@
         "publisher": "腾讯网地方文史",
         "date": "2024",
         "summary": "温子渡调解沉湖彭刘两族田界传说记述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOWw6vmyBdexxUG0uewU0Ecbd1cJ1wdUwXF-Z705GoOykPwAjoMHatnELpy58X_V3yun8FoF2NxN-7Xqh2lMyDMredUWaJzS6YpZpRHJVtgueDAANNLiux5KZZx_iI3lV_",
+        "url": "https://view.inews.qq.com/a/20230606A0ALBP00",
         "grade": "B"
       }
     ],

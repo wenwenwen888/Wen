@@ -17,10 +17,10 @@
     "district": "天全县",
     "town": "城厢镇",
     "coordinates": {
-      "lng": 102.7591,
-      "lat": 30.0675,
-      "precision": "town",
-      "note": "雅安市天全县城厢镇参考坐标"
+      "lng": 102.76494,
+      "lat": 30.061132,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（城厢镇，代码 51182510021500000000）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -57,6 +57,26 @@
         "period": "清代",
         "title": "《天全州志》列女传载魏垠妻温氏抚孤奉姑事迹",
         "detail": "《天全州志》列女传载魏垠妻温氏抚孤奉姑事迹。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "设上街乡、下街乡"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "上街乡、下街乡合并，取名城厢乡"
+      },
+      {
+        "period": "1962年",
+        "title": "建制沿革",
+        "detail": "分设城厢人民公社、梅岭人民公社"
+      },
+      {
+        "period": "1985年",
+        "title": "建制沿革",
+        "detail": "撤销城厢人民公社，建立城厢乡人民政府"
       }
     ],
     "images": [
@@ -73,7 +93,15 @@
         "publisher": "识典古籍",
         "date": "清代",
         "summary": "《天全州志》列女传（魏垠妻温氏）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmA_GGJrOo3WND3ZrIWttAmfsNwUBoH9Qnh7xw0aNxbZoD9KkEGB82-F206izj3oZGDd73KH_0rV7uZO0UG6VddYd9FSl5LA3vawLD4uNpgghkQWpLr8h6bCzMKBdASylroDBaPWJxu8MnSol6Ynhn",
+        "url": "https://www.shidianguji.com/zh/mid-page/7569352329653403698",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省雅安市天全县城厢镇（《天全州志》魏垠妻温氏节孝脉络）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51182510021500000000（乡级行政区）；来历：根据地理位置命名。；含义：因为县政府驻地，故名城厢。；沿革：唐名“和川镇”，宋置“碉门砦”，清雍正时为天全州城。1949年设上街乡、下街乡。1950年上街乡、下街乡合并，取名城厢乡。1962年分设城厢人民",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=343e0ab1179e301b166903f8e95e6c52&year=0",
         "grade": "A"
       }
     ],
@@ -84,7 +112,14 @@
         "source": "《天全州志》",
         "status": "已核原文",
         "detail": "原文记载“温氏，魏垠之妻，适垠四载垠卒，遗二子展基……抱孤儿而抚育，奉翁姑以尽礼”，实现雅安市破零。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmA_GGJrOo3WND3ZrIWttAmfsNwUBoH9Qnh7xw0aNxbZoD9KkEGB82-F206izj3oZGDd73KH_0rV7uZO0UG6VddYd9FSl5LA3vawLD4uNpgghkQWpLr8h6bCzMKBdASylroDBaPWJxu8MnSol6Ynhn"
+        "url": "https://www.shidianguji.com/zh/mid-page/7569352329653403698"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=343e0ab1179e301b166903f8e95e6c52&year=0",
+        "detail": "标准地名代码 51182510021500000000（乡级行政区）；来历：根据地理位置命名。；含义：因为县政府驻地，故名城厢。；沿革：唐名“和川镇”，宋置“碉门砦”，清雍正时为天全州城。1949年设上街乡、下街乡。1950年上街乡、下街乡合并，取名城厢乡。1962年分设城厢人民公社、梅岭人民公社。1985年撤销城厢人民公社，建立城厢乡人民政府。1989年城厢乡人民政府与城关镇人民政府合并，取名城厢镇。"
       }
     ],
     "verificationStatus": "verified",
@@ -169,7 +204,7 @@
         "publisher": "识典古籍",
         "date": "清乾隆",
         "summary": "《雅州府志》明代教谕温乐记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt2Hz4htLWFvfbx0umF75SXd6mzFe5qACq8gsGnO6hfNnj3hJlQRtHbP3OypJSq5e4AftNj22q8hIyXA0mPV9yGYxA9tZPT1XH5VRw8zLb4BxkKb7_RZMu3_EoXl1Ysn3ayeXUaDkEgz0ob22FDpydsg==",
+        "url": "https://www.shidianguji.com/zh/mid-page/7524449225188524058",
         "grade": "A"
       },
       {
@@ -177,7 +212,7 @@
         "publisher": "识典古籍",
         "date": "清代",
         "summary": "雅州地方志温氏节妇记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmvf30qP1qDpJO-wO67DAfp2Zf_90EKdAREHaw3zZGtKiJIHPf8FpmG1onNpbtr5fsFzbOtws6LErJMSe6KnOkEgDn_VFjioTohLRbyK6eoBSgZjZfAwOi4tXVwKbFURcpvAfu-6UYTXFajiQicBKg",
+        "url": "https://www.shidianguji.com/zh/mid-page/7569352329653403698",
         "grade": "A"
       }
     ],
@@ -188,7 +223,7 @@
         "source": "《雅州府志》",
         "status": "已核原文",
         "detail": "明确记载明代雅州教谕温乐。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt2Hz4htLWFvfbx0umF75SXd6mzFe5qACq8gsGnO6hfNnj3hJlQRtHbP3OypJSq5e4AftNj22q8hIyXA0mPV9yGYxA9tZPT1XH5VRw8zLb4BxkKb7_RZMu3_EoXl1Ysn3ayeXUaDkEgz0ob22FDpydsg=="
+        "url": "https://www.shidianguji.com/zh/mid-page/7524449225188524058"
       }
     ],
     "verificationStatus": "partial",

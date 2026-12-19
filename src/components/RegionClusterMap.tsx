@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import * as echarts from 'echarts';
-import { ArrowLeft, Globe, Lock, Move, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';
+import { ArrowLeft, Globe, Lock, Maximize2, Minimize2, Move, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';
 import type { LineageBranch, Village } from '../types/wen';
 import { useApp } from '../context/AppContext';
 import { getVillageCity, shortCityName } from '../utils/region';
@@ -63,8 +63,26 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
   const [loadedMap, setLoadedMap] = useState<{ mapKey: string; featureNames: string[] } | null>(null);
   const [loadingMap, setLoadingMap] = useState(false);
 
-  // 默认关闭手势拖拽，保证手机端单指顺滑滚动页面
+  // 默认关闭手势拖拽，保证手机端单指顺滑滚动页面；进入全屏自动解锁全手势
   const [roamEnabled, setRoamEnabled] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+
+  useEffect(() => {
+    if (!isFullscreen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsFullscreen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    const t = window.setTimeout(() => chartRef.current?.resize(), 60);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+      window.clearTimeout(t);
+      window.setTimeout(() => chartRef.current?.resize(), 60);
+    };
+  }, [isFullscreen]);
   const defaultZoom =
     mapScope === 'china'
       ? compact
@@ -489,7 +507,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
             },
       geo: {
         map: loadedMap.mapKey,
-        roam: !compact && roamEnabled,
+        roam: !compact && (isFullscreen || roamEnabled),
         zoom: zoomLevel,
         ...(geoCenter ? { center: geoCenter } : {}),
         label: {
@@ -594,6 +612,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
     pickCoordinateMode,
     pickedCoordinate,
     roamEnabled,
+    isFullscreen,
     zoomLevel,
     theme,
     onSelectProvince,
@@ -604,7 +623,33 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
   ]);
 
   return (
-    <div className="relative w-full">
+    <div className={isFullscreen ? 'fixed inset-0 z-50 flex flex-col bg-surface' : 'relative w-full'}>
+      {isFullscreen && (
+        <div className="flex items-center justify-between gap-2 border-b border-borderc bg-surface-muted/90 px-4 py-2.5">
+          <div className="min-w-0">
+            <div className="truncate font-serif text-sm font-bold text-ink">
+              {mapScope === 'china'
+                ? '全国 34 省温姓群落全景标点图'
+                : mapScope === 'qingyuan'
+                  ? '清远市 8 县市区下钻群落图'
+                  : `${resolvedProvince}温姓群落分布图`}
+            </div>
+            <div className="text-[11px] text-ink-muted">
+              全屏模式已解锁单指拖动与双指/滚轮缩放，点击标点可查看详情
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => setIsFullscreen(false)}
+            className="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded-lg bg-accent px-3 text-xs font-medium text-white shadow-sm transition hover:opacity-95"
+          >
+            <Minimize2 className="h-3.5 w-3.5 shrink-0" />
+            <span>退出全屏</span>
+          </button>
+        </div>
+      )}
+
+      <div className={`relative w-full ${isFullscreen ? 'min-h-0 flex-1' : ''}`}>
       {/* 左上角返回上一级 / 全国全景快捷导航 */}
       {!compact && (
         <div className="absolute left-2.5 top-9 z-10 flex flex-wrap items-center gap-1.5">
@@ -614,7 +659,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
               onClick={onBackToProvince}
               className="inline-flex items-center gap-1 rounded-lg border border-accent/40 bg-surface/95 px-2.5 py-1.5 text-xs font-medium text-accent shadow-sm backdrop-blur-sm transition hover:bg-accent hover:text-white"
             >
-              <ArrowLeft className="h-3.5 w-3.5" />
+              <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
               <span>返回广东全景</span>
             </button>
           )}
@@ -624,7 +669,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
               onClick={onBackToNational}
               className="inline-flex items-center gap-1 rounded-lg border border-accent/40 bg-surface/95 px-2.5 py-1.5 text-xs font-medium text-accent shadow-sm backdrop-blur-sm transition hover:bg-accent hover:text-white"
             >
-              <Globe className="h-3.5 w-3.5" />
+              <Globe className="h-3.5 w-3.5 shrink-0" />
               <span>返回全国 34 省全景</span>
             </button>
           )}
@@ -633,7 +678,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
 
       {loadingMap && !loadedMap && (
         <div
-          style={{ height: typeof height === 'number' ? `${height}px` : height }}
+          style={{ height: isFullscreen ? '100%' : typeof height === 'number' ? `${height}px` : height }}
           className="flex items-center justify-center text-xs text-ink-muted"
         >
           正在加载离线行政区划地图…
@@ -643,43 +688,45 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
       <div
         ref={chartContainerRef}
         style={{
-          height: typeof height === 'number' ? `${height}px` : height,
-          touchAction: !compact && roamEnabled ? 'none' : 'pan-y',
+          height: isFullscreen ? '100%' : typeof height === 'number' ? `${height}px` : height,
+          touchAction: !compact && (isFullscreen || roamEnabled) ? 'none' : 'pan-y',
         }}
         className={`w-full select-none ${pickCoordinateMode ? 'cursor-crosshair' : ''}`}
       />
 
-      {/* 防滑动冲突手势开关 + 便捷缩放按钮 */}
+      {/* 防滑动冲突手势开关 + 便捷缩放 + 全屏按钮 */}
       {!compact && (
         <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
-          <button
-            type="button"
-            onClick={() => setRoamEnabled((v) => !v)}
-            className={`inline-flex items-center gap-1 rounded px-2 py-1 font-medium transition ${
-              roamEnabled
-                ? 'bg-accent text-white'
-                : 'bg-canvas text-ink hover:bg-surface-muted'
-            }`}
-            title={roamEnabled ? '锁定地图，恢复页面顺滑上下滚动' : '解锁单指拖动与缩放地图'}
-          >
-            {roamEnabled ? <Move className="h-3 w-3" /> : <Lock className="h-3 w-3" />}
-            <span>{roamEnabled ? '地图拖动中' : '滑页优先'}</span>
-          </button>
+          {!isFullscreen && (
+            <button
+              type="button"
+              onClick={() => setRoamEnabled((v) => !v)}
+              className={`inline-flex h-7 items-center justify-center gap-1 rounded px-2 font-medium transition ${
+                roamEnabled
+                  ? 'bg-accent text-white'
+                  : 'bg-canvas text-ink hover:bg-surface-muted'
+              }`}
+              title={roamEnabled ? '锁定地图，恢复页面顺滑上下滚动' : '解锁单指拖动与缩放地图'}
+            >
+              {roamEnabled ? <Move className="h-3 w-3 shrink-0" /> : <Lock className="h-3 w-3 shrink-0" />}
+              <span className="whitespace-nowrap">{roamEnabled ? '地图拖动中' : '滑页优先'}</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={() => setZoomLevel((z) => Math.min(4.0, Number((z + 0.3).toFixed(2))))}
-            className="rounded p-1 text-ink hover:bg-surface-muted"
+            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
             aria-label="放大地图"
           >
-            <ZoomIn className="h-3.5 w-3.5" />
+            <ZoomIn className="h-3.5 w-3.5 shrink-0" />
           </button>
           <button
             type="button"
             onClick={() => setZoomLevel((z) => Math.max(0.85, Number((z - 0.3).toFixed(2))))}
-            className="rounded p-1 text-ink hover:bg-surface-muted"
+            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
             aria-label="缩小地图"
           >
-            <ZoomOut className="h-3.5 w-3.5" />
+            <ZoomOut className="h-3.5 w-3.5 shrink-0" />
           </button>
           <button
             type="button"
@@ -687,13 +734,23 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
               setZoomLevel(defaultZoom);
               setRoamEnabled(false);
             }}
-            className="rounded p-1 text-ink hover:bg-surface-muted"
+            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
             aria-label="重置地图视图"
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <RotateCcw className="h-3.5 w-3.5 shrink-0" />
+          </button>
+          <button
+            type="button"
+            onClick={() => setIsFullscreen((v) => !v)}
+            className="inline-flex h-7 items-center justify-center gap-1 rounded bg-accent px-2 font-medium text-white transition hover:opacity-95"
+            aria-label={isFullscreen ? '退出全屏' : '全屏操作地图'}
+          >
+            {isFullscreen ? <Minimize2 className="h-3 w-3 shrink-0" /> : <Maximize2 className="h-3 w-3 shrink-0" />}
+            <span className="whitespace-nowrap">{isFullscreen ? '退出' : '全屏'}</span>
           </button>
         </div>
       )}
+      </div>
     </div>
   );
 };

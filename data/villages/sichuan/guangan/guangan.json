@@ -55,6 +55,16 @@
         "period": "当代",
         "title": "由温家堡村改制为温家堡社区",
         "detail": "温家堡设为石垭镇核心社区及镇人民政府驻地，见载于岳池县人民政府网公告与区划名录。"
+      },
+      {
+        "period": "2003年10月",
+        "title": "建制沿革",
+        "detail": "设立石垭镇温家堡社区"
+      },
+      {
+        "period": "2020年5月",
+        "title": "建制沿革",
+        "detail": "双河口村并入"
       }
     ],
     "images": [
@@ -79,6 +89,14 @@
         "summary": "核实岳池县石垭镇地理区位及温家堡社区隶属关系。",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%9F%B3%E5%9E%AD%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 石垭镇温家堡社区",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51162111321620000002（社区）；来历：以建筑物命名。；含义：解放前属温姓人家的山堡，得名温家堡，社区以此得名。；沿革：2003年10月，设立石垭镇温家堡社区。2020年5月，双河口村并入。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e8e6cb3420cc94e1882365384c98c20b&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
@@ -96,6 +114,20 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E7%9F%B3%E5%9E%AD%E9%95%87",
         "status": "已核原文",
         "detail": "确认石垭镇隶属广安市岳池县。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e8e6cb3420cc94e1882365384c98c20b&year=0",
+        "detail": "标准地名代码 51162111321620000002（社区）；来历：以建筑物命名。；含义：解放前属温姓人家的山堡，得名温家堡，社区以此得名。；沿革：2003年10月，设立石垭镇温家堡社区。2020年5月，双河口村并入。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e8e6cb3420cc94e1882365384c98c20b&year=0",
+        "detail": "解放前属温姓人家的山堡，得名温家堡，社区以此得名。"
       }
     ],
     "verificationStatus": "verified",
@@ -489,7 +521,7 @@
         "publisher": "亿个村 yigecun.com",
         "date": "当代",
         "summary": "四川省广安市代市镇新观村周边地点（含温家溪）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9g4WTyy1co8fLzOx8LU21hmyTxO4_9epqAKgd9vFHpqSto-Y5-WRa6OkFlctqCFVPRwYjT2_GZEWhSEfFq32MfuqDmu-g8-Gs34ms8b0X_JUaq6MkyKE4mfSzojyYDS1zGbGRXRUQG63bojgEGfnheY-1Tg==",
+        "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=22E790CF64ED4436",
         "grade": "A"
       }
     ],
@@ -578,7 +610,7 @@
         "publisher": "识典古籍",
         "date": "清光绪",
         "summary": "《广安州新志·氏族志》（广安温氏）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfhekTbdBHsWbF2hzU7VoXBux5Sf7BQJMplWI6LaeVQfwnzIIL8mZivE8MUD3yMkw71vY2NgLyKUWtV0H5jg9E7A_e8-s2u3rvqJ_RKJrGwlhxZlNSTRTYB4gujb-VahrGOL4uKKJY8KBGOQ9R-1DWuL8jEquMjqZCHQ==",
+        "url": "https://www.shidianguji.com/book/CADAL11203378/chapter/1l6wtds3poqa1",
         "grade": "A"
       }
     ],
@@ -589,7 +621,7 @@
         "source": "《广安州新志·氏族志》",
         "status": "已核原文",
         "detail": "古籍《氏族志》明确收录广安温氏。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfhekTbdBHsWbF2hzU7VoXBux5Sf7BQJMplWI6LaeVQfwnzIIL8mZivE8MUD3yMkw71vY2NgLyKUWtV0H5jg9E7A_e8-s2u3rvqJ_RKJrGwlhxZlNSTRTYB4gujb-VahrGOL4uKKJY8KBGOQ9R-1DWuL8jEquMjqZCHQ=="
+        "url": "https://www.shidianguji.com/book/CADAL11203378/chapter/1l6wtds3poqa1"
       }
     ],
     "verificationStatus": "verified",
@@ -670,7 +702,7 @@
         "publisher": "百科文史 baike.com",
         "date": "当代",
         "summary": "四川省广安市邻水县坛同镇温家岩道观条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTlz8WmOXpXl0cufsZD4J2zUij3LaoConymT6uuG7KRq_UE_L-H6x5hD7kz7uic8h4S4AsAAcjQzY7uBzTxblJfesvCIVM-aTp8AuAZOksHAcofTRjUSQ-T0ussB33jWDBcxlX",
+        "url": "https://m.baike.com/wikiid/7258117180868673548",
         "grade": "B"
       }
     ],
@@ -681,7 +713,7 @@
         "source": "百科文史条目",
         "status": "已核原文",
         "detail": "明确记载邻水县坛同镇温家岩及温家岩古道观。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTlz8WmOXpXl0cufsZD4J2zUij3LaoConymT6uuG7KRq_UE_L-H6x5hD7kz7uic8h4S4AsAAcjQzY7uBzTxblJfesvCIVM-aTp8AuAZOksHAcofTRjUSQ-T0ussB33jWDBcxlX"
+        "url": "https://m.baike.com/wikiid/7258117180868673548"
       }
     ],
     "verificationStatus": "verified",

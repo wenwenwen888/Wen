@@ -356,10 +356,10 @@
     "district": "武穴市",
     "town": "余川镇",
     "coordinates": {
-      "lng": 115.656,
-      "lat": 30.068,
-      "precision": "town",
-      "note": "黄冈市武穴市北部山区重镇余川镇大坝村（今整合片区）示意坐标。"
+      "lng": 115.647763,
+      "lat": 30.160645,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温塆，代码 42118210122200002993）"
     },
     "clusterGroup": "鄂东黄冈武穴大别山南麓温塆线索",
     "dialectGroup": "待考",
@@ -392,7 +392,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1930年4月",
+        "title": "建制沿革",
+        "detail": "至12月，隶属于复盛区"
+      },
+      {
+        "period": "1943年",
+        "title": "建制沿革",
+        "detail": "复属于太东乡"
+      },
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "隶属于第二区"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "隶属于菁蒿大队"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/hb-p3-hg-wuxue-yuchuan-daba-wenwan.jpg",
@@ -422,6 +443,14 @@
         "summary": "提供武穴市余川镇传统村级区划与地理背景。",
         "url": "http://www.tcmap.com.cn/hubei/wuxue_yuchuanzhen.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 武穴市余川镇大坝村温塆",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42118210122200002993（农村居民点）；来历：以姓氏命名。清朝末期，有温姓人自江西瓦砾坝迁入，伐竹诛茅为芦，破土垦荒落户，经数代生息繁衍，形成村落，故而得名。；含义：“温”即温姓，“塆”即居民点。；沿革：温塆初立于清朝末期，隶属于太东乡。民国时期隶属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed90308ab079c1f898fda0e443a60996&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -439,10 +468,31 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E4%BD%99%E5%B7%9D%E9%95%87",
         "status": "已核原文",
         "detail": "确认余川镇隶属黄冈市武穴市，注明传统大坝村与现代并村统筹背景。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed90308ab079c1f898fda0e443a60996&year=0",
+        "detail": "标准地名代码 42118210122200002993（农村居民点）；来历：以姓氏命名。清朝末期，有温姓人自江西瓦砾坝迁入，伐竹诛茅为芦，破土垦荒落户，经数代生息繁衍，形成村落，故而得名。；含义：“温”即温姓，“塆”即居民点。；沿革：温塆初立于清朝末期，隶属于太东乡。民国时期隶属于第三区。1930年4月至12月，隶属于复盛区。抗战时期隶属于梅川区。1943年，复属于太东乡。1952年，隶属于第二区。1958年，隶属于菁蒿大队。1984年全县开展调整区、乡、镇设置工作，改大队为村，隶属于菁蒿村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed90308ab079c1f898fda0e443a60996&year=0",
+        "detail": "“温”即温姓，“塆”即居民点。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed90308ab079c1f898fda0e443a60996&year=0",
+        "detail": "清朝末期，有温姓人自江西瓦砾坝迁入，伐竹诛茅为芦，破土垦荒落户，经数代生息繁衍，形成村落，故而得名"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p4-hg-hz-shiwushan-xiyanjiatian",
@@ -553,7 +603,7 @@
         "publisher": "中国家谱网",
         "date": "1895",
         "summary": "清光绪二十一年《温氏族谱》（十卷首二卷，黄冈石屋山西岩家田）提要",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWDY7pi-53FzjjLOIlXLnA1h8NJu8-1KWYQTK5KPxvZz1JCPX_AFLZtEy5bRtzXSBQCdBFoGokngV6ag1hoK7_Ec2TK4PPwzfhvIa0XkKHGXS2rAAVMl26RQ==",
+        "url": "https://www.jiapu.tv/x/268/wencc13/",
         "grade": "B"
       },
       {
@@ -561,7 +611,7 @@
         "publisher": "华人寻根网",
         "date": "2013",
         "summary": "湖北黄冈清河堂《温氏宗谱》馆藏目录（含1991、2013年续修本）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-_qivzCGrRCvxEPaqrinpc6p6lfcEF4G4bDlmmBRplZYFHXrEkQ4rB76-jHVDpL3rHL-SZR--x5B3BcLHGgEHL-gWVEXPf_yj5z0VbcUEHudzrk_8_g==",
+        "url": "https://jiapulib.com/jiapu/15721",
         "grade": "B"
       },
       {
@@ -569,7 +619,7 @@
         "publisher": "家谱大数据网",
         "date": "2024",
         "summary": "黄冈温国献公三大房分支与老新派字辈全文",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_MkZ5cKn5HIJXxXAEFrJ1mtEmzetNaZcZKXZ5O-nkufsgpuN2xbLQoGKOCcjYn9Sj0SfIjoeSd-BuuT0V2hxsrw_amK0yvkJJELdkI66-8b9bWdWHn6rXawUljpAvD2avIw==",
+        "url": "https://www.jiapudata.com/jiapu/1081198.html",
         "grade": "B"
       },
       {
@@ -577,7 +627,7 @@
         "publisher": "族谱库",
         "date": "2024",
         "summary": "湖北黄冈县温氏宗谱石屋山西岩家田考述",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKHlDbR0v8zKjidDBMFYG5F2M3y6lNnm6Ql1C6l5-V20kUWs3jFheMVPZqb5QnwQkG8WXcDpsrhdj3HlniX9cIWjhdXUPnBetyHOJtgvhlQHTx6ttw5BY7O2cQqK81Kmwq",
+        "url": "https://pu.gensbook.com/category-1_7225.html",
         "grade": "B"
       }
     ],
@@ -588,14 +638,14 @@
         "source": "中国家谱网/华人寻根网",
         "status": "已核原文",
         "detail": "1895年木活字本《温氏族谱》确载始迁祖温国献（字文龙）明永乐初自江西余干迁黄冈石屋山西岩家田。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWDY7pi-53FzjjLOIlXLnA1h8NJu8-1KWYQTK5KPxvZz1JCPX_AFLZtEy5bRtzXSBQCdBFoGokngV6ag1hoK7_Ec2TK4PPwzfhvIa0XkKHGXS2rAAVMl26RQ=="
+        "url": "https://www.jiapu.tv/x/268/wencc13/"
       },
       {
         "item": "三大房与字辈全文",
         "source": "家谱大数据网",
         "status": "已核原文",
         "detail": "完整核实心若、心衡、心泰三大房分衍脉络及老派、新增派字辈诗。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_MkZ5cKn5HIJXxXAEFrJ1mtEmzetNaZcZKXZ5O-nkufsgpuN2xbLQoGKOCcjYn9Sj0SfIjoeSd-BuuT0V2hxsrw_amK0yvkJJELdkI66-8b9bWdWHn6rXawUljpAvD2avIw=="
+        "url": "https://www.jiapudata.com/jiapu/1081198.html"
       }
     ],
     "verificationStatus": "verified",
@@ -674,7 +724,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省麻城市阎河镇桃林河村（含温家湾）区划概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVq6JBNbDmlm4Nllw3yLPc_xo4Y8_TEb6GnHpjIINaIlUZvmqbtXzPwY6bE7QYUtwQI-8GDZSYnN10RIlDMxYe01Ig07rrAY32R7dMWKT0vUH27k-SZWarN8q1uLIE8AmA_eU3XH7EdnvE3wyTIKc26DHl_tngxajT",
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%98%8E%E5%AE%B6%E6%B2%B3%E9%95%87",
         "grade": "A"
       },
       {
@@ -682,7 +732,7 @@
         "publisher": "新京报",
         "date": "2024",
         "summary": "麻城市阎河镇桃林河村温家湾相关新闻报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr-Zz7d5pIQ406a3hDFCGJ7VDyMmckbmYaL16MV9W8Hpne8kBoEjYvvD6sJ3OkAMa8auOv7BKaTcumY8IE16is-ibi6NGWekM5PxwiWVygwL4FddN_Gcj7hmxeNtDyfIx6Jjy4-rZfhQ==",
+        "url": "https://m.bjnews.com.cn/detail/155150950414963.html",
         "grade": "B"
       }
     ],
@@ -693,7 +743,7 @@
         "source": "维基百科/新京报",
         "status": "已核原文",
         "detail": "确认黄冈市麻城市阎河镇桃林河村下辖自然湾“温家湾”，临举水水系桃林河。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVq6JBNbDmlm4Nllw3yLPc_xo4Y8_TEb6GnHpjIINaIlUZvmqbtXzPwY6bE7QYUtwQI-8GDZSYnN10RIlDMxYe01Ig07rrAY32R7dMWKT0vUH27k-SZWarN8q1uLIE8AmA_eU3XH7EdnvE3wyTIKc26DHl_tngxajT"
+        "url": "https://zh.wikipedia.org/zh-tw/%E9%98%8E%E5%AE%B6%E6%B2%B3%E9%95%87"
       }
     ],
     "verificationStatus": "verified",
@@ -880,7 +930,7 @@
         "publisher": "家谱网(jiapuweb.com)",
         "date": "2024",
         "summary": "湖北广济（武穴）鄂东赣派温氏迁徙与字辈考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2WAmCkkBqzJ9QTp-rhoEB17U8cVLtWXjT7spekdy-mWdqQTGtiZwFtw9-5fpK5-5oKNuMkEYy8nWr52hw8A-cVUUNjbPwKlk-iti-n3rNCU2Qzz2JXzr1w86kIIWlXyPN8tbJYAKd6ZFWkw==",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
       },
       {
@@ -888,7 +938,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北黄冈及广济地区温氏支脉谱牒目录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmBSDq71kFXfmzvL1TfShfpBX5iNg6IdZazTL-BU4208I4EnHB1N6krTDq7tmYpmvuzpxo62_oAVRug55qMAW-roLmTXed30-r93YrvSWJ986pGKBT4Whysuy57ueAf2w=",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       },
       {
@@ -896,7 +946,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省武穴市（原广济县）历史沿革",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElWiNZUBzgN6lBlUkt57SFaPK7c8QiQ91YRAlOYmhORKtSsonETwmcP_z_XCXEsv8MPDmLNa-pZErrBxTYYuGoDccu5fnJ8hadlTs-vJ7H0HlAsnrDkMLfxrj8HfH6ucr75iPhGa_mvGl8hG2TZi2n",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%AD%A6%E7%A9%B4%E5%B8%82",
         "grade": "A"
       }
     ],
@@ -907,7 +957,7 @@
         "source": "家谱网",
         "status": "已核原文",
         "detail": "明确载录江西瑞昌、九江迁入广济（武穴）支字辈“邦基周盛世，景运育英才，文采辉云汉，宏图起镜台”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2WAmCkkBqzJ9QTp-rhoEB17U8cVLtWXjT7spekdy-mWdqQTGtiZwFtw9-5fpK5-5oKNuMkEYy8nWr52hw8A-cVUUNjbPwKlk-iti-n3rNCU2Qzz2JXzr1w86kIIWlXyPN8tbJYAKd6ZFWkw=="
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       }
     ],
     "verificationStatus": "partial",

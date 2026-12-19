@@ -16,21 +16,21 @@ export const GlossaryModal: React.FC = () => {
         className="exhibit-card max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between border-b border-borderc bg-surface-muted px-6 py-4">
-          <div className="flex items-center gap-2.5">
-            <BookOpen className="h-5 w-5 text-accent" />
-            <div>
-              <h3 className="font-serif text-lg font-semibold text-ink">宗族文化白话小词典</h3>
+        <div className="flex items-center justify-between gap-3 border-b border-borderc bg-surface-muted px-4 py-3.5 sm:px-6 sm:py-4">
+          <div className="flex min-w-0 items-center gap-2.5">
+            <BookOpen className="h-5 w-5 shrink-0 text-accent" />
+            <div className="min-w-0">
+              <h3 className="font-serif text-base font-semibold text-ink sm:text-lg">宗族文化白话小词典</h3>
               <p className="text-xs text-ink-muted">读懂族谱与村志里的传统名词，人人看得懂</p>
             </div>
           </div>
           <button
             type="button"
             onClick={closeGlossary}
-            className="rounded-lg p-1.5 text-ink-muted hover:bg-surface hover:text-ink"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition hover:bg-surface hover:text-ink"
             aria-label="关闭词典"
           >
-            <X className="h-5 w-5" />
+            <X className="h-5 w-5 shrink-0" />
           </button>
         </div>
 

@@ -78,6 +78,13 @@ body {
   border: 1.5px solid currentColor;
   font-family: 'Noto Serif SC', 'Songti SC', Georgia, serif;
   line-height: 1;
+  user-select: none;
+}
+
+/* 防止任意 Lucide SVG 图标在移动端窄屏或弹性布局中被挤压变形 */
+svg.lucide {
+  flex-shrink: 0;
+  display: block;
 }
 
 /* 词典可点击术语样式 */
@@ -115,5 +122,11 @@ body {
 
 /* 锚点跳转时避开吸顶主导航 + 二级吸顶标题栏 */
 .anchor-section {
-  scroll-margin-top: calc(var(--header-h) + 64px);
+  scroll-margin-top: calc(var(--header-h) + 88px);
+}
+
+@media (min-width: 640px) {
+  .anchor-section {
+    scroll-margin-top: calc(var(--header-h) + 68px);
+  }
 }

@@ -18,10 +18,10 @@
     "district": "三原县",
     "town": "渠岸镇",
     "coordinates": {
-      "lng": 108.952,
-      "lat": 34.615,
-      "precision": "town",
-      "note": "定位至咸阳市三原县城关及渠岸镇温家村片区县镇级坐标。"
+      "lng": 109.031642,
+      "lat": 34.644629,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村，代码 61042211122200000048）"
     },
     "clusterGroup": "陕西咸阳三原关中温氏核心",
     "dialectGroup": "待考",
@@ -132,6 +132,14 @@
         "summary": "记录陕西省咸阳市三原县渠岸镇温家村地名实体。",
         "url": "https://youbian.hao86.com/1095917/",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 渠岸镇温家村（三原关中温氏祖居片区）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61042211122200000048（农村居民点）；来历：清朝年间温姓村民在此居住建村得名温家。；含义：因姓氏而得名。；沿革：清顺治十四年（1657）隶属上十里。民国六年（1917）隶属合字区，二十三年（1934）隶属文峰联保第五保，三十五年（1946）隶属文峰",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=32f1cf2b35d85a9d09c5a2b3ca9d86c9&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -149,10 +157,31 @@
         "status": "已核原文",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94",
         "detail": "确认温纯为明三原名臣，留有文峰木塔、古龙桥及县西北三里温纯墓方志记载。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=32f1cf2b35d85a9d09c5a2b3ca9d86c9&year=0",
+        "detail": "标准地名代码 61042211122200000048（农村居民点）；来历：清朝年间温姓村民在此居住建村得名温家。；含义：因姓氏而得名。；沿革：清顺治十四年（1657）隶属上十里。民国六年（1917）隶属合字区，二十三年（1934）隶属文峰联保第五保，三十五年（1946）隶属文峰乡。1950年隶属文峰区大吉乡，1958年成立大村王大队隶属巨龙人民公社，1960年隶属安乐人民公社，1961年隶属渠岸人民公社。1983年在原大村王大队八、九、十、十一、十二生产队（即南温、北温）基础上组建温家村民委员会，"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=32f1cf2b35d85a9d09c5a2b3ca9d86c9&year=0",
+        "detail": "因姓氏而得名。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=32f1cf2b35d85a9d09c5a2b3ca9d86c9&year=0",
+        "detail": "清朝年间温姓村民在此居住建村得名温家"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sn-xy-sy-sanyuan-wenshi.jpg",
@@ -176,10 +205,10 @@
     "district": "三原县",
     "town": "城关街道",
     "coordinates": {
-      "lng": 108.938,
-      "lat": 34.621,
-      "precision": "town",
-      "note": "位于咸阳市三原县城关街道线马村及三原北城清峪河龙桥一带，与已入库渠岸镇温家村分属不同镇街"
+      "lng": 108.905704,
+      "lat": 34.634564,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（线马村，代码 61042210022200000024）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -269,6 +298,14 @@
         "summary": "三原温纯倡建清峪河龙桥（温公桥）史考",
         "grade": "B",
         "url": "https://lishiwenhua.snnu.edu.cn/info/1391/5642.htm"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 线马村温纯墓及三原北城温氏故里片区",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61042210022200000024（农村居民点）；来历：因村民姓氏及主要产业而得名。；含义：清乾隆六十年（1795）前，因该村大部群众姓马并以纺线为生，故更名线马村。；沿革：民国六年（1917）隶属军字区三分团，二十三年（1934）隶属长孙联保三堡，三十五年（",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b21a42c2e6ea41c30ee388a26923a223&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -278,11 +315,18 @@
         "status": "已核原文",
         "detail": "已核温纯赐葬城关镇线马村、倡建三原古龙桥及1938年铅印本《关中温氏族谱》公藏信息，完整区分于已入库之渠岸镇温家村。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AB%E7%B4%94"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b21a42c2e6ea41c30ee388a26923a223&year=0",
+        "detail": "标准地名代码 61042210022200000024（农村居民点）；来历：因村民姓氏及主要产业而得名。；含义：清乾隆六十年（1795）前，因该村大部群众姓马并以纺线为生，故更名线马村。；沿革：民国六年（1917）隶属军字区三分团，二十三年（1934）隶属长孙联保三堡，三十五年（1946）隶属长孙乡。1949年5月隶属西阳区八乡，人民公社时期隶属五四大队，1983年隶属于新庄乡线马村委会，2001年12月隶属城关镇线马村村委会，2005年10月线马、崇仁两村合并隶属城关镇五四村民委员会至今。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sn-p3-xy-sy-xianma-wenchun.jpg",
@@ -759,6 +803,11 @@
         "period": "当代",
         "title": "GeoNames（ID 1999114）与O",
         "detail": "GeoNames（ID 1999114）与OpenStreetMap（node/14070596591）均收录西温坊村（西温阳坊）实测聚落坐标。"
+      },
+      {
+        "period": "1947年",
+        "title": "建制沿革",
+        "detail": "始建，1993年重建"
       }
     ],
     "images": [
@@ -785,6 +834,14 @@
         "summary": "OpenStreetMap 地理节点：西温坊村（node/14070596591）",
         "url": "https://www.openstreetmap.org/node/14070596591",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 兴平市赵村镇西温坊村（西温阳坊）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61048110125133000031（教堂）；来历：由驻地得名。；含义：西温坊教会位于赵村镇西温房村，故名。；沿革：1947年始建，1993年重建。兴平市民政局批准于1982年4月设立为固定宗教活动场所，设立批准文号宗场证字（陕）J030280011。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4faafe05b3eb1dd9aa112ecdded37ac&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 秦陇空白区县扫盲",
@@ -795,6 +852,13 @@
         "status": "已核原文",
         "detail": "确认西温阳坊（西温坊村）位于兴平市赵村镇（108.3801, 34.2756），与东温坊村隔田相望。",
         "url": "https://www.openstreetmap.org/node/14070596591"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4faafe05b3eb1dd9aa112ecdded37ac&year=0",
+        "detail": "标准地名代码 61048110125133000031（教堂）；来历：由驻地得名。；含义：西温坊教会位于赵村镇西温房村，故名。；沿革：1947年始建，1993年重建。兴平市民政局批准于1982年4月设立为固定宗教活动场所，设立批准文号宗场证字（陕）J030280011。"
       }
     ],
     "verificationStatus": "clue",

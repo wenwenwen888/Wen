@@ -14,10 +14,10 @@
       "东温庄"
     ],
     "coordinates": {
-      "lng": 116.8959,
-      "lat": 33.425,
-      "precision": "town",
-      "note": "濉溪县双堆集镇中心参考坐标（双堆集镇村庄名录载录东温庄、西温庄二庄）"
+      "lng": 116.801659,
+      "lat": 33.390944,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（东温庄，代码 34062111222200000372）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -58,6 +58,21 @@
         "period": "近代—现代",
         "title": "形成东、西温庄对庄聚落",
         "detail": "双堆集镇平川农田间形成东温庄、西温庄两处自然庄点，延续至今。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化，属三和公社祝庙大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "公社改乡，属三和乡祝庙村"
+      },
+      {
+        "period": "1992年",
+        "title": "建制沿革",
+        "detail": "撤乡并镇，三和乡与陈集乡合并，属陈集乡祝庙村"
       }
     ],
     "newsAndSources": [
@@ -74,6 +89,14 @@
         "summary": "记录淮北市濉溪县双堆集镇东温庄具体村落点位及周边水系。",
         "url": "https://qunashua.com/spot/7b90c2dd-9d65-4caf-b7b4-c2a3a113af2a",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 东温庄",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34062111222200000372（农村居民点）；来历：因姓氏及地理位置得名。；含义：温姓集居，位于西温庄东部，故名。；沿革：1958年人民公社化，属三和公社祝庙大队；1983年公社改乡，属三和乡祝庙村；1992年撤乡并镇，三和乡与陈集乡合并，属陈集乡祝庙村；",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=169334ed3533b915e7bb4d4285f6e17e&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -83,11 +106,25 @@
         "status": "公开网页核证",
         "url": "http://www.maps4gis.com/xiangzhen/cun/975.html",
         "detail": "乡村名录与地方地理点位交叉印证双堆集镇确有东温庄，与西温庄成对分布。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=169334ed3533b915e7bb4d4285f6e17e&year=0",
+        "detail": "标准地名代码 34062111222200000372（农村居民点）；来历：因姓氏及地理位置得名。；含义：温姓集居，位于西温庄东部，故名。；沿革：1958年人民公社化，属三和公社祝庙大队；1983年公社改乡，属三和乡祝庙村；1992年撤乡并镇，三和乡与陈集乡合并，属陈集乡祝庙村；1992年并村调整，祝庙村与澥南村、陈庙村合并为祝庙村；2006年区划调整，陈集乡并入双堆集镇，属双堆集镇祝庙村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=169334ed3533b915e7bb4d4285f6e17e&year=0",
+        "detail": "温姓集居，位于西温庄东部，故名。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-hb-sx-dongwenzhuang.jpg",
@@ -112,10 +149,10 @@
       "西温庄"
     ],
     "coordinates": {
-      "lng": 116.8895,
-      "lat": 33.4242,
-      "precision": "town",
-      "note": "双堆集镇片区参考坐标（淮北市政府网农田灌溉规划图标注有西温庄，与东温庄毗邻）"
+      "lng": 116.801584,
+      "lat": 33.391864,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（西温庄，代码 34062111222200000270）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -156,6 +193,21 @@
         "period": "当代",
         "title": "标注于淮北市农田灌溉规划图",
         "detail": "淮北市人民政府网公开农田水利规划图明确标绘西温庄庄点与灌区渠系。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化，属三和公社祝庙大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "公社改乡，属三和乡祝庙村"
+      },
+      {
+        "period": "1992年",
+        "title": "建制沿革",
+        "detail": "撤乡并镇，三和乡与陈集乡合并，属陈集乡祝庙村"
       }
     ],
     "newsAndSources": [
@@ -172,6 +224,14 @@
         "summary": "双堆集镇自然村名录中载明西温庄。",
         "url": "http://www.maps4gis.com/xiangzhen/cun/975.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 西温庄",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34062111222200000270（农村居民点）；来历：因姓氏得名。；含义：因村村庄以温姓居多且以前为两个庄（东温和西温）后建房连在一起，得名东温庄、西温庄。；沿革：1958年人民公社化，属三和公社祝庙大队；1983年公社改乡，属三和乡祝庙村；1992年撤乡并",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cfd6824278185aa28a462287faade237&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -181,11 +241,25 @@
         "status": "已核原文",
         "url": "https://shuiwu.huaibei.gov.cn/group3/M00/01/B1/CqETMmVDczSAdkGiAoFZ-LZjCpY872.pdf",
         "detail": "淮北市政府官网规划图与 GIS 村庄名录均明确载录双堆集镇西温庄，证据确凿。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cfd6824278185aa28a462287faade237&year=0",
+        "detail": "标准地名代码 34062111222200000270（农村居民点）；来历：因姓氏得名。；含义：因村村庄以温姓居多且以前为两个庄（东温和西温）后建房连在一起，得名东温庄、西温庄。；沿革：1958年人民公社化，属三和公社祝庙大队；1983年公社改乡，属三和乡祝庙村；1992年撤乡并镇，三和乡与陈集乡合并，属陈集乡祝庙村；1992年并村调整，祝庙村与澥南村、陈庙村合并为祝庙村；2006年区划调整，陈集乡并入双堆集镇，属双堆集镇祝庙村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cfd6824278185aa28a462287faade237&year=0",
+        "detail": "因村村庄以温姓居多且以前为两个庄（东温和西温）后建房连在一起，得名东温庄、西温庄。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ah-p3-hb-sx-xiwenzhuang.jpg",
@@ -210,10 +284,10 @@
       "温庄"
     ],
     "coordinates": {
-      "lng": 116.6906,
-      "lat": 33.9383,
-      "precision": "town",
-      "note": "濉溪县刘桥镇中心参考坐标（温庄为刘桥镇下辖自然村/片区）"
+      "lng": 116.649281,
+      "lat": 33.949949,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温庄，代码 34062110922200000080）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -254,6 +328,21 @@
         "period": "当代",
         "title": "载入淮北市人民政府网政务督导报道",
         "detail": "淮北市领导以“四不两直”方式赴濉溪县刘桥镇督导温庄人居生态环境整改工作。"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化，属小城公社小城大队"
+      },
+      {
+        "period": "1983年",
+        "title": "建制沿革",
+        "detail": "公社改乡，属小城乡小城村"
+      },
+      {
+        "period": "1992年",
+        "title": "建制沿革",
+        "detail": "撤乡并镇，小城乡并入刘桥镇，属刘桥镇小城村至今"
       }
     ],
     "newsAndSources": [
@@ -262,6 +351,14 @@
         "publisher": "淮北市人民政府网",
         "summary": "淮北市政府官网政务动态明确记载濉溪县刘桥镇下辖温庄地名及现场督导情况。",
         "url": "https://mzj.huaibei.gov.cn/ztzl/smzjjjjcz/gzdt/58015818.html",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 刘桥温庄",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34062110922200000080（农村居民点）；来历：因村民姓氏得名。；含义：因温姓集居，故名。；沿革：1958年人民公社化，属小城公社小城大队；1983年公社改乡，属小城乡小城村；1992年撤乡并镇，小城乡并入刘桥镇，属刘桥镇小城村至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7b9d898b914edeef91787d92da977c3&year=0",
         "grade": "A"
       }
     ],
@@ -272,11 +369,25 @@
         "status": "已核原文",
         "url": "https://mzj.huaibei.gov.cn/ztzl/smzjjjjcz/gzdt/58015818.html",
         "detail": "淮北市政府网官方报道证实刘桥镇存在“温庄”自然村点，所属具体行政村与温姓居住比例待现场核实。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7b9d898b914edeef91787d92da977c3&year=0",
+        "detail": "标准地名代码 34062110922200000080（农村居民点）；来历：因村民姓氏得名。；含义：因温姓集居，故名。；沿革：1958年人民公社化，属小城公社小城大队；1983年公社改乡，属小城乡小城村；1992年撤乡并镇，小城乡并入刘桥镇，属刘桥镇小城村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7b9d898b914edeef91787d92da977c3&year=0",
+        "detail": "因温姓集居，故名。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/ah-p3-hb-sx-liuqiaowenzhuang.jpg",

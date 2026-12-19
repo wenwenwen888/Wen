@@ -17,10 +17,10 @@
     "district": "恩施市",
     "town": "白果乡",
     "coordinates": {
-      "lng": 109.267,
-      "lat": 30.088,
-      "precision": "town",
-      "note": "恩施市白果乡金龙坝村区域示意坐标，位于恩施、利川、咸丰三县市交界山区。"
+      "lng": 109.152898,
+      "lat": 30.104683,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家湾，代码 42280120722200005010）"
     },
     "clusterGroup": "鄂西南武陵山恩施—咸丰温氏聚落",
     "dialectGroup": "待考",
@@ -95,6 +95,14 @@
         "summary": "企业联系地址实名标注“恩施市白果乡金龙坝村温家湾组”。",
         "url": "http://essyhcyjgc.dayinmao.com/contact/",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 恩施市白果乡金龙坝村温家湾组",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42280120722200005010（农村居民点）；来历：以姓氏和地形特征得名。该地地处山间弯曲平地，道光年间湖南常德温姓迁居至此，故名温家湾。；含义：温家：温姓人家；湾：指地形。；沿革：清道光年间（1821-1850），湖南省常德县、温、、陈二姓人家因逃避洪灾",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3fbce3603e3553baad0bd22cfd99b0e&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -112,10 +120,31 @@
         "url": "http://essyhcyjgc.dayinmao.com/contact/",
         "status": "公开网页核证",
         "detail": "当地茶叶加工厂联系地址明确记载“白果乡金龙坝村温家湾组”。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3fbce3603e3553baad0bd22cfd99b0e&year=0",
+        "detail": "标准地名代码 42280120722200005010（农村居民点）；来历：以姓氏和地形特征得名。该地地处山间弯曲平地，道光年间湖南常德温姓迁居至此，故名温家湾。；含义：温家：温姓人家；湾：指地形。；沿革：清道光年间（1821-1850），湖南省常德县、温、、陈二姓人家因逃避洪灾，迁居至此，繁衍生息。清朝晚期属恩施县市郭里四甲。民国初袭里甲制；民国十六年（1927）属恩施县第三区桅杆联保十保；民国二十五年（1936）属恩施县第三南乡区（芭蕉）见天坝乡十保；民国二十九年（1940）裁区建乡，属见天乡十保。1950年属恩施县桅杆区见天乡；1952年属十三区（白果区"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3fbce3603e3553baad0bd22cfd99b0e&year=0",
+        "detail": "温家：温姓人家；湾：指地形。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f3fbce3603e3553baad0bd22cfd99b0e&year=0",
+        "detail": "该地地处山间弯曲平地，道光年间湖南常德温姓迁居至此，故名温家湾"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "hb-p3-es-enshi-bajiao-bagongxi-wenjiawan",
@@ -389,6 +418,26 @@
         "period": "清末（宣统年间）",
         "title": "咸丰大路坝人温朝钟组建铁血英雄会反清",
         "detail": "同盟会员温朝钟（土家族，咸丰大路坝人）变卖家产，在咸丰、黔江一带领导铁血英雄会反清起义。"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "《湖北省咸丰县地名志》记载：“大路坝在清代属信学里”，1990年版《咸丰县志》记载：咸丰“清雍正十三年建县，后经四川、湖北两省会勘，增设邦里，辖蛇盘溪、大路坝、"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "人民公社化，为二仙岩人民公社四季红大队"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "撤大公社并区，为尖山区大路坝人民公社四季红大队"
+      },
+      {
+        "period": "1975年",
+        "title": "建制沿革",
+        "detail": "撤区并社为大路坝公社四季红大队"
       }
     ],
     "images": [
@@ -427,6 +476,14 @@
         "summary": "确认朝阳寺镇隶属湖北省恩施州咸丰县。",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%9D%E9%98%B3%E5%AF%BA%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 咸丰县朝阳寺镇大路坝村（温朝钟故里）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42282610127610000126（村民委员会）；来历：该村民委员会以地片名称命名。；含义：大路坝：这里指地形名称；村民委员会：群众自治组织。；沿革：1984年《湖北省咸丰县地名志》记载：“大路坝在清代属信学里”，1990年版《咸丰县志》记载：咸丰“清雍正十三",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8be774c4bc9613d0d2bc703ddceb82a0&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -444,6 +501,13 @@
         "url": "https://news.hubeidaily.net/mobile/c_2446311.html",
         "status": "已核原文",
         "detail": "确认大路坝区辖大路坝村，隶属咸丰县朝阳寺镇管理。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8be774c4bc9613d0d2bc703ddceb82a0&year=0",
+        "detail": "标准地名代码 42282610127610000126（村民委员会）；来历：该村民委员会以地片名称命名。；含义：大路坝：这里指地形名称；村民委员会：群众自治组织。；沿革：1984年《湖北省咸丰县地名志》记载：“大路坝在清代属信学里”，1990年版《咸丰县志》记载：咸丰“清雍正十三年建县，后经四川、湖北两省会勘，增设邦里，辖蛇盘溪、大路坝、朝阳寺”，民国时期先后属第二区和小大乡，1951年属第三区小大乡，1952年属第三区大路坝乡，1955年属尖山区大路坝乡。1958年人民公社化，为二仙岩人民公社四季红大队。1961年撤大公社"
       }
     ],
     "verificationStatus": "partial",
@@ -466,10 +530,10 @@
     "district": "利川市",
     "town": "汪营镇",
     "coordinates": {
-      "lng": 108.774,
-      "lat": 30.203,
-      "precision": "town",
-      "note": "利川市汪营镇参考坐标"
+      "lng": 108.721801,
+      "lat": 30.328244,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家院子，代码 42280210222200005365）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -514,6 +578,26 @@
         "period": "当代",
         "title": "利川市汪营镇齐跃桥村温家院子入选共同缔造示范",
         "detail": "利川市汪营镇齐跃桥村温家院子入选共同缔造示范点，完成庭院改造与村容风貌提升。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "建国初期划归汪营区人民政府管辖"
+      },
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "恢复区、镇建制，属汪营区黄家公社三大队2小队"
+      },
+      {
+        "period": "1975年",
+        "title": "建制沿革",
+        "detail": "撤区并社，方便此属黄家公社高坎子大队2小队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "撤社并区，划归南坪，属南坪区野茶乡高坎子村2村民小组"
       }
     ],
     "images": [
@@ -530,7 +614,7 @@
         "publisher": "搜狐网",
         "date": "2024",
         "summary": "利川市汪营镇齐跃桥村温家院子共同缔造示范点报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEo8TN1wR0JRNynHxCV8z0oGNtN-KOtvEs1Gy_Bz47dh8atbgMtGdrwwbXHX0DMp1X_oUlPPhBIF34Xfv6t1lBVpOzB82OhhpgSnXVrkO0GQr4ddTStcnd7jzYfyM=",
+        "url": "https://www.sohu.com/a/757667520_577663",
         "grade": "B"
       },
       {
@@ -538,8 +622,16 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "恩施州温氏通用字辈与聚落背景资料",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0XR2zvHjHR5CijRJNgdKF9qbYKDQZ8_Z0jpFvdu3dVyhoRPjo7IiW3vqhissLm2G1u0W4RbEADFk2biKyhPJas47vHrobhTP55RitvSjxR-tmoBB1PtrKc1ZAKATpow==",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 利川市汪营镇齐跃桥村温家院子",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42280210222200005365（农村居民点）；来历：以姓氏和建筑实体命名。因解放前温氏村民在此聚集而居。故名。；含义：“温家”指温氏人家，“院子”指当地村民对村民聚集地的俗称。；沿革：【温氏来历】：据《温氏家谱》记载，十六世荣慰公，妣钟氏，携四子相瑶、相珍",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ccd81cf11a1ea8a79b3faeaa372f7e8&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -549,7 +641,21 @@
         "source": "搜狐网",
         "status": "已核原文",
         "detail": "详实报道恩施州利川市汪营镇齐跃桥村温家院子共同缔造庭院改造与乡村振兴成效。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEo8TN1wR0JRNynHxCV8z0oGNtN-KOtvEs1Gy_Bz47dh8atbgMtGdrwwbXHX0DMp1X_oUlPPhBIF34Xfv6t1lBVpOzB82OhhpgSnXVrkO0GQr4ddTStcnd7jzYfyM="
+        "url": "https://www.sohu.com/a/757667520_577663"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ccd81cf11a1ea8a79b3faeaa372f7e8&year=0",
+        "detail": "标准地名代码 42280210222200005365（农村居民点）；来历：以姓氏和建筑实体命名。因解放前温氏村民在此聚集而居。故名。；含义：“温家”指温氏人家，“院子”指当地村民对村民聚集地的俗称。；沿革：【温氏来历】：据《温氏家谱》记载，十六世荣慰公，妣钟氏，携四子相瑶、相珍、相治、相贤，于乾隆三十五年自广东省长乐（今玉华）县南洞约艳桑甲迁移湖北施南府利川县南坪五宝汉青岗寨开县。十八世祖开王公子孙后裔现居汪营镇石坝黄家村齐跃桥及其周边地区。“雍正十三年（1735年）“改土归流”后，设施南府利川县，隶属于利川县中汛讲让里辖区；民国初期属利川县九区辖区；1949"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ccd81cf11a1ea8a79b3faeaa372f7e8&year=0",
+        "detail": "“温家”指温氏人家，“院子”指当地村民对村民聚集地的俗称。"
       }
     ],
     "verificationStatus": "verified",
@@ -628,7 +734,7 @@
         "publisher": "搜狐网",
         "date": "2024",
         "summary": "利川佛宝山景区周边自驾与温家草院子乡村休闲攻略",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMGz6blp0NjlFFlmhhP1GDE9lIgifYvC2dgH_Ef87Ar6-TlhbhhkCj1lsFJ4z75kGSqD72mQEKQN62VGgi8VzobRKNsSTrYropMrVbdFs1Z-kstbPyK_kTfjRgfGAKIss=",
+        "url": "https://www.sohu.com/a/588766660_121106908",
         "grade": "B"
       },
       {
@@ -636,7 +742,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省利川市行政区划（含佛宝山、汪营、忠路）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVVHW-z_Ed9izp-zT0CXDg5KvODWjunMWJNFSm9yIp24dVHAUqxy6kvt6D5XXOFVrlwMkWx4GjjvRZKo4razJPnC2KPkipPU9hhYttM66wLGXPIcMACUXUUQUfce5euuYMCojcvVQf5SwfgMpWhGMcXJlm0skM0yk-pJi_Ebj3isGJSoqO-FSV_n010COw",
+        "url": "https://zh.wikipedia.org/zh-cn/%E5%88%A9%E5%B7%9D%E5%B8%82_(%E6%B9%96%E5%8C%97%E7%9C%81)",
         "grade": "A"
       }
     ],
@@ -647,7 +753,7 @@
         "source": "搜狐网",
         "status": "已核原文",
         "detail": "确认利川佛宝山景区周边存在自然聚落与农旅导航点“温家草院子”，具体村委归属待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMGz6blp0NjlFFlmhhP1GDE9lIgifYvC2dgH_Ef87Ar6-TlhbhhkCj1lsFJ4z75kGSqD72mQEKQN62VGgi8VzobRKNsSTrYropMrVbdFs1Z-kstbPyK_kTfjRgfGAKIss="
+        "url": "https://www.sohu.com/a/588766660_121106908"
       }
     ],
     "verificationStatus": "partial",
@@ -749,7 +855,7 @@
         "publisher": "家谱网(jiapuweb.com)",
         "date": "2024",
         "summary": "湖北咸丰清坪镇温氏老字辈与重庆黔江同宗考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeG5LcwcFcHCs38SPR-daqDgZ2vKqpMdZP74oPq7ptgE1SmKLoN-sbraoxTAM0nqYqujpe73bpimkczpdPMy2x-qI_e6AlhwnsBXYTq-k99uYx1NDxlMgzoZdHdjb10YIjZFuL_AFXxGXXWw==",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "B"
       },
       {
@@ -757,7 +863,7 @@
         "publisher": "中国家谱网",
         "date": "2024",
         "summary": "湖北省恩施州温氏大成字辈总录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0XR2zvHjHR5CijRJNgdKF9qbYKDQZ8_Z0jpFvdu3dVyhoRPjo7IiW3vqhissLm2G1u0W4RbEADFk2biKyhPJas47vHrobhTP55RitvSjxR-tmoBB1PtrKc1ZAKATpow==",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
         "grade": "B"
       },
       {
@@ -765,7 +871,7 @@
         "publisher": "百度文库/族谱摘录",
         "date": "2024",
         "summary": "咸丰清代温兴朝、温兴州、温兴芳房支修谱记录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKqVB7WP0i-eK5e795Uz2rryLJ5wy4YlMaMVlq7b5Ltn_ko376J7KDoJIW9sAAAuaa1scxGzXvEnj-kEGyj5-1c1TylI1kPyNm1SoDF6O1SIFIVbw7KK--6uVexSQfPz2-lFv9ISLTOSX0f1ybeIrY12U5-QLs7Q8sJs6uUA==",
+        "url": "http://set.baidu.com/view/3a76a235ab114431b90d6c85ec3a87c240288af8.html",
         "grade": "B"
       }
     ],
@@ -776,14 +882,14 @@
         "source": "家谱网/中国家谱网",
         "status": "已核原文",
         "detail": "确证咸丰县清坪镇温氏与重庆黔江同宗，完整保留老十字辈及统一后恩施大成字辈。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeG5LcwcFcHCs38SPR-daqDgZ2vKqpMdZP74oPq7ptgE1SmKLoN-sbraoxTAM0nqYqujpe73bpimkczpdPMy2x-qI_e6AlhwnsBXYTq-k99uYx1NDxlMgzoZdHdjb10YIjZFuL_AFXxGXXWw=="
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html"
       },
       {
         "item": "清代房支人物",
         "source": "族谱摘录",
         "status": "已核目录",
         "detail": "谱载清代咸丰、光绪年间温兴朝、温兴州、温兴芳等支派修谱世系。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKqVB7WP0i-eK5e795Uz2rryLJ5wy4YlMaMVlq7b5Ltn_ko376J7KDoJIW9sAAAuaa1scxGzXvEnj-kEGyj5-1c1TylI1kPyNm1SoDF6O1SIFIVbw7KK--6uVexSQfPz2-lFv9ISLTOSX0f1ybeIrY12U5-QLs7Q8sJs6uUA=="
+        "url": "http://set.baidu.com/view/3a76a235ab114431b90d6c85ec3a87c240288af8.html"
       }
     ],
     "verificationStatus": "verified",
@@ -863,7 +969,7 @@
         "publisher": "自然资源资讯网",
         "date": "2024",
         "summary": "咸丰县高乐山镇马河坝村群测群防与院落巡查报道",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa1qya1F9K-3fAW3-dwbwXJCgN4OIxfYLolSZQ8NKnJlvN4W52rUxUBmbAmTEaWaDph8Mf78dwSDY697Ia0leBcTNBlJVjHDgDuFBT2Yg80pOub2bAEnYc4u3wXiCgZKhpUtYgrgIFKYQS8TRAo2p-S-Y=",
+        "url": "https://www.iziran.net/news.html?aid=5409661&t=1755475200050",
         "grade": "B"
       },
       {
@@ -871,7 +977,7 @@
         "publisher": "Falling Rain 地名库",
         "date": "2024",
         "summary": "Wenjia Yuanzi near Maheba（湖北咸丰马河坝周边）地名条目",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2A-Pm5Elhn1hUwxShZfp-bLV8HwWRSszp0l9cDZKggKFqHPW6gvFx89jrL-PPf7tMISkN0F_P0ilEsvk99Si8_egB20eR8HfJUbqkCUBxXXc-P-2W7e0gCPJXuze6ZncJjBJ1",
+        "url": "https://fallingrain.com/world/CH/12/Maheba.html",
         "grade": "A"
       },
       {
@@ -879,7 +985,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "湖北省咸丰县高乐山镇行政区划（含马河坝村）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuE2UA1hDB3tbqNfVK6rgO5Q8jREE6OHi6nrhFvD4WizaXBl4MULkP1COk1LMjQ2zkzLEIViWah5pMWtMgZu6WfE1hNttXVSJ7P0EwG6bJhzVh89Ws-GkKmaBQwH3ecMT0L3mGFpuAfUpAqJPt-DMUnMpDLEvsgKHI",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%AB%98%E4%B9%90%E5%B1%B1%E9%95%87",
         "grade": "A"
       }
     ],
@@ -890,7 +996,7 @@
         "source": "自然资源资讯网/Falling Rain",
         "status": "待核",
         "detail": "确认咸丰高乐山镇马河坝村周边有 Wenjia Yuanzi 院落，中文存在温家院子与文家院子两种写法，需实地复核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa1qya1F9K-3fAW3-dwbwXJCgN4OIxfYLolSZQ8NKnJlvN4W52rUxUBmbAmTEaWaDph8Mf78dwSDY697Ia0leBcTNBlJVjHDgDuFBT2Yg80pOub2bAEnYc4u3wXiCgZKhpUtYgrgIFKYQS8TRAo2p-S-Y="
+        "url": "https://www.iziran.net/news.html?aid=5409661&t=1755475200050"
       }
     ],
     "verificationStatus": "clue",
@@ -913,10 +1019,10 @@
     "district": "宣恩县",
     "town": "乡镇待考",
     "coordinates": {
-      "lng": 109.491,
-      "lat": 29.988,
-      "precision": "town",
-      "note": "宣恩县参考坐标"
+      "lng": 109.354332,
+      "lat": 29.896944,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家坡，代码 42282520322200000489）"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
@@ -953,6 +1059,26 @@
         "period": "当代",
         "title": "宣恩县矿业公示资料载录“温家坡建筑用石英砂岩",
         "detail": "宣恩县矿业公示资料载录“温家坡建筑用石英砂岩矿”地名。"
+      },
+      {
+        "period": "民国三十年（1941）属宣恩县卧西坪",
+        "title": "建制沿革",
+        "detail": "乡第2保"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "属大岩坝村"
+      },
+      {
+        "period": "1953年3月",
+        "title": "建制沿革",
+        "detail": "属宣恩县第六区晓关乡"
+      },
+      {
+        "period": "1958年",
+        "title": "建制沿革",
+        "detail": "属大岩坝大队"
       }
     ],
     "images": [
@@ -969,8 +1095,16 @@
         "publisher": "中国水泥网",
         "date": "2024",
         "summary": "湖北宣恩县硅宝矿业温家坡建筑用石英砂岩矿公示信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQUUsJZiA-_D1ac-nLC5BQKaeO8NOK2RE6uqc4hOaTZ-1kQYrlETtkuIIUNIRPWBMoH6su2GgKGAcDkOc4DbGCDpbUavysZMD_USDPu1Hw4UvQoCPSmzktn18B_Mq3-Ji3HroOJ4zoLrdv6KpkuUQFXVaZCb4a5A==",
+        "url": "https://price.ccement.com/mine/list-5-2-420000.html?mine_status=3",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 宣恩县温家坡片区",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 42282520322200000489（农村居民点）；来历：以姓氏和地形地貌命名。乾隆年间，温青山先祖从湖南迁徙至此坡地定居，故名。；含义：“温”姓氏；“温家”温氏家族；“坡”倾斜的山体。“温家坡”指在温氏家族长期居住的山坡附近聚居的一个自然村落。；沿革：清乾隆年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5b57d05ed1db04083200231dd8887067&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
@@ -980,7 +1114,28 @@
         "source": "中国水泥网",
         "status": "已核原文",
         "detail": "公开矿产信息确证恩施州宣恩县存在“温家坡”山坡地名，具体村镇及温氏分布待核。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQUUsJZiA-_D1ac-nLC5BQKaeO8NOK2RE6uqc4hOaTZ-1kQYrlETtkuIIUNIRPWBMoH6su2GgKGAcDkOc4DbGCDpbUavysZMD_USDPu1Hw4UvQoCPSmzktn18B_Mq3-Ji3HroOJ4zoLrdv6KpkuUQFXVaZCb4a5A=="
+        "url": "https://price.ccement.com/mine/list-5-2-420000.html?mine_status=3"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5b57d05ed1db04083200231dd8887067&year=0",
+        "detail": "标准地名代码 42282520322200000489（农村居民点）；来历：以姓氏和地形地貌命名。乾隆年间，温青山先祖从湖南迁徙至此坡地定居，故名。；含义：“温”姓氏；“温家”温氏家族；“坡”倾斜的山体。“温家坡”指在温氏家族长期居住的山坡附近聚居的一个自然村落。；沿革：清乾隆年间属宣恩东乡施南宣抚司；清同治二年（1863）属宣恩县施南里；民国三十年（1941）属宣恩县卧西坪乡第2保；1949年属大岩坝村；1953年3月属宣恩县第六区晓关乡；1958年属大岩坝大队；1961年属晓关公社一大队荆竹园小队；1975年定名为大岩坝大队；1984年属大岩坝村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5b57d05ed1db04083200231dd8887067&year=0",
+        "detail": "“温”姓氏；“温家”温氏家族；“坡”倾斜的山体。“温家坡”指在温氏家族长期居住的山坡附近聚居的一个自然村落。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5b57d05ed1db04083200231dd8887067&year=0",
+        "detail": "乾隆年间，温青山先祖从湖南迁徙至此坡地定居，故名"
       }
     ],
     "verificationStatus": "clue",

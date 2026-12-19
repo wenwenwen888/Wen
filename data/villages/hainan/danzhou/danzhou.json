@@ -241,10 +241,10 @@
     "district": "儋州市",
     "town": "那大镇",
     "coordinates": {
-      "lng": 109.569,
-      "lat": 19.535,
-      "precision": "town",
-      "note": "海南省儋州市那大镇片区示意点（历史村落名“那大菜园村”，今村界待核），请勿用于精确导航。"
+      "lng": 109.570374,
+      "lat": 19.50507,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（菜园村，代码 46900310022200000010）"
     },
     "clusterGroup": "海南儋州客家温氏群落",
     "dialectGroup": "客家民系",
@@ -289,6 +289,11 @@
         "period": "1924年—1925年（民国十三至十四年）",
         "title": "那大菜园村客家人温琅任“南殷县”县长",
         "detail": "儋县、临高客家人短暂组建客属“南殷县”，那大菜园村客家人温琅出任县长，不到一年后建置撤销。"
+      },
+      {
+        "period": "1950年",
+        "title": "建制沿革",
+        "detail": "前归临高县管，1958年归儋县那大公社管，现属那大镇红旗村委会管辖的村民小组，定名后该名沿用至今"
       }
     ],
     "images": [
@@ -313,6 +318,14 @@
         "url": "http://www.nhfjw.org/clqy/nhws/2013/1368.html",
         "summary": "交叉印证儋州那大菜园村客家人温琅曾任客属“南殷县”县长。",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 儋州市那大镇菜园村（客家温氏与温琅史迹）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7296b1ec93f286dcd3c290074c4c7b0f&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 46900310022200000010（农村居民点）；来历：因大多数土地用于种植蔬菜供应当地市场需求，故取名蔬菜村。；含义：村民生活水平不是很高，于是村民们觉得用空闲的时间来种种蔬菜，减少一点生活上的负担，久而久之，大家就把村子叫做蔬菜村，由此得名。；沿革：195",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -323,9 +336,16 @@
         "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHktwqHekLt_PYhv-oFmddrDVWbtwYhawIF61Gd4uordVh4uGdZlQWxUF6WraHp6T71aHQjSfZWy-qU_egGd9k_9BxP5trIcBtqBzKjghwWTIgwY31pYRDs0TeEvvLg59W7ATY==",
         "status": "二手转引待核",
         "detail": "记录1924-1925年儋州那大菜园村客家人温琅任短暂客属“南殷县”县长，现今村址归属及族谱待核。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7296b1ec93f286dcd3c290074c4c7b0f&year=0",
+        "detail": "标准地名代码 46900310022200000010（农村居民点）；来历：因大多数土地用于种植蔬菜供应当地市场需求，故取名蔬菜村。；含义：村民生活水平不是很高，于是村民们觉得用空闲的时间来种种蔬菜，减少一点生活上的负担，久而久之，大家就把村子叫做蔬菜村，由此得名。；沿革：1950年前归临高县管，1958年归儋县那大公社管，现属那大镇红旗村委会管辖的村民小组，定名后该名沿用至今。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   }
 ]

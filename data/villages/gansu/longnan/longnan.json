@@ -16,10 +16,10 @@
     "district": "徽县",
     "town": "永宁镇",
     "coordinates": {
-      "lng": 106.16,
-      "lat": 33.76,
-      "precision": "town",
-      "note": "徽县永宁镇区域示意坐标，未核温坪村具体点位，请勿用于导航。"
+      "lng": 106.168053,
+      "lat": 33.843699,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温坪，代码 62122710622200000015）"
     },
     "clusterGroup": "甘肃陇南秦巴温氏",
     "dialectGroup": "待考",
@@ -47,7 +47,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1954年",
+        "title": "建制沿革",
+        "detail": "划归郭坪大队，称温坪生产队，在1984年更名为温坪居民点，沿用至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/gs-ln-hxwp.jpg",
@@ -63,6 +69,14 @@
         "summary": "明确列载陇南市徽县永宁镇下辖温坪村、石曹村、段山村等村落名称。",
         "url": "https://zx.sina.cn/push/blackout/2021-12-17/detail-ikyakumx4781070.d.html?vt=4",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 徽县永宁镇温坪村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0cf8fc60f176fec44ac79fc5901df2e&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 62122710622200000015（农村居民点）；来历：因村民姓氏而得名。；含义：因此地居住温姓居民，故而得名温坪。；沿革：1954年划归郭坪大队，称温坪生产队，在1984年更名为温坪居民点，沿用至今。",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -73,10 +87,24 @@
         "url": "https://zx.sina.cn/push/blackout/2021-12-17/detail-ikyakumx4781070.d.html?vt=4",
         "status": "二手资料待核",
         "detail": "确认陇南市徽县永宁镇辖内存在温坪村，温姓族源待查县志。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0cf8fc60f176fec44ac79fc5901df2e&year=0",
+        "detail": "标准地名代码 62122710622200000015（农村居民点）；来历：因村民姓氏而得名。；含义：因此地居住温姓居民，故而得名温坪。；沿革：1954年划归郭坪大队，称温坪生产队，在1984年更名为温坪居民点，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d0cf8fc60f176fec44ac79fc5901df2e&year=0",
+        "detail": "因此地居住温姓居民，故而得名温坪。"
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gs-p3-ln-hx-wjw",

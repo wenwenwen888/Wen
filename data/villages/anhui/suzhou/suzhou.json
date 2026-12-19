@@ -14,10 +14,10 @@
       "温村村"
     ],
     "coordinates": {
-      "lng": 117.1189,
-      "lat": 34.0065,
-      "precision": "town",
-      "note": "宿州市埇桥区曹村镇中心参考坐标（温村村邮编 234103，位于苏皖交界宿州北大门）"
+      "lng": 117.165811,
+      "lat": 34.005339,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温村，代码 34130210422200000082）"
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -86,6 +86,14 @@
         "summary": "记载曹村镇温村及毗邻尚桥、尚庄、王孟等村片区格局。",
         "url": "http://www.tcmap.com.cn/list/0/caocunzhengecunshequlishiyange.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温村村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 34130210422200000082（农村居民点）；来历：根据居民姓氏得名。；含义：因温姓最先在此地安家，故名温村。；沿革：2007年至今属尚桥行政村。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bd0bb5f7fb497a963de8d12903069eb&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -95,11 +103,25 @@
         "status": "公开网页核证",
         "url": "https://ip138.com/post/anhui/suzhou/yongqiaoqu/24.htm",
         "detail": "三大地名与邮编平台共同确认埇桥区曹村镇存有温村村（邮编 234103），为宿州市继砀山赵屯温庄外又一核心温姓村落。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bd0bb5f7fb497a963de8d12903069eb&year=0",
+        "detail": "标准地名代码 34130210422200000082（农村居民点）；来历：根据居民姓氏得名。；含义：因温姓最先在此地安家，故名温村。；沿革：2007年至今属尚桥行政村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3bd0bb5f7fb497a963de8d12903069eb&year=0",
+        "detail": "因温姓最先在此地安家，故名温村。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/ah-p3-sz-yq-wencun.jpg",

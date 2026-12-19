@@ -216,10 +216,10 @@
     "district": "龙游县",
     "town": "沐尘畲族乡",
     "coordinates": {
-      "lng": 119.168,
-      "lat": 28.828,
-      "precision": "town",
-      "note": "龙游县沐尘畲族乡参考坐标"
+      "lng": 119.22439,
+      "lat": 28.817728,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（狮虎口，代码 33082520422200000064）"
     },
     "clusterGroup": "浙西衢州客家与古族温氏聚落",
     "dialectGroup": "客家民系",
@@ -283,7 +283,7 @@
         "publisher": "国立阳明交通大学《全球客家研究》",
         "date": "2022",
         "summary": "浙西南客家话与龙游沐尘狮虎口、坑头温氏聚落田野调查",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
         "grade": "A"
       },
       {
@@ -291,8 +291,16 @@
         "publisher": "客家通网",
         "date": "2023",
         "summary": "浙西南遂昌、龙游客家温姓迁徙分布考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnT7NxCwA8or95ymrsfVJTBGoL1K7fYC-dRenWlKCGr7NhJDBjiVKGNSXw6EsDyTDOcsVRi-mrsdcY6UAXTUGnfM1w9diwzAJL1ax07rDfToFT3a8PYg1MJyVSm_0QawOK6zA-Gsbz4U3LmQ==",
+        "url": "https://wap.kejiatong.com/funny/2022-08-04/12265.html",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 衢州市龙游县沐尘畲族乡狮虎口村（闽西上杭茶地客家温氏聚落）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 33082520422200000064（农村居民点）；来历：该地名形成于清康熙年间，以所居住地的地形名之，名称沿用至今。1984年第一次全国地名普查期间收录。；含义：因左山像狮，右山像虎故名狮虎口。；沿革：主姓温，清康熙年间从福建上杭迁入。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
@@ -302,7 +310,28 @@
         "source": "《全球客家研究》（nycu.edu.tw）",
         "status": "已核原文",
         "detail": "详载龙游县沐尘畲族乡狮虎口村有原籍福建上杭茶地乡田地坑的曾氏和温氏聚居，人口约400多人，保留上杭客语。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0="
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
+        "detail": "标准地名代码 33082520422200000064（农村居民点）；来历：该地名形成于清康熙年间，以所居住地的地形名之，名称沿用至今。1984年第一次全国地名普查期间收录。；含义：因左山像狮，右山像虎故名狮虎口。；沿革：主姓温，清康熙年间从福建上杭迁入。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
+        "detail": "因左山像狮，右山像虎故名狮虎口。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
+        "detail": "主姓温，清康熙年间从福建上杭迁入"
       }
     ],
     "verificationStatus": "verified",
@@ -393,7 +422,7 @@
         "publisher": "国立阳明交通大学《全球客家研究》",
         "date": "2022",
         "summary": "浙西南龙游坑头村林氏、温氏客家方言与聚落调查",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
         "grade": "A"
       },
       {
@@ -401,7 +430,7 @@
         "publisher": "行政区划网",
         "date": "2023",
         "summary": "龙游县沐尘畲族乡坑头村行政区划名录",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYoTSnAzd8xcDdEV4TU2YraRtMcCddGBeXoIGM011oiFeRKSl2_Ben37ksidP11zO1BCUISlX9o7lmul_tGkazK_ZqYmVdc2g_a1tW7yskUux2donbcciQUwecEBnCBu9y",
+        "url": "http://www.xzqh.org/html/show/zj/28609.html",
         "grade": "A"
       },
       {
@@ -409,7 +438,15 @@
         "publisher": "天眼查",
         "date": "2024",
         "summary": "龙游县沐尘畲族乡坑头村股份经济合作社公开信息",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpR4STnqJm3jOCvvajS0w4ic_EcLx0HuERCORJ9Lk2i9hMxoI4tU5PkJKKOF8GfUtFlCo3AEYGj-fwIawkN4gdYEzMD8o1vqT9G80JZT8JvQSufKsOy-wcVRkgPI0g90HkJI=",
+        "url": "https://www.tianyancha.com/company/4476878156",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 衢州市龙游县沐尘畲族乡坑头村（闽西上杭客家温氏聚落）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 33082520322200000047（农村居民点）；来历：该地名形成于1975年，以所居住地的地理位置名之。1984年第一次全国地名普查期间收录。；含义：以山坑得名。故名坑头。；沿革：主姓郑，村民1975年从芝坑口析居迁此。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9cef47d7c6d7d9eb382186aaedd1a737&year=0",
         "grade": "A"
       }
     ],
@@ -420,14 +457,28 @@
         "source": "《全球客家研究》",
         "status": "已核原文",
         "detail": "载坑头村有林氏和温氏聚居约500余人，属典型客语地名并保留福建上杭客家话。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0="
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
       },
       {
         "item": "村级实体互证",
         "source": "行政区划网及天眼查",
         "status": "已核原文",
         "detail": "证实沐尘畲族乡辖坑头村，村级集体经济组织负责人确有温姓人士。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETpR4STnqJm3jOCvvajS0w4ic_EcLx0HuERCORJ9Lk2i9hMxoI4tU5PkJKKOF8GfUtFlCo3AEYGj-fwIawkN4gdYEzMD8o1vqT9G80JZT8JvQSufKsOy-wcVRkgPI0g90HkJI="
+        "url": "https://www.tianyancha.com/company/4476878156"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9cef47d7c6d7d9eb382186aaedd1a737&year=0",
+        "detail": "标准地名代码 33082520322200000047（农村居民点）；来历：该地名形成于1975年，以所居住地的地理位置名之。1984年第一次全国地名普查期间收录。；含义：以山坑得名。故名坑头。；沿革：主姓郑，村民1975年从芝坑口析居迁此。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9cef47d7c6d7d9eb382186aaedd1a737&year=0",
+        "detail": "主姓郑，村民1975年从芝坑口析居迁此"
       }
     ],
     "verificationStatus": "verified",
@@ -512,7 +563,7 @@
         "publisher": "国立阳明交通大学《全球客家研究》",
         "date": "2022",
         "summary": "浙西南龙游南部溪口、沐尘客家移民研究",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
         "grade": "A"
       },
       {
@@ -520,7 +571,7 @@
         "publisher": "客家网",
         "date": "2022",
         "summary": "民国《龙游县志·氏族志》与浙西南汀州客家移民考",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJKDN_-LAl2vIlIrOV7R-YBMMekRBGBx5RQCD07KhRQ8mSgz-AtpSBDd3uOP6_wbxeD_YlCLr0OF1BuQVKv7CVLRMIgeoHfajW_DKJzW2uagPZ1dIiPWiQ5venRYBPrkmaZIo0TPWVaA==",
+        "url": "https://www.hakkaonline.com/thread-138712-1-1.html",
         "grade": "B"
       }
     ],
@@ -531,7 +582,7 @@
         "source": "《全球客家研究》及客家网",
         "status": "已核原文",
         "detail": "载清初福建上杭、长汀客民（含温氏）经遂昌北部移入龙游溪口、沐尘、庙下山区。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJKDN_-LAl2vIlIrOV7R-YBMMekRBGBx5RQCD07KhRQ8mSgz-AtpSBDd3uOP6_wbxeD_YlCLr0OF1BuQVKv7CVLRMIgeoHfajW_DKJzW2uagPZ1dIiPWiQ5venRYBPrkmaZIo0TPWVaA=="
+        "url": "https://www.hakkaonline.com/thread-138712-1-1.html"
       }
     ],
     "verificationStatus": "partial",
@@ -616,7 +667,7 @@
         "publisher": "国立阳明交通大学《全球客家研究》",
         "date": "2022",
         "summary": "浙西南龙游客家方言与詹家、沐尘温氏调查",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0=",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
         "grade": "A"
       },
       {
@@ -624,7 +675,7 @@
         "publisher": "维基百科",
         "date": "2024",
         "summary": "龙游县方言与詹家镇外来移民村落概况",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQAfB3hSx_97WsfqPkXQlLiuqWXp94Ozp_lQTFIoliw3LT2kR8kCnxdJrcfLdXnhtuf_93wTSJRg4N_6k2bMOaVMqRKl6LGgz7hTNNoCjni10Tpeyxo958Cb1Nbrw9nGCzIwFv6ZZeamjt26Kycpw=",
+        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B8%B8%E5%8E%BF",
         "grade": "A"
       }
     ],
@@ -635,7 +686,7 @@
         "source": "《全球客家研究》",
         "status": "已核原文",
         "detail": "文献记录龙游詹家、沐尘一带分布有林氏与温氏客家聚落。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiayNNxbntJHEWV0Pgu7hTWnuiyII4YksAro1e2WpAFQuTyDQzN7ttZRAMa00C2EFJglLEZUXwO7b6y1yZINjr5IQsKBWbPnD_x87H2bscZXCuqGKZ9_ezIRyBdU2JYOBUXLznY-aSn_9BWq3IcPdxBjb3XzQleQT2PZ0="
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
       }
     ],
     "verificationStatus": "partial",

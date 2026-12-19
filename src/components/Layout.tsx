@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import {
+  ArrowUp,
   BookOpen,
   Compass,
   FileEdit,
@@ -18,6 +19,14 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const { theme, toggleTheme, fontScale, toggleFontScale, openGlossary, isLocalEditable } =
     useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [showBackTop, setShowBackTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowBackTop(window.scrollY > 420);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const navItems = [
     { to: '/', label: '起源展厅', icon: Landmark, end: true },
@@ -72,15 +81,15 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             })}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={toggleTheme}
               title="切换页面视觉风格"
-              className="flex items-center gap-1.5 rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs font-medium text-ink transition hover:border-accent"
+              className="inline-flex h-8 w-8 items-center justify-center gap-1.5 rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
             >
-              <Palette className="h-3.5 w-3.5 text-accent" />
-              <span className="hidden sm:inline">
+              <Palette className="h-3.5 w-3.5 shrink-0 text-accent" />
+              <span className="hidden whitespace-nowrap sm:inline">
                 {theme === 'museum' ? '博物馆展陈' : '新中式方志'}
               </span>
             </button>
@@ -89,33 +98,33 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               type="button"
               onClick={toggleFontScale}
               title="切换标准或大字阅读模式"
-              className={`flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+              className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
                 fontScale === 'large'
                   ? 'border-accent bg-accent-soft text-accent'
                   : 'border-borderc bg-canvas text-ink hover:border-accent'
               }`}
             >
-              <Type className="h-3.5 w-3.5" />
-              <span>{fontScale === 'large' ? '大字' : '标准'}</span>
+              <Type className="h-3.5 w-3.5 shrink-0" />
+              <span className="whitespace-nowrap">{fontScale === 'large' ? '大字' : '标准'}</span>
             </button>
 
             <button
               type="button"
               onClick={() => openGlossary()}
               title="打开宗族文化白话小词典"
-              className="hidden items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs font-medium text-ink transition hover:border-accent md:flex"
+              className="hidden h-9 items-center justify-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 text-xs font-medium text-ink transition hover:border-accent md:inline-flex"
             >
-              <BookOpen className="h-3.5 w-3.5 text-accent" />
-              <span>文化词典</span>
+              <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
+              <span className="whitespace-nowrap">文化词典</span>
             </button>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen((v) => !v)}
-              className="rounded-lg border border-borderc p-2 text-ink lg:hidden"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent sm:h-9 sm:w-9 lg:hidden"
               aria-label="展开导航菜单"
             >
-              {mobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+              {mobileMenuOpen ? <X className="h-4 w-4 shrink-0" /> : <Menu className="h-4 w-4 shrink-0" />}
             </button>
           </div>
         </div>
@@ -158,9 +167,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         )}
       </header>
 
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 pb-16 lg:pb-0">{children}</main>
 
-      <footer className="mt-16 border-t border-borderc bg-surface py-10">
+      <footer className="mt-16 border-t border-borderc bg-surface pb-24 pt-10 lg:pb-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid gap-6 md:grid-cols-3">
             <div>
@@ -169,10 +178,10 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <span>中华温氏村落志</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                以通俗、严谨、可视化的方式整理全国（含港澳台）温姓村落与迁徙脉络。目前重点补查福建、江西和广西。
+                以通俗、严谨、可视化的方式整理全国 34 省级行政区（含港澳台）温姓村落、宗祠与迁徙脉络，当前持续推进存量档案的史料深度补全。
               </p>
               {import.meta.env.PROD && (
-                <a href="/qingyuan-review.html" className="mt-3 inline-flex text-sm font-medium text-accent hover:underline">
+                <a href="/qingyuan-review.html" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline">
                   清远卷 · 资料验收 →
                 </a>
               )}
@@ -183,7 +192,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               </h4>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
                 所有村落资料均标注来源可信等级（A 权威志书政务 / B 宗亲族谱文献 / C
-                民间待考线索）；AI 历史配图均显式标注“AI 生成示意”，不冒充历史实景照片。
+                民间待考线索）；所有示意图与实景照片均在图注中标明来源属性，不冒充历史现场照片。
               </p>
             </div>
             <div>
@@ -199,6 +208,62 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </div>
         </div>
       </footer>
+
+      {showBackTop && (
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          aria-label="返回顶部"
+          title="返回顶部"
+          className="fixed bottom-20 right-4 z-40 inline-flex h-10 w-10 items-center justify-center rounded-full border border-borderc bg-surface/95 text-accent shadow-lg backdrop-blur-md transition hover:border-accent hover:bg-accent hover:text-white lg:bottom-6 lg:right-6"
+        >
+          <ArrowUp className="h-4 w-4 shrink-0" />
+        </button>
+      )}
+
+      {/* 移动端底部原生感 Tab 导航栏 */}
+      <nav
+        aria-label="移动端快捷导航"
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-borderc bg-surface/95 backdrop-blur-md lg:hidden"
+        style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
+      >
+        <div className="mx-auto grid max-w-md grid-cols-4">
+          {[
+            { to: '/', label: '起源展厅', icon: Landmark, end: true },
+            { to: '/villages', label: '全国村落', icon: Compass, end: false },
+            { to: '/lineage', label: '迁徙字辈', icon: GitBranch, end: false },
+          ].map((item) => {
+            const Icon = item.icon;
+            return (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                onClick={() => setMobileMenuOpen(false)}
+                className={({ isActive }) =>
+                  `flex flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium transition ${
+                    isActive ? 'text-accent' : 'text-ink-muted hover:text-ink'
+                  }`
+                }
+              >
+                <Icon className="h-4 w-4 shrink-0" />
+                <span>{item.label}</span>
+              </NavLink>
+            );
+          })}
+          <button
+            type="button"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              openGlossary();
+            }}
+            className="flex flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium text-ink-muted transition hover:text-accent"
+          >
+            <BookOpen className="h-4 w-4 shrink-0" />
+            <span>文化词典</span>
+          </button>
+        </div>
+      </nav>
 
       <GlossaryModal />
     </div>

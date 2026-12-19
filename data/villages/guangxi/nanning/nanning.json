@@ -46,7 +46,28 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1961年",
+        "title": "建制沿革",
+        "detail": "分设乐贤、金鸡、杨村3 大队"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "改称村民委员会"
+      },
+      {
+        "period": "1987年",
+        "title": "建制沿革",
+        "detail": "改称村公所"
+      },
+      {
+        "period": "1995年",
+        "title": "建制沿革",
+        "detail": "复改乐贤村民委员会"
+      }
+    ],
     "images": [
       {
         "kind": "location_map",
@@ -69,6 +90,14 @@
         "url": "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=db9ae1a5-f910-4f49-a464-615d053ba8c8",
         "summary": "公开地址中出现江南区沙井街道乐贤村。",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 江南区沙井街道乐贤村",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=99a37d6089449ccbc0c88bf683670c8&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45010500327610000005（村民委员会）；来历：以美好寓意取名。；含义：相传1053 年宋朝狄青平定侬智高起事，其部属留此定居建村，以姓氏命名，得名温屋村。后因土地贫瘠迁出，人们希望能在此地安居乐业更名乐贤。是村民自我管理、自我教育、自我服务的基层群众",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第四批",
@@ -86,6 +115,27 @@
         "url": "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=db9ae1a5-f910-4f49-a464-615d053ba8c8",
         "status": "已核原文",
         "detail": "公开地址中出现江南区沙井街道乐贤村。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=99a37d6089449ccbc0c88bf683670c8&year=0",
+        "detail": "标准地名代码 45010500327610000005（村民委员会）；来历：以美好寓意取名。；含义：相传1053 年宋朝狄青平定侬智高起事，其部属留此定居建村，以姓氏命名，得名温屋村。后因土地贫瘠迁出，人们希望能在此地安居乐业更名乐贤。是村民自我管理、自我教育、自我服务的基层群众性自治组织，实行民主选举、民主决策、民主管理、民主监督。；沿革：1959 年乐贤、金鸡、杨村3 村合并为杨信大队。1961年分设乐贤、金鸡、杨村3 大队。1984年改称村民委员会。1987年改称村公所。1995年复改乐贤村民委员会。2020年根据民政部基层政权的文件要求，2020年2月28日乐贤村民委员会改为乐贤村村民委员会，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=99a37d6089449ccbc0c88bf683670c8&year=0",
+        "detail": "相传1053 年宋朝狄青平定侬智高起事，其部属留此定居建村，以姓氏命名，得名温屋村。后因土地贫瘠迁出，人们希望能在此地安居乐业更名乐贤。是村民自我管理、自我教育、自我服务的基层群众性自治组织，实行民主选举、民主决策、民主管理、民主监督。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=99a37d6089449ccbc0c88bf683670c8&year=0",
+        "detail": "相传1053 年宋朝狄青平定侬智高起事，其部属留此定居建村，以姓氏命名，得名温屋村"
       }
     ],
     "verificationStatus": "clue",
@@ -106,10 +156,10 @@
       "安善村下安屯"
     ],
     "coordinates": {
-      "lng": 108.3115,
-      "lat": 23.638,
-      "precision": "town",
-      "note": "采用马山县古零镇中心（WGS-84）参考坐标"
+      "lng": 108.351587,
+      "lat": 23.617178,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（下安屯，代码 45012410322200000063）"
     },
     "clusterGroup": "桂中桂西温氏群落",
     "dialectGroup": "待考",
@@ -180,6 +230,14 @@
         "summary": "国家图书馆非遗资源库收录温桂元生平与三声部民歌口述传承记录。",
         "url": "https://ich.nlc.cn/detail/1782",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 安善村下安屯（壮族三声部民歌温姓世家聚落）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=add462ae01ba57ea88870f2912ade0b6&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45012410322200000063（农村居民点）；来历：以村方位、大小而取名。；含义：“安 ”指内安屯。该屯位于内安屯之下面而得名。；沿革：据老人口述，该屯于1793年始建，屯名沿用至今。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -189,11 +247,18 @@
         "status": "公开网页核证",
         "url": "http://www.news.cn/politics/20250328/1627a1d9dd6f4ed1845a2446b33b53fc/c.html",
         "detail": "三家国家级权威平台共同实锤马山古零镇安善村下安屯温姓世家（温文德—温桂元—温建业），填补桂中壮乡温姓人文档案空白。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=add462ae01ba57ea88870f2912ade0b6&year=0",
+        "detail": "标准地名代码 45012410322200000063（农村居民点）；来历：以村方位、大小而取名。；含义：“安 ”指内安屯。该屯位于内安屯之下面而得名。；沿革：据老人口述，该屯于1793年始建，屯名沿用至今。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/gx-p3-nn-ms-anshan-xiaan.jpg",
@@ -290,6 +355,14 @@
         "summary": "确认云温村现行行政隶属为广西南宁市上林县大丰镇。",
         "url": "http://gx.people.com.cn/n2/2021/0310/c364184-34614782.html",
         "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 大丰镇云温村（温姓首辟多姓大村）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bdcf30f05335c549b16fcfcbade161c4&year=0",
+        "date": "2026-12-18",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "summary": "标准地名代码 45012510022200000013（农村居民点）；来历：因温氏从福建来此建庄，以姓氏命名为云温庄，故名。；含义：“云”是壮语vunz的音译，指人；“温”是壮语vaen的意译，即温氏。；沿革：据说明朝温氏从福建来此建庄。",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -306,6 +379,20 @@
         "status": "公开网页核证",
         "url": "https://www.hakkaonline.com/thread-89376-1-1.html",
         "detail": "印证上林温姓与粤东五华客家移民脉络一致。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bdcf30f05335c549b16fcfcbade161c4&year=0",
+        "detail": "标准地名代码 45012510022200000013（农村居民点）；来历：因温氏从福建来此建庄，以姓氏命名为云温庄，故名。；含义：“云”是壮语vunz的音译，指人；“温”是壮语vaen的意译，即温氏。；沿革：据说明朝温氏从福建来此建庄。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bdcf30f05335c549b16fcfcbade161c4&year=0",
+        "detail": "“云”是壮语vunz的音译，指人；“温”是壮语vaen的意译，即温氏。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",

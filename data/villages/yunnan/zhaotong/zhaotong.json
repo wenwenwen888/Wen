@@ -48,7 +48,23 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "前属金瓜乡辖"
+      },
+      {
+        "period": "1988年",
+        "title": "建制沿革",
+        "detail": "属青岗岭回族彝族乡沈家沟村公所辖"
+      },
+      {
+        "period": "2000年",
+        "title": "建制沿革",
+        "detail": "属青岗岭回族彝族乡沈家沟村民委员会辖至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/archive/yn-zt-wjg.jpg",
@@ -71,6 +87,14 @@
         "summary": "收录云南昭通温氏字辈“武必听朝廷，仕正国太平，光宗照远祖，永久现麒麟”。",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昭阳区青岗岭回族彝族乡温家沟",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 53060220822200000047（农村居民点）；来历：因姓氏及地形特点得名。；含义：以地处谷沟，温姓人家居多，故而得名温家沟。；沿革：清光绪年间建村。1984年前属金瓜乡辖；1984年春从金瓜乡划出，属沈家沟乡辖；1988年属青岗岭回族彝族乡沈家沟村公所辖；",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7293eeadef3af05aa768203539ffa0e8&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 云贵西北",
@@ -88,6 +112,27 @@
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "status": "区域族谱线索待核",
         "detail": "录有昭通温氏二十字字辈，与温家沟具体对应关系尚待核实。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7293eeadef3af05aa768203539ffa0e8&year=0",
+        "detail": "标准地名代码 53060220822200000047（农村居民点）；来历：因姓氏及地形特点得名。；含义：以地处谷沟，温姓人家居多，故而得名温家沟。；沿革：清光绪年间建村。1984年前属金瓜乡辖；1984年春从金瓜乡划出，属沈家沟乡辖；1988年属青岗岭回族彝族乡沈家沟村公所辖；2000年属青岗岭回族彝族乡沈家沟村民委员会辖至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7293eeadef3af05aa768203539ffa0e8&year=0",
+        "detail": "以地处谷沟，温姓人家居多，故而得名温家沟。"
+      },
+      {
+        "item": "迁徙",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7293eeadef3af05aa768203539ffa0e8&year=0",
+        "detail": "清光绪年间建村"
       }
     ],
     "verificationStatus": "clue",
@@ -240,10 +285,10 @@
     "district": "昭阳区",
     "town": "乐居镇",
     "coordinates": {
-      "lng": 103.56,
-      "lat": 27.37,
-      "precision": "town",
-      "note": "昭阳区乐居镇上街村镇区示意坐标，未核温家街精确门牌中心，请勿用于导航。"
+      "lng": 103.591666,
+      "lat": 27.377366,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家街，代码 53060299923512000045）"
     },
     "clusterGroup": "滇东北曲昭温氏群落",
     "dialectGroup": "待考",
@@ -314,6 +359,14 @@
         "summary": "记载乐居镇上街村温家街85号、63号等门牌号与商户日常排查信息。",
         "grade": "B",
         "url": "https://www.sohu.com/a/913426242_121117490?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 昭阳区乐居镇上街村温家街",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 53060299923512000045（主干路）；来历：2025年4月28日经昭阳区人民政府批准使用。；含义：该街位于镇政府驻地上街村，东西走向，起点乐居镇烟叶站，止点乐居镇信用社，长380米，宽15米，该街是镇集镇主要道路，因温姓人家最先居于此，为传承地名文化，",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7156f964ceb8dd4f2d7d891f507f252&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -330,11 +383,25 @@
         "status": "已核原文",
         "detail": "确认乐居镇上街村温家街村建制与邮编 657008。",
         "url": "https://tw.youbianku.com/%E4%BA%91%E5%8D%97%E7%9C%81%E6%98%AD%E9%80%9A%E5%B8%82%E6%98%AD%E9%98%B3%E5%8C%BA%E4%B9%90%E5%B1%85%E4%B9%A1%E4%B8%8A%E8%A1%97%E6%9D%91%E6%B8%A9%E5%AE%B6%E8%A1%97%E6%9D%91"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7156f964ceb8dd4f2d7d891f507f252&year=0",
+        "detail": "标准地名代码 53060299923512000045（主干路）；来历：2025年4月28日经昭阳区人民政府批准使用。；含义：该街位于镇政府驻地上街村，东西走向，起点乐居镇烟叶站，止点乐居镇信用社，长380米，宽15米，该街是镇集镇主要道路，因温姓人家最先居于此，为传承地名文化，故命名为温家街。；沿革：2021年改建完成。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b7156f964ceb8dd4f2d7d891f507f252&year=0",
+        "detail": "该街位于镇政府驻地上街村，东西走向，起点乐居镇烟叶站，止点乐居镇信用社，长380米，宽15米，该街是镇集镇主要道路，因温姓人家最先居于此，为传承地名文化，故命名为温家街。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 云南",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/yn-p3-zt-zy-wjj.jpg",

@@ -18,10 +18,10 @@
     "district": "科尔沁区",
     "town": "钱家店镇",
     "coordinates": {
-      "lng": 122.462,
-      "lat": 43.628,
-      "precision": "town",
-      "note": "内蒙古自治区通辽市科尔沁区钱家店镇西辽河平原区域示意点，请勿用于导航。"
+      "lng": 122.495033,
+      "lat": 43.717488,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家村，代码 15050210121610000017）"
     },
     "clusterGroup": "蒙东科尔沁农垦温姓聚落",
     "dialectGroup": "待考",
@@ -49,7 +49,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1952年",
+        "title": "建制沿革",
+        "detail": "成立初级社，1957年成立高级社，1958年成立生产大队，1984年改为温家村，沿用至今"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/nm-tl-wjc.jpg",
@@ -72,6 +78,14 @@
         "summary": "载明科尔沁区钱家店镇下辖温家村等标准行政村序列。",
         "url": "https://zh.wikipedia.org/zh-cn/%E9%92%B1%E5%AE%B6%E5%BA%97%E9%95%87",
         "grade": "B"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 通辽市科尔沁区钱家店镇温家村",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15050210121610000017（行政村）；来历：宣统初年，温锡来、温发、老温头三户同族迁于此地，后成屯，取名温家村。；含义：当地温姓人家较多而来。；沿革：1952年成立初级社，1957年成立高级社，1958年成立生产大队，1984年改为温家村，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8869036b6caf5523dda4114d7768da61&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 京津东北蒙",
@@ -89,10 +103,24 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E9%92%B1%E5%AE%B6%E5%BA%97%E9%95%87",
         "status": "已核原文",
         "detail": "核实钱家店镇下辖温家村行政村归属。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8869036b6caf5523dda4114d7768da61&year=0",
+        "detail": "标准地名代码 15050210121610000017（行政村）；来历：宣统初年，温锡来、温发、老温头三户同族迁于此地，后成屯，取名温家村。；含义：当地温姓人家较多而来。；沿革：1952年成立初级社，1957年成立高级社，1958年成立生产大队，1984年改为温家村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=8869036b6caf5523dda4114d7768da61&year=0",
+        "detail": "当地温姓人家较多而来。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "nm-p3-tl-kzzq-wjtb",
@@ -113,10 +141,10 @@
     "district": "科尔沁左翼中旗",
     "town": "协代苏木",
     "coordinates": {
-      "lng": 123.0209,
-      "lat": 43.8695,
-      "precision": "town",
-      "note": "内蒙古通辽市科尔沁左翼中旗协代苏木温家套布嘎查参考坐标，请勿用于精确导航。"
+      "lng": 122.952487,
+      "lat": 43.906939,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家套布嘎查，代码 15052120722200000002）"
     },
     "clusterGroup": "蒙东科尔沁农垦温姓聚落",
     "dialectGroup": "待考",
@@ -191,6 +219,14 @@
         "summary": "载明协代苏木坐标（123.02088°E, 43.86946°N）及所辖温家套布嘎查。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%8F%E4%BB%A3%E8%8B%8F%E6%9C%A8"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 科尔沁左翼中旗协代苏木温家套布嘎查",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15052120722200000002（农村居民点）；来历：民国六年（1917），由温友海从通辽县钱家店附近温家村来此居住建屯，故取名温家套布。；含义：温家套布：系蒙古语，意为“温家窝堡”。；沿革：民国六年（1917），由温友海从通辽县钱家店附近温家村来此居住建屯",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e019ca8133ffeb98e947a63517c626a&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -200,11 +236,25 @@
         "status": "公开网页核证",
         "detail": "科左中旗政府网官方政务动态与 150521201208 区划代码互证温家套布嘎查为通辽市法定建制行政嘎查，意即温姓人家窝铺。",
         "url": "http://www.kzzq.gov.cn/xwzx/xzdt/202607/t20260731_1063133.html?slb=true"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e019ca8133ffeb98e947a63517c626a&year=0",
+        "detail": "标准地名代码 15052120722200000002（农村居民点）；来历：民国六年（1917），由温友海从通辽县钱家店附近温家村来此居住建屯，故取名温家套布。；含义：温家套布：系蒙古语，意为“温家窝堡”。；沿革：民国六年（1917），由温友海从通辽县钱家店附近温家村来此居住建屯，故取名温家套布。1958年成立温家套布生产大队，1984年改为温家套布嘎查，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e019ca8133ffeb98e947a63517c626a&year=0",
+        "detail": "温家套布：系蒙古语，意为“温家窝堡”。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/nm-p3-tl-kzzq-wjtb.jpg",

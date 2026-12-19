@@ -188,7 +188,7 @@
         "publisher": "识典古籍",
         "date": "清同治",
         "summary": "《同治仁寿县志》津梁志（温家桥）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvZU7WFAOYvoPYECSXF-0dDoTVWslaYHvijb2amhtYUY1zNnUoyIeJAOb6ABNxz6X14w8gpRcjMmNcjl2oR6qbo3HYM616G85rHBfv4f3ATKXWy68i9niLam535NjP86Sf3Hri20kWJVUrtzGp",
+        "url": "https://www.shidianguji.com/mid-page/7633552977617731594",
         "grade": "A"
       }
     ],
@@ -199,7 +199,7 @@
         "source": "《同治仁寿县志》",
         "status": "已核原文",
         "detail": "津梁门明确著录仁寿县“温家桥”。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvZU7WFAOYvoPYECSXF-0dDoTVWslaYHvijb2amhtYUY1zNnUoyIeJAOb6ABNxz6X14w8gpRcjMmNcjl2oR6qbo3HYM616G85rHBfv4f3ATKXWy68i9niLam535NjP86Sf3Hri20kWJVUrtzGp"
+        "url": "https://www.shidianguji.com/mid-page/7633552977617731594"
       }
     ],
     "verificationStatus": "verified",
@@ -222,10 +222,10 @@
     "district": "洪雅县",
     "town": "洪川镇",
     "coordinates": {
-      "lng": 103.3731,
-      "lat": 29.9066,
-      "precision": "town",
-      "note": "眉山市洪雅县洪川镇参考坐标"
+      "lng": 103.362934,
+      "lat": 29.918378,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（洪川镇，代码 51142310021500000000）"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -283,7 +283,7 @@
         "publisher": "识典古籍",
         "date": "清代",
         "summary": "《洪雅县志》人物列女传（李映奎妻温氏）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZeQjhzkrL5MP-gSFTOhaGnbp8kXvsF6fZOtxeNG36u9dL__kG5qfXkh8vGjElfvm82NLodzAkc3mdPY1WPOPzCMPMMDINjIDWBmZg-2XtAAl7PJgQHFAUFbIzZrzwB6HhsY4d6mZxNlhOYPX-g5mkkhK_PsAT9r3azSd61Yo0vw==",
+        "url": "https://www.shidianguji.com/book/7502351133105455143/chapter/1l2o3esjk35te",
         "grade": "A"
       },
       {
@@ -291,7 +291,15 @@
         "publisher": "识典古籍",
         "date": "清代",
         "summary": "《大清缙绅全书》绵州温均任洪雅县典史记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwDdeI1GCCGpP-PBKNLq2nZRGsKonfPsG8r-as7Asld-5vknUKcer6rrHTzfz7u7SNyXyLrs9leIUvuK_xXViLlw1U_q9Qv7_Ezd0FpT8iqQWtT4QV5VFB4YhvxMZO7PSxtbcSKV01vfVGPxwaDs93zN7E",
+        "url": "https://www.shidianguji.com/book/HY3033/chapter/1kr38oby166n7",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省眉山市洪雅县洪川镇（《洪雅县志》李映奎妻温氏暨典史温均脉络）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51142310021500000000（乡级行政区）；来历：以自然地理实体命名。；含义：北周时因县以西有洪雅川（今安溪河），故名洪川。；沿革：洪川镇，始建于前567年（北周武帝天和二年），驱逐夷僚，建洪雅镇。明朝时改为洪川乡，1915年定名为洪川镇，为当时全县九个",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9d542f1a4b030fd409aba967e6e14ce1&year=0",
         "grade": "A"
       }
     ],
@@ -302,14 +310,21 @@
         "source": "《洪雅县志》",
         "status": "已核原文",
         "detail": "载洪雅李映奎妻温氏事迹，实现洪雅县破零。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZeQjhzkrL5MP-gSFTOhaGnbp8kXvsF6fZOtxeNG36u9dL__kG5qfXkh8vGjElfvm82NLodzAkc3mdPY1WPOPzCMPMMDINjIDWBmZg-2XtAAl7PJgQHFAUFbIzZrzwB6HhsY4d6mZxNlhOYPX-g5mkkhK_PsAT9r3azSd61Yo0vw=="
+        "url": "https://www.shidianguji.com/book/7502351133105455143/chapter/1l2o3esjk35te"
       },
       {
         "item": "职官籍贯佐证",
         "source": "《大清缙绅全书》",
         "status": "已核原文",
         "detail": "载绵州温均任洪雅县典史。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwDdeI1GCCGpP-PBKNLq2nZRGsKonfPsG8r-as7Asld-5vknUKcer6rrHTzfz7u7SNyXyLrs9leIUvuK_xXViLlw1U_q9Qv7_Ezd0FpT8iqQWtT4QV5VFB4YhvxMZO7PSxtbcSKV01vfVGPxwaDs93zN7E"
+        "url": "https://www.shidianguji.com/book/HY3033/chapter/1kr38oby166n7"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9d542f1a4b030fd409aba967e6e14ce1&year=0",
+        "detail": "标准地名代码 51142310021500000000（乡级行政区）；来历：以自然地理实体命名。；含义：北周时因县以西有洪雅川（今安溪河），故名洪川。；沿革：洪川镇，始建于前567年（北周武帝天和二年），驱逐夷僚，建洪雅镇。明朝时改为洪川乡，1915年定名为洪川镇，为当时全县九个团区的一团区治所。1935年改为洪川联保，1941年恢复为洪川镇，1954年又更名为城关镇，1981年地名普查时，复名洪川镇，1989年红星乡并入洪川镇，2005年4月扩大洪川镇的行政区域，将原新庙乡所属行政区域并入洪川镇。洪川镇人民政府"
       }
     ],
     "verificationStatus": "verified",
@@ -400,7 +415,7 @@
         "publisher": "识典古籍",
         "date": "清嘉庆",
         "summary": "《嘉庆眉州属志》眉州温氏人物科第记载",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCrjuIGD_H4BE8xKgytcpDSoo3V7-Dfipylq_SnhjLFuIIlOLW3Vd_lg7Jt2hitWPs3-E0yIwxS79Ran3orfrwaFoy5zzywSHV1-9oVozTddlqBkE5eu8d3jG2oVsQnYhB4RaCtPaYvkjHz9wA7ApnBDYpu2Pm_k71yUlYryHA1ytrg==",
+        "url": "https://www.shidianguji.com/zh/book/7498906573238960191/chapter/1lgwjlfbybrwq",
         "grade": "A"
       },
       {
@@ -408,7 +423,7 @@
         "publisher": "识典古籍",
         "date": "北宋",
         "summary": "《山谷全书》宋故南阳黄府君夫人温氏墓志铭",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkg8xKypmYCKqbsRQln8JuglddOzY0A8KtTflOBeEamDzVPU5LZsas_-7CFUm7m5sc5cz1C-SfnDHDAR1BDppWN0lp7RKHBXXPZuaQjCO499QXENhlGhh_oAX0xiU1pj1aKftqQVXSIkTK1og6yQ==",
+        "url": "https://www.shidianguji.com/mid-page/7656929425385259058",
         "grade": "A"
       }
     ],
@@ -419,7 +434,7 @@
         "source": "《嘉庆眉州属志》",
         "status": "已核原文",
         "detail": "载眉州温氏人物与科第，实现眉山东坡区破零。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCrjuIGD_H4BE8xKgytcpDSoo3V7-Dfipylq_SnhjLFuIIlOLW3Vd_lg7Jt2hitWPs3-E0yIwxS79Ran3orfrwaFoy5zzywSHV1-9oVozTddlqBkE5eu8d3jG2oVsQnYhB4RaCtPaYvkjHz9wA7ApnBDYpu2Pm_k71yUlYryHA1ytrg=="
+        "url": "https://www.shidianguji.com/zh/book/7498906573238960191/chapter/1lgwjlfbybrwq"
       }
     ],
     "verificationStatus": "partial",
@@ -497,7 +512,7 @@
         "publisher": "识典古籍",
         "date": "清代",
         "summary": "《丹棱县志》卷五官师学校志（训导温恭）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_s8Rpq1X03BYa-a2oZG0JvaHmdhjpa9kkWCTD_YAh9xNanwuw6XyQeVEFiimLl6rVNi-Zk5l5P0DyUKxKjuTim9tXDVZORE_kBmsuJwqkAA9u_Ua48wsuARaL1NoZ9JIQnDEk_fWrErDZ6koYfEffYVsZ3_8FEvkYUqWkyA==",
+        "url": "https://www.shidianguji.com/zh/book/CADAL11201303/chapter/1l5fn6bys3r4q",
         "grade": "A"
       }
     ],
@@ -508,7 +523,7 @@
         "source": "《丹棱县志》卷五",
         "status": "已核原文",
         "detail": "载丹棱儒学训导温恭，打破丹棱县零记录。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_s8Rpq1X03BYa-a2oZG0JvaHmdhjpa9kkWCTD_YAh9xNanwuw6XyQeVEFiimLl6rVNi-Zk5l5P0DyUKxKjuTim9tXDVZORE_kBmsuJwqkAA9u_Ua48wsuARaL1NoZ9JIQnDEk_fWrErDZ6koYfEffYVsZ3_8FEvkYUqWkyA=="
+        "url": "https://www.shidianguji.com/zh/book/CADAL11201303/chapter/1l5fn6bys3r4q"
       }
     ],
     "verificationStatus": "clue",

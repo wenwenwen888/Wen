@@ -194,10 +194,10 @@
     "district": "宁强县",
     "town": "安乐河镇",
     "coordinates": {
-      "lng": 106.425,
-      "lat": 32.872,
-      "precision": "town",
-      "note": "位于汉中市宁强县安乐河镇境内，按安乐河镇坐标标定"
+      "lng": 105.749522,
+      "lat": 32.857612,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家塆，代码 61072611822200000108）"
     },
     "clusterGroup": "陕南秦巴温氏群落",
     "dialectGroup": "待考",
@@ -229,6 +229,21 @@
         "year": "现代",
         "title": "录入宁强县安乐河镇村落名录",
         "detail": "全国地名普查GIS数据库明确收录安乐河镇温家塆自然村。"
+      },
+      {
+        "period": "1949年",
+        "title": "建制沿革",
+        "detail": "前属安乐河镇第一保"
+      },
+      {
+        "period": "1984年",
+        "title": "建制沿革",
+        "detail": "后属安乐河乡田家山村"
+      },
+      {
+        "period": "1996年",
+        "title": "建制沿革",
+        "detail": "后属安乐河镇田家山村，2005年后属安乐河镇任家坝村至今"
       }
     ],
     "newsAndSources": [
@@ -238,6 +253,14 @@
         "summary": "汉中市宁强县安乐河镇温家塆村落名录",
         "grade": "B",
         "url": "http://www.maps4gis.com/xiangzhen/cun/31837.html"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家塆（安乐河镇）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61072611822200000108（农村居民点）；来历：因居住者姓氏而得名。；含义：地处石窑塆东侧山塆，居住温姓人家，故名温家塆。；沿革：该地名自得名后沿用至今。1949年前属安乐河镇第一保。1949年后属安乐河乡第远光行政村，公社化时期属远光大队。1984年",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4b2e0ec1b3f9c85c9686e8e99ee1736f&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -247,11 +270,25 @@
         "status": "公开网页核证",
         "detail": "已核资环数据网汉中市宁强县安乐河镇村名录确认存在“温家塆”自然村，源流待进一步走访核实。",
         "url": "http://www.maps4gis.com/xiangzhen/cun/31837.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4b2e0ec1b3f9c85c9686e8e99ee1736f&year=0",
+        "detail": "标准地名代码 61072611822200000108（农村居民点）；来历：因居住者姓氏而得名。；含义：地处石窑塆东侧山塆，居住温姓人家，故名温家塆。；沿革：该地名自得名后沿用至今。1949年前属安乐河镇第一保。1949年后属安乐河乡第远光行政村，公社化时期属远光大队。1984年后属安乐河乡田家山村。1996年后属安乐河镇田家山村，2005年后属安乐河镇任家坝村至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4b2e0ec1b3f9c85c9686e8e99ee1736f&year=0",
+        "detail": "地处石窑塆东侧山塆，居住温姓人家，故名温家塆。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-hz-nq-wenjiawan.jpg",
@@ -275,10 +312,10 @@
     "district": "宁强县",
     "town": "大安镇",
     "coordinates": {
-      "lng": 106.262,
-      "lat": 33.038,
-      "precision": "town",
-      "note": "位于汉中市宁强县大安镇（原庙坝镇并入，1953年自略阳县庙坝乡划入宁强），按大安原庙坝片区标定"
+      "lng": 106.313404,
+      "lat": 33.154919,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家院子，代码 61072611422200000021）"
     },
     "clusterGroup": "陕南秦巴温氏群落",
     "dialectGroup": "待考",
@@ -331,6 +368,14 @@
         "summary": "宁强县大安镇及2015年撤销庙坝镇并入大安镇区划沿革",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E5%BA%99%E5%9D%9D%E9%95%87_(%E5%AE%81%E5%BC%BA%E5%8E%BF)"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家院子（大安镇原庙坝）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61072611422200000021（农村居民点）；来历：因姓氏和建筑而得名。；含义：地处黑木林河边，因温姓居民在此建有大院，故名。；沿革：自得名以来，沿用至今。1949年前属大安镇第八保，1949年后属郑家坝乡第一行政村，后为庙坝乡公社裕华大队，1984年后属",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b09270aa9aeab788103c5413e8e998e0&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -340,11 +385,25 @@
         "status": "已核原文",
         "detail": "已核宁强县1953年划界沿革及2015年庙坝镇并入大安镇建制，温家院子作为历史自然村证据明确，今存院落遗存待实地复查。",
         "url": "https://m.baike.com/wikiid/7253427405846036532"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b09270aa9aeab788103c5413e8e998e0&year=0",
+        "detail": "标准地名代码 61072611422200000021（农村居民点）；来历：因姓氏和建筑而得名。；含义：地处黑木林河边，因温姓居民在此建有大院，故名。；沿革：自得名以来，沿用至今。1949年前属大安镇第八保，1949年后属郑家坝乡第一行政村，后为庙坝乡公社裕华大队，1984年后属庙坝乡华严寺村。2011年后属庙坝镇华严寺村。2015年后属大安镇华严寺村。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b09270aa9aeab788103c5413e8e998e0&year=0",
+        "detail": "地处黑木林河边，因温姓居民在此建有大院，故名。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-hz-nq-wenjiayuanzi.jpg",

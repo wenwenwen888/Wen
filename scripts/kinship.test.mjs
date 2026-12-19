@@ -46,6 +46,18 @@ test('书目、口述、重复引文和 AI 示意图不增加直接证据得分'
  assert.equal(coverage(v).score,14)
  assert.deepEqual(coverage(v).complete,['宗祠'])
  assert.equal(coverage({...v,auditGroup:'普查入口'}).score,null)
+ // 全国阶段语义项准确归类，且二手/线索不计入直接证据
+ const p4v={
+   findings:[
+     {item:'国家标准地名建档与来历核实',status:'已核原文',source:'国家地名信息库',url:'https://dmfw.mca.gov.cn/',detail:'明初由山西迁入立村'},
+     {item:'宗祠线索',status:'二手资料待核',source:'转载',url:'https://example.org/h',detail:'传有宗祠'}
+   ],
+   images:[{kind:'ai_guofeng',url:'/images/ai/a.jpg'}]
+ }
+ const c4=coverage(p4v)
+ assert.deepEqual(c4.complete,['村名区划','迁徙'])
+ assert.deepEqual(c4.pending,['宗祠'])
+ assert.equal(c4.score,29)
 })
 test('人物与祠名双向检索，不创建亲属关系',()=>{
  const p=[{id:'p',name:'以霖公',villageId:'j'}]

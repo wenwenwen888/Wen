@@ -17,10 +17,10 @@
     "district": "突泉县",
     "town": "突泉镇",
     "coordinates": {
-      "lng": 121.5656,
-      "lat": 45.3781,
-      "precision": "town",
-      "note": "内蒙古兴安盟突泉县突泉镇柳河村温家屯片区参考坐标（参照突泉镇中心），请勿用于精确导航。"
+      "lng": 121.551895,
+      "lat": 45.304775,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家屯，代码 15222410022200000048）"
     },
     "clusterGroup": "蒙东兴安盟闯关东温姓聚落",
     "dialectGroup": "待考",
@@ -95,6 +95,14 @@
         "summary": "确认柳河村隶属兴安盟突泉县突泉镇及镇区参考坐标（121°33′56″E, 45°22′41″N）。",
         "grade": "B",
         "url": "https://zh.wikipedia.org/zh-cn/%E7%AA%81%E6%B3%89%E9%95%87"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 突泉县突泉镇柳河村温家屯",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 15222410022200000048（农村居民点）；来历：有一姓温的人先在此安家立户，故称温家屯。；含义：因姓温而称温家屯。；沿革：1943年左右，有一姓温的人先在此安家立户，故称温家屯，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=968caf1c1a73fbea8a99f122f61da51b&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -104,11 +112,25 @@
         "status": "公开网页核证",
         "detail": "兴安盟行政公署官网与 152224100241 统计区划代码互证突泉镇柳河村下辖温家屯，成功填补兴安盟空白。",
         "url": "http://nmj.xam.gov.cn/xamagri/2025-08/28/article_2025082814530774867.html"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=968caf1c1a73fbea8a99f122f61da51b&year=0",
+        "detail": "标准地名代码 15222410022200000048（农村居民点）；来历：有一姓温的人先在此安家立户，故称温家屯。；含义：因姓温而称温家屯。；沿革：1943年左右，有一姓温的人先在此安家立户，故称温家屯，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=968caf1c1a73fbea8a99f122f61da51b&year=0",
+        "detail": "因姓温而称温家屯。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 内蒙古",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/nm-p3-xam-tq-wjt.jpg",

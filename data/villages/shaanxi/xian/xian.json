@@ -13,10 +13,10 @@
     "district": "长安区",
     "town": "太乙宫街道",
     "coordinates": {
-      "lng": 108.998,
-      "lat": 34.045,
-      "precision": "town",
-      "note": "位于西安市长安区太乙宫街道秦岭北麓终南山下蛟峪河畔、东堡村范围内，据镇域及传统村落方位标定"
+      "lng": 109.026537,
+      "lat": 34.023169,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家山村，代码 61011600622200000014）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -83,6 +83,14 @@
         "summary": "东堡村由温家山和吴家沟合并而成及市级传统村落资料",
         "grade": "B",
         "url": "https://www.sohu.com/a/615489976_121124528"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家山（东堡村）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61011600622200000014（农村居民点）；来历：因姓氏和地形而得名。；含义：温姓家族聚居，有山坡的村子。；沿革：相传，唐代有村，清嘉庆《咸宁县志》记为温家山。村名未变沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c39a133836569ccf89b8b59da3350553&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -92,11 +100,25 @@
         "status": "公开网页核证",
         "detail": "已核太乙宫街道东堡村（含温家山、吴家沟两自然村）为西安市首批市级传统村落，且地方文史明确记载其先祖源自长安温国堡。",
         "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_3.shtml"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c39a133836569ccf89b8b59da3350553&year=0",
+        "detail": "标准地名代码 61011600622200000014（农村居民点）；来历：因姓氏和地形而得名。；含义：温姓家族聚居，有山坡的村子。；沿革：相传，唐代有村，清嘉庆《咸宁县志》记为温家山。村名未变沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=c39a133836569ccf89b8b59da3350553&year=0",
+        "detail": "温姓家族聚居，有山坡的村子。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/ai/villages/sn-p3-xa-ca-wenjiashan.jpg",
@@ -203,6 +225,14 @@
         "summary": "长安区郭杜街道温国堡社区区划条目",
         "grade": "B",
         "url": "https://www.mychinaroots.com/places/592664/wenguobao"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温国堡（温国堡社区）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61011600221620000017（社区）；来历：以所在位置和组织性质命名。；含义：温国堡社区居民委员会自治组织。；沿革：温国堡位于西安市长安区郭杜街办所在地东南5公里，子午大道西侧，潏河北边，相传建于隋朝，后被李隆基封李重茂的封邑得名为温国堡。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4847a2278745c4018e56255a176b3f6f&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -212,11 +242,18 @@
         "status": "公开网页核证",
         "detail": "已核郭杜街道温国堡社区历史格局、清雍正十年温国桥及唐温大雅后裔曾居传说，虽近代村内温姓外迁，但作为关中温氏迁徙枢纽与温家山祖源地证据确凿。",
         "url": "http://travel.sina.com.cn/china/2013-07-31/1520204672_3.shtml"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4847a2278745c4018e56255a176b3f6f&year=0",
+        "detail": "标准地名代码 61011600221620000017（社区）；来历：以所在位置和组织性质命名。；含义：温国堡社区居民委员会自治组织。；沿革：温国堡位于西安市长安区郭杜街办所在地东南5公里，子午大道西侧，潏河北边，相传建于隋朝，后被李隆基封李重茂的封邑得名为温国堡。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-xa-ca-wenguobao.jpg",
@@ -240,10 +277,10 @@
     "district": "临潼区",
     "town": "斜口街道",
     "coordinates": {
-      "lng": 109.168,
-      "lat": 34.371,
-      "precision": "town",
-      "note": "位于西安市临潼区斜口街道窑村北侧汉成帝昌陵邑遗址考古区，按斜口窑村方位标定"
+      "lng": 109.106898,
+      "lat": 34.361808,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家寨，代码 61011500522200000090）"
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
@@ -289,6 +326,14 @@
         "summary": "临潼区斜口街道窑村北侧昌陵邑遗址与温家寨东墓冢考古记述",
         "grade": "B",
         "url": "https://news.ifeng.com/history/3/kaogu/200812/1204_2668_907104.shtml"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 温家寨（斜口窑村片区）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 61011500522200000090（农村居民点）；来历：因温姓村民居住而得名。；含义：属窑村村委会下辖的农村居民点。；沿革：自解放前有村，沿用至今。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=28e3818b0c4078015c6671f617d37b8b&year=0",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -298,11 +343,25 @@
         "status": "已核原文",
         "detail": "已核凤凰网转载的临潼昌陵邑遗址考古调查文献，确认斜口街道窑村北侧存在“温家寨”地名；村内温氏源流待补查。",
         "url": "https://news.ifeng.com/history/3/kaogu/200812/1204_2668_907104.shtml"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=28e3818b0c4078015c6671f617d37b8b&year=0",
+        "detail": "标准地名代码 61011500522200000090（农村居民点）；来历：因温姓村民居住而得名。；含义：属窑村村委会下辖的农村居民点。；沿革：自解放前有村，沿用至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=28e3818b0c4078015c6671f617d37b8b&year=0",
+        "detail": "属窑村村委会下辖的农村居民点。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "images": [
       {
         "url": "/images/archive/sn-p3-xa-lt-wenjiazhai.jpg",

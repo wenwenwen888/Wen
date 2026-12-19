@@ -17,10 +17,10 @@
     "district": "蓬溪县",
     "town": "常乐镇",
     "coordinates": {
-      "lng": 105.688,
-      "lat": 30.652,
-      "precision": "town",
-      "note": "遂宁市蓬溪县常乐镇区域示意点，请勿用于导航。"
+      "lng": 105.733873,
+      "lat": 30.722025,
+      "precision": "exact",
+      "note": "民政部国家地名信息库实体坐标（温家湾，代码 51092111022200000116）"
     },
     "clusterGroup": "遂宁蓬溪温氏支脉聚落",
     "dialectGroup": "待考",
@@ -62,6 +62,11 @@
         "period": "清初以来",
         "title": "常乐镇温氏繁衍立湾",
         "detail": "温氏族人随川中移民落业蓬溪常乐镇一带，形成常郭村温家湾并传承“茂勉操修正”字辈。"
+      },
+      {
+        "period": "1956年",
+        "title": "建制沿革",
+        "detail": "属付南公社4大队1队，1981年属付南乡石板垭村4大队1队，1992年撤乡并镇属鸣凤镇，2004年合村并组后属于鸣凤镇石板垭村1组，取名温家湾至今"
       }
     ],
     "images": [
@@ -93,6 +98,14 @@
         "summary": "收录蓬溪县常乐镇常郭村周边自然聚落“温家湾”。",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=C1074242958D8F05",
         "grade": "C"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 常乐镇常郭村温家湾",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51092111022200000116（农村居民点）；来历：根据当地地形地貌及周围环境而得名。；含义：因该地温姓人多，故取名温家湾。；沿革：1956年属付南公社4大队1队，1981年属付南乡石板垭村4大队1队，1992年撤乡并镇属鸣凤镇，2004年合村并组后属于鸣",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d59ae64025786e02f16a8449705d1a7b&year=0",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
@@ -117,10 +130,24 @@
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=C1074242958D8F05",
         "status": "公开网页核证",
         "detail": "核证常郭村周边存在“温家湾”自然地名。"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d59ae64025786e02f16a8449705d1a7b&year=0",
+        "detail": "标准地名代码 51092111022200000116（农村居民点）；来历：根据当地地形地貌及周围环境而得名。；含义：因该地温姓人多，故取名温家湾。；沿革：1956年属付南公社4大队1队，1981年属付南乡石板垭村4大队1队，1992年撤乡并镇属鸣凤镇，2004年合村并组后属于鸣凤镇石板垭村1组，取名温家湾至今。"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d59ae64025786e02f16a8449705d1a7b&year=0",
+        "detail": "因该地温姓人多，故取名温家湾。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "sc-p3-sn-px-xh",
@@ -317,7 +344,15 @@
         "publisher": "识典古籍",
         "date": "清道光",
         "summary": "《道光蓬溪县志》卷十四（王学曾妻温氏守节四十二年）",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHOypcC3pSdeu6ImtOhw4uELOAJh8CajwysR2pRTR4K_lsib0OKeitM7CVf7gHuVNWcv2RhDNmK4YrQWA6dWmHlNkxUbgL--aOz3l9RLEQsbdii1OgOtNsekBkv5ic5BrDiEwGn7_P9FycVM3oyt1l3cFVHnLoz6n6zKgVaQ==",
+        "url": "https://www.shidianguji.com/zh/book/CADAL11201611/chapter/1l3jckf75qlh0",
+        "grade": "A"
+      },
+      {
+        "title": "民政部《中国·国家地名信息库》 · 四川省遂宁市蓬溪县赤城镇（《道光蓬溪县志》王学曾妻温氏节孝脉络）",
+        "publisher": "民政部《中国·国家地名信息库》",
+        "date": "2026-12-18",
+        "summary": "标准地名代码 51092110025400000000（城堡）；来历：根据其历史意义而得名。；含义：因是古县城的遗址，故名。；沿革：唐兴县古县城遗址系唐中宗景龙二年（708年）唐兴县治由蓬川（今蓬溪县翔凤乡）徒赤城镇茶店子，唐天宝元年(742)，改唐兴县为蓬溪县，明洪武十三年（1",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ae4c3fbbe9b8796685fad0fcccf888be&year=0",
         "grade": "A"
       }
     ],
@@ -328,7 +363,14 @@
         "source": "《道光蓬溪县志》卷十四",
         "status": "已核原文",
         "detail": "原文记载蓬溪王学曾妻温氏守节四十二年。",
-        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHOypcC3pSdeu6ImtOhw4uELOAJh8CajwysR2pRTR4K_lsib0OKeitM7CVf7gHuVNWcv2RhDNmK4YrQWA6dWmHlNkxUbgL--aOz3l9RLEQsbdii1OgOtNsekBkv5ic5BrDiEwGn7_P9FycVM3oyt1l3cFVHnLoz6n6zKgVaQ=="
+        "url": "https://www.shidianguji.com/zh/book/CADAL11201611/chapter/1l3jckf75qlh0"
+      },
+      {
+        "item": "国家标准地名建档与来历核实",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ae4c3fbbe9b8796685fad0fcccf888be&year=0",
+        "detail": "标准地名代码 51092110025400000000（城堡）；来历：根据其历史意义而得名。；含义：因是古县城的遗址，故名。；沿革：唐兴县古县城遗址系唐中宗景龙二年（708年）唐兴县治由蓬川（今蓬溪县翔凤乡）徒赤城镇茶店子，唐天宝元年(742)，改唐兴县为蓬溪县，明洪武十三年（1372）治所迁至今赤城镇，茶店子作为由唐兴县至蓬溪县的古城县治旧址，长达六百余年的悠久历史。杜甫在此作有散文《唐兴县客馆记》。"
       }
     ],
     "verificationStatus": "verified",
