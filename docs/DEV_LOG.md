@@ -571,3 +571,16 @@
   - 渲染为原生 `<img>`（`-webkit-touch-callout: default`），配合醒目长按保存/转发微信朋友圈与小红书提示、下载按钮、复制链接及系统原生转发。
 - **默认主题切为「新中式方志」（[AppContext.tsx](../src/context/AppContext.tsx) / [index.css](../src/index.css)）**：将 `:root` CSS 变量与默认主题改为 `chronicle`（宣纸朱砂方志风），升级持久化键 `wen-theme-v2` 避免旧缓存覆盖。
 - **全站移动端横向防溢出修复（[VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) / [VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [HomePage.tsx](../src/pages/HomePage.tsx) / [LineagePage.tsx](../src/pages/LineagePage.tsx)）**：为多栏 CSS Grid 子列统一补齐 `min-w-0`、`overflow-hidden` 与 `break-words`，修复邻近长村名/长宗祠标签在移动端撑宽网格轨道导致段落被裁剪的问题，在 `390×844` 视口下 4 大核心路由实测溢出元素全部清零（`scrollWidth === 390`）。
+
+---
+
+### 2026-12-21 · 根治线上（www.wenxing.wiki）首次点开偶发白屏：首屏 JS 减重 88% + 异步分片重试 + HTML 零缓存 + 开屏与异常自愈
+- **根因定位**：
+  1. 原 [AppContext.tsx](../src/context/AppContext.tsx) 使用 `import.meta.glob(..., { eager: true })` 同步打包全部 2,653 座村落 JSON（7 个大区约 **8.2 MB / 3.0 MB gzip**），导致微信等移动端弱网首访必须等全部 11 个 JS 分片下完才能渲染首像素；
+  2. 实测 `www.wenxing.wiki` 边缘节点存在旧 `index.html` 缓存（`Age: 2270s`），新版本构建后旧哈希 JS 请求落入 `/* -> /index.html` 返回 `text/html`，导致 ES Module 加载失败；
+  3. 原 [index.html](../index.html) 挂载节点为空且缺少 `vite:preloadError` 自愈与 React `ErrorBoundary`。
+- **四层根治落地**：
+  - **首屏阻塞 JS 骤降 88%（3.0 MB → 356 KB gzip）**：新增 [loadVillages.ts](../src/utils/loadVillages.ts) 将 7 个大区村落分片改为挂载后后台异步拉取（单分片自动 3 次指数退避重试），[HomePage.tsx](../src/pages/HomePage.tsx) / [VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) 均补齐丝滑加载态；
+  - **0ms 宣纸朱砂「温」字开屏 + 异常看门狗（[index.html](../index.html)）**：JS 执行前即刻呈现品牌开屏加载态；监听脚本/分片加载报错，单次自动带时间戳无感刷新（`sessionStorage` 防循环），弱网超时弹出手动刷新按钮；
+  - **全链路异常兜底（[main.tsx](../src/main.tsx) / [ErrorBoundary.tsx](../src/components/ErrorBoundary.tsx)）**：监听 `vite:preloadError` 自动恢复陈旧构建分片，外层包裹 React `ErrorBoundary` 杜绝任何白屏；
+  - **边缘 HTML 禁止陈旧缓存（[edgeone.json](../edgeone.json)）**：为 `/` 与 `/index.html` 显式配置 `Cache-Control: no-cache, no-store, must-revalidate`。

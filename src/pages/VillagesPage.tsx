@@ -47,7 +47,15 @@ const FEATURE_LABELS: Record<Exclude<FeatureFilter, ''>, string> = {
 };
 
 export const VillagesPage: React.FC = () => {
-  const { isLocalEditable, villages: allVillages, lineageData, regionIndex } = useApp();
+  const {
+    isLocalEditable,
+    villages: allVillages,
+    loadingVillages,
+    villagesError,
+    refreshVillages,
+    lineageData,
+    regionIndex,
+  } = useApp();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -1204,7 +1212,28 @@ export const VillagesPage: React.FC = () => {
                   </div>
                 </aside>
               )}
-              {filteredVillages.length === 0 ? (
+              {loadingVillages && allVillages.length === 0 ? (
+                <div className="exhibit-card rounded-2xl p-8 text-center">
+                  <p className="font-serif text-base font-semibold text-ink">
+                    正在载入全国 2,653 座温姓村落档案…
+                  </p>
+                  <p className="mt-2 text-xs text-ink-muted">
+                    首次访问正在拉取全国 34 省档案分片，加载完成后自动缓存提速
+                  </p>
+                </div>
+              ) : villagesError && allVillages.length === 0 ? (
+                <div className="exhibit-card rounded-2xl p-8 text-center">
+                  <p className="font-serif text-base font-semibold text-ink">村落档案加载遇到网络波动</p>
+                  <p className="mt-2 text-xs text-ink-muted">{villagesError}</p>
+                  <button
+                    type="button"
+                    onClick={() => void refreshVillages()}
+                    className="mt-4 rounded-lg bg-accent px-4 py-2 text-xs font-medium text-white"
+                  >
+                    重新加载档案
+                  </button>
+                </div>
+              ) : filteredVillages.length === 0 ? (
                 <div className="exhibit-card rounded-2xl p-6 text-center sm:p-8">
                   <p className="font-serif text-base font-semibold text-ink sm:text-lg">
                     {selectedCity

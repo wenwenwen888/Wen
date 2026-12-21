@@ -40,7 +40,15 @@ import { buildAmapNavigationUrl, getVillageCity, shortCityName } from '../utils/
 export const VillageDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { isLocalEditable, villages, lineageData, openGlossary } = useApp();
+  const {
+    isLocalEditable,
+    villages,
+    loadingVillages,
+    villagesError,
+    refreshVillages,
+    lineageData,
+    openGlossary,
+  } = useApp();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
   const [detailMapTab, setDetailMapTab] = useState<'offline' | 'amap'>('offline');
@@ -75,6 +83,32 @@ export const VillageDetailPage: React.FC = () => {
   }, [village?.findings]);
 
   if (!village) {
+    if (loadingVillages && villages.length === 0) {
+      return (
+        <div className="mx-auto max-w-4xl px-4 py-20 text-center">
+          <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-xl border border-borderc bg-surface font-serif text-xl font-bold text-accent shadow-sm">
+            温
+          </div>
+          <h1 className="mt-4 font-serif text-xl font-bold text-ink">正在载入村落档案…</h1>
+          <p className="mt-2 text-xs text-ink-muted">正在加载全国 2,653 座温姓村落志数据，请稍候</p>
+        </div>
+      );
+    }
+    if (villagesError) {
+      return (
+        <div className="mx-auto max-w-4xl px-4 py-20 text-center">
+          <h1 className="font-serif text-xl font-bold text-ink">村落档案加载波动</h1>
+          <p className="mt-2 text-xs text-ink-muted">{villagesError}</p>
+          <button
+            type="button"
+            onClick={() => void refreshVillages()}
+            className="mt-5 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-white"
+          >
+            <span>重新加载档案</span>
+          </button>
+        </div>
+      );
+    }
     return (
       <div className="mx-auto max-w-4xl px-4 py-16 text-center">
         <h1 className="font-serif text-2xl font-bold text-ink">未找到该村落档案</h1>

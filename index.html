@@ -9,11 +9,128 @@
     <title>中华温氏村落志 · 温姓源流与村落数字文化展厅</title>
     <meta
       name="description"
-      content="搜集并整理全国（含港澳台）温姓聚居村落、迁徙脉络、世系字辈与地方史志的数字文化展厅，全国普查重点补录福建、江西和广西。"
+      content="搜集并整理全国（含港澳台）温姓聚居村落、迁徙脉络、世系字辈与地方史志的数字文化展厅，覆盖全国 34 省 2,653 座温姓村落。"
     />
+    <style>
+      #wen-boot-splash {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: #f7f2e7;
+        color: #231d17;
+        font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        text-align: center;
+      }
+      #wen-boot-seal {
+        width: 60px;
+        height: 60px;
+        border-radius: 14px;
+        background: linear-gradient(145deg, #a8382c, #81241b);
+        border: 2px solid #d4b06a;
+        color: #fff9ee;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        font-weight: 700;
+        font-family: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+        box-shadow: 0 8px 24px rgba(129, 36, 27, 0.22);
+      }
+      #wen-boot-bar {
+        width: 140px;
+        height: 3px;
+        margin-top: 18px;
+        border-radius: 99px;
+        background: #e5dac5;
+        overflow: hidden;
+        position: relative;
+      }
+      #wen-boot-bar::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        width: 45%;
+        border-radius: 99px;
+        background: #9a3328;
+        animation: wenBootSlide 1.2s ease-in-out infinite;
+      }
+      @keyframes wenBootSlide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(260%); }
+      }
+      #wen-boot-retry {
+        display: none;
+        margin-top: 18px;
+        padding: 9px 18px;
+        border-radius: 10px;
+        border: none;
+        background: #9a3328;
+        color: #fff;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="wen-boot-splash" aria-live="polite">
+        <div id="wen-boot-seal">温</div>
+        <div style="margin-top: 14px; font-size: 18px; font-weight: 700; font-family: 'Songti SC', 'Noto Serif SC', Georgia, serif;">
+          中华温氏村落志
+        </div>
+        <div id="wen-boot-hint" style="margin-top: 6px; font-size: 12px; color: #665a4c;">
+          正在开启温姓源流与全国村落数字展厅…
+        </div>
+        <div id="wen-boot-bar"></div>
+        <button id="wen-boot-retry" type="button" onclick="window.location.reload()">
+          点击刷新重新加载
+        </button>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var KEY = 'wen_boot_auto_retry';
+        function tryRecoverOnce() {
+          if (window.__WEN_MOUNTED__) return;
+          try {
+            var last = Number(sessionStorage.getItem(KEY) || '0');
+            if (Date.now() - last > 15000) {
+              sessionStorage.setItem(KEY, String(Date.now()));
+              var u = new URL(window.location.href);
+              u.searchParams.set('_r', String(Date.now()));
+              window.location.replace(u.toString());
+              return;
+            }
+          } catch (e) {}
+          var hint = document.getElementById('wen-boot-hint');
+          var btn = document.getElementById('wen-boot-retry');
+          if (hint) hint.textContent = '网络较慢或页面资源已更新，请点击下方按钮刷新';
+          if (btn) btn.style.display = 'inline-block';
+        }
+        window.addEventListener(
+          'error',
+          function (ev) {
+            var target = ev && ev.target;
+            if (target && (target.tagName === 'SCRIPT' || target.tagName === 'LINK')) {
+              tryRecoverOnce();
+            }
+          },
+          true
+        );
+        setTimeout(function () {
+          if (!window.__WEN_MOUNTED__) {
+            var hint = document.getElementById('wen-boot-hint');
+            var btn = document.getElementById('wen-boot-retry');
+            if (hint) hint.textContent = '当前移动网络较慢，正在努力加载，也可点击立即刷新';
+            if (btn) btn.style.display = 'inline-block';
+          }
+        }, 9000);
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

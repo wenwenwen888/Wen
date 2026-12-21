@@ -9,19 +9,10 @@ import type {
   WenHistoryData,
 } from '../types/wen';
 import { projectArchive } from '../kinship.js';
+import { loadStaticVillages } from '../utils/loadVillages';
 import historyJson from '../../data/history/wen-history.json';
 import lineagesJson from '../../data/lineages/qingyuan-lineages.json';
 import regionsJson from '../../data/regions/regions-index.json';
-
-// 静态打包所有 data/villages/**/*.json，既保证生产构建纯静态可用，也能作为本地初始化数据
-const villageModules = import.meta.glob('../../data/villages/**/*.json', {
-  eager: true,
-  import: 'default',
-}) as Record<string, Village[]>;
-
-const INITIAL_STATIC_VILLAGES: Village[] = Object.values(villageModules)
-  .flatMap((arr) => (Array.isArray(arr) ? arr : []))
-  .sort((a, b) => a.district.localeCompare(b.district, 'zh-CN') || a.name.localeCompare(b.name, 'zh-CN'));
 
 interface AppContextValue {
   theme: ThemeMode;
@@ -32,6 +23,7 @@ interface AppContextValue {
   rawVillages: Village[];
   villages: Village[];
   loadingVillages: boolean;
+  villagesError: string | null;
   isLocalEditable: boolean;
   historyData: WenHistoryData;
   lineageData: LineageDataset;
@@ -58,16 +50,21 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return saved === 'large' ? 'large' : 'normal';
   });
 
-  const [rawVillages, setVillages] = useState<Village[]>(INITIAL_STATIC_VILLAGES);
-  const [loadingVillages, setLoadingVillages] = useState(false);
+  const [rawVillages, setVillages] = useState<Village[]>([]);
+  const [loadingVillages, setLoadingVillages] = useState(true);
+  const [villagesError, setVillagesError] = useState<string | null>(null);
   const [isLocalEditable, setIsLocalEditable] = useState(false);
 
   const [glossaryOpen, setGlossaryOpen] = useState(false);
   const [activeGlossaryTerm, setActiveGlossaryTerm] = useState<GlossaryItem | null>(null);
 
   const historyData = historyJson as WenHistoryData;
-  const {villages, graph:lineageData} = useMemo(() =>
-    projectArchive(rawVillages, lineagesJson as LineageDataset), [rawVillages]);
+  const { villages, graph: lineageData } = useMemo(() => {
+    if (rawVillages.length === 0) {
+      return { villages: [] as Village[], graph: lineagesJson as LineageDataset };
+    }
+    return projectArchive(rawVillages, lineagesJson as LineageDataset);
+  }, [rawVillages]);
   const regionIndex = regionsJson as RegionIndex;
 
   useEffect(() => {
@@ -81,26 +78,39 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, [fontScale]);
 
   const refreshVillages = useCallback(async () => {
-    if (!import.meta.env.DEV || !['127.0.0.1','localhost','[::1]'].includes(location.hostname)) {
-      setIsLocalEditable(false);
-      return;
-    }
     setLoadingVillages(true);
-    try {
-      const resp = await fetch('/api/local-data/villages');
-      if (resp.ok) {
-        const data = await resp.json();
-        if (data.ok && Array.isArray(data.villages)) {
-          const sorted = [...data.villages].sort(
-            (a: Village, b: Village) =>
-              a.district.localeCompare(b.district, 'zh-CN') || a.name.localeCompare(b.name, 'zh-CN')
-          );
-          setVillages(sorted);
-          setIsLocalEditable(true);
+    setVillagesError(null);
+    const canLocalEdit =
+      import.meta.env.DEV && ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname);
+
+    if (canLocalEdit) {
+      try {
+        const resp = await fetch('/api/local-data/villages');
+        if (resp.ok) {
+          const data = await resp.json();
+          if (data.ok && Array.isArray(data.villages)) {
+            const sorted = [...data.villages].sort(
+              (a: Village, b: Village) =>
+                a.district.localeCompare(b.district, 'zh-CN') || a.name.localeCompare(b.name, 'zh-CN')
+            );
+            setVillages(sorted);
+            setIsLocalEditable(true);
+            setLoadingVillages(false);
+            return;
+          }
         }
+      } catch {
+        setIsLocalEditable(false);
       }
-    } catch {
+    } else {
       setIsLocalEditable(false);
+    }
+
+    try {
+      const staticRows = await loadStaticVillages();
+      setVillages(staticRows);
+    } catch (err) {
+      setVillagesError(err instanceof Error ? err.message : '村落档案加载失败，请稍后重试');
     } finally {
       setLoadingVillages(false);
     }
@@ -198,6 +208,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       villages,
       rawVillages,
       loadingVillages,
+      villagesError,
       isLocalEditable,
       historyData,
       lineageData,
@@ -219,6 +230,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       villages,
       rawVillages,
       loadingVillages,
+      villagesError,
       isLocalEditable,
       historyData,
       lineageData,

@@ -20,7 +20,7 @@ import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
 
 
 export const HomePage: React.FC = () => {
-  const { historyData, villages, lineageData, openGlossary } = useApp();
+  const { historyData, villages, loadingVillages, lineageData, openGlossary } = useApp();
   const [showAllProvinces, setShowAllProvinces] = useState(false);
 
   const coveredProvinces = Array.from(new Set(villages.map((v) => v.regionPath[0])));
@@ -152,14 +152,17 @@ export const HomePage: React.FC = () => {
             <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">当前收录温姓村落/聚落</div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
-                {villages.length} <span className="text-sm font-normal text-ink-muted">处</span>
+                {villages.length > 0 ? villages.length : loadingVillages ? '2,653' : 0}{' '}
+                <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </div>
             <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">已覆盖省 / 地市</div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink">
-                {coveredProvinces.length}{' '}
-                <span className="text-sm font-normal text-ink-muted">省 · {coveredCitiesCount} 市</span>
+                {coveredProvinces.length > 0 ? coveredProvinces.length : loadingVillages ? 34 : 0}{' '}
+                <span className="text-sm font-normal text-ink-muted">
+                  省 · {coveredCitiesCount > 0 ? coveredCitiesCount : loadingVillages ? '300+' : 0} 市
+                </span>
               </div>
             </div>
             <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
@@ -172,7 +175,7 @@ export const HomePage: React.FC = () => {
             <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">逐条史料考证记录</div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary">
-                {totalFindingsCount.toLocaleString()}{' '}
+                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,773' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
             </div>
