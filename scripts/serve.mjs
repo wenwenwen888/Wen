@@ -2,6 +2,21 @@ import { networkInterfaces } from 'node:os'
 import { preview } from 'vite'
 
 // Only serve production assets. Never load the development editor's write API.
+const hlsMimePlugin = {
+  name: 'wen-hls-mime',
+  configurePreviewServer(server) {
+    server.middlewares.use((req, res, next) => {
+      const url = (req.url || '').split('?')[0]
+      if (url.endsWith('.m3u8')) {
+        res.setHeader('Content-Type', 'application/vnd.apple.mpegurl; charset=utf-8')
+      } else if (url.endsWith('.ts') && url.startsWith('/film/')) {
+        res.setHeader('Content-Type', 'video/mp2t')
+      }
+      next()
+    })
+  },
+}
+
 const addresses = Object.entries(networkInterfaces())
   .filter(([name]) => !/VMware|vEthernet|VirtualBox/i.test(name))
   .flatMap(([, rows]) => rows)
@@ -15,6 +30,7 @@ try {
     const server = await preview({
       configFile: false,
       publicDir: false,
+      plugins: [hlsMimePlugin],
       preview: { host, port, strictPort: true, cors: false, open: false },
     })
     servers.push(server)

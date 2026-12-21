@@ -16,6 +16,7 @@ import {
 import { useApp } from '../context/AppContext';
 import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
+import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
 
 
 export const HomePage: React.FC = () => {
@@ -223,19 +224,13 @@ export const HomePage: React.FC = () => {
             </p>
           </div>
           <div className="overflow-hidden rounded-xl bg-black shadow-sm lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1">
-            <video
-              className="aspect-video w-full bg-black object-cover"
-              controls
-              playsInline
-              preload="metadata"
-              controlsList="nodownload"
+            <HlsVideoPlayer
+              src="/film/hls/wen.m3u8"
               poster="/film/poster.jpg"
-              aria-label="一字乡关，中华温氏三千年源流与发展，含中文字幕"
-            >
-              <source src="/film/wen.mp4" type="video/mp4" />
-              <track kind="captions" src="/film/wen.vtt" srcLang="zh-CN" label="中文字幕（画面已内嵌字幕）" />
-              <a href="/film/wen.mp4">打开影片</a>
-            </video>
+              vttSrc="/film/wen.vtt"
+              vttLabel="中文字幕（画面已内嵌字幕）"
+              ariaLabel="一字乡关，中华温氏三千年源流与发展，含中文字幕"
+            />
           </div>
           <details className="px-1 text-xs leading-relaxed text-ink-muted lg:col-span-2">
             <summary className="cursor-pointer py-1 font-medium text-accent">

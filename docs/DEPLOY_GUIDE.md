@@ -1,7 +1,7 @@
 # 中华温氏村落志 · 静态构建与上线部署指南（DEPLOY_GUIDE）
 
-> **适用版本**：P3.8 收官正式版（全国 34/34 省区市 · 1,600 处档案 · 164 条支脉 · 268 图谱节点 · 35 份离线 GeoJSON）
-> **构建产物**：纯前端静态站点 `dist/`，生产构建自动剥离 `/api/local-data` 本地写盘中间件，零后端依赖，可部署至任意静态托管平台或自有服务器。
+> **适用版本**：P10+ 正式版（全国 34/34 省区市 · 2,653 处档案 · 192 条支脉 · 440 图谱节点 · 35 份离线 GeoJSON · HLS 无损切片高清短片）
+> **构建产物**：纯前端静态站点 `dist/`（约 254 MB / ~1,980 文件，**全站最大单文件仅 6.2 MB，100% 满足 25 MB 单文件上限**），生产构建自动剥离 `/api/local-data` 本地写盘中间件，零后端依赖。
 
 ---
 
@@ -47,7 +47,21 @@ VITE_AMAP_SECURITY_CODE=你的高德安全密钥
 
 由于项目采用 React Router `BrowserRouter`（历史模式路由 `/villages/:id`、`/lineage`），部署时必须配置 **SPA 路由回退至 `/index.html`**。
 
-### 方案 A：Vercel（推荐，支持全球 CDN 与大文件）
+### 首选方案：腾讯云 EdgeOne Pages（已内置 `edgeone.json` + 无损 HLS 切片，开箱即用）
+
+1. 在腾讯云 EdgeOne Pages 控制台选择 **「连接 Git 仓库」** 并授权导入 `wenwenwen888/Wen`（分支 `main`）。
+   > 注意：全站约 1,980 个静态文件，请务必使用 **Git 自动构建**（支持最多 20,000 文件），不要用控制台手动拖文件夹直传（仅限 1,000 文件）。
+2. 构建配置填写：
+   - **Framework Preset**：`Vite`
+   - **Build Command**：`npm run build`
+   - **Output Directory**：`dist`
+   - **Node.js Version**：`18` 或 `20`
+3. 仓库根目录已内置官方路由与缓存配置 **[edgeone.json](../edgeone.json)**：
+   - 自动将所有 SPA 路由（如 `/villages/:id`、`/lineage`）透明重写至 `/index.html`；
+   - 自动为 `/film/hls/*.m3u8` 与 `/film/hls/*.ts` 注入标准流媒体 MIME 头与 CDN 长期缓存。
+4. 首页纪录片已采用 **无损 HLS 切片（26 个 1.2–4.8 MB 分片）**，整站最大单文件仅 6.2 MB，远低于 EdgeOne Pages 25 MB 单文件限制，且 Safari 原生播放、Chrome/安卓自动通过 `hls.js` 按需流式播放。
+
+### 方案 A：Vercel（支持全球 CDN 与大文件）
 
 1. 导入 GitHub 仓库（Framework Preset 选择 `Vite`）。
 2. Build Command：`npm run build`，Output Directory：`dist`。

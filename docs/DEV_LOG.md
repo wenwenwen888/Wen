@@ -553,3 +553,11 @@
   - [HomePage.tsx](../src/pages/HomePage.tsx)：全国 34 省收录与考证进度大盘（支持点击直达各省名录）；
   - [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) & [LineagePage.tsx](../src/pages/LineagePage.tsx)：多图左右切换/键盘灯箱、Wikimedia 图源原链与公版实拍标识、修复 366 条 `http://` 链接可点、打通「详情页字辈 → 迁徙页跨省同宗比对」、移动端逐项考证折叠展开。
 - **终验与推送**：`npm run typecheck`、`WEN_BASELINE=1 npm test`（10/10）、`npm run review`、`npm run build`（5.65s，0 警告）全绿通过，5189 预览 HTTP 200，已提交并推送至 `origin/main`。
+
+---
+
+### 2026-12-21 · 短片高清展签重绘、迁徙图全屏手势与搜索居中修复、「温」字朱砂印图标及 EdgeOne Pages 上架就绪（HLS 无损切片）
+- **高清短片左上角展签重绘 + 无损 HLS 切片**：为全部 13 个历史章节以 2× 超采样重绘深墨青磨砂博物馆展签；随后使用 `ffmpeg -c copy` 将 67 MB 原画质短片无损切片为 `public/film/hls/wen.m3u8` + 26 个 `1.2–4.8 MB` `.ts` 分片（零画质损耗），新增跨端 [HlsVideoPlayer.tsx](../src/components/HlsVideoPlayer.tsx)（Safari/iOS 原生 HLS，Chrome/安卓按需懒加载 `hls.js`），全站 `dist/` 最大单文件降至 **6.2 MB**（彻底满足 EdgeOne Pages / Cloudflare Pages 25 MB 单文件上限）。
+- **迁徙图交互修复（[LineagePage.tsx](../src/pages/LineagePage.tsx)）**：全屏模式默认开启手势并覆写 ECharts `GraphView` `RoamController.setPointerChecker` 彻底修复空白区域拖不动问题；修复搜索跨视角切换提前返回缺陷，点选或回车即自动平移居中、放大并施以金边光晕与朱红常驻标牌高亮。
+- **「温」字朱砂印品牌与标签图标**：定制行楷朱砂双金框印章图标 [wen-seal.png](../public/images/wen-seal.png) 与 [favicon.png](../public/favicon.png) / [apple-touch-icon.png](../public/apple-touch-icon.png)，替换 [Layout.tsx](../src/components/Layout.tsx) 左上角文字并接入 [index.html](../index.html)。
+- **EdgeOne Pages 官方配置**：根目录新增 [edgeone.json](../edgeone.json)（SPA 重写 + HLS MIME 与 CDN 长期缓存头），同步更新 [serve.mjs](../scripts/serve.mjs) 预览 MIME 支持与 [DEPLOY_GUIDE.md](./DEPLOY_GUIDE.md)。
