@@ -595,3 +595,18 @@
   - [VillagesPage.tsx](../src/pages/VillagesPage.tsx)：将原暴露 `P2/P3/P4` 内部批次名的「核实范围」下拉框替换为面向访客的**「按核验状态筛选（已核实档案 / 部分核实 / 待考线索）」**；
   - [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)：隐藏顶部 `P2/P3/P4` 内部开发批次标签，并将空分支/缺图提示里的「本地表单补充」改为引导邮件联系 `wenwenwen888@live.com`；
   - [HomePage.tsx](../src/pages/HomePage.tsx) & [AmapVillageMap.tsx](../src/components/AmapVillageMap.tsx)：清理过期画面角标措辞与 `localStorage` 技术术语。
+
+---
+
+### 2026-12-21 · 补录清远定安秉習公支系 5 份一手村史文稿、9 张实拍及韶关新丰遥田定公围专档（总计 2,654 村 / 50 位人物）
+- **实拍图入库（`public/images/real/qingyuan/`，共 9 张 1600px 高清渐进式 JPG）**：
+  - 井头寮村：秉習温公祠实拍 + 村落航拍全景；
+  - 合胜村：以霖温公祠正面实拍 + 青砖传统民居排屋古建群 + 村落航拍全景；
+  - 花街巷村：观敬温公祠实拍 + 背山面塘航拍全景；
+  - 韶关新丰遥田镇维新村·定公围：定公围门楼与温政公重建碑实拍 + 温氏琏公祠实拍。
+- **一手村史与宗亲文献整合**：
+  - 梳理入库温记荣撰《鸡母石村秉习公支系村史》《修谱随想录》《致新丰修谱编委信》及《井头寮村文稿（初1）》《合胜村文稿（初1）》共 5 份珍贵文稿；
+  - 全面补强 [qingcheng.json](../data/villages/guangdong/qingyuan/qingcheng.json) 中**井头寮村**、**合胜村**、**花街巷村**三处档案，确证花街巷「观敬温公祠」（秉習公次子房）与 2013 年《太原温氏万一郎族谱》藏谱线索，廓清鱼仔埇→鸡母石（鸡乸石）→井头寮地名演变及 1995/1996 重修秉習祖祠、三初小学、三处祖墓与 1996 年 12 月赴新丰定公围寻根史实；
+  - 于 [shaoguan.json](../data/villages/guangdong/shaoguan/shaoguan.json) 新增 **新丰遥田镇维新村 · 定公围（`gd-sg-xf-yt-dgw`）** 独立专档并与井头寮村双向关联（全库增至 **2,654 条档案**）；
+  - 于 [people.json](../data/people/people.json) 丰富秉習公、以霖公条目，并新增**观恭公、观敬公、观昌公**三大房直系世系（全库增至 **50 位人物 / 40 条关系**）。
+- **页脚署名升级（[Layout.tsx](../src/components/Layout.tsx) / [SourceAndFeedbackModal.tsx](../src/components/SourceAndFeedbackModal.tsx)）**：正式署名「本网站资料由清远井头寮村秉習公后人收集整理」。

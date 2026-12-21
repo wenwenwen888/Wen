@@ -25,7 +25,7 @@ const PERSON_GROUPS: Array<{ id: string; label: string; match: (id: string) => b
   {
     id: 'lingnan',
     label: '岭南广府与清远',
-    match: id => ['bingxi', 'yilin', 'wen-nangang', 'wen-zhaoji', 'wen-jiulang', 'wen-wenning', 'wen-zhongfu', 'wen-zhongdian', 'wen-zhongmei'].includes(id),
+    match: id => ['bingxi', 'guangong', 'guanjing', 'guanchang', 'yilin', 'wen-nangang', 'wen-zhaoji', 'wen-jiulang', 'wen-wenning', 'wen-zhongfu', 'wen-zhongdian', 'wen-zhongmei'].includes(id),
   },
   {
     id: 'ganzhe',

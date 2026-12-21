@@ -4,20 +4,49 @@
       "id": "bingxi",
       "name": "秉習公",
       "villageId": "gd-qy-qc-lt-jtl",
-      "role": "清城龙塘井头寮宗祠奉祀先祖",
-      "note": "与秉習温公祠相关。是否为开基祖待考。",
-      "source": "井头寮宗亲口述",
-      "status": "待核"
+      "role": "清城龙塘定安井头寮开基始祖 · 秉習温公祠奉祀先祖",
+      "note": "原籍古长宁（今韶关新丰县遥田镇定公围村），明末清初南迁清远龙塘定安鱼仔埇（鸡母石/井头寮）开基，育长子观恭、次子观敬、三子观昌三大房（衍十七孙），传至当代逾十二代。",
+      "source": "温记荣《鸡母石村秉习公支系村史》及《井头寮村文稿（初1）》",
+      "status": "待核",
+      "relatedVillageId": "gd-sg-xf-yt-dgw"
     },
     {
       "id": "yilin",
       "name": "以霖公",
       "villageId": "gd-qy-qc-lt-jtl",
       "relatedVillageId": "gd-qy-qc-lt-hs",
-      "role": "秉習公曾孙 · 合胜以霖温公祠先祖",
-      "note": "与秉習公之间两代名讳待考。",
-      "source": "井头寮宗亲口述",
+      "role": "秉習公曾孙 · 合胜村以霖温公祠先祖",
+      "note": "合胜村「以霖温公祠」始建于清末，2011年列为清城区不可移动文物；据宗亲口述与文稿为秉習公曾孙，中间两代名讳待核老谱。",
+      "source": "《合胜村文稿（初1）》及清城区不可移动文物名录",
       "status": "待核"
+    },
+    {
+      "id": "guangong",
+      "name": "观恭公",
+      "villageId": "gd-qy-qc-lt-jtl",
+      "role": "秉習公长子 · 定安温氏大房先祖",
+      "note": "据温记荣《鸡母石村秉习公支系村史》记载，为始祖秉習公长子，房下衍六孙，为定安温氏三大房之大房。",
+      "source": "温记荣《鸡母石村秉习公支系村史》",
+      "status": "宗亲文献实录"
+    },
+    {
+      "id": "guanjing",
+      "name": "观敬公",
+      "villageId": "gd-qy-qc-lt-hjx",
+      "relatedVillageId": "gd-qy-qc-lt-jtl",
+      "role": "秉習公次子 · 花街巷观敬温公祠奉祀先祖",
+      "note": "据温记荣《鸡母石村秉习公支系村史》记载，为始祖秉習公次子，房下衍六孙；清城龙塘定安花街巷村建有「观敬温公祠」（联曰「观德如山重，敬恩似海深」）。",
+      "source": "温记荣《鸡母石村秉习公支系村史》及花街巷观敬温公祠实拍",
+      "status": "宗亲实拍与文献已核"
+    },
+    {
+      "id": "guanchang",
+      "name": "观昌公",
+      "villageId": "gd-qy-qc-lt-jtl",
+      "role": "秉習公三子 · 定安温氏三房先祖",
+      "note": "据温记荣《鸡母石村秉习公支系村史》记载，为始祖秉習公季子，房下衍五孙，为定安温氏三大房之三房，其后裔有40余人定居香港。",
+      "source": "温记荣《鸡母石村秉习公支系村史》",
+      "status": "宗亲文献实录"
     },
     {
       "id": "wen-nangang",
@@ -853,6 +882,27 @@
       "kind": "fatherSon",
       "source": "台湾客家委员会全球资讯网（高雄师范大学研究论文 PDF）",
       "status": "已核原文"
+    },
+    {
+      "from": "bingxi",
+      "to": "guangong",
+      "kind": "fatherSon",
+      "source": "温记荣《鸡母石村秉习公支系村史》及《井头寮村文稿（初1）》",
+      "status": "宗亲文献实录"
+    },
+    {
+      "from": "bingxi",
+      "to": "guanjing",
+      "kind": "fatherSon",
+      "source": "温记荣《鸡母石村秉习公支系村史》及花街巷观敬温公祠实拍",
+      "status": "宗亲实拍与文献已核"
+    },
+    {
+      "from": "bingxi",
+      "to": "guanchang",
+      "kind": "fatherSon",
+      "source": "温记荣《鸡母石村秉习公支系村史》及《井头寮村文稿（初1）》",
+      "status": "宗亲文献实录"
     }
   ]
 }

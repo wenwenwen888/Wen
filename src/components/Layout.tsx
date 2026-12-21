@@ -220,6 +220,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
                 公益数字文化展厅，以通俗、严谨、可视化的方式整理全国 34 省级行政区（含港澳台）温姓村落、宗祠、历史迁徙脉络与世系字辈，方便海内外温氏宗亲寻根问祖。
               </p>
+              <p className="mt-2.5 inline-block rounded-md border border-borderc bg-canvas/80 px-2.5 py-1 text-xs font-medium text-ink">
+                本网站资料由清远井头寮村秉習公后人收集整理
+              </p>
             </div>
             <div>
               <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">

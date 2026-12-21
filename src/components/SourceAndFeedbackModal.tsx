@@ -90,7 +90,7 @@ export const SourceAndFeedbackModal: React.FC<SourceAndFeedbackModalProps> = ({
               <span>一、公开信息来源构成</span>
             </h3>
             <p className="text-ink-muted">
-              本站为公益性质的中华温氏数字文化整理项目，全部村落、宗祠、迁徙与人物资料均整理自互联网公开合法文献与数据库，不收录任何未公开个人隐私，亦不杜撰祖先、世次或字辈：
+              本网站资料由清远井头寮村秉習公后人收集整理，为公益性质的中华温氏数字文化展厅。全站村落、宗祠、迁徙与人物资料均整理自互联网公开合法文献、地方志书及热心宗亲实录投稿，不收录任何未公开个人隐私，亦不杜撰祖先、世次或字辈：
             </p>
             <ul className="space-y-2 rounded-xl border border-borderc bg-canvas/70 p-3.5 text-xs sm:p-4">
               <li>
