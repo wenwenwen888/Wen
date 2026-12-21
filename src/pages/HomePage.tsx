@@ -252,7 +252,7 @@ export const HomePage: React.FC = () => {
               ，太原祁县温峤事迹见《晋书》，唐初温大雅、温彦博、温大有“一门三公”与温庭筠传记见《旧唐书》《新唐书》。
             </p>
             <p className="mt-2">
-              实景素材来自 Wikimedia Commons 公版/CC 摄影（河南黄河段、福建客家土楼、广东梅州兴宁围龙屋、广州陈家祠，遵循 CC BY-SA 4.0），其余历史场景为 AI 文案插画示意（画面右上角均已清晰标注）。旁白采用神经网络央视播音男声，配乐选用古典中国风曲目《Shenyang》（Kevin MacLeod, CC BY 3.0）与《Guzheng Morning》（Antti Luode, CC BY 3.0）。
+              实景素材来自 Wikimedia Commons 公版/CC 摄影（河南黄河段、福建客家土楼、广东梅州兴宁围龙屋、广州陈家祠，遵循 CC BY-SA 4.0），其余历史场景为 AI 文案插画示意。旁白采用神经网络央视播音男声，配乐选用古典中国风曲目《Shenyang》（Kevin MacLeod, CC BY 3.0）与《Guzheng Morning》（Antti Luode, CC BY 3.0）。
             </p>
           </details>
         </div>

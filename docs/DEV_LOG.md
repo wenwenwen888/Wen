@@ -584,3 +584,14 @@
   - **0ms 宣纸朱砂「温」字开屏 + 异常看门狗（[index.html](../index.html)）**：JS 执行前即刻呈现品牌开屏加载态；监听脚本/分片加载报错，单次自动带时间戳无感刷新（`sessionStorage` 防循环），弱网超时弹出手动刷新按钮；
   - **全链路异常兜底（[main.tsx](../src/main.tsx) / [ErrorBoundary.tsx](../src/components/ErrorBoundary.tsx)）**：监听 `vite:preloadError` 自动恢复陈旧构建分片，外层包裹 React `ErrorBoundary` 杜绝任何白屏；
   - **边缘 HTML 禁止陈旧缓存（[edgeone.json](../edgeone.json)）**：为 `/` 与 `/index.html` 显式配置 `Cache-Control: no-cache, no-store, must-revalidate`。
+
+---
+
+### 2026-12-21 · 页脚正式化改造（数据来源、纠错说明弹窗与联系邮箱）及全站测试/内部文案清理
+- **页脚与来源说明弹窗（[Layout.tsx](../src/components/Layout.tsx) / [SourceAndFeedbackModal.tsx](../src/components/SourceAndFeedbackModal.tsx)）**：
+  - 移除页脚「清远卷 · 资料验收」与「本地协作与演进 / npm run dev」内部开发提示；
+  - 升级为面向公众的三栏页脚：**「中华温氏村落志」**、**「数据来源与核验规范」**（支持一键展开完整《数据来源与纠错说明》弹窗，详列四大公开信息来源与 A/B/C 分级原则）、**「资料纠错与宗亲投稿」**（公开联系邮箱 `wenwenwen888@live.com`，支持点击发邮件与一键复制）。
+- **全站测试/阶段遗留信息清理**：
+  - [VillagesPage.tsx](../src/pages/VillagesPage.tsx)：将原暴露 `P2/P3/P4` 内部批次名的「核实范围」下拉框替换为面向访客的**「按核验状态筛选（已核实档案 / 部分核实 / 待考线索）」**；
+  - [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)：隐藏顶部 `P2/P3/P4` 内部开发批次标签，并将空分支/缺图提示里的「本地表单补充」改为引导邮件联系 `wenwenwen888@live.com`；
+  - [HomePage.tsx](../src/pages/HomePage.tsx) & [AmapVillageMap.tsx](../src/components/AmapVillageMap.tsx)：清理过期画面角标措辞与 `localStorage` 技术术语。

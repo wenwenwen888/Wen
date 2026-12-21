@@ -3,18 +3,23 @@ import { Link, NavLink } from 'react-router-dom';
 import {
   ArrowUp,
   BookOpen,
+  Check,
   Compass,
+  Copy,
   FileEdit,
   GitBranch,
   Landmark,
+  Mail,
   Menu,
   Palette,
   Share2,
+  ShieldCheck,
   Type,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { GlossaryModal } from './GlossaryModal';
+import { CONTACT_EMAIL, SourceAndFeedbackModal } from './SourceAndFeedbackModal';
 
 const SharePosterModal = lazy(() =>
   import('./SharePosterModal').then((m) => ({ default: m.SharePosterModal }))
@@ -25,7 +30,26 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const [sourceModalOpen, setSourceModalOpen] = useState(false);
+  const [emailCopied, setEmailCopied] = useState(false);
   const [showBackTop, setShowBackTop] = useState(false);
+
+  const handleCopyContactEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(CONTACT_EMAIL);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = CONTACT_EMAIL;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+    setEmailCopied(true);
+    setTimeout(() => setEmailCopied(false), 2200);
+  };
 
   useEffect(() => {
     const onScroll = () => setShowBackTop(window.scrollY > 420);
@@ -194,32 +218,58 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <span>中华温氏村落志</span>
               </div>
               <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                以通俗、严谨、可视化的方式整理全国 34 省级行政区（含港澳台）温姓村落、宗祠与迁徙脉络，当前持续推进存量档案的史料深度补全。
+                公益数字文化展厅，以通俗、严谨、可视化的方式整理全国 34 省级行政区（含港澳台）温姓村落、宗祠、历史迁徙脉络与世系字辈，方便海内外温氏宗亲寻根问祖。
               </p>
-              {import.meta.env.PROD && (
-                <a href="/qingyuan-review.html" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline">
-                  清远卷 · 资料验收 →
+            </div>
+            <div>
+              <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">
+                数据来源与核验规范
+              </h4>
+              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
+                全站资料整理自民政部国家地名信息库、各级政务与文保官网、历代古籍县志及公开族谱文献，按 A/B/C 分级并附原文出处；实拍与示意配图均清晰标注来源属性，不虚构世系与字辈。
+              </p>
+              <button
+                type="button"
+                onClick={() => setSourceModalOpen(true)}
+                className="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
+              >
+                <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
+                <span>查看完整数据来源与纠错说明 →</span>
+              </button>
+            </div>
+            <div>
+              <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">
+                资料纠错与宗亲投稿
+              </h4>
+              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
+                因大量老族谱与自然村现状尚未上网，公开史料难免有遗漏或误差。欢迎提供家乡村落信息、族谱字辈、宗祠实拍或勘误建议，核实后将第一时间更新入库。
+              </p>
+              <div className="mt-2.5 flex flex-wrap items-center gap-2">
+                <a
+                  href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('中华温氏村落志 · 资料补录/勘误')}`}
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
+                >
+                  <Mail className="h-3.5 w-3.5 shrink-0" />
+                  <span>{CONTACT_EMAIL}</span>
                 </a>
-              )}
-            </div>
-            <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">
-                史料与配图规范
-              </h4>
-              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                所有村落资料均标注来源可信等级（A 权威志书政务 / B 宗亲族谱文献 / C
-                民间待考线索）；所有示意图与实景照片均在图注中标明来源属性，不冒充历史现场照片。
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">
-                本地协作与演进
-              </h4>
-              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
-                {isLocalEditable
-                  ? '当前运行于本地开发模式：可在“本地录入编辑”页直接补充或修改广东省 21 市温姓村落，保存后自动回写本地 JSON 文件。'
-                  : '当前为静态浏览模式：本地开发运行 npm run dev 即可开启可视化 JSON 录入编辑能力。'}
-              </p>
+                <button
+                  type="button"
+                  onClick={handleCopyContactEmail}
+                  className="inline-flex items-center gap-1 rounded-md border border-borderc bg-canvas px-2 py-0.5 text-[11px] font-medium text-ink-muted transition hover:border-accent hover:text-ink"
+                >
+                  {emailCopied ? (
+                    <>
+                      <Check className="h-3 w-3 shrink-0 text-emerald-600" />
+                      <span className="text-emerald-700">已复制</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3 w-3 shrink-0" />
+                      <span>复制邮箱</span>
+                    </>
+                  )}
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -282,6 +332,10 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       </nav>
 
       <GlossaryModal />
+      <SourceAndFeedbackModal
+        open={sourceModalOpen}
+        onClose={() => setSourceModalOpen(false)}
+      />
       {shareOpen && (
         <Suspense fallback={null}>
           <SharePosterModal open={shareOpen} onClose={() => setShareOpen(false)} />

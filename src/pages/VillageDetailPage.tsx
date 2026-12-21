@@ -227,9 +227,12 @@ export const VillageDetailPage: React.FC = () => {
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
             <div className="min-w-0 lg:col-span-7">
               <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-semibold text-ink">
-                  {village.auditGroup}
-                </span>
+                {village.auditGroup &&
+                  !/P\d|逐县|深挖|扫盲|下沉|补录|补查|普查|收录|深化|2026/.test(village.auditGroup) && (
+                    <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-semibold text-ink">
+                      {village.auditGroup}
+                    </span>
+                  )}
                 <VerificationBadge status={village.verificationStatus} />
                 {materials.score !== null && (
                   <a
@@ -307,7 +310,7 @@ export const VillageDetailPage: React.FC = () => {
                   {village.coordinates.lat.toFixed(3)}°N
                 </div>
                 <div className="mt-1 text-[11px] text-accent-secondary">
-                  {village.coordinates.note || '清远离线区位标注'}
+                  {village.coordinates.note || '参考区位坐标标注'}
                 </div>
               </div>
             </div>
@@ -642,7 +645,14 @@ export const VillageDetailPage: React.FC = () => {
                   </div>
                   {village.migrations.to.length === 0 ? (
                     <p className="mt-2 text-xs text-ink-muted">
-                      暂未记录公开下游分支，欢迎宗亲通过本地表单补充外迁支脉。
+                      暂未记录公开下游分支，欢迎宗亲发邮件至{' '}
+                      <a
+                        href="mailto:wenwenwen888@live.com?subject=%E4%B8%AD%E5%8D%8E%E6%B8%A9%E6%B0%8F%E6%9D%91%E8%90%BD%E5%BF%97%20%C2%B7%20%E5%A4%96%E8%BF%81%E6%94%AF%E8%84%89%E8%A1%A5%E5%85%85"
+                        className="font-medium text-accent underline"
+                      >
+                        wenwenwen888@live.com
+                      </a>{' '}
+                      补充外迁支脉。
                     </p>
                   ) : (
                     <div className="mt-3 space-y-3">
@@ -768,7 +778,14 @@ export const VillageDetailPage: React.FC = () => {
               <div className="mt-4 rounded-xl border border-dashed border-borderc bg-canvas/70 p-6 text-center">
                 <p className="text-sm font-medium text-ink">暂无已核实的公开实景图片</p>
                 <p className="mt-1.5 text-xs text-ink-muted">
-                  为避免误用不相关网图，本平台坚持仅收录确属本村的公开实拍图或宗祠资料图。如果你手头有本村村貌、宗祠或碑刻照片，可在本地编辑表单添加图片路径或链接。
+                  为避免误用不相关网图，本平台坚持仅收录确属本村的公开实拍图或宗祠资料图。如果您手头有本村村貌、宗祠或碑刻照片，欢迎发送至{' '}
+                  <a
+                    href="mailto:wenwenwen888@live.com?subject=%E4%B8%AD%E5%8D%8E%E6%B8%A9%E6%B0%8F%E6%9D%91%E8%90%BD%E5%BF%97%20%C2%B7%20%E6%9D%91%E8%90%BD%E5%AE%9E%E6%8B%8D%E6%8A%95%E7%A8%BF"
+                    className="font-medium text-accent underline"
+                  >
+                    wenwenwen888@live.com
+                  </a>
+                  ，核实后将署来源展示。
                 </p>
                 {isLocalEditable && inGuangdong && (<Link
                   to={`/editor?id=${encodeURIComponent(village.id)}`}

@@ -72,6 +72,7 @@ export const VillagesPage: React.FC = () => {
   const [selectedVillageId, setSelectedVillageId] = useState('');
   const [selectedBranch, setSelectedBranch] = useState(searchParams.get('branch') || '');
   const [auditGroup, setAuditGroup] = useState('');
+  const [selectedStatus, setSelectedStatus] = useState('');
   const [selectedDialect, setSelectedDialect] = useState('');
   const [featureFilter, setFeatureFilter] = useState<FeatureFilter>(
     () => (searchParams.get('feature') as FeatureFilter) || ''
@@ -253,6 +254,7 @@ export const VillagesPage: React.FC = () => {
       if (selectedVillageId && v.id !== selectedVillageId) return false;
       if (selectedBranch && v.lineage.branchId !== selectedBranch) return false;
       if (auditGroup && v.auditGroup !== auditGroup) return false;
+      if (selectedStatus && v.verificationStatus !== selectedStatus) return false;
       if (selectedDialect && v.dialectGroup !== selectedDialect) return false;
       if (featureFilter) {
         const m = villageMetaMap.get(v.id);
@@ -296,6 +298,7 @@ export const VillagesPage: React.FC = () => {
     selectedBranch,
     selectedDialect,
     auditGroup,
+    selectedStatus,
     featureFilter,
     sortBy,
     villageMetaMap,
@@ -309,6 +312,7 @@ export const VillagesPage: React.FC = () => {
     selectedBranch,
     selectedDialect,
     auditGroup,
+    selectedStatus,
     featureFilter,
     query.trim(),
   ].filter(Boolean).length;
@@ -358,6 +362,7 @@ export const VillagesPage: React.FC = () => {
     setSelectedBranch('');
     setSelectedDialect('');
     setAuditGroup('');
+    setSelectedStatus('');
     setFeatureFilter('');
     setSortBy('default');
     setQuery('');
@@ -391,7 +396,7 @@ export const VillagesPage: React.FC = () => {
 
   useEffect(() => {
     setVisibleCount(36);
-  }, [selectedProvince, selectedCity, selectedDistrict, selectedTown, selectedBranch, selectedDialect, auditGroup, query, viewMode]);
+  }, [selectedProvince, selectedCity, selectedDistrict, selectedTown, selectedBranch, selectedDialect, auditGroup, selectedStatus, query, viewMode]);
 
   return (
     <div className="pb-10">
@@ -634,7 +639,7 @@ export const VillagesPage: React.FC = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 text-xs text-ink-muted">
             <span className="inline-flex items-center gap-1.5 font-medium text-ink">
               <Filter className="h-3.5 w-3.5 text-accent" />
-              <span>按地区筛选 · 暂无档案的地区仍待普查</span>
+              <span>按地区筛选 · 持续补充各地温姓村落档案</span>
             </span>
             <button
               type="button"
@@ -791,19 +796,15 @@ export const VillagesPage: React.FC = () => {
             </div>
             <div className="lg:col-span-3">
               <select
-                value={auditGroup}
-                onChange={(e) => setAuditGroup(e.target.value)}
-                aria-label="核实范围"
+                value={selectedStatus}
+                onChange={(e) => setSelectedStatus(e.target.value)}
+                aria-label="按核验状态筛选"
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
-                <option value="">全部核实范围</option>
-                {Array.from(new Set(villages.map((v) => v.auditGroup)))
-                  .filter(Boolean)
-                  .map((g) => (
-                    <option key={g} value={g}>
-                      {g}
-                    </option>
-                  ))}
+                <option value="">按核验状态筛选（全部）</option>
+                <option value="verified">已核实档案</option>
+                <option value="partial">部分核实</option>
+                <option value="clue">待考线索</option>
               </select>
             </div>
             <div className="sm:col-span-2 lg:col-span-2">
@@ -1167,6 +1168,22 @@ export const VillagesPage: React.FC = () => {
                       className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
                     >
                       <span>{selectedDialect}</span>
+                      <X className="h-3 w-3 shrink-0" />
+                    </button>
+                  )}
+                  {selectedStatus && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedStatus('')}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 font-medium text-accent hover:bg-accent hover:text-white"
+                    >
+                      <span>
+                        {selectedStatus === 'verified'
+                          ? '已核实档案'
+                          : selectedStatus === 'partial'
+                            ? '部分核实'
+                            : '待考线索'}
+                      </span>
                       <X className="h-3 w-3 shrink-0" />
                     </button>
                   )}

@@ -432,7 +432,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             className="mt-3 rounded-xl border border-borderc bg-surface p-3.5 text-xs"
           >
             <div className="font-semibold text-ink">
-              配置高德开放平台 Web 端 (JS API) Key（仅保存在当前浏览器 localStorage）
+              配置高德开放平台 Web 端 (JS API) Key（仅保存在本机浏览器）
             </div>
             <p className="mt-1 text-[11px] text-ink-muted">
               也可在项目根目录 `.env.local` 中写入 `VITE_AMAP_KEY` 与 `VITE_AMAP_SECURITY_CODE`。
