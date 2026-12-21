@@ -191,7 +191,7 @@ export const VillageDetailPage: React.FC = () => {
         {/* 1. 基础名片 + 迷你区位群落图 */}
         <section className="exhibit-card mt-4 overflow-hidden rounded-2xl">
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                 <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-semibold text-ink">
                   {village.auditGroup}
@@ -291,7 +291,7 @@ export const VillageDetailPage: React.FC = () => {
           </div>
 
           {/* 右侧双模区位图：离线行政群落图 ↔ 高德精准村口导航 */}
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <div className="overflow-hidden rounded-xl border border-borderc bg-canvas">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted px-3 py-2 text-xs">
                 <div className="inline-flex items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-[11px]">
@@ -369,19 +369,19 @@ export const VillageDetailPage: React.FC = () => {
 
       {/* 主体两栏布局 */}
       <div className="mt-6 grid gap-6 sm:mt-8 lg:grid-cols-12 lg:gap-8">
-        <div className="space-y-6 sm:space-y-8 lg:col-span-8">
+        <div className="min-w-0 space-y-6 sm:space-y-8 lg:col-span-8">
           {/* 2. 村落详细介绍 */}
-          <section id="sec-intro" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
+          <section id="sec-intro" className="anchor-section exhibit-card overflow-hidden rounded-2xl p-4 sm:p-6 lg:p-7">
             <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
               <BookOpen className="h-5 w-5 shrink-0 text-accent" />
               <span>一、村落概况与风物介绍</span>
             </h2>
-            <p className="mt-4 whitespace-pre-line text-sm leading-loose text-ink">
+            <p className="mt-4 break-words whitespace-pre-line text-sm leading-loose text-ink">
               {village.introduction.split(" 原档摘记")[0]}
             </p>
-            {village.introduction.includes(' 原档摘记') && <details className="my-3 text-sm"><summary>查看旧档摘记（待核）</summary>{village.introduction.split(' 原档摘记')[1]}</details>}
+            {village.introduction.includes(' 原档摘记') && <details className="my-3 break-words text-sm"><summary>查看旧档摘记（待核）</summary>{village.introduction.split(' 原档摘记')[1]}</details>}
             {village.ancestralHall.description && (
-              <div className="exhibit-plaque mt-5 rounded-r-lg p-4 text-xs leading-relaxed text-ink">
+              <div className="exhibit-plaque mt-5 break-words rounded-r-lg p-4 text-xs leading-relaxed text-ink">
                 <span className="font-semibold text-accent">祠堂与人文说明：</span>
                 {village.ancestralHall.description}
               </div>
@@ -389,7 +389,7 @@ export const VillageDetailPage: React.FC = () => {
           </section>
 
           {/* 3. 祖辈迁徙与世系（重点） */}
-          <section id="sec-lineage" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
+          <section id="sec-lineage" className="anchor-section exhibit-card overflow-hidden rounded-2xl p-4 sm:p-6 lg:p-7">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
                 <GitBranch className="h-5 w-5 shrink-0 text-accent" />
@@ -562,7 +562,7 @@ export const VillageDetailPage: React.FC = () => {
               </h3>
 
               <div className="mt-3 grid gap-4 md:grid-cols-2">
-                <div className="rounded-xl border border-borderc bg-canvas/60 p-4">
+                <div className="min-w-0 rounded-xl border border-borderc bg-canvas/60 p-4">
                   <div className="text-xs font-semibold text-accent">上游祖源（迁出地）</div>
                   {village.migrations.from.length === 0 ? (
                     <p className="mt-2 text-xs text-ink-muted">暂无明确公开上游迁徙记载。</p>
@@ -602,7 +602,7 @@ export const VillageDetailPage: React.FC = () => {
                   )}
                 </div>
 
-                <div className="rounded-xl border border-borderc bg-canvas/60 p-4">
+                <div className="min-w-0 rounded-xl border border-borderc bg-canvas/60 p-4">
                   <div className="text-xs font-semibold text-accent-secondary">
                     下游分支 / 关联村落（外迁去向）
                   </div>
@@ -701,7 +701,7 @@ export const VillageDetailPage: React.FC = () => {
           </section>
 
           {/* 4. 村落历史进程时间轴 */}
-          <section id="sec-timeline" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
+          <section id="sec-timeline" className="anchor-section exhibit-card overflow-hidden rounded-2xl p-4 sm:p-6 lg:p-7">
             <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
               <Calendar className="h-5 w-5 text-accent" />
               <span>三、村落历史进程</span>
@@ -724,7 +724,7 @@ export const VillageDetailPage: React.FC = () => {
           </section>
 
           {/* 5. 村落公开图片库 */}
-          <section id="sec-gallery" className="anchor-section exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
+          <section id="sec-gallery" className="anchor-section exhibit-card overflow-hidden rounded-2xl p-4 sm:p-6 lg:p-7">
             <h2 className="flex items-center gap-2 font-serif text-xl font-bold text-ink">
               <ImageIcon className="h-5 w-5 text-accent" />
               <span>四、村落公开图片资料</span>
@@ -804,8 +804,8 @@ export const VillageDetailPage: React.FC = () => {
         </div>
 
         {/* 右侧边栏：相关新闻、参考文献与同区县村落 */}
-        <aside id="sec-news" className="anchor-section space-y-6 lg:col-span-4">
-          <section className="exhibit-card rounded-2xl p-5">
+        <aside id="sec-news" className="anchor-section min-w-0 space-y-6 lg:col-span-4">
+          <section className="exhibit-card overflow-hidden rounded-2xl p-4 sm:p-5">
             <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink">
               <Newspaper className="h-4 w-4 text-accent" />
               <span>相关新闻与资料来源</span>
@@ -857,7 +857,7 @@ export const VillageDetailPage: React.FC = () => {
           </section>
 
           {nearbyVillages.length > 0 && (
-            <section className="exhibit-card rounded-2xl p-5">
+            <section className="exhibit-card overflow-hidden rounded-2xl p-4 sm:p-5">
               <h2 className="font-serif text-lg font-bold text-ink">
                 同属「{shortCityName(villageCity)}」的其他温姓村落
               </h2>
@@ -866,13 +866,13 @@ export const VillageDetailPage: React.FC = () => {
                   <Link
                     key={nv.id}
                     to={`/villages/${nv.id}`}
-                    className="block rounded-xl border border-borderc bg-canvas/70 p-3 transition hover:border-accent"
+                    className="block min-w-0 overflow-hidden rounded-xl border border-borderc bg-canvas/70 p-3 transition hover:border-accent"
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="min-w-0 truncate font-serif text-sm font-bold text-ink">{nv.name}</span>
+                    <div className="flex min-w-0 items-center justify-between gap-2">
+                      <span className="min-w-0 flex-1 truncate font-serif text-sm font-bold text-ink">{nv.name}</span>
                       <span className="shrink-0 text-[11px] text-ink-muted">{nv.town}</span>
                     </div>
-                    <p className="mt-1 line-clamp-2 text-[11px] text-ink-muted">{nv.summary}</p>
+                    <p className="mt-1 line-clamp-2 break-words text-[11px] text-ink-muted">{nv.summary}</p>
                   </Link>
                 ))}
               </div>

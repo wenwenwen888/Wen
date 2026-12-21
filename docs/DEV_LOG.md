@@ -561,3 +561,13 @@
 - **迁徙图交互修复（[LineagePage.tsx](../src/pages/LineagePage.tsx)）**：全屏模式默认开启手势并覆写 ECharts `GraphView` `RoamController.setPointerChecker` 彻底修复空白区域拖不动问题；修复搜索跨视角切换提前返回缺陷，点选或回车即自动平移居中、放大并施以金边光晕与朱红常驻标牌高亮。
 - **「温」字朱砂印品牌与标签图标**：定制行楷朱砂双金框印章图标 [wen-seal.png](../public/images/wen-seal.png) 与 [favicon.png](../public/favicon.png) / [apple-touch-icon.png](../public/apple-touch-icon.png)，替换 [Layout.tsx](../src/components/Layout.tsx) 左上角文字并接入 [index.html](../index.html)。
 - **EdgeOne Pages 官方配置**：根目录新增 [edgeone.json](../edgeone.json)（SPA 重写 + HLS MIME 与 CDN 长期缓存头），同步更新 [serve.mjs](../scripts/serve.mjs) 预览 MIME 支持与 [DEPLOY_GUIDE.md](./DEPLOY_GUIDE.md)。
+
+---
+
+### 2026-12-21 · 顶部「温」姓/村落专属分享海报、默认新中式方志主题与移动端防溢出修复
+- **顶部右上角社交分享海报（[Layout.tsx](../src/components/Layout.tsx) / [SharePosterModal.tsx](../src/components/SharePosterModal.tsx) / [sharePoster.ts](../src/utils/sharePoster.ts)）**：
+  - 新增顶部常驻「分享」按钮，点击按需懒加载离线 Canvas 海报渲染器（引入 `qrcode` 高容错 `H` 级本地制码，二维码居中嵌迷你「温」字朱砂印）；
+  - **双场景智能切换**：在首页/名录/迁徙页生成「一脉温氏 · 寻根中华」温姓三千年源流宣传海报；在任意村落详情页点击分享时自动切换为该村落专属海报（含村落封面图、村落详细介绍、行政归属、宗祠堂号、开基支脉、字辈排行/迁徙渊源及直达本村的二维码），并支持一键切回「全站首页」与「朱砂宣纸 / 黛青博物」双皮肤；
+  - 渲染为原生 `<img>`（`-webkit-touch-callout: default`），配合醒目长按保存/转发微信朋友圈与小红书提示、下载按钮、复制链接及系统原生转发。
+- **默认主题切为「新中式方志」（[AppContext.tsx](../src/context/AppContext.tsx) / [index.css](../src/index.css)）**：将 `:root` CSS 变量与默认主题改为 `chronicle`（宣纸朱砂方志风），升级持久化键 `wen-theme-v2` 避免旧缓存覆盖。
+- **全站移动端横向防溢出修复（[VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) / [VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [HomePage.tsx](../src/pages/HomePage.tsx) / [LineagePage.tsx](../src/pages/LineagePage.tsx)）**：为多栏 CSS Grid 子列统一补齐 `min-w-0`、`overflow-hidden` 与 `break-words`，修复邻近长村名/长宗祠标签在移动端撑宽网格轨道导致段落被裁剪的问题，在 `390×844` 视口下 4 大核心路由实测溢出元素全部清零（`scrollWidth === 390`）。

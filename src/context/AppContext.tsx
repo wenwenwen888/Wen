@@ -49,8 +49,8 @@ const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setThemeState] = useState<ThemeMode>(() => {
-    const saved = localStorage.getItem('wen-theme');
-    return saved === 'chronicle' ? 'chronicle' : 'museum';
+    const saved = localStorage.getItem('wen-theme-v2');
+    return saved === 'museum' ? 'museum' : 'chronicle';
   });
 
   const [fontScale, setFontScale] = useState<FontScaleMode>(() => {
@@ -72,7 +72,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('wen-theme', theme);
+    localStorage.setItem('wen-theme-v2', theme);
   }, [theme]);
 
   useEffect(() => {

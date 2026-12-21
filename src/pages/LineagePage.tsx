@@ -1337,7 +1337,7 @@ export const LineagePage: React.FC = () => {
                                 {provShort} · {v.city} · {v.district} · {v.town}
                               </p>
                             </div>
-                            <span className="shrink-0 rounded bg-surface px-2 py-0.5 text-[11px] font-medium text-accent">
+                            <span className="max-w-full break-words rounded bg-surface px-2 py-0.5 text-[11px] font-medium text-accent">
                               {v.ancestralHall?.shrineName || v.ancestralHall?.hallName || '太原堂'}
                             </span>
                           </div>

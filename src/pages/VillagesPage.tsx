@@ -893,7 +893,7 @@ export const VillagesPage: React.FC = () => {
           }`}
         >
           {viewMode !== 'list' && (
-            <div className={viewMode === 'split' ? 'lg:col-span-7' : 'col-span-1'}>
+            <div className={viewMode === 'split' ? 'min-w-0 lg:col-span-7' : 'col-span-1 min-w-0'}>
               <div className="exhibit-card overflow-hidden rounded-2xl">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-3.5 py-2.5 sm:px-4 sm:py-3">
                   <div>
@@ -1084,7 +1084,7 @@ export const VillagesPage: React.FC = () => {
           )}
 
           {viewMode !== 'map' && (
-            <div className={viewMode === 'split' ? 'lg:col-span-5' : 'col-span-1'}>
+            <div className={viewMode === 'split' ? 'min-w-0 lg:col-span-5' : 'col-span-1 min-w-0'}>
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
                 <span className="font-medium text-ink">
                   共匹配 <strong className="text-accent">{filteredVillages.length}</strong> 处温姓村落/档案

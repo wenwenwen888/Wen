@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import {
   ArrowUp,
@@ -9,16 +9,22 @@ import {
   Landmark,
   Menu,
   Palette,
+  Share2,
   Type,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { GlossaryModal } from './GlossaryModal';
 
+const SharePosterModal = lazy(() =>
+  import('./SharePosterModal').then((m) => ({ default: m.SharePosterModal }))
+);
+
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { theme, toggleTheme, fontScale, toggleFontScale, openGlossary, isLocalEditable } =
     useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
   const [showBackTop, setShowBackTop] = useState(false);
 
   useEffect(() => {
@@ -115,6 +121,17 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             >
               <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
               <span className="whitespace-nowrap">文化词典</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setShareOpen(true)}
+              title="生成温氏寻根分享海报与二维码"
+              aria-label="分享海报"
+              className="inline-flex h-8 items-center justify-center gap-1 rounded-lg border border-accent/40 bg-accent-soft px-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white sm:h-9 sm:px-3"
+            >
+              <Share2 className="h-3.5 w-3.5 shrink-0" />
+              <span className="whitespace-nowrap">分享</span>
             </button>
 
             <button
@@ -265,6 +282,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       </nav>
 
       <GlossaryModal />
+      {shareOpen && (
+        <Suspense fallback={null}>
+          <SharePosterModal open={shareOpen} onClose={() => setShareOpen(false)} />
+        </Suspense>
+      )}
     </div>
   );
 };

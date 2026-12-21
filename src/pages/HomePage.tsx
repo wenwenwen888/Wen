@@ -93,7 +93,7 @@ export const HomePage: React.FC = () => {
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10 lg:py-14">
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <div className="inline-flex items-center gap-2 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent sm:text-xs">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>{historyData.hero.badge}</span>
@@ -130,7 +130,7 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <figure className="exhibit-card overflow-hidden rounded-2xl p-2.5">
                 <div className="relative overflow-hidden rounded-xl bg-surface-muted">
                   <img
@@ -214,7 +214,7 @@ export const HomePage: React.FC = () => {
 
       <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8">
         <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3.5 sm:gap-6 sm:p-6 lg:grid-cols-5">
-          <div className="px-1 lg:col-span-2">
+          <div className="min-w-0 px-1 lg:col-span-2">
             <p className="text-xs font-medium tracking-wider text-accent-secondary">
               中华温氏源流 · 历史纪录短片　04:16
             </p>
@@ -223,7 +223,7 @@ export const HomePage: React.FC = () => {
               从黄河之滨的古温邑，到山西太原郡望，再到东晋南渡、盛唐“一门三公”、唐宋入闽入粤与明清播迁全国及港澳台——四分钟宏观读懂中华温氏三千年源流与发展。
             </p>
           </div>
-          <div className="overflow-hidden rounded-xl bg-black shadow-sm lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1">
+          <div className="min-w-0 overflow-hidden rounded-xl bg-black shadow-sm lg:col-span-3 lg:row-span-2 lg:col-start-3 lg:row-start-1">
             <HlsVideoPlayer
               src="/film/hls/wen.m3u8"
               poster="/film/poster.jpg"
@@ -232,7 +232,7 @@ export const HomePage: React.FC = () => {
               ariaLabel="一字乡关，中华温氏三千年源流与发展，含中文字幕"
             />
           </div>
-          <details className="px-1 text-xs leading-relaxed text-ink-muted lg:col-span-2">
+          <details className="min-w-0 px-1 text-xs leading-relaxed text-ink-muted lg:col-span-2">
             <summary className="cursor-pointer py-1 font-medium text-accent">
               史料、画面与声音来源
             </summary>
@@ -362,7 +362,7 @@ export const HomePage: React.FC = () => {
               className="exhibit-card overflow-hidden rounded-2xl p-5 sm:p-7"
             >
               <div className="grid items-center gap-6 lg:grid-cols-12">
-                <div className={epoch.illustration ? 'lg:col-span-7' : 'lg:col-span-12'}>
+                <div className={epoch.illustration ? 'min-w-0 lg:col-span-7' : 'min-w-0 lg:col-span-12'}>
                   <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
                     <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent text-xs font-bold leading-none text-white">
                       {index + 1}
@@ -385,7 +385,7 @@ export const HomePage: React.FC = () => {
                 </div>
 
                 {epoch.illustration && (
-                  <div className="lg:col-span-5">
+                  <div className="min-w-0 lg:col-span-5">
                     <figure className="overflow-hidden rounded-xl border border-borderc bg-canvas p-2">
                       <div className="relative overflow-hidden rounded-lg">
                         <img
