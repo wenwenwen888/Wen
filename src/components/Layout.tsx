@@ -44,18 +44,17 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     <div className="flex min-h-screen flex-col bg-canvas text-ink">
       <header className="sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc bg-surface/95 backdrop-blur-md">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6">
-          <Link to="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
-            <span className="seal-mark h-8 w-8 shrink-0 rounded text-base font-bold text-accent sm:h-9 sm:w-9 sm:text-lg">
-              温
-            </span>
-            <div className="min-w-0">
-              <div className="truncate font-serif text-sm font-bold tracking-wide text-ink sm:text-lg">
-                中华温氏村落志
-              </div>
-              <div className="truncate text-[10px] tracking-wider text-ink-muted sm:text-[11px]">
-                全国普查 · 村落与宗祠
-              </div>
-            </div>
+          <Link
+            to="/"
+            aria-label="中华温氏村落志 · 返回首页"
+            title="中华温氏村落志 · 返回首页"
+            className="group inline-flex shrink-0 items-center rounded-xl focus:outline-none focus:ring-2 focus:ring-accent/40"
+          >
+            <img
+              src="/images/wen-seal.png"
+              alt="温 · 中华温氏村落志"
+              className="h-9 w-9 rounded-xl shadow-sm transition duration-200 group-hover:scale-105 group-hover:shadow sm:h-10 sm:w-10"
+            />
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex">

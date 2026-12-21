@@ -58,10 +58,31 @@ export const LineagePage: React.FC = () => {
   const [graphRoamEnabled, setGraphRoamEnabled] = useState(false);
   const [isGraphFullscreen, setIsGraphFullscreen] = useState(false);
   const graph = useRef<echarts.ECharts | null>(null);
+  const pendingFocusRef = useRef<string | null>(null);
   const [zoom, setZoom] = useState(100);
   const isTouchDevice =
     typeof window !== 'undefined' &&
     ('ontouchstart' in window || navigator.maxTouchPoints > 0 || window.innerWidth < 768);
+
+  // 根治 ECharts GraphView 默认只在节点包围盒内响应拖动的限制：放开整个画布（含空白区域）均可拖动与缩放
+  const patchFullCanvasRoam = useCallback((chart: echarts.ECharts | null) => {
+    if (!chart) return;
+    const internal = chart as unknown as {
+      _chartsViews?: Array<{
+        _controller?: {
+          setPointerChecker?: (fn: (e: unknown, x: number, y: number) => boolean) => void;
+        };
+      }>;
+    };
+    const controller = internal._chartsViews?.[0]?._controller;
+    if (controller?.setPointerChecker) {
+      controller.setPointerChecker((e: unknown, x: number, y: number) => {
+        const target = (e as { target?: { parent?: { __ecComponentInfo?: { mainType?: string } } } })?.target;
+        if (target?.parent?.__ecComponentInfo?.mainType === 'legend') return false;
+        return x >= 0 && y >= 0 && x <= chart.getWidth() && y <= chart.getHeight();
+      });
+    }
+  }, []);
 
   const { visibleNodes, visibleEdges } = useMemo(() => {
     const keepCategories =
@@ -96,30 +117,143 @@ export const LineagePage: React.FC = () => {
     const current = (chart.getOption().series as echarts.GraphSeriesOption[])[0]?.zoom ?? 1;
     const next = factor ? Math.max(0.45, Math.min(4.5, current * factor)) : 1;
     chart.setOption({ series: [{ zoom: next, ...(!factor && { center: null }) }] });
+    patchFullCanvasRoam(chart);
     setZoom(Math.round(next * 100));
-  }, []);
+  }, [patchFullCanvasRoam]);
+
+  const applyCenterAndHighlight = useCallback(
+    (chart: echarts.ECharts | null, nodeId: string) => {
+      if (!chart) return;
+      const dataIndex = visibleNodes.findIndex((n) => n.id === nodeId);
+      if (dataIndex < 0) return;
+
+      const internal = chart as unknown as {
+        getModel?: () => {
+          getSeriesByIndex?: (idx: number) => {
+            getGraph?: () => {
+              getNodeByIndex?: (i: number) => { getLayout?: () => [number, number] | undefined };
+            };
+          };
+        };
+      };
+      const layout = internal
+        .getModel?.()
+        ?.getSeriesByIndex?.(0)
+        ?.getGraph?.()
+        ?.getNodeByIndex?.(dataIndex)
+        ?.getLayout?.();
+
+      const currentSeries = (chart.getOption().series as echarts.GraphSeriesOption[])?.[0];
+      const currentZoom = typeof currentSeries?.zoom === 'number' ? currentSeries.zoom : 1;
+      const targetZoom = Math.max(currentZoom, visibleNodes.length > 150 ? 2.4 : 1.9);
+
+      // 给命中节点加上持久醒目金边光晕与朱红标签，确保在全部 440 个节点中一眼锁定
+      const isSmall = typeof window !== 'undefined' && window.innerWidth < 640;
+      const isMuseum = theme === 'museum';
+      const catIndexMap: Record<string, number> = {
+        发源地: 0,
+        中转祖地: 1,
+        广东枢纽: 2,
+        '清远支脉/村落': 3,
+        全国迁徙记录: 4,
+        广东其他地市村落: 5,
+      };
+      const styledData = visibleNodes.map((n) => {
+        const baseSize =
+          n.category === '发源地'
+            ? isSmall
+              ? 26
+              : 34
+            : n.category === '清远支脉/村落'
+              ? isSmall
+                ? 16
+                : 22
+              : isSmall
+                ? 19
+                : 24;
+        const isHit = n.id === nodeId;
+        return {
+          id: n.id,
+          name: n.name,
+          category: catIndexMap[n.category],
+          symbolSize: isHit ? baseSize + 12 : baseSize,
+          era: n.era,
+          description: n.description,
+          villageId: n.villageId,
+          ...(isHit
+            ? {
+                itemStyle: {
+                  borderColor: '#F59E0B',
+                  borderWidth: 4,
+                  shadowBlur: 24,
+                  shadowColor: 'rgba(245, 158, 11, 0.85)',
+                },
+                label: {
+                  show: true,
+                  position: 'top' as const,
+                  distance: 8,
+                  color: '#FFFFFF',
+                  backgroundColor: '#9A3328',
+                  borderColor: '#F59E0B',
+                  borderWidth: 1,
+                  borderRadius: 6,
+                  padding: [4, 8],
+                  fontSize: isSmall ? 11 : 12,
+                  fontWeight: 700,
+                },
+                z: 20,
+              }
+            : {
+                itemStyle: {
+                  borderWidth: 0,
+                  shadowBlur: 0,
+                },
+                label: {
+                  show: !(isSmall && visibleNodes.length > 150),
+                  position: 'bottom' as const,
+                  color: isMuseum ? '#1a2326' : '#231d17',
+                  backgroundColor: 'transparent',
+                  borderWidth: 0,
+                  padding: 0,
+                  fontSize: isSmall ? 9.5 : 10.5,
+                  fontWeight: 600,
+                },
+              }),
+        };
+      });
+
+      const update: echarts.GraphSeriesOption = { data: styledData };
+      if (Array.isArray(layout) && Number.isFinite(layout[0]) && Number.isFinite(layout[1])) {
+        update.center = [layout[0], layout[1]];
+        update.zoom = targetZoom;
+        setZoom(Math.round(targetZoom * 100));
+      }
+
+      chart.setOption({ series: [update] });
+      patchFullCanvasRoam(chart);
+      chart.dispatchAction({ type: 'downplay', seriesIndex: 0 });
+      chart.dispatchAction({ type: 'highlight', seriesIndex: 0, dataIndex });
+      chart.dispatchAction({ type: 'showTip', seriesIndex: 0, dataIndex });
+    },
+    [visibleNodes, theme, patchFullCanvasRoam]
+  );
 
   const focusNodeOnGraph = useCallback(
     (nodeId: string) => {
       setSelectedNodeId(nodeId);
+      pendingFocusRef.current = nodeId;
       const inCurrent = visibleNodes.some((n) => n.id === nodeId);
       if (!inCurrent) {
         setGraphScope('all');
         return;
       }
-      const chart = graph.current;
-      if (!chart) return;
-      const dataIndex = visibleNodes.findIndex((n) => n.id === nodeId);
-      if (dataIndex >= 0) {
-        chart.dispatchAction({ type: 'downplay', seriesIndex: 0 });
-        chart.dispatchAction({ type: 'highlight', seriesIndex: 0, dataIndex });
-        chart.dispatchAction({ type: 'showTip', seriesIndex: 0, dataIndex });
-      }
+      applyCenterAndHighlight(graph.current, nodeId);
+      pendingFocusRef.current = null;
     },
-    [visibleNodes]
+    [visibleNodes, applyCenterAndHighlight]
   );
 
-  // 全屏时锁定背景滚动并支持 ESC 键退出，同时触发图谱自适应尺寸
+  // 全屏时锁定背景滚动并支持 ESC 键退出，同时触发图谱自适应尺寸与全画布手势响应
   useEffect(() => {
     if (!isGraphFullscreen) return;
     const prevOverflow = document.body.style.overflow;
@@ -128,14 +262,20 @@ export const LineagePage: React.FC = () => {
       if (e.key === 'Escape') setIsGraphFullscreen(false);
     };
     window.addEventListener('keydown', onKeyDown);
-    const timer = window.setTimeout(() => graph.current?.resize(), 60);
+    const timer = window.setTimeout(() => {
+      graph.current?.resize();
+      patchFullCanvasRoam(graph.current);
+    }, 60);
     return () => {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', onKeyDown);
       window.clearTimeout(timer);
-      window.setTimeout(() => graph.current?.resize(), 60);
+      window.setTimeout(() => {
+        graph.current?.resize();
+        patchFullCanvasRoam(graph.current);
+      }, 60);
     };
-  }, [isGraphFullscreen]);
+  }, [isGraphFullscreen, patchFullCanvasRoam]);
 
   useEffect(() => {
     if (!chartContainerRef.current) return;
@@ -277,6 +417,7 @@ export const LineagePage: React.FC = () => {
     };
 
     chart.setOption(option);
+    patchFullCanvasRoam(chart);
     chart.on('graphroam', () => {
       const series = chart.getOption().series as echarts.GraphSeriesOption[];
       setZoom(Math.round((series[0].zoom ?? 1) * 100));
@@ -293,17 +434,34 @@ export const LineagePage: React.FC = () => {
       }
     });
 
-    const observer = new ResizeObserver(() => chart.resize());
+    // 若刚通过搜索跨视角切换到「全部节点」，等待力导向初步展开后立即居中并高亮目标节点
+    let focusTimer1: number | undefined;
+    let focusTimer2: number | undefined;
+    const pendingId = pendingFocusRef.current;
+    if (pendingId && visibleNodes.some((n) => n.id === pendingId)) {
+      focusTimer1 = window.setTimeout(() => applyCenterAndHighlight(chart, pendingId), 200);
+      focusTimer2 = window.setTimeout(() => {
+        applyCenterAndHighlight(chart, pendingId);
+        pendingFocusRef.current = null;
+      }, 650);
+    }
+
+    const observer = new ResizeObserver(() => {
+      chart.resize();
+      patchFullCanvasRoam(chart);
+    });
     observer.observe(chartContainerRef.current);
     return () => {
+      if (focusTimer1) window.clearTimeout(focusTimer1);
+      if (focusTimer2) window.clearTimeout(focusTimer2);
       observer.disconnect();
       graph.current = null;
       chart.dispose();
     };
-  }, [visibleNodes, visibleEdges, theme]);
+  }, [visibleNodes, visibleEdges, theme, patchFullCanvasRoam, applyCenterAndHighlight]);
 
-  // 全屏或主动解锁时开启完整缩放+拖动；非全屏时 PC 端默认支持鼠标平移画布（不锁滚轮），移动端默认滑页优先防误触
-  const effectiveRoam: boolean | 'move' = isGraphFullscreen || graphRoamEnabled
+  // 全屏后默认开启手势（可在全屏顶栏随时切换）；非全屏时 PC 端默认支持鼠标平移画布，移动端默认滑页优先防误触
+  const effectiveRoam: boolean | 'move' = graphRoamEnabled
     ? true
     : isTouchDevice
       ? false
@@ -311,7 +469,8 @@ export const LineagePage: React.FC = () => {
 
   useEffect(() => {
     graph.current?.setOption({ series: [{ roam: effectiveRoam, draggable: false }] });
-  }, [visibleNodes, visibleEdges, theme, effectiveRoam]);
+    patchFullCanvasRoam(graph.current);
+  }, [visibleNodes, visibleEdges, theme, effectiveRoam, patchFullCanvasRoam]);
 
   const query = normalizeText(poemQuery);
   const villageById = useMemo(() => new Map(villages.map((v) => [v.id, v])), [villages]);
@@ -579,32 +738,36 @@ export const LineagePage: React.FC = () => {
                 </button>
               </div>
 
-              {!isGraphFullscreen && (
-                <button
-                  type="button"
-                  aria-pressed={graphRoamEnabled}
-                  onClick={() => setGraphRoamEnabled((v) => !v)}
-                  className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2.5 text-xs font-medium transition ${
-                    graphRoamEnabled
-                      ? 'border-accent bg-accent text-white'
-                      : 'border-borderc bg-surface text-ink hover:border-accent'
-                  }`}
-                  title={graphRoamEnabled ? '锁定缩放手势，恢复页面顺滑滚动' : '解锁单指/滚轮自由缩放'}
-                >
-                  {graphRoamEnabled ? (
-                    <Move className="h-3.5 w-3.5 shrink-0" />
-                  ) : (
-                    <Lock className="h-3.5 w-3.5 shrink-0" />
-                  )}
-                  <span className="whitespace-nowrap">
-                    {graphRoamEnabled ? '手势已开' : isTouchDevice ? '拖图' : '滚轮缩放'}
-                  </span>
-                </button>
-              )}
+              <button
+                type="button"
+                aria-pressed={graphRoamEnabled}
+                onClick={() => setGraphRoamEnabled((v) => !v)}
+                className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2.5 text-xs font-medium transition ${
+                  graphRoamEnabled
+                    ? 'border-accent bg-accent text-white'
+                    : 'border-borderc bg-surface text-ink hover:border-accent'
+                }`}
+                title={graphRoamEnabled ? '关闭自由缩放手势' : '开启单指/滚轮自由拖动与缩放（含空白区）'}
+              >
+                {graphRoamEnabled ? (
+                  <Move className="h-3.5 w-3.5 shrink-0" />
+                ) : (
+                  <Lock className="h-3.5 w-3.5 shrink-0" />
+                )}
+                <span className="whitespace-nowrap">
+                  {graphRoamEnabled ? '手势已开' : isTouchDevice ? '开启手势' : '滚轮缩放'}
+                </span>
+              </button>
 
               <button
                 type="button"
-                onClick={() => setIsGraphFullscreen((v) => !v)}
+                onClick={() =>
+                  setIsGraphFullscreen((prev) => {
+                    const next = !prev;
+                    if (next) setGraphRoamEnabled(true);
+                    return next;
+                  })
+                }
                 className="inline-flex h-8 items-center justify-center gap-1.5 rounded-lg bg-accent px-3 text-xs font-medium text-white shadow-sm transition hover:opacity-95"
               >
                 {isGraphFullscreen ? (
@@ -651,7 +814,13 @@ export const LineagePage: React.FC = () => {
                 type="text"
                 value={nodeSearch}
                 onChange={(e) => setNodeSearch(e.target.value)}
-                placeholder="速查节点（如：温峤/宁都/台湾）"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && matchedGraphNodes.length > 0) {
+                    e.preventDefault();
+                    focusNodeOnGraph(matchedGraphNodes[0].id);
+                  }
+                }}
+                placeholder="速查节点（回车或点选即居中高亮）"
                 className="w-full rounded-lg border border-borderc bg-surface py-1.5 pl-8 pr-8 text-xs text-ink focus:border-accent focus:outline-none"
               />
               {nodeSearch && (
