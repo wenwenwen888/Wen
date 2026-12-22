@@ -28,7 +28,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
   const [copied, setCopied] = useState(false);
   const [nativeSharing, setNativeSharing] = useState(false);
 
-  // Detect if user is currently viewing a specific village detail page
+  // Detect if user is currently viewing a specific village detail page or the Wanyilang special exhibition
   const activeVillage = useMemo(() => {
     const match = location.pathname.match(/^\/villages\/([^/]+)$/);
     if (!match) return null;
@@ -36,6 +36,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     return villages.find((v) => v.id === id) || null;
   }, [location.pathname, villages]);
 
+  const isOnWanyilangSpecial = location.pathname === '/special/wanyilang';
   const isOnHome = location.pathname === '/' || location.pathname === '';
 
   const targetUrl = useMemo(() => {
@@ -110,7 +111,31 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
               activeVillage.findings?.length || activeVillage.newsAndSources?.length || 0,
             tags: activeVillage.tags,
           }
-        : null;
+        : shareScope === 'current' && isOnWanyilangSpecial
+          ? {
+              name: '万一郎公 · 粤北至清远支脉数字特展',
+              province: '广东省',
+              city: '韶关 · 清远 · 广州',
+              district: '翁源 · 新丰 · 清城 · 佛冈 · 英德',
+              town: '遥田定公围 / 龙塘定安',
+              summary:
+                '明成化六年（1470）温万一郎公自福建上杭迁粤开基翁源墨岭，传百一郎公迁新丰遥田富头、温显公开基定公围、温政公十子九传宗，平行南播清远定安秉習公三大房及粤北广府 22 座同源村落。',
+              introduction:
+                '收录《太原温氏万一郎公族谱》4 页高清原书影、9 张定公围与清远祠堂航拍实拍、28 位实证先祖交互式族谱树与 22 座同源村落专档。',
+              hallName: '太原堂',
+              shrineName: '定公围祖祠 · 秉習温公祠',
+              founder: '温万一郎公（永良）→ 温政公 → 秉習公',
+              branchName: '上杭九郎公 → 万一郎公支脉',
+              generationPoem: Array.from(
+                '大所道秉观能以正立定乃汝则必福景玉树宝文可泰锡晋仁敬子惠奕世永庆'
+              ),
+              migrationFrom: '福建上杭瓦子巷棉村 → 翁源墨岭 → 新丰遥田定公围',
+              timelineHighlight: '1470 迁翁源墨岭 · 1481 迁新丰富头 · 1996 定安寻根认祖',
+              coverImageUrl: '/images/real/qingyuan/xinfeng-dinggongwei-gate.jpg',
+              findingsCount: 22,
+              tags: ['数字特展', '族谱原页', '实拍画廊', '交互世系树'],
+            }
+          : null;
 
     renderSharePoster({
       url: targetUrl,
@@ -144,6 +169,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     posterStyle,
     shareScope,
     activeVillage,
+    isOnWanyilangSpecial,
     villages.length,
     provinceCount,
     lineageData.graphNodes.length,
@@ -238,7 +264,9 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
               <h3 className="font-serif text-sm font-bold text-ink sm:text-base">
                 {shareScope === 'current' && activeVillage
                   ? `${activeVillage.name} · 村落分享海报`
-                  : '温氏寻根 · 专属分享海报'}
+                  : shareScope === 'current' && isOnWanyilangSpecial
+                    ? '万一郎公数字特展 · 专属分享海报'
+                    : '温氏寻根 · 专属分享海报'}
               </h3>
               <p className="text-[11px] text-ink-muted">
                 长按海报图片可直接保存或转发微信 / 朋友圈
@@ -295,7 +323,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
                       : 'text-ink-muted hover:text-ink'
                   }`}
                 >
-                  {activeVillage ? '当前村落' : '当前页面'}
+                  {activeVillage ? '当前村落' : isOnWanyilangSpecial ? '本特展页' : '当前页面'}
                 </button>
                 <button
                   type="button"

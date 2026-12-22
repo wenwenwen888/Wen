@@ -206,6 +206,7 @@ export const HomePage: React.FC = () => {
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
               { href: '#root-finder', label: '寻根匹配' },
+              { href: '#special-exhibit', label: '万一郎特展' },
               { href: '#gallery-film', label: '看短片 · 04:16' },
               { href: '#gallery-origins', label: '01 姓氏源流' },
               { href: '#gallery-timeline', label: '02 历史演变' },
@@ -232,6 +233,58 @@ export const HomePage: React.FC = () => {
 
       {/* 30 秒跨省寻根智能匹配助手 */}
       <RootFinderSection />
+
+      {/* 标杆数字特展入口：万一郎公粤北至清远支脉 */}
+      <section
+        id="special-exhibit"
+        className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8"
+      >
+        <Link
+          to="/special/wanyilang"
+          className="exhibit-card group grid items-center gap-4 overflow-hidden rounded-2xl border-accent/30 p-4 transition hover:border-accent hover:shadow-md sm:gap-6 sm:p-6 lg:grid-cols-12"
+          style={{
+            backgroundImage:
+              'linear-gradient(120deg, color-mix(in srgb, var(--accent) 6%, var(--bg-surface)) 0%, var(--bg-surface) 60%)',
+          }}
+        >
+          <div className="min-w-0 lg:col-span-7">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-semibold text-white">
+              <Landmark className="h-3 w-3 shrink-0" />
+              <span>标杆数字特展 · 一手族谱书影与祠堂实拍</span>
+            </div>
+            <h2 className="mt-2.5 font-serif text-xl font-bold text-ink transition group-hover:text-accent sm:text-2xl">
+              万一郎公 · 粤北至清远支脉数字特展
+            </h2>
+            <p className="mt-2 text-xs leading-relaxed text-ink-muted sm:text-sm">
+              完整串联明成化六年（1470）温万一郎公由福建上杭入粤翁源墨岭、新丰遥田定公围，再平行南播清远定安秉習公三大房及佛冈、英德、增城、从化、曲江 22 座同源村落——内含 4 页《太原温氏族谱》高清原书影、9 张宗祠航拍实拍与交互式七世族谱树。
+            </p>
+            <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent sm:text-sm">
+              <span>进入四大展厅沉浸漫游</span>
+              <ArrowRight className="h-4 w-4 shrink-0 transition group-hover:translate-x-0.5" />
+            </div>
+          </div>
+          <div className="grid grid-cols-3 gap-2 lg:col-span-5">
+            <img
+              src="/images/real/qingyuan/xinfeng-dinggongwei-gate.jpg"
+              alt="新丰遥田定公围门楼"
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-xl object-cover shadow-sm"
+            />
+            <img
+              src="/images/real/qingyuan/jingtouliao-citang.jpg"
+              alt="清远井头寮秉習温公祠"
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-xl object-cover shadow-sm"
+            />
+            <img
+              src="/images/real/genealogy/wanyilang-qiyuan-p32.jpg"
+              alt="万一郎族谱原页书影"
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-xl object-cover shadow-sm"
+            />
+          </div>
+        </Link>
+      </section>
 
       <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8">
         <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3.5 sm:gap-6 sm:p-6 lg:grid-cols-5">

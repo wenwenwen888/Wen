@@ -909,7 +909,7 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
     ? [
         '• 查阅本村详细历史沿革、宗祠与风貌图',
         '• 查看先祖迁徙脉络、世系房支与字辈',
-        '• 一键比对全国 2,653 座温姓同宗村落',
+        `• 一键比对全国 ${(options.villageCount || 2664).toLocaleString()} 座温姓同宗村落`,
       ]
     : [
         '• 查全国温姓村落、宗祠与高清图志',
