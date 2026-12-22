@@ -18,6 +18,7 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
 import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
+import { RootFinderSection } from '../components/RootFinderSection';
 
 
 export const HomePage: React.FC = () => {
@@ -118,20 +119,27 @@ export const HomePage: React.FC = () => {
               </p>
 
               <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-3">
-                <Link
-                  to="/villages"
+                <a
+                  href="#root-finder"
                   className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-medium text-white shadow-sm transition hover:opacity-95 sm:w-auto"
                 >
-                  <Compass className="h-4 w-4" />
-                  <span>探索全国温姓村落与宗祠</span>
+                  <Sparkles className="h-4 w-4" />
+                  <span>30 秒温姓寻根匹配</span>
                   <ArrowRight className="h-4 w-4" />
+                </a>
+                <Link
+                  to="/villages"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-borderc bg-canvas px-5 py-3 text-sm font-medium text-ink transition hover:border-accent sm:w-auto"
+                >
+                  <Compass className="h-4 w-4 text-accent" />
+                  <span>探索全国村落与地图</span>
                 </Link>
                 <Link
                   to="/lineage"
                   className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-borderc bg-canvas px-5 py-3 text-sm font-medium text-ink transition hover:border-accent sm:w-auto"
                 >
                   <GitBranch className="h-4 w-4 text-accent" />
-                  <span>迁徙脉络与字辈反查</span>
+                  <span>世系树与字辈反查</span>
                 </Link>
               </div>
             </div>
@@ -158,7 +166,7 @@ export const HomePage: React.FC = () => {
             <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">当前收录温姓村落/聚落</div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
-                {villages.length > 0 ? villages.length : loadingVillages ? '2,653' : 0}{' '}
+                {villages.length > 0 ? villages.length : loadingVillages ? '2,664' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </div>
@@ -181,7 +189,7 @@ export const HomePage: React.FC = () => {
             <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
               <div className="text-xs text-ink-muted">逐条史料考证记录</div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary">
-                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,773' : 0}{' '}
+                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,799' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
             </div>
@@ -197,6 +205,7 @@ export const HomePage: React.FC = () => {
           </span>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
+              { href: '#root-finder', label: '寻根匹配' },
               { href: '#gallery-film', label: '看短片 · 04:16' },
               { href: '#gallery-origins', label: '01 姓氏源流' },
               { href: '#gallery-timeline', label: '02 历史演变' },
@@ -220,6 +229,9 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
       </div>
+
+      {/* 30 秒跨省寻根智能匹配助手 */}
+      <RootFinderSection />
 
       <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8">
         <div className="exhibit-card grid items-center gap-4 overflow-hidden rounded-2xl p-3.5 sm:gap-6 sm:p-6 lg:grid-cols-5">

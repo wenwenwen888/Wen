@@ -653,3 +653,13 @@
   - 构建期自动扫描全库生成 `public/sitemap.xml`（**2,701 条 URL**，覆盖首页、总名录、世系页、34 省级筛选页与全部 2,664 座村落详情页）及 `public/robots.txt`，并配置 EdgeOne 正确 MIME 响应头（`application/xml` / `text/plain`）；
   - 为 [index.html](../index.html) 补齐 `keywords`、`canonical`、Open Graph 与 `WebSite` JSON-LD 结构化数据，并通过 [useDocumentMeta.ts](../src/hooks/useDocumentMeta.ts) 按页面路由实时同步 `document.title`、`meta description`、`og:*` 与 `canonical`；
   - 经桌面端（`1280×900`）与移动端（`390×844`）无头浏览器实测通过，弹窗按钮排版规整、0 报错、0 横向溢出。
+
+---
+
+### 2026-12-22 · 方向三（选项 A）落地：30 秒「温姓寻根智能匹配」互动引擎上线首页
+- **多维寻根匹配评分引擎（[rootMatcher.ts](../src/utils/rootMatcher.ts)）**：
+  - 支持「家乡地区 + 自家字辈（繁简通用）+ 堂号/祠堂/始祖名」任意组合输入，在浏览器本地毫秒级检索全国 2,664 座村落、全量字辈派行库及 73 位实证先祖；
+  - 优先匹配连续多字辈重合并高亮定位字辈位置，叠加多维共振加权与档案核验质量排序，同时诚实汇总高相关村落明载的高频迁出祖源地，绝不强行攀附；
+- **首页互动展厅与深链联动（[RootFinderSection.tsx](../src/components/RootFinderSection.tsx) / [HomePage.tsx](../src/pages/HomePage.tsx) / [FamilyTree.tsx](../src/components/FamilyTree.tsx)）**：
+  - 首页英雄区与导览栏新增「30 秒温姓寻根匹配」一键直达入口，内置 5 组高频体验预设（清远大所道秉观能、粤北万一郎公、客家德若斯云、赣南宁都温氏、太原盛唐温彦博）；
+  - 命中实证先祖支持 `?person=<id>#family` 深链直达交互式族谱树图并自动定位该先祖；未查到家乡时支持一键带入已填地区打开宗亲申报表单，经桌面端与移动端无头浏览器实测通过（0 报错、0 横向溢出）。

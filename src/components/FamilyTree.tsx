@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useMemo, useState } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowRight, GitBranch, ListTree, Search, Users, X } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { relatives, validateFamily, type Family, type Kind } from '../kinship.js'
@@ -84,6 +84,7 @@ const PERSON_GROUPS: Array<{ id: string; label: string; defaultFocus?: string; m
 
 export function FamilyTree({ villageId }: { villageId?: string }) {
   const { villages, isLocalEditable } = useApp()
+  const [searchParams] = useSearchParams()
   const [family, setFamily] = useState(initial)
   const [draft, setDraft] = useState<Family | null>(null)
   const [message, setMessage] = useState('')
@@ -92,6 +93,23 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
   const [selected, setSelected] = useState(villageId ? '' : 'wen-wanyilang')
   const [viewMode, setViewMode] = useState<'tree' | 'cards'>('tree')
   const [busy, setBusy] = useState(false)
+
+  // 支持从首页「寻根智能匹配」通过 ?person=<id>#family 直达指定先祖并展开对应世系树
+  useEffect(() => {
+    if (villageId) return
+    const paramPerson = searchParams.get('person')
+    if (!paramPerson) return
+    const exists = family.people.some(p => p.id === paramPerson)
+    if (!exists) return
+    const targetGroup = PERSON_GROUPS.find(g => g.id !== 'all' && g.match(paramPerson))
+    if (targetGroup) setGroupId(targetGroup.id)
+    setSelected(paramPerson)
+    setViewMode('tree')
+    const timer = window.setTimeout(() => {
+      document.getElementById('family')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }, 120)
+    return () => window.clearTimeout(timer)
+  }, [searchParams, villageId, family.people])
 
   const villageById = useMemo(() => new Map(villages.map(v => [v.id, v])), [villages])
   const villageNameById = useMemo(
