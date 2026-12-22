@@ -673,8 +673,8 @@
         "百一郎",
         "念一郎"
       ],
-      "villageId": "gd-sg-xf-yt-dgw",
-      "relatedVillageId": "gd-p4-sg-wy-wc-ml",
+      "villageId": "gd-sg-xf-yt-ft",
+      "relatedVillageId": "gd-sg-xf-yt-dgw",
       "role": "二十八世祖（万一郎长子）· 迁新丰遥田富头村开基祖",
       "note": "生于福建上杭县，随父迁翁源墨岭，明成化十七年（1481年）夫妻转迁新丰遥田镇长安乡富头村竖造富头老祠定居，葬富头村祠堂背「落地梅花形」。妣李氏生温瀛（荣）十三郎，妣范氏生温润十四郎。",
       "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第32、58页）",
@@ -772,29 +772,32 @@
     {
       "id": "wen-zongyue",
       "name": "温宗岳公",
-      "villageId": "gd-sg-xf-yt-dgw",
+      "villageId": "gd-qy-fg-sj-clw",
       "role": "温政公四子 · 居佛冈石角、长岭围",
       "note": "三十一世温政公第四子（四叔公），迁居清远佛冈县石角、长岭围。",
       "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
-      "status": "族谱原页书影已核"
+      "status": "族谱原页书影已核",
+      "relatedVillageId": "gd-sg-xf-yt-dgw"
     },
     {
       "id": "wen-zongxun",
       "name": "温宗煦公",
-      "villageId": "gd-sg-xf-yt-dgw",
+      "villageId": "gd-gz-zc-htp",
       "role": "温政公五子 · 居增城虎头铺",
       "note": "三十一世温政公第五子（五叔公），迁居广州增城虎头铺。",
       "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
-      "status": "族谱原页书影已核"
+      "status": "族谱原页书影已核",
+      "relatedVillageId": "gd-sg-xf-yt-dgw"
     },
     {
       "id": "wen-zongjiu",
       "name": "温宗赳公",
-      "villageId": "gd-sg-xf-yt-dgw",
+      "villageId": "gd-qy-yd-hss-wt",
       "role": "温政公六子 · 居英德横石水鱼湾汶潭村",
       "note": "三十一世温政公第六子（六叔公），迁居英德横石市鱼湾汶潭村。",
       "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
-      "status": "族谱原页书影已核"
+      "status": "族谱原页书影已核",
+      "relatedVillageId": "gd-sg-xf-yt-dgw"
     },
     {
       "id": "wen-zongang",
@@ -821,6 +824,75 @@
       "villageId": "gd-sg-xf-yt-dgw",
       "role": "温政公九子 · 移居罗定、海丰",
       "note": "三十一世温政公第九子（九叔公），移居广东罗定、海丰等地。",
+      "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "id": "wen-wansilang",
+      "name": "温万四郎公（永隆）",
+      "aliases": [
+        "万四郎",
+        "温永隆"
+      ],
+      "villageId": "gd-sg-xf-hl-ls",
+      "relatedVillageId": "gd-p4-sg-wy-wc-ml",
+      "role": "二十七世祖（千八郎公四子）· 迁新丰回龙来石（古雷石）开基祖",
+      "note": "字永隆，妣龚氏，明成化六年（1470年）随长兄万一郎迁广东翁源后再迁长宁县（今新丰县回龙镇）雷石村杉树下立业，生子百益。",
+      "source": "《太原温氏族谱》原书影（第57—58页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "id": "wen-baierlang",
+      "name": "温百二郎公（念二郎）",
+      "aliases": [
+        "百二郎",
+        "念二郎"
+      ],
+      "villageId": "gd-gz-zc-htp",
+      "relatedVillageId": "gd-p4-sg-wy-wc-ml",
+      "role": "二十八世祖（万一郎公次子）· 迁广州增城开基祖",
+      "note": "万一郎公次子，明代由翁源墨岭南迁广东增城开基。",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、58页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "id": "wen-baisanlang",
+      "name": "温百三郎公（念三郎）",
+      "aliases": [
+        "百三郎",
+        "念三郎"
+      ],
+      "villageId": "gd-p4-sg-wy-wc-ml",
+      "role": "二十八世祖（万一郎公三子）· 留守翁源墨岭开基祖",
+      "note": "万一郎公三子，留居翁源墨岭村沿屋世代繁衍，外迁翁源江尾镇、三华镇及清新太和、太平镇。",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、58页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "id": "wen-fu-wx",
+      "name": "温富公（大伯公）",
+      "villageId": "gd-sg-xf-yt-dgw",
+      "role": "三十一世祖（温显公长子）· 居新丰遥田维新村",
+      "note": "三十世温显公长子，世居新丰遥田维新村。",
+      "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "id": "wen-hua-tp",
+      "name": "温华公（二伯公）",
+      "villageId": "gd-sg-xf-yt-dgw",
+      "role": "三十一世祖（温显公次子）· 居太平镇",
+      "note": "三十世温显公次子，迁居太平镇。",
+      "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "id": "wen-duan-qt",
+      "name": "温端公（三伯公）",
+      "villageId": "gd-qy-yd-qt-th",
+      "relatedVillageId": "gd-sg-xf-yt-dgw",
+      "role": "三十一世祖（温显公三子）· 迁英德青塘獭湖村开基祖",
+      "note": "三十世温显公三子，迁居清远英德市青塘镇獭湖村。",
       "source": "《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）",
       "status": "族谱原页书影已核"
     }
@@ -1209,6 +1281,48 @@
       "to": "wen-zongmao",
       "kind": "fatherSon",
       "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、56—59、64-1页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "from": "wen-qianbalang",
+      "to": "wen-wansilang",
+      "kind": "fatherSon",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "from": "wen-wanyilang",
+      "to": "wen-baierlang",
+      "kind": "fatherSon",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "from": "wen-wanyilang",
+      "to": "wen-baisanlang",
+      "kind": "fatherSon",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "from": "wen-xian-dgw",
+      "to": "wen-fu-wx",
+      "kind": "fatherSon",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "from": "wen-xian-dgw",
+      "to": "wen-hua-tp",
+      "kind": "fatherSon",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—59页）",
+      "status": "族谱原页书影已核"
+    },
+    {
+      "from": "wen-xian-dgw",
+      "to": "wen-duan-qt",
+      "kind": "fatherSon",
+      "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—59页）",
       "status": "族谱原页书影已核"
     }
   ]

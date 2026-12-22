@@ -1,0 +1,808 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import {
+  Crosshair,
+  GitBranch,
+  Maximize2,
+  Minimize2,
+  Scan,
+  ZoomIn,
+  ZoomOut,
+} from 'lucide-react'
+import type { Family, Person } from '../kinship.js'
+
+interface FamilyTreeGraphProps {
+  family: Family
+  focusId: string
+  onSelect: (personId: string) => void
+  highlightVillageId?: string
+  villageNameById: Map<string, string>
+}
+
+interface LayoutNode {
+  person: Person
+  x: number
+  y: number
+  gen: number
+  rowIndex: number
+  isRoot: boolean
+  shortMeta: string
+}
+
+interface LayoutEdge {
+  id: string
+  from: LayoutNode
+  to: LayoutNode
+  kind: 'fatherSon' | 'greatGrandson' | 'brothers'
+  source: string
+  status: string
+}
+
+interface TreeLayout {
+  nodes: LayoutNode[]
+  edges: LayoutEdge[]
+  brotherBridges: Array<{ id: string; left: LayoutNode; right: LayoutNode }>
+  rowGens: number[]
+  rowLabels: string[]
+  width: number
+  height: number
+  componentIds: Set<string>
+}
+
+const NODE_W = 166
+const NODE_H = 70
+const GAP_X = 18
+const ROW_STEP_Y = 116
+const PAD_X = 36
+const PAD_Y = 30
+const GUTTER_W = 76
+
+const WANYILANG_GEN_LABELS: Record<number, string> = {
+  0: '二十六世',
+  1: '二十七世',
+  2: '二十八世',
+  3: '二十九世',
+  4: '三十世',
+  5: '三十一世',
+  6: '三十二世',
+}
+
+function extractShortMeta(person: Person, villageName?: string): string {
+  const role = person.role || ''
+  // 优先提取「·」后的精炼落籍地/身份短语
+  const parts = role.split('·').map(s => s.trim()).filter(Boolean)
+  if (parts.length >= 2) {
+    const tail = parts[parts.length - 1]
+    if (tail.length <= 16) return tail
+    return tail.slice(0, 15) + '…'
+  }
+  if (role) return role.length <= 16 ? role : role.slice(0, 15) + '…'
+  if (villageName) return villageName.length <= 14 ? villageName : villageName.slice(0, 13) + '…'
+  return person.status
+}
+
+function buildTreeLayout(
+  family: Family,
+  focusId: string,
+  villageNameById: Map<string, string>
+): TreeLayout {
+  const peopleById = new Map(family.people.map(p => [p.id, p]))
+  const orderById = new Map(family.people.map((p, idx) => [p.id, idx]))
+
+  // 1. 找出包含 focusId 的整个连通分量
+  const undirected = new Map<string, Array<{ to: string; delta: number }>>()
+  for (const p of family.people) undirected.set(p.id, [])
+  for (const r of family.relations) {
+    const delta = r.kind === 'fatherSon' ? 1 : r.kind === 'greatGrandson' ? 3 : 0
+    undirected.get(r.from)?.push({ to: r.to, delta })
+    undirected.get(r.to)?.push({ to: r.from, delta: -delta })
+  }
+
+  const componentIds = new Set<string>()
+  const genMap = new Map<string, number>()
+  if (peopleById.has(focusId)) {
+    componentIds.add(focusId)
+    genMap.set(focusId, 0)
+    const queue = [focusId]
+    while (queue.length) {
+      const cur = queue.shift()!
+      const curGen = genMap.get(cur) ?? 0
+      for (const edge of undirected.get(cur) ?? []) {
+        if (!componentIds.has(edge.to)) {
+          componentIds.add(edge.to)
+          genMap.set(edge.to, curGen + edge.delta)
+          queue.push(edge.to)
+        }
+      }
+    }
+  }
+
+  // 归一化世代数，使最老一代为 0
+  let minGen = Infinity
+  for (const g of genMap.values()) {
+    if (g < minGen) minGen = g
+  }
+  if (!Number.isFinite(minGen)) minGen = 0
+  for (const [id, g] of genMap.entries()) {
+    genMap.set(id, g - minGen)
+  }
+
+  // 压缩空世代行（例如 0, 1, 3 -> 行 0, 1, 2），但保留原始 gen 差值用于虚线标注
+  const uniqueGens = [...new Set(genMap.values())].sort((a, b) => a - b)
+  const genToRow = new Map(uniqueGens.map((g, idx) => [g, idx]))
+
+  // 2. 构建父子/曾孙有向树结构
+  const childrenMap = new Map<string, Array<{ to: string; kind: 'fatherSon' | 'greatGrandson'; source: string; status: string }>>()
+  const hasParent = new Set<string>()
+  for (const id of componentIds) childrenMap.set(id, [])
+
+  const compRelations = family.relations.filter(
+    r => componentIds.has(r.from) && componentIds.has(r.to)
+  )
+
+  for (const r of compRelations) {
+    if (r.kind === 'fatherSon' || r.kind === 'greatGrandson') {
+      childrenMap.get(r.from)?.push({
+        to: r.to,
+        kind: r.kind,
+        source: r.source,
+        status: r.status,
+      })
+      hasParent.add(r.to)
+    }
+  }
+
+  // 子节点按原始录入顺序排序（长子→次子→三子…），同时把 greatGrandson 放到最右侧视觉更清晰
+  for (const [, list] of childrenMap) {
+    list.sort((a, b) => {
+      if (a.kind !== b.kind) return a.kind === 'fatherSon' ? -1 : 1
+      return (orderById.get(a.to) ?? 0) - (orderById.get(b.to) ?? 0)
+    })
+  }
+
+  const roots = [...componentIds]
+    .filter(id => !hasParent.has(id))
+    .sort((a, b) => {
+      const ga = genMap.get(a) ?? 0
+      const gb = genMap.get(b) ?? 0
+      if (ga !== gb) return ga - gb
+      return (orderById.get(a) ?? 0) - (orderById.get(b) ?? 0)
+    })
+
+  // 3. 递归计算子树叶子槽位宽度，确保任意分支绝不重叠
+  const slotWidthCache = new Map<string, number>()
+  const visitedWidth = new Set<string>()
+  function calcSlots(id: string): number {
+    if (slotWidthCache.has(id)) return slotWidthCache.get(id)!
+    if (visitedWidth.has(id)) return 1
+    visitedWidth.add(id)
+    const kids = childrenMap.get(id) ?? []
+    if (!kids.length) {
+      slotWidthCache.set(id, 1)
+      return 1
+    }
+    const sum = kids.reduce((acc, k) => acc + calcSlots(k.to), 0)
+    const w = Math.max(1, sum)
+    slotWidthCache.set(id, w)
+    return w
+  }
+
+  const slotStep = NODE_W + GAP_X
+  const nodeMap = new Map<string, LayoutNode>()
+  const placed = new Set<string>()
+
+  function assignPos(id: string, leftSlot: number) {
+    if (placed.has(id)) return
+    placed.add(id)
+    const person = peopleById.get(id)!
+    const gen = genMap.get(id) ?? 0
+    const rowIndex = genToRow.get(gen) ?? 0
+    const kids = childrenMap.get(id) ?? []
+
+    let centerSlot: number
+    if (!kids.length) {
+      centerSlot = leftSlot + 0.5
+    } else {
+      let cursor = leftSlot
+      const childCenters: number[] = []
+      for (const k of kids) {
+        const w = calcSlots(k.to)
+        assignPos(k.to, cursor)
+        const childNode = nodeMap.get(k.to)
+        if (childNode) {
+          childCenters.push((childNode.x - GUTTER_W - PAD_X) / slotStep)
+        } else {
+          childCenters.push(cursor + w / 2)
+        }
+        cursor += w
+      }
+      centerSlot =
+        childCenters.length > 0
+          ? (childCenters[0] + childCenters[childCenters.length - 1]) / 2
+          : leftSlot + calcSlots(id) / 2
+    }
+
+    const x = GUTTER_W + PAD_X + centerSlot * slotStep
+    const y = PAD_Y + rowIndex * ROW_STEP_Y + NODE_H / 2
+
+    nodeMap.set(id, {
+      person,
+      x,
+      y,
+      gen,
+      rowIndex,
+      isRoot: !hasParent.has(id),
+      shortMeta: extractShortMeta(person, villageNameById.get(person.villageId)),
+    })
+  }
+
+  let rootCursor = 0
+  for (const rId of roots) {
+    const w = calcSlots(rId)
+    assignPos(rId, rootCursor)
+    rootCursor += w + (roots.length > 1 ? 0.15 : 0)
+  }
+
+  const nodes = [...nodeMap.values()]
+  const edges: LayoutEdge[] = []
+  for (const r of compRelations) {
+    if (r.kind === 'fatherSon' || r.kind === 'greatGrandson') {
+      const from = nodeMap.get(r.from)
+      const to = nodeMap.get(r.to)
+      if (from && to) {
+        edges.push({
+          id: `${r.from}->${r.to}`,
+          from,
+          to,
+          kind: r.kind,
+          source: r.source,
+          status: r.status,
+        })
+      }
+    }
+  }
+
+  // 针对无共同父亲的纯同辈兄弟图（如宁都温氏四房），补绘顶部同辈连线
+  const brotherBridges: Array<{ id: string; left: LayoutNode; right: LayoutNode }> = []
+  for (const r of compRelations) {
+    if (r.kind === 'brothers' && !hasParent.has(r.from) && !hasParent.has(r.to)) {
+      const a = nodeMap.get(r.from)
+      const b = nodeMap.get(r.to)
+      if (a && b) {
+        const [left, right] = a.x <= b.x ? [a, b] : [b, a]
+        brotherBridges.push({ id: `bro-${left.person.id}-${right.person.id}`, left, right })
+      }
+    }
+  }
+
+  const isWanyilangTree = componentIds.has('wen-wanyilang') && componentIds.has('wen-qianbalang')
+  const isBingxiTree = componentIds.has('bingxi')
+  const rowLabels = uniqueGens.map(g => {
+    if (isWanyilangTree && WANYILANG_GEN_LABELS[g]) return WANYILANG_GEN_LABELS[g]
+    if (isBingxiTree) {
+      if (g === 0) return '始祖一世'
+      if (g === 1) return '二世三房'
+      if (g === 3) return '四世曾孙'
+    }
+    return `第 ${g + 1} 代`
+  })
+
+  const maxX = nodes.reduce((m, n) => Math.max(m, n.x + NODE_W / 2), GUTTER_W + 300)
+  const maxY = nodes.reduce((m, n) => Math.max(m, n.y + NODE_H / 2), 140)
+
+  return {
+    nodes,
+    edges,
+    brotherBridges,
+    rowGens: uniqueGens,
+    rowLabels,
+    width: Math.ceil(maxX + PAD_X),
+    height: Math.ceil(maxY + PAD_Y + (brotherBridges.length ? 16 : 0)),
+    componentIds,
+  }
+}
+
+function getLineageHighlightSet(family: Family, focusId: string): {
+  ancestors: Set<string>
+  descendants: Set<string>
+} {
+  const ancestors = new Set<string>()
+  const descendants = new Set<string>()
+
+  // 向上溯祖
+  const upQueue = [focusId]
+  while (upQueue.length) {
+    const cur = upQueue.shift()!
+    for (const r of family.relations) {
+      if ((r.kind === 'fatherSon' || r.kind === 'greatGrandson') && r.to === cur && !ancestors.has(r.from)) {
+        ancestors.add(r.from)
+        upQueue.push(r.from)
+      }
+    }
+  }
+
+  // 向下延嗣
+  const downQueue = [focusId]
+  while (downQueue.length) {
+    const cur = downQueue.shift()!
+    for (const r of family.relations) {
+      if ((r.kind === 'fatherSon' || r.kind === 'greatGrandson') && r.from === cur && !descendants.has(r.to)) {
+        descendants.add(r.to)
+        downQueue.push(r.to)
+      }
+    }
+  }
+
+  return { ancestors, descendants }
+}
+
+function elbowPath(x1: number, y1: number, x2: number, y2: number, midY: number): string {
+  if (Math.abs(x1 - x2) < 1) {
+    return `M ${x1} ${y1} L ${x2} ${y2}`
+  }
+  const r = Math.min(10, Math.abs(x2 - x1) / 2, Math.abs(midY - y1) / 2, Math.abs(y2 - midY) / 2)
+  const dir = x2 > x1 ? 1 : -1
+  return [
+    `M ${x1} ${y1}`,
+    `L ${x1} ${midY - r}`,
+    `Q ${x1} ${midY} ${x1 + dir * r} ${midY}`,
+    `L ${x2 - dir * r} ${midY}`,
+    `Q ${x2} ${midY} ${x2} ${midY + r}`,
+    `L ${x2} ${y2}`,
+  ].join(' ')
+}
+
+export function FamilyTreeGraph({
+  family,
+  focusId,
+  onSelect,
+  highlightVillageId,
+  villageNameById,
+}: FamilyTreeGraphProps) {
+  const viewportRef = useRef<HTMLDivElement | null>(null)
+  const dragStateRef = useRef<{
+    active: boolean
+    moved: boolean
+    startX: number
+    startY: number
+    scrollLeft: number
+    scrollTop: number
+  }>({ active: false, moved: false, startX: 0, startY: 0, scrollLeft: 0, scrollTop: 0 })
+
+  const [scale, setScale] = useState(1)
+  const [isFullscreen, setIsFullscreen] = useState(false)
+  const [isDragging, setIsDragging] = useState(false)
+
+  const layout = useMemo(
+    () => buildTreeLayout(family, focusId, villageNameById),
+    [family, focusId, villageNameById]
+  )
+
+  const { ancestors, descendants } = useMemo(
+    () => getLineageHighlightSet(family, focusId),
+    [family, focusId]
+  )
+
+  const focusNode = useMemo(
+    () => layout.nodes.find(n => n.person.id === focusId),
+    [layout.nodes, focusId]
+  )
+
+  const centerOnFocus = useCallback(
+    (targetScale = scale, smooth = true) => {
+      const vp = viewportRef.current
+      if (!vp || !focusNode) return
+      const targetLeft = Math.max(0, focusNode.x * targetScale - vp.clientWidth / 2)
+      const targetTop = Math.max(0, focusNode.y * targetScale - vp.clientHeight / 2)
+      vp.scrollTo({
+        left: targetLeft,
+        top: targetTop,
+        behavior: smooth ? 'smooth' : 'auto',
+      })
+    },
+    [focusNode, scale]
+  )
+
+  const fitToViewport = useCallback(() => {
+    const vp = viewportRef.current
+    if (!vp) return
+    const availW = Math.max(280, vp.clientWidth - 20)
+    const next = Math.max(0.45, Math.min(1, Number((availW / layout.width).toFixed(2))))
+    setScale(next)
+    window.requestAnimationFrame(() => {
+      vp.scrollTo({ left: 0, top: 0, behavior: 'smooth' })
+    })
+  }, [layout.width])
+
+  // 切换焦点人物时，自动居中定位当前先祖节点
+  useEffect(() => {
+    const timer = window.setTimeout(() => centerOnFocus(scale, true), 40)
+    return () => window.clearTimeout(timer)
+  }, [focusId, isFullscreen]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 全屏时锁定背景滚动并支持 Esc 退出
+  useEffect(() => {
+    if (!isFullscreen) return
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsFullscreen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => {
+      document.body.style.overflow = prevOverflow
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [isFullscreen])
+
+  // 鼠标拖拽平移画布（触屏保留原生顺滑滚动）
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return
+    const vp = viewportRef.current
+    if (!vp) return
+    dragStateRef.current = {
+      active: true,
+      moved: false,
+      startX: e.clientX,
+      startY: e.clientY,
+      scrollLeft: vp.scrollLeft,
+      scrollTop: vp.scrollTop,
+    }
+    setIsDragging(true)
+  }
+
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const st = dragStateRef.current
+    const vp = viewportRef.current
+    if (!st.active || !vp) return
+    const dx = e.clientX - st.startX
+    const dy = e.clientY - st.startY
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) st.moved = true
+    vp.scrollLeft = st.scrollLeft - dx
+    vp.scrollTop = st.scrollTop - dy
+  }
+
+  const endDrag = () => {
+    dragStateRef.current.active = false
+    setIsDragging(false)
+  }
+
+  // 同脉衔接提示（不编造空缺代次，提供一键跳转）
+  const bridgeBanner = useMemo(() => {
+    if (layout.componentIds.has('wen-wanyilang')) {
+      return {
+        text: '明成化六年（1470）由福建上杭迁广东翁源墨岭，七世二十二人全链已据族谱原页实录。',
+        actions: [
+          { label: '上溯：上杭一世祖 温均全（少九郎公）', id: 'wen-junquan' },
+          { label: '查看同源分支：清远定安 秉習公三大房（万一郎11世孙）', id: 'bingxi' },
+        ],
+      }
+    }
+    if (layout.componentIds.has('bingxi')) {
+      return {
+        text: '据《井头寮村文稿》记：秉習公原籍新丰遥田定公围，系万一郎公第11世孙（与佛冈水头仓边温宗昂支系同源平行分支；中间世次待核老谱）。',
+        actions: [{ label: '上溯源流：查看 温万一郎公 七世世系树', id: 'wen-wanyilang' }],
+      }
+    }
+    if (focusId === 'wen-junquan') {
+      return {
+        text: '温均全（少九郎公）为上杭一世祖，下传十四世至千八郎公、十五世至万一郎公（中间世次以谱页摘要为准）。',
+        actions: [{ label: '下接主干：查看 温千八郎公 → 温万一郎公 世系树', id: 'wen-wanyilang' }],
+      }
+    }
+    if (layout.componentIds.has('wen-dazhu') && !layout.componentIds.has('wen-zhongzhang')) {
+      return {
+        text: '瑞安碗窑大珠公一脉下传至五世温仲章公，分迁泰顺坑兜与福鼎林家山（中间三、四世待核全谱）。',
+        actions: [{ label: '下接五世：查看 温仲章公 分支世系树', id: 'wen-zhongzhang' }],
+      }
+    }
+    if (layout.componentIds.has('wen-zhongzhang') && !layout.componentIds.has('wen-dazhu')) {
+      return {
+        text: '温仲章公为瑞安碗窑大珠公五世孙。',
+        actions: [{ label: '上溯始迁：查看 温天兴 → 温大珠 世系', id: 'wen-dazhu' }],
+      }
+    }
+    return null
+  }, [layout.componentIds, focusId])
+
+  const treeTitle = useMemo(() => {
+    if (layout.componentIds.has('wen-wanyilang')) return '万一郎（永良）公 · 翁源—新丰—清远七世世系树'
+    if (layout.componentIds.has('bingxi')) return '秉習公 · 清远龙塘定安三大房世系树'
+    if (layout.componentIds.has('wen-junyou')) return '盛唐一门三公 · 济源左山八世金石世系树'
+    if (layout.componentIds.has('wen-qiao')) return '东晋始安忠武公温峤 · 郭家山墓志四世世系树'
+    if (layout.componentIds.has('wen-wenning')) return '宋南雄知州温文宁 · 岭南广府支脉世系树'
+    if (layout.componentIds.has('wen-ruzhang')) return '江西宁都温氏四房 · 同辈支祖谱系'
+    if (layout.componentIds.has('wen-zhongzhang')) return '浙南瑞安碗窑五至六世 · 温仲章公世系树'
+    if (layout.componentIds.has('wen-dazhu')) return '浙南瑞安碗窑始迁祖 · 温天兴—温大珠世系'
+    if (layout.componentIds.has('wen-zanbao')) return '粤东梅县渡台屏东—美浓 · 温赞宝父子世系'
+    return `${focusNode?.person.name || '先祖'} · 独立实录档案`
+  }, [layout.componentIds, focusNode])
+
+  const scaledW = Math.round(layout.width * scale)
+  const scaledH = Math.round(layout.height * scale)
+
+  const content = (
+    <div
+      className={
+        isFullscreen
+          ? 'fixed inset-0 z-50 flex flex-col bg-canvas p-3 sm:p-5'
+          : 'overflow-hidden rounded-xl border border-borderc bg-canvas/70'
+      }
+    >
+      {/* 顶部标题与缩放/全屏工具栏 */}
+      <div className="flex flex-col gap-2.5 border-b border-borderc bg-surface/90 px-3 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:px-4">
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-ink sm:text-sm">
+            <GitBranch className="h-4 w-4 shrink-0 text-accent" />
+            <span className="font-serif leading-snug">{treeTitle}</span>
+            <span className="shrink-0 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+              {layout.nodes.length} 人 · {layout.rowGens.length} 世
+            </span>
+          </div>
+          <p className="mt-0.5 text-[11px] leading-relaxed text-ink-muted">
+            点击任意节点切换人物并高亮直系血脉，支持左右滑动、拖拽平移与缩放。
+          </p>
+        </div>
+
+        <div className="flex shrink-0 flex-wrap items-center gap-1">
+          <button
+            type="button"
+            title="缩小"
+            aria-label="缩小族谱树"
+            onClick={() => setScale(s => Math.max(0.45, Number((s - 0.15).toFixed(2))))}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent hover:text-accent"
+          >
+            <ZoomOut className="h-3.5 w-3.5" />
+          </button>
+          <span className="min-w-[44px] text-center text-[11px] font-medium tabular-nums text-ink-muted">
+            {Math.round(scale * 100)}%
+          </span>
+          <button
+            type="button"
+            title="放大"
+            aria-label="放大族谱树"
+            onClick={() => setScale(s => Math.min(1.4, Number((s + 0.15).toFixed(2))))}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent hover:text-accent"
+          >
+            <ZoomIn className="h-3.5 w-3.5" />
+          </button>
+          <button
+            type="button"
+            title="居中当前选中人物"
+            onClick={() => centerOnFocus(scale, true)}
+            className="inline-flex h-8 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2 text-xs text-ink transition hover:border-accent hover:text-accent"
+          >
+            <Crosshair className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">居中</span>
+          </button>
+          {layout.width > 500 && (
+            <button
+              type="button"
+              title="适配全图宽度"
+              onClick={fitToViewport}
+              className="inline-flex h-8 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2 text-xs text-ink transition hover:border-accent hover:text-accent"
+            >
+              <Scan className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">全览</span>
+            </button>
+          )}
+          <button
+            type="button"
+            title={isFullscreen ? '退出全屏' : '全屏查看世系树'}
+            onClick={() => setIsFullscreen(v => !v)}
+            className="inline-flex h-8 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2 text-xs font-medium text-ink transition hover:border-accent hover:text-accent"
+          >
+            {isFullscreen ? <Minimize2 className="h-3.5 w-3.5" /> : <Maximize2 className="h-3.5 w-3.5" />}
+            <span>{isFullscreen ? '退出全屏' : '全屏'}</span>
+          </button>
+        </div>
+      </div>
+
+      {/* 可拖拽/滚动的世系树画布 */}
+      <div
+        ref={viewportRef}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={endDrag}
+        onPointerLeave={endDrag}
+        className={`relative overflow-auto select-none ${
+          isFullscreen ? 'flex-1' : 'max-h-[460px] sm:max-h-[540px]'
+        } ${isDragging ? 'cursor-grabbing' : 'cursor-grab'}`}
+        style={{
+          backgroundImage:
+            'radial-gradient(color-mix(in srgb, var(--border-color) 65%, transparent) 1px, transparent 1px)',
+          backgroundSize: '20px 20px',
+        }}
+      >
+        <div
+          className="relative mx-auto"
+          style={{
+            width: Math.max(scaledW, 300),
+            height: Math.max(scaledH, 130),
+          }}
+        >
+          <div
+            className="relative origin-top-left"
+            style={{
+              width: layout.width,
+              height: layout.height,
+              transform: `scale(${scale})`,
+            }}
+          >
+            {/* 世代标尺横线与左侧标签 */}
+            {layout.rowLabels.map((label, idx) => {
+              const rowY = PAD_Y + idx * ROW_STEP_Y + NODE_H / 2
+              return (
+                <div
+                  key={`${label}-${idx}`}
+                  className="pointer-events-none absolute left-0 right-0 flex items-center"
+                  style={{ top: rowY - 12 }}
+                >
+                  <div className="ml-2 flex w-[64px] shrink-0 items-center justify-center rounded-md border border-borderc/80 bg-surface/90 px-1.5 py-0.5 text-[10px] font-semibold tracking-wider text-ink-muted shadow-sm">
+                    {label}
+                  </div>
+                  <div className="ml-2 h-px flex-1 border-t border-dashed border-borderc/60" />
+                </div>
+              )
+            })}
+
+            {/* SVG 血脉连线层 */}
+            <svg
+              width={layout.width}
+              height={layout.height}
+              className="pointer-events-none absolute inset-0 overflow-visible"
+              aria-hidden="true"
+            >
+              {/* 纯同辈兄弟顶桥（如宁都四房） */}
+              {layout.brotherBridges.map(b => {
+                const topY = b.left.y - NODE_H / 2 - 14
+                const path = `M ${b.left.x} ${b.left.y - NODE_H / 2} L ${b.left.x} ${topY} L ${b.right.x} ${topY} L ${b.right.x} ${b.right.y - NODE_H / 2}`
+                return (
+                  <path
+                    key={b.id}
+                    d={path}
+                    fill="none"
+                    stroke="var(--accent)"
+                    strokeOpacity={0.55}
+                    strokeWidth={1.6}
+                    strokeDasharray="4 3"
+                  />
+                )
+              })}
+
+              {/* 父子 / 曾孙连线 */}
+              {layout.edges.map(edge => {
+                const isOnActivePath =
+                  (edge.from.person.id === focusId && descendants.has(edge.to.person.id)) ||
+                  (edge.to.person.id === focusId && ancestors.has(edge.from.person.id)) ||
+                  (ancestors.has(edge.from.person.id) && ancestors.has(edge.to.person.id)) ||
+                  (descendants.has(edge.from.person.id) && descendants.has(edge.to.person.id))
+
+                const x1 = edge.from.x
+                const y1 = edge.from.y + NODE_H / 2
+                const x2 = edge.to.x
+                const y2 = edge.to.y - NODE_H / 2
+                const midY = y1 + (ROW_STEP_Y - NODE_H) * 0.48
+                const d = elbowPath(x1, y1, x2, y2, midY)
+
+                return (
+                  <g key={edge.id}>
+                    <path
+                      d={d}
+                      fill="none"
+                      stroke={isOnActivePath ? 'var(--accent)' : 'var(--border-color)'}
+                      strokeWidth={isOnActivePath ? 2.4 : 1.5}
+                      strokeDasharray={edge.kind === 'greatGrandson' ? '5 4' : undefined}
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                    {edge.kind === 'greatGrandson' && (
+                      <g transform={`translate(${x2}, ${(y1 + y2) / 2})`}>
+                        <rect
+                          x={-52}
+                          y={-10}
+                          width={104}
+                          height={20}
+                          rx={10}
+                          fill="var(--bg-surface)"
+                          stroke="var(--accent)"
+                          strokeWidth={1}
+                          strokeDasharray="3 2"
+                        />
+                        <text
+                          textAnchor="middle"
+                          dominantBaseline="central"
+                          fontSize={10}
+                          fill="var(--accent)"
+                          fontWeight={600}
+                        >
+                          曾孙·隔两代待核
+                        </text>
+                      </g>
+                    )}
+                  </g>
+                )
+              })}
+            </svg>
+
+            {/* 先祖卡片节点层 */}
+            {layout.nodes.map(node => {
+              const p = node.person
+              const isFocus = p.id === focusId
+              const isInLineage = ancestors.has(p.id) || descendants.has(p.id)
+              const isCurrentVillage =
+                !!highlightVillageId &&
+                (p.villageId === highlightVillageId || p.relatedVillageId === highlightVillageId)
+
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => {
+                    if (dragStateRef.current.moved) return
+                    onSelect(p.id)
+                  }}
+                  style={{
+                    left: node.x - NODE_W / 2,
+                    top: node.y - NODE_H / 2,
+                    width: NODE_W,
+                    height: NODE_H,
+                  }}
+                  className={`group absolute flex flex-col justify-between rounded-xl border px-2.5 py-2 text-left transition focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 ${
+                    isFocus
+                      ? 'z-20 border-accent bg-accent-soft/90 shadow-md ring-2 ring-accent/35'
+                      : isInLineage
+                        ? 'z-10 border-accent/60 bg-surface shadow-sm hover:border-accent'
+                        : 'z-10 border-borderc bg-surface/95 hover:border-accent/70 hover:shadow-sm'
+                  }`}
+                >
+                  <div className="flex items-start justify-between gap-1">
+                    <span
+                      className={`line-clamp-1 font-serif text-[13px] font-bold leading-snug ${
+                        isFocus ? 'text-accent' : 'text-ink group-hover:text-accent'
+                      }`}
+                    >
+                      {p.name}
+                    </span>
+                    {isCurrentVillage ? (
+                      <span className="shrink-0 rounded bg-accent px-1 py-0.5 text-[9px] font-semibold leading-none text-white">
+                        本村
+                      </span>
+                    ) : (
+                      <span className="shrink-0 rounded border border-borderc/80 bg-canvas/80 px-1 py-0.5 text-[9px] font-medium leading-none text-ink-muted">
+                        {layout.rowLabels[node.rowIndex]}
+                      </span>
+                    )}
+                  </div>
+                  <div className="line-clamp-2 text-[10px] leading-tight text-ink-muted">
+                    {node.shortMeta}
+                  </div>
+                </button>
+              )
+            })}
+          </div>
+        </div>
+      </div>
+
+      {/* 同源支脉衔接栏（严守不伪造空缺代次原则） */}
+      {bridgeBanner && (
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-borderc bg-surface-muted/60 px-3 py-2 text-xs sm:px-4">
+          <span className="leading-relaxed text-ink-muted">{bridgeBanner.text}</span>
+          <div className="flex flex-wrap gap-1.5">
+            {bridgeBanner.actions.map(act => (
+              <button
+                key={act.id}
+                type="button"
+                onClick={() => onSelect(act.id)}
+                className="inline-flex items-center rounded-full border border-accent/40 bg-surface px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+              >
+                {act.label} →
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  )
+
+  return content
+}

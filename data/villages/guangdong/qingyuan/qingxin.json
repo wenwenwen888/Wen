@@ -839,6 +839,12 @@
         "caption": "沙河 · 新洲 · 三坑 · 浸潭温氏片区 · 漫水河田园晨雾示意",
         "kind": "ai_realistic",
         "source": "AI 写实风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/wanyilang-shixi-p58-59.jpg",
+        "caption": "《太原温氏族谱 · 续世篇》万一郎公、百一郎公、温显公、温政公十子分迁世系原页（第58—59页）",
+        "source": "清远井头寮村秉習公后人提供族谱书影"
       }
     ],
     "newsAndSources": [
@@ -865,10 +871,16 @@
         "grade": "B",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "originalExcerpt": "明确收录 25 字完整字辈，印证与太和井塘金亭基温氏的同宗联系。"
+      },
+      {
+        "title": "《太原温氏万一郎（永良）公族谱 · 续世篇》二祖公温宗奎（逵）分支清远三坑、秦皇、源潭原页（第59页）",
+        "publisher": "温氏万一郎（永良）公后裔理事会 / 清远井头寮村秉習公后人提供",
+        "summary": "明载遥田定公围温政公次子温宗奎（逵）居定公围，后分支清远三坑、秦皇、源潭；温记荣信函亦提及沙河、山塘、三坑镇同步修谱。",
+        "grade": "B"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-22",
     "findings": [
       {
         "item": "山塘迁出线索",
@@ -919,6 +931,12 @@
         "source": "《清远县志》第三章旧镇索引",
         "url": "https://lscangku.com/book_detail?id=27251",
         "status": "待查原页"
+      },
+      {
+        "item": "温政公次子温宗奎分支清远三坑谱页原件",
+        "source": "《太原温氏万一郎公族谱》原书影（第59页）",
+        "status": "族谱原页书影已核",
+        "detail": "明载「二祖公温宗奎（逵），居定公围，后分支清远三坑、秦皇、源潭」。"
       }
     ],
     "auditGroup": "待核线索"

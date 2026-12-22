@@ -624,3 +624,20 @@
   - [fogang.json](../data/villages/guangdong/qingyuan/fogang.json)：佛冈水头**仓边村**（温政公七子温宗昂公移居水头仓边并分支从化、曲江）；
   - [qingcheng.json](../data/villages/guangdong/qingyuan/qingcheng.json)：清城龙塘**井头寮村**（完整补齐万一郎→百一郎→温润十四郎→温显→温政→宗字辈→温瑚等→八世大字辈→九世所字辈→十世道字辈→十一世秉字辈秉習公世系链及 4 页族谱原件）。
 - **人物世系树与支脉总览升级（[people.json](../data/people/people.json) / [FamilyTree.tsx](../src/components/FamilyTree.tsx) / [qingyuan-lineages.json](../data/lineages/qingyuan-lineages.json)）**：新增温均全（少九郎）、千八郎、万一郎（永良）、百一郎、温润十四郎、温显、温崇、温政及温宗周/宗奎（逵）/宗旭/宗岳/宗煦/宗赳/宗昂/宗璇/宗茂共 **17 位实证先祖与 15 条父子世系**（全库达 **67 位人物 / 55 条关系**），通过全部基线校验与生产构建。
+
+---
+
+### 2026-12-22 · 方向一落地：「万一郎—新丰—清远」同源村落专题补全 + 可视化交互式族谱树图（2,664 村 / 73 位人物 / 61 条关系）
+- **补录 10 座同源村落专档、充实 4 座关联村档（全库升至 2,664 村 / 440 节点 / 399 连线）**：
+  - [shaoguan.json](../data/villages/guangdong/shaoguan/shaoguan.json)：新增 **新丰遥田镇富头村**（百一郎公老祠祖地）、**新丰回龙镇来石村**（古称雷石村 · 万四郎公开基地）、**曲江樟市镇曹屋村温氏**（温宗昂公分支）；
+  - [fogang.json](../data/villages/guangdong/qingyuan/fogang.json)：新增 **佛冈石角镇长岭围**（温宗岳公支）；
+  - [yingde.json](../data/villages/guangdong/qingyuan/yingde.json)：新增 **英德横石水镇鱼湾汶潭村**（温宗赳公支）、**英德青塘镇獭湖村**（温端公支）；
+  - [qingcheng.json](../data/villages/guangdong/qingyuan/qingcheng.json)：新增 **清城石角镇七星村横坑村**（秉字辈温氏祠堂）、**清城石角镇民安村尖山脚村**（秉字辈温氏），并充实 **龙塘坳仔村** 同宗互证；
+  - [guangzhou.json](../data/villages/guangdong/guangzhou/guangzhou.json)：新增 **增城虎头铺温氏聚落**（温宗煦公支）、**从化街口/良口玉溪与龙山关前温氏**（温宗昂公分支），并充实 **增城派潭大埔村** 与 **花都炭步民主村温屋**；
+  - [qingxin.json](../data/villages/guangdong/qingyuan/qingxin.json)：充实 **三坑/沙河/山塘温氏** 温宗奎（逵）支脉谱页互证；
+  - [people.json](../data/people/people.json)：补录 **温万四郎、温百二郎、温百三郎、温富、温华、温端** 6 位直系先祖及 6 条父子关系，并将百一郎、宗岳、宗煦、宗赳精准改链至新建对应村档（总计 **73 位人物 / 61 条关系**）。
+- **新增可视化交互式族谱树组件（[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx) & [FamilyTree.tsx](../src/components/FamilyTree.tsx)）**：
+  - 纯 React + SVG 欧苏方志风格多层世系树，自动按连通血脉排版并绘制平滑圆角连线与世代标尺（二十六世→三十二世 / 始祖一世→四世曾孙）；
+  - 点击任意先祖节点即自动居中、高亮其完整上溯与下延直系血脉，并同步刷新人物详述与关联村落入口；跨代实录（如秉習公→以霖公）以虚线与「曾孙·隔两代待核」徽章诚实标注，绝不编造空缺代次；
+  - 内置缩放（`45%–140%`）、一键居中、全览适配、全屏展陈、鼠标拖拽平移及移动端原生顺滑滚动，同时支持在「世系树图 / 亲属卡片」间切换及按「万一郎—新丰—清远」等 6 大专题分组漫游；
+  - 同步嵌入村落详情页（自动标出 `本村` 徽章），并在桌面端（`1280×900`）与移动端（`390×844`）无头浏览器实测通过（0 报错、0 横向溢出）。

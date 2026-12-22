@@ -1,40 +1,83 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Search, Users, X } from 'lucide-react'
+import { ArrowRight, GitBranch, ListTree, Search, Users, X } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { relatives, validateFamily, type Family, type Kind } from '../kinship.js'
 import { matchesPerson } from '../search.js'
+import { FamilyTreeGraph } from './FamilyTreeGraph'
 import db from '../../data/people/people.json'
 
 const field = 'rounded-lg border border-borderc bg-canvas p-2 min-w-0 w-full text-sm'
 const action = 'inline-flex min-h-[40px] items-center justify-center rounded-lg bg-accent px-3 py-2 text-sm font-medium text-white transition hover:opacity-95'
 const initial = db as Family
 
-const PERSON_GROUPS: Array<{ id: string; label: string; match: (id: string) => boolean }> = [
-  { id: 'all', label: '全部人物', match: () => true },
+const WANYILANG_IDS = [
+  'wen-junquan',
+  'wen-qianbalang',
+  'wen-wanyilang',
+  'wen-wansilang',
+  'wen-baiyilang',
+  'wen-baierlang',
+  'wen-baisanlang',
+  'wen-run-14',
+  'wen-xian-dgw',
+  'wen-chong-wwj',
+  'wen-fu-wx',
+  'wen-hua-tp',
+  'wen-duan-qt',
+  'wen-zheng-dgw',
+  'wen-zongzhou',
+  'wen-zongkui',
+  'wen-zongxu',
+  'wen-zongyue',
+  'wen-zongxun',
+  'wen-zongjiu',
+  'wen-zongang',
+  'wen-zongxuan',
+  'wen-zongmao',
+  'bingxi',
+  'guangong',
+  'guanjing',
+  'guanchang',
+  'yilin',
+]
+
+const PERSON_GROUPS: Array<{ id: string; label: string; defaultFocus?: string; match: (id: string) => boolean }> = [
+  {
+    id: 'wanyilang',
+    label: '万一郎—新丰—清远',
+    defaultFocus: 'wen-wanyilang',
+    match: id => WANYILANG_IDS.includes(id),
+  },
+  { id: 'all', label: '全部人物', defaultFocus: 'wen-wanyilang', match: () => true },
   {
     id: 'tang',
     label: '盛唐三公与左山八世碑',
+    defaultFocus: 'wen-daya',
     match: id => ['wen-junyou', 'wen-daya', 'wen-yanbo', 'wen-dayou', 'wen-zhen', 'wen-ting', 'wen-wuyin', 'wen-jinchong', 'wen-renli', 'wen-jingqian', 'wen-ji', 'wen-miao', 'wen-zao', 'wen-xun-tang'].includes(id),
   },
   {
     id: 'jin',
     label: '东晋南渡·郭家山墓志',
+    defaultFocus: 'wen-qiao',
     match: id => ['wen-gong', 'wen-dan', 'wen-qiao', 'wen-fangzhi', 'wen-shizhi'].includes(id),
   },
   {
     id: 'lingnan',
-    label: '岭南广府与清远',
-    match: id => ['bingxi', 'guangong', 'guanjing', 'guanchang', 'yilin', 'wen-junquan', 'wen-qianbalang', 'wen-wanyilang', 'wen-baiyilang', 'wen-run-14', 'wen-xian-dgw', 'wen-chong-wwj', 'wen-zheng-dgw', 'wen-zongzhou', 'wen-zongkui', 'wen-zongxu', 'wen-zongyue', 'wen-zongxun', 'wen-zongjiu', 'wen-zongang', 'wen-zongxuan', 'wen-zongmao', 'wen-nangang', 'wen-zhaoji', 'wen-jiulang', 'wen-wenning', 'wen-zhongfu', 'wen-zhongdian', 'wen-zhongmei'].includes(id),
+    label: '广府鹤山与清远诸支',
+    defaultFocus: 'wen-wenning',
+    match: id => ['wen-wenning', 'wen-zhongfu', 'wen-zhongdian', 'wen-zhongmei', 'wen-nangang', 'wen-zhaoji', 'wen-jiulang'].includes(id),
   },
   {
     id: 'ganzhe',
     label: '赣南宁都与浙南碗窑',
+    defaultFocus: 'wen-ruzhang',
     match: id => ['wen-ruzhang', 'wen-rugui', 'wen-ruyu', 'wen-rujin', 'wen-tianxing', 'wen-dazhu', 'wen-zhongzhang', 'wen-yuanmiao', 'wen-yuanfa', 'wen-yuanpan'].includes(id),
   },
   {
     id: 'national',
     label: '渡台·关中·巴蜀·京华',
+    defaultFocus: 'wen-zanbao',
     match: id => ['wen-zanbao', 'wen-dazhan', 'wen-xingzhai', 'wen-chun', 'wen-jiaxiang', 'wen-keru', 'wen-rushi', 'wen-su', 'wen-yuanning'].includes(id),
   },
 ]
@@ -45,34 +88,40 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
   const [draft, setDraft] = useState<Family | null>(null)
   const [message, setMessage] = useState('')
   const [query, setQuery] = useState('')
-  const [groupId, setGroupId] = useState('all')
-  const [selected, setSelected] = useState('')
+  const [groupId, setGroupId] = useState('wanyilang')
+  const [selected, setSelected] = useState(villageId ? '' : 'wen-wanyilang')
+  const [viewMode, setViewMode] = useState<'tree' | 'cards'>('tree')
   const [busy, setBusy] = useState(false)
 
   const villageById = useMemo(() => new Map(villages.map(v => [v.id, v])), [villages])
+  const villageNameById = useMemo(
+    () => new Map(villages.map(v => [v.id, v.name])),
+    [villages]
+  )
 
   const local = useMemo(
     () => family.people.filter(p => !villageId || p.villageId === villageId || p.relatedVillageId === villageId),
     [family.people, villageId]
   )
 
-  const groupMatcher = useMemo(
-    () => PERSON_GROUPS.find(g => g.id === groupId)?.match || (() => true),
+  const currentGroup = useMemo(
+    () => PERSON_GROUPS.find(g => g.id === groupId) || PERSON_GROUPS[0],
     [groupId]
   )
 
   const matches = useMemo(
     () =>
       local.filter(p => {
-        if (!villageId && !query.trim() && !groupMatcher(p.id)) return false
+        if (!villageId && !query.trim() && !currentGroup.match(p.id)) return false
         return !query.trim() || matchesPerson(p, query)
       }),
-    [local, villageId, query, groupMatcher]
+    [local, villageId, query, currentGroup]
   )
 
   const focus =
     family.people.find(p => p.id === selected) ||
     matches.find(p => p.villageId === villageId) ||
+    matches.find(p => p.id === currentGroup.defaultFocus) ||
     matches[0] ||
     local[0]
 
@@ -145,42 +194,76 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
     )
 
   return (
-    <section id="family" className="anchor-section exhibit-card my-5 rounded-2xl p-4 sm:p-6">
+    <section id="family" className="anchor-section exhibit-card my-5 min-w-0 overflow-hidden rounded-2xl p-4 sm:p-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
+        <div className="min-w-0 flex-1">
           <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink sm:text-xl">
-            <Users className="h-5 w-5 text-accent" />
-            <span>全国温氏实证人物世系（{local.length} 人 / {family.relations.length} 条关系）</span>
+            <Users className="h-5 w-5 shrink-0 text-accent" />
+            <span>
+              {villageId
+                ? `本村实证人物世系（关联 ${local.length} 人）`
+                : `全国温氏实证人物世系（${local.length} 人 / ${family.relations.length} 条关系）`}
+            </span>
           </h2>
           <p className="mt-1 text-xs leading-relaxed text-ink-muted sm:text-sm">
-            选中任意人物即可沿父子、兄弟、曾孙关系逐代漫游。空缺代次绝不推定姓名，每条世系均附金石墓志、正史或地方志原文出处。
+            支持可视化族谱树交互漫游与直系血脉高亮。空缺代次绝不推定姓名，每条世系均附族谱原页书影、金石墓志、正史或地方志出处。
           </p>
         </div>
 
-        {!villageId && (
-          <div className="relative w-full sm:w-72">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
-            <input
-              className="w-full rounded-lg border border-borderc bg-canvas py-1.5 pl-9 pr-8 text-xs text-ink focus:border-accent focus:outline-none sm:text-sm"
-              placeholder="查姓名或字号，如：温峤、温彦博、温佶、温文宁"
-              value={query}
-              onChange={e => {
-                setQuery(e.target.value)
-                setSelected('')
-              }}
-            />
-            {query && (
-              <button
-                type="button"
-                aria-label="清空人物搜索"
-                onClick={() => setQuery('')}
-                className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
-              >
-                <X className="h-3.5 w-3.5 shrink-0" />
-              </button>
-            )}
+        <div className="flex w-full flex-wrap items-center justify-between gap-2 sm:w-auto sm:justify-end">
+          {/* 视图切换：树形世系图 vs 关系卡片 */}
+          <div className="inline-flex rounded-lg border border-borderc bg-canvas p-0.5 text-xs">
+            <button
+              type="button"
+              onClick={() => setViewMode('tree')}
+              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 font-medium transition ${
+                viewMode === 'tree'
+                  ? 'bg-accent text-white shadow-sm'
+                  : 'text-ink-muted hover:text-ink'
+              }`}
+            >
+              <GitBranch className="h-3.5 w-3.5" />
+              <span>世系树图</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode('cards')}
+              className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 font-medium transition ${
+                viewMode === 'cards'
+                  ? 'bg-accent text-white shadow-sm'
+                  : 'text-ink-muted hover:text-ink'
+              }`}
+            >
+              <ListTree className="h-3.5 w-3.5" />
+              <span>亲属卡片</span>
+            </button>
           </div>
-        )}
+
+          {!villageId && (
+            <div className="relative min-w-0 flex-1 sm:w-64 sm:flex-none">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
+              <input
+                className="w-full rounded-lg border border-borderc bg-canvas py-1.5 pl-9 pr-8 text-xs text-ink focus:border-accent focus:outline-none sm:text-sm"
+                placeholder="查先祖姓名，如：万一郎、宗昂、秉習、温峤"
+                value={query}
+                onChange={e => {
+                  setQuery(e.target.value)
+                  setSelected('')
+                }}
+              />
+              {query && (
+                <button
+                  type="button"
+                  aria-label="清空人物搜索"
+                  onClick={() => setQuery('')}
+                  className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-muted hover:text-ink"
+                >
+                  <X className="h-3.5 w-3.5 shrink-0" />
+                </button>
+              )}
+            </div>
+          )}
+        </div>
       </div>
 
       {!villageId && !query.trim() && (
@@ -193,7 +276,7 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
                 type="button"
                 onClick={() => {
                   setGroupId(g.id)
-                  setSelected('')
+                  setSelected(g.defaultFocus || '')
                 }}
                 className={`shrink-0 rounded-full border px-3 py-1 font-medium transition ${
                   groupId === g.id
@@ -208,7 +291,7 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
         </div>
       )}
 
-      <div className="my-3 flex flex-wrap gap-1.5 sm:gap-2">
+      <div className="no-scrollbar my-3 flex items-center gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:gap-2 sm:overflow-visible">
         {matches.map(p => (
           <button
             key={p.id}
@@ -216,8 +299,8 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
             aria-pressed={focus?.id === p.id}
             className={
               focus?.id === p.id
-                ? 'inline-flex min-h-[36px] items-center justify-center rounded-lg bg-accent px-3 py-1.5 text-xs font-medium text-white shadow-sm transition sm:text-sm'
-                : 'inline-flex min-h-[36px] items-center justify-center rounded-lg border border-borderc bg-canvas px-3 py-1.5 text-xs text-ink transition hover:border-accent hover:text-accent sm:text-sm'
+                ? 'inline-flex min-h-[34px] shrink-0 items-center justify-center rounded-lg bg-accent px-2.5 py-1 text-xs font-medium text-white shadow-sm transition sm:px-3 sm:text-sm'
+                : 'inline-flex min-h-[34px] shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas px-2.5 py-1 text-xs text-ink transition hover:border-accent hover:text-accent sm:px-3 sm:text-sm'
             }
             onClick={() => setSelected(p.id)}
           >
@@ -228,7 +311,19 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
 
       {focus ? (
         <div className="space-y-4">
-          <div className="rounded-xl border border-borderc bg-canvas/80 p-4">
+          {/* 可视化交互式世系树图 */}
+          {viewMode === 'tree' && (
+            <FamilyTreeGraph
+              family={family}
+              focusId={focus.id}
+              onSelect={id => setSelected(id)}
+              highlightVillageId={villageId}
+              villageNameById={villageNameById}
+            />
+          )}
+
+          {/* 当前选中先祖详情卡 */}
+          <div className="min-w-0 rounded-xl border border-borderc bg-canvas/80 p-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
                 <b className="font-serif text-xl text-ink">{focus.name}</b>
@@ -239,17 +334,19 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
               {focusVillage && (
                 <Link
                   to={'/villages/' + focus.villageId}
-                  className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-xs font-medium text-accent hover:underline"
+                  className="inline-flex max-w-full items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-xs font-medium text-accent hover:underline"
                 >
-                  <span>{focusVillage.regionPath?.[0]?.replace(/省|市|壮族自治区|自治区|特别行政区/g, '')} · {focusVillage.name}</span>
+                  <span className="truncate">
+                    {focusVillage.regionPath?.[0]?.replace(/省|市|壮族自治区|自治区|特别行政区/g, '')} · {focusVillage.name}
+                  </span>
                   <ArrowRight className="h-3 w-3 shrink-0" />
                 </Link>
               )}
             </div>
             {focus.role && <p className="mt-2 text-xs font-medium text-accent sm:text-sm">{focus.role}</p>}
-            <p className="mt-1.5 text-sm leading-relaxed text-ink">{focus.note}</p>
+            <p className="mt-1.5 break-words text-sm leading-relaxed text-ink">{focus.note}</p>
             <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-borderc pt-2 text-xs text-ink-muted">
-              <span>
+              <span className="break-words">
                 出处：
                 {focus.url ? (
                   <a className="text-accent underline" href={focus.url} target="_blank" rel="noreferrer">
@@ -284,16 +381,19 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
             )}
           </div>
 
-          <div className="space-y-3 border-l-2 border-accent/40 pl-3.5 sm:ml-2 sm:pl-4">
-            {renderRelativeGroup('上辈直系（点击上溯）', elders)}
-            {renderRelativeGroup('同辈兄弟（点击切换）', peers)}
-            {renderRelativeGroup('下辈直系（点击下延）', descendants)}
-            {!links.length && (
-              <p className="py-1 text-xs text-ink-muted">
-                当前人物暂未建立直接亲属连线（跨代世次未明者严守原则不予强行挂接）。
-              </p>
-            )}
-          </div>
+          {/* 亲属卡片模式或直接亲属快捷导航 */}
+          {viewMode === 'cards' && (
+            <div className="space-y-3 border-l-2 border-accent/40 pl-3.5 sm:ml-2 sm:pl-4">
+              {renderRelativeGroup('上辈直系（点击上溯）', elders)}
+              {renderRelativeGroup('同辈兄弟（点击切换）', peers)}
+              {renderRelativeGroup('下辈直系（点击下延）', descendants)}
+              {!links.length && (
+                <p className="py-1 text-xs text-ink-muted">
+                  当前人物暂未建立直接亲属连线（跨代世次未明者严守原则不予强行挂接）。
+                </p>
+              )}
+            </div>
+          )}
         </div>
       ) : (
         <p className="rounded-xl border border-dashed border-borderc bg-canvas p-5 text-center text-sm text-ink-muted">

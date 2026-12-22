@@ -447,5 +447,158 @@
       }
     ],
     "auditGroup": "待核线索"
+  },
+  {
+    "id": "gd-qy-fg-sj-clw",
+    "name": "佛冈石角镇 · 长岭围（温宗岳公支）",
+    "aliases": [
+      "石角长岭围",
+      "佛冈石角温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "佛冈县",
+      "石角镇",
+      "长岭围"
+    ],
+    "city": "清远市",
+    "district": "佛冈县",
+    "town": "石角镇",
+    "coordinates": {
+      "lng": 113.532,
+      "lat": 23.878,
+      "precision": "town",
+      "note": "清远市佛冈县石角镇长岭围参考坐标"
+    },
+    "clusterGroup": "温九郎—长宁（新丰）南迁支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "温姓聚居村",
+    "tags": [
+      "万一郎温政公支",
+      "四叔公温宗岳",
+      "佛冈石角"
+    ],
+    "summary": "据《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）原书影明载，新丰遥田定公围三十一世温政公第四子「四叔公温宗岳」移居清远市佛冈县石角镇、长岭围开基繁衍。",
+    "introduction": "长岭围位于广东省清远市佛冈县石角镇（县城所在地）。据《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）及《千八郎公世系表》（第64-1页）原书影详载：新丰遥田定公围三十一世温政公与百岁祖妣邱氏老孺人生十子、九子传宗，其中第四子「四叔公温宗岳」西迁佛冈石角、长岭围开基立业，与迁居佛冈水头仓边的七叔公温宗昂互为亲兄弟房支。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清远市佛冈县石角镇长岭围"
+    },
+    "lineage": {
+      "founder": "温宗岳公（新丰遥田定公围三十一世温政公第四子）",
+      "generationNumber": 32,
+      "generationBase": "万一郎（27世）→ 百一郎 → 温润十四郎 → 温显（定公围）→ 温政公（31世）→ 四子温宗岳公（居佛冈石角、长岭围）。",
+      "branchId": "branch-jiulang-changning",
+      "branchName": "温九郎—长宁（新丰）南迁支脉",
+      "generationPoem": [
+        "大",
+        "所",
+        "道",
+        "秉",
+        "观",
+        "能",
+        "以",
+        "正",
+        "立",
+        "定",
+        "乃",
+        "汝",
+        "则",
+        "必",
+        "福",
+        "景",
+        "玉",
+        "树",
+        "宝",
+        "文",
+        "可",
+        "泰",
+        "锡",
+        "晋",
+        "仁",
+        "敬",
+        "子",
+        "惠",
+        "奕",
+        "世",
+        "永",
+        "庆"
+      ],
+      "generationPoemNote": "与新丰定公围、佛冈水头仓边、清城井头寮共承万一郎公派下三十二字辈。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省韶关市新丰县遥田镇维新村 · 定公围",
+          "dynastyOrPeriod": "明末清初",
+          "ancestor": "四叔公 温宗岳公（温政公第四子）",
+          "detail": "《万一郎公之世系》（第59页）明载：「四叔公温宗岳，居佛冈石角、长岭围」。",
+          "villageId": "gd-sg-xf-yt-dgw"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "温政公四子温宗岳迁佛冈石角长岭围",
+        "detail": "由新丰遥田定公围西迁佛冈石角、长岭围开基立业。"
+      }
+    ],
+    "images": [
+      {
+        "kind": "ai_realistic",
+        "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
+        "regionalFallback": true,
+        "caption": "清远佛冈石角丘陵客家围村风貌示意（非实拍）",
+        "source": "AI 地域风貌示意（非本村现场实拍）"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/wanyilang-shixi-p58-59.jpg",
+        "caption": "《太原温氏族谱 · 续世篇》万一郎公、百一郎公、温显公、温政公十子分迁世系原页（第58—59页）",
+        "source": "清远井头寮村秉習公后人提供族谱书影"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/qianbalang-shixi-chart-p64.jpg",
+        "caption": "《千八郎公世系表（福建、广东、广西）》万一郎公至大、所字辈世系总表原页（第64-1页）",
+        "source": "温氏万一郎（永良）公后裔理事会编纂 / 清远井头寮村秉習公后人提供书影"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《太原温氏万一郎（永良）公族谱 · 续世篇》四叔公温宗岳居佛冈石角长岭围原页（第59页）",
+        "publisher": "温氏万一郎（永良）公后裔理事会 / 清远井头寮村秉習公后人提供",
+        "summary": "明载定公围温政公第四子温宗岳居佛冈石角、长岭围。",
+        "grade": "B"
+      },
+      {
+        "title": "维基百科 · 石角镇（佛冈县行政区划）",
+        "publisher": "维基百科 / 政区资料",
+        "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E8%A7%92%E9%95%87_(%E4%BD%9B%E5%86%88%E5%8E%BF)",
+        "summary": "确认清远市佛冈县石角镇行政建制。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "有温姓记载",
+    "findings": [
+      {
+        "item": "佛冈县石角镇区划核实",
+        "source": "维基百科 · 石角镇（佛冈县）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E8%A7%92%E9%95%87_(%E4%BD%9B%E5%86%88%E5%8E%BF)",
+        "detail": "确证清远市佛冈县石角镇行政建制。"
+      },
+      {
+        "item": "温政公四子温宗岳居石角长岭围谱页原件",
+        "source": "《太原温氏万一郎公族谱》原书影（第59、64-1页）",
+        "status": "族谱原页书影已核",
+        "detail": "明载「四叔公温宗岳，居佛冈石角、长岭围」。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22"
   }
 ]

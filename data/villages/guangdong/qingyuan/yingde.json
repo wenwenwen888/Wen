@@ -1521,5 +1521,312 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gd-qy-yd-hss-wt",
+    "name": "英德横石水镇 / 东华片区 · 鱼湾汶潭村（温宗赳公支）",
+    "aliases": [
+      "横石市鱼湾汶潭村",
+      "英德汶潭村",
+      "鱼湾汶潭"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "英德市",
+      "横石水镇",
+      "鱼湾汶潭村"
+    ],
+    "city": "清远市",
+    "district": "英德市",
+    "town": "横石水镇",
+    "coordinates": {
+      "lng": 113.662,
+      "lat": 24.304,
+      "precision": "town",
+      "note": "清远市英德市横石水镇/东华汶潭片区参考坐标"
+    },
+    "clusterGroup": "温九郎—长宁（新丰）南迁支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "万一郎温政公支",
+      "六叔公温宗赳",
+      "英德横石水"
+    ],
+    "summary": "据《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）原书影明载，新丰遥田定公围三十一世温政公第六子「六叔公温宗赳」移居英德横石市鱼湾汶潭村（今英德市横石水/东华汶潭一带）。",
+    "introduction": "鱼湾汶潭位于广东省清远市英德市中东部横石水与东华相邻片区（谱载旧称「英德横石市鱼湾汶潭村」，现汶潭行政村归属英德市东华镇，毗邻横石水镇）。据《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）及《千八郎公世系表》（第64-1页）明确记载：新丰遥田定公围三十一世温政公第六子「六叔公温宗赳」迁居英德横石市鱼湾汶潭村开基繁衍，为万一郎公支脉在英德的重要落脚点。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清远市英德市横石水/东华鱼湾汶潭片区"
+    },
+    "lineage": {
+      "founder": "温宗赳公（新丰遥田定公围三十一世温政公第六子）",
+      "generationNumber": 32,
+      "generationBase": "万一郎（27世）→ 百一郎 → 温润十四郎 → 温显 → 温政公（31世）→ 六子温宗赳公（居英德横石市鱼湾汶潭村）。",
+      "branchId": "branch-jiulang-changning",
+      "branchName": "温九郎—长宁（新丰）南迁支脉",
+      "generationPoem": [
+        "大",
+        "所",
+        "道",
+        "秉",
+        "观",
+        "能",
+        "以",
+        "正",
+        "立",
+        "定",
+        "乃",
+        "汝",
+        "则",
+        "必",
+        "福",
+        "景",
+        "玉",
+        "树",
+        "宝",
+        "文",
+        "可",
+        "泰",
+        "锡",
+        "晋",
+        "仁",
+        "敬",
+        "子",
+        "惠",
+        "奕",
+        "世",
+        "永",
+        "庆"
+      ],
+      "generationPoemNote": "万一郎公派下三十二字辈供对照核谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省韶关市新丰县遥田镇维新村 · 定公围",
+          "dynastyOrPeriod": "明末清初",
+          "ancestor": "六叔公 温宗赳公（温政公第六子）",
+          "detail": "《万一郎公之世系》（第59页）明载：「六叔公温宗赳，居英德横石市鱼湾汶潭村」。",
+          "villageId": "gd-sg-xf-yt-dgw"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "温政公六子温宗赳迁英德鱼湾汶潭村",
+        "detail": "由新丰遥田定公围迁居英德横石市鱼湾汶潭村开基。"
+      }
+    ],
+    "images": [
+      {
+        "kind": "ai_realistic",
+        "url": "/images/ai/regions/p4a-hakka-gd-chaoke.jpg",
+        "regionalFallback": true,
+        "caption": "清远英德横石水与东华山水村落风貌示意（非实拍）",
+        "source": "AI 地域风貌示意（非本村现场实拍）"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/wanyilang-shixi-p58-59.jpg",
+        "caption": "《太原温氏族谱 · 续世篇》万一郎公、百一郎公、温显公、温政公十子分迁世系原页（第58—59页）",
+        "source": "清远井头寮村秉習公后人提供族谱书影"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/qianbalang-shixi-chart-p64.jpg",
+        "caption": "《千八郎公世系表（福建、广东、广西）》万一郎公至大、所字辈世系总表原页（第64-1页）",
+        "source": "温氏万一郎（永良）公后裔理事会编纂 / 清远井头寮村秉習公后人提供书影"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《太原温氏万一郎（永良）公族谱 · 续世篇》六叔公温宗赳居英德横石市鱼湾汶潭村原页（第59页）",
+        "publisher": "温氏万一郎（永良）公后裔理事会 / 清远井头寮村秉習公后人提供",
+        "summary": "明载定公围温政公第六子温宗赳居英德横石市鱼湾汶潭村。",
+        "grade": "B"
+      },
+      {
+        "title": "维基百科 · 横石水镇（英德市行政区划）",
+        "publisher": "维基百科 / 政区资料",
+        "url": "https://zh.wikipedia.org/wiki/%E6%A8%AA%E7%9F%B3%E6%B0%B4%E9%95%87",
+        "summary": "确认英德市横石水镇及周边东华汶潭行政区划。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "有温姓记载",
+    "findings": [
+      {
+        "item": "英德市横石水/汶潭区划核实",
+        "source": "维基百科 · 横石水镇",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/wiki/%E6%A8%AA%E7%9F%B3%E6%B0%B4%E9%95%87",
+        "detail": "确证清远市英德市横石水镇及毗邻东华镇汶潭村行政区划。"
+      },
+      {
+        "item": "温政公六子温宗赳居鱼湾汶潭谱页原件",
+        "source": "《太原温氏万一郎公族谱》原书影（第59、64-1页）",
+        "status": "族谱原页书影已核",
+        "detail": "明载「六叔公温宗赳，居英德横石市鱼湾汶潭村」。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "gd-qy-yd-qt-th",
+    "name": "英德青塘镇 · 獭湖村（温端公支）",
+    "aliases": [
+      "青塘獭湖村",
+      "英德青塘温氏"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "英德市",
+      "青塘镇",
+      "獭湖村"
+    ],
+    "city": "清远市",
+    "district": "英德市",
+    "town": "青塘镇",
+    "coordinates": {
+      "lng": 113.686,
+      "lat": 24.165,
+      "precision": "town",
+      "note": "清远市英德市青塘镇獭湖村参考坐标"
+    },
+    "clusterGroup": "温九郎—长宁（新丰）南迁支脉",
+    "dialectGroup": "客家民系",
+    "settlementType": "多姓合居含温姓",
+    "tags": [
+      "万一郎温显公支",
+      "三伯公温端",
+      "英德青塘"
+    ],
+    "summary": "据《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）原书影明载，新丰遥田定公围三十世温显公三子「三伯公温端」（温政公之兄）迁居英德市青塘镇獭湖村开基。",
+    "introduction": "獭湖村位于广东省清远市英德市青塘镇（以全国十大考古新发现「青塘遗址」闻名，东邻新丰、南近佛冈）。据《太原温氏万一郎（永良）公族谱 · 续世篇》（第59页）及《千八郎公世系表》（第64-1页）原书影记载：新丰遥田定公围开基祖三十世温显公生四子（温富、温华、温端、温政），其中第三子「三伯公温端」迁居英德市青塘獭湖村繁衍，与四弟温政公一脉同出定公围。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "清远市英德市青塘镇獭湖村"
+    },
+    "lineage": {
+      "founder": "温端公（三伯公，三十世温显公第三子、温政公之兄）",
+      "generationNumber": 31,
+      "generationBase": "万一郎（27世）→ 百一郎 → 温润十四郎 → 温显公（30世，定公围开基）→ 三子温端公（31世，迁居英德青塘獭湖村）。",
+      "branchId": "branch-jiulang-changning",
+      "branchName": "温九郎—长宁（新丰）南迁支脉",
+      "generationPoem": [
+        "大",
+        "所",
+        "道",
+        "秉",
+        "观",
+        "能",
+        "以",
+        "正",
+        "立",
+        "定",
+        "乃",
+        "汝",
+        "则",
+        "必",
+        "福",
+        "景",
+        "玉",
+        "树",
+        "宝",
+        "文",
+        "可",
+        "泰",
+        "锡",
+        "晋",
+        "仁",
+        "敬",
+        "子",
+        "惠",
+        "奕",
+        "世",
+        "永",
+        "庆"
+      ],
+      "generationPoemNote": "万一郎公派下三十二字辈供对照核谱。"
+    },
+    "migrations": {
+      "from": [
+        {
+          "place": "广东省韶关市新丰县遥田镇维新村 · 定公围",
+          "dynastyOrPeriod": "明末清初",
+          "ancestor": "三伯公 温端公（温显公第三子）",
+          "detail": "《万一郎公之世系》（第59页）明载：「三伯公温端，迁居英德市青塘獭湖村」。",
+          "villageId": "gd-sg-xf-yt-dgw"
+        }
+      ],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "明末清初",
+        "title": "温显公三子温端迁英德青塘獭湖村",
+        "detail": "由新丰遥田定公围西迁英德青塘獭湖村开基。"
+      }
+    ],
+    "images": [
+      {
+        "kind": "ai_realistic",
+        "url": "/images/ai/regions/p4a-hakka-gd-heyuan.jpg",
+        "regionalFallback": true,
+        "caption": "清远英德青塘喀斯特丘陵乡村风貌示意（非实拍）",
+        "source": "AI 地域风貌示意（非本村现场实拍）"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/wanyilang-shixi-p58-59.jpg",
+        "caption": "《太原温氏族谱 · 续世篇》万一郎公、百一郎公、温显公、温政公十子分迁世系原页（第58—59页）",
+        "source": "清远井头寮村秉習公后人提供族谱书影"
+      },
+      {
+        "kind": "historical_doc",
+        "url": "/images/real/genealogy/qianbalang-shixi-chart-p64.jpg",
+        "caption": "《千八郎公世系表（福建、广东、广西）》万一郎公至大、所字辈世系总表原页（第64-1页）",
+        "source": "温氏万一郎（永良）公后裔理事会编纂 / 清远井头寮村秉習公后人提供书影"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《太原温氏万一郎（永良）公族谱 · 续世篇》三伯公温端迁英德青塘獭湖村原页（第59页）",
+        "publisher": "温氏万一郎（永良）公后裔理事会 / 清远井头寮村秉習公后人提供",
+        "summary": "明载定公围温显公三子温端迁居英德市青塘獭湖村。",
+        "grade": "B"
+      },
+      {
+        "title": "维基百科 · 青塘镇（英德市行政区划）",
+        "publisher": "维基百科 / 政区资料",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%A1%98%E9%95%87_(%E8%8B%B1%E5%BE%B7%E5%B8%82)",
+        "summary": "确认清远市英德市青塘镇行政建制。",
+        "grade": "A"
+      }
+    ],
+    "auditGroup": "有温姓记载",
+    "findings": [
+      {
+        "item": "英德市青塘镇区划核实",
+        "source": "维基百科 · 青塘镇（英德市）",
+        "status": "已核原文",
+        "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%A1%98%E9%95%87_(%E8%8B%B1%E5%BE%B7%E5%B8%82)",
+        "detail": "确证清远市英德市青塘镇行政建制。"
+      },
+      {
+        "item": "温显公三子温端迁青塘獭湖谱页原件",
+        "source": "《太原温氏万一郎公族谱》原书影（第59、64-1页）",
+        "status": "族谱原页书影已核",
+        "detail": "明载「三伯公温端，迁居英德市青塘獭湖村」。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22"
   }
 ]
