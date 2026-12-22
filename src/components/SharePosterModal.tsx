@@ -37,6 +37,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
   }, [location.pathname, villages]);
 
   const isOnWanyilangSpecial = location.pathname === '/special/wanyilang';
+  const isOnGallery = location.pathname === '/gallery';
   const isOnHome = location.pathname === '/' || location.pathname === '';
 
   const targetUrl = useMemo(() => {
@@ -135,7 +136,26 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
               findingsCount: 22,
               tags: ['数字特展', '族谱原页', '实拍画廊', '交互世系树'],
             }
-          : null;
+          : shareScope === 'current' && isOnGallery
+            ? {
+                name: '全国温氏宗祠与原件实拍总画廊',
+                province: '全国 34 省',
+                city: '含港澳台实拍档案',
+                district: '纯真实实拍与谱牒原件',
+                town: '108 幅高清典藏',
+                summary:
+                  '汇集全国 34 省级行政区（含港澳台）108 幅真实温氏宗祠门楼、古村航拍全景、《太原温氏万一郎公族谱》原页书影、历代古籍县志与文保史迹实拍，绝不混入 AI 示意图。',
+                introduction:
+                  '支持按宗祠祖屋、谱牒原件、古村实拍、文保史迹与全国 34 省快速筛选，每幅展品均可高清放大并一键跳转对应村落详细档案。',
+                hallName: '太原堂 · 三公堂',
+                shrineName: '全国 34 省宗祠实拍与谱牒原件',
+                founder: '全库真实非 AI 影像总览',
+                migrationFrom: '覆盖粤、港、闽、台、赣、桂、晋、豫、浙、沪等 34 省区',
+                coverImageUrl: '/images/real/qingyuan/jingtouliao-citang.jpg',
+                findingsCount: 108,
+                tags: ['宗祠实拍', '族谱原页', '34省全覆盖', '高清灯箱'],
+              }
+            : null;
 
     renderSharePoster({
       url: targetUrl,
@@ -170,6 +190,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     shareScope,
     activeVillage,
     isOnWanyilangSpecial,
+    isOnGallery,
     villages.length,
     provinceCount,
     lineageData.graphNodes.length,
@@ -266,7 +287,9 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
                   ? `${activeVillage.name} · 村落分享海报`
                   : shareScope === 'current' && isOnWanyilangSpecial
                     ? '万一郎公数字特展 · 专属分享海报'
-                    : '温氏寻根 · 专属分享海报'}
+                    : shareScope === 'current' && isOnGallery
+                      ? '全国宗祠实拍画廊 · 专属分享海报'
+                      : '温氏寻根 · 专属分享海报'}
               </h3>
               <p className="text-[11px] text-ink-muted">
                 长按海报图片可直接保存或转发微信 / 朋友圈
@@ -323,7 +346,13 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
                       : 'text-ink-muted hover:text-ink'
                   }`}
                 >
-                  {activeVillage ? '当前村落' : isOnWanyilangSpecial ? '本特展页' : '当前页面'}
+                  {activeVillage
+                    ? '当前村落'
+                    : isOnWanyilangSpecial
+                      ? '本特展页'
+                      : isOnGallery
+                        ? '影像画廊'
+                        : '当前页面'}
                 </button>
                 <button
                   type="button"

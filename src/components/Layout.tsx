@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom';
 import {
   ArrowUp,
   BookOpen,
+  Camera,
   Check,
   Compass,
   Copy,
@@ -76,6 +77,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     { to: '/', label: '起源展厅', icon: Landmark, end: true },
     { to: '/villages', label: '地区筛选与群落地图', icon: Compass, end: false },
     { to: '/lineage', label: '迁徙脉络与字辈', icon: GitBranch, end: false },
+    { to: '/gallery', label: '宗祠影像画廊', icon: Camera, end: false },
     {
       to: '/editor',
       label: '本地录入编辑',

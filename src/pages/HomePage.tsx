@@ -528,11 +528,18 @@ export const HomePage: React.FC = () => {
             </div>
             <div className="flex flex-wrap items-center gap-2 text-xs">
               <Link
+                to="/gallery"
+                className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1 font-semibold text-white shadow-sm transition hover:opacity-95"
+              >
+                <Camera className="h-3.5 w-3.5 shrink-0" />
+                <span>进入宗祠实拍总画廊 →</span>
+              </Link>
+              <Link
                 to="/villages?feature=real_photo"
                 className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-3 py-1 font-medium text-accent transition hover:bg-accent hover:text-white"
               >
                 <Camera className="h-3.5 w-3.5 shrink-0" />
-                <span>只看实拍/原件（{totalRealPhotoVillages}）</span>
+                <span>只看实拍村落（{totalRealPhotoVillages}）</span>
               </Link>
               <Link
                 to="/villages?feature=poem"

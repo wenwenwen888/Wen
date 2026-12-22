@@ -20,6 +20,9 @@ const LocalEditorPage = lazy(() =>
 const WanyilangSpecialPage = lazy(() =>
   import('./pages/WanyilangSpecialPage').then((m) => ({ default: m.WanyilangSpecialPage }))
 );
+const GalleryPage = lazy(() =>
+  import('./pages/GalleryPage').then((m) => ({ default: m.GalleryPage }))
+);
 
 const RouteFallback: React.FC = () => (
   <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-ink-muted">
@@ -39,6 +42,7 @@ export const App: React.FC = () => {
               <Route path="/villages" element={<VillagesPage />} />
               <Route path="/villages/:id" element={<VillageDetailPage />} />
               <Route path="/lineage" element={<LineagePage />} />
+              <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/special/wanyilang" element={<WanyilangSpecialPage />} />
               <Route path="/editor" element={<LocalEditorPage />} />
             </Routes>

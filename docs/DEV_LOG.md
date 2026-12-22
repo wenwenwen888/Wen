@@ -674,3 +674,13 @@
   - **第四展厅 · 22 座同源村落专档名录**：按「粤北祖源核心（韶关 7 村）」「清远繁盛诸支（清远 11 村）」「广府南播分支（广州 4 村）」分组直达各村专档。
 - **首页入口、特展专属分享海报与 SEO 收录（[HomePage.tsx](../src/pages/HomePage.tsx) / [SharePosterModal.tsx](../src/components/SharePosterModal.tsx) / [build-seo.mjs](../scripts/build-seo.mjs)）**：
   - 首页展厅新增三图联展入口卡片与吸顶导览标签；在特展页点击右上角「分享」自动生成定公围门楼封面 + 32 字辈 + `/special/wanyilang` 二维码的特展专属海报；站点地图增至 **2,702 条 URL**，经桌面端与移动端真机核验 0 报错、0 横向溢出。
+
+---
+
+### 2026-12-22 · 全国温氏宗祠与原件实拍总画廊上线（`/gallery`）
+- **纯真实影像策展总画廊（[GalleryPage.tsx](../src/pages/GalleryPage.tsx) & [App.tsx](../src/App.tsx)）**：
+  - 自动汇总全库 **34 省级行政区（含港澳台）108 幅**纯真实本地影像（95 张公版/宗亲实拍 + 13 件族谱古籍原件，严格剔除 AI 示意图），按图片 URL 去重并聚合所有关联村落直达链接；
+  - 支持四大专题分类筛选（**宗祠门楼与祖屋 / 族谱古籍与原件 / 古村风貌与航拍 / 碑刻名贤与史迹**）、全国 34 省地区筛选及繁简通用关键词检索，筛选状态自动同步 URL 便于定向分享；
+  - 内置全屏高清灯箱（键盘/左右切换、来源与原图链接、多村档案一键直达）以及「投稿家乡宗祠实拍」零运维入口。
+- **主导航、首页入口、画廊专属海报与 SEO 联动（[Layout.tsx](../src/components/Layout.tsx) / [HomePage.tsx](../src/pages/HomePage.tsx) / [SharePosterModal.tsx](../src/components/SharePosterModal.tsx) / [build-seo.mjs](../scripts/build-seo.mjs)）**：
+  - 顶部主导航与移动端菜单新增「宗祠影像画廊」入口，首页全国普查大盘区新增直达按钮；在 `/gallery` 点击「分享」自动生成画廊专属二维码海报；站点地图更新至 **2,703 条 URL**，桌面与移动端真机实测 0 报错、0 横向溢出。
