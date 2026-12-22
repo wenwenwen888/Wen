@@ -5,9 +5,6 @@ import {
   BookOpen,
   Building2,
   Camera,
-  ChevronLeft,
-  ChevronRight,
-  ExternalLink,
   Landmark,
   MapPin,
   MessageSquarePlus,
@@ -18,6 +15,8 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { CardSkeletonGrid } from '../components/ParchmentSkeleton';
+import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
 import { normalizeText } from '../search.js';
 import type { Village } from '../types/wen';
 
@@ -208,25 +207,23 @@ export const GalleryPage: React.FC = () => {
     setSearchParams(next, { replace: true });
   }, [category, province, query, setSearchParams]);
 
-  // 灯箱键盘导航
-  useEffect(() => {
-    if (lightboxIdx === null) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setLightboxIdx(null);
-      else if (e.key === 'ArrowLeft' && filtered.length > 1) {
-        setLightboxIdx((i) => (i === null ? null : (i - 1 + filtered.length) % filtered.length));
-      } else if (e.key === 'ArrowRight' && filtered.length > 1) {
-        setLightboxIdx((i) => (i === null ? null : (i + 1) % filtered.length));
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener('keydown', onKey);
-    };
-  }, [lightboxIdx, filtered.length]);
+  const lightboxItems = useMemo<LightboxItem[]>(
+    () =>
+      filtered.map((ex) => ({
+        url: ex.url,
+        title: ex.provinces.map(shortProv).join(' · '),
+        caption: ex.caption,
+        badgeText: CATEGORY_BADGE[ex.category].label,
+        badgeTone: 'accent',
+        source: ex.source,
+        sourceUrl: ex.sourceUrl,
+        villages: ex.villages.map((v) => ({
+          id: v.id,
+          label: `${v.regionShort} · ${v.name}`,
+        })),
+      })),
+    [filtered]
+  );
 
   const visibleProvs = showAllProvs ? provinceStats : provinceStats.slice(0, 12);
 
@@ -392,10 +389,10 @@ export const GalleryPage: React.FC = () => {
       {/* 画廊陈列网格 */}
       <section className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8">
         {loadingVillages && exhibits.length === 0 ? (
-          <div className="exhibit-card rounded-2xl p-10 text-center">
-            <p className="font-serif text-base font-bold text-ink">正在载入全国实拍与原件画廊…</p>
-            <p className="mt-1.5 text-xs text-ink-muted">正在汇总全国 34 省宗祠实拍与谱牒原件</p>
-          </div>
+          <CardSkeletonGrid
+            count={6}
+            label="正在汇总全国 34 省真实宗祠实拍与族谱原件…"
+          />
         ) : filtered.length === 0 ? (
           <div className="exhibit-card rounded-2xl p-8 text-center">
             <p className="font-serif text-base font-bold text-ink">暂无符合条件的影像展品</p>
@@ -531,111 +528,13 @@ export const GalleryPage: React.FC = () => {
         )}
       </section>
 
-      {/* 全屏高清灯箱 */}
-      {lightboxIdx !== null && filtered[lightboxIdx] && (() => {
-        const cur = filtered[lightboxIdx];
-        const total = filtered.length;
-        const badge = CATEGORY_BADGE[cur.category];
-        return (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 sm:p-5"
-            onClick={() => setLightboxIdx(null)}
-          >
-            <div
-              className="relative flex max-h-[94vh] w-full max-w-4xl flex-col overflow-hidden rounded-xl bg-surface p-3 sm:p-4"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                type="button"
-                onClick={() => setLightboxIdx(null)}
-                aria-label="关闭大图"
-                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white transition hover:bg-black/85"
-              >
-                <X className="h-5 w-5 shrink-0" />
-              </button>
-
-              <div className="relative flex items-center justify-center">
-                {total > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIdx((lightboxIdx - 1 + total) % total)}
-                    aria-label="上一幅"
-                    className="absolute left-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
-                  >
-                    <ChevronLeft className="h-5 w-5 shrink-0" />
-                  </button>
-                )}
-                <img
-                  src={cur.url}
-                  alt={cur.caption}
-                  className="max-h-[65vh] w-full rounded-lg bg-black/10 object-contain"
-                />
-                {total > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIdx((lightboxIdx + 1) % total)}
-                    aria-label="下一幅"
-                    className="absolute right-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
-                  >
-                    <ChevronRight className="h-5 w-5 shrink-0" />
-                  </button>
-                )}
-              </div>
-
-              <div className="mt-3 space-y-2 overflow-y-auto px-1 text-xs">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-surface-muted px-2 py-0.5 font-mono text-[11px] font-semibold text-ink">
-                      {lightboxIdx + 1} / {total}
-                    </span>
-                    <span className={`rounded px-2 py-0.5 text-[10px] font-semibold ${badge.cls}`}>
-                      {badge.label}
-                    </span>
-                    <span className="font-medium text-ink-muted">
-                      {cur.provinces.map(shortProv).join(' · ')}
-                    </span>
-                  </div>
-                  <div className="flex flex-wrap items-center gap-2 text-ink-muted">
-                    <span>来源：{cur.source}</span>
-                    {cur.sourceUrl && /^https?:\/\//.test(cur.sourceUrl) && (
-                      <a
-                        href={cur.sourceUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-0.5 font-semibold text-accent underline"
-                      >
-                        <span>原图档案</span>
-                        <ExternalLink className="h-3 w-3 shrink-0" />
-                      </a>
-                    )}
-                  </div>
-                </div>
-
-                <p className="font-serif text-sm font-bold leading-relaxed text-ink">
-                  {cur.caption}
-                </p>
-
-                <div className="flex flex-wrap items-center gap-1.5 pt-1">
-                  <span className="text-[11px] text-ink-muted">关联村落档案：</span>
-                  {cur.villages.map((v) => (
-                    <Link
-                      key={v.id}
-                      to={`/villages/${v.id}`}
-                      onClick={() => setLightboxIdx(null)}
-                      className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2.5 py-1 text-[11px] font-semibold text-accent hover:bg-accent hover:text-white"
-                    >
-                      <span>
-                        {v.regionShort} · {v.name}
-                      </span>
-                      <ArrowRight className="h-3 w-3 shrink-0" />
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        );
-      })()}
+      {/* 全站统一高清缩放灯箱 */}
+      <ImageLightbox
+        items={lightboxItems}
+        index={lightboxIdx}
+        onChangeIndex={setLightboxIdx}
+        onClose={() => setLightboxIdx(null)}
+      />
     </div>
   );
 };

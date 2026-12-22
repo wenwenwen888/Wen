@@ -1,11 +1,9 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
   Camera,
-  ChevronLeft,
-  ChevronRight,
   Compass,
   GitBranch,
   Landmark,
@@ -13,11 +11,12 @@ import {
   MessageSquarePlus,
   ScrollText,
   Sparkles,
-  X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { useScrollSpy } from '../hooks/useScrollSpy';
 import { FamilyTreeGraph } from '../components/FamilyTreeGraph';
+import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
 import { VerificationBadge } from '../components/StatusBadges';
 import type { Family } from '../kinship.js';
 import peopleDb from '../../data/people/people.json';
@@ -282,6 +281,12 @@ export const WanyilangSpecialPage: React.FC = () => {
   const [treeFocusId, setTreeFocusId] = useState<string>('wen-wanyilang');
   const [galleryTab, setGalleryTab] = useState<'all' | 'genealogy' | 'photo'>('all');
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
+  const activeSection = useScrollSpy([
+    'hall-migration',
+    'hall-tree',
+    'hall-gallery',
+    'hall-villages',
+  ]);
 
   useDocumentMeta({
     title: '万一郎公 · 粤北至清远支脉数字特展',
@@ -310,26 +315,31 @@ export const WanyilangSpecialPage: React.FC = () => {
     [galleryTab]
   );
 
+  const lightboxItems = useMemo<LightboxItem[]>(
+    () =>
+      filteredGallery.map((item) => ({
+        url: item.url,
+        title: item.title,
+        caption: item.caption,
+        badgeText: item.tag,
+        badgeTone: 'accent',
+        source: item.source,
+        villages: item.villageId
+          ? [
+              {
+                id: item.villageId,
+                label: villageNameById.get(item.villageId) || '对应村落档案',
+              },
+            ]
+          : undefined,
+      })),
+    [filteredGallery, villageNameById]
+  );
+
   const totalLinkedVillages = useMemo(() => {
     const ids = VILLAGE_CLUSTERS.flatMap((c) => c.ids);
     return ids.filter((id) => villageById.has(id)).length || ids.length;
   }, [villageById]);
-
-  useEffect(() => {
-    if (lightboxIdx === null) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setLightboxIdx(null);
-      else if (e.key === 'ArrowLeft') {
-        setLightboxIdx((i) =>
-          i === null ? null : (i - 1 + filteredGallery.length) % filteredGallery.length
-        );
-      } else if (e.key === 'ArrowRight') {
-        setLightboxIdx((i) => (i === null ? null : (i + 1) % filteredGallery.length));
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [lightboxIdx, filteredGallery.length]);
 
   return (
     <div className="pb-14">
@@ -463,19 +473,27 @@ export const WanyilangSpecialPage: React.FC = () => {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-2 sm:px-6">
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
-              { href: '#hall-migration', label: '01 迁徙长卷' },
-              { href: '#hall-tree', label: '02 世系树与字辈' },
-              { href: '#hall-gallery', label: '03 谱影与实拍画廊' },
-              { href: '#hall-villages', label: `04 ${totalLinkedVillages}村同源名录` },
-            ].map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                className="shrink-0 rounded-full border border-borderc bg-canvas px-3 py-1 font-medium text-ink transition hover:border-accent hover:text-accent"
-              >
-                {item.label}
-              </a>
-            ))}
+              { id: 'hall-migration', href: '#hall-migration', label: '01 迁徙长卷' },
+              { id: 'hall-tree', href: '#hall-tree', label: '02 世系树与字辈' },
+              { id: 'hall-gallery', href: '#hall-gallery', label: '03 谱影与实拍画廊' },
+              { id: 'hall-villages', href: '#hall-villages', label: `04 ${totalLinkedVillages}村同源名录` },
+            ].map((item) => {
+              const active = activeSection === item.id;
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? 'location' : undefined}
+                  className={`shrink-0 rounded-full border px-3 py-1 font-medium transition ${
+                    active
+                      ? 'border-accent bg-accent text-white shadow-sm'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
           </div>
           <button
             type="button"
@@ -896,75 +914,13 @@ export const WanyilangSpecialPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 原件与实拍高清灯箱 */}
-      {lightboxIdx !== null && filteredGallery[lightboxIdx] && (() => {
-        const cur = filteredGallery[lightboxIdx];
-        const total = filteredGallery.length;
-        return (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 sm:p-5"
-            onClick={() => setLightboxIdx(null)}
-          >
-            <div
-              className="relative w-full max-w-4xl overflow-hidden rounded-xl bg-surface p-3 sm:p-4"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                type="button"
-                onClick={() => setLightboxIdx(null)}
-                aria-label="关闭大图"
-                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white transition hover:bg-black/85"
-              >
-                <X className="h-5 w-5 shrink-0" />
-              </button>
-
-              <div className="relative flex items-center justify-center">
-                {total > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIdx((lightboxIdx - 1 + total) % total)}
-                    aria-label="上一张"
-                    className="absolute left-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
-                  >
-                    <ChevronLeft className="h-5 w-5 shrink-0" />
-                  </button>
-                )}
-                <img
-                  src={cur.url}
-                  alt={cur.title}
-                  className="max-h-[72vh] w-full rounded-lg bg-black/10 object-contain"
-                />
-                {total > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIdx((lightboxIdx + 1) % total)}
-                    aria-label="下一张"
-                    className="absolute right-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
-                  >
-                    <ChevronRight className="h-5 w-5 shrink-0" />
-                  </button>
-                )}
-              </div>
-
-              <div className="mt-3 space-y-1 px-1 text-xs">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-surface-muted px-2 py-0.5 font-mono text-[11px] font-semibold text-ink">
-                      {lightboxIdx + 1} / {total}
-                    </span>
-                    <span className="rounded bg-accent-soft px-2 py-0.5 text-[10px] font-semibold text-accent">
-                      {cur.tag}
-                    </span>
-                    <span className="font-serif text-sm font-bold text-ink">{cur.title}</span>
-                  </div>
-                  <span className="text-ink-muted">{cur.source}</span>
-                </div>
-                <p className="leading-relaxed text-ink-muted">{cur.caption}</p>
-              </div>
-            </div>
-          </div>
-        );
-      })()}
+      {/* 原件与实拍高清缩放灯箱 */}
+      <ImageLightbox
+        items={lightboxItems}
+        index={lightboxIdx}
+        onChangeIndex={setLightboxIdx}
+        onClose={() => setLightboxIdx(null)}
+      />
     </div>
   );
 };

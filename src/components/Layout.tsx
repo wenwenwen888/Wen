@@ -14,6 +14,7 @@ import {
   Menu,
   MessageSquarePlus,
   Palette,
+  Search,
   Share2,
   ShieldCheck,
   Type,
@@ -21,6 +22,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { GlossaryModal } from './GlossaryModal';
+import { ReadingProgressBar } from './ReadingProgressBar';
 import { CONTACT_EMAIL, SourceAndFeedbackModal } from './SourceAndFeedbackModal';
 
 const SharePosterModal = lazy(() =>
@@ -28,6 +30,9 @@ const SharePosterModal = lazy(() =>
 );
 const ContributionModal = lazy(() =>
   import('./ContributionModal').then((m) => ({ default: m.ContributionModal }))
+);
+const GlobalSearchModal = lazy(() =>
+  import('./GlobalSearchModal').then((m) => ({ default: m.GlobalSearchModal }))
 );
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -45,9 +50,22 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const [sourceModalOpen, setSourceModalOpen] = useState(false);
   const [emailCopied, setEmailCopied] = useState(false);
   const [showBackTop, setShowBackTop] = useState(false);
+
+  // 全局 Cmd/Ctrl + K 快捷搜索
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen((v) => !v);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   const handleCopyContactEmail = async () => {
     try {
@@ -127,6 +145,20 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            <button
+              type="button"
+              onClick={() => setSearchOpen(true)}
+              title="全站快捷搜索（支持 Cmd/Ctrl + K）"
+              aria-label="全站快捷搜索"
+              className="inline-flex h-8 w-8 items-center justify-center gap-1.5 rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
+            >
+              <Search className="h-3.5 w-3.5 shrink-0 text-accent" />
+              <span className="hidden whitespace-nowrap text-ink-muted xl:inline">搜村落/先祖</span>
+              <kbd className="hidden rounded border border-borderc bg-surface px-1 py-0.5 font-mono text-[10px] text-ink-muted xl:inline">
+                ⌘K
+              </kbd>
+            </button>
+
             <button
               type="button"
               onClick={toggleTheme}
@@ -221,6 +253,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </div>
           </div>
         )}
+        <ReadingProgressBar />
       </header>
 
       <main className="flex-1 pb-16 lg:pb-0">{children}</main>
@@ -380,6 +413,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       {shareOpen && (
         <Suspense fallback={null}>
           <SharePosterModal open={shareOpen} onClose={() => setShareOpen(false)} />
+        </Suspense>
+      )}
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <GlobalSearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
         </Suspense>
       )}
     </div>

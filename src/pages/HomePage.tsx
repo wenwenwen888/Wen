@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { useScrollSpy } from '../hooks/useScrollSpy';
 import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
 import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
@@ -24,6 +25,16 @@ import { RootFinderSection } from '../components/RootFinderSection';
 export const HomePage: React.FC = () => {
   const { historyData, villages, loadingVillages, lineageData, openGlossary } = useApp();
   const [showAllProvinces, setShowAllProvinces] = useState(false);
+  const activeSection = useScrollSpy([
+    'root-finder',
+    'special-exhibit',
+    'gallery-film',
+    'gallery-origins',
+    'gallery-timeline',
+    'gallery-figures',
+    'gallery-provinces',
+    'gallery-qingyuan',
+  ]);
 
   useDocumentMeta({
     description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2664} 座温姓聚居村落、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
@@ -163,38 +174,70 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
 
-          {/* 展厅数据概览条 */}
+          {/* 展厅数据概览条（四卡均可直接点击钻取对应名录与展厅） */}
           <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:grid-cols-4">
-            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
-              <div className="text-xs text-ink-muted">当前收录温姓村落/聚落</div>
+            <Link
+              to="/villages"
+              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+            >
+              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
+                <span>当前收录温姓村落/聚落</span>
+                <span className="text-[11px] text-accent opacity-70 transition group-hover:translate-x-0.5 group-hover:opacity-100">
+                  ↗
+                </span>
+              </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
                 {villages.length > 0 ? villages.length : loadingVillages ? '2,664' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
-            </div>
-            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
-              <div className="text-xs text-ink-muted">已覆盖省 / 地市</div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink">
+            </Link>
+            <a
+              href="#gallery-provinces"
+              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+            >
+              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
+                <span>已覆盖省 / 地市</span>
+                <span className="text-[11px] text-accent opacity-70 transition group-hover:translate-y-0.5 group-hover:opacity-100">
+                  ↓
+                </span>
+              </div>
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent">
                 {coveredProvinces.length > 0 ? coveredProvinces.length : loadingVillages ? 34 : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">
                   省 · {coveredCitiesCount > 0 ? coveredCitiesCount : loadingVillages ? '300+' : 0} 市
                 </span>
               </div>
-            </div>
-            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
-              <div className="text-xs text-ink-muted">已梳理主要迁徙支脉</div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink">
+            </a>
+            <Link
+              to="/lineage"
+              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+            >
+              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
+                <span>已梳理主要迁徙支脉</span>
+                <span className="text-[11px] text-accent opacity-70 transition group-hover:translate-x-0.5 group-hover:opacity-100">
+                  ↗
+                </span>
+              </div>
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent">
                 {lineageData.branches.length}{' '}
                 <span className="text-sm font-normal text-ink-muted">支</span>
               </div>
-            </div>
-            <div className="flex flex-col justify-between rounded-xl border border-borderc bg-canvas/80 p-3.5 sm:p-4">
-              <div className="text-xs text-ink-muted">逐条史料考证记录</div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary">
+            </Link>
+            <Link
+              to="/villages?sort=findings_desc"
+              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+            >
+              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
+                <span>逐条史料考证记录</span>
+                <span className="text-[11px] text-accent opacity-70 transition group-hover:translate-x-0.5 group-hover:opacity-100">
+                  ↗
+                </span>
+              </div>
+              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary group-hover:text-accent">
                 {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,799' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
-            </div>
+            </Link>
           </div>
         </div>
       </section>
@@ -207,22 +250,31 @@ export const HomePage: React.FC = () => {
           </span>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
-              { href: '#root-finder', label: '寻根匹配' },
-              { href: '#special-exhibit', label: '万一郎特展' },
-              { href: '#gallery-film', label: '看短片 · 04:16' },
-              { href: '#gallery-origins', label: '01 姓氏源流' },
-              { href: '#gallery-timeline', label: '02 历史演变' },
-              { href: '#gallery-figures', label: '03 先贤风范' },
-              { href: '#gallery-qingyuan', label: '04 村落精选' },
-            ].map((tab) => (
-              <a
-                key={tab.href}
-                href={tab.href}
-                className="shrink-0 rounded-full border border-borderc bg-canvas px-3 py-1 font-medium text-ink transition hover:border-accent hover:text-accent"
-              >
-                {tab.label}
-              </a>
-            ))}
+              { id: 'root-finder', href: '#root-finder', label: '寻根匹配' },
+              { id: 'special-exhibit', href: '#special-exhibit', label: '万一郎特展' },
+              { id: 'gallery-film', href: '#gallery-film', label: '看短片 · 04:16' },
+              { id: 'gallery-origins', href: '#gallery-origins', label: '01 姓氏源流' },
+              { id: 'gallery-timeline', href: '#gallery-timeline', label: '02 历史演变' },
+              { id: 'gallery-figures', href: '#gallery-figures', label: '03 先贤风范' },
+              { id: 'gallery-provinces', href: '#gallery-provinces', label: '全国大盘' },
+              { id: 'gallery-qingyuan', href: '#gallery-qingyuan', label: '04 村落精选' },
+            ].map((tab) => {
+              const active = activeSection === tab.id;
+              return (
+                <a
+                  key={tab.href}
+                  href={tab.href}
+                  aria-current={active ? 'location' : undefined}
+                  className={`shrink-0 rounded-full border px-3 py-1 font-medium transition ${
+                    active
+                      ? 'border-accent bg-accent text-white shadow-sm'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  {tab.label}
+                </a>
+              );
+            })}
           </div>
           <Link
             to="/villages"

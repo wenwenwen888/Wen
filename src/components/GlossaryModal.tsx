@@ -1,19 +1,36 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { BookOpen, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 export const GlossaryModal: React.FC = () => {
   const { glossaryOpen, closeGlossary, activeGlossaryTerm, historyData, openGlossary } = useApp();
 
+  useEffect(() => {
+    if (!glossaryOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeGlossary();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [glossaryOpen, closeGlossary]);
+
   if (!glossaryOpen) return null;
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
+      className="modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+      aria-label="宗族文化白话小词典"
       onClick={closeGlossary}
     >
       <div
-        className="exhibit-card max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-xl"
+        className="modal-panel exhibit-card max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-3 border-b border-borderc bg-surface-muted px-4 py-3.5 sm:px-6 sm:py-4">

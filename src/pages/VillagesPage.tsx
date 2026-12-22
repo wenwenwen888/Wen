@@ -30,6 +30,7 @@ import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
+import { CardSkeletonGrid } from '../components/ParchmentSkeleton';
 import { VerificationBadge } from '../components/StatusBadges';
 import { getVillageCity, shortCityName } from '../utils/region';
 import type { Village } from '../types/wen';
@@ -92,7 +93,12 @@ export const VillagesPage: React.FC = () => {
   const [featureFilter, setFeatureFilter] = useState<FeatureFilter>(
     () => (searchParams.get('feature') as FeatureFilter) || ''
   );
-  const [sortBy, setSortBy] = useState<SortBy>('default');
+  const [sortBy, setSortBy] = useState<SortBy>(() => {
+    const raw = searchParams.get('sort');
+    return raw === 'coverage_desc' || raw === 'findings_desc' || raw === 'real_first'
+      ? raw
+      : 'default';
+  });
   const [query, setQuery] = useState(searchParams.get('q') || '');
 
   // 预计算当前省/全国村落特征指标（快速支撑精选胶囊统计与多维排序）
@@ -1265,14 +1271,15 @@ export const VillagesPage: React.FC = () => {
                 </aside>
               )}
               {loadingVillages && allVillages.length === 0 ? (
-                <div className="exhibit-card rounded-2xl p-8 text-center">
-                  <p className="font-serif text-base font-semibold text-ink">
-                    正在载入全国温姓村落档案…
-                  </p>
-                  <p className="mt-2 text-xs text-ink-muted">
-                    首次访问正在拉取全国 34 省档案分片，加载完成后自动缓存提速
-                  </p>
-                </div>
+                <CardSkeletonGrid
+                  count={6}
+                  columnsClass={
+                    viewMode === 'split'
+                      ? 'grid gap-4 md:grid-cols-2'
+                      : 'grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
+                  }
+                  label="正在拉取全国 34 省温姓村落档案分片，加载完成后将自动缓存提速…"
+                />
               ) : villagesError && allVillages.length === 0 ? (
                 <div className="exhibit-card rounded-2xl p-8 text-center">
                   <p className="font-serif text-base font-semibold text-ink">村落档案加载遇到网络波动</p>

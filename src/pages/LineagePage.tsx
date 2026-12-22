@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { useScrollSpy } from '../hooks/useScrollSpy';
 import type { ExportMode } from '../utils/exportDiagramPng';
 
 const GraphExportModal = lazy(() =>
@@ -32,6 +33,14 @@ const GraphExportModal = lazy(() =>
 
 export const LineagePage: React.FC = () => {
   const { lineageData, villages, historyData, theme } = useApp();
+  const activeSection = useScrollSpy([
+    'lineage-graph',
+    'routes',
+    'family',
+    'ningdu',
+    'lineage-poem',
+    'lineage-glossary',
+  ]);
   useDocumentMeta({
     title: '全国迁徙脉络、实证世系树与字辈反查',
     description:
@@ -68,6 +77,7 @@ export const LineagePage: React.FC = () => {
   const [graphScope, setGraphScope] = useState<'national' | 'guangdong' | 'all'>('national');
   const [nodeSearch, setNodeSearch] = useState('');
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
+  const [focusSubgraph, setFocusSubgraph] = useState(false);
   const [graphRoamEnabled, setGraphRoamEnabled] = useState(false);
   const [isGraphFullscreen, setIsGraphFullscreen] = useState(false);
   const [graphExportOpen, setGraphExportOpen] = useState(false);
@@ -100,6 +110,29 @@ export const LineagePage: React.FC = () => {
   }, []);
 
   const { visibleNodes, visibleEdges } = useMemo(() => {
+    // 若开启「只看关联子图」，聚焦选中节点的 1~2 跳上下游迁徙链，画布极度清朗且适合高清导出
+    if (focusSubgraph && selectedNodeId) {
+      const subIds = new Set<string>([selectedNodeId]);
+      const directNeighbors = new Set<string>();
+      for (const e of lineageData.graphEdges) {
+        if (e.source === selectedNodeId) directNeighbors.add(e.target);
+        if (e.target === selectedNodeId) directNeighbors.add(e.source);
+      }
+      for (const id of directNeighbors) subIds.add(id);
+      // 邻居数适中时向外再扩 1 跳，呈现完整上下游迁徙脉络
+      if (directNeighbors.size <= 16) {
+        for (const e of lineageData.graphEdges) {
+          if (directNeighbors.has(e.source)) subIds.add(e.target);
+          if (directNeighbors.has(e.target)) subIds.add(e.source);
+        }
+      }
+      const nodes = lineageData.graphNodes.filter((n) => subIds.has(n.id));
+      const edges = lineageData.graphEdges.filter(
+        (e) => subIds.has(e.source) && subIds.has(e.target)
+      );
+      return { visibleNodes: nodes, visibleEdges: edges };
+    }
+
     const keepCategories =
       graphScope === 'national'
         ? new Set(['发源地', '中转祖地', '广东枢纽', '全国迁徙记录'])
@@ -112,7 +145,7 @@ export const LineagePage: React.FC = () => {
     const nodeIds = new Set(nodes.map((n) => n.id));
     const edges = lineageData.graphEdges.filter((e) => nodeIds.has(e.source) && nodeIds.has(e.target));
     return { visibleNodes: nodes, visibleEdges: edges };
-  }, [lineageData, graphScope]);
+  }, [lineageData, graphScope, focusSubgraph, selectedNodeId]);
 
   const matchedGraphNodes = useMemo(() => {
     const q = normalizeText(nodeSearch);
@@ -248,7 +281,7 @@ export const LineagePage: React.FC = () => {
       patchFullCanvasRoam(chart);
       chart.dispatchAction({ type: 'downplay', seriesIndex: 0 });
       chart.dispatchAction({ type: 'highlight', seriesIndex: 0, dataIndex });
-      chart.dispatchAction({ type: 'showTip', seriesIndex: 0, dataIndex });
+      chart.dispatchAction({ type: 'hideTip' });
     },
     [visibleNodes, theme, patchFullCanvasRoam]
   );
@@ -383,12 +416,17 @@ export const LineagePage: React.FC = () => {
               return p.data?.labelText || '';
             },
           },
+          labelLayout: {
+            hideOverlap: true,
+          },
           label: {
             show: !(isSmall && visibleNodes.length > 150),
             position: 'bottom',
             fontSize: isSmall ? 9.5 : 10.5,
             fontWeight: 600,
             color: isMuseum ? '#1a2326' : '#231d17',
+            width: isSmall ? 88 : 118,
+            overflow: 'truncate',
           },
           lineStyle: {
             color: isMuseum ? '#8CA2A4' : '#B59B7C',
@@ -489,11 +527,13 @@ export const LineagePage: React.FC = () => {
   }, [theme]);
 
   const migrationScopeLabel =
-    graphScope === 'national'
-      ? '全国主干与跨省脉络'
-      : graphScope === 'guangdong'
-        ? '广东与清远详图'
-        : `全部节点（${lineageData.graphNodes.length}）`;
+    focusSubgraph && selectedNodeId
+      ? `单点聚焦 · ${lineageData.graphNodes.find((n) => n.id === selectedNodeId)?.name || '关联子图'}`
+      : graphScope === 'national'
+        ? '全国主干与跨省脉络'
+        : graphScope === 'guangdong'
+          ? '广东与清远详图'
+          : `全部节点（${lineageData.graphNodes.length}）`;
 
   const renderMigrationGraphPng = useCallback(
     async (mode: ExportMode) => {
@@ -707,21 +747,29 @@ export const LineagePage: React.FC = () => {
           </div>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
             {[
-              { href: '#lineage-graph', label: '迁徙图谱' },
-              { href: '#routes', label: '迁徙出处' },
-              { href: '#family', label: '人物世系' },
-              { href: '#ningdu', label: '宁都四房' },
-              { href: '#lineage-poem', label: '字辈反查' },
-              { href: '#lineage-glossary', label: '白话词典' },
-            ].map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                className="shrink-0 rounded-full border border-borderc bg-canvas px-3 py-1 font-medium text-ink transition hover:border-accent hover:text-accent"
-              >
-                {item.label}
-              </a>
-            ))}
+              { id: 'lineage-graph', href: '#lineage-graph', label: '迁徙图谱' },
+              { id: 'routes', href: '#routes', label: '迁徙出处' },
+              { id: 'family', href: '#family', label: '人物世系' },
+              { id: 'ningdu', href: '#ningdu', label: '宁都四房' },
+              { id: 'lineage-poem', href: '#lineage-poem', label: '字辈反查' },
+              { id: 'lineage-glossary', href: '#lineage-glossary', label: '白话词典' },
+            ].map((item) => {
+              const active = activeSection === item.id;
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? 'location' : undefined}
+                  className={`shrink-0 rounded-full border px-3 py-1 font-medium transition ${
+                    active
+                      ? 'border-accent bg-accent text-white shadow-sm'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
           </div>
         </div>
       </div>
@@ -860,9 +908,12 @@ export const LineagePage: React.FC = () => {
                 <button
                   key={tab.id}
                   type="button"
-                  onClick={() => setGraphScope(tab.id)}
+                  onClick={() => {
+                    setFocusSubgraph(false);
+                    setGraphScope(tab.id);
+                  }}
                   className={`shrink-0 rounded-full border px-3 py-1 font-medium transition ${
-                    graphScope === tab.id
+                    !focusSubgraph && graphScope === tab.id
                       ? 'border-accent bg-accent text-white'
                       : 'border-borderc bg-surface text-ink hover:border-accent hover:text-accent'
                   }`}
@@ -870,6 +921,19 @@ export const LineagePage: React.FC = () => {
                   {tab.label}
                 </button>
               ))}
+              {selectedNodeId && (
+                <button
+                  type="button"
+                  onClick={() => setFocusSubgraph((v) => !v)}
+                  className={`shrink-0 rounded-full border px-3 py-1 font-semibold transition ${
+                    focusSubgraph
+                      ? 'border-accent bg-accent text-white shadow-sm'
+                      : 'border-accent/40 bg-accent-soft text-accent hover:bg-accent hover:text-white'
+                  }`}
+                >
+                  {focusSubgraph ? '✓ 仅看关联子图（点此复原）' : '只看当前节点关联子图'}
+                </button>
+              )}
             </div>
             <div className="relative w-full sm:w-64">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted" />
@@ -935,7 +999,7 @@ export const LineagePage: React.FC = () => {
 
             {/* 选中节点详情与上下游导航悬浮卡（替代误跳转） */}
             {selectedNode && (
-              <div className="absolute inset-x-2.5 bottom-2.5 z-20 mx-auto max-w-2xl rounded-xl border border-borderc bg-surface/95 p-3 shadow-lg backdrop-blur-md sm:inset-x-4 sm:bottom-4 sm:p-4">
+              <div className="absolute inset-x-2.5 bottom-2.5 z-30 mx-auto max-w-2xl rounded-xl border border-borderc bg-surface p-3 shadow-xl sm:inset-x-4 sm:bottom-4 sm:p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
@@ -959,7 +1023,10 @@ export const LineagePage: React.FC = () => {
                   </div>
                   <button
                     type="button"
-                    onClick={() => setSelectedNodeId(null)}
+                    onClick={() => {
+                      setSelectedNodeId(null);
+                      setFocusSubgraph(false);
+                    }}
                     aria-label="关闭节点详情"
                     className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-ink-muted transition hover:bg-surface-muted hover:text-ink"
                   >
@@ -1006,8 +1073,20 @@ export const LineagePage: React.FC = () => {
                   </div>
                 )}
 
-                {selectedNode.villageId && (
-                  <div className="mt-2.5 flex justify-end">
+                <div className="mt-2.5 flex flex-wrap items-center justify-end gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setFocusSubgraph((v) => !v)}
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+                      focusSubgraph
+                        ? 'border-accent bg-accent-soft text-accent'
+                        : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                    }`}
+                  >
+                    <GitBranch className="h-3.5 w-3.5 shrink-0" />
+                    <span>{focusSubgraph ? '退出子图聚焦' : '只看此节点上下游子图'}</span>
+                  </button>
+                  {selectedNode.villageId && (
                     <Link
                       to={`/villages/${selectedNode.villageId}`}
                       onClick={() => setIsGraphFullscreen(false)}
@@ -1016,8 +1095,8 @@ export const LineagePage: React.FC = () => {
                       <span>查看该村落完整档案</span>
                       <ArrowRight className="h-3.5 w-3.5 shrink-0" />
                     </Link>
-                  </div>
-                )}
+                  )}
+                </div>
               </div>
             )}
           </div>

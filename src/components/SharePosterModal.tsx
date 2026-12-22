@@ -265,14 +265,14 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/65 p-3 backdrop-blur-sm sm:p-5"
+      className="modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/65 p-3 backdrop-blur-sm sm:p-5"
       role="dialog"
       aria-modal="true"
       aria-label="分享中华温氏村落志海报"
       onClick={onClose}
     >
       <div
-        className="relative flex max-h-[94vh] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-borderc bg-surface shadow-2xl"
+        className="modal-panel relative flex max-h-[94vh] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-borderc bg-surface shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Modal Header */}

@@ -134,14 +134,14 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/65 p-3 backdrop-blur-sm sm:p-5"
+      className="modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/65 p-3 backdrop-blur-sm sm:p-5"
       role="dialog"
       aria-modal="true"
       aria-label="导出高清 PNG 图谱与分享"
       onClick={onClose}
     >
       <div
-        className="relative flex max-h-[94vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-borderc bg-surface shadow-2xl"
+        className="modal-panel relative flex max-h-[94vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-borderc bg-surface shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* 顶栏 */}

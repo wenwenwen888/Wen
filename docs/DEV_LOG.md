@@ -715,3 +715,23 @@
 - **村落列表精选呈现、详情首屏层级与微交互（[VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) / [index.css](../src/index.css)）**：
   - `/villages` 默认浏览态按「实拍/原件、已核实、有字辈、材料覆盖度」综合加权展示标杆精品村落，并隐藏已核实卡片上矛盾的「待考」民系标签；
   - 村落详情页顶部名片改为「村名标题优先 + 精炼状态条」，同时为可点击展陈卡片与按钮补齐轻盈悬停抬升与按压回弹反馈。
+
+---
+
+### 2026-12-22 · 方案 3 全套收官：7 项全站级 UI/UX 交互与视觉体验深度升级
+- **需求 1 & 6 · 全站统一快捷搜索面板与零后端寻根足迹/收藏夹（[GlobalSearchModal.tsx](../src/components/GlobalSearchModal.tsx) / [useUserShelf.ts](../src/hooks/useUserShelf.ts) / [Layout.tsx](../src/components/Layout.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)）**：
+  - 顶栏新增快捷搜索按钮并支持 `Cmd/Ctrl + K` 全局唤起；输入关键词四栏实时并发检索（**村落档案 / 实证先祖 / 真实影像 / 文化词典**），完整支持键盘 `↑ / ↓ / Enter / Esc` 与繁简兼容；
+  - 接入纯前端 `localStorage`「收藏本村 + 最近浏览足迹（自动记录最近 10 村）」，村落详情页顶部提供一键星标收藏，并在全局搜索空态中集中展示，零后端即可随时回访寻根记录。
+- **需求 2 · 迁徙关系图文字防重叠 + 单节点关联子图聚焦模式（[LineagePage.tsx](../src/pages/LineagePage.tsx)）**：
+  - ECharts 迁徙图接入 `labelLayout: { hideOverlap: true }` 与标签截断优化，缩放时自动让位告别密集文字重叠；
+  - 选中任意节点后支持一键切换「只看当前节点关联子图（1–2 跳上下游脉络）」，同时联动高清 PNG 导出标题，大幅降低复杂迁徙网络阅读门槛。
+- **需求 3 · 村落详情页实拍封面前置 + 全站统一博物馆级高清缩放灯箱（[ImageLightbox.tsx](../src/components/ImageLightbox.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) / [WanyilangSpecialPage.tsx](../src/pages/WanyilangSpecialPage.tsx) / [GalleryPage.tsx](../src/pages/GalleryPage.tsx)）**：
+  - 含公版实拍或族谱原件的村落详情页，顶部右侧展窗默认前置展示真实宗祠/原件封面（一键在 `实拍封面 ↔ 离线区位图 ↔ 高德村口` 三态切换），点击直入高清放大灯箱；
+  - 统一三大页面的图片灯箱组件，新增 `1× ~ 3.2×` 缩放按钮、双击/双触 `1× ↔ 2.2×` 快速放大查看族谱小字、放大后拖拽平移与手机左右滑切。
+- **需求 4 · 长页面章节滚动自动高亮 + 顶部 2px 朱砂阅读进度条（[useScrollSpy.ts](../src/hooks/useScrollSpy.ts) / [ReadingProgressBar.tsx](../src/components/ReadingProgressBar.tsx)）**：
+  - 顶栏底缘嵌入 2px 极细朱砂阅读进度条；首页、村落详情页、迁徙字辈页及万一郎数字特展的吸顶锚点条全面接入 `useScrollSpy`，随滚动实时点亮当前阅读章节。
+- **需求 5 · 首页数据概览卡可点击钻取 + 宣纸风骨架屏加载过渡（[HomePage.tsx](../src/pages/HomePage.tsx) / [ParchmentSkeleton.tsx](../src/components/ParchmentSkeleton.tsx) / [VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [GalleryPage.tsx](../src/pages/GalleryPage.tsx)）**：
+  - 首页四张数据卡全面支持点击直达对应名录与展厅（含 `/villages?sort=findings_desc` 按史料考证数倒序钻取）；
+  - 为全国名录、实拍总画廊与详情页接入双主题适配的宣纸风骨架屏，消除首次分片加载时的枯燥纯文字等待感。
+- **需求 7 · 全站弹窗微动效与双主题光影统一（[index.css](../src/index.css) 及全部 7 个全站弹窗）**：
+  - 统一所有弹窗的淡入遮罩（`modal-backdrop`）与柔和缩放弹出面板（`modal-panel`）微动效、方志/博物馆双主题阴影层级及 `prefers-reduced-motion` 无障碍回退，补齐 `GlossaryModal` 的 `Esc` 键关闭与背景滚动锁定。

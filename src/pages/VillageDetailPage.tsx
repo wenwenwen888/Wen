@@ -11,8 +11,6 @@ import {
   Calendar,
   Camera,
   ChevronDown,
-  ChevronLeft,
-  ChevronRight,
   ChevronUp,
   ExternalLink,
   FileEdit,
@@ -27,11 +25,15 @@ import {
   PenLine,
   Satellite,
   ScrollText,
+  Star,
   Users,
-  X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { useScrollSpy } from '../hooks/useScrollSpy';
+import { useUserShelf } from '../hooks/useUserShelf';
+import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { DetailPageSkeleton } from '../components/ParchmentSkeleton';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
 import {
@@ -55,9 +57,54 @@ export const VillageDetailPage: React.FC = () => {
   } = useApp();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
-  const [detailMapTab, setDetailMapTab] = useState<'offline' | 'amap'>('offline');
+  const [detailMapTab, setDetailMapTab] = useState<'photo' | 'offline' | 'amap'>('offline');
+  const { isFavorite, toggleFavorite, recordRecent } = useUserShelf();
+  const activeSection = useScrollSpy([
+    'sec-intro',
+    'sec-lineage',
+    'sec-poem',
+    'sec-timeline',
+    'sec-gallery',
+    'sec-news',
+  ]);
 
   const village = villages.find((v) => v.id === id);
+
+  const realPhotos = useMemo(() => {
+    if (!village) return [];
+    return village.images
+      .map((img, idx) => ({ img, idx }))
+      .filter(
+        ({ img }) =>
+          ['public_photo', 'historical_doc'].includes(img.kind) &&
+          Boolean(img.url) &&
+          !img.url.startsWith('/images/ai/')
+      );
+  }, [village]);
+
+  const hasRealPhotos = realPhotos.length > 0;
+
+  const lightboxItems = useMemo<LightboxItem[]>(() => {
+    if (!village) return [];
+    return village.images.map((img) => {
+      const isReal =
+        ['public_photo', 'historical_doc'].includes(img.kind) &&
+        !img.url.startsWith('/images/ai/');
+      return {
+        url: img.url,
+        caption: img.caption,
+        badgeText:
+          img.kind === 'historical_doc'
+            ? '历史原件'
+            : isReal
+              ? '公版实拍'
+              : 'AI 风貌示意',
+        badgeTone: isReal ? 'emerald' : 'muted',
+        source: img.source,
+        sourceUrl: img.sourceUrl,
+      };
+    });
+  }, [village]);
 
   const seoRegionLabel = village
     ? [village.regionPath[0], shortCityName(getVillageCity(village)), village.district]
@@ -77,20 +124,13 @@ export const VillageDetailPage: React.FC = () => {
     setShowAllFindings(false);
   }, [id]);
 
-  const imagesCount = village?.images.length ?? 0;
   useEffect(() => {
-    if (lightboxIndex === null || imagesCount === 0) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setLightboxIndex(null);
-      else if (e.key === 'ArrowLeft' && imagesCount > 1) {
-        setLightboxIndex((prev) => (prev === null ? null : (prev - 1 + imagesCount) % imagesCount));
-      } else if (e.key === 'ArrowRight' && imagesCount > 1) {
-        setLightboxIndex((prev) => (prev === null ? null : (prev + 1) % imagesCount));
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [lightboxIndex, imagesCount]);
+    setDetailMapTab(hasRealPhotos ? 'photo' : 'offline');
+  }, [village?.id, hasRealPhotos]);
+
+  useEffect(() => {
+    if (village?.id) recordRecent(village.id);
+  }, [village?.id, recordRecent]);
 
   const sortedFindings = useMemo(() => {
     const list = village?.findings ?? [];
@@ -101,15 +141,7 @@ export const VillageDetailPage: React.FC = () => {
 
   if (!village) {
     if (loadingVillages && villages.length === 0) {
-      return (
-        <div className="mx-auto max-w-4xl px-4 py-20 text-center">
-          <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-xl border border-borderc bg-surface font-serif text-xl font-bold text-accent shadow-sm">
-            温
-          </div>
-          <h1 className="mt-4 font-serif text-xl font-bold text-ink">正在载入村落档案…</h1>
-          <p className="mt-2 text-xs text-ink-muted">正在加载全国温姓村落志数据，请稍候</p>
-        </div>
-      );
+      return <DetailPageSkeleton />;
     }
     if (villagesError) {
       return (
@@ -185,21 +217,29 @@ export const VillageDetailPage: React.FC = () => {
 
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
             {[
-              { href: '#sec-intro', label: '概况' },
-              { href: '#sec-lineage', label: '迁徙世系' },
-              { href: '#sec-poem', label: '字辈' },
-              { href: '#sec-timeline', label: '历史' },
-              { href: '#sec-gallery', label: '图库' },
-              { href: '#sec-news', label: '新闻来源' },
-            ].map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                className="shrink-0 rounded-full border border-borderc bg-canvas px-2.5 py-1 font-medium text-ink transition hover:border-accent hover:text-accent"
-              >
-                {item.label}
-              </a>
-            ))}
+              { id: 'sec-intro', href: '#sec-intro', label: '概况' },
+              { id: 'sec-lineage', href: '#sec-lineage', label: '迁徙世系' },
+              { id: 'sec-poem', href: '#sec-poem', label: '字辈' },
+              { id: 'sec-timeline', href: '#sec-timeline', label: '历史' },
+              { id: 'sec-gallery', href: '#sec-gallery', label: '图库' },
+              { id: 'sec-news', href: '#sec-news', label: '新闻来源' },
+            ].map((item) => {
+              const active = activeSection === item.id;
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? 'location' : undefined}
+                  className={`shrink-0 rounded-full border px-2.5 py-1 font-medium transition ${
+                    active
+                      ? 'border-accent bg-accent text-white shadow-sm'
+                      : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
             {isLocalEditable && inGuangdong && (<Link
               to={`/editor?id=${encodeURIComponent(village.id)}`}
               className="hidden shrink-0 items-center gap-1 rounded-full bg-accent px-3 py-1 font-medium text-white hover:opacity-95 sm:inline-flex"
@@ -243,9 +283,29 @@ export const VillageDetailPage: React.FC = () => {
         <section className="exhibit-card mt-4 overflow-hidden rounded-2xl">
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
             <div className="min-w-0 lg:col-span-7">
-              <h1 className="font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl lg:text-4xl">
-                {village.name}
-              </h1>
+              <div className="flex flex-wrap items-start justify-between gap-2.5">
+                <h1 className="min-w-0 flex-1 font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl lg:text-4xl">
+                  {village.name}
+                </h1>
+                <button
+                  type="button"
+                  onClick={() => toggleFavorite(village.id)}
+                  aria-pressed={isFavorite(village.id)}
+                  title={isFavorite(village.id) ? '取消收藏本村' : '收藏本村到寻根足迹'}
+                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition ${
+                    isFavorite(village.id)
+                      ? 'border-amber-500/45 bg-amber-50 text-amber-800 shadow-sm dark:bg-amber-950/50 dark:text-amber-200'
+                      : 'border-borderc bg-canvas text-ink-muted hover:border-accent hover:text-accent'
+                  }`}
+                >
+                  <Star
+                    className={`h-3.5 w-3.5 shrink-0 ${
+                      isFavorite(village.id) ? 'fill-amber-500 text-amber-500' : ''
+                    }`}
+                  />
+                  <span>{isFavorite(village.id) ? '已收藏' : '收藏本村'}</span>
+                </button>
+              </div>
 
               {village.aliases && village.aliases.length > 0 && (
                 <p className="mt-1.5 text-xs text-ink-muted">
@@ -346,11 +406,25 @@ export const VillageDetailPage: React.FC = () => {
             </div>
           </div>
 
-          {/* 右侧双模区位图：离线行政群落图 ↔ 高德精准村口导航 */}
+          {/* 右侧展窗：宗祠实拍前置（有实拍时默认展示） ↔ 离线行政群落图 ↔ 高德村口导航 */}
           <div className="min-w-0 lg:col-span-5">
             <div className="overflow-hidden rounded-xl border border-borderc bg-canvas">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted px-3 py-2 text-xs">
-                <div className="inline-flex items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-[11px]">
+                <div className="inline-flex flex-wrap items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-[11px]">
+                  {hasRealPhotos && (
+                    <button
+                      type="button"
+                      onClick={() => setDetailMapTab('photo')}
+                      className={`inline-flex items-center gap-1 rounded px-2 py-0.5 font-medium transition ${
+                        detailMapTab === 'photo'
+                          ? 'bg-accent text-white'
+                          : 'text-ink-muted hover:text-ink'
+                      }`}
+                    >
+                      <Camera className="h-3 w-3 shrink-0" />
+                      <span>实拍封面</span>
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={() => setDetailMapTab('offline')}
@@ -360,7 +434,7 @@ export const VillageDetailPage: React.FC = () => {
                         : 'text-ink-muted hover:text-ink'
                     }`}
                   >
-                    <MapIcon className="h-3 w-3" />
+                    <MapIcon className="h-3 w-3 shrink-0" />
                     <span>
                       {isQingyuanVillage
                         ? '清远区位图'
@@ -376,8 +450,8 @@ export const VillageDetailPage: React.FC = () => {
                         : 'text-ink-muted hover:text-ink'
                     }`}
                   >
-                    <Satellite className="h-3 w-3" />
-                    <span>{village.coordinates.precision === 'exact' ? '高德精准村口' : '高德参考位置'}</span>
+                    <Satellite className="h-3 w-3 shrink-0" />
+                    <span>{village.coordinates.precision === 'exact' ? '高德村口' : '高德参考'}</span>
                   </button>
                 </div>
 
@@ -391,12 +465,46 @@ export const VillageDetailPage: React.FC = () => {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
                 >
-                  <Navigation className="h-3 w-3" />
+                  <Navigation className="h-3 w-3 shrink-0" />
                   <span>高德导航去村口 ↗</span>
                 </a>}
               </div>
 
-              {detailMapTab === 'offline' ? (
+              {detailMapTab === 'photo' && hasRealPhotos ? (() => {
+                const heroPhoto = realPhotos[0];
+                return (
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex(heroPhoto.idx)}
+                    className="group relative block h-[265px] w-full overflow-hidden bg-surface-muted text-left"
+                  >
+                    <img
+                      src={heroPhoto.img.url}
+                      alt={heroPhoto.img.caption}
+                      className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                      <Camera className="h-3 w-3 shrink-0" />
+                      <span>
+                        {heroPhoto.img.kind === 'historical_doc' ? '历史原件' : '宗祠 / 村貌实拍'}
+                      </span>
+                    </div>
+                    <div className="absolute right-2.5 top-2.5 rounded-md bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                      {realPhotos.length > 1
+                        ? `共 ${realPhotos.length} 张实拍 · 点击高清放大`
+                        : '点击高清放大'}
+                    </div>
+                    <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/45 to-transparent px-3.5 pb-3 pt-8 text-white">
+                      <div className="line-clamp-1 font-serif text-sm font-bold leading-snug">
+                        {heroPhoto.img.caption}
+                      </div>
+                      <div className="mt-0.5 truncate text-[11px] text-white/80">
+                        来源：{heroPhoto.img.source}
+                      </div>
+                    </div>
+                  </button>
+                );
+              })() : detailMapTab === 'offline' ? (
                 <RegionClusterMap
                   mapScope={isQingyuanVillage ? 'qingyuan' : inGuangdong ? 'guangdong' : 'province'}
                   provinceName={village.regionPath[0]}
@@ -1017,91 +1125,13 @@ export const VillageDetailPage: React.FC = () => {
       </div>
       </div>
 
-      {/* 图片灯箱（支持多图左右切换与原链直达） */}
-      {lightboxIndex !== null && village.images[lightboxIndex] && (() => {
-        const currentImg = village.images[lightboxIndex];
-        const total = village.images.length;
-        const isReal = ['public_photo', 'historical_doc'].includes(currentImg.kind) && !currentImg.url.startsWith('/images/ai/');
-        return (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 sm:p-5"
-            onClick={() => setLightboxIndex(null)}
-          >
-            <div
-              className="relative w-full max-w-4xl overflow-hidden rounded-xl bg-surface p-3 sm:p-4"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                type="button"
-                onClick={() => setLightboxIndex(null)}
-                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white transition hover:bg-black/85"
-                aria-label="关闭大图"
-              >
-                <X className="h-5 w-5 shrink-0" />
-              </button>
-
-              <div className="relative flex items-center justify-center">
-                {total > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIndex((lightboxIndex - 1 + total) % total)}
-                    aria-label="上一张"
-                    className="absolute left-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
-                  >
-                    <ChevronLeft className="h-5 w-5 shrink-0" />
-                  </button>
-                )}
-                <img
-                  src={currentImg.url}
-                  alt={currentImg.caption}
-                  className="max-h-[72vh] w-full rounded-lg bg-black/10 object-contain"
-                />
-                {total > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIndex((lightboxIndex + 1) % total)}
-                    aria-label="下一张"
-                    className="absolute right-2 z-10 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black/85"
-                  >
-                    <ChevronRight className="h-5 w-5 shrink-0" />
-                  </button>
-                )}
-              </div>
-
-              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs">
-                <div className="flex flex-wrap items-center gap-2">
-                  {total > 1 && (
-                    <span className="rounded-full bg-surface-muted px-2 py-0.5 font-mono text-[11px] font-semibold text-ink">
-                      {lightboxIndex + 1} / {total}
-                    </span>
-                  )}
-                  <span
-                    className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
-                      isReal ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-surface-muted text-ink-muted'
-                    }`}
-                  >
-                    {currentImg.kind === 'historical_doc' ? '历史原件' : isReal ? '公版实拍' : 'AI 风貌示意'}
-                  </span>
-                  <span className="font-medium text-ink">{currentImg.caption}</span>
-                </div>
-                <div className="flex flex-wrap items-center gap-2 text-ink-muted">
-                  <span>来源：{currentImg.source}</span>
-                  {currentImg.sourceUrl && /^https?:\/\//.test(currentImg.sourceUrl) && (
-                    <a
-                      href={currentImg.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-0.5 font-medium text-accent underline"
-                    >
-                      <span>原图档案 ↗</span>
-                    </a>
-                  )}
-                </div>
-              </div>
-            </div>
-          </div>
-        );
-      })()}
+      {/* 全站统一高清缩放灯箱（支持 1×~3.2× 缩放、双击放大、拖拽平移与左右滑切） */}
+      <ImageLightbox
+        items={lightboxItems}
+        index={lightboxIndex}
+        onChangeIndex={setLightboxIndex}
+        onClose={() => setLightboxIndex(null)}
+      />
     </div>
   );
 };
