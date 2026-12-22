@@ -610,3 +610,17 @@
   - 于 [shaoguan.json](../data/villages/guangdong/shaoguan/shaoguan.json) 新增 **新丰遥田镇维新村 · 定公围（`gd-sg-xf-yt-dgw`）** 独立专档并与井头寮村双向关联（全库增至 **2,654 条档案**）；
   - 于 [people.json](../data/people/people.json) 丰富秉習公、以霖公条目，并新增**观恭公、观敬公、观昌公**三大房直系世系（全库增至 **50 位人物 / 40 条关系**）。
 - **页脚署名升级（[Layout.tsx](../src/components/Layout.tsx) / [SourceAndFeedbackModal.tsx](../src/components/SourceAndFeedbackModal.tsx)）**：正式署名「本网站资料由清远井头寮村秉習公后人收集整理」。
+
+---
+
+### 2026-12-22 · 补录《太原温氏万一郎（永良）公族谱 / 千八郎公世系表》4 页高清书影与粤北—清远完整世系链（67 位人物 / 55 条关系）
+- **4 页高清族谱原书影入库（`public/images/real/genealogy/`，2000px 渐进式 JPG，`kind: "historical_doc"`）**：
+  - `jiulang-shixi-p56-57.jpg`（《迁徙发展篇》九郎公均全至千八郎公、万一郎世系，第 56—57 页）；
+  - `qianbalang-shixi-chart-p64.jpg`（《千八郎公世系表（福建、广东、广西）》至大、所字辈世系总表，第 64-1 页）；
+  - `wanyilang-shixi-p58-59.jpg`（《续世篇》万一郎公、百一郎公、温润十四郎、温显公、温政公十子九传宗世系，第 58—59 页）；
+  - `wanyilang-qiyuan-p32.jpg`（《起源篇》念六郎至万一郎总 125 世 / 上杭九郎 15 世成化六年迁翁源墨岭，第 32 页）。
+- **6 座粤北与清远核心村落档案补强**：
+  - [shaoguan.json](../data/villages/guangdong/shaoguan/shaoguan.json)：翁源**墨岭村**（1470 年万一郎迁粤开基与「八贤拜相」合葬墓）、新丰遥田**定公围**（1481 年百一郎迁富头→温显公开基定公围→温政公与百岁祖妣邱氏老孺人「五胎十子九传宗」）、遥田**温屋角村**（三十世二房温崇/松公后裔）、新丰马头**潭石村**（温政公三子温宗旭公）；
+  - [fogang.json](../data/villages/guangdong/qingyuan/fogang.json)：佛冈水头**仓边村**（温政公七子温宗昂公移居水头仓边并分支从化、曲江）；
+  - [qingcheng.json](../data/villages/guangdong/qingyuan/qingcheng.json)：清城龙塘**井头寮村**（完整补齐万一郎→百一郎→温润十四郎→温显→温政→宗字辈→温瑚等→八世大字辈→九世所字辈→十世道字辈→十一世秉字辈秉習公世系链及 4 页族谱原件）。
+- **人物世系树与支脉总览升级（[people.json](../data/people/people.json) / [FamilyTree.tsx](../src/components/FamilyTree.tsx) / [qingyuan-lineages.json](../data/lineages/qingyuan-lineages.json)）**：新增温均全（少九郎）、千八郎、万一郎（永良）、百一郎、温润十四郎、温显、温崇、温政及温宗周/宗奎（逵）/宗旭/宗岳/宗煦/宗赳/宗昂/宗璇/宗茂共 **17 位实证先祖与 15 条父子世系**（全库达 **67 位人物 / 55 条关系**），通过全部基线校验与生产构建。
