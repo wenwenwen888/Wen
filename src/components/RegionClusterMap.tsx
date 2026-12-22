@@ -1,6 +1,6 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import * as echarts from 'echarts';
-import { ArrowLeft, Globe, Lock, Maximize2, Minimize2, Move, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';
+import { ArrowLeft, Download, Globe, Lock, Maximize2, Minimize2, Move, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';
 import type { LineageBranch, Village } from '../types/wen';
 import { useApp } from '../context/AppContext';
 import { getVillageCity, shortCityName } from '../utils/region';
@@ -9,6 +9,11 @@ import {
   ensureMapLoaded,
   shortProvinceName,
 } from '../utils/geoMaps';
+import type { ExportMode } from '../utils/exportDiagramPng';
+
+const GraphExportModal = lazy(() =>
+  import('./GraphExportModal').then((m) => ({ default: m.GraphExportModal }))
+);
 
 export interface RegionClusterMapProps {
   villages: Village[];
@@ -66,6 +71,45 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
   // 默认关闭手势拖拽，保证手机端单指顺滑滚动页面；进入全屏自动解锁全手势
   const [roamEnabled, setRoamEnabled] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [exportOpen, setExportOpen] = useState(false);
+  const [mapSnapshotUrl, setMapSnapshotUrl] = useState('');
+
+  const mapExportTitle = useMemo(() => {
+    if (mapScope === 'qingyuan') return '清远市温姓村落群落分布图';
+    if (resolvedProvince) return `${resolvedProvince}温姓村落群落分布图`;
+    return '全国 34 省温姓村落群落分布总图';
+  }, [mapScope, resolvedProvince]);
+
+  const handleOpenMapExport = useCallback(() => {
+    const chart = chartRef.current;
+    if (!chart) return;
+    const bg = theme === 'museum' ? '#f8f6f2' : '#f7f2e7';
+    const snapshot = chart.getDataURL({
+      type: 'png',
+      pixelRatio: 2,
+      backgroundColor: bg,
+    });
+    setMapSnapshotUrl(snapshot);
+    setExportOpen(true);
+  }, [theme]);
+
+  const handleRenderMapPng = useCallback(
+    async (mode: ExportMode) => {
+      const { composeDiagramPng } = await import('../utils/exportDiagramPng');
+      return composeDiagramPng(mapSnapshotUrl, {
+        title: mapExportTitle,
+        subtitle: `当前地图呈现 ${villages.length} 处温姓聚落标点`,
+        shareUrl:
+          typeof window !== 'undefined'
+            ? window.location.href
+            : 'https://www.wenxing.wiki/villages',
+        theme,
+        mode,
+        badgeText: '群落分布地图',
+      });
+    },
+    [mapSnapshotUrl, mapExportTitle, villages.length, theme]
+  );
 
   useEffect(() => {
     if (!isFullscreen) return;
@@ -741,6 +785,16 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
           </button>
           <button
             type="button"
+            onClick={handleOpenMapExport}
+            className="inline-flex h-7 items-center justify-center gap-1 rounded border border-accent/40 bg-accent-soft px-2 font-semibold text-accent transition hover:bg-accent hover:text-white"
+            aria-label="导出当前群落地图为高清 PNG 并分享"
+            title="导出当前群落地图为高清 PNG 并分享"
+          >
+            <Download className="h-3 w-3 shrink-0" />
+            <span className="whitespace-nowrap">导出</span>
+          </button>
+          <button
+            type="button"
             onClick={() => setIsFullscreen((v) => !v)}
             className="inline-flex h-7 items-center justify-center gap-1 rounded bg-accent px-2 font-medium text-white transition hover:opacity-95"
             aria-label={isFullscreen ? '退出全屏' : '全屏操作地图'}
@@ -751,6 +805,18 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
         </div>
       )}
       </div>
+      {exportOpen && (
+        <Suspense fallback={null}>
+          <GraphExportModal
+            open={exportOpen}
+            onClose={() => setExportOpen(false)}
+            title={mapExportTitle}
+            subtitle={`共 ${villages.length} 处温姓聚落`}
+            fileName={mapExportTitle}
+            renderPng={handleRenderMapPng}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

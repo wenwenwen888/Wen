@@ -1,6 +1,7 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   Crosshair,
+  Download,
   GitBranch,
   Maximize2,
   Minimize2,
@@ -8,7 +9,13 @@ import {
   ZoomIn,
   ZoomOut,
 } from 'lucide-react'
+import { useApp } from '../context/AppContext'
 import type { Family, Person } from '../kinship.js'
+import type { ExportMode } from '../utils/exportDiagramPng'
+
+const GraphExportModal = lazy(() =>
+  import('./GraphExportModal').then(m => ({ default: m.GraphExportModal }))
+)
 
 interface FamilyTreeGraphProps {
   family: Family
@@ -381,9 +388,11 @@ export function FamilyTreeGraph({
     scrollTop: number
   }>({ active: false, moved: false, startX: 0, startY: 0, scrollLeft: 0, scrollTop: 0 })
 
+  const { theme } = useApp()
   const [scale, setScale] = useState(1)
   const [isFullscreen, setIsFullscreen] = useState(false)
   const [isDragging, setIsDragging] = useState(false)
+  const [exportOpen, setExportOpen] = useState(false)
 
   const layout = useMemo(
     () => buildTreeLayout(family, focusId, villageNameById),
@@ -543,6 +552,74 @@ export function FamilyTreeGraph({
   const scaledW = Math.round(layout.width * scale)
   const scaledH = Math.round(layout.height * scale)
 
+  const handleRenderTreePng = useCallback(
+    async (mode: ExportMode) => {
+      const { composeDiagramPng, renderFamilyTreeToCanvas } = await import(
+        '../utils/exportDiagramPng'
+      )
+      const canvas = renderFamilyTreeToCanvas(
+        {
+          width: layout.width,
+          height: layout.height,
+          nodeW: NODE_W,
+          nodeH: NODE_H,
+          rowStepY: ROW_STEP_Y,
+          padY: PAD_Y,
+          rowLabels: layout.rowLabels,
+          nodes: layout.nodes.map(n => ({
+            id: n.person.id,
+            name: n.person.name,
+            shortMeta: n.shortMeta,
+            x: n.x,
+            y: n.y,
+            rowIndex: n.rowIndex,
+            isFocus: n.person.id === focusId,
+            isInLineage: ancestors.has(n.person.id) || descendants.has(n.person.id),
+            isCurrentVillage:
+              !!highlightVillageId &&
+              (n.person.villageId === highlightVillageId ||
+                n.person.relatedVillageId === highlightVillageId),
+            genLabel: layout.rowLabels[n.rowIndex] || '',
+          })),
+          edges: layout.edges.map(edge => ({
+            fromX: edge.from.x,
+            fromY: edge.from.y,
+            toX: edge.to.x,
+            toY: edge.to.y,
+            kind: edge.kind,
+            isActive:
+              (edge.from.person.id === focusId && descendants.has(edge.to.person.id)) ||
+              (edge.to.person.id === focusId && ancestors.has(edge.from.person.id)) ||
+              (ancestors.has(edge.from.person.id) && ancestors.has(edge.to.person.id)) ||
+              (descendants.has(edge.from.person.id) && descendants.has(edge.to.person.id)),
+          })),
+          brotherBridges: layout.brotherBridges.map(b => ({
+            leftX: b.left.x,
+            leftY: b.left.y,
+            rightX: b.right.x,
+            rightY: b.right.y,
+          })),
+        },
+        theme
+      )
+
+      const shareUrl =
+        typeof window !== 'undefined'
+          ? `${window.location.origin}/lineage?person=${encodeURIComponent(focusId)}#family`
+          : 'https://www.wenxing.wiki/lineage#family'
+
+      return composeDiagramPng(canvas, {
+        title: treeTitle,
+        subtitle: `共 ${layout.nodes.length} 位实证先祖 · ${layout.rowGens.length} 世 · 当前高亮：${focusNode?.person.name || ''}`,
+        shareUrl,
+        theme,
+        mode,
+        badgeText: '实证世系树图',
+      })
+    },
+    [layout, focusId, ancestors, descendants, highlightVillageId, theme, treeTitle, focusNode]
+  )
+
   const content = (
     <div
       className={
@@ -608,6 +685,15 @@ export function FamilyTreeGraph({
               <span className="hidden sm:inline">全览</span>
             </button>
           )}
+          <button
+            type="button"
+            title="导出高清 PNG 世系树图并分享"
+            onClick={() => setExportOpen(true)}
+            className="inline-flex h-8 items-center gap-1 rounded-lg border border-accent/40 bg-accent-soft px-2 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span>导出/分享</span>
+          </button>
           <button
             type="button"
             title={isFullscreen ? '退出全屏' : '全屏查看世系树'}
@@ -823,6 +909,23 @@ export function FamilyTreeGraph({
             ))}
           </div>
         </div>
+      )}
+      {exportOpen && (
+        <Suspense fallback={null}>
+          <GraphExportModal
+            open={exportOpen}
+            onClose={() => setExportOpen(false)}
+            title={treeTitle}
+            subtitle={`${layout.nodes.length} 人 · ${layout.rowGens.length} 世`}
+            fileName={treeTitle}
+            shareUrl={
+              typeof window !== 'undefined'
+                ? `${window.location.origin}/lineage?person=${encodeURIComponent(focusId)}#family`
+                : undefined
+            }
+            renderPng={handleRenderTreePng}
+          />
+        </Suspense>
       )}
     </div>
   )

@@ -1,13 +1,14 @@
 import { NingduGenealogy } from '../components/NingduGenealogy';
 import { FamilyTree } from '../components/FamilyTree';
 import { findSharedPoemRuns, normalizeText, poemIndex } from '../search.js';
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import * as echarts from 'echarts';
 import {
   ArrowRight,
   BookOpen,
   Compass,
+  Download,
   GitBranch,
   Lock,
   Maximize2,
@@ -23,6 +24,11 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import type { ExportMode } from '../utils/exportDiagramPng';
+
+const GraphExportModal = lazy(() =>
+  import('../components/GraphExportModal').then((m) => ({ default: m.GraphExportModal }))
+);
 
 export const LineagePage: React.FC = () => {
   const { lineageData, villages, historyData, theme } = useApp();
@@ -64,6 +70,8 @@ export const LineagePage: React.FC = () => {
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [graphRoamEnabled, setGraphRoamEnabled] = useState(false);
   const [isGraphFullscreen, setIsGraphFullscreen] = useState(false);
+  const [graphExportOpen, setGraphExportOpen] = useState(false);
+  const [graphSnapshotUrl, setGraphSnapshotUrl] = useState<string>('');
   const graph = useRef<echarts.ECharts | null>(null);
   const pendingFocusRef = useRef<string | null>(null);
   const [zoom, setZoom] = useState(100);
@@ -467,6 +475,44 @@ export const LineagePage: React.FC = () => {
     };
   }, [visibleNodes, visibleEdges, theme, patchFullCanvasRoam, applyCenterAndHighlight]);
 
+  const openMigrationGraphExport = useCallback(() => {
+    const chart = graph.current;
+    if (!chart) return;
+    const bg = theme === 'museum' ? '#ffffff' : '#fffdf7';
+    const snapshot = chart.getDataURL({
+      type: 'png',
+      pixelRatio: 2,
+      backgroundColor: bg,
+    });
+    setGraphSnapshotUrl(snapshot);
+    setGraphExportOpen(true);
+  }, [theme]);
+
+  const migrationScopeLabel =
+    graphScope === 'national'
+      ? '全国主干与跨省脉络'
+      : graphScope === 'guangdong'
+        ? '广东与清远详图'
+        : `全部节点（${lineageData.graphNodes.length}）`;
+
+  const renderMigrationGraphPng = useCallback(
+    async (mode: ExportMode) => {
+      const { composeDiagramPng } = await import('../utils/exportDiagramPng');
+      return composeDiagramPng(graphSnapshotUrl, {
+        title: `全国温氏迁徙与村落关系图谱 · ${migrationScopeLabel}`,
+        subtitle: `当前视图 ${visibleNodes.length} 个节点 / ${visibleEdges.length} 条迁徙连线`,
+        shareUrl:
+          typeof window !== 'undefined'
+            ? `${window.location.origin}/lineage#lineage-graph`
+            : 'https://www.wenxing.wiki/lineage#lineage-graph',
+        theme,
+        mode,
+        badgeText: '迁徙关系图谱',
+      });
+    },
+    [graphSnapshotUrl, migrationScopeLabel, visibleNodes.length, visibleEdges.length, theme]
+  );
+
   // 全屏后默认开启手势（可在全屏顶栏随时切换）；非全屏时 PC 端默认支持鼠标平移画布，移动端默认滑页优先防误触
   const effectiveRoam: boolean | 'move' = graphRoamEnabled
     ? true
@@ -764,6 +810,16 @@ export const LineagePage: React.FC = () => {
                 <span className="whitespace-nowrap">
                   {graphRoamEnabled ? '手势已开' : isTouchDevice ? '开启手势' : '滚轮缩放'}
                 </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={openMigrationGraphExport}
+                title="导出当前迁徙关系图谱为高清 PNG 并分享"
+                className="inline-flex h-8 items-center justify-center gap-1 rounded-lg border border-accent/40 bg-accent-soft px-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white"
+              >
+                <Download className="h-3.5 w-3.5 shrink-0" />
+                <span className="whitespace-nowrap">导出/分享</span>
               </button>
 
               <button
@@ -1680,6 +1736,24 @@ export const LineagePage: React.FC = () => {
           </div>
         </section>
       </div>
+
+      {graphExportOpen && (
+        <Suspense fallback={null}>
+          <GraphExportModal
+            open={graphExportOpen}
+            onClose={() => setGraphExportOpen(false)}
+            title={`全国温氏迁徙与村落关系图谱 · ${migrationScopeLabel}`}
+            subtitle={`${visibleNodes.length} 个节点 / ${visibleEdges.length} 条连线`}
+            fileName={`温氏迁徙关系图谱-${migrationScopeLabel}`}
+            shareUrl={
+              typeof window !== 'undefined'
+                ? `${window.location.origin}/lineage#lineage-graph`
+                : undefined
+            }
+            renderPng={renderMigrationGraphPng}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

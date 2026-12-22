@@ -693,3 +693,13 @@
   - 同步补录 **江西石城温坊（温同保、温勋、温元高）**、**梅县石坑—兴宁四大派（温良善 → 温子梁、温子俊）**、**五华古长乐大宗（温贵和 → 温大一郎讳葱）**与**揭西灰寨马辂（温良政）**共 9 位核心客家先祖与 4 条关系（全库突破百人达 **101 位实证人物 / 85 条亲属关系**），严守不强行挂接跨代空缺世次原则；
 - **交互世系树、特展与寻根助手联动升级（[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx) / [FamilyTree.tsx](../src/components/FamilyTree.tsx) / [WanyilangSpecialPage.tsx](../src/pages/WanyilangSpecialPage.tsx) / [RootFinderSection.tsx](../src/components/RootFinderSection.tsx)）**：
   - 世系树新增「十三世→三十二世」完整二十代标尺与一键里程碑定位（13 世上杭一世温均全 / 27 世入粤万一郎 / 上溯石城温同保 / 清远定安秉習公）；新增「石城—上杭九郎—粤东客家」人物专题分组与首页寻根快捷预设，桌面端与移动端无头浏览器核验 0 报错、0 横向溢出。
+
+---
+
+### 2026-12-22 · 全站可视化图谱（世系树图 / 迁徙关系图 / 群落分布地图）支持高清 PNG 导出与长按分享
+- **高清 PNG 合成引擎与通用导出分享弹窗（[exportDiagramPng.ts](../src/utils/exportDiagramPng.ts) & [GraphExportModal.tsx](../src/components/GraphExportModal.tsx)）**：
+  - 世系树图直接按完整拓扑坐标在高清 Canvas 无裁切重绘（含世代标尺、圆角正交连线、朱砂直系血脉高亮、虚线跨代徽章与先祖卡片，自动限制最大像素边长兼容 iOS/Android 手机相册）；
+  - 迁徙关系图谱与群落分布地图通过 ECharts `getDataURL({ pixelRatio: 2 })` 截取 2× 高清底图；
+  - 支持两种导出模式一键切换：**「典藏分享版（朱砂/黛青方志抬头 + 完整高清图 + 落款与居中温字印章二维码）」** 与 **「纯净原图版（适合打印或插入族谱文档）」**；内置真实 `<img>` 支持微信/手机长按转发、保存 PNG、系统原生分享与复制链接。
+- **全站三大图表工具栏统一接入（[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx) / [LineagePage.tsx](../src/pages/LineagePage.tsx) / [RegionClusterMap.tsx](../src/components/RegionClusterMap.tsx)）**：
+  - 覆盖 `/lineage`、`/special/wanyilang`、所有村落详情页内嵌世系树以及 `/villages` 全国与省级群落地图；按需懒加载零首屏负担，桌面端与移动端实测 0 报错通过。
