@@ -243,13 +243,17 @@ export const VillageDetailPage: React.FC = () => {
         <section className="exhibit-card mt-4 overflow-hidden rounded-2xl">
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
             <div className="min-w-0 lg:col-span-7">
-              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                {village.auditGroup &&
-                  !/P\d|逐县|深挖|扫盲|下沉|补录|补查|普查|收录|深化|2026/.test(village.auditGroup) && (
-                    <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-semibold text-ink">
-                      {village.auditGroup}
-                    </span>
-                  )}
+              <h1 className="font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl lg:text-4xl">
+                {village.name}
+              </h1>
+
+              {village.aliases && village.aliases.length > 0 && (
+                <p className="mt-1.5 text-xs text-ink-muted">
+                  别名 / 俗称：{village.aliases.join('、')}
+                </p>
+              )}
+
+              <div className="mt-3 flex flex-wrap items-center gap-1.5 sm:gap-2">
                 <VerificationBadge status={village.verificationStatus} />
                 {materials.score !== null && (
                   <a
@@ -259,23 +263,21 @@ export const VillageDetailPage: React.FC = () => {
                     材料覆盖 {materials.score}%
                   </a>
                 )}
-                <span className="inline-flex items-center rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
-                  {village.dialectGroup}
-                </span>
+                {village.dialectGroup && !/待考|待核|未知/.test(village.dialectGroup) && (
+                  <span className="inline-flex items-center rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
+                    {village.dialectGroup}
+                  </span>
+                )}
                 <span className="inline-flex items-center rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
                   {village.settlementType}
                 </span>
+                {village.auditGroup &&
+                  !/P\d|逐县|深挖|扫盲|下沉|补录|补查|普查|收录|深化|2026/.test(village.auditGroup) && (
+                    <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-medium text-ink-muted">
+                      {village.auditGroup}
+                    </span>
+                  )}
               </div>
-
-              <h1 className="mt-3 font-serif text-2xl font-bold text-ink sm:mt-4 sm:text-3xl lg:text-4xl">
-                {village.name}
-              </h1>
-
-            {village.aliases && village.aliases.length > 0 && (
-              <p className="mt-1.5 text-xs text-ink-muted">
-                别名 / 俗称：{village.aliases.join('、')}
-              </p>
-            )}
 
             <div className="mt-4 flex items-start gap-2 text-sm text-ink">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />

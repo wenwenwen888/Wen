@@ -314,17 +314,18 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         </button>
       )}
 
-      {/* 移动端底部原生感 Tab 导航栏 */}
+      {/* 移动端底部原生感 Tab 导航栏（五栏直达全站核心展厅） */}
       <nav
         aria-label="移动端快捷导航"
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-borderc bg-surface/95 backdrop-blur-md lg:hidden"
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-borderc bg-surface/[0.98] shadow-[0_-6px_22px_-10px_rgba(35,29,23,0.16)] backdrop-blur-md lg:hidden"
         style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
       >
-        <div className="mx-auto grid max-w-md grid-cols-4">
+        <div className="mx-auto grid max-w-lg grid-cols-5">
           {[
             { to: '/', label: '起源展厅', icon: Landmark, end: true },
             { to: '/villages', label: '全国村落', icon: Compass, end: false },
             { to: '/lineage', label: '迁徙字辈', icon: GitBranch, end: false },
+            { to: '/gallery', label: '影像画廊', icon: Camera, end: false },
           ].map((item) => {
             const Icon = item.icon;
             return (
@@ -334,8 +335,8 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 end={item.end}
                 onClick={() => setMobileMenuOpen(false)}
                 className={({ isActive }) =>
-                  `flex flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium transition ${
-                    isActive ? 'text-accent' : 'text-ink-muted hover:text-ink'
+                  `flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-medium transition ${
+                    isActive ? 'font-semibold text-accent' : 'text-ink-muted hover:text-ink'
                   }`
                 }
               >
@@ -350,7 +351,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               setMobileMenuOpen(false);
               openGlossary();
             }}
-            className="flex flex-col items-center justify-center gap-0.5 py-2 text-[11px] font-medium text-ink-muted transition hover:text-accent"
+            className="flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-medium text-ink-muted transition hover:text-accent"
           >
             <BookOpen className="h-4 w-4 shrink-0" />
             <span>文化词典</span>

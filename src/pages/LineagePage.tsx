@@ -757,7 +757,7 @@ export const LineagePage: React.FC = () => {
                     : '鼠标可直接拖动画布，点「全屏操作」可沉浸缩放探索'}
               </p>
             </div>
-            <div className="flex shrink-0 flex-wrap items-center gap-1.5 sm:gap-2">
+            <div className="flex w-full flex-wrap items-center gap-1.5 sm:w-auto sm:gap-2">
               <div className="inline-flex h-8 items-center overflow-hidden rounded-lg border border-borderc bg-surface text-accent">
                 <button
                   type="button"

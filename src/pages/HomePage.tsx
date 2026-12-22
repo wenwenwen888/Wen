@@ -118,29 +118,31 @@ export const HomePage: React.FC = () => {
                 {historyData.hero.lead}
               </p>
 
-              <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-3">
+              <div className="mt-5 flex flex-col gap-2 sm:mt-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-2.5">
                 <a
                   href="#root-finder"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-medium text-white shadow-sm transition hover:opacity-95 sm:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 active:scale-[0.98] sm:w-auto"
                 >
-                  <Sparkles className="h-4 w-4" />
-                  <span>30 秒温姓寻根匹配</span>
-                  <ArrowRight className="h-4 w-4" />
+                  <Sparkles className="h-4 w-4 shrink-0" />
+                  <span>30 秒寻根匹配</span>
+                  <ArrowRight className="h-4 w-4 shrink-0" />
                 </a>
-                <Link
-                  to="/villages"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-borderc bg-canvas px-5 py-3 text-sm font-medium text-ink transition hover:border-accent sm:w-auto"
-                >
-                  <Compass className="h-4 w-4 text-accent" />
-                  <span>探索全国村落与地图</span>
-                </Link>
-                <Link
-                  to="/lineage"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-borderc bg-canvas px-5 py-3 text-sm font-medium text-ink transition hover:border-accent sm:w-auto"
-                >
-                  <GitBranch className="h-4 w-4 text-accent" />
-                  <span>世系树与字辈反查</span>
-                </Link>
+                <div className="grid grid-cols-2 gap-2 sm:contents">
+                  <Link
+                    to="/villages"
+                    className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3.5 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-4 sm:text-sm"
+                  >
+                    <Compass className="h-4 w-4 shrink-0 text-accent" />
+                    <span>全国村落地图</span>
+                  </Link>
+                  <Link
+                    to="/lineage"
+                    className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3.5 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-4 sm:text-sm"
+                  >
+                    <GitBranch className="h-4 w-4 shrink-0 text-accent" />
+                    <span>世系树与字辈</span>
+                  </Link>
+                </div>
               </div>
             </div>
 

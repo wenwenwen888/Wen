@@ -283,7 +283,27 @@ export const VillagesPage: React.FC = () => {
       return true;
     });
 
-    if (sortBy === 'default') return filtered;
+    if (sortBy === 'default') {
+      if (query.trim()) return filtered;
+      // 默认浏览态优先展示有实拍/原件、已核实、含字辈与高材料覆盖的精品村档
+      return [...filtered].sort((a, b) => {
+        const ma = villageMetaMap.get(a.id);
+        const mb = villageMetaMap.get(b.id);
+        const qa =
+          (ma?.hasRealPhoto ? 40 : 0) +
+          (a.verificationStatus === 'verified' ? 16 : 0) +
+          (ma?.hasPoem ? 14 : 0) +
+          (ma?.score ?? 0) * 0.25 +
+          Math.min(ma?.findingsCount ?? 0, 12);
+        const qb =
+          (mb?.hasRealPhoto ? 40 : 0) +
+          (b.verificationStatus === 'verified' ? 16 : 0) +
+          (mb?.hasPoem ? 14 : 0) +
+          (mb?.score ?? 0) * 0.25 +
+          Math.min(mb?.findingsCount ?? 0, 12);
+        return qb - qa;
+      });
+    }
     return [...filtered].sort((a, b) => {
       const ma = villageMetaMap.get(a.id);
       const mb = villageMetaMap.get(b.id);
@@ -1358,15 +1378,20 @@ export const VillagesPage: React.FC = () => {
                           </p>
 
                           <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-3">
-                            <span className="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
-                              {v.dialectGroup}
-                            </span>
+                            {v.dialectGroup && !/待考|待核|未知/.test(v.dialectGroup) && (
+                              <span className="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                                {v.dialectGroup}
+                              </span>
+                            )}
                             {(v.findings?.length || 0) >= 2 && (
                               <span className="rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-800">
                                 {v.findings?.length} 项考证
                               </span>
                             )}
-                            {v.tags.slice(0, 2).map((tag) => (
+                            {v.tags
+                              .filter((tag) => !(v.verificationStatus === 'verified' && /待考|待核/.test(tag)))
+                              .slice(0, 2)
+                              .map((tag) => (
                               <span
                                 key={tag}
                                 className="rounded border border-borderc bg-canvas px-2 py-0.5 text-[11px] text-ink-muted"

@@ -64,8 +64,17 @@ body {
   overflow-wrap: break-word;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
-  box-shadow: 0 8px 30px -12px rgba(24, 34, 38, 0.08);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 28px -12px rgba(35, 29, 23, 0.09);
+  transition: border-color 0.2s ease, box-shadow 0.22s ease, transform 0.2s ease;
+}
+
+a.exhibit-card:hover {
+  box-shadow: 0 14px 34px -14px rgba(35, 29, 23, 0.16);
+  transform: translateY(-1px);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.985);
 }
 
 .exhibit-plaque {

@@ -703,3 +703,15 @@
   - 支持两种导出模式一键切换：**「典藏分享版（朱砂/黛青方志抬头 + 完整高清图 + 落款与居中温字印章二维码）」** 与 **「纯净原图版（适合打印或插入族谱文档）」**；内置真实 `<img>` 支持微信/手机长按转发、保存 PNG、系统原生分享与复制链接。
 - **全站三大图表工具栏统一接入（[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx) / [LineagePage.tsx](../src/pages/LineagePage.tsx) / [RegionClusterMap.tsx](../src/components/RegionClusterMap.tsx)）**：
   - 覆盖 `/lineage`、`/special/wanyilang`、所有村落详情页内嵌世系树以及 `/villages` 全国与省级群落地图；按需懒加载零首屏负担，桌面端与移动端实测 0 报错通过。
+
+---
+
+### 2026-12-22 · 全站桌面端与移动端 UI 层次及交互体验精修
+- **首页英雄区去遗留与布局平衡（[wen-history.json](../data/history/wen-history.json) & [HomePage.tsx](../src/pages/HomePage.tsx)）**：
+  - 将过时的「第一阶段：广东清远试点」徽章更新为「全国 34 省 2,664 村实录」并同步升级副标题；重构主/次三大按钮排版，桌面端单行均衡呈现，移动端采用「主按钮通栏 + 双次按钮并排」节省首屏垂直空间。
+- **移动端交互痛点修复（[LineagePage.tsx](../src/pages/LineagePage.tsx) & [Layout.tsx](../src/components/Layout.tsx)）**：
+  - 修复手机端迁徙关系图谱工具栏 `shrink-0` 导致右侧「全屏操作」按钮被裁切的问题，改为自适应双行折行展示；
+  - 移动端底部原生感 Tab 栏升级为五栏直达（起源展厅 / 全国村落 / 迁徙字辈 / 影像画廊 / 文化词典），提升底栏不透明度与柔和顶影避免底层地图透字。
+- **村落列表精选呈现、详情首屏层级与微交互（[VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx) / [index.css](../src/index.css)）**：
+  - `/villages` 默认浏览态按「实拍/原件、已核实、有字辈、材料覆盖度」综合加权展示标杆精品村落，并隐藏已核实卡片上矛盾的「待考」民系标签；
+  - 村落详情页顶部名片改为「村名标题优先 + 精炼状态条」，同时为可点击展陈卡片与按钮补齐轻盈悬停抬升与按压回弹反馈。
