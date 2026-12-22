@@ -517,9 +517,11 @@ export const LineagePage: React.FC = () => {
     const chart = graph.current;
     if (!chart) return;
     const bg = theme === 'museum' ? '#ffffff' : '#fffdf7';
+    const isCoarse =
+      typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches;
     const snapshot = chart.getDataURL({
       type: 'png',
-      pixelRatio: 2,
+      pixelRatio: isCoarse ? 2.5 : 3,
       backgroundColor: bg,
     });
     setGraphSnapshotUrl(snapshot);

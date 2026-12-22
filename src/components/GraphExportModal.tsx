@@ -3,6 +3,7 @@ import {
   Check,
   Copy,
   Download,
+  FileCode2,
   Image as ImageIcon,
   Loader2,
   Share2,
@@ -19,6 +20,7 @@ interface GraphExportModalProps {
   fileName: string;
   shareUrl?: string;
   renderPng: (mode: ExportMode) => Promise<string>;
+  renderSvg?: () => Promise<string>;
 }
 
 export const GraphExportModal: React.FC<GraphExportModalProps> = ({
@@ -29,10 +31,13 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
   fileName,
   shareUrl,
   renderPng,
+  renderSvg,
 }) => {
   const [mode, setMode] = useState<ExportMode>('framed');
   const [pngUrl, setPngUrl] = useState<string>('');
+  const [imgDims, setImgDims] = useState<{ w: number; h: number } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [svgBusy, setSvgBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [sharing, setSharing] = useState(false);
@@ -78,7 +83,8 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
 
   if (!open) return null;
 
-  const safeFileName = `${fileName.replace(/[\\/:*?"<>|\s]+/g, '-')}-${mode === 'framed' ? '典藏分享版' : '纯净原图'}.png`;
+  const safeBaseName = fileName.replace(/[\\/:*?"<>|\s]+/g, '-');
+  const safeFileName = `${safeBaseName}-${mode === 'framed' ? '典藏分享版' : '纯净原图'}.png`;
 
   const handleDownload = () => {
     if (!pngUrl) return;
@@ -88,6 +94,25 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
+  };
+
+  const handleDownloadSvg = async () => {
+    if (!renderSvg) return;
+    setSvgBusy(true);
+    try {
+      const svgText = await renderSvg();
+      const blob = new Blob([svgText], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${safeBaseName}-矢量无损版.svg`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    } finally {
+      setSvgBusy(false);
+    }
   };
 
   const handleCopyLink = async () => {
@@ -196,9 +221,14 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
                 纯净原图版（适合打印插图）
               </button>
             </div>
-            {subtitle && (
-              <span className="text-[11px] text-ink-muted">{subtitle}</span>
-            )}
+            <div className="flex flex-wrap items-center gap-2">
+              {imgDims && (
+                <span className="rounded-md border border-emerald-500/30 bg-emerald-50/80 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-800">
+                  {imgDims.w} × {imgDims.h} px · 超清原图
+                </span>
+              )}
+              {subtitle && <span className="text-[11px] text-ink-muted">{subtitle}</span>}
+            </div>
           </div>
 
           {/* 真实 <img> 渲染，支持微信/iOS/Android 长按保存转发 */}
@@ -206,7 +236,7 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
             {busy && !pngUrl && (
               <div className="flex flex-col items-center gap-2 py-16 text-xs text-ink-muted">
                 <Loader2 className="h-6 w-6 animate-spin text-accent" />
-                <span>正在合成高清 PNG 图谱与二维码…</span>
+                <span>正在合成超清 PNG 图谱与二维码…</span>
               </div>
             )}
             {error && <div className="px-4 py-12 text-center text-xs text-red-600">{error}</div>}
@@ -214,6 +244,12 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
               <img
                 src={pngUrl}
                 alt={`${title} 高清导出图`}
+                onLoad={(e) => {
+                  const el = e.currentTarget;
+                  if (el.naturalWidth && el.naturalHeight) {
+                    setImgDims({ w: el.naturalWidth, h: el.naturalHeight });
+                  }
+                }}
                 className={`mx-auto max-h-[54vh] w-auto rounded-lg object-contain shadow-md transition-opacity ${
                   busy ? 'opacity-55' : 'opacity-100'
                 }`}
@@ -251,11 +287,24 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
               <span>保存高清 PNG 图片</span>
             </button>
 
-            <div className="grid grid-cols-2 gap-2 sm:flex sm:shrink-0">
+            <div className="flex flex-wrap gap-2 sm:shrink-0">
+              {renderSvg && (
+                <button
+                  type="button"
+                  onClick={handleDownloadSvg}
+                  disabled={svgBusy}
+                  title="导出纯矢量 SVG 文件，无论多少世代均可无限放大绝不模糊"
+                  className="inline-flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-xl border border-accent/45 bg-accent-soft px-3.5 py-2 text-xs font-semibold text-accent transition hover:bg-accent hover:text-white disabled:opacity-50 sm:flex-none sm:text-sm"
+                >
+                  <FileCode2 className="h-4 w-4 shrink-0" />
+                  <span>{svgBusy ? '生成中…' : '导出矢量 SVG'}</span>
+                </button>
+              )}
+
               <button
                 type="button"
                 onClick={handleCopyLink}
-                className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-borderc bg-surface px-3.5 py-2 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
+                className="inline-flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-xl border border-borderc bg-surface px-3.5 py-2 text-xs font-medium text-ink transition hover:border-accent sm:flex-none sm:text-sm"
               >
                 {copied ? (
                   <>

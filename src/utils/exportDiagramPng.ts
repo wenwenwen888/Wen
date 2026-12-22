@@ -107,6 +107,29 @@ function getPalette(theme: ThemeMode): DiagramPalette {
   };
 }
 
+function isMobileDevice(): boolean {
+  if (typeof window === 'undefined') return false;
+  return (
+    window.matchMedia?.('(pointer: coarse)').matches ||
+    /iPhone|iPad|iPod|Android/i.test(navigator.userAgent || '')
+  );
+}
+
+/**
+ * 计算在设备安全画布预算内可达到的最高清晰渲染倍率：
+ * - 桌面端预算 45MP（最大单边 8192px），目标 2.4× Retina 矢量直绘；
+ * - 移动端/iOS Safari 严守 14.5MP（最大单边 4096px），目标 2.0×，确保不爆内存且清晰锐利。
+ */
+function computeOptimalScale(logicalW: number, logicalH: number, targetScale = 2.4): number {
+  const mobile = isMobileDevice();
+  const maxPixels = mobile ? 14_500_000 : 45_000_000;
+  const maxEdge = mobile ? 4096 : 8192;
+  const target = mobile ? Math.min(targetScale, 2.0) : targetScale;
+  const areaCap = Math.sqrt(maxPixels / Math.max(1, logicalW * logicalH));
+  const edgeCap = maxEdge / Math.max(logicalW, logicalH, 1);
+  return Math.max(1, Math.min(target, areaCap, edgeCap));
+}
+
 function roundedRect(
   ctx: CanvasRenderingContext2D,
   x: number,
@@ -171,34 +194,36 @@ function loadImage(src: string): Promise<HTMLImageElement> {
 }
 
 /**
- * 将完整交互式世系树渲染为高清 Canvas（不受可视窗口裁切，自动控制最大画幅以兼容移动端相册）
+ * 将世系树直接以矢量指令绘制到目标 Canvas 上下文（零中间位图二次缩放，文字恒定锐利）
  */
-export function renderFamilyTreeToCanvas(
+function drawFamilyTreeDirect(
+  ctx: CanvasRenderingContext2D,
   spec: FamilyTreeExportSpec,
-  theme: ThemeMode
-): HTMLCanvasElement {
+  theme: ThemeMode,
+  offsetX: number,
+  offsetY: number,
+  fillW = spec.width,
+  fillH = spec.height
+) {
   const p = getPalette(theme);
-  // 控制单边像素在 3200px 以内，避免超长 20 世树在移动端 Safari 超过 16MP 限制
-  const maxEdge = Math.max(spec.width, spec.height, 1);
-  const dpr = Math.max(1.25, Math.min(2, 3000 / maxEdge));
+  ctx.save();
+  ctx.translate(offsetX, offsetY);
 
-  const canvas = document.createElement('canvas');
-  canvas.width = Math.round(spec.width * dpr);
-  canvas.height = Math.round(spec.height * dpr);
-  const ctx = canvas.getContext('2d')!;
-  ctx.scale(dpr, dpr);
-
-  // 背景与点阵纹理
+  // 背景与点阵纹理（铺满整个展框宽/高）
   ctx.fillStyle = p.canvasBg;
-  ctx.fillRect(0, 0, spec.width, spec.height);
+  ctx.fillRect(0, 0, fillW, fillH);
   ctx.fillStyle = p.border;
   ctx.globalAlpha = 0.55;
-  for (let gx = 10; gx < spec.width; gx += 22) {
-    for (let gy = 10; gy < spec.height; gy += 22) {
+  for (let gx = 10; gx < fillW; gx += 22) {
+    for (let gy = 10; gy < fillH; gy += 22) {
       ctx.fillRect(gx, gy, 1.3, 1.3);
     }
   }
   ctx.globalAlpha = 1;
+
+  // 若树本身窄于外框，自动水平居中
+  const innerShiftX = Math.max(0, (fillW - spec.width) / 2);
+  ctx.translate(innerShiftX, 0);
 
   // 世代标尺行与左侧标签
   for (let idx = 0; idx < spec.rowLabels.length; idx++) {
@@ -224,7 +249,7 @@ export function renderFamilyTreeToCanvas(
     ctx.stroke();
 
     ctx.fillStyle = p.inkMuted;
-    ctx.font = `600 10px ${SANS}`;
+    ctx.font = `600 10.5px ${SANS}`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText(label, 39, rowY);
@@ -235,7 +260,7 @@ export function renderFamilyTreeToCanvas(
     const topY = b.leftY - spec.nodeH / 2 - 14;
     ctx.save();
     ctx.strokeStyle = p.accent;
-    ctx.globalAlpha = 0.6;
+    ctx.globalAlpha = 0.65;
     ctx.lineWidth = 1.6;
     ctx.setLineDash([4, 3]);
     ctx.beginPath();
@@ -268,7 +293,12 @@ export function renderFamilyTreeToCanvas(
       ctx.moveTo(x1, y1);
       ctx.lineTo(x2, y2);
     } else {
-      const r = Math.min(10, Math.abs(x2 - x1) / 2, Math.abs(midY - y1) / 2, Math.abs(y2 - midY) / 2);
+      const r = Math.min(
+        10,
+        Math.abs(x2 - x1) / 2,
+        Math.abs(midY - y1) / 2,
+        Math.abs(y2 - midY) / 2
+      );
       const dir = x2 > x1 ? 1 : -1;
       ctx.moveTo(x1, y1);
       ctx.lineTo(x1, midY - r);
@@ -328,8 +358,8 @@ export function renderFamilyTreeToCanvas(
 
     // 右上角标签（本村 或 世代）
     const tag = node.isCurrentVillage ? '本村' : node.genLabel;
-    ctx.font = `600 9px ${SANS}`;
-    const tagW = Math.min(46, Math.max(28, ctx.measureText(tag).width + 8));
+    ctx.font = `600 9.5px ${SANS}`;
+    const tagW = Math.min(48, Math.max(28, ctx.measureText(tag).width + 8));
     const tagX = left + spec.nodeW - tagW - 8;
     const tagY = top + 9;
     roundedRect(ctx, tagX, tagY, tagW, 15, 4);
@@ -347,7 +377,7 @@ export function renderFamilyTreeToCanvas(
 
     // 先祖姓名
     ctx.fillStyle = node.isFocus ? p.accent : p.ink;
-    ctx.font = `700 13px ${SERIF}`;
+    ctx.font = `700 13.5px ${SERIF}`;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'top';
     const nameMaxW = spec.nodeW - tagW - 22;
@@ -355,18 +385,435 @@ export function renderFamilyTreeToCanvas(
 
     // 简短头衔 / 落籍地（最多 2 行）
     ctx.fillStyle = p.inkMuted;
-    ctx.font = `400 10px ${SANS}`;
+    ctx.font = `400 10.5px ${SANS}`;
     const metaLines = wrapLines(ctx, node.shortMeta, spec.nodeW - 20, 2);
     metaLines.forEach((line, i) => {
       ctx.fillText(line, left + 10, top + 33 + i * 14);
     });
   }
 
-  return canvas;
+  ctx.restore();
 }
 
 /**
- * 将任意高清图表（Canvas 或 dataURL PNG）合成为带典雅抬头 + 二维码的典藏 PNG 海报，或纯净原图 PNG
+ * 绘制典藏分享版或纯净原图版的统一外框（直接工作在逻辑坐标系下，再由调用方整体按 dpr 矢量直出）
+ */
+async function drawFramedChrome(
+  ctx: CanvasRenderingContext2D,
+  logicalW: number,
+  logicalH: number,
+  bodyX: number,
+  bodyY: number,
+  bodyW: number,
+  bodyH: number,
+  headerH: number,
+  footerH: number,
+  pad: number,
+  dpr: number,
+  options: DiagramPosterOptions
+) {
+  const p = getPalette(options.theme);
+  const chromeScale = Math.max(1, Math.min(1.45, bodyW / 1280));
+
+  // 宣纸外底
+  ctx.fillStyle = p.canvasBg;
+  ctx.fillRect(0, 0, logicalW, logicalH);
+
+  // 外双边框
+  ctx.strokeStyle = p.gold;
+  ctx.globalAlpha = 0.55;
+  ctx.lineWidth = 1.8 * chromeScale;
+  roundedRect(ctx, 12 * chromeScale, 12 * chromeScale, logicalW - 24 * chromeScale, logicalH - 24 * chromeScale, 16 * chromeScale);
+  ctx.stroke();
+  ctx.globalAlpha = 1;
+
+  // 顶部典藏抬头带
+  const hdrMargin = 20 * chromeScale;
+  const grad = ctx.createLinearGradient(0, 0, logicalW, headerH);
+  grad.addColorStop(0, p.headerTop);
+  grad.addColorStop(1, p.headerBottom);
+  ctx.save();
+  roundedRect(ctx, hdrMargin, hdrMargin, logicalW - hdrMargin * 2, headerH - 12 * chromeScale, 13 * chromeScale);
+  ctx.fillStyle = grad;
+  ctx.fill();
+  ctx.restore();
+
+  // 朱砂「温」方印
+  const sealSize = 66 * chromeScale;
+  const sealX = hdrMargin + 24 * chromeScale;
+  const sealY = hdrMargin + (headerH - 12 * chromeScale - sealSize) / 2;
+  roundedRect(ctx, sealX, sealY, sealSize, sealSize, 11 * chromeScale);
+  ctx.fillStyle = p.accent;
+  ctx.fill();
+  ctx.strokeStyle = p.gold;
+  ctx.lineWidth = 1.8 * chromeScale;
+  ctx.stroke();
+  ctx.fillStyle = '#FFF9EE';
+  ctx.font = `700 ${Math.round(38 * chromeScale)}px ${SERIF}`;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('温', sealX + sealSize / 2, sealY + sealSize / 2 + 1.5 * chromeScale);
+
+  // 抬头文字
+  const textX = sealX + sealSize + 20 * chromeScale;
+  const textMaxW = logicalW - textX - hdrMargin - 24 * chromeScale;
+  ctx.fillStyle = p.gold;
+  ctx.font = `600 ${Math.round(14 * chromeScale)}px ${SANS}`;
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'top';
+  ctx.fillText(
+    `中华温氏村落志 · ${options.badgeText || '典藏图谱导出'}`,
+    textX,
+    sealY + 2 * chromeScale
+  );
+
+  ctx.fillStyle = '#FFF9EE';
+  ctx.font = `700 ${Math.round(28 * chromeScale)}px ${SERIF}`;
+  ctx.fillText(truncateLine(ctx, options.title, textMaxW), textX, sealY + 24 * chromeScale);
+
+  if (options.subtitle) {
+    ctx.fillStyle = 'rgba(255, 249, 238, 0.84)';
+    ctx.font = `400 ${Math.round(14 * chromeScale)}px ${SANS}`;
+    ctx.fillText(truncateLine(ctx, options.subtitle, textMaxW), textX, sealY + 60 * chromeScale);
+  }
+
+  // 底部二维码与落款区
+  const footerGap = 20 * chromeScale;
+  const footerY = bodyY + bodyH + footerGap;
+  const footerBoxH = footerH - footerGap;
+  roundedRect(ctx, bodyX, footerY, bodyW, footerBoxH, 12 * chromeScale);
+  ctx.fillStyle = p.surfaceBg;
+  ctx.fill();
+  ctx.strokeStyle = p.border;
+  ctx.lineWidth = 1.2 * chromeScale;
+  ctx.stroke();
+
+  // 生成超清二维码（按最终物理像素渲染，避免模糊）
+  const qrSize = 114 * chromeScale;
+  const qrCanvas = document.createElement('canvas');
+  await QRCode.toCanvas(qrCanvas, options.shareUrl || 'https://www.wenxing.wiki/', {
+    width: Math.max(256, Math.round(qrSize * dpr)),
+    margin: 1,
+    errorCorrectionLevel: 'H',
+    color: { dark: p.qrDark, light: '#FFFFFF' },
+  });
+
+  const qrX = bodyX + 20 * chromeScale;
+  const qrY = footerY + (footerBoxH - qrSize) / 2;
+  ctx.drawImage(qrCanvas, qrX, qrY, qrSize, qrSize);
+
+  // 二维码中心小朱砂「温」字徽标
+  const badgeS = 25 * chromeScale;
+  const bx = qrX + (qrSize - badgeS) / 2;
+  const by = qrY + (qrSize - badgeS) / 2;
+  roundedRect(ctx, bx - 2 * chromeScale, by - 2 * chromeScale, badgeS + 4 * chromeScale, badgeS + 4 * chromeScale, 5 * chromeScale);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fill();
+  roundedRect(ctx, bx, by, badgeS, badgeS, 4.5 * chromeScale);
+  ctx.fillStyle = p.accent;
+  ctx.fill();
+  ctx.fillStyle = '#FFF9EE';
+  ctx.font = `700 ${Math.round(15 * chromeScale)}px ${SERIF}`;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('温', bx + badgeS / 2, by + badgeS / 2 + 1 * chromeScale);
+
+  // 右侧扫码引导与署名
+  const infoX = qrX + qrSize + 20 * chromeScale;
+  const infoMaxW = bodyX + bodyW - infoX - 20 * chromeScale;
+
+  ctx.fillStyle = p.accent;
+  ctx.font = `700 ${Math.round(20 * chromeScale)}px ${SERIF}`;
+  ctx.textAlign = 'left';
+  ctx.textBaseline = 'top';
+  ctx.fillText('长按识别二维码 · 在线交互浏览原图与村档', infoX, qrY + 6 * chromeScale);
+
+  ctx.fillStyle = p.ink;
+  ctx.font = `400 ${Math.round(14.5 * chromeScale)}px ${SANS}`;
+  ctx.fillText(
+    truncateLine(ctx, '本网站资料由清远井头寮村秉習公后人收集整理，欢迎海内外温氏宗亲寻根核谱', infoMaxW),
+    infoX,
+    qrY + 39 * chromeScale
+  );
+
+  ctx.fillStyle = p.inkMuted;
+  ctx.font = `400 ${Math.round(13.5 * chromeScale)}px ${SANS}`;
+  const cleanDisplayUrl = (options.shareUrl || 'https://www.wenxing.wiki/')
+    .replace(/^https?:\/\//, '')
+    .slice(0, 72);
+  ctx.fillText(`访问地址：${cleanDisplayUrl}`, infoX, qrY + 68 * chromeScale);
+
+  ctx.fillStyle = p.gold;
+  ctx.font = `600 ${Math.round(13 * chromeScale)}px ${SANS}`;
+  ctx.fillText('中华温氏村落志 · 全国 34 省 2,664 村 · 101 位实证先祖世系', infoX, qrY + 94 * chromeScale);
+
+  void pad;
+}
+
+/**
+ * 将完整交互式世系树一步矢量直出为超清 PNG（零中间缩放损失，20 世长图依然纤毫毕现）
+ */
+export async function renderFamilyTreePosterPng(
+  spec: FamilyTreeExportSpec,
+  options: DiagramPosterOptions
+): Promise<string> {
+  const p = getPalette(options.theme);
+  const bodyW = Math.max(spec.width, 960);
+  const bodyH = spec.height;
+  const chromeScale = Math.max(1, Math.min(1.45, bodyW / 1280));
+
+  if (options.mode === 'clean') {
+    const pad = Math.round(26 * chromeScale);
+    const topBar = Math.round(52 * chromeScale);
+    const bottomBar = Math.round(32 * chromeScale);
+    const logicalW = bodyW + pad * 2;
+    const logicalH = bodyH + pad * 2 + topBar + bottomBar;
+    const dpr = computeOptimalScale(logicalW, logicalH, 2.4);
+
+    const out = document.createElement('canvas');
+    out.width = Math.round(logicalW * dpr);
+    out.height = Math.round(logicalH * dpr);
+    const ctx = out.getContext('2d')!;
+    ctx.scale(dpr, dpr);
+
+    ctx.fillStyle = p.surfaceBg;
+    ctx.fillRect(0, 0, logicalW, logicalH);
+
+    // 简洁顶部标题
+    ctx.fillStyle = p.ink;
+    ctx.font = `700 ${Math.round(22 * chromeScale)}px ${SERIF}`;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(truncateLine(ctx, options.title, logicalW - pad * 2), pad, pad + topBar * 0.45);
+
+    // 矢量直绘世系树主图
+    const treeY = pad + topBar;
+    ctx.save();
+    roundedRect(ctx, pad, treeY, bodyW, bodyH, 12);
+    ctx.clip();
+    drawFamilyTreeDirect(ctx, spec, options.theme, pad, treeY, bodyW, bodyH);
+    ctx.restore();
+
+    ctx.strokeStyle = p.border;
+    ctx.lineWidth = 1.4;
+    roundedRect(ctx, pad, treeY, bodyW, bodyH, 12);
+    ctx.stroke();
+
+    // 底部低调水印
+    ctx.fillStyle = p.inkMuted;
+    ctx.font = `400 ${Math.round(13 * chromeScale)}px ${SANS}`;
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(
+      '中华温氏村落志 · www.wenxing.wiki（清远井头寮村秉習公后人收集整理）',
+      logicalW - pad,
+      logicalH - pad * 0.5 - 6
+    );
+
+    return out.toDataURL('image/png');
+  }
+
+  // 典藏分享版：在单一高清画布上直接绘制外框 + 世系树 + 超清二维码
+  const pad = Math.round(32 * chromeScale);
+  const headerH = Math.round(132 * chromeScale);
+  const footerH = Math.round(166 * chromeScale);
+  const bodyY = headerH + Math.round(pad * 0.65);
+  const logicalW = bodyW + pad * 2;
+  const logicalH = bodyY + bodyH + footerH + pad;
+  const dpr = computeOptimalScale(logicalW, logicalH, 2.4);
+
+  const out = document.createElement('canvas');
+  out.width = Math.round(logicalW * dpr);
+  out.height = Math.round(logicalH * dpr);
+  const ctx = out.getContext('2d')!;
+  ctx.scale(dpr, dpr);
+
+  await drawFramedChrome(
+    ctx,
+    logicalW,
+    logicalH,
+    pad,
+    bodyY,
+    bodyW,
+    bodyH,
+    headerH,
+    footerH,
+    pad,
+    dpr,
+    options
+  );
+
+  // 中央展框内直接矢量绘制完整世系树
+  ctx.save();
+  roundedRect(ctx, pad, bodyY, bodyW, bodyH, 13 * chromeScale);
+  ctx.fillStyle = p.surfaceBg;
+  ctx.fill();
+  ctx.clip();
+  drawFamilyTreeDirect(ctx, spec, options.theme, pad, bodyY, bodyW, bodyH);
+  ctx.restore();
+
+  ctx.strokeStyle = p.border;
+  ctx.lineWidth = 1.5;
+  roundedRect(ctx, pad, bodyY, bodyW, bodyH, 13 * chromeScale);
+  ctx.stroke();
+
+  return out.toDataURL('image/png');
+}
+
+function escapeXml(s: string): string {
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+/**
+ * 生成数学级无限放大的纯矢量 SVG 世系树（适合大幅印刷、编修族谱或超多层世系精读）
+ */
+export function renderFamilyTreeSvg(
+  spec: FamilyTreeExportSpec,
+  options: { title: string; subtitle?: string; theme: ThemeMode }
+): string {
+  const p = getPalette(options.theme);
+  const pad = 28;
+  const topBar = 72;
+  const bottomBar = 36;
+  const bodyW = Math.max(spec.width, 960);
+  const innerShiftX = Math.max(0, (bodyW - spec.width) / 2);
+  const outW = bodyW + pad * 2;
+  const outH = spec.height + pad * 2 + topBar + bottomBar;
+  const ox = pad + innerShiftX;
+  const oy = pad + topBar;
+
+  const lines: string[] = [];
+  lines.push(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${outW}" height="${outH}" viewBox="0 0 ${outW} ${outH}">`
+  );
+  lines.push(`<defs><style>`);
+  lines.push(`.serif{font-family:'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif;}`);
+  lines.push(`.sans{font-family:'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif;}`);
+  lines.push(`</style></defs>`);
+
+  // 外底与标题
+  lines.push(`<rect width="${outW}" height="${outH}" fill="${p.surfaceBg}" />`);
+  lines.push(
+    `<text x="${pad}" y="${pad + 26}" class="serif" font-size="24" font-weight="700" fill="${p.ink}">${escapeXml(options.title)}</text>`
+  );
+  if (options.subtitle) {
+    lines.push(
+      `<text x="${pad}" y="${pad + 50}" class="sans" font-size="13" fill="${p.inkMuted}">${escapeXml(options.subtitle)}</text>`
+    );
+  }
+
+  // 主图底框
+  lines.push(
+    `<rect x="${pad}" y="${oy}" width="${bodyW}" height="${spec.height}" rx="12" fill="${p.canvasBg}" stroke="${p.border}" stroke-width="1.4" />`
+  );
+
+  // 世代标尺
+  spec.rowLabels.forEach((label, idx) => {
+    const rowY = oy + spec.padY + idx * spec.rowStepY + spec.nodeH / 2;
+    lines.push(
+      `<line x1="${ox + 76}" y1="${rowY}" x2="${ox + spec.width - 20}" y2="${rowY}" stroke="${p.border}" stroke-dasharray="4 4" stroke-opacity="0.65" />`
+    );
+    lines.push(
+      `<rect x="${ox + 8}" y="${rowY - 12}" width="62" height="24" rx="6" fill="${p.surfaceBg}" stroke="${p.border}" />`
+    );
+    lines.push(
+      `<text x="${ox + 39}" y="${rowY + 3.5}" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="${p.inkMuted}">${escapeXml(label)}</text>`
+    );
+  });
+
+  // 兄弟顶桥
+  for (const b of spec.brotherBridges) {
+    const topY = oy + b.leftY - spec.nodeH / 2 - 14;
+    lines.push(
+      `<path d="M ${ox + b.leftX} ${oy + b.leftY - spec.nodeH / 2} L ${ox + b.leftX} ${topY} L ${ox + b.rightX} ${topY} L ${ox + b.rightX} ${oy + b.rightY - spec.nodeH / 2}" fill="none" stroke="${p.accent}" stroke-width="1.6" stroke-dasharray="4 3" stroke-opacity="0.65" />`
+    );
+  }
+
+  // 父子连线
+  const orderedEdges = [...spec.edges].sort((a, b) => Number(a.isActive) - Number(b.isActive));
+  for (const e of orderedEdges) {
+    const x1 = ox + e.fromX;
+    const y1 = oy + e.fromY + spec.nodeH / 2;
+    const x2 = ox + e.toX;
+    const y2 = oy + e.toY - spec.nodeH / 2;
+    const midY = y1 + (spec.rowStepY - spec.nodeH) * 0.48;
+    let d: string;
+    if (Math.abs(x1 - x2) < 1) {
+      d = `M ${x1} ${y1} L ${x2} ${y2}`;
+    } else {
+      const r = Math.min(10, Math.abs(x2 - x1) / 2, Math.abs(midY - y1) / 2, Math.abs(y2 - midY) / 2);
+      const dir = x2 > x1 ? 1 : -1;
+      d = `M ${x1} ${y1} L ${x1} ${midY - r} Q ${x1} ${midY} ${x1 + dir * r} ${midY} L ${x2 - dir * r} ${midY} Q ${x2} ${midY} ${x2} ${midY + r} L ${x2} ${y2}`;
+    }
+    const dash = e.kind === 'greatGrandson' ? ' stroke-dasharray="5 4"' : '';
+    lines.push(
+      `<path d="${d}" fill="none" stroke="${e.isActive ? p.accent : p.border}" stroke-width="${e.isActive ? 2.4 : 1.5}" stroke-linecap="round" stroke-linejoin="round"${dash} />`
+    );
+    if (e.kind === 'greatGrandson') {
+      const py = (y1 + y2) / 2;
+      lines.push(
+        `<rect x="${x2 - 54}" y="${py - 10}" width="108" height="20" rx="10" fill="${p.surfaceBg}" stroke="${p.accent}" stroke-dasharray="3 2" />`
+      );
+      lines.push(
+        `<text x="${x2}" y="${py + 3.5}" text-anchor="middle" class="sans" font-size="10" font-weight="600" fill="${p.accent}">曾孙·隔两代待核</text>`
+      );
+    }
+  }
+
+  // 节点卡片
+  for (const node of spec.nodes) {
+    const left = ox + node.x - spec.nodeW / 2;
+    const top = oy + node.y - spec.nodeH / 2;
+    const tag = node.isCurrentVillage ? '本村' : node.genLabel;
+    const tagW = Math.min(48, Math.max(30, tag.length * 10 + 10));
+    const tagX = left + spec.nodeW - tagW - 8;
+    const tagY = top + 9;
+    const stroke = node.isFocus || node.isInLineage ? p.accent : p.border;
+    const sw = node.isFocus ? 2 : 1.1;
+    const fill = node.isFocus ? p.accentSoft : p.surfaceBg;
+
+    lines.push(
+      `<rect x="${left}" y="${top}" width="${spec.nodeW}" height="${spec.nodeH}" rx="12" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" />`
+    );
+    lines.push(
+      `<rect x="${tagX}" y="${tagY}" width="${tagW}" height="15" rx="4" fill="${node.isCurrentVillage ? p.accent : p.canvasBg}" stroke="${node.isCurrentVillage ? 'none' : p.border}" stroke-width="0.8" />`
+    );
+    lines.push(
+      `<text x="${tagX + tagW / 2}" y="${tagY + 11}" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="${node.isCurrentVillage ? '#FFFFFF' : p.inkMuted}">${escapeXml(tag)}</text>`
+    );
+
+    const shortName = node.name.length > 8 ? node.name.slice(0, 7) + '…' : node.name;
+    lines.push(
+      `<text x="${left + 10}" y="${top + 22}" class="serif" font-size="13.5" font-weight="700" fill="${node.isFocus ? p.accent : p.ink}">${escapeXml(shortName)}</text>`
+    );
+
+    const meta1 = node.shortMeta.slice(0, 13);
+    const meta2 = node.shortMeta.length > 13 ? node.shortMeta.slice(13, 25) + (node.shortMeta.length > 25 ? '…' : '') : '';
+    lines.push(
+      `<text x="${left + 10}" y="${top + 44}" class="sans" font-size="10.5" fill="${p.inkMuted}">${escapeXml(meta1)}</text>`
+    );
+    if (meta2) {
+      lines.push(
+        `<text x="${left + 10}" y="${top + 58}" class="sans" font-size="10.5" fill="${p.inkMuted}">${escapeXml(meta2)}</text>`
+      );
+    }
+  }
+
+  // 底部落款
+  lines.push(
+    `<text x="${outW - pad}" y="${outH - 14}" text-anchor="end" class="sans" font-size="12" fill="${p.inkMuted}">中华温氏村落志 · www.wenxing.wiki（清远井头寮村秉習公后人收集整理 · 矢量无损版）</text>`
+  );
+  lines.push(`</svg>`);
+  return lines.join('\n');
+}
+
+/**
+ * 将高分辨率 ECharts 图表截图（迁徙图谱 / 群落地图）无损合成为带抬头 + 二维码的超清 PNG
  */
 export async function composeDiagramPng(
   source: HTMLCanvasElement | string,
@@ -376,29 +823,35 @@ export async function composeDiagramPng(
   const srcImg: HTMLCanvasElement | HTMLImageElement =
     typeof source === 'string' ? await loadImage(source) : source;
 
-  const rawW = srcImg.width || 1200;
-  const rawH = srcImg.height || 800;
+  const rawW = srcImg.width || 1600;
+  const rawH = srcImg.height || 1000;
 
-  // 控制导出画布合理尺寸（宽度至少 1080px 保证文字清晰，最长边不超过 3200px 避免移动端内存溢出）
-  const maxBodyW = 2400;
-  const maxBodyH = 2500;
+  // 保留原生高分辨率（仅在超过设备安全像素预算时按比例收敛，不再粗暴压扁到 2400px）
+  const mobile = isMobileDevice();
+  const maxBodyEdge = mobile ? 3600 : 4800;
+  const maxBodyPixels = mobile ? 11_000_000 : 28_000_000;
   let bodyW = rawW;
   let bodyH = rawH;
-  if (bodyW < 1040) {
-    const scale = 1040 / bodyW;
-    bodyW = Math.round(bodyW * scale);
-    bodyH = Math.round(bodyH * scale);
+
+  if (bodyW < 1400) {
+    const up = 1400 / bodyW;
+    bodyW = Math.round(bodyW * up);
+    bodyH = Math.round(bodyH * up);
   }
-  if (bodyW > maxBodyW || bodyH > maxBodyH) {
-    const scale = Math.min(maxBodyW / bodyW, maxBodyH / bodyH);
-    bodyW = Math.round(bodyW * scale);
-    bodyH = Math.round(bodyH * scale);
+  const edgeRatio = maxBodyEdge / Math.max(bodyW, bodyH);
+  const areaRatio = Math.sqrt(maxBodyPixels / Math.max(1, bodyW * bodyH));
+  const clampScale = Math.min(1, edgeRatio, areaRatio);
+  if (clampScale < 1) {
+    bodyW = Math.round(bodyW * clampScale);
+    bodyH = Math.round(bodyH * clampScale);
   }
 
+  const chromeScale = Math.max(1, Math.min(2.0, bodyW / 1280));
+
   if (options.mode === 'clean') {
-    const pad = 28;
-    const topBar = 58;
-    const bottomBar = 34;
+    const pad = Math.round(28 * chromeScale);
+    const topBar = Math.round(54 * chromeScale);
+    const bottomBar = Math.round(34 * chromeScale);
     const outW = bodyW + pad * 2;
     const outH = bodyH + pad * 2 + topBar + bottomBar;
 
@@ -406,195 +859,81 @@ export async function composeDiagramPng(
     out.width = outW;
     out.height = outH;
     const ctx = out.getContext('2d')!;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
     ctx.fillStyle = p.surfaceBg;
     ctx.fillRect(0, 0, outW, outH);
 
-    // 简洁顶部标题
     ctx.fillStyle = p.ink;
-    ctx.font = `700 24px ${SERIF}`;
+    ctx.font = `700 ${Math.round(22 * chromeScale)}px ${SERIF}`;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText(truncateLine(ctx, options.title, outW - pad * 2), pad, pad + 24);
+    ctx.fillText(truncateLine(ctx, options.title, outW - pad * 2), pad, pad + topBar * 0.45);
 
-    // 主图
-    roundedRect(ctx, pad, pad + topBar, bodyW, bodyH, 12);
+    const imgY = pad + topBar;
+    roundedRect(ctx, pad, imgY, bodyW, bodyH, 12 * chromeScale);
     ctx.save();
     ctx.clip();
-    ctx.drawImage(srcImg, pad, pad + topBar, bodyW, bodyH);
+    ctx.drawImage(srcImg, pad, imgY, bodyW, bodyH);
     ctx.restore();
     ctx.strokeStyle = p.border;
-    ctx.lineWidth = 1.5;
-    roundedRect(ctx, pad, pad + topBar, bodyW, bodyH, 12);
+    ctx.lineWidth = 1.5 * chromeScale;
+    roundedRect(ctx, pad, imgY, bodyW, bodyH, 12 * chromeScale);
     ctx.stroke();
 
-    // 底部低调水印
     ctx.fillStyle = p.inkMuted;
-    ctx.font = `400 14px ${SANS}`;
+    ctx.font = `400 ${Math.round(13 * chromeScale)}px ${SANS}`;
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     ctx.fillText(
       '中华温氏村落志 · www.wenxing.wiki（清远井头寮村秉習公后人收集整理）',
       outW - pad,
-      outH - pad / 2 - 8
+      outH - pad * 0.5 - 6
     );
 
     return out.toDataURL('image/png');
   }
 
-  // 典藏分享版（含朱砂抬头 + 主图 + 底部扫码二维码与署名）
-  const pad = 36;
-  const headerH = 148;
-  const footerH = 186;
+  const pad = Math.round(32 * chromeScale);
+  const headerH = Math.round(132 * chromeScale);
+  const footerH = Math.round(166 * chromeScale);
+  const bodyY = headerH + Math.round(pad * 0.65);
   const outW = bodyW + pad * 2;
-  const outH = headerH + bodyH + footerH + pad * 2;
+  const outH = bodyY + bodyH + footerH + pad;
 
   const out = document.createElement('canvas');
   out.width = outW;
   out.height = outH;
   const ctx = out.getContext('2d')!;
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = 'high';
 
-  // 宣纸外底
-  ctx.fillStyle = p.canvasBg;
-  ctx.fillRect(0, 0, outW, outH);
-
-  // 外双边框
-  ctx.strokeStyle = p.gold;
-  ctx.globalAlpha = 0.55;
-  ctx.lineWidth = 2;
-  roundedRect(ctx, 14, 14, outW - 28, outH - 28, 18);
-  ctx.stroke();
-  ctx.globalAlpha = 1;
-
-  // 顶部典藏抬头带
-  const grad = ctx.createLinearGradient(0, 0, outW, headerH);
-  grad.addColorStop(0, p.headerTop);
-  grad.addColorStop(1, p.headerBottom);
-  ctx.save();
-  roundedRect(ctx, 22, 22, outW - 44, headerH - 12, 14);
-  ctx.fillStyle = grad;
-  ctx.fill();
-  ctx.restore();
-
-  // 朱砂「温」方印
-  const sealX = 50;
-  const sealY = 48;
-  const sealSize = 72;
-  roundedRect(ctx, sealX, sealY, sealSize, sealSize, 12);
-  ctx.fillStyle = p.accent;
-  ctx.fill();
-  ctx.strokeStyle = p.gold;
-  ctx.lineWidth = 2;
-  ctx.stroke();
-  ctx.fillStyle = '#FFF9EE';
-  ctx.font = `700 42px ${SERIF}`;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText('温', sealX + sealSize / 2, sealY + sealSize / 2 + 2);
-
-  // 抬头文字
-  const textX = sealX + sealSize + 24;
-  const textMaxW = outW - textX - 48;
-  ctx.fillStyle = p.gold;
-  ctx.font = `600 16px ${SANS}`;
-  ctx.textAlign = 'left';
-  ctx.textBaseline = 'top';
-  ctx.fillText(
-    `中华温氏村落志 · ${options.badgeText || '典藏图谱导出'}`,
-    textX,
-    46
+  await drawFramedChrome(
+    ctx,
+    outW,
+    outH,
+    pad,
+    bodyY,
+    bodyW,
+    bodyH,
+    headerH,
+    footerH,
+    pad,
+    1,
+    options
   );
 
-  ctx.fillStyle = '#FFF9EE';
-  ctx.font = `700 32px ${SERIF}`;
-  ctx.fillText(truncateLine(ctx, options.title, textMaxW), textX, 74);
-
-  if (options.subtitle) {
-    ctx.fillStyle = 'rgba(255, 249, 238, 0.82)';
-    ctx.font = `400 16px ${SANS}`;
-    ctx.fillText(truncateLine(ctx, options.subtitle, textMaxW), textX, 118);
-  }
-
-  // 中央主图展框
-  const bodyY = headerH + pad * 0.65;
   ctx.save();
-  roundedRect(ctx, pad, bodyY, bodyW, bodyH, 14);
+  roundedRect(ctx, pad, bodyY, bodyW, bodyH, 13 * chromeScale);
   ctx.fillStyle = p.surfaceBg;
   ctx.fill();
   ctx.clip();
   ctx.drawImage(srcImg, pad, bodyY, bodyW, bodyH);
   ctx.restore();
   ctx.strokeStyle = p.border;
-  ctx.lineWidth = 1.5;
-  roundedRect(ctx, pad, bodyY, bodyW, bodyH, 14);
+  ctx.lineWidth = 1.5 * chromeScale;
+  roundedRect(ctx, pad, bodyY, bodyW, bodyH, 13 * chromeScale);
   ctx.stroke();
-
-  // 底部二维码与落款区
-  const footerY = bodyY + bodyH + 22;
-  roundedRect(ctx, pad, footerY, bodyW, footerH - 22, 14);
-  ctx.fillStyle = p.surfaceBg;
-  ctx.fill();
-  ctx.strokeStyle = p.border;
-  ctx.lineWidth = 1.2;
-  ctx.stroke();
-
-  // 生成高容错二维码
-  const qrSize = 128;
-  const qrCanvas = document.createElement('canvas');
-  await QRCode.toCanvas(qrCanvas, options.shareUrl || 'https://www.wenxing.wiki/', {
-    width: qrSize,
-    margin: 1,
-    errorCorrectionLevel: 'H',
-    color: { dark: p.qrDark, light: '#FFFFFF' },
-  });
-
-  const qrX = pad + 22;
-  const qrY = footerY + (footerH - 22 - qrSize) / 2;
-  ctx.drawImage(qrCanvas, qrX, qrY, qrSize, qrSize);
-
-  // 二维码中心小朱砂「温」字徽标
-  const badgeS = 28;
-  const bx = qrX + (qrSize - badgeS) / 2;
-  const by = qrY + (qrSize - badgeS) / 2;
-  roundedRect(ctx, bx - 2, by - 2, badgeS + 4, badgeS + 4, 6);
-  ctx.fillStyle = '#FFFFFF';
-  ctx.fill();
-  roundedRect(ctx, bx, by, badgeS, badgeS, 5);
-  ctx.fillStyle = p.accent;
-  ctx.fill();
-  ctx.fillStyle = '#FFF9EE';
-  ctx.font = `700 17px ${SERIF}`;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText('温', bx + badgeS / 2, by + badgeS / 2 + 1);
-
-  // 右侧扫码引导与署名
-  const infoX = qrX + qrSize + 24;
-  const infoMaxW = pad + bodyW - infoX - 24;
-
-  ctx.fillStyle = p.accent;
-  ctx.font = `700 22px ${SERIF}`;
-  ctx.textAlign = 'left';
-  ctx.textBaseline = 'top';
-  ctx.fillText('长按识别二维码 · 在线交互浏览原图与村档', infoX, qrY + 8);
-
-  ctx.fillStyle = p.ink;
-  ctx.font = `400 16px ${SANS}`;
-  ctx.fillText(
-    truncateLine(ctx, '本网站资料由清远井头寮村秉習公后人收集整理，欢迎海内外温氏宗亲寻根核谱', infoMaxW),
-    infoX,
-    qrY + 46
-  );
-
-  ctx.fillStyle = p.inkMuted;
-  ctx.font = `400 15px ${SANS}`;
-  const cleanDisplayUrl = (options.shareUrl || 'https://www.wenxing.wiki/')
-    .replace(/^https?:\/\//, '')
-    .slice(0, 72);
-  ctx.fillText(`访问地址：${cleanDisplayUrl}`, infoX, qrY + 80);
-
-  ctx.fillStyle = p.gold;
-  ctx.font = `600 14px ${SANS}`;
-  ctx.fillText('中华温氏村落志 · 全国 34 省 2,664 村 · 101 位实证先祖世系', infoX, qrY + 108);
 
   return out.toDataURL('image/png');
 }

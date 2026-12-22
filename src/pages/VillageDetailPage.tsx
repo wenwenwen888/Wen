@@ -58,7 +58,7 @@ export const VillageDetailPage: React.FC = () => {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
   const [detailMapTab, setDetailMapTab] = useState<'photo' | 'offline' | 'amap'>('offline');
-  const { isFavorite, toggleFavorite, recordRecent } = useUserShelf();
+  const { favoriteIds, isFavorite, toggleFavorite, recordRecent } = useUserShelf();
   const activeSection = useScrollSpy([
     'sec-intro',
     'sec-lineage',
@@ -287,24 +287,34 @@ export const VillageDetailPage: React.FC = () => {
                 <h1 className="min-w-0 flex-1 font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl lg:text-4xl">
                   {village.name}
                 </h1>
-                <button
-                  type="button"
-                  onClick={() => toggleFavorite(village.id)}
-                  aria-pressed={isFavorite(village.id)}
-                  title={isFavorite(village.id) ? '取消收藏本村' : '收藏本村到寻根足迹'}
-                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition ${
-                    isFavorite(village.id)
-                      ? 'border-amber-500/45 bg-amber-50 text-amber-800 shadow-sm dark:bg-amber-950/50 dark:text-amber-200'
-                      : 'border-borderc bg-canvas text-ink-muted hover:border-accent hover:text-accent'
-                  }`}
-                >
-                  <Star
-                    className={`h-3.5 w-3.5 shrink-0 ${
-                      isFavorite(village.id) ? 'fill-amber-500 text-amber-500' : ''
+                <div className="flex shrink-0 flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => toggleFavorite(village.id)}
+                    aria-pressed={isFavorite(village.id)}
+                    title={isFavorite(village.id) ? '取消收藏本村' : '收藏本村到收藏夹'}
+                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition ${
+                      isFavorite(village.id)
+                        ? 'border-amber-500/45 bg-amber-50 text-amber-800 shadow-sm dark:bg-amber-950/50 dark:text-amber-200'
+                        : 'border-borderc bg-canvas text-ink-muted hover:border-accent hover:text-accent'
                     }`}
-                  />
-                  <span>{isFavorite(village.id) ? '已收藏' : '收藏本村'}</span>
-                </button>
+                  >
+                    <Star
+                      className={`h-3.5 w-3.5 shrink-0 ${
+                        isFavorite(village.id) ? 'fill-amber-500 text-amber-500' : ''
+                      }`}
+                    />
+                    <span>{isFavorite(village.id) ? '已收藏' : '收藏本村'}</span>
+                  </button>
+                  {isFavorite(village.id) && (
+                    <Link
+                      to="/villages?feature=favorites"
+                      className="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-borderc bg-canvas px-2.5 py-1.5 text-[11px] font-medium text-accent transition hover:border-accent hover:bg-accent-soft"
+                    >
+                      <span>收藏夹 ({favoriteIds.length}) →</span>
+                    </Link>
+                  )}
+                </div>
               </div>
 
               {village.aliases && village.aliases.length > 0 && (

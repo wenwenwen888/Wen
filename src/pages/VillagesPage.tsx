@@ -23,11 +23,13 @@ import {
   Search,
   Sparkles,
   SplitSquareHorizontal,
+  Star,
   Users,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import { useUserShelf } from '../hooks/useUserShelf';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
 import { CardSkeletonGrid } from '../components/ParchmentSkeleton';
@@ -37,10 +39,11 @@ import type { Village } from '../types/wen';
 
 type ViewMode = 'split' | 'map' | 'list';
 type MapEngine = 'offline' | 'amap';
-type FeatureFilter = '' | 'real_photo' | 'poem' | 'hall' | 'high_cov' | 'people';
+type FeatureFilter = '' | 'favorites' | 'real_photo' | 'poem' | 'hall' | 'high_cov' | 'people';
 type SortBy = 'default' | 'coverage_desc' | 'findings_desc' | 'real_first';
 
 const FEATURE_LABELS: Record<Exclude<FeatureFilter, ''>, string> = {
+  favorites: '我的收藏',
   real_photo: '有公版实拍/原件',
   poem: '有字辈派行',
   hall: '有专属宗祠',
@@ -93,6 +96,14 @@ export const VillagesPage: React.FC = () => {
   const [featureFilter, setFeatureFilter] = useState<FeatureFilter>(
     () => (searchParams.get('feature') as FeatureFilter) || ''
   );
+  const { favoriteIds } = useUserShelf();
+  const favoriteIdSet = useMemo(() => new Set(favoriteIds), [favoriteIds]);
+  useEffect(() => {
+    const paramFeature = (searchParams.get('feature') as FeatureFilter) || '';
+    if (paramFeature !== featureFilter) {
+      setFeatureFilter(paramFeature);
+    }
+  }, [searchParams, featureFilter]);
   const [sortBy, setSortBy] = useState<SortBy>(() => {
     const raw = searchParams.get('sort');
     return raw === 'coverage_desc' || raw === 'findings_desc' || raw === 'real_first'
@@ -278,13 +289,17 @@ export const VillagesPage: React.FC = () => {
       if (selectedStatus && v.verificationStatus !== selectedStatus) return false;
       if (selectedDialect && v.dialectGroup !== selectedDialect) return false;
       if (featureFilter) {
-        const m = villageMetaMap.get(v.id);
-        if (!m) return false;
-        if (featureFilter === 'real_photo' && !m.hasRealPhoto) return false;
-        if (featureFilter === 'poem' && !m.hasPoem) return false;
-        if (featureFilter === 'hall' && !m.hasHall) return false;
-        if (featureFilter === 'high_cov' && m.score < 43) return false;
-        if (featureFilter === 'people' && !m.hasPerson) return false;
+        if (featureFilter === 'favorites') {
+          if (!favoriteIdSet.has(v.id)) return false;
+        } else {
+          const m = villageMetaMap.get(v.id);
+          if (!m) return false;
+          if (featureFilter === 'real_photo' && !m.hasRealPhoto) return false;
+          if (featureFilter === 'poem' && !m.hasPoem) return false;
+          if (featureFilter === 'hall' && !m.hasHall) return false;
+          if (featureFilter === 'high_cov' && m.score < 43) return false;
+          if (featureFilter === 'people' && !m.hasPerson) return false;
+        }
       }
       return true;
     });
@@ -341,6 +356,7 @@ export const VillagesPage: React.FC = () => {
     auditGroup,
     selectedStatus,
     featureFilter,
+    favoriteIdSet,
     sortBy,
     villageMetaMap,
   ]);
@@ -870,6 +886,12 @@ export const VillagesPage: React.FC = () => {
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 text-xs">
             {(
               [
+                {
+                  id: 'favorites',
+                  label: '我的收藏',
+                  count: villages.filter((v) => favoriteIdSet.has(v.id)).length,
+                  Icon: Star,
+                },
                 { id: 'real_photo', label: '实拍/原件', count: featureCounts.real_photo, Icon: Camera },
                 { id: 'poem', label: '有字辈', count: featureCounts.poem, Icon: ScrollText },
                 { id: 'hall', label: '有专属宗祠', count: featureCounts.hall, Icon: Landmark },
@@ -878,6 +900,7 @@ export const VillagesPage: React.FC = () => {
               ] as const
             ).map(({ id, label, count, Icon }) => {
               const active = featureFilter === id;
+              const isFavChip = id === 'favorites';
               return (
                 <button
                   key={id}
@@ -893,10 +916,16 @@ export const VillagesPage: React.FC = () => {
                   className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-3 py-1 font-medium transition ${
                     active
                       ? 'border-accent bg-accent text-white shadow-sm'
-                      : 'border-borderc bg-surface text-ink hover:border-accent hover:text-accent'
+                      : isFavChip && count > 0
+                        ? 'border-amber-500/45 bg-amber-50/90 text-amber-800 hover:border-amber-500'
+                        : 'border-borderc bg-surface text-ink hover:border-accent hover:text-accent'
                   }`}
                 >
-                  <Icon className="h-3.5 w-3.5 shrink-0" />
+                  <Icon
+                    className={`h-3.5 w-3.5 shrink-0 ${
+                      isFavChip && !active && count > 0 ? 'fill-amber-500 text-amber-500' : ''
+                    }`}
+                  />
                   <span>{label}</span>
                   <span className={`tabular-nums text-[11px] ${active ? 'text-white/85' : 'text-ink-muted'}`}>
                     {count}
@@ -936,15 +965,15 @@ export const VillagesPage: React.FC = () => {
           </div>
         </div>
 
-        {/* 主体：双模地图 + 列表 */}
+        {/* 主体：双模地图 + 列表（桌面端图列对照左右严格等高对齐） */}
         <div
           className={`mt-5 grid gap-5 sm:mt-6 sm:gap-6 ${
-            viewMode === 'split' ? 'lg:grid-cols-12' : 'grid-cols-1'
+            viewMode === 'split' ? 'lg:grid-cols-12 lg:items-stretch' : 'grid-cols-1'
           }`}
         >
           {viewMode !== 'list' && (
-            <div className={viewMode === 'split' ? 'min-w-0 lg:col-span-7' : 'col-span-1 min-w-0'}>
-              <div className="exhibit-card overflow-hidden rounded-2xl">
+            <div className={viewMode === 'split' ? 'flex min-w-0 flex-col lg:col-span-7' : 'col-span-1 min-w-0'}>
+              <div className="exhibit-card flex flex-1 flex-col overflow-hidden rounded-2xl">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-3.5 py-2.5 sm:px-4 sm:py-3">
                   <div>
                     <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
@@ -1134,21 +1163,42 @@ export const VillagesPage: React.FC = () => {
           )}
 
           {viewMode !== 'map' && (
-            <div className={viewMode === 'split' ? 'min-w-0 lg:col-span-5' : 'col-span-1 min-w-0'}>
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
-                <span className="font-medium text-ink">
-                  共匹配 <strong className="text-accent">{filteredVillages.length}</strong> 处温姓村落/档案
-                </span>
-                {isLocalEditable && showGuangdong && (
-                  <Link
-                    to={`/editor${selectedCity ? `?city=${encodeURIComponent(selectedCity)}` : ''}`}
-                    className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
-                  >
-                    <FilePlus2 className="h-3.5 w-3.5" />
-                    <span>补充新村落</span>
-                  </Link>
-                )}
-              </div>
+            <div
+              className={
+                viewMode === 'split'
+                  ? 'min-w-0 lg:relative lg:col-span-5'
+                  : 'col-span-1 min-w-0'
+              }
+            >
+              <div
+                className={
+                  viewMode === 'split'
+                    ? 'exhibit-card flex flex-col overflow-hidden rounded-2xl lg:absolute lg:inset-0'
+                    : ''
+                }
+              >
+                <div
+                  className={
+                    viewMode === 'split'
+                      ? 'flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted/70 px-3.5 py-3 text-xs sm:px-4 sm:text-sm'
+                      : 'mb-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm'
+                  }
+                >
+                  <span className="font-medium text-ink">
+                    共匹配 <strong className="text-accent">{filteredVillages.length}</strong> 处温姓村落/档案
+                  </span>
+                  {isLocalEditable && showGuangdong && (
+                    <Link
+                      to={`/editor${selectedCity ? `?city=${encodeURIComponent(selectedCity)}` : ''}`}
+                      className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
+                    >
+                      <FilePlus2 className="h-3.5 w-3.5" />
+                      <span>补充新村落</span>
+                    </Link>
+                  )}
+                </div>
+
+                <div className={viewMode === 'split' ? 'flex min-h-0 flex-1 flex-col p-3.5' : ''}>
 
               {activeFilterCount > 0 && (
                 <div className="mb-3 flex flex-wrap items-center gap-1.5 text-[11px]">
@@ -1341,7 +1391,7 @@ export const VillagesPage: React.FC = () => {
                   className={
                     viewMode === 'list'
                       ? 'grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
-                      : 'grid gap-3.5 sm:grid-cols-2 lg:max-h-[590px] lg:grid-cols-1 lg:overflow-y-auto lg:pr-1'
+                      : 'grid gap-3.5 sm:grid-cols-2 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:overflow-y-auto lg:pr-1'
                   }
                 >
                   {filteredVillages.slice(0, visibleCount).map((v) => {
@@ -1350,7 +1400,9 @@ export const VillagesPage: React.FC = () => {
                       <Link
                         key={v.id}
                         to={`/villages/${v.id}`}
-                        className="exhibit-card group flex h-full flex-col overflow-hidden rounded-xl hover:border-accent"
+                        className={`exhibit-card group flex flex-col overflow-hidden rounded-xl hover:border-accent ${
+                          viewMode === 'list' ? 'h-full' : 'shrink-0'
+                        }`}
                       >
                         {v.images[0] && (
                           <div className="relative h-36 w-full shrink-0 overflow-hidden bg-surface-muted">
@@ -1424,6 +1476,8 @@ export const VillagesPage: React.FC = () => {
                   )}
                 </div>
               )}
+                </div>
+              </div>
             </div>
           )}
         </div>

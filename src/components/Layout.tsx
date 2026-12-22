@@ -17,10 +17,12 @@ import {
   Search,
   Share2,
   ShieldCheck,
+  Star,
   Type,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useUserShelf } from '../hooks/useUserShelf';
 import { GlossaryModal } from './GlossaryModal';
 import { ReadingProgressBar } from './ReadingProgressBar';
 import { CONTACT_EMAIL, SourceAndFeedbackModal } from './SourceAndFeedbackModal';
@@ -33,6 +35,9 @@ const ContributionModal = lazy(() =>
 );
 const GlobalSearchModal = lazy(() =>
   import('./GlobalSearchModal').then((m) => ({ default: m.GlobalSearchModal }))
+);
+const ShelfModal = lazy(() =>
+  import('./ShelfModal').then((m) => ({ default: m.ShelfModal }))
 );
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -51,7 +56,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [shelfOpen, setShelfOpen] = useState(false);
   const [sourceModalOpen, setSourceModalOpen] = useState(false);
+  const { favoriteIds } = useUserShelf();
   const [emailCopied, setEmailCopied] = useState(false);
   const [showBackTop, setShowBackTop] = useState(false);
 
@@ -161,6 +168,30 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
             <button
               type="button"
+              onClick={() => setShelfOpen(true)}
+              title="查看我收藏的温姓村落与最近浏览足迹"
+              aria-label="我的收藏与足迹"
+              className={`relative inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
+                favoriteIds.length > 0
+                  ? 'border-amber-500/45 bg-amber-50/90 text-amber-800 hover:border-amber-500'
+                  : 'border-borderc bg-canvas text-ink hover:border-accent'
+              }`}
+            >
+              <Star
+                className={`h-3.5 w-3.5 shrink-0 ${
+                  favoriteIds.length > 0 ? 'fill-amber-500 text-amber-500' : 'text-accent'
+                }`}
+              />
+              <span className="hidden whitespace-nowrap md:inline">收藏</span>
+              {favoriteIds.length > 0 && (
+                <span className="inline-flex min-w-[16px] items-center justify-center rounded-full bg-amber-500 px-1 text-[10px] font-bold leading-4 text-white">
+                  {favoriteIds.length}
+                </span>
+              )}
+            </button>
+
+            <button
+              type="button"
               onClick={toggleTheme}
               title="切换页面视觉风格"
               className="inline-flex h-8 w-8 items-center justify-center gap-1.5 rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
@@ -239,6 +270,24 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                   </NavLink>
                 );
               })}
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setShelfOpen(true);
+                }}
+                className="flex items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-ink hover:bg-surface-muted"
+              >
+                <span className="flex items-center gap-2">
+                  <Star className="h-4 w-4 text-amber-500" />
+                  <span>我的收藏与寻根足迹</span>
+                </span>
+                {favoriteIds.length > 0 && (
+                  <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-semibold text-amber-700">
+                    {favoriteIds.length} 村
+                  </span>
+                )}
+              </button>
               <button
                 type="button"
                 onClick={() => {
@@ -418,6 +467,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       {searchOpen && (
         <Suspense fallback={null}>
           <GlobalSearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
+        </Suspense>
+      )}
+      {shelfOpen && (
+        <Suspense fallback={null}>
+          <ShelfModal open={shelfOpen} onClose={() => setShelfOpen(false)} />
         </Suspense>
       )}
     </div>

@@ -84,9 +84,11 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
     const chart = chartRef.current;
     if (!chart) return;
     const bg = theme === 'museum' ? '#f8f6f2' : '#f7f2e7';
+    const isCoarse =
+      typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches;
     const snapshot = chart.getDataURL({
       type: 'png',
-      pixelRatio: 2,
+      pixelRatio: isCoarse ? 2.5 : 3,
       backgroundColor: bg,
     });
     setMapSnapshotUrl(snapshot);

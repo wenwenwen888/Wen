@@ -735,3 +735,16 @@
   - 为全国名录、实拍总画廊与详情页接入双主题适配的宣纸风骨架屏，消除首次分片加载时的枯燥纯文字等待感。
 - **需求 7 · 全站弹窗微动效与双主题光影统一（[index.css](../src/index.css) 及全部 7 个全站弹窗）**：
   - 统一所有弹窗的淡入遮罩（`modal-backdrop`）与柔和缩放弹出面板（`modal-panel`）微动效、方志/博物馆双主题阴影层级及 `prefers-reduced-motion` 无障碍回退，补齐 `GlossaryModal` 的 `Esc` 键关闭与背景滚动锁定。
+
+---
+
+### 2026-12-22 · 多层世系图超清导出重构 + 图列对照等高对齐 + 专属收藏夹入口
+- **彻底解决 20 世长树导出模糊问题（[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx) / [exportDiagramPng.ts](../src/utils/exportDiagramPng.ts) / [GraphExportModal.tsx](../src/components/GraphExportModal.tsx)）**：
+  - 将世系树布局升级为 **Reingold-Tilford 行级轮廓紧凑算法**：相同世代行严格防碰撞、不同世代无交集分支自动紧致拼合，使二十世 42 人总脉树横向宽度压缩近半，大幅消除无效斜向留白；
+  - 重构为 **单步高清矢量直绘（`renderFamilyTreePosterPng`）**，彻底消除旧版「先绘 1.25× 再强行压缩到 2400px」的双重降采样失真，按设备安全像素预算直出 Retina 超清原图（桌面端最高 45MP / 2.4×，移动端严守 14.5MP / iOS Safari 安全线），并同步将 ECharts 迁徙图谱与群落地图截图倍率提升至 `3× / 2.5×`；
+  - 导出弹窗实时显示准确像素分辨率（如 `超清原图` 徽章），并为世系树新增 **「导出矢量 SVG（无限放大绝不模糊）」** 一键下载通道。
+- **修复 `/villages` 图列对照左右两栏高度未对齐（[VillagesPage.tsx](../src/pages/VillagesPage.tsx)）**：
+  - 桌面端图列对照模式采用 `lg:items-stretch` + 右栏绝对定位全高展框包裹，使右侧村落列表卡片的顶栏、底边与左侧群落地图卡片实现严格等高对齐，彻底消除右下角断层留白。
+- **全站显性化「我的收藏夹与寻根足迹」（[ShelfModal.tsx](../src/components/ShelfModal.tsx) / [Layout.tsx](../src/components/Layout.tsx) / [VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)）**：
+  - 顶栏新增带数量角标的专属 **「收藏」** 快捷按钮（移动端同步内置于顶栏与抽屉菜单），点击弹出独立《我的收藏夹与寻根足迹》管理弹窗，支持一键跳转、取消收藏、清空足迹及跳转地图视图；
+  - `/villages` 特征筛选栏新增 **「我的收藏」** 胶囊（支持 `?feature=favorites` 地图+列表联动），村落详情页点击收藏后立即显示 `收藏夹 (N) →` 直达入口。

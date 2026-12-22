@@ -188,62 +188,127 @@ function buildTreeLayout(
       return (orderById.get(a) ?? 0) - (orderById.get(b) ?? 0)
     })
 
-  // 3. 递归计算子树叶子槽位宽度，确保任意分支绝不重叠
-  const slotWidthCache = new Map<string, number>()
-  const visitedWidth = new Set<string>()
-  function calcSlots(id: string): number {
-    if (slotWidthCache.has(id)) return slotWidthCache.get(id)!
-    if (visitedWidth.has(id)) return 1
-    visitedWidth.add(id)
-    const kids = childrenMap.get(id) ?? []
-    if (!kids.length) {
-      slotWidthCache.set(id, 1)
-      return 1
-    }
-    const sum = kids.reduce((acc, k) => acc + calcSlots(k.to), 0)
-    const w = Math.max(1, sum)
-    slotWidthCache.set(id, w)
-    return w
+  // 3. 按世代行轮廓紧凑排布（Reingold-Tilford 行级轮廓压缩）：
+  // 同一世代行绝不重叠，不同世代行无冲突分支自动紧致拼合，消除多层长树多余横向留白
+  const slotStep = NODE_W + GAP_X
+  const slotPos = new Map<string, number>()
+
+  interface SubtreeLayout {
+    ids: string[]
+    leftContour: Map<number, number>
+    rightContour: Map<number, number>
+    rootX: number
   }
 
-  const slotStep = NODE_W + GAP_X
-  const nodeMap = new Map<string, LayoutNode>()
-  const placed = new Set<string>()
+  const visitedSubtree = new Set<string>()
+  function layoutSubtree(id: string): SubtreeLayout {
+    visitedSubtree.add(id)
+    const row = genToRow.get(genMap.get(id) ?? 0) ?? 0
+    const kids = (childrenMap.get(id) ?? []).filter(k => !visitedSubtree.has(k.to))
 
-  function assignPos(id: string, leftSlot: number) {
-    if (placed.has(id)) return
-    placed.add(id)
+    if (!kids.length) {
+      slotPos.set(id, 0)
+      return {
+        ids: [id],
+        leftContour: new Map([[row, 0]]),
+        rightContour: new Map([[row, 0]]),
+        rootX: 0,
+      }
+    }
+
+    const subs = kids.map(k => layoutSubtree(k.to))
+    const mergedIds: string[] = [...subs[0].ids]
+    const mergedLeft = new Map(subs[0].leftContour)
+    const mergedRight = new Map(subs[0].rightContour)
+    const childRootXs: number[] = [subs[0].rootX]
+
+    for (let i = 1; i < subs.length; i++) {
+      const sub = subs[i]
+      let shift = -Infinity
+      for (const [r, subLeftX] of sub.leftContour.entries()) {
+        const prevRightX = mergedRight.get(r)
+        if (prevRightX !== undefined) {
+          shift = Math.max(shift, prevRightX + 1.0 - subLeftX)
+        }
+      }
+      // 若两个兄弟子树跨越的世代行完全无交集，按前一个兄弟节点右侧顺排
+      if (!Number.isFinite(shift)) {
+        shift = childRootXs[i - 1] + 1.0 - sub.rootX
+      } else {
+        shift = Math.max(shift, childRootXs[i - 1] + 1.0 - sub.rootX)
+      }
+
+      for (const nid of sub.ids) {
+        slotPos.set(nid, (slotPos.get(nid) ?? 0) + shift)
+        mergedIds.push(nid)
+      }
+      for (const [r, lx] of sub.leftContour.entries()) {
+        const shifted = lx + shift
+        const cur = mergedLeft.get(r)
+        if (cur === undefined || shifted < cur) mergedLeft.set(r, shifted)
+      }
+      for (const [r, rx] of sub.rightContour.entries()) {
+        const shifted = rx + shift
+        const cur = mergedRight.get(r)
+        if (cur === undefined || shifted > cur) mergedRight.set(r, shifted)
+      }
+      childRootXs.push(sub.rootX + shift)
+    }
+
+    const parentX = (childRootXs[0] + childRootXs[childRootXs.length - 1]) / 2
+    slotPos.set(id, parentX)
+    mergedIds.push(id)
+    mergedLeft.set(row, parentX)
+    mergedRight.set(row, parentX)
+
+    return {
+      ids: mergedIds,
+      leftContour: mergedLeft,
+      rightContour: mergedRight,
+      rootX: parentX,
+    }
+  }
+
+  const rootSubs = roots.filter(rId => !visitedSubtree.has(rId)).map(rId => layoutSubtree(rId))
+  if (rootSubs.length > 1) {
+    const mergedRight = new Map(rootSubs[0].rightContour)
+    let prevRootX = rootSubs[0].rootX
+    for (let i = 1; i < rootSubs.length; i++) {
+      const sub = rootSubs[i]
+      let shift = -Infinity
+      for (const [r, subLeftX] of sub.leftContour.entries()) {
+        const prevRightX = mergedRight.get(r)
+        if (prevRightX !== undefined) {
+          shift = Math.max(shift, prevRightX + 1.15 - subLeftX)
+        }
+      }
+      if (!Number.isFinite(shift)) shift = prevRootX + 1.15 - sub.rootX
+      for (const nid of sub.ids) {
+        slotPos.set(nid, (slotPos.get(nid) ?? 0) + shift)
+      }
+      for (const [r, rx] of sub.rightContour.entries()) {
+        const shifted = rx + shift
+        const cur = mergedRight.get(r)
+        if (cur === undefined || shifted > cur) mergedRight.set(r, shifted)
+      }
+      prevRootX = sub.rootX + shift
+    }
+  }
+
+  let minSlot = Infinity
+  for (const s of slotPos.values()) {
+    if (s < minSlot) minSlot = s
+  }
+  if (!Number.isFinite(minSlot)) minSlot = 0
+
+  const nodeMap = new Map<string, LayoutNode>()
+  for (const id of componentIds) {
     const person = peopleById.get(id)!
     const gen = genMap.get(id) ?? 0
     const rowIndex = genToRow.get(gen) ?? 0
-    const kids = childrenMap.get(id) ?? []
-
-    let centerSlot: number
-    if (!kids.length) {
-      centerSlot = leftSlot + 0.5
-    } else {
-      let cursor = leftSlot
-      const childCenters: number[] = []
-      for (const k of kids) {
-        const w = calcSlots(k.to)
-        assignPos(k.to, cursor)
-        const childNode = nodeMap.get(k.to)
-        if (childNode) {
-          childCenters.push((childNode.x - GUTTER_W - PAD_X) / slotStep)
-        } else {
-          childCenters.push(cursor + w / 2)
-        }
-        cursor += w
-      }
-      centerSlot =
-        childCenters.length > 0
-          ? (childCenters[0] + childCenters[childCenters.length - 1]) / 2
-          : leftSlot + calcSlots(id) / 2
-    }
-
-    const x = GUTTER_W + PAD_X + centerSlot * slotStep
+    const normalizedSlot = (slotPos.get(id) ?? 0) - minSlot
+    const x = GUTTER_W + PAD_X + (normalizedSlot + 0.5) * slotStep
     const y = PAD_Y + rowIndex * ROW_STEP_Y + NODE_H / 2
-
     nodeMap.set(id, {
       person,
       x,
@@ -253,13 +318,6 @@ function buildTreeLayout(
       isRoot: !hasParent.has(id),
       shortMeta: extractShortMeta(person, villageNameById.get(person.villageId)),
     })
-  }
-
-  let rootCursor = 0
-  for (const rId of roots) {
-    const w = calcSlots(rId)
-    assignPos(rId, rootCursor)
-    rootCursor += w + (roots.length > 1 ? 0.15 : 0)
   }
 
   const nodes = [...nodeMap.values()]
@@ -552,63 +610,61 @@ export function FamilyTreeGraph({
   const scaledW = Math.round(layout.width * scale)
   const scaledH = Math.round(layout.height * scale)
 
+  const buildExportSpec = useCallback(
+    () => ({
+      width: layout.width,
+      height: layout.height,
+      nodeW: NODE_W,
+      nodeH: NODE_H,
+      rowStepY: ROW_STEP_Y,
+      padY: PAD_Y,
+      rowLabels: layout.rowLabels,
+      nodes: layout.nodes.map(n => ({
+        id: n.person.id,
+        name: n.person.name,
+        shortMeta: n.shortMeta,
+        x: n.x,
+        y: n.y,
+        rowIndex: n.rowIndex,
+        isFocus: n.person.id === focusId,
+        isInLineage: ancestors.has(n.person.id) || descendants.has(n.person.id),
+        isCurrentVillage:
+          !!highlightVillageId &&
+          (n.person.villageId === highlightVillageId ||
+            n.person.relatedVillageId === highlightVillageId),
+        genLabel: layout.rowLabels[n.rowIndex] || '',
+      })),
+      edges: layout.edges.map(edge => ({
+        fromX: edge.from.x,
+        fromY: edge.from.y,
+        toX: edge.to.x,
+        toY: edge.to.y,
+        kind: edge.kind,
+        isActive:
+          (edge.from.person.id === focusId && descendants.has(edge.to.person.id)) ||
+          (edge.to.person.id === focusId && ancestors.has(edge.from.person.id)) ||
+          (ancestors.has(edge.from.person.id) && ancestors.has(edge.to.person.id)) ||
+          (descendants.has(edge.from.person.id) && descendants.has(edge.to.person.id)),
+      })),
+      brotherBridges: layout.brotherBridges.map(b => ({
+        leftX: b.left.x,
+        leftY: b.left.y,
+        rightX: b.right.x,
+        rightY: b.right.y,
+      })),
+    }),
+    [layout, focusId, ancestors, descendants, highlightVillageId]
+  )
+
   const handleRenderTreePng = useCallback(
     async (mode: ExportMode) => {
-      const { composeDiagramPng, renderFamilyTreeToCanvas } = await import(
-        '../utils/exportDiagramPng'
-      )
-      const canvas = renderFamilyTreeToCanvas(
-        {
-          width: layout.width,
-          height: layout.height,
-          nodeW: NODE_W,
-          nodeH: NODE_H,
-          rowStepY: ROW_STEP_Y,
-          padY: PAD_Y,
-          rowLabels: layout.rowLabels,
-          nodes: layout.nodes.map(n => ({
-            id: n.person.id,
-            name: n.person.name,
-            shortMeta: n.shortMeta,
-            x: n.x,
-            y: n.y,
-            rowIndex: n.rowIndex,
-            isFocus: n.person.id === focusId,
-            isInLineage: ancestors.has(n.person.id) || descendants.has(n.person.id),
-            isCurrentVillage:
-              !!highlightVillageId &&
-              (n.person.villageId === highlightVillageId ||
-                n.person.relatedVillageId === highlightVillageId),
-            genLabel: layout.rowLabels[n.rowIndex] || '',
-          })),
-          edges: layout.edges.map(edge => ({
-            fromX: edge.from.x,
-            fromY: edge.from.y,
-            toX: edge.to.x,
-            toY: edge.to.y,
-            kind: edge.kind,
-            isActive:
-              (edge.from.person.id === focusId && descendants.has(edge.to.person.id)) ||
-              (edge.to.person.id === focusId && ancestors.has(edge.from.person.id)) ||
-              (ancestors.has(edge.from.person.id) && ancestors.has(edge.to.person.id)) ||
-              (descendants.has(edge.from.person.id) && descendants.has(edge.to.person.id)),
-          })),
-          brotherBridges: layout.brotherBridges.map(b => ({
-            leftX: b.left.x,
-            leftY: b.left.y,
-            rightX: b.right.x,
-            rightY: b.right.y,
-          })),
-        },
-        theme
-      )
-
+      const { renderFamilyTreePosterPng } = await import('../utils/exportDiagramPng')
       const shareUrl =
         typeof window !== 'undefined'
           ? `${window.location.origin}/lineage?person=${encodeURIComponent(focusId)}#family`
           : 'https://www.wenxing.wiki/lineage#family'
 
-      return composeDiagramPng(canvas, {
+      return renderFamilyTreePosterPng(buildExportSpec(), {
         title: treeTitle,
         subtitle: `共 ${layout.nodes.length} 位实证先祖 · ${layout.rowGens.length} 世 · 当前高亮：${focusNode?.person.name || ''}`,
         shareUrl,
@@ -617,8 +673,17 @@ export function FamilyTreeGraph({
         badgeText: '实证世系树图',
       })
     },
-    [layout, focusId, ancestors, descendants, highlightVillageId, theme, treeTitle, focusNode]
+    [buildExportSpec, focusId, layout.nodes.length, layout.rowGens.length, theme, treeTitle, focusNode]
   )
+
+  const handleRenderTreeSvg = useCallback(async () => {
+    const { renderFamilyTreeSvg } = await import('../utils/exportDiagramPng')
+    return renderFamilyTreeSvg(buildExportSpec(), {
+      title: treeTitle,
+      subtitle: `共 ${layout.nodes.length} 位实证先祖 · ${layout.rowGens.length} 世 · 当前高亮：${focusNode?.person.name || ''}`,
+      theme,
+    })
+  }, [buildExportSpec, layout.nodes.length, layout.rowGens.length, theme, treeTitle, focusNode])
 
   const content = (
     <div
@@ -924,6 +989,7 @@ export function FamilyTreeGraph({
                 : undefined
             }
             renderPng={handleRenderTreePng}
+            renderSvg={handleRenderTreeSvg}
           />
         </Suspense>
       )}
