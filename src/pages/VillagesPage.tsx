@@ -35,6 +35,7 @@ import { AmapVillageMap } from '../components/AmapVillageMap';
 import { CardSkeletonGrid } from '../components/ParchmentSkeleton';
 import { VerificationBadge } from '../components/StatusBadges';
 import { getVillageCity, shortCityName } from '../utils/region';
+import { getCardThumbUrl } from '../utils/thumbUrl';
 import type { Village } from '../types/wen';
 
 type ViewMode = 'split' | 'map' | 'list';
@@ -60,10 +61,17 @@ export const VillagesPage: React.FC = () => {
     refreshVillages,
     lineageData,
     regionIndex,
+    ensureRegionsLoaded,
+    ensureLineageLoaded,
     openContribution,
   } = useApp();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
+
+  useEffect(() => {
+    void ensureRegionsLoaded();
+    void ensureLineageLoaded();
+  }, [ensureRegionsLoaded, ensureLineageLoaded]);
 
   const initialDistrict = searchParams.get('district') || '';
   const initialCity = searchParams.get('city') || '';
@@ -147,7 +155,7 @@ export const VillagesPage: React.FC = () => {
         hasPoem: Array.isArray(v.lineage?.generationPoem) && v.lineage.generationPoem.length > 0,
         hasHall,
         hasPerson: personVillageIds.has(v.id),
-        findingsCount: v.findings?.length || 0,
+        findingsCount: v._fc ?? v.findings?.length ?? 0,
       });
     }
     return map;
@@ -1407,9 +1415,10 @@ export const VillagesPage: React.FC = () => {
                         {v.images[0] && (
                           <div className="relative h-36 w-full shrink-0 overflow-hidden bg-surface-muted">
                             <img
-                              src={v.images[0].url}
+                              src={getCardThumbUrl(v.images[0].url)}
                               alt={v.images[0].regionalFallback ? `${city}区域风貌示意` : v.images[0].caption}
                               loading="lazy"
+                              decoding="async"
                               className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                             />
                             <div className="absolute left-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
@@ -1442,9 +1451,9 @@ export const VillagesPage: React.FC = () => {
                                 {v.dialectGroup}
                               </span>
                             )}
-                            {(v.findings?.length || 0) >= 2 && (
+                            {(v._fc ?? v.findings?.length ?? 0) >= 2 && (
                               <span className="rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-800">
-                                {v.findings?.length} 项考证
+                                {v._fc ?? v.findings?.length ?? 0} 项考证
                               </span>
                             )}
                             {v.tags

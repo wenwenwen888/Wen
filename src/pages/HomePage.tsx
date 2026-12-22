@@ -20,10 +20,11 @@ import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
 import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
 import { RootFinderSection } from '../components/RootFinderSection';
+import { getCardThumbUrl } from '../utils/thumbUrl';
 
 
 export const HomePage: React.FC = () => {
-  const { historyData, villages, loadingVillages, lineageData, openGlossary } = useApp();
+  const { historyData, villages, loadingVillages, lineageData, siteStats, openGlossary } = useApp();
   const [showAllProvinces, setShowAllProvinces] = useState(false);
   const activeSection = useScrollSpy([
     'root-finder',
@@ -43,7 +44,7 @@ export const HomePage: React.FC = () => {
 
   const coveredProvinces = Array.from(new Set(villages.map((v) => v.regionPath[0])));
   const coveredCitiesCount = new Set(villages.map((v) => `${v.regionPath[0]}/${v.regionPath[1]}`)).size;
-  const totalFindingsCount = villages.reduce((sum, v) => sum + (v.findings?.length || 0), 0);
+  const totalFindingsCount = villages.reduce((sum, v) => sum + (v._fc ?? v.findings?.length ?? 0), 0);
 
   const provinceBoard = useMemo(() => {
     const map = new Map<
@@ -163,6 +164,8 @@ export const HomePage: React.FC = () => {
                   <img
                     src={historyData.hero.coverImage.url}
                     alt={historyData.hero.coverImage.caption}
+                    fetchPriority="high"
+                    decoding="async"
                     className="aspect-[16/10] w-full object-cover"
                   />
                 </div>
@@ -187,7 +190,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
-                {villages.length > 0 ? villages.length : loadingVillages ? '2,673' : 0}{' '}
+                {villages.length > 0 ? villages.length : siteStats?.villages || (loadingVillages ? '2,673' : 0)}{' '}
                 <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </Link>
@@ -219,7 +222,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent">
-                {lineageData.branches.length}{' '}
+                {lineageData.branches.length > 0 ? lineageData.branches.length : siteStats?.branches || 192}{' '}
                 <span className="text-sm font-normal text-ink-muted">支</span>
               </div>
             </Link>
@@ -234,7 +237,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary group-hover:text-accent">
-                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,950' : 0}{' '}
+                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : siteStats?.findings ? siteStats.findings.toLocaleString() : loadingVillages ? '7,950' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
             </Link>
@@ -339,21 +342,24 @@ export const HomePage: React.FC = () => {
           </div>
           <div className="grid grid-cols-3 gap-2 lg:col-span-5">
             <img
-              src="/images/real/qingyuan/xinfeng-dinggongwei-gate.jpg"
+              src={getCardThumbUrl('/images/real/qingyuan/xinfeng-dinggongwei-gate.jpg')}
               alt="新丰遥田定公围门楼"
               loading="lazy"
+              decoding="async"
               className="aspect-[4/3] w-full rounded-xl object-cover shadow-sm"
             />
             <img
-              src="/images/real/qingyuan/jingtouliao-citang.jpg"
+              src={getCardThumbUrl('/images/real/qingyuan/jingtouliao-citang.jpg')}
               alt="清远井头寮秉習温公祠"
               loading="lazy"
+              decoding="async"
               className="aspect-[4/3] w-full rounded-xl object-cover shadow-sm"
             />
             <img
-              src="/images/real/genealogy/wanyilang-qiyuan-p32.jpg"
+              src={getCardThumbUrl('/images/real/genealogy/wanyilang-qiyuan-p32.jpg')}
               alt="万一郎族谱原页书影"
               loading="lazy"
+              decoding="async"
               className="aspect-[4/3] w-full rounded-xl object-cover shadow-sm"
             />
           </div>
@@ -368,21 +374,24 @@ export const HomePage: React.FC = () => {
             <div>
               <div className="grid grid-cols-3 gap-2">
                 <img
-                  src="/images/real/sn-p3-xy-lq-yanyu-wenyanbo.jpg"
+                  src={getCardThumbUrl('/images/real/sn-p3-xy-lq-yanyu-wenyanbo.jpg')}
                   alt="唐欧阳询书虞恭公温彦博碑拓本"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full rounded-lg object-cover"
                 />
                 <img
-                  src="/images/real/js-p3-nj-gl-wenqiaomudi.jpg"
+                  src={getCardThumbUrl('/images/real/js-p3-nj-gl-wenqiaomudi.jpg')}
                   alt="东晋温峤墓志出土原石"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full rounded-lg object-cover"
                 />
                 <img
-                  src="/images/real/ha-jz-wx-shangyuan.jpg"
+                  src={getCardThumbUrl('/images/real/ha-jz-wx-shangyuan.jpg')}
                   alt="河南温县古温国故城遗址"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full rounded-lg object-cover"
                 />
               </div>
@@ -410,21 +419,24 @@ export const HomePage: React.FC = () => {
             <div>
               <div className="grid grid-cols-3 gap-2">
                 <img
-                  src="/images/real/genealogy/jiulang-shixi-p56-57.jpg"
+                  src={getCardThumbUrl('/images/real/genealogy/jiulang-shixi-p56-57.jpg')}
                   alt="上杭九郎公世系族谱原页"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full rounded-lg object-cover"
                 />
                 <img
-                  src="/images/real/fj-p4-ly-ct-shexiajiao.jpg"
+                  src={getCardThumbUrl('/images/real/fj-p4-ly-ct-shexiajiao.jpg')}
                   alt="福建汀州古城墙实拍"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full rounded-lg object-cover"
                 />
                 <img
-                  src="/images/real/hk-tp-zst.jpg"
+                  src={getCardThumbUrl('/images/real/hk-tp-zst.jpg')}
                   alt="香港大埔樟树滩温氏宗祠实拍"
                   loading="lazy"
+                  decoding="async"
                   className="aspect-[16/10] w-full rounded-lg object-cover"
                 />
               </div>
@@ -800,9 +812,10 @@ export const HomePage: React.FC = () => {
               {v.images[0] && (
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                   <img
-                    src={v.images[0].url}
+                    src={getCardThumbUrl(v.images[0].url)}
                     alt={v.images[0].caption}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute left-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">

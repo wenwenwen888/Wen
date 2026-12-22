@@ -191,7 +191,8 @@ export function matchRoots(
   scored.sort(
     (a, b) =>
       b.score - a.score ||
-      (b.village.findings?.length || 0) - (a.village.findings?.length || 0)
+      (b.village._fc ?? b.village.findings?.length ?? 0) -
+        (a.village._fc ?? a.village.findings?.length ?? 0)
   );
 
   // 4. 同步检索实证人物库（便于一键跳转交互世系树）

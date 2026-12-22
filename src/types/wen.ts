@@ -94,6 +94,12 @@ export interface Village {
   findings?: { url?: string; item: string; detail: string; source: string; status: string }[];
   verificationStatus: VerificationStatus;
   updatedAt: string;
+  /** 构建期预计算的轻量索引字段（仅用于加速首屏加载，不落盘至源码 JSON） */
+  _cov?: [number, number, number] | null;
+  _fc?: number;
+  _sc?: number;
+  _shard?: string;
+  _detailLoaded?: boolean;
 }
 
 export interface HistoryOriginCard {

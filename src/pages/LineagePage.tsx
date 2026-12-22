@@ -32,7 +32,11 @@ const GraphExportModal = lazy(() =>
 );
 
 export const LineagePage: React.FC = () => {
-  const { lineageData, villages, historyData, theme } = useApp();
+  const { lineageData, villages, historyData, theme, ensureLineageLoaded } = useApp();
+
+  useEffect(() => {
+    void ensureLineageLoaded();
+  }, [ensureLineageLoaded]);
   const activeSection = useScrollSpy([
     'lineage-graph',
     'routes',

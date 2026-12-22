@@ -16,7 +16,7 @@ interface SharePosterModalProps {
 
 export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClose }) => {
   const location = useLocation();
-  const { villages, lineageData, regionIndex, theme } = useApp();
+  const { villages, lineageData, regionIndex, siteStats, getVillageDetail, ensureLineageLoaded, theme } = useApp();
 
   const [posterStyle, setPosterStyle] = useState<PosterStyle>(() =>
     theme === 'museum' ? 'museum' : 'cinnabar'
@@ -33,8 +33,8 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     const match = location.pathname.match(/^\/villages\/([^/]+)$/);
     if (!match) return null;
     const id = decodeURIComponent(match[1]);
-    return villages.find((v) => v.id === id) || null;
-  }, [location.pathname, villages]);
+    return getVillageDetail(id) || villages.find((v) => v.id === id) || null;
+  }, [location.pathname, getVillageDetail, villages]);
 
   const isOnWanyilangSpecial = location.pathname === '/special/wanyilang';
   const isOnTangSpecial = location.pathname === '/special/tang-sangong';
@@ -78,8 +78,9 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     if (open) {
       setShareScope('current');
       setCopied(false);
+      void ensureLineageLoaded();
     }
-  }, [open]);
+  }, [open, ensureLineageLoaded]);
 
   // Render poster image whenever modal opens or options change
   useEffect(() => {
@@ -111,7 +112,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
               : undefined,
             coverImageUrl: activeVillage.images?.[0]?.url,
             findingsCount:
-              activeVillage.findings?.length || activeVillage.newsAndSources?.length || 0,
+              activeVillage._fc ?? activeVillage.findings?.length ?? activeVillage._sc ?? activeVillage.newsAndSources?.length ?? 0,
             tags: activeVillage.tags,
           }
         : shareScope === 'current' && isOnWanyilangSpecial
@@ -204,9 +205,9 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     renderSharePoster({
       url: targetUrl,
       style: posterStyle,
-      villageCount: villages.length,
+      villageCount: villages.length || siteStats?.villages || 2673,
       provinceCount,
-      nodeCount: lineageData.graphNodes.length,
+      nodeCount: lineageData.graphNodes.length || siteStats?.graphNodes || 440,
       peopleCount,
       village: villagePayload,
     })

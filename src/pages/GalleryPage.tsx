@@ -17,6 +17,7 @@ import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { CardSkeletonGrid } from '../components/ParchmentSkeleton';
 import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { getCardThumbUrl } from '../utils/thumbUrl';
 import { normalizeText } from '../search.js';
 import type { Village } from '../types/wen';
 
@@ -461,9 +462,10 @@ export const GalleryPage: React.FC = () => {
                       className="relative overflow-hidden bg-surface-muted text-left"
                     >
                       <img
-                        src={ex.url}
+                        src={getCardThumbUrl(ex.url)}
                         alt={ex.caption}
                         loading="lazy"
+                        decoding="async"
                         className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
                       />
                       <div className="absolute left-2.5 top-2.5 flex items-center gap-1.5">

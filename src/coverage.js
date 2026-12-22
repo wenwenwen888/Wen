@@ -23,6 +23,19 @@ const pendingRe = /待核|待考|待查|待辨|待实地|待补|二手|目录|�
 const verifiedRe = /已核原文|已核实|已核政务|已核官方|已核志书|已核文献|已核权威|已核保护名录|已核在册|已核双官方|已核两源|已核多源|已核交叉|已核村名表|已核现况|已核村情|已核点位|已核区划|已核官媒|已核报道|公开网页核证|公开资料核证|公开资料有据|政府公开文件|政府公开信息|公开工程文件|官方\/政务公开核证|政务公开核证|区划已核|地图与地名库核证|工程与区划互证|地名实证/
 
 export function coverage(v) {
+  if (v && '_cov' in v && !v._detailLoaded) {
+    if (v._cov === null) return { score: null, missing: [], pending: [], complete: [] }
+    if (Array.isArray(v._cov)) {
+      const [score, cMask, pMask] = v._cov
+      const missing = [], pending = [], complete = []
+      for (let i = 0; i < topics.length; i++) {
+        if (cMask & (1 << i)) complete.push(topics[i])
+        else if (pMask & (1 << i)) pending.push(topics[i])
+        else missing.push(topics[i])
+      }
+      return { score, missing, pending, complete }
+    }
+  }
   if (['普查入口','文物线索'].includes(v.auditGroup))
     return {score:null,missing:[],pending:[],complete:[]}
   const missing=[],pending=[],complete=[]

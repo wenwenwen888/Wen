@@ -10,10 +10,34 @@ import type {
 } from '../types/wen';
 import type { ContributionPrefill } from '../components/ContributionModal';
 import { projectArchive } from '../kinship.js';
-import { loadStaticVillages } from '../utils/loadVillages';
+import {
+  clearStaticDataCaches,
+  getCachedVillageDetail,
+  loadDataManifest,
+  loadStaticLineage,
+  loadStaticRegions,
+  loadStaticVillages,
+  loadVillageShardDetail,
+  type StaticDataManifest,
+} from '../utils/loadVillages';
 import historyJson from '../../data/history/wen-history.json';
-import lineagesJson from '../../data/lineages/qingyuan-lineages.json';
-import regionsJson from '../../data/regions/regions-index.json';
+
+const EMPTY_LINEAGE: LineageDataset = {
+  branches: [],
+  graphNodes: [],
+  graphEdges: [],
+};
+
+const EMPTY_REGIONS: RegionIndex = {
+  currentStage: '全国 34 省级行政区全覆盖',
+  levelLabels: {
+    mainland: ['省/直辖市/自治区', '地级市/州', '区/县/县级市', '镇/街道/乡', '行政村/自然村'],
+    hk: ['特别行政区', '区域', '区', '乡/社区', '村落'],
+    mo: ['特别行政区', '半岛/离岛', '堂区', '片区', '村落/街区'],
+    tw: ['台湾省/直辖市', '县/市', '乡/镇/区', '村/里', '聚落/宗祠'],
+  },
+  provinces: [],
+};
 
 interface AppContextValue {
   theme: ThemeMode;
@@ -29,6 +53,11 @@ interface AppContextValue {
   historyData: WenHistoryData;
   lineageData: LineageDataset;
   regionIndex: RegionIndex;
+  siteStats: StaticDataManifest['stats'] | null;
+  ensureLineageLoaded: () => Promise<void>;
+  ensureRegionsLoaded: () => Promise<void>;
+  getVillageDetail: (id: string) => Village | undefined;
+  ensureVillageDetail: (id: string) => Promise<Village | null>;
   refreshVillages: () => Promise<void>;
   saveVillageLocal: (village: Village) => Promise<{ ok: boolean; file?: string; error?: string }>;
   deleteVillageLocal: (id: string) => Promise<{ ok: boolean; error?: string }>;
@@ -55,10 +84,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return saved === 'large' ? 'large' : 'normal';
   });
 
-  const [rawVillages, setVillages] = useState<Village[]>([]);
+  const [rawVillages, setRawVillages] = useState<Village[]>([]);
   const [loadingVillages, setLoadingVillages] = useState(true);
   const [villagesError, setVillagesError] = useState<string | null>(null);
   const [isLocalEditable, setIsLocalEditable] = useState(false);
+
+  const [siteStats, setSiteStats] = useState<StaticDataManifest['stats'] | null>(null);
+  const [lineageData, setLineageData] = useState<LineageDataset>(EMPTY_LINEAGE);
+  const [regionIndex, setRegionIndex] = useState<RegionIndex>(EMPTY_REGIONS);
+  const [detailTick, setDetailTick] = useState(0);
 
   const [glossaryOpen, setGlossaryOpen] = useState(false);
   const [activeGlossaryTerm, setActiveGlossaryTerm] = useState<GlossaryItem | null>(null);
@@ -66,13 +100,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [contributionPrefill, setContributionPrefill] = useState<ContributionPrefill | null>(null);
 
   const historyData = historyJson as WenHistoryData;
-  const { villages, graph: lineageData } = useMemo(() => {
-    if (rawVillages.length === 0) {
-      return { villages: [] as Village[], graph: lineagesJson as LineageDataset };
-    }
-    return projectArchive(rawVillages, lineagesJson as LineageDataset);
-  }, [rawVillages]);
-  const regionIndex = regionsJson as RegionIndex;
+
+  const villages = rawVillages;
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -83,6 +112,26 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     document.documentElement.setAttribute('data-font-scale', fontScale);
     localStorage.setItem('wen-font-scale', fontScale);
   }, [fontScale]);
+
+  const ensureLineageLoaded = useCallback(async () => {
+    if (lineageData.branches.length > 0) return;
+    try {
+      const data = await loadStaticLineage();
+      setLineageData(data);
+    } catch {
+      // ignore transient error; caller can retry
+    }
+  }, [lineageData.branches.length]);
+
+  const ensureRegionsLoaded = useCallback(async () => {
+    if (regionIndex.provinces.length > 0) return;
+    try {
+      const data = await loadStaticRegions();
+      setRegionIndex(data);
+    } catch {
+      // ignore transient error; caller can retry
+    }
+  }, [regionIndex.provinces.length]);
 
   const refreshVillages = useCallback(async () => {
     setLoadingVillages(true);
@@ -96,11 +145,24 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         if (resp.ok) {
           const data = await resp.json();
           if (data.ok && Array.isArray(data.villages)) {
-            const sorted = [...data.villages].sort(
-              (a: Village, b: Village) =>
-                a.district.localeCompare(b.district, 'zh-CN') || a.name.localeCompare(b.name, 'zh-CN')
+            const [baseLineageMod, baseRegionsMod] = await Promise.all([
+              import('../../data/lineages/qingyuan-lineages.json'),
+              import('../../data/regions/regions-index.json'),
+            ]);
+            const { villages: projected, graph } = projectArchive(
+              data.villages,
+              baseLineageMod.default as LineageDataset
             );
-            setVillages(sorted);
+            const sorted = [...projected]
+              .map((v) => ({ ...v, _detailLoaded: true }))
+              .sort(
+                (a: Village, b: Village) =>
+                  a.district.localeCompare(b.district, 'zh-CN') ||
+                  a.name.localeCompare(b.name, 'zh-CN')
+              );
+            setRawVillages(sorted);
+            setLineageData(graph as LineageDataset);
+            setRegionIndex(baseRegionsMod.default as RegionIndex);
             setIsLocalEditable(true);
             setLoadingVillages(false);
             return;
@@ -114,9 +176,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
 
     try {
+      const manifest = await loadDataManifest();
+      setSiteStats(manifest.stats);
       const staticRows = await loadStaticVillages();
-      setVillages(staticRows);
+      setRawVillages(staticRows);
     } catch (err) {
+      clearStaticDataCaches();
       setVillagesError(err instanceof Error ? err.message : '村落档案加载失败，请稍后重试');
     } finally {
       setLoadingVillages(false);
@@ -126,6 +191,32 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   useEffect(() => {
     void refreshVillages();
   }, [refreshVillages]);
+
+  const villageById = useMemo(() => new Map(villages.map((v) => [v.id, v])), [villages]);
+
+  const getVillageDetail = useCallback(
+    (id: string): Village | undefined => {
+      void detailTick;
+      if (isLocalEditable) return villageById.get(id);
+      return getCachedVillageDetail(id) || villageById.get(id);
+    },
+    [detailTick, isLocalEditable, villageById]
+  );
+
+  const ensureVillageDetail = useCallback(
+    async (id: string): Promise<Village | null> => {
+      if (isLocalEditable) return villageById.get(id) || null;
+      const existing = getCachedVillageDetail(id);
+      if (existing) return existing;
+      const idxEntry = villageById.get(id);
+      const loaded = await loadVillageShardDetail(id, idxEntry?._shard);
+      if (loaded) {
+        setDetailTick((t) => t + 1);
+      }
+      return loaded;
+    },
+    [isLocalEditable, villageById]
+  );
 
   const saveVillageLocal = useCallback(
     async (village: Village) => {
@@ -229,6 +320,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       historyData,
       lineageData,
       regionIndex,
+      siteStats,
+      ensureLineageLoaded,
+      ensureRegionsLoaded,
+      getVillageDetail,
+      ensureVillageDetail,
       refreshVillages,
       saveVillageLocal,
       deleteVillageLocal,
@@ -255,6 +351,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       historyData,
       lineageData,
       regionIndex,
+      siteStats,
+      ensureLineageLoaded,
+      ensureRegionsLoaded,
+      getVillageDetail,
+      ensureVillageDetail,
       refreshVillages,
       saveVillageLocal,
       deleteVillageLocal,

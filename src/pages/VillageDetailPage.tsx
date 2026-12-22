@@ -52,12 +52,16 @@ export const VillageDetailPage: React.FC = () => {
     villagesError,
     refreshVillages,
     lineageData,
+    ensureLineageLoaded,
+    getVillageDetail,
+    ensureVillageDetail,
     openGlossary,
     openContribution,
   } = useApp();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
   const [detailMapTab, setDetailMapTab] = useState<'photo' | 'offline' | 'amap'>('offline');
+  const [loadingDetail, setLoadingDetail] = useState(false);
   const { favoriteIds, isFavorite, toggleFavorite, recordRecent } = useUserShelf();
   const activeSection = useScrollSpy([
     'sec-intro',
@@ -68,7 +72,29 @@ export const VillageDetailPage: React.FC = () => {
     'sec-news',
   ]);
 
-  const village = villages.find((v) => v.id === id);
+  const village = id ? getVillageDetail(id) : undefined;
+
+  useEffect(() => {
+    void ensureLineageLoaded();
+  }, [ensureLineageLoaded]);
+
+  useEffect(() => {
+    if (!id) return;
+    if (village?._detailLoaded) {
+      setLoadingDetail(false);
+      return;
+    }
+    let cancelled = false;
+    setLoadingDetail(true);
+    void ensureVillageDetail(id)
+      .catch(() => null)
+      .finally(() => {
+        if (!cancelled) setLoadingDetail(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [id, village?._detailLoaded, ensureVillageDetail]);
 
   const realPhotos = useMemo(() => {
     if (!village) return [];
@@ -139,8 +165,8 @@ export const VillageDetailPage: React.FC = () => {
     return [...list].sort((a, b) => Number(isPri(b.status)) - Number(isPri(a.status)));
   }, [village?.findings]);
 
-  if (!village) {
-    if (loadingVillages && villages.length === 0) {
+  if (!village || (!village._detailLoaded && loadingDetail)) {
+    if (loadingDetail || (loadingVillages && villages.length === 0)) {
       return <DetailPageSkeleton />;
     }
     if (villagesError) {
