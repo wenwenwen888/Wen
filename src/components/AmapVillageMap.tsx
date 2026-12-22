@@ -84,15 +84,20 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
 }) => {
   const envKey = (import.meta.env.VITE_AMAP_KEY as string | undefined)?.trim() || '';
   const envSec = (import.meta.env.VITE_AMAP_SECURITY_CODE as string | undefined)?.trim() || '';
+  const hasEnvKey = Boolean(envKey);
+  const isTouchDevice =
+    typeof window !== 'undefined' && Boolean(window.matchMedia?.('(pointer: coarse)').matches);
 
   const [apiKey, setApiKey] = useState<string>(() => envKey || localStorage.getItem(STORAGE_KEY) || '');
   const [secCode, setSecCode] = useState<string>(() => envSec || localStorage.getItem(STORAGE_SEC) || '');
-  const [draftKey, setDraftKey] = useState(apiKey);
-  const [draftSec, setDraftSec] = useState(secCode);
+  // 绝不把环境变量中的站点 Key / 密钥回填进页面输入框
+  const [draftKey, setDraftKey] = useState(() => (hasEnvKey ? '' : localStorage.getItem(STORAGE_KEY) || ''));
+  const [draftSec, setDraftSec] = useState(() => (hasEnvKey ? '' : localStorage.getItem(STORAGE_SEC) || ''));
   const [showKeyForm, setShowKeyForm] = useState(false);
 
   const [layerMode, setLayerMode] = useState<'satellite' | 'standard'>('satellite');
-  const [roamEnabled, setRoamEnabled] = useState(false);
+  // 桌面端默认开启滚轮缩放与拖拽平移，手机触屏默认「滑页优先」防页面滚动冲突
+  const [roamEnabled, setRoamEnabled] = useState<boolean>(() => !isTouchDevice);
   const [sdkStatus, setSdkStatus] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
   const [sdkError, setSdkError] = useState('');
 
@@ -135,17 +140,28 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         if (cancelled || !mapContainerRef.current || !window.AMap) return;
         const AMap = window.AMap;
 
-        const isNationalMany = !focusVillage && mappedVillages.length > 250;
+        const useVectorDots = !focusVillage && mappedVillages.length > 200;
+        let minLng = Infinity;
+        let maxLng = -Infinity;
+        let minLat = Infinity;
+        let maxLat = -Infinity;
+        for (const v of mappedVillages) {
+          if (v.coordinates.lng < minLng) minLng = v.coordinates.lng;
+          if (v.coordinates.lng > maxLng) maxLng = v.coordinates.lng;
+          if (v.coordinates.lat < minLat) minLat = v.coordinates.lat;
+          if (v.coordinates.lat > maxLat) maxLat = v.coordinates.lat;
+        }
+        const isWideNational = !focusVillage && mappedVillages.length > 1 && maxLng - minLng > 28;
         const center = focusVillage
           ? [focusVillage.coordinates.lng, focusVillage.coordinates.lat]
-          : isNationalMany
-            ? [108.5, 33.8]
-            : mappedVillages.length === 1
-              ? [mappedVillages[0].coordinates.lng, mappedVillages[0].coordinates.lat]
+          : isWideNational
+            ? [105.5, 35.0]
+            : mappedVillages.length >= 1
+              ? [(minLng + maxLng) / 2, (minLat + maxLat) / 2]
               : [113.45, 23.2];
 
         const map = new AMap.Map(mapContainerRef.current, {
-          zoom: focusVillage ? 16 : isNationalMany ? 4.4 : 7.5,
+          zoom: focusVillage ? 16 : isWideNational ? 4.3 : 7.5,
           center,
           dragEnable: roamEnabled,
           scrollWheel: roamEnabled,
@@ -161,7 +177,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         }
 
         const infoWindow = new AMap.InfoWindow({
-          offset: new AMap.Pixel(0, isNationalMany ? -10 : -24),
+          offset: new AMap.Pixel(0, useVectorDots ? -10 : -24),
         });
 
         const openVillageInfo = (v: Village, pos: unknown) => {
@@ -187,16 +203,16 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
           }
         };
 
-        // 超过 250 处全国海量标点时改用矢量 CircleMarker 渲染，确保手机端 60fps 流畅不卡顿
+        // 超过 200 处海量标点时改用矢量 CircleMarker 渲染，确保 60fps 流畅不卡顿
         const overlays = mappedVillages.map((v) => {
           const color =
             focusVillage?.id === v.id ? '#C84B31' : branchColorMap[v.clusterGroup] || '#1D5456';
-          if (isNationalMany) {
+          if (useVectorDots) {
             const dot = new AMap.CircleMarker({
               center: [v.coordinates.lng, v.coordinates.lat],
-              radius: 5,
+              radius: 5.5,
               fillColor: color,
-              fillOpacity: 0.85,
+              fillOpacity: 0.88,
               strokeColor: '#ffffff',
               strokeWeight: 1.2,
               cursor: 'pointer',
@@ -224,8 +240,13 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         });
 
         map.add(overlays);
-        if (!focusVillage && !isNationalMany && overlays.length > 1) {
-          map.setFitView(overlays, false, [45, 45, 45, 45]);
+        if (!focusVillage && !isWideNational && mappedVillages.length > 1) {
+          if (useVectorDots && Number.isFinite(minLng) && maxLng > minLng && maxLat > minLat) {
+            const bounds = new AMap.Bounds([minLng, minLat], [maxLng, maxLat]);
+            map.setBounds(bounds, false, [40, 40, 40, 40]);
+          } else {
+            map.setFitView(overlays, false, [45, 45, 45, 45]);
+          }
         }
 
         mapInstanceRef.current = map;
@@ -547,7 +568,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         </button>
       </div>
 
-      {/* 右上角快捷：更换 Key 或 单村高德直达 */}
+      {/* 右上角快捷：单村高德直达（站点环境变量已配置 Key 时绝不暴露设置与密钥表单） */}
       <div className="absolute right-2.5 top-2.5 z-10 flex items-center gap-1">
         {focusVillage?.coordinates.precision === 'exact' && (
           <a
@@ -564,22 +585,24 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             <span>导航去村口</span>
           </a>
         )}
-        <button
-          type="button"
-          onClick={() => setShowKeyForm((v) => !v)}
-          className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-borderc bg-surface/95 text-ink shadow-sm backdrop-blur-sm transition hover:text-accent"
-          title="高德 Key 设置"
-        >
-          <Settings2 className="h-3.5 w-3.5 shrink-0" />
-        </button>
+        {!hasEnvKey && (
+          <button
+            type="button"
+            onClick={() => setShowKeyForm((v) => !v)}
+            className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-borderc bg-surface/95 text-ink shadow-sm backdrop-blur-sm transition hover:text-accent"
+            title="本地自定义高德 Key 设置"
+          >
+            <Settings2 className="h-3.5 w-3.5 shrink-0" />
+          </button>
+        )}
       </div>
 
-      {showKeyForm && (
+      {!hasEnvKey && showKeyForm && (
         <form
           onSubmit={handleSaveKey}
           className="absolute right-2.5 top-12 z-20 w-72 rounded-xl border border-borderc bg-surface p-3 text-xs shadow-lg"
         >
-          <div className="font-semibold text-ink">修改或清除高德 Web JS Key</div>
+          <div className="font-semibold text-ink">修改或清除本地高德 Web JS Key</div>
           <input
             type="text"
             value={draftKey}
@@ -588,7 +611,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             className="mt-2 w-full rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs text-ink"
           />
           <input
-            type="text"
+            type="password"
             value={draftSec}
             onChange={(e) => setDraftSec(e.target.value)}
             placeholder="安全密钥 securityJsCode"
@@ -617,9 +640,9 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         </form>
       )}
 
-      {/* 右下角：防滑动冲突控制条 + 缩放 */}
-      {!compact && (
-        <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+      {/* 右下角：交互锁定切换 + 放大缩小 + 重置 */}
+      <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+        {!compact && (
           <button
             type="button"
             onClick={() => setRoamEnabled((v) => !v)}
@@ -628,44 +651,58 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             }`}
           >
             {roamEnabled ? <Move className="h-3 w-3 shrink-0" /> : <Lock className="h-3 w-3 shrink-0" />}
-            <span className="whitespace-nowrap">{roamEnabled ? '地图拖动中' : '滑页优先'}</span>
+            <span className="whitespace-nowrap">{roamEnabled ? '可缩放拖拽' : '滑页优先'}</span>
           </button>
-          <button
-            type="button"
-            onClick={() => mapInstanceRef.current?.zoomIn()}
-            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
-            aria-label="放大"
-          >
-            <ZoomIn className="h-3.5 w-3.5 shrink-0" />
-          </button>
-          <button
-            type="button"
-            onClick={() => mapInstanceRef.current?.zoomOut()}
-            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
-            aria-label="缩小"
-          >
-            <ZoomOut className="h-3.5 w-3.5 shrink-0" />
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              if (focusVillage && mapInstanceRef.current) {
-                mapInstanceRef.current.setZoomAndCenter(16, [
-                  focusVillage.coordinates.lng,
-                  focusVillage.coordinates.lat,
-                ]);
-              } else {
-                mapInstanceRef.current?.setFitView();
+        )}
+        <button
+          type="button"
+          onClick={() => mapInstanceRef.current?.zoomIn()}
+          className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
+          aria-label="放大"
+        >
+          <ZoomIn className="h-3.5 w-3.5 shrink-0" />
+        </button>
+        <button
+          type="button"
+          onClick={() => mapInstanceRef.current?.zoomOut()}
+          className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
+          aria-label="缩小"
+        >
+          <ZoomOut className="h-3.5 w-3.5 shrink-0" />
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            const map = mapInstanceRef.current;
+            if (!map) return;
+            if (focusVillage) {
+              map.setZoomAndCenter(16, [
+                focusVillage.coordinates.lng,
+                focusVillage.coordinates.lat,
+              ]);
+            } else if (mappedVillages.length > 1) {
+              let minLng = Infinity, maxLng = -Infinity, minLat = Infinity, maxLat = -Infinity;
+              for (const v of mappedVillages) {
+                if (v.coordinates.lng < minLng) minLng = v.coordinates.lng;
+                if (v.coordinates.lng > maxLng) maxLng = v.coordinates.lng;
+                if (v.coordinates.lat < minLat) minLat = v.coordinates.lat;
+                if (v.coordinates.lat > maxLat) maxLat = v.coordinates.lat;
               }
-              setRoamEnabled(false);
-            }}
-            className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
-            aria-label="重置视图"
-          >
-            <RotateCcw className="h-3.5 w-3.5 shrink-0" />
-          </button>
-        </div>
-      )}
+              if (maxLng - minLng > 28) {
+                map.setZoomAndCenter(4.3, [105.5, 35.0]);
+              } else if (window.AMap && maxLng > minLng && maxLat > minLat) {
+                map.setBounds(new window.AMap.Bounds([minLng, minLat], [maxLng, maxLat]), false, [40, 40, 40, 40]);
+              } else {
+                map.setFitView();
+              }
+            }
+          }}
+          className="inline-flex h-7 w-7 items-center justify-center rounded text-ink transition hover:bg-surface-muted"
+          aria-label="重置视图"
+        >
+          <RotateCcw className="h-3.5 w-3.5 shrink-0" />
+        </button>
+      </div>
     </div>
   );
 };
