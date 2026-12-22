@@ -612,7 +612,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                 to="/lineage#lineage-poem"
                 className="text-xs font-semibold text-accent hover:underline"
               >
-                进入全部 295 村字辈库 →
+                进入全部 400+ 村字辈库 →
               </Link>
             </div>
             <div className="mt-3 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">

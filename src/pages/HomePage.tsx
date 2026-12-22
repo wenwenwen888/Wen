@@ -237,7 +237,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary group-hover:text-accent">
-                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : siteStats?.findings ? siteStats.findings.toLocaleString() : loadingVillages ? '7,950' : 0}{' '}
+                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : siteStats?.findings ? siteStats.findings.toLocaleString() : loadingVillages ? '8,215' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
             </Link>

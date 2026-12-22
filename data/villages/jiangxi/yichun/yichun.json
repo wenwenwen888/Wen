@@ -970,7 +970,14 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "属宜春上高县镇渡乡井头村以“温家”命名的自然村组，村级负责人亦姓温，世系待核。",
-      "generationPoem": []
+      "generationPoem": [
+        "学",
+        "成",
+        "日",
+        "心",
+        "明"
+      ],
+      "generationPoemNote": "据家谱国际及名门修谱网《温氏字辈汇总》单列“江西上高温氏字辈：学成日心明”（5字残段）；注：镇渡乡井头村温家组本支更早及后续续派字行待核本村纸质原谱。"
     },
     "migrations": {
       "from": [],
@@ -999,6 +1006,14 @@
         "summary": "井头村温家组污水处理站建设项目公告",
         "url": "https://jx.qianlima.com/zbcontent-656158403.html",
         "grade": "B"
+      },
+      {
+        "title": "家谱国际丨两广温氏是否是一家？看看两广温氏字辈排行就知道了！",
+        "publisher": "家谱国际（jiapuweb.com）",
+        "date": "2018-08-27",
+        "summary": "汇编全国及江西各地温氏字辈，单列江西上高温氏字辈“学成日心明”。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 赣南客家核心大县下沉",
@@ -1009,9 +1024,16 @@
         "status": "已核原文",
         "detail": "项目公告明确记载“镇渡乡井头村温家组污水处理站”，联系人温友根。",
         "url": "https://jx.qianlima.com/zbcontent-656158403.html"
+      },
+      {
+        "item": "字辈派行",
+        "source": "家谱国际《两广温氏是否是一家？看看两广温氏字辈排行就知道了！》",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "原文“江西省温氏字辈”节明确收录：“江西上高温氏字辈：‘学成日心明’”，并与名门修谱网（mmxp5000.com/newsSn/view/36432）相互印证。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   }
 ]

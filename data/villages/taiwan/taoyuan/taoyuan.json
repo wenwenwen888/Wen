@@ -53,7 +53,25 @@
       "generationBase": "广东惠州府陆丰县吉溪乡本支原谱（十三世温心日、十五世渡台祖温玉英）",
       "branchId": "branch-tw-tyh-lf",
       "branchName": "台湾桃竹（陆丰·梅县系）太原堂温氏",
-      "generationPoem": []
+      "generationPoem": [
+        "文",
+        "官",
+        "富",
+        "生",
+        "进",
+        "盛",
+        "吉",
+        "庆",
+        "云",
+        "开",
+        "月",
+        "明",
+        "集",
+        "福",
+        "满",
+        "堂"
+      ],
+      "generationPoemNote": "据《温氏文春公派族谱资料》（1册12页，23魔方家谱库收录）及太原堂「广东陆丰系：文春公来台派」实录（共16字），始祖温文春（籍广东陆丰），民国始迁修谱人温明鉴居台湾桃园。本条目合录桃园市杨梅区瑞原里与三湖里「玉英公·文春公派下」；此套16字字辈经《温氏文春公派族谱资料》及23魔方家谱库实证为三湖里文春公派下专用字辈（另瑞原/田心温玉英公派16世另行「标」字辈，见《温玉英公派下世系表》）。"
     },
     "migrations": {
       "from": [
@@ -110,6 +128,14 @@
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
         "summary": "著录桃园杨梅三湖里文春公派下与田心里玉英公派下公厅与佳城。",
         "grade": "B"
+      },
+      {
+        "title": "台湾桃园温氏（《温氏文春公派族谱资料》）档案",
+        "publisher": "23魔方祖源基因与家谱数据库",
+        "date": "2019",
+        "summary": "依据《温氏文春公派族谱资料》著录桃园杨梅广东陆丰籍温文春公派下16字字辈。",
+        "url": "https://www.23mofang.com/ancestry/family/5df4feb142ef4f64716a6d12",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -127,10 +153,17 @@
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
         "status": "已核原文",
         "detail": "家谱索引列出杨梅三湖里文春公派下及田心里玉英公派下据点。"
+      },
+      {
+        "item": "字辈派行",
+        "source": "《温氏文春公派族谱资料》（23魔方家谱库收录）",
+        "status": "已核原文",
+        "url": "https://www.23mofang.com/ancestry/family/5df4feb142ef4f64716a6d12",
+        "detail": "原文直载始祖温文春（籍广东陆丰县）、始迁祖温明鉴（住台湾桃园），家族资料为《[溫氏文春公派族譜資料] : 1冊(12頁)》，字辈为「文官富生进盛吉庆云开月明集福满堂」。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "tw-ty-lt",
@@ -621,7 +654,26 @@
       "generationNumber": null,
       "generationBase": "桃园杨梅三湖里派下",
       "branchId": "branch-tw-tyh-lf",
-      "branchName": "桃竹海陆客属温氏支系"
+      "branchName": "桃竹海陆客属温氏支系",
+      "generationPoem": [
+        "文",
+        "官",
+        "富",
+        "生",
+        "进",
+        "盛",
+        "吉",
+        "庆",
+        "云",
+        "开",
+        "月",
+        "明",
+        "集",
+        "福",
+        "满",
+        "堂"
+      ],
+      "generationPoemNote": "据《温氏文春公派族谱资料》（1册12页，23魔方家谱库收录）及太原堂「广东陆丰系：文春公来台派」实录（共16字），始祖温文春（籍广东陆丰），民国始迁修谱人温明鉴居台湾桃园。本聚落为桃园市杨梅区三湖里温文春公派下佳城，与《温氏文春公派族谱资料》记载之桃园杨梅文春公派完全吻合。"
     },
     "migrations": {
       "from": [
@@ -690,6 +742,14 @@
         "summary": "直接核验桃园市杨梅区公所官方网站原文，确证杨梅区现行行政区划下辖三湖里。",
         "url": "https://www.yangmei.tycg.gov.tw/cp.aspx?n=6844",
         "grade": "B"
+      },
+      {
+        "title": "台湾桃园温氏（《温氏文春公派族谱资料》）档案",
+        "publisher": "23魔方祖源基因与家谱数据库",
+        "date": "2019",
+        "summary": "依据《温氏文春公派族谱资料》著录桃园杨梅广东陆丰籍温文春公派下16字字辈。",
+        "url": "https://www.23mofang.com/ancestry/family/5df4feb142ef4f64716a6d12",
+        "grade": "A"
       }
     ],
     "findings": [
@@ -727,11 +787,18 @@
         "status": "已核原文",
         "detail": "直接核验澎湖县政府文化局典藏1975年《温姓大族谱》《宗祠、祖堂、佳城》篇目录原文，明载“桃园县杨梅镇三湖里文春公派下佳城”，独立于同区田心里玉英公派下与瑞原里。",
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20"
+      },
+      {
+        "item": "字辈派行",
+        "source": "《温氏文春公派族谱资料》（23魔方家谱库收录）",
+        "status": "已核原文",
+        "url": "https://www.23mofang.com/ancestry/family/5df4feb142ef4f64716a6d12",
+        "detail": "原文直载始祖温文春（籍广东陆丰县）、始迁祖温明鉴（住台湾桃园），家族资料为《[溫氏文春公派族譜資料] : 1冊(12頁)》，字辈为「文官富生进盛吉庆云开月明集福满堂」。"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "images": [
       {
         "url": "/images/archive/tw-p3-ty-ym-sh.jpg",

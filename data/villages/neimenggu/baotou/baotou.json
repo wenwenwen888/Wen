@@ -172,7 +172,16 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "generationPoem": [
+        "国",
+        "月",
+        "德",
+        "宝",
+        "锁",
+        "明",
+        "建"
+      ],
+      "generationPoemNote": "据名门修谱网（2020）、家谱网（2018）及头条百科三方一致著录之「内蒙古包头温氏字辈」（实存7字；注：原谱在「国」字与「月」字之间有残缺，故正文按纯净汉字数组录出实存七字并特注缺字位置）。对应内蒙古包头市土默特右旗美岱召镇温家村（系市域级谱录）。"
     },
     "migrations": {
       "from": [],
@@ -229,6 +238,14 @@
         "summary": "标准地名代码 15022121222200000006（农村居民点）；来历：根据定居人姓名而取名。；含义：清乾隆末年，有温姓居民在此居住，故得名。；沿革：清末至1954年，蒙古族属土默特旗管辖，汉族属萨拉齐厅（县）管辖；1954年至1958年，属萨拉齐县一区管辖；1958年10月",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1d99bfa161165d72da5cbf3973b57735&year=0",
         "grade": "A"
+      },
+      {
+        "title": "温氏字辈汇总（含内蒙古包头温氏支）",
+        "publisher": "名门修谱网（mmxp5000.com）",
+        "date": "2020-01-17",
+        "summary": "收录内蒙古包头温氏实存7字字辈（注明「国」「月」间残缺）。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -260,10 +277,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1d99bfa161165d72da5cbf3973b57735&year=0",
         "detail": "根据定居人姓名而取名"
+      },
+      {
+        "item": "字辈派行",
+        "source": "名门修谱网《温氏字辈汇总》暨家谱网",
+        "status": "已核原文",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432",
+        "detail": "原文直载：「内蒙古包头温氏字辈：『国……月德宝锁明建』。」「国」与「月」之间原谱缺字。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "nm-p4-bt-gy-wenjiaqu",
@@ -311,7 +335,16 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "generationPoem": [
+        "国",
+        "月",
+        "德",
+        "宝",
+        "锁",
+        "明",
+        "建"
+      ],
+      "generationPoemNote": "据名门修谱网（2020）、家谱网（2018）及头条百科三方一致著录之「内蒙古包头温氏字辈」（实存7字；注：原谱在「国」字与「月」字之间有残缺，故正文按纯净汉字数组录出实存七字并特注缺字位置）。对应内蒙古包头市固阳县金山镇温家渠（系市域级谱录）。"
     },
     "migrations": {
       "from": [],
@@ -361,6 +394,14 @@
         "summary": "标准地名代码 15022210022200000151（农村居民点）；来历：以此地清朝末年最早居住温姓人家命名。；含义：清朝末年建村，有温姓人家在此居住，故得名。；沿革：清朝末年建村。1959年隶属公益民公社下十二分子大队管辖；1984年7月隶属公益民乡下十二分子村民委员会管辖；",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e09c25f0ad8f250d38eb5192a2cceec3&year=0",
         "grade": "A"
+      },
+      {
+        "title": "温氏字辈汇总（含内蒙古包头温氏支）",
+        "publisher": "名门修谱网（mmxp5000.com）",
+        "date": "2020-01-17",
+        "summary": "收录内蒙古包头温氏实存7字字辈（注明「国」「月」间残缺）。",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -392,9 +433,16 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e09c25f0ad8f250d38eb5192a2cceec3&year=0",
         "detail": "清朝末年建村，有温姓人家在此居住，故得名"
+      },
+      {
+        "item": "字辈派行",
+        "source": "名门修谱网《温氏字辈汇总》暨家谱网",
+        "status": "已核原文",
+        "url": "https://www.mmxp5000.com/newsSn/view/36432",
+        "detail": "原文直载：「内蒙古包头温氏字辈：『国……月德宝锁明建』。」「国」与「月」之间原谱缺字。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   }
 ]

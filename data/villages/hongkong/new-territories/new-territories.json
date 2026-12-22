@@ -20,10 +20,10 @@
     "district": "大埔区",
     "town": "大埔",
     "coordinates": {
-      "lng": 114.17,
-      "lat": 22.45,
-      "precision": "county",
-      "note": "大埔区区域示意点，未核村址，请勿用于导航。"
+      "lng": 114.2006,
+      "lat": 22.4261,
+      "precision": "exact",
+      "note": "据维基百科（Cheung Shue Tan / 樟树滩村）开放WGS-84精确村址坐标（22°25′34″N, 114°12′02″E）核定，精准落于香港特别行政区新界大埔区樟树滩村，较原大埔市中心示意点向东南校正约4.1公里。"
     },
     "clusterGroup": "大埔区温姓分布",
     "dialectGroup": "待考",
@@ -155,7 +155,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "hk-sk-hc",
@@ -390,7 +390,39 @@
       "generationBase": "据卫奕信勋爵文物信托资助《坑口口述历史》访问大埔仔原居民温超玄、温汉章（前西贡区议会主席温汉璋同宗），大埔仔温氏由西贡蚝涌分支迁入，保留围头方言，与周边客家村落异流同乡",
       "branchId": "branch-hk-sk-hc",
       "branchName": "香港西贡蚝涌温氏支脉",
-      "generationPoem": []
+      "generationPoem": [
+        "胜",
+        "庆",
+        "宜",
+        "兆",
+        "士",
+        "旭",
+        "捷",
+        "堂",
+        "其",
+        "华",
+        "泰",
+        "昭",
+        "应",
+        "光",
+        "裕",
+        "联",
+        "芳",
+        "乃",
+        "克",
+        "宗",
+        "和",
+        "平",
+        "济",
+        "乐",
+        "业",
+        "誉",
+        "德",
+        "定",
+        "乐",
+        "嘉"
+      ],
+      "generationPoemNote": "据清乾隆五年（1740）创修《西贡蚝涌温氏族谱》（1册16双页，23魔方家谱库收录）载香港新界西贡蚝涌温氏（宋咸淳间南雄知府温敬，号文宁，为岭南始祖）30字字辈（注：原谱第7字作异体字「㨗」，标准化录为「捷」）。本村为西贡区坑口大埔仔村，明确由蚝涌温氏分支迁建。"
     },
     "migrations": {
       "from": [
@@ -481,6 +513,14 @@
         "summary": "官方确认坑口乡大埔仔为新界法定认可原居民乡村。",
         "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf",
         "grade": "A"
+      },
+      {
+        "title": "香港新界温氏（《西贡蚝涌温氏族谱》）字辈档案",
+        "publisher": "23魔方祖源基因与家谱数据库",
+        "date": "2019",
+        "summary": "收录清乾隆创修《西贡蚝涌温氏族谱》始祖温敬支脉30字字辈诗，直证西贡大埔仔等蚝涌分支派行。",
+        "url": "https://www.23mofang.com/ancestry/family/5de4bffc7999ca68ffba0c16",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国深挖 · 港澳台琼",
@@ -512,10 +552,17 @@
         "status": "已核原文",
         "detail": "官方名册确认坑口乡事委员会辖下「大埔仔」为新界法定认可原居民乡村。",
         "url": "https://www.had.gov.hk/rre/images/notice/1.%20Date%20for%20holding%202027%20Ordinary%20Election_IIR_C_7326.pdf"
+      },
+      {
+        "item": "字辈派行",
+        "source": "《西贡蚝涌温氏族谱》（23魔方家谱库收录）",
+        "status": "已核原文",
+        "url": "https://www.23mofang.com/ancestry/family/5de4bffc7999ca68ffba0c16",
+        "detail": "原文直载香港新界温氏、始祖温敬（宋咸淳间知南雄府）、家族资料《西貢蠔涌溫氏族譜 : 1冊(16雙頁)》，字辈为「胜庆宜兆士旭㨗堂其华泰昭应光裕联芳乃克宗和平济乐业誉德定乐嘉」。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "hk-sk-ht",

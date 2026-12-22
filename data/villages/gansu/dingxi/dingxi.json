@@ -319,10 +319,10 @@
     "district": "渭源县",
     "town": "五竹镇（县南三十里片区）",
     "coordinates": {
-      "lng": 104.225,
-      "lat": 35.025,
-      "precision": "county",
-      "note": "甘肃省定西市渭源县县城南三十里温家川历史集镇片区示意点，请勿用于精确导航。"
+      "lng": 104.1139,
+      "lat": 35.0469,
+      "precision": "town",
+      "note": "档案指向渭源县五竹镇（县南三十里片区），《渭源县志》载温家川位于县西南三十里、清源河上游五竹镇一带；据维基百科开放地理数据核定渭源县五竹镇镇区WGS-84坐标（104°06′50″E, 35°02′49″N），距县城西南约13.3公里，吻合方志里距。"
     },
     "clusterGroup": "陇中兰白定临温氏群落",
     "dialectGroup": "待考",
@@ -434,7 +434,7 @@
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "images": [
       {
         "url": "/images/archive/gs-p3-dx-wy-wjc.jpg",

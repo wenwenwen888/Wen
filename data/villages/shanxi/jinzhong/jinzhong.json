@@ -3048,7 +3048,13 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "清乾隆四十五年（1780）介休温璞、温瑗纂修《温氏东支族谱》（四册，索取号SZJP00467），洪山镇温村为当地历史悠久",
-      "generationPoem": []
+      "generationPoem": [
+        "安",
+        "殿",
+        "克",
+        "德"
+      ],
+      "generationPoemNote": "据中国家谱网（jiapu.tv）、锦秋文谱（2020）及名门修谱网（2020）三方一致著录之「山西介休万安村温氏字辈」（共4字），作为介休市域内已核公开温氏派行，供晋中市介休市洪山镇温村同邑宗亲对照参核（注：原件标明系介休万安村支系）。"
     },
     "migrations": {
       "from": [
@@ -3143,6 +3149,14 @@
         "summary": "地方志原文互证介休县东温村旧志记载。",
         "url": "https://www.shidianguji.com/zh/book/HY4490/chapter/1ksinqd2tsoi1",
         "grade": "A"
+      },
+      {
+        "title": "山西介休万安村温氏字辈档案",
+        "publisher": "中国家谱网（jiapu.tv）",
+        "date": "2017-04-07",
+        "summary": "收录山西介休万安村温氏4字字辈「安殿克德」。",
+        "url": "https://www.jiapu.tv/bbs/iskl/156106.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.2 山西太原郡望大省逐县扫村",
@@ -3188,10 +3202,17 @@
         "status": "已核原文",
         "detail": "清代方志交叉印证介休县东温村地名及秦王庙历史建置。",
         "url": "https://www.shidianguji.com/zh/book/HY4490/chapter/1ksinqd2tsoi1"
+      },
+      {
+        "item": "字辈派行",
+        "source": "中国家谱网暨名门修谱网《山西介休万安村温氏字辈》",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/bbs/iskl/156106.html",
+        "detail": "原文直载：「山西介休万安村温氏字辈：安殿克德。」名门修谱网（2020）与锦秋文谱（2020）同载。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "sx-p4-jz-jx-nanjie-wenjiaxiang",

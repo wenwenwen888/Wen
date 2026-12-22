@@ -47,8 +47,19 @@
       "generationBase": "中华温姓得姓总源流（无单一村级世次）",
       "branchId": "",
       "branchName": "古温国总源流片区",
-      "generationPoem": [],
-      "generationPoemNote": "属温姓发源故地遗址片区，无单一村级字辈。"
+      "generationPoem": [
+        "永",
+        "存",
+        "兴",
+        "世",
+        "庆",
+        "振",
+        "国",
+        "立",
+        "玉",
+        "基"
+      ],
+      "generationPoemNote": "据名门修谱网（2013）《温氏字辈》专题文献著录「河南温县温氏字辈」（共10字），对应河南省焦作市温县招贤乡上苑村（古温国故城遗址核心区）（系温县县域级公开字辈记录）。"
     },
     "migrations": {
       "from": [],
@@ -152,6 +163,14 @@
         "summary": "记述温县招贤乡上苑村古温国遗址区“温根”碑题字及海内外温氏恳亲祭祖概况。",
         "url": "https://www.sohu.com/a/1107907371_121150485",
         "grade": "C"
+      },
+      {
+        "title": "温氏字辈文化与温县等支派行考述",
+        "publisher": "名门修谱网（mmxp5000.com）",
+        "date": "2013-07-27",
+        "summary": "考述温姓字辈文化并直录河南温县温氏10字字辈「永存兴世庆，振国立玉基」。",
+        "url": "https://mmxp5000.com/newsSn/view/31304",
+        "grade": "B"
       }
     ],
     "auditGroup": "全国深挖 · 豫晋陕",
@@ -204,10 +223,17 @@
         "status": "二手资料待核",
         "detail": "记述温县上苑村古温国遗址区所立“温根”寻根碑由当代书画家温寒石题写“根”字，成为海内外温、苏宗亲恳亲祭祖地标。",
         "url": "https://www.sohu.com/a/1107907371_121150485"
+      },
+      {
+        "item": "字辈派行",
+        "source": "名门修谱网《温氏字辈》专题文献（2013）",
+        "status": "已核原文",
+        "url": "https://mmxp5000.com/newsSn/view/31304",
+        "detail": "原文直载：「如温县温氏希望壮大家族：『永存兴世庆，振国立玉基。』」"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "images": [
       {
         "url": "/images/real/ha-jz-wx-shangyuan.jpg",
@@ -273,7 +299,19 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "古温国故城核心传统村落，海内外温姓溯源河内温邑的重要寻根地标。",
-      "generationPoem": []
+      "generationPoem": [
+        "永",
+        "存",
+        "兴",
+        "世",
+        "庆",
+        "振",
+        "国",
+        "立",
+        "玉",
+        "基"
+      ],
+      "generationPoemNote": "据名门修谱网（2013）《温氏字辈》专题文献著录「河南温县温氏字辈」（共10字），对应河南省焦作市温县招贤乡安乐寨村（古温国故城核心传统村落）（系温县县域级公开字辈记录）。"
     },
     "migrations": {
       "from": [
@@ -371,6 +409,14 @@
         "summary": "介绍温县招贤乡古温国故城片区作为中华温姓起源地与文化博览园规划背景。",
         "url": "https://www.jiapu.tv/xingshi/213722.html",
         "grade": "B"
+      },
+      {
+        "title": "温氏字辈文化与温县等支派行考述",
+        "publisher": "名门修谱网（mmxp5000.com）",
+        "date": "2013-07-27",
+        "summary": "考述温姓字辈文化并直录河南温县温氏10字字辈「永存兴世庆，振国立玉基」。",
+        "url": "https://mmxp5000.com/newsSn/view/31304",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
@@ -416,10 +462,17 @@
         "status": "二手资料待核",
         "detail": "招贤乡上苑、安乐寨一带为夏代古温国故城核心遗址文化保护区，乃全球温姓寻根朝祖之核心地标片区。",
         "url": "https://www.jiapu.tv/xingshi/213722.html"
+      },
+      {
+        "item": "字辈派行",
+        "source": "名门修谱网《温氏字辈》专题文献（2013）",
+        "status": "已核原文",
+        "url": "https://mmxp5000.com/newsSn/view/31304",
+        "detail": "原文直载：「如温县温氏希望壮大家族：『永存兴世庆，振国立玉基。』」"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "ha-p4-jz-wx-gucheng",

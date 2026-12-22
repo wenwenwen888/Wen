@@ -47,8 +47,31 @@
       "generationBase": "待考",
       "branchId": "",
       "branchName": "待考（鄂南咸宁嘉鱼温氏支系）",
-      "generationPoem": [],
-      "generationPoemNote": "家谱网收录咸宁部分支系字辈“天守志儒进朝国福洪成克希美玉良田润德明震远方”，但与跑马岭村温家是否同支待核，故暂不强行挂接。"
+      "generationPoem": [
+        "天",
+        "守",
+        "志",
+        "儒",
+        "进",
+        "朝",
+        "国",
+        "福",
+        "洪",
+        "成",
+        "克",
+        "希",
+        "美",
+        "玉",
+        "良",
+        "田",
+        "润",
+        "德",
+        "明",
+        "震",
+        "远",
+        "方"
+      ],
+      "generationPoemNote": "据中国家谱网（2022）、名门修谱网（2020）与锦秋文谱（2020）三方一致收录之「咸宁市温氏字辈」（共22字），对应咸宁市嘉鱼县官桥镇跑马岭村温家聚落（系市域级谱录，具体分支待核私谱）。"
     },
     "migrations": {
       "from": [],
@@ -112,6 +135,14 @@
         "summary": "提及嘉鱼官桥镇文旅节点包含清代古建温家凉亭。",
         "url": "http://szb.xnnews.com.cn/newb/html/2016-06/22/content_175675.htm",
         "grade": "B"
+      },
+      {
+        "title": "湖北省十地市温氏字辈汇编",
+        "publisher": "中国家谱网（jiapu.tv）",
+        "date": "2022-03-04",
+        "summary": "收录湖北咸宁市温氏22字字辈诗。",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 湖北",
@@ -129,10 +160,17 @@
         "url": "https://www.sohu.com/a/365908331_171359",
         "status": "已核原文线索",
         "detail": "确认温家凉亭为嘉鱼县官桥镇清代县级文物保护单位，与荆楚网、湖北文明网修缮报道互证。"
+      },
+      {
+        "item": "字辈派行",
+        "source": "中国家谱网《湖北温氏字辈大全》暨名门修谱网",
+        "status": "已核原文",
+        "url": "https://www.jiapu.tv/bbs/268/20165002.html",
+        "detail": "原文直载：「咸宁市温氏字辈：天守志儒进朝国福洪成克希美玉良田润德明震远方。」"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "hb-p4-xn-cb-zhonghuopu-shanxiawenjia",

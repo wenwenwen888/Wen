@@ -836,7 +836,15 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "《大竹县志》著录“温家漕”及卷三十温上高、温成禄，与观音镇温家梁共证大竹温氏定居。",
-      "generationPoem": []
+      "generationPoem": [
+        "停",
+        "美",
+        "秀",
+        "作",
+        "国",
+        "珍"
+      ],
+      "generationPoemNote": "据家谱网（2018）与名门修谱网（2020）一致著录之「四川达州温氏字辈」（共6字），对应四川省达州市大竹县竹阳街道温家漕（系市域级谱录，大竹/宣汉具体村支世次待核县内私谱）。"
     },
     "migrations": {
       "from": [],
@@ -886,6 +894,14 @@
         "summary": "清道光《大竹县志》卷三十实录大竹温成禄、温上高及子温焕仁等温姓人物事迹。",
         "url": "https://zh.wikisource.org/zh-hans/%E9%81%93%E5%85%89%E5%A4%A7%E7%AB%B9%E7%B8%A3%E5%BF%97",
         "grade": "A"
+      },
+      {
+        "title": "温氏字辈大全（含四川达州支）",
+        "publisher": "中国家谱网（jiapuweb.com）",
+        "date": "2018-08-27",
+        "summary": "收录四川达州温氏6字字辈「停美秀作国珍」。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -910,10 +926,17 @@
         "status": "已核原文",
         "detail": "录载清道光大竹县温氏耆老：温成禄卒年八十五岁；温上高（子温焕仁）忠直醇朴、享年八十六岁，并见温德万、温文辉、温志铭等邑人。",
         "url": "https://zh.wikisource.org/zh-hans/%E9%81%93%E5%85%89%E5%A4%A7%E7%AB%B9%E7%B8%A3%E5%BF%97"
+      },
+      {
+        "item": "字辈派行",
+        "source": "家谱网《温氏字辈大全》",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "原文直载：「四川达州温氏字辈：停美秀作国珍。」名门修谱网（2020）同载。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "sc-p4-dz-xh-dx",
@@ -962,7 +985,15 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "《嘉庆东乡县志》载团练温阳照，与华景镇温家河坝呼应。",
-      "generationPoem": []
+      "generationPoem": [
+        "停",
+        "美",
+        "秀",
+        "作",
+        "国",
+        "珍"
+      ],
+      "generationPoemNote": "据家谱网（2018）与名门修谱网（2020）一致著录之「四川达州温氏字辈」（共6字），对应四川省达州市宣汉县东乡街道（古东乡县温氏脉络）（系市域级谱录，大竹/宣汉具体村支世次待核县内私谱）。"
     },
     "migrations": {
       "from": [],
@@ -996,6 +1027,14 @@
         "summary": "《嘉庆东乡县志》忠义传（团练温阳照）",
         "url": "https://www.shidianguji.com/book/7503749763842441227/chapter/1lgyt4pj51xde",
         "grade": "A"
+      },
+      {
+        "title": "温氏字辈大全（含四川达州支）",
+        "publisher": "中国家谱网（jiapuweb.com）",
+        "date": "2018-08-27",
+        "summary": "收录四川达州温氏6字字辈「停美秀作国珍」。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
@@ -1013,9 +1052,16 @@
         "status": "已核原文",
         "detail": "卷二十四原文明确载录：“团练温阳照率众堵截……”，确证清嘉庆间达州古东乡县（今宣汉）温氏乡练史实。",
         "url": "https://www.shidianguji.com/book/7503749763842441227/chapter/1lgyt4pj51xde"
+      },
+      {
+        "item": "字辈派行",
+        "source": "家谱网《温氏字辈大全》",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "原文直载：「四川达州温氏字辈：停美秀作国珍。」名门修谱网（2020）同载。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-22"
   }
 ]

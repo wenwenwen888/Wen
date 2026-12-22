@@ -504,8 +504,25 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "广东陆丰横岭阁16世来台祖温瑞临公派下新竹市区支脉，与湖口波罗村佳城同源。",
-      "generationPoem": [],
-      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+      "generationPoem": [
+        "仁",
+        "义",
+        "道",
+        "德",
+        "兆",
+        "端",
+        "思",
+        "宏",
+        "在",
+        "邦",
+        "必",
+        "达",
+        "永",
+        "振",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "据《温氏大族谱》（1册73页，23魔方家谱库收录）载太原堂台湾新竹温氏，始祖温贵和、始迁祖温瑞临，使用16字字辈「仁义道德兆端思宏在邦必达永振家声」。本聚落为新竹市十六世温瑞临公派下（陆丰横岭阁支），与《温氏大族谱》（73页）所载台湾新竹始迁祖温瑞临完全吻合。"
     },
     "migrations": {
       "from": [
@@ -545,6 +562,14 @@
         "summary": "台湾地区家谱联合目录：《温在标·温瑞凤瑞临公派下温氏族谱》（新竹市）",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=169bb98557ed43afa4d10bd79f9656effDMxNDky0.bXcaa9G5CN1gVqm2IF9U6vnH7mNYK0_9TpwPbclijsU_&page=&SourceID=3&HasImage=",
         "grade": "B"
+      },
+      {
+        "title": "台湾新竹温氏（温贵和—温瑞临支《温氏大族谱》）档案",
+        "publisher": "23魔方祖源基因与家谱数据库",
+        "date": "2019",
+        "summary": "收录《温氏大族谱》著录之新竹温瑞临公派下太原堂16字字辈。",
+        "url": "https://www.23mofang.com/ancestry/family/5ddb80955da740157e20c795",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -555,9 +580,16 @@
         "status": "已核原文",
         "detail": "国图目录载来台祖16世温瑞临配吴氏、原籍广东陆丰横岭阁、包含地区新竹市。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=169bb98557ed43afa4d10bd79f9656effDMxNDky0.bXcaa9G5CN1gVqm2IF9U6vnH7mNYK0_9TpwPbclijsU_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "字辈派行",
+        "source": "《温氏大族谱》（台湾新竹温瑞临支，23魔方家谱库）",
+        "status": "已核原文",
+        "url": "https://www.23mofang.com/ancestry/family/5ddb80955da740157e20c795",
+        "detail": "原文直载台湾新竹温氏太原堂、始祖温贵和（原居江西宁都上三乡）、始迁祖温瑞临、家族资料《溫氏大族譜 : 1冊(73頁)》，字辈为「仁义道德兆端思宏在邦必达永振家声」。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   }
 ]

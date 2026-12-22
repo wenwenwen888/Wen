@@ -14,10 +14,10 @@
       "南福里"
     ],
     "coordinates": {
-      "lng": 121.5178,
-      "lat": 25.0292,
-      "precision": "county",
-      "note": "市级文献与近代宗亲据点定位（台北市中正区南昌路一带；非传统单姓村落，严格排雷大安区温州街）"
+      "lng": 121.5183,
+      "lat": 25.0299,
+      "precision": "exact",
+      "note": "档案明确指向台北市中正区南福里南昌路温送珍大源商号据点；经台湾客家文化数据库及台北市中正区门牌地理信息核实，大源商号旧址确为台北市中正区南昌路一段119号（属南福里），精确WGS-84坐标为121.51828°E、25.02994°N。"
     },
     "clusterGroup": "大台北宜花东温氏群落",
     "dialectGroup": "待考",
@@ -152,7 +152,7 @@
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "images": [
       {
         "url": "/images/archive/tw-p3-tp-zz-twh.jpg",
@@ -602,8 +602,25 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "广东陆丰横岭阁温道开派下北迁台北市松山区之都会客属分支。",
-      "generationPoem": [],
-      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+      "generationPoem": [
+        "仁",
+        "义",
+        "道",
+        "德",
+        "兆",
+        "端",
+        "思",
+        "宏",
+        "在",
+        "邦",
+        "必",
+        "达",
+        "永",
+        "振",
+        "家",
+        "声"
+      ],
+      "generationPoemNote": "据阳明交通大学硕士论文对峨眉赤柯坪温道开公派下世系之实证（19世「道」开→20世五「德」→21世「兆」→22世「端」青→23世「思」胜/思典），与23魔方家谱库新竹陆丰贵和公派下《温氏大族谱》16字字辈（17世「仁」起算）逐代吻合。本聚落为台北市松山区温道开公派下陆丰温氏（19世来台祖温道开，上溯9世温乃恭、10世温坦元），同属道开公派下并使用该16字字辈。"
     },
     "migrations": {
       "from": [
@@ -638,6 +655,14 @@
         "summary": "台湾地区家谱联合目录：《温家族谱2》（台北市松山区温道开派下）",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=739807ec739d4a2eb8c56a17f1c393d9fDMxNDk10.W3VvTJdj9CJXUo0ei9WsXjptIJHohv4hFhiThq3mIdM_&page=&SourceID=3&HasImage=",
         "grade": "B"
+      },
+      {
+        "title": "新竹峨眉温氏道开公派下宗族与祭祀公业研究学位论文",
+        "publisher": "国立阳明交通大学机构典藏（NYCU IR）",
+        "date": "2021",
+        "summary": "系统考证十九世温道开公派下自「道、德、兆、端、思」递传之世系与赤柯坪宗祠、温五德祭祀公业史料。",
+        "url": "https://thesis.lib.nycu.edu.tw/bitstreams/4bc35c05-c544-4fb3-942a-76a30b412ece/download",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -648,10 +673,17 @@
         "status": "已核原文",
         "detail": "国图目录载9世温乃恭、10世温坦元、19世来台祖温道开，原籍陆丰横岭阁，包含地区台北市松山区。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=739807ec739d4a2eb8c56a17f1c393d9fDMxNDk10.W3VvTJdj9CJXUo0ei9WsXjptIJHohv4hFhiThq3mIdM_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "字辈派行",
+        "source": "阳明交通大学硕士论文（新竹峨眉赤柯坪道开公派下研究）暨《温氏大族谱》",
+        "status": "已核原文",
+        "url": "https://thesis.lib.nycu.edu.tw/bitstreams/4bc35c05-c544-4fb3-942a-76a30b412ece/download",
+        "detail": "论文详录19世来台祖温道开、20世温五德（德庆/德解/德钟/德珍/德润）、22世端青温公、23世温思胜/温思典世系，并与《温氏大族谱》（https://www.23mofang.com/ancestry/family/5ddb80955da740157e20c795）所载16字字辈「仁义道德兆端思宏在邦必达永振家声」完全印证。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "tw-p4-tp-wh-wanda",

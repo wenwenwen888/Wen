@@ -635,10 +635,10 @@
     "district": "银海区",
     "town": "福成镇",
     "coordinates": {
-      "lng": 109.14,
-      "lat": 21.45,
-      "precision": "county",
-      "note": "银海区区域示意点，未核村址，请勿用于导航。"
+      "lng": 109.3355,
+      "lat": 21.5677,
+      "precision": "town",
+      "note": "经Bigemap开放WGS-84地名库（109.335507, 21.567737）与维基百科福成镇条目（109°19′46″E, 21°34′12″N，二者相差约0.67公里）交叉核定，定位至北海市银海区福成镇人民政府及老集镇福成圩核心区，较原银海区城区示意点向东北校正约24.1公里。"
     },
     "clusterGroup": "银海区温姓分布",
     "dialectGroup": "待考",
@@ -693,7 +693,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "gx-p3-bh-hp-hongbeicheng-wenwu",

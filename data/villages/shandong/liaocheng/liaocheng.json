@@ -1727,7 +1727,17 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "紧邻冠县东古城镇温家庄村与西木堤村，属冠县西南温氏聚落群成员，具体谱系待核。",
-      "generationPoem": []
+      "generationPoem": [
+        "金",
+        "玉",
+        "魁",
+        "贵",
+        "传",
+        "家",
+        "之",
+        "宝"
+      ],
+      "generationPoemNote": "据家谱网（2018）、名门修谱网（2020）及头条百科三方一致著录之「山东冠县温氏字辈」（共8字），对应山东省聊城市冠县东古城镇温马园村（系县域级谱录）。"
     },
     "migrations": {
       "from": [],
@@ -1769,6 +1779,14 @@
         "summary": "标准地名代码 37152510522200000044（农村居民点）；来历：由事件传说和姓氏命名。；含义：金元时期，温姓建村，因村落是宋景德元年，辽军养马处，故名温马园。明建文年间，毁于兵荒，只1户温姓幸存。明永乐年间，胡、王两姓从山西洪洞县迁入，仍沿用温马园村名。1936年《馆",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6228f6e0180658a6d813fe43fb14afce&year=0",
         "grade": "A"
+      },
+      {
+        "title": "温氏字辈大全（含山东冠县支）",
+        "publisher": "中国家谱网（jiapuweb.com）",
+        "date": "2018-08-27",
+        "summary": "收录山东冠县温氏8字字辈「金玉魁贵传家之宝」。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1800,10 +1818,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6228f6e0180658a6d813fe43fb14afce&year=0",
         "detail": "明永乐年间，胡、王两姓从山西洪洞县迁入，仍沿用温马园村名"
+      },
+      {
+        "item": "字辈派行",
+        "source": "家谱网《温氏字辈大全》",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "原文直载：「山东冠县温氏字辈：金玉魁贵传家之宝。」名门修谱网（2020）与头条百科同载。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "sd-p4-lc-yg-shifo-wenzhuang",

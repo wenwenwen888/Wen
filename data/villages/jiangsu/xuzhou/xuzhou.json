@@ -1840,8 +1840,29 @@
       "generationNumber": null,
       "branchId": "",
       "branchName": "以温氏先人“温元齐”直接命名的丰县县城近郊自然庄，属丰县温氏核心分布区重要节点。",
-      "generationPoem": [],
-      "generationPoemNote": "丰县温氏有流传字辈“世守祖宗法，永尊宽厚全，成新存友爱，立志扬先贤”，本庄具体支派归属待核。"
+      "generationPoem": [
+        "世",
+        "守",
+        "祖",
+        "宗",
+        "法",
+        "永",
+        "尊",
+        "宽",
+        "厚",
+        "全",
+        "成",
+        "新",
+        "存",
+        "友",
+        "爱",
+        "立",
+        "志",
+        "扬",
+        "先",
+        "贤"
+      ],
+      "generationPoemNote": "据家谱网（2018）、名门修谱网（2020）及头条百科三方一致著录之「江苏丰县温氏一支字辈」（共20字），对应江苏省徐州市丰县中阳里街道温元齐庄（系县域级谱录）。"
     },
     "migrations": {
       "from": [],
@@ -1883,6 +1904,14 @@
         "summary": "丰县城市更新及温元齐庄相关基建资讯",
         "url": "https://es.tradingview.com/news/gelonghui:57dcb918ae3f9:0/",
         "grade": "B"
+      },
+      {
+        "title": "温氏字辈大全（含江苏丰县支）",
+        "publisher": "中国家谱网（jiapuweb.com）",
+        "date": "2018-08-27",
+        "summary": "收录江苏徐州丰县温氏20字字辈诗。",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
@@ -1893,9 +1922,16 @@
         "status": "已核原文",
         "detail": "确认江苏省徐州市丰县中阳里街道辖有“温元齐庄”传统地名及二期征收更新区块。",
         "url": "https://www.sohu.com/a/1088729054_122021998"
+      },
+      {
+        "item": "字辈派行",
+        "source": "家谱网《温氏字辈大全》",
+        "status": "已核原文",
+        "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
+        "detail": "原文直载：「江苏丰县温氏一支字辈：世守祖宗法，永尊宽厚全，成新存友爱，立志扬先贤。」"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-22"
   }
 ]
