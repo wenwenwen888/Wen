@@ -21,14 +21,17 @@ import {
   Image as ImageIcon,
   Map as MapIcon,
   MapPin,
+  MessageSquarePlus,
   Navigation,
   Newspaper,
+  PenLine,
   Satellite,
   ScrollText,
   Users,
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
 import {
@@ -48,12 +51,26 @@ export const VillageDetailPage: React.FC = () => {
     refreshVillages,
     lineageData,
     openGlossary,
+    openContribution,
   } = useApp();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
   const [detailMapTab, setDetailMapTab] = useState<'offline' | 'amap'>('offline');
 
   const village = villages.find((v) => v.id === id);
+
+  const seoRegionLabel = village
+    ? [village.regionPath[0], shortCityName(getVillageCity(village)), village.district]
+        .filter((s, i, a) => Boolean(s) && s !== a[i - 1])
+        .join('')
+    : '';
+  useDocumentMeta({
+    title: village ? `${village.name}（${seoRegionLabel}）` : '村落档案',
+    description: village
+      ? `${seoRegionLabel}${village.town}${village.name}温姓村落档案：${village.ancestralHall?.shrineName ? `${village.ancestralHall.shrineName}，` : ''}${village.summary}`
+      : undefined,
+    canonicalPath: id ? `/villages/${encodeURIComponent(id)}` : '/villages',
+  });
 
   useEffect(() => {
     setLightboxIndex(null);
@@ -90,7 +107,7 @@ export const VillageDetailPage: React.FC = () => {
             温
           </div>
           <h1 className="mt-4 font-serif text-xl font-bold text-ink">正在载入村落档案…</h1>
-          <p className="mt-2 text-xs text-ink-muted">正在加载全国 2,653 座温姓村落志数据，请稍候</p>
+          <p className="mt-2 text-xs text-ink-muted">正在加载全国温姓村落志数据，请稍候</p>
         </div>
       );
     }
@@ -904,6 +921,53 @@ export const VillageDetailPage: React.FC = () => {
                   )}
                 </div>
               ))}
+            </div>
+          </section>
+
+          {/* 共同完善本村档案：零运维宗亲投稿/勘误入口 */}
+          <section className="exhibit-card overflow-hidden rounded-2xl border-accent/25 bg-accent-soft/35 p-4 sm:p-5">
+            <h2 className="flex items-center gap-2 font-serif text-base font-bold text-ink sm:text-lg">
+              <MessageSquarePlus className="h-4 w-4 shrink-0 text-accent" />
+              <span>共同完善本村档案</span>
+            </h2>
+            <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
+              若您是本村或周边温氏宗亲，发现信息有出入，或手头有老族谱、字辈、宗祠实拍，欢迎一键提交，核实后将第一时间补录致谢。
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={() =>
+                  openContribution({
+                    mode: 'correction',
+                    villageId: village.id,
+                    villageName: village.name,
+                    region: Array.from(
+                      new Set([...village.regionPath.slice(0, 4), village.town].filter(Boolean))
+                    ).join(' '),
+                  })
+                }
+                className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3 py-2 text-xs font-semibold text-white shadow-sm transition hover:opacity-95"
+              >
+                <PenLine className="h-3.5 w-3.5 shrink-0" />
+                <span>补充 / 纠错本村资料</span>
+              </button>
+              <button
+                type="button"
+                onClick={() =>
+                  openContribution({
+                    mode: 'photo_genealogy',
+                    villageId: village.id,
+                    villageName: village.name,
+                    region: Array.from(
+                      new Set([...village.regionPath.slice(0, 4), village.town].filter(Boolean))
+                    ).join(' '),
+                  })
+                }
+                className="inline-flex items-center gap-1.5 rounded-lg border border-accent/40 bg-surface px-3 py-2 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent-soft"
+              >
+                <Camera className="h-3.5 w-3.5 shrink-0" />
+                <span>提供实拍 / 族谱书影</span>
+              </button>
             </div>
           </section>
 

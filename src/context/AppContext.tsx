@@ -8,6 +8,7 @@ import type {
   Village,
   WenHistoryData,
 } from '../types/wen';
+import type { ContributionPrefill } from '../components/ContributionModal';
 import { projectArchive } from '../kinship.js';
 import { loadStaticVillages } from '../utils/loadVillages';
 import historyJson from '../../data/history/wen-history.json';
@@ -35,6 +36,10 @@ interface AppContextValue {
   openGlossary: (termOrItem?: string | GlossaryItem) => void;
   closeGlossary: () => void;
   glossaryOpen: boolean;
+  contributionOpen: boolean;
+  contributionPrefill: ContributionPrefill | null;
+  openContribution: (prefill?: ContributionPrefill) => void;
+  closeContribution: () => void;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
@@ -57,6 +62,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const [glossaryOpen, setGlossaryOpen] = useState(false);
   const [activeGlossaryTerm, setActiveGlossaryTerm] = useState<GlossaryItem | null>(null);
+  const [contributionOpen, setContributionOpen] = useState(false);
+  const [contributionPrefill, setContributionPrefill] = useState<ContributionPrefill | null>(null);
 
   const historyData = historyJson as WenHistoryData;
   const { villages, graph: lineageData } = useMemo(() => {
@@ -198,6 +205,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setGlossaryOpen(false);
   }, []);
 
+  const openContribution = useCallback((prefill?: ContributionPrefill) => {
+    setContributionPrefill(prefill ?? null);
+    setContributionOpen(true);
+  }, []);
+
+  const closeContribution = useCallback(() => {
+    setContributionOpen(false);
+  }, []);
+
   const value = useMemo(
     () => ({
       theme,
@@ -220,6 +236,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       openGlossary,
       closeGlossary,
       glossaryOpen,
+      contributionOpen,
+      contributionPrefill,
+      openContribution,
+      closeContribution,
     }),
     [
       theme,
@@ -242,6 +262,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       openGlossary,
       closeGlossary,
       glossaryOpen,
+      contributionOpen,
+      contributionPrefill,
+      openContribution,
+      closeContribution,
     ]
   );
 

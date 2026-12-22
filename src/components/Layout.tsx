@@ -11,6 +11,7 @@ import {
   Landmark,
   Mail,
   Menu,
+  MessageSquarePlus,
   Palette,
   Share2,
   ShieldCheck,
@@ -24,10 +25,23 @@ import { CONTACT_EMAIL, SourceAndFeedbackModal } from './SourceAndFeedbackModal'
 const SharePosterModal = lazy(() =>
   import('./SharePosterModal').then((m) => ({ default: m.SharePosterModal }))
 );
+const ContributionModal = lazy(() =>
+  import('./ContributionModal').then((m) => ({ default: m.ContributionModal }))
+);
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const { theme, toggleTheme, fontScale, toggleFontScale, openGlossary, isLocalEditable } =
-    useApp();
+  const {
+    theme,
+    toggleTheme,
+    fontScale,
+    toggleFontScale,
+    openGlossary,
+    isLocalEditable,
+    contributionOpen,
+    contributionPrefill,
+    openContribution,
+    closeContribution,
+  } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const [sourceModalOpen, setSourceModalOpen] = useState(false);
@@ -248,6 +262,14 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 因大量老族谱与自然村现状尚未上网，公开史料难免有遗漏或误差。欢迎提供家乡村落信息、族谱字辈、宗祠实拍或勘误建议，核实后将第一时间更新入库。
               </p>
               <div className="mt-2.5 flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => openContribution({ mode: 'new_village' })}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95"
+                >
+                  <MessageSquarePlus className="h-3.5 w-3.5 shrink-0" />
+                  <span>在线投稿 / 村落纠错</span>
+                </button>
                 <a
                   href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('中华温氏村落志 · 资料补录/勘误')}`}
                   className="inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
@@ -338,7 +360,20 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       <SourceAndFeedbackModal
         open={sourceModalOpen}
         onClose={() => setSourceModalOpen(false)}
+        onOpenContribution={() => {
+          setSourceModalOpen(false);
+          openContribution({ mode: 'new_village' });
+        }}
       />
+      {contributionOpen && (
+        <Suspense fallback={null}>
+          <ContributionModal
+            open={contributionOpen}
+            prefill={contributionPrefill}
+            onClose={closeContribution}
+          />
+        </Suspense>
+      )}
       {shareOpen && (
         <Suspense fallback={null}>
           <SharePosterModal open={shareOpen} onClose={() => setShareOpen(false)} />

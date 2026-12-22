@@ -22,9 +22,16 @@ import {
   ZoomOut,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
 
 export const LineagePage: React.FC = () => {
   const { lineageData, villages, historyData, theme } = useApp();
+  useDocumentMeta({
+    title: '全国迁徙脉络、实证世系树与字辈反查',
+    description:
+      '浏览全国温氏迁徙关系图谱、万一郎—新丰—清远与盛唐三公等交互式世系树图、宁都四房考证及跨省同宗字辈智能反查。',
+    canonicalPath: '/lineage',
+  });
   const [searchParams] = useSearchParams();
   const chartContainerRef = useRef<HTMLDivElement | null>(null);
   const [poemQuery, setPoemQuery] = useState(() => searchParams.get('poem') || '');

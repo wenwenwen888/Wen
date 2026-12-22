@@ -27,6 +27,7 @@ import {
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
 import { VerificationBadge } from '../components/StatusBadges';
@@ -55,6 +56,7 @@ export const VillagesPage: React.FC = () => {
     refreshVillages,
     lineageData,
     regionIndex,
+    openContribution,
   } = useApp();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -68,6 +70,19 @@ export const VillagesPage: React.FC = () => {
     : allVillages, [selectedProvince, allVillages]);
   const [selectedCity, setSelectedCity] = useState(initialCity);
   const [selectedDistrict, setSelectedDistrict] = useState(initialDistrict);
+
+  const seoPlace = [selectedProvince, selectedCity, selectedDistrict]
+    .filter((s, i, a) => Boolean(s) && s !== a[i - 1])
+    .join('');
+  useDocumentMeta({
+    title: seoPlace ? `${seoPlace}温姓村落名录与地图` : '全国温姓村落名录与群落地图',
+    description: seoPlace
+      ? `查阅${seoPlace}温姓聚居村落、宗祠堂号、世系字辈与地方志史料。`
+      : `按省/市/县/镇逐级筛选全国 34 省 ${allVillages.length || 2664} 座温姓聚居村落，支持地图定位、宗祠与字辈检索。`,
+    canonicalPath: selectedProvince
+      ? `/villages?province=${encodeURIComponent(selectedProvince)}`
+      : '/villages',
+  });
   const [selectedTown, setSelectedTown] = useState('');
   const [selectedVillageId, setSelectedVillageId] = useState('');
   const [selectedBranch, setSelectedBranch] = useState(searchParams.get('branch') || '');
@@ -1232,7 +1247,7 @@ export const VillagesPage: React.FC = () => {
               {loadingVillages && allVillages.length === 0 ? (
                 <div className="exhibit-card rounded-2xl p-8 text-center">
                   <p className="font-serif text-base font-semibold text-ink">
-                    正在载入全国 2,653 座温姓村落档案…
+                    正在载入全国温姓村落档案…
                   </p>
                   <p className="mt-2 text-xs text-ink-muted">
                     首次访问正在拉取全国 34 省档案分片，加载完成后自动缓存提速
@@ -1267,6 +1282,22 @@ export const VillagesPage: React.FC = () => {
                       className="rounded-lg border border-borderc bg-canvas px-4 py-2 text-xs font-medium text-ink hover:border-accent"
                     >
                       查看全国档案
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        openContribution({
+                          mode: 'new_village',
+                          region: [selectedProvince, selectedCity, selectedDistrict]
+                            .filter((s, i, a) => Boolean(s) && s !== a[i - 1])
+                            .join(' '),
+                          villageName: query.trim(),
+                        })
+                      }
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:opacity-95"
+                    >
+                      <FilePlus2 className="h-3.5 w-3.5 shrink-0" />
+                      <span>未找到家乡？申报未收录温姓村落</span>
                     </button>
                     {isLocalEditable && showGuangdong && (
                       <Link

@@ -641,3 +641,15 @@
   - 点击任意先祖节点即自动居中、高亮其完整上溯与下延直系血脉，并同步刷新人物详述与关联村落入口；跨代实录（如秉習公→以霖公）以虚线与「曾孙·隔两代待核」徽章诚实标注，绝不编造空缺代次；
   - 内置缩放（`45%–140%`）、一键居中、全览适配、全屏展陈、鼠标拖拽平移及移动端原生顺滑滚动，同时支持在「世系树图 / 亲属卡片」间切换及按「万一郎—新丰—清远」等 6 大专题分组漫游；
   - 同步嵌入村落详情页（自动标出 `本村` 徽章），并在桌面端（`1280×900`）与移动端（`390×844`）无头浏览器实测通过（0 报错、0 横向溢出）。
+
+---
+
+### 2026-12-22 · 方向二落地：零运维宗亲在线投稿/勘误体系 + 全站 SEO（2,701 URL 站点地图与动态元信息）
+- **零运维宗亲在线投稿与村落纠错弹窗（[ContributionModal.tsx](../src/components/ContributionModal.tsx) & [AppContext.tsx](../src/context/AppContext.tsx)）**：
+  - 支持三大场景一键切换：**「村落纠错」**、**「申报新村」**、**「实拍谱影」**，按需自动预填当前村落的编号、行政区划与村名；
+  - 无需自建后端或账号登录，自动生成结构化投稿模板，提供三条零门槛提交通道：**一键复制模板与邮箱（适配微信内置浏览器）**、**直接唤起邮箱客户端发送至 `wenwenwen888@live.com`**、**直达 GitHub Issue 登记工单**，并附隐私保护提示；
+  - 全站多点无缝接入：村落详情页侧栏「共同完善本村档案」双入口（[VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)）、筛选空结果页「未找到家乡？申报未收录温姓村落」（[VillagesPage.tsx](../src/pages/VillagesPage.tsx)）、页脚快捷按钮（[Layout.tsx](../src/components/Layout.tsx)）及《数据来源与纠错说明》弹窗内直达按钮（[SourceAndFeedbackModal.tsx](../src/components/SourceAndFeedbackModal.tsx)）。
+- **全站 SEO 自动化基建（[build-seo.mjs](../scripts/build-seo.mjs) / [useDocumentMeta.ts](../src/hooks/useDocumentMeta.ts) / [index.html](../index.html) / [edgeone.json](../edgeone.json)）**：
+  - 构建期自动扫描全库生成 `public/sitemap.xml`（**2,701 条 URL**，覆盖首页、总名录、世系页、34 省级筛选页与全部 2,664 座村落详情页）及 `public/robots.txt`，并配置 EdgeOne 正确 MIME 响应头（`application/xml` / `text/plain`）；
+  - 为 [index.html](../index.html) 补齐 `keywords`、`canonical`、Open Graph 与 `WebSite` JSON-LD 结构化数据，并通过 [useDocumentMeta.ts](../src/hooks/useDocumentMeta.ts) 按页面路由实时同步 `document.title`、`meta description`、`og:*` 与 `canonical`；
+  - 经桌面端（`1280×900`）与移动端（`390×844`）无头浏览器实测通过，弹窗按钮排版规整、0 报错、0 横向溢出。

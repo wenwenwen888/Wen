@@ -1,16 +1,18 @@
 import React, { useEffect, useState } from 'react';
-import { BookOpen, Check, Copy, Mail, ShieldCheck, X } from 'lucide-react';
+import { BookOpen, Check, Copy, Mail, MessageSquarePlus, ShieldCheck, X } from 'lucide-react';
 
 export const CONTACT_EMAIL = 'wenwenwen888@live.com';
 
 interface SourceAndFeedbackModalProps {
   open: boolean;
   onClose: () => void;
+  onOpenContribution?: () => void;
 }
 
 export const SourceAndFeedbackModal: React.FC<SourceAndFeedbackModalProps> = ({
   open,
   onClose,
+  onOpenContribution,
 }) => {
   const [copied, setCopied] = useState(false);
 
@@ -150,9 +152,19 @@ export const SourceAndFeedbackModal: React.FC<SourceAndFeedbackModalProps> = ({
               由于各地大量纸质老族谱与自然村变迁尚未上网，公开网络资料难免存在遗漏或与现状出入。若您发现家乡温姓村落未收录、信息有误，或愿分享真实照片与原谱资料，欢迎随时发邮件联系：
             </p>
             <div className="mt-3 flex flex-wrap items-center gap-2">
+              {onOpenContribution && (
+                <button
+                  type="button"
+                  onClick={onOpenContribution}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-white transition hover:opacity-95"
+                >
+                  <MessageSquarePlus className="h-3.5 w-3.5 shrink-0" />
+                  <span>打开在线投稿 / 纠错表单</span>
+                </button>
+              )}
               <a
                 href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('中华温氏村落志 · 资料补录/勘误')}`}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-white transition hover:opacity-95"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-accent/40 bg-surface px-3.5 py-2 text-xs font-semibold text-accent transition hover:border-accent"
               >
                 <Mail className="h-3.5 w-3.5 shrink-0" />
                 <span>{CONTACT_EMAIL}</span>

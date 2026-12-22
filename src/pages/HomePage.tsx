@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
 import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
@@ -22,6 +23,11 @@ import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
 export const HomePage: React.FC = () => {
   const { historyData, villages, loadingVillages, lineageData, openGlossary } = useApp();
   const [showAllProvinces, setShowAllProvinces] = useState(false);
+
+  useDocumentMeta({
+    description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2664} 座温姓聚居村落、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
+    canonicalPath: '/',
+  });
 
   const coveredProvinces = Array.from(new Set(villages.map((v) => v.regionPath[0])));
   const coveredCitiesCount = new Set(villages.map((v) => `${v.regionPath[0]}/${v.regionPath[1]}`)).size;
