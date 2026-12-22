@@ -454,8 +454,8 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
           </div>
         )}
 
-        {/* 单村详情页下的折叠配置 Key 按钮 */}
-        {focusVillage && (
+        {/* 单村详情页下的折叠配置 Key 按钮（仅在未配置站点环境变量时可见） */}
+        {!hasEnvKey && focusVillage && (
           <div className="mt-3 border-t border-borderc pt-2.5">
             <button
               type="button"
@@ -468,7 +468,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
           </div>
         )}
 
-        {showKeyForm && (
+        {!hasEnvKey && showKeyForm && (
           <form
             onSubmit={handleSaveKey}
             className="mt-3 rounded-xl border border-borderc bg-surface p-3.5 text-xs"
@@ -488,7 +488,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                 className="w-full rounded-lg border border-borderc bg-canvas px-2.5 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
               />
               <input
-                type="text"
+                type="password"
                 value={draftSec}
                 onChange={(e) => setDraftSec(e.target.value)}
                 placeholder="安全密钥 securityJsCode（推荐填写）"
