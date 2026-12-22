@@ -65,9 +65,9 @@ function loadAmapScript(key: string, securityCode: string): Promise<unknown> {
     script.src = `https://webapi.amap.com/maps?v=2.0&key=${encodeURIComponent(key)}`;
     script.onload = () => {
       if (window.AMap) resolve(window.AMap);
-      else reject(new Error('高德地图 SDK 加载后未初始化，请检查 Key 是否有效'));
+      else reject(new Error('高德地图 SDK 未初始化（请检查 Key 或控制台 Referer 域名白名单是否放行当前访问地址）'));
     };
-    script.onerror = () => reject(new Error('无法加载高德地图脚本（请检查网络或 Key）'));
+    script.onerror = () => reject(new Error('无法加载高德地图脚本（请检查网络、Key 或域名白名单）'));
     document.head.appendChild(script);
   });
 
@@ -135,14 +135,17 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         if (cancelled || !mapContainerRef.current || !window.AMap) return;
         const AMap = window.AMap;
 
+        const isNationalMany = !focusVillage && mappedVillages.length > 250;
         const center = focusVillage
           ? [focusVillage.coordinates.lng, focusVillage.coordinates.lat]
-          : mappedVillages.length === 1
-            ? [mappedVillages[0].coordinates.lng, mappedVillages[0].coordinates.lat]
-            : [113.45, 23.2];
+          : isNationalMany
+            ? [108.5, 33.8]
+            : mappedVillages.length === 1
+              ? [mappedVillages[0].coordinates.lng, mappedVillages[0].coordinates.lat]
+              : [113.45, 23.2];
 
         const map = new AMap.Map(mapContainerRef.current, {
-          zoom: focusVillage ? 16 : 7.5,
+          zoom: focusVillage ? 16 : isNationalMany ? 4.4 : 7.5,
           center,
           dragEnable: roamEnabled,
           scrollWheel: roamEnabled,
@@ -158,12 +161,51 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
         }
 
         const infoWindow = new AMap.InfoWindow({
-          offset: new AMap.Pixel(0, -24),
+          offset: new AMap.Pixel(0, isNationalMany ? -10 : -24),
         });
 
-        const markers = mappedVillages.map((v) => {
+        const openVillageInfo = (v: Village, pos: unknown) => {
+          const city = getVillageCity(v);
+          const markerUrl = buildAmapMarkerUrl(v.coordinates.lng, v.coordinates.lat, v.name);
+          const navUrl = buildAmapNavigationUrl(v.coordinates.lng, v.coordinates.lat, v.name);
+          const html = `
+            <div style="font-family:system-ui;min-width:210px;max-width:260px;padding:2px 4px;">
+              <div style="font-weight:700;font-size:14px;color:#1a2326;">${v.name}</div>
+              <div style="font-size:11px;color:#5a6468;margin-top:2px;">${city} · ${v.district} · ${v.town}</div>
+              <div style="font-size:11px;color:#1d5456;margin-top:4px;">${v.ancestralHall.shrineName || v.ancestralHall.hallName}</div>
+              <div style="font-size:11px;color:#7a6a58;margin-top:2px;">坐标：${v.coordinates.lng.toFixed(4)}°E, ${v.coordinates.lat.toFixed(4)}°N</div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+                ${v.coordinates.precision === 'exact' ? `<a href="${navUrl}" target="_blank" rel="noopener noreferrer" style="background:#1d5456;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德导航到村口 ↗</a>` : '区域参考点，非村口'}
+                <a href="${markerUrl}" target="_blank" rel="noopener noreferrer" style="border:1px solid #cbd2c6;color:#1a2326;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德打开 ↗</a>
+              </div>
+            </div>
+          `;
+          infoWindow.setContent(html);
+          infoWindow.open(map, pos);
+          if (!focusVillage && onSelectVillage && mappedVillages.length === 1) {
+            onSelectVillage(v);
+          }
+        };
+
+        // 超过 250 处全国海量标点时改用矢量 CircleMarker 渲染，确保手机端 60fps 流畅不卡顿
+        const overlays = mappedVillages.map((v) => {
           const color =
             focusVillage?.id === v.id ? '#C84B31' : branchColorMap[v.clusterGroup] || '#1D5456';
+          if (isNationalMany) {
+            const dot = new AMap.CircleMarker({
+              center: [v.coordinates.lng, v.coordinates.lat],
+              radius: 5,
+              fillColor: color,
+              fillOpacity: 0.85,
+              strokeColor: '#ffffff',
+              strokeWeight: 1.2,
+              cursor: 'pointer',
+              zIndex: 10,
+            });
+            dot.on('click', () => openVillageInfo(v, [v.coordinates.lng, v.coordinates.lat]));
+            return dot;
+          }
+
           const marker = new AMap.Marker({
             position: [v.coordinates.lng, v.coordinates.lat],
             title: v.name,
@@ -177,34 +219,13 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             </div>`,
           });
 
-          marker.on('click', () => {
-            const city = getVillageCity(v);
-            const markerUrl = buildAmapMarkerUrl(v.coordinates.lng, v.coordinates.lat, v.name);
-            const navUrl = buildAmapNavigationUrl(v.coordinates.lng, v.coordinates.lat, v.name);
-            const html = `
-              <div style="font-family:system-ui;min-width:210px;max-width:260px;padding:2px 4px;">
-                <div style="font-weight:700;font-size:14px;color:#1a2326;">${v.name}</div>
-                <div style="font-size:11px;color:#5a6468;margin-top:2px;">${city} · ${v.district} · ${v.town}</div>
-                <div style="font-size:11px;color:#1d5456;margin-top:4px;">${v.ancestralHall.shrineName || v.ancestralHall.hallName}</div>
-                <div style="font-size:11px;color:#7a6a58;margin-top:2px;">坐标：${v.coordinates.lng.toFixed(4)}°E, ${v.coordinates.lat.toFixed(4)}°N</div>
-                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
-                  ${v.coordinates.precision === 'exact' ? `<a href="${navUrl}" target="_blank" rel="noopener noreferrer" style="background:#1d5456;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德导航到村口 ↗</a>` : '区域参考点，非村口'}
-                  <a href="${markerUrl}" target="_blank" rel="noopener noreferrer" style="border:1px solid #cbd2c6;color:#1a2326;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德打开 ↗</a>
-                </div>
-              </div>
-            `;
-            infoWindow.setContent(html);
-            infoWindow.open(map, marker.getPosition());
-            if (!focusVillage && onSelectVillage && mappedVillages.length === 1) {
-              onSelectVillage(v);
-            }
-          });
+          marker.on('click', () => openVillageInfo(v, marker.getPosition()));
           return marker;
         });
 
-        map.add(markers);
-        if (!focusVillage && markers.length > 1) {
-          map.setFitView(markers, false, [45, 45, 45, 45]);
+        map.add(overlays);
+        if (!focusVillage && !isNationalMany && overlays.length > 1) {
+          map.setFitView(overlays, false, [45, 45, 45, 45]);
         }
 
         mapInstanceRef.current = map;
