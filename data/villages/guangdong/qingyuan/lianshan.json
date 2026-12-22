@@ -1,5 +1,425 @@
 [
   {
+    "id": "gd-qy-ls-xsj-fs",
+    "name": "福升村",
+    "aliases": [
+      "小三江福升村",
+      "田心福升村"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "连山壮族瑶族自治县",
+      "小三江镇",
+      "田心村委会 · 福升村"
+    ],
+    "district": "连山壮族瑶族自治县",
+    "town": "小三江镇",
+    "coordinates": {
+      "lng": 112.1335,
+      "lat": 24.2807,
+      "precision": "town",
+      "note": "连山壮族瑶族自治县小三江镇参考坐标（OpenStreetMap 小三江镇中心；福升自然村实测坐标待补；小三江镇建制历属连山，非1961年划归连南村落）"
+    },
+    "clusterGroup": "待考",
+    "dialectGroup": "壮汉杂居（粤语 / 客家 / 壮语交融）",
+    "settlementType": "多姓合居（含温姓）",
+    "tags": [
+      "小三江镇",
+      "田心村委",
+      "房地一体确权",
+      "多姓合居",
+      "政务已核"
+    ],
+    "summary": "连山壮族瑶族自治县小三江镇田心村委会下辖自然村。连山县自然资源局两批次“房地一体”首次登记公告实证该村有 5 户温姓（温善强、温祺、温石旺、温辉、温先锋）地籍连片确权，在第二批次 25 户福升村村民中仅次于杨、房居第三大姓，为目前连山公开文献中温姓最为集中的自然村。",
+    "introduction": "福升村位于广东省清远市连山壮族瑶族自治县南部小三江镇（因省洞水、甘宝水、文佳水三溪汇流得名，邻近肇庆怀集县），行政隶属田心村委会。该村建制历属连山，与 1961 年原太保、福堂公社划归连南的大坪、军寮、大掌等大队无区划混淆。\n\n根据连山壮族瑶族自治县自然资源局发布的两批次“房地一体”《不动产首次登记公告》（《小三江镇田心村》post_1679053 与《田心村第二批次》post_1798486），小三江镇田心村委会福升村共有 5 户温姓村民集中确权登记：温善强（不动产单元号 441825006008JC00966F00010001）、温祺（JC00976）、温石旺（JC00977）、温辉（JC00991）、温先锋（JC01007），宗地编号高度相邻连片。其中在第二批次完整解析的 25 户福升村登记名册里，温姓占 4 户（16%），仅次于杨（7户）、房（6户）位居第三大姓，另有同村委会田心自然村见温妹一 1 户（post_1679053）。\n\n小三江镇地处粤桂交界，南接怀集、西近贺州，福升村温氏究竟系自清远清新/阳山、肇庆怀集抑或广西贺州迁入，以及是否建有宗祠或保留老族谱，尚待查阅《全粤村情·连山卷》及实地走访田心村委会福升村核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "连山壮族瑶族自治县小三江镇田心村委会福升村（宗祠待实地核查）",
+      "description": "连山县 84 处不可移动文物及文物安全责任人名录中均未收录温氏宗祠，待线下走访核实。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待查阅《全粤村情·连山卷》或联系小三江镇田心村委会福升村温姓族老补充世系与入迁源流。",
+      "branchId": "",
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "暂无公开字辈记录。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2023年",
+        "title": "首批与次批“房地一体”登记实证福升村 5 户温姓连片确权",
+        "detail": "连山县自然资源局发布《小三江镇田心村》（post_1679053）及《田心村第二批次》（post_1798486）不动产首次登记公告，记录福升村温善强、温祺、温石旺、温辉、温先锋 5 户温姓（地籍号 JC00966—JC01007 连片分布）。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ls-lianshan.jpg",
+        "caption": "连山壮族瑶族自治县 · 区域风貌示意（福升村暂无实拍照片）",
+        "kind": "ai_realistic",
+        "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）",
+        "regionalFallback": true
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "连山县自然资源局 · 不动产首次登记公告（田心村第二批次）",
+        "publisher": "连山壮族瑶族自治县人民政府门户网站（www.gdls.gov.cn）",
+        "date": "2023",
+        "summary": "载录小三江镇田心村委会福升村 25 户确权名册，其中温善强、温石旺、温辉、温先锋 4 户为温姓（居杨、房之后列第三大姓）。",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1798/post_1798486.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "连山县自然资源局 · 不动产首次登记公告（小三江镇田心村）",
+        "publisher": "连山壮族瑶族自治县人民政府门户网站（www.gdls.gov.cn）",
+        "date": "2023",
+        "summary": "载录小三江镇田心村委会福升村温祺（JC00976）及同村委田心村温妹一宅基地及房屋确权信息。",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1679/post_1679053.html",
+        "grade": "A",
+        "reviewed": true
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22",
+    "findings": [
+      {
+        "item": "地名与归属",
+        "detail": "官方不动产登记确认为连山壮族瑶族自治县小三江镇田心村委会福升村（历属连山，非1961年划归连南区域）。",
+        "source": "连山县自然资源局两批次田心村不动产首次登记公告",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1798/post_1798486.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "两批次共确认福升村 5 户温姓连片确权（温善强、温祺、温石旺、温辉、温先锋），为连山全县公开政务文献中温姓最集中的自然村。",
+        "source": "连山县自然资源局（post_1798486、post_1679053）",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1798/post_1798486.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "祠名",
+        "detail": "待实地查访是否有温氏宗祠。",
+        "source": "连山县不可移动文物名录检索未见",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查入迁年代与源流（粤北/怀集/桂东方向待核）。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核连续谱页。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "暂沿用连山区域示意配图，尚缺本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      }
+    ],
+    "auditGroup": "政务已核"
+  },
+  {
+    "id": "gd-qy-ls-jt-mq",
+    "name": "木羌村",
+    "aliases": [
+      "高莲木羌村",
+      "木羌墟（历史旧称）"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "连山壮族瑶族自治县",
+      "吉田镇",
+      "高莲村委会 · 木羌村"
+    ],
+    "district": "连山壮族瑶族自治县",
+    "town": "吉田镇",
+    "coordinates": {
+      "lng": 112.0844,
+      "lat": 24.5715,
+      "precision": "town",
+      "note": "连山壮族瑶族自治县吉田镇参考坐标（高莲村委会木羌村实测坐标待实地补充）"
+    },
+    "clusterGroup": "待考",
+    "dialectGroup": "广府与壮汉交融",
+    "settlementType": "多姓合居（含温姓）",
+    "tags": [
+      "吉田镇",
+      "高莲村委",
+      "房地一体确权",
+      "多姓合居",
+      "政务已核"
+    ],
+    "summary": "连山壮族瑶族自治县吉田镇高莲村委会下辖自然村（清志旧载木羌墟一带）。连山县自然资源局两批次“房地一体”首次登记公告实证该村 26 户确权名册中有 2 户同辈温姓（温文星、温文亮），与虞、周、苏等姓合居。",
+    "introduction": "木羌村位于连山壮族瑶族自治县县城所在地吉田镇，隶属高莲村委会，历史上邻近清代方志记载的“木羌墟”古墟市片区。据连山壮族瑶族自治县自然资源局发布的两批次“房地一体”《不动产首次登记公告》（《高莲村第一批次》post_1702656 与《高莲村第二批次》post_1803951），在吉田镇高莲村委会木羌村已公示的 26 户村民宅基地及房屋确权名册中，确有 2 户温姓（温文星、温文亮，具同辈“文”字命名特征），与虞、周、苏等姓共同居住于该自然村。\n\n木羌村温姓的人口规模、迁入历史、是否与县内太保镇沙坪村或小三江镇福升村温姓同源，尚待后续查阅《全粤村情·连山卷》及实地走访核补。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "连山壮族瑶族自治县吉田镇高莲村委会木羌村",
+      "description": "公开文献暂未见该村温氏宗祠记载，待线下查核。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "登记表见温文星、温文亮“文”字同辈命名特征，完整世系待查族谱。",
+      "branchId": "",
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "暂无公开字辈记录。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2023年",
+        "title": "两批次“房地一体”首次登记实证木羌村温姓居住",
+        "detail": "连山县自然资源局公布高莲村第一、二批次不动产首次登记公告（post_1702656、post_1803951），确认吉田镇高莲村委会木羌村温文星、温文亮 2 户温姓宅基地确权。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ls-lianshan.jpg",
+        "caption": "连山壮族瑶族自治县 · 区域风貌示意（木羌村暂无实拍照片）",
+        "kind": "ai_realistic",
+        "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）",
+        "regionalFallback": true
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "连山县自然资源局 · 不动产首次登记公告（高莲村第一批次）",
+        "publisher": "连山壮族瑶族自治县人民政府门户网站（www.gdls.gov.cn）",
+        "date": "2023",
+        "summary": "第 256 项载录温文星位于连山县吉田镇高莲村委会木羌村宅基地使用权及房屋所有权首次登记。",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1702/post_1702656.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "连山县自然资源局 · 不动产首次登记公告（高莲村第二批次）",
+        "publisher": "连山壮族瑶族自治县人民政府门户网站（www.gdls.gov.cn）",
+        "date": "2023",
+        "summary": "载录温文亮位于连山县吉田镇高莲村委会木羌村宅基地使用权及房屋所有权首次登记。",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1803/post_1803951.html",
+        "grade": "A",
+        "reviewed": true
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22",
+    "findings": [
+      {
+        "item": "地名与归属",
+        "detail": "官方不动产登记确认为连山壮族瑶族自治县吉田镇高莲村委会木羌村。",
+        "source": "连山县自然资源局高莲村第一、二批次公告",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1702/post_1702656.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "两批次共 26 户确权记录中含温文星、温文亮 2 户温姓，确证该多姓自然村有温姓居住，具体户数规模待补查。",
+        "source": "连山县自然资源局（post_1702656、post_1803951）",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1803/post_1803951.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "祠名",
+        "detail": "待核查。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查入迁年代与源流。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核老谱。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "暂沿用连山区域示意配图，尚缺本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      }
+    ],
+    "auditGroup": "政务已核"
+  },
+  {
+    "id": "gd-qy-ls-tb-sp",
+    "name": "沙坪村",
+    "aliases": [
+      "太保沙坪村"
+    ],
+    "regionPath": [
+      "广东省",
+      "清远市",
+      "连山壮族瑶族自治县",
+      "太保镇",
+      "沙坪村委会 · 沙坪村"
+    ],
+    "district": "连山壮族瑶族自治县",
+    "town": "太保镇",
+    "coordinates": {
+      "lng": 112.18754,
+      "lat": 24.71014,
+      "precision": "exact",
+      "note": "OpenStreetMap 实测连山县太保镇沙坪坐标（沙坪村现属连山太保镇，注意与1961年原太保公社划归连南的大坪、军寮等大队严格区分）"
+    },
+    "clusterGroup": "待考",
+    "dialectGroup": "广府与壮汉交融",
+    "settlementType": "多姓合居（含温姓）",
+    "tags": [
+      "太保镇",
+      "沙坪村委",
+      "房地一体确权",
+      "多姓合居",
+      "政务已核"
+    ],
+    "summary": "连山壮族瑶族自治县太保镇沙坪村委会驻地自然村（现今仍属连山太保镇，已与1961年划归连南的原太保公社村落严格区分）。连山县自然资源局《沙坪村第二批次》不动产首次登记公告实证该村见温定学（沙坪村32号）、温立成（共有宗地）2 户温姓。",
+    "introduction": "沙坪村位于连山壮族瑶族自治县东北部太保镇（连山旧县治所在镇），为沙坪村委会驻地自然村。经核对连山县政府《行政区划及历史沿革》，1961 年由原太保、福堂公社划归连南的为大坪、军寮、大掌、牛路水、塘基儿、盘石等生产大队，沙坪村则始终保留在连山太保镇辖内，不存在跨县归属争议。\n\n根据连山壮族瑶族自治县自然资源局发布的《不动产首次登记公告（沙坪村第二批次）》（post_1804059），太保镇沙坪村委会沙坪村 102 宗宅基地及房屋确权记录中，明确载有 2 户温姓权利人：温定学（坐落太保镇沙坪村委会沙坪村 32 号）以及马永文、温立成共有宅基地。目前该村温姓总体户数规模、迁入源流及是否与周边连南三江镇温姓或清远“立、定”字辈支系存在渊源，均待查阅《全粤村情·连山卷》及实地走访核实。",
+    "ancestralHall": {
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": "连山壮族瑶族自治县太保镇沙坪村委会沙坪村",
+      "description": "公开文献及文物名录暂未见该村温氏宗祠记载，待线下查核。"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "generationBase": "待查阅太保镇沙坪村温姓纸质家谱核补始迁祖与世次。",
+      "branchId": "",
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "暂无公开字辈记录。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1961年",
+        "title": "区划核对：沙坪村仍属连山太保镇",
+        "detail": "原太保公社部分大队（大坪、军寮等）划归连南，沙坪村保留于连山太保镇辖区。"
+      },
+      {
+        "period": "2023年",
+        "title": "“房地一体”首次登记实证沙坪村温姓居住",
+        "detail": "连山县自然资源局公布《不动产首次登记公告（沙坪村第二批次）》（post_1804059），载录沙坪村温定学（32号）、温立成（共有）2 户温姓确权信息。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/villages/ls-lianshan.jpg",
+        "caption": "连山壮族瑶族自治县 · 区域风貌示意（沙坪村暂无实拍照片）",
+        "kind": "ai_realistic",
+        "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）",
+        "regionalFallback": true
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "连山县自然资源局 · 不动产首次登记公告（沙坪村第二批次）",
+        "publisher": "连山壮族瑶族自治县人民政府门户网站（www.gdls.gov.cn）",
+        "date": "2023",
+        "summary": "载录连山县太保镇沙坪村委会沙坪村温定学（32号）及马永文、温立成共有宗地之宅基地使用权及房屋所有权首次登记。",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1804/post_1804059.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "连山县政府 · 行政区划及历史沿革",
+        "publisher": "连山壮族瑶族自治县人民政府门户网站（www.gdls.gov.cn）",
+        "summary": "核定 1961 年原太保、福堂公社划归连南之生产大队名单（大坪、军寮、大掌、牛路水、塘基儿、盘石），确认沙坪村始终属连山太保镇。",
+        "url": "https://www.gdls.gov.cn/zlls/lsgl/xzqh/index.html",
+        "grade": "A",
+        "reviewed": true
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22",
+    "findings": [
+      {
+        "item": "地名与归属",
+        "detail": "官方不动产登记确认为连山壮族瑶族自治县太保镇沙坪村委会沙坪村，已核对 1961 年区划变动排除跨县混淆。",
+        "source": "连山县自然资源局及连山县政府网",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1804/post_1804059.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓居住",
+        "detail": "《沙坪村第二批次》102 宗登记中见温定学、温立成 2 户温姓，确证多姓合居自然村有温姓居住。",
+        "source": "连山县自然资源局（post_1804059）",
+        "url": "http://www.gdls.gov.cn/qylszrzy/gkmlpt/content/1/1804/post_1804059.html",
+        "status": "已核原文"
+      },
+      {
+        "item": "祠名",
+        "detail": "待核查。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "迁徙",
+        "detail": "待查入迁年代与源流。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "世系",
+        "detail": "待核老谱。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "字辈",
+        "detail": "本房派行未录。",
+        "source": "本轮公开检索未见收录",
+        "status": "待核"
+      },
+      {
+        "item": "配图",
+        "detail": "暂沿用连山区域示意配图，尚缺本村实拍。",
+        "source": "站内图片核对",
+        "status": "AI 示意"
+      }
+    ],
+    "auditGroup": "政务已核"
+  },
+  {
     "id": "gd-qy-ls-survey",
     "name": "连山壮族瑶族自治县 · 温姓村落普查入口",
     "aliases": [],
@@ -24,7 +444,7 @@
     "tags": [
       "普查入口"
     ],
-    "summary": "查访时需区分旧连山县与今连山、连南的辖区。已补充1961年区划沿革及旧县志卷目，温姓自然村仍待谱牒或村志印证。",
+    "summary": "连山壮族瑶族自治县已通过县自然资源局确权公示实证小三江镇福升村（5户连片）、吉田镇木羌村（2户同辈）与太保镇沙坪村（2户）共 3 处温姓聚居村落，并核对排除历史划界与人名干扰。",
     "introduction": "查访时需区分旧连山县与今连山、连南的辖区。已补充1961年区划沿革及旧县志卷目，温姓自然村仍待谱牒或村志印证。",
     "ancestralHall": {
       "hallName": "待考"
@@ -55,7 +475,8 @@
         "url": "/images/ai/villages/ls-lianshan.jpg",
         "caption": "连山壮族瑶族自治县 · 大雾山云海梯田村落示意",
         "kind": "ai_realistic",
-        "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）"
+        "source": "AI 写意风貌示意（暂无本村实拍照片，可在本地编辑页随时替换为实景图）",
+        "regionalFallback": true
       }
     ],
     "newsAndSources": [
@@ -106,7 +527,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-22",
     "findings": [
       {
         "item": "地名与归属",

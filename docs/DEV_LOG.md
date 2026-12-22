@@ -748,3 +748,15 @@
 - **全站显性化「我的收藏夹与寻根足迹」（[ShelfModal.tsx](../src/components/ShelfModal.tsx) / [Layout.tsx](../src/components/Layout.tsx) / [VillagesPage.tsx](../src/pages/VillagesPage.tsx) / [VillageDetailPage.tsx](../src/pages/VillageDetailPage.tsx)）**：
   - 顶栏新增带数量角标的专属 **「收藏」** 快捷按钮（移动端同步内置于顶栏与抽屉菜单），点击弹出独立《我的收藏夹与寻根足迹》管理弹窗，支持一键跳转、取消收藏、清空足迹及跳转地图视图；
   - `/villages` 特征筛选栏新增 **「我的收藏」** 胶囊（支持 `?feature=favorites` 地图+列表联动），村落详情页点击收藏后立即显示 `收藏夹 (N) →` 直达入口。
+
+---
+
+### 2026-12-22 · P11 收官深耕：清远三连实证突破、双新标杆数字特展（145 人物）、长尾清零（99.2% 覆盖）与 16 处广东旗舰专属配图
+- **1. 清远三连（连州 / 连南 / 连山）一级政务确权实证突破（+9 处实证村落）**：
+  - 逐县检索连州、连南、连山自然资源局 24 份实测 HTTP 200 房地一体/宅基地确权公示底册，新增连州星子下车村（7户）、黄家流村（4户）、龙坪黄芒村（5户+）、朝天小安连塘片区（4户），连南三江五星村第七小组（7户）、新和村第十二小组（6户7宗），连山小三江福升村（5户）、吉田木羌村（2户）、太保沙坪村（2户），清远全境跃升至 **52 处档案**（8 县市区全面突破），同时实测排雷连州镇协民「温东村」（17户中0户温姓）与排瑶音译「温不」。
+- **2. 三大标杆数字特展联展 + 44 位历史先贤实证世系树深挖**：
+  - [people.json](../data/people/people.json) 新增 **44 位实证先祖 / 32 条亲属关系**（全库达 **145 位先祖 / 117 条关系 / 15 棵连通世系树**，`validateFamily` 0 冲突）：贯通北魏温裕至济源左山温璋 **十世 22 人盛唐金石链**、晚唐温庭筠一门、江西宁都虔化令温誗与四房、五华古长乐五世链、普宁高埔新峰温福安四房敦睦堂与揭西马辂分支；
+  - 新建 [TangSangongSpecialPage.tsx](../src/pages/TangSangongSpecialPage.tsx)（`/special/tang-sangong`，附 1997 出土《温邈墓志铭》纠补《新唐书》错简与《温佶神道碑》书丹两说学术注记）与 [HakkaShichengSpecialPage.tsx](../src/pages/HakkaShichengSpecialPage.tsx)（`/special/hakka-shicheng`，支持五大客家实证世系树切换）；新增共享特展互切栏 [SpecialExhibitionNav.tsx](../src/components/SpecialExhibitionNav.tsx)，同步升级 [HomePage.tsx](../src/pages/HomePage.tsx) 三大特展联展区、[SharePosterModal.tsx](../src/components/SharePosterModal.tsx)、[GlobalSearchModal.tsx](../src/components/GlobalSearchModal.tsx)、[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx) 与 [build-seo.mjs](../scripts/build-seo.mjs)（`sitemap.xml` 2,714 条 URL）。
+- **3. 全国长尾零覆盖攻坚（99.2% 一手覆盖）+ 16 处广东旗舰村落专属写实封面**：
+  - 两路考证合入 **42 村**（+88 条考证 / +30 条一手文献 / +13 条时间轴，含信丰长远村 10 位温姓高龄政务明细、四川广安南宋进士温次开、阳山七拱潭村村官方勘误，及长治/宁乡/泗阳三处防杜撰勘误跳过），全库 0% 覆盖由 66 压降至 **21 村（一手覆盖率 99.2%）**，`clue` 由 34 降至 **18**，`verified` 达 **2,034**，全库总考证 **7,950 条 / 7,554 永久直链 / 0 `vertexaisearch` 链接**；
+  - 为万一郎公支脉 10 处广东姐妹村与梅州/河源/揭阳/茂名 6 处客家锚点定制生成 16 幅 1280×720 渐进式写实专属封面（`public/images/ai/villages/gd-p11-*.jpg`），替换共享区域占位图；通过全量单测（10/10）、零告警生产构建及 8 组桌面/移动端无头 Edge 视觉走查（0 报错、0 断图、0 横向溢出）。

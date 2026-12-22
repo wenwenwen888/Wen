@@ -1,7 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowLeft,
   ArrowRight,
   Camera,
   Compass,
@@ -17,6 +16,7 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { FamilyTreeGraph } from '../components/FamilyTreeGraph';
 import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { SpecialExhibitionNav } from '../components/SpecialExhibitionNav';
 import { VerificationBadge } from '../components/StatusBadges';
 import type { Family } from '../kinship.js';
 import peopleDb from '../../data/people/people.json';
@@ -352,18 +352,10 @@ export const WanyilangSpecialPage: React.FC = () => {
         }}
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
-          <div className="mb-4 flex flex-wrap items-center justify-between gap-2 text-xs">
-            <Link
-              to="/"
-              className="inline-flex items-center gap-1 font-medium text-ink-muted transition hover:text-accent"
-            >
-              <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
-              <span>返回中华温氏村落志首页</span>
-            </Link>
-            <span className="rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
-              标杆支脉数字特展 · 一手谱影与实拍策展
-            </span>
-          </div>
+          <SpecialExhibitionNav
+            current="wanyilang"
+            badgeText="标杆支脉数字特展 · 一手谱影与实拍策展"
+          />
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">

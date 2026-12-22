@@ -64,6 +64,8 @@ const urls = [
   { loc: `${SITE_ORIGIN}/lineage`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/gallery`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/special/wanyilang`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
+  { loc: `${SITE_ORIGIN}/special/tang-sangong`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
+  { loc: `${SITE_ORIGIN}/special/hakka-shicheng`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
 ];
 
 for (const prov of sortedProvinces) {

@@ -177,13 +177,14 @@
       "description": "衡山温氏以“太原堂”为堂号，清乾隆四十年（1775年）温典常主修/温赤岩纂修二卷、同治六年（1867年）温遵陆主修/温祝峰与温经魁纂修六卷、宣统二年（1910年）温涧吾主修/温玉山与温海涛纂修四修六卷木活字本《衡山温氏族谱》均收载享堂主文、祠祭仪注、祠堂图、坟山图与班行诗。"
     },
     "lineage": {
-      "founder": "温嗣良（字昌后）",
+      "founder": "温嗣良（字昌后，十二世始迁祖）；远祖温可久（字富有）",
       "generationNumber": 12,
       "generationBase": "以北宋初年温可久（字富有）为一世起算，温嗣良为十二世孙、迁衡山始祖",
       "branchId": "branch-hn-hengshan-taiyuan",
       "branchName": "衡山温氏（太原堂 · 明洪武温嗣良支）",
       "generationPoem": [],
-      "generationPoemNote": "清同治、宣统谱卷二载有“班行诗句”，公开目录未录全文，待核原谱。"
+      "generationPoemNote": "清同治、宣统谱卷二载有“班行诗句”，公开目录未录全文，待核原谱。",
+      "migration": "五世温礼北宋天圣九年迁江西泰和西昌武溪，十二世温嗣良明洪武间由江西迁湖南衡山前山湘东"
     },
     "migrations": {
       "from": [
@@ -319,10 +320,38 @@
         "status": "已核目录",
         "detail": "互证衡山温氏尊北宋温可久为远祖、温嗣良为明洪武始迁祖之谱牒目录。",
         "url": "https://pu.gensbook.com/category-1_5058.html"
+      },
+      {
+        "item": "地名与归属",
+        "source": "云家谱网《温氏续修族谱》（清同治六年湖南衡山太原堂本）",
+        "status": "公开网页核证",
+        "detail": "公开馆藏家谱条目实载清同治六年（1867年）木活字本《温氏续修族谱》六卷（湖南衡阳衡山太原堂），主修温遵陆、纂修温祝峰及温经魁，确证衡山县前山湘东温氏谱籍归属。",
+        "url": "https://www.yunjiapu.com/index.php/goods/detail/344519.html"
+      },
+      {
+        "item": "温姓居住",
+        "source": "云家谱网与中国家谱网衡山温氏谱目",
+        "status": "公开网页核证",
+        "detail": "清乾隆四十年（1775年）二卷、同治六年（1867年）六卷、宣统二年（1910年）六卷三部衡山温氏太原堂族谱交叉确证温氏世居衡山前山湘东。",
+        "url": "https://www.yunjiapu.com/index.php/goods/detail/344519.html"
+      },
+      {
+        "item": "迁徙",
+        "source": "云家谱网《温氏续修族谱》提要",
+        "status": "公开网页核证",
+        "detail": "族谱提要载明五世温礼于北宋天圣九年迁江西泰和西昌武溪，十二世始迁祖温嗣良（字昌后）于明洪武年间由江西迁居湖南衡山前山湘东。",
+        "url": "https://www.yunjiapu.com/index.php/goods/detail/344519.html"
+      },
+      {
+        "item": "世系",
+        "source": "云家谱网《温氏续修族谱》提要",
+        "status": "公开网页核证",
+        "detail": "明确载录衡山太原堂温氏尊北宋初温可久（字富有）为远祖、五世孙温礼（字孟嘉）迁江西泰和、十二世孙温嗣良（字昌后）为明洪武入衡始迁祖之完整世系链。",
+        "url": "https://www.yunjiapu.com/index.php/goods/detail/344519.html"
       }
     ],
-    "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "hn-hy-zx-zhengxiang-wenjiatai",
@@ -891,10 +920,31 @@
         "status": "已核目录",
         "detail": "公藏家谱目录著录1963年温圣如纂修《沁县唐村温氏家谱》（抄本1册），互证耒阳作为外迁山西支祖源地。",
         "url": "https://jiapulib.com/jiapu/41109"
+      },
+      {
+        "item": "地名与归属",
+        "source": "华人寻根网家谱数据库《沁县唐村温氏家谱》",
+        "status": "公开网页核证",
+        "detail": "公藏家谱数据库收录1963年温圣如编抄本《沁县唐村温氏家谱》（1册），明确载明其祖源地为“湖南省衡阳市耒阳市”。",
+        "url": "https://jiapulib.com/jiapu/41109"
+      },
+      {
+        "item": "温姓居住",
+        "source": "华人寻根网家谱数据库《沁县唐村温氏家谱》",
+        "status": "公开网页核证",
+        "detail": "《沁县唐村温氏家谱》原文提要记述“温氏先祖，从湖南省衡阳市耒阳市迁到山西省长治市沁县南里乡唐村”，实证耒阳历史上存在温姓支脉并外迁晋东南。",
+        "url": "https://jiapulib.com/jiapu/41109"
+      },
+      {
+        "item": "迁徙",
+        "source": "华人寻根网家谱数据库《沁县唐村温氏家谱》",
+        "status": "公开网页核证",
+        "detail": "家谱提要明确记录该支温氏由湖南省衡阳市耒阳市北迁山西省长治市沁县南里乡唐村之湘晋迁徙路径，谱内载有叙、序、祠堂志与世系。",
+        "url": "https://jiapulib.com/jiapu/41109"
       }
     ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-19"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "hn-p4-hy-hs-jiangdong-wenjiaao",

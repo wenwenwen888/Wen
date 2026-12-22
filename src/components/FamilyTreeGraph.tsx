@@ -587,6 +587,21 @@ export function FamilyTreeGraph({
         actions: [{ label: '上溯始迁：查看 温天兴 → 温大珠 世系', id: 'wen-dazhu' }],
       }
     }
+    if (layout.componentIds.has('wen-tingyun')) {
+      return {
+        text: '《旧唐书·温庭筠传》明载晚唐花间词祖温庭筠为虞恭公温彦博裔孙（中间世次正史未载，严守原则不强行填补）。',
+        actions: [{ label: '上溯先祖：查看 盛唐一门三公 · 温彦博世系树', id: 'wen-yanbo' }],
+      }
+    }
+    if (layout.componentIds.has('wen-junyou')) {
+      return {
+        text: '济源左山九世金石链由《温佶神道碑》与 1997 年出土《温邈墓志铭》铁证归属温大雅房下；晚唐温庭筠一门系温彦博裔孙（中间世次待考）。',
+        actions: [
+          { label: '查看晚唐温庭筠一门', id: 'wen-tingyun' },
+          { label: '查看东晋温峤郭家山墓志链', id: 'wen-qiao' },
+        ],
+      }
+    }
     return null
   }, [layout.componentIds, focusId])
 
@@ -596,11 +611,15 @@ export function FamilyTreeGraph({
     }
     if (layout.componentIds.has('bingxi')) return '秉習公 · 清远龙塘定安三大房世系树'
     if (layout.componentIds.has('wen-liangshan')) return '梅县石坑—兴宁四大派 · 温良善公支脉世系树'
-    if (layout.componentIds.has('wen-guihe')) return '五华古长乐温氏大宗 · 温贵和公父子世系'
-    if (layout.componentIds.has('wen-junyou')) return '盛唐一门三公 · 济源左山八世金石世系树'
-    if (layout.componentIds.has('wen-qiao')) return '东晋始安忠武公温峤 · 郭家山墓志四世世系树'
+    if (layout.componentIds.has('wen-guihe')) return '五华古长乐温氏大宗 · 温贵和公五世实证世系树'
+    if (layout.componentIds.has('wen-junyou')) return '盛唐一门三公 · 太原温裕至济源左山十世金石世系树'
+    if (layout.componentIds.has('wen-tingyun')) return '晚唐花间词祖 · 温庭筠 / 温庭皓 / 温宪一门世系'
+    if (layout.componentIds.has('wen-qiao')) return '东晋始安忠武公温峤 · 郭家山墓志五世世系树'
     if (layout.componentIds.has('wen-wenning')) return '宋南雄知州温文宁 · 岭南广府支脉世系树'
-    if (layout.componentIds.has('wen-ruzhang')) return '江西宁都温氏四房 · 同辈支祖谱系'
+    if (layout.componentIds.has('wen-ruzhang')) return '江西宁都温氏四房 · 虔化令温誗父子五人谱系'
+    if (layout.componentIds.has('wen-fuan-pn')) return '普宁高埔新峰敦睦堂 · 温福安公四房世系树'
+    if (layout.componentIds.has('wen-zhonghe-mx')) return '梅县松口大塘 · 温仲和翰林与温靖侯父子世系'
+    if (layout.componentIds.has('wen-shizhen-xl')) return '揭西京溪园新寮 · 温世镇与温世铭胞兄弟世系'
     if (layout.componentIds.has('wen-zhongzhang')) return '浙南瑞安碗窑五至六世 · 温仲章公世系树'
     if (layout.componentIds.has('wen-dazhu')) return '浙南瑞安碗窑始迁祖 · 温天兴—温大珠世系'
     if (layout.componentIds.has('wen-zanbao')) return '粤东梅县渡台屏东—美浓 · 温赞宝父子世系'

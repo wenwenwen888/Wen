@@ -37,6 +37,8 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
   }, [location.pathname, villages]);
 
   const isOnWanyilangSpecial = location.pathname === '/special/wanyilang';
+  const isOnTangSpecial = location.pathname === '/special/tang-sangong';
+  const isOnHakkaSpecial = location.pathname === '/special/hakka-shicheng';
   const isOnGallery = location.pathname === '/gallery';
   const isOnHome = location.pathname === '/' || location.pathname === '';
 
@@ -136,7 +138,49 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
               findingsCount: 22,
               tags: ['数字特展', '族谱原页', '实拍画廊', '交互世系树'],
             }
-          : shareScope === 'current' && isOnGallery
+          : shareScope === 'current' && isOnTangSpecial
+            ? {
+                name: '盛唐一门三公 · 太原郡望与济源左山金石特展',
+                province: '晋 · 豫 · 陕 · 苏',
+                city: '太原祁县 · 焦作温县 · 济源 · 礼泉昭陵',
+                district: '正史与碑志原石双重实证',
+                town: '太原堂 · 三公堂',
+                summary:
+                  '以《旧唐书》《新唐书》《晋书》及欧阳询《虞恭公温彦博碑》、南京郭家山《温峤墓志》出土原石为据，系统呈现东晋温峤、初唐大雅/彦博/大有「一门三公」与晚唐济源左山温造—温庭筠一门五世望族风华。',
+                introduction:
+                  '内含唐虞恭公碑拓本、东晋温峤墓志、河南古温国故城实拍及四大晋唐正史世系树交互浏览。',
+                hallName: '太原堂 · 三公堂',
+                shrineName: '太原祁县旧里 · 昭陵虞恭公碑',
+                founder: '温峤 · 温大雅 · 温彦博 · 温大有 · 温庭筠',
+                branchName: '太原郡望 · 晋唐望族正史支脉',
+                migrationFrom: '河南温县古温国 → 山西太原祁县 → 南京幕府山 / 长安昭陵 / 济源左山',
+                timelineHighlight: '东晋咸和温峤墓志 · 贞观十一年欧阳询书碑 · 晚唐济源五世蝉联',
+                coverImageUrl: '/images/real/sn-p3-xy-lq-yanyu-wenyanbo.jpg',
+                findingsCount: 16,
+                tags: ['一门三公', '欧阳询碑', '温峤墓志', '太原郡望'],
+              }
+            : shareScope === 'current' && isOnHakkaSpecial
+              ? {
+                  name: '赣闽粤客家祖地 · 石城温坊、宁都四房与粤东大宗特展',
+                  province: '赣 · 闽 · 粤 · 港澳台',
+                  city: '石城 · 宁都 · 上杭 · 梅州 · 深圳 · 香港',
+                  district: '唐宋南迁核心播迁带',
+                  town: '温坊 · 长乐 · 古基坑 · 樟树滩',
+                  summary:
+                    '溯源唐末五代温同保公南迁江西石城温坊，串联宁都温誗与长乐四房、福建上杭九郎公二十世连续世系，并辐射梅州丙村、五华、兴宁、普宁新峰敦睦堂、揭西马辂及深港台湾客家温氏宗祠群落。',
+                  introduction:
+                    '内含五大客家实证世系树一键切换、《太原温氏族谱》原页书影及汀州古城、南雄珠玑巷、深圳沙尾与香港大埔温氏宗祠实拍。',
+                  hallName: '太原堂 · 六龙堂',
+                  shrineName: '石城温坊 · 宁都四房 · 香港樟树滩温氏宗祠',
+                  founder: '温同保公 → 上杭九郎公 / 宁都温誗四房 / 五华温贵和公',
+                  branchName: '赣闽粤客家温氏大宗支脉',
+                  migrationFrom: '江西石城温坊 → 宁都长乐 / 福建上杭 → 梅州粤东 / 粤北 / 港台海外',
+                  timelineHighlight: '唐末开基石城温坊 · 宋代播迁上杭宁都 · 明清盛行粤东与港台',
+                  coverImageUrl: '/images/real/hk-tp-zst.jpg',
+                  findingsCount: 28,
+                  tags: ['客家祖地', '石城温坊', '宁都四房', '上杭九郎公'],
+                }
+              : shareScope === 'current' && isOnGallery
             ? {
                 name: '全国温氏宗祠与原件实拍总画廊',
                 province: '全国 34 省',
@@ -190,6 +234,8 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     shareScope,
     activeVillage,
     isOnWanyilangSpecial,
+    isOnTangSpecial,
+    isOnHakkaSpecial,
     isOnGallery,
     villages.length,
     provinceCount,
@@ -224,7 +270,13 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     const suffix =
       shareScope === 'current' && activeVillage
         ? `-${activeVillage.name}`
-        : '';
+        : shareScope === 'current' && isOnWanyilangSpecial
+          ? '-万一郎公特展'
+          : shareScope === 'current' && isOnTangSpecial
+            ? '-盛唐一门三公特展'
+            : shareScope === 'current' && isOnHakkaSpecial
+              ? '-赣闽粤客家祖地特展'
+              : '';
     link.download = `中华温氏村落志-寻根分享海报${suffix}.png`;
     link.href = posterUrl;
     document.body.appendChild(link);
@@ -287,9 +339,13 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
                   ? `${activeVillage.name} · 村落分享海报`
                   : shareScope === 'current' && isOnWanyilangSpecial
                     ? '万一郎公数字特展 · 专属分享海报'
-                    : shareScope === 'current' && isOnGallery
-                      ? '全国宗祠实拍画廊 · 专属分享海报'
-                      : '温氏寻根 · 专属分享海报'}
+                    : shareScope === 'current' && isOnTangSpecial
+                      ? '盛唐一门三公特展 · 专属分享海报'
+                      : shareScope === 'current' && isOnHakkaSpecial
+                        ? '赣闽粤客家祖地特展 · 专属分享海报'
+                        : shareScope === 'current' && isOnGallery
+                          ? '全国宗祠实拍画廊 · 专属分享海报'
+                          : '温氏寻根 · 专属分享海报'}
               </h3>
               <p className="text-[11px] text-ink-muted">
                 长按海报图片可直接保存或转发微信 / 朋友圈
@@ -348,7 +404,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
                 >
                   {activeVillage
                     ? '当前村落'
-                    : isOnWanyilangSpecial
+                    : isOnWanyilangSpecial || isOnTangSpecial || isOnHakkaSpecial
                       ? '本特展页'
                       : isOnGallery
                         ? '影像画廊'

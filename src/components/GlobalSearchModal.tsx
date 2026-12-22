@@ -383,13 +383,15 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
                 </div>
               </div>
 
-              {/* 快捷通道 */}
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {/* 快捷通道（含三大标杆数字特展） */}
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
                 {[
-                  { label: '万一郎数字特展', to: '/special/wanyilang', icon: Sparkles },
+                  { label: '万一郎公特展', to: '/special/wanyilang', icon: Sparkles },
+                  { label: '盛唐一门三公特展', to: '/special/tang-sangong', icon: BookOpen },
+                  { label: '赣闽粤客家祖地特展', to: '/special/hakka-shicheng', icon: GitBranch },
                   { label: '全国村落地图', to: '/villages', icon: Compass },
-                  { label: '交互族谱世系树', to: '/lineage#family', icon: GitBranch },
-                  { label: '108幅宗祠画廊', to: '/gallery', icon: Camera },
+                  { label: '交互族谱世系树', to: '/lineage#family', icon: Users },
+                  { label: '全国宗祠画廊', to: '/gallery', icon: Camera },
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
@@ -510,7 +512,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
         {/* 底部快捷键提示条 */}
         <div className="hidden items-center justify-between border-t border-borderc bg-canvas/75 px-4 py-2 text-[11px] text-ink-muted sm:flex">
           <span>↑ ↓ 选择条目 · Enter 立即跳转 · ESC 关闭</span>
-          <span>支持繁简通用检索全库 {villages.length || 2664} 村 · {familyData.people.length} 位先祖</span>
+          <span>支持繁简通用检索全库 {villages.length || 2673} 村 · {familyData.people.length} 位先祖</span>
         </div>
       </div>
     </div>

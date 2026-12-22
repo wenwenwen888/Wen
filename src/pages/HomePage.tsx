@@ -37,7 +37,7 @@ export const HomePage: React.FC = () => {
   ]);
 
   useDocumentMeta({
-    description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2664} 座温姓聚居村落、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
+    description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2673} 座温姓聚居村落、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
     canonicalPath: '/',
   });
 
@@ -187,7 +187,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
-                {villages.length > 0 ? villages.length : loadingVillages ? '2,664' : 0}{' '}
+                {villages.length > 0 ? villages.length : loadingVillages ? '2,673' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </Link>
@@ -234,7 +234,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary group-hover:text-accent">
-                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,799' : 0}{' '}
+                {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : loadingVillages ? '7,950' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
             </Link>
@@ -251,7 +251,7 @@ export const HomePage: React.FC = () => {
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
               { id: 'root-finder', href: '#root-finder', label: '寻根匹配' },
-              { id: 'special-exhibit', href: '#special-exhibit', label: '万一郎特展' },
+              { id: 'special-exhibit', href: '#special-exhibit', label: '三大数字特展' },
               { id: 'gallery-film', href: '#gallery-film', label: '看短片 · 04:16' },
               { id: 'gallery-origins', href: '#gallery-origins', label: '01 姓氏源流' },
               { id: 'gallery-timeline', href: '#gallery-timeline', label: '02 历史演变' },
@@ -288,11 +288,31 @@ export const HomePage: React.FC = () => {
       {/* 30 秒跨省寻根智能匹配助手 */}
       <RootFinderSection />
 
-      {/* 标杆数字特展入口：万一郎公粤北至清远支脉 */}
+      {/* 三大标杆数字特展联展入口 */}
       <section
         id="special-exhibit"
         className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8"
       >
+        <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-accent">
+              <Landmark className="h-3.5 w-3.5 shrink-0" />
+              <span>主题策展 · 三大标杆数字特展</span>
+            </p>
+            <h2 className="mt-1 font-serif text-xl font-bold text-ink sm:text-2xl">
+              从太原郡望盛唐三公，到赣闽粤客家祖地与清远支脉
+            </h2>
+          </div>
+          <Link
+            to="/lineage#family"
+            className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
+          >
+            <span>查看全库实证世系树</span>
+            <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+          </Link>
+        </div>
+
+        {/* 主推旗舰特展：万一郎公 */}
         <Link
           to="/special/wanyilang"
           className="exhibit-card group grid items-center gap-4 overflow-hidden rounded-2xl border-accent/30 p-4 transition hover:border-accent hover:shadow-md sm:gap-6 sm:p-6 lg:grid-cols-12"
@@ -304,13 +324,13 @@ export const HomePage: React.FC = () => {
           <div className="min-w-0 lg:col-span-7">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-semibold text-white">
               <Landmark className="h-3 w-3 shrink-0" />
-              <span>标杆数字特展 · 一手族谱书影与祠堂实拍</span>
+              <span>特展一 · 一手族谱书影与祠堂实拍</span>
             </div>
-            <h2 className="mt-2.5 font-serif text-xl font-bold text-ink transition group-hover:text-accent sm:text-2xl">
+            <h3 className="mt-2.5 font-serif text-xl font-bold text-ink transition group-hover:text-accent sm:text-2xl">
               万一郎公 · 粤北至清远支脉数字特展
-            </h2>
+            </h3>
             <p className="mt-2 text-xs leading-relaxed text-ink-muted sm:text-sm">
-              完整串联明成化六年（1470）温万一郎公由福建上杭入粤翁源墨岭、新丰遥田定公围，再平行南播清远定安秉習公三大房及佛冈、英德、增城、从化、曲江 22 座同源村落——内含 4 页《太原温氏族谱》高清原书影、9 张宗祠航拍实拍与交互式七世族谱树。
+              完整串联明成化六年（1470）温万一郎公由福建上杭入粤翁源墨岭、新丰遥田定公围，再平行南播清远定安秉習公三大房及佛冈、英德、增城、从化、曲江 22 座同源村落——内含 4 页《太原温氏族谱》高清原书影、9 张宗祠航拍实拍与交互式连续族谱树。
             </p>
             <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent sm:text-sm">
               <span>进入四大展厅沉浸漫游</span>
@@ -338,6 +358,93 @@ export const HomePage: React.FC = () => {
             />
           </div>
         </Link>
+
+        {/* 并列双新特展：盛唐一门三公 & 赣闽粤客家祖地 */}
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          <Link
+            to="/special/tang-sangong"
+            className="exhibit-card group flex flex-col justify-between overflow-hidden rounded-2xl border-borderc p-4 transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md sm:p-5"
+          >
+            <div>
+              <div className="grid grid-cols-3 gap-2">
+                <img
+                  src="/images/real/sn-p3-xy-lq-yanyu-wenyanbo.jpg"
+                  alt="唐欧阳询书虞恭公温彦博碑拓本"
+                  loading="lazy"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src="/images/real/js-p3-nj-gl-wenqiaomudi.jpg"
+                  alt="东晋温峤墓志出土原石"
+                  loading="lazy"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src="/images/real/ha-jz-wx-shangyuan.jpg"
+                  alt="河南温县古温国故城遗址"
+                  loading="lazy"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+              </div>
+              <div className="mt-3.5 inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+                <ScrollText className="h-3 w-3 shrink-0" />
+                <span>特展二 · 晋唐郡望与金石考古实证</span>
+              </div>
+              <h3 className="mt-2 font-serif text-lg font-bold text-ink transition group-hover:text-accent sm:text-xl">
+                盛唐一门三公 · 太原郡望与济源左山金石特展
+              </h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-ink-muted sm:text-sm">
+                以正史《旧唐书》《新唐书》《晋书》与欧阳询《虞恭公温彦博碑》、南京郭家山《温峤墓志》原石为据，系统展陈太原祁县望族、初唐大雅/彦博/大有「一门三公」与晚唐济源左山温造—温璋—温庭筠一门五世实证世系。
+              </p>
+            </div>
+            <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent">
+              <span>参观晋唐金石与三公世系展厅</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 transition group-hover:translate-x-0.5" />
+            </div>
+          </Link>
+
+          <Link
+            to="/special/hakka-shicheng"
+            className="exhibit-card group flex flex-col justify-between overflow-hidden rounded-2xl border-borderc p-4 transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md sm:p-5"
+          >
+            <div>
+              <div className="grid grid-cols-3 gap-2">
+                <img
+                  src="/images/real/genealogy/jiulang-shixi-p56-57.jpg"
+                  alt="上杭九郎公世系族谱原页"
+                  loading="lazy"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src="/images/real/fj-p4-ly-ct-shexiajiao.jpg"
+                  alt="福建汀州古城墙实拍"
+                  loading="lazy"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src="/images/real/hk-tp-zst.jpg"
+                  alt="香港大埔樟树滩温氏宗祠实拍"
+                  loading="lazy"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+              </div>
+              <div className="mt-3.5 inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+                <GitBranch className="h-3 w-3 shrink-0" />
+                <span>特展三 · 唐宋南迁与客家大宗</span>
+              </div>
+              <h3 className="mt-2 font-serif text-lg font-bold text-ink transition group-hover:text-accent sm:text-xl">
+                赣闽粤客家祖地 · 石城温坊、宁都四房与粤东大宗特展
+              </h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-ink-muted sm:text-sm">
+                聚焦唐末五代温同保公南迁江西石城温坊，串联宁都温誗与长乐四房（德/行/忠/信）、福建上杭九郎公二十世连续世系、梅州兴宁五华、普宁新峰敦睦堂与揭西马辂及港台海外客家温氏宗祠群落，支持五大实证世系树一键切换。
+              </p>
+            </div>
+            <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent">
+              <span>进入客家祖地与四房世系展厅</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 transition group-hover:translate-x-0.5" />
+            </div>
+          </Link>
+        </div>
       </section>
 
       <section id="gallery-film" className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8">
