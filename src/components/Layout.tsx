@@ -99,13 +99,14 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   }, []);
 
   const navItems = [
-    { to: '/', label: '起源展厅', icon: Landmark, end: true },
-    { to: '/villages', label: '地区筛选与群落地图', icon: Compass, end: false },
-    { to: '/lineage', label: '迁徙脉络与字辈', icon: GitBranch, end: false },
-    { to: '/gallery', label: '宗祠影像画廊', icon: Camera, end: false },
+    { to: '/', label: '起源展厅', mobileLabel: '起源展厅', icon: Landmark, end: true },
+    { to: '/villages', label: '全国村落', mobileLabel: '地区筛选与群落地图', icon: Compass, end: false },
+    { to: '/lineage', label: '迁徙世系', mobileLabel: '迁徙脉络与字辈', icon: GitBranch, end: false },
+    { to: '/gallery', label: '影像画廊', mobileLabel: '宗祠影像画廊', icon: Camera, end: false },
     {
       to: '/editor',
-      label: '本地录入编辑',
+      label: '录入编辑',
+      mobileLabel: '本地录入编辑',
       icon: FileEdit,
       end: false,
     },
@@ -114,54 +115,56 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   return (
     <div className="flex min-h-screen flex-col bg-canvas text-ink">
       <header className="sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc bg-surface/95 backdrop-blur-md">
-        <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6">
-          <Link
-            to="/"
-            aria-label="中华温氏村落志 · 返回首页"
-            title="中华温氏村落志 · 返回首页"
-            className="group inline-flex shrink-0 items-center rounded-xl focus:outline-none focus:ring-2 focus:ring-accent/40"
-          >
-            <img
-              src="/images/wen-seal.png"
-              alt="温 · 中华温氏村落志"
-              className="h-9 w-9 rounded-xl shadow-sm transition duration-200 group-hover:scale-105 group-hover:shadow sm:h-10 sm:w-10"
-            />
-          </Link>
+        <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-5 lg:px-6">
+          <div className="flex min-w-0 items-center gap-2 lg:gap-4">
+            <Link
+              to="/"
+              aria-label="中华温氏村落志 · 返回首页"
+              title="中华温氏村落志 · 返回首页"
+              className="group inline-flex shrink-0 items-center rounded-xl focus:outline-none focus:ring-2 focus:ring-accent/40"
+            >
+              <img
+                src="/images/wen-seal.png"
+                alt="温 · 中华温氏村落志"
+                className="h-9 w-9 rounded-xl shadow-sm transition duration-200 group-hover:scale-105 group-hover:shadow sm:h-10 sm:w-10"
+              />
+            </Link>
 
-          <nav className="hidden items-center gap-1 lg:flex">
-            {navItems.map((item) => {
-              const Icon = item.icon;
-              return (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  end={item.end}
-                  className={({ isActive }) =>
-                    `flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition ${
-                      isActive
-                        ? 'bg-accent text-white shadow-sm'
-                        : 'text-ink-muted hover:bg-surface-muted hover:text-ink'
-                    }`
-                  }
-                >
-                  <Icon className="h-4 w-4" />
-                  <span>{item.label}</span>
-                </NavLink>
-              );
-            })}
-          </nav>
+            <nav className="hidden shrink-0 items-center gap-1 lg:flex">
+              {navItems.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    end={item.end}
+                    className={({ isActive }) =>
+                      `inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 text-sm font-medium transition ${
+                        isActive
+                          ? 'bg-accent text-white shadow-sm'
+                          : 'text-ink-muted hover:bg-surface-muted hover:text-ink'
+                      }`
+                    }
+                  >
+                    <Icon className="h-4 w-4 shrink-0" />
+                    <span>{item.label}</span>
+                  </NavLink>
+                );
+              })}
+            </nav>
+          </div>
 
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <div className="flex shrink-0 items-center gap-1.5">
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
               title="全站快捷搜索（支持 Cmd/Ctrl + K）"
               aria-label="全站快捷搜索"
-              className="inline-flex h-8 w-8 items-center justify-center gap-1.5 rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
+              className="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
             >
               <Search className="h-3.5 w-3.5 shrink-0 text-accent" />
-              <span className="hidden whitespace-nowrap text-ink-muted xl:inline">搜村落/先祖</span>
-              <kbd className="hidden rounded border border-borderc bg-surface px-1 py-0.5 font-mono text-[10px] text-ink-muted xl:inline">
+              <span className="hidden text-ink-muted xl:inline">搜索</span>
+              <kbd className="hidden rounded border border-borderc bg-surface px-1 py-0.5 font-mono text-[10px] leading-none text-ink-muted lg:inline">
                 ⌘K
               </kbd>
             </button>
@@ -171,7 +174,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               onClick={() => setShelfOpen(true)}
               title="查看我收藏的温姓村落与最近浏览足迹"
               aria-label="我的收藏与足迹"
-              className={`relative inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
+              className={`relative inline-flex h-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
                 favoriteIds.length > 0
                   ? 'border-amber-500/45 bg-amber-50/90 text-amber-800 hover:border-amber-500'
                   : 'border-borderc bg-canvas text-ink hover:border-accent'
@@ -182,7 +185,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                   favoriteIds.length > 0 ? 'fill-amber-500 text-amber-500' : 'text-accent'
                 }`}
               />
-              <span className="hidden whitespace-nowrap md:inline">收藏</span>
+              <span className="hidden xl:inline">收藏</span>
               {favoriteIds.length > 0 && (
                 <span className="inline-flex min-w-[16px] items-center justify-center rounded-full bg-amber-500 px-1 text-[10px] font-bold leading-4 text-white">
                   {favoriteIds.length}
@@ -193,12 +196,13 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             <button
               type="button"
               onClick={toggleTheme}
-              title="切换页面视觉风格"
-              className="inline-flex h-8 w-8 items-center justify-center gap-1.5 rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
+              title={`当前：${theme === 'museum' ? '博物馆展陈' : '新中式方志'}，点击切换`}
+              aria-label="切换页面视觉风格"
+              className="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-9 xl:w-auto xl:px-2.5"
             >
               <Palette className="h-3.5 w-3.5 shrink-0 text-accent" />
-              <span className="hidden whitespace-nowrap sm:inline">
-                {theme === 'museum' ? '博物馆展陈' : '新中式方志'}
+              <span className="hidden xl:inline">
+                {theme === 'museum' ? '博物馆' : '方志风'}
               </span>
             </button>
 
@@ -206,24 +210,26 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               type="button"
               onClick={toggleFontScale}
               title="切换标准或大字阅读模式"
-              className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
+              aria-label="切换字号模式"
+              className={`inline-flex h-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
                 fontScale === 'large'
                   ? 'border-accent bg-accent-soft text-accent'
                   : 'border-borderc bg-canvas text-ink hover:border-accent'
               }`}
             >
               <Type className="h-3.5 w-3.5 shrink-0" />
-              <span className="whitespace-nowrap">{fontScale === 'large' ? '大字' : '标准'}</span>
+              <span>{fontScale === 'large' ? '大字' : '标准'}</span>
             </button>
 
             <button
               type="button"
               onClick={() => openGlossary()}
               title="打开宗族文化白话小词典"
-              className="hidden h-9 items-center justify-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 text-xs font-medium text-ink transition hover:border-accent md:inline-flex"
+              aria-label="宗族文化词典"
+              className="hidden h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent md:inline-flex xl:w-auto xl:px-2.5"
             >
               <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
-              <span className="whitespace-nowrap">文化词典</span>
+              <span className="hidden xl:inline">词典</span>
             </button>
 
             <button
@@ -231,16 +237,16 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               onClick={() => setShareOpen(true)}
               title="生成温氏寻根分享海报与二维码"
               aria-label="分享海报"
-              className="inline-flex h-8 items-center justify-center gap-1 rounded-lg border border-accent/40 bg-accent-soft px-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white sm:h-9 sm:px-3"
+              className="inline-flex h-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border border-accent/40 bg-accent-soft px-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white sm:h-9 sm:px-3"
             >
               <Share2 className="h-3.5 w-3.5 shrink-0" />
-              <span className="whitespace-nowrap">分享</span>
+              <span>分享</span>
             </button>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen((v) => !v)}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent sm:h-9 sm:w-9 lg:hidden"
+              className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent sm:h-9 sm:w-9 lg:hidden"
               aria-label="展开导航菜单"
             >
               {mobileMenuOpen ? <X className="h-4 w-4 shrink-0" /> : <Menu className="h-4 w-4 shrink-0" />}
@@ -266,7 +272,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                     }
                   >
                     <Icon className="h-4 w-4" />
-                    <span>{item.label}</span>
+                    <span>{item.mobileLabel}</span>
                   </NavLink>
                 );
               })}
