@@ -27,8 +27,16 @@ const PRESETS: Array<{ label: string; query: RootQuery }> = [
     query: { region: '清远', poem: '大所道秉观能', keyword: '' },
   },
   {
+    label: '闽西 · 上杭九郎公总脉',
+    query: { region: '上杭', poem: '', keyword: '九郎' },
+  },
+  {
     label: '粤北 · 万一郎公脉络',
     query: { region: '', poem: '', keyword: '万一郎' },
+  },
+  {
+    label: '粤东 · 梅县兴宁/五华',
+    query: { region: '梅州', poem: '', keyword: '良善' },
   },
   {
     label: '客家 · 德若斯云',

@@ -56,14 +56,27 @@ const PAD_X = 36
 const PAD_Y = 30
 const GUTTER_W = 76
 
-const WANYILANG_GEN_LABELS: Record<number, string> = {
-  0: '二十六世',
-  1: '二十七世',
-  2: '二十八世',
-  3: '二十九世',
-  4: '三十世',
-  5: '三十一世',
-  6: '三十二世',
+const JIULANG_20GEN_LABELS: Record<number, string> = {
+  0: '十三世',
+  1: '十四世',
+  2: '十五世',
+  3: '十六世',
+  4: '十七世',
+  5: '十八世',
+  6: '十九世',
+  7: '二十世',
+  8: '二十一世',
+  9: '二十二世',
+  10: '二十三世',
+  11: '二十四世',
+  12: '二十五世',
+  13: '二十六世',
+  14: '二十七世',
+  15: '二十八世',
+  16: '二十九世',
+  17: '三十世',
+  18: '三十一世',
+  19: '三十二世',
 }
 
 function extractShortMeta(person: Person, villageName?: string): string {
@@ -274,10 +287,10 @@ function buildTreeLayout(
     }
   }
 
-  const isWanyilangTree = componentIds.has('wen-wanyilang') && componentIds.has('wen-qianbalang')
+  const isJiulangSuperTree = componentIds.has('wen-junquan') && componentIds.has('wen-wanyilang')
   const isBingxiTree = componentIds.has('bingxi')
   const rowLabels = uniqueGens.map(g => {
-    if (isWanyilangTree && WANYILANG_GEN_LABELS[g]) return WANYILANG_GEN_LABELS[g]
+    if (isJiulangSuperTree && JIULANG_20GEN_LABELS[g]) return JIULANG_20GEN_LABELS[g]
     if (isBingxiTree) {
       if (g === 0) return '始祖一世'
       if (g === 1) return '二世三房'
@@ -468,25 +481,31 @@ export function FamilyTreeGraph({
 
   // 同脉衔接提示（不编造空缺代次，提供一键跳转）
   const bridgeBanner = useMemo(() => {
-    if (layout.componentIds.has('wen-wanyilang')) {
+    if (layout.componentIds.has('wen-junquan') && layout.componentIds.has('wen-wanyilang')) {
       return {
-        text: '明成化六年（1470）由福建上杭迁广东翁源墨岭，七世二十二人全链已据族谱原页实录。',
+        text: '据《太原温氏族谱》原页实录：十三世上杭一世祖温均全（少九郎公）至三十二世温政公九子共二十世四十二人已全链贯通（含博罗、宁都、白玉窠、武平、海丰、永定河头、翁源、新丰、清远、增城等支）。',
         actions: [
-          { label: '上溯：上杭一世祖 温均全（少九郎公）', id: 'wen-junquan' },
-          { label: '查看同源分支：清远定安 秉習公三大房（万一郎11世孙）', id: 'bingxi' },
+          ...(focusId !== 'wen-junquan'
+            ? [{ label: '定位 13世：上杭一世 温均全', id: 'wen-junquan' }]
+            : []),
+          ...(focusId !== 'wen-wanyilang'
+            ? [{ label: '定位 27世：入粤始祖 温万一郎公', id: 'wen-wanyilang' }]
+            : []),
+          { label: '上溯石城温坊：温同保公', id: 'wen-tongbao' },
+          { label: '分支：清远定安 秉習公三大房', id: 'bingxi' },
         ],
       }
     }
     if (layout.componentIds.has('bingxi')) {
       return {
         text: '据《井头寮村文稿》记：秉習公原籍新丰遥田定公围，系万一郎公第11世孙（与佛冈水头仓边温宗昂支系同源平行分支；中间世次待核老谱）。',
-        actions: [{ label: '上溯源流：查看 温万一郎公 七世世系树', id: 'wen-wanyilang' }],
+        actions: [{ label: '上溯源流：查看 上杭九郎公→万一郎公 二十世总脉树', id: 'wen-wanyilang' }],
       }
     }
-    if (focusId === 'wen-junquan') {
+    if (focusId === 'wen-tongbao') {
       return {
-        text: '温均全（少九郎公）为上杭一世祖，下传十四世至千八郎公、十五世至万一郎公（中间世次以谱页摘要为准）。',
-        actions: [{ label: '下接主干：查看 温千八郎公 → 温万一郎公 世系树', id: 'wen-wanyilang' }],
+        text: '温同保公（847—921）为唐末五代江西石城温坊总始祖，宋代裔孙温均全（少九郎公）自石城温坊迁福建上杭开基（因各谱世次略有异说，严守原则不强行画父子连线）。',
+        actions: [{ label: '下接迁闽入粤主脉：上杭九郎公 温均全 → 万一郎公世系树', id: 'wen-junquan' }],
       }
     }
     if (layout.componentIds.has('wen-dazhu') && !layout.componentIds.has('wen-zhongzhang')) {
@@ -505,8 +524,12 @@ export function FamilyTreeGraph({
   }, [layout.componentIds, focusId])
 
   const treeTitle = useMemo(() => {
-    if (layout.componentIds.has('wen-wanyilang')) return '万一郎（永良）公 · 翁源—新丰—清远七世世系树'
+    if (layout.componentIds.has('wen-junquan') && layout.componentIds.has('wen-wanyilang')) {
+      return '上杭九郎公（温均全）→ 万一郎公 · 闽粤二十世连续世系树'
+    }
     if (layout.componentIds.has('bingxi')) return '秉習公 · 清远龙塘定安三大房世系树'
+    if (layout.componentIds.has('wen-liangshan')) return '梅县石坑—兴宁四大派 · 温良善公支脉世系树'
+    if (layout.componentIds.has('wen-guihe')) return '五华古长乐温氏大宗 · 温贵和公父子世系'
     if (layout.componentIds.has('wen-junyou')) return '盛唐一门三公 · 济源左山八世金石世系树'
     if (layout.componentIds.has('wen-qiao')) return '东晋始安忠武公温峤 · 郭家山墓志四世世系树'
     if (layout.componentIds.has('wen-wenning')) return '宋南雄知州温文宁 · 岭南广府支脉世系树'

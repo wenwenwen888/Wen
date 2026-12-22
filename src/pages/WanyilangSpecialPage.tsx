@@ -374,7 +374,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                 {[
                   { num: '1470', unit: '年', label: '万一郎入粤墨岭' },
                   { num: String(totalLinkedVillages), unit: '座', label: '同源村落专档' },
-                  { num: '28', unit: '位', label: '实证先祖世系' },
+                  { num: '47', unit: '位', label: '二十世实证先祖' },
                   { num: String(EXHIBITION_GALLERY.length), unit: '幅', label: '原页书影与实拍' },
                 ].map((stat) => (
                   <div
@@ -567,27 +567,38 @@ export const WanyilangSpecialPage: React.FC = () => {
                 第二展厅 · 实证世系与字辈
               </p>
               <h2 className="mt-1 font-serif text-xl font-bold text-ink sm:text-2xl">
-                万一郎七世主干 & 清远定安秉習公三大房交互族谱树
+                上杭九郎公二十世总脉 & 清远定安秉習公三大房交互族谱树
               </h2>
             </div>
 
-            <div className="inline-flex rounded-xl border border-borderc bg-canvas p-1 text-xs">
+            <div className="inline-flex flex-wrap rounded-xl border border-borderc bg-canvas p-1 text-xs">
               <button
                 type="button"
-                onClick={() => setTreeFocusId('wen-wanyilang')}
-                className={`rounded-lg px-3 py-1.5 font-semibold transition ${
-                  treeFocusId !== 'bingxi' &&
-                  !['guangong', 'guanjing', 'guanchang', 'yilin'].includes(treeFocusId)
+                onClick={() => setTreeFocusId('wen-junquan')}
+                className={`rounded-lg px-2.5 py-1.5 font-semibold transition ${
+                  treeFocusId === 'wen-junquan'
                     ? 'bg-accent text-white shadow-sm'
                     : 'text-ink-muted hover:text-ink'
                 }`}
               >
-                万一郎七世主干（22人）
+                上杭一世·九郎公（13世）
+              </button>
+              <button
+                type="button"
+                onClick={() => setTreeFocusId('wen-wanyilang')}
+                className={`rounded-lg px-2.5 py-1.5 font-semibold transition ${
+                  treeFocusId !== 'wen-junquan' &&
+                  !['bingxi', 'guangong', 'guanjing', 'guanchang', 'yilin'].includes(treeFocusId)
+                    ? 'bg-accent text-white shadow-sm'
+                    : 'text-ink-muted hover:text-ink'
+                }`}
+              >
+                万一郎入粤主干（27世）
               </button>
               <button
                 type="button"
                 onClick={() => setTreeFocusId('bingxi')}
-                className={`rounded-lg px-3 py-1.5 font-semibold transition ${
+                className={`rounded-lg px-2.5 py-1.5 font-semibold transition ${
                   ['bingxi', 'guangong', 'guanjing', 'guanchang', 'yilin'].includes(treeFocusId)
                     ? 'bg-accent text-white shadow-sm'
                     : 'text-ink-muted hover:text-ink'

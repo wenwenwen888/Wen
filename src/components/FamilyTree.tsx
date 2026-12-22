@@ -12,10 +12,11 @@ const action = 'inline-flex min-h-[40px] items-center justify-center rounded-lg 
 const initial = db as Family
 
 const WANYILANG_IDS = [
-  'wen-junquan',
   'wen-qianbalang',
   'wen-wanyilang',
+  'wen-wanerlang',
   'wen-wansilang',
+  'wen-wanwulang',
   'wen-baiyilang',
   'wen-baierlang',
   'wen-baisanlang',
@@ -42,12 +43,48 @@ const WANYILANG_IDS = [
   'yilin',
 ]
 
+const HAKKA_ROOT_IDS = [
+  'wen-tongbao',
+  'wen-xun-sc',
+  'wen-yuangao',
+  'wen-junquan',
+  'wen-linwulang',
+  'wen-wuerlang-15',
+  'wen-shiliulang-16',
+  'wen-wulang-17',
+  'wen-shisanlang-18',
+  'wen-sanwulang-19',
+  'wen-shiyilang-bl',
+  'wen-shisilang-20',
+  'wen-sanliulang-nd',
+  'wen-sanwulang-21',
+  'wen-shijiulang-22',
+  'wen-sanjiulang-byk',
+  'wen-nianliulang-23',
+  'wen-wuqilang-24',
+  'wen-baiwulang-wp',
+  'wen-bailiulang-hf',
+  'wen-baiqilang-25',
+  'wen-liangshan',
+  'wen-ziliang-xn',
+  'wen-zijun-xn',
+  'wen-guihe',
+  'wen-dayilang-wh',
+  'wen-liangzheng-ml',
+]
+
 const PERSON_GROUPS: Array<{ id: string; label: string; defaultFocus?: string; match: (id: string) => boolean }> = [
   {
     id: 'wanyilang',
     label: '万一郎—新丰—清远',
     defaultFocus: 'wen-wanyilang',
     match: id => WANYILANG_IDS.includes(id),
+  },
+  {
+    id: 'hakka_jiulang',
+    label: '石城—上杭九郎—粤东客家',
+    defaultFocus: 'wen-junquan',
+    match: id => HAKKA_ROOT_IDS.includes(id),
   },
   { id: 'all', label: '全部人物', defaultFocus: 'wen-wanyilang', match: () => true },
   {
@@ -262,7 +299,7 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" />
               <input
                 className="w-full rounded-lg border border-borderc bg-canvas py-1.5 pl-9 pr-8 text-xs text-ink focus:border-accent focus:outline-none sm:text-sm"
-                placeholder="查先祖姓名，如：万一郎、宗昂、秉習、温峤"
+                placeholder="查先祖姓名，如：九郎、万一郎、温同保、温良善"
                 value={query}
                 onChange={e => {
                   setQuery(e.target.value)
