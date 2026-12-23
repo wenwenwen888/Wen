@@ -1933,5 +1933,108 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "js-p4-sq-siy-wenzhuang",
+    "name": "徐州市铜山区房村镇废黄河·温庄闸水利节点（与窦家温庄同源）",
+    "aliases": [
+      "铜山温庄闸",
+      "房村温庄"
+    ],
+    "province": "江苏省",
+    "regionPath": [
+      "江苏省",
+      "徐州市",
+      "铜山区",
+      "房村镇",
+      "窦家村·温庄闸水利节点"
+    ],
+    "city": "徐州市",
+    "district": "铜山区",
+    "town": "房村镇",
+    "coordinates": {
+      "lng": 117.476,
+      "lat": 34.0658,
+      "precision": "exact",
+      "note": "江苏省徐州市铜山区房村镇窦家村温庄及废黄河温庄闸实测坐标（同 js-p3-xz-ts-doujiawenzhuang）"
+    },
+    "clusterGroup": "苏北黄淮温氏群落",
+    "dialectGroup": "中原官话徐淮片",
+    "settlementType": "宗祠/片区聚落",
+    "tags": [
+      "江苏省",
+      "徐州市",
+      "铜山区",
+      "房村镇",
+      "苏皖温氏",
+      "黄河故道",
+      "温庄闸",
+      "水利线索",
+      "P15区划勘正"
+    ],
+    "summary": "水利部淮河水利委员会沂沭泗水利网文献记载之废黄河骨干水闸“温庄闸”，原误归宿迁市泗阳县，经核查原文路线与徐州水闸档案，确凿位于江苏省徐州市铜山区房村镇（窦家村温庄旁），与已有档案 js-p3-xz-ts-doujiawenzhuang 指向同一聚落片区。",
+    "introduction": "在水利部淮河水利委员会沂沭泗水利网（yss.hrc.gov.cn）公开的废黄河故道考察资料中，明确记载考察组沿废黄河顺流而下，依次查看“水口水库、崔贺庄水库、温庄闸、镇河铜牛（睢宁县铁牛村）、庆安水库、黄河北闸”。早期 P4.3 建档因仅见“废黄河”而误将其归入下游宿迁市泗阳县。\n\n经复核原文路线及《徐州市水闸技术整编》、江苏省政府采购网“温庄闸除险加固工程”等公开水利档案，水口水库、崔贺庄水库与温庄闸均在江苏省徐州市铜山区境内，其中温庄闸明确坐落于铜山区房村镇窦家村温庄自然村旁的废黄河河道上，为徐州黄河故道重要节制控制枢纽，与徐州市既有档案 js-p3-xz-ts-doujiawenzhuang（窦家·温庄）系同一地理单元。",
+    "ancestralHall": {
+      "hallName": "太原堂",
+      "locationNote": "徐州市铜山区房村镇窦家村温庄及废黄河温庄闸旁",
+      "description": "水利枢纽节点线索，对应铜山区房村镇窦家村温庄自然村（详参主档 js-p3-xz-ts-doujiawenzhuang）。"
+    },
+    "lineage": {
+      "founder": "待核",
+      "generationNumber": null,
+      "branchId": "branch-js-p3-tongshan-fangcun",
+      "branchName": "徐州铜山房村黄河故道温氏支脉",
+      "generationPoem": [],
+      "generationPoemNote": "同主档 js-p3-xz-ts-doujiawenzhuang，待实地采录。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "当代",
+        "title": "淮河水利委员会废黄河考察录载铜山房村“温庄闸”",
+        "detail": "水利部淮河水利委员会沂沭泗水利网公开废黄河考察纪行，沿铜山水口水库、崔贺庄水库至房村镇温庄闸一路顺流向东入睢宁县。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4c-js-subei.jpg",
+        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "淮河水利委员会沂沭泗水利网：沿废黄河故道顺流考察温庄闸纪实",
+        "publisher": "水利部淮河水利委员会",
+        "date": "2023",
+        "summary": "原文记沿废黄河自铜山水口水库、崔贺庄水库经温庄闸入睢宁铁牛村、庆安水库，确证温庄闸地处徐州铜山而非宿迁泗阳。",
+        "url": "http://yss.hrc.gov.cn/main/jnzx/28009.jhtml",
+        "grade": "A"
+      },
+      {
+        "title": "徐州市铜山区房村镇行政区划（含窦家村、温刘村）",
+        "publisher": "维基百科",
+        "date": "2026",
+        "summary": "确认房村镇为江苏省徐州市铜山区下辖建制镇，废黄河穿境而过，温庄闸位于镇域窦家村温庄旁。",
+        "url": "https://zh.wikipedia.org/zh-cn/%E6%88%BF%E6%9D%91%E9%95%87_(%E5%BE%90%E5%B7%9E%E5%B8%82)",
+        "grade": "B"
+      }
+    ],
+    "auditGroup": "P4.3 苏皖淮海与江淮核心县下沉",
+    "findings": [
+      {
+        "item": "流域水利公文路线核证与跨市误归勘正",
+        "source": "水利部淮河水利委员会（yss.hrc.gov.cn）",
+        "status": "已核原文",
+        "detail": "直接核对 28009.jhtml 原文，考察序列为“水口水库→崔贺庄水库→温庄闸→镇河铜牛（睢宁县铁牛村）→庆安水库→黄河北闸”，确证“温庄闸”位于江苏省徐州市铜山区房村镇窦家村温庄旁，原归宿迁泗阳县系误归，且与既有主档 js-p3-xz-ts-doujiawenzhuang 同源。",
+        "url": "http://yss.hrc.gov.cn/main/jnzx/28009.jhtml"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-23"
   }
 ]

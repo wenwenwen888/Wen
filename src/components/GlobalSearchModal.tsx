@@ -383,12 +383,14 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
                 </div>
               </div>
 
-              {/* 快捷通道（含三大标杆数字特展） */}
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+              {/* 快捷通道（含五大标杆数字特展） */}
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {[
                   { label: '万一郎公特展', to: '/special/wanyilang', icon: Sparkles },
                   { label: '盛唐一门三公特展', to: '/special/tang-sangong', icon: BookOpen },
-                  { label: '赣闽粤客家祖地特展', to: '/special/hakka-shicheng', icon: GitBranch },
+                  { label: '赣闽粤客家祖地', to: '/special/hakka-shicheng', icon: GitBranch },
+                  { label: '巴蜀湖广迁徙特展', to: '/special/bashu-huguang', icon: MapPin },
+                  { label: '港澳台海外侨脉', to: '/special/hmt-overseas', icon: Compass },
                   { label: '全国村落地图', to: '/villages', icon: Compass },
                   { label: '交互族谱世系树', to: '/lineage#family', icon: Users },
                   { label: '全国宗祠画廊', to: '/gallery', icon: Camera },

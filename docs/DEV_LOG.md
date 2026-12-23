@@ -782,3 +782,21 @@
   - **A2 互动字辈辈分计算器与字辈卡海报**：新增 [GenerationCalculatorModal.tsx](../src/components/GenerationCalculatorModal.tsx) 与 [generationCardPoster.ts](../src/utils/generationCardPoster.ts)，支持全站 403 村/82 支脉九族上下五代排辈、宗亲辈差称谓速算与 `1080×1560` 朱砂/黛青竖版「太原堂 · 温氏字辈卡」高清 PNG 导出（微信长按转发）；
   - **A3 三千年迁徙动态演进地图**：新增 [MigrationHistoryMap.tsx](../src/components/MigrationHistoryMap.tsx) 挂载至 `/lineage#migration-map`，离线全国底图动态演绎先秦至近现代六大朝代 28 条史载流光飞线，支持播放/暂停、累计/当朝切换、全屏沉浸与高清 PNG 导出；
   - **A4 PWA 离线安装与微信横版 OG 封面**：新增 `manifest.webmanifest`、网络优先防白屏 `sw.js`、双尺寸 PWA 图标与 `1200×630` 横版方志 `og-cover.jpg`，经桌面端、移动端与 `@media print` 无头浏览器全项验收 0 报错、0 横向溢出。
+
+---
+
+### 2026-12-23 · P15 组合 B 收官：6 处跨区划误归勘正、五大标杆数字特展（195 人物）与 173 幅全国实拍图库
+- **B1 · 6 处跨区划历史误归深度复核与勘正**：
+  - 逐一调阅原典《天下郡国利病书》卷四十九《大同府志土堡》、《乾隆长沙府志》卷六、淮河水利委员会沂沭泗原文、400 页集双高速环评报告及民政部国家地名信息库，完成 **5 处跨县市迁正 + 1 处原地勘正**：
+    1. `sx-p4-cz-lz-wenjiazhuangpu`：长治潞州区 → **山西省朔州市怀仁市毛家皂镇古温家庄堡（今温庄村）**；
+    2. `hn-p4-cs-nx-wenjiatangchong`：长沙宁乡市 → **湖南省益阳市赫山区（旧益阳县桂华乡十七八都温家塘）**，并析分原混拼之望城白箬铺曾氏墓地文献；
+    3. `js-p4-sq-siy-wenzhuang`：宿迁泗阳县 → **江苏省徐州市铜山区房村镇废黄河温庄闸片区**（与 `js-p3-xz-ts-doujiawenzhuang` 互参）；
+    4. `jl-p3-ly-df-wenjiafenfang`：辽源东丰县 → **吉林省四平市铁西区平西乡温家粉房**（原属梨树县，环评点位 A3 距梨树服务区 400m）；
+    5. `hb-hg-tf-guanshanzhai-wenjiadawan`（保留原 `id`）：黄冈团风县 → **湖北省武汉市新洲区凤凰镇关圣寨村温家凹湾（明清旧黄冈县庶安乡关山寨温家大湾）**，同步勘正 [qingyuan-lineages.json](../data/lineages/qingyuan-lineages.json) 7 处描述；
+    6. `qh-p3-xn-cz-wjg`：西宁城中区南川 → **青海省西宁市城东区乐家湾镇大南山温家沟片区**，并向 [regions-index.json](../data/regions/regions-index.json) 补入西宁市「城东区」。
+- **B2 · 升级「五大标杆数字特展」矩阵 + 50 位实证先祖世系扩容**：
+  - [people.json](../data/people/people.json) 新增 **50 位历史先祖 / 33 条父子与兄弟关系**（全库达 **195 位先祖 / 150 条关系 / 24 棵连通世系树**，`validateFamily` 0 报错、0 环路、严守不伪造中间世系桥梁红线），涵盖成都华阳明代五世科举望族、黄冈清河堂三大房、资兴东冲、梅县→浏阳、重庆梁平、台湾新竹峨眉道开公→「温五德」、香港沙头角担水坑—榕树凹—西贡三代、香港大埔樟树滩双房与梅县松口→雅加达父子链；
+  - 新建特展四 [BashuHuguangSpecialPage.tsx](../src/pages/BashuHuguangSpecialPage.tsx)（`/special/bashu-huguang`）与特展五 [HmtOverseasSpecialPage.tsx](../src/pages/HmtOverseasSpecialPage.tsx)（`/special/hmt-overseas`），全面接入 [SpecialExhibitionNav.tsx](../src/components/SpecialExhibitionNav.tsx)、[HomePage.tsx](../src/pages/HomePage.tsx)、[SharePosterModal.tsx](../src/components/SharePosterModal.tsx)、[GlobalSearchModal.tsx](../src/components/GlobalSearchModal.tsx)、[FamilyTreeGraph.tsx](../src/components/FamilyTreeGraph.tsx)、[App.tsx](../src/App.tsx) 与 [build-seo.mjs](../scripts/build-seo.mjs)（`sitemap.xml` 2,716 条 URL）。
+- **B3 · 全国公版实拍与古籍原件图库跃升至 173 幅（+65 幅，34/34 省全满贯）**：
+  - 分南北两路从 Wikimedia Commons 严格筛选公版/CC 许可高清实拍与古籍方志原件 **+65 幅**（南方 35 幅 + 北方与港澳台 30 幅），全部经 Contact Sheet 逐幅目视审图质检并自动生成 `640px` WebP 缩略图（全库 **156 张**缩略图 100% 同步）；涵盖清嘉庆台湾县知县温溶原碑、台东鹿野新元昌茶叶剪、香港马料水新村牌坊、清代《新都县志》《民国新修合川县志》《宁都直隶州志》《广西舆地全图》《莱州府昌邑县城垣图》与汉代张掖昭武简牍，**彻底打破江西（0→5）与广西（0→3）零实拍空白**；
+  - 全库统计：`2,673` 村 / `2,045` 已核实 / `8,218` 考证 / `7,823` 永久直链 / `173` 幅唯一实拍与原件（覆盖 177 村）/ `195` 位先祖 / `150` 条关系，全量单测（10/10）、`review.mjs`、零告警构建及桌面/移动端双端无头浏览器视觉验收全部通过。

@@ -1468,6 +1468,13 @@
     ],
     "images": [
       {
+        "url": "/images/real/p15n-sd-laizhou-changyi-map.jpg",
+        "caption": "清代彩绘《莱州府昌邑县城垣图》古舆图原件（美国国会图书馆藏，明清昌邑白塔温氏源流历史城邑实证）",
+        "source": "Wikimedia Commons（清代佚名绘（美国国会图书馆 Hummel 藏本），Public domain）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laizhou_Fu_Changyi_Xian_cheng_yuan_tu._LOC_gm71005051.jpg",
+        "kind": "historical_doc"
+      },
+      {
         "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
         "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
@@ -1563,7 +1570,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sd-p4-wf-cy-dongbaita",
@@ -2145,6 +2152,13 @@
     ],
     "images": [
       {
+        "url": "/images/real/p15n-sd-qingzhou-ancient-town.jpg",
+        "caption": "山东潍坊青州古城偶园街明清古建实拍（青州市王府街道温圈村所在青州历史文化名城核心街区）",
+        "source": "Wikimedia Commons（Ngguls，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20211114_%E9%9D%92%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%99%AF%E5%8C%BA_%E5%81%B6%E5%9B%AD%E8%A1%97_06.jpg",
+        "kind": "public_photo"
+      },
+      {
         "url": "/images/ai/regions/p4b-north-sd-jiaodong.jpg",
         "caption": "山东胶东丘陵红瓦石墙村落区域风貌示意（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
@@ -2172,7 +2186,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sd-p4-wf-qz-wennanyu",

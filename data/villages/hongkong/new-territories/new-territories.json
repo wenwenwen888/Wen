@@ -2382,8 +2382,15 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
+      {
+        "url": "/images/real/p15n-hk-maliushui-paifang.jpg",
+        "caption": "香港新界北区粉岭马料水新村牌坊实拍（1962年原沙田马料水村客家温氏整村迁建重置聚落标志）",
+        "source": "Wikimedia Commons（姒姓賢寧，CC0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paifang_of_Ma_Liu_Shui_San_Tsuen_in_March_2024.jpg",
+        "kind": "public_photo"
+      },
       {
         "url": "/images/ai/villages/hk-p3-nt-mlsst.jpg",
         "caption": "北区粉岭马料水新村温氏重置聚落风貌示意（AI写实示意，非实景）",
@@ -3314,6 +3321,13 @@
     ],
     "images": [
       {
+        "url": "/images/real/p15n-hk-lukwu-keungshan.jpg",
+        "caption": "香港大屿山大澳乡鹿湖精舍实拍（上羗山及鹿湖温氏原居民乡郊片区历史佛教建筑）",
+        "source": "Wikimedia Commons（Lepke99，CC BY 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luk_Wu_Chin_She_Temple.jpg",
+        "kind": "public_photo"
+      },
+      {
         "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
         "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
@@ -3341,7 +3355,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hk-p4-nt-sk-namshan",

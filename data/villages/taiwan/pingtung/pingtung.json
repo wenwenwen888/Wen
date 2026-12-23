@@ -606,8 +606,15 @@
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
+      {
+        "url": "/images/real/p15n-tw-gaoshu-daluguan-lion.jpg",
+        "caption": "台湾屏东县高树乡广兴村（大路关）县定民俗文物石狮公实拍（新大路关太原堂温家祖堂所在六堆右堆客庄地标）",
+        "source": "Wikimedia Commons（Outlookxp，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%8D%85%E8%80%81%E4%BA%8C%E6%AD%A3%E9%9D%A2.jpg",
+        "kind": "public_photo"
+      },
       {
         "url": "/images/archive/tw-p3-pt-gs-gx.jpg",
         "caption": "台湾省 屏东县 高树乡 高树乡 高树乡广兴村（新大路关）太原堂温家祖堂（新大路關太原堂溫家） 行政区位示意（非实景）",
@@ -795,6 +802,13 @@
     ],
     "images": [
       {
+        "url": "/images/real/p15n-tw-liudui-zhongyici.jpg",
+        "caption": "台湾屏东六堆忠义祠建筑实拍（纪念康熙年间自万丹滥滥庄开基之六堆客属先民与温氏首垦脉络）",
+        "source": "Wikimedia Commons（Outlookxp，CC BY-SA 4.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%85%AD%E5%A0%86%E5%BF%A0%E7%BE%A9%E7%A5%A0%E5%BE%8C%E6%AE%BF.jpg",
+        "kind": "public_photo"
+      },
+      {
         "url": "/images/ai/villages/tw-p4-pt-wd-lanlan.jpg",
         "caption": "屏东县万丹乡四维村滥滥庄（六堆温氏1698年首垦故地）风貌示意（AI 写实，非现场实拍）",
         "kind": "ai_realistic",
@@ -837,7 +851,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-pt-cc-dingtian",

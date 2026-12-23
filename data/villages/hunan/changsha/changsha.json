@@ -126,6 +126,13 @@
     ],
     "images": [
       {
+        "url": "/images/real/p15s-hn-liuyang-tansitong.jpg",
+        "caption": "湖南省长沙市浏阳市谭嗣同故居大夫第古建筑正厅实拍（全国重点文物保护单位，湘东浏阳张坊金龟山客属温氏聚落所在古邑文保地标）",
+        "source": "Wikimedia Commons（Cao Chunsheng，CC BY 3.0）",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tan_Sitong%27s_Former_Residence_02.jpg",
+        "kind": "public_photo"
+      },
+      {
         "url": "/images/ai/villages/hn-cs-ly-zhangfang-jinguishan.jpg",
         "kind": "ai_realistic",
         "caption": "浏阳张坊镇山地客家村落与传统祠堂风貌示意",
@@ -246,8 +253,8 @@
         "url": "https://whhlyt.hunan.gov.cn/whhlyt/news/mtjj/202011/t20201111_13955834.html"
       }
     ],
-    "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-cs-ly-liudong-bangang",
@@ -776,104 +783,6 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-19"
-  },
-  {
-    "id": "hn-p4-cs-nx-wenjiatangchong",
-    "name": "宁乡市温家塘冲（旧谱载冲垅聚落）",
-    "aliases": [
-      "宁乡温家塘冲"
-    ],
-    "regionPath": [
-      "湖南省",
-      "长沙市",
-      "宁乡市",
-      "乡镇待考",
-      "温家塘冲"
-    ],
-    "city": "长沙市",
-    "district": "宁乡市",
-    "town": "乡镇待考",
-    "coordinates": {
-      "lng": 112.551,
-      "lat": 28.277,
-      "precision": "town",
-      "note": "宁乡市参考坐标"
-    },
-    "clusterGroup": "湖广湘鄂温氏聚落",
-    "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
-    "tags": [
-      "湖南省",
-      "长沙市",
-      "宁乡市",
-      "湖广温氏",
-      "湖南",
-      "长沙",
-      "宁乡",
-      "古籍宗谱线索"
-    ],
-    "summary": "见于长沙宁乡地方宗谱与古籍文献记载的传统冲垅小地名“温家塘冲”，反映湘中丘陵地带以姓氏结合塘冲地形命名的基层聚落记忆。",
-    "introduction": "宁乡市位于湖南省长沙市西部，沩水流经全境，境内丘陵起伏、冲垅密布，传统乡村聚落多以姓氏加“塘”“冲”命名。在识典古籍及地方宗谱文献中，长沙宁乡一带留有“温家塘冲”的地名记载，用于标注山塘、冲谷及周边民居聚落方位。因近现代行政区划历经多次撤乡并镇与合村并组，该微观地名未作为独立建制村列入现行统计名录，其今属具体乡镇、行政村以及温姓族人现存居住情况待查核《宁乡县地名志》进一步落实。",
-    "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁乡市乡镇待考"
-    },
-    "lineage": {
-      "founder": "待核",
-      "generationNumber": null,
-      "branchId": "",
-      "branchName": "属长沙宁乡旧谱及古籍所载微观冲垅地名，具体支脉世系待核。",
-      "generationPoem": []
-    },
-    "migrations": {
-      "from": [],
-      "to": []
-    },
-    "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "地方宗谱及方志文献记载宁乡一带“温家塘冲”地",
-        "detail": "地方宗谱及方志文献记载宁乡一带“温家塘冲”地名。"
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/ai/regions/p4c-hunan-hills.jpg",
-        "caption": "湖南丘陵湘派砖瓦古村区域风貌示意（AI 写实，非本村实拍）",
-        "kind": "ai_realistic",
-        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
-      }
-    ],
-    "newsAndSources": [
-      {
-        "title": "湖南宁乡宗谱文献“温家塘冲”地名记录",
-        "publisher": "民间族谱网",
-        "date": "2024",
-        "summary": "湖南宁乡宗谱文献“温家塘冲”地名记录",
-        "url": "https://mmw.mmxp5000.com/upload/mmFamily/19782/1250/11032/20220124154033.pdf",
-        "grade": "B"
-      },
-      {
-        "title": "湖南地方古籍“温家塘”相关文献检索",
-        "publisher": "识典古籍",
-        "date": "2024",
-        "summary": "湖南地方古籍“温家塘”相关文献检索",
-        "url": "https://www.shidianguji.com/zh/book/HY4610/chapter/1kskk2vm2gg8j",
-        "grade": "A"
-      }
-    ],
-    "auditGroup": "P4.3 湖广湘鄂核心县下沉",
-    "findings": [
-      {
-        "item": "古籍地名",
-        "source": "民间族谱网/识典古籍",
-        "status": "已核目录",
-        "detail": "长沙宁乡地方宗谱与古籍中见“温家塘冲”塘坝与小聚落地名记录，今属乡镇待核。",
-        "url": "https://mmw.mmxp5000.com/upload/mmFamily/19782/1250/11032/20220124154033.pdf"
-      }
-    ],
-    "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
   },
   {
     "id": "hn-p4-cs-nx-xiaduopu-wenshi",

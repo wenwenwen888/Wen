@@ -26,6 +26,12 @@ const TangSangongSpecialPage = lazy(() =>
 const HakkaShichengSpecialPage = lazy(() =>
   import('./pages/HakkaShichengSpecialPage').then((m) => ({ default: m.HakkaShichengSpecialPage }))
 );
+const BashuHuguangSpecialPage = lazy(() =>
+  import('./pages/BashuHuguangSpecialPage').then((m) => ({ default: m.BashuHuguangSpecialPage }))
+);
+const HmtOverseasSpecialPage = lazy(() =>
+  import('./pages/HmtOverseasSpecialPage').then((m) => ({ default: m.HmtOverseasSpecialPage }))
+);
 const GalleryPage = lazy(() =>
   import('./pages/GalleryPage').then((m) => ({ default: m.GalleryPage }))
 );
@@ -52,6 +58,8 @@ export const App: React.FC = () => {
               <Route path="/special/wanyilang" element={<WanyilangSpecialPage />} />
               <Route path="/special/tang-sangong" element={<TangSangongSpecialPage />} />
               <Route path="/special/hakka-shicheng" element={<HakkaShichengSpecialPage />} />
+              <Route path="/special/bashu-huguang" element={<BashuHuguangSpecialPage />} />
+              <Route path="/special/hmt-overseas" element={<HmtOverseasSpecialPage />} />
               <Route path="/editor" element={<LocalEditorPage />} />
             </Routes>
           </Suspense>

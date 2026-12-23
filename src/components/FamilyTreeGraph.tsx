@@ -623,6 +623,15 @@ export function FamilyTreeGraph({
     if (layout.componentIds.has('wen-zhongzhang')) return '浙南瑞安碗窑五至六世 · 温仲章公世系树'
     if (layout.componentIds.has('wen-dazhu')) return '浙南瑞安碗窑始迁祖 · 温天兴—温大珠世系'
     if (layout.componentIds.has('wen-zanbao')) return '粤东梅县渡台屏东—美浓 · 温赞宝父子世系'
+    if (layout.componentIds.has('wen-zicheng-hy')) return '四川成都华阳明代五世科举望族 · 温子成至礼部尚书温仁和世系树'
+    if (layout.componentIds.has('wen-tiancai-hg')) return '湖北旧黄冈（今武汉新洲凤凰）清河堂 · 温天才三大房世系树'
+    if (layout.componentIds.has('wen-chenxun-zx')) return '江西石城迁湖南资兴东冲 · 温臣逊—温甫鼐父子世系'
+    if (layout.componentIds.has('wen-jingyu-ly')) return '广东梅县迁湖南浏阳金龟山 · 温景玉—温振彩父子世系'
+    if (layout.componentIds.has('wen-youpen-lp')) return '重庆梁山（梁平）清代贞寿坊 · 温友湓—温于濬父子世系'
+    if (layout.componentIds.has('wen-daokai-tw')) return '台湾新竹峨眉竹东太原堂 · 温道开—「温五德」六人世系树'
+    if (layout.componentIds.has('wen-hanyang-hk')) return '香港大埔樟树滩开基双房 · 温汉杨父子世系树'
+    if (layout.componentIds.has('wen-jiaqi-hk')) return '香港沙头角担水坑—榕树凹—西贡 · 温嘉琦三代世系树'
+    if (layout.componentIds.has('wen-jinwang-sk')) return '梅县松口车田下南洋雅加达 · 温晋旺—温学润父子世系'
     return `${focusNode?.person.name || '先祖'} · 独立实录档案`
   }, [layout.componentIds, focusNode])
 

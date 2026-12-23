@@ -254,7 +254,7 @@ export const HomePage: React.FC = () => {
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
               { id: 'root-finder', href: '#root-finder', label: '寻根匹配' },
-              { id: 'special-exhibit', href: '#special-exhibit', label: '三大数字特展' },
+              { id: 'special-exhibit', href: '#special-exhibit', label: '五大数字特展' },
               { id: 'gallery-film', href: '#gallery-film', label: '看短片 · 04:16' },
               { id: 'gallery-origins', href: '#gallery-origins', label: '01 姓氏源流' },
               { id: 'gallery-timeline', href: '#gallery-timeline', label: '02 历史演变' },
@@ -291,7 +291,7 @@ export const HomePage: React.FC = () => {
       {/* 30 秒跨省寻根智能匹配助手 */}
       <RootFinderSection />
 
-      {/* 三大标杆数字特展联展入口 */}
+      {/* 五大标杆数字特展联展入口 */}
       <section
         id="special-exhibit"
         className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8"
@@ -300,10 +300,10 @@ export const HomePage: React.FC = () => {
           <div>
             <p className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-accent">
               <Landmark className="h-3.5 w-3.5 shrink-0" />
-              <span>主题策展 · 三大标杆数字特展</span>
+              <span>主题策展 · 五大标杆数字特展</span>
             </p>
             <h2 className="mt-1 font-serif text-xl font-bold text-ink sm:text-2xl">
-              从太原郡望盛唐三公，到赣闽粤客家祖地与清远支脉
+              从太原郡望盛唐三公，到客家祖地、巴蜀湖广与港澳台侨脉
             </h2>
           </div>
           <Link
@@ -365,7 +365,7 @@ export const HomePage: React.FC = () => {
           </div>
         </Link>
 
-        {/* 并列双新特展：盛唐一门三公 & 赣闽粤客家祖地 */}
+        {/* 2×2 四大专题联展：盛唐三公、赣闽粤客家祖地、巴蜀湖广、港澳台海外 */}
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           <Link
             to="/special/tang-sangong"
@@ -453,6 +453,96 @@ export const HomePage: React.FC = () => {
             </div>
             <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent">
               <span>进入客家祖地与四房世系展厅</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 transition group-hover:translate-x-0.5" />
+            </div>
+          </Link>
+
+          <Link
+            to="/special/bashu-huguang"
+            className="exhibit-card group flex flex-col justify-between overflow-hidden rounded-2xl border-borderc p-4 transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md sm:p-5"
+          >
+            <div>
+              <div className="grid grid-cols-3 gap-2">
+                <img
+                  src={getCardThumbUrl('/images/real/p15s-sc-xindu-xianzhi.jpg')}
+                  alt="清代新都县志刻本原件书影"
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src={getCardThumbUrl('/images/real/p15s-cq-hechuan-diaoyucheng.jpg')}
+                  alt="重庆合川钓鱼城摩崖石刻实拍"
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src={getCardThumbUrl('/images/real/p15s-sc-qianwei-wenmiao.jpg')}
+                  alt="四川乐山犍为文庙实拍"
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+              </div>
+              <div className="mt-3.5 inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+                <Compass className="h-3 w-3 shrink-0" />
+                <span>特展四 · 湖广填四川与两湖大宗</span>
+              </div>
+              <h3 className="mt-2 font-serif text-lg font-bold text-ink transition group-hover:text-accent sm:text-xl">
+                巴蜀湖广 · 湖广填四川与两湖温氏大迁徙特展
+              </h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-ink-muted sm:text-sm">
+                全景呈现鄂东清河堂（旧黄冈关山寨今武汉新洲凤凰）、湖广资兴衡山浏阳、明代成都华阳五世科举望族、广安南宋进士温次开、犍为十一卷宗谱、合川与黔江辛亥义士温朝钟等川渝湘鄂四省温氏脉络与古籍方志原件。
+              </p>
+            </div>
+            <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent">
+              <span>进入巴蜀湖广迁徙与望族展厅</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 transition group-hover:translate-x-0.5" />
+            </div>
+          </Link>
+
+          <Link
+            to="/special/hmt-overseas"
+            className="exhibit-card group flex flex-col justify-between overflow-hidden rounded-2xl border-borderc p-4 transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md sm:p-5"
+          >
+            <div>
+              <div className="grid grid-cols-3 gap-2">
+                <img
+                  src={getCardThumbUrl('/images/real/p15n-hk-maliushui-paifang.jpg')}
+                  alt="香港粉岭马料水新村牌坊实拍"
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src={getCardThumbUrl('/images/real/p15n-tw-futougang-wenrong-stele.jpg')}
+                  alt="台南清嘉庆台湾县知县温溶立碑实拍"
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+                <img
+                  src={getCardThumbUrl('/images/real/p15n-mo-sanzhandeng.jpg')}
+                  alt="澳门花王堂区新桥三盏灯实拍"
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full rounded-lg object-cover"
+                />
+              </div>
+              <div className="mt-3.5 inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+                <Landmark className="h-3 w-3 shrink-0" />
+                <span>特展五 · 港澳台古祠与南洋侨脉</span>
+              </div>
+              <h3 className="mt-2 font-serif text-lg font-bold text-ink transition group-hover:text-accent sm:text-xl">
+                跨海越洋 · 港澳台温氏古祠与海外华侨脉络特展
+              </h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-ink-muted sm:text-sm">
+                汇集香港大埔樟树滩、粉岭狮头岭、沙头角榕树凹与马料水新村古祠实拍，澳门同善堂温连与三盏灯记忆，台湾六堆万峦「温半庄」、新竹峨眉道开公「温五德」、台南温溶原碑、鹿野新元昌茶厂及梅县闽南下南洋侨领史话。
+              </p>
+            </div>
+            <div className="mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold text-accent">
+              <span>进入港澳台古祠与侨脉展厅</span>
               <ArrowRight className="h-3.5 w-3.5 shrink-0 transition group-hover:translate-x-0.5" />
             </div>
           </Link>
