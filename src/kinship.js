@@ -114,7 +114,12 @@ export function projectArchive(raw, base) {
     const source = ensure(v), target = ensure(other)
     if (graph.graphEdges.some(e=>(e.source===source && e.target===target)||(e.source===target && e.target===source)))
       throw Error(v.name+' 迁徙连线重复或方向冲突')
-    graph.graphEdges.push({source,target,label:m.graphLabel,era:m.dynastyOrPeriod||'年代待考',...citation(v,m)})
+    if (m.targetFindingItem && m.findingItem) throw Error(v.name+' 迁徙依据不能同时指定两端')
+    const evidence = m.targetFindingItem
+      ? citation(other, {findingItem:m.targetFindingItem})
+      : citation(v,m)
+    if (m.targetFindingItem && !evidence.url) throw Error(other.name+' 迁入地依据缺少链接')
+    graph.graphEdges.push({source,target,label:m.graphLabel,era:m.dynastyOrPeriod||'年代待考',...evidence})
     m.place = other.name.includes(other.town) ? other.name : other.town+' · '+other.name
     if (!other.migrations.from.some(x=>x.villageId===v.id)) {
       other.migrations.from.push({place:v.town+' · '+v.name,villageId:v.id,

@@ -261,7 +261,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     renderSharePoster({
       url: targetUrl,
       style: posterStyle,
-      villageCount: villages.length || siteStats?.villages || 2678,
+      villageCount: villages.length || siteStats?.villages || 2679,
       provinceCount,
       nodeCount: lineageData.graphNodes.length || siteStats?.graphNodes || 440,
       peopleCount,

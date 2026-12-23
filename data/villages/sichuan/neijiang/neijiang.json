@@ -286,18 +286,16 @@
   },
   {
     "id": "sc-p3-nj-wy-wjb",
-    "name": "严陵镇温家坝",
+    "name": "威远清溪河温家坝段",
     "aliases": [
-      "威远温家坝",
-      "滕家坝社区温家坝片区",
-      "清溪河温家坝段"
+      "威远清溪河温家坝段"
     ],
     "regionPath": [
       "四川省",
       "内江市",
       "威远县",
       "严陵镇",
-      "滕家坝社区温家坝"
+      "威远清溪河温家坝段"
     ],
     "city": "内江市",
     "district": "威远县",
@@ -306,115 +304,90 @@
       "lng": 104.675,
       "lat": 29.526,
       "precision": "town",
-      "note": "内江市威远县严陵镇清溪河畔温家坝片区示意点，请勿用于导航。"
+      "note": "严陵镇为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "内江威远粤东五华贵和公支脉",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "四川省",
-      "内江市",
       "威远县",
-      "实名温家坝",
-      "客家入川"
+      "地名线索"
     ],
-    "summary": "内江市威远县严陵镇清溪河畔传统河坝地名“温家坝”（今存温家坝公园、温家坝大桥、滨河路温家坝段），且清咸丰九年《温氏族谱》明载粤东五华贵和公后裔迁居威远。",
-    "introduction": "温家坝位于四川省内江市威远县城严陵镇清溪河（威远河）河畔（紧邻滕家坝社区及老城滨河一带）。\n\n历史上温姓族人依威远河冲积平坝聚居耕作，遂得名“温家坝”；据清咸丰九年（1859年）内江资中《温氏族谱》及河婆文史考证，广东五华登輋贵和公派下温氏在元明清三代大批迁居内江、威远、隆昌、资中、仁寿、犍为等地，印证威远温氏深厚的客家入川渊源。当代随城镇更新，该片区建有温家坝公园、温家坝大桥及“十里清溪”温家坝段生态步道，传统温姓地名仍为威远核心城市地理标识。",
+    "summary": "报道记载清溪河东门至温家坝段的步道施工进展。",
+    "introduction": "报道记载清溪河东门至温家坝段的步道施工进展。\n\n温家坝是清溪河沿岸地名。贵和公后裔分居威远的线索没有细到温家坝，不能据此认定本地支系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "待考（威远清溪河温家坝片区）",
-      "locationNote": "内江市威远县严陵镇清溪河畔温家坝片区"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "粤东入川温氏先祖（威远支脉多属五华登輋贵和公派下，具体开坝祖待核）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "清咸丰九年《内江温氏族谱》载五华登輋贵和公后裔入川落籍威远等六县",
-      "branchId": "branch-sc-wuhua-guihe",
-      "branchName": "广东五华登輋贵和公入川支脉",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省梅州市五华县（古长乐县）登輋乡",
-          "dynastyOrPeriod": "明清之际（湖广/广东填四川）",
-          "ancestor": "温贵和公派下粤东入川先祖",
-          "detail": "清咸丰九年《内江温氏族谱》明载贵和公后裔迁居威远等地。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清之际",
-        "title": "粤东五华贵和公派温氏迁居威远",
-        "detail": "温氏族人落籍威远，并于清溪河平坝形成“温家坝”传统地名。"
-      },
-      {
-        "period": "2024年—2026年",
-        "title": "“十里清溪”温家坝段生态更新",
-        "detail": "四川文明网、四川在线报道威远县推进清溪河温家坝公园与温家坝段生态步道建设。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/sc-p3-nj-wy-wjb.jpg",
         "kind": "ai_realistic",
-        "caption": "内江市威远县严陵镇清溪河畔温家坝片区风貌示意",
+        "caption": "威远县区域风貌示意（AI 生成，非实拍）",
         "source": "按当地自然与传统建筑风貌创作之 AI 写实示意，未复原具体历史现场。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "威远县推进“十里清溪”温家坝段生态治理与步道建设报道",
+        "title": "四川文明网《内江威远：城市更新绘就宜居宜业新图景》",
         "publisher": "四川文明网",
-        "date": "2026-02-04",
-        "summary": "明确提及威远县严陵镇清溪河温家坝段及温家坝公园片区。",
+        "summary": "报道记载清溪河东门至温家坝段的步道施工进展。",
         "url": "https://www.scwmw.cn/zbsc/nj/202602/t20260204_1386910.htm",
+        "grade": "B"
+      },
+      {
+        "title": "四川省医疗保障局《四川省“双通道”定点医药机构信息表》",
+        "publisher": "四川省医疗保障局",
+        "summary": "检索摘录列威远县严陵镇滨河路温家坝段。完整表格待核。",
+        "url": "https://ylbzj.sc.gov.cn/scsybj/nc040400/2022/3/9/dfdeb817f92e4b6b8b85e3142989a68c/files/0cc9f6a6c5084b35baed0d7a2124226d.pdf#page=13",
         "grade": "A"
       },
       {
-        "title": "威远县严陵镇温家坝大桥及滨河片区报道",
-        "publisher": "四川在线内江频道",
-        "date": "2024-05",
-        "summary": "报道威远县严陵镇温家坝片区城市更新与生态民生工程。",
-        "url": "https://neijiang.scol.com.cn/qxlb/202405/82536856.html",
-        "grade": "A"
-      },
-      {
-        "title": "清代内江《温氏族谱》与粤东揭西、五华温氏同宗考",
+        "title": "河婆之窗文史文献库",
         "publisher": "河婆之窗文史文献库",
-        "summary": "明确载入五华贵和公后裔入川落籍威远等川南县份。",
+        "summary": "温家坝是清溪河沿岸地名。贵和公后裔分居威远的线索没有细到温家坝，不能据此认定本地支系。",
         "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm",
-        "grade": "B"
-      },
-      {
-        "title": "严陵镇（威远县）行政区划名录",
-        "publisher": "维基百科",
-        "summary": "核实内江市威远县严陵镇及滕家坝社区建制。",
-        "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%A5%E9%99%B5%E9%95%87",
-        "grade": "B"
+        "grade": "C"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 四川",
     "findings": [
       {
-        "item": "严陵镇温家坝官方媒体核证",
-        "source": "四川文明网",
-        "url": "https://www.scwmw.cn/zbsc/nj/202602/t20260204_1386910.htm",
+        "item": "地名与河段",
+        "source": "四川文明网《内江威远：城市更新绘就宜居宜业新图景》",
         "status": "已核原文",
-        "detail": "确认威远县严陵镇清溪河畔存在温家坝片区与温家坝公园。"
+        "detail": "报道记载清溪河东门至温家坝段的步道施工进展。",
+        "url": "https://www.scwmw.cn/zbsc/nj/202602/t20260204_1386910.htm"
       },
       {
-        "item": "粤东贵和公迁威远谱载",
+        "item": "街道名线索",
+        "source": "四川省医疗保障局《四川省“双通道”定点医药机构信息表》",
+        "status": "摘录待核",
+        "detail": "检索摘录列威远县严陵镇滨河路温家坝段。完整表格待核。",
+        "url": "https://ylbzj.sc.gov.cn/scsybj/nc040400/2022/3/9/dfdeb817f92e4b6b8b85e3142989a68c/files/0cc9f6a6c5084b35baed0d7a2124226d.pdf#page=13"
+      },
+      {
+        "item": "县域谱牒线索",
         "source": "河婆之窗文史文献库",
-        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm",
-        "status": "已核原文",
-        "detail": "确认清咸丰九年《温氏族谱》载五华贵和公后裔入川分居威远。"
+        "status": "二手资料待核",
+        "detail": "温家坝是清溪河沿岸地名。贵和公后裔分居威远的线索没有细到温家坝，不能据此认定本地支系。",
+        "url": "https://www.hepo.org/hpfc/hzq/hzhq55/fp/hzhq55_12.htm"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p3-nj-sz-wjb",

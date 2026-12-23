@@ -621,16 +621,16 @@
   },
   {
     "id": "sc-p4-nc-pa-jp",
-    "name": "四川省南充市蓬安县锦屏镇（《蓬州志》列女温氏脉络）",
+    "name": "蓬安旧志所录周作吉妻温氏",
     "aliases": [
-      "古蓬州温氏脉络"
+      "蓬安旧志所录周作吉妻温氏"
     ],
     "regionPath": [
       "四川省",
       "南充市",
       "蓬安县",
       "锦屏镇",
-      "锦屏镇古蓬州城（《蓬州志》列女温氏脉络）"
+      "蓬安旧志所录周作吉妻温氏"
     ],
     "city": "南充市",
     "district": "蓬安县",
@@ -639,44 +639,33 @@
       "lng": 106.4126,
       "lat": 31.0285,
       "precision": "town",
-      "note": "南充市蓬安县锦屏镇（古蓬州城）参考坐标"
+      "note": "锦屏镇为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "四川省",
-      "南充市",
       "蓬安县",
-      "巴蜀温氏",
-      "蓬安破零",
-      "嘉陵江古州",
-      "P4扫村档案"
+      "旧志线索"
     ],
-    "summary": "清代《蓬州志》及《蓬安旧志列女篇第十三》明确收录古蓬州温氏节妇事迹，填补南充市蓬安县温氏历史档案空白。",
-    "introduction": "锦屏镇（古称周口古镇、蓬州古城）坐落于嘉陵江东岸，明清为蓬州治所，民国改蓬安县。据识典古籍收录《蓬州志》及《蓬安旧志列女篇第十三》记载，清代蓬州域内有温氏节妇守节孝亲入载州志。该条方志实证位于南充仪陇、营山、高坪之间，填补了嘉陵江中游蓬安县温氏分布的空白环节。",
+    "summary": "列女篇载周作吉之妻姓温。",
+    "introduction": "列女篇载周作吉之妻姓温。\n\n旧志未在该条注明她的娘家村落，不能按旧州治所确定其居住地。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "蓬安县锦屏镇"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "《蓬州志》载古蓬州温氏节妇，实现南充市蓬安县温氏文献破零。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "《蓬州志》《蓬安旧志列女篇第十三》收录蓬州温",
-        "detail": "《蓬州志》《蓬安旧志列女篇第十三》收录蓬州温氏节妇。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-bashu-hills.jpg",
@@ -687,39 +676,38 @@
     ],
     "newsAndSources": [
       {
-        "title": "《蓬州志》《蓬安旧志列女篇第十三》（蓬州温氏节妇）",
+        "title": "《蓬安旧志列女篇第十三》",
         "publisher": "识典古籍",
-        "date": "清代",
-        "summary": "《蓬州志》《蓬安旧志列女篇第十三》（蓬州温氏节妇）",
+        "summary": "列女篇载周作吉之妻姓温。",
         "url": "https://www.shidianguji.com/zh/book/7501295359428132879/chapter/1lgzcz77epbex",
-        "grade": "A"
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "州志列女实证",
-        "source": "《蓬州志》",
+        "item": "旧志记事",
+        "source": "《蓬安旧志列女篇第十三》",
         "status": "已核原文",
-        "detail": "载蓬州温氏节妇，打破蓬安县零记录。",
+        "detail": "列女篇载周作吉之妻姓温。",
         "url": "https://www.shidianguji.com/zh/book/7501295359428132879/chapter/1lgzcz77epbex"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-nc-xc-jc",
-    "name": "四川省南充市西充县晋城街道（《光绪西充县志》温氏脉络）",
+    "name": "西充旧志温氏线索（卷次待核）",
     "aliases": [
-      "西充温氏脉络"
+      "西充旧志温氏线索"
     ],
     "regionPath": [
       "四川省",
       "南充市",
       "西充县",
       "晋城街道",
-      "晋城街道古县城（《光绪西充县志》温氏脉络）"
+      "西充旧志温氏线索"
     ],
     "city": "南充市",
     "district": "西充县",
@@ -728,44 +716,33 @@
       "lng": 105.8998,
       "lat": 30.9962,
       "precision": "town",
-      "note": "南充市西充县晋城街道参考坐标"
+      "note": "晋城街道为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "四川省",
-      "南充市",
       "西充县",
-      "巴蜀温氏",
-      "西充破零",
-      "川北丘陵",
-      "P4扫村档案"
+      "旧志线索"
     ],
-    "summary": "清《光绪西充县志》卷九、卷十列女节孝篇连续著录西充温氏家室，证实清代川北浅丘西充县已有温氏定居繁衍，填补西充县温氏档案空白。",
-    "introduction": "晋城街道为南充市西充县治所，地处嘉陵江以西丘陵腹地，毗邻南部、盐亭、蓬溪。据维基共享资源影印本清《光绪西充县志》卷九、卷十列女节孝卷记载，清代西充境内有多则温氏节孝人物入志。该影印实证打破南充市西充县温氏零记录，使南充下辖南部、阆中、仪陇、高坪、蓬安、西充六区县全面连片成网。",
+    "summary": "原引扫描件题为卷一。另查卷九、卷十首页，卷九从行谊篇开始，卷十首页为节孝篇。",
+    "introduction": "原引扫描件题为卷一。另查卷九、卷十首页，卷九从行谊篇开始，卷十首页为节孝篇。\n\n原引卷次不能直接证明温姓居住在晋城街道。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "西充县晋城街道"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "清《光绪西充县志》卷九、卷十载西充温氏节孝，实现西充县破零。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清光绪年间",
-        "title": "《光绪西充县志》卷九、卷十列女节孝篇收录西充",
-        "detail": "《光绪西充县志》卷九、卷十列女节孝篇收录西充温氏。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-bashu-hills.jpg",
@@ -776,25 +753,52 @@
     ],
     "newsAndSources": [
       {
-        "title": "《光绪西充县志》卷九、卷十影印本（列女节孝篇西充温氏）",
-        "publisher": "维基共享资源 Wikimedia Commons",
-        "date": "清光绪",
-        "summary": "《光绪西充县志》卷九、卷十影印本（列女节孝篇西充温氏）",
+        "title": "《西充县志》光绪二年本",
+        "publisher": "识典古籍",
+        "summary": "原引扫描件题为卷一。另查卷九、卷十首页，卷九从行谊篇开始，卷十首页为节孝篇。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/NLC403-312001077637-162120_%E8%A5%BF%E5%85%85%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%922%E5%B9%B4%281876%29_%E5%8D%B7%E4%B8%80.pdf",
-        "grade": "A"
+        "grade": "B"
+      },
+      {
+        "title": "国家图书馆藏《西充县志》卷9",
+        "publisher": "国家图书馆藏",
+        "summary": "首页版心卷次与原引卷一不同。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/NLC403-312001077637-80504_%E8%A5%BF%E5%85%85%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%922%E5%B9%B4%281876%29_%E5%8D%B7%E4%B9%9D.pdf#page=1",
+        "grade": "B"
+      },
+      {
+        "title": "国家图书馆藏《西充县志》卷10",
+        "publisher": "国家图书馆藏",
+        "summary": "首页版心卷次与原引卷一不同。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/NLC403-312001077637-52712_%E8%A5%BF%E5%85%85%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%922%E5%B9%B4%281876%29_%E5%8D%B7%E4%B8%80%E5%8D%81.pdf#page=1",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "影印县志实证",
-        "source": "《光绪西充县志》卷九、卷十",
+        "item": "卷次辨析",
+        "source": "《西充县志》光绪二年本",
         "status": "已核原文",
-        "detail": "影印本明确著录西充温氏列女节孝，打破西充县零记录。",
+        "detail": "原引扫描件题为卷一。另查卷九、卷十首页，卷九从行谊篇开始，卷十首页为节孝篇。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/NLC403-312001077637-162120_%E8%A5%BF%E5%85%85%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%922%E5%B9%B4%281876%29_%E5%8D%B7%E4%B8%80.pdf"
+      },
+      {
+        "item": "卷次辨析",
+        "source": "国家图书馆藏《西充县志》卷9",
+        "status": "已核原文",
+        "detail": "首页版心卷次与原引卷一不同。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/NLC403-312001077637-80504_%E8%A5%BF%E5%85%85%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%922%E5%B9%B4%281876%29_%E5%8D%B7%E4%B9%9D.pdf#page=1"
+      },
+      {
+        "item": "卷次辨析",
+        "source": "国家图书馆藏《西充县志》卷10",
+        "status": "已核原文",
+        "detail": "首页版心卷次与原引卷一不同。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/NLC403-312001077637-52712_%E8%A5%BF%E5%85%85%E7%B8%A3%E8%AA%8C_%E6%B8%85%E5%85%89%E7%B7%922%E5%B9%B4%281876%29_%E5%8D%B7%E4%B8%80%E5%8D%81.pdf#page=1"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

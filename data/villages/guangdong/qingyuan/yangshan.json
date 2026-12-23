@@ -1,7 +1,7 @@
 [
   {
     "id": "gd-qy-ys-qg-tc",
-    "name": "潭埠村（温惠廖墓）",
+    "name": "潭村村（温惠廖墓）",
     "aliases": [
       "温惠廖墓"
     ],
@@ -10,7 +10,7 @@
       "清远市",
       "阳山县",
       "七拱镇",
-      "潭埠村"
+      "潭村村"
     ],
     "district": "阳山县",
     "town": "七拱镇",
@@ -29,8 +29,8 @@
       "七拱镇",
       "历史遗存"
     ],
-    "summary": "阳山县人民政府公布的不可移动文物名录（序号8）载有清代古墓葬“温惠廖墓”，法定登记地址实为清远市阳山县七拱镇潭村村（原档误录作潭埠村），墓名本身不足以证明当代温姓聚居。",
-    "introduction": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。\n\n本轮核对阳山县人民政府官网《关于公布阳山县不可移动文物名录的通知》正文表格（序号8），确认清代“温惠廖墓”实际位于广东省清远市阳山县七拱镇潭村村，原档“潭埠村”系转录误差，特此据官方一手政务公告予以勘误标注。",
+    "summary": "阳山县不可移动文物名录第8项将清代温惠廖墓列在七拱镇潭村村。",
+    "introduction": "阳山县不可移动文物名录第8项将清代温惠廖墓列在七拱镇潭村村。\n\n县政府公告和县文化广电旅游体育局通告附件的地址一致。墓名不足以确认温姓聚居或墓主世系。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -70,7 +70,7 @@
       {
         "title": "阳山县不可移动文物名录 · 第3页第8项",
         "publisher": "www.yangshan.gov.cn",
-        "summary": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。",
+        "summary": "阳山县不可移动文物名录第8项将清代温惠廖墓列在七拱镇潭村村。",
         "url": "https://www.yangshan.gov.cn/qyyswgdlt/attachment/0/171/171844/1987332.pdf#page=3",
         "grade": "A",
         "reviewed": true
@@ -78,17 +78,17 @@
       {
         "title": "关于公布阳山县不可移动文物名录的通知（序号8：清代温惠廖墓，地址七拱镇潭村村）",
         "publisher": "阳山县人民政府门户网站（yangshan.gov.cn）",
-        "summary": "县政府官方公告全文确认清代温惠廖墓地址为阳山县七拱镇潭村村（勘正原档“潭埠村”之笔误）。",
-        "url": "http://www.yangshan.gov.cn/zfxxgk/content/post_766967.html",
+        "summary": "阳山县不可移动文物名录第8项将清代温惠廖墓列在七拱镇潭村村。",
+        "url": "https://www.yangshan.gov.cn/zfxxgk/content/post_766967.html",
         "grade": "A"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "文物与地名",
-        "detail": "阳山县文物清单列清代温惠廖墓，地址为七拱镇潭埠村。墓名本身不足以证明当代温姓聚居。",
+        "detail": "阳山县不可移动文物名录第8项将清代温惠廖墓列在七拱镇潭村村。",
         "source": "阳山县不可移动文物名录 · 第3页第8项",
         "url": "https://www.yangshan.gov.cn/qyyswgdlt/attachment/0/171/171844/1987332.pdf#page=3",
         "status": "已核原文"
@@ -140,8 +140,15 @@
         "item": "文保地名勘误与政务核证",
         "source": "阳山县人民政府门户网站《关于公布阳山县不可移动文物名录的通知》",
         "status": "政务公开核证",
-        "url": "http://www.yangshan.gov.cn/zfxxgk/content/post_766967.html",
+        "url": "https://www.yangshan.gov.cn/zfxxgk/content/post_766967.html",
         "detail": "已核阳山县人民政府官网正式公告原文（序号8）：清代“温惠廖墓”（暂未核定为文物保护单位）法定登记地址实为“广东省清远市阳山县七拱镇潭村村”（原档误作“潭埠村”，特此勘误）。同村另登载清代陈卓亭墓、潭村古民居等文物；村内是否仍有当代温姓聚居尚待实地核实。"
+      },
+      {
+        "item": "文物与地名",
+        "detail": "阳山县不可移动文物名录第8项将清代温惠廖墓列在七拱镇潭村村。",
+        "source": "阳山县政府公告第8项",
+        "url": "https://www.yangshan.gov.cn/zfxxgk/content/post_766967.html",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "文物线索"

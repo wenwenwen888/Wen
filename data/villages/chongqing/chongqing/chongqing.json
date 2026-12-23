@@ -2127,17 +2127,16 @@
   },
   {
     "id": "cq-p3-rc-cy-ws",
-    "name": "昌元街道（明清《荣昌县志》温氏暨成渝客属走廊聚落线索）",
+    "name": "荣昌旧志人物（温朝诗、温福先）",
     "aliases": [
-      "荣昌老城温氏",
-      "荣昌县志温氏脉络"
+      "荣昌旧志人物"
     ],
     "regionPath": [
       "重庆市",
       "重庆市",
       "荣昌区",
       "昌元街道",
-      "昌元老城片区"
+      "荣昌旧志人物"
     ],
     "city": "重庆市",
     "district": "荣昌区",
@@ -2146,98 +2145,76 @@
       "lng": 105.58827,
       "lat": 29.40499,
       "precision": "town",
-      "note": "GeoNames 镇域标准坐标（昌元街道 · ID 1815477）"
+      "note": "昌元街道为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "渝西成渝古道客属走廊温氏",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "客家民系",
     "settlementType": "待考",
     "tags": [
-      "重庆市",
       "荣昌区",
-      "客家民系",
-      "光绪荣昌县志",
-      "成渝古道"
+      "旧志线索"
     ],
-    "summary": "荣昌为成渝古驿道重要客家移民大县，《光绪荣昌县志》卷十二忠节篇确载咸丰庚申本地温朝诗、温新保、温福先等温氏人物，与旧志明清荣昌温氏节孝互证。",
-    "introduction": "荣昌区地处成渝古驿道川渝交界门户，清初“湖广填四川”期间承接了大量粤东、闽西、赣南客家移民，盘龙、万灵、昌元一带客家方言与民俗深厚。本轮排摸严格剔除了“重庆荣昌温氏畜牧有限公司”等现代温氏股份产业干扰，直溯明清方志一手文本。\n\n据识典古籍所录《光绪荣昌县志》卷十二《忠节》载，清咸丰庚申（1860年）滇变堵剿乡勇名录中明确记有“温朝诗”、“温新保”、“温福先”等荣昌本土温氏人物；中国哲学书电子化计划（ctext.org）所录《荣昌县志》及相关明清史籍亦载有明末荣昌桃庠温氏及清代荣昌温氏节孝（如潘温氏、黄应恺妻温氏）。荣昌各镇具体温姓老院落与客家宗谱待线下进村核补。",
+    "summary": "卷中名单可辨温朝诗、温福先。温新保前后断句有疑，暂不另建人物。",
+    "introduction": "卷中名单可辨温朝诗、温福先。温新保前后断句有疑，暂不另建人物。\n\n旧县名册没有把两人定位到今天的昌元街道。",
     "ancestralHall": {
       "hallName": "待考",
-      "shrineName": "待考（古荣昌县温氏聚落线索）",
-      "locationNote": "重庆市荣昌区昌元街道（古荣昌县治示意，各乡镇具体村址待实地核谱）"
+      "shrineName": "待考"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "荣昌温氏支系（待考）",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤闽赣客属及湖广移民廊道（具体原籍待核荣昌温氏家谱）",
-          "detail": "据公开方志与谱牒资料载，该支先祖迁自粤闽赣客属及湖广移民廊道（具体原籍待核荣昌温氏家谱）。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清咸丰十年（1860年）",
-        "title": "温朝诗、温新保、温福先入载《光绪荣昌县志》",
-        "detail": "《光绪荣昌县志》卷十二忠节载录咸丰庚申地方防务中荣昌温朝诗、温新保、温福先等人物。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/archive/cq-p3-rc-cy-ws.jpg",
-        "caption": "重庆市 重庆市 荣昌区 昌元街道 昌元街道（明清《荣昌县志》温氏暨成渝客属走廊聚落线索） 行政区位示意（非实景）",
+        "caption": "荣昌区行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "《光绪荣昌县志·卷十二·忠节》（温朝诗、温新保、温福先载录）",
+        "title": "《荣昌县志》卷十二",
         "publisher": "识典古籍",
-        "summary": "一手清代县志原文核实清咸丰间荣昌本土温朝诗、温新保、温福先等人物。",
+        "summary": "卷中名单可辨温朝诗、温福先。温新保前后断句有疑，暂不另建人物。",
         "url": "https://www.shidianguji.com/book/NLG311998005341/chapter/1l2gls6quoq3n",
-        "grade": "A"
-      },
-      {
-        "title": "《荣昌县志》明清温氏节孝与史料载录",
-        "publisher": "中国哲学书电子化计划",
-        "summary": "交叉佐证明清荣昌县本土温氏族群存续。",
-        "url": "https://ctext.org/wiki.pl?if=en&chapter=772723&remap=gb",
-        "grade": "A"
-      },
-      {
-        "title": "昌元街道（重庆市荣昌区）行政区划条目",
-        "publisher": "维基百科",
-        "summary": "核实昌元街道为荣昌历代县治核心街道。",
-        "url": "https://zh.wikipedia.org/zh-tw/%E6%98%8C%E5%85%83%E8%A1%97%E9%81%93",
         "grade": "B"
+      },
+      {
+        "title": "中国哲学书电子化计划《荣昌县志》",
+        "publisher": "中国哲学书电子化计划",
+        "summary": "旧引温氏节孝记载尚待查原页。",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=772723&remap=gb",
+        "grade": "C"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 重庆",
     "findings": [
       {
-        "item": "清代荣昌本土温氏人物核证",
-        "source": "识典古籍 · 《光绪荣昌县志》卷十二",
-        "url": "https://www.shidianguji.com/book/NLG311998005341/chapter/1l2gls6quoq3n",
+        "item": "旧志记事",
+        "source": "《荣昌县志》卷十二",
         "status": "已核原文",
-        "detail": "确认卷十二原文载有温朝诗、温新保、温福先。"
+        "detail": "卷中名单可辨温朝诗、温福先。温新保前后断句有疑，暂不另建人物。",
+        "url": "https://www.shidianguji.com/book/NLG311998005341/chapter/1l2gls6quoq3n"
       },
       {
-        "item": "明清荣昌温氏佐证",
-        "source": "ctext.org · 《荣昌县志》",
-        "url": "https://ctext.org/wiki.pl?if=en&chapter=772723&remap=gb",
-        "status": "已核原文",
-        "detail": "确认旧志载有荣昌温氏节孝及明末荣昌桃庠温氏记载。"
+        "item": "县志线索",
+        "source": "中国哲学书电子化计划《荣昌县志》",
+        "status": "待核",
+        "detail": "旧引温氏节孝记载尚待查原页。",
+        "url": "https://ctext.org/wiki.pl?if=en&chapter=772723&remap=gb"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "cq-p3-tl-bc-ws",
@@ -2610,17 +2587,16 @@
   },
   {
     "id": "cq-p3-jj-xb-wjbt",
-    "name": "夏坝镇温家坝滩",
+    "name": "江津綦江河温家坝滩",
     "aliases": [
-      "綦河温家坝滩",
-      "夏坝温家坝"
+      "江津綦江河温家坝滩"
     ],
     "regionPath": [
       "重庆市",
       "重庆市",
       "江津区",
       "夏坝镇",
-      "温家坝滩片区"
+      "江津綦江河温家坝滩"
     ],
     "city": "重庆市",
     "district": "江津区",
@@ -2629,91 +2605,76 @@
       "lng": 106.404,
       "lat": 29.152,
       "precision": "town",
-      "note": "重庆市江津区夏坝镇綦江河沿岸区域示意点，请勿用于导航。"
+      "note": "夏坝镇为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "江津綦河流域温氏宗祠聚落带",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "重庆市",
       "江津区",
-      "夏坝镇",
-      "綦江河古航道",
-      "川货黔运"
+      "地名线索"
     ],
-    "summary": "华龙网文史报道载綦江河流经江津区夏坝镇 10.5 公里，温家坝滩与鱼梁滩、车滩、五显滩同为綦河“川货黔运”古盐铁航道历史险滩与沿岸地名。",
-    "introduction": "温家坝滩位于重庆市江津区夏坝镇境内的綦江河（綦河）河段。据华龙网地方文史报道，綦江河系江津区除长江外的第一大河，自西南向西北流经夏坝镇约 10.5 公里，历代为“川货黔运”通往遵义、桐梓等黔北地区的水上盐铁黄金水道，境内分布鱼梁滩、车滩、五显滩及温家坝滩等著名急流险滩，昔日纤夫拉纤往来不绝。\n\n此外，《光绪江津县志》卷十《选举志》补录亦见江津温德宣之名。夏坝镇温家坝滩与上游綦江三江温家沟、下游支坪温家坝温氏宗祠一水相连，构成了完整的綦江河流域温姓地理线索；岸畔具体温姓村落世系待实地核查。",
+    "summary": "庞国翔所摄照片的题注将温家坝滩定位在綦江河江津段。",
+    "introduction": "庞国翔所摄照片的题注将温家坝滩定位在綦江河江津段。\n\n正文所说的夏坝镇鸭江村、险滩及淹没经过指鱼梁滩。温家坝滩的具体村界、得名和附近居民姓氏待查。",
     "ancestralHall": {
       "hallName": "待考",
-      "shrineName": "待考（夏坝镇温家坝滩沿岸）",
-      "locationNote": "重庆市江津区夏坝镇綦江河温家坝滩段"
+      "shrineName": "待考"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "江津綦河温氏支系（待考）",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清至抗战时期",
-        "title": "綦河夏坝温家坝滩为川黔水运节点",
-        "detail": "华龙网文史记载綦江河夏坝段温家坝滩与鱼梁滩、车滩等同为川货黔运航道历史险滩。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/archive/cq-p3-jj-xb-wjbt.jpg",
-        "caption": "重庆市 重庆市 江津区 夏坝镇 夏坝镇温家坝滩 行政区位示意（非实景）",
+        "caption": "江津区行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.2 制图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "綦江河夏坝镇段温家坝滩与川货黔运水运历史报道",
+        "title": "华龙网《巴渝文苑｜夏坝镇有个“鱼梁滩”》",
         "publisher": "华龙网",
-        "summary": "核实温家坝滩位于重庆市江津区夏坝镇境内綦江河段。",
-        "grade": "A"
-      },
-      {
-        "title": "《光绪江津县志·卷十·选举志》（温德宣载录）",
-        "publisher": "识典古籍",
-        "summary": "佐证清代江津县温氏士人记录。",
-        "url": "https://www.shidianguji.com/zh/book/CADAL11200775/chapter/1lklbc7echmhu",
-        "grade": "A"
-      },
-      {
-        "title": "江津区行政区划与夏坝镇建制条目",
-        "publisher": "维基百科",
-        "summary": "核实夏坝镇为重庆市江津区下辖建制镇。",
-        "url": "https://zh.wikipedia.org/zh-cn/%E6%B1%9F%E6%B4%A5%E5%8C%BA",
+        "summary": "庞国翔所摄照片的题注将温家坝滩定位在綦江河江津段。",
+        "url": "https://www.cqnews.net/1/detail/1041741393556713472/web/content_1041741393556713472.html",
         "grade": "B"
+      },
+      {
+        "title": "识典古籍《光绪江津县志》卷十",
+        "publisher": "识典古籍",
+        "summary": "温德宣的记录尚不能与温家坝滩关联。",
+        "url": "https://www.shidianguji.com/zh/book/CADAL11200775/chapter/1lklbc7echmhu",
+        "grade": "C"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 重庆",
     "findings": [
       {
-        "item": "华龙网地名与航运史核证",
-        "source": "华龙网 · 綦江河夏坝段文史",
-        "status": "公开网页核证",
-        "detail": "确认温家坝滩为重庆市江津区夏坝镇綦江河历史滩名与地片。"
+        "item": "地名与河段",
+        "source": "华龙网《巴渝文苑｜夏坝镇有个“鱼梁滩”》",
+        "status": "已核原文",
+        "detail": "庞国翔所摄照片的题注将温家坝滩定位在綦江河江津段。",
+        "url": "https://www.cqnews.net/1/detail/1041741393556713472/web/content_1041741393556713472.html"
       },
       {
-        "item": "清代方志江津温氏佐证",
-        "source": "识典古籍 · 《光绪江津县志》卷十",
-        "url": "https://www.shidianguji.com/zh/book/CADAL11200775/chapter/1lklbc7echmhu",
-        "status": "已核原文",
-        "detail": "确认《光绪江津县志》载有江津温德宣。"
+        "item": "县志线索",
+        "source": "识典古籍《光绪江津县志》卷十",
+        "status": "待核",
+        "detail": "温德宣的记录尚不能与温家坝滩关联。",
+        "url": "https://www.shidianguji.com/zh/book/CADAL11200775/chapter/1lklbc7echmhu"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "cq-p3-bb-tj-wjq",
@@ -5272,17 +5233,16 @@
   },
   {
     "id": "cq-p4-yy-thy-wy",
-    "name": "重庆市酉阳土家族苗族自治县桃花源街道（《增修酉阳直隶州总志》温瑛脉络）",
+    "name": "酉阳州同温清（任官记录）",
     "aliases": [
-      "古酉阳州温瑛故里",
-      "酉阳温氏"
+      "酉阳州同温清"
     ],
     "regionPath": [
       "重庆市",
       "重庆市",
       "酉阳土家族苗族自治县",
       "桃花源街道",
-      "桃花源街道（古酉阳直隶州温瑛暨州同温清脉络）"
+      "酉阳州同温清"
     ],
     "city": "重庆市",
     "district": "酉阳土家族苗族自治县",
@@ -5291,94 +5251,76 @@
       "lng": 108.7678,
       "lat": 28.8412,
       "precision": "town",
-      "note": "酉阳县桃花源街道古州城参考坐标"
+      "note": "桃花源街道为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "待考",
     "tags": [
-      "重庆市",
       "酉阳土家族苗族自治县",
-      "巴蜀温氏",
-      "渝东南",
-      "酉阳破零",
-      "方志人物",
-      "P4重点村档"
+      "旧志线索"
     ],
-    "summary": "清代《增修酉阳直隶州总志》卷十六载《处士温瑛百一岁寿序》，卷一官师表亦载清代酉阳州同温清，系渝东南武陵山区酉阳温氏的重要方志实证。",
-    "introduction": "酉阳土家族苗族自治县历史上长期为酉阳直隶州治所（今桃花源街道古州城一带），清雍正改土归流后迎来湘、鄂、赣等省移民定居。清代官修《增修酉阳直隶州总志》卷十六专门收录《处士温瑛百一岁寿序》，详记酉阳处士温瑛寿登百有一岁、躬耕乐善、乡里敬重的生平事迹；同书卷一官师表亦载清代署任或出任酉阳直隶州州同的官员温清。上述双重方志文献证实清代酉阳州境内已有温氏定居与宦游活动，为渝东南武陵山区温氏分布补上了关键空白。",
+    "summary": "官师名单在州同一栏列有温清，另可见守备温和等名字。",
+    "introduction": "官师名单在州同一栏列有温清，另可见守备温和等名字。\n\n未能核到旧档所引温瑛寿序。是否与彭水县志中的温清为同一人，尚无籍贯和履历对照。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "酉阳土家族苗族自治县桃花源街道"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "温瑛（清代酉阳百岁处士，具体入酉始祖待核）",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "见于清《增修酉阳直隶州总志》的百岁处士温瑛家族与州同温清记录，具体村社旧址待田野核查。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "《增修酉阳直隶州总志》卷一官师表载酉阳直隶州",
-        "detail": "《增修酉阳直隶州总志》卷一官师表载酉阳直隶州州同温清。"
-      },
-      {
-        "period": "清代",
-        "title": "《增修酉阳直隶州总志》卷十六收录《处士温瑛百",
-        "detail": "《增修酉阳直隶州总志》卷十六收录《处士温瑛百一岁寿序》，表彰酉阳温瑛百岁耆德。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/cq-p4-yy-thy-wy.jpg",
-        "caption": "重庆市酉阳土家族苗族自治县桃花源街道（《增修酉阳直隶州总志》温瑛脉络）风貌示意（AI 写实，非现场实拍）",
+        "caption": "酉阳土家族苗族自治县区域风貌示意（AI 生成，非实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "《增修酉阳直隶州总志》卷十六《处士温瑛百一岁寿序》",
-        "publisher": "识典古籍",
-        "date": "清代",
-        "summary": "《增修酉阳直隶州总志》卷十六《处士温瑛百一岁寿序》",
-        "url": "https://www.shidianguji.com/sitemap-midpage-38-15-15",
-        "grade": "A"
+        "title": "邵陆《酉阳州志》卷一",
+        "publisher": "邵陆",
+        "summary": "官师名单在州同一栏列有温清，另可见守备温和等名字。",
+        "url": "https://www.shidianguji.com/book/NLG312001078172/chapter/1ljo5iocc5zqe",
+        "grade": "B"
       },
       {
-        "title": "《增修酉阳直隶州总志》卷一官师表（州同温清）",
-        "publisher": "识典古籍",
-        "date": "清代",
-        "summary": "《增修酉阳直隶州总志》卷一官师表（州同温清）",
-        "url": "https://www.shidianguji.com/book/NLG312001078172/chapter/1ljo5iocc5zqe",
-        "grade": "A"
+        "title": "识典古籍热门段落索引",
+        "publisher": "识典古籍热门段落索引",
+        "summary": "旧引为段落索引，未核见温瑛寿序。",
+        "url": "https://www.shidianguji.com/sitemap-midpage-38-15-15",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "方志寿序实证",
-        "source": "《增修酉阳直隶州总志》卷十六",
+        "item": "旧志记事",
+        "source": "邵陆《酉阳州志》卷一",
         "status": "已核原文",
-        "detail": "古籍全文收录《处士温瑛百一岁寿序》，实证清代酉阳州本地存在温氏寿德之家。",
-        "url": "https://www.shidianguji.com/sitemap-midpage-38-15-15"
+        "detail": "官师名单在州同一栏列有温清，另可见守备温和等名字。",
+        "url": "https://www.shidianguji.com/book/NLG312001078172/chapter/1ljo5iocc5zqe"
       },
       {
-        "item": "职官宦迹佐证",
-        "source": "《增修酉阳直隶州总志》卷一",
-        "status": "已核原文",
-        "detail": "卷一官师表载清代酉阳州同温清。",
-        "url": "https://www.shidianguji.com/book/NLG312001078172/chapter/1ljo5iocc5zqe"
+        "item": "寿序线索",
+        "source": "识典古籍热门段落索引",
+        "status": "待核",
+        "detail": "旧引为段落索引，未核见温瑛寿序。",
+        "url": "https://www.shidianguji.com/sitemap-midpage-38-15-15"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "cq-p4-ck-gc-wc",
@@ -5528,17 +5470,16 @@
   },
   {
     "id": "cq-p4-ps-hj-wq",
-    "name": "重庆市彭水苗族土家族自治县汉葭街道（《彭水县志》职官温清线索）",
+    "name": "彭水职官温清（县志记录）",
     "aliases": [
-      "彭水温氏线索",
-      "古彭水县城温清"
+      "彭水职官温清"
     ],
     "regionPath": [
       "重庆市",
       "重庆市",
       "彭水苗族土家族自治县",
       "汉葭街道",
-      "汉葭街道（《彭水县志》温清方志线索）"
+      "彭水职官温清"
     ],
     "city": "重庆市",
     "district": "彭水苗族土家族自治县",
@@ -5547,44 +5488,33 @@
       "lng": 108.1656,
       "lat": 29.2951,
       "precision": "town",
-      "note": "彭水县汉葭街道古县城参考坐标"
+      "note": "汉葭街道为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "待考",
     "tags": [
-      "重庆市",
       "彭水苗族土家族自治县",
-      "巴蜀温氏",
-      "乌江流域",
-      "彭水破零",
-      "方志线索",
-      "P4扫村档案"
+      "旧志线索"
     ],
-    "summary": "清代《彭水县志》卷三职官志载有温清在彭水任职事迹，与邻近酉阳直隶州温清记录相呼应，构成乌江中下游彭水县的温氏早期历史文献线索。",
-    "introduction": "彭水苗族土家族自治县位于重庆东南部乌江下游，古县治在今汉葭街道。清代修纂的《彭水县志》卷三《职官志》中留有温清任职彭水的确切记录，与清《增修酉阳直隶州总志》卷一所载酉阳州同温清同属清代渝东南乌江—酉水片区职官体系。目前公开资料中彭水县尚未检索到以“温家”命名的行政村，先以《彭水县志》原文线索建档，作为乌江流域彭水温氏入籍与宗亲寻访的文献起点。",
+    "summary": "职官名单中，温清列在罗允文与徐士勋之间。",
+    "introduction": "职官名单中，温清列在罗允文与徐士勋之间。\n\n这条名单没有说明家属是否随任。尚不能确定与酉阳州同温清为同一人。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "彭水苗族土家族自治县汉葭街道"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "《彭水县志》卷三载清代职官温清，本地温姓自然村聚落尚待后续地名普查与宗亲查访。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "《彭水县志》卷三《职官志》收录温清任职记载",
-        "detail": "《彭水县志》卷三《职官志》收录温清任职记载。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-bashu-hills.jpg",
@@ -5595,26 +5525,25 @@
     ],
     "newsAndSources": [
       {
-        "title": "《彭水县志》卷三职官志（温清）",
+        "title": "《彭水县志》卷三职官志",
         "publisher": "识典古籍",
-        "date": "清代",
-        "summary": "《彭水县志》卷三职官志（温清）",
+        "summary": "职官名单中，温清列在罗允文与徐士勋之间。",
         "url": "https://www.shidianguji.com/zh/book/CQFZB040/chapter/1mn97tkzq4vtn",
-        "grade": "A"
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "县志职官实证",
-        "source": "《彭水县志》卷三",
+        "item": "旧志记事",
+        "source": "《彭水县志》卷三职官志",
         "status": "已核原文",
-        "detail": "识典古籍本《彭水县志》卷三职官志载有温清。",
+        "detail": "职官名单中，温清列在罗允文与徐士勋之间。",
         "url": "https://www.shidianguji.com/zh/book/CQFZB040/chapter/1mn97tkzq4vtn"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "cq-p4-hc-hyc-tzk",
@@ -6675,16 +6604,16 @@
   },
   {
     "id": "cq-p4-yz-jfb-cqfz",
-    "name": "重庆市渝中区解放碑街道古重庆府城（《重庆府志》熊伯爵妻温氏脉络）",
+    "name": "重庆府志所录熊伯爵妻温氏",
     "aliases": [
-      "古重庆府城温氏"
+      "重庆府志所录熊伯爵妻温氏"
     ],
     "regionPath": [
       "重庆市",
       "重庆市",
       "渝中区",
       "解放碑街道",
-      "解放碑街道古重庆府城（《重庆府志》温氏脉络）"
+      "重庆府志所录熊伯爵妻温氏"
     ],
     "city": "重庆市",
     "district": "渝中区",
@@ -6693,43 +6622,33 @@
       "lng": 106.5771,
       "lat": 29.5579,
       "precision": "town",
-      "note": "渝中区解放碑街道古府城参考坐标"
+      "note": "解放碑街道为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "重庆市",
       "渝中区",
-      "巴蜀温氏",
-      "古重庆府",
-      "方志列女",
-      "P4扫村档案"
+      "旧志线索"
     ],
-    "summary": "清代《重庆府志》卷二十二列女传载有渝城熊伯爵妻温氏节烈事迹，区别于清乾隆迁渝的十八梯金陵回族温氏世家，反映明清重庆府城汉族温氏聚居旧迹。",
-    "introduction": "渝中区古为重庆府治及巴县县城核心，长江、嘉陵江交汇，商贾云集。既有档案已录南纪门十八梯清乾隆迁渝的金陵回族温氏世家；而清代官修《重庆府志》卷二十二列女传另录“熊伯爵妻温氏”节烈传记，证明在回族金陵温氏之外，明清重庆府城及巴县老城厢亦存在传统汉族温氏人家。此条建档补全了老重庆府城多元温氏结构的方志依据。",
+    "summary": "卷中列熊伯爵之妻姓温。",
+    "introduction": "卷中列熊伯爵之妻姓温。\n\n未查到她的原籍或居住坊巷，无法定位到解放碑街道，亦无材料可据以判断族属。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "渝中区解放碑街道"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "《重庆府志》卷二十二载熊伯爵妻温氏，属古重庆府城温氏联姻记录，与十八梯金陵回族温氏分属不同支脉。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "《重庆府志》卷二十二列女传载熊伯爵妻温氏节烈",
-        "detail": "《重庆府志》卷二十二列女传载熊伯爵妻温氏节烈事迹。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-bashu-hills.jpg",
@@ -6740,39 +6659,38 @@
     ],
     "newsAndSources": [
       {
-        "title": "《重庆府志》卷二十二列女传（熊伯爵妻温氏）",
+        "title": "《重庆府志》卷二十二",
         "publisher": "识典古籍",
-        "date": "清代",
-        "summary": "《重庆府志》卷二十二列女传（熊伯爵妻温氏）",
+        "summary": "卷中列熊伯爵之妻姓温。",
         "url": "https://www.shidianguji.com/zh/book/CADAL11200592/chapter/1l24t4le8xmhx",
-        "grade": "A"
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "府志列女实证",
+        "item": "旧志记事",
         "source": "《重庆府志》卷二十二",
         "status": "已核原文",
-        "detail": "载重庆府熊伯爵妻温氏事迹。",
+        "detail": "卷中列熊伯爵之妻姓温。",
         "url": "https://www.shidianguji.com/zh/book/CADAL11200592/chapter/1l24t4le8xmhx"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "cq-p4-sz-nb-sztz",
-    "name": "重庆市石柱土家族自治县南宾街道（《石砫厅志》避兵流寓温氏文士脉络）",
+    "name": "石柱旧志“乐温”辨误",
     "aliases": [
-      "古石砫厅温氏流寓线索"
+      "石柱旧志“乐温”辨误"
     ],
     "regionPath": [
       "重庆市",
       "重庆市",
       "石柱土家族自治县",
       "南宾街道",
-      "南宾街道（《石砫厅志》流寓温氏脉络）"
+      "石柱旧志“乐温”辨误"
     ],
     "city": "重庆市",
     "district": "石柱土家族自治县",
@@ -6781,44 +6699,33 @@
       "lng": 108.1139,
       "lat": 30.0005,
       "precision": "town",
-      "note": "石柱县南宾街道古石砫厅城参考坐标"
+      "note": "南宾街道为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "待考",
     "tags": [
-      "重庆市",
       "石柱土家族自治县",
-      "巴蜀温氏",
-      "渝东南",
-      "明清避兵",
-      "土司文化",
-      "P4扫村档案"
+      "旧志线索"
     ],
-    "summary": "清代《石砫厅志》载明末清初战乱期间避兵入石柱流寓士人及与土司马氏结社文人中包含温姓人士，与沙子镇盘龙村温家院子共同构成石柱温氏的历史脉络。",
-    "introduction": "南宾街道为石柱土家族自治县城，明清时期系石砫宣抚司（后改石砫厅）治所。明末清初巴蜀兵燹频仍，石砫因秦良玉及马氏土司保境安民，成为川东士绅避兵流寓之地。据识典古籍所收《石砫厅志》记载，明清之际避兵入石砫、与马斗煃等土司文人结社唱和的流寓士人名录中即见温姓流寓活动。此方志实证早于清中期乡居聚落，与石柱沙子镇盘龙村赵家坪组温家院子形成时间与空间上的前后呼应。",
+    "summary": "卷中介绍黄近朱时称其为乐温人。这里的乐温是籍贯。",
+    "introduction": "卷中介绍黄近朱时称其为乐温人。这里的乐温是籍贯。\n\n本卷所引避兵文人段落未能确认温姓，故仅保留旧档辨误，不能据此推定与沙子镇温家院子有宗亲联系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "石柱土家族自治县南宾街道"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "《石砫厅志》载明清之际避兵流寓石柱文人含温姓人士，与沙子镇温家院子之世系关联待核。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明末清初",
-        "title": "《石砫厅志》载温姓士人避兵流寓石柱并与当地文",
-        "detail": "《石砫厅志》载温姓士人避兵流寓石柱并与当地文人结社。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-bashu-hills.jpg",
@@ -6829,26 +6736,25 @@
     ],
     "newsAndSources": [
       {
-        "title": "《石砫厅志》明清避兵流寓文士温氏记载",
-        "publisher": "识典古籍",
-        "date": "清代",
-        "summary": "《石砫厅志》明清避兵流寓文士温氏记载",
+        "title": "王槐龄补辑《补辑石柱厅新志》卷八",
+        "publisher": "王槐龄补辑",
+        "summary": "卷中介绍黄近朱时称其为乐温人。这里的乐温是籍贯。",
         "url": "https://www.shidianguji.com/zh/book/NLG312001078167/chapter/1ljwtu0vjasyy",
-        "grade": "A"
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "厅志流寓线索",
-        "source": "《石砫厅志》",
+        "item": "旧志记事",
+        "source": "王槐龄补辑《补辑石柱厅新志》卷八",
         "status": "已核原文",
-        "detail": "记载明清之际避兵入川流寓石柱与马斗煃等结社文士中含温姓人士。",
+        "detail": "卷中介绍黄近朱时称其为乐温人。这里的乐温是籍贯。",
         "url": "https://www.shidianguji.com/zh/book/NLG312001078167/chapter/1ljwtu0vjasyy"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "cq-p4-qj-zb-tqjy",

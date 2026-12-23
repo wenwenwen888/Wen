@@ -150,3 +150,71 @@ test('大里市史可支持入垦路线，温活迁居传述与谱目不作原�
     assert(!coverage(villages.get(id)).complete.includes('迁徙'))
   assert(coverage(villages.get('tw-p3-ty-lz-xz')).complete.includes('村名区划'))
 })
+
+test('迁徙图内旧批次连线仍须对应村档来源，洪洞须在原条中点名', () => {
+  const graph = JSON.parse(fs.readFileSync('data/lineages/qingyuan-lineages.json'))
+  const nodes = new Map(graph.graphNodes.map(n => [n.id, n]))
+  for (const e of graph.graphEdges.filter(e => e.target.startsWith('n-p7-'))) {
+    const v = villages.get(nodes.get(e.target).villageId)
+    assert(v.findings.some(f => f.url === e.url && f.item !== '同名地名辨析'), v.id)
+    if (e.source === 'n-hub-hongtong') assert.match(e.detail, /洪洞/, v.id)
+  }
+  const origin = id => graph.graphEdges.filter(e => nodes.get(e.target).villageId === id).map(e => nodes.get(e.source).name)
+  assert.deepEqual(origin('fj-qz-ha-wc'), ['山西太原'])
+  assert.deepEqual(origin('gd-gz-hd-tb-hghx'), ['广东新会'])
+  assert.deepEqual(origin('gd-yf-xx-stc'), ['东安县武垌村'])
+  assert.deepEqual(origin('nm-xlgl-wjy'), [])
+})
+
+test('建村者另有其姓时不为温姓迁徙计分', () => {
+  for (const id of ['jx-gz-nd-102017','jx-gz-nd-103008','jx-gz-nd-204006','he-p4-xt-ng-wenzhangzhuang','sd-p4-lc-gx-wenmayuan','sx-p4-jz-py-haowen']) {
+    assert(!coverage(villages.get(id)).complete.includes('迁徙'), id)
+  }
+})
+
+test('龙游两处聚居与邻镇调查分开计分，陆川历史寨堡不作祠堂', () => {
+  for (const id of ['zj-p4-qz-ly-shihukou','zj-p4-qz-ly-zhanjia'])
+    assert(coverage(villages.get(id)).complete.includes('温姓居住'))
+  for (const id of ['zj-p4-qz-ly-xikou','zj-p4-ls-sc-beijie'])
+    assert(!coverage(villages.get(id)).complete.includes('迁徙'))
+  for (const id of ['gx-p4-yl-lc-naruo','gx-p4-yl-lc-shihao'])
+    assert(!coverage(villages.get(id)).complete.includes('宗祠'))
+  assert(villages.get('gx-yl-lc-yangdipo').images.some(m => m.kind === 'historical_doc' && fs.existsSync('public'+m.url)))
+})
+
+test('迁徙引用可来自迁入地，旧村名和墓葬不自动连到祖籍', async () => {
+  const {projectArchive} = await import('../src/kinship.js')
+  const raw = JSON.parse(fs.readFileSync('data/lineages/qingyuan-lineages.json'))
+  const {graph} = projectArchive(records, raw)
+  const byId = new Map(graph.graphNodes.map(n => [n.id, n]))
+  const incoming = id => graph.graphEdges.filter(e => byId.get(e.target)?.villageId === id)
+  assert.equal(incoming('tj-nk-dma').find(e => e.label === '迁入卫城').url, villages.get('tj-nk-dma').findings[0].url)
+  assert(!incoming('tw-ty-lt').some(e => byId.get(e.source).villageId === 'tw-ty-ym'))
+  assert(!incoming('gd-qy-qc-lt-jtl').some(e => e.label.includes('共用')))
+  assert(!incoming('ha-p3-jy-pt-zuoshan').length)
+  assert(!incoming('sx-xz-yp-wendongshe').length)
+  assert(incoming('sx-p3-xz-yp-chengtou').some(e => byId.get(e.source).villageId === 'sx-xz-dx-huifeng'))
+  for (const id of ['hi-dz-ly','hi-dz-xl','hi-dz-cy','mo-sl-tst','tw-hsz-tyd']) {
+    assert(!incoming(id).length, id)
+  }
+})
+
+test('迁入地依据必须唯一，不能混用两端的同名考证', async () => {
+  const {projectArchive} = await import('../src/kinship.js')
+  const edge = {villageId:'b',graphLabel:'迁居',targetFindingItem:'口岸'}
+  const rows = ['a','b'].map(id => ({id,name:id,town:'镇',findings:[],migrations:{from:[],to:[]}}))
+  rows[0].migrations.to.push(edge)
+  const project = () => projectArchive(rows,{graphNodes:[],graphEdges:[]})
+  assert.throws(project,/依据缺失或不唯一/)
+  rows[1].findings.push({item:'口岸',url:'https://example.org/a'})
+  assert.equal(project().graph.graphEdges[0].url,'https://example.org/a')
+  edge.findingItem='口岸'
+  assert.throws(project,/不能同时指定两端/)
+})
+
+test('考证链接与档案来源逐字对应，含协议和页码', () => {
+  for (const v of records) {
+    const urls = new Set(v.newsAndSources.map(s => s.url))
+    for (const f of v.findings) if (f.url) assert(urls.has(f.url), v.id + ' ' + f.item)
+  }
+})

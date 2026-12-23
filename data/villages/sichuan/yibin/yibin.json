@@ -649,16 +649,16 @@
   },
   {
     "id": "sc-p4-yb-ja-ja",
-    "name": "四川省宜宾市江安县江安镇（《道光江安县志》温彬然暨节孝温氏脉络）",
+    "name": "江安职官温彬然（县志记录）",
     "aliases": [
-      "江安古镇温氏脉络"
+      "江安职官温彬然"
     ],
     "regionPath": [
       "四川省",
       "宜宾市",
       "江安县",
       "江安镇",
-      "江安镇古县城（《道光江安县志》温彬然暨节孝温氏）"
+      "江安职官温彬然"
     ],
     "city": "宜宾市",
     "district": "江安县",
@@ -667,45 +667,33 @@
       "lng": 105.0668,
       "lat": 28.7235,
       "precision": "town",
-      "note": "宜宾市江安县江安镇参考坐标"
+      "note": "江安镇为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "四川省",
-      "宜宾市",
       "江安县",
-      "巴蜀温氏",
-      "江安破零",
-      "长江沿岸",
-      "方志职官",
-      "P4扫村档案"
+      "旧志线索"
     ],
-    "summary": "清《道光江安县志》卷五职官志载知县温彬然，地方志列女卷亦载江安温氏节妇，实证长江南岸江安县清代温氏仕宦与乡居轨迹，填补江安县空白。",
-    "introduction": "江安镇地处长江南岸，东接泸州纳溪、西邻宜宾南溪，系川南长江水运重镇。据识典古籍收录清《道光江安县志》卷五《职官志》记载，清代有知县温彬然出任江安县篆；同时江安地方志列女篇亦著录当地温氏节孝妇女事迹。仕宦与本地家室双重记录，使宜宾长江沿线自横江、屏山、南溪至江安的温氏分布连成完整廊道。",
+    "summary": "温彬然列在康熙年间职官名单中，前后可见王延庆、周秦生。",
+    "introduction": "温彬然列在康熙年间职官名单中，前后可见王延庆、周秦生。\n\n这份职官名单不能确定温彬然是否携家定居。原引列女条尚无对应卷页。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "江安县江安镇"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核（另见清代江安知县温彬然）",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "《道光江安县志》载知县温彬然及当地温氏节妇，实现宜宾江安县破零。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "《道光江安县志》卷五职官志载知县温彬然，并录",
-        "detail": "《道光江安县志》卷五职官志载知县温彬然，并录当地温氏节妇。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-bashu-hills.jpg",
@@ -716,26 +704,25 @@
     ],
     "newsAndSources": [
       {
-        "title": "《道光江安县志》卷五职官志（知县温彬然及节孝温氏）",
+        "title": "《道光江安县志》职官志第五",
         "publisher": "识典古籍",
-        "date": "清道光",
-        "summary": "《道光江安县志》卷五职官志（知县温彬然及节孝温氏）",
+        "summary": "温彬然列在康熙年间职官名单中，前后可见王延庆、周秦生。",
         "url": "https://www.shidianguji.com/book/7502348932320591898/chapter/1lgyztzeshjci",
-        "grade": "A"
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "县志职官与列女实证",
-        "source": "《道光江安县志》卷五",
+        "item": "旧志记事",
+        "source": "《道光江安县志》职官志第五",
         "status": "已核原文",
-        "detail": "载知县温彬然及江安地方温氏节妇，打破江安县零记录。",
+        "detail": "温彬然列在康熙年间职官名单中，前后可见王延庆、周秦生。",
         "url": "https://www.shidianguji.com/book/7502348932320591898/chapter/1lgyztzeshjci"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-yb-ps-wja",

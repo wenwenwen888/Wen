@@ -1755,17 +1755,16 @@
   },
   {
     "id": "gd-sg-qj-xk-hd",
-    "name": "曲江小坑镇黄洞村温屋村",
+    "name": "曲江区小坑镇黄洞村（温屋线索）",
     "aliases": [
-      "小坑黄洞温屋",
-      "黄洞村温屋经济合作社"
+      "小坑黄洞温屋"
     ],
     "regionPath": [
       "广东省",
       "韶关市",
       "曲江区",
       "小坑镇",
-      "黄洞村 · 温屋自然村"
+      "黄洞村（温屋线索）"
     ],
     "city": "韶关市",
     "district": "曲江区",
@@ -1774,56 +1773,33 @@
       "lng": 113.7985,
       "lat": 24.632,
       "precision": "town",
-      "note": "韶关市曲江区小坑镇黄洞村委会温屋自然村（近小坑国家森林公园竹海林区）"
+      "note": "小坑镇片区参考点，未核村口。"
     },
-    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "clusterGroup": "韶关市地区",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "曲江破零",
-      "实名温屋村",
-      "小坑森林竹海",
-      "韶关曲江"
+      "曲江区",
+      "地名线索"
     ],
-    "summary": "曲江区小坑镇黄洞村委会下辖实名“温屋村”（邮编512162），登记有“黄洞村温屋经济合作社”，地处小坑国家森林公园竹海深谷，南接翁源与英德，打破曲江区温氏村落空白。",
-    "introduction": "黄洞村温屋位于广东省韶关市曲江区东南部的小坑镇黄洞村委会，邮政编码512162，集体经济组织登记为“韶关市曲江区小坑镇黄洞村温屋经济合作社”。\n\n小坑镇群山叠翠、竹海连绵，东邻始兴、南接翁源与清远英德，历史上是连接北江曲江盆地与翁江流域的山间古道。黄洞村温屋作为曲江东南林谷中的实名温姓自然村落，与曲江境内的沙溪老温屋、大塘竹园温屋、马坝乐村坪温屋一起，勾勒出曲江区温氏沿北江支流及丘陵谷地星罗棋布的聚居格局。",
+    "summary": "林业普法报道将黄洞村委会列在韶关市曲江区小坑镇。",
+    "introduction": "林业普法报道将黄洞村委会列在韶关市曲江区小坑镇。\n\n报道所说的岭楼村与温屋应分别查考。旧邮编资料中的温屋仍需村组名录确认。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "小坑黄洞温屋温氏宗祠（具体祠名待实地核补）",
-      "locationNote": "韶关市曲江区小坑镇黄洞村委会温屋村",
-      "description": "曲江小坑竹海溪谷客家温屋聚落，具体祠堂格局与牌匾待实地核补。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "曲江小坑黄洞温屋开基先祖（待核本村族谱）",
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "支系待考",
       "generationNumber": null,
-      "generationBase": "韶关曲江小坑黄洞温屋支脉，待核原谱",
-      "branchId": "branch-gd-shaoguan-zhuji",
-      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
-      "generationPoem": [],
-      "generationPoemNote": "小坑黄洞温屋具体字辈及与邻近翁源、英德温屋的渊源待查本村族谱。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤北韶关（南雄 / 翁源方向）",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "客家温氏定居小坑山谷竹林溪畔，形成实名黄洞村温屋。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "客家温氏择居小坑黄洞立温屋村",
-        "detail": "依托林竹山泉与溪谷梯田建立温屋自然村。"
-      },
-      {
-        "period": "当代",
-        "title": "确证黄洞村委会温屋村及经济合作社",
-        "detail": "邮政区划名录与农村集体经济组织库均收录小坑镇黄洞村温屋村。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gd3-sg-qj-xk-hd.jpg",
@@ -1834,25 +1810,39 @@
     ],
     "newsAndSources": [
       {
-        "title": "广东省韶关市曲江区小坑镇黄洞村委会温屋村邮政区划名录",
+        "title": "林业普法 · 韶关乳源环资刑事审判",
+        "publisher": "连州市林业局",
+        "url": "https://www.lianzhou.gov.cn/qylzlyj/gkmlpt/content/2/2178/post_2178522.html",
+        "summary": "林业普法报道将黄洞村委会列在韶关市曲江区小坑镇。",
+        "grade": "A"
+      },
+      {
+        "title": "黄洞邮编条目待核",
         "publisher": "ip138 邮政地名库",
-        "summary": "明确登记韶关市曲江区小坑镇黄洞村委会下辖温屋村，邮政编码512162。",
         "url": "https://ip138.com/post/guangdong/shaoguan/qujiang/35.htm",
-        "grade": "B"
+        "summary": "报道所说的岭楼村与温屋应分别查考。旧邮编资料中的温屋仍需村组名录确认。",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P3韶关深挖",
     "findings": [
       {
-        "item": "曲江区小坑镇黄洞村温屋村确证",
-        "source": "ip138 邮政地名库 & 集体经济组织登记",
-        "status": "已核原文",
+        "item": "村名区划",
+        "source": "连州市林业局",
+        "url": "https://www.lianzhou.gov.cn/qylzlyj/gkmlpt/content/2/2178/post_2178522.html",
+        "detail": "林业普法报道将黄洞村委会列在韶关市曲江区小坑镇。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地名线索",
+        "source": "ip138 邮政地名库",
         "url": "https://ip138.com/post/guangdong/shaoguan/qujiang/35.htm",
-        "detail": "确证韶关市曲江区小坑镇黄洞村委会下辖实名“温屋村”（邮编512162），具体祠堂碑记与族谱待补。"
+        "detail": "报道所说的岭楼村与温屋应分别查考。旧邮编资料中的温屋仍需村组名录确认。",
+        "status": "二手资料待核"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-sg-qj-sx-zx",
@@ -2058,17 +2048,16 @@
   },
   {
     "id": "gd-sg-qj-mb-lcp",
-    "name": "曲江马坝镇乐村坪村温屋",
+    "name": "曲江区马坝镇乐村坪村（温屋线索）",
     "aliases": [
-      "马坝乐村坪温屋",
-      "乐村坪村温屋经济合作社"
+      "马坝乐村坪温屋"
     ],
     "regionPath": [
       "广东省",
       "韶关市",
       "曲江区",
       "马坝镇",
-      "乐村坪村 · 温屋自然村"
+      "乐村坪村（温屋线索）"
     ],
     "city": "韶关市",
     "district": "曲江区",
@@ -2076,57 +2065,34 @@
     "coordinates": {
       "lng": 113.47629,
       "lat": 24.58308,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 8201102）"
+      "precision": "town",
+      "note": "马坝镇片区参考点，未核村口。"
     },
-    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "clusterGroup": "韶关市地区",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "政府征地公告确证",
-      "实名温屋",
-      "马坝盆地",
-      "韶关曲江"
+      "曲江区",
+      "地名线索"
     ],
-    "summary": "曲江区政府驻地马坝镇乐村坪村下辖实名“温屋”自然村，见诸韶关市人民政府城镇建设用地征收公告（载明“乐村坪村温屋经济合作社”），位处北江东岸马坝平坝核心区。",
-    "introduction": "乐村坪村温屋位于广东省韶关市曲江区马坝镇乐村坪村。马坝镇是曲江区治所在，北江干流穿境而过，亦为著名“马坝人”与石峡文化遗址所在地，自古地势平衍、舟车辐辏。\n\n在韶关市人民政府公开的曲江区城镇建设用地批次征收土地公告中，明确列有乐村坪村付屋、温屋、东村元等经济合作社，直接从政府A级公文层面确证了马坝镇乐村坪村“温屋经济合作社”的长期建制。其位置临近北江水路，为研究北江沿线温氏由韶州南下英德、清远的交通廊道提供了关键点位。",
+    "summary": "输变电工程审批意见将项目选址写作曲江区马坝镇乐村坪村。",
+    "introduction": "输变电工程审批意见将项目选址写作曲江区马坝镇乐村坪村。\n\n温屋经济合作社的旧线索仍待查征地公告原件，且合作社名称不能说明居民姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "乐村坪温屋公厅（具体祠名待实地核补）",
-      "locationNote": "韶关市曲江区马坝镇乐村坪村温屋自然村",
-      "description": "马坝盆地北江东岸平坝温屋聚落，具体祠堂现存状况待实地核补。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "马坝乐村坪温屋开基先祖（待核本村族谱）",
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "支系待考",
       "generationNumber": null,
-      "generationBase": "韶关曲江马坝乐村坪温屋支脉，待核原谱",
-      "branchId": "branch-gd-shaoguan-zhuji",
-      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
-      "generationPoem": [],
-      "generationPoemNote": "乐村坪温屋本村派行字辈待向当地宗亲查谱补充。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "古韶州府 / 珠玑巷南下北江水路",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "沿北江干流定居马坝平坝乐村坪一带，与付屋等单姓村组毗邻。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "马坝盆地乐村坪形成温屋自然村",
-        "detail": "温姓族人在北江东岸马坝镇乐村坪立村农耕，形成温屋自然村组。"
-      },
-      {
-        "period": "近年",
-        "title": "韶关市政府征地公告载明乐村坪村温屋经济合作社",
-        "detail": "官方征地公文确证乐村坪村温屋经济合作社建制与土地权属。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gd3-sg-qj-mb-lcp.jpg",
@@ -2137,25 +2103,39 @@
     ],
     "newsAndSources": [
       {
-        "title": "韶关市人民政府关于曲江区城镇建设用地征收土地公告（载乐村坪村温屋经济合作社）",
-        "publisher": "广东省政务土地征收公告公开汇编（010b）",
-        "summary": "官方征地公告明确载列“韶关市曲江区马坝镇乐村坪村温屋经济合作社”。",
-        "url": "https://gd.010b.com/m/policy/detail/67984.html",
+        "title": "阳岗输变电工程审批意见（韶环审〔2024〕76号）",
+        "publisher": "韶关市生态环境局",
+        "url": "https://www.sg.gov.cn/sgshthjj/tzgg/content/post_2694842.html",
+        "summary": "输变电工程审批意见将项目选址写作曲江区马坝镇乐村坪村。",
         "grade": "A"
+      },
+      {
+        "title": "乐村坪征地转载待核",
+        "publisher": "广东省政务土地征收公告公开汇编（010b）",
+        "url": "https://gd.010b.com/m/policy/detail/67984.html",
+        "summary": "温屋经济合作社的旧线索仍待查征地公告原件，且合作社名称不能说明居民姓氏。",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P3韶关深挖",
     "findings": [
       {
-        "item": "马坝镇乐村坪村温屋经济合作社政府公告确证",
-        "source": "韶关市政府征地公告",
-        "status": "已核原文",
+        "item": "村名区划",
+        "source": "韶关市生态环境局",
+        "url": "https://www.sg.gov.cn/sgshthjj/tzgg/content/post_2694842.html",
+        "detail": "输变电工程审批意见将项目选址写作曲江区马坝镇乐村坪村。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地名线索",
+        "source": "广东省政务土地征收公告公开汇编（010b）",
         "url": "https://gd.010b.com/m/policy/detail/67984.html",
-        "detail": "政府征地公文直接载明马坝镇乐村坪村温屋经济合作社，实名温屋自然村确凿无疑，宗祠与族谱待实地补录。"
+        "detail": "温屋经济合作社的旧线索仍待查征地公告原件，且合作社名称不能说明居民姓氏。",
+        "status": "二手资料待核"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-sg-zj-xs-hls",
@@ -2268,17 +2248,16 @@
   },
   {
     "id": "gd-sg-lc-lt-dz",
-    "name": "乐昌廊田镇东庄村温家组",
+    "name": "乐昌市廊田镇东庄村（温家地名）",
     "aliases": [
-      "廊田东庄温家",
-      "东庄村温家组经济合作社"
+      "廊田东庄温家"
     ],
     "regionPath": [
       "广东省",
       "韶关市",
       "乐昌市",
       "廊田镇",
-      "东庄村 · 温家组自然村"
+      "东庄村（温家地名）"
     ],
     "city": "韶关市",
     "district": "乐昌市",
@@ -2287,56 +2266,33 @@
       "lng": 113.452,
       "lat": 25.126,
       "precision": "town",
-      "note": "韶关市乐昌市东南部廊田盆地廊田镇东庄村温家组"
+      "note": "廊田镇片区参考点，未核村口。"
     },
-    "clusterGroup": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
+    "clusterGroup": "韶关市地区",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "乐昌市破零",
-      "实名温家组",
-      "粤北粮仓廊田盆地",
-      "韶关乐昌"
+      "乐昌市",
+      "地名线索"
     ],
-    "summary": "乐昌市廊田镇东庄村下辖实名“温家组”（法定登记为乐昌市廊田镇东庄村温家组经济合作社），坐落于素有“粤北粮仓”之称的廊田盆地，打破韶关北翼乐昌市温姓村落空白。",
-    "introduction": "东庄村温家组位于广东省韶关市乐昌市东南部的廊田镇东庄村（统计区划代码440281104210），基层农村集体经济组织登记全称为“乐昌市廊田镇东庄村温家组经济合作社”。\n\n廊田镇地处湘粤赣交界南麓的廊田盆地，地势平坦、土壤肥沃，自古为乐昌核心稻作区与“县域粮仓”，明清以来中原与湘南、赣南汉民沿粤北古道迁入其间，与本地民系交融形成众多单姓聚居村组（如王屋、马屋及东庄温家组等）。温家组的发现，将韶关温氏村落档案版图向北延伸至乐昌盆地，其迁入源流（系自南雄西迁抑或自湘南、赣南入粤）与宗祠族谱有待实地访查考证。",
+    "summary": "排污登记库的场所地址列乐昌市廊田镇东庄村大虎岭。",
+    "introduction": "排污登记库的场所地址列乐昌市廊田镇东庄村大虎岭。\n\n村庄资料把温家列为东庄村周边地点。温家组的行政归属及住户姓氏仍待村组材料核实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "廊田东庄温家祖厅（具体祠名待实地核补）",
-      "locationNote": "韶关市乐昌市廊田镇东庄村温家组",
-      "description": "乐昌廊田盆地传统稻作古村温家聚落，具体宗祠与碑记待实地核补。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "乐昌廊田东庄温家开基先祖（待核本村族谱）",
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "支系待考",
       "generationNumber": null,
-      "generationBase": "韶关乐昌廊田东庄温家支脉，待核原谱",
-      "branchId": "branch-gd-shaoguan-zhuji",
-      "branchName": "粤北韶关（南雄珠玑巷 / 新丰 / 翁源）枢纽支脉",
-      "generationPoem": [],
-      "generationPoemNote": "乐昌廊田东庄温家组具体字辈诗待向当地宗亲核实原谱。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "湘粤赣边界 / 粤北古道入廊田盆地",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "温姓先民定居乐昌廊田盆地东庄村，形成实名温家组自然村落。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "廊田盆地东庄村形成温家组",
-        "detail": "温姓族人落籍乐昌东南稻作盆地，垦田立村。"
-      },
-      {
-        "period": "农村集体产权改革期",
-        "title": "赋码登记东庄村温家组经济合作社",
-        "detail": "乐昌市农业农村部门依法登记“乐昌市廊田镇东庄村温家组经济合作社”。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gd3-sg-lc-lt-dz.jpg",
@@ -2347,25 +2303,39 @@
     ],
     "newsAndSources": [
       {
-        "title": "乐昌市廊田镇东庄村温家组经济合作社登记信息",
-        "publisher": "天眼查（农村集体经济组织登记公开库）",
-        "summary": "确证乐昌市廊田镇东庄村下辖“温家组”及农村集体经济组织建制。",
-        "url": "https://www.tianyancha.com/company/4453056778",
-        "grade": "B"
+        "title": "生产经营场所登记 · 东庄村大虎岭",
+        "publisher": "生态环境部排污登记库",
+        "url": "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=972c9b92-223b-48ba-b910-4af1b0a0d94e",
+        "summary": "排污登记库的场所地址列乐昌市廊田镇东庄村大虎岭。",
+        "grade": "A"
+      },
+      {
+        "title": "廊田镇东庄村",
+        "publisher": "亿个村",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=CA308EBAE7DAC79B",
+        "summary": "村庄资料把温家列为东庄村周边地点。温家组的行政归属及住户姓氏仍待村组材料核实。",
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P3韶关深挖",
     "findings": [
       {
-        "item": "乐昌市廊田镇东庄村温家组经济合作社确证",
-        "source": "天眼查集体经济组织登记库",
-        "status": "已核原文",
-        "url": "https://www.tianyancha.com/company/4453056778",
-        "detail": "确证“乐昌市廊田镇东庄村温家组经济合作社”法定存续，填补乐昌市温姓实名自然村组空白。"
+        "item": "村名区划",
+        "source": "生态环境部排污登记库",
+        "url": "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=972c9b92-223b-48ba-b910-4af1b0a0d94e",
+        "detail": "排污登记库的场所地址列乐昌市廊田镇东庄村大虎岭。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地名线索",
+        "source": "亿个村",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=CA308EBAE7DAC79B",
+        "detail": "村庄资料把温家列为东庄村周边地点。温家组的行政归属及住户姓氏仍待村组材料核实。",
+        "status": "二手资料待核"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-sg-nx-hk-lt",

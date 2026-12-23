@@ -5697,7 +5697,7 @@
   },
   {
     "id": "gd-p4-mz-wh-lc-bx",
-    "name": "龙村镇柏溪村",
+    "name": "五华县龙村镇柏溪村",
     "aliases": [
       "五华柏溪村",
       "柏溪温氏"
@@ -5716,44 +5716,33 @@
       "lng": 115.621,
       "lat": 23.809,
       "precision": "town",
-      "note": "龙村镇柏溪村参考坐标"
+      "note": "龙村镇片区参考点，未核村口。"
     },
-    "clusterGroup": "粤东梅州客家温氏",
+    "clusterGroup": "梅州市地区",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "广东省",
-      "梅州市",
       "五华县",
-      "客家温氏",
-      "梅州五华",
-      "宗族聚居",
-      "P4下沉村组"
+      "地名线索"
     ],
-    "summary": "五华县龙村镇下辖行政村，地方宗亲文献与影像记述载明本村存温氏祖墓及宗族聚居点。",
-    "introduction": "柏溪村位于广东省梅州市五华县龙村镇。据客家宗亲论坛寻根记录及地方影像纪实，柏溪村长期聚居温氏族人，并留存有五华温氏先祖祖墓遗存，每年清明冬至均有宗亲前往祭扫联谊。作为龙村镇温氏核心片区的组成村落之一，其具体开基支祖及各房世系尚待结合村内族谱进一步核录。",
+    "summary": "县农田建设规划第44页在2022年度龙村镇项目的行政村名单中列出柏溪村。",
+    "introduction": "县农田建设规划第44页在2022年度龙村镇项目的行政村名单中列出柏溪村。\n\n项目表不涉及姓氏。关于温氏祖墓的旧线索，尚缺墓碑照片和原文。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "五华县龙村镇"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
-      "generationNumber": null,
+      "founder": "待考",
       "branchId": "",
-      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "branchName": "支系待考",
+      "generationNumber": null,
       "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
-        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-gd-meizhou.jpg",
@@ -5764,34 +5753,39 @@
     ],
     "newsAndSources": [
       {
-        "title": "五华龙村柏溪村温氏祖墓与宗亲源流帖",
-        "publisher": "客家社区（hakkaonline）",
-        "date": "2021",
-        "summary": "五华龙村柏溪村温氏祖墓与宗亲源流帖",
-        "url": "https://www.hakkaonline.com/thread-7912-1-1.html",
-        "grade": "B"
+        "title": "五华县高标准农田建设规划，第44页",
+        "publisher": "五华县人民政府",
+        "url": "https://www.wuhua.gov.cn/attachment/0/174/174641/2568389.pdf#page=44",
+        "summary": "县农田建设规划第44页在2022年度龙村镇项目的行政村名单中列出柏溪村。",
+        "grade": "A"
       },
       {
-        "title": "五华县龙村镇柏溪村温氏乡情纪实",
-        "publisher": "抖音乡村纪实",
-        "date": "2023",
-        "summary": "五华县龙村镇柏溪村温氏乡情纪实",
-        "url": "https://www.douyin.com/zhuanti/7192109745758390312",
-        "grade": "B"
+        "title": "柏溪寻根帖待核",
+        "publisher": "客家社区（hakkaonline）",
+        "url": "https://www.hakkaonline.com/thread-7912-1-1.html",
+        "summary": "项目表不涉及姓氏。关于温氏祖墓的旧线索，尚缺墓碑照片和原文。",
+        "grade": "C"
       }
     ],
     "auditGroup": "P4.1 广东客家核心大县下沉",
     "findings": [
       {
-        "item": "祖墓与宗族聚居线索",
-        "source": "客家社区",
-        "status": "已核原文",
-        "detail": "客家宗亲寻根贴及乡情记录证实五华龙村镇柏溪村存温氏祖墓及温姓聚落。",
-        "url": "https://www.hakkaonline.com/thread-7912-1-1.html"
+        "item": "村名区划",
+        "source": "五华县人民政府",
+        "url": "https://www.wuhua.gov.cn/attachment/0/174/174641/2568389.pdf#page=44",
+        "detail": "县农田建设规划第44页在2022年度龙村镇项目的行政村名单中列出柏溪村。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地名线索",
+        "source": "客家社区（hakkaonline）",
+        "url": "https://www.hakkaonline.com/thread-7912-1-1.html",
+        "detail": "项目表不涉及姓氏。关于温氏祖墓的旧线索，尚缺墓碑照片和原文。",
+        "status": "二手资料待核"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-p4-mz-wh-lc-lc",

@@ -243,13 +243,13 @@
   },
   {
     "id": "jx-p3-ja-th-hekang",
-    "name": "桥头镇禾钪村",
+    "name": "泰和县桥头镇禾钪（地名待核）",
     "regionPath": [
       "江西省",
       "吉安市",
       "泰和县",
       "桥头镇",
-      "禾钪村"
+      "禾钪（待核）"
     ],
     "city": "吉安市",
     "district": "泰和县",
@@ -258,74 +258,57 @@
       "lng": 114.661,
       "lat": 26.863,
       "precision": "town",
-      "note": "定位至泰和县桥头镇禾钪（禾坑）片区"
+      "note": "桥头镇参考点，未定位村址。"
     },
     "clusterGroup": "赣中吉抚温氏群落",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "泰和温氏",
-      "宗亲寻根核证",
-      "庐陵南缘"
+      "桥头镇",
+      "地名待核"
     ],
-    "summary": "吉安市泰和县桥头镇禾钪村系吉安地区较为知名的温姓聚居村落之一，民间宗亲档案中留有当地温氏支脉及与闽粤宗亲互动的寻根记载。",
-    "introduction": "禾钪村（部分民间谱牒亦作“禾坑”）位于江西省吉安市泰和县西部桥头镇境内，地处井冈山山麓向吉泰盆地过渡地带，兼受赣语庐陵文化与客家山乡文化滋养。据民间宗亲纪念与寻根档案记载，桥头镇禾钪村聚居有太原郡望温氏支脉（如温祝丰等族人所在房支），历史上与邻县遂川、万安及闽粤外迁温氏保持宗族渊源记忆，是吉泰盆地西南缘重要的温姓乡村节点。",
+    "summary": "旧录有泰和县桥头镇“禾钪”一名，尚未确认标准写法。",
+    "introduction": "民间宗亲记录使用“禾钪”一名。未找到能将其与禾坑对应的村组名册，也没有核到温姓人口或分支资料。",
     "ancestralHall": {
-      "hallName": "太原堂（支祠待考）",
-      "locationNote": "泰和县桥头镇禾钪村",
-      "description": "当地温氏多奉太原郡望，祠堂与祖屋形制待实地核查。"
+      "hallName": "待考"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "",
       "branchId": "",
-      "branchName": "泰和桥头禾钪温氏",
-      "generationPoem": [],
-      "generationPoemNote": "当地存有民间温氏支谱，具体派语待实地抄录。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "江西庐陵及赣南方向",
-          "detail": "温氏支脉迁居泰和西部桥头镇禾钪村落籍繁衍。",
-          "dynastyOrPeriod": "明清时期（待考）"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "民间宗亲档案实录禾钪村温姓支脉",
-        "detail": "宗亲寻根平台明确记录泰和县桥头乡/镇禾钪村温姓聚居线索。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
-        "title": "族谱与纪念网：泰和县桥头乡禾钪村温氏宗亲记录",
+        "title": "桥头镇禾钪地名线索",
         "publisher": "网同纪念网",
-        "summary": "记载吉安市泰和县桥头禾钪村存在温姓聚居支脉（温祝丰等族人）及寻根互动。",
+        "summary": "旧录有泰和县桥头镇“禾钪”一名，尚未确认标准写法。",
         "url": "http://family.netor.net/familytree/tree_5889.html",
         "grade": "C"
       }
     ],
     "findings": [
       {
-        "item": "桥头镇禾钪村温姓聚居线索核证",
+        "item": "地名线索",
         "source": "网同纪念网",
-        "status": "公开网页核证",
+        "status": "二手资料待核",
         "url": "http://family.netor.net/familytree/tree_5889.html",
-        "detail": "民间宗亲记录明确指向吉安市泰和县桥头禾钪村温氏聚落。"
+        "detail": "旧录有泰和县桥头镇“禾钪”一名，尚未确认标准写法。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/jx-p3-ja-th-hekang.jpg",
-        "caption": "江西省 吉安市 泰和县 桥头镇 桥头镇禾钪村 行政区位示意（非实景）",
+        "caption": "泰和县桥头镇行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }

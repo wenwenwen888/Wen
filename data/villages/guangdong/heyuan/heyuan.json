@@ -1,83 +1,51 @@
 [
   {
     "id": "gd-hy-zj-sc",
-    "name": "紫金温世聪支脉聚落",
+    "name": "紫金县温世聪谱目线索",
     "aliases": [
-      "古永安县温氏",
-      "紫金温屋"
+      "温世聪"
     ],
     "regionPath": [
       "广东省",
       "河源市",
       "紫金县",
-      "紫城镇",
-      "紫金片区 · 温世聪支脉聚落"
+      "乡镇待考",
+      "温世聪谱目线索"
     ],
     "city": "河源市",
     "district": "紫金县",
-    "town": "紫城镇",
+    "town": "乡镇待考",
     "coordinates": {
       "lng": 115.1835,
       "lat": 23.6336,
-      "precision": "town",
-      "note": "河源市紫金县紫城镇（古永安县治）及周边片区"
+      "precision": "county",
+      "note": "县域参考点，乡镇待考。"
     },
-    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "clusterGroup": "河源市地区",
     "dialectGroup": "客家民系",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "待考",
     "tags": [
-      "古永安县",
-      "温世聪",
-      "温氏源流谱1991",
-      "河源紫金"
+      "紫金县",
+      "地名线索"
     ],
-    "summary": "河源紫金（古称永安县）地处梅州五华与东江惠州之间，1991年重修《温氏源流谱》载明代始迁祖温世聪一脉开基繁衍于此。",
-    "introduction": "紫金县位于广东省河源市东南部，明隆庆三年（1569年）析归善、长乐（今五华）两县地置永安县，民国三年改名紫金县。正因毗邻五华与惠州，紫金历来是梅州客家温氏西出东江流域的必经枢纽。\n\n据公开家谱书目收录的1991年修《温氏源流谱》（河源紫金）记载，明代始迁祖温世聪一脉在此繁衍生息，形成多处客家丘陵梯田与夯土青砖合院村落，并与东江下游惠州、东莞温氏源流相通。",
+    "summary": "旧资料提到紫金温世聪一支，所附链接仅为温姓检索页，未见《温氏源流谱》原页或可定位的村名。",
+    "introduction": "旧资料提到紫金温世聪一支，所附链接仅为温姓检索页，未见《温氏源流谱》原页或可定位的村名。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "紫金温氏宗祠（片区统称）",
-      "locationNote": "河源市紫金县紫城、蓝塘、柏埔等镇均有温氏分布",
-      "description": "典型东江客家山地村落宗祠风貌，背山面水，崇文重教。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "明代始迁祖温世聪公",
-      "generationNumber": 1,
-      "generationBase": "以明代迁入紫金始祖温世聪公起算（据1991年《温氏源流谱》谱目）",
-      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
-      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
-      "generationPoem": [],
-      "poemSourceNote": "1991年紫金《温氏源流谱》具体字辈全文待调阅原谱补充。"
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationNumber": null,
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "梅州五华（古长乐）/ 闽赣边",
-          "dynastyOrPeriod": "明代",
-          "ancestor": "温世聪公",
-          "detail": "自粤东客家腹地迁入古永安（今河源紫金）开基。",
-          "villageId": "gd-mz-wh-cl"
-        }
-      ],
-      "to": [
-        {
-          "place": "惠州市惠东县 / 东莞市清溪镇方向",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "顺东江支流秋香江、西枝江南下播迁惠州、东莞等地。"
-        }
-      ]
+      "from": [],
+      "to": []
     },
-    "timeline": [
-      {
-        "period": "明代",
-        "title": "始迁祖温世聪定居紫金",
-        "detail": "明代温世聪一脉入迁古永安（今紫金）立村垦殖。"
-      },
-      {
-        "period": "1991年",
-        "title": "修纂河源紫金《温氏源流谱》",
-        "detail": "当地温氏宗亲汇编《温氏源流谱》，系统整理明代以来世系脉络。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gd-hy-zijin.jpg",
@@ -88,12 +56,12 @@
     ],
     "newsAndSources": [
       {
-        "title": "河源紫金《温氏源流谱》（1991年修·始迁祖温世聪）谱目检索",
+        "title": "温姓检索页",
         "publisher": "云家谱（yunjiapu.com）",
         "date": "1991",
-        "summary": "收录1991年修纂的广东河源紫金《温氏源流谱》书目及明代始迁祖温世聪信息。",
+        "summary": "旧资料提到紫金温世聪一支，所附链接仅为温姓检索页，未见《温氏源流谱》原页或可定位的村名。",
         "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
-        "grade": "B"
+        "grade": "C"
       }
     ],
     "auditGroup": "广东全域 · P2收录",
@@ -101,13 +69,13 @@
       {
         "item": "1991年紫金温氏谱目线索",
         "source": "云家谱公开书目",
-        "status": "已核原文",
+        "status": "谱目待核",
         "url": "https://www.yunjiapu.com/search.html?q=%E6%B8%A9%E6%B0%8F",
-        "detail": "公开家谱目录收录1991年河源紫金《温氏源流谱》，提及明代始迁祖温世聪，具体村名与原谱影印待补。"
+        "detail": "旧资料提到紫金温世聪一支，所附链接仅为温姓检索页，未见《温氏源流谱》原页或可定位的村名。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-hy-zj-jd",
@@ -996,17 +964,16 @@
   },
   {
     "id": "gd-hy-hp-ct-hs",
-    "name": "和平长塘黄沙村温屋",
+    "name": "和平县长塘镇黄沙村（温屋线索）",
     "aliases": [
-      "长塘黄沙温屋村小组",
-      "和平温屋组"
+      "长塘黄沙温屋村小组"
     ],
     "regionPath": [
       "广东省",
       "河源市",
       "和平县",
       "长塘镇",
-      "黄沙村 · 温屋村小组"
+      "黄沙村（温屋线索）"
     ],
     "city": "河源市",
     "district": "和平县",
@@ -1014,58 +981,34 @@
     "coordinates": {
       "lng": 115.0584,
       "lat": 24.3962,
-      "precision": "exact",
-      "note": "河源市和平县长塘镇黄沙村温屋村小组（和平县政府官网确权登记实证）"
+      "precision": "town",
+      "note": "长塘镇片区参考点，未核村口。"
     },
-    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "clusterGroup": "河源市地区",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "和平县首录",
-      "政府官网实证",
-      "长塘黄沙温屋",
-      "粤赣边客家",
-      "河源和平"
+      "和平县",
+      "地名线索"
     ],
-    "summary": "坐落于河源市和平县长塘镇黄沙村的温屋村小组，经和平县人民政府门户网站房地一体确权公告及集体经济组织登记明确证实，是和平县粤赣边客家温氏的实体基层聚落。",
-    "introduction": "和平县地处粤赣交界、东江上游，明正德十三年（1518年）由王阳明奏请建县，素以林寨、长塘一带密集的客家四角围楼群闻名。长塘镇位于和平县中东部，境内山丘起伏、田园平阔。\n\n据和平县人民政府门户网站（heping.gov.cn）多次发布的农村“房地一体”确权登记发证公告，以及国家农村集体经济组织登记信息，长塘镇黄沙村下明确建制有“温屋村小组”（和平县长塘镇黄沙村温屋组集体经济组织）。该自然村作为温姓客家先民在和平东江上游开垦聚居的实证，成功填补了河源和平县温氏村落志的空白。",
+    "summary": "风险点表第136、137项将黄沙村列在长塘镇。第63项另列上陵镇黄沙村。",
+    "introduction": "风险点表第136、137项将黄沙村列在长塘镇。第63项另列上陵镇黄沙村。\n\n旧档所说长塘镇黄沙村温屋小组，仍缺带组名的公告。两镇同名村的材料应分开查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "长塘黄沙温屋祖屋（具体祠匾待核）",
-      "locationNote": "河源市和平县长塘镇黄沙村温屋村小组",
-      "description": "粤赣边和平县客家温姓聚居自然村小组，具体老围屋与宗祠匾联待实地走访补充。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "长塘黄沙温屋开基先祖（待核当地太原堂族谱）",
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "支系待考",
       "generationNumber": null,
-      "generationBase": "河源市和平县粤赣边太原堂客家温氏支脉",
-      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
-      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
-      "generationPoem": [],
-      "poemSourceNote": "和平县长塘镇黄沙村温屋组具体字辈与迁入年代待向当地老人协会及宗亲补核。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "江西赣南（龙南 / 定南）/ 粤东龙川、兴宁",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "和平县扼粤赣古道咽喉，温氏先民多于明清由赣南或兴宁、龙川迁入立村。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温氏先民定居和平长塘黄沙",
-        "detail": "在和平县长塘黄沙一带建屋成村，形成温屋自然村落。"
-      },
-      {
-        "period": "现代",
-        "title": "和平县政府确权登记黄沙村温屋村小组",
-        "detail": "“长塘镇黄沙村温屋村小组”及温屋组集体经济组织在政务公告中正式登记确权。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gd3-hy-hp-ct-hs.jpg",
@@ -1076,31 +1019,25 @@
     ],
     "newsAndSources": [
       {
-        "title": "和平县长塘镇黄沙村温屋村小组房地一体确权登记发证公告",
-        "publisher": "和平县人民政府门户网站（heping.gov.cn）",
-        "summary": "县政府官方公告多次明确载列“和平县长塘镇黄沙村温屋村小组”不动产确权登记信息。",
-        "url": "https://www.heping.gov.cn/",
-        "grade": "A"
-      },
-      {
-        "title": "和平县长塘镇黄沙村温屋组集体经济组织登记信息",
-        "publisher": "公开工商与集体经济组织名录（tianyancha.com）",
-        "summary": "证实长塘镇黄沙村温屋组为独立核算的农村集体经济组织单元。",
+        "title": "2024年和平县溺水风险点",
+        "publisher": "和平县教育局",
+        "url": "https://www.heping.gov.cn/hyhpjyj/gkmlpt/content/0/606/post_606853.html",
+        "summary": "风险点表第136、137项将黄沙村列在长塘镇。第63项另列上陵镇黄沙村。",
         "grade": "A"
       }
     ],
     "auditGroup": "梅州河源超深度普查 · 2026-12",
     "findings": [
       {
-        "item": "和平县政府官网双重确证长塘黄沙村温屋",
-        "source": "和平县人民政府网与集体经济组织名录",
-        "status": "已核原文",
-        "url": "https://www.heping.gov.cn/",
-        "detail": "填补和平县空白，经县政府官网一手公告确认长塘镇黄沙村温屋村小组真实存在。"
+        "item": "村名区划",
+        "source": "和平县教育局",
+        "url": "https://www.heping.gov.cn/hyhpjyj/gkmlpt/content/0/606/post_606853.html",
+        "detail": "风险点表第136、137项将黄沙村列在长塘镇。第63项另列上陵镇黄沙村。",
+        "status": "已核原文"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-hy-lp-ty-xh",
@@ -1212,10 +1149,9 @@
   },
   {
     "id": "gd-hy-yc-yx-bl",
-    "name": "源城源西白领头温屋（温屋夏村）",
+    "name": "源城区源西白岭头村温屋小组",
     "aliases": [
-      "白领头村温屋小组",
-      "温屋夏村",
+      "白岭头温屋",
       "源城温屋"
     ],
     "regionPath": [
@@ -1223,7 +1159,7 @@
       "河源市",
       "源城区",
       "源西街道",
-      "白领头 · 温屋（温屋夏村）"
+      "白岭头村温屋小组"
     ],
     "city": "河源市",
     "district": "源城区",
@@ -1231,87 +1167,77 @@
     "coordinates": {
       "lng": 114.6825,
       "lat": 23.7582,
-      "precision": "exact",
-      "note": "河源市源城区源西街道白领头村温屋小组及新市区温屋夏村片区"
+      "precision": "town",
+      "note": "源西街道片区参考点，未核村口。"
     },
-    "clusterGroup": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
+    "clusterGroup": "河源市地区",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "源城区首录",
-      "河源市区城中村变迁",
-      "白领头温屋",
-      "政府官网实证",
-      "河源源城"
+      "源城区",
+      "地名线索"
     ],
-    "summary": "坐落于河源市中心城区源城区源西街道白领头一带的温屋自然村（温屋夏村），经河源市与源城区政府官网多项城市建设与工程备案公告确证，见证东江首府近郊温屋村落的现代化变迁。",
-    "introduction": "源城区为河源市中心城区与市政府驻地，扼东江与新丰江两江交汇要津。源西街道白领头村地处河源大道北及高塘片区，原属老河源县城近郊传统客家村落。\n\n据河源市人民政府门户网站（heyuan.gov.cn）及源城区人民政府门户网站（gdyc.gov.cn）公开的土地储备、城市更新及工程竣工验收备案文件，明确载有“白领头村温屋小组”及新市区“温屋夏村回迁点”等实体地名。随着河源新市区开发建设，原白领头温屋与夏村在城镇化进程中建成现代回迁社区，但其“温屋”地名仍作为河源市区温氏乡土记忆被永久铭记，亦填补了河源源城区温氏聚落档案空白。",
+    "summary": "市区游泳场所抽检表第3项将场所地址列为源城区白岭头村温屋小组。",
+    "introduction": "市区游泳场所抽检表第3项将场所地址列为源城区白岭头村温屋小组。\n\n两份政务材料都写白岭头。旧档所称温屋夏村是否为同一聚落，仍缺沿革记录。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "白领头温屋（已随城市化转为温屋夏村社区）",
-      "locationNote": "河源市源城区源西街道白领头及新市区温屋夏村片区",
-      "description": "原河源老城北郊客家温姓村小组，现已融入河源新市区城市格局。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "源城白领头温屋开基先祖（待核当地宗亲族谱）",
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "支系待考",
       "generationNumber": null,
-      "generationBase": "河源市源城区（古河源县城郊）东江客家温氏支脉",
-      "branchId": "branch-gd-dongjiang-shanwei-huizhou",
-      "branchName": "海陆丰与东江（陆丰 / 陆河 / 紫金 / 惠东 / 清溪）支脉",
-      "generationPoem": [],
-      "poemSourceNote": "源城白领头温屋小组先祖来源与字辈待向当地社区老宗亲访录。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "东江上游 / 粤东梅州方向",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "原河源县城近郊东江与新丰江交汇处聚居形成白领头温屋村落。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清至20世纪",
-        "title": "形成白领头村温屋小组",
-        "detail": "作为河源城郊白领头村下辖客家温姓自然村世代聚居。"
-      },
-      {
-        "period": "21世纪城市化时期",
-        "title": "建设新市区温屋夏村回迁点",
-        "detail": "融入河源中心城区建设，河源市及源城区政府官网多次备案公告“温屋夏村回迁点”。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gd3-hy-yc-yx-bl.jpg",
-        "caption": "河源源城源西白领头温屋（东江城郊客家村落历史风貌）示意",
+        "caption": "河源源城城郊风貌（AI 示意，非实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据河源市源城区传统村落风貌生成示意，非现场实拍"
       }
     ],
     "newsAndSources": [
       {
-        "title": "河源市源城区“温屋夏村回迁点”工程竣工验收备案及白领头片区公示",
-        "publisher": "河源市源城区人民政府门户网站（gdyc.gov.cn）/ 河源市政府网（heyuan.gov.cn）",
-        "summary": "两级政府官网明确记载源城区源西街道白领头村温屋小组及温屋夏村回迁点地名与建设信息。",
-        "url": "https://www.gdyc.gov.cn/",
+        "title": "2026年河源市区游泳场所水质监督抽检结果",
+        "publisher": "河源市卫生健康局",
+        "url": "https://www.heyuan.gov.cn/hyswsjkj/gkmlpt/content/0/714/post_714447.html",
+        "summary": "市区游泳场所抽检表第3项将场所地址列为源城区白岭头村温屋小组。",
+        "grade": "A"
+      },
+      {
+        "title": "2023年1月行政许可信息公示",
+        "publisher": "源城区市场监督管理局",
+        "url": "https://www.gdyc.gov.cn/hyycscjdj/gkmlpt/content/0/535/post_535065.html",
+        "summary": "许可表地址另见源西白岭头沥背村温屋队，未说明组界。",
         "grade": "A"
       }
     ],
     "auditGroup": "梅州河源超深度普查 · 2026-12",
     "findings": [
       {
-        "item": "河源市及源城区两级政府官网确证白领头温屋",
-        "source": "河源市政府网及源城区政府网",
-        "status": "已核原文",
-        "url": "https://www.gdyc.gov.cn/",
-        "detail": "填补源城区空白，确证源西街道白领头村温屋小组及温屋夏村回迁社区实存。"
+        "item": "村名区划",
+        "source": "河源市卫生健康局",
+        "url": "https://www.heyuan.gov.cn/hyswsjkj/gkmlpt/content/0/714/post_714447.html",
+        "detail": "市区游泳场所抽检表第3项将场所地址列为源城区白岭头村温屋小组。",
+        "status": "已核原文"
+      },
+      {
+        "item": "村名区划",
+        "source": "源城区市场监督管理局",
+        "url": "https://www.gdyc.gov.cn/hyycscjdj/gkmlpt/content/0/535/post_535065.html",
+        "detail": "许可表地址另见源西白岭头沥背村温屋队，未说明组界。",
+        "status": "已核原文"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-hy-lc-tc-lc",

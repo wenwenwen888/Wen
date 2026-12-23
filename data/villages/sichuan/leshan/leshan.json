@@ -283,17 +283,16 @@
   },
   {
     "id": "sc-p4-ls-qw-wjdy",
-    "name": "四川省乐山市犍为县同兴乡（桫椤湖马边河片区）温家大院",
+    "name": "犍为桫椤湖温家大院",
     "aliases": [
-      "犍为桫椤湖温家大院",
-      "马边河温家大院"
+      "犍为桫椤湖温家大院"
     ],
     "regionPath": [
       "四川省",
       "乐山市",
       "犍为县",
       "同兴乡",
-      "同兴乡桫椤湖马边河片区温家大院"
+      "犍为桫椤湖温家大院"
     ],
     "city": "乐山市",
     "district": "犍为县",
@@ -302,97 +301,62 @@
       "lng": 103.8742,
       "lat": 29.1526,
       "precision": "town",
-      "note": "乐山市犍为县同兴乡桫椤湖马边河片区参考坐标"
+      "note": "同兴乡为旧档区域参考点，不代表该条目精确位置。"
     },
-    "clusterGroup": "巴蜀填川温氏聚落",
+    "clusterGroup": "川渝地方文献",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "四川省",
-      "乐山市",
       "犍为县",
-      "巴蜀温氏",
-      "古民居大院",
-      "桫椤湖马边河",
-      "粤籍迁犍",
-      "P4重点村档"
+      "地名线索"
     ],
-    "summary": "坐落于乐山市犍为县同兴乡桫椤湖马边河幽谷地带，系川南保存颇具古韵的清末民初传统温姓庄园大院代表，并邻近民国《犍为县志》清嘉庆“温磨子场”旧址线索。",
-    "introduction": "同兴乡地处乐山市犍为县西南部马边河下游桫椤湖生态谷地，青山碧水环抱，清代以来盛产木材、茶叶与农产。据新浪四川文旅及地方文史报道，马边河桫椤湖片区隐存极具代表性的传统川南建筑群落“温家大院”，青瓦飞檐、木雕窗棂依山就势而筑，展现清代粤闽湖广填川富户在犍为山区置业兴家的宅院气派；另据识典古籍本民国《犍为县志》记载，清嘉庆丁卯科时期犍为即见与温氏相关之“温磨子场”乡场线索。此实体大院精准补全了既有“犍为县迁犍支脉（村址待考）”的落地坐标。",
+    "summary": "报道在犍为桫椤湖一节列举古宅院，其中有李家大院和温家大院。",
+    "introduction": "报道在犍为桫椤湖一节列举古宅院，其中有李家大院和温家大院。\n\n未给出大院所属村组、主人、建造年代或是否设祠。温磨子场为另一地名，暂不关联。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "犍为桫椤湖温家大院（传统宗族大院）",
-      "locationNote": "犍为县同兴乡",
-      "description": "清末民初；现存传统民居院落遗址；位于犍为同兴乡桫椤湖马边河片区，为川南河谷温氏大院代表。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核（与清代粤籍《温氏族谱》迁犍支脉呼应）",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "",
-      "branchName": "犍为同兴乡马边河桫椤湖片区温家大院，实证犍为温氏在岷江—马边河谷的庄园聚居。",
-      "generationPoem": []
+      "generationPoem": [],
+      "branchName": "支系待考",
+      "branchId": ""
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清嘉庆年间",
-        "title": "民国《犍为县志》提及嘉庆丁卯科及“温磨子场”",
-        "detail": "民国《犍为县志》提及嘉庆丁卯科及“温磨子场”相关线索。"
-      },
-      {
-        "period": "清末民初至当代",
-        "title": "犍为同兴乡桫椤湖马边河片区留存“温家大院”传",
-        "detail": "犍为同兴乡桫椤湖马边河片区留存“温家大院”传统古宅院。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/sc-p4-ls-qw-wjdy.jpg",
-        "caption": "四川省乐山市犍为县同兴乡（桫椤湖马边河片区）温家大院风貌示意（AI 写实，非现场实拍）",
+        "caption": "犍为县区域风貌示意（AI 生成，非实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "探秘乐山犍为桫椤湖马边河古建筑与同兴乡温家大院",
-        "publisher": "新浪四川 sina.com.cn",
-        "date": "当代",
-        "summary": "探秘乐山犍为桫椤湖马边河古建筑与同兴乡温家大院",
-        "url": "http://sports.sina.com.cn/outdoor/2015-06-15/doc-ifxczqar0917704.shtml",
+        "title": "新浪户外《乐山旅游资源概况》",
+        "publisher": "新浪户外",
+        "summary": "报道在犍为桫椤湖一节列举古宅院，其中有李家大院和温家大院。",
+        "url": "https://sports.sina.com.cn/outdoor/2015-06-15/doc-ifxczqar0917704.shtml",
         "grade": "B"
-      },
-      {
-        "title": "民国《犍为县志》嘉庆丁卯科及温磨子场记载",
-        "publisher": "识典古籍",
-        "date": "民国",
-        "summary": "民国《犍为县志》嘉庆丁卯科及温磨子场记载",
-        "url": "https://www.shidianguji.com/book/7509870144290553871/chapter/1lgwix2bjp44b",
-        "grade": "A"
       }
     ],
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "实体古大院实证",
-        "source": "新浪四川地方文旅报道",
+        "item": "古宅地标",
+        "source": "新浪户外《乐山旅游资源概况》",
         "status": "已核原文",
-        "detail": "明确记载乐山犍为同兴乡桫椤湖马边河片区“温家大院”。",
-        "url": "http://sports.sina.com.cn/outdoor/2015-06-15/doc-ifxczqar0917704.shtml"
-      },
-      {
-        "item": "县志乡场佐证",
-        "source": "民国《犍为县志》",
-        "status": "已核原文",
-        "detail": "载清嘉庆丁卯科及温磨子场相关史料。",
-        "url": "https://www.shidianguji.com/book/7509870144290553871/chapter/1lgwix2bjp44b"
+        "detail": "报道在犍为桫椤湖一节列举古宅院，其中有李家大院和温家大院。",
+        "url": "https://sports.sina.com.cn/outdoor/2015-06-15/doc-ifxczqar0917704.shtml"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-ls-jj-yc",

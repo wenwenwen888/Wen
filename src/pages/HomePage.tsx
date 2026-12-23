@@ -38,7 +38,7 @@ export const HomePage: React.FC = () => {
   ]);
 
   useDocumentMeta({
-    description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2678} 份温姓村落与历史地名档案、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
+    description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2679} 份温姓村落与历史地名档案、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
     canonicalPath: '/',
   });
 

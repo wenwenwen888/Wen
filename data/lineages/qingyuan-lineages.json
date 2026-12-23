@@ -2860,68 +2860,13 @@
       "hallName": "太原堂",
       "origin": "明初温仕崇居安远县，后裔播迁古长宁县（今寻乌县），清康熙三十四年（1695）十一世温春鳌（字子渊）自长宁迁袁州府万载县方木山三天源开基",
       "description": "贯通赣南安远、寻乌与赣西北万载（赤兴乡片区）的典型客家温氏迁徙支脉，民国三十一年（1942）《万载温氏续修族谱》详载其世系。",
-      "generationPoem": [
-        "宗",
-        "克",
-        "尚",
-        "玉",
-        "温",
-        "思",
-        "廷",
-        "和",
-        "惟",
-        "春",
-        "盛",
-        "世",
-        "文",
-        "光",
-        "大",
-        "英",
-        "明",
-        "俊",
-        "秀",
-        "伦",
-        "天",
-        "开",
-        "奇",
-        "彩",
-        "凤",
-        "人",
-        "萃",
-        "瑞",
-        "祥",
-        "麟",
-        "桂",
-        "茂",
-        "香",
-        "传",
-        "远",
-        "兰",
-        "芳",
-        "枝",
-        "永",
-        "新",
-        "景",
-        "运",
-        "同",
-        "元",
-        "泰",
-        "朝",
-        "家",
-        "代",
-        "作",
-        "宾"
-      ],
-      "sources": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGitlvxb6Ou_ouClCduOz73bc5DxTsQWyiwbytO2TSY7Nvffcg6Q0rXG2WeSIDL2BbZ_gj-s6wzPS6nhBtd1jCDO1CbSTLUDafK_j6my3KWCadzsQv73skobtDqL7ctyATr",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHABudkNcqYECjiaBOVlvRAn_RdNLTCm-yOVdbBVUTjiBcDwE6-hO1mo9uZYZzQUZOiTwAdujmR7_lSBhUOIbmpbTiP296v39JEnwGlKHBFnoz-RghDT2zSnH8zDdMcBBTLZy3yLFc2eNCsUGX7dPiLIGUiEZzXHQ==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ2eUJIywiw9LHMhQggX-F2sEdrUrriN_Swrp5zOjES72pmPqPRUnKYuK_vDBWY61sMsNbPzX30UkXv2VPmqBufgrFvek5MWDBPjl-25NkMdc="
-      ],
+      "generationPoem": [],
+      "sources": [],
       "originRoute": "明初温仕崇居安远县，后裔播迁古长宁县（今寻乌县），清康熙三十四年（1695）十一世温春鳌（字子渊）自长宁迁袁州府万载县方木山三天源开基",
       "baseAncestor": "温仕崇（子温宗六；十一世温春鳌迁万载）",
       "representativeAreas": [],
       "color": "#8c4a32",
-      "poemSourceNote": "同步自已录村档（版石镇温氏聚居片区（明初温仕崇·宗六公支系）、赤兴乡温氏客家聚居片区）派行。据《万邑温氏续修族谱》及23魔方社区录存之明初温仕崇—温宗六支派字辈（部分房支异文：“克”作“良”、“和”作“嘉”、“惟”作“润”）。"
+      "poemSourceNote": "未见支系通用派语原页，暂停跨村字辈匹配。"
     },
     {
       "id": "branch-jx-shicheng-tongbao",
@@ -3045,10 +2990,9 @@
       "name": "花东纵谷客家二次移民温氏支系（花莲凤林/玉里/吉安、台东鹿野）",
       "origin": "台湾西部新竹湖口、关西及桃竹苗客庄（原籍广东五华、陆丰等地）",
       "migrationPeriod": "日治时期1930年代至1966年",
-      "summary": "完整勾勒二十世纪桃竹苗客属温氏翻越中央山脉或循海陆东迁花东纵谷之二次移民浪潮：1930年代新竹湖口太原堂温贵长公派下背负神祖牌拓垦花莲凤林与富里并建凤林祖塔；西部客籍温家扎根玉里大禹里三代种菸（今温家菸楼故事馆）及吉安永兴稻香；1966年新竹关西温增坤迁台东鹿野永安村创办元昌制茶厂，开拓台东茶业。",
+      "summary": "完整勾勒二十世纪桃竹苗客属温氏翻越中央山脉或循海陆东迁花东纵谷之二次移民浪潮：1930年代新竹湖口太原堂温贵长公派下背负神祖牌拓垦花莲凤林与富里并建凤林祖塔；1966年新竹关西温增坤迁台东鹿野永安村创办元昌制茶厂，开拓台东茶业。",
       "keyAncestors": [
         "温贵长公派下（新竹湖口→花莲凤林/富里）",
-        "玉里大禹里温氏三代菸农（温德顺、温秀美）",
         "温增坤（新竹关西→台东鹿野永安村）"
       ],
       "originRoute": "台湾西部新竹湖口、关西及桃竹苗客庄（原籍广东五华、陆丰等地）",
@@ -4295,12 +4239,11 @@
     {
       "id": "branch-p4-zj-qz-shihukou",
       "name": "浙江衢州龙游沐尘狮虎口客家温氏支脉",
-      "hallName": "太原堂",
+      "hallName": "待考",
       "generationPoem": [],
-      "summary": "闽西上杭茶地客家温氏北迁浙西衢州龙游的清晰实证聚落。",
-      "originRoute": "福建龙岩上杭县茶地镇 → 浙江衢州龙游县沐尘畲族乡狮虎口村",
-      "baseAncestor": "清代自福建上杭茶地迁入浙西龙游之温氏先祖",
-      "poemSourceNote": "《全球客家研究》实证由福建上杭茶地迁入龙游沐尘狮虎口，曾温二姓四百余人",
+      "summary": "地名库载主姓温，康熙年间从福建上杭迁入。田野调查记曾、温两姓聚居。",
+      "originRoute": "福建上杭 → 龙游沐尘狮虎口",
+      "baseAncestor": "待考",
       "representativeAreas": [
         "zj-p4-qz-ly-shihukou"
       ],
@@ -4880,7 +4823,7 @@
       "name": "河南温县 · 上苑温国故城",
       "category": "发源地",
       "era": "西周—春秋",
-      "description": "焦作温县招贤乡上苑村古温城遗址，中华温姓核心发祥地标。",
+      "description": "温县招贤乡上苑村村外存有「温国故城遗址」（2003年温县设立保护标志石碑），地处古河内温邑核心，是西周温国（苏国）及夏代温国历史故地，被海内外温姓公认为得姓发源与寻根祭祖圣地。",
       "villageId": "ha-jz-wx-shangyuan"
     },
     {
@@ -4888,7 +4831,7 @@
       "name": "山西祁县 · 会善村太原堂祖地",
       "category": "中转祖地",
       "era": "汉晋—唐宋",
-      "description": "晋中祁县昭馀镇会善村（温峤公园），太原温氏郡望核心祖地。",
+      "description": "山西祁县为「太原温氏」郡望核心发祥地，孕育东汉温序、东晋名将温峤及唐初宰相温大雅、温彦博等历史名臣；昭馀镇会善村建有温峤公园及先祖纪念碑，城区亦设温峤东路社区，系海内外太原堂温氏寻根祭祖圣地。",
       "villageId": "sx-jz-qx-huishan"
     },
     {
@@ -4968,7 +4911,7 @@
       "name": "河北沙河 · 温家沟传统村落",
       "category": "全国迁徙记录",
       "era": "明洪武三年（1371）",
-      "description": "第六批中国传统村落，明初山西大槐树移民温氏定居太行山谷。",
+      "description": "温家沟的温姓从山西迁来。地方报道记洪武三年，地名库则记永乐二年从洪洞迁来，年代有异。",
       "villageId": "he-xt-shwjg"
     },
     {
@@ -5016,7 +4959,7 @@
       "name": "台湾新竹 · 仑仔庄太原第",
       "category": "全国迁徙记录",
       "era": "清代渡台",
-      "description": "台湾文化资产登录历史建筑“太原第”，反映闽粤温氏渡台兴业。",
+      "description": "台湾国家文化资产网登录之新竹市历史建筑，门额署昭和10年（1935年）且沿用清代青砖与泉州白压舱石，罕见二进四护龙格局，见证新竹温家与传统中药业发展。",
       "villageId": "tw-hsz-tyd"
     },
     {
@@ -5024,7 +4967,7 @@
       "name": "台湾屏东 · 六堆内埔兴南太原堂",
       "category": "全国迁徙记录",
       "era": "清雍正年间",
-      "description": "六堆后堆温明梧公太原堂，承接粤东梅州客属渡台垦拓脉络。",
+      "description": "屏东六堆“后堆”核心客庄兴南村（旧称番仔埔、早仔角），清雍正年间广东梅县/镇平温念九郎—温响派下温明梧渡台入垦，奉太原堂堂号。",
       "villageId": "tw-pt-xn"
     },
     {
@@ -5040,7 +4983,7 @@
       "name": "天津北辰 · 宜兴埠温氏世家",
       "category": "全国迁徙记录",
       "era": "清代起",
-      "description": "津门运河古镇温氏教育世家，清光绪另辟小淀温家房子村。",
+      "description": "天津最负盛名的温氏望族世居地，相传先祖早年由山西迁居津北运河名镇宜兴埠，聚居温家胡同，清代及近现代涌现武状元温长涌、近代教育家温世霖、普育学校创办人温瀛士、外交家温朋久及前总理温家宝等人物。",
       "villageId": "tj-bc-yxb"
     },
     {
@@ -5072,7 +5015,7 @@
       "name": "河南济源 · 左山温佶神道碑（唐）",
       "category": "全国迁徙记录",
       "era": "唐代",
-      "description": "唐牛僧孺撰、柳公权书《温佶神道碑》暨河南博物院藏《温邈墓志铭》太原温大雅一脉家族墓地。",
+      "description": "济源市坡头镇左山村东存有唐代名碑《唐故太常丞赠谏议大夫温府君（温佶）神道碑》（牛僧孺撰文、柳公权书丹），且济源1997年出土现藏河南博物院的《温邈墓志铭》亦出此家族墓地，实证唐代太原温大雅后裔世系与夏代温平受封温地源流，为海内外温氏重要寻根祭祖地。",
       "villageId": "ha-p3-jy-pt-zuoshan"
     },
     {
@@ -5088,7 +5031,7 @@
       "name": "山西忻州 · 原平同川城头村",
       "category": "全国迁徙记录",
       "era": "元末明初",
-      "description": "1984《原平城头温氏家谱》实证定襄回凤→原平城头→原平东社三级迁徙链。",
+      "description": "回凤至城头的迁居者有两说。一份谱目记温仲，另一份记温仲之子温子柔。两份均提及后人迁东社，具体房次仍需对读谱页。",
       "villageId": "sx-p3-xz-yp-chengtou"
     },
     {
@@ -5849,7 +5792,9 @@
       "id": "n-p4-zj-shihukou",
       "name": "浙江衢州 · 龙游沐尘狮虎口（上杭迁浙）",
       "category": "全国迁徙记录",
-      "villageId": "zj-p4-qz-ly-shihukou"
+      "villageId": "zj-p4-qz-ly-shihukou",
+      "description": "地名库载主姓温，康熙年间从福建上杭迁入。",
+      "era": "清康熙年间"
     },
     {
       "id": "n-p4-zj-zhicheng",
@@ -5961,24 +5906,10 @@
     },
     {
       "id": "n-hub-hongtong",
-      "name": "山西洪洞大槐树",
+      "name": "山西洪洞县",
       "category": "中转祖地",
-      "era": "明洪武—永乐",
-      "description": "明初山西大移民核心集散地，豫、鲁、冀、京津、陕甘及淮北多支温氏村落明载由此迁出。"
-    },
-    {
-      "id": "n-hub-macheng",
-      "name": "湖广麻城孝感乡",
-      "category": "中转祖地",
-      "era": "元末明初—清初",
-      "description": "「湖广填四川」核心历史中转地，川渝及鄂东多支温氏族谱与方志明载经此西迁入川。"
-    },
-    {
-      "id": "n-hub-guandong",
-      "name": "山东登莱 / 直隶（闯关东起点）",
-      "category": "中转祖地",
-      "era": "清康乾—民国",
-      "description": "清代至民国华北与胶东温氏渡海或出山海关迁徙辽宁、吉林、黑龙江、内蒙古的重要枢纽。"
+      "era": "各条分列",
+      "description": "地名材料多只到县，有的记载为传说。未逐户核实是否经大槐树。"
     },
     {
       "id": "n-p7-fj-qz-ha-wc",
@@ -5992,17 +5923,9 @@
       "id": "n-p7-fj-p4-sm-tn-shangjuyang",
       "name": "梅口乡 · 泰宁县梅口乡上居洋村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "年代待考",
       "description": "上居洋村位于泰宁县梅口乡，《上居洋温氏族谱》记载其属太原温氏客家分支，自江西宁都石城霸口迁入邵武府泰宁上居洋岭。",
       "villageId": "fj-p4-sm-tn-shangjuyang"
-    },
-    {
-      "id": "n-p7-fj-p4-sm-tn-wenjiafang",
-      "name": "梅口乡 · 泰宁县梅口乡弋口温家坊村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "宁化方田《温氏族谱》载同保公四子元冬传至四世次子温措公「徙泰宁弋口」，形成弋口温家坊太原温氏聚落。",
-      "villageId": "fj-p4-sm-tn-wenjiafang"
     },
     {
       "id": "n-p7-gd-gz-hd-tb-hghx",
@@ -6016,7 +5939,7 @@
       "id": "n-p7-gd-hy-zj-yr-xm",
       "name": "义容镇 · 紫金县义容镇新民村枫林",
       "category": "广东其他地市村落",
-      "era": "明清时期",
+      "era": "清同治年间",
       "description": "宗族资料转载称，桥田温氏后裔分居新民枫林。",
       "villageId": "gd-hy-zj-yr-xm"
     },
@@ -6027,14 +5950,6 @@
       "era": "明末清初",
       "description": "云浮新兴县簕竹镇六联村委下辖温氏自然村，系当代著名乡贤、现代农牧企业家温北英（1936年生）故乡与1983年“七户八股”创业精神发祥地。",
       "villageId": "gd-yf-xx-stc"
-    },
-    {
-      "id": "n-p7-gd-zq-gy-lz",
-      "name": "莲塘镇 · 高要莲塘荔枝村（西北隅温姓聚居古村）",
-      "category": "广东其他地市村落",
-      "era": "明清时期",
-      "description": "位于肇庆市高要区莲塘镇的传统广府古村荔枝村，据人民网实地报道，村内宗族格局清晰——东南方居梁、朱两姓，西北方则世居温、孔、容三姓，古巷、古宅、古社坛与碑刻犹存。",
-      "villageId": "gd-zq-gy-lz"
     },
     {
       "id": "n-p7-he-p3-bd-jx-wentun",
@@ -6048,7 +5963,7 @@
       "id": "n-p7-he-p4-bd-gb-wenjiazuo",
       "name": "肖官营镇 · 高碑店市肖官营镇温家佐村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "明朝燕王扫北后",
       "description": "位于河北省保定市高碑店市肖官营镇的行政村，以“温家佐”冠名，与同市东盛街道温家屯村遥相呼应，系冀中平原北部高碑店域内重要温姓建制村。",
       "villageId": "he-p4-bd-gb-wenjiazuo"
     },
@@ -6069,30 +5984,6 @@
       "villageId": "he-p3-cz-cx-wenchu"
     },
     {
-      "id": "n-p7-he-p4-cz-wq-wangwencun",
-      "name": "宋门乡 · 吴桥县宋门乡王温村",
-      "category": "全国迁徙记录",
-      "era": "明永乐二年",
-      "description": "位于河北省沧州市吴桥县宋门乡的行政村（又名王温庄村，区划代码130928201227），毗邻宣惠河与管庄引水渠，与同县安陵镇温家寨村形成县域双点呼应。",
-      "villageId": "he-p4-cz-wq-wangwencun"
-    },
-    {
-      "id": "n-p7-he-p4-cz-hx-wennuanzhuang",
-      "name": "张会亭镇 · 海兴县张会亭镇温暖庄村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "位于河北省沧州市海兴县张会亭镇（原张会亭乡）的行政村，村名以“温”字起首，周边多姓氏庄村，其是否由“温姓庄”谐音雅化而来尚待核考《海兴县地名志》。",
-      "villageId": "he-p4-cz-hx-wennuanzhuang"
-    },
-    {
-      "id": "n-p7-he-p3-hd-sx-xiawencun",
-      "name": "索堡镇 · 索堡镇下温村",
-      "category": "全国迁徙记录",
-      "era": "清嘉庆四年",
-      "description": "下温村隶属河北省邯郸市涉县索堡镇（统计用区划代码130426102214），与上温村本为同源之「涉县温村」，沿清漳河支谷地势析分上下两村，具体温姓支系与家谱待实地核查。",
-      "villageId": "he-p3-hd-sx-xiawencun"
-    },
-    {
       "id": "n-p7-he-p3-hd-fx-wenzhuang",
       "name": "北高镇 · 北高镇温庄村",
       "category": "全国迁徙记录",
@@ -6104,7 +5995,7 @@
       "id": "n-p7-he-p4-hd-gp-beiwencun",
       "name": "胜营镇 · 广平县胜营镇北温村",
       "category": "全国迁徙记录",
-      "era": "明永乐年",
+      "era": "明永乐年间",
       "description": "位于河北省邯郸市广平县胜营镇（原双庙乡，邮编057650）的行政村，与南侧魏县南温片区南北对应，属古广平府漳河故道沿线温姓聚落。",
       "villageId": "he-p4-hd-gp-beiwencun"
     },
@@ -6120,7 +6011,7 @@
       "id": "n-p7-he-p4-hd-yn-xiaobeiwang",
       "name": "讲武镇 · 永年区讲武镇小北汪村（原温北汪）",
       "category": "全国迁徙记录",
-      "era": "明代",
+      "era": "明永乐年间",
       "description": "位于河北省邯郸市永年区讲武镇，明永乐年间由山西奉诏迁来的温姓建“温北汪村”，民国初年与相邻张北汪、郝北汪合并称小北汪村。",
       "villageId": "he-p4-hd-yn-xiaobeiwang"
     },
@@ -6128,7 +6019,7 @@
       "id": "n-p7-he-hs-szwjz",
       "name": "辰时镇 · 深州市辰时镇温家庄村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "明永乐二年",
       "description": "衡水市深州市辰时镇下辖行政村，位于冀中南古深州平原区，为衡水境内经甄别确认的实名温家庄行政村（已排除景县汉代脩市县故址“温城”片区）。",
       "villageId": "he-hs-szwjz"
     },
@@ -6160,7 +6051,7 @@
       "id": "n-p7-he-p3-ts-qa-wenzhuang",
       "name": "建昌营镇 · 建昌营镇温庄村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "年代待考",
       "description": "温庄村隶属河北省唐山市迁安市建昌营镇（县代码130283），地处明长城冷口关南侧历史古营建昌营辖区，属现行建制行政村，具体温姓军屯或迁徙源流待实地核证。",
       "villageId": "he-p3-ts-qa-wenzhuang"
     },
@@ -6168,7 +6059,7 @@
       "id": "n-p7-he-p3-ts-ln-wenzhuang",
       "name": "长凝镇 · 长凝镇温庄村",
       "category": "全国迁徙记录",
-      "era": "明永乐二年",
+      "era": "年代待考",
       "description": "温庄村隶属河北省唐山市滦南县长凝镇（县代码130224，全镇45个行政村之一），地处滦河下游冲积平原，与东邻乐亭救阵温庄相距不远，具体温姓建村史与族谱待实地核查。",
       "villageId": "he-p3-ts-ln-wenzhuang"
     },
@@ -6181,28 +6072,12 @@
       "villageId": "he-xt-ngwjt"
     },
     {
-      "id": "n-p7-he-p3-xt-sh-wenjiayuan",
-      "name": "柴关乡 · 柴关乡温家园村",
-      "category": "全国迁徙记录",
-      "era": "明永乐二年",
-      "description": "温家园村隶属河北省邢台市沙河市西部太行山区柴关乡，毗邻全国知名太行石楼古村王硇村，为现行建制行政村，与既有蝉房乡温家沟遥相呼应，具体建村史与温氏源流待实地核证。",
-      "villageId": "he-p3-xt-sh-wenjiayuan"
-    },
-    {
       "id": "n-p7-he-p3-xt-ng-wenjiazhuang",
       "name": "西丁街道 · 西丁街道温家庄村",
       "category": "全国迁徙记录",
       "era": "明永乐三年",
       "description": "温家庄村隶属河北省邢台市南宫市西丁街道办事处（原西丁乡），同街道紧邻并设温张庄村，与既有北胡街道温家屯分属不同片区，共同显现南宫市密集的温姓地名分布。",
       "villageId": "he-p3-xt-ng-wenjiazhuang"
-    },
-    {
-      "id": "n-p7-he-p4-xt-ng-wenzhangzhuang",
-      "name": "西丁街道 · 南宫市西丁街道温张庄村",
-      "category": "全国迁徙记录",
-      "era": "明永乐二年",
-      "description": "位于河北省邢台市南宫市西丁街道的行政村，旧《南宫县志》作“温张家庄”；早年由温家庄分迁定居，清道光年间东扩与张家庄连片合称温张庄。",
-      "villageId": "he-p4-xt-ng-wenzhangzhuang"
     },
     {
       "id": "n-p7-ha-p3-ay-hx-baidaokou-wencun",
@@ -6221,18 +6096,10 @@
       "villageId": "ha-p4-hb-sc-wenjiagou"
     },
     {
-      "id": "n-p7-ha-p4-jz-wx-gucheng",
-      "name": "招贤乡 · 温县招贤乡古城村（古温城遗址毗邻古村）",
-      "category": "全国迁徙记录",
-      "era": "明初",
-      "description": "位于河南省焦作市温县招贤乡，与上苑村、安乐寨村同属古温城（古温国及汉代温县故城）遗址周边古村落，村名“古城”即源于古温国及汉代故城遗迹记忆。",
-      "villageId": "ha-p4-jz-wx-gucheng"
-    },
-    {
       "id": "n-p7-ha-ly-yc-wengou",
       "name": "吕店镇 · 吕店镇温沟村（温氏宅院）",
       "category": "全国迁徙记录",
-      "era": "明初",
+      "era": "年代待考",
       "description": "伊川县吕店镇温沟村保存有清代「温氏宅院」，于2008年6月列入第五批河南省文物保护单位（古建筑，序号77），为典型的豫西中原四合院古民居群，同时留存太岳军分区地下党联络站红色旧址。",
       "villageId": "ha-ly-yc-wengou"
     },
@@ -6336,7 +6203,7 @@
       "id": "n-p7-ha-p3-sq-mq-wenzhuang",
       "name": "野岗镇 · 野岗镇温庄村",
       "category": "全国迁徙记录",
-      "era": "明初",
+      "era": "清咸丰年间",
       "description": "温庄村隶属河南省商丘市民权县野岗镇（原野岗乡），统计用区划代码411421111204，位于野岗镇驻地北约6公里黄河故道冲积平原，政务服务网与多源地名库确认其现行村委会建制，具体温姓开基史待实地核查。",
       "villageId": "ha-p3-sq-mq-wenzhuang"
     },
@@ -6376,7 +6243,7 @@
       "id": "n-p7-ha-p3-zk-fg-wenlou",
       "name": "汴岗镇 · 汴岗镇温楼村",
       "category": "全国迁徙记录",
-      "era": "清代",
+      "era": "明中叶",
       "description": "温楼村隶属河南省周口市扶沟县汴岗镇（城乡分类代码220），地处豫东黄泛区腹心平原，维基百科、中国网及博雅地名网确认其现行行政村建制与生态农业发展实况，具体温姓开基史与族谱待实地核查。",
       "villageId": "ha-p3-zk-fg-wenlou"
     },
@@ -6384,7 +6251,7 @@
       "id": "n-p7-ha-p4-zk-xc-guangwu-wenzhuang",
       "name": "光武街道 · 项城市光武街道温庄",
       "category": "全国迁徙记录",
-      "era": "清咸丰",
+      "era": "清咸丰年间",
       "description": "位于河南省周口市代管项城市光武街道办事处辖区内。项城市人民政府标准地名公报及行政区划公示文件明确收录“光武街道温庄”自然村，填补了项城市温姓村落空白。",
       "villageId": "ha-p4-zk-xc-guangwu-wenzhuang"
     },
@@ -6400,7 +6267,7 @@
       "id": "n-p7-hk-p4-nt-tp-santong",
       "name": "林村乡 · 大埔区林村乡新塘村",
       "category": "全国迁徙记录",
-      "era": "南宋末年",
+      "era": "年代待考",
       "description": "位于香港新界大埔区林村谷地的新塘村，2023至2027年香港民政事务总署官方乡郊代表名册确载原居民代表温官球及居民代表温锦荣。",
       "villageId": "hk-p4-nt-tp-santong"
     },
@@ -6408,7 +6275,7 @@
       "id": "n-p7-hb-p4-es-lc-wangying-wenjiayuanzi",
       "name": "汪营镇 · 利川市汪营镇齐跃桥村温家院子",
       "category": "全国迁徙记录",
-      "era": "民国",
+      "era": "清乾隆三十五年起",
       "description": "恩施州利川市汪营镇齐跃桥村下辖传统聚居院落“温家院子”，系湖北省“美好环境与幸福生活共同缔造”示范点，经庭院改造焕发鄂西山村新貌。",
       "villageId": "hb-p4-es-lc-wangying-wenjiayuanzi"
     },
@@ -6416,33 +6283,9 @@
       "id": "n-p7-hb-p3-hg-wuxue-yuchuan-daba-wenwan",
       "name": "余川镇 · 武穴市余川镇大坝村温塆",
       "category": "全国迁徙记录",
-      "era": "民国",
+      "era": "清末",
       "description": "填补黄冈市武穴市（旧广济县）空白。余川镇原大坝村（现部分整合入通天河村等片区）辖域地名库实名收录自然村落“温塆”，地处鄂赣皖交界丘陵带。",
       "villageId": "hb-p3-hg-wuxue-yuchuan-daba-wenwan"
-    },
-    {
-      "id": "n-p7-hb-wh-xz-fenghuang-wenjiawan",
-      "name": "凤凰镇 · 新洲区凤凰镇郭家岗村温家湾",
-      "category": "全国迁徙记录",
-      "era": "明永乐年",
-      "description": "武汉市新洲区政府网多项返乡创业与民生公示明确载有“凤凰镇郭家岗村温家湾9组”；新洲历史上原属旧黄冈县，与黄冈温氏地理相连。",
-      "villageId": "hb-wh-xz-fenghuang-wenjiawan"
-    },
-    {
-      "id": "n-p7-hb-wh-xz-liji-wenjiawan",
-      "name": "李集街道 · 新洲区李集街道建群村温家湾",
-      "category": "全国迁徙记录",
-      "era": "明永乐年",
-      "description": "武汉市政府官网医保定点卫生室与基层服务名录明确载有“新洲区李集街建群村温家湾”，地名实证确凿。",
-      "villageId": "hb-wh-xz-liji-wenjiawan"
-    },
-    {
-      "id": "n-p7-hb-p3-wh-xinzhou-cangbu-fangyuan-wenjiawan",
-      "name": "仓埠街道 · 新洲区仓埠街道方院村温家湾",
-      "category": "全国迁徙记录",
-      "era": "明永乐年",
-      "description": "武汉市新洲区仓埠街道方院村下辖实名自然湾“温家湾”，见于新洲区政府公开信息与武汉市医保定点医疗机构公示，与既有凤凰镇郭家岗、李集街建群温家湾分属不同街村。",
-      "villageId": "hb-p3-wh-xinzhou-cangbu-fangyuan-wenjiawan"
     },
     {
       "id": "n-p7-hb-p3-wh-xinzhou-fenghuang-guanshengzhai-wenjiazui",
@@ -6464,105 +6307,9 @@
       "id": "n-p7-hb-xy-lhk-hongshanzui-wenjiagou",
       "name": "洪山嘴镇 · 老河口市洪山嘴镇温家沟村",
       "category": "全国迁徙记录",
-      "era": "民国",
+      "era": "明代",
       "description": "湖北省招投标公共平台载明老河口市农村公路瓶颈路二期工程“黄楝树至肖湾、止于洪山嘴镇温家沟村”，系鄂北汉江畔实名温家村组。",
       "villageId": "hb-xy-lhk-hongshanzui-wenjiagou"
-    },
-    {
-      "id": "n-p7-hn-p3-cz-zx-xingning-baijiadong",
-      "name": "兴宁镇 · 资兴市兴宁镇百嘉洞村温家组",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "位于郴州市资兴市兴宁镇百嘉洞村的现行实名村民小组，获郴州慈善防汛救灾公示与资兴新闻网报道双重核证，将《资永温氏族谱》片区落点至具体村组。",
-      "villageId": "hn-p3-cz-zx-xingning-baijiadong"
-    },
-    {
-      "id": "n-p7-hn-p3-cz-zx-xingning-liangjiang",
-      "name": "兴宁镇 · 资兴市兴宁镇（原何家山乡）两江村温家组",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "原属资兴市何家山乡两江村的实名温家组，2012年4月随区划调整并入兴宁镇，与同镇百嘉洞村温家组共同夯实资兴温姓基层聚落版图。",
-      "villageId": "hn-p3-cz-zx-xingning-liangjiang"
-    },
-    {
-      "id": "n-p7-jx-ganzhou-xg-gz",
-      "name": "江背镇 · 兴国县江背镇高寨村",
-      "category": "全国迁徙记录",
-      "era": "清雍正年",
-      "description": "江背镇2026年村情简介将温姓列入高寨村的21个姓氏。村中有12个自然村，主要分布在高寨小河两岸。",
-      "villageId": "jx-ganzhou-xg-gz"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-102017",
-      "name": "长胜镇 · 宁都县长胜镇山车村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "长胜镇山车村在1组县级公示中出现温姓登记。涉及2025年耕地地力保护补贴。",
-      "villageId": "jx-gz-nd-102017"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-103008",
-      "name": "黄陂镇 · 宁都县黄陂镇金坑村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "黄陂镇金坑村在3组县级公示中出现温姓登记。涉及2025年耕地地力保护、2025年稻谷、2024年水稻种植补贴。",
-      "villageId": "jx-gz-nd-103008"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-103012",
-      "name": "黄陂镇 · 宁都县黄陂镇樟坊村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "黄陂镇樟坊村在3组县级公示中出现温姓登记。涉及2025年耕地地力保护、2025年稻谷、2024年水稻种植补贴。",
-      "villageId": "jx-gz-nd-103012"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-105016",
-      "name": "固村镇 · 宁都县固村镇王坊村",
-      "category": "全国迁徙记录",
-      "era": "清代",
-      "description": "固村镇王坊村在1组县级公示中出现温姓登记。涉及2025年耕地地力保护补贴。",
-      "villageId": "jx-gz-nd-105016"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-106008",
-      "name": "石上镇 · 宁都县石上镇莲湖村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "石上镇莲湖村在1组县级公示中出现温姓登记。涉及2025年耕地地力保护补贴。",
-      "villageId": "jx-gz-nd-106008"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-109009",
-      "name": "小布镇 · 宁都县小布镇徐会村",
-      "category": "全国迁徙记录",
-      "era": "明成化年",
-      "description": "小布镇徐会村在3组县级公示中出现温姓登记。涉及2025年耕地地力保护、2025年稻谷、2024年水稻种植补贴。",
-      "villageId": "jx-gz-nd-109009"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-202002",
-      "name": "固厚乡 · 宁都县固厚乡桥背村",
-      "category": "全国迁徙记录",
-      "era": "南宋",
-      "description": "固厚乡桥背村在3组县级公示中出现温姓登记。涉及2025年耕地地力保护、2025年稻谷、2024年水稻种植补贴。",
-      "villageId": "jx-gz-nd-202002"
-    },
-    {
-      "id": "n-p7-jx-gz-nd-204006",
-      "name": "会同乡 · 宁都县会同乡鹧鸪村",
-      "category": "全国迁徙记录",
-      "era": "明万历年",
-      "description": "会同乡鹧鸪村在3组县级公示中出现温姓登记。涉及2025年耕地地力保护、2025年稻谷、2024年水稻种植补贴。",
-      "villageId": "jx-gz-nd-204006"
-    },
-    {
-      "id": "n-p7-jx-p3-gz-dn-jiaokeng-xiawenwu",
-      "name": "历市镇 · 历市镇蕉坑村下温屋组",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "定南县人民政府官网土地承包确权公告明确实证历市镇蕉坑村下辖“下温屋组”，填补赣南定南县温姓实体村落空白。",
-      "villageId": "jx-p3-gz-dn-jiaokeng-xiawenwu"
     },
     {
       "id": "n-p7-jx-p4-gz-rj-gaoxuan",
@@ -6573,18 +6320,10 @@
       "villageId": "jx-p4-gz-rj-gaoxuan"
     },
     {
-      "id": "n-p7-jx-p4-gz-hc-pengjing-guben",
-      "name": "文武坝镇 · 会昌县文武坝镇彭迳村古坌组",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "位于会昌县城关文武坝镇彭迳村古坌组。宗谱载古坌温氏源自广东程乡（今梅州）迁入，2026年会昌官方公示明载温著煌、温著辉、温其华、温其山、温良桂等多户连片聚居。",
-      "villageId": "jx-p4-gz-hc-pengjing-guben"
-    },
-    {
       "id": "n-p7-jx-p3-xy-ys-tanjiang-wenjia",
       "name": "水北镇 · 水北镇潭江村温家村小组",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "清康熙四十九年",
       "description": "新余市渝水区水北镇潭江村下辖温家村小组，紧邻S221省道西侧，村民以温姓为主，是新余市目前唯一获多重公开信源实证的温姓血缘聚居村。",
       "villageId": "jx-p3-xy-ys-tanjiang-wenjia"
     },
@@ -6592,7 +6331,7 @@
       "id": "n-p7-jx-p3-yc-tg-hukou-wenjiaba",
       "name": "大塅镇 · 大塅镇浒口村温家坝组",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "清代",
       "description": "位于赣西北著名客家县宜春市铜鼓县大塅镇浒口村，下辖“温家坝组”，见载于中国日报等官媒特色农业基地报道，实证赣西北客属温姓实体聚落。",
       "villageId": "jx-p3-yc-tg-hukou-wenjiaba"
     },
@@ -6600,7 +6339,7 @@
       "id": "n-p7-jl-p3-cc-na-wenjiagang",
       "name": "农安镇 · 农安县农安镇群众村温家岗屯（兼考《吉林通志》长春府农康社温家冈屯）",
       "category": "全国迁徙记录",
-      "era": "清同治",
+      "era": "清同治初年",
       "description": "清光绪官修《吉林通志》卷十六已见“长春府路农康社正南距城五里温家岡屯，屯南有大桥一通两仪门路”之确凿方志记载；当代吉林省长春市农安县农安镇群众村仍存实名自然屯“温家岗屯”，系吉林省罕见的同时见载清代正统通志与当代乡村名录的温姓老屯。",
       "villageId": "jl-p3-cc-na-wenjiagang"
     },
@@ -6616,7 +6355,7 @@
       "id": "n-p7-ln-p3-pj-dw-wjp",
       "name": "大洼区唐家镇温家铺（旧属新建农场）",
       "category": "全国迁徙记录",
-      "era": "年代待核",
+      "era": "年代待考",
       "description": "地名库记温、杨两姓先后由山东迁来耕种。沿革指向新建农场陈家一带，后属唐家乡。",
       "villageId": "ln-p3-pj-dw-wjp"
     },
@@ -6624,23 +6363,15 @@
       "id": "n-p7-ln-p4-sy-xm-wenzhuangtun",
       "name": "大柳屯镇 · 沈阳市新民市大柳屯镇温庄屯",
       "category": "全国迁徙记录",
-      "era": "清康熙八年",
+      "era": "年代待考",
       "description": "位于辽宁省沈阳市新民市西北部大柳屯镇，辽河西岸平原沙岗地带，与公主屯镇前/后温台村分处不同乡镇。",
       "villageId": "ln-p4-sy-xm-wenzhuangtun"
-    },
-    {
-      "id": "n-p7-nm-xlgl-wjy",
-      "name": "骆驼山镇 · 锡林郭勒盟太仆寺旗骆驼山镇温家营子村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "内蒙古自治区锡林郭勒盟太仆寺旗骆驼山镇楚鲁乌苏村（亦作楚伦乌苏村）下辖自然村，毗邻永丰镇小河套营子，近年实施农村安全饮水提升与通村公路工程，为察哈尔坝上典型“营子”移民聚落。",
-      "villageId": "nm-xlgl-wjy"
     },
     {
       "id": "n-p7-nm-p4-xlgl-tps-yongfeng",
       "name": "永丰镇 · 锡林郭勒盟太仆寺旗永丰镇温家营子",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "1942年",
       "description": "位于内蒙古自治区锡林郭勒盟太仆寺旗东北部永丰镇，距既有骆驼山镇温家营子西北约十三公里，系独立自然村。",
       "villageId": "nm-p4-xlgl-tps-yongfeng"
     },
@@ -6653,14 +6384,6 @@
       "villageId": "sd-p3-bz-wd-chewang-wenjiamiao"
     },
     {
-      "id": "n-p7-sd-p3-dz-wc-sinvsi-wenzhuang",
-      "name": "四女寺镇 · 四女寺镇温庄村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "温庄村隶属山东省德州市武城县四女寺镇，地处京杭大运河—卫运河著名四女寺水利枢纽之畔，为四女寺镇下辖57个行政村之一，具温姓立村地名线索，具体始迁祖与族谱待实地核查。",
-      "villageId": "sd-p3-dz-wc-sinvsi-wenzhuang"
-    },
-    {
       "id": "n-p7-sd-p4-dz-xj-wenxinzhuang",
       "name": "苏留庄镇 · 夏津县苏留庄镇温辛庄村",
       "category": "全国迁徙记录",
@@ -6669,18 +6392,10 @@
       "villageId": "sd-p4-dz-xj-wenxinzhuang"
     },
     {
-      "id": "n-p7-sd-p4-dz-wc-haowangzhuang-wenzhuang",
-      "name": "郝王庄镇 · 武城县郝王庄镇温庄村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "位于德州市武城县东北部郝王庄镇（邮编253314），与县境西部运河畔四女寺镇温庄村分属不同乡镇，共同构成武城温姓聚落。",
-      "villageId": "sd-p4-dz-wc-haowangzhuang-wenzhuang"
-    },
-    {
       "id": "n-p7-sd-p3-dy-gr-huaguan-wenlou",
       "name": "花官镇 · 花官镇温楼村",
       "category": "全国迁徙记录",
-      "era": "元末明初",
+      "era": "明洪武二年",
       "description": "温楼村隶属山东省东营市广饶县花官镇，为鲁北古乐安（广饶）平原现行建制行政村，村名带有典型温姓立村建楼特征，与东营区胜园街道温家村共同构成东营市温姓村落双节点。",
       "villageId": "sd-p3-dy-gr-huaguan-wenlou"
     },
@@ -6688,7 +6403,7 @@
       "id": "n-p7-sd-p3-hz-cx-sunlaojia-wenlou",
       "name": "孙老家镇 · 孙老家镇温楼村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "明末",
       "description": "温楼村隶属山东省菏泽市曹县孙老家镇，为鲁西南知名历史行政村，传统以温姓立村建楼得名，近现代呈多姓合居格局（含曾姓等）；1915年曾礼堂曾于此创办著名柳子戏/四平调科班「长兴班」，抗战时期亦为冀鲁豫边区重要战地坐标。",
       "villageId": "sd-p3-hz-cx-sunlaojia-wenlou"
     },
@@ -6704,31 +6419,15 @@
       "id": "n-p7-sd-p3-hz-dm-jiaoyuan-wenzhai",
       "name": "焦园乡 · 焦园乡温寨村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "元大德年间",
       "description": "温寨村隶属山东省菏泽市东明县焦园乡，地处黄河入鲁首县之东明滩区沿岸，经行政区划网与维基百科复核为现行建制行政村，具温姓筑寨聚居地名线索，具体建村史与族谱待实地补证。",
       "villageId": "sd-p3-hz-dm-jiaoyuan-wenzhai"
-    },
-    {
-      "id": "n-p7-sd-p4-hz-md-wentang",
-      "name": "佃户屯街道 · 牡丹区佃户屯街道温堂社区",
-      "category": "全国迁徙记录",
-      "era": "明初",
-      "description": "位于菏泽市牡丹区（鲁西新区代管）佃户屯街道，由传统温姓村落“温堂村”演变为城市社区，系菏泽主城区近郊温姓聚落代表。",
-      "villageId": "sd-p4-hz-md-wentang"
-    },
-    {
-      "id": "n-p7-sd-p4-jn-lw-dulu",
-      "name": "大王庄镇 · 莱芜区大王庄镇独路村",
-      "category": "全国迁徙记录",
-      "era": "清初",
-      "description": "位于济南市莱芜区大王庄镇西北部群山之中，拥有古板栗园与高山草甸，地名志明载全村16个姓氏中包含温姓人家。",
-      "villageId": "sd-p4-jn-lw-dulu"
     },
     {
       "id": "n-p7-sd-lc-gxwjz",
       "name": "东古城镇 · 冠县东古城镇温家庄村",
       "category": "全国迁徙记录",
-      "era": "明永乐四年",
+      "era": "明永乐四年后",
       "description": "聊城市冠县东古城镇行政村，紧邻卫运河东岸（该镇 1965 年由河北馆陶划归山东冠县），属鲁西运河沿线实名温家庄线索。",
       "villageId": "sd-lc-gxwjz"
     },
@@ -6736,7 +6435,7 @@
       "id": "n-p7-sd-p3-lc-dcf-zhengjia-wenji",
       "name": "郑家镇 · 郑家镇温集村",
       "category": "全国迁徙记录",
-      "era": "元代",
+      "era": "明初",
       "description": "温集村隶属山东省聊城市东昌府区郑家镇，为鲁西平原集市型「姓氏+集」传统村名建制行政村，经维基百科区划表核实，具体温姓兴集年代与族谱待实地考证。",
       "villageId": "sd-p3-lc-dcf-zhengjia-wenji"
     },
@@ -6752,7 +6451,7 @@
       "id": "n-p7-sd-p4-lc-sx-donglu-wenzhuang",
       "name": "东鲁街道 · 莘县东鲁街道温庄村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "明初",
       "description": "位于聊城市莘县东鲁街道，系山东省级非物质文化遗产“温庄火狮子”的发源与核心传承村，在鲁西民俗文化版图中极具代表性。",
       "villageId": "sd-p4-lc-sx-donglu-wenzhuang"
     },
@@ -6776,25 +6475,9 @@
       "id": "n-p7-sd-p4-lc-gt-yinji-wenzhuang",
       "name": "尹集镇 · 高唐县尹集镇温庄村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "明代",
       "description": "位于聊城市高唐县尹集镇（邮编252867），系官方建制村庄，1943年10月抗战“临东战役”中曾为八路军冀南军区部队出发阵地。",
       "villageId": "sd-p4-lc-gt-yinji-wenzhuang"
-    },
-    {
-      "id": "n-p7-sd-p4-lc-gx-fanzhai-wenzhuang",
-      "name": "范寨镇 · 冠县范寨镇温庄村",
-      "category": "全国迁徙记录",
-      "era": "明洪武",
-      "description": "位于聊城市冠县范寨镇，系官方登记行政村（区划代码371525111233），与冠县东古城镇温姓村落群遥相呼应。",
-      "villageId": "sd-p4-lc-gx-fanzhai-wenzhuang"
-    },
-    {
-      "id": "n-p7-sd-p4-lc-gx-wenmayuan",
-      "name": "东古城镇 · 冠县东古城镇温马园村",
-      "category": "全国迁徙记录",
-      "era": "明永乐年",
-      "description": "位于聊城市冠县东古城镇，系温、马两姓或姓氏园林合称的独立行政村，与同镇温家庄村、西木堤村共处冠县西南温氏核心区。",
-      "villageId": "sd-p4-lc-gx-wenmayuan"
     },
     {
       "id": "n-p7-sd-p4-lc-cp-wenhou",
@@ -6808,23 +6491,15 @@
       "id": "n-p7-sd-p3-qd-lx-xiagezhuang-wenjiabo",
       "name": "夏格庄镇 · 夏格庄镇温家泊南村",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "明宣德年间",
       "description": "温家泊南村（传统称温家泊）隶属山东省青岛市莱西市夏格庄镇，因早年温姓家族择低洼水泊立村而得名；抗日战争时期为八路军胶东部队「温家泊战斗」发生地，关联莱西温氏十字派语「世正立吉远广华继续长」。",
       "villageId": "sd-p3-qd-lx-xiagezhuang-wenjiabo"
-    },
-    {
-      "id": "n-p7-sd-p3-ta-dy-wenjialing",
-      "name": "夏张镇 · 夏张镇温家岭村",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "温家岭村隶属山东省泰安市岱岳区夏张镇，地处泰山西南丘陵起伏地带，系国家现行建制行政村，村名兼具温姓冠名与山岭地貌特征，具体温姓开基年代与族谱待查阅《岱岳区地名志》及实地补证。",
-      "villageId": "sd-p3-ta-dy-wenjialing"
     },
     {
       "id": "n-p7-sd-p4-ta-fc-zhengdong",
       "name": "安临站镇 · 肥城市安临站镇正东村",
       "category": "全国迁徙记录",
-      "era": "明洪武年",
+      "era": "明洪武年间（原注年份有误）",
       "description": "位于泰安市肥城市安临站镇，肥城市及泰安市第三次全国文物普查不可移动文物名录明确收录该村东南300米处清代“正东温氏族谱碑”。",
       "villageId": "sd-p4-ta-fc-zhengdong"
     },
@@ -6848,33 +6523,9 @@
       "id": "n-p7-sx-p3-cz-zz-wenjiaping",
       "name": "鲍店镇 · 鲍店镇温家坪村（原岚水乡南/北温家坪）",
       "category": "全国迁徙记录",
-      "era": "明清时期",
+      "era": "年代待考",
       "description": "长治市长子县鲍店镇法定行政村，原系长子县岚水乡南温家坪村与北温家坪村，2021年3月岚水乡撤并入鲍店镇并整村合并为温家坪村，填补长子县空白。",
       "villageId": "sx-p3-cz-zz-wenjiaping"
-    },
-    {
-      "id": "n-p7-sx-p4-jz-py-haowen",
-      "name": "襄垣乡 · 晋中市平遥县襄垣乡郝温村",
-      "category": "全国迁徙记录",
-      "era": "元代",
-      "description": "位于山西省晋中市平遥县襄垣乡，系典型双姓组合村名行政村，当代以平遥酥梨规模化种植成为特色农业专业村。",
-      "villageId": "sx-p4-jz-py-haowen"
-    },
-    {
-      "id": "n-p7-sx-p3-sz-hr-wenzhuang",
-      "name": "毛家皂镇 · 毛家皂镇温庄村",
-      "category": "全国迁徙记录",
-      "era": "明末清初",
-      "description": "朔州市怀仁市毛家皂镇下辖法定行政村，自1983年公社及1984年撤社设镇以来延续温庄村建制，填补朔州市温姓村落档案空白。",
-      "villageId": "sx-p3-sz-hr-wenzhuang"
-    },
-    {
-      "id": "n-p7-tw-p3-ml-tf-hp",
-      "name": "头份市 · 头份市和平里（四份）兆旺公派下佳城（頭份四份溫氏佳城）",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "头份市和平里即清乾隆十六年抓鬮分地中温姓分得之「四份」核心区，据《温姓大族谱》建有兆旺公派下佳城，与田寮里公厅遥相对应。",
-      "villageId": "tw-p3-ml-tf-hp"
     },
     {
       "id": "n-p7-gd-mz-fs-fl-zw",
@@ -6885,28 +6536,249 @@
       "villageId": "gd-mz-fs-fl-zw"
     },
     {
-      "id": "n-p7-zj-p4-ls-sc-beijie",
-      "name": "北界镇 · 丽水市遂昌县北界镇（遂昌北部汀州上杭客家温姓聚落带）",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "遂昌被誉为“浙江客家第一县”，温姓被确认为遂昌纯客家姓氏之一；北界镇是清初上杭温氏入遂昌并北迁龙游的核心中转聚落带。",
-      "villageId": "zj-p4-ls-sc-beijie"
+      "id": "n-area-168",
+      "name": "福建上杭",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
     },
     {
-      "id": "n-p7-zj-p4-qz-ly-xikou",
-      "name": "溪口镇 · 衢州市龙游县溪口镇南部山区客家温氏迁移带",
-      "category": "全国迁徙记录",
-      "era": "清康熙年",
-      "description": "民国《龙游县志·氏族志》及客家研究论文载清初福建汀州上杭、长汀客民经遂昌北界迁入龙游溪口南部山区，温氏系其中代表客姓。",
-      "villageId": "zj-p4-qz-ly-xikou"
+      "id": "n-area-190",
+      "name": "山西太原",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
     },
     {
-      "id": "n-p7-zj-p4-qz-ly-zhanjia",
-      "name": "詹家镇 · 衢州市龙游县詹家镇（客家与温州方言岛温氏交汇带）",
-      "category": "全国迁徙记录",
-      "era": "明清时期",
-      "description": "浙江省衢州市龙游县詹家镇兼有闽西客家温姓移民记录与温州移民方言岛聚落，是浙西多元方言与移民文化交汇节点。",
-      "villageId": "zj-p4-qz-ly-zhanjia"
+      "id": "n-area-193",
+      "name": "广东新会",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-194",
+      "name": "五华",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-195",
+      "name": "东安县武垌村",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-197",
+      "name": "山西小新州",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-205",
+      "name": "山西",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-213",
+      "name": "山西山后陆州",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-221",
+      "name": "偃师温村",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-226",
+      "name": "山西温楼",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-234",
+      "name": "关堂集",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-238",
+      "name": "山西泽州或潞州",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-239",
+      "name": "山西泽州府凤台县三家店",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-240",
+      "name": "南顿邓湾",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-242",
+      "name": "新界大輋地",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-243",
+      "name": "广东长乐县",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-244",
+      "name": "江西瓦砾坝",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-264",
+      "name": "广东",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-265",
+      "name": "关内",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-266",
+      "name": "山东",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-270",
+      "name": "河北",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-281",
+      "name": "万善乡水赞铺",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-area-291",
+      "name": "山西小云南",
+      "category": "中转祖地",
+      "era": "各支分列",
+      "description": "仅按资料所载地名汇集迁出记录，同地不代表同支。"
+    },
+    {
+      "id": "n-f7-111",
+      "name": "新竹湖口",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-112",
+      "name": "新竹关西",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-115",
+      "name": "沙田马料水村",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-117",
+      "name": "马来西亚",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-122",
+      "name": "江西宁都",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-146",
+      "name": "广东平远",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-157",
+      "name": "山西祁县",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-167",
+      "name": "上杭古基村",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-170",
+      "name": "江西赣州府长宁县",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-175",
+      "name": "陕西韩城",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-176",
+      "name": "陕西",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
+    },
+    {
+      "id": "n-f7-177",
+      "name": "四川",
+      "era": "各条分列",
+      "category": "中转祖地",
+      "description": "仅标示材料中的迁出地范围，同一地区不代表同一宗支。"
     }
   ],
   "graphEdges": [
@@ -6914,49 +6786,57 @@
       "source": "n-wenxian",
       "target": "n-taiyuan",
       "label": "北迁发祥太原郡",
-      "era": "春秋—秦汉"
+      "era": "春秋—秦汉",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-taiyuan",
       "target": "n-shicheng",
       "label": "衣冠南渡入赣",
-      "era": "东晋—唐末"
+      "era": "东晋—唐末",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-taiyuan",
       "target": "n-ninghua",
       "label": "温铜宝入闽石壁",
-      "era": "唐乾符年间"
+      "era": "唐乾符年间",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-shicheng",
       "target": "n-zhuji",
       "label": "南下岭南珠玑巷",
-      "era": "宋元时期"
+      "era": "宋元时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-jiaying",
       "label": "客家支脉入嘉应州",
-      "era": "宋元—明初"
+      "era": "宋元—明初",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-xinfeng",
       "label": "九郎公八世温十四郎迁长宁",
-      "era": "明成化年间"
+      "era": "明成化年间",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-xinfeng",
       "target": "n-fg-cangbian",
       "label": "温瑀公等迁水头仓边",
-      "era": "明崇祯年间"
+      "era": "明崇祯年间",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-xinfeng",
       "target": "n-qc-aozai",
       "label": "明代自新丰迁定安坳仔",
-      "era": "明代"
+      "era": "明代",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-jiaying",
@@ -6971,607 +6851,267 @@
       "source": "n-zhuji",
       "target": "n-qc-yt",
       "label": "粤北播迁入清城源潭",
-      "era": "明清时期"
+      "era": "明清时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-qx-tp",
       "label": "播迁清新太平与高田",
-      "era": "明清时期"
-    },
-    {
-      "source": "n-zhuji",
-      "target": "n-gd-sg-zhuji",
-      "label": "珠玑古巷建温氏宗祠纪念祖源",
-      "era": "宋元遗脉"
+      "era": "明清时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-gz-wangding",
       "label": "沿北江、流溪河南下花都",
-      "era": "明清时期"
+      "era": "明清时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-fs-longshan",
       "label": "广府支脉定居顺德水乡",
-      "era": "明清时期"
+      "era": "明清时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-yf-tiantang",
       "label": "沿西江支流西迁云浮新兴",
-      "era": "明清时期"
-    },
-    {
-      "source": "n-zhuji",
-      "target": "n-gd-zj-lianjiang",
-      "label": "粤西支脉南下廉江长山",
-      "era": "明清时期"
+      "era": "明清时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-jiaying",
       "target": "n-gd-mz-wuhua",
       "label": "温贵和长子温大一郎开基五华",
-      "era": "元末明初"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-gd-mz-xingning",
-      "label": "兴宁形成叶南径南等四大派",
-      "era": "明清时期"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-gd-jy-malu",
-      "label": "明代良政公支脉入揭西灰寨",
-      "era": "明代"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-gd-sw-xinyou",
-      "label": "明正统年间定居陆丰碣石新酉",
-      "era": "明正统八年"
-    },
-    {
-      "source": "n-gd-mz-wuhua",
-      "target": "n-gd-hz-yanlonglou",
-      "label": "客家支脉沿东江迁惠东稔山",
-      "era": "清代"
-    },
-    {
-      "source": "n-gd-hz-yanlonglou",
-      "target": "n-gd-dg-bailang",
-      "label": "惠莞客家温氏聚居清溪柏朗",
-      "era": "清代"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-gd-mz-renhou",
-      "label": "明弘治三年建仁厚温公祠围龙屋",
-      "era": "明弘治三年（1490年）"
+      "era": "元末明初",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-gd-jy-puning",
       "label": "明成化温福安迁惠来青陂→普宁新峰",
-      "era": "明成化六年（1470年）"
-    },
-    {
-      "source": "n-gd-jy-puning",
-      "target": "n-gd-st-chenghai",
-      "label": "潮客交融支脉衍居汕头澄海",
-      "era": "明清时期"
-    },
-    {
-      "source": "n-gd-jy-malu",
-      "target": "n-gd-sw-wencuo",
-      "label": "海丰吉康与莲花山温氏垦殖建温厝村",
-      "era": "明清时期"
+      "era": "明成化六年（1470年）",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-jm-dalin",
       "label": "南宋温敬→三子温孚(大霖)迁鹤山霄南",
-      "era": "南宋咸淳年间起"
+      "era": "南宋咸淳年间起",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-zq-nanliao",
       "label": "沿西江支脉定居肇庆鼎湖与广宁",
-      "era": "元明清时期"
+      "era": "元明清时期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-mm-xinyi",
       "label": "明万历温法保经泷水罗镜迁信宜",
-      "era": "明万历—清康熙"
-    },
-    {
-      "source": "n-gd-jm-dalin",
-      "target": "n-gd-yj-yangdong",
-      "label": "粤西沿海播迁至阳江阳东",
-      "era": "明清时期"
+      "era": "明万历—清康熙",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-gz-yuexiang",
       "label": "定居广州白云太和建悦享温公祠",
-      "era": "清代"
-    },
-    {
-      "source": "n-gd-jm-dalin",
-      "target": "n-gd-gz-tanbu",
-      "label": "清初新会北迁花都炭步横岗",
-      "era": "清初"
+      "era": "清代",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-xinfeng",
       "target": "n-gd-sg-xingchangwei",
       "label": "新丰马头潭石兴昌围（32字辈同源）",
-      "era": "清康熙—嘉庆"
+      "era": "清康熙—嘉庆",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-xinfeng",
       "target": "n-gd-gz-paitan-bh",
       "label": "南下增城派潭（“秉”字辈呼应）",
-      "era": "清雍正起"
+      "era": "清雍正起",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-fs-diejiao",
       "label": "北宋1101年温金木筑温墩开叠滘",
-      "era": "北宋"
-    },
-    {
-      "source": "n-gd-mz-wuhua",
-      "target": "n-gd-mz-ronghuailou",
-      "label": "五华转水三源建省保荣槐楼",
-      "era": "清乾隆"
+      "era": "北宋",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-mz-wuhua",
       "target": "n-gd-hz-lilin",
       "label": "五华西迁惠州沥林丹溪→泮沥围屋",
-      "era": "清中期"
+      "era": "清中期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-mz-wuhua",
       "target": "n-gd-hy-bishen",
       "label": "西越龙窝中坝建紫金必慎公祠",
-      "era": "明清"
-    },
-    {
-      "source": "n-gd-hy-bishen",
-      "target": "n-gd-zs-changshapu",
-      "label": "明初自河源紫金西迁中山翠亨长沙埔",
-      "era": "明初"
+      "era": "明清",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-gd-mz-donggao",
       "label": "上杭温九郎派下入梅县石坑澄坑",
-      "era": "明万历起"
-    },
-    {
-      "source": "n-gd-mz-donggao",
-      "target": "n-gd-mz-xingning",
-      "label": "梅县分衍兴宁四大派",
-      "era": "明清"
+      "era": "明万历起",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-gd-jy-zhengtang",
       "label": "经永定入揭西五云郑塘（盛塘）",
-      "era": "明代前期"
+      "era": "明代前期",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-jy-zhengtang",
       "target": "n-gd-jy-puning",
       "label": "1470年温福安经惠来青陂迁普宁新峰",
-      "era": "明成化"
+      "era": "明成化",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-sw-xinyou",
       "target": "n-gd-sw-nantang",
       "label": "大安→碣石新酉→南塘响溪尾新兴寨",
-      "era": "清康熙—乾隆"
-    },
-    {
-      "source": "n-gd-jm-dalin",
-      "target": "n-gd-jm-taishan-ld",
-      "label": "温文宁脉衍台山罗洞永安侨乡",
-      "era": "明清"
-    },
-    {
-      "source": "n-gd-jm-dalin",
-      "target": "n-gd-mm-dianbai",
-      "label": "温文宁四子顺德脉十世迁电白勒竹山",
-      "era": "明代"
+      "era": "清康熙—乾隆",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-zq-deqing",
       "label": "元初温中美开基古康州潭泉里",
-      "era": "元初"
-    },
-    {
-      "source": "n-zhuji",
-      "target": "n-gd-zh-shuiwengkeng",
-      "label": "南迁香山前山/香湾水翁坑",
-      "era": "明清"
+      "era": "元初",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-zhuji",
       "target": "n-gd-yf-luoding",
       "label": "1580年温法保迁古泷水罗定甘步",
-      "era": "明万历"
-    },
-    {
-      "source": "n-gd-yf-luoding",
-      "target": "n-gd-mm-xinyi",
-      "label": "罗定罗镜南越云开大山入信宜",
-      "era": "清康熙"
-    },
-    {
-      "source": "n-gd-zj-lianjiang",
-      "target": "n-gd-zj-xinpo",
-      "label": "廉江长山新坡宗祠（抗战文保）",
-      "era": "明清—1945"
-    },
-    {
-      "source": "n-gd-zj-lianjiang",
-      "target": "n-gd-zj-leizhou-wz",
-      "label": "南衍雷州半岛沈塘温宅行政村",
-      "era": "清代"
-    },
-    {
-      "source": "n-wenxian",
-      "target": "n-ha-wenxian",
-      "label": "温县上苑古温城实址",
-      "era": "西周—春秋"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-sx-qixian",
-      "label": "祁县会善村太原堂祖地",
-      "era": "汉晋—唐"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-sn-sanyuan",
-      "label": "洪洞迁关中三原（《关中温氏族谱》）",
-      "era": "宋末元初"
+      "era": "明万历",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-sn-sanyuan",
       "target": "n-sn-hanyin",
       "label": "明成化温闰分迁陕南汉阴",
-      "era": "明成化"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-he-shahe",
-      "label": "明洪武三年山西大槐树迁沙河温家沟",
-      "era": "明洪武"
-    },
-    {
-      "source": "n-sd-zhaoyuan",
-      "target": "n-hl-tangyuan",
-      "label": "胶东华北闯关东至松花江三江平原",
-      "era": "清末民初"
-    },
-    {
-      "source": "n-sd-zhaoyuan",
-      "target": "n-ha-xiping",
-      "label": "明洪武山东昌邑温希珏兄弟迁豫中",
-      "era": "明洪武"
-    },
-    {
-      "source": "n-hb-tuanfeng",
-      "target": "n-cq-yunyang",
-      "label": "湖广填四川 · 麻城经奉节迁云阳",
-      "era": "明末清初"
+      "era": "明成化",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-mz-wuhua",
       "target": "n-sc-zizhong",
       "label": "清初粤东五华贵和公派入川资中",
-      "era": "清康熙"
+      "era": "清康熙",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-jiaying",
       "target": "n-sc-luzhou",
       "label": "清雍正七年梅州客家迁泸州创温永盛",
-      "era": "清雍正"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-zj-cangnan",
-      "label": "闽东闽北迁浙南温州苍南/瑞安",
-      "era": "明代"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-hk-rongshuao",
-      "label": "粤东客籍迁香港新界沙头角榕树凹",
-      "era": "清初"
+      "era": "清雍正",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-jiaying",
       "target": "n-tw-neipu",
       "label": "清雍正梅州客属渡台垦拓屏东六堆",
-      "era": "清雍正"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-tw-hsinchu",
-      "label": "闽粤温氏渡台兴建新竹太原第",
-      "era": "清代"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-hi-wenchang",
-      "label": "宋代福建莆田渡琼落籍文昌古城",
-      "era": "宋代"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-tj-yixingbu",
-      "label": "华北迁居津门宜兴埠",
-      "era": "清代"
-    },
-    {
-      "source": "n-zj-huzhou",
-      "target": "n-yn-jinning",
-      "label": "明代南京上元高石坎迁滇晋宁",
-      "era": "明代"
-    },
-    {
-      "source": "n-ha-xiping",
-      "target": "n-ah-chaohu",
-      "label": "淮北江淮温氏聚居巢湖北岸",
-      "era": "明清"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-ha-jiyuan",
-      "label": "唐太原温大雅一脉葬济源左山",
-      "era": "唐代"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-ha-neihuang",
-      "label": "豫北内黄温邢固省保温氏祠堂",
-      "era": "明清"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-sx-hongtong",
-      "label": "晋南临汾洪洞温氏聚落",
-      "era": "明清"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-sx-chengtou",
-      "label": "定襄回凤→原平城头→东社三级迁徙",
-      "era": "元明"
+      "era": "清雍正",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-mz-wuhua",
       "target": "n-sc-jianwei",
       "label": "五华贵和公派入川迁犍为",
-      "era": "清初"
-    },
-    {
-      "source": "n-hn-guiyang",
-      "target": "n-cq-yunyang",
-      "label": "湘南桂阳温氏西迁巴蜀渝州",
-      "era": "清初"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-hn-xiangtan",
-      "label": "赣湘播迁湘江中游易俗河",
-      "era": "明清"
-    },
-    {
-      "source": "n-sd-changyi",
-      "target": "n-ha-xiping",
-      "label": "明洪武昌邑温希珏兄弟迁河南西平",
-      "era": "明洪武"
-    },
-    {
-      "source": "n-sd-zhaoyuan",
-      "target": "n-sd-pingdu",
-      "label": "胶东明初温氏聚落呼应（田庄1369立村）",
-      "era": "明初"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-sd-guanxian",
-      "label": "山西至鲁西卫运河畔温氏播迁",
-      "era": "明初"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-he-weixian",
-      "label": "明初迁居冀南魏县立南温店",
-      "era": "明初"
-    },
-    {
-      "source": "n-he-shahe",
-      "target": "n-he-yutian",
-      "label": "燕赵冀东平原玉田温氏聚落",
-      "era": "明清"
+      "era": "清初",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-hn-guiyang",
       "target": "n-cq-dazu",
       "label": "清代温加祥由湖南桂阳迁四川大足",
-      "era": "清代"
+      "era": "清代",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-cq-dazu",
       "target": "n-cq-hechuan",
       "label": "大足插业后再迁合州草街温家村",
-      "era": "清代"
-    },
-    {
-      "source": "n-hb-tuanfeng",
-      "target": "n-cq-panshi",
-      "label": "湖北麻城经奉节迁云阳盘石",
-      "era": "清康熙"
+      "era": "清代",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-cq-panshi",
       "target": "n-cq-yunyang",
       "label": "云阳盘石分衍人和温家祠堂与温家碉",
-      "era": "清代"
-    },
-    {
-      "source": "n-wenxian",
-      "target": "n-hb-xiangzhou",
-      "label": "豫南鄂北南襄盆地温氏廊道",
-      "era": "明清"
-    },
-    {
-      "source": "n-hb-xiangzhou",
-      "target": "n-hb-enshi",
-      "label": "鄂北经汉江与武陵山播迁鄂西恩施",
-      "era": "清代"
-    },
-    {
-      "source": "n-wenxian",
-      "target": "n-cq-jinling",
-      "label": "明洪武金陵回族温氏清乾隆分迁重庆母城",
-      "era": "明洪武—清乾隆"
+      "era": "清代",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-taiyuan",
       "target": "n-js-nanjing-wenqiao",
       "label": "东晋衣冠南渡 · 太原温峤定居建康",
-      "era": "东晋"
-    },
-    {
-      "source": "n-js-nanjing-wenqiao",
-      "target": "n-zj-huzhou",
-      "label": "江南太湖流域吴兴乌程温氏望族兴起",
-      "era": "唐宋至明"
+      "era": "东晋",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-js-nanjing-jinling",
       "target": "n-cq-jinling",
       "label": "清乾隆十一世温以臣自金陵迁渝",
-      "era": "清乾隆"
-    },
-    {
-      "source": "n-zj-huzhou",
-      "target": "n-js-wuxi-xiyangshan",
-      "label": "明正德温凤自湖州七里迁无锡西阳山",
-      "era": "明正德"
-    },
-    {
-      "source": "n-js-gaoyou",
-      "target": "n-hb-tuanfeng",
-      "label": "高邮堂《温张族谱》江淮—江汉渊源",
-      "era": "明清"
-    },
-    {
-      "source": "n-zj-cangnan",
-      "target": "n-zj-pingyang-leidu",
-      "label": "浙南温州平阳北港雷渎宗祠支脉",
-      "era": "明清"
-    },
-    {
-      "source": "n-zj-pingyang-leidu",
-      "target": "n-zj-yuhuan-luao",
-      "label": "清代温台滨海渡海迁玉环芦岙",
-      "era": "清代"
+      "era": "清乾隆",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-zj-suichang",
       "label": "闽西上杭客家温氏北迁浙西南遂昌",
-      "era": "明清"
-    },
-    {
-      "source": "n-ah-chaohu",
-      "target": "n-ah-huaining",
-      "label": "皖江巢湖—安庆怀宁温氏聚落",
-      "era": "明清"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-fj-shibi",
-      "label": "宁化石壁客家公祠温氏祖源坐标",
-      "era": "唐宋"
+      "era": "明清",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-fj-shibi",
       "target": "n-fj-qingliu-wenjiashan",
       "label": "闽西同保公元冬公开基清流温家山",
-      "era": "明代"
+      "era": "明代",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-fj-yongding-hetou",
       "label": "温九郎迁闽西上杭永定折滩",
-      "era": "宋末元初"
-    },
-    {
-      "source": "n-fj-luoyuan-xiaohuo",
-      "target": "n-zj-cangnan",
-      "label": "明末大珠公由罗源小获北迁浙南瑞安碗窑",
-      "era": "明末"
+      "era": "宋末元初",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-gx-luchuan",
       "label": "福建上杭乔西公/念三郎支迁桂东南陆川",
-      "era": "明清"
+      "era": "明清",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-mz-wuhua",
       "target": "n-gx-shanglin",
       "label": "广东五华客家温氏西迁南宁上林云温村",
-      "era": "明清"
-    },
-    {
-      "source": "n-gx-luchuan",
-      "target": "n-gx-luzhai",
-      "label": "桂东南北上桂中柳州鹿寨木料屯",
-      "era": "清代"
+      "era": "明清",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-jx-yugan",
       "target": "n-hb-tuanfeng",
       "label": "明永乐初温国献自饶州余干迁湖北黄冈",
-      "era": "明永乐"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-jx-shicheng-bakou",
-      "label": "石城凤半洲温元高支立坝口二郎公祠",
-      "era": "明清"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-jx-xunwu",
-      "label": "赣南寻乌（古长宁）温氏聚落带",
-      "era": "明清"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-jx-xiushui",
-      "label": "赣南闽粤客属北迁赣西北修水高沙",
-      "era": "明代"
-    },
-    {
-      "source": "n-jx-yugan",
-      "target": "n-jx-wenzhen",
-      "label": "赣鄱抚河流域进贤温家圳古聚落",
-      "era": "明清"
+      "era": "明永乐",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-fj-pinghe-maokeng",
@@ -7584,484 +7124,274 @@
       "detail": "提要列温永昌为始祖，九世温刚直乾隆年间渡台。未核谱页。"
     },
     {
-      "source": "n-tw-hsinchu",
+      "source": "n-f7-111",
       "target": "n-tw-hualien-fenglin",
-      "label": "1930年代新竹湖口温贵长公派东迁花莲凤林",
-      "era": "民国"
+      "label": "从新竹湖口迁入",
+      "era": "民国",
+      "status": "档内资料待复核",
+      "url": "https://www.thehubnews.net/archives/208270",
+      "detail": "完整闭环广东五华陆丰—新竹湖口—花莲凤林/富里三次迁徙链条，史料翔实且具当代平权修谱意义。",
+      "reference": "新头条、蕃薯藤新闻及屏东时报2023年专题报道"
     },
     {
-      "source": "n-tw-hsinchu",
+      "source": "n-f7-112",
       "target": "n-tw-taitung-luye",
-      "label": "新竹关西温增坤东迁台东鹿野创茶乡",
-      "era": "当代"
+      "label": "从新竹关西迁入",
+      "era": "1966年",
+      "status": "档内资料待复核",
+      "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=273444",
+      "detail": "官方人物志详载温增坤大正六年（1917）生于新竹关西拱子沟庄、1966年应邀入东、1971年设新元昌制茶工厂开台东茶业先河之生平。",
+      "reference": "台湾文化部国家文化记忆库《温增坤（台东茶叶之父）人物档案》"
     },
     {
-      "source": "n-tw-neipu",
-      "target": "n-tw-wanluan",
-      "label": "屏东六堆万峦温半庄与内埔客庄呼应",
-      "era": "清康熙"
-    },
-    {
-      "source": "n-hk-rongshuao",
-      "target": "n-hk-longyapai",
-      "label": "香港新界大埔林村三盛堂与沙头角客家温氏呼应",
-      "era": "清代"
-    },
-    {
-      "source": "n-hk-rongshuao",
+      "source": "n-f7-115",
       "target": "n-hk-maliaoshui",
-      "label": "沙田马料水客家温氏1962整体迁建粉岭新村",
-      "era": "1962年"
+      "label": "从沙田马料水村迁入",
+      "era": "1962年",
+      "status": "档内资料待复核",
+      "url": "https://www.ccc.cuhk.edu.hk/tc/publication_detail.php?cid=13&id=99",
+      "detail": "确认原沙田马料水村为客家温氏聚落，1962 年因崇基建校整体迁至北区粉岭建「马料水新村」并立「道扬路」。",
+      "reference": "香港中文大学崇基学院"
     },
     {
-      "source": "n-hi-wenchang",
-      "target": "n-hi-chengmai-shatu",
-      "label": "琼北文昌—澄迈沙土峒温氏聚落带",
-      "era": "明清"
-    },
-    {
-      "source": "n-hi-wenchang",
+      "source": "n-f7-117",
       "target": "n-hi-wanning-xinglong",
-      "label": "南洋归侨温带1953年归国拓垦万宁兴隆",
-      "era": "1953年"
+      "label": "从马来西亚迁入",
+      "era": "1953年",
+      "status": "档内资料待复核",
+      "url": "https://www.gqb.gov.cn/news/2021/1220/52667.shtml",
+      "detail": "国家级侨务官网原文明载温带1953年自马来西亚携全家归国，任兴隆华侨农场二十七队队长并享年97岁，为《创业者》雕像原型。",
+      "reference": "国务院侨务办公室官网（gqb.gov.cn）"
     },
     {
-      "source": "n-taiyuan",
-      "target": "n-sn-zhaoling-wenyanbo",
-      "label": "盛唐太原温氏一门三公入仕长安陪葬昭陵",
-      "era": "唐贞观"
-    },
-    {
-      "source": "n-sn-zhaoling-wenyanbo",
-      "target": "n-sn-wenguobao",
-      "label": "长安郭杜温国堡与终南山温家山渊源",
-      "era": "唐至清"
-    },
-    {
-      "source": "n-sn-sanyuan",
-      "target": "n-sn-fufeng-dayuan",
-      "label": "关中三原与西府扶风温氏望族呼应",
-      "era": "明清民国"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-sn-shenmu-wenjiachuan",
-      "label": "晋陕大峡谷沿黄府谷神木温氏聚落",
-      "era": "明清"
-    },
-    {
-      "source": "n-shicheng",
+      "source": "n-f7-122",
       "target": "n-yn-zhaotong-xyp",
-      "label": "谱载江西宁都温千九郎脉西迁云南昭通",
-      "era": "明清"
-    },
-    {
-      "source": "n-yn-zhaotong-xyp",
-      "target": "n-yn-yaoan",
-      "label": "滇东北至滇中楚雄姚安光禄古镇温氏带",
-      "era": "明清"
+      "label": "从江西宁都迁入",
+      "era": "年代待考",
+      "status": "档内资料待复核",
+      "url": "http://www.fankhome.com/seo/show_451481_1651.html",
+      "detail": "确认昭通市昭阳区乐居镇仁和村温家小营盘及温文辅修撰《温氏族谱》，明确指向江西赣州府宁都县演公—赣封公—温千九郎世系。",
+      "reference": "中国家谱网（fankhome.com）"
     },
     {
       "source": "n-gz-xibao-tusi",
       "target": "n-gz-langdai",
       "label": "明清普定西堡副长官司温氏土司辖郎岱西堡枝",
-      "era": "明清"
+      "era": "明清",
+      "status": "迁徙线索待核"
     },
     {
-      "source": "n-yn-jinning",
-      "target": "n-gz-xibao-tusi",
-      "label": "明初云贵卫所与黔中安顺西堡温氏呼应",
-      "era": "明代"
-    },
-    {
-      "source": "n-sn-sanyuan",
-      "target": "n-gs-huachi-wentai",
-      "label": "关中陕北向陇东庆阳华池温台延伸",
-      "era": "明清"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-bj-dashiwo",
-      "label": "明清京畿房山石窝温氏十三代祖茔",
-      "era": "明清"
-    },
-    {
-      "source": "n-sx-hongtong",
+      "source": "n-hub-hongtong",
       "target": "n-tj-liukuaizhuang",
-      "label": "明永乐洪洞迁天津北辰刘快庄",
-      "era": "明永乐"
+      "label": "从山西洪洞县迁入",
+      "era": "明永乐",
+      "status": "档内资料待复核",
+      "url": "https://news.qq.com/rain/a/20210930A01P7E00",
+      "detail": "明确载录津门温氏明永乐间由山西洪洞大槐树初迁宝坻县刘快庄、继而分迁宜兴埠的完整迁徙链条。",
+      "reference": "腾讯新闻援引宝坻及津门《温氏家谱》迁徙纪略"
     },
     {
       "source": "n-tj-liukuaizhuang",
       "target": "n-tj-yixingbu",
       "label": "北辰刘快庄与宜兴埠温氏世家相承",
-      "era": "明清"
-    },
-    {
-      "source": "n-sx-qixian",
-      "target": "n-nm-chifeng-ningcheng",
-      "label": "山西祁县走西口至赤峰宁城大城子/温杖子",
-      "era": "清代"
-    },
-    {
-      "source": "n-nm-chifeng-ningcheng",
-      "target": "n-nm-tongliao-taobu",
-      "label": "燕北辽西向科尔沁通辽温家套布延伸",
-      "era": "清代"
-    },
-    {
-      "source": "n-sd-zhaoyuan",
-      "target": "n-ln-linghai-wendilou",
-      "label": "明清辽西走廊与胶东闯关东交汇锦州凌海",
-      "era": "明清"
-    },
-    {
-      "source": "n-ln-linghai-wendilou",
-      "target": "n-ln-tieling",
-      "label": "辽西至辽北铁岭开原闯关东温氏带",
-      "era": "清代"
-    },
-    {
-      "source": "n-ln-tieling",
-      "target": "n-hl-sunke",
-      "label": "闯关东最北延伸至北纬49.5°黑龙江逊克温家屯",
-      "era": "清末民国"
-    },
-    {
-      "source": "n-jl-wentehe",
-      "target": "n-jl-wulajie",
-      "label": "满族温特赫/温屯氏冠汉姓温融入中华温氏",
-      "era": "明清"
-    },
-    {
-      "source": "n-sx-qixian",
-      "target": "n-qh-pingan-wenxu",
-      "label": "东汉建武六年祁县温序拜护羌校尉镇河湟安夷",
-      "era": "东汉"
-    },
-    {
-      "source": "n-gs-huachi-wentai",
-      "target": "n-nx-tongxin",
-      "label": "陇东庆阳—固原隆德—吴忠同心温家滩带",
-      "era": "明清"
-    },
-    {
-      "source": "n-gs-zhangye-zhaowu",
-      "target": "n-xj-huiyuan",
-      "label": "河西走廊西出天山伊犁惠远古城温承惠史迹",
-      "era": "清嘉庆"
-    },
-    {
-      "source": "n-sh-datongli",
-      "target": "n-xz-lhasa-amban",
-      "label": "清末温宗尧奉派赴藏任驻藏帮办大臣",
-      "era": "1908—1910"
+      "era": "明清",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-p4-fj-nh-tiankanbei",
       "label": "宁化石壁周边湖村田墈背宗祠脉络",
-      "era": "宋元明"
+      "era": "宋元明",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-p4-fj-sh-zhongfang",
       "label": "温九郎公派衍居上杭古安乡庐丰中坊",
-      "era": "宋末元初"
-    },
-    {
-      "source": "n-p4-fj-sh-zhongfang",
-      "target": "n-p4-gd-mx-songyuan",
-      "label": "元末温六七郎自上杭迁入梅县松源小用",
-      "era": "元末"
+      "era": "宋末元初",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-ninghua",
       "target": "n-p4-gd-dp-pingshan",
       "label": "元末温马公自宁化石壁迁大埔大东坪山",
-      "era": "元末"
+      "era": "元末",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-gd-mz-xingning",
       "target": "n-p4-gd-hy-baima",
       "label": "清顺治间温祖仲自兴宁石马开基东源白马",
-      "era": "清顺治"
+      "era": "清顺治",
+      "status": "迁徙线索待核"
     },
     {
-      "source": "n-p4-gd-wy-moling",
-      "target": "n-qc-jtl",
-      "label": "共用“大所道秉观能以正立定乃汝则必福景”字辈脉络",
-      "era": "明清"
-    },
-    {
-      "source": "n-jiaying",
+      "source": "n-f7-146",
       "target": "n-p4-jx-hc-dankeng",
-      "label": "明万历二十三年温万璋自广东平远返迁会昌丹坑",
-      "era": "1595年"
+      "label": "从广东平远迁入",
+      "era": "1595年",
+      "status": "档内资料待复核",
+      "url": "https://www.jiapu315.com/article/3725.html",
+      "detail": "谱载明万历二十三年（1595年）温颙第41世孙万璋公由广东平远迁入会昌白鹅丹坑开基，部分后裔复迁奉新。",
+      "reference": "《赣南客家温氏文化发展史》及会昌温氏宗谱摘录"
     },
     {
-      "source": "n-shicheng",
+      "source": "n-f7-122",
       "target": "n-p4-jx-xf-shibei",
-      "label": "南宋温贤彦公派扎根赣南信丰铁石口石背",
-      "era": "南宋"
+      "label": "从江西宁都迁入",
+      "era": "南宋",
+      "status": "档内资料待复核",
+      "url": "https://jiapulib.com/jiapu/40371",
+      "detail": "提要明载南宋时始迁祖温贤彦自宁都县迁至信丰县铁石口镇，堂号太原堂，1996年温盛寿编19册。",
+      "reference": "华人寻根网《信丰县温氏族谱》馆藏提要"
     },
     {
-      "source": "n-shicheng",
-      "target": "n-p4-jx-ln-wenxingwei",
-      "label": "赣南客家温氏南延龙南建温兴围",
-      "era": "明清"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p4-jx-dn-shuixi",
-      "label": "赣南客家温氏聚居定南水西建三堂十三横温屋",
-      "era": "明清"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-p4-jx-tg-zongci",
-      "label": "清代粤东客属棚民北迁赣西建铜鼓温氏宗祠",
-      "era": "清乾隆(1781—1783)"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-p4-gx-hp-dongtang",
-      "label": "明代温宗礼四世孙温子寿由梅州西迁合浦古东塘",
-      "era": "明代"
-    },
-    {
-      "source": "n-wenxian",
-      "target": "n-p4-ha-anlezhai",
-      "label": "古温国故城核心传统村落招贤安乐寨",
-      "era": "西周—明清"
-    },
-    {
-      "source": "n-wenxian",
-      "target": "n-p4-ha-wenjiadu",
-      "label": "黄河南岸巩义河洛古温家渡隔河相望",
-      "era": "明清"
-    },
-    {
-      "source": "n-sx-qixian",
-      "target": "n-p4-sx-wenqu",
-      "label": "祁县古县温曲遗址与宋元温氏家族墓群",
-      "era": "宋元"
-    },
-    {
-      "source": "n-sx-qixian",
-      "target": "n-p4-sx-sanjiadian",
-      "label": "太原温氏南延晋东南泽州巴公三家店科举世家",
-      "era": "明清"
-    },
-    {
-      "source": "n-sx-qixian",
-      "target": "n-p4-sx-wenyunying",
-      "label": "晋中吕梁平川文水温云营传统古村落",
-      "era": "明清"
-    },
-    {
-      "source": "n-sx-qixian",
+      "source": "n-f7-157",
       "target": "n-p4-he-nanwendian",
-      "label": "明初山西祁县温姓东迁魏县南温店首居地",
-      "era": "明初"
+      "label": "从山西祁县迁入",
+      "era": "明初",
+      "status": "档内资料待复核",
+      "url": "http://tcmap.com.cn/hebei/handanweixian_weichengzhen_dongnanwencun.html",
+      "detail": "原文明载明初温姓由山西祁县南迁首居称南温，因大名至磁州官道设旅店称南温店。",
+      "reference": "博雅地名网·魏县魏城镇地名由来"
     },
     {
-      "source": "n-sx-hongtong",
+      "source": "n-hub-hongtong",
       "target": "n-p4-ha-yifeng",
-      "label": "明初洪洞温氏奉诏首迁河南兰考仪封",
-      "era": "明初"
+      "label": "从山西洪洞县迁入",
+      "era": "明初",
+      "status": "档内资料待复核",
+      "url": "http://www.tcmap.com.cn/henan/minquan_yegangxiang_wenzhuangcun.html",
+      "detail": "载“明初温氏自山西洪洞县首迁河南仪封”，确认仪封为明初开封温氏落脚节点。",
+      "reference": "博雅地名网"
     },
     {
       "source": "n-p4-ha-yifeng",
       "target": "n-p4-sd-pangzhuang",
       "label": "由开封仪封再东迁山东东明旁庄中转",
-      "era": "明初"
+      "era": "明初",
+      "status": "迁徙线索待核"
     },
     {
-      "source": "n-sx-hongtong",
+      "source": "n-hub-hongtong",
       "target": "n-p4-ha-wentun",
-      "label": "明初洪洞温姓东迁鹤壁浚县温拐/温屯",
-      "era": "明初"
+      "label": "从山西洪洞县迁入",
+      "era": "明初",
+      "status": "档内资料待复核",
+      "url": "http://www.tcmap.com.cn/henan/junxian_weixianzhen_yucuncun.html",
+      "detail": "明载明初温姓自山西洪洞大槐树迁此，初名温拐，清末改名温屯。",
+      "reference": "博雅地名网"
     },
     {
-      "source": "n-sx-hongtong",
+      "source": "n-hub-hongtong",
       "target": "n-p4-he-huangtuying",
-      "label": "洪洞温氏北迁燕山南麓海港黄土营立母村",
-      "era": "明初—嘉靖"
-    },
-    {
-      "source": "n-p4-sd-rengu",
-      "target": "n-ha-xiping",
-      "label": "明洪武温希珏/温希知由昌邑仁固西迁西平老温村",
-      "era": "明洪武"
-    },
-    {
-      "source": "n-sn-shenmu-wenjiachuan",
-      "target": "n-p4-sd-guxian",
-      "label": "明初温执问自陕北榆林东迁高密柏城故献村",
-      "era": "明初"
+      "label": "从山西洪洞县迁入",
+      "era": "年代待考",
+      "status": "档内资料待复核",
+      "url": "http://www.tcmap.com.cn/hebei/funingxian_zhucaoyingzhen.html",
+      "detail": "确证温姓原由山西洪洞县迁至黄土营，明嘉靖年间温开来等四兄弟由黄土营分迁驻操营立温庄。",
+      "reference": "博雅地名网·海港区温庄村地名由来"
     },
     {
       "source": "n-jx-yugan",
       "target": "n-p4-hb-shiwushan",
       "label": "明永乐初江西余干温国献迁旧黄冈石屋山开基",
-      "era": "明永乐"
+      "era": "明永乐",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-p4-hb-shiwushan",
       "target": "n-hb-tuanfeng",
       "label": "清河堂谱载石屋山至关山寨",
       "era": "明清",
-      "detail": "谱载迁至旧黄冈县关山寨，今址待核。"
+      "detail": "谱载迁至旧黄冈县关山寨，今址待核。",
+      "status": "迁徙线索待核"
     },
     {
-      "source": "n-jx-xiushui",
-      "target": "n-p4-hn-youxian",
-      "label": "清道光同治江西义宁修水与湖南攸县合修宗谱",
-      "era": "清道光—同治"
-    },
-    {
-      "source": "n-p4-fj-sh-zhongfang",
+      "source": "n-f7-167",
       "target": "n-p4-hn-bajiang",
-      "label": "1645年福建上杭古基村温氏西迁湖南湘乡巴江",
-      "era": "1645年"
+      "label": "从上杭古基村迁入",
+      "era": "1645年",
+      "status": "档内资料待复核",
+      "url": "https://jiapulib.com/jiapu/47180",
+      "detail": "明确载清顺治二年（1645）始迁祖温惟禄（杨惟禄）自福建上杭县古基村迁入湘乡巴江村，堂号太原堂，2000年三修五册。",
+      "reference": "华人寻根网"
     },
     {
-      "source": "n-p4-fj-sh-zhongfang",
+      "source": "n-area-168",
       "target": "n-p4-zj-shihukou",
-      "label": "福建上杭茶地客家温氏北迁浙江龙游沐尘狮虎口",
-      "era": "清代"
-    },
-    {
-      "source": "n-hb-enshi",
-      "target": "n-p4-cq-qianjiang",
-      "label": "渝鄂武陵山恩施与黔江共用“天启景运”字辈",
-      "era": "清代"
+      "label": "从福建上杭迁入",
+      "era": "清康熙年间",
+      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
+      "status": "已核原文",
+      "reference": "民政部《中国·国家地名信息库》",
+      "detail": "标准地名代码 33082520422200000064（农村居民点）；来历：该地名形成于清康熙年间，以所居住地的地形名之，名称沿用至今。1984年第一次全国地名普查期间收录。；含义：因左山像狮，右山像虎故名狮虎口。；沿革：主姓温，清康熙年间从福建上杭迁入。"
     },
     {
       "source": "n-hn-guiyang",
       "target": "n-p4-cq-tanzi",
       "label": "湖南桂阳温加祥—温可儒支湖广填川入合川摊子磡",
-      "era": "清初"
+      "era": "清初",
+      "status": "迁徙线索待核"
     },
     {
-      "source": "n-sc-huayang",
+      "source": "n-f7-170",
       "target": "n-p4-sc-xindu",
-      "label": "川西成都平原新都桂湖《温氏馀庆祠族谱》支脉",
-      "era": "明清"
+      "label": "从江西赣州府长宁县迁入",
+      "era": "清康熙年间",
+      "status": "档内资料待复核",
+      "url": "https://jiapulib.com/jiapu/3352",
+      "detail": "民国十二年十卷石印本明确记载始迁祖温文英（字圣远）康熙间自江西赣州府长宁县迁新都。",
+      "reference": "《温氏余庆祠族谱》"
     },
     {
-      "source": "n-ninghua",
-      "target": "n-p4-sc-hengjiang",
-      "label": "温千九郎客家支脉入川扎根川滇边宜宾横江",
-      "era": "清代"
-    },
-    {
-      "source": "n-zj-huzhou",
-      "target": "n-p4-zj-zhicheng",
-      "label": "湖州乌程—长兴雉城宋明温氏迁江阴与瑞安陶山",
-      "era": "宋末—明嘉靖"
-    },
-    {
-      "source": "n-js-nanjing-wenqiao",
-      "target": "n-p4-js-jurong",
-      "label": "宁镇丘陵明清句容第三十六乡温家庄脉络",
-      "era": "明清"
-    },
-    {
-      "source": "n-zj-huzhou",
-      "target": "n-p4-ah-guangde",
-      "label": "浙北皖南交界宣城广德桃州建温氏宗祠源远堂",
-      "era": "清代"
-    },
-    {
-      "source": "n-p4-sn-hancheng",
+      "source": "n-f7-175",
       "target": "n-p4-gs-tongwei",
-      "label": "清末由陕西韩城西迁甘肃定西通渭温家沟",
-      "era": "清末"
+      "label": "相传从陕西韩城迁入",
+      "era": "清末",
+      "status": "档内资料待复核",
+      "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3f7f673649aeff87e8b7cedf5f0d04c&url=9095%2Fstname%2FdetailsPub",
+      "detail": "地名含义：据传，清朝末年，有一户姓温的人家从陕西韩城为了生计流浪至现今地点，随着人口越来越多，虽命名名温家沟。；地名来历：以姓氏命名。；历史沿革：历史地名沿用至今",
+      "reference": "中华人民共和国民政部《中国·国家地名信息库》"
     },
     {
-      "source": "n-p4-sn-dali-qingchi",
+      "source": "n-f7-176",
       "target": "n-p4-gs-kongtong",
-      "label": "清同治关中陕西回族温氏西迁平凉寨河温家崾岘",
-      "era": "清同治"
+      "label": "从陕西迁入",
+      "era": "清同治",
+      "status": "档内资料待复核",
+      "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=61e0cde9f33e5ffc4a45e2a81712e096&url=9095%2Fstname%2FdetailsPub",
+      "detail": "地名含义：在清同治年间，陕西温姓回族迁移到此定居。；地名来历：因姓氏、地形得名。；历史沿革：1949年属西阳乡管辖，1958年6月属西阳乡所属的农业生产合作社，1958年9月成立人民公社，属西阳公社西阳大队庙咀子生产队，1983年人民公社改乡称西阳乡西阳村温家腰岘村民小组，1984年属西阳回族乡西阳村温家腰岘村民小组。",
+      "reference": "中华人民共和国民政部《中国·国家地名信息库》"
     },
     {
-      "source": "n-sc-huayang",
+      "source": "n-f7-177",
       "target": "n-p4-sn-ziyang",
-      "label": "原籍山西太原经四川北迁陕南紫阳洄水温家老院子",
-      "era": "清代"
-    },
-    {
-      "source": "n-yn-yaoan",
-      "target": "n-p4-yn-binchuan",
-      "label": "明万历滇西宾川温姓武官扎营立温官营",
-      "era": "明万历"
-    },
-    {
-      "source": "n-yn-jinning",
-      "target": "n-p4-yn-take-ci",
-      "label": "滇中玉溪元江它克村清末兴建温氏祠堂",
-      "era": "清末"
-    },
-    {
-      "source": "n-gz-xibao-tusi",
-      "target": "n-p4-gz-luodian",
-      "label": "黔南罗甸岩脚村温家水碾（贵州9/9市州全覆盖）",
-      "era": "民国"
-    },
-    {
-      "source": "n-p4-hl-shangjing",
-      "target": "n-jl-wulajie",
-      "label": "金代女真温迪罕氏改汉姓温汇入东北满汉温氏",
-      "era": "金—清"
-    },
-    {
-      "source": "n-jl-wulajie",
-      "target": "n-p4-jl-daan",
-      "label": "吉林西部嫩江流域白城大安海坨温家屯",
-      "era": "清末民国"
+      "label": "从四川迁入",
+      "era": "年代待考",
+      "status": "档内资料待复核",
+      "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b6934f25473b5a90236cbb17e410bd2b&url=9095%2Fstname%2FdetailsPub",
+      "detail": "地名含义：温姓人户原籍山西太原，从四川迁入到此居住，全部姓温，1949年前便已在此建房，取名温家老院子。以地形特征和姓氏命名。；地名来历：以姓氏及建筑命名。；历史沿革：建国前得名。原属联河大队，1983年后属联沟村，1999年毕胜村、联沟村、蛇咀村三个村合并后仍属联沟村管辖至今。地名至今沿用。",
+      "reference": "中华人民共和国民政部《中国·国家地名信息库》"
     },
     {
       "source": "n-jiaying",
       "target": "n-p4-tw-lanlan",
       "label": "1698年粤东客属温氏渡台首垦屏东万丹滥滥庄",
-      "era": "1698年"
+      "era": "1698年",
+      "status": "迁徙线索待核"
     },
     {
       "source": "n-p4-tw-lanlan",
       "target": "n-tw-neipu",
       "label": "由滥滥庄向东拓展六堆内埔兴南与万峦太原堂",
-      "era": "清康乾"
+      "era": "清康乾",
+      "status": "迁徙线索待核"
     },
     {
-      "source": "n-sn-sanyuan",
-      "target": "n-p4-sn-hancheng",
-      "label": "关中东部韩城明万历温家岭支脉",
-      "era": "明万历"
-    },
-    {
-      "source": "n-taiyuan",
-      "target": "n-hub-hongtong",
-      "label": "晋中南下洪洞明初大移民",
-      "era": "明洪武—永乐"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-hub-macheng",
-      "label": "江西填湖广经麻城中转",
-      "era": "元末明初"
-    },
-    {
-      "source": "n-hub-hongtong",
-      "target": "n-hub-guandong",
-      "label": "由晋迁鲁冀再闯关东",
-      "era": "明清时期"
-    },
-    {
-      "source": "n-hub-hongtong",
+      "source": "n-area-190",
       "target": "n-p7-fj-qz-ha-wc",
-      "label": "由山西迁入立村",
+      "label": "从山西太原迁入",
       "era": "唐末",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8071,27 +7401,17 @@
     {
       "source": "n-shicheng",
       "target": "n-p7-fj-p4-sm-tn-shangjuyang",
-      "label": "由江西赣南/石城迁入",
-      "era": "明清时期",
-      "status": "已核原文",
+      "label": "谱述经石城霸口迁入",
+      "era": "年代待考",
+      "status": "二手转引待核",
       "reference": "中华姓氏网",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiyGM8ZQdaCtofehsqGn2mQVE-zYoZrl_wgJDogLLldEwtOTPNzg_GbVywETU2Db0-KM1G1LWsUgsUD4v-J-NLy0gwLSDIIjqCxwdZcXvX_FCiw7GDWtMm2BUMmPDCgZRlrnfMIAp-BJmo9VwjRVXDco7n",
+      "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
       "detail": "引《上居洋温氏族谱》明确记载先祖自江西宁都、石城霸口迁泰宁上居洋岭开基，属太原温氏客家人。"
     },
     {
-      "source": "n-ninghua",
-      "target": "n-p7-fj-p4-sm-tn-wenjiafang",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "中华姓氏网",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp9m60aFVKVun3kDDRjlO3S9oUsSOpI9U8SJJvkvYlTrEnqRGBC4-K3hHvkXHLNUKjXz1MqrusJmD-Zo6KqMGh3ESKleu0JV1aOnRtxvtoHWRFRHR9vdTaLLVxKlp54E6iGkP-ZByHdYMZYXncDbjFv_23",
-      "detail": "宁化方田温氏族谱载元冬四世次子名措徙泰宁弋口，另一篇源流考证实当地称弋口温家坊村。"
-    },
-    {
-      "source": "n-jiaying",
+      "source": "n-area-193",
       "target": "n-p7-gd-gz-hd-tb-hghx",
-      "label": "由粤东嘉应/长乐迁入",
+      "label": "从广东新会迁入",
       "era": "清初",
       "status": "已核原文",
       "reference": "炭步横岗村村史及乡土报道",
@@ -8099,19 +7419,19 @@
       "detail": "确证炭步镇横岗村横西社温姓源自广东新会，清初迁入，填补广府五邑温氏回迁广州北部的迁徙拼图。"
     },
     {
-      "source": "n-jiaying",
+      "source": "n-area-194",
       "target": "n-p7-gd-hy-zj-yr-xm",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "明清时期",
+      "label": "从五华迁入",
+      "era": "清同治年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=36577dd81e20d3a578977044f1de708&year=0",
       "detail": "标准地名代码 44162110722200000385（农村居民点）；来历：清朝同治年间温姓从五华迁此建村后起名枫林。；含义：因坑地原生长着很多枫树成林，故名。；沿革：起名后，沿用至今。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-195",
       "target": "n-p7-gd-yf-xx-stc",
-      "label": "由山西迁入立村",
+      "label": "从东安县武垌村迁入",
       "era": "明末清初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8119,19 +7439,9 @@
       "detail": "标准地名代码 44532111422200000060（农村居民点）；来历：明末清初建村时村民因定居点的地形特点起名石头冲。；含义：因定居地处于两山之间的空旷地中，有一条溪流贯穿其中，有很多圆形的大石头，故得名。；沿革：明末清初，温姓始祖圣豪公从山西太原迁到东安县（1994年前为云浮县）武垌村，其第三代子孙成芳公迁至石头冲，始建村；后又有赵姓迁入。现村中有温、赵两姓。温姓占村中人口较多。石头冲村1949年10月后分为石一队、石二队，1980年两队又合并，统石头冲村。1949年属新兴县一区簕竹一农会；1949年10月至1955年属新兴县第一区榄根乡一个互助组；1955年至19"
     },
     {
-      "source": "n-zhuji",
-      "target": "n-p7-gd-zq-gy-lz",
-      "label": "经南雄珠玑巷南迁",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cff69cc6adb223e4d1626c31f0ee707d&year=0",
-      "detail": "标准地名代码 44128310922200000016（农村居民点）；来历：明朝建村，定村名为荔枝村。；含义：因该村始建于宋朝由南雄迁来定居，到明朝有几户姓梁的迁到坳边村，村民觉得有开荔枝是好兆头，取名荔枝村。；沿革：自明朝起名为荔枝村后，沿用至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
+      "source": "n-area-197",
       "target": "n-p7-he-p3-bd-jx-wentun",
-      "label": "由山西迁入立村",
+      "label": "从山西小新州迁入",
       "era": "明洪武十三年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8141,8 +7451,8 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p4-bd-gb-wenjiazuo",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
+      "label": "由山西洪洞迁入",
+      "era": "明朝燕王扫北后",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bebf53cb99d6d83cca3696992f0ab7fb&year=0",
@@ -8151,7 +7461,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p3-cz-cx-wenwadong",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐二年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8161,7 +7471,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p3-cz-cx-wenchu",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐二年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8170,38 +7480,8 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-he-p4-cz-wq-wangwencun",
-      "label": "由山西迁入立村",
-      "era": "明永乐二年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=956a585b4b0adc62d42ea521bc095c95&year=0",
-      "detail": "标准地名代码 13092820122200000017（农村居民点）；来历：以纪念立村人得名。；含义：明永乐二年（1404），因王温从山西迁此定居，以人名命名王温。；沿革：明永乐二年建村称王温，沿用至今。1945年属曾家洼区。1958年属桑园公社。1961年6月属罗屯公社。1984年属罗屯乡。1995年属宋门乡至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-he-p4-cz-hx-wennuanzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9fcd34ecd7615b2cdb1a86a119b35ae7&year=0",
-      "detail": "标准地名代码 13092420321610000013（行政村）；来历：1984年根据《中共中央国务院关于政社分开建乡政府的通知》设立温暖庄村民委员会。因驻地温暖庄得名。；含义：明朝永乐二年（1404），王氏自山西洪洞县迁此立村，取名王家庄。后来张氏迁入，给王家服役为佃。清朝嘉庆五年，王氏败亡，其佃户张氏继承王业，过上幸福生活，感到温暖，故将王家庄改为温暖庄。因生活幸福，感到温暖，故名温暖庄。该村选举产生村民自我管理、自我教育、自我服务的基层群众自治组织，取名温暖庄村民委员会。；沿革：1949年属盐山县崔口公社；1965年属海兴县张会亭公社；1984年改为张会亭乡温暖庄村民委员会。"
-    },
-    {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-he-p3-hd-sx-xiawencun",
-      "label": "明初由山西洪洞迁入",
-      "era": "清嘉庆四年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bf23f3ce1cfeb84c32c7d52f2f4afcb6&year=0",
-      "detail": "标准地名代码 13042610222200000023（农村居民点）；来历：因温泉得名，该村在下称下温村。；含义：据查，该村原和下温村统称温村。清嘉庆四年《涉县志》也载：“玉泉寺在温村，元至元二十六年（1289）建”。由此可知，元代就有此村。相传，郜、李等姓在此居住较早。明初，又从山西省洪洞县迁来数姓。又据清嘉庆四年《涉县志》载：“温泉在县西二十里，今淤塞。”昔人有“上温泉”之称，县志又有温泉之记载，以此推究，村庄当因温泉而得名后，该村在上温村下称下温村。；沿革：元至元二十六年（1289）建村名温村，相对于上一村得名下温村。1950年属涉县二区管辖，1958年属索堡（大）公社温村管理区下温村大队，1961年属温村人民公社下温村大队，1984年属温村乡下温村村民委员会，1996年属索堡镇下温村村民委员会管辖至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-he-p3-hd-fx-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8209,10 +7489,10 @@
       "detail": "标准地名代码 13042820622200000023（农村居民点）；来历：根据姓氏（温氏）得名。；含义：据查，明初从山西洪洞迁来温姓在此定居，后发展为大户，故称温庄。；沿革：明代建村，为温庄；1948年属一区管辖；1953年撤区划乡，属北高乡；1958年秋属北高管理区；1961年属北高公社温庄大队；1984年属于温庄村民委员会管理至今。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-205",
       "target": "n-p7-he-p4-hd-gp-beiwencun",
-      "label": "由山西迁入立村",
-      "era": "明永乐年",
+      "label": "从山西迁入",
+      "era": "明永乐年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=947d6cc515698e6492aaf8d541153088&year=0",
@@ -8221,7 +7501,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p4-hd-sx-hezhang-wenhecun",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明成化年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8229,10 +7509,10 @@
       "detail": "标准地名代码 13042620622200000021（农村居民点）；来历：因姓氏（温）和地形特点（土岗）得名温家岗，后改名温和。；含义：据查，明成化年间（1465-1487），温姓从山西省洪洞县迁此立村。因村庄坐落在一个土岗子上，原称温家岗。1956年建立高级庄时改名为温和。；沿革：明成化年间立村原称温家岗，后改称温和。1950年属涉县六区管辖，1956年建立高级庄时改名为温和。1958年属西达（大）公社合漳管理区温和大队，1961年属合漳人民公社温和大队，1984年属合漳乡温和村民委员会管辖至今。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-205",
       "target": "n-p7-he-p4-hd-yn-xiaobeiwang",
-      "label": "由山西迁入立村",
-      "era": "明代",
+      "label": "从山西迁入",
+      "era": "明永乐年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=13f68a90120c78624e4d4b5b3f9797dd&year=0",
@@ -8241,8 +7521,8 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-hs-szwjz",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
+      "label": "由山西洪洞迁入",
+      "era": "明永乐二年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=325c6d7b609750eed07728e7206565ff&year=0",
@@ -8251,7 +7531,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p3-hs-gc-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8261,7 +7541,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p4-qh-hg-nanlinzi",
-      "label": "明初由山西洪洞迁入",
+      "label": "洪洞迁柳林屯，后分南北林子",
       "era": "明永乐",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8271,7 +7551,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p4-qh-hg-beilinzi",
-      "label": "明初由山西洪洞迁入",
+      "label": "洪洞迁柳林屯，后分南北林子",
       "era": "明永乐",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8281,19 +7561,19 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-p3-ts-qa-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
+      "label": "由山西洪洞迁入",
+      "era": "年代待考",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d81bfdb1f84d8d4901ccfb25a80fa565&year=0",
       "detail": "标准地名代码 13028310321610000031（行政村）；来历：1984年经迁安县人民政府批准设立温庄村民委员会，该村民委员会所在地为温庄村。；含义：温氏兄弟二人由山西洪洞县迁此占产立庄，故以姓氏取名为温家庄，后简称温庄。为温庄村民委员会所在地。；沿革：1958年温庄大队隶属红星人民公社雷庄管理区；1967年12月温庄大队革命委员会隶属于雷庄人民公社革命委员会；1970年12月温庄大队隶属雷庄人民公社；1984年5月为温庄村民委员会所在地，隶属雷庄乡；1992年为温庄村民委员会所在地，隶属于建昌营镇至今。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-213",
       "target": "n-p7-he-p3-ts-ln-wenzhuang",
-      "label": "由山西迁入立村",
-      "era": "明永乐二年",
-      "status": "已核原文",
+      "label": "相传从山西山后陆州迁入",
+      "era": "年代待考",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b4a46166f8a341da5db17a604e3d4100&year=0",
       "detail": "标准地名代码 13022410222200000039（农村居民点）；来历：以其姓氏命名温庄。；含义：相传，过去有温姓迁民自山西山后陆州迁移至此地立庄，当时温姓户大人多，故名温家庄，后简称温庄。；沿革：明永乐二年（1404）属滦州于凝社；民国初属滦县；1946年5月属滦南县二区；1953年5月属温庄乡；1954年7月属滦县九区；1956年7月属滦县温庄乡；1958年9月属滦县卫星公社；1958年11月属乐亭县长凝公社；1961年6月属乐亭县乐营公社温庄大队；1963年1月属滦南县乐营公社温庄大队；1984年5月属滦南县乐营乡温庄村民委员会；1989年4月属"
@@ -8301,7 +7581,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-he-xt-ngwjt",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8310,18 +7590,8 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-he-p3-xt-sh-wenjiayuan",
-      "label": "明初由山西洪洞迁入",
-      "era": "明永乐二年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e2d7a52117e1e358ebe1285c92a18d3&year=0",
-      "detail": "标准地名代码 13058220322200000017（农村居民点）；来历：根据该村地势得名，历史沿用至今。；含义：，有村民由山西洪洞县应诏迁来定居，此处居民少，山庄小，村庄周围都是土壤肥沃，浇水方便的水园子地，故称围家园，后演化为温家园。；沿革：明永乐二年（1404）建村，取名温家园至今；1953年属柴关乡；1961年属柴关公社；1983年属柴关乡温家园村民委员会管理至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-he-p3-xt-ng-wenjiazhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐三年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8330,20 +7600,10 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-he-p4-xt-ng-wenzhangzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明永乐二年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1c7e99ffe5da175529cfc9008c770b21&year=0",
-      "detail": "标准地名代码 13058100421610000008（行政村）；来历：1984年依据《中共中央、国务院关于实行政社分开建立乡政府的通知》（中发〔1983〕35号）设立。；含义：明永乐二年（1404年），张姓由山西洪洞县迁此定居，以姓氏取名张家庄。后村域扩大，与温家庄合称温张庄。清末两村分开，此村复名张家庄。1981年地名普查时，为避重名，改为温张庄。；沿革：1961年为西丁家庄人民公社温张庄；1984年隶属西丁家庄乡；1986年为西丁街道温张庄至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-ay-hx-baidaokou-wencun",
-      "label": "明初由山西洪洞迁入",
+      "label": "相传由山西洪洞迁入",
       "era": "明初",
-      "status": "已核原文",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=115326174724d26de3a371ab978e7022&year=0",
       "detail": "标准地名代码 41052610222200000037（农村居民点）；来历：因姓氏而得名。；含义：传，明初，温氏人家从山西洪洞县迁居于此，取名“温村”。；沿革：明代建村。1958年属白道口公社温村大队。1983年属白道口乡温村村民委员会。1987年属白道口镇温村村民委员会。2020年属白道口镇幸福村民委员会，沿用至今。"
@@ -8351,7 +7611,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-hb-sc-wenjiagou",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8359,20 +7619,10 @@
       "detail": "标准地名代码 41060310021610000012（行政村）；来历：因村委会位于温家沟而得名。；含义：明代大移民，温让三兄弟从山西洪洞县迁移至此，紧邻杨家河北岸故名温家沟。；沿革：1958年建温家沟大队，属石林人民公社。1966年属郊区石林人民公社。1984年成立温家沟村民委员会，属郊区石林乡。1998年属山城区石林乡。2010年属山城区石林镇沿用至今。"
     },
     {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-ha-p4-jz-wx-gucheng",
-      "label": "明初由山西洪洞迁入",
-      "era": "明初",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2484c2c51ceb31bc848c6d07c0b92de1&year=0",
-      "detail": "标准地名代码 41082520122200000007（农村居民点）；来历：因历史事件而得名。；含义：传西晋时，司马炎称帝，在现在的安乐寨东南一千米处修一城。明初，从山西洪洞县迁民至此城里居住，就用“古城”做为村名。清嘉庆十一年黄河涨水，村民搬到现址，但村名未变，仍用“古城”至今。；沿革：明弘治十五年（1502）属温邑乡。明崇祯十七年（1644）属温泉乡。清康熙十二年（1673）属温邑乡一里。1936年属五区三多乡。1950年属温县二区。1958年属祥云镇公社古城大队。1962年属招贤公社古城大队。1983年属招贤乡古城村民委员会。"
-    },
-    {
-      "source": "n-hub-hongtong",
+      "source": "n-area-221",
       "target": "n-p7-ha-ly-yc-wengou",
-      "label": "明初由山西洪洞迁入",
-      "era": "明初",
+      "label": "从偃师温村迁入",
+      "era": "年代待考",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=db2d8e3288c8376cff45f643d760016a&year=0",
@@ -8381,7 +7631,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-ly-yc-wenzhai",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明洪武年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8391,7 +7641,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-ly-ys-wencun",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8401,7 +7651,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-ny-sq-wenqiao",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "清初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8411,7 +7661,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-ny-xc-shangji-wenying",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8419,9 +7669,9 @@
       "detail": "标准地名代码 41132611022200000054（农村居民点）；来历：村以姓氏得名。；含义：温氏明代自山西省洪洞县酱古山根迁此建村，得名。；沿革：明代建村。1949年属二区下集乡。1951年7月属九区（下集）。1953年属下集区。1955年9月属上集区。1956年3月属蛮子营中心乡下集小乡。1957年属下集区下集乡。1958年5月属下集大乡下集小乡。1958年8月属下集人民公社张营生产大队。1961年5月属下集区（蛮子营）下集小公社张营大队。1969年4月属上集人民公社 援越大队。1973年复属张营大"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-226",
       "target": "n-p7-ha-p4-ny-xc-madeng-wenlou",
-      "label": "由山西迁入立村",
+      "label": "从山西温楼迁入",
       "era": "明末",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8431,7 +7681,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-pds-bf-dawenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "清初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8441,9 +7691,9 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-pds-rz-wenlou",
-      "label": "明初由山西洪洞迁入",
+      "label": "相传由山西洪洞迁入",
       "era": "明初",
-      "status": "已核原文",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=56f68e05428a479eb0646c7fa1b78592&year=0",
       "detail": "标准地名代码 41048210122200000174（农村居民点）；来历：以温姓始居，建有楼房而得名。；含义：传，明初温姓自山西省洪洞县迁此定居，因建有楼，始名温家楼，后简称今名。；沿革：明属安宁乡。清属陈家里。1936年属观上联保。1941年属隆兴乡。1951年属三区。1958年属寄料公社观上大队。1961年观上大队析置温楼大队，属寄料公社温楼大队。1984年属寄料乡温楼村民委员会。1989年属寄料镇温楼村民委员会。"
@@ -8451,7 +7701,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-pds-wg-wenlou",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8461,7 +7711,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-pds-yx-zunhuadian-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明洪武年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8471,7 +7721,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-pds-bf-lizhuang-xiaowenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8481,9 +7731,9 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-py-py-chengguan-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "相传由山西洪洞迁入",
       "era": "明洪武年",
-      "status": "已核原文",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e74d4c6f7995befbc9be5e3ae6171005&year=0",
       "detail": "标准地名代码 41092810021610000032（行政村）；来历：村民委员会位于温庄，故名。；含义：传，明洪武年间，温氏自山西洪洞迁此建村，取村名温家庄，简称温庄。；沿革：1949年，为濮阳县二区温庄村。1956年撤区并乡，为濮阳县清河头乡温庄村。1958年成立人民公社，村改为大队，为清河头人民公社温庄大队。1985年成立濮阳市市区时，为濮阳市市区温庄村民委员会。1987年市区城关镇复归濮阳县，为濮阳县城关镇温庄村民委员会至今。"
@@ -8491,7 +7741,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-py-fx-wenxiaotun",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8499,10 +7749,10 @@
       "detail": "标准地名代码 41092620121610000040（行政村）；来历：村民委员会位于温小屯，故名。；含义：明永乐年间，温氏从山西洪洞县迁来，以姓氏取名温小屯。；沿革：1949年属平原省濮县三区。1952年撤销平原省，属山东省濮县三区。1956年属山东省濮县杨集区。1956年撤销濮县并入范县，属山东省范县杨集区。1958年设立杨集公社温小屯大队。1964年范县由山东省划归河南省，属河南省范县杨集区。1968年区改公社，属杨集公社温小屯大队。1983年公社建制撤销，属杨集乡。1984年农村体制改革，设立杨集乡温小屯村民委员会"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-234",
       "target": "n-p7-ha-p3-sq-mq-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明初",
+      "label": "从关堂集迁入",
+      "era": "清咸丰年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=42096575f36b4f75c9781d074bb22c34&year=0",
@@ -8511,7 +7761,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-sq-sy-likou-wentang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明万历二十四年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8521,9 +7771,9 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p4-sq-yc-xinqiao-wenyoufang",
-      "label": "明初由山西洪洞迁入",
+      "label": "相传由山西洪洞迁入",
       "era": "明代",
-      "status": "已核原文",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=56f1389fa33843b04305b2a46ea7caa0&year=0",
       "detail": "标准地名代码 41148120321610000014（行政村）；来历：1984年成立村民委员会且位于温油坊而得名。；含义：相传明代一家温姓居民由山西洪洞县迁至此地定居，因其世代开有油坊，因此得名温油坊。；沿革：1959年属马桥公社姚庄大队。1961年分划出马桥公社朱楼大队。1968年划归新桥公社。因与外公社大队重名，1981年，根据商署文49号批复，更名为温油坊大队。1984年改置为温油坊村民委员会，属新桥乡辖。1998年温油坊村拆分为现在的温油坊村和朱楼村。2017年属新桥镇温油坊村民委员会至今。"
@@ -8531,7 +7781,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-xx-fq-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8539,9 +7789,9 @@
       "detail": "标准地名代码 41072721921610000011（行政村）；来历：因村委会位于温庄而得名。；含义：明代，温澄清从山西洪洞县迁来，建村后得名温庄村。；沿革：1949年分属封丘县第九区。1958年成立温庄大队，属冯村公社。1984年成立温庄村村民委员会，属冯村乡。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-238",
       "target": "n-p7-ha-p4-xx-yj-lien",
-      "label": "由山西迁入立村",
+      "label": "从山西泽州或潞州迁入",
       "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8549,20 +7799,20 @@
       "detail": "标准地名代码 41072620322200000016（农村居民点）；来历：以姓氏而得名。；含义：明初，李、温两姓自山西泽州或潞州地区迁此，初名李温村，后谐音变为李恩村。；沿革：明初建村。1949年属二区。1955年属魏邱乡。1958年属魏邱人民公社李恩村大队。1983年属魏邱乡李恩村村民委员会，李恩村一名沿用至今。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-239",
       "target": "n-p7-ha-p3-zk-fg-wenlou",
-      "label": "由山西迁入立村",
-      "era": "清代",
+      "label": "从山西泽州府凤台县三家店迁入",
+      "era": "明中叶",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4a93222de80b8b9fcf7560d9d567f4af&year=0",
       "detail": "标准地名代码 41162110822200000049（农村居民点）；来历：明中叶，以姓氏而命名。；含义：温姓先祖是明中叶从山西泽州府凤台县三家店迁到此建庄，因温姓较富，修建有楼房，故名温楼。；沿革：清代属扶沟县黄河涯地方。民国年间属扶沟县东区（吕潭）。1949年属扶沟县四区（汴岗）。1958年属汴岗公社温楼大队。1983年属汴岗乡温楼村民委员会。1997年属汴岗镇温楼村民委员会。"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-240",
       "target": "n-p7-ha-p4-zk-xc-guangwu-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "清咸丰",
+      "label": "从南顿邓湾迁入",
+      "era": "清咸丰年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cd1192eca295da97f84afb5dea4cf6b4&year=0",
@@ -8571,7 +7821,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-ha-p3-zmd-yc-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明洪武年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8579,199 +7829,49 @@
       "detail": "标准地名代码 41170210221610000011（行政村）；来历：1983年成立温庄村民委员会，因村委会位于温庄而得名。；含义：因村委会位于温庄而得名。明洪武年间，温姓人家从山西洪洞县迁至此地居住，故名。；沿革：清末民初，属泌阳县百秩保。1913年，撤保设区，区下设沙河店镇，属百秩区沙河店镇。1931年，撤区设乡，属河店乡。1932年，撤乡设区，属百秩区。1941年，撤区设乡，属沙河店乡。1947年，泌阳县析出为泌北县、泌西县、泌东县，属泌东县牛蹄区。1949年，撤泌东县，与泌西县（泌北县1948并入）设泌阳县，属沙河店区。1954年，属牛蹄区。1956年，牛蹄区更"
     },
     {
-      "source": "n-ninghua",
+      "source": "n-area-242",
       "target": "n-p7-hk-p4-nt-tp-santong",
-      "label": "由福建闽西/石壁迁入",
-      "era": "南宋末年",
+      "label": "从新界大輋地迁入",
+      "era": "年代待考",
       "status": "已核原文",
       "reference": "香港古物咨询委员会第511号历史建筑评估报告（茂华家塾）",
       "url": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/511_Appraisal_En.pdf",
       "detail": "官方评估原文明确记载：南宋末年温氏先祖温其新（Wan Kai-san）与温其元（Wan Kai-yuen）自福建莆田经江西迁入新界大輋地，数十年后兄温其新迁居大埔林村新塘（San Tong），补实新塘村温氏开基始祖与闽赣入港迁徙链。"
     },
     {
-      "source": "n-jiaying",
+      "source": "n-area-243",
       "target": "n-p7-hb-p4-es-lc-wangying-wenjiayuanzi",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "民国",
+      "label": "荣慰先迁利川南坪，后裔居齐跃桥一带",
+      "era": "清乾隆三十五年起",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ccd81cf11a1ea8a79b3faeaa372f7e8&year=0",
       "detail": "标准地名代码 42280210222200005365（农村居民点）；来历：以姓氏和建筑实体命名。因解放前温氏村民在此聚集而居。故名。；含义：“温家”指温氏人家，“院子”指当地村民对村民聚集地的俗称。；沿革：【温氏来历】：据《温氏家谱》记载，十六世荣慰公，妣钟氏，携四子相瑶、相珍、相治、相贤，于乾隆三十五年自广东省长乐（今玉华）县南洞约艳桑甲迁移湖北施南府利川县南坪五宝汉青岗寨开县。十八世祖开王公子孙后裔现居汪营镇石坝黄家村齐跃桥及其周边地区。“雍正十三年（1735年）“改土归流”后，设施南府利川县，隶属于利川县中汛讲让里辖区；民国初期属利川县九区辖区；1949"
     },
     {
-      "source": "n-shicheng",
+      "source": "n-area-244",
       "target": "n-p7-hb-p3-hg-wuxue-yuchuan-daba-wenwan",
-      "label": "由江西赣南/石城迁入",
-      "era": "民国",
+      "label": "从江西瓦砾坝迁入",
+      "era": "清末",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed90308ab079c1f898fda0e443a60996&year=0",
       "detail": "标准地名代码 42118210122200002993（农村居民点）；来历：以姓氏命名。清朝末期，有温姓人自江西瓦砾坝迁入，伐竹诛茅为芦，破土垦荒落户，经数代生息繁衍，形成村落，故而得名。；含义：“温”即温姓，“塆”即居民点。；沿革：温塆初立于清朝末期，隶属于太东乡。民国时期隶属于第三区。1930年4月至12月，隶属于复盛区。抗战时期隶属于梅川区。1943年，复属于太东乡。1952年，隶属于第二区。1958年，隶属于菁蒿大队。1984年全县开展调整区、乡、镇设置工作，改大队为村，隶属于菁蒿村，沿用至今。"
     },
     {
-      "source": "n-shicheng",
-      "target": "n-p7-hb-wh-xz-fenghuang-wenjiawan",
-      "label": "由江西赣南/石城迁入",
-      "era": "明永乐年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
-      "detail": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944年）属西安乡管辖，1949年成立西峰乡隶属该乡为温家湾，1953年为互助组初级社六大队温家湾，1958年为得胜公社六大队温家湾，1974年为"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-hb-wh-xz-liji-wenjiawan",
-      "label": "由江西赣南/石城迁入",
-      "era": "明永乐年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
-      "detail": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944年）属西安乡管辖，1949年成立西峰乡隶属该乡为温家湾，1953年为互助组初级社六大队温家湾，1958年为得胜公社六大队温家湾，1974年为"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-hb-p3-wh-xinzhou-cangbu-fangyuan-wenjiawan",
-      "label": "由江西赣南/石城迁入",
-      "era": "明永乐年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30087679e1c304c59122d1377bf96dc4&year=0",
-      "detail": "标准地名代码 42011700522200000215（农村居民点）；来历：明永乐年（1405年）温氏始祖由江西饶州府余干县迁楚黄冈府黄冈县此地定居，以温姓而得名。；含义：温家指温姓家族，湾指农村居民点。；沿革：明永乐年间始有居民，后形成居民点。明朝至清中期属庶安乡管辖，光绪七年（1881年）属张店分区管辖，民国8年（1919年）属黄冈县仓埠区张店联保管辖，民国三十年（1941年）撤销区建制，为西冯乡管辖，民国三十三年（1944年）属西安乡管辖，1949年成立西峰乡隶属该乡为温家湾，1953年为互助组初级社六大队温家湾，1958年为得胜公社六大队温家湾，1974年为"
-    },
-    {
-      "source": "n-hub-hongtong",
+      "source": "n-area-205",
       "target": "n-p7-hb-xy-lhk-hongshanzui-wenjiagou",
-      "label": "由山西迁入立村",
-      "era": "民国",
+      "label": "从山西迁入",
+      "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6055241a7ab5292d806bb849d065c578&year=0",
       "detail": "标准地名代码 42068210522200000894（农村居民点）；来历：温姓居于山沟得名。明朝，温氏家族从山西迁定居，又因此地处于山沟，得名“温家沟”。；含义：“温家”指温姓家族；“沟”指山沟，此指村落。；沿革：明朝，属光化县窑屋社，名为温家沟；清朝，属光化县正北乡；民国初年沿清制；民国七年（1918），属光化县北乡；民国十七年（1928），属光化县五区（纪洪）肖湾村；民国二十四年（1935），属光化县二区（巨兴集）肖湾保；民国三十五年（1946)，属光化县孟桥川乡（王洲）肖湾保；1948年，属光化县爱国民主政府六区（袁冲）；1949年，属光化县袁冲区；1956年，"
     },
     {
-      "source": "n-jiaying",
-      "target": "n-p7-hn-p3-cz-zx-xingning-baijiadong",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
-      "detail": "标准地名代码 43108110522200000640（农村居民点）；来历：源自于姓氏；含义：以温姓家族在此建村居住。；沿革：大约二百年前，温姓家族从兴宁移迁至此。1949年解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用至今。"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-p7-hn-p3-cz-zx-xingning-liangjiang",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=911cbcc56a592f72966609b381ef48d1&year=0",
-      "detail": "标准地名代码 43108110522200000640（农村居民点）；来历：源自于姓氏；含义：以温姓家族在此建村居住。；沿革：大约二百年前，温姓家族从兴宁移迁至此。1949年解放后原属超美人民公社何家山公社两江口大队管辖，2016年5月合村并镇后，属兴宁镇百嘉洞村村委会管辖，沿用至今。"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-p7-jx-ganzhou-xg-gz",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "清雍正年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d5c1e285570691b1dae226417242d782&year=0",
-      "detail": "标准地名代码 36073210122200000058（农村居民点）；来历：因其所在位置和地形得名。；含义：建村于较高似寨的山墩上，故名。；沿革：清雍正年间，凌氏由广东省迁此建村，得名后沿用至今。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-jx-gz-nd-102017",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=368038f338eefb6ee2ba6f0153c1dd43&year=0",
-      "detail": "标准地名代码 36073010222200000222（农村居民点）；来历：因人文地理实体而得名。；含义：屋场后坑垄里按装有碓米水车，故名。；沿革：魏行瑶从福建宁化迁此，已居8代。1950年前属长胜乡，1950年属长胜区，1958年属长胜公社山车大队，1984年属长胜乡山车村委会，1987年属长胜镇山车村委会管辖至今。"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-jx-gz-nd-103008",
-      "label": "由江西赣南/石城迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=89c02d309657818c006431a0f2c26f27&year=0",
-      "detail": "标准地名代码 36073010322200000122（农村居民点）；来历：因地形地貌而得名。；含义：因廖其祥从石城县何家湾迁此建村于小溪西面坑垄里水源充沛、土地肥沃，故而得名。；沿革：1950年属璜陂区璜陂乡，1956年属璜陂区璜陂乡。1958年属璜陂乡（红都公社），1963年又被划回到黄陂公社金坑大队，1970年属黄陂公社金坑大队。1984年属黄陂乡金坑村委会，1987年12月属黄陂镇金坑村民委员会管辖至今。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-jx-gz-nd-103012",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bf92696e2e6dcc5624c96b8ec56783ae&year=0",
-      "detail": "标准地名代码 36073010322200000133（农村居民点）；来历：因姓氏得名。；含义：在黄陂南偏东6千米，张姓始建原名张家垄后苏新豪从福建焦坑迁此以村前樟树，故而得名。；沿革：1950年属璜陂区陂下乡陂下大队。1968年属璜陂公社增坊大队。1979年属陂下大队。1984年5月属黄陂乡樟坊村委会，1987年12月属黄陂镇樟坊村民委员会管辖至今。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-jx-gz-nd-105016",
-      "label": "由福建闽西/石壁迁入",
-      "era": "清代",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b78ed406d92670b6ac00fdef74d8692e&year=0",
-      "detail": "标准地名代码 36073010522200000386（农村居民点）；来历：该地名来源于姓氏。；含义：王大锦于明朝从宁化迁居于此，取名为王坊。；沿革：清代属平阳乡，1949年前属鱼青乡，1950年属长胜区，1951年属固村区王坊乡，1958年属固村公社王坊大队。1984年属固村乡王坊村委会，1995年属固村镇王坊村委会管辖至今。"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-jx-gz-nd-106008",
-      "label": "由江西赣南/石城迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=307dce6e9ff61cb1976e02d759815078&year=0",
-      "detail": "标准地名代码 36073010622200000039（农村居民点）；来历：因地形地地貌而得名。；含义：据《松阳赖氏十一修族谱》载，赖声清于唐贞观年间从宁都县城雪竹坪迁此建村。地处梅江西岸，三面溪河环绕，低洼如湖。因盛产白莲，取名莲湖。；沿革：清属安福乡。1949年属安城乡，1950年属安福区莲湖乡，1958年属石上公社莲湖大队，1984年属石上乡莲湖村委会，1997年属石上镇莲湖村委会管辖至今。"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-jx-gz-nd-109009",
-      "label": "由江西赣南/石城迁入",
-      "era": "明成化年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=9a9680b2274d5a642e667a2c6eea3c51&year=0",
-      "detail": "标准地名代码 36073010922200000215（农村居民点）；来历：该地名来源于地形地貌。；含义：据1984年出版《宁都县地名志》载，原徐姓集居，取名徐会。另据《江陵熊氏七修族谱》载，熊纯吾于明成化年间从石城塘上迁居于此。；沿革：清属怀德乡，中华人民共和国成立前属小浦乡，1951年属小浦区小浦乡，1958年属小浦垦殖场坳下大队（因重名更名徐会），1984年属小布乡徐会村委会，2000年管辖至今属小布镇徐会村委会。"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-jx-gz-nd-202002",
-      "label": "由江西赣南/石城迁入",
-      "era": "南宋",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ab0f1e396cdf15e9dfca7d1bca7a19cb&year=0",
-      "detail": "标准地名代码 36073020222200000280（农村居民点）；来历：该地名来源于地理方位。；含义：村委会驻地，建村在固厚南西0.8千米桥边山脚下，得名桥背。《宁都横塘古氏六修族谱》古洪祥于南宋淳熙年间从宁都城西迁此建村而得名。；沿革：清时属仁义乡，民国时属固厚乡，1950年属固厚区，1951年属固厚区寨下乡，1958年属固厚公社桥背大队，1961年属固厚公社固厚大队，1979年属固厚公社桥背大队，1984年属固厚乡桥背村委会。"
-    },
-    {
-      "source": "n-shicheng",
-      "target": "n-p7-jx-gz-nd-204006",
-      "label": "由江西赣南/石城迁入",
-      "era": "明万历年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4aeeb3fbbb0d9bf2d2d08227bc1ee022&year=0",
-      "detail": "标准地名代码 36073020422200000060（农村居民点）；来历：因直接借用得名。；含义：[宁都黉门第曾氏七修族谱]曾姓于明万历年间从宁都县城迁此建村。茂密树林的山排上，多为鹧鸪栖息，且鹧鸪鸟聚集数量多，借用鸟名取名鹧鸪。；沿革：清属安福乡，民国属武华乡，1950年属会同区鹧鸪乡，1958年属会同公社鹧鸪大队，1961年改属鹧鸪公社，1969年属湛田公社，1972年属会同公社鹧鸪大队，1984年属会同乡鹧鸪村委会管辖至今。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-jx-p3-gz-dn-jiaokeng-xiawenwu",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=282ae5176dfc896bce080c228421d06a&year=0",
-      "detail": "标准地名代码 36072810022200000332（农村居民点）；来历：原有老温屋，是以新老对称及取姓氏得名。此居民点位于老温屋下部，故名下温屋。；含义：“下”指位置在下方，”温屋‘指居住者为温姓。主要提供该组村民日常生产和生活居住的场所。；沿革：温氏于明嘉庆年间从福建上坑迁此。1958年为老温屋，1984年老温屋分为上温屋和下温屋两个农村，并沿用至今。"
-    },
-    {
       "source": "n-shicheng",
       "target": "n-p7-jx-p4-gz-rj-gaoxuan",
-      "label": "由江西赣南/石城迁入",
+      "label": "温胜桶由石城县迁入",
       "era": "清中期",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8779,49 +7879,39 @@
       "detail": "标准地名代码 36078110122200005905（农村居民点）；来历：因地理位置而得名。\n因温胜桶从石城县迁此河坝墈上（里）的田塅中建居而得名。\n清中期，温胜桶从石城县迁此河坝墈上（里）的田塅中建居，后谢氏迁此共\n居，至今13代。地名沿用至今。；沿革：因地理位置而得名。\n因温胜桶从石城县迁此河坝墈上（里）的田塅中建居而得名。\n清中期，温胜桶从石城县迁此河坝墈上（里）的田塅中建居，后谢氏迁此共\n居，至今13代。地名沿用至今。"
     },
     {
-      "source": "n-ninghua",
-      "target": "n-p7-jx-p4-gz-hc-pengjing-guben",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=aa8f6bdeb1f542ab62c62a3967750a50&year=0",
-      "detail": "标准地名代码 36073310022200000107（农村居民点）；来历：因姓氏而得名。；含义：因开基者从福建省古坌迁居于此，又因开基者纪念原居住地，故而得名。；沿革：1657年建成，命名为古坌，未变迁，一直沿用至今。"
-    },
-    {
       "source": "n-jiaying",
       "target": "n-p7-jx-p3-xy-ys-tanjiang-wenjia",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "明清时期",
+      "label": "谱载由石坑（今梅县）迁入",
+      "era": "清康熙四十九年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f0c2783efb65e395a0058814cd381e75&year=0",
       "detail": "标准地名代码 36050210222200000090（农村居民点）；来历：以该自然村内村民姓氏命名。；含义：因该自然村村民大多姓温，故名温家。；沿革：据《潭江温氏族谱》记载，吉祥于清朝康熙四十九年，由广东湖洲府应嘉州石坑(今梅县）迁至于此。得名后沿用至今。"
     },
     {
-      "source": "n-jiaying",
+      "source": "n-area-264",
       "target": "n-p7-jx-p3-yc-tg-hukou-wenjiaba",
-      "label": "由粤东嘉应/长乐迁入",
-      "era": "明清时期",
+      "label": "从广东迁入",
+      "era": "清代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=30828d44b08d9ff017d95c5f2770e50&year=0",
       "detail": "标准地名代码 36092610522200000188（农村居民点）；来历：因姓氏得名。；含义：温姓自广东迁此建村，故名。；沿革：清朝，温姓自广东迁此建村，已十四代，取名温家，沿用至今。"
     },
     {
-      "source": "n-hub-guandong",
+      "source": "n-area-265",
       "target": "n-p7-jl-p3-cc-na-wenjiagang",
-      "label": "由山东/直隶闯关东迁入",
-      "era": "清同治",
+      "label": "从关内迁入",
+      "era": "清同治初年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=21c4bb4972a27b844bcbcadf3dc80df&year=0",
       "detail": "标准地名代码 22012210022200000157（农村居民点）；来历：以居民姓氏命名。；含义：温家从关内迁居到此，在土岗上定居。；沿革：清同治初年建屯，1947年属农安县三宝乡长安村；1947年冬解放初属农安县第八区；1949年属三宝区长安村；1958年属农安镇公社为长安管理区群众大队；1983年因撤公社变乡，属农安县城郊乡群众村村民委员会；2001年5月8日2001年5月8日根据吉民行批[2001]1号文件属农安县农安镇群众村村民委员会，名称一直沿用至今。"
     },
     {
-      "source": "n-hub-guandong",
+      "source": "n-area-266",
       "target": "n-p7-ln-p4-jz-yx-liuwentun",
-      "label": "由山东/直隶闯关东迁入",
+      "label": "从山东迁入",
       "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8829,40 +7919,30 @@
       "detail": "标准地名代码 21072710227610000025（村民委员会）；来历：明初，刘、温两姓由山东迁此落户成屯，故名刘温屯。村因驻地而得名。；含义：刘、温两姓首居，在生产生活中逐渐形成并经政府批准设立的建制村。；沿革：1924年属义县第四区； 1938年属团山子； 1948年属义县四区（驻地景家堡）； 1955年属团山子乡； 1958年刘温屯大队属红旗人民公社（驻地七里河）； 1962年属七里河人民公社； 1983年刘温屯村属七里河乡； 1985年属七里河镇。"
     },
     {
-      "source": "n-hub-guandong",
+      "source": "n-area-266",
       "target": "n-p7-ln-p3-pj-dw-wjp",
-      "label": "地名库记自山东迁来",
-      "era": "迁入年代待核",
+      "label": "从山东迁入",
+      "era": "年代待考",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cfc07c3940779e80c63b09e53c5c52e0&year=0",
       "detail": "地名库记温、杨两姓先后由山东迁来耕种。沿革指向新建农场陈家一带，后属唐家乡。"
     },
     {
-      "source": "n-hub-guandong",
+      "source": "n-area-266",
       "target": "n-p7-ln-p4-sy-xm-wenzhuangtun",
-      "label": "由山东/直隶闯关东迁入",
-      "era": "清康熙八年",
+      "label": "从山东迁入",
+      "era": "年代待考",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=16c1bd9f485fb125f80daa8cede68112&year=0",
       "detail": "标准地名代码 21018110722200000073（农村居民点）；来历：1669年（清康熙八年），有温姓人家由山东迁来此处定居，占地为庄头，故以姓氏取名“温庄屯”。；含义：温姓庄头建立的屯落。；沿革：1669年命名，沿用至今。"
     },
     {
-      "source": "n-hub-guandong",
-      "target": "n-p7-nm-xlgl-wjy",
-      "label": "由山东/直隶闯关东迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
-      "detail": "标准地名代码 15252710422200000054（农村居民点）；来历：以所居村民姓氏“”温命名。；含义：解放前1942年，温姓人由河北迁来居住，故得名。；沿革：1942年，温姓人由河北迁来，命名温家营子，1949年后归宝昌一区，1949年归城郊合作社，1958年归头支箭公社小河套大队、2005年归宝昌镇小河套村，2012年至今永丰镇小河套村，沿用至今。"
-    },
-    {
-      "source": "n-hub-guandong",
+      "source": "n-area-270",
       "target": "n-p7-nm-p4-xlgl-tps-yongfeng",
-      "label": "由山东/直隶闯关东迁入",
-      "era": "明清时期",
+      "label": "从河北迁入",
+      "era": "1942年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef5d7134524296b6a5d3ea8400ff648a&year=0",
@@ -8871,7 +7951,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-bz-wd-chewang-wenjiamiao",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明永乐年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8880,18 +7960,8 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p3-dz-wc-sinvsi-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
-      "detail": "标准地名代码 37142810622200000042（农村居民点）；来历：因姓氏而得名。；含义：相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。；沿革：1956年前属于腾庄社区，1965年属于张官寺公社，1982年属于蔡村公社，1984年属于蔡村乡，2000属于郝王庄镇，2011年属于四女寺镇至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-dz-xj-wenxinzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明洪武年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8900,19 +7970,9 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p4-dz-wc-haowangzhuang-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adc6c84d168a809ea0b3fb5a5afa0d02&year=0",
-      "detail": "标准地名代码 37142810622200000042（农村居民点）；来历：因姓氏而得名。；含义：相传明朝时，由山西洪洞县迁来一户姓何的，三百年前增至十多户，称小何村。后因土地兼并，多数村民沦为德州地主温家的佃户，改称温庄。；沿革：1956年前属于腾庄社区，1965年属于张官寺公社，1982年属于蔡村公社，1984年属于蔡村乡，2000属于郝王庄镇，2011年属于四女寺镇至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-dy-gr-huaguan-wenlou",
-      "label": "明初由山西洪洞迁入",
-      "era": "元末明初",
+      "label": "由山西洪洞迁入",
+      "era": "明洪武二年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e6ead22f0d3f6797088a1145d372351f&year=0",
@@ -8921,9 +7981,9 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-hz-cx-sunlaojia-wenlou",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
-      "status": "已核原文",
+      "label": "相传由山西洪洞迁入",
+      "era": "明末",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=34559e85d71ebab159d74f8e8e6e92f&year=0",
       "detail": "标准地名代码 37172111122200000052（农村居民点）；来历：根据姓氏得名。；含义：传说明朝末年，温氏自山西洪洞迁此因建村而得名。；沿革：1955年成立安六初级社，1956年与刘楼袁张庄、温楼、三官庙、马沙窝、东安六、西安六、安庄、北张庄等九个村联合，组名袁张庄高级社，1958年9月公社化时，属袁张庄大队，1961年体制调整时，自立大队，以驻地命名袁张庄大队，温楼生产大队。1984年3月体制调整后，将生产大队变更为行政村，并成立袁张庄村村民委员会，温楼自然村至今。"
@@ -8931,7 +7991,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-hz-jy-qilin-wenzhuang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明洪武年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -8941,38 +8001,18 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-hz-dm-jiaoyuan-wenzhai",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
+      "label": "由山西洪洞迁入",
+      "era": "元大德年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=95f8e66bed6cf3f5e1ee651446e0a59a&year=0",
       "detail": "标准地名代码 37172820522200000042（农村居民点）；来历：元大德年间建村，根据姓氏得名。；含义：温寨村系元大德年间，由温氏祖上从山西洪洞移民所建，以姓氏命名为温寨，原村位于现村西北2千米处。1933年因黄河河道东移，全村落河，东迁到现址，仍用温寨村名。；沿革：1952年至1954年属东明县第十区，1958年属东明县三春公社，1961年属三春集区荆岗公社，1962年属焦园公社，1984年改属焦园乡至今。"
     },
     {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p4-hz-md-wentang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明初",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1f45c5cfda79bec0fb3481299702802a&year=0",
-      "detail": "标准地名代码 37170201321620000025（社区）；来历：因村民委员会驻地得名。；含义：我李氏史载于明初由山西洪洞迁来曹州城西葮密寨，后又移红马，半华台，最后至香炉寺，始安居址，七世祖李得林分支到邑水岸温堂村附温氏而居是永久居址。；沿革：1955年成立温堂初级社，1956年组成温堂高级社，1958年公社化时，自立大队，以驻地命名温堂大队，1984年体制调整后将生产大队变更为行政村，后来调整为社区并成立温堂社区居民委员会至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p4-jn-lw-dulu",
-      "label": "明初由山西洪洞迁入",
-      "era": "清初",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=39d9d61e9112649020a45984b338bd6&year=0",
-      "detail": "标准地名代码 37120210722200000019（农村居民点）；来历：因地物而得名。；含义：据曹氏谱碑记载，清初曹姓迁此，早有人居住，因地处山区，北通章丘只有此路，故名独路。；沿革：清初建村。1951年属十三区宅科乡。1955年属香山区宅科乡。1958年属大槐树乡宅科小乡。1958年属宅科管区。1984年属大王庄办事处宅科乡。1985年属大槐树乡。2001年属大王庄镇至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
+      "source": "n-area-281",
       "target": "n-p7-sd-lc-gxwjz",
-      "label": "明初由山西洪洞迁入",
-      "era": "明永乐四年",
+      "label": "从万善乡水赞铺迁入",
+      "era": "明永乐四年后",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=afd87358b5b4a3142a4b2d272f844ee1&year=0",
@@ -8981,8 +8021,8 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-lc-dcf-zhengjia-wenji",
-      "label": "明初由山西洪洞迁入",
-      "era": "元代",
+      "label": "由山西洪洞迁入",
+      "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=15e76aa5b419e71af72309b7bafdd957&year=0",
@@ -8991,9 +8031,9 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-lc-lq-daiwan-wenzhuangdong",
-      "label": "明初由山西洪洞迁入",
+      "label": "相传由山西洪洞迁入",
       "era": "明代",
-      "status": "已核原文",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=38a73a4f2fb4444a872935f07ac86c1a&year=0",
       "detail": "标准地名代码 37158111222200000032（农村居民点）；来历：根据姓氏而命名。；含义：相传，明代初期，温姓由山西洪洞县应诏迁此，落户成村，命名“温庄”，后分为温庄东村、温庄西村两个村。；沿革：民国时期，属清平县第五区管辖；解放初期仍属第五区管辖；1956年，撤销清平县后，划归临清县戴湾区；1958年，归戴湾人民公社管辖；1962年属戴湾区；1971年，撤区并社后属戴湾人民公社；1984年，归戴湾乡管辖；2010年，撤乡设镇后归属戴湾镇；2020年3月，因多村一社区体制改革，隶属戴湾镇吉庄联合村村民委员会。"
@@ -9001,8 +8041,8 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-lc-sx-donglu-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
+      "label": "由山西洪洞迁入",
+      "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=adf0822116bbc78615d0872a1f09734&year=0",
@@ -9011,7 +8051,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-lc-sx-wenlu",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明初",
       "status": "已核原文",
       "reference": "地方村志报道",
@@ -9021,9 +8061,9 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-lc-cp-wenfang",
-      "label": "明初由山西洪洞迁入",
+      "label": "相传由山西洪洞迁入",
       "era": "明初",
-      "status": "已核原文",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b691819bf427b5b5fe4b33aa8be944e6&year=0",
       "detail": "标准地名代码 37152310122200000105（农村居民点）；来历：根据姓氏命名。；含义：相传明初，温万田从山西洪洞县迁来立村，命名温家坊，建国后简称温坊。；沿革：明初立村；1947年，属茌平县民主政府第七区管辖；1958年1月实行撤区并乡，归郝集乡管辖；1958年9月，归郝集人民公社管辖；1984年8月经山东省人民政府批准设立郝集乡，归郝集乡管辖；2001年年郝集乡并入乐平铺镇，归乐平铺镇管辖至今。"
@@ -9031,8 +8071,8 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-lc-gt-yinji-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
+      "label": "由山西洪洞迁入",
+      "era": "明代",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ef313da8e8ef663171bfede0cf029350&year=0",
@@ -9040,28 +8080,8 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p4-lc-gx-fanzhai-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明洪武",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6832d2469552218a54f11ce12efd7da3&year=0",
-      "detail": "标准地名代码 37152520422200000028（农村居民点）；来历：由事件传说和姓氏命名。；含义：据传：村建于明洪武初年，因建村人名温二，故名温二庄。约明洪武末年，张、周、刘3姓从山西洪洞县迁入，村仍名温二庄，后简化为温庄。清康熙五十年版《堂邑县志》载“温庄”。；沿革：1948年前成立自然村，因因建村人名温二，故名温二庄。后简化为温庄。1956年3月，成立高级社，经上级批准，称为温庄，属冠县县管辖。1958年9月公社化后，又以驻地命名温庄大队，属范寨公社。1984年9月公社改乡，属范寨乡。2016年撤乡设镇，属范寨镇。"
-    },
-    {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p4-lc-gx-wenmayuan",
-      "label": "明初由山西洪洞迁入",
-      "era": "明永乐年",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6228f6e0180658a6d813fe43fb14afce&year=0",
-      "detail": "标准地名代码 37152510522200000044（农村居民点）；来历：由事件传说和姓氏命名。；含义：金元时期，温姓建村，因村落是宋景德元年，辽军养马处，故名温马园。明建文年间，毁于兵荒，只1户温姓幸存。明永乐年间，胡、王两姓从山西洪洞县迁入，仍沿用温马园村名。1936年《馆陶县志》载“温马园”。；沿革：1948年前成立自然村。1956年3月成立高级社，经上级批准，称为温马园，属馆陶县管辖，1958年公社化后，又以驻地命名温马园大队，属南馆陶公社。1984年4月，体制调整实行政社分设，将生产大队改为行政村，成立温马园至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-lc-cp-wenhou",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明洪武年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -9069,10 +8089,10 @@
       "detail": "标准地名代码 37152300322200000023（农村居民点）；来历：根据姓氏命名。；含义：温侯由温庄、侯庄两个自然村组成。明洪武年间，温凰自山西洪洞县迁来立村温庄；侯氏迁来立村侯庄。1984年两村合并，合称温侯。；沿革：1956年前属原博平县第一区管辖；1956年3月茌博合并，属茌平县博平区管辖；1958年1月撤区并乡，设温陈乡管辖；1958年9月撤销温陈，归博平公社管辖；1962年恢复区制，属博平区管辖；1972年2月撤区并社，设温陈公社，属温陈公社管辖；1984年设立温侯庄村民委员会，辖温庄，侯庄两个自然村；改制，撤公社改乡，隶属温陈乡管辖；2010年撤温陈乡改温陈街道"
     },
     {
-      "source": "n-hub-hongtong",
+      "source": "n-area-291",
       "target": "n-p7-sd-p3-qd-lx-xiagezhuang-wenjiabo",
-      "label": "由山西迁入立村",
-      "era": "明清时期",
+      "label": "从山西小云南迁入",
+      "era": "明宣德年间",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=cb0af7634144f82d21b89a3ae91de11b&year=0",
@@ -9080,19 +8100,9 @@
     },
     {
       "source": "n-hub-hongtong",
-      "target": "n-p7-sd-p3-ta-dy-wenjialing",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e645d6fa2fa1860f9bc047e4df5826d5&year=0",
-      "detail": "标准地名代码 37091110622200000018（农村居民点）；来历：据庙碑记载，明朝万历年间（1573-1619年），刘氏由山西洪洞县迁此定居，初名“刘家官庄”。后温姓也从山西迁来立村，因温姓兴旺，人口多，此处地势居高改名温家岭。以姓氏和地势特点而得名。；含义：温姓人口兴旺且建村在山岭，改名温家岭。；沿革：自1573年得名起，沿用至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
       "target": "n-p7-sd-p4-ta-fc-zhengdong",
-      "label": "明初由山西洪洞迁入",
-      "era": "明洪武年",
+      "label": "由山西洪洞迁入",
+      "era": "明洪武年间（原注年份有误）",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=431df6ae4cb97b0251c60c2259b73ef8&year=0",
@@ -9101,7 +8111,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-wf-sg-houzhen-wenjia",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明初",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -9111,7 +8121,7 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sd-p3-zz-tz-xigang-wentang",
-      "label": "明初由山西洪洞迁入",
+      "label": "由山西洪洞迁入",
       "era": "明成化年",
       "status": "已核原文",
       "reference": "民政部《中国·国家地名信息库》",
@@ -9121,82 +8131,22 @@
     {
       "source": "n-hub-hongtong",
       "target": "n-p7-sx-p3-cz-zz-wenjiaping",
-      "label": "明初由山西洪洞迁入",
-      "era": "明清时期",
-      "status": "已核原文",
+      "label": "相传由山西洪洞迁入",
+      "era": "年代待考",
+      "status": "地名传说待核",
       "reference": "民政部《中国·国家地名信息库》",
       "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5a34e84131a6225056e2262587ff420e&year=0",
       "detail": "标准地名代码 14042899921610000009（行政村）；来历：为壮大农村集体经济，统筹基础设施建设，提升公共服务水平，促进乡村全面振兴，2020年长子县开展了合并行政村工作，经征求北温家坪、梁家庄、南温家坪三村村民意见，一致同意合并后恢复使用温家坪村命名新村。；含义：相传，早年一温姓人家，从洪洞老槐树下迁此，繁衍生息形成村落，故名温家坪村，1962年以此村中一条河为界，分为北温家坪、南温家坪二村，合并后，恢复原名。因该村为村委会驻地，故名。；沿革：2020年2月，合并行政村，新村命名为温家坪，属岚水乡管辖。2021年乡级行政区划调整后，属鲍店镇管辖。地名使用沿用至今。"
     },
     {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-sx-p4-jz-py-haowen",
-      "label": "明初由山西洪洞迁入",
-      "era": "元代",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ecf39dc06d21041d1d3cca2a7260b264&year=0",
-      "detail": "标准地名代码 14072820622200000023（农村居民点）；来历：因姓氏而得名。；含义：相传元代由山西洪洞县留村迁来郝姓五户，分别安居于郝开、郝桥、郝温、郝洞、郝家堡五村。该村当时有郝温两姓，故取名为郝温。；沿革：设立时间失考。1949年属第三区；1954年属郝开乡；1956年属襄垣乡；1958年9月属以洪善为中心的上游人民公社；1958年12月属襄垣公社；1984年属襄垣乡，至今。"
-    },
-    {
-      "source": "n-hub-hongtong",
-      "target": "n-p7-sx-p3-sz-hr-wenzhuang",
-      "label": "明初由山西洪洞迁入",
-      "era": "明末清初",
-      "status": "已核原文",
-      "reference": "民政部《中国·国家地名信息库》",
-      "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a17daad59a05cfe6af335970f24fc168&year=0",
-      "detail": "标准地名代码 14062410322200000012（农村居民点）；来历：该地名来源于姓氏。；含义：明朝年间，由洪洞县迁来周、安、黄三户人家，起名“永泉村”，富户温保玉住进永泉村，改名温家庄，明末清初又迁来张氏一家，又将温家庄改名为温庄村，后演变为温庄。；沿革：1954年属毛家皂乡，1956年属毛家皂乡人民政府，1958年属卫星人民公社，1959年属毛家皂人民公社，1984年属毛家皂镇人民政府，2001年撤乡并镇后属毛家皂镇。"
-    },
-    {
-      "source": "n-jiaying",
-      "target": "n-p7-tw-p3-ml-tf-hp",
-      "label": "由粤东渡台定居",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "国史馆台湾文献馆《台湾文献》季刊《清代中港溪家族拓垦史研究：三湾大铜锣温兆旺家族为例》",
-      "url": "https://www.th.gov.tw/News_Content/128/4086/",
-      "detail": "官方文献季刊详考温兆旺与兄温兆千由广东梅县渡台入垦头份田寮，及道光六年温复明涉案发配后长子温克让于道光十一年、二十四年、二十七年确立大铜锣圈垦户地位之全过程。"
-    },
-    {
       "source": "n-ninghua",
       "target": "n-p7-gd-mz-fs-fl-zw",
-      "label": "由福建闽西/石壁迁入",
+      "label": "谱载经宁化石壁迁蓝田都",
       "era": "明清时期",
       "status": "已核原文",
       "reference": "台湾曾氏宗谱数字库（民国三十年重修《曾温氏族谱》PDF原件）",
       "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf",
       "detail": "直接核对PDF原文，确认谱载丰顺曾温氏播迁路径为“江西南丰→福建宁化石壁→广东揭阳蓝田都（今丰顺）→部分后裔渡台观音、宝山”。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-zj-p4-ls-sc-beijie",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "《全球客家研究》第4期（吴中杰《浙江西南部客家话的聚变和裂变》，2015年5月，页113-142）",
-      "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
-      "detail": "直接核验国立阳明交通大学主办学术期刊《全球客家研究》PDF原文，表列“遂昌a：北界等6乡镇，400年前自福建上杭迁入”，为遂昌北部北界镇客家温氏及其他闽西汀州移民带提供一手方言与移民学术实证。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-zj-p4-qz-ly-xikou",
-      "label": "由福建闽西/石壁迁入",
-      "era": "清康熙年",
-      "status": "已核原文",
-      "reference": "《全球客家研究》第4期（吴中杰《浙江西南部客家话的聚变和裂变》，2015年5月）",
-      "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
-      "detail": "直接核验《全球客家研究》PDF原文：表列“龙游溪口等10乡镇，清康熙年间自福建上杭迁入”，并确载毗邻溪口之沐尘畲族乡狮虎口为曾氏与温氏400余人客家聚居点，溪口局部地点仍有上杭移民吴、张、黄、冯等姓操客家话。"
-    },
-    {
-      "source": "n-ninghua",
-      "target": "n-p7-zj-p4-qz-ly-zhanjia",
-      "label": "由福建闽西/石壁迁入",
-      "era": "明清时期",
-      "status": "已核原文",
-      "reference": "《全球客家研究》第4期（吴中杰《浙江西南部客家话的聚变和裂变》，2015年5月）",
-      "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
-      "detail": "直接核验论文原文：“总之现在还说客语的，就是林、曾、温几个家族，他们的原乡在上杭中部白砂及茶地乡”，以一手田野语言学调查坐实龙游詹家镇坑头村温氏自福建汀州府上杭县白砂、茶地乡迁入之准确原乡。"
     }
   ]
 }

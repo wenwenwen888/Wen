@@ -63,17 +63,7 @@
     },
     "migrations": {
       "from": [],
-      "to": [
-        {
-          "findingItem": "温国故城遗址保护石碑与行政归属",
-          "graphLabel": "西汉初迁山西太原祁县",
-          "place": "山西省晋中市祁县",
-          "dynastyOrPeriod": "西汉初期",
-          "ancestor": "温何（温疥之孙）",
-          "detail": "据《新唐书·宰相世系表》及温氏家谱总源流记载，西汉初年温氏后裔自河内温地徙居山西太原郡祁县，形成「太原温氏」望族。",
-          "villageId": "sx-jz-qx-huishan"
-        }
-      ]
+      "to": []
     },
     "timeline": [
       {
@@ -233,7 +223,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/real/ha-jz-wx-shangyuan.jpg",
@@ -602,14 +592,14 @@
         "url": "https://post.m.smzdm.com/p/a95ld9n7/"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "标准地名与村庄沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2484c2c51ceb31bc848c6d07c0b92de1&year=0",
         "detail": "标准地名代码 41082520122200000007（农村居民点）；来历：因历史事件而得名。；含义：传西晋时，司马炎称帝，在现在的安乐寨东南一千米处修一城。明初，从山西洪洞县迁民至此城里居住，就用“古城”做为村名。清嘉庆十一年黄河涨水，村民搬到现址，但村名未变，仍用“古城”至今。；沿革：明弘治十五年（1502）属温邑乡。明崇祯十七年（1644）属温泉乡。清康熙十二年（1673）属温邑乡一里。1936年属五区三多乡。1950年属温县二区。1958年属祥云镇公社古城大队。1962年属招贤公社古城大队。1983年属招贤乡古城村民委员会。"
       },
       {
-        "item": "迁徙",
+        "item": "村史背景（未指明迁民姓氏）",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=2484c2c51ceb31bc848c6d07c0b92de1&year=0",
@@ -617,7 +607,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "ha-p4-jz-wx-dongguan",

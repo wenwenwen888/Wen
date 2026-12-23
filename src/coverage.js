@@ -51,7 +51,8 @@ function residenceLimit(f) {
 export function findingEvidence(v, f) {
   const status = f.status || ''
   const local = localPrimaryRe.test(status) && (v.images || []).some(isOriginalArtifact)
-  const eligible = !!(f.detail?.trim() && f.source?.trim() && !pendingRe.test(status) &&
+  // 同名异地原文即使已核读，也不能证明本村的区划或居住。
+  const eligible = f.item !== '同名地名辨析' && !!(f.detail?.trim() && f.source?.trim() && !pendingRe.test(status) &&
     !/口述/.test(f.source) && verifiedRe.test(status) && (/^https?:\/\//.test(f.url || '') || local))
   const complete = [], pending = []
   let reason = ''

@@ -1851,10 +1851,9 @@
   },
   {
     "id": "gx-p4-yl-lc-luwo",
-    "name": "陆川县珊罗镇禄渥村（古大袄堡禄渥村寨）",
+    "name": "陆川县大袄堡禄渥村寨",
     "aliases": [
-      "禄渥村寨",
-      "古大袄堡禄渥村"
+      "禄渥村"
     ],
     "regionPath": [
       "广西壮族自治区",
@@ -1872,35 +1871,28 @@
       "precision": "town",
       "note": "珊罗镇参考坐标"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "清代三合土寨堡",
-      "县志实录",
-      "P4重点村档"
+      "广西陆川",
+      "民国县志",
+      "禄渥村"
     ],
-    "summary": "清代陆川古大袄堡（今珊罗镇）温姓自筑大型三合土防御村寨，民国《陆川县志》详载其建寨规模、义士温应龙及五代同堂寿民世系。",
-    "introduction": "禄渥村旧属陆川县大袄堡，今隶玉林市陆川县珊罗镇。据民国《陆川县志》卷六《寨堡》记载，清咸丰初年，当地温姓宗族自行以三合土构筑「禄渥村寨」，占地宽达三百方丈，寨内营建族人住宅，系清末动荡时期桂东南客家宗族筑寨自保的代表性实证。同书卷十六《义行》载大袄堡禄渥村人温应龙（号云从）家富好施，咸丰间捐饷助剿；卷十九《寿民》复载温应龙妻区氏寿九十一岁五代同堂（监生温凤诏母），以及附生温谦生妻邱氏寿九十六岁五代同堂（增生温应铭母、附生温凤洲祖母），可见清代中晚期该村温氏科名与丁口均极兴盛。",
+    "summary": "清咸丰初年，禄渥村温姓族人用三合土筑寨，寨中建有住宅。",
+    "introduction": "清咸丰初年，禄渥村温姓族人用三合土筑寨，寨中建有住宅。\n\n县志还记下温谦生、温应龙两家的妇女。各家的世次及寨内是否有宗祠，尚待族谱、祠碑核对。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "禄渥村寨温氏住宅群（宗祠待实地核查）",
-      "locationNote": "玉林市陆川县珊罗镇禄渥村（古大袄堡禄渥村）",
-      "description": "清代大袄堡禄渥村为陆川义士温应龙（号云从）、监生温凤诏父子及温谦生等望族聚居之所，村内建有温氏村寨住宅群。"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "温应龙（号云从）—子监生温凤诏（同村见温谦生）",
-      "generationNumber": 2,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "清代陆川古大袄堡核心温姓望族之一，出监生温凤诏、增生温应铭、附生温谦生与温凤洲等士绅。",
-      "generationPoem": [],
-      "generationPoemNote": "待实地查阅禄渥村温氏族谱核实字辈",
-      "generationBase": "清咸丰间大袄堡禄渥村温氏见载两代直系（温应龙妻区氏寿九十一岁、五代同堂，子监生温凤诏）"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
@@ -1908,19 +1900,9 @@
     },
     "timeline": [
       {
-        "period": "清咸丰初年（1851年后）",
-        "title": "大袄堡禄渥村温姓以三合土修筑宽三百方丈之禄渥",
-        "detail": "大袄堡禄渥村温姓以三合土修筑宽三百方丈之禄渥村寨，温应龙捐饷助地方团防。"
-      },
-      {
-        "period": "民国时期",
-        "title": "民国《陆川县志》卷六、卷十六、卷十九分别收录",
-        "detail": "民国《陆川县志》卷六、卷十六、卷十九分别收录禄渥村寨、义行温应龙及区氏、邱氏五代同堂事迹。"
-      },
-      {
-        "period": "清咸丰年间",
-        "title": "大袄堡禄渥村温应龙（号云从）捐饷助守县城",
-        "detail": "民国《陆川县志·义行》载：“温应龙，号云从，大袄堡禄渥村人，家富好施，咸丰时捐饷助知县……”；同书《寿民》载其妻区氏（监生温凤诏母）寿九十一岁、五代同堂，又载同村温谦生妻邱氏。"
+        "period": "清咸丰初年",
+        "title": "禄渥村筑寨",
+        "detail": "清咸丰初年，禄渥村温姓族人用三合土筑寨，寨中建有住宅。"
       }
     ],
     "images": [
@@ -1933,85 +1915,73 @@
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷六《建置类・寨堡》（禄渥村寨条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷六《建置类・寨堡》（禄渥村寨条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第11页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=11",
+        "grade": "A",
+        "summary": "大袄堡村庄表列禄渥村。"
       },
       {
-        "title": "民国《陆川县志》卷十六《人物类・义行》（温应龙条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十六《人物类・义行》（温应龙条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/NLC403-312001079112-110518_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%83.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷6（PDF第12页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=12",
+        "grade": "A",
+        "summary": "县志记禄渥村温姓自筑三合土寨，宽三百方丈，内建住宅供居住。"
       },
       {
-        "title": "民国《陆川县志》卷十九《人物类・寿民》（大袄堡禄渥村温氏条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十九《人物类・寿民》（大袄堡禄渥村温氏条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷19（PDF第9页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=9",
+        "grade": "A",
+        "summary": "温谦生妻邱氏条列大袄堡禄渥村。"
       },
       {
-        "title": "民国二十四年《陆川县志》舆地村庄卷（大袄堡禄渥村）",
-        "publisher": "国家图书馆藏·维基共享资源影印本",
-        "date": "2026-12-19",
-        "summary": "原书影印本确认古大袄堡下辖禄渥村。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷19（PDF第10页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=10",
+        "grade": "A",
+        "summary": "温应龙妻区氏条列大袄堡禄渥村。"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "清代温姓三合土村寨建置",
-        "source": "民国《陆川县志》卷六《寨堡》",
+        "item": "村庄地名",
         "status": "已核原文",
-        "detail": "志载「禄渥村寨，位于大袄堡，清咸丰初温姓自以三合土建筑，宽三百方丈，内建住宅」。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
-      },
-      {
-        "item": "义士温应龙与五代同堂望族人物",
-        "source": "民国《陆川县志》卷十六、卷十九",
-        "status": "已核原文",
-        "detail": "确载大袄堡禄渥村温应龙（号云从）捐饷助剿，及温应龙妻区氏、温谦生妻邱氏五代同堂与温凤诏、温应铭、温凤洲科名。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
-      },
-      {
-        "item": "村名区划",
-        "source": "民国二十四年（1935）《陆川县志》卷四《舆地类三·村庄》",
-        "status": "已核原文",
-        "detail": "原书扫描本确认大袄堡下辖“禄渥村”。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
-      },
-      {
-        "item": "世系",
-        "source": "民国二十四年（1935）《陆川县志》卷十七《人物类·义行》",
-        "status": "已核原文",
-        "detail": "原书扫描本载大袄堡禄渥村义士温应龙（号云从）“家富好施，咸丰时捐饷助知县”。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/NLC403-312001079112-110518_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%B8%83.pdf"
+        "source": "民国二十四年《陆川县志》卷4（PDF第11页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=11",
+        "detail": "大袄堡村庄表列禄渥村。"
       },
       {
         "item": "温姓居住",
-        "source": "民国二十四年（1935）《陆川县志》卷十九《人物类九·寿民》",
         "status": "已核原文",
-        "detail": "原书扫描本明确记载：“温应龙妻区氏，大袄堡禄渥村人，监生凤诏母。以上均寿九十一岁，五代同堂”；另载大袄堡禄渥村温谦生妻邱氏。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
+        "source": "民国二十四年《陆川县志》卷6（PDF第12页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=12",
+        "detail": "县志记禄渥村温姓自筑三合土寨，宽三百方丈，内建住宅供居住。"
+      },
+      {
+        "item": "寿民记载",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷19（PDF第9页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=9",
+        "detail": "温谦生妻邱氏条列大袄堡禄渥村。"
+      },
+      {
+        "item": "寿民记载",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷19（PDF第10页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=10",
+        "detail": "温应龙妻区氏条列大袄堡禄渥村。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-naruo",
-    "name": "陆川县清湖镇那若村（那若寨温氏砖寨）",
+    "name": "陆川县清湖镇那若村",
     "aliases": [
-      "那若寨",
-      "清湖镇那若村"
+      "那若村"
     ],
     "regionPath": [
       "广西壮族自治区",
@@ -2029,34 +1999,28 @@
       "precision": "exact",
       "note": "GeoNames 中国标准地名库村级实测坐标（那若村 · ID 9901005）"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "清宣统砖寨",
-      "县志实录",
-      "P4重点村档"
+      "广西陆川",
+      "民国县志",
+      "那若村"
     ],
-    "summary": "陆川南部清湖镇那若村为现行行政村，民国《陆川县志》明载清宣统二年温守先等以青砖建砌宽约四十五方丈的那若寨。",
-    "introduction": "那若村位于广西陆川县南部清湖镇境内，毗邻粤桂边界，今为清湖镇下辖行政村。据民国《陆川县志》卷六《建置类・寨堡》记载，清宣统二年（1910年），当地温守先等人以青砖砌筑「那若寨」，占地宽约四十五方丈，作为清末地方治安动荡之际宗族联防自守的防御性建筑。该记载提供了精确到年份（宣统二年）、倡建人（温守先）、建材（青砖）与面积（四十五方丈）的四重方志一手证据，是陆川南部清湖镇温姓聚落落地生根的重要坐标。",
+    "summary": "县志在那若寨名下分记两座寨。1910年温守先等人以砖筑寨，1915年黄桂喜等人另以石筑寨。",
+    "introduction": "县志在那若寨名下分记两座寨。1910年温守先等人以砖筑寨，1915年黄桂喜等人另以石筑寨。\n\n县志没有说明温守先是始迁祖，也没有记载温姓户数。今那若村可查，旧寨在村中的具体位置待考。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "那若寨温氏砖寨旧址",
-      "locationNote": "玉林市陆川县清湖镇那若村",
-      "description": "清宣统二年（1910年）由那若村温守先等族人以青砖建砌的防御性宗族围寨，宽约四十五方丈，民国四年村中黄桂喜等又另砌石寨二十八方丈。"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "待核（清宣统间有倡建人温守先见载县志）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清末陆川南部清湖镇那若村温姓宗族支脉，曾由温守先等牵头修建青砖寨堡。",
-      "generationPoem": [],
-      "generationPoemNote": "待核"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
@@ -2065,18 +2029,13 @@
     "timeline": [
       {
         "period": "清宣统二年（1910年）",
-        "title": "温守先等人在那若村以砖建砌那若寨，宽约四十五",
-        "detail": "温守先等人在那若村以砖建砌那若寨，宽约四十五方丈。"
+        "title": "温守先等建砖寨",
+        "detail": "宽约四十五方丈。"
       },
       {
-        "period": "当代",
-        "title": "现为陆川县清湖镇下辖行政村那若村",
-        "detail": "现为陆川县清湖镇下辖行政村那若村。"
-      },
-      {
-        "period": "清宣统二年（1910年）",
-        "title": "温守先等以砖建砌那若寨",
-        "detail": "民国《陆川县志》卷六/七《建置类二·寨堡》原文：“那若寨同上，一为温守先等，于清宣统二年以砖建砌，宽约四十五方丈；一为黄桂喜等，于民国四年以石建砌，宽约二十八方丈。”"
+        "period": "民国四年（1915年）",
+        "title": "黄桂喜等建石寨",
+        "detail": "宽约二十八方丈。"
       }
     ],
     "images": [
@@ -2089,77 +2048,59 @@
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷六《建置类・寨堡》（那若寨条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷六《建置类・寨堡》（那若寨条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第20页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=20",
+        "grade": "A",
+        "summary": "清湖上堡的村庄名录列有那若。"
       },
       {
-        "title": "陆川县清湖镇那若村现行行政区划名录",
-        "publisher": "行政区划统计资料（huayemao.run）",
-        "date": "2024",
-        "summary": "陆川县清湖镇那若村现行行政区划名录",
-        "url": "https://aparecium.huayemao.run/provinces/CN-GX/450922110000",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷6（PDF第21页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=21",
+        "grade": "A",
+        "summary": "县志在那若寨名下分记两座寨。1910年温守先等人以砖筑寨，1915年黄桂喜等人另以石筑寨。前者宽约四十五方丈，后者约二十八方丈。"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 陆川县清湖镇那若村（那若寨温氏砖寨）",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c8fcb68db81792e350c010397c5c5e8&year=0",
-        "date": "2026-12-18",
+        "title": "国家地名信息库 · 那若村",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45092211027610000003（村民委员会）；来历：因生产习俗得名。；含义：那若，壮语nazyoeg，“那naz”指田，“若yoeg”指稻草人。因村民多用稻草人守护田地，故名。；沿革：民国二十二年（1933）为那若村，属清宁乡；三十年（1941）为山石、金",
-        "grade": "A"
+        "grade": "A",
+        "summary": "标准地名代码 45092211027610000003（村民委员会）；来历：因生产习俗得名。；含义：那若，壮语nazyoeg，“那naz”指田，“若yoeg”指稻草人。因村民多用稻草人守护田地，故名。；沿革：民国二十二年（1933）为那若村，属清宁乡；三十年（1941）为山石、金塘 2 村辖地，属清湖乡。1952 年 4 月，金塘、山石 2 村撤销，划出山子排、那若、金村 3 村合设那若乡，因那若较中心而得名，属陆川县第九区。1958 年 1 月改村，属清湖乡；9 月属东风公社。1959 年 5 月属清湖公社。1961年改大队，并析出雷鼓岭等自然村归官冲大队。1",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c8fcb68db81792e350c010397c5c5e8&year=0"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "清宣统二年温守先建那若寨原文",
-        "source": "民国《陆川县志》卷六《寨堡》",
+        "item": "村庄地名",
         "status": "已核原文",
-        "detail": "志载「那若寨，一为温守先等于清宣统二年以砖建砌，宽约四十五方丈」。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
+        "source": "民国二十四年《陆川县志》卷4（PDF第20页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=20",
+        "detail": "清湖上堡的村庄名录列有那若。"
       },
       {
-        "item": "清湖镇那若村建制对应",
-        "source": "行政区划统计资料",
-        "status": "已核目录",
-        "detail": "核实那若村现属玉林市陆川县清湖镇管辖。",
-        "url": "https://aparecium.huayemao.run/provinces/CN-GX/450922110000"
+        "item": "两寨建造记录",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷6（PDF第21页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=21",
+        "detail": "县志在那若寨名下分记两座寨。1910年温守先等人以砖筑寨，1915年黄桂喜等人另以石筑寨。前者宽约四十五方丈，后者约二十八方丈。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "现行地名及沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=3c8fcb68db81792e350c010397c5c5e8&year=0",
         "detail": "标准地名代码 45092211027610000003（村民委员会）；来历：因生产习俗得名。；含义：那若，壮语nazyoeg，“那naz”指田，“若yoeg”指稻草人。因村民多用稻草人守护田地，故名。；沿革：民国二十二年（1933）为那若村，属清宁乡；三十年（1941）为山石、金塘 2 村辖地，属清湖乡。1952 年 4 月，金塘、山石 2 村撤销，划出山子排、那若、金村 3 村合设那若乡，因那若较中心而得名，属陆川县第九区。1958 年 1 月改村，属清湖乡；9 月属东风公社。1959 年 5 月属清湖公社。1961年改大队，并析出雷鼓岭等自然村归官冲大队。1"
-      },
-      {
-        "item": "宗祠",
-        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
-        "status": "已核原文",
-        "detail": "国家图书馆藏《陆川县志》原书扫描本明载清宣统二年温守先等以砖建砌那若寨，宽约四十五方丈，属清末宗族合建防御性寨堡。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
-        "status": "已核原文",
-        "detail": "证实清末陆川那若村（今清湖镇那若村）有温守先为首的温姓大户长期聚居。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-dawen",
-    "name": "陆川县乌石镇古沙井堡大文村（举人温保生望族村）",
+    "name": "陆川县沙井堡大文村",
     "aliases": [
-      "古沙井堡大文村",
-      "大文村温氏"
+      "大文村"
     ],
     "regionPath": [
       "广西壮族自治区",
@@ -2177,56 +2118,34 @@
       "precision": "town",
       "note": "乌石镇（古沙井堡）参考坐标"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "清代举人望族",
-      "五代同堂",
-      "P4重点村档"
+      "广西陆川",
+      "民国县志",
+      "大文村"
     ],
-    "summary": "清代陆川古沙井堡（今乌石镇片区）大文村为嘉庆举人温保生望族聚居地，《陆川县志》连载该村三户温氏九旬高寿寿民。",
-    "introduction": "大文村旧属陆川县沙井堡（今乌石镇沙井片区一带），为清代陆川温姓科第与寿民并著的典型村落。据民国《陆川县志》卷十三《仕宦》载，温保生系清嘉庆年间中式举人，官拣选知县；同书卷十九《人物类・寿民》更连续记载沙井堡大文村三户高寿温氏族妇：温保生妻李氏寿九十八岁且五代同堂，温翼生妻李氏寿九十二岁，温受靖妻吕氏寿九十二岁。一村之中同时见载举人仕宦与三户九旬以上高寿温氏，足见清代大文村温氏家族聚居规模与文风昌盛。",
+    "summary": "县志寿民篇在温保生妻李氏、温翼生妻李氏、温受靖妻吕氏名下均注明沙井堡大文村。",
+    "introduction": "县志寿民篇在温保生妻李氏、温翼生妻李氏、温受靖妻吕氏名下均注明沙井堡大文村。\n\n温保生另见仕宦篇。三家之间有无亲属关系，不能单凭同姓和同村确定。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "待核",
-      "locationNote": "玉林市陆川县乌石镇（古沙井堡大文村）",
-      "description": "清代沙井堡大文村为陆川科举望族温保生、温翼生、温受靖等聚居之所，县志明载其仕宦与五代同堂寿民恩荣。"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "待核（清嘉庆间有举人温保生、温翼生、温受靖见载县志）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清代沙井堡大文村温氏科举望族，代表人物嘉庆举人、拣选知县温保生，同族有温翼生、温受靖等。",
-      "generationPoem": [],
-      "generationPoemNote": "待核"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清嘉庆年间",
-        "title": "大文村温保生考中举人，拣选知县",
-        "detail": "大文村温保生考中举人，拣选知县。"
-      },
-      {
-        "period": "清代至民国",
-        "title": "民国《陆川县志》卷十三、卷十九录入温保生仕宦",
-        "detail": "民国《陆川县志》卷十三、卷十九录入温保生仕宦及大文村李氏（98岁五代同堂）等三户温氏高寿寿民。"
-      },
-      {
-        "period": "清嘉庆朝",
-        "title": "温保生中式举人拣选知县",
-        "detail": "民国二十四年《陆川县志》卷十三《人物类三·仕宦上》载：嘉庆朝温保生以举人拣选知县；卷十九《寿民》载沙井堡大文村举人温保生妻李氏高寿五代同堂。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gx-p4-yl-lc-dawen.jpg",
@@ -2237,78 +2156,67 @@
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷十九《人物类・寿民》（沙井堡大文村温氏条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十九《人物类・寿民》（沙井堡大文村温氏条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第15页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=15",
+        "grade": "A",
+        "summary": "沙井堡村庄表列有大文。"
       },
       {
-        "title": "民国《陆川县志》卷十三《人物类・仕宦》（举人温保生条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十三《人物类・仕宦》（举人温保生条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷19（PDF第9页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=9",
+        "grade": "A",
+        "summary": "温保生妻李氏条注明沙井堡大文村，列入九十八岁、五代同堂一组。"
       },
       {
-        "title": "民国二十四年《陆川县志》舆地村庄卷（沙井堡大文村）",
-        "publisher": "国家图书馆藏·维基共享资源影印本",
-        "date": "2026-12-19",
-        "summary": "原书影印本确认清末民国沙井堡下辖大文村建置。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷19（PDF第10页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=10",
+        "grade": "A",
+        "summary": "温翼生妻李氏和温受靖妻吕氏两条均列沙井堡大文村。"
       },
       {
-        "title": "民国二十四年《陆川县志》仕宦卷（嘉庆举人温保生）",
-        "publisher": "国家图书馆藏·维基共享资源影印本",
-        "date": "2026-12-19",
-        "summary": "原书影印本记载清嘉庆举人温保生拣选知县仕历。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷13（PDF第13页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf#page=13",
+        "grade": "A",
+        "summary": "温保生为举人，拣选知县。"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "沙井堡大文村温氏三户寿民记载",
-        "source": "民国《陆川县志》卷十九《寿民》",
+        "item": "村庄地名",
         "status": "已核原文",
-        "detail": "明确记载沙井堡大文村温保生妻李氏（98岁五代同堂）、温翼生妻李氏（92岁）、温受靖妻吕氏（92岁）。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
+        "source": "民国二十四年《陆川县志》卷4（PDF第15页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=15",
+        "detail": "沙井堡村庄表列有大文。"
       },
       {
-        "item": "嘉庆举人温保生仕宦记载",
-        "source": "民国《陆川县志》卷十三《仕宦》",
+        "item": "寿民记载",
         "status": "已核原文",
-        "detail": "记载温保生为清嘉庆科举人，拣选知县。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+        "source": "民国二十四年《陆川县志》卷19（PDF第9页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=9",
+        "detail": "温保生妻李氏条注明沙井堡大文村，列入九十八岁、五代同堂一组。"
       },
       {
-        "item": "村名区划",
-        "source": "民国二十四年（1935）《陆川县志》卷四《舆地类三·村庄》",
+        "item": "寿民记载",
         "status": "已核原文",
-        "detail": "国家图书馆藏民国二十四年《陆川县志》原书扫描本明载沙井堡下辖村庄含“官埇、缸瓦窑、扬美山、大文”。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
+        "source": "民国二十四年《陆川县志》卷19（PDF第10页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf#page=10",
+        "detail": "温翼生妻李氏和温受靖妻吕氏两条均列沙井堡大文村。"
       },
       {
-        "item": "世系",
-        "source": "民国二十四年（1935）《陆川县志》卷十三《仕宦上》",
+        "item": "科举记录",
         "status": "已核原文",
-        "detail": "原书扫描本《人物类三·仕宦上》嘉庆朝明确记载：“温保生，举人拣选知县”。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民国二十四年（1935）《陆川县志》卷十九《人物类九·寿民》",
-        "status": "已核原文",
-        "detail": "原书扫描本《寿民》连载沙井堡大文村温氏三户寿民：“举人温保生妻李氏（五代同堂）”、“温翼生妻李氏，沙井堡大文村人”、“温受靖妻吕氏，沙井堡大文村人”。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NLC403-312001079112-110552_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81.pdf"
+        "source": "民国二十四年《陆川县志》卷13（PDF第13页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf#page=13",
+        "detail": "温保生为举人，拣选知县。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-shanluowei",
@@ -2432,7 +2340,7 @@
   },
   {
     "id": "gx-p4-yl-lc-shihao",
-    "name": "陆川县古师豪山寨温氏砖寨旧址",
+    "name": "陆川县师豪山寨（清湖上堡）",
     "aliases": [
       "师豪山寨"
     ],
@@ -2440,46 +2348,40 @@
       "广西壮族自治区",
       "玉林市",
       "陆川县",
-      "乌石镇",
+      "乡镇待考",
       "师豪山寨"
     ],
     "city": "玉林市",
     "district": "陆川县",
-    "town": "乌石镇",
+    "town": "乡镇待考",
     "coordinates": {
-      "lng": 110.23,
-      "lat": 22.16,
-      "precision": "town",
-      "note": "陆川中南部乌石/古沙井片区参考坐标"
+      "lng": 110.238,
+      "lat": 22.154,
+      "precision": "county",
+      "note": "陆川县域参考点，旧址待核。"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "清代砖寨",
-      "县志实录",
-      "P4下沉村组"
+      "广西陆川",
+      "民国县志",
+      "师豪山寨"
     ],
-    "summary": "民国《陆川县志》卷六明确记载清咸丰同治年间由温姓以砖建砌的师豪山寨，占地宽二十五方丈，属陆川温姓另一处清代防御性山寨。",
-    "introduction": "师豪山寨见载于民国《陆川县志》卷六《建置类・寨堡》，志文明载该寨系清咸丰、同治年间由当地温姓族人以青砖建砌而成，规模宽达二十五方丈。清代中后期桂东南天地会起事及地方土匪频仍，陆川各堡大姓宗族纷纷据险筑寨，与大袄堡禄渥村寨（三合土筑）、清湖那若寨（宣统砖筑）相呼应，师豪山寨的修筑再次印证了温姓在陆川多处山乡均具备独立筑堡自守的宗族组织力。今确切山址与现行行政村归属仍待实地踏勘定位。",
+    "summary": "县志将师豪山寨列在清湖上堡的寨堡中，记为清咸丰、同治年间砖砌，宽二十五方丈。",
+    "introduction": "县志将师豪山寨列在清湖上堡的寨堡中，记为清咸丰、同治年间砖砌，宽二十五方丈。\n\n原页写作“温同上”，没有列出建寨者全名或住户。旧址未定，暂不归入乌石镇，也不作为祠堂。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "师豪山寨温氏砖寨遗址",
-      "locationNote": "玉林市陆川县乌石镇境内",
-      "description": "清咸丰、同治年间由当地温姓宗族出资以青砖建砌的山寨堡垒，占地宽约二十五方丈，见载民国《陆川县志·寨堡》。"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清咸丰同治年间陆川境内独立筑砌砖寨的温姓聚落支脉，具体村堡对应待实地查证。",
-      "generationPoem": [],
-      "generationPoemNote": "待核"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
@@ -2487,66 +2389,59 @@
     },
     "timeline": [
       {
-        "period": "清咸丰、同治年间（1851—1874年）",
-        "title": "陆川温姓族人以青砖砌筑师豪山寨，宽二十五方丈",
-        "detail": "陆川温姓族人以青砖砌筑师豪山寨，宽二十五方丈。"
-      },
-      {
         "period": "清咸丰、同治年间",
-        "title": "陆川温姓族人以砖建砌师豪山寨",
-        "detail": "民国《陆川县志》卷六/七《建置类二·寨堡》原文：“师豪山寨同上，清咸同间温同上以砖建砌，宽二十五方丈。”"
+        "title": "砖寨修筑",
+        "detail": "原书记宽二十五方丈。"
       }
     ],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
-        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "陆川地区风貌示意（AI 生成，非旧址实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷六《建置类・寨堡》（师豪山寨条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷六《建置类・寨堡》（师豪山寨条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷6（PDF第20页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=20",
+        "grade": "A",
+        "summary": "清湖墟寨条起列清湖上堡，接下页。"
+      },
+      {
+        "title": "民国二十四年《陆川县志》卷6（PDF第21页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=21",
+        "grade": "A",
+        "summary": "县志将师豪山寨列在清湖上堡的寨堡中，记为清咸丰、同治年间砖砌，宽二十五方丈。建造者处作“温同上”，仍待对校。"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "师豪山寨温姓砖寨方志原文",
-        "source": "民国《陆川县志》卷六《寨堡》",
+        "item": "清湖上堡地名",
         "status": "已核原文",
-        "detail": "志载清咸丰同治间温姓以砖建砌师豪山寨，宽二十五方丈。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
+        "source": "民国二十四年《陆川县志》卷6（PDF第20页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=20",
+        "detail": "清湖墟寨条起列清湖上堡，接下页。"
       },
       {
-        "item": "宗祠",
-        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
+        "item": "寨堡建造记录",
         "status": "已核原文",
-        "detail": "原书扫描本明载清咸同间温姓于师豪山寨以砖建砌寨堡，宽二十五方丈。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民国二十四年（1935）《陆川县志》卷六/七《建置类二·寨堡》",
-        "status": "已核原文",
-        "detail": "印证清代咸同之际陆川师豪山一带存在具相当财力与规模的温姓宗族聚落。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf"
+        "source": "民国二十四年《陆川县志》卷6（PDF第21页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=21",
+        "detail": "县志将师豪山寨列在清湖上堡的寨堡中，记为清咸丰、同治年间砖砌，宽二十五方丈。建造者处作“温同上”，仍待对校。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-shajing",
-    "name": "陆川县乌石镇沙井村（古沙井堡温氏聚落片区）",
+    "name": "陆川县乌石镇沙井村（古堡地名对照）",
     "aliases": [
-      "古沙井堡",
       "沙井村"
     ],
     "regionPath": [
@@ -2565,65 +2460,34 @@
       "precision": "exact",
       "note": "GeoNames 中国标准地名库村级实测坐标（沙井村 · ID 12256144）"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "古沙井堡",
-      "P4下沉村组"
+      "广西陆川",
+      "民国县志",
+      "沙井村"
     ],
-    "summary": "古沙井堡位于陆川城南三十五至六十里，今为乌石镇沙井村一带，是清代民国《陆川县志》重点记载温姓科举与寿民的核心乡堡。",
-    "introduction": "沙井村位于玉林市陆川县乌石镇，乃清代至民国陆川县旧行政区划「沙井堡」之中心地带。据民国《陆川县志》卷四《舆地类》记载，沙井堡位于县城南三十五里至六十里，辖村甚众。清代该堡温姓族系繁衍昌盛，堡内大文村等地迭出嘉庆举人温保生及多户五代同堂高寿温氏，并与邻近良田、乌石诸村温氏遥相呼应，构成陆川中南部客家温氏密集分布片区。",
+    "summary": "沙井堡在县南四十里。堡内大文村的温姓人家不能直接归入今天的沙井村。",
+    "introduction": "沙井堡在县南四十里。堡内大文村的温姓人家不能直接归入今天的沙井村。\n\n现有资料不能确认本村温姓居住或迁入年代。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "待核",
-      "locationNote": "陆川县乌石镇",
-      "description": "清代；待核；古沙井堡核心村落，具体现存温氏祖屋待实地走访"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清代陆川古沙井堡温姓聚落群核心片区，今对应乌石镇沙井村及周边自然屯。",
-      "generationPoem": [],
-      "generationPoemNote": "待核"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "《陆川县志》卷四及人物卷载沙井堡城南三十五至",
-        "detail": "《陆川县志》卷四及人物卷载沙井堡城南三十五至六十里，为陆川温姓望族主要乡堡之一。"
-      },
-      {
-        "period": "民国三十年（1941）为大官村",
-        "title": "建制沿革",
-        "detail": "属沙井乡"
-      },
-      {
-        "period": "1984年",
-        "title": "建制沿革",
-        "detail": "改称沙井村民委员会，属乌石镇"
-      },
-      {
-        "period": "1987年",
-        "title": "建制沿革",
-        "detail": "改称沙井村公所，7 月析出部分辖域设乌石街"
-      },
-      {
-        "period": "1995年",
-        "title": "建制沿革",
-        "detail": "复称沙井村民委员会"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
@@ -2634,54 +2498,44 @@
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷四《舆地类》（沙井堡建置与村庄）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷四《舆地类》（沙井堡建置与村庄）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079108-67658_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B%E9%96%93%281912-1949%29_%E5%8D%B7%E5%85%AD.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第2页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=2",
+        "grade": "A",
+        "summary": "沙井堡在县南四十里。"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 陆川县乌石镇沙井村（古沙井堡温氏聚落片区）",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=560282a3206b861b7cc327661fa763e9&year=0",
-        "date": "2026-12-18",
+        "title": "国家地名信息库 · 沙井村",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45092210821610000014（行政村）；来历：因传说得名。；含义：传沙井明末由陈氏迁建，因其在岭边挖有一口井，井水喷出后，带出较多的泥沙，故名。；沿革：民国三十年（1941）为大官村，属沙井乡。1950 年属陆川县第六区。1952 年 4 月设沙井乡，属",
-        "grade": "A"
+        "grade": "A",
+        "summary": "标准地名代码 45092210821610000014（行政村）；来历：因传说得名。；含义：传沙井明末由陈氏迁建，因其在岭边挖有一口井，井水喷出后，带出较多的泥沙，故名。；沿革：民国三十年（1941）为大官村，属沙井乡。1950 年属陆川县第六区。1952 年 4 月设沙井乡，属陆川县第七区。1958 年 1 月改村，街头村并入，属乌石乡；9 月属红旗公社。1959 年 5 月属乌石公社。1961 年 6月改大队。1962 年 9 月改乡，属乌石区。1968 年 11 月复改大队，属乌石公社。1984年改称沙井村民委员会，属乌石镇。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=560282a3206b861b7cc327661fa763e9&year=0"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "古沙井堡疆域与温姓聚落背景",
-        "source": "民国《陆川县志》卷四《舆地类》",
+        "item": "古堡地名",
         "status": "已核原文",
-        "detail": "志载沙井堡在城南三十五里至六十里，结合卷十九人物卷确证其为清代陆川温姓核心乡堡之一。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079108-67658_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B%E9%96%93%281912-1949%29_%E5%8D%B7%E5%85%AD.pdf"
+        "source": "民国二十四年《陆川县志》卷4（PDF第2页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=2",
+        "detail": "沙井堡在县南四十里。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "现行地名及沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=560282a3206b861b7cc327661fa763e9&year=0",
         "detail": "标准地名代码 45092210821610000014（行政村）；来历：因传说得名。；含义：传沙井明末由陈氏迁建，因其在岭边挖有一口井，井水喷出后，带出较多的泥沙，故名。；沿革：民国三十年（1941）为大官村，属沙井乡。1950 年属陆川县第六区。1952 年 4 月设沙井乡，属陆川县第七区。1958 年 1 月改村，街头村并入，属乌石乡；9 月属红旗公社。1959 年 5 月属乌石公社。1961 年 6月改大队。1962 年 9 月改乡，属乌石区。1968 年 11 月复改大队，属乌石公社。1984年改称沙井村民委员会，属乌石镇。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=560282a3206b861b7cc327661fa763e9&year=0",
-        "detail": "传沙井明末由陈氏迁建，因其在岭边挖有一口井，井水喷出后，带出较多的泥沙，故名"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-nanzhong",
-    "name": "陆川县米场镇南中村（古南中堡温氏分布片区）",
+    "name": "陆川县米场镇南中村（古堡地名对照）",
     "aliases": [
-      "古南中堡",
       "南中村"
     ],
     "regionPath": [
@@ -2700,50 +2554,34 @@
       "precision": "exact",
       "note": "GeoNames 中国标准地名库村级实测坐标（南中村 · ID 9898877）"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "古南中堡",
-      "P4下沉村组"
+      "广西陆川",
+      "民国县志",
+      "南中村"
     ],
-    "summary": "古南中堡位于陆川城北二十里，今对应米场镇南中村一带，《陆川县志》将其与大袄、六良、沙井诸堡并列记载为县内温姓分布乡堡。",
-    "introduction": "南中村位于玉林市陆川县米场镇，历史上为陆川县城北二十里之古「南中堡」驻地。民国《陆川县志》舆地与物产、乡堡诸卷中，将南中堡与大袄堡、六良堡、沙井堡并列记述，系陆川北部客家村落密集地带，亦为陆川温姓传统分布乡堡之一。该片区与相邻的珊罗镇（古大袄堡）温姓聚落地理毗邻，具体温姓自然屯、祠堂及入迁世系尚待进一步查阅当地族谱与村志核实。",
+    "summary": "南中堡在县东北二十里。地名库记今南中得名于米场南部之中心，古堡与今村的范围尚需对照。",
+    "introduction": "南中堡在县东北二十里。地名库记今南中得名于米场南部之中心，古堡与今村的范围尚需对照。\n\n现有资料不能确认本村温姓居住或迁入年代。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "待核",
-      "locationNote": "陆川县米场镇",
-      "description": "待核；待核；古南中堡内具体温姓自然屯及祠堂待实地踏勘"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "陆川北部米场镇古南中堡温姓分布片区，具体房派与开基世系待核。",
-      "generationPoem": [],
-      "generationPoemNote": "待核"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "《陆川县志》载南中堡位于城北二十里，属县北传",
-        "detail": "《陆川县志》载南中堡位于城北二十里，属县北传统客家与温姓分布乡堡。"
-      },
-      {
-        "period": "明朝",
-        "title": "建制沿革",
-        "detail": "胡、陈、柯、梁姓人先后迁到此定居取名，沿用至今"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
@@ -2754,33 +2592,31 @@
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》（南中堡建置与乡堡分布记载）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》（南中堡建置与乡堡分布记载）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NLC403-312001079112-110553_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81%E4%B8%80.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第2页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=2",
+        "grade": "A",
+        "summary": "南中堡在县东北二十里。"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 陆川县米场镇南中村（古南中堡温氏分布片区）",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e5246835c502742e7bec2b8fabf00d44&year=0",
-        "date": "2026-12-18",
+        "title": "国家地名信息库 · 南中村",
         "publisher": "民政部《中国·国家地名信息库》",
+        "grade": "A",
         "summary": "标准地名代码 45092210222200000282（农村居民点）；来历：因地理位置而得名。；含义：因地处米场南部之中心点，故名南中。；沿革：明朝，胡、陈、柯、梁姓人先后迁到此定居取名，沿用至今。",
-        "grade": "A"
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e5246835c502742e7bec2b8fabf00d44&year=0"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "古南中堡乡堡记载",
-        "source": "民国《陆川县志》",
+        "item": "古堡地名",
         "status": "已核原文",
-        "detail": "载明南中堡位于陆川城北二十里（今米场镇南中村一带），与大袄、六良、沙井诸堡并见县志。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NLC403-312001079112-110553_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%8C%E5%8D%81%E4%B8%80.pdf"
+        "source": "民国二十四年《陆川县志》卷4（PDF第2页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=2",
+        "detail": "南中堡在县东北二十里。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "现行地名及沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=e5246835c502742e7bec2b8fabf00d44&year=0",
@@ -2788,108 +2624,107 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-liuliang",
-    "name": "陆川县古六良堡（上六莨・下六莨温氏分布片区）",
+    "name": "陆川县古六良堡",
     "aliases": [
-      "古六良堡",
-      "上六莨",
-      "下六莨"
+      "古六良堡"
     ],
     "regionPath": [
       "广西壮族自治区",
       "玉林市",
       "陆川县",
-      "清湖镇",
+      "乡镇待考",
       "古六良堡"
     ],
     "city": "玉林市",
     "district": "陆川县",
-    "town": "清湖镇",
+    "town": "乡镇待考",
     "coordinates": {
-      "lng": 110.2,
-      "lat": 22.05,
-      "precision": "town",
-      "note": "陆川清湖・古城交界古六良堡参考坐标"
+      "lng": 110.238,
+      "lat": 22.154,
+      "precision": "county",
+      "note": "陆川县域参考点，旧址待核。"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "古六良堡",
-      "P4下沉村组"
+      "广西陆川",
+      "民国县志",
+      "古六良堡"
     ],
-    "summary": "古六良堡辖上六莨、下六莨、横路塘等村，位于今陆川县清湖镇与古城镇交界一带，《陆川县志》列为县南温姓分布乡堡之一。",
-    "introduction": "六良堡为清代至民国陆川县南部旧乡堡建制，据民国《陆川县志》卷四《舆地类》载，其辖域包括上六莨、下六莨、横路塘等古村落，地处今清湖镇与古城镇交界丘陵谷地。志书人物与乡堡卷反映该堡存在温姓客家居民聚居分布，与相邻的清湖镇那若村温氏砖寨、良田镇温念三郎祖祠同属陆川南部客家温氏带。堡内温姓具体自然屯落点及世系族谱仍有待下沉田野核查。",
+    "summary": "县志记六良堡旧名六泠堡，在县东北二里。",
+    "introduction": "县志记六良堡旧名六泠堡，在县东北二里。\n\n上六莨、下六莨见于村庄表，尚缺将这里的温姓人家落实到具体村庄的材料。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "待核",
-      "locationNote": "陆川县清湖镇",
-      "description": "待核；待核；古六良堡温姓具体自然屯与宗祠待核"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清代民国陆川南部古六良堡温姓分布片区，具体村屯与房派待查谱核实。",
-      "generationPoem": [],
-      "generationPoemNote": "待核"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "《陆川县志》卷四载六良堡辖上六莨、下六莨、横",
-        "detail": "《陆川县志》卷四载六良堡辖上六莨、下六莨、横路塘等村，并见温姓分布记载。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-gx-yulin.jpg",
-        "caption": "桂东南玉林丘陵客家屋场区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "陆川地区风貌示意（AI 生成，非旧址实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷四《舆地类》（六良堡村庄记载）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷四《舆地类》（六良堡村庄记载）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第1页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=1",
+        "grade": "A",
+        "summary": "县志记六良堡旧名六泠堡，在县东北二里。"
+      },
+      {
+        "title": "民国二十四年《陆川县志》卷4（PDF第5页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=5",
+        "grade": "A",
+        "summary": "六良堡村庄表列有上六莨、下六莨。"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "古六良堡辖村与温姓分布线索",
-        "source": "民国《陆川县志》卷四《舆地类》",
+        "item": "古堡地名",
         "status": "已核原文",
-        "detail": "载明六良堡辖上六莨、下六莨、横路塘等村，属陆川南部温姓分布乡堡之一。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
+        "source": "民国二十四年《陆川县志》卷4（PDF第1页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=1",
+        "detail": "县志记六良堡旧名六泠堡，在县东北二里。"
+      },
+      {
+        "item": "村庄地名",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷4（PDF第5页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=5",
+        "detail": "六良堡村庄表列有上六莨、下六莨。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-guanxiang",
-    "name": "陆川县温泉镇古关厢堡温丰生科举望族宗支",
+    "name": "陆川县古关厢堡（温丰生居地待核）",
     "aliases": [
-      "古关厢堡温氏",
-      "温丰生思恩府教授支脉"
+      "古关厢堡"
     ],
     "regionPath": [
       "广西壮族自治区",
@@ -2907,62 +2742,34 @@
       "precision": "town",
       "note": "温泉镇（古县城关厢堡）参考坐标"
     },
-    "clusterGroup": "桂东南客家温氏",
-    "dialectGroup": "客家民系",
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
-      "玉林市",
-      "陆川县",
-      "客家温氏",
-      "玉林陆川",
-      "思恩府教授",
-      "清代科举望族",
-      "P4重点村档"
+      "广西陆川",
+      "民国县志",
+      "古关厢堡"
     ],
-    "summary": "清代陆川县城古关厢堡（今温泉镇城关片区）温氏书香望族，三代科名蝉联，出嘉庆举人思恩府教授温丰生及光绪岁贡温起鸿等。",
-    "introduction": "陆川县城旧称关厢堡，今属玉林市陆川县温泉镇城关片区（独立于现存档案东山村温屋队）。据民国《陆川县志》卷十三《仕宦》、卷十五《绅董》及卷十七《节烈》详载，清嘉庆年间城关温氏温丰生中式举人，官任广西思恩府教授，其父温光世、祖父温覃并膺貤赠文林郎之荣典；至清光绪年间，族中又有岁贡温起鸿（授义宁县训导）、岁贡温起瑞，以及廪生保举府经历温起敬，另有节妇温缮绪妻曾氏（子温培元）、温池妻杨氏见载县志，展现了清代陆川城厢温氏耕读传家、累世仕宦的深厚底蕴。",
+    "summary": "县志封赠记录列温覃、温光世，分别因孙和子温丰生任思恩府教授获赠文林郎。",
+    "introduction": "县志封赠记录列温覃、温光世，分别因孙和子温丰生任思恩府教授获赠文林郎。\n\n仕宦篇可查温丰生任职，但所核页未标明住宅所在。关厢堡是当时县治，温丰生一家是否居于此处仍待查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "待核（城关古关厢堡旧第待考）",
-      "locationNote": "玉林市陆川县温泉镇（古关厢堡）",
-      "description": "清代陆川县城古关厢堡温氏科举仕宦望族，温覃、温光世、温丰生祖孙三代获封文林郎与教职，光绪间又有岁贡生温起鸿补授江西义宁县训导。"
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "温覃（祖）—温光世（父）—温丰生（嘉庆举人，思恩府教授）",
-      "generationNumber": 3,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "清代陆川城关古关厢堡科举仕宦望族，以思恩府教授温丰生、义宁县训导温起鸿、府经历温起敬等最为著名。",
-      "generationPoem": [],
-      "generationPoemNote": "县志见「起」字辈（温起鸿、温起瑞、温起敬）及「培」字辈（温培元），完整派语待核",
-      "generationBase": "清代陆川古关厢堡科举世家见载三代直系（祖温覃—父温光世—子温丰生，同族光绪朝有岁贡温起鸿）"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清嘉庆年间",
-        "title": "温丰生中式举人，历任思恩府教授，父温光世、祖",
-        "detail": "温丰生中式举人，历任思恩府教授，父温光世、祖温覃貤赠文林郎。"
-      },
-      {
-        "period": "清光绪年间",
-        "title": "同族温起鸿以岁贡授义宁县训导，温起瑞中岁贡",
-        "detail": "同族温起鸿以岁贡授义宁县训导，温起瑞中岁贡，温起敬以廪生保举府经历。"
-      },
-      {
-        "period": "清嘉庆朝",
-        "title": "温丰生举人大挑历任教谕、学正、思恩府教授并貤赠祖父",
-        "detail": "民国《陆川县志》卷十三《仕宦上》及《封赠附》载：温丰生举人大挑二等，历任西林县教谕、西隆州学正、升思恩府教授；祖温覃（妻吕氏）、父温光世（妻范/冯氏）均貤赠文林郎、孺人。"
-      },
-      {
-        "period": "清光绪朝",
-        "title": "岁贡生温起鸿补授江西义宁县训导",
-        "detail": "民国《陆川县志》卷十三《仕宦上·光绪朝》载：温起鸿由岁贡生补授江西义宁县训导。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/gx-p4-yl-lc-guanxiang.jpg",
@@ -2973,79 +2780,53 @@
     ],
     "newsAndSources": [
       {
-        "title": "民国《陆川县志》卷十三《仕宦》（温丰生・温光世・温覃条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十三《仕宦》（温丰生・温光世・温覃条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷4（PDF第1页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=1",
+        "grade": "A",
+        "summary": "关厢堡为县治，附郭乡即关厢堡。"
       },
       {
-        "title": "民国《陆川县志》卷十五《绅董》（温起敬・温起鸿条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十五《绅董》（温起敬・温起鸿条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷13（PDF第13页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf#page=13",
+        "grade": "A",
+        "summary": "温丰生历任西林县教谕、西隆州学正。"
       },
       {
-        "title": "民国《陆川县志》卷十七《节烈》（温缮绪妻曾氏・温池妻杨氏条目）",
-        "publisher": "维基共享资源（民国陆川县志影印本）",
-        "date": "民国",
-        "summary": "民国《陆川县志》卷十七《节烈》（温缮绪妻曾氏・温池妻杨氏条目）",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NLC403-312001079112-90508_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%85%AB.pdf",
-        "grade": "A"
-      },
-      {
-        "title": "民国二十四年《陆川县志》仕宦与封赠卷（温覃、温光世、温丰生、温起鸿）",
-        "publisher": "国家图书馆藏·维基共享资源影印本",
-        "date": "2026-12-19",
-        "summary": "原书影印本完整记录温覃—温光世—温丰生三代仕宦貤赠及光绪岁贡温起鸿履历。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf",
-        "grade": "A"
-      },
-      {
-        "title": "民国二十四年《陆川县志》舆地村庄卷（关厢堡）",
-        "publisher": "国家图书馆藏·维基共享资源影印本",
-        "date": "2026-12-19",
-        "summary": "原书影印本确认陆川关厢堡清末民国疆域建置。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf",
-        "grade": "A"
+        "title": "民国二十四年《陆川县志》卷13（PDF第32页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf#page=32",
+        "grade": "A",
+        "summary": "县志封赠记录列温覃、温光世，分别因孙和子温丰生任思恩府教授获赠文林郎。两条未标关厢堡，暂作为县域人物资料。"
       }
     ],
     "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
     "findings": [
       {
-        "item": "嘉庆举人温丰生三代仕宦貤赠记录",
-        "source": "民国《陆川县志》卷十三《仕宦》",
+        "item": "古地名",
         "status": "已核原文",
-        "detail": "确载温丰生中嘉庆举人，官思恩府教授，父温光世、祖温覃并貤赠文林郎。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+        "source": "民国二十四年《陆川县志》卷4（PDF第1页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=1",
+        "detail": "关厢堡为县治，附郭乡即关厢堡。"
       },
       {
-        "item": "光绪岁贡温起鸿、温起瑞、廪生温起敬记载",
-        "source": "民国《陆川县志》卷十五《绅董》",
+        "item": "仕宦记录",
         "status": "已核原文",
-        "detail": "详载温起鸿授义宁县训导、温起瑞为岁贡、温起敬以廪生保举府经历。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+        "source": "民国二十四年《陆川县志》卷13（PDF第13页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf#page=13",
+        "detail": "温丰生历任西林县教谕、西隆州学正。"
       },
       {
-        "item": "世系",
-        "source": "民国二十四年（1935）《陆川县志》卷十三《仕宦上·封赠附》",
+        "item": "封赠记录",
         "status": "已核原文",
-        "detail": "国家图书馆藏《陆川县志》原书扫描本详载温覃（妻吕氏）、温光世（妻范/冯氏）因孙/子温丰生官思恩府教授貤赠文林郎、孺人；温丰生历任西林县教谕、西隆州学正、思恩府教授；光绪朝岁贡温起鸿补授江西义宁县训导。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf"
-      },
-      {
-        "item": "村名区划",
-        "source": "民国二十四年（1935）《陆川县志》卷四《舆地类三·村庄》",
-        "status": "已核原文",
-        "detail": "确认清代至民国陆川县城建置为关厢堡（设关厢堡公局、团总），即今温泉镇城关片区。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf"
+        "source": "民国二十四年《陆川县志》卷13（PDF第32页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NLC403-312001079112-90463_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%80%E5%8D%81%E5%9B%9B.pdf#page=32",
+        "detail": "县志封赠记录列温覃、温光世，分别因孙和子温丰生任思恩府教授获赠文林郎。两条未标关厢堡，暂作为县域人物资料。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p4-yl-lc-zhaoxi",
@@ -4420,5 +4201,143 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "gx-yl-lc-yangdipo",
+    "name": "陆川县塘域堡秧地坡寨",
+    "aliases": [
+      "秧地坡",
+      "下街甲秧地坡"
+    ],
+    "regionPath": [
+      "广西壮族自治区",
+      "玉林市",
+      "陆川县",
+      "乡镇待考",
+      "秧地坡寨"
+    ],
+    "city": "玉林市",
+    "district": "陆川县",
+    "town": "乡镇待考",
+    "coordinates": {
+      "lng": 110.238,
+      "lat": 22.154,
+      "precision": "county",
+      "note": "陆川县域参考点，旧址待核。"
+    },
+    "clusterGroup": "陆川县",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "陆川",
+      "温姓筑寨",
+      "塘域堡"
+    ],
+    "summary": "塘域堡下街甲的温姓族人用宗族共有财产捐建了秧地坡寨。寨墙下部用石，上部砌砖，里面建有住宅。",
+    "introduction": "塘域堡下街甲的温姓族人用宗族共有财产捐建了秧地坡寨。寨墙下部用石，上部砌砖，里面建有住宅。\n\n县志村庄表两次出现秧地坡，寨堡篇明确指向塘域堡下街甲。前一条光裕寨建有家庙，不能移作秧地坡的宗祠记录。建寨年份和今属村庄待考。",
+    "ancestralHall": {
+      "shrineName": "待考",
+      "hallName": "待考",
+      "description": "",
+      "locationNote": ""
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [],
+    "images": [
+      {
+        "url": "/images/archive/gx-yl-lc-yangdipo.jpg",
+        "kind": "historical_doc",
+        "source": "国家图书馆藏民国二十四年《陆川县志》卷六第十八叶",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=18",
+        "caption": "卷六寨堡篇局部。秧地坡寨见左起第三、二栏，非遗址实拍。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "民国二十四年《陆川县志》卷4（PDF第14页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=14",
+        "grade": "A",
+        "summary": "村庄表另有同名秧地坡，不能只按名称认定寨址。"
+      },
+      {
+        "title": "民国二十四年《陆川县志》卷4（PDF第16页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=16",
+        "grade": "A",
+        "summary": "塘域堡村庄名录从本页开始，接下页。"
+      },
+      {
+        "title": "民国二十四年《陆川县志》卷4（PDF第17页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=17",
+        "grade": "A",
+        "summary": "塘域堡村庄续表有秧地坡。"
+      },
+      {
+        "title": "民国二十四年《陆川县志》卷6（PDF第18页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=18",
+        "grade": "A",
+        "summary": "塘域堡下街甲秧地坡温姓合族出资筑寨供居住，寨宽八十方丈，高一丈余，内建住宅。"
+      },
+      {
+        "title": "民国二十四年《陆川县志》卷三山川下（PDF第6页）",
+        "publisher": "国家图书馆藏本（维基共享资源）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/NLC403-312001079112-90378_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E5%9B%9B.pdf#page=6",
+        "grade": "A",
+        "summary": "下街甲河条记河流从塘域堡诸坑发源，向西南流经秧地坡、长蛇坡。"
+      }
+    ],
+    "auditGroup": "P4.1 广西桂东南客家核心大县下沉",
+    "findings": [
+      {
+        "item": "同名地名辨析",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷4（PDF第14页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=14",
+        "detail": "村庄表另有同名秧地坡，不能只按名称认定寨址。"
+      },
+      {
+        "item": "历史地名",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷4（PDF第16页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=16",
+        "detail": "塘域堡村庄名录从本页开始，接下页。"
+      },
+      {
+        "item": "村庄地名",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷4（PDF第17页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NLC403-312001079112-90379_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%BA%94.pdf#page=17",
+        "detail": "塘域堡村庄续表有秧地坡。"
+      },
+      {
+        "item": "温姓居住",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷6（PDF第18页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NLC403-312001079112-110760_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E4%B8%83.pdf#page=18",
+        "detail": "塘域堡下街甲秧地坡温姓合族出资筑寨供居住，寨宽八十方丈，高一丈余，内建住宅。"
+      },
+      {
+        "item": "河道地名对照",
+        "status": "已核原文",
+        "source": "民国二十四年《陆川县志》卷三山川下（PDF第6页）",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/NLC403-312001079112-90378_%E9%99%B8%E5%B7%9D%E7%B8%A3%E8%AA%8C_%E6%B0%91%E5%9C%8B24%E5%B9%B4%281935%29_%E5%8D%B7%E5%9B%9B.pdf#page=6",
+        "detail": "下街甲河条记河流从塘域堡诸坑发源，向西南流经秧地坡、长蛇坡。"
+      }
+    ],
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-23"
   }
 ]

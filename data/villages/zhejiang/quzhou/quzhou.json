@@ -269,7 +269,7 @@
   },
   {
     "id": "zj-p4-qz-ly-shihukou",
-    "name": "衢州市龙游县沐尘畲族乡狮虎口村（闽西上杭茶地客家温氏聚落）",
+    "name": "龙游县沐尘畲族乡狮虎口村",
     "aliases": [
       "狮虎口村",
       "沐尘狮虎口"
@@ -290,104 +290,70 @@
       "precision": "exact",
       "note": "民政部国家地名信息库实体坐标（狮虎口，代码 33082520422200000064）"
     },
-    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "clusterGroup": "浙西南客家调查",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "多姓合居含温姓",
     "tags": [
-      "浙江省",
-      "衢州市",
       "龙游县",
-      "浙江温氏",
-      "衢州龙游",
-      "闽西上杭客家",
-      "学术田野实证",
-      "P4重点村档"
+      "沐尘畲族乡",
+      "客家话调查"
     ],
-    "summary": "《全球客家研究》学术田野调查实证：清初福建上杭茶地乡田地坑迁入的曾氏、温氏聚居于龙游县沐尘畲族乡狮虎口村，约400余人。",
-    "introduction": "狮虎口村地处浙江省衢州市龙游县南部山区沐尘畲族乡，紧邻丽水遂昌北界。据国立阳明交通大学客家文化学院《全球客家研究》发表的浙西南客家话田野调查论文实证，清代初期因浙西南山区人烟稀少，大量闽西汀州府上杭县客民翻越仙霞岭先入遂昌北部，再北迁龙游南部山区。当地族谱明确记载，狮虎口村的温氏与曾氏均祖籍福建上杭县茶地乡田地坑，聚居人口约400余人，至今仍完整保留上杭中部茶地、白砂口音的客家话，是浙西客家温氏极其珍贵的活态聚落标本。",
+    "summary": "地名库记载狮虎口主姓温，清康熙年间从福建上杭迁入。",
+    "introduction": "地名库记载狮虎口主姓温，清康熙年间从福建上杭迁入。\n\n吴中杰的田野调查记曾、温两姓聚居，共四百多人。文中另述上杭茶地乡田地坑的曾、温两姓，尚不能逐户对应到狮虎口。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "浙江省衢州市龙游县沐尘畲族乡狮虎口村",
-      "description": "位于衢州龙游县南部山区沐尘畲族乡，为浙西著名闽西客家方言岛聚落，台湾阳明交通大学客家文化学院田野调查确证当地客家温氏、曾氏系明清自福建汀州府上杭县茶地、白砂迁入，至今保留闽西客家方言与民俗。"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "清初自福建汀州府上杭县茶地乡田地坑迁入龙游沐尘狮虎口之客家温氏先祖",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清初由福建上杭县茶地乡田地坑经遂昌北部迁入龙游沐尘狮虎口村的纯客家温氏聚落，保留上杭客语。",
-      "generationPoem": [],
-      "generationBase": "据方言人类学与龙游南部客家谱牒田野调查，系明清时期福建汀州府上杭县中部茶地、白砂一带迁入浙西龙游沐尘山区的太原堂客家温氏"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
       "from": [
         {
-          "place": "福建汀州府上杭县茶地乡田地坑",
-          "dynastyOrPeriod": "清代初期",
-          "detail": "清初由福建上杭县茶地乡田地坑经遂昌北部迁入龙游沐尘狮虎口村的纯客家温氏聚落，保留上杭客语。"
+          "place": "福建上杭",
+          "dynastyOrPeriod": "清康熙年间",
+          "detail": "地名库记载狮虎口主姓温，清康熙年间从福建上杭迁入。"
         }
       ],
       "to": []
     },
     "timeline": [
       {
-        "period": "清代初期",
-        "title": "福建上杭茶地乡田地坑温氏、曾氏客民翻越仙霞岭",
-        "detail": "福建上杭茶地乡田地坑温氏、曾氏客民翻越仙霞岭迁入龙游沐尘狮虎口村定居。"
-      },
-      {
-        "period": "当代",
-        "title": "《全球客家研究》田野调查确认该村曾、温二姓聚",
-        "detail": "《全球客家研究》田野调查确认该村曾、温二姓聚居约400余人，仍通行上杭口音客家话。"
-      },
-      {
-        "period": "明末清初",
-        "title": "闽西上杭茶地客家温氏迁居龙游沐尘狮虎口形成客家方言岛",
-        "detail": "据阳明交大客家文化学院吴中杰对浙江西南部客家话与族谱的田野调查，龙游沐尘畲族乡狮虎口温氏、曾氏源自福建上杭茶地、白砂，至今留存闽西客家方言岛。"
+        "period": "清康熙年间",
+        "title": "温姓迁居狮虎口",
+        "detail": "地名库记载狮虎口主姓温，清康熙年间从福建上杭迁入。"
       }
     ],
     "images": [
       {
         "url": "/images/ai/villages/zj-p4-qz-ly-shihukou.jpg",
-        "caption": "衢州市龙游县沐尘畲族乡狮虎口村（闽西上杭茶地客家温氏聚落）风貌示意（AI 写实，非现场实拍）",
+        "caption": "龙游沐尘山村风貌示意（AI 生成，非实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "浙西南客家话与龙游沐尘狮虎口、坑头温氏聚落田野调查",
-        "publisher": "国立阳明交通大学《全球客家研究》",
-        "date": "2022",
-        "summary": "浙西南客家话与龙游沐尘狮虎口、坑头温氏聚落田野调查",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
-        "grade": "A"
-      },
-      {
-        "title": "浙西南遂昌、龙游客家温姓迁徙分布考",
-        "publisher": "客家通网",
-        "date": "2023",
-        "summary": "浙西南遂昌、龙游客家温姓迁徙分布考",
-        "url": "https://wap.kejiatong.com/funny/2022-08-04/12265.html",
-        "grade": "B"
-      },
-      {
-        "title": "民政部《中国·国家地名信息库》 · 衢州市龙游县沐尘畲族乡狮虎口村（闽西上杭茶地客家温氏聚落）",
+        "title": "民政部《中国·国家地名信息库》",
         "publisher": "民政部《中国·国家地名信息库》",
-        "date": "2026-12-18",
-        "summary": "标准地名代码 33082520422200000064（农村居民点）；来历：该地名形成于清康熙年间，以所居住地的地形名之，名称沿用至今。1984年第一次全国地名普查期间收录。；含义：因左山像狮，右山像虎故名狮虎口。；沿革：主姓温，清康熙年间从福建上杭迁入。",
+        "summary": "地名库记载狮虎口主姓温，清康熙年间从福建上杭迁入。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
         "grade": "A"
+      },
+      {
+        "title": "吴中杰《浙江西南部客家话的聚变和裂变》",
+        "publisher": "《全球客家研究》第4期（2015年）",
+        "grade": "B",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf#page=9",
+        "summary": "吴中杰的田野调查记曾、温两姓聚居，共四百多人。文中另述上杭茶地乡田地坑的曾、温两姓，尚不能逐户对应到狮虎口。"
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
     "findings": [
-      {
-        "item": "学术田野实证",
-        "source": "《全球客家研究》（nycu.edu.tw）",
-        "status": "已核原文",
-        "detail": "详载龙游县沐尘畲族乡狮虎口村有原籍福建上杭茶地乡田地坑的曾氏和温氏聚居，人口约400多人，保留上杭客语。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
-      },
       {
         "item": "国家标准地名建档与来历核实",
         "source": "民政部《中国·国家地名信息库》",
@@ -397,28 +363,21 @@
       },
       {
         "item": "温姓居住",
+        "source": "吴中杰《浙江西南部客家话的聚变和裂变》",
+        "status": "已核原文",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf#page=9",
+        "detail": "田野调查记录狮虎口曾、温两姓聚居，共四百多人。"
+      },
+      {
+        "item": "温姓迁入",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
-        "detail": "因左山像狮，右山像虎故名狮虎口。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=12d58e23849050cb99cab03f74f04b74&year=0",
-        "detail": "主姓温，清康熙年间从福建上杭迁入"
-      },
-      {
-        "item": "迁徙",
-        "source": "台湾阳明交通大学客家文化学院吴中杰学术论文《浙江西南部客家话的聚变与裂变》PDF",
-        "status": "已核原文",
-        "detail": "田野调查与族谱核对原文实证：衢州龙游县沐尘畲族乡狮虎口村及周边坑头村居住着福建汀州府上杭县（白砂、茶地等乡镇）迁入的客家温氏、曾氏、林氏宗族，保留鲜明闽西客家话特征。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
+        "detail": "地名库记载狮虎口主姓温，清康熙年间从福建上杭迁入。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "zj-p4-qz-ly-kengtou",
@@ -583,9 +542,9 @@
   },
   {
     "id": "zj-p4-qz-ly-xikou",
-    "name": "衢州市龙游县溪口镇南部山区客家温氏迁移带",
+    "name": "龙游县溪口镇（客家移民调查区）",
     "aliases": [
-      "龙游溪口客家片区"
+      "溪口镇片区"
     ],
     "regionPath": [
       "浙江省",
@@ -603,49 +562,32 @@
       "precision": "town",
       "note": "龙游县溪口镇参考坐标"
     },
-    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "clusterGroup": "浙西南客家调查",
     "dialectGroup": "客家民系",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "待考",
     "tags": [
-      "浙江省",
-      "衢州市",
       "龙游县",
-      "浙江温氏",
-      "衢州龙游",
       "溪口镇",
-      "汀州客民",
-      "P4扫村档案"
+      "客家话调查"
     ],
-    "summary": "民国《龙游县志·氏族志》及客家研究论文载清初福建汀州上杭、长汀客民经遂昌北界迁入龙游溪口南部山区，温氏系其中代表客姓。",
-    "introduction": "溪口镇位于龙游县南部灵山港流域，紧邻沐尘畲族乡与庙下乡，为龙游南部山区门户古镇。民国《龙游县志·氏族志》及客家学者关于浙西南移民的研究均指出，明末清初及耿精忠之乱后，龙游旧族损折颇多，移入南部山区（尤以溪口区及周边乡村）之客民“福建汀州人占十之七八”。据《全球客家研究》及客家通网调查，迁入遂昌北部的上杭、长汀客家温氏等姓进一步向龙游溪口、沐尘、庙下一线延伸，构成浙西显著的客家文化廊道。",
+    "summary": "吴中杰的调查把溪口等十个乡镇合列，迁入年代记为清康熙年间。",
+    "introduction": "吴中杰的调查把溪口等十个乡镇合列，迁入年代记为清康熙年间。\n\n文中在溪口点名吴、张、黄、冯等姓。明确提到温氏的狮虎口和坑头分别在沐尘畲族乡、詹家镇，不能移作溪口镇的居住证据。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "龙游县溪口镇"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核（清初福建汀州客民温氏）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "龙游南部溪口镇山区汀州客家移民核心走廊，连结遂昌北界与沐尘狮虎口、坑头温氏聚落。",
+      "branchName": "支系待考",
       "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建汀州府（上杭/长汀）经遂昌北界",
-          "dynastyOrPeriod": "清代初期",
-          "detail": "龙游南部溪口镇山区汀州客家移民核心走廊，连结遂昌北界与沐尘狮虎口、坑头温氏聚落。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代初期",
-        "title": "大批福建汀州客民迁入龙游南部溪口、沐尘、庙下",
-        "detail": "大批福建汀州客民迁入龙游南部溪口、沐尘、庙下山区垦殖定居。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-zj-lishui.jpg",
@@ -656,39 +598,22 @@
     ],
     "newsAndSources": [
       {
-        "title": "浙西南龙游南部溪口、沐尘客家移民研究",
-        "publisher": "国立阳明交通大学《全球客家研究》",
-        "date": "2022",
-        "summary": "浙西南龙游南部溪口、沐尘客家移民研究",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
-        "grade": "A"
-      },
-      {
-        "title": "民国《龙游县志·氏族志》与浙西南汀州客家移民考",
-        "publisher": "客家网",
-        "date": "2022",
-        "summary": "民国《龙游县志·氏族志》与浙西南汀州客家移民考",
-        "url": "https://www.hakkaonline.com/thread-138712-1-1.html",
-        "grade": "B"
-      },
-      {
-        "title": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月） · 衢州市龙游县溪口镇南部山区客家温氏迁移带",
+        "title": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月）",
         "publisher": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月）",
-        "date": "2026-12-19",
         "summary": "直接核验龙游县官方水域划定报告PDF原文，确载龙游县现辖2街道6镇7乡，包含溪口镇、沐尘畲族乡、庙下乡、大街乡等南部山区乡镇。",
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/d70fe03b7070486b82dfd69e61cf93f0.pdf",
         "grade": "A"
+      },
+      {
+        "title": "吴中杰《浙江西南部客家话的聚变和裂变》",
+        "publisher": "《全球客家研究》第4期（2015年）",
+        "grade": "B",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf#page=9",
+        "summary": "吴中杰的调查把溪口等十个乡镇合列，迁入年代记为清康熙年间。文中在溪口点名吴、张、黄、冯等姓。明确提到温氏的狮虎口和坑头分别在沐尘畲族乡、詹家镇，不能移作溪口镇的居住证据。"
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
     "findings": [
-      {
-        "item": "方志与学术研究",
-        "source": "《全球客家研究》及客家网",
-        "status": "已核原文",
-        "detail": "载清初福建上杭、长汀客民（含温氏）经遂昌北部移入龙游溪口、沐尘、庙下山区。",
-        "url": "https://www.hakkaonline.com/thread-138712-1-1.html"
-      },
       {
         "item": "村名区划核实",
         "source": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月）",
@@ -697,28 +622,28 @@
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/d70fe03b7070486b82dfd69e61cf93f0.pdf"
       },
       {
-        "item": "迁徙考证",
-        "source": "《全球客家研究》第4期（吴中杰《浙江西南部客家话的聚变和裂变》，2015年5月）",
+        "item": "区域方言调查",
+        "source": "吴中杰《浙江西南部客家话的聚变和裂变》",
         "status": "已核原文",
-        "detail": "直接核验《全球客家研究》PDF原文：表列“龙游溪口等10乡镇，清康熙年间自福建上杭迁入”，并确载毗邻溪口之沐尘畲族乡狮虎口为曾氏与温氏400余人客家聚居点，溪口局部地点仍有上杭移民吴、张、黄、冯等姓操客家话。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf#page=9",
+        "detail": "吴中杰的调查把溪口等十个乡镇合列，迁入年代记为清康熙年间。文中在溪口点名吴、张、黄、冯等姓。明确提到温氏的狮虎口和坑头分别在沐尘畲族乡、詹家镇，不能移作溪口镇的居住证据。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "zj-p4-qz-ly-zhanjia",
-    "name": "衢州市龙游县詹家镇（客家与温州方言岛温氏交汇带）",
+    "name": "龙游县詹家镇坑头村",
     "aliases": [
-      "龙游詹家片区"
+      "詹家镇坑头村"
     ],
     "regionPath": [
       "浙江省",
       "衢州市",
       "龙游县",
       "詹家镇",
-      "詹家镇片区"
+      "坑头村"
     ],
     "city": "衢州市",
     "district": "龙游县",
@@ -729,49 +654,32 @@
       "precision": "town",
       "note": "龙游县詹家镇参考坐标"
     },
-    "clusterGroup": "浙西衢州客家与古族温氏聚落",
+    "clusterGroup": "浙西南客家调查",
     "dialectGroup": "客家民系",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "多姓合居含温姓",
     "tags": [
-      "浙江省",
-      "衢州市",
       "龙游县",
-      "浙江温氏",
-      "衢州龙游",
       "詹家镇",
-      "移民方言岛",
-      "P4扫村档案"
+      "客家话调查"
     ],
-    "summary": "浙江省衢州市龙游县詹家镇兼有闽西客家温姓移民记录与温州移民方言岛聚落，是浙西多元方言与移民文化交汇节点。",
-    "introduction": "詹家镇位于浙江省衢州市龙游县东部，地处金衢盆地与丘陵结合带。在《全球客家研究》对龙游客家聚落的调查记录中，詹家一带被记为林氏、温氏客家后裔分布节点之一（并与沐尘坑头同源交织）；同时据龙游方言地理资料，詹家镇亦是龙游县内温州（瑞安、平阳等地）移民方言岛最为集中的乡镇。该镇在浙西人口迁移史上兼具闽西客家温氏与浙南移民交汇特征，镇内具体温姓自然村待进一步细核。",
+    "summary": "吴中杰的田野调查记詹家镇坑头村以林、温两姓为主，村中有五百多人。",
+    "introduction": "吴中杰的田野调查记詹家镇坑头村以林、温两姓为主，村中有五百多人。\n\n这一人数包括其他姓氏。沐尘畲族乡也有一个坑头村。论文合述几个家族的上杭原乡，未逐房确定詹家镇温氏出自白砂还是茶地。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "龙游县詹家镇"
+      "hallName": "待考",
+      "shrineName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "龙游詹家镇客家林、温移民记录与温州方言岛交汇片区。",
+      "branchName": "支系待考",
       "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建上杭 / 浙南移民",
-          "dynastyOrPeriod": "清代以来",
-          "detail": "龙游詹家镇客家林、温移民记录与温州方言岛交汇片区。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代—当代",
-        "title": "詹家镇汇聚闽西客家移民与温州移民方言村落，见",
-        "detail": "詹家镇汇聚闽西客家移民与温州移民方言村落，见载于《全球客家研究》与地方方言志。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-zj-lishui.jpg",
@@ -782,39 +690,22 @@
     ],
     "newsAndSources": [
       {
-        "title": "浙西南龙游客家方言与詹家、沐尘温氏调查",
-        "publisher": "国立阳明交通大学《全球客家研究》",
-        "date": "2022",
-        "summary": "浙西南龙游客家方言与詹家、沐尘温氏调查",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf",
-        "grade": "A"
-      },
-      {
-        "title": "龙游县方言与詹家镇外来移民村落概况",
-        "publisher": "维基百科",
-        "date": "2024",
-        "summary": "龙游县方言与詹家镇外来移民村落概况",
-        "url": "https://zh.wikipedia.org/zh-cn/%E9%BE%99%E6%B8%B8%E5%8E%BF",
-        "grade": "A"
-      },
-      {
-        "title": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月） · 衢州市龙游县詹家镇（客家与温州方言岛温氏交汇带）",
+        "title": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月）",
         "publisher": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月）",
-        "date": "2026-12-19",
         "summary": "直接核验龙游县官方报告PDF原文，确证浙江省衢州市龙游县现行行政区划下辖詹家镇。",
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/d70fe03b7070486b82dfd69e61cf93f0.pdf",
         "grade": "A"
+      },
+      {
+        "title": "吴中杰《浙江西南部客家话的聚变和裂变》",
+        "publisher": "《全球客家研究》第4期（2015年）",
+        "grade": "B",
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf#page=9",
+        "summary": "吴中杰的田野调查记詹家镇坑头村以林、温两姓为主，村中有五百多人。这一人数包括其他姓氏。沐尘畲族乡也有一个坑头村。论文合述几个家族的上杭原乡，未逐房确定詹家镇温氏出自白砂还是茶地。"
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
     "findings": [
-      {
-        "item": "方言与族群记录",
-        "source": "《全球客家研究》",
-        "status": "已核原文",
-        "detail": "文献记录龙游詹家、沐尘一带分布有林氏与温氏客家聚落。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
-      },
       {
         "item": "村名区划核实",
         "source": "龙游县人民政府政务公开PDF《龙游县重要水域划定成果报告（报批稿）》（2021年4月）",
@@ -823,21 +714,14 @@
         "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2147/site/attach/0/d70fe03b7070486b82dfd69e61cf93f0.pdf"
       },
       {
-        "item": "温姓居住核实",
-        "source": "《全球客家研究》第4期（吴中杰《浙江西南部客家话的聚变和裂变》，2015年5月）",
+        "item": "温姓居住",
+        "source": "吴中杰《浙江西南部客家话的聚变和裂变》",
         "status": "已核原文",
-        "detail": "直接核验《全球客家研究》学术调查PDF原文：“詹家镇的坑头村林氏和温氏为主，有500多人”，将龙游詹家镇温姓精准落实至“坑头村”具体村落，至今仍保留客家话。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
-      },
-      {
-        "item": "迁徙考证",
-        "source": "《全球客家研究》第4期（吴中杰《浙江西南部客家话的聚变和裂变》，2015年5月）",
-        "status": "已核原文",
-        "detail": "直接核验论文原文：“总之现在还说客语的，就是林、曾、温几个家族，他们的原乡在上杭中部白砂及茶地乡”，以一手田野语言学调查坐实龙游詹家镇坑头村温氏自福建汀州府上杭县白砂、茶地乡迁入之准确原乡。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf"
+        "url": "https://ghk.hakka.nycu.edu.tw/word/%E5%90%B3%E4%B8%AD%E6%9D%B04-0.pdf#page=9",
+        "detail": "吴中杰的田野调查记詹家镇坑头村以林、温两姓为主，村中有五百多人。这一人数包括其他姓氏。沐尘畲族乡也有一个坑头村。论文合述几个家族的上杭原乡，未逐房确定詹家镇温氏出自白砂还是茶地。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   }
 ]

@@ -163,7 +163,12 @@ export const LineagePage: React.FC = () => {
       : lineageData.graphNodes;
     const nodeIds = new Set(nodes.map((n) => n.id));
     const edges = lineageData.graphEdges.filter((e) => nodeIds.has(e.source) && nodeIds.has(e.target));
-    return { visibleNodes: nodes, visibleEdges: edges };
+    // 范围视图仅展示在本范围内有连线的节点。全部视图仍供搜索定位独立档案。
+    const connected = new Set(edges.flatMap(e => [e.source, e.target]));
+    return {
+      visibleNodes: keepCategories ? nodes.filter(n => connected.has(n.id)) : nodes,
+      visibleEdges: edges,
+    };
   }, [lineageData, graphScope, focusSubgraph, selectedNodeId]);
 
   const matchedGraphNodes = useMemo(() => {

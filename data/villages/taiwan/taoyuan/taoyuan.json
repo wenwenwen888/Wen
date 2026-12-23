@@ -79,20 +79,11 @@
           "place": "广东惠州府陆丰县吉溪乡",
           "dynastyOrPeriod": "清代",
           "detail": "十五世渡台祖温玉英（玉英公）自广东陆丰吉溪乡渡台，后裔定居桃园杨梅瑞原、上田、田心子与新屋一带。",
-          "graphLabel": "陆丰吉溪渡台杨梅",
-          "findingItem": "国图馆藏杨梅温氏太原堂族谱"
+          "graphLabel": "谱目记陆丰吉溪至杨梅",
+          "findingItem": "国图馆藏玉英公派资料"
         }
       ],
-      "to": [
-        {
-          "place": "台湾桃园市新屋区与苗栗、彰化等地",
-          "dynastyOrPeriod": "清中后期至现代",
-          "villageId": "tw-ty-lt",
-          "detail": "《太原堂世系族谱》载玉英公派下除杨梅外，亦分居新屋及苗栗、彰化等处。",
-          "graphLabel": "分迁新屋及中北部",
-          "findingItem": "国图馆藏杨梅温氏太原堂族谱"
-        }
-      ]
+      "to": []
     },
     "timeline": [
       {
@@ -116,10 +107,10 @@
     ],
     "newsAndSources": [
       {
-        "title": "台湾国家图书馆典藏：《（温氏）太原堂世系族谱》（杨梅玉英公派等）",
+        "title": "玉英公派溫氏10大房族譜資料3",
         "publisher": "台湾国家图书馆（NCL）",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ff47de9fd8d743a0a0a7fd91c38acc03fDMxNTAy0.pGrBOXXNos2Oy3NJ3E21XwTBFqQQWcdvncX3nT9CURA_&page=609&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage=",
-        "summary": "官方国家图书馆家谱数位典藏，记录陆丰吉溪十三世温心日、十五世来台祖温玉英及杨梅瑞原、上田、田心子派下世系。",
+        "summary": "《玉英公派溫氏10大房族譜資料3》载来台祖十五世温玉英，原籍陆丰吉溪，范围为桃园杨梅。新屋是资料提供地点。",
         "grade": "A"
       },
       {
@@ -141,11 +132,11 @@
     "auditGroup": "全国深挖 · 港澳台琼",
     "findings": [
       {
-        "item": "国图馆藏杨梅温氏太原堂族谱",
+        "item": "国图馆藏玉英公派资料",
         "source": "台湾国家图书馆（NCL）",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ff47de9fd8d743a0a0a7fd91c38acc03fDMxNTAy0.pGrBOXXNos2Oy3NJ3E21XwTBFqQQWcdvncX3nT9CURA_&page=609&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage=",
-        "status": "已核原文",
-        "detail": "国家图书馆家谱系统确认十五世温玉英公源自陆丰吉溪，后裔聚居杨梅瑞原、上田及田心子一带。"
+        "status": "谱目待核",
+        "detail": "《玉英公派溫氏10大房族譜資料3》载来台祖十五世温玉英，原籍陆丰吉溪，范围为桃园杨梅。新屋是资料提供地点。"
       },
       {
         "item": "杨梅三湖文春公派下印证",
@@ -163,7 +154,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-ty-lt",
@@ -284,11 +275,11 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p3-ty-gy-dh",
-    "name": "观音区大堀里温屋与俊明公派下宗亲聚落（觀音大堀里溫屋）",
+    "name": "桃园市观音区大堀里温屋（地名线索）",
     "province": "台湾省",
     "city": "桃园市",
     "district": "观音区",
@@ -304,104 +295,84 @@
       "lng": 121.1328,
       "lat": 25.0085,
       "precision": "town",
-      "note": "定位于桃园市观音区大堀里大富路一带传统温屋聚落及观音区新富路俊明公宗亲会片区"
+      "note": "观音区片区参考点，未核实温屋所在范围。"
     },
-    "clusterGroup": "桃竹苗客家温氏群落",
+    "clusterGroup": "桃园观音",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "观音温屋",
-      "俊明公派下",
-      "社团法人宗亲会",
       "大堀里",
-      "海陆客家"
+      "温屋地名",
+      "观音区"
     ],
-    "summary": "桃园市观音区大堀里保留传统血缘地名「温屋」，且观音区依法登记有「社团法人桃园市温氏俊明公派下宗亲会」（主事务所设于新富路一段），为桃园沿海客庄核心温氏聚落。",
-    "introduction": "观音区位于桃园市西北部沿海台地，清代以来为粤籍客民农耕陂塘区。大堀里（旧称大堀村/下大堀庄）境内保留传统聚落地名「温屋」（邻近大富路35巷一带），见证早期温姓宗族聚居筑屋的历史格局。同时，观音区新富路一段设有经法院登记立案之「社团法人桃园市温氏俊明公派下宗亲会」，奉来台开基祖俊明公为始祖，致力于编纂宗谱、祭祀祖先与凝聚观音、新屋、中坜交界一带温氏宗亲。",
+    "summary": "桃园市观音区有大堀里，街道索引在大富路附近标出温屋。温屋的范围、得名缘由和居民姓氏还待查证。",
+    "introduction": "桃园市观音区有大堀里，街道索引在大富路附近标出温屋。温屋的范围、得名缘由和居民姓氏还待查证。\n\n另有温氏俊明公派下宗亲会在观音区登记，事务所在新富路。登记公告提到编纂宗谱的宗旨，未说明会员与大堀里温屋的关系。",
     "ancestralHall": {
-      "hallName": "大堀里温屋公厅 / 温氏俊明公派下宗亲会",
-      "shrineName": "桃园市观音区大堀里温屋公厅暨温氏俊明公派下宗亲会",
-      "locationNote": "桃园市观音区大堀里大富路一带及新富路一段",
-      "description": "桃园观音区大堀里长期为温屋聚居地，设有大堀里温屋公厅及温氏俊明公派下宗亲会；至当代大堀里基层自治与社区营造亦仍由当地温氏族人主导，见2022年（民国111年）中央选举委员会桃园市观音区大堀里选举公报官方档案。"
+      "hallName": "待考",
+      "shrineName": "待考",
+      "locationNote": ""
     },
     "lineage": {
-      "founder": "温俊明（俊明公，观音派下开基祖）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "桃园观音开基祖俊明公派下",
-      "branchId": "branch-tw-tyh-lf",
-      "branchName": "桃竹海陆客属温氏支系"
+      "branchId": "",
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省惠州府陆丰县等粤东原乡",
-          "detail": "粤籍客民渡台入垦桃园沿海观音大堀、新富一带陂塘农田。",
-          "dynastyOrPeriod": "清代乾隆至嘉庆年间",
-          "ancestor": "温俊明（俊明公）等先祖"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清代中后期",
-        "title": "观音大堀里形成「温屋」聚落",
-        "detail": "温氏族人聚居大堀庄并形成以姓氏命名的「温屋」传统客庄聚落。"
-      },
-      {
-        "period": "现代",
-        "title": "成立社团法人桃园市温氏俊明公派下宗亲会",
-        "detail": "于桃园市观音区新富路一段完成法人登记，系统传承俊明公祖德与宗谱。"
-      },
-      {
-        "period": "2022年（民国111年）",
-        "title": "大堀里地方选举公报印证温氏宗族当代基层深耕",
-        "detail": "中央选举委员会民国111年桃园市观音区大堀里里长选举公报实录温氏族人长期担任大堀里里长及大堀社区发展协会理事长，见证温屋聚落当代延续力。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
-        "title": "司法院法人登记公告：社团法人桃园市温氏俊明公派下宗亲会",
-        "publisher": "中华民国司法院（judicial.gov.tw）",
-        "summary": "载明主事务所位于桃园市观音区新富路一段，以传承来台开基祖俊明公精神及编纂宗谱为宗旨。",
-        "url": "https://www.judicial.gov.tw/tw/cp-144-1582675-4862c-1.html",
+        "title": "观音区各里联络资讯",
+        "publisher": "桃园市观音区公所",
+        "url": "https://www.guanyin.tycg.gov.tw/cp.aspx?n=6950",
+        "summary": "观音区公所的里别名录列有大堀里。",
         "grade": "A"
       },
       {
         "title": "桃园市观音区大堀里「温屋」传统聚落地名记录",
-        "publisher": "台湾地理地名资料索引（openalfa.com）",
-        "summary": "记载观音区大堀里大富路35巷一带传统聚落地名「温屋」。",
+        "publisher": "OpenAlfa 街道索引",
         "url": "https://taiwanjiedao.openalfa.com/%E8%A1%97%E9%81%93/%E5%A4%A7%E5%AF%8C%E8%B7%AF35%E5%B7%B78%E5%BC%84-%E6%BA%AB%E5%B1%8B-%E5%A4%A7%E5%A0%80%E9%87%8C-%E8%A7%80%E9%9F%B3%E5%8D%80",
-        "grade": "B"
+        "summary": "大富路附近的温屋标注仍待地方地名志复核。",
+        "grade": "C"
       },
       {
-        "title": "民国111年桃园市观音区大堀里里长选举公报",
-        "publisher": "台湾中央选举委员会",
-        "date": "2022-11-01",
-        "summary": "官方选举公报佐证观音大堀里温氏在当地里政与社区发展协会之长期传承。",
-        "url": "https://eebulletin.cec.gov.tw/111/04%E6%A1%83%E5%9C%92%E5%B8%82/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%A7%80%E9%9F%B3%E5%8D%80/%E6%A1%83%E5%9C%92%E5%B8%82%E8%A7%80%E9%9F%B3%E5%8D%80%E5%A4%A7%E5%A0%80%E9%87%8C.pdf",
+        "title": "司法院法人登记公告：社团法人桃园市温氏俊明公派下宗亲会",
+        "publisher": "中华民国司法院（judicial.gov.tw）",
+        "url": "https://www.judicial.gov.tw/tw/cp-144-1582675-4862c-1.html",
+        "summary": "法院公告记温氏俊明公派下宗亲会于2026年7月17日登记，主事务所在观音区新富路一段，未列大堀里温屋。",
         "grade": "A"
       }
     ],
     "findings": [
       {
-        "item": "观音区大堀里温屋与俊明公派下法人宗亲会双重核证",
-        "source": "司法院法人登记系统及地名资料",
-        "status": "公开网页核证",
-        "url": "https://www.judicial.gov.tw/tw/cp-144-1582675-4862c-1.html",
-        "detail": "确认观音区大堀里温屋聚落与观音区俊明公派下法人宗亲会，填补观音区空白。"
+        "item": "大堀里区划",
+        "detail": "观音区公所的里别名录列有大堀里。",
+        "url": "https://www.guanyin.tycg.gov.tw/cp.aspx?n=6950",
+        "source": "桃园市观音区公所",
+        "status": "已核原文"
       },
       {
-        "item": "温姓居住",
-        "source": "台湾中央选举委员会《民国111年桃园市观音区大堀里里长选举公报》",
-        "status": "已核原文",
-        "detail": "官方选举公报直接证实观音区大堀里温姓长期主理社区发展协会与里政，与大堀里温屋传统聚落相互印证。",
-        "url": "https://eebulletin.cec.gov.tw/111/04%E6%A1%83%E5%9C%92%E5%B8%82/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%A7%80%E9%9F%B3%E5%8D%80/%E6%A1%83%E5%9C%92%E5%B8%82%E8%A7%80%E9%9F%B3%E5%8D%80%E5%A4%A7%E5%A0%80%E9%87%8C.pdf"
+        "item": "温屋地名",
+        "detail": "大富路附近的温屋标注仍待地方地名志复核。",
+        "url": "https://taiwanjiedao.openalfa.com/%E8%A1%97%E9%81%93/%E5%A4%A7%E5%AF%8C%E8%B7%AF35%E5%B7%B78%E5%BC%84-%E6%BA%AB%E5%B1%8B-%E5%A4%A7%E5%A0%80%E9%87%8C-%E8%A7%80%E9%9F%B3%E5%8D%80",
+        "source": "OpenAlfa 街道索引",
+        "status": "二手资料待核"
+      },
+      {
+        "item": "同区宗亲会登记",
+        "detail": "法院公告记温氏俊明公派下宗亲会于2026年7月17日登记，主事务所在观音区新富路一段，未列大堀里温屋。",
+        "url": "https://www.judicial.gov.tw/tw/cp-144-1582675-4862c-1.html",
+        "source": "中华民国司法院（judicial.gov.tw）",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/ai/villages/tw-p3-ty-gy-dh.jpg",

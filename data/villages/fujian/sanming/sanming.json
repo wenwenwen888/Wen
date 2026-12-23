@@ -792,8 +792,8 @@
       "宁化县",
       "村情资料"
     ],
-    "summary": "《宁化县志》姓氏构成表把中沙石门山列为温氏定居地，记迁入时间为唐广明元年，来源地为石城双井。",
-    "introduction": "《宁化县志》姓氏构成表把中沙石门山列为温氏定居地，记迁入时间为唐广明元年，来源地为石城双井。\n\n表中迁入第一人一栏写作同保，资料依据是中沙石门山《温氏族谱》。其他谱目对父子迁入顺序另有说法，暂不据此确定世次，也不与曹坊温坊合并。",
+    "summary": "《宁化县志》表3-7记温姓于唐广明元年由石城双井迁入中沙石门山，迁入第一人写作同保。",
+    "introduction": "《宁化县志》表3-7记温姓于唐广明元年由石城双井迁入中沙石门山，迁入第一人写作同保。表末注明依据是中沙石门山《温氏族谱》。1994年谱目提要则写同保次子元夏迁到龙下里石门山，尚不能确定两份记录是否对应同一批迁居者。地名库另记宋代塘下人建村，未列姓氏。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -805,7 +805,14 @@
       "generationPoem": []
     },
     "migrations": {
-      "from": [],
+      "from": [
+        {
+          "place": "石城双井",
+          "dynastyOrPeriod": "唐广明元年",
+          "detail": "《宁化县志》表3-7记温姓于唐广明元年由石城双井迁入中沙石门山，迁入第一人写作同保。迁入者另有异说。",
+          "findingItem": "温姓与迁徙"
+        }
+      ],
       "to": []
     },
     "timeline": [],
@@ -822,7 +829,7 @@
         "title": "《宁化县志》卷三·姓氏构成",
         "publisher": "福建省地方志网站",
         "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E5%AE%81%E5%8C%96%E5%8E%BF%E5%BF%97/epub/ops/108.htm",
-        "summary": "《宁化县志》姓氏构成表把中沙石门山列为温氏定居地，记迁入时间为唐广明元年，来源地为石城双井。",
+        "summary": "《宁化县志》表3-7记温姓于唐广明元年由石城双井迁入中沙石门山，迁入第一人写作同保。表中另列宋末外迁至长汀、清流、龙岩及石城，未记外迁者姓名。",
         "grade": "B"
       },
       {
@@ -832,6 +839,21 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 35042420822200000045（农村居民点）；来历：因自然物体命名。；含义：原名葛藤窠 ，后因村后小河有两块天然大石，高丈余，似半开大门，河水从石门中流过，以石门和地处深山更名石门山。；沿革：始建于宋朝时期，由江西石城岩岭乡塘下人迁入建村，名称沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "《宁化太原温氏族谱》四册，温先效编",
+        "publisher": "华人寻根网",
+        "summary": "1994年谱目摘要记温同保次子温元夏迁至龙下里石门山，未见卷内原页。",
+        "url": "https://jiapulib.com/jiapu/44684",
+        "grade": "B"
+      },
+      {
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "文章将石门山列在元夏后裔的分布表内，另引中沙谱称元夏居邹家窠。分布表无法判定父子谁先迁到石门山。",
+        "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第五批",
@@ -841,25 +863,32 @@
         "source": "福建省地方志网站",
         "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E5%AE%81%E5%8C%96%E5%8E%BF%E5%BF%97/epub/ops/108.htm",
         "status": "已核原文",
-        "detail": "《宁化县志》姓氏构成表把中沙石门山列为温氏定居地，记迁入时间为唐广明元年，来源地为石城双井。"
+        "detail": "《宁化县志》表3-7记温姓于唐广明元年由石城双井迁入中沙石门山，迁入第一人写作同保。表中另列宋末外迁至长汀、清流、龙岩及石城，未记外迁者姓名。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "地名与聚落沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7e9e2de20516b41857d0097d500cb06d&year=0",
         "detail": "标准地名代码 35042420822200000045（农村居民点）；来历：因自然物体命名。；含义：原名葛藤窠 ，后因村后小河有两块天然大石，高丈余，似半开大门，河水从石门中流过，以石门和地处深山更名石门山。；沿革：始建于宋朝时期，由江西石城岩岭乡塘下人迁入建村，名称沿用至今。"
       },
       {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=7e9e2de20516b41857d0097d500cb06d&year=0",
-        "detail": "始建于宋朝时期，由江西石城岩岭乡塘下人迁入建村，名称沿用至今"
+        "item": "迁入者谱目异文",
+        "source": "华人寻根网",
+        "status": "谱目待核",
+        "detail": "1994年谱目摘要记温同保次子温元夏迁至龙下里石门山，未见卷内原页。",
+        "url": "https://jiapulib.com/jiapu/44684"
+      },
+      {
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "文章将石门山列在元夏后裔的分布表内，另引中沙谱称元夏居邹家窠。分布表无法判定父子谁先迁到石门山。",
+        "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p3-sm-ql-wenjiashan",
@@ -2758,8 +2787,7 @@
     "id": "fj-p4-sm-nh-zhongshashangcun",
     "name": "宁化县中沙乡上村",
     "aliases": [
-      "中沙上村",
-      "石门上村"
+      "中沙上村"
     ],
     "regionPath": [
       "福建省",
@@ -2777,74 +2805,31 @@
       "precision": "town",
       "note": "中沙乡参考坐标"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "同保公九子",
-      "元夏房支",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "中沙上村是《太原温氏源流概述》与宁化方田、中沙温氏族谱明确记载的同保公次子温元夏房支核心聚居村落。",
-    "introduction": "中沙上村位于福建省三明市宁化县中沙乡，紧邻石门山温氏祖地。据《太原温氏源流概述》及宁化中沙、方田《温氏族谱》记载，唐末宋初宁化石城温氏大始祖同保公（又名温铜宝）生有九子（元春、元夏、元秋、元冬、元尚、元高、元林、元兴、元旺），其中次子温元夏派下扎根宁化北部山区，主要繁衍于石门山、中沙上村、下村、聂坊、松林下、中瓦窑、禾口、三礤等地，构成宁化中沙片区脉络清晰的太原温氏宗族村落群。",
+    "summary": "温祖强整理同保九子后裔分布时，把宁化中沙上村列在元夏名下。",
+    "introduction": "温祖强整理同保九子后裔分布时，把宁化中沙上村列在元夏名下。\n\n这份分布表没有给出本地开基人、迁居年代或字辈。尚未见到能将当地派语与长汀、宁化通行字辈对应的村谱。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "太原堂（中沙元夏房支）",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；待核；属宁化中沙温氏族谱记载核心村落，具体祠址现状待核。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
-      "generationNumber": 2,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "属同保公（温铜宝）次子温元夏房支在宁化中沙乡的世居聚落之一。",
-      "generationPoem": [
-        "奕",
-        "尧",
-        "舜",
-        "光",
-        "大",
-        "启",
-        "文",
-        "明",
-        "世",
-        "泽",
-        "忠",
-        "孝",
-        "绵",
-        "祖",
-        "绪",
-        "诗",
-        "礼",
-        "振",
-        "家",
-        "声"
-      ],
-      "generationPoemNote": "宁化、长汀客家温氏流传二十字派语「奕尧舜光大，启文明世泽，忠孝绵祖绪，诗礼振家声」，并遵同保九子分派遗句。",
-      "generationBase": "石城双井/宁化温同保公一世起算二世（元夏房）"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化石壁/乌村（同保公九子支脉）",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "属同保公（温铜宝）次子温元夏房支在宁化中沙乡的世居聚落之一。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元时期",
-        "title": "同保公次子温元夏房支分衍至宁化中沙上村等地开",
-        "detail": "同保公次子温元夏房支分衍至宁化中沙上村等地开基。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -2855,63 +2840,32 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》同保公次子元夏房支中沙上村分布记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》同保公次子元夏房支中沙上村分布记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强整理同保九子后裔分布时，把宁化中沙上村列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
-      },
-      {
-        "title": "宁化中沙、石壁温元夏公（同保公次子）支脉考",
-        "publisher": "根谱网",
-        "date": "2026-12-19",
-        "summary": "记载同保公次子温元夏居福建宁化及中沙一带繁衍。",
-        "url": "https://pu.gensbook.com/post/234256.html",
-        "grade": "B"
-      },
-      {
-        "title": "闽西长汀宁化温氏二十字字辈诗",
-        "publisher": "搜狐网",
-        "date": "2026-12-19",
-        "summary": "载录长汀宁化温氏二十字辈诗。",
-        "url": "https://www.sohu.com/a/1107907371_121150485",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "族谱聚居村落核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "原文记载元夏房支分布于福建宁化县石门山、中沙上村、下村、聂坊、松林下等地。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强整理同保九子后裔分布时，把宁化中沙上村列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
-      },
-      {
-        "item": "世系",
-        "source": "根谱网《宁化双井温同保九子支脉录》",
-        "status": "二手资料待核",
-        "detail": "核证温元夏为温同保公次子，其宁化房支分布石壁、禾口、中沙上村等地。",
-        "url": "https://pu.gensbook.com/post/234256.html"
-      },
-      {
-        "item": "字辈",
-        "source": "搜狐文史（长汀宁化温氏二十字辈录）",
-        "status": "二手资料待核",
-        "detail": "收录长汀、宁化客家温氏二十字派语「奕尧舜光大，启文明世泽，忠孝绵祖绪，诗礼振家声」。",
-        "url": "https://www.sohu.com/a/1107907371_121150485"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-zhongshaxiacun",
     "name": "宁化县中沙乡下村",
     "aliases": [
-      "中沙下村",
-      "石门下村"
+      "中沙下村"
     ],
     "regionPath": [
       "福建省",
@@ -2924,79 +2878,36 @@
     "district": "宁化县",
     "town": "中沙乡",
     "coordinates": {
-      "lng": 116.56911,
-      "lat": 26.17563,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（下村 · ID 7446803）"
+      "lng": 116.65,
+      "lat": 26.4,
+      "precision": "town",
+      "note": "中沙乡参考点，未核实下村所在村组。"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "同保公九子",
-      "元夏房支",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "中沙下村与中沙上村毗邻，同为宁化《温氏族谱》载明的同保公次子温元夏房支重要聚居地。",
-    "introduction": "中沙下村位于福建省三明市宁化县中沙乡境内，与中沙上村、石门山一脉相连。据宁化方田、中沙《温氏族谱》及《太原温氏源流概述》记载，同保公（温铜宝）次子元夏公一脉以宁化中沙为大本营，形成了石门上下村（中沙上村、中沙下村）连片聚居的宗族格局，后裔由此进一步向宁化周边及江西兴国、石城等地播迁。该村具体现代行政归属与宗祠存续现状待结合中沙乡志补充查证。",
+    "summary": "温祖强整理同保九子后裔分布时，把宁化中沙下村列在元夏名下。",
+    "introduction": "温祖强整理同保九子后裔分布时，把宁化中沙下村列在元夏名下。\n\n吴陂村下村属于淮土镇，不能用其坐标和建村年代来定位中沙下村。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "太原堂（中沙元夏房支）",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；待核；与中沙上村同属元夏公派下聚落群。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
-      "generationNumber": 2,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化中沙乡元夏公派下核心聚落，与中沙上村并称石门上下村。",
-      "generationPoem": [
-        "奕",
-        "尧",
-        "舜",
-        "光",
-        "大",
-        "启",
-        "文",
-        "明",
-        "世",
-        "泽",
-        "忠",
-        "孝",
-        "绵",
-        "祖",
-        "绪",
-        "诗",
-        "礼",
-        "振",
-        "家",
-        "声"
-      ],
-      "generationPoemNote": "宁化、长汀客家温氏流传二十字派语「奕尧舜光大，启文明世泽，忠孝绵祖绪，诗礼振家声」。",
-      "generationBase": "石城双井/宁化温同保公一世起算二世（元夏房）"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化石壁/乌村",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化中沙乡元夏公派下核心聚落，与中沙上村并称石门上下村。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元时期",
-        "title": "温元夏房支定居宁化石门上下村（中沙上村、下村",
-        "detail": "温元夏房支定居宁化石门上下村（中沙上村、下村）繁衍生息。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3007,71 +2918,54 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》元夏房支宁化中沙下村分布记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》元夏房支宁化中沙下村分布记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强整理同保九子后裔分布时，把宁化中沙下村列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 宁化县中沙乡下村",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10e7c9a8d2be21663198e479f206529&year=0",
-        "date": "2026-12-18",
+        "title": "吴陂村下村（同名对照）",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 35042410622200000109（农村居民点）；来历：因地理位置得名。；含义：下，即方位词，下方；村，即吴陂村民委员会；下村自然村，即村民于吴陂村民委员会下方定居形成的乡村小聚落。；沿革：始建于民国时期，名称沿用至今。",
+        "summary": "代码35042410622200000109所指的下村与吴陂村委会相关，不能用作中沙下村的地名记录。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10e7c9a8d2be21663198e479f206529&year=0",
         "grade": "A"
       },
       {
-        "title": "闽西客家姓氏源流·宁化温同保九子分衍考",
-        "publisher": "中国评论学术出版社",
-        "date": "2026-12-19",
-        "summary": "记录温同保九子分居宁化、清流、长汀、上杭及粤东之源流。",
-        "url": "https://bj.crntt.com/crn-webapp/cbspub/secDetail.jsp?bookid=70563&secid=70593",
+        "title": "宁化县人民政府关于调整征地区片综合地价标准的通知",
+        "publisher": "宁化县人民政府",
+        "summary": "区片表将吴陂村列在淮土镇，和中沙乡分别列示。",
+        "url": "https://www.fjnh.gov.cn/zfxxgkzl/zc/xzgfxwj/202310/t20231007_1960320.htm",
         "grade": "A"
-      },
-      {
-        "title": "闽西长汀宁化温氏二十字字辈诗",
-        "publisher": "搜狐网",
-        "date": "2026-12-19",
-        "summary": "载录宁化、长汀客家温氏二十字字辈。",
-        "url": "https://www.sohu.com/a/1107907371_121150485",
-        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "族谱村落核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "核实宁化中沙《温氏族谱》载明元夏派下分布于中沙下村。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强整理同保九子后裔分布时，把宁化中沙下村列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "同名地名辨析",
         "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10e7c9a8d2be21663198e479f206529&year=0",
-        "detail": "标准地名代码 35042410622200000109（农村居民点）；来历：因地理位置得名。；含义：下，即方位词，下方；村，即吴陂村民委员会；下村自然村，即村民于吴陂村民委员会下方定居形成的乡村小聚落。；沿革：始建于民国时期，名称沿用至今。"
+        "status": "异地或同名待核",
+        "detail": "代码35042410622200000109所指的下村与吴陂村委会相关，不能用作中沙下村的地名记录。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=10e7c9a8d2be21663198e479f206529&year=0"
       },
       {
-        "item": "世系",
-        "source": "中国评论学术出版社《闽西温氏源流》",
-        "status": "已核原文",
-        "detail": "载明唐代温同保九子分居赣闽粤，其中次子温元夏派下世居宁化中沙、石壁等地。",
-        "url": "https://bj.crntt.com/crn-webapp/cbspub/secDetail.jsp?bookid=70563&secid=70593"
-      },
-      {
-        "item": "字辈",
-        "source": "搜狐文史（长汀宁化温氏二十字辈录）",
-        "status": "二手资料待核",
-        "detail": "收录长汀、宁化客家温氏二十字派语。",
-        "url": "https://www.sohu.com/a/1107907371_121150485"
+        "item": "同名地名辨析",
+        "source": "宁化县人民政府",
+        "status": "异地或同名待核",
+        "detail": "区片表将吴陂村列在淮土镇，和中沙乡分别列示。",
+        "url": "https://www.fjnh.gov.cn/zfxxgkzl/zc/xzgfxwj/202310/t20231007_1960320.htm"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-niefang",
@@ -3095,51 +2989,31 @@
       "precision": "town",
       "note": "中沙乡参考坐标"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "元夏房支",
-      "中沙乡",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "聂坊位于宁化县中沙乡片区，见载于《太原温氏源流概述》，为同保公次子温元夏公后裔在宁化中沙的传统聚居村坊之一。",
-    "introduction": "聂坊地处福建省三明市宁化县中沙乡境内。据中华姓氏网收录的《太原温氏源流概述》及宁化中沙温氏谱牒资料，同保公次子温元夏后裔在宁化中沙形成了多个相邻村坊，聂坊即位列「石门山、中沙上村、下村、聂坊、松林下、中瓦窑」聚落序列之中，体现了宁化中沙山区多姓交错而温氏成片繁衍的客家乡村形态。",
+    "summary": "温祖强整理同保九子后裔分布时，把宁化聂坊列在元夏名下。",
+    "introduction": "温祖强整理同保九子后裔分布时，把宁化聂坊列在元夏名下。\n\n这份分布表没有给出本地开基人、迁居年代或字辈。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；中沙元夏支派聚居村坊，祠堂现状待核。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化中沙乡温元夏后裔谱载聚居村坊之一。",
-      "generationPoem": [],
-      "generationPoemNote": "属宁化元夏房支。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化中沙/石壁",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化中沙乡温元夏后裔谱载聚居村坊之一。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元明清",
-        "title": "温元夏公后裔分衍至宁化中沙聂坊聚居繁衍",
-        "detail": "温元夏公后裔分衍至宁化中沙聂坊聚居繁衍。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3150,26 +3024,26 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》宁化中沙聂坊温氏分布记录",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》宁化中沙聂坊温氏分布记录",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强整理同保九子后裔分布时，把宁化聂坊列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载自然村核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "原文载元夏公后裔分布于宁化中沙上村、下村、聂坊、松林下等地。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强整理同保九子后裔分布时，把宁化聂坊列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-songlinxia",
@@ -3193,51 +3067,31 @@
       "precision": "town",
       "note": "中沙乡参考坐标"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "元夏房支",
-      "中沙乡",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "松林下属宁化县中沙乡传统自然村落，为《太原温氏源流概述》载明的同保公次子温元夏公派下聚居地之一。",
-    "introduction": "松林下位于福建省三明市宁化县中沙乡，是宁化北部客家山村聚落。据《太原温氏源流概述》及宁化中沙温氏族谱记载，同保公次子温元夏公支脉在中沙片区枝繁叶茂，松林下与上村、下村、聂坊、中瓦窑等村落连片构成中沙温氏的核心聚落群。具体当代温姓户数与老屋遗存尚待结合中沙乡地名档案进一步实地核实。",
+    "summary": "温祖强整理同保九子后裔分布时，把宁化松林下列在元夏名下。",
+    "introduction": "温祖强整理同保九子后裔分布时，把宁化松林下列在元夏名下。\n\n这份分布表没有给出本地开基人、迁居年代或字辈。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；待核。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化中沙乡温元夏公后裔谱载自然聚落。",
-      "generationPoem": [],
-      "generationPoemNote": "属宁化元夏房支。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化中沙/石壁",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化中沙乡温元夏公后裔谱载自然聚落。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元明清",
-        "title": "同保公次子温元夏后裔在宁化中沙松林下开枝散叶",
-        "detail": "同保公次子温元夏后裔在宁化中沙松林下开枝散叶。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3248,94 +3102,75 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》宁化中沙松林下温氏记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》宁化中沙松林下温氏记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强整理同保九子后裔分布时，把宁化松林下列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载聚居地核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "核实宁化温氏族谱明确将中沙松林下列为元夏公后裔聚居地。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强整理同保九子后裔分布时，把宁化松林下列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-zhongwayao",
-    "name": "宁化县中沙乡中瓦窑自然村",
+    "name": "宁化县河龙乡中瓦窑（文献地名）",
     "aliases": [
-      "宁化中瓦窑"
+      "中瓦窑",
+      "中瓦窟"
     ],
     "regionPath": [
       "福建省",
       "三明市",
       "宁化县",
-      "中沙乡",
+      "河龙乡",
       "中瓦窑"
     ],
     "city": "三明市",
     "district": "宁化县",
-    "town": "中沙乡",
+    "town": "河龙乡",
     "coordinates": {
-      "lng": 116.65,
-      "lat": 26.38,
+      "lng": 116.71,
+      "lat": 26.36,
       "precision": "town",
-      "note": "中沙乡参考坐标"
+      "note": "按文章所记河龙乡作参考，今村址待核。"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "元夏房支",
-      "设馆执教",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "中瓦窑为宁化中沙片区自然村落，《太原温氏源流概述》记载同保公次子温元夏后裔在此繁衍并有族人设馆执教。",
-    "introduction": "中瓦窑位于福建省三明市宁化县中沙乡周边片区，属宁化客家传统聚落。据中华姓氏网收录的宁化温氏族谱与《太原温氏源流概述》记载，同保公次子温元夏公房支不仅在中瓦窑聚居繁衍，史料中还留有温氏族人曾于中瓦窑设馆执教、兴办乡塾的文教记录，折射出宁化客家温氏耕读传家、崇文重教的宗族家风。",
+    "summary": "温祖强在同保传述中把中瓦窑写在河龙乡，另将这个地名列在元夏后裔分布表中。",
+    "introduction": "温祖强在同保传述中把中瓦窑写在河龙乡，另将这个地名列在元夏后裔分布表中。\n\n同保授徒和后裔分布是两条记述，不能据此认定元夏本人在这里开村。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；待核。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化中沙片区温元夏后裔聚居与历史设馆执教之地。",
-      "generationPoem": [],
-      "generationPoemNote": "属宁化同保公元夏房支。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化石壁/中沙",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化中沙片区温元夏后裔聚居与历史设馆执教之地。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温元夏房支后裔在中瓦窑聚居并有族人设馆执教",
-        "detail": "温元夏房支后裔在中瓦窑聚居并有族人设馆执教。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3346,26 +3181,40 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》宁化中瓦窑温元夏后裔聚居记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》宁化中瓦窑温元夏后裔聚居记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强在同保传述中把中瓦窑写在河龙乡，另将这个地名列在元夏后裔分布表中。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "grade": "B",
+        "date": "2010-06-27"
+      },
+      {
+        "title": "《广东丰顺曾温氏→渡台观音、宝山》第8.4节，谱表8.41",
+        "publisher": "曾氏谱系资料（第3页）",
+        "summary": "谱表写同保到宁化永丰里中瓦窟授徒，并注今河龙乡境。原文用“窟”，与温祖强文章所用“窑”有别。",
+        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf#page=3",
         "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载聚落与文教线索核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "核实中瓦窑载于宁化温元夏后裔聚居名录，并见族人设馆执教记载。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强在同保传述中把中瓦窑写在河龙乡，另将这个地名列在元夏后裔分布表中。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
+      },
+      {
+        "item": "设馆地点异文",
+        "source": "曾氏谱系资料（第3页）",
+        "status": "二手资料待核",
+        "detail": "谱表写同保到宁化永丰里中瓦窟授徒，并注今河龙乡境。原文用“窟”，与温祖强文章所用“窑”有别。",
+        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf#page=3"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-hekou",
@@ -3390,62 +3239,31 @@
       "precision": "exact",
       "note": "GeoNames 中国标准地名库村级实测坐标（禾口村 · ID 1808583）"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "石壁镇",
-      "元夏房支",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "禾口村位于宁化县石壁镇（旧禾口乡治所），《太原温氏源流概述》明确将其列为同保公次子温元夏公后裔聚居村落。",
-    "introduction": "禾口村隶属于福建省三明市宁化县石壁镇，历史上曾为禾口乡治所，地处宁化「客家祖地」石壁盆地核心门户。据中华姓氏网收录的《太原温氏源流概述》记载，同保公（温铜宝）次子温元夏公派下在宁化县境广泛分布于石门山、中沙诸村及「禾口、三礤」一带。禾口村与石壁村同处客家大迁徙咽喉通道，见证了太原温氏在宁化石壁由中转落籍到本土生根的历史进程。",
+    "summary": "温祖强整理同保九子后裔分布时，把宁化禾口列在元夏名下。",
+    "introduction": "温祖强整理同保九子后裔分布时，把宁化禾口列在元夏名下。\n\n这份分布表没有给出本地开基人、迁居年代或字辈。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县石壁镇",
-      "description": "待核；禾口村温氏具体支祠现状待实地查访。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
-      "generationNumber": 2,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化县石壁镇禾口村（原禾口乡核心）温元夏公后裔聚居地。",
-      "generationPoem": [
-        "春",
-        "夏",
-        "秋",
-        "冬",
-        "尚",
-        "高",
-        "林",
-        "兴",
-        "旺"
-      ],
-      "generationPoemNote": "源自同保九子分派遗句「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」，禾口村属次子温元夏宁化房支。",
-      "generationBase": "石城双井/宁化温同保公一世起算二世（元夏房）"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化石壁",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化县石壁镇禾口村（原禾口乡核心）温元夏公后裔聚居地。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元时期",
-        "title": "温元夏房支在宁化石壁禾口一带繁衍定居",
-        "detail": "温元夏房支在宁化石壁禾口一带繁衍定居。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3456,12 +3274,12 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》宁化禾口温元夏房支分布记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》宁化禾口温元夏房支分布记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强整理同保九子后裔分布时，把宁化禾口列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       },
       {
         "title": "民政部《中国·国家地名信息库》 · 宁化县石壁镇禾口村",
@@ -3472,29 +3290,20 @@
         "grade": "A"
       },
       {
-        "title": "石城双井温同保公九子分派（次子元夏居宁化）考",
-        "publisher": "宗谱网",
-        "date": "2026-12-19",
-        "summary": "载明温同保九子分派及次子温元夏居福建宁化支脉。",
-        "url": "https://www.zupu.cn/zhpk/56672",
-        "grade": "B"
-      },
-      {
-        "title": "双井温氏九子支派分布考（元夏居宁化）",
-        "publisher": "根谱网",
-        "date": "2026-12-19",
-        "summary": "核证温元夏为温同保次子、宁化温氏重要开派先祖。",
-        "url": "https://pu.gensbook.com/post/234256.html",
-        "grade": "B"
+        "title": "宁化县人民政府关于调整征地区片综合地价标准的通知",
+        "publisher": "宁化县人民政府",
+        "summary": "区片表将禾口村列于石壁镇，另有石碧村。",
+        "url": "https://www.fjnh.gov.cn/zfxxgkzl/zc/xzgfxwj/202310/t20231007_1960320.htm",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载村落核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "明确记载温元夏公后裔分布于宁化县禾口、三礤等地。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强整理同保九子后裔分布时，把宁化禾口列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       },
       {
@@ -3505,90 +3314,63 @@
         "detail": "标准地名代码 35042410322200000209（农村居民点）；来历：以所处地理位置命名。；含义：禾口，即河口的谐音，指两条河交汇口。；沿革：始建于明清时期，2014年3月更现名。"
       },
       {
-        "item": "世系",
-        "source": "宗谱网《石城双井温同保九子分派谱》",
-        "status": "二手资料待核",
-        "detail": "确证唐代温同保次子温元夏为宁化支派开派先祖，其后裔繁衍于福建宁化石壁、禾口、中沙及江西石城一带。",
-        "url": "https://www.zupu.cn/zhpk/56672"
-      },
-      {
-        "item": "世系",
-        "source": "根谱网《双井温氏九子派系录》",
-        "status": "二手资料待核",
-        "detail": "记载双井肇基祖温同保九子分派，明确次子温元夏居福建宁化。",
-        "url": "https://pu.gensbook.com/post/234256.html"
+        "item": "村名区划",
+        "source": "宁化县人民政府",
+        "status": "已核原文",
+        "detail": "区片表将禾口村列于石壁镇，另有石碧村。",
+        "url": "https://www.fjnh.gov.cn/zfxxgkzl/zc/xzgfxwj/202310/t20231007_1960320.htm"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-sanca",
-    "name": "宁化县中沙乡三礤自然村",
+    "name": "宁化县三礤（旧地名线索）",
     "aliases": [
-      "宁化三礤"
+      "三礤"
     ],
     "regionPath": [
       "福建省",
       "三明市",
       "宁化县",
-      "中沙乡",
+      "乡镇待考",
       "三礤"
     ],
     "city": "三明市",
     "district": "宁化县",
-    "town": "中沙乡",
+    "town": "乡镇待考",
     "coordinates": {
-      "lng": 116.66,
-      "lat": 26.42,
-      "precision": "town",
-      "note": "中沙乡参考坐标"
+      "lng": 116.598,
+      "lat": 26.244,
+      "precision": "county",
+      "note": "宁化县域参考点，未查明今址。"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "元夏房支",
-      "谱载自然村",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "三礤系宁化中沙及周边客家山区自然村名，《太原温氏源流概述》明确记载同保公次子温元夏后裔聚居于三礤。",
-    "introduction": "三礤位于福建省三明市宁化县中沙乡周边山区。「礤」为闽西赣南客家方言中指代山涧跌水、陡坡地形的特色地名用字。据《太原温氏源流概述》及宁化温氏族谱记载，同保公次子温元夏公房支后裔除集中分布于石门山、中沙上下村、聂坊、松林下、中瓦窑及禾口外，亦延展至三礤山谷聚居耕垦，体现了客家温氏依托山区林水资源择地立村的传统。",
+    "summary": "温祖强整理同保九子后裔分布时，把宁化三礤列在元夏名下。",
+    "introduction": "温祖强整理同保九子后裔分布时，把宁化三礤列在元夏名下。\n\n这份分布表没有给出本地开基人、迁居年代或字辈。文中没有明确三礤隶属中沙乡。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；待核。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化温元夏后裔在山区自然村落三礤的分支聚居地。",
-      "generationPoem": [],
-      "generationPoemNote": "属同保公元夏房支。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化石壁/中沙",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化温元夏后裔在山区自然村落三礤的分支聚居地。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元明清",
-        "title": "温元夏后裔分迁宁化三礤一带开基居住",
-        "detail": "温元夏后裔分迁宁化三礤一带开基居住。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3599,32 +3381,32 @@
     ],
     "newsAndSources": [
       {
-        "title": "《太原温氏源流概述》宁化三礤温元夏后裔分布记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "《太原温氏源流概述》宁化三礤温元夏后裔分布记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强整理同保九子后裔分布时，把宁化三礤列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载自然村核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "核实宁化温氏族谱明确列出三礤为元夏公后裔分布村落。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强整理同保九子后裔分布时，把宁化三礤列在元夏名下。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-helong",
-    "name": "宁化县河龙乡温氏聚居片区",
+    "name": "宁化县河龙乡（同保授徒线索）",
     "aliases": [
-      "宁化河龙温氏"
+      "宁化河龙"
     ],
     "regionPath": [
       "福建省",
@@ -3642,68 +3424,31 @@
       "precision": "town",
       "note": "河龙乡参考坐标"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "河龙乡",
-      "元夏房支",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "河龙乡地处宁化县中北部（以河龙贡米闻名），中华姓氏网族谱源流明确记载同保公次子温元夏房支分迁宁化河龙。",
-    "introduction": "河龙乡位于福建省三明市宁化县中北部，紧邻中沙乡，生态环境优越，盛产国家地理标志产品河龙贡米。据中华姓氏网收录的《太原温氏源流概述》关于同保公九子分迁记载，次子温元夏一脉不仅扎根石门山与中沙乡诸村，亦向东延展至相邻的宁化县河龙乡繁衍生息。该乡温氏具体落户的自然村名及宗祠状况尚待结合《宁化县志》及河龙乡志进一步查证。",
+    "summary": "温祖强记同保曾在宁化河龙乡中瓦窑执教。",
+    "introduction": "温祖强记同保曾在宁化河龙乡中瓦窑执教。\n\n文章列出元夏后裔的分布地，但未说元夏本人迁到河龙。九子的名字也不能用作当地字辈。",
     "ancestralHall": {
-      "hallName": "太原堂 / 雅儒堂",
-      "locationNote": "福建省三明市宁化县河龙乡（古宁化永丰里中瓦窑）",
-      "description": "谱载一世祖温同保（字太位）晚年于宁化永丰里中瓦窑（今河龙乡境）自建学馆、设馆授徒，传儒学于闽西。",
-      "shrineName": "宁化永丰里中瓦窑（今河龙乡境）温同保公设馆旧址"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温元夏（同保公次子）派下",
-      "generationNumber": 1,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化县河龙乡温元夏公支脉分迁聚居片区。",
-      "generationPoem": [
-        "春",
-        "夏",
-        "秋",
-        "冬",
-        "尚",
-        "高",
-        "林",
-        "兴",
-        "旺"
-      ],
-      "generationPoemNote": "传「同保九子九支分，春夏秋冬岁转轮；尚有高林兴且旺，簪缨世胄焕人文」九子分派诗。",
-      "generationBase": "石城双井/宁化温同保公一世起算"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化中沙/石壁",
-          "dynastyOrPeriod": "宋元以降",
-          "detail": "宁化县河龙乡温元夏公支脉分迁聚居片区。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元明清",
-        "title": "同保公次子温元夏房支由中沙、石门片区延展分迁",
-        "detail": "同保公次子温元夏房支由中沙、石门片区延展分迁至宁化河龙。"
-      },
-      {
-        "period": "后梁开平三年（909年）后",
-        "title": "温同保晚年于宁化永丰里中瓦窑（河龙乡境）设馆授徒",
-        "detail": "温同保于唐大中元年（847年）生于石城温坊，后梁开平三年（909年）避乱迁石城高田堂下野芋窝，晚年入闽于宁化永丰里中瓦窑（今河龙乡境）自建学馆授徒。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3714,124 +3459,88 @@
     ],
     "newsAndSources": [
       {
-        "title": "同保公九子分迁记载：元夏房支分迁宁化石门山、中沙、河龙",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "同保公九子分迁记载：元夏房支分迁宁化石门山、中沙、河龙",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强记同保曾在宁化河龙乡中瓦窑执教。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       },
       {
-        "title": "温同保公生平暨宁化永丰里中瓦窑（今河龙乡）设馆授徒考",
-        "publisher": "中华万姓网",
-        "date": "2010-06-27",
-        "summary": "记载温同保生年847年、909年迁石城野芋窝及晚年于宁化河龙乡境设馆授徒史实。",
-        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html",
+        "title": "《广东丰顺曾温氏→渡台观音、宝山》第8.4节，谱表8.41",
+        "publisher": "曾氏谱系资料（第3页）",
+        "summary": "谱表写同保到宁化永丰里中瓦窟授徒，并注今河龙乡境。原文用“窟”，与温祖强文章所用“窑”有别。",
+        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf#page=3",
         "grade": "B"
-      },
-      {
-        "title": "客家温同保公九子源流与宁化河龙授徒文献",
-        "publisher": "台湾客家谱牒文献库",
-        "date": "2026-12-19",
-        "summary": "佐证温同保晚年宁化河龙乡境设馆授徒及九子外迁脉络。",
-        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf",
-        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "乡镇支系分布核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "原文记载温元夏派下分迁至福建宁化石门山、中沙、河龙等地。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强记同保曾在宁化河龙乡中瓦窑执教。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       },
       {
-        "item": "世系",
-        "source": "中华万姓网《太原石邑温同保公事略》",
+        "item": "设馆地点异文",
+        "source": "曾氏谱系资料（第3页）",
         "status": "二手资料待核",
-        "detail": "详载温同保（字太位）唐大中元年（847年）生、后梁开平三年（909年）迁石城野芋窝、晚年于宁化永丰里中瓦窑（今河龙乡境）自建学馆设馆授徒之珍贵史料。",
-        "url": "https://www.10000xing.cn/x320/2008files/20100627124357328.html"
-      },
-      {
-        "item": "迁徙",
-        "source": "台湾客家宗谱研究文献PDF（温同保九子分衍考）",
-        "status": "已核原文",
-        "detail": "文献互证温同保晚年设馆宁化永丰里中瓦窑（河龙乡境）及九子分衍闽粤赣的迁徙脉络。",
-        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf"
+        "detail": "谱表写同保到宁化永丰里中瓦窟授徒，并注今河龙乡境。原文用“窟”，与温祖强文章所用“窑”有别。",
+        "url": "https://tseng1736.tw/upload/7a63b80360ebb3c4a7bc1a9f87404d53.pdf#page=3"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-yezhuke",
-    "name": "宁化县中沙乡野猪窠（谱载古地名）",
+    "name": "宁化县野猪窠（旧地名线索）",
     "aliases": [
-      "宁化野猪窠"
+      "野猪窠"
     ],
     "regionPath": [
       "福建省",
       "三明市",
       "宁化县",
-      "中沙乡",
+      "乡镇待考",
       "野猪窠"
     ],
     "city": "三明市",
     "district": "宁化县",
-    "town": "中沙乡",
+    "town": "乡镇待考",
     "coordinates": {
-      "lng": 116.65,
-      "lat": 26.41,
-      "precision": "town",
-      "note": "中沙乡参考坐标"
+      "lng": 116.598,
+      "lat": 26.244,
+      "precision": "county",
+      "note": "宁化县域参考点，未查明今址。"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
     "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "铜宝公九子",
-      "谱载古地名",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "宁化中沙《温氏族谱》记载铜宝公生九子，分迁「野猪窠、邹家窠、乌村、清流」等地，野猪窠为早期山林拓垦谱载古地名。",
-    "introduction": "野猪窠见载于宁化中沙《温氏族谱》及《太原温氏源流概述》。谱称远祖温厚宗唐时任虔州太守，后裔传至铜宝公（同保公）生九子，分别迁往野猪窠、邹家窠、乌村、清流、温坑、长汀、石城、龙岩等地。「窠」在客家方言中指山坳窝地，野猪窠即宋元时期温氏先民初入宁化山区拓荒立业的山林小地名。其对应现今宁化中沙乡的具体山场或自然村落有待田野踏查核实。",
+    "summary": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元春居野猪窠。",
+    "introduction": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元春居野猪窠。\n\n中沙是所引谱本的地名，原文没有说明野猪窠今天属于哪个乡镇。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；属宋元谱载山林拓垦地名。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "铜宝公（同保公）九子支脉",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化中沙《温氏族谱》记载的铜宝公九子早期分迁山坳地名之一。",
-      "generationPoem": [],
-      "generationPoemNote": "见宁化中沙《温氏族谱》。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化乌村大路下",
-          "dynastyOrPeriod": "宋元时期",
-          "detail": "宁化中沙《温氏族谱》记载的铜宝公九子早期分迁山坳地名之一。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元时期",
-        "title": "据宁化中沙《温氏族谱》载，铜宝公支子分迁野猪",
-        "detail": "据宁化中沙《温氏族谱》载，铜宝公支子分迁野猪窠等地垦殖。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3842,94 +3551,74 @@
     ],
     "newsAndSources": [
       {
-        "title": "宁化中沙《温氏族谱》铜宝公九子迁野猪窠等地记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "宁化中沙《温氏族谱》铜宝公九子迁野猪窠等地记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元春居野猪窠。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载古地名核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "引宁化中沙《温氏族谱》载铜宝公九子分迁野猪窠、邹家窠、乌村等地。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元春居野猪窠。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-nh-zoujiake",
-    "name": "宁化县中沙乡邹家窠（谱载古地名）",
+    "name": "宁化县邹家窠（旧地名线索）",
     "aliases": [
-      "宁化邹家窠"
+      "邹家窠"
     ],
     "regionPath": [
       "福建省",
       "三明市",
       "宁化县",
-      "中沙乡",
+      "乡镇待考",
       "邹家窠"
     ],
     "city": "三明市",
     "district": "宁化县",
-    "town": "中沙乡",
+    "town": "乡镇待考",
     "coordinates": {
-      "lng": 116.64,
-      "lat": 26.39,
-      "precision": "town",
-      "note": "中沙乡参考坐标"
+      "lng": 116.598,
+      "lat": 26.244,
+      "precision": "county",
+      "note": "宁化县域参考点，未查明今址。"
     },
-    "clusterGroup": "宁化石壁客家温氏",
+    "clusterGroup": "宁化县温姓分布",
     "dialectGroup": "客家民系",
     "settlementType": "待考",
     "tags": [
-      "福建省",
-      "三明市",
       "宁化县",
-      "客家温氏",
-      "三明宁化",
-      "铜宝公九子",
-      "谱载古地名",
-      "P4下沉村组"
+      "文献地名",
+      "温氏源流"
     ],
-    "summary": "邹家窠见载于宁化中沙《温氏族谱》，与野猪窠并列，为铜宝公九子早期在宁化山区开拓分衍的谱载小地名。",
-    "introduction": "邹家窠同样出自宁化中沙《温氏族谱》的经典记述。谱载温厚宗后裔铜宝公（同保公）生九子，分迁至野猪窠、邹家窠、乌村、清流、温坑、长汀、石城、龙岩诸处。在闽西宁化山区，以「某某窠」命名的山谷聚落多见证了宋元客家人披荆斩棘、筑寮耕读的早期历史。邹家窠今存地理坐标及是否仍有温氏后裔居住，尚待结合宁化中沙乡地名志进一步实地查考。",
+    "summary": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元夏居邹家窠。",
+    "introduction": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元夏居邹家窠。\n\n中沙是所引谱本的地名，原文没有说明邹家窠今天属于哪个乡镇。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁化县中沙乡",
-      "description": "待核；属谱载古地名，祠宇待核。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "铜宝公（同保公）九子支脉",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "宁化中沙《温氏族谱》载明的铜宝公九子分迁古地名之一。",
-      "generationPoem": [],
-      "generationPoemNote": "见宁化中沙《温氏族谱》。"
+      "branchName": "支系待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "宁化乌村大路下",
-          "dynastyOrPeriod": "宋元时期",
-          "detail": "宁化中沙《温氏族谱》载明的铜宝公九子分迁古地名之一。"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "宋元时期",
-        "title": "铜宝公后裔依宁化中沙族谱记载分迁至邹家窠一带",
-        "detail": "铜宝公后裔依宁化中沙族谱记载分迁至邹家窠一带。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-ninghua.jpg",
@@ -3940,26 +3629,26 @@
     ],
     "newsAndSources": [
       {
-        "title": "宁化中沙《温氏族谱》铜宝公九子迁邹家窠记载",
-        "publisher": "中华姓氏网",
-        "date": "2009",
-        "summary": "宁化中沙《温氏族谱》铜宝公九子迁邹家窠记载",
+        "title": "《太原温氏源流概述》",
+        "publisher": "温祖强（中华温氏网）",
+        "summary": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元夏居邹家窠。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html",
-        "grade": "B"
+        "grade": "B",
+        "date": "2010-06-27"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "谱载古地名核证",
-        "source": "中华姓氏网",
-        "status": "已核原文",
-        "detail": "宁化中沙《温氏族谱》明确列有邹家窠为铜宝公九子分迁地之一。",
+        "item": "宗支分布线索",
+        "source": "温祖强（中华温氏网）",
+        "status": "二手资料待核",
+        "detail": "温祖强转引宁化中沙《温氏族谱》，记铜宝之子元夏居邹家窠。",
         "url": "http://www.10000xing.cn/x320/2008files/20100627124357328.html"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-sm-ql-xiaochi",

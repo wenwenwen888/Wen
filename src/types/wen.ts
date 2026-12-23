@@ -39,6 +39,7 @@ export interface LineageInfo {
 export interface MigrationNodeRef {
   derived?: boolean;
   findingItem?: string;
+  targetFindingItem?: string;
   graphLabel?: string;
   place: string;
   dynastyOrPeriod?: string;

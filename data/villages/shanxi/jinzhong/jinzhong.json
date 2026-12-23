@@ -52,17 +52,7 @@
       "generationPoemNote": "属太原堂总郡望核心区，各外迁支脉自成派语，无单一村级字辈。"
     },
     "migrations": {
-      "from": [
-        {
-          "findingItem": "西汉初自河南温邑徙居太原祁县",
-          "graphLabel": "河南古温邑迁山西太原祁县",
-          "place": "河南省焦作市温县招贤乡上苑村（古温国）",
-          "dynastyOrPeriod": "西汉初期",
-          "ancestor": "温何（温疥之孙）",
-          "detail": "据正史世系表与太原堂家谱，西汉初温何定居太原郡祁县，开创太原温氏望族。",
-          "villageId": "ha-jz-wx-shangyuan"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -2428,14 +2418,14 @@
         "url": "https://www.sx.chinanews.com.cn/news/2023/1101/226762.html"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "标准地名与村庄沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ecf39dc06d21041d1d3cca2a7260b264&year=0",
         "detail": "标准地名代码 14072820622200000023（农村居民点）；来历：因姓氏而得名。；含义：相传元代由山西洪洞县留村迁来郝姓五户，分别安居于郝开、郝桥、郝温、郝洞、郝家堡五村。该村当时有郝温两姓，故取名为郝温。；沿革：设立时间失考。1949年属第三区；1954年属郝开乡；1956年属襄垣乡；1958年9月属以洪善为中心的上游人民公社；1958年12月属襄垣公社；1984年属襄垣乡，至今。"
       },
       {
-        "item": "迁徙",
+        "item": "村史背景（郝姓）",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ecf39dc06d21041d1d3cca2a7260b264&year=0",
@@ -2443,7 +2433,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sx-p4-jz-py-wenjiagou",
