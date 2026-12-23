@@ -1,8 +1,9 @@
+import { RouteEvidence } from '../components/EvidenceLink';
 import { flattenPoemChars, generationAt } from '../utils/poemEvidence.js';
 import { hallEvidence } from '../utils/hallEvidence.js';
 import { navigationLabel } from '../navigation.js';
 import { FamilyTree } from '../components/FamilyTree';
-import {coverage,relatedRecords,findingEvidence,isOriginalArtifact} from '../coverage.js';
+import {topics,coverage,relatedRecords,findingEvidence,isOriginalArtifact} from '../coverage.js';
 import peopleDb from '../../data/people/people.json';
 import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
@@ -187,6 +188,15 @@ export const VillageDetailPage: React.FC = () => {
       .map(f => ({ f, evidence: findingEvidence(village, f) }))
       .sort((a, b) => b.evidence.complete.length - a.evidence.complete.length);
   }, [village]);
+
+  const params = new URLSearchParams(location.search);
+  const finding = params.get('finding');
+  const requestedTopic = params.get('topic') || '';
+  const evidenceTopics = topics.filter(t=>t!=='实拍或原件');
+  const activeTopic = evidenceTopics.includes(requestedTopic) ? requestedTopic : '';
+  const byTopic = (topic:string) => sortedFindings.filter(({evidence}) =>
+    evidence.complete.includes(topic) || evidence.pending.includes(topic));
+  const shownFindings = finding ? sortedFindings.filter(({f})=>f.item===finding) : activeTopic ? byTopic(activeTopic) : sortedFindings;
 
   if (!village || (!village._detailLoaded && loadingDetail)) {
     if (loadingDetail || (loadingVillages && villages.length === 0)) {
@@ -711,14 +721,24 @@ export const VillageDetailPage: React.FC = () => {
                 </div>
               </section>
             )}
-            {sortedFindings.length ? (
-              <div className="mt-4 rounded-xl border border-borderc bg-canvas p-4">
+            {sortedFindings.length || location.hash==='#sec-evidence' ? (
+              <div id="sec-evidence" className="anchor-section mt-4 rounded-xl border border-borderc bg-canvas p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h3 className="font-bold text-accent">逐项考证（{sortedFindings.length} 项）</h3>
                   <span className="text-[11px] text-ink-muted">按支持项目数排序，原核查状态随出处保留</span>
                 </div>
                 <div className="mt-3 space-y-2.5">
-                  {(showAllFindings ? sortedFindings : sortedFindings.slice(0, 4)).map(({ f, evidence }, fIdx) => {
+                  <nav aria-label="按考证主题筛选" className="flex flex-wrap gap-2">
+                    {['',...evidenceTopics].map(t=><Link key={t} replace state={location.state}
+                      to={location.pathname+(t?'?topic='+encodeURIComponent(t):'')+'#sec-evidence'}
+                      onClick={()=>setShowAllFindings(false)} aria-current={!finding && activeTopic===t?'true':undefined}
+                      className="rounded-full border border-borderc bg-surface px-3 py-2 text-xs aria-[current=true]:bg-accent aria-[current=true]:text-white">
+                      {t||'全部'} · {t?byTopic(t).length:sortedFindings.length}
+                    </Link>)}
+                  </nav>
+                  {finding && <p className="break-words text-xs">按迁徙记录定位 · {finding}</p>}
+                  {!shownFindings.length && <p className="py-3 text-sm text-ink-muted">暂无{activeTopic}对应考证。可查看全部材料或向当地宗亲补证。</p>}
+                  {(showAllFindings ? shownFindings : shownFindings.slice(0, 4)).map(({ f, evidence }, fIdx) => {
                     const isPrimary = evidence.complete.length > 0;
                     return (
                       <div
@@ -775,7 +795,7 @@ export const VillageDetailPage: React.FC = () => {
                     );
                   })}
                 </div>
-                {sortedFindings.length > 4 && (
+                {shownFindings.length > 4 && (
                   <div className="mt-3 text-center">
                     <button
                       type="button"
@@ -790,7 +810,7 @@ export const VillageDetailPage: React.FC = () => {
                       ) : (
                         <>
                           <ChevronDown className="h-3.5 w-3.5 shrink-0" />
-                          <span>展开查看其余 {sortedFindings.length - 4} 项考证（共 {sortedFindings.length} 项）</span>
+                          <span>展开查看其余 {shownFindings.length - 4} 项考证（共 {shownFindings.length} 项）</span>
                         </>
                       )}
                     </button>
@@ -838,12 +858,14 @@ export const VillageDetailPage: React.FC = () => {
             </div>
 
             {/* 迁徙上下游链路 */}
-            <div className="mt-6">
+            <div id="sec-migration" className="anchor-section mt-6">
               <h3 className="flex items-center gap-1.5 text-sm font-semibold text-ink">
                 <GitCommitHorizontal className="h-4 w-4 text-accent" />
                 <span>祖辈迁徙联系（从何处迁来 → 本村 → 分迁何处）</span>
               </h3>
 
+              <Link className="mt-2 inline-block py-1 text-sm text-accent underline underline-offset-4"
+                to={'/roots?tab=read&view=routes&ids='+encodeURIComponent(village.id)}>追踪本村上下游路径 →</Link>
               <div className="mt-3 grid gap-4 md:grid-cols-2">
                 <div className="min-w-0 rounded-xl border border-borderc bg-canvas/60 p-4">
                   <div className="text-xs font-semibold text-accent">上游祖源（迁出地）</div>
@@ -870,6 +892,7 @@ export const VillageDetailPage: React.FC = () => {
                             </div>
                           )}
                           <p className="mt-1 leading-relaxed text-ink-muted">{m.detail}</p>
+                          <RouteEvidence id={village.id} route={m}/>
                           {m.villageId && (
                             <Link
                               to={`/villages/${m.villageId}`}
@@ -916,6 +939,7 @@ export const VillageDetailPage: React.FC = () => {
                             )}
                           </div>
                           <p className="mt-1 leading-relaxed text-ink-muted">{m.detail}</p>
+                          <RouteEvidence id={village.id} route={m}/>
                           {m.villageId && (
                             <Link
                               to={`/villages/${m.villageId}`}

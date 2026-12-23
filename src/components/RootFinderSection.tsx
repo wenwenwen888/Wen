@@ -1,3 +1,4 @@
+import { validatePoemQuery } from '../utils/poemLookup.js';
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -15,7 +16,7 @@ import {
 import { useApp } from '../context/AppContext';
 import { VerificationBadge } from './StatusBadges';
 import { matchRoots, type RootQuery } from '../utils/rootMatcher';
-import { normalizeText } from '../search.js';
+import { flattenPoemChars } from '../utils/poemEvidence.js';
 import type { Family } from '../kinship.js';
 import peopleDb from '../../data/people/people.json';
 
@@ -52,17 +53,18 @@ const PRESETS: Array<{ label: string; query: RootQuery }> = [
   },
 ];
 
-function renderHighlightedPoem(poem: string[], matchedText?: string) {
+function renderHighlightedPoem(poem: string[], matchedText: string, start = 0) {
   if (!poem.length) return null;
-  const display = poem.slice(0, 28);
-  const normFull = normalizeText(display.join(''));
-  const normMatch = matchedText ? normalizeText(matchedText) : '';
-  const startIdx = normMatch ? normFull.indexOf(normMatch) : -1;
-  const endIdx = startIdx >= 0 ? startIdx + normMatch.length : -1;
+  const chars = flattenPoemChars(poem);
+  const offset = Math.max(0,start-4);
+  const length = Array.from(matchedText).length;
+  const display = chars.slice(offset, offset+Math.max(28, length+4));
+  const startIdx = start-offset;
+  const endIdx = startIdx+length;
 
   return (
     <div className="mt-2 flex flex-wrap items-center gap-1 text-[11px]">
-      <span className="mr-0.5 text-ink-muted">字辈：</span>
+      <span className="mr-0.5 text-ink-muted">字辈：{offset>0 && "…"}</span>
       {display.map((ch, i) => {
         const hit = startIdx >= 0 && i >= startIdx && i < endIdx;
         return (
@@ -78,7 +80,7 @@ function renderHighlightedPoem(poem: string[], matchedText?: string) {
           </span>
         );
       })}
-      {poem.length > 28 && <span className="text-[10px] text-ink-muted">…共{poem.length}字</span>}
+      {chars.length > display.length && <span className="text-[10px] text-ink-muted">共{chars.length}字</span>}
     </div>
   );
 }
@@ -90,12 +92,13 @@ export const RootFinderSection: React.FC = () => {
   const [keyword, setKeyword] = useState('');
   const [showMore, setShowMore] = useState(false);
 
+  const poemError = validatePoemQuery(poem);
   const hasInput = Boolean(region.trim() || poem.trim() || keyword.trim());
 
   const result = useMemo(() => {
-    if (!hasInput || villages.length === 0) return null;
+    if (poemError || !hasInput || villages.length === 0) return null;
     return matchRoots(villages, familyData, { region, poem, keyword }, 12);
-  }, [villages, region, poem, keyword, hasInput]);
+  }, [villages, region, poem, keyword, hasInput, poemError]);
 
   const applyPreset = (q: RootQuery) => {
     setRegion(q.region || '');
@@ -130,7 +133,7 @@ export const RootFinderSection: React.FC = () => {
           <div className="min-w-0 flex-1">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
               <Sparkles className="h-3.5 w-3.5 shrink-0" />
-              <span>30 秒跨省寻根核谱助手</span>
+              <span>全国村档检索</span>
             </div>
             <h2 className="mt-2 font-serif text-xl font-bold text-ink sm:text-2xl">
               温姓寻根智能匹配
@@ -138,8 +141,8 @@ export const RootFinderSection: React.FC = () => {
             <p className="mt-1 text-xs leading-relaxed text-ink-muted sm:text-sm">
               任填一项或多项线索（家乡省市、自家辈分字、堂号或始祖名），实时比对全国{' '}
               {villages.length > 0 ? villages.length.toLocaleString() : '…'} 份温姓村落档案、字辈库与{' '}
-              {familyData.people.length} 位实证先祖世系。
-              <Link className="ml-1 inline-block py-2 font-medium text-accent underline" to="/roots" state={{poem}}>深入寻根 · 对读村档与生成报告 →</Link>
+              {familyData.people.length} 位关联人物世系。
+              <Link className="ml-1 inline-block py-2 font-medium text-accent underline" to="/roots?tab=smart" state={{region,poem,keyword}}>深入寻根 · 对读村档与生成报告 →</Link>
             </p>
           </div>
           {hasInput && (
@@ -224,7 +227,7 @@ export const RootFinderSection: React.FC = () => {
         </div>
 
         {/* 实时匹配结果面板 */}
-        {hasInput && (
+        {poemError ? <p role="alert">{poemError}</p> : hasInput && (
           <div className="mt-5 border-t border-borderc pt-5">
             {loadingVillages && villages.length === 0 ? (
               <div className="rounded-xl border border-borderc bg-canvas/70 p-6 text-center text-xs text-ink-muted">
@@ -237,12 +240,12 @@ export const RootFinderSection: React.FC = () => {
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="text-xs font-semibold text-ink sm:text-sm">
                       共命中 <span className="font-serif text-base text-accent">{result.totalMatches}</span>{' '}
-                      处温姓村落
+                      份候选村档
                       {result.people.length > 0 && (
                         <>
                           {' '}
                           · <span className="font-serif text-base text-accent">{result.people.length}</span>{' '}
-                          位实证先祖
+                          位关联人物
                         </>
                       )}
                       {result.matchedProvinces.length > 0 && (
@@ -321,7 +324,7 @@ export const RootFinderSection: React.FC = () => {
                 {/* 高相关温姓村落卡片 */}
                 {visibleVillages.length > 0 && (
                   <div className="grid gap-3 md:grid-cols-2">
-                    {visibleVillages.map(({ village, reasons, matchedPoemText }) => (
+                    {visibleVillages.map(({ village, reasons, missing, derived, matchedPoemText, matchedPoemIndex }) => (
                       <Link
                         key={village.id}
                         to={`/villages/${village.id}`}
@@ -352,10 +355,12 @@ export const RootFinderSection: React.FC = () => {
                             ))}
                           </div>
 
+                          {!!missing.length && <p className="mt-1 text-xs text-ink-muted">未完整匹配 · {missing.join('、')}</p>}
+                          {derived && <p className="mt-1 text-xs text-ink-muted">含反向整理的迁徙记录，需回查原村档。</p>}
                           {matchedPoemText &&
                             renderHighlightedPoem(
                               village.lineage?.generationPoem || [],
-                              matchedPoemText
+                              matchedPoemText, matchedPoemIndex
                             )}
 
                           <p className="mt-2 line-clamp-2 break-words text-xs leading-relaxed text-ink-muted">
@@ -381,7 +386,7 @@ export const RootFinderSection: React.FC = () => {
                   </div>
                 )}
 
-                {/* 展开更多 & 申报兜底条 */}
+                <Link className="block rounded-lg bg-accent py-3 text-center text-sm text-white" to="/roots?tab=smart" state={{region,keyword,poem}}>筛选全部匹配 · 对比村落与出处 →</Link>
                 <div className="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
                   <div className="flex flex-wrap items-center gap-2">
                     {result.villages.length > 6 && (

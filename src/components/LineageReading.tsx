@@ -1,3 +1,6 @@
+import { useCompactReading } from '../hooks/useCompactReading';
+import { FieldSource, RouteEvidence } from './EvidenceLink';
+import { hallEvidence } from '../utils/hallEvidence.js';
 import family from '../../data/people/people.json';
 import type { Family } from '../kinship.js';
 import { rootKinship } from '../utils/rootKinship.js';
@@ -16,15 +19,15 @@ function Wording({text}:{text?:string}) {
   </p>;
 }
 
-function Routes({items}:{items:MigrationNodeRef[]}) {
+function Routes({id,items}:{id:string;items:MigrationNodeRef[]}) {
   if (!items.length) return <>暂无记录</>;
   return <ul className="space-y-3">{items.map((m,i)=>
     <li key={i}>
-      {m.villageId ? <Link className="text-accent underline" to={'/villages/'+m.villageId}>{m.place}</Link> : m.place}
+      {m.villageId ? <Link target="_blank" rel="noreferrer" className="text-accent underline" to={'/villages/'+m.villageId}>{m.place}</Link> : m.place}
       <Wording text={[m.ancestor,m.dynastyOrPeriod].filter(Boolean).join(' · ')} />
       <Wording text={m.detail}/>
       {m.derived && <p className="text-xs text-ink-muted">由关联村档反向整理，不能作为独立互证。</p>}
-      {m.findingItem && <p className="text-xs text-ink-muted">对应考证 · {m.findingItem}</p>}
+      <RouteEvidence id={id} route={m}/>
     </li>
   )}</ul>;
 }
@@ -32,7 +35,7 @@ function Routes({items}:{items:MigrationNodeRef[]}) {
 function Records({v}:{v:Village}) {
   const relevant = (v.findings || []).filter(f=>{
     const {complete,pending} = findingEvidence(v,f);
-    return [...complete,...pending].some(t=>['世系','迁徙','字辈'].includes(t)) ||
+    return [...complete,...pending].some(t=>['世系','迁徙','字辈','宗祠'].includes(t)) ||
       needsReading(f.item+f.detail) ||
       [...v.migrations.from,...v.migrations.to].some(m=>m.findingItem===f.item);
   });
@@ -49,6 +52,9 @@ function Records({v}:{v:Village}) {
 }
 
 const fields: [string,(v:Village)=>ReactNode][] = [
+  ['所在地区',v=>v.regionPath.slice(0,4).join(' · ')],
+  ['宗祠',v=>hallEvidence(v.ancestralHall).shrineName],
+  ['堂号',v=>hallEvidence(v.ancestralHall).hallName],
   ['所属支脉',v=>v.lineage.branchName],
   ['开基或始迁祖',v=>v.lineage.founder && <Wording text={v.lineage.founder}/>],
   ['世次依据',v=><>
@@ -60,8 +66,8 @@ const fields: [string,(v:Village)=>ReactNode][] = [
     <p className="font-serif text-base tracking-wide">{flattenPoemChars(v.lineage.generationPoem).join('') || '暂无字辈'}</p>
     <Wording text={v.lineage.generationPoemNote}/>
   </>],
-  ['迁入记载',v=><Routes items={v.migrations.from}/>],
-  ['迁出记载',v=><Routes items={v.migrations.to}/>],
+  ['迁入记载',v=><Routes id={v.id} items={v.migrations.from}/>],
+  ['迁出记载',v=><Routes id={v.id} items={v.migrations.to}/>],
   ['考证与出处',v=><Records v={v}/>],
 ];
 
@@ -69,6 +75,7 @@ export function LineageReading({villages}:{villages:Village[]}) {
   const pairs = useMemo(()=>villages.flatMap((a,i)=>villages.slice(i+1).map(b=>({
     a,b,runs:sharedRuns(a.lineage.generationPoem,b.lineage.generationPoem),
   }))),[villages]);
+  const compact = useCompactReading();
   const kin = rootKinship(family as Family, villages.map(v=>v.id));
   if (!villages.length) return null;
   return <section className="min-w-0 space-y-4 text-sm leading-relaxed text-ink" aria-label="世系对读">
@@ -102,13 +109,29 @@ export function LineageReading({villages}:{villages:Village[]}) {
         </div> : <p className="mt-1 text-ink-muted">{a.lineage.generationPoem?.length && b.lineage.generationPoem?.length ? '当前派行未见连续两字相同。' : '字辈资料不足，暂不能比较。'}</p>}
       </div>
     )}
+    {compact ? <div className="space-y-2">
+      <p className="text-xs text-ink-muted">按主题展开各村原文，可同时展开多项。点村名在新窗口核对原档。</p>
+      {fields.map(([name,render],index)=><details key={name} open={index===0}
+        className="rounded-xl border border-borderc bg-surface px-3">
+        <summary className="cursor-pointer py-3 font-medium text-accent">{name}</summary>
+        {villages.map((v,i)=><div key={v.id} className="space-y-1 break-words border-t border-borderc py-3">
+          <Link target="_blank" rel="noreferrer" to={'/villages/'+v.id+'#sec-lineage'} className="font-medium text-accent underline">
+            {i+1} · {v.name} ↗
+          </Link>
+          {villages.some(other=>other.id!==v.id && other.name===v.name) &&
+            <p className="text-xs text-ink-muted">{v.regionPath.slice(0,4).join(' · ')}</p>}
+          <div>{render(v)||'待考'}</div>
+          <FieldSource v={v} label={name}/>
+        </div>)}
+      </details>)}
+    </div> : <>
     <p className="text-xs text-ink-muted">按村档原文并列，异说提示仅依据措辞，未判定正误。{villages.length>1?'可左右滑动查看各村，点村名核对原档。':''}</p>
     <div className="max-h-[70vh] overflow-auto rounded-xl border border-borderc" tabIndex={0} role="region" aria-label="各村世系、迁徙与考证原文">
       <table className="w-full table-fixed text-left text-sm" style={{minWidth:80+villages.length*214}}>
         <thead className="sticky top-0 z-10 bg-surface">
           <tr><th className="sticky left-0 w-20 bg-surface p-3">村档</th>
             {villages.map(v=><th key={v.id} scope="col" className="break-words p-3">
-              <Link to={'/villages/'+v.id+'#sec-lineage'} className="text-accent underline">{v.name}</Link>
+              <Link target="_blank" rel="noreferrer" to={'/villages/'+v.id+'#sec-lineage'} className="text-accent underline">{v.name}</Link>
               <p className="text-xs font-normal text-ink-muted">{v.regionPath.slice(0,4).join(' · ')}</p>
               {v._detailLoaded===false && <p className="text-xs text-amber-700">仅有索引摘要，迁徙与考证可能不全</p>}
             </th>)}
@@ -116,9 +139,10 @@ export function LineageReading({villages}:{villages:Village[]}) {
         </thead>
         <tbody>{fields.map(([name,render])=><tr key={name} className="border-t border-borderc align-top odd:bg-canvas">
           <th scope="row" className="sticky left-0 bg-surface p-3 text-xs text-ink-muted">{name}</th>
-          {villages.map(v=><td key={v.id} className="break-words p-3">{render(v)||'待考'}</td>)}
+          {villages.map(v=><td key={v.id} className="break-words p-3">{render(v)||'待考'}<FieldSource v={v} label={name}/></td>)}
         </tr>)}</tbody>
       </table>
     </div>
+    </>}
   </section>;
 }

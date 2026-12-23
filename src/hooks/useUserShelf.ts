@@ -20,8 +20,9 @@ function writeIds(key: string, ids: string[]) {
   try {
     localStorage.setItem(key, JSON.stringify(ids));
     window.dispatchEvent(new CustomEvent(SHELF_EVENT));
+    return true;
   } catch {
-    // 隐私模式或配额不足时静默忽略
+    return false;
   }
 }
 
@@ -52,7 +53,7 @@ export function useUserShelf() {
     const next = cur.includes(villageId)
       ? cur.filter((id) => id !== villageId)
       : [villageId, ...cur];
-    writeIds(FAVORITES_KEY, next);
+    return writeIds(FAVORITES_KEY, next);
   }, []);
 
   const recordRecent = useCallback((villageId: string) => {

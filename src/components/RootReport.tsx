@@ -6,12 +6,12 @@ import { rootReport } from '../utils/rootReport.js';
 
 type Clues = Parameters<typeof rootReport>[1];
 
-export function RootReport({ villages, clues, setNotes }: {
-  villages: Village[]; clues: Clues; setNotes:(text:string)=>void;
+export function RootReport({ index, villages, clues, setNotes }: {
+  index: Village[]; villages: Village[]; clues: Clues; setNotes:(text:string)=>void;
 }) {
   const [notice, setNotice] = useState('');
   const date = new Date().toLocaleDateString('zh-CN');
-  const sections = rootReport(villages,clues,window.location.origin,date,family as Family);
+  const sections = rootReport(villages,clues,window.location.origin,date,family as Family,index);
   const text = sections.map(s=>[s.title,...s.lines].join('\n')).join('\n\n');
   function save() {
     const url = URL.createObjectURL(new Blob(['\ufeff', text],{type:'text/plain;charset=utf-8'}));
@@ -28,7 +28,7 @@ export function RootReport({ villages, clues, setNotes }: {
           value={clues.notes} maxLength={2000} placeholder="例如，老谱上的祖籍写作长宁，需向长辈核对旧地名。"
           onChange={e=>setNotes(e.target.value)} />
       </label>
-      <p className="my-3 text-xs leading-relaxed text-ink-muted">笔记和检索词仅在本机处理，会写入导出的报告。链接只含村档选择和当前栏目。请在离开前下载保存。</p>
+      <p className="my-3 text-xs leading-relaxed text-ink-muted">笔记和检索词仅在本机处理，会写入导出的报告。链接只含村档选择和当前栏目。离开前可在寻根工作台保存本机进度，或下载报告。</p>
       <div className="flex flex-wrap items-center gap-3 text-sm">
         <button className="rounded-lg bg-accent px-4 py-2 text-white" onClick={save}>下载文字报告</button>
         <button className="rounded-lg border border-borderc px-4 py-2" onClick={()=>window.print()}>打印 / 存为 PDF</button>

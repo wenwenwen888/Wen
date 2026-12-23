@@ -182,3 +182,28 @@ svg.lucide {
     animation: none !important;
   }
 }
+
+/* 窄屏寻根页为顶部工具和底部导航留出焦点空间。 */
+@media screen and (max-width: 767px) {
+  .roots-page {
+    overflow-wrap: anywhere;
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+  }
+  .roots-page :where(button, summary) {
+    min-height: 44px;
+  }
+  .roots-page :where(input:not([type='checkbox']), select, textarea) {
+    min-width: 0;
+    font-size: max(16px, 1rem);
+  }
+  .roots-page :where(button, summary, input, select, textarea, a) {
+    scroll-margin-block: calc(var(--header-h) + 64px) calc(5rem + env(safe-area-inset-bottom, 0px));
+  }
+  .roots-page :where(summary, button, input, select, textarea, a):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+@media screen and (max-height: 480px) {
+  .roots-page .sticky-subbar { position: static; }
+}

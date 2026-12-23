@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowRight, Clock, Compass, MapPin, Star, Trash2, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useUserShelf } from '../hooks/useUserShelf';
@@ -14,6 +14,9 @@ export const ShelfModal: React.FC<ShelfModalProps> = ({ open, onClose }) => {
   const { villages } = useApp();
   const { favoriteIds, recentIds, toggleFavorite, clearRecent } = useUserShelf();
   const navigate = useNavigate();
+  const location = useLocation();
+  const workspaceParams = new URLSearchParams(location.pathname==='/roots' ? location.search : '');
+  workspaceParams.set('workspace','1');
   const [tab, setTab] = useState<'favorites' | 'recent'>('favorites');
 
   useEffect(() => {
@@ -138,6 +141,11 @@ export const ShelfModal: React.FC<ShelfModalProps> = ({ open, onClose }) => {
           )}
         </div>
 
+        {tab==='favorites' && <Link onClick={onClose} to={'/roots?'+workspaceParams.toString()}
+          state={location.pathname==='/roots' ? location.state : null}
+          className="flex items-center justify-between gap-2 border-b border-borderc px-4 py-3 text-sm font-medium text-accent sm:px-5">
+          <span>寻根工作台 · 选村对读与恢复进度</span><ArrowRight size={16} aria-hidden/>
+        </Link>}
         {/* 列表正文 */}
         <div className="flex-1 overflow-y-auto p-4 sm:p-5">
           {tab === 'favorites' ? (

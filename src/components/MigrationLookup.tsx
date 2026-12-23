@@ -1,3 +1,4 @@
+import { withRoute } from '../utils/readingSelection.js';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
@@ -9,6 +10,7 @@ type Props = Record<Field,string> & {
   villages:Village[];
   selectedIds:string[];
   onChange:(key:Field,value:string)=>void;
+  onTrace:(ids:string[])=>void;
   onToggle:(id:string)=>void;
 };
 type Route = ReturnType<typeof migrationIndex>[number];
@@ -63,7 +65,7 @@ export function MigrationLookup(props:Props) {
   function villageActions(v:Village) {
     const selected = selectedIds.includes(v.id);
     return <div key={v.id} className="flex flex-wrap items-center justify-between gap-x-3">
-      <Link className="min-w-0 flex-1 break-words py-2 text-accent underline" to={'/villages/'+v.id+'#sec-lineage'}>{v.name} ↗</Link>
+      <Link target="_blank" rel="noreferrer" className="min-w-0 flex-1 break-words py-2 text-accent underline" to={'/villages/'+v.id+'#sec-lineage'}>{v.name} ↗</Link>
       <button type="button" className="rounded-lg border border-borderc px-3 py-2 text-xs text-accent disabled:opacity-60" aria-pressed={selected}
         disabled={!selected && selectedIds.length>=3} onClick={()=>onToggle(v.id)}>
         {selected?'移出对读':selectedIds.length>=3?'已选满 3 村':'加入对读'}
@@ -84,6 +86,7 @@ export function MigrationLookup(props:Props) {
     <div className="grid items-start gap-3 lg:grid-cols-2">
       {hits.slice(0,limit).map(row=>{
         const {v,peer,ref} = row;
+        const pair = peer && (row.direction==='from' ? withRoute(selectedIds,peer.id,v.id) : withRoute(selectedIds,v.id,peer.id));
         return <article key={row.id} className="min-w-0 break-words rounded-xl border border-borderc bg-surface p-4">
           <p className="text-xs text-ink-muted">{v.regionPath.slice(0,4).join(' · ')} · {ref.dynastyOrPeriod || '年代待考'}</p>
           <h3 className="mt-2 font-serif text-base font-bold">{row.direction==='from'?ref.place:v.name} → {row.direction==='from'?v.name:ref.place}</h3>
@@ -91,7 +94,11 @@ export function MigrationLookup(props:Props) {
           <RouteMaterial row={row}/>
           <div className="mt-3 space-y-1 border-t border-borderc pt-2 text-xs">
             <p className="text-ink-muted">记录所在村档</p>{villageActions(v)}
-            {peer && peer.id!==v.id && <><p className="text-ink-muted">该段引用的村档</p>{villageActions(peer)}</>}
+            {peer && peer.id!==v.id && <>
+              <p className="text-ink-muted">该段引用的村档</p>{villageActions(peer)}
+              {pair ? <button className="w-full rounded-lg bg-accent px-3 py-2 text-white" onClick={()=>props.onTrace(pair)}>选入两地并追踪迁徙 →</button>
+                : <p className="text-ink-muted">加入两地将超过三村，请先移除其他村档。</p>}
+            </>}
           </div>
         </article>;
       })}

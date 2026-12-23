@@ -29,7 +29,7 @@ function Entry({ hit, selectedIds, onToggle }: Pick<Props, 'selectedIds'|'onTogg
   return <article className="flex min-w-0 flex-col rounded-xl border border-borderc bg-canvas p-4 text-sm">
     <p className="text-xs text-ink-muted">{v.regionPath.slice(0,4).join(' · ')}</p>
     <h3 className="mt-1 font-serif text-base font-bold text-ink">
-      <Link className="hover:underline" to={`/villages/${v.id}#sec-poem`}>{v.name}</Link>
+      <Link target="_blank" rel="noreferrer" className="hover:underline" to={`/villages/${v.id}#sec-poem`}>{v.name}</Link>
     </h3>
     {v.lineage.branchName && !/待考|未知|待核/.test(v.lineage.branchName) &&
       <p className="mt-1 break-words text-xs text-ink-muted">档载支脉 · {v.lineage.branchName}</p>}
@@ -51,7 +51,7 @@ function Entry({ hit, selectedIds, onToggle }: Pick<Props, 'selectedIds'|'onTogg
       <p className="mt-1 break-words">{note}</p>
     </details> : <p className="mb-3 text-xs text-ink-muted">暂无字辈原注</p>}
     <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-borderc pt-3">
-      <Link className="text-xs text-accent underline" to={`/villages/${v.id}#sec-lineage`}>查看村档与考证</Link>
+      <Link target="_blank" rel="noreferrer" className="text-xs text-accent underline" to={`/villages/${v.id}#sec-lineage`}>查看村档与考证</Link>
       <button type="button" aria-pressed={selected} disabled={full} onClick={()=>onToggle(v.id)}
         className="rounded-lg border border-accent px-3 py-2 text-xs font-medium text-accent aria-pressed:bg-accent aria-pressed:text-white disabled:opacity-60">
         {selected?'移出对读':full?'已选满 3 村':'加入对读'}
