@@ -1332,10 +1332,11 @@
     "district": "海港区",
     "town": "石门寨镇",
     "coordinates": {
-      "lng": 119.32111,
-      "lat": 39.92374,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄村 · ID 13045853）"
+      "lng": 119.596224,
+      "lat": 39.943458,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/130300_full.json",
+      "note": "原记录与异地同名点重合，且与区县底图不符。暂用海港区区县参考点，不代表村址。"
     },
     "clusterGroup": "燕赵河北温氏聚落",
     "dialectGroup": "待考",
@@ -1412,7 +1413,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "he-p4-qh-sh-shenheying-wenjiazhuang",

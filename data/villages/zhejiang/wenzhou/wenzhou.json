@@ -1263,7 +1263,7 @@
   },
   {
     "id": "zj-wz-cn-wencuo",
-    "name": "苍南县马站镇温厝自然村",
+    "name": "苍南县温厝（马站镇归属待核）",
     "aliases": [
       "温厝",
       "马站温厝"
@@ -1279,14 +1279,15 @@
     "district": "苍南县",
     "town": "马站镇",
     "coordinates": {
-      "lng": 120.26539,
-      "lat": 27.30714,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温厝 · ID 1894292）"
+      "lng": 120.406256,
+      "lat": 27.507743,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/330300_full.json",
+      "note": "旧点未能定位到环评所述温厝，乡镇归属待核。仅示苍南县参考点，不代表村址。"
     },
     "clusterGroup": "浙南闽迁太原郡温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "浙江省",
       "温州市",
@@ -1294,29 +1295,24 @@
       "闽语地名",
       "自然村"
     ],
-    "summary": "苍南县马站镇沿海片区存“温厝”传统自然村落与地片名（生态环境部及地方工程环评文献载有“温厝隧道”及当地“温厝蜜桔合作社”），体现浙南闽语区温姓以“厝”立村的移民聚落特征。",
-    "introduction": "温厝地处浙江省温州市苍南县南部沿海马站镇（近三澳片区）。在浙南闽语及苍南蛮话语境中，“厝”意为房屋、族居聚落，历史上闽籍移民迁入苍南沿海后常以姓氏加“厝”命名自然村。\n\n在生态环境部关于浙江三澳核电项目配套工程环评文献及地方交通报道中，进厂道路关键工程即以“温厝隧道”命名，当地亦设有“苍南县温厝蜜桔种植专业合作社”，印证“温厝”为当地沿用至今的真实自然村地片名；具体温氏始迁世系待实地查阅马站地名志与村谱。",
+    "summary": "三澳核电进厂道路在库下和小槽之间经过温厝。原档按马站镇编目，具体村界待核。",
+    "introduction": "环评所说的马站镇是道路起点所在镇。文中另列霞关段滨海公路，不能据此推断进厂道路途经的温厝隶属霞关。两档共用工程出处，暂按同一地名线索查考，不能认定有两处温姓村落。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "待考",
+      "description": "工程地名不能证明开村姓氏。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "苍南沿海温氏支脉待考",
+      "branchName": "工程地名不能证明开村姓氏。",
       "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "工程环评与农业合作社留存地名",
-        "detail": "三澳核电配套进厂道路设“温厝隧道”，当地存温厝蜜桔种植专业合作社。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/archive/zj-wz-cn-wencuo.jpg",
@@ -1329,7 +1325,7 @@
       {
         "title": "浙江三澳核电项目配套工程环境影响评价公示（涉及马站镇温厝地片）",
         "publisher": "中华人民共和国生态环境部（mee.gov.cn）",
-        "summary": "官方环评资料核验苍南县马站镇三澳片区及温厝地名区位。",
+        "summary": "进厂道路温厝地名资料，具体镇属待核。",
         "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202604/W020260421349245392150.pdf",
         "grade": "A"
       },
@@ -1339,20 +1335,35 @@
         "summary": "报道苍南县三澳核电进厂道路控制性工程“温厝隧道”建设情况。",
         "url": "http://ztwj.multimediapaper.net/Html/2019-01-01/11303.html",
         "grade": "B"
+      },
+      {
+        "title": "中广核浙江三澳核电厂3、4号机组环境影响报告书（建造阶段）B版",
+        "publisher": "生态环境部公示材料",
+        "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202409/W020240926534066816760.pdf#page=76",
+        "summary": "进厂道路自马站镇出发，途经库下、温厝后至小槽，未据此认定温厝行政归属。",
+        "grade": "B",
+        "date": ""
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
     "findings": [
       {
-        "item": "马站镇温厝地名核验",
+        "item": "进厂道路地名",
         "source": "中华人民共和国生态环境部（mee.gov.cn）",
         "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202604/W020260421349245392150.pdf",
+        "status": "镇属待核",
+        "detail": "进厂道路温厝地名资料，具体镇属待核。"
+      },
+      {
+        "item": "工程地名",
+        "source": "生态环境部公示材料《中广核浙江三澳核电厂3、4号机组环境影响报告书（建造阶段）B版》",
         "status": "已核原文",
-        "detail": "官方环评及地方报刊证实苍南马站镇片区存“温厝”自然村/地片。"
+        "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202409/W020240926534066816760.pdf#page=76",
+        "detail": "进厂道路自马站镇出发，途经库下、温厝后至小槽，未据此认定温厝行政归属。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "zj-p3-wz-py-leidu",
@@ -7439,7 +7450,7 @@
   },
   {
     "id": "zj-p4-wz-cn-xiaguan-wencuo",
-    "name": "苍南县霞关镇三澳—澄海温厝片区（温厝隧道周边自然聚落）",
+    "name": "苍南县温厝（霞关镇归属待核）",
     "aliases": [
       "霞关温厝",
       "三澳温厝片区"
@@ -7455,14 +7466,15 @@
     "district": "苍南县",
     "town": "霞关镇",
     "coordinates": {
-      "lng": 120.26539,
-      "lat": 27.30714,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温厝 · ID 1894292）"
+      "lng": 120.406256,
+      "lat": 27.507743,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/330300_full.json",
+      "note": "旧点未能定位到环评所述温厝，乡镇归属待核。仅示苍南县参考点，不代表村址。"
     },
     "clusterGroup": "浙南温州温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "浙江省",
       "温州市",
@@ -7473,48 +7485,25 @@
       "闽南厝地名",
       "P4扫村档案"
     ],
-    "summary": "位于苍南县霞关镇三澳村、澄海村一带滨海山地，因温姓聚落得名“温厝”，今有温厝隧道及温厝蜜桔合作社等实存地标。",
-    "introduction": "苍南县最南端的霞关镇历史上与马站镇地缘相连，现为独立建制滨海重镇，境内广泛保留闽南语“姓氏+厝”传统村落命名习惯。在霞关镇三澳村与澄海村交界山海地带，存在以温姓聚落命名的“温厝”自然村片区。当地不仅注册有“苍南县温厝蜜桔种植专业合作社”，在三澳核电厂进厂道路及168黄金海岸线配套工程中更建有全长1525米的“温厝隧道”。该自然聚落与马站镇温厝分属不同乡镇辖区，共同呈现浙闽边界闽南语系温氏沿海拓垦史。",
+    "summary": "三澳核电进厂道路在库下和小槽之间经过温厝。原档按霞关镇编目，具体村界待核。",
+    "introduction": "环评所说的马站镇是道路起点所在镇。文中另列霞关段滨海公路，不能据此推断进厂道路途经的温厝隶属霞关。两档共用工程出处，暂按同一地名线索查考，不能认定有两处温姓村落。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "苍南县霞关镇"
+      "hallName": "待考",
+      "description": "工程地名不能证明开村姓氏。"
     },
     "lineage": {
-      "founder": "待核（闽南语系沿海温氏）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "苍南霞关镇三澳、澄海一带以“温厝”为名的闽南语系温氏沿海自然聚落，具体修谱世系待核。",
-      "generationPoem": [
-        "盛",
-        "乃",
-        "钦",
-        "梧",
-        "钜",
-        "奕",
-        "怀",
-        "兴",
-        "作",
-        "在",
-        "经",
-        "启",
-        "智",
-        "文",
-        "章",
-        "美"
-      ],
-      "generationPoemNote": "据家谱网（2018）与名门修谱网（2020）著录浙江苍南及平阳麻步、水头等地温氏字辈（共16字），其「乃□梧钜奕怀兴作□经」段落与1921年《太原郡温氏宗谱》同源相通。本片区属温州市苍南县霞关镇温厝，名门修谱网与家谱网同载「浙江苍南及平阳麻步水头等字辈」为该区域温氏通行派行（系县域级谱录，具体房支仍待核本村私谱）。"
+      "branchName": "工程地名不能证明开村姓氏。",
+      "generationPoem": [],
+      "generationPoemNote": "苍南与平阳派语仅作地区参考，见考证。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "当地设立苍南县温厝蜜桔种植专业合作社，三澳核",
-        "detail": "当地设立苍南县温厝蜜桔种植专业合作社，三澳核电进厂道路建成全长1525米温厝隧道。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4c-zj-wenzhou.jpg",
@@ -7528,7 +7517,7 @@
         "title": "浙江三澳核电厂工程环境影响报告书（温厝隧道及温厝片区）",
         "publisher": "中华人民共和国生态环境部",
         "date": "2021",
-        "summary": "浙江三澳核电厂工程环境影响报告书（温厝隧道及温厝片区）",
+        "summary": "进厂道路温厝地名资料，具体镇属待核。",
         "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202604/W020260421349245392150.pdf",
         "grade": "A"
       },
@@ -7555,34 +7544,49 @@
         "summary": "收录浙江苍南及平阳麻步、水头等地温氏16字字辈派行。",
         "url": "https://www.mmxp5000.com/newsSn/view/36432",
         "grade": "B"
+      },
+      {
+        "title": "中广核浙江三澳核电厂3、4号机组环境影响报告书（建造阶段）B版",
+        "publisher": "生态环境部公示材料",
+        "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202409/W020240926534066816760.pdf#page=76",
+        "summary": "进厂道路自马站镇出发，途经库下、温厝后至小槽，未据此认定温厝行政归属。",
+        "grade": "B",
+        "date": ""
       }
     ],
     "auditGroup": "P4.3 浙江浙南与吴越温氏下沉",
     "findings": [
       {
-        "item": "官方工程地名",
+        "item": "进厂道路地名",
         "source": "生态环境部环评文件",
-        "status": "已核原文",
-        "detail": "明确记载苍南霞关三澳项目区存在温厝自然地片及温厝隧道。",
+        "status": "镇属待核",
+        "detail": "进厂道路温厝地名资料，具体镇属待核。",
         "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202604/W020260421349245392150.pdf"
       },
       {
         "item": "基层实体",
         "source": "天眼查登记信息",
-        "status": "已核目录",
-        "detail": "霞关三澳片区登记有“苍南县温厝蜜桔种植专业合作社”。",
+        "status": "地址待核",
+        "detail": "合作社名称含温厝，不能推断居民点归属。",
         "url": "https://www.tianyancha.com/company/3166655201"
       },
       {
         "item": "字辈派行",
         "source": "名门修谱网《温氏字辈汇总》",
-        "status": "已核原文",
+        "status": "地区派语待核",
         "url": "https://www.mmxp5000.com/newsSn/view/36432",
         "detail": "原文直载：「浙江苍南及平阳麻步水头等字辈：盛乃钦梧钜奕，怀兴作在经，启智文章美。」"
+      },
+      {
+        "item": "工程地名",
+        "source": "生态环境部公示材料《中广核浙江三澳核电厂3、4号机组环境影响报告书（建造阶段）B版》",
+        "status": "已核原文",
+        "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202409/W020240926534066816760.pdf#page=76",
+        "detail": "进厂道路自马站镇出发，途经库下、温厝后至小槽，未据此认定温厝行政归属。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "zj-p4-wz-cn-jianguang",

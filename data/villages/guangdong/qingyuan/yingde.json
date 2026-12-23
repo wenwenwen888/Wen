@@ -213,10 +213,9 @@
   },
   {
     "id": "gd-qy-yd-dh-zc",
-    "name": "东华镇 · 温氏宗祠片区",
+    "name": "东华镇温氏宗祠（地图线索待核）",
     "aliases": [
-      "英德东华温氏宗祠",
-      "东华温屋"
+      "英德东华温氏宗祠"
     ],
     "regionPath": [
       "广东省",
@@ -233,61 +232,30 @@
       "precision": "town",
       "note": "英德市东华镇参考坐标"
     },
-    "clusterGroup": "嘉应州—英德—清远井塘支脉",
+    "clusterGroup": "待考",
     "dialectGroup": "客家民系",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "宗祠线索",
     "tags": [
-      "有宗祠",
-      "英德东华镇",
-      "客家民系",
-      "太原堂"
+      "东华镇",
+      "待核线索"
     ],
     "summary": "东华镇宗祠为旧地图线索，祠名与所在自然村待核，暂不与光明村温屋合并。",
-    "introduction": "东华镇宗祠为旧地图线索，祠名与所在自然村待核，暂不与光明村温屋合并。 原档摘记（以下尚待复核）　东华镇位于英德市东南部，毗邻翁源、新丰与佛冈，历史上正是粤东嘉应州（梅州）与闽赣客家先民进入英德及清远腹地的咽喉走廊。公开地理与文旅档案明确记载东华镇境内建有“温氏宗祠”，承载着当地温氏宗亲每逢佳节祭祖、修谱与凝聚乡情的重要功能。近年来，东华镇紧抓城乡融合与乡村振兴契机，推进镇村基础设施互联互通与乡村风貌提升。",
+    "introduction": "东华镇宗祠为旧地图线索，祠名与所在自然村待核，暂不与光明村温屋合并。 地图或行政区划只能提供检索范围，尚缺当地宗谱、村组名册或祠碑证明与其他聚落的迁徙关系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "东华镇温氏宗祠",
-      "locationNote": "广东省清远市英德市东华镇境内",
-      "description": "英德市公开地图及文旅资料收录的温氏宗祠地标，周围联系着望埠、桥头、东华等多镇温氏族人。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "东华温氏开基先祖（具体名讳与世次待结合当地族谱核补）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "粤东嘉应州 / 闽赣入英德支脉（世次待核实）",
-      "branchId": "branch-jiaying-yingde-binjiang",
-      "branchName": "嘉应州—英德—清远井塘支脉",
-      "generationPoem": [],
-      "generationPoemNote": "东华本祠堂确切字辈暂缺公开文献，欢迎当地宗亲通过本地表单补录。"
+      "branchId": "",
+      "branchName": "待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东嘉应州（梅州）/ 闽赣边区",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "客家温氏由粤东经翁源、新丰一带西迁英德东华与望埠。"
-        }
-      ],
-      "to": [
-        {
-          "place": "英德市望埠镇 · 温屋群落",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "与毗邻的望埠镇崩岗、桥新、鹤坪温屋同处英德东北部温氏分布带。",
-          "villageId": "gd-qy-yd-wb-bg"
-        }
-      ]
+      "from": [],
+      "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "客家温氏迁居东华并兴建宗祠",
-        "detail": "温氏族人扎根东华镇，建立太原堂温氏宗祠。"
-      },
-      {
-        "period": "当代",
-        "title": "温氏宗祠持续维系英德宗亲联谊",
-        "detail": "宗祠作为地方历史建筑与人文地标见载于公开地理信息平台。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/yd-donghua-shrine.jpg",
@@ -315,7 +283,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "地名与归属",
@@ -373,8 +341,7 @@
     "id": "gd-qy-yd-wb-bg",
     "name": "崩岗村 · 温屋",
     "aliases": [
-      "崩岗温屋组",
-      "崩岗村温屋经济合作社"
+      "崩岗温屋组"
     ],
     "regionPath": [
       "广东省",
@@ -386,63 +353,41 @@
     "district": "英德市",
     "town": "望埠镇",
     "coordinates": {
-      "lng": 113.47629,
-      "lat": 24.58308,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 8201102）"
+      "lng": 113.47286,
+      "lat": 24.288091,
+      "precision": "town",
+      "source": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=21",
+      "note": "2026年防汛表防治区参考坐标，非村口，不用于导航。"
     },
     "clusterGroup": "待考",
     "dialectGroup": "客家民系",
     "settlementType": "待考",
     "tags": [
-      "望埠温屋群落",
+      "望埠镇",
       "含温字村名",
-      "乡村振兴"
+      "防汛地名"
     ],
     "summary": "望埠镇崩岗村温屋有防汛记录。文化室及合作社待查独立登记。",
-    "introduction": "望埠镇崩岗村温屋有防汛记录。文化室及合作社待查独立登记。 原档摘记（以下尚待复核）　望埠镇位于英德市北江东岸、素以英石文化闻名，境内汇聚了英德最成规模的“温屋”村落群。其中崩岗村委会下辖的温屋自然村（温屋组）建制清晰，不仅正式登记有“英德市望埠镇崩岗村温屋经济合作社”，村内还建有“崩岗村温屋文化室”，与同镇桥新村温屋、鹤坪村温屋遥相呼应，构成典型的粤北温氏聚居群落。\n\n近年望埠镇依托帮镇扶村工作队，因地制宜发展丝苗米、麻竹笋、瘦身鱼养殖与绿美乡村建设，带动崩岗等行政村集体经济稳步增长。",
+    "introduction": "望埠镇崩岗村温屋有防汛记录。文化室及合作社待查独立登记。\n\n第4项，望埠镇崩岗村温屋，防治区编码441881102202002，登记14户、72人。户数和人数均属防汛统计，不能换算为温姓人口。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "崩岗村温屋文化室 / 宗亲活动中心",
-      "locationNote": "英德市望埠镇崩岗村温屋组"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "望埠崩岗温屋开基始祖（具体名讳待核实）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "英德望埠温氏支脉（世次与字辈待补充）",
       "branchId": "",
       "branchName": "待考",
-      "generationPoem": [],
-      "generationPoemNote": "欢迎望埠崩岗温屋宗亲通过本地编辑表单补充字辈与开基年代。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "英德东华 / 粤东客家温氏入迁通道",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "与望埠桥新温屋、鹤坪温屋构成连片温氏村组。",
-          "villageId": "gd-qy-yd-dh-zc"
-        }
-      ],
-      "to": [
-        {
-          "place": "英德市望埠镇 · 桥新村温屋 / 鹤坪村温屋（同镇聚落群）",
-          "dynastyOrPeriod": "历史时期",
-          "detail": "望埠镇三大公开登记温屋自然村互为邻里。",
-          "villageId": "gd-qy-yd-wb-qx"
-        }
-      ]
+      "from": [],
+      "to": []
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "温氏聚族形成崩岗温屋自然村",
-        "detail": "因温姓聚居得名“温屋”，世代务农并传承客家风俗。"
-      },
-      {
-        "period": "当代",
-        "title": "建成温屋文化室并推进富民兴村产业",
-        "detail": "设立崩岗村温屋经济合作社及村民文化室，全镇统筹推进丝苗米、麻竹笋与绿美乡村建设。"
+        "period": "2026年",
+        "title": "列入山洪灾害防治区名录",
+        "detail": "第4项，望埠镇崩岗村温屋，防治区编码441881102202002，登记14户、72人。户数和人数均属防汛统计，不能换算为温姓人口。"
       }
     ],
     "images": [
@@ -457,7 +402,7 @@
       {
         "title": "英德市2026年防汛公开表 · 第21页",
         "publisher": "www.yingde.gov.cn",
-        "summary": "防汛表第4项记录望埠镇崩岗村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "summary": "第4项，望埠镇崩岗村温屋，防治区编码441881102202002，登记14户、72人。户数和人数均属防汛统计，不能换算为温姓人口。",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=21",
         "grade": "A",
         "reviewed": true
@@ -480,11 +425,11 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "地名与位置",
-        "detail": "防汛表第4项记录望埠镇崩岗村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "detail": "第4项，望埠镇崩岗村温屋，防治区编码441881102202002，登记14户、72人。户数和人数均属防汛统计，不能换算为温姓人口。",
         "source": "英德市2026年防汛公开表 · 第21页",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=21",
         "status": "已核原文"
@@ -532,8 +477,7 @@
     "id": "gd-qy-yd-wb-qx",
     "name": "桥新村 · 温屋",
     "aliases": [
-      "桥新温屋组",
-      "桥新村温屋经济合作社"
+      "桥新温屋组"
     ],
     "regionPath": [
       "广东省",
@@ -554,48 +498,26 @@
     "dialectGroup": "客家民系",
     "settlementType": "待考",
     "tags": [
-      "望埠温屋群落",
-      "含温字村名",
-      "英州夜谈"
+      "望埠镇",
+      "待核线索"
     ],
     "summary": "桥新村可核。温屋组及村民姓氏需另查。",
-    "introduction": "桥新村可核。温屋组及村民姓氏需另查。 原档摘记（以下尚待复核）　桥新村温屋位于英德市望埠镇桥新村委会，与崩岗温屋、鹤坪温屋同处望埠镇北江支流沿岸。作为农村集体经济登记在册的温屋自然村小组，清晰反映了温姓在英德望埠镇的多点聚居态势。近年望埠镇依托“英州夜谈”基层治理平台倾听民声，成功协调落实桥新村饮水工程资金，切实改善村民日常生产生活条件。",
+    "introduction": "桥新村可核。温屋组及村民姓氏需另查。 地图或行政区划只能提供检索范围，尚缺当地宗谱、村组名册或祠碑证明与其他聚落的迁徙关系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "英德市望埠镇桥新村温屋组"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "桥新温屋开基先祖（待核补）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "英德望埠温氏支脉",
       "branchId": "",
       "branchName": "待考",
-      "generationPoem": [],
-      "generationPoemNote": "字辈与世次暂缺公开资料。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "英德市望埠镇温氏聚居片区",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "与崩岗温屋、鹤坪温屋同镇相邻。",
-          "villageId": "gd-qy-yd-wb-bg"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "历史时期",
-        "title": "建村立寨定名温屋",
-        "detail": "温姓族人于桥新片区聚居成村。"
-      },
-      {
-        "period": "2020年代",
-        "title": "登记经济合作社并落地桥新村饮水民生工程",
-        "detail": "借助“英州夜谈”民声机制协调专项资金解决村内饮水保障问题。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/yd-qiaoxin.jpg",
@@ -631,7 +553,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "行政区划",
@@ -683,8 +605,7 @@
     "id": "gd-qy-yd-wb-hp",
     "name": "鹤坪村 · 温屋",
     "aliases": [
-      "鹤坪温屋组",
-      "鹤坪村温屋经济合作社"
+      "鹤坪温屋组"
     ],
     "regionPath": [
       "广东省",
@@ -705,47 +626,26 @@
     "dialectGroup": "客家民系",
     "settlementType": "待考",
     "tags": [
-      "望埠温屋群落",
-      "含温字村名"
+      "望埠镇",
+      "待核线索"
     ],
     "summary": "鹤坪村可核。温屋组及合作社登记待补原件。",
-    "introduction": "鹤坪村可核。温屋组及合作社登记待补原件。 原档摘记（以下尚待复核）　鹤坪村温屋地处英德市望埠镇鹤坪村委会，与崩岗温屋、桥新温屋共同构成望埠镇“三村温屋”的醒目姓氏群落图景。村庄依托粤北丘陵农耕与英石特色生态发展至今。",
+    "introduction": "鹤坪村可核。温屋组及合作社登记待补原件。 地图或行政区划只能提供检索范围，尚缺当地宗谱、村组名册或祠碑证明与其他聚落的迁徙关系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "英德市望埠镇鹤坪村温屋组"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "鹤坪温屋开基先祖（待核补）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "英德望埠温氏支脉",
       "branchId": "",
       "branchName": "待考",
-      "generationPoem": [],
-      "generationPoemNote": "字辈与世次暂缺公开资料。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "英德市望埠镇温氏聚居片区",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "与同镇崩岗、桥新温屋同属望埠温氏聚落带。",
-          "villageId": "gd-qy-yd-wb-bg"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "历史时期",
-        "title": "温氏落籍鹤坪成村",
-        "detail": "以温姓聚居定名为鹤坪温屋。"
-      },
-      {
-        "period": "当代",
-        "title": "登记鹤坪村温屋经济合作社",
-        "detail": "正式纳入英德市农村集体产权经济组织名录。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/yd-heping.jpg",
@@ -773,7 +673,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "行政区划",
@@ -843,7 +743,8 @@
       "lng": 113.052904,
       "lat": 24.207174,
       "precision": "town",
-      "note": "防治区参考坐标，不用于寻访或导航。"
+      "source": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=40",
+      "note": "2026年防汛表防治区参考坐标，非村口，不用于导航。"
     },
     "clusterGroup": "待考",
     "dialectGroup": "广府与客家交融",
@@ -851,44 +752,29 @@
     "tags": [
       "西牛镇",
       "含温字村名",
-      "百亿麻竹笋",
-      "村企合作"
+      "防汛地名"
     ],
     "summary": "西牛镇花田村温屋见防汛表，未据村名推断姓氏。",
-    "introduction": "西牛镇花田村温屋见防汛表，未据村名推断姓氏。 原档摘记（以下尚待复核）　花田村温屋坐落于英德市西部著名的“中国麻竹笋之乡”——西牛镇花田村委会，邻近清新区滨江与英西峰林走廊。英德市人民政府政务公开文件多次载及“西牛镇花田村温屋组”，表明该村在英德西部保持着稳定的温姓聚落与农耕传统。\n\n在近年乡村振兴实践中，花田村依托西牛百亿级麻竹笋产业链，同时探索“一村一策”，采取“村企合作+农户参与”模式发展大棚樟树港辣椒种植基地，并整合鱼塘推进立体种养，显著壮大村集体经济与村民增收。",
+    "introduction": "西牛镇花田村温屋见防汛表，未据村名推断姓氏。\n\n第328项，西牛镇花田村温屋，防治区编码441881110206003，登记85户、450人。户数和人数均属防汛统计，不能换算为温姓人口。清远市历史文化保护传承专项规划另列新温屋村民小组的新温屋西北炮楼，温屋与新温屋是否同一村组待查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "英德市西牛镇花田村温屋组"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "西牛花田温屋开基先祖（待核补）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "英德西部温氏支脉（地理上毗邻清远滨江井塘温氏，源流联系待考）",
       "branchId": "",
       "branchName": "待考",
-      "generationPoem": [],
-      "generationPoemNote": "字辈信息暂缺公开文献。"
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "英德中东部 / 粤北温氏支脉",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "沿北江及连江支流西迁落户西牛花田片区。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "历史时期",
-        "title": "温氏建村于西牛花田",
-        "detail": "依托喀斯特谷地沃土耕作竹笋、稻谷，形成花田温屋小组。"
-      },
-      {
-        "period": "2020年代",
-        "title": "花田村打造“一村一策”特色农业示范",
-        "detail": "融入西牛麻竹笋百亿产业，发展大棚樟树港辣椒与立体种养，屡登英德政务与主流媒体报道。"
+        "period": "2026年",
+        "title": "列入山洪灾害防治区名录",
+        "detail": "第328项，西牛镇花田村温屋，防治区编码441881110206003，登记85户、450人。户数和人数均属防汛统计，不能换算为温姓人口。"
       }
     ],
     "images": [
@@ -919,7 +805,7 @@
       {
         "title": "英德市2026年防汛公开表 · 第40页",
         "publisher": "www.yingde.gov.cn",
-        "summary": "防汛表第328项记录西牛镇花田村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "summary": "第328项，西牛镇花田村温屋，防治区编码441881110206003，登记85户、450人。户数和人数均属防汛统计，不能换算为温姓人口。",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=40",
         "grade": "A",
         "reviewed": true
@@ -942,11 +828,11 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "地名与位置",
-        "detail": "防汛表第328项记录西牛镇花田村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "detail": "第328项，西牛镇花田村温屋，防治区编码441881110206003，登记85户、450人。户数和人数均属防汛统计，不能换算为温姓人口。",
         "source": "英德市2026年防汛公开表 · 第40页",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=40",
         "status": "已核原文"
@@ -1020,25 +906,28 @@
     "district": "英德市",
     "town": "沙口镇",
     "coordinates": {
-      "lng": 113.47629,
-      "lat": 24.58308,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温屋 · ID 8201102）"
+      "lng": 113.629044,
+      "lat": 24.461559,
+      "precision": "town",
+      "source": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=23",
+      "note": "2026年防汛表防治区参考坐标，非村口，不用于导航。"
     },
     "clusterGroup": "待考",
     "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
       "沙口镇",
-      "仅核地名"
+      "含温字村名",
+      "防汛地名"
     ],
     "summary": "英德市防汛资料第41项列有蕉园村温屋，属石角河一带。地名已见记录，姓氏构成待查。",
-    "introduction": "英德市防汛资料第41项列有蕉园村温屋，属石角河一带。地名已见记录，姓氏构成待查。",
+    "introduction": "英德市防汛资料第41项列有蕉园村温屋，属石角河一带。地名已见记录，姓氏构成待查。\n\n第41项，沙口镇蕉园村温屋，防治区编码441881101205003，登记32户、130人。户数和人数均属防汛统计，不能换算为温姓人口。",
     "ancestralHall": {
       "hallName": "待考"
     },
     "lineage": {
       "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
       "branchName": "待考",
       "generationPoem": []
@@ -1047,7 +936,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "2026年",
+        "title": "列入山洪灾害防治区名录",
+        "detail": "第41项，沙口镇蕉园村温屋，防治区编码441881101205003，登记32户、130人。户数和人数均属防汛统计，不能换算为温姓人口。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/jiaoyuan.jpg",
@@ -1060,7 +955,7 @@
       {
         "title": "英德市2026年防汛公开表 · 第23页",
         "publisher": "www.yingde.gov.cn",
-        "summary": "防汛表第41项记录沙口镇蕉园村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "summary": "第41项，沙口镇蕉园村温屋，防治区编码441881101205003，登记32户、130人。户数和人数均属防汛统计，不能换算为温姓人口。",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=23",
         "grade": "A",
         "reviewed": true
@@ -1069,7 +964,7 @@
     "findings": [
       {
         "item": "地名与位置",
-        "detail": "防汛表第41项记录沙口镇蕉园村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "detail": "第41项，沙口镇蕉园村温屋，防治区编码441881101205003，登记32户、130人。户数和人数均属防汛统计，不能换算为温姓人口。",
         "source": "英德市2026年防汛公开表 · 第23页",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=23",
         "status": "已核原文"
@@ -1111,7 +1006,7 @@
         "status": "AI 示意"
       }
     ],
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "verificationStatus": "partial",
     "auditGroup": "地名已核"
   },
@@ -1137,22 +1032,25 @@
       "lng": 113.774395,
       "lat": 24.313818,
       "precision": "town",
-      "note": "防治区参考坐标，不用于寻访或导航。"
+      "source": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=29",
+      "note": "2026年防汛表防治区参考坐标，非村口，不用于导航。"
     },
     "clusterGroup": "待考",
     "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
       "东华镇",
-      "仅核地名"
+      "含温字村名",
+      "防汛地名"
     ],
     "summary": "《英德县志》第106页在原黄陂镇光明片列有温屋。2026年防汛表第143、147、148项分别列温屋、温屋2和温屋3。暂合并为一处地名线索，未认定为三个自然村。",
-    "introduction": "《英德县志》第106页在原黄陂镇光明片列有温屋。2026年防汛表第143、147、148项分别列温屋、温屋2和温屋3。暂合并为一处地名线索，未认定为三个自然村。",
+    "introduction": "《英德县志》第106页在原黄陂镇光明片列有温屋。2026年防汛表第143、147、148项分别列温屋、温屋2和温屋3。暂合并为一处地名线索，未认定为三个自然村。\n\n第143项，东华镇光明村温屋，防治区编码441881137201010，登记16户、75人。同页第147项温屋2列12户46人，第148项温屋3列10户43人。三条分别登记，不推定为三个自然村。户数和人数均属防汛统计，不能换算为温姓人口。",
     "ancestralHall": {
       "hallName": "待考"
     },
     "lineage": {
       "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
       "branchName": "待考",
       "generationPoem": []
@@ -1164,8 +1062,8 @@
     "timeline": [
       {
         "period": "2026年",
-        "title": "村史沿革",
-        "detail": "2026年防汛表第143、147、148项分别列温屋、温屋2和温屋3。"
+        "title": "列入山洪灾害防治区名录",
+        "detail": "第143项，东华镇光明村温屋，防治区编码441881137201010，登记16户、75人。同页第147项温屋2列12户46人，第148项温屋3列10户43人。三条分别登记，不推定为三个自然村。户数和人数均属防汛统计，不能换算为温姓人口。"
       }
     ],
     "images": [
@@ -1188,7 +1086,7 @@
       {
         "title": "英德市2026年防汛公开表 · 第29页",
         "publisher": "www.yingde.gov.cn",
-        "summary": "防汛表第143、147、148项记录东华镇光明村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "summary": "第143项，东华镇光明村温屋，防治区编码441881137201010，登记16户、75人。同页第147项温屋2列12户46人，第148项温屋3列10户43人。三条分别登记，不推定为三个自然村。户数和人数均属防汛统计，不能换算为温姓人口。",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=29",
         "grade": "A",
         "reviewed": true
@@ -1197,7 +1095,7 @@
     "findings": [
       {
         "item": "地名与位置",
-        "detail": "防汛表第143、147、148项记录东华镇光明村 · 温屋。仅核对防治区地名和参考点，不推定居民姓氏。",
+        "detail": "第143项，东华镇光明村温屋，防治区编码441881137201010，登记16户、75人。同页第147项温屋2列12户46人，第148项温屋3列10户43人。三条分别登记，不推定为三个自然村。户数和人数均属防汛统计，不能换算为温姓人口。",
         "source": "英德市2026年防汛公开表 · 第29页",
         "url": "https://www.yingde.gov.cn/attachment/0/204/204374/2135334.pdf#page=29",
         "status": "已核原文"
@@ -1246,7 +1144,7 @@
         "status": "AI 示意"
       }
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-23",
     "verificationStatus": "partial",
     "auditGroup": "地名已核"
   },
@@ -1273,47 +1171,35 @@
       "precision": "town",
       "note": "英德市白沙镇会英村参考坐标"
     },
-    "clusterGroup": "粤北清远客家温氏",
+    "clusterGroup": "待考",
     "dialectGroup": "客家民系",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "广东省",
-      "清远市",
-      "英德市",
-      "客家温氏",
-      "清远英德",
-      "政务公告实载",
-      "不动产登记",
-      "P4下沉村组"
+      "白沙镇",
+      "会英村",
+      "宅基地公告"
     ],
-    "summary": "英德市自然资源局不动产首次登记官方公告明确记载白沙镇会英村温屋村小组。",
-    "introduction": "温屋村小组位于广东省清远市英德市白沙镇会英村，地处英德东部山区、毗邻翁源县（与已有望埠、东华、西牛、沙口诸温屋分属不同镇）。英德市人民政府门户网站发布的自然资源局不动产首次登记公告中，正式列明“白沙镇会英村温屋村小组”。该村组填补了英德白沙镇温屋村落空白，其始迁世系待结合英东客家温氏族谱核补。",
+    "summary": "英德市白沙镇宅基地批后公告列有会英村委会温屋村小组。",
+    "introduction": "白沙镇2025年4月宅基地及建房批后公告第4项列出会英村委会温屋村小组，另有不动产登记资料。两类登记可核对村组写法，未列全村姓氏和常住情况。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "英德市白沙镇"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "村落或村组名称见于公开文献或基层名录，具体始迁祖与世系待结合本地宗祠族谱进一步核实。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "村落或自然村名录收录于地方公开档案与村镇资料",
-        "detail": "村落或自然村名录收录于地方公开档案与村镇资料。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-gd-west.jpg",
-        "caption": "粤西红土丘陵岭南村落区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "广东乡村区域示意（AI生成，非会英村实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
@@ -1326,6 +1212,13 @@
         "summary": "英德市自然资源局关于白沙镇会英村温屋村小组不动产首次登记公告",
         "url": "http://www.yingde.gov.cn/yqydzrzy/gkmlpt/content/2/2205/post_2205443.html",
         "grade": "A"
+      },
+      {
+        "title": "英德市白沙镇2025年4月农村宅基地和建房（规划许可）批后公告",
+        "publisher": "英德市人民政府",
+        "url": "https://www.yingde.gov.cn/zwgk/tzgg/content/post_2002970.html",
+        "summary": "第4项列白沙镇会英村委会温屋村小组。仅用于核对村组名称。",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.1 广东客家核心大县下沉",
@@ -1336,10 +1229,17 @@
         "status": "已核原文",
         "detail": "英德市自然资源局官方公告明确载明“白沙镇会英村温屋村小组”。",
         "url": "http://www.yingde.gov.cn/yqydzrzy/gkmlpt/content/2/2205/post_2205443.html"
+      },
+      {
+        "item": "村组地名与区划",
+        "status": "已核原文",
+        "source": "英德市白沙镇2025年4月农村宅基地和建房（规划许可）批后公告",
+        "url": "https://www.yingde.gov.cn/zwgk/tzgg/content/post_2002970.html",
+        "detail": "第4项列白沙镇会英村委会温屋村小组。仅用于核对村组名称。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gd-p4-qy-qx-hy-xz",

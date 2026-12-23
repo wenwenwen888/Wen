@@ -1863,10 +1863,11 @@
     "district": "汾阳市",
     "town": "三道川乡",
     "coordinates": {
-      "lng": 111.46216,
-      "lat": 37.19122,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温家庄 · ID 11448153）"
+      "lng": 111.785273,
+      "lat": 37.267742,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/141100_full.json",
+      "note": "原记录与异地同名点重合，且与区县底图不符。暂用汾阳市区县参考点，不代表村址。"
     },
     "clusterGroup": "吕梁晋西黄土温氏聚落带",
     "dialectGroup": "待考",
@@ -1938,7 +1939,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sx-p4-ll-fs-modiwan-wenjiagou",

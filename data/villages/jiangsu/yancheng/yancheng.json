@@ -14,10 +14,11 @@
       "温庄"
     ],
     "coordinates": {
-      "lng": 119.44012,
-      "lat": 34.12707,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 11536222）"
+      "lng": 119.579573,
+      "lat": 34.19996,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/320900_full.json",
+      "note": "原记录与异地同名点重合，且与区县底图不符。暂用响水县区县参考点，不代表村址。"
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
@@ -112,7 +113,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-yc-xs-wenzhuang.jpg",

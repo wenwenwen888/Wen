@@ -246,10 +246,11 @@
     "district": "沅陵县",
     "town": "荔溪乡",
     "coordinates": {
-      "lng": 110.639191,
-      "lat": 28.646553,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温家，代码 43122223022200000073）"
+      "lng": 110.695,
+      "lat": 28.562,
+      "precision": "town",
+      "source": "原档乡镇示意点（4337056）",
+      "note": "两乡温家坪共用同一条记录，未能从沿革确认具体村组。恢复原档乡镇参考点，非村口。"
     },
     "clusterGroup": "湘西怀化沅水流域温姓聚落",
     "dialectGroup": "待考",
@@ -258,11 +259,10 @@
       "湖南省",
       "怀化市",
       "沅陵县",
-      "政务核证",
       "村民小组"
     ],
-    "summary": "获沅陵县人民政府网社会保障公示与沅陵新闻网美丽村寨报道多重核证的荔溪乡双合村温家坪组（亦简称温家组），填补怀化沅陵县温姓聚落空白。",
-    "introduction": "温家坪组（基层公示中亦简称“温家组”）位于湖南省怀化市沅陵县东北部荔溪乡双合村境内，地处沅水北岸武陵山余脉深丘峡谷区。\n\n该村民小组同时见载于沅陵县人民政府官网社会保障兜底及低保人员公示名册，以及沅陵新闻网、搜狐网关于双合村美丽村寨建设与农业生产的专题报道，官方核证度极高。它与同县北溶乡大淇口村温家坪组共同印证沅水主干流北岸山区存在多处温姓实名聚落，具体温姓开基年代与族谱渊源待实地踏访。",
+    "summary": "荔溪乡双合村温家坪组列入当地美丽村寨建设记录。",
+    "introduction": "荔溪乡2023年政府工作报告将双合村温家坪组列入通过验收的五个美丽村寨。北溶乡有同名线索，两地分别建档，仍需核实温姓居住情况。",
     "ancestralHall": {
       "hallName": "待考",
       "shrineName": "待考",
@@ -274,7 +274,7 @@
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "待考（怀化沅陵荔溪温氏）",
+      "branchName": "待考",
       "generationPoem": [],
       "generationPoemNote": "未见公开族谱与字辈，待实地核查。"
     },
@@ -284,9 +284,9 @@
     },
     "timeline": [
       {
-        "period": "当代",
-        "title": "实名列入沅陵县政府网公示与美丽村寨报道",
-        "detail": "沅陵县政府网低保公示及沅陵新闻网报道均明确提及荔溪乡双合村温家坪组（温家组）。"
+        "period": "2023年工作报告",
+        "title": "美丽村寨建设",
+        "detail": "报告列入通过验收的五处村寨之一。"
       }
     ],
     "images": [
@@ -301,7 +301,7 @@
       {
         "title": "沅陵县人民政府网：荔溪乡双合村温家组社会保障兜底公示",
         "publisher": "沅陵县人民政府网",
-        "summary": "县政府官方公示明确载有怀化市沅陵县荔溪乡双合村温家组。",
+        "summary": "旧录引用县级公示，尚未重获正文。登记地不能证明姓氏分布。",
         "url": "https://www.yuanling.gov.cn/yuanling/c135423/202403/4ef1de8224ce48f48fd790363a7ff51a.shtml",
         "grade": "A"
       },
@@ -313,40 +313,48 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 沅陵县荔溪乡双合村温家坪组（温家组）",
+        "title": "同名对照，归属待核 · 温家",
         "publisher": "民政部《中国·国家地名信息库》",
         "date": "2026-12-18",
-        "summary": "标准地名代码 43122223022200000073（农村居民点）；来历：根据所住居民姓氏得名。；含义：以温姓人居住此地而得名。；沿革：旧时得名，沿用至今。",
+        "summary": "两乡温家坪共用同一条记录，未能从沿革确认具体村组。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a38248c24096984c87e876e6938782ea&year=0",
+        "grade": "A"
+      },
+      {
+        "title": "荔溪乡2023年政府工作报告",
+        "publisher": "沅陵县人民政府",
+        "url": "https://www.yuanling.gov.cn/yuanling/c119041/202312/7a491dac946a498587f66f60449aa6ef.shtml",
+        "date": "2023-12",
+        "summary": "双合村温家坪组列入美丽村寨验收名单。",
         "grade": "A"
       }
     ],
     "auditGroup": "P3.1 逐县深挖 · 湖南",
     "findings": [
       {
-        "item": "沅陵县政府网与沅陵新闻网双重核证双合村温家坪组",
+        "item": "村组登记待核",
         "source": "沅陵县人民政府网",
         "url": "https://www.yuanling.gov.cn/yuanling/c135423/202403/4ef1de8224ce48f48fd790363a7ff51a.shtml",
-        "status": "官方/政务公开核证",
-        "detail": "官方公示与官媒报道一致证实怀化市沅陵县荔溪乡双合村辖有温家坪组（亦称温家组）。"
+        "status": "待复核",
+        "detail": "旧录引用县级公示，尚未重获正文。登记地不能证明姓氏分布。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温家（43122223022200000073）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a38248c24096984c87e876e6938782ea&year=0",
-        "detail": "标准地名代码 43122223022200000073（农村居民点）；来历：根据所住居民姓氏得名。；含义：以温姓人居住此地而得名。；沿革：旧时得名，沿用至今。"
+        "detail": "两乡温家坪共用同一条记录，未能从沿革确认具体村组。不计作本村地名、居住或迁徙证据。"
       },
       {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
+        "item": "村名区划与村情",
         "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a38248c24096984c87e876e6938782ea&year=0",
-        "detail": "以温姓人居住此地而得名。"
+        "source": "沅陵县人民政府《荔溪乡2023年政府工作报告》",
+        "url": "https://www.yuanling.gov.cn/yuanling/c119041/202312/7a491dac946a498587f66f60449aa6ef.shtml",
+        "detail": "双合村温家坪组列入美丽村寨验收名单。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p3-hh-yl-beirong-wenjiaping",
@@ -366,10 +374,11 @@
     "district": "沅陵县",
     "town": "北溶乡",
     "coordinates": {
-      "lng": 110.639191,
-      "lat": 28.646553,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温家，代码 43122223022200000073）"
+      "lng": 110.562,
+      "lat": 28.518,
+      "precision": "town",
+      "source": "原档乡镇示意点（4337056）",
+      "note": "两乡温家坪共用同一条记录，未能从沿革确认具体村组。恢复原档乡镇参考点，非村口。"
     },
     "clusterGroup": "湘西怀化沅水流域温姓聚落",
     "dialectGroup": "待考",
@@ -378,11 +387,10 @@
       "湖南省",
       "怀化市",
       "沅陵县",
-      "政务核证",
       "沅水流域"
     ],
-    "summary": "获沅陵县人民政府网官方公开信息核证的北溶乡大淇口村温家坪组，地处沅水河谷北侧，与相邻荔溪乡双合村温家坪组形成沅陵双“温家坪”呼应。",
-    "introduction": "温家坪组隶属湖南省怀化市沅陵县北溶乡大淇口村，地处沅水干流沿岸丘陵峡谷地带，与东侧相邻的荔溪乡同属沅水北岸乡镇。\n\n沅陵县人民政府官方网站公开文件明确载有“北溶乡大淇口村温家坪组”之标准村组名称。沅陵在明清时期为古辰州府治所、沅水商旅与湖广移民西入黔川要道，北溶与荔溪两乡相邻而皆存“温家坪组”，提示两地温姓可能存在同支分衍或水路迁入渊源，尚待实地查阅家谱进一步核证。",
+    "summary": "北溶乡大淇口村温家坪组为旧录地名线索，待核村组名册。",
+    "introduction": "旧录引用县政府公开信息，尚未重获正文。荔溪乡双合村另有温家坪组，不能用荔溪乡的材料证明此地归属或温姓居住。",
     "ancestralHall": {
       "hallName": "待考",
       "shrineName": "待考",
@@ -394,7 +402,7 @@
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "待考（怀化沅陵北溶温氏）",
+      "branchName": "待考",
       "generationPoem": [],
       "generationPoemNote": "未见公开族谱与字辈，待核。"
     },
@@ -402,13 +410,7 @@
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "实名列入沅陵县政府网北溶乡基层名录",
-        "detail": "沅陵县人民政府官网公开信息明确载有北溶乡大淇口村温家坪组。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/archive/hn-p3-hh-yl-beirong-wenjiaping.jpg",
@@ -421,15 +423,15 @@
       {
         "title": "沅陵县人民政府网：北溶乡大淇口村温家坪组政务公开记录",
         "publisher": "沅陵县人民政府网",
-        "summary": "官方政务网站明确记载怀化市沅陵县北溶乡大淇口村下辖温家坪组。",
+        "summary": "旧录引用县级公示，尚未重获正文。登记地不能证明姓氏分布。",
         "url": "https://www.yuanling.gov.cn/yuanling/c135427/202311/4b0f8133db9a4613920ded5efcfc95fd.shtml",
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 沅陵县北溶乡大淇口村温家坪组",
+        "title": "同名对照，归属待核 · 温家",
         "publisher": "民政部《中国·国家地名信息库》",
         "date": "2026-12-18",
-        "summary": "标准地名代码 43122223022200000073（农村居民点）；来历：根据所住居民姓氏得名。；含义：以温姓人居住此地而得名。；沿革：旧时得名，沿用至今。",
+        "summary": "两乡温家坪共用同一条记录，未能从沿革确认具体村组。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a38248c24096984c87e876e6938782ea&year=0",
         "grade": "A"
       }
@@ -437,29 +439,22 @@
     "auditGroup": "P3.1 逐县深挖 · 湖南",
     "findings": [
       {
-        "item": "县政府官网核实北溶乡大淇口村温家坪组",
+        "item": "村组登记待核",
         "source": "沅陵县人民政府网",
         "url": "https://www.yuanling.gov.cn/yuanling/c135427/202311/4b0f8133db9a4613920ded5efcfc95fd.shtml",
-        "status": "官方/政务公开核证",
-        "detail": "确认怀化市沅陵县北溶乡大淇口村下辖实名村民小组“温家坪组”。"
+        "status": "待复核",
+        "detail": "旧录引用县级公示，尚未重获正文。登记地不能证明姓氏分布。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温家（43122223022200000073）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a38248c24096984c87e876e6938782ea&year=0",
-        "detail": "标准地名代码 43122223022200000073（农村居民点）；来历：根据所住居民姓氏得名。；含义：以温姓人居住此地而得名。；沿革：旧时得名，沿用至今。"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a38248c24096984c87e876e6938782ea&year=0",
-        "detail": "以温姓人居住此地而得名。"
+        "detail": "两乡温家坪共用同一条记录，未能从沿革确认具体村组。不计作本村地名、居住或迁徙证据。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-hh-yl-maxipu-wenjiaping",
@@ -603,51 +598,48 @@
   },
   {
     "id": "hn-p4-hh-hc-wenjiachong",
-    "name": "怀化市鹤城区温家冲片区",
+    "name": "麻阳江口墟镇温塘冲（邻近温家冲工程地名）",
     "aliases": [
-      "怀化温家冲",
-      "温家冲左线大桥片区"
+      "温塘冲",
+      "温家冲向斜",
+      "温家冲左线大桥"
     ],
     "regionPath": [
       "湖南省",
       "怀化市",
-      "鹤城区",
-      "乡镇待考",
-      "鹤城区温家冲"
+      "麻阳苗族自治县",
+      "江口墟镇",
+      "温塘冲"
     ],
     "city": "怀化市",
-    "district": "鹤城区",
-    "town": "乡镇待考",
+    "district": "麻阳苗族自治县",
+    "town": "江口墟镇",
     "coordinates": {
-      "lng": 110.002,
-      "lat": 27.569,
-      "precision": "town",
-      "note": "鹤城区参考坐标"
+      "precision": "county",
+      "lng": 109.802807,
+      "lat": 27.865991,
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/431200_full.json",
+      "note": "麻阳县域参考点，非村址。"
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "地名线索",
     "tags": [
       "湖南省",
-      "怀化市",
-      "鹤城区",
-      "湖广温氏",
-      "湖南",
-      "怀化",
-      "渝怀铁路二线",
-      "自然冲谷"
+      "麻阳苗族自治县",
+      "铁路工程",
+      "地名辨析"
     ],
-    "summary": "怀化市鹤城区怀化铁路枢纽周边自然冲谷地名“温家冲”，渝怀铁路二线环评报告与中科院地质文献均载“温家冲左线大桥”与“温家冲向斜”。",
-    "introduction": "温家冲位于湖南省怀化市主城区鹤城区周边丘陵沟谷地带，地处武陵山与雪峰山过渡的怀化盆地边缘。在湖南省生态环境厅等部门公示的《渝怀铁路梅江至怀化段增建第二线工程（怀化枢纽段）环境影响报告书》及中国科学院地质研究文献中，明确以当地自然地名命名了“温家冲左线大桥”“温家冲左线大桥拌和站”及地质构造“温家冲向斜”。这一权威工程与科学文献组合确证了怀化枢纽片区存在传统山冲地名“温家冲”，其周边具体行政村及温姓居民现状待实地复核。",
+    "summary": "渝怀铁路环评在麻阳段列有温塘冲居民点，邻近工程另用温家冲之名。",
+    "introduction": "渝怀铁路环评在麻阳段列有温塘冲居民点，邻近工程另用温家冲之名。\n\n居民点调查表第69项将温塘冲列在麻阳县江口虚镇（现写作江口墟镇），里程为ZCK586+574至586+900。报告另列温家冲向斜和温家冲左线大桥拌和站。三处名称相近，不能直接认定为同一村落，也不足以证明温氏居住。旧档按怀化市鹤城区检索，现改按调查表所列居民点归档。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "鹤城区乡镇待考"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "待核",
-      "generationNumber": null,
+      "founder": "待考",
       "branchId": "",
-      "branchName": "属怀化市鹤城区枢纽周边传统山冲地名，温姓聚居源流待核。",
+      "branchName": "待考",
+      "generationNumber": null,
       "generationPoem": []
     },
     "migrations": {
@@ -671,34 +663,53 @@
     ],
     "newsAndSources": [
       {
-        "title": "渝怀铁路梅江至怀化段增建二线工程环评报告（载温家冲左线大桥）",
-        "publisher": "政府政务公开网",
-        "date": "2024",
-        "summary": "渝怀铁路梅江至怀化段增建二线工程环评报告（载温家冲左线大桥）",
-        "url": "http://sthjt.hunan.gov.cn.http.80.28222c7633.a.proxy1.ipv6.xiangtan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf",
+        "title": "渝怀铁路梅江至怀化段增建第二线环境影响报告书（第296页）",
+        "publisher": "湖南省生态环境厅",
+        "url": "https://sthjt.hunan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf#page=296",
+        "summary": "第69项列麻阳县江口虚镇温塘冲居民点。",
         "grade": "A"
       },
       {
-        "title": "怀化枢纽“温家冲向斜”地质文献记录",
-        "publisher": "中国科学院文献库",
-        "date": "2024",
-        "summary": "怀化枢纽“温家冲向斜”地质文献记录",
-        "url": "https://www.clas.cas.cn/xwzx2016/ttxw2016/201908/t20190827_5371169.html",
+        "title": "渝怀铁路梅江至怀化段增建第二线环境影响报告书（第106页）",
+        "publisher": "湖南省生态环境厅",
+        "url": "https://sthjt.hunan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf#page=106",
+        "summary": "温家冲向斜与线路交于ZCK586+910，属于地质记录。",
+        "grade": "A"
+      },
+      {
+        "title": "渝怀铁路梅江至怀化段增建第二线环境影响报告书（第73页）",
+        "publisher": "湖南省生态环境厅",
+        "url": "https://sthjt.hunan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf#page=73",
+        "summary": "施工场地表有温家冲左线大桥拌和站，不能由工程名称确认村址。",
         "grade": "A"
       }
     ],
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
     "findings": [
       {
-        "item": "铁路工程与地质地名实证",
-        "source": "环评公开报告/中科院文献",
+        "item": "村名区划",
+        "url": "https://sthjt.hunan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf#page=296",
         "status": "已核原文",
-        "detail": "环评与中科院文献交叉确证怀化市鹤城区怀化枢纽段存在传统山冲地名“温家冲”。",
-        "url": "http://sthjt.hunan.gov.cn.http.80.28222c7633.a.proxy1.ipv6.xiangtan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf"
+        "source": "湖南省生态环境厅《渝怀铁路梅江至怀化段增建第二线环境影响报告书（第296页）》",
+        "detail": "第69项列麻阳县江口虚镇温塘冲居民点。"
+      },
+      {
+        "item": "工程地名对照",
+        "url": "https://sthjt.hunan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf#page=106",
+        "status": "已核原文",
+        "source": "湖南省生态环境厅《渝怀铁路梅江至怀化段增建第二线环境影响报告书（第106页）》",
+        "detail": "温家冲向斜与线路交于ZCK586+910，属于地质记录。"
+      },
+      {
+        "item": "工程地名对照",
+        "url": "https://sthjt.hunan.gov.cn/uploadfiles/201511/793a9109-7b98-4df2-b67a-d757e34fbcce.pdf#page=73",
+        "status": "已核原文",
+        "source": "湖南省生态环境厅《渝怀铁路梅江至怀化段增建第二线环境影响报告书（第73页）》",
+        "detail": "施工场地表有温家冲左线大桥拌和站，不能由工程名称确认村址。"
       }
     ],
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-hh-cx-shangpuxi-wenxi",

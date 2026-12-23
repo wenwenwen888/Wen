@@ -267,126 +267,122 @@
   },
   {
     "id": "ln-p3-dd-dg-wjbz",
-    "name": "东港市（原安东县燮庙村）温家堡子（民国安东县档案传统村堡）",
+    "name": "原安东县双庙村温家堡子（今址待考）",
     "province": "辽宁省",
     "city": "丹东市",
     "district": "东港市",
-    "town": "大东街道",
+    "town": "今属乡镇待核",
     "regionPath": [
       "辽宁省",
       "丹东市",
       "东港市",
-      "大东街道（原安东县燮庙村）",
-      "温家堡子"
+      "今属乡镇待核",
+      "原双庙村温家堡子"
     ],
     "coordinates": {
-      "lng": 123.99175,
-      "lat": 40.20296,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温家堡子 · ID 7402451）"
+      "lng": 124.149437,
+      "lat": 39.883467,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/210600_full.json",
+      "note": "原记录与异地同名点重合，且与区县底图不符。暂用东港市区县参考点，不代表村址。"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "待考",
     "tags": [
-      "丹东补强",
-      "民国档案实证",
-      "原安东县村堡",
-      "十万分一地形图",
-      "鸭绿江口沿海"
+      "安东县",
+      "双庙村",
+      "历史地名",
+      "今址待核"
     ],
-    "summary": "见载于民国及伪满时期户籍申报历史档案的丹东沿海传统村堡，档案原文准确署为“安东省安东县燮庙村温家堡子”，亦呼应美制《满洲十万分之一地形图》（L641系列）所收录的辽宁温家堡子地理坐标。因1965年安东县改东沟县、1993年撤县设东港市，该村堡现归属丹东东港市或丹东近郊旧安东县辖域。",
-    "introduction": "清光绪二年（1876年）析凤凰厅南境设安东县，民国时期辖今丹东市区及东港市全境，1965年改称东沟县、1993年撤县设东港市。清末民初大量山东登莱半岛移民渡海经大孤山、安东口岸登陆开荒，形成密集的胶东闯关东村堡群。维基共享资源收录的民国历史档案中明确记载“安东省安东县燮庙村温家堡子”这一精确到村屯的基层地名，并与近代大比例尺《满洲十万分之一地形图》中的辽宁温家堡子索引相印证。历经新中国成立后多次撤村并乡，“燮庙村”未沿用于现行镇村名录，其具体现代村组对应关系待结合《东港市地名志》与丹东市档案馆民国舆图实地核考。",
+    "summary": "1940年公报列有安东县双庙村温家堡子。今属乡镇、村组及旧址待核。",
+    "introduction": "伪满时期《政府公报》第1871号的名单中列有双庙村温家堡子，同列下方可见温姓。名单只反映当时的个别记录，不能据此确定村内温姓户数、开基年代或祖籍。\n\n安东县后来改称东沟县，再撤县设东港市。本站暂按县级沿革归入东港检索，旧双庙村的范围尚未查明。",
     "ancestralHall": {
       "hallName": "待考",
       "shrineName": "待考",
-      "locationNote": "丹东市东港市（原安东县燮庙村温家堡子旧址片区）",
-      "description": "民国档案确证原安东县存在温家堡子自然屯，现今对应村组名与温姓宗族后裔待核查丹东及东港地名档案。"
+      "locationNote": "原安东县双庙村，今址待考",
+      "description": "公报名单不涉及宗祠或堂号。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "清末民初迁入安东县（今丹东/东港）之温姓先民",
-      "branchId": "ln-guandong",
-      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "安东县温家堡子温氏是否源自胶东渡海闯关东支脉待实地寻访核谱。"
+      "generationPoemNote": "未见本村宗谱或字辈原件。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "山东登州府、莱州府（渡渤海黄海经大孤山/安东登陆）",
-          "detail": "山东胶东移民跨海闯关东落籍安东县沿海及内陆平原，聚族成堡。",
-          "dynastyOrPeriod": "清光绪至民国"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "清光绪二年（1876年）以后",
-        "title": "安东设县与沿海移民垦殖",
-        "detail": "安东县设立后胶东移民大批涌入，陆续形成姓氏命名村堡。"
+        "period": "1940年7月20日",
+        "title": "公报列出双庙村温家堡子",
+        "detail": "名单记载旧地名，建村时间待核。"
       },
       {
-        "period": "民国时期",
-        "title": "历史档案明载“安东县燮庙村温家堡子”",
-        "detail": "民国安东县申报档案明确记录“安东省安东县燮庙村温家堡子”，并见诸近代十万分之一地形图索引。"
-      },
-      {
-        "period": "1965年—1993年",
-        "title": "安东县更名东沟县并撤县设东港市",
-        "detail": "原安东县主体演变为今丹东市代管东港市，旧村名经多次并村调整待对照新图核实。"
+        "period": "1965年、1993年",
+        "title": "县级区划变化",
+        "detail": "1965年安东县改为东沟县，1993年改设东港市。仅作县级检索依据。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "民国安东省安东县燮庙村温家堡子历史申报档案影印件",
-        "publisher": "维基共享资源历史档案库（wikimedia.org）",
-        "summary": "历史原文档案明确记载“安东省安东县燮庙村温家堡子”村屯全称。",
-        "grade": "A",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/NLC511-023031103090456-59541_%E6%94%BF%E5%BA%9C%E5%85%AC%E5%A0%B1_%E7%AC%AC828%E5%8D%B7.pdf"
+        "title": "伪满《政府公报》第1871号，第491页",
+        "publisher": "维基共享资源收录影印本",
+        "summary": "PDF第9页上栏自右向左第13列，原印「安東省安東縣雙廟村溫家堡子」。本期日期见第1页。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/NLC511-023031103090456-59541_%E6%94%BF%E5%BA%9C%E5%85%AC%E5%A0%B1_%E7%AC%AC828%E5%8D%B7.pdf#page=9",
+        "grade": "B",
+        "date": "1940-07-20"
       },
       {
-        "title": "近代《满洲十万分之一地形图》（L641系列）辽宁温家堡子地名索引",
-        "publisher": "中华地图学社/地图典藏网（ccartoa.org.tw）",
-        "summary": "近代实测地形图索引记录辽宁境内“温家堡子”传统村堡坐标。",
-        "grade": "B",
-        "url": "http://www.ccartoa.org.tw/news/2020/202006.html"
-      },
-      {
-        "title": "安东更名丹东与安东县（今东港市）建置沿革考",
-        "publisher": "光明网（gmw.cn）",
-        "summary": "阐明1965年安东市改名丹东市、安东县改名东沟县（今东港市）的政区沿革。",
-        "grade": "B",
-        "url": "https://epaper.gmw.cn/gmrb/html/2010-11/15/nw.D110000gmrb_20101115_1-09.htm"
+        "title": "东港市沿革",
+        "publisher": "行政区划网",
+        "summary": "1965年安东县改为东沟县，1993年改设东港市。仅作县级检索依据。",
+        "url": "https://www.xzqh.org/html/show/ln/3954.html",
+        "grade": "B"
       }
     ],
     "findings": [
       {
-        "item": "民国安东县燮庙村温家堡子历史档案原文核实",
-        "source": "维基共享资源历史档案库（wikimedia.org）",
+        "item": "历史地名原页",
+        "source": "维基共享资源收录影印本 · 伪满《政府公报》第1871号，第491页",
         "status": "已核原文",
-        "detail": "确认民国时期安东县（今丹东市东港市一带）实存“燮庙村温家堡子”基层村堡。",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/NLC511-023031103090456-59541_%E6%94%BF%E5%BA%9C%E5%85%AC%E5%A0%B1_%E7%AC%AC828%E5%8D%B7.pdf"
+        "detail": "PDF第9页上栏自右向左第13列，原印「安東省安東縣雙廟村溫家堡子」。本期日期见第1页。",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/NLC511-023031103090456-59541_%E6%94%BF%E5%BA%9C%E5%85%AC%E5%A0%B1_%E7%AC%AC828%E5%8D%B7.pdf#page=9"
       },
       {
-        "item": "原燮庙村温家堡子现代准确村界待对照丹东民国舆图确认",
-        "source": "P3.7 辽宁专项组核查备注",
-        "status": "待实地核查",
-        "detail": "需结合丹东市档案馆与《东港市地名志》查明原燮庙村温家堡子现行归属乡镇与村名。"
+        "item": "县级区划沿革",
+        "source": "行政区划网 · 东港市沿革",
+        "status": "已核原文",
+        "detail": "1965年安东县改为东沟县，1993年改设东港市。仅作县级检索依据。",
+        "url": "https://www.xzqh.org/html/show/ln/3954.html"
+      },
+      {
+        "item": "温姓居住与迁徙待核",
+        "status": "待核",
+        "source": "扫描件复核说明",
+        "detail": "尚需地方志、户籍史料或谱页确认居住和迁徙情况。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
-        "url": "/images/archive/ln-p3-dd-dg-wjbz.jpg",
-        "caption": "辽宁省 丹东市 东港市 大东街道（原安东县燮庙村） 东港市（原安东县燮庙村）温家堡子（民国安东县档案传统村堡） 行政区位示意（非实景）",
-        "kind": "location_map",
-        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.7 制图）"
+        "url": "/images/ai/regions/p4d-northeast.jpg",
+        "caption": "东北乡村区域风貌示意（AI 生成，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 地区示意图",
+        "regionalFallback": true
       }
+    ],
+    "aliases": [
+      "雙廟村溫家堡子",
+      "双庙村温家堡子",
+      "安东县温家堡子"
     ]
   },
   {
@@ -407,10 +403,11 @@
     "district": "凤城市",
     "town": "红旗镇",
     "coordinates": {
-      "lng": 123.99175,
-      "lat": 40.20296,
-      "precision": "exact",
-      "note": "GeoNames 居民点精确坐标（凤城市红旗镇）"
+      "lng": 124.071067,
+      "lat": 40.457567,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/210600_full.json",
+      "note": "沿革指蓝旗镇太虎岭村，不支持红旗镇同名聚落的来历。暂用凤城市区县参考点，不代表村址。"
     },
     "clusterGroup": "东北关东温氏",
     "dialectGroup": "待考",
@@ -478,10 +475,10 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 丹东市凤城市红旗镇温家堡子",
+        "title": "同名对照，归属待核 · 温家堡子",
         "publisher": "民政部《中国·国家地名信息库》",
         "date": "2026-12-18",
-        "summary": "标准地名代码 21068210522200000083（农村居民点）；来历：以早居姓氏得名。；含义：温姓最早在此定居。；沿革：1945年隶属老老窝村；1958年为太虎岭生产大队，隶属红旗公社；1961年隶属蓝旗公社；1968年为卫东生产大队，隶属东方红公社；1980年隶属蓝旗公社",
+        "summary": "沿革指蓝旗镇太虎岭村，不支持红旗镇同名聚落的来历。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40bc77ed9a5318dbfef3a5ad3f578248&year=0",
         "grade": "A"
       }
@@ -496,29 +493,15 @@
         "url": "https://www.geonames.org/7402451"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温家堡子（21068210522200000083）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40bc77ed9a5318dbfef3a5ad3f578248&year=0",
-        "detail": "标准地名代码 21068210522200000083（农村居民点）；来历：以早居姓氏得名。；含义：温姓最早在此定居。；沿革：1945年隶属老老窝村；1958年为太虎岭生产大队，隶属红旗公社；1961年隶属蓝旗公社；1968年为卫东生产大队，隶属东方红公社；1980年隶属蓝旗公社；1983年为太虎岭村，属蓝旗乡；1995年至今，属蓝旗镇。"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40bc77ed9a5318dbfef3a5ad3f578248&year=0",
-        "detail": "温姓最早在此定居。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=40bc77ed9a5318dbfef3a5ad3f578248&year=0",
-        "detail": "温姓最早在此定居"
+        "detail": "沿革指蓝旗镇太虎岭村，不支持红旗镇同名聚落的来历。不计作本村地名、居住或迁徙证据。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "ln-p4-dd-fc-xiwenjiagou",

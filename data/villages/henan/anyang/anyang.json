@@ -505,10 +505,11 @@
     "district": "滑县",
     "town": "枣村乡",
     "coordinates": {
-      "lng": 114.729363,
-      "lat": 35.564129,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温庄，代码 41052610322200000050）"
+      "lng": 114.524,
+      "lat": 35.574628,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/410500_full.json",
+      "note": "沿革记留固公社、留固乡，不能把留固温庄的迁居传说用于枣村乡。暂用滑县区县参考点，不代表村址。"
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
@@ -545,21 +546,6 @@
         "period": "当代",
         "title": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯",
         "detail": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯种苗产业基地。"
-      },
-      {
-        "period": "1958年",
-        "title": "建制沿革",
-        "detail": "属留固公社温庄大队"
-      },
-      {
-        "period": "1983年",
-        "title": "建制沿革",
-        "detail": "属留固乡温庄村民委员会"
-      },
-      {
-        "period": "1988年",
-        "title": "建制沿革",
-        "detail": "属温家庄村民委员会，沿用至今"
       }
     ],
     "images": [
@@ -596,10 +582,10 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 滑县枣村乡温庄村",
+        "title": "同名对照，归属待核 · 温庄",
         "publisher": "民政部《中国·国家地名信息库》",
         "date": "2026-12-18",
-        "summary": "标准地名代码 41052610322200000050（农村居民点）；来历：因姓氏得名。；含义：传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。；沿革：明代建村。1958年属留固公社温庄大队。1983年属留固乡温庄",
+        "summary": "沿革记留固公社、留固乡，不能把留固温庄的迁居传说用于枣村乡。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
         "grade": "A"
       }
@@ -621,29 +607,15 @@
         "url": "https://www.hnzwfw.gov.cn/410526200000/detail.html"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温庄（41052610322200000050）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
-        "detail": "标准地名代码 41052610322200000050（农村居民点）；来历：因姓氏得名。；含义：传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。；沿革：明代建村。1958年属留固公社温庄大队。1983年属留固乡温庄村民委员会。1988年属温家庄村民委员会，沿用至今。"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
-        "detail": "传明代，在路营居住的有一位姓温的出来割草，割出来一眼大口井，因为有井就能生存，就这样姓温的搬过来居住，起名叫温庄。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
-        "detail": "明代建村"
+        "detail": "沿革记留固公社、留固乡，不能把留固温庄的迁居传说用于枣村乡。不计作本村地名、居住或迁徙证据。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "ha-p4-ay-hx-baliying-wenjiazhuang",

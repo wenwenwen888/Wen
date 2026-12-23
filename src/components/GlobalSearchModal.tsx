@@ -514,7 +514,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
         {/* 底部快捷键提示条 */}
         <div className="hidden items-center justify-between border-t border-borderc bg-canvas/75 px-4 py-2 text-[11px] text-ink-muted sm:flex">
           <span>↑ ↓ 选择条目 · Enter 立即跳转 · ESC 关闭</span>
-          <span>支持繁简通用检索全库 {villages.length || 2673} 村 · {familyData.people.length} 位先祖</span>
+          <span>支持繁简通用检索全库 {villages.length || 2678} 份档案 · {familyData.people.length} 位先祖</span>
         </div>
       </div>
     </div>

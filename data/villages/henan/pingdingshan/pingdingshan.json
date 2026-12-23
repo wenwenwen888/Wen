@@ -908,10 +908,11 @@
     "district": "鲁山县",
     "town": "张店乡",
     "coordinates": {
-      "lng": 113.02366,
-      "lat": 33.45697,
+      "lng": 112.826137,
+      "lat": 33.842353,
       "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温庄村 · ID 13627457）"
+      "source": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6c6831ddee11834a2bb852d2868d1864&year=0",
+      "note": "张店乡温庄，地名沿革写作雷趴，村档写作雷叭，异写待核。地名库居民点参考坐标（41042321122200000035），坐标系和村口位置未核。"
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
@@ -1042,7 +1043,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "ha-p4-pds-bf-lizhuang-xiaowenzhuang",

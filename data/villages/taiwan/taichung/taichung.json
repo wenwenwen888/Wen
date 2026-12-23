@@ -1,7 +1,7 @@
 [
   {
     "id": "tw-p3-tc-dl-dl",
-    "name": "台中市大里区（大里杙）温秀派下垦区（臺中大里溫氏）",
+    "name": "台中市大里区（南靖温秀入垦地）",
     "province": "台湾省",
     "city": "台中市",
     "district": "大里区",
@@ -11,91 +11,112 @@
       "台中市",
       "大里区",
       "大里区",
-      "大里里"
+      "大里（里别待考）"
     ],
     "coordinates": {
       "lng": 120.6778,
       "lat": 24.0995,
       "precision": "town",
-      "note": "定位于台中市大里区古大里杙核心大里里一带"
+      "note": "大里区参考点，温秀入垦地点未细到村里。"
     },
     "clusterGroup": "中彰投云嘉南温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "历史居地",
     "tags": [
-      "台中空白破冰",
-      "福建南靖温秀",
-      "清乾隆大里杙",
-      "闽南漳州系",
-      "太原温家族谱"
+      "南靖",
+      "温秀",
+      "大里",
+      "大里杙"
     ],
-    "summary": "清乾隆年间，福建漳州府南靖籍先祖温秀渡台入垦台中大里杙（今台中市大里区），为台中市明确可考的清代闽南漳州系温氏入垦据点，并见《太原温家族谱：台湾省台中市》馆藏线索。",
-    "introduction": "大里区古称「大里杙」，清代凭借大里溪舟楫之利兴盛一时，曾为台中盆地南部重要商埠与漳州籍移民大本营。据台湾温氏渡台源流文献记载，清乾隆年间，福建省漳州府南靖县温姓先祖温秀渡海来台，入垦大里杙及周边台中盆地农田。此外，华人族谱典藏库收录有《太原温家族谱：台湾省台中市》，可见清代以降除漳州南靖闽南福佬系（部分具漳州福佬客底色）外，亦有多支太原堂温氏汇聚台中发展。",
+    "summary": "《大里市史》记载，清乾隆年间，漳州南靖人温秀到大里一带开垦。",
+    "introduction": "《大里市史》记载，清乾隆年间，漳州南靖人温秀到大里一带开垦。\n\n市史在同一段落介绍多处聚落，尚不能把温秀的住所落实到大里里。另一份台中《太原温家族谱》目录列闰柏为迁台祖，和温秀的关系待考。",
     "ancestralHall": {
-      "hallName": "大里杙温秀派下家厅（待补查现存老厝）",
-      "shrineName": "太原堂",
-      "locationNote": "台中市大里区大里里（古大里杙）",
-      "description": "清乾隆南靖温秀渡台入垦台中盆地大里杙之历史据点，属闽南漳州福佬系（dialectGroup 标待考）。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "尚未查到本支宗祠的祠名或地址。"
     },
     "lineage": {
       "founder": "温秀",
       "generationNumber": null,
-      "generationBase": "清乾隆年间福建南靖渡台入垦台中大里",
       "branchId": "branch-tw-p3-fj-nanjing-mid",
-      "branchName": "福建漳泉闽南温氏入台诸派"
+      "branchName": "南靖渡台线索（亲缘待考）",
+      "generationPoem": []
     },
     "migrations": {
+      "to": [],
       "from": [
         {
-          "place": "福建省漳州府南靖县",
-          "detail": "自漳州南靖渡台入垦大里杙（今台中市大里区）。",
+          "place": "福建省漳州市南靖县",
+          "detail": "据《大里市史》，南靖温秀入垦大里一带。",
+          "findingItem": "温秀迁入大里开垦",
           "dynastyOrPeriod": "清乾隆年间",
-          "ancestor": "温秀"
+          "ancestor": "温秀",
+          "villageId": "fj-p4-zz-nj-wenhuo"
         }
-      ],
-      "to": []
+      ]
     },
     "timeline": [
       {
         "period": "清乾隆年间",
-        "title": "南靖温秀入垦台中大里杙",
-        "detail": "福建漳州府南靖县温秀渡海来台，定居台中大里盆地。"
+        "title": "南靖温秀入垦大里",
+        "detail": "市史列南靖人李忠直、温秀为乾隆年间入垦者。段末注27引洪敏麟《台湾旧地名之沿革》第二册第104至105页。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "台湾温姓渡台源流考：清乾隆南靖温秀入垦台中大里",
-        "publisher": "台湾姓氏源流文史笔记",
-        "summary": "载明清乾隆年间源自福建漳州府南靖县之温秀渡台入垦台中大里。",
-        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
-        "grade": "C"
+        "title": "太原温家族谱（台湾省台中市）",
+        "publisher": "华人寻根网",
+        "url": "https://jiapulib.com/jiapu/45110",
+        "grade": "B",
+        "summary": "1980年谱目列始祖干生、台湾始迁祖闰柏，未提温秀或大里。"
       },
       {
-        "title": "《太原温家族谱：台湾省台中市》馆藏目录索引",
-        "publisher": "家谱图书馆（jiapulib.com）",
-        "summary": "著录台湾省台中市太原堂温氏家族族谱典藏记录。",
-        "url": "https://jiapulib.com/jiapu/45110",
-        "grade": "B"
+        "title": "《大里市史》上册·沿革篇第77页，注27",
+        "publisher": "台中市政府",
+        "url": "https://www.taichung.gov.tw/media/267665/3351701771.pdf#page=39",
+        "grade": "A",
+        "summary": "市史列南靖人李忠直、温秀为乾隆年间入垦者。段末注27引洪敏麟《台湾旧地名之沿革》第二册第104至105页。"
+      },
+      {
+        "title": "寻根溯祖·温姓由来与族人渡海迁台之情况",
+        "publisher": "六堆温姓园地",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "grade": "C",
+        "summary": "文中也称乾隆年间南靖温秀入垦台中大里，未列其后裔。"
       }
     ],
     "findings": [
       {
-        "item": "台中市大里区南靖温秀乾隆入垦及台中太原温氏族谱核证",
-        "source": "台湾温姓渡台源流文献及《太原温家族谱：台湾省台中市》索引",
-        "status": "公开网页核证",
+        "item": "台中同姓谱目辨析",
+        "source": "太原温家族谱（台湾省台中市）",
         "url": "https://jiapulib.com/jiapu/45110",
-        "detail": "破冰台中市空白，确认大里区温秀渡台及台中市太原温氏谱系，尚待查证现存实体古厝，定级 partial。"
+        "status": "公开网页核证",
+        "detail": "1980年谱目列始祖干生、台湾始迁祖闰柏，未提温秀或大里。"
+      },
+      {
+        "item": "温秀迁入大里开垦",
+        "source": "《大里市史》上册·沿革篇第77页，注27",
+        "url": "https://www.taichung.gov.tw/media/267665/3351701771.pdf#page=39",
+        "status": "已核原文",
+        "detail": "市史列南靖人李忠直、温秀为乾隆年间入垦者。段末注27引洪敏麟《台湾旧地名之沿革》第二册第104至105页。"
+      },
+      {
+        "item": "宗亲文章中的温秀",
+        "source": "寻根溯祖·温姓由来与族人渡海迁台之情况",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "status": "二手资料待核",
+        "detail": "文中也称乾隆年间南靖温秀入垦台中大里，未列其后裔。"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
-        "url": "/images/archive/tw-p3-tc-dl-dl.jpg",
-        "caption": "台湾省 台中市 大里区 大里区 台中市大里区（大里杙）温秀派下垦区（臺中大里溫氏） 行政区位示意（非实景）",
-        "kind": "location_map",
-        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
       }
     ]
   },

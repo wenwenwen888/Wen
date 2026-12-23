@@ -350,10 +350,11 @@
     "district": "平昌县",
     "town": "西兴镇",
     "coordinates": {
-      "lng": 107.14532,
-      "lat": 31.32794,
+      "lng": 107.01353,
+      "lat": 31.410452,
       "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温家坪村 · ID 12485398）"
+      "source": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a1952c8e0b6bb24e217ed8201823e7b7&year=0",
+      "note": "平昌县八一村温家坪，非达川区同名村。地名库居民点参考坐标（51192310222200000058），坐标系和村口位置未核。"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
@@ -458,7 +459,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-bz-pc-wjd",

@@ -173,10 +173,11 @@
     "district": "历城区",
     "town": "董家街道",
     "coordinates": {
-      "lng": 117.44853,
-      "lat": 36.79227,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温家村 · ID 12373803）"
+      "lng": 117.063744,
+      "lat": 36.681744,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/370100_full.json",
+      "note": "原记录与异地同名点重合，且与区县底图不符。暂用历城区区县参考点，不代表村址。"
     },
     "clusterGroup": "济南历城温姓聚落与文保点",
     "dialectGroup": "待考",
@@ -293,7 +294,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sd-p3-jn-zq-zaoyuan-wenjia",

@@ -878,10 +878,11 @@
     "district": "介休市",
     "town": "义棠镇",
     "coordinates": {
-      "lng": 111.61129,
-      "lat": 36.90866,
-      "precision": "exact",
-      "note": "GeoNames 中国标准地名库村级实测坐标（温家沟 · ID 11448570）"
+      "lng": 111.913857,
+      "lat": 37.027616,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/140700_full.json",
+      "note": "原记录与异地同名点重合，且与区县底图不符。暂用介休市区县参考点，不代表村址。"
     },
     "clusterGroup": "山西晋中介休温姓分布",
     "dialectGroup": "待考",
@@ -958,7 +959,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sx-p3-jz-tg-fancun-wenjiazhuang",

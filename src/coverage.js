@@ -32,6 +32,8 @@ export function isOriginalArtifact(m) {
 
 // A historical account of settlement does not establish current residence.
 function residenceLimit(f) {
+  if (/低保|社会救助|困难补贴|高龄补贴|民生补贴|补贴公示|补贴发放/.test([f.item, f.source, f.detail].join(' ')))
+    return '补贴或救助登记不能单独确认常住情况'
   if (/补贴|登记地|耕地地力/.test(f.item) || /仅用于核对登记地/.test(f.detail))
     return '农业登记不能确认居住'
   if (/聚居背景|人口规模背景|镇情核实|全县概况/.test(f.item) || /全乡|全镇|全县|镇情简介/.test(f.detail))

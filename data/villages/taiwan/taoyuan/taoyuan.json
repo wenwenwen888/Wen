@@ -936,7 +936,7 @@
   },
   {
     "id": "tw-p3-ty-lz-xz",
-    "name": "芦竹区新庄里（桃涧堡新庄仔）温刚直派下垦区",
+    "name": "芦竹区新庄里（桃涧堡新庄仔）",
     "province": "台湾省",
     "city": "桃园市",
     "district": "芦竹区",
@@ -956,94 +956,103 @@
     },
     "clusterGroup": "桃竹苗客家温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "多姓合居含温姓",
+    "settlementType": "历史居地",
     "tags": [
-      "福建平和茅坑源流",
+      "平和茅坑",
+      "温永昌",
       "温刚直",
       "桃涧堡新庄仔",
-      "闽南漳州系",
-      "清乾隆开基"
+      "太原堂"
     ],
-    "summary": "清乾隆年间，福建漳州府平和县茅坑九世祖温刚直渡台开基淡水厅桃涧堡新庄仔（今桃园市芦竹区新庄里），为北台湾明确可考的漳州平和系温氏开基聚落。",
-    "introduction": "新庄里（旧称新庄仔、新庄子）位于桃园市芦竹区南部，清代至日治前期隶属「桃涧堡新庄仔庄」，为漳州籍移民为主体的平原垦区。据《温氏大族谱（上）》及台湾清代地理文献记载，福建省漳州府平和县茅坑温氏九世祖温刚直于清乾隆年间渡海来台，选定淡水厅桃涧堡新庄仔落脚开基，其后裔枝繁叶茂，广布于今桃园市及台湾中北部各地。该支系源自漳州平和（兼具闽南福佬与平和客底渊源，民系暂归待考并注明漳州平和系），与桃园南区海陆客属温氏构成桃园温姓两大历史来源。",
+    "summary": "据《温氏大族谱（上）》提要，乾隆年间，温刚直从漳州平和县茅坑迁至桃涧堡新庄仔，后裔多居桃园。",
+    "introduction": "据《温氏大族谱（上）》提要，乾隆年间，温刚直从漳州平和县茅坑迁至桃涧堡新庄仔，后裔多居桃园。\n\n户政资料把新庄仔对应到今新庄里（新莊里），并记王、游两族建立村落。谱目中的开基指温氏在此落户，不能据此认定温氏创建全村。\n\n太原堂是该谱所列堂号，尚无当地祠址记录。",
     "ancestralHall": {
-      "hallName": "温刚直派下开基家厅（待核实存世公厅）",
-      "shrineName": "太原堂",
-      "locationNote": "桃园市芦竹区新庄里（清代桃涧堡新庄仔庄）",
-      "description": "清乾隆年间平和茅坑九世温刚直渡台开基聚落，为漳州平和系温氏在桃园重要落脚点。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "尚未查到本支宗祠的祠名或地址。"
     },
     "lineage": {
-      "founder": "温刚直（平和茅坑9世）",
+      "founder": "温刚直",
       "generationNumber": 9,
-      "generationBase": "福建漳州平和茅坑9世渡台入垦桃涧堡新庄仔",
       "branchId": "branch-fj-p3-pinghe-zigong-yongchang",
-      "branchName": "福建平和温氏渡台支系"
+      "branchName": "平和茅坑温永昌支",
+      "generationPoem": [],
+      "generationBase": "《温氏大族谱（上）》表一原籍世次，温刚直为九世。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建省漳州府平和县茅坑",
-          "detail": "自漳州平和茅坑渡海来台，入垦淡水厅桃涧堡新庄仔（今芦竹区新庄里）。",
-          "dynastyOrPeriod": "清乾隆年间",
-          "ancestor": "温刚直（9世）"
-        }
-      ],
       "to": [
         {
-          "place": "台湾省桃园市各区及中北部",
-          "detail": "子孙由桃涧堡新庄仔向外繁衍分布于桃园及中北部各地。",
-          "dynastyOrPeriod": "清嘉庆以后至现代",
+          "place": "台湾中北部",
+          "detail": "谱目概述后裔分布，未列各房分迁年代和村里。",
+          "findingItem": "茅坑至新庄仔",
           "ancestor": "温刚直后裔"
+        }
+      ],
+      "from": [
+        {
+          "place": "福建省漳州市平和县茅坑",
+          "detail": "谱目记温刚直由茅坑迁入新庄仔，后裔多居桃园。",
+          "findingItem": "茅坑至新庄仔",
+          "dynastyOrPeriod": "清乾隆年间",
+          "ancestor": "温刚直",
+          "villageId": "fj-p3-zz-ph-maokeng"
         }
       ]
     },
     "timeline": [
       {
         "period": "清乾隆年间",
-        "title": "温刚直自平和渡台开基新庄仔",
-        "detail": "福建平和茅坑九世温刚直入垦淡水厅桃涧堡新庄仔庄。"
-      },
-      {
-        "period": "战后",
-        "title": "改制为芦竹新庄里",
-        "detail": "清代桃涧堡新庄仔庄演变为今桃园市芦竹区新庄里。"
+        "title": "温刚直在新庄仔落户",
+        "detail": "《温氏大族谱（上）》提要记其来自平和茅坑。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "《温氏大族谱（上）》平和茅坑九世温刚直渡台桃涧堡新庄仔记载",
-        "publisher": "中华族谱资料库（ztzupu.com）",
-        "summary": "明确载录福建漳州府平和县茅坑九世祖温刚直清乾隆年间渡台开基淡水厅桃涧堡新庄仔。",
+        "title": "1975年《温氏大族谱（上）》表一（提要指向系188、189页）",
+        "publisher": "漳台民俗与族谱网",
         "url": "https://www.ztzupu.com/ztzupu/zpView/id/130.html",
-        "grade": "B"
+        "grade": "B",
+        "summary": "九世温刚直在乾隆年间由平和县茅坑迁至桃涧堡新庄仔。表一列祖地始祖温永昌，堂号太原堂，收录一至十八世。"
       },
       {
-        "title": "新庄子（桃园市芦竹区新庄里传统地域沿革）",
-        "publisher": "维基百科",
-        "summary": "确认清代桃涧堡新庄仔庄对应今桃园市芦竹区新庄里。",
-        "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%BA%84%E5%AD%90_(%E6%A1%83%E5%9C%92%E5%B8%82)",
-        "grade": "B"
+        "title": "古今地名对照表·新莊里",
+        "publisher": "桃园市芦竹区户政事务所",
+        "url": "https://www.luzhu-hro.tycg.gov.tw/cp.aspx?n=13153",
+        "grade": "A",
+        "summary": "户政资料把新庄仔对应到今新庄里（新莊里），并记王、游两族建立村落。谱目中的开基指温氏在此落户，不能据此认定温氏创建全村。"
       }
     ],
     "findings": [
       {
-        "item": "平和茅坑温刚直开基芦竹新庄里核证",
-        "source": "《温氏大族谱（上）》及维基百科新庄子条目",
-        "status": "公开网页核证",
+        "item": "茅坑至新庄仔",
+        "source": "1975年《温氏大族谱（上）》表一（提要指向系188、189页）",
         "url": "https://www.ztzupu.com/ztzupu/zpView/id/130.html",
-        "detail": "确认温刚直自漳州平和茅坑渡台开基桃涧堡新庄仔（今桃园市芦竹区新庄里），填补芦竹区及北台闽南漳州系温氏空白。"
+        "status": "谱目待核",
+        "detail": "九世温刚直在乾隆年间由平和县茅坑迁至桃涧堡新庄仔。表一列祖地始祖温永昌，堂号太原堂，收录一至十八世。"
+      },
+      {
+        "item": "新庄仔地名沿革",
+        "source": "古今地名对照表·新莊里",
+        "url": "https://www.luzhu-hro.tycg.gov.tw/cp.aspx?n=13153",
+        "status": "已核原文",
+        "detail": "户政资料把新庄仔对应到今新庄里（新莊里），并记王、游两族建立村落。谱目中的开基指温氏在此落户，不能据此认定温氏创建全村。"
       }
     ],
     "auditGroup": "P3.5 逐县深挖 · 台湾",
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-23",
     "images": [
       {
-        "url": "/images/archive/tw-p3-ty-lz-xz.jpg",
-        "caption": "台湾省 桃园市 芦竹区 芦竹区 芦竹区新庄里（桃涧堡新庄仔）温刚直派下垦区 行政区位示意（非实景）",
-        "kind": "location_map",
-        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.5 制图）"
+        "url": "/images/ai/regions/p4d-taiwan-hk.jpg",
+        "caption": "台港客闽传统合院聚落区域风貌示意（AI 写实，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.4 方案 A 区域配图）"
       }
+    ],
+    "aliases": [
+      "新莊里",
+      "新庄仔",
+      "桃涧堡新庄仔"
     ]
   },
   {

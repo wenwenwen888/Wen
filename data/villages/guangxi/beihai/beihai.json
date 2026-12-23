@@ -148,10 +148,11 @@
     "district": "合浦县",
     "town": "西场镇",
     "coordinates": {
-      "lng": 109.491212,
-      "lat": 21.809853,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
+      "lng": 109.200695,
+      "lat": 21.663554,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/450500_full.json",
+      "note": "该温屋村条目与其他三镇同名档共用，未见西场镇归属。暂用合浦县区县参考点，不代表村址。"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -161,12 +162,11 @@
       "合浦县",
       "历史居民点"
     ],
-    "summary": "地名资料记载，西场圩镇东北约 2.2 公里处的温屋，当时全村 59 人都姓温。",
-    "introduction": "地名资料记载，西场圩镇东北约 2.2 公里处的温屋，当时全村 59 人都姓温。\n\n旧书把这个聚落的名字解释为居民的姓氏。石湾圩东另有温屋，两地距离所用的起点不同。59 人是地名调查时的人口，现有人数待核。",
+    "summary": "地名资料记载，西场圩镇东北约 2.2 公里处的温屋，1980 年底全村 59 人都姓温。",
+    "introduction": "地名资料记载，西场圩镇东北约 2.2 公里处的温屋，1980 年底全村 59 人都姓温。\n\n旧书把这个聚落的名字解释为居民的姓氏。石湾圩东另有温屋，两地距离所用的起点不同。59 人是1980 年底的人口，现有人数待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "北海市合浦县西场镇温村、老温村片区",
-      "description": "合浦县西场镇辖温村、老温村，与裴屋、谢屋、林屋同为以姓氏命名的历史村落，1957年曾专设“老温乡”，足见西场温氏聚落之悠久规模。"
+      "hallName": "待考",
+      "description": "西场温屋与老温垌分列，乡名和村名不足以确认本村堂号。"
     },
     "lineage": {
       "founder": "待考",
@@ -181,14 +181,14 @@
     },
     "timeline": [
       {
-        "period": "清朝雍正年间（1723-1735）",
-        "title": "建制沿革",
-        "detail": "有此村，名称至今不变"
-      },
-      {
         "period": "1957年",
         "title": "西场地区曾分设西场乡与老温乡",
         "detail": "合浦西场镇建置沿革记载1957年分设西场乡和老温乡，现仍下辖老温村、温村等以温姓命名的行政村。"
+      },
+      {
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 59 人。"
       }
     ],
     "images": [
@@ -208,11 +208,11 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 合浦县西场镇温屋",
+        "title": "同名对照，归属待核 · 温屋村",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
         "date": "2026-12-18",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "summary": "该温屋村条目与其他三镇同名档共用，未见西场镇归属。",
         "grade": "A"
       },
       {
@@ -230,6 +230,13 @@
         "summary": "记载1957年西场曾分设西场乡与老温乡，印证当地温氏聚落历史体量。",
         "url": "https://m.baike.com/wikiid/3896397201445843453",
         "grade": "C"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第二批",
@@ -239,28 +246,7 @@
         "source": "北海市图书馆馆藏",
         "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=36",
         "status": "已核原文",
-        "detail": "第 36 页记述位置、人口和村名由来。"
-      },
-      {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村"
+        "detail": "第36页，西场圩镇东北2.2公里的温屋，调查时59名村民全部姓温。与石湾圩东的温屋分列。均为历史调查口径。"
       },
       {
         "item": "村名区划",
@@ -270,15 +256,29 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E5%9C%BA%E9%95%87"
       },
       {
-        "item": "温姓居住",
+        "item": "乡镇建置沿革",
         "source": "百度百科·西场镇历史沿革",
         "status": "二手资料待核",
-        "detail": "记录1957年曾分设西场乡与老温乡，佐证西场镇老温、温村一带为合浦温姓长期核心聚居区。",
+        "detail": "曾设老温乡，乡名本身不能确定本村人口或房支。",
         "url": "https://m.baike.com/wikiid/3896397201445843453"
+      },
+      {
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温屋村（45052111222200000230）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
+        "detail": "该温屋村条目与其他三镇同名档共用，未见西场镇归属。不计作本村地名、居住或迁徙证据。"
+      },
+      {
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "status": "已核原文",
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-bh-xc-lwd",
@@ -313,7 +313,7 @@
       "历史居民点"
     ],
     "summary": "老温垌位于西场圩镇西北约 8.9 公里。当地地名资料记述，温姓人家最早来此定居，村前有大片田垌。",
-    "introduction": "老温垌位于西场圩镇西北约 8.9 公里。当地地名资料记述，温姓人家最早来此定居，村前有大片田垌。\n\n旧资料还将老温大队的名称追溯到驻地老温垌。村条所载的 609 人是当时全村人口，书中未列温姓人数。",
+    "introduction": "老温垌位于西场圩镇西北约 8.9 公里。当地地名资料记述，温姓人家最早来此定居，村前有大片田垌。\n\n旧资料还将老温大队的名称追溯到驻地老温垌。村条所载的 609 人是1980 年底全村人口，书中未列温姓人数。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -328,7 +328,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 609 人。未单列温姓人数。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gx-bh-xc-lwd.jpg",
@@ -352,6 +358,13 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45052110222200000104（农村居民点）；来历：因以居住地村民姓氏、地理特征而得名。；含义：姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村。；沿革：于清朝乾隆五年（1740）建村，名称沿用至今。",
         "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
+        "grade": "A"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第二批",
@@ -361,7 +374,7 @@
         "source": "北海市图书馆馆藏",
         "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=45",
         "status": "已核原文",
-        "detail": "第 45 页老温大队、老温垌两条互相印证驻地和村名。"
+        "detail": "第45页，西场圩镇西北8.9公里的老温垌记有温姓人家最早来此定居。全村609人，另载的1963人是整个老温大队人口。均为历史调查口径。"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -383,10 +396,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=4f0d226443e080382b94f5feedca7335&year=0",
         "detail": "姓温的人首先在此定居，加之村面前有一大片田垌，故名老温垌村"
+      },
+      {
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "status": "已核原文",
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-bh-sw-ww",
@@ -407,10 +427,11 @@
     "district": "合浦县",
     "town": "石湾镇",
     "coordinates": {
-      "lng": 109.491212,
-      "lat": 21.809853,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
+      "lng": 109.200695,
+      "lat": 21.663554,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/450500_full.json",
+      "note": "该温屋村条目与其他三镇同名档共用，未见石湾镇归属。暂用合浦县区县参考点，不代表村址。"
     },
     "clusterGroup": "合浦县温姓分布",
     "dialectGroup": "待考",
@@ -420,8 +441,8 @@
       "合浦县",
       "历史居民点"
     ],
-    "summary": "合浦旧地名资料载，石湾圩东约 4.5 公里有一处温屋，当时村里多数人姓温。",
-    "introduction": "合浦旧地名资料载，石湾圩东约 4.5 公里有一处温屋，当时村里多数人姓温。\n\n调查时全村记有 22 人，未单列温姓人数。与西场圩东北的温屋同名，查询时可加上石湾二字。",
+    "summary": "合浦旧地名资料载，石湾圩东约 4.5 公里有一处温屋，1980 年底村里多数人姓温。",
+    "introduction": "合浦旧地名资料载，石湾圩东约 4.5 公里有一处温屋，1980 年底村里多数人姓温。\n\n1980 年底全村记有 22 人，未单列温姓人数。与西场圩东北的温屋同名，查询时可加上石湾二字。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -438,9 +459,9 @@
     },
     "timeline": [
       {
-        "period": "清朝雍正年间（1723-1735）",
-        "title": "建制沿革",
-        "detail": "有此村，名称至今不变"
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 22 人。未单列温姓人数。"
       }
     ],
     "images": [
@@ -460,11 +481,18 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 合浦县石湾镇温屋",
+        "title": "同名对照，归属待核 · 温屋村",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
         "date": "2026-12-18",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "summary": "该温屋村条目与其他三镇同名档共用，未见石湾镇归属。",
+        "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
         "grade": "A"
       }
     ],
@@ -475,32 +503,25 @@
         "source": "北海市图书馆馆藏",
         "url": "https://bhlib.cn/d/file/2019-10-06/eca18e34803435c4f3dc3de1d24d0bad.pdf#page=31",
         "status": "已核原文",
-        "detail": "第 31 页温屋条记述地名由来、方向和调查人口。"
+        "detail": "第31页，石湾圩东4.5公里的温屋，调查时村民大部分姓温。全村22人，温姓人数未单列。均为历史调查口径。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温屋村（45052111222200000230）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+        "detail": "该温屋村条目与其他三镇同名档共用，未见石湾镇归属。不计作本村地名、居住或迁徙证据。"
       },
       {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
         "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村"
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-bh-wj-wwn",
@@ -534,7 +555,7 @@
       "历史居民点"
     ],
     "summary": "乌家圩西南约 6.5 公里有一处温屋囊。地名资料把“囊”解释为洼地，温屋则来自当地居民的姓氏。",
-    "introduction": "乌家圩西南约 6.5 公里有一处温屋囊。地名资料把“囊”解释为洼地，温屋则来自当地居民的姓氏。\n\n书中记录该聚落当时有 31 人。村名同时留下姓氏和地貌两条信息，今天的行政村归属与人口仍待核实。",
+    "introduction": "乌家圩西南约 6.5 公里有一处温屋囊。地名资料把“囊”解释为洼地，温屋则来自当地居民的姓氏。\n\n书中记录该聚落在 1980 年底有 31 人。村名同时留下姓氏和地貌两条信息，今天的行政村归属与人口仍待核实。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -554,6 +575,11 @@
         "period": "清康熙",
         "title": "国家标准地名建档与来历核实",
         "detail": "清康熙年间（1661-1722），名称沿用至今。"
+      },
+      {
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 31 人。"
       }
     ],
     "images": [
@@ -569,7 +595,7 @@
         "title": "合浦县行政区划、居民点标准地名简介 · 乌家温屋囊",
         "publisher": "北海市图书馆馆藏",
         "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf#page=16",
-        "summary": "第 16 页载有居民姓氏和低洼地形。",
+        "summary": "第16页温屋囊条载，乌家圩西南约 6.5 公里的村民姓温，村址所在的“囊”指洼地。全村有 31 人。",
         "grade": "A"
       },
       {
@@ -578,6 +604,13 @@
         "date": "2026-12-18",
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45052110422200000045（农村居民点）；来历：因居住地村民的姓氏、地形特征而得名。；含义：从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）。；沿革：该村于清康熙年间（1661-1722），名称沿用至今",
+        "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
         "grade": "A"
       }
     ],
@@ -588,7 +621,7 @@
         "source": "北海市图书馆馆藏",
         "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf#page=16",
         "status": "已核原文",
-        "detail": "第 16 页载有居民姓氏和低洼地形。"
+        "detail": "第16页温屋囊条载，乌家圩西南约 6.5 公里的村民姓温，村址所在的“囊”指洼地。全村有 31 人。"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -610,19 +643,25 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=efa35ba6002235e27709ea1b94817940&year=0",
         "detail": "从常乐镇迁移到此定居，因全村姓温，村址座落于小囊之上，所以取名温屋囊村（“囊”当地语是低洼的意思）"
+      },
+      {
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "status": "已核原文",
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-bh-fc-fcx",
     "name": "银海区福成镇福成圩",
     "aliases": [
       "福成圩",
-      "福成公社",
       "复成",
-      "中窑圩"
+      "新圩"
     ],
     "regionPath": [
       "广西壮族自治区",
@@ -664,7 +703,13 @@
       "from": [],
       "to": []
     },
-    "timeline": [],
+    "timeline": [
+      {
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "圩内共 1962 人。未单列温姓人数。"
+      }
+    ],
     "images": [
       {
         "url": "/images/ai/villages/gx-bh-fc-fcx.jpg",
@@ -677,8 +722,15 @@
       {
         "title": "合浦县行政区划、居民点标准地名简介 · 福成公社·福成圩",
         "publisher": "北海市图书馆馆藏",
-        "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf",
-        "summary": "福成圩条记述三姓聚居、圩市迁移及地名沿革。",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf#page=19",
+        "summary": "第19页福成圩条载，温姓与巫、王两姓聚居成街，后圩市迁中窑，又迁回原址。圩内共 1962 人，未列温姓人数。",
+        "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
         "grade": "A"
       }
     ],
@@ -687,13 +739,20 @@
       {
         "item": "温姓居住",
         "source": "北海市图书馆馆藏",
-        "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/576bd4dc79b3e304ecf73076d05fa69b.pdf#page=19",
         "status": "已核原文",
-        "detail": "福成圩条记述三姓聚居、圩市迁移及地名沿革。"
+        "detail": "第19页福成圩条载，温姓与巫、王两姓聚居成街，后圩市迁中窑，又迁回原址。圩内共 1962 人，未列温姓人数。"
+      },
+      {
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "status": "已核原文",
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
-    "verificationStatus": "partial",
-    "updatedAt": "2026-12-22"
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p3-bh-hp-hongbeicheng-wenwu",
@@ -710,26 +769,24 @@
       "红碑城村温屋村"
     ],
     "coordinates": {
-      "lng": 109.491212,
-      "lat": 21.809853,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
+      "lng": 109.3323,
+      "lat": 21.7497,
+      "precision": "town",
+      "source": "原档乡镇示意点（4337056）",
+      "note": "该温屋村条目与其他三镇同名档共用，未见红碑城村归属。恢复原档乡镇参考点，非村口。"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
     "settlementType": "温姓聚居村",
     "tags": [
-      "实名温屋村",
       "合浦石康",
-      "钦廉片区",
-      "避重补强"
+      "历史居民点",
+      "温屋"
     ],
-    "summary": "北海市合浦县石康镇红碑城村委下辖的实名自然村“温屋村”，是合浦县继白沙、西场、石湾、乌家之后新核证的又一重要温屋聚落。",
-    "introduction": "红碑城村温屋村位于北海市合浦县石康镇红碑城村委会辖区内。合浦县是北部湾温姓自然村最为密集的县域之一，历史上广府廉州话与客家“涯话”族群交错聚居。此前入库档案聚焦白沙、西场、石湾、乌家四镇，本次逐镇深挖在石康镇红碑城村新核证出实名“温屋村”，进一步完善了合浦南流江东岸丘陵平原的温氏分布拼图。",
+    "summary": "石康圩镇南约 8 公里有红碑城大队的温屋，1980 年底村民均姓温。",
+    "introduction": "石康圩镇南约 8 公里有红碑城大队的温屋，1980 年底全村 52 人都姓温。\n\n同名的西场温屋在西场圩镇东北，石湾温屋在石湾圩东。三处温屋分属不同乡镇。",
     "ancestralHall": {
-      "hallName": "石康红碑城温屋祖堂（待核）",
-      "locationNote": "北海市合浦县石康镇红碑城村温屋村",
-      "description": "石康镇红碑城村委实名温姓自然村，宗祠及与合浦其他温屋支脉的世系关系待实地核对。"
+      "hallName": "待考"
     },
     "lineage": {
       "founder": "待考",
@@ -737,31 +794,27 @@
       "branchId": "",
       "branchName": "",
       "generationPoem": [],
-      "generationPoemNote": "合浦温氏多源自明清福建上杭及广东廉江、粤东迁入，待核该村族谱。"
+      "generationPoemNote": "旧志未列字辈及房支，待对照村谱。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "闽粤迁桂廉州府合浦县支系",
-          "detail": "合浦石康镇地处南流江东岸农耕重镇，温姓支脉择地开基形成红碑城温屋村。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "明清至当代",
-        "title": "红碑城温屋村延续",
-        "detail": "作为合浦县石康镇红碑城村下辖自然村载入公开乡村地名名录。"
-      },
-      {
-        "period": "清朝雍正年间（1723-1735）",
-        "title": "建制沿革",
-        "detail": "有此村，名称至今不变"
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 52 人。"
       }
     ],
     "newsAndSources": [
+      {
+        "title": "《合浦县地名志》居民点简介 · 红碑城村温屋村",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=1",
+        "summary": "《合浦县地名志》居民点简介末册第1页记载，石康圩镇南约 8 公里有红碑城大队的温屋，当时村民均姓温。全村共 52 人。",
+        "grade": "A"
+      },
       {
         "title": "北海市合浦县石康镇红碑城村（含温屋村）村落名录",
         "publisher": "亿个村（yigecun.com）",
@@ -770,47 +823,54 @@
         "grade": "B"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 红碑城村温屋村",
+        "title": "同名对照，归属待核 · 温屋村",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
         "date": "2026-12-18",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "summary": "该温屋村条目与其他三镇同名档共用，未见红碑城村归属。",
+        "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
         "grade": "A"
       }
     ],
     "findings": [
       {
+        "item": "温姓居住",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=1",
+        "status": "已核原文",
+        "detail": "《合浦县地名志》居民点简介末册第1页记载，石康圩镇南约 8 公里有红碑城大队的温屋，当时村民均姓温。全村共 52 人。"
+      },
+      {
         "item": "石康镇红碑城村温屋村实名自然村核证",
         "source": "亿个村（yigecun.com）",
         "status": "公开网页核证",
         "url": "http://m.yigecun.com/cityfild/showcun.aspx?id=4892C9966E98BE7E",
-        "detail": "确认合浦县石康镇红碑城村下辖实名“温屋村”，与已入库合浦5处分属不同乡镇。"
+        "detail": "村庄名录把温屋村列在石康镇红碑城村下。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温屋村（45052111222200000230）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+        "detail": "该温屋村条目与其他三镇同名档共用，未见红碑城村归属。不计作本村地名、居住或迁徙证据。"
       },
       {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
         "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村"
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/ai/villages/gx-p3-bh-hp-hongbeicheng-wenwu.jpg",
@@ -842,19 +902,16 @@
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋岭",
       "合浦常乐",
-      "电力环评实证",
-      "避重补强"
+      "历史居民点",
+      "温屋岭"
     ],
-    "summary": "北海市合浦县常乐镇石城村委辖区内的实名自然村“温屋岭”，见载于当地电力线路工程、环评及乡村地理资料。",
-    "introduction": "石城村温屋岭隶属北海市合浦县常乐镇石城村委会，位于合浦县东北部低丘区、邻近浦北与博白方向。在合浦地方政务资讯、电网建设及环评文件中多次出现“石城温屋岭”或“温屋岭村”等明确聚落地名，与常乐镇平洋村温屋遥相呼应，证实常乐镇亦为合浦温氏的重要聚居镇。",
+    "summary": "常乐圩镇东北约 1.7 公里有石城大队的温屋岭，最初有三户温姓人家在岭脚定居。",
+    "introduction": "常乐圩镇东北约 1.7 公里有石城大队的温屋岭，最初有三户温姓人家在岭脚定居。1980 年底，全村共 347 人。书中未列温姓人口。\n\n同页右栏另列圩镇南面的温屋。两地最早定居的户数与方位均不同。",
     "ancestralHall": {
-      "hallName": "石城温屋岭祖屋/祠堂（待核）",
-      "locationNote": "北海市合浦县常乐镇石城村温屋岭",
-      "description": "合浦常乐镇实名“温屋岭”自然村落，宗祠详情与支系渊源待实地踏查。"
+      "hallName": "待考"
     },
     "lineage": {
       "founder": "待考",
@@ -862,31 +919,32 @@
       "branchId": "",
       "branchName": "",
       "generationPoem": [],
-      "generationPoemNote": "待核常乐镇温氏是否与白沙那江上杭支系或廉江博白支系同源。"
+      "generationPoemNote": "旧志未列字辈及房支，待对照村谱。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "闽粤或邻县博白・廉江迁入合浦东北片区",
-          "detail": "常乐镇地处南流江支流与丘陵通道，温姓先民择岭开村得名温屋岭。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "清至当代",
-        "title": "石城温屋岭立村与延续",
-        "detail": "作为常乐镇石城村委自然村见诸合浦地方网、电力线路环评及乡村名录。"
-      },
-      {
         "period": "清朝乾隆年间（1736-1795）",
         "title": "建制沿革",
         "detail": "起有此村，至今不变"
+      },
+      {
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 347 人。未单列温姓人数。"
       }
     ],
     "newsAndSources": [
+      {
+        "title": "《合浦县地名志》居民点简介 · 石城村温屋岭",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=17",
+        "summary": "《合浦县地名志》居民点简介末册第17页记载，常乐圩镇东北约 1.7 公里有石城大队的温屋岭，最初有三户温姓人家在岭脚定居。全村共 347 人。",
+        "grade": "A"
+      },
       {
         "title": "合浦县常乐镇石城温屋岭供电及地方地理信息",
         "publisher": "合浦123地方网（hepu123.com）",
@@ -908,9 +966,23 @@
         "publisher": "民政部《中国·国家地名信息库》",
         "summary": "标准地名代码 45052111222200000241（农村居民点）；来历：根据村庄座落地势特征及村民姓氏而得名。；含义：有三户姓温人家到一山岭下面大幅平坦高坡定居，故名温屋岭村。；沿革：清朝乾隆年间（1736-1795）起有此村，至今不变。",
         "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
+        "grade": "A"
       }
     ],
     "findings": [
+      {
+        "item": "温姓居住",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=17",
+        "status": "已核原文",
+        "detail": "《合浦县地名志》居民点简介末册第17页记载，常乐圩镇东北约 1.7 公里有石城大队的温屋岭，最初有三户温姓人家在岭脚定居。全村共 347 人。"
+      },
       {
         "item": "常乐镇石城温屋岭归属与实体核证",
         "source": "合浦123 / 亿个村",
@@ -938,11 +1010,18 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=6912cd418203693a1b82693c10b8b9ca&year=0",
         "detail": "有三户姓温人家到一山岭下面大幅平坦高坡定居，故名温屋岭村"
+      },
+      {
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "status": "已核原文",
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/gx-p3-bh-hp-shicheng-wenwuling.jpg",
@@ -967,26 +1046,24 @@
       "平洋村温屋"
     ],
     "coordinates": {
-      "lng": 109.491212,
-      "lat": 21.809853,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45052111222200000230）"
+      "lng": 109.4241,
+      "lat": 21.8355,
+      "precision": "town",
+      "source": "原档乡镇示意点（4337056）",
+      "note": "同一温屋村条目曾用于四镇，尚缺对应平洋村的依据。恢复原档乡镇参考点，非村口。"
     },
     "clusterGroup": "北部湾钦北防温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋",
       "合浦常乐",
-      "与赵屋书房屋并列",
-      "自然村名录"
+      "历史居民点",
+      "温屋"
     ],
-    "summary": "北海市合浦县常乐镇平洋村委下辖实名自然村“温屋”，与赵屋、书房屋并列，彰显合浦单姓屋场聚落传统。",
-    "introduction": "平洋村温屋隶属北海市合浦县常乐镇平洋村委会。据乡村地理数据库与合浦行政区划资料显示，平洋村下辖温屋、赵屋、书房屋等多个以姓氏与老屋命名的自然村落，与同镇的石城村温屋岭共同构成常乐镇温姓聚居带。",
+    "summary": "常乐圩镇东南约 7.8 公里有平洋大队的温屋，最早有一户温姓人家在这里定居。",
+    "introduction": "常乐圩镇东南约 7.8 公里有平洋大队的温屋，最早有一户温姓人家在这里定居。1980 年底，全村共 118 人。书中未列温姓人口。\n\n常乐圩镇南面约 0.5 公里还有一处同名村。两处均记有一户温姓人家先居，不能因此认作同一村。",
     "ancestralHall": {
-      "hallName": "平洋村温屋祖屋（待核）",
-      "locationNote": "北海市合浦县常乐镇平洋村温屋",
-      "description": "常乐镇平洋村下辖单姓屋场聚落，祠堂与谱系待实地调研。"
+      "hallName": "待考"
     },
     "lineage": {
       "founder": "待考",
@@ -994,31 +1071,27 @@
       "branchId": "",
       "branchName": "",
       "generationPoem": [],
-      "generationPoemNote": "与同镇石城村温屋岭毗邻，是否同支分衍待查当地族谱。"
+      "generationPoemNote": "旧志未列字辈及房支，待对照村谱。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "闽粤或桂东南迁入合浦",
-          "detail": "温姓族人于合浦常乐平洋村地片择居建屋成村。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "明清至当代",
-        "title": "平洋村温屋聚落存续",
-        "detail": "与赵屋、书房屋并列载入合浦县常乐镇平洋村地名名录。"
-      },
-      {
-        "period": "清朝雍正年间（1723-1735）",
-        "title": "建制沿革",
-        "detail": "有此村，名称至今不变"
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 118 人。未单列温姓人数。"
       }
     ],
     "newsAndSources": [
+      {
+        "title": "《合浦县地名志》居民点简介 · 平洋村温屋",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=25",
+        "summary": "《合浦县地名志》居民点简介末册第25页记载，常乐圩镇东南约 7.8 公里有平洋大队的温屋，最早有一户温姓人家在这里定居。全村共 118 人。",
+        "grade": "A"
+      },
       {
         "title": "北海市合浦县常乐镇平洋村下辖地点（含温屋、赵屋、书房屋）",
         "publisher": "亿个村（yigecun.com）",
@@ -1034,15 +1107,29 @@
         "grade": "B"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 平洋村温屋",
+        "title": "同名对照，归属待核 · 温屋村",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
         "date": "2026-12-18",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。",
+        "summary": "同一温屋村条目曾用于四镇，尚缺对应平洋村的依据。",
+        "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
         "grade": "A"
       }
     ],
     "findings": [
+      {
+        "item": "温姓居住",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=25",
+        "status": "已核原文",
+        "detail": "《合浦县地名志》居民点简介末册第25页记载，常乐圩镇东南约 7.8 公里有平洋大队的温屋，最早有一户温姓人家在这里定居。全村共 118 人。"
+      },
       {
         "item": "常乐镇平洋村温屋自然村核证",
         "source": "亿个村 / 维基百科",
@@ -1051,30 +1138,23 @@
         "detail": "证实合浦县常乐镇平洋村下辖“温屋”自然村，与石城村温屋岭分属不同行政村。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温屋村（45052111222200000230）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "标准地名代码 45052111222200000230（农村居民点）；来历：因村庄村民姓氏而得名。；含义：有一户姓温的人到此定居，故名温屋村。；沿革：清朝雍正年间（1723-1735）有此村，名称至今不变。"
+        "detail": "同一温屋村条目曾用于四镇，尚缺对应平洋村的依据。不计作本村地名、居住或迁徙证据。"
       },
       {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
         "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村。"
-      },
-      {
-        "item": "迁徙",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=fa58c90466d602fd9187a466135b30b&year=0",
-        "detail": "有一户姓温的人到此定居，故名温屋村"
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/gx-p3-bh-hp-pingyang-wenwu.jpg",
@@ -1327,5 +1407,107 @@
     ],
     "verificationStatus": "verified",
     "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "gx-bh-cl-xunan-ww",
+    "name": "常乐圩南温屋",
+    "province": "广西壮族自治区",
+    "city": "北海市",
+    "district": "合浦县",
+    "town": "常乐镇",
+    "regionPath": [
+      "广西壮族自治区",
+      "北海市",
+      "合浦县",
+      "常乐镇",
+      "常乐圩南温屋"
+    ],
+    "coordinates": {
+      "lng": 109.4241,
+      "lat": 21.8355,
+      "precision": "town",
+      "source": "原档乡镇示意点（4337056）",
+      "note": "常乐镇参考点，旧志所载方位不能代替村址。"
+    },
+    "clusterGroup": "北部湾钦北防温氏群落",
+    "dialectGroup": "待考",
+    "settlementType": "待考",
+    "tags": [
+      "合浦常乐",
+      "历史居民点",
+      "温屋"
+    ],
+    "summary": "常乐圩镇南约 0.5 公里有石城大队条下的温屋，最早有一户温姓人家在这里定居。",
+    "introduction": "常乐圩镇南约 0.5 公里有石城大队条下的温屋，最早有一户温姓人家在这里定居。1980 年底，全村共 207 人。书中未列温姓人口。\n\n“圩南”是为区别同镇平洋温屋而加的方位，旧志原名为温屋。左栏另列温屋岭。今天隶属哪个村委会仍待核实。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "generationNumber": null,
+      "branchId": "",
+      "branchName": "",
+      "generationPoem": [],
+      "generationPoemNote": "旧志未列字辈及房支，待对照村谱。"
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "1980年底",
+        "title": "地名志人口记录",
+        "detail": "全村共 207 人。未单列温姓人数。"
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "《合浦县地名志》居民点简介 · 常乐圩南温屋",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=17",
+        "summary": "《合浦县地名志》居民点简介末册第17页记载，常乐圩镇南约 0.5 公里有石城大队条下的温屋，最早有一户温姓人家在这里定居。全村共 207 人。",
+        "grade": "A"
+      },
+      {
+        "title": "《合浦县地名志》居民点简介 · 说明第（4）项",
+        "publisher": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "summary": "各居民点人口按 1980 年底实有人数记录。",
+        "grade": "A"
+      }
+    ],
+    "findings": [
+      {
+        "item": "温姓居住",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=17",
+        "status": "已核原文",
+        "detail": "《合浦县地名志》居民点简介末册第17页记载，常乐圩镇南约 0.5 公里有石城大队条下的温屋，最早有一户温姓人家在这里定居。全村共 207 人。"
+      },
+      {
+        "item": "人口统计时间",
+        "source": "北海市图书馆馆藏",
+        "url": "https://www.bhlib.cn/d/file/2019-10-06/4a373a62e9ce2732938a23cad4e1af83.pdf#page=1",
+        "status": "已核原文",
+        "detail": "居民点简介首册第1页说明，人口为1980年底实有数。"
+      }
+    ],
+    "auditGroup": "组合 F 第五轮 · 广西",
+    "verificationStatus": "verified",
+    "updatedAt": "2026-12-23",
+    "images": [
+      {
+        "url": "/images/archive/gx-bh-cl-xunan-ww.jpg",
+        "caption": "《合浦县地名志》常乐圩南“温屋”条局部，非村落实景",
+        "kind": "historical_doc",
+        "source": "北海市图书馆《合浦县地名志》居民点简介末册第17页右栏",
+        "sourceUrl": "https://www.bhlib.cn/d/file/2019-10-06/4c04287bceed679514180b4a20969d4c.pdf#page=17"
+      }
+    ],
+    "aliases": [
+      "温屋",
+      "石城大队温屋"
+    ]
   }
 ]

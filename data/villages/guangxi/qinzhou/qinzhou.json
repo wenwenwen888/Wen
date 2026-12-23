@@ -18,21 +18,23 @@
     "district": "浦北县",
     "town": "泉水镇",
     "coordinates": {
-      "lng": 109.472704,
-      "lat": 21.995067,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温屋村，代码 45072210422200000396）"
+      "lng": 109.556341,
+      "lat": 22.268335,
+      "precision": "county",
+      "source": "浦北县区域参考点（4337056）",
+      "note": "同名温屋村尚未核到旧州村委会，暂不标注村址。"
     },
     "clusterGroup": "浦北县温姓分布",
     "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "广西壮族自治区",
       "浦北县",
-      "待核线索"
+      "泉水镇",
+      "旧州村",
+      "同名待核"
     ],
     "summary": "钦州市 2024 年休渔渔船名单的地址栏出现了“浦北县泉水镇旧州村委会温屋”。",
-    "introduction": "钦州市 2024 年休渔渔船名单的地址栏出现了“浦北县泉水镇旧州村委会温屋”。\n\n《广西日报》也曾报道泉水镇旧州村的村民自治。现有材料能定位到旧州村辖下的温屋，尚无当地得名缘由或温氏聚居的直接记载。",
+    "introduction": "钦州市 2024 年休渔渔船名单的地址栏出现了“浦北县泉水镇旧州村委会温屋”。\n\n名单中有温姓人士使用这个地址。仅凭这条记录无法推算村内温姓户数。另有地名资料记载一处温屋村于 1899 年设立，但尚未核实它是否属于旧州村。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -47,13 +49,7 @@
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清光绪",
-        "title": "国家标准地名建档与来历核实",
-        "detail": "清光绪二十五年（1899）设立至今。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/archive/gx-qz-pb-ww.jpg",
@@ -64,10 +60,17 @@
     ],
     "newsAndSources": [
       {
+        "title": "浦北县行政区划（2023年）",
+        "publisher": "区划地名网",
+        "url": "https://xzqh.org/show/china/2023/45/450722.html",
+        "summary": "泉水镇旧州村统计用区划代码为 450722101202。区划表只列到行政村。",
+        "grade": "B"
+      },
+      {
         "title": "钦州市2024年休渔渔船名单 · 第37页",
         "publisher": "广西壮族自治区农业农村厅",
         "url": "https://nynct.gxzf.gov.cn/xwdt/gxlb/qz/W020240430389974181009.pdf#page=37",
-        "summary": "仅摘取旧州村委会温屋这一地名。",
+        "summary": "第37页第43行地址栏列浦北县泉水镇旧州村委会温屋。该条为温姓人士登记地址，未提供全村姓氏统计。",
         "grade": "A"
       },
       {
@@ -78,22 +81,36 @@
         "grade": "B"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 浦北县泉水镇旧州村温屋",
+        "title": "同名对照，归属待核 · 温屋村",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5bafecd94b2c7dc5cb9428e9edf525a5&year=0",
         "date": "2026-12-18",
         "publisher": "民政部《中国·国家地名信息库》",
-        "summary": "标准地名代码 45072210422200000396（农村居民点）；来历：以姓氏得名。；含义：该村住户均姓温，故名温屋。；沿革：该村于清光绪二十五年（1899）设立至今。",
+        "summary": "标准地名代码 45072210422200000396。该条称住户均姓温，设村于清光绪二十五年，尚缺与泉水镇旧州村同址的证据。",
         "grade": "A"
+      },
+      {
+        "title": "绿林阳光合北专线聊八二六天记录",
+        "publisher": "温氏同保文化网（新浪博客）",
+        "url": "https://blog.sina.com.cn/s/blog_60bfec0e0102z7le.html",
+        "summary": "宗亲转帖提到旧州泉水温屋岭的温氏北部湾宗祠。温屋岭与温屋是否同址尚待实地核对，不据此确定本村祠堂及世系。",
+        "grade": "C"
       }
     ],
     "auditGroup": "全国普查 · 闽赣桂第三批",
     "findings": [
       {
+        "item": "行政区划",
+        "source": "区划地名网",
+        "url": "https://xzqh.org/show/china/2023/45/450722.html",
+        "status": "已核原文",
+        "detail": "泉水镇旧州村统计用区划代码为 450722101202。区划表只列到行政村。"
+      },
+      {
         "item": "地名与归属",
         "source": "广西壮族自治区农业农村厅",
         "url": "https://nynct.gxzf.gov.cn/xwdt/gxlb/qz/W020240430389974181009.pdf#page=37",
-        "status": "已核原文",
-        "detail": "仅摘取旧州村委会温屋这一地名。"
+        "status": "索引摘录待核",
+        "detail": "第37页第43行地址栏列浦北县泉水镇旧州村委会温屋。该条为温姓人士登记地址，未提供全村姓氏统计。"
       },
       {
         "item": "行政区划",
@@ -103,22 +120,22 @@
         "detail": "报道提到浦北县泉水镇旧州村。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "同名对照",
         "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "status": "异地或同名待核",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5bafecd94b2c7dc5cb9428e9edf525a5&year=0",
-        "detail": "标准地名代码 45072210422200000396（农村居民点）；来历：以姓氏得名。；含义：该村住户均姓温，故名温屋。；沿革：该村于清光绪二十五年（1899）设立至今。"
+        "detail": "标准地名代码 45072210422200000396。该条称住户均姓温，设村于清光绪二十五年，尚缺与泉水镇旧州村同址的证据。"
       },
       {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5bafecd94b2c7dc5cb9428e9edf525a5&year=0",
-        "detail": "该村住户均姓温，故名温屋。"
+        "item": "邻近地名线索",
+        "source": "温氏同保文化网（新浪博客）",
+        "url": "https://blog.sina.com.cn/s/blog_60bfec0e0102z7le.html",
+        "status": "二手资料待核",
+        "detail": "宗亲转帖提到旧州泉水温屋岭的温氏北部湾宗祠。温屋岭与温屋是否同址尚待实地核对，不据此确定本村祠堂及世系。"
       }
     ],
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gx-p3-qz-ls-wenwujiang",

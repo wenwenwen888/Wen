@@ -1471,11 +1471,11 @@
       ],
       "villageId": "jx-p3-gz-sc-yangcun",
       "relatedVillageId": "jx-gz-sc-wf",
-      "role": "石城温同保公之孙 · 石城杨村镇温氏开基祖",
-      "note": "据清道光二年（1822年）温兴周纂修木活字本《石城杨村温氏六修家谱》（馆藏索取号SH1310）编目提要明载，石城一世祖温同保自宁都徙温坊、柏林里野蓣窝，其孙温德彩分支迁居石城县杨村镇杨村开基（因谱目摘要未明标其父系同保九子中何房，暂不跳代画父子线）。",
-      "source": "家谱数据网《石城杨村温氏六修家谱》（SH1310）目录",
+      "role": "同保公之孙 · 谱载迁杨村",
+      "note": "1822年温兴周纂修《石城杨村温氏六修家谱》目录记德彩徙杨村。摘要没有列明杨村所属乡镇，也没有指明德彩之父。",
+      "source": "家谱库《石城杨村温氏六修家谱》",
       "status": "已核目录",
-      "url": "https://www.jiapudata.com/jiapu/4483.html"
+      "url": "https://jiapulib.com/jiapu/21829"
     },
     {
       "id": "wen-ruweng-sc",
@@ -1930,10 +1930,9 @@
         "温天美",
         "嘉乐公"
       ],
-      "villageId": "hb-hg-mc-longchiqiao-shahe",
-      "relatedVillageId": "hb-hg-tf-guanshanzhai-wenjiadawan",
-      "role": "黄冈清河堂心衡公支下十一世 · 迁湖北麻城沙河始祖",
-      "note": "字天美，属清河堂“嘉”字辈（第十一世）。《黄冈温氏宗谱》确载其自黄冈关山寨心衡公支下分迁麻邑沙河（今麻城市龙池桥街道沙河村一带），见证鄂东黄冈向麻城移民中转核心区之播迁（与四世心衡公间世次待核原谱，暂不直连）。",
+      "villageId": "hb-hg-tf-guanshanzhai-wenjiadawan",
+      "role": "清河堂十一世 · 谱载迁麻邑沙河",
+      "note": "1991年谱目记温嘉乐迁麻邑沙河。今龙池桥沙河村是否即其落脚地，尚待原谱和地籍核对。",
       "source": "《黄冈温氏宗谱》（清河堂） / 中国族谱网",
       "status": "已核目录",
       "url": "https://www.zupu.cn/zp/wen1_hubei"
@@ -1972,11 +1971,11 @@
       ],
       "villageId": "hn-cs-ly-zhangfang-jinguishan",
       "relatedVillageId": "gd-mz-mx-sk",
-      "role": "广东梅县西门古塘坪温氏先祖 · 浏阳张坊金龟山房开基祖之父",
-      "note": "据湘东浏阳张坊镇金龟山房温氏族谱与宗亲寻根文献记载，温景玉原籍广东梅县西门古塘坪马子巷，其子温振彩迁湖南浏阳张坊（古洞溪市）金龟山开基。",
-      "source": "浏阳张坊金龟山房温氏族谱提要（族谱录） / 梅州日报",
-      "status": "已核文献",
-      "url": "https://mzrb.meizhou.cn/html/2023-08/03/content_337776.htm"
+      "role": "金龟山房谱述人物（待核原谱）",
+      "note": "宗亲谱述称温景玉之子温振彩迁至浏阳张坊金龟山。与板冈忠武堂的关系仍待核对。",
+      "source": "族谱录金龟山房谱述",
+      "status": "二手资料待核",
+      "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=22507"
     },
     {
       "id": "wen-zhencai-ly",
@@ -1985,11 +1984,11 @@
         "振彩公"
       ],
       "villageId": "hn-cs-ly-zhangfang-jinguishan",
-      "role": "温景玉之子 · 广东梅县迁湖南浏阳张坊金龟山房开基祖",
-      "note": "温景玉之子。明清客家西迁浪潮中，自广东梅县西门古塘坪马子巷迁入湖南浏阳东乡张坊镇金龟山开基立业，建金龟山温氏宗祠，与《浏阳温氏祠族谱》（忠武堂）客家脉络相印证。",
-      "source": "浏阳张坊金龟山房温氏族谱提要 / 浏阳市人民政府网客家民俗文献",
-      "status": "已核文献",
-      "url": "https://www.liuyang.gov.cn/zjly/kjrw/msfq/"
+      "role": "金龟山房谱述人物（待核原谱）",
+      "note": "宗亲谱述称温景玉之子温振彩迁至浏阳张坊金龟山。与板冈忠武堂的关系仍待核对。",
+      "source": "族谱录金龟山房谱述",
+      "status": "二手资料待核",
+      "url": "https://wiki.zupulu.com/topic.php?action=resumesview&topicid=22507"
     },
     {
       "id": "wen-siliang-hs",
@@ -2404,8 +2403,8 @@
       ],
       "villageId": "hk-nt-ysa",
       "relatedVillageId": "hk-nt-htsk",
-      "role": "温嘉琦之子 · 清康熙迁香港沙头角榕树凹单姓古村开基祖",
-      "note": "温嘉琦之子。清康熙复界后自归善镇隆洞经担水坑进一步东拓，偕子温子焕于沙头角海东北岸建立逾三百五十年历史的纯温姓客家单姓古村“榕树凹”，至今海内外族人每年重阳返乡拜祭敏昌公祖墓陵园。",
+      "role": "温嘉琦之子 · 榕树凹敏昌房",
+      "note": "《榕树凹村纪录》将温敏昌与儿子温子焕并称开村祖先。村史网站以温子焕为立村人。",
       "source": "香港乡郊保育办公室《榕树凹复育档案》 / 无止桥《榕树凹村纪录》",
       "status": "已核原文",
       "url": "https://cco.gov.hk/documents/projects/27-re-telling-the-yung-shue-au-story-co-creating-rural-place-with-experimental-communal-hub-and-eco-cultural-trail/ect-project-story-_ch.pdf"
@@ -2431,10 +2430,10 @@
         "子焕公"
       ],
       "villageId": "hk-nt-ysa",
-      "role": "温敏昌之子（1696—1758）· 香港沙头角榕树凹共同开基先祖",
-      "note": "生于清康熙三十五年（丙子，1696），卒于清乾隆二十三年（丁丑，1758），温敏昌之子，属“昌子朝庭”之“子”字辈。与父敏昌公同被尊为沙头角榕树凹开村先祖。",
-      "source": "香港无止桥慈善基金《回我乡：新界东北的东北——榕树凹村纪录》",
-      "status": "已核原文",
+      "role": "温敏昌之子 · 榕树凹开村先祖",
+      "note": "生于1696年。《榕树凹村纪录》第5页作1758年卒，村史网站作1757年，待查原谱。《榕树凹村纪录》将温敏昌与儿子温子焕并称开村祖先。村史网站以温子焕为立村人。",
+      "source": "无止桥《榕树凹村纪录》第5页、榕树凹村史网站",
+      "status": "卒年待核",
       "url": "https://www.bridgetochina.org.hk/upload/finder/file/%E5%9B%9E%E6%88%91%E9%84%89%EF%BC%9A%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%9A%84%E6%9D%B1%E5%8C%97%20%E2%80%94%20%E6%A6%95%E6%A8%B9%E5%87%B9%E6%9D%91%E7%B4%80%E9%8C%84_3c.pdf?v1.86"
     },
     {
@@ -3364,7 +3363,7 @@
       "to": "wen-zhencai-ly",
       "kind": "fatherSon",
       "source": "浏阳张坊金龟山房温氏族谱提要（族谱录）",
-      "status": "已核文献"
+      "status": "二手资料待核"
     },
     {
       "from": "wen-zicheng-hy",

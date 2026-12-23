@@ -140,22 +140,22 @@
       "温家湾"
     ],
     "coordinates": {
-      "lng": 119.110445,
-      "lat": 30.758469,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温家冲，代码 34182210522200000107）"
+      "lng": 119.1693,
+      "lat": 30.7063,
+      "precision": "town",
+      "source": "原档乡镇示意点（4337056）",
+      "note": "标准名为温家冲，不能仅凭同属杨滩镇移用于温家湾。恢复原档乡镇参考点，非村口。"
     },
     "clusterGroup": "皖南徽宣温氏群落",
     "dialectGroup": "待考",
     "settlementType": "温姓聚居村",
     "tags": [
-      "宣城空白市突破",
       "李温路",
       "竹海山湾聚落",
       "自然村"
     ],
-    "summary": "位于宣城市广德市西南部杨滩镇的山湾自然村落，为四级村道“李温路”（起于李家湾，终于温家湾，编号 C6N6341822）的终点聚落。",
-    "introduction": "温家湾坐落于安徽省宣城市广德市杨滩镇境内。杨滩镇地处宣州、宁国、广德三县市交界处，素有广德“南大门”之称，境内山林茂密、竹海连片，属桐河源头山区。据宣城市人民政府网发布的农村公路养护及交通基础设施招标项目资料，杨滩镇建有四级水泥混凝土村道“李温路”（公路编号 C6N6341822），线路起于李家湾（李村）、终于温家湾，直接证实了温家湾作为当地常住自然村组的空间存在。村落依山湾河谷布局，具有典型皖南山地“某家湾”血缘聚落特征。",
+    "summary": "广德市杨滩镇李温路连接李家湾和温家湾。当地温氏居住及来历待考。",
+    "introduction": "公路名录将李温路列为四级水泥混凝土路。地名库另有大塘村温家冲的姓氏记载，不能据此认定温家湾同属一支。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "广德市杨滩镇温家湾自然村",
@@ -164,56 +164,20 @@
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-ah-guangde-wannan",
-      "branchName": "皖东南广德山丘温氏宗支",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
       "generationPoemNote": "待实地访问村中长者或调阅地方谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "皖南—赣浙山地移民带（具体祖籍待考）",
-          "detail": "杨滩镇位于天目山余脉与皖南丘陵交汇处，历史上多有客籍农人沿山谷迁入拓荒。",
-          "dynastyOrPeriod": "清代及以前（待考）"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "当代",
-        "title": "建成四级村道李温路",
-        "detail": "杨滩镇修筑并纳入日常养护体系的 C6N6341822 李温路连接李家湾与温家湾，显著改善山湾聚落对外交通。"
-      },
-      {
-        "period": "1961年",
-        "title": "建制沿革",
-        "detail": "属月湾公社龚村大队"
-      },
-      {
-        "period": "1983年",
-        "title": "建制沿革",
-        "detail": "属月湾乡龚村村"
-      },
-      {
-        "period": "2004年",
-        "title": "建制沿革",
-        "detail": "属月湾乡大塘村"
-      },
-      {
-        "period": "2005年",
-        "title": "建制沿革",
-        "detail": "属杨滩乡大塘村"
-      },
-      {
-        "period": "清末至民国",
-        "title": "广德移民潮与杨滩镇西南山区温家湾聚落形成",
-        "detail": "清末太平天国战后广德吸纳豫鄂皖南大批客民垦殖，杨滩镇西南山区形成温家湾、温家冲等宗族自然村。"
-      },
-      {
-        "period": "2024年",
-        "title": "宣城市公共资源交易公告实证杨滩镇「李温路（李家湾至温家湾）」",
-        "detail": "宣城市政府工程文件正式载明杨滩镇连接李家湾与温家湾之农村公路，确证温家湾自然村现存地理坐标。"
+        "period": "公路名录",
+        "title": "李温路",
+        "detail": "附件第47页第210项列杨滩镇李温路，编号C6N6341822，起于李家湾，止于温家湾。"
       }
     ],
     "newsAndSources": [
@@ -232,10 +196,10 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 温家湾",
+        "title": "同名对照，归属待核 · 温家冲",
         "publisher": "民政部《中国·国家地名信息库》",
         "date": "2026-12-18",
-        "summary": "标准地名代码 34182210522200000107（农村居民点）；来历：以其姓氏聚集地和地势特征而得名。；含义：因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。；沿革：1961年属月湾公社龚村大队；1983年属月湾乡龚村村；2004年属月湾乡大塘村；2005年",
+        "summary": "标准名为温家冲，不能仅凭同属杨滩镇移用于温家湾。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
         "grade": "A"
       },
@@ -251,7 +215,7 @@
         "title": "广德市人民政府官网地方历史与移民文化专栏",
         "publisher": "广德市人民政府",
         "date": "2024-01-01",
-        "summary": "官方史志专栏介绍广德清末民国大规模移民落籍史，佐证杨滩温家湾等客民聚落成因。",
+        "summary": "全市移民史未列本村迁入者，无法确定迁入时间和祖籍。",
         "url": "https://www.guangde.gov.cn/Content/showList/926/page_1.html",
         "grade": "A"
       }
@@ -265,37 +229,30 @@
         "detail": "宣城市政府网农村公路档案直接列出杨滩镇 C6N6341822 李温路连通李家湾与温家湾，确证该山湾自然村存在。"
       },
       {
-        "item": "国家标准地名建档与来历核实",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
-        "detail": "标准地名代码 34182210522200000107（农村居民点）；来历：以其姓氏聚集地和地势特征而得名。；含义：因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。；沿革：1961年属月湾公社龚村大队；1983年属月湾乡龚村村；2004年属月湾乡大塘村；2005年属杨滩乡大塘村；2015年属杨滩镇大塘村。"
-      },
-      {
-        "item": "温姓居住",
-        "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
-        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
-        "detail": "因该村庄的村民以温姓居多，且位于山区的平地，地势平坦处，故得名。"
-      },
-      {
         "item": "村名区划",
         "source": "宣城市公共资源交易中心官网《广德市杨滩镇李温路（李家湾至温家湾）工程文件》",
         "status": "已核原文",
-        "detail": "宣城市政府官方招投标文件明确载录广德市杨滩镇「李温路（李家湾至温家湾）」路段，实证杨滩温家湾自然村位置与路网建制。",
+        "detail": "附件第47页第210项列杨滩镇李温路，编号C6N6341822，起于李家湾，止于温家湾。",
         "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=9a165125-461a-411b-a38d-2da955243fa8&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a"
       },
       {
-        "item": "迁徙",
+        "item": "广德地区移民背景",
         "source": "广德市人民政府官网《广德历史文化与清末省际移民档案专栏》",
-        "status": "已核原文",
-        "detail": "广德市政府官网文史专栏系统记述清末民国广德移民垦殖背景，为杨滩温家湾、四合温村等皖南温姓村落迁徙提供地方志语境。",
+        "status": "待复核",
+        "detail": "全市移民史未列本村迁入者，无法确定迁入时间和祖籍。",
         "url": "https://www.guangde.gov.cn/Content/showList/926/page_1.html"
+      },
+      {
+        "item": "同名地名辨析",
+        "status": "异地或同名待核",
+        "source": "国家地名信息库 · 温家冲（34182210522200000107）",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=14e22447cc5b1e263435ed045fb37b26&year=0",
+        "detail": "标准名为温家冲，不能仅凭同属杨滩镇移用于温家湾。不计作本村地名、居住或迁徙证据。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/ah-p3-xc-gd-wenjiawan.jpg",
@@ -329,12 +286,11 @@
     "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "宣城空白市突破",
       "山冲小地名",
       "待田野核查"
     ],
-    "summary": "位于宣城市广德市杨滩镇一带的山谷小地名/村民组，公开政府采购交通路段资料亦载有“温家冲—黄家洼”路段记录，与温家湾同属广德西南山区温姓地名线索。",
-    "introduction": "温家冲见于宣城市人民政府网公开交通建设工程文件（“温家冲—黄家洼”路段）及地方地名索引关于广德市杨滩镇周边村民组的记载。“冲”在皖南山地多指两山夹峙的狭长谷地，常以早期开垦定居的姓氏冠名。因温家冲与同镇温家湾地缘相近，二者极可能属同一广德山丘温氏支脉在相邻山谷的分支点或连片小地名，具体归属行政村及现居温姓户数尚待实地走访确证。",
+    "summary": "地名库记温家冲2015年归杨滩镇大塘村，村名与当地温姓居民有关。",
+    "introduction": "地名库记载，温家冲曾属月湾乡龚村村，后归大塘村，2015年属杨滩镇。当地道路资料另见温家冲至黄家洼路段。温家湾在李温路一端，两地是否同支尚待查谱。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "广德市杨滩镇温家冲一带",
@@ -343,18 +299,13 @@
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-ah-guangde-wannan",
-      "branchName": "皖东南广德山丘温氏宗支",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
       "generationPoemNote": "待结合同镇温家湾温氏族人一并核查。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "待考",
-          "detail": "迁徙脉络及与相邻温家湾的亲缘关系待田野调查确认。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -414,7 +365,7 @@
         "source": "宣城市人民政府网",
         "status": "待核线索",
         "url": "https://ggzyjy.xuancheng.gov.cn/EpointWebBuilder/WebbuilderMIS/attach/downloadZtbAttach.jspx?attachGuid=145b9062-0833-41bd-a89f-342903653fec&appUrlFlag=ztb002&siteGuid=7eb5f7f1-9041-43ad-8e13-8fcb82ea831a",
-        "detail": "政务工程公告出现“温家冲—黄家洼”地名，地方线索指向广德杨滩，精确归属行政村及现住温姓人口待实地复核。"
+        "detail": "工程附件第34、58页列温家冲至黄家洼路段。村庄归属另据地名库。"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -433,7 +384,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/ah-p3-xc-gd-wenjiachong.jpg",

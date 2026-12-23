@@ -30,20 +30,17 @@
       "待核线索"
     ],
     "summary": "黄武疆引述平和芦溪《温氏族谱》，称温子恭是温良钦之子，迁居双峰后被奉为当地温氏开基祖。",
-    "introduction": "黄武疆引述平和芦溪《温氏族谱》，称温子恭是温良钦之子，迁居双峰后被奉为当地温氏开基祖。\n\n文中还提到温子恭四世孙温礼于明洪武年间分迁垅塘社，并将该地对应到今天的厦门海沧温厝。尚未核对原谱及迁入地记录，暂存为跨县迁徙线索。",
+    "introduction": "黄武疆引述平和芦溪《温氏族谱》，称温子恭是温良钦之子，迁居双峰后被奉为当地温氏开基祖。\n\n文中还提到温子恭四世孙温礼于明洪武年间分迁垅塘社，并将该地对应到今天的厦门海沧温厝。尚未核对原谱及迁入地记录，暂存为跨县迁徙线索。\n\n蕉路半岭另有梅县丙村来源的记载，不能据同镇关系并为一支。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "芦溪双峰温氏宗祠",
-      "locationNote": "福建省漳州市平和县芦溪镇双峰村",
-      "description": "平和芦溪温氏宗族核心聚落之一，祀奉元代迁入开基始祖温子恭。"
+      "hallName": "待考"
     },
     "lineage": {
       "founder": "温子恭（谱述待核）",
-      "generationNumber": 1,
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "支系待考",
+      "branchName": "双峰温氏（原谱待查）",
       "generationPoem": [],
-      "generationBase": "平和芦溪温子恭一世起算"
+      "generationBase": "温子恭开基说见整理文，世次待核"
     },
     "migrations": {
       "from": [],
@@ -54,11 +51,6 @@
         "period": "清代村名双坑",
         "title": "建制沿革",
         "detail": "属大坪约，民国为双坑保，属芦溪乡，1945年属芦溪乡下铜保，1950年属第七区双峰乡，1958年公社化称双峰大队，1984年改为双峰村"
-      },
-      {
-        "period": "元至大元年（1308年）",
-        "title": "温子恭迁入平和芦溪双峰开基",
-        "detail": "据清乾隆年间平和芦溪《温氏族谱》记载，九郎公世系温子恭于元至大元年（1308年）迁入平和芦溪双峰村开基，下传奋才、满等世，明清时期分衍多房。"
       }
     ],
     "images": [
@@ -86,10 +78,10 @@
         "grade": "A"
       },
       {
-        "title": "闽台漳州平和人族群析辨（含芦溪温氏迁徙与渡台考）",
+        "title": "平和芦溪镇蕉路半岭研究对照",
         "publisher": "国立阳明交通大学客家文化学院",
         "date": "2026-12-19",
-        "summary": "学术论文系统分析平和芦溪等地温氏客家源流与清代渡台分布。",
+        "summary": "芦溪镇的学术调查具体谈到蕉路半岭，不能据此确定双峰温氏迁入时间、房祖或去向。",
         "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf",
         "grade": "A"
       }
@@ -111,15 +103,15 @@
         "detail": "标准地名代码 35062810921610000004（行政村）；来历：以山形而命名。；含义：村后有两座高高的山峰，故称双峰。；沿革：清代村名双坑，属大坪约，民国为双坑保，属芦溪乡，1945年属芦溪乡下铜保，1950年属第七区双峰乡，1958年公社化称双峰大队，1984年改为双峰村。"
       },
       {
-        "item": "世系",
+        "item": "邻村谱系对照",
         "source": "维基百科《芦溪镇（平和县）》及国立阳明交通大学平和族群论文",
-        "status": "已核原文",
-        "detail": "台湾国立阳明交通大学客家研究学术论文及平和芦溪《温氏族谱》资料印证芦溪镇双峰、蕉路等村温氏源流与闽台平和客家温氏播迁格局。",
+        "status": "本村关联待核",
+        "detail": "芦溪镇的学术调查具体谈到蕉路半岭，不能据此确定双峰温氏迁入时间、房祖或去向。",
         "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-zhangzhou-r6-4",
@@ -245,121 +237,113 @@
   },
   {
     "id": "fj-p3-zz-ph-maokeng",
-    "name": "平和县茅坑（谱载古地名 · 温永昌/广真公支脉渡台祖地）",
+    "name": "平和县茅坑（温刚直渡台祖地）",
     "regionPath": [
       "福建省",
       "漳州市",
       "平和县",
-      "芦溪镇（毗邻片区）",
+      "古地名待考",
       "茅坑（谱载古地名）"
     ],
     "city": "漳州市",
     "district": "平和县",
-    "town": "芦溪镇",
+    "town": "古地名待考",
     "coordinates": {
-      "lng": 117.02623,
-      "lat": 24.48053,
-      "precision": "town",
-      "note": "GeoNames 镇域标准坐标（芦溪 · ID 1801690）"
+      "lng": 117.313549,
+      "lat": 24.366158,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "仅作县域参考，原居聚落位置待考。"
     },
     "clusterGroup": "闽南温氏群落",
-    "dialectGroup": "客家民系",
-    "settlementType": "宗祠/片区聚落",
+    "dialectGroup": "待考",
+    "settlementType": "历史居地",
     "tags": [
-      "福建省",
-      "漳州市",
-      "平和县",
-      "闽客交融区",
-      "温永昌支脉",
-      "台湾桃园温氏祖地"
+      "平和茅坑",
+      "温永昌",
+      "温刚直",
+      "桃涧堡新庄仔",
+      "太原堂"
     ],
-    "summary": "据漳台民俗与族谱网及 23 魔方考证，平和温氏早期主要有温子恭（芦溪）与温永昌（谥广真公）两大支系，相距仅数公里；清乾隆年间九世温刚直由“平和县茅坑”渡海赴台桃涧堡新庄仔（今桃园）开基。",
-    "introduction": "平和县地处福建省漳州市西南部，扼守闽南语区与闽西粤东客家区交汇地带。除已入库的芦溪镇双峰村（温子恭公支系）与霞寨镇彭林村温厝社外，据漳台民俗与族谱网所藏《温氏大族谱》及 23 魔方宗族源流考证，早期进入平和定居的温氏另有与温子恭支系毗邻（仅距数公里）的温永昌公（谥号温广真公）一脉，其旧谱祖籍地载为“漳州平和县茅坑”。\n\n清代乾隆年间，该支九世孙温刚直自平和县茅坑渡海赴台，开基于台湾淡水桃涧堡新庄仔（今台湾桃园市一带），后裔广布台湾中北部，仍奉“太原堂”为堂号。因“茅坑”为清代乡村古称，现行平和行政村名录中尚未直接对应标准村名（可能演变为芦溪或周边乡镇自然村），故如实标注为谱载古地名并定级 partial。",
+    "summary": "据《温氏大族谱（上）》提要，乾隆年间，温刚直从漳州平和县茅坑迁至桃涧堡新庄仔，后裔多居桃园。",
+    "introduction": "据《温氏大族谱（上）》提要，乾隆年间，温刚直从漳州平和县茅坑迁至桃涧堡新庄仔，后裔多居桃园。\n\n谱目将温永昌列作祖地始祖，温刚直为九世。茅坑今属哪个乡镇、温永昌从何处迁入，仍需用原谱与地名志对照。\n\n太原堂是该谱所列堂号，尚无当地祠址记录。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "平和县古茅坑（毗邻芦溪镇温子恭支系聚落）",
-      "description": "温永昌公（谥广真公）派下平和祖居片区，渡台后裔以“太原堂”为共同堂号。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "尚未查到本支宗祠的祠名或地址。"
     },
     "lineage": {
-      "founder": "温永昌公（谥温广真公）",
-      "generationNumber": 1,
-      "generationBase": "平和茅坑温永昌支系一世祖",
+      "founder": "温永昌",
+      "generationNumber": null,
       "branchId": "branch-fj-p3-pinghe-zigong-yongchang",
-      "branchName": "闽南平和温子恭·温永昌（广真公）闽客交融渡台支脉",
+      "branchName": "平和茅坑温永昌支",
       "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "闽西汀州/上杭、永定（推考）",
-          "detail": "与元至大元年生之温子恭公同属早期入平和开基之两大温氏支系。",
-          "dynastyOrPeriod": "元明时期",
-          "ancestor": "温永昌公"
-        }
-      ],
       "to": [
         {
-          "place": "台湾淡水桃涧堡新庄仔（今台湾桃园市）",
-          "detail": "《温氏大族谱》记载九世温刚直由漳州平和县茅坑渡台开基桃园。",
+          "place": "台湾桃涧堡新庄仔（今桃园市芦竹区新庄里）",
+          "detail": "谱目记温刚直由茅坑迁入新庄仔，后裔多居桃园。",
+          "findingItem": "茅坑至新庄仔",
           "dynastyOrPeriod": "清乾隆年间",
-          "ancestor": "九世温刚直"
+          "ancestor": "温刚直",
+          "villageId": "tw-p3-ty-lz-xz"
         }
-      ]
+      ],
+      "from": []
     },
     "timeline": [
       {
-        "period": "明代以前",
-        "title": "温永昌公开基平和茅坑片区",
-        "detail": "温永昌公（谥广真公）与芦溪温子恭公在平和相邻山谷开基立业。"
-      },
-      {
         "period": "清乾隆年间",
-        "title": "九世温刚直由平和茅坑渡台",
-        "detail": "后裔温刚直赴台湾淡水桃涧堡新庄仔开基，形成台湾中北部太原堂温氏宗支。"
+        "title": "温刚直在新庄仔落户",
+        "detail": "《温氏大族谱（上）》提要记其来自平和茅坑。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "漳州平和县茅坑九世温刚直渡台桃涧堡新庄仔族谱记录",
+        "title": "1975年《温氏大族谱（上）》表一（提要指向系188、189页）",
         "publisher": "漳台民俗与族谱网",
-        "summary": "载《温氏大族谱》中平和县茅坑太原堂温氏清乾隆间渡台桃园开基世系。",
         "url": "https://www.ztzupu.com/ztzupu/zpView/id/130.html",
-        "grade": "B"
+        "grade": "B",
+        "summary": "九世温刚直在乾隆年间由平和县茅坑迁至桃涧堡新庄仔。表一列祖地始祖温永昌，堂号太原堂，收录一至十八世。"
       },
       {
-        "title": "平和温氏温子恭公与温永昌公（谥广真公）两大早期支系考",
-        "publisher": "23魔方",
-        "summary": "考证平和县两大早期温氏始祖为温子恭与温永昌（广真公），聚居地仅相距数公里。",
-        "url": "https://d.23mofang.com/community/6177663c5c5cda00064f5d19?module=family_area",
-        "grade": "B"
+        "title": "古今地名对照表·新莊里",
+        "publisher": "桃园市芦竹区户政事务所",
+        "url": "https://www.luzhu-hro.tycg.gov.tw/cp.aspx?n=13153",
+        "grade": "A",
+        "summary": "户政资料把新庄仔对应到今新庄里（新莊里），并记王、游两族建立村落。谱目中的开基指温氏在此落户，不能据此认定温氏创建全村。"
       }
     ],
     "findings": [
       {
-        "item": "平和茅坑渡台族谱核证",
-        "source": "漳台民俗与族谱网",
-        "status": "公开网页核证",
+        "item": "茅坑至新庄仔",
+        "source": "1975年《温氏大族谱（上）》表一（提要指向系188、189页）",
         "url": "https://www.ztzupu.com/ztzupu/zpView/id/130.html",
-        "detail": "确证漳台谱牒载有“平和县茅坑”太原堂温氏清乾隆渡台桃园记录。"
+        "status": "谱目待核",
+        "detail": "九世温刚直在乾隆年间由平和县茅坑迁至桃涧堡新庄仔。表一列祖地始祖温永昌，堂号太原堂，收录一至十八世。"
       },
       {
-        "item": "温永昌公（广真公）支系互证",
-        "source": "23魔方",
-        "status": "公开网页核证",
-        "url": "https://d.23mofang.com/community/6177663c5c5cda00064f5d19?module=family_area",
-        "detail": "明确温永昌公与芦溪温子恭公为平和两大早期温氏支系。"
+        "item": "新庄仔今名与建村记载",
+        "source": "古今地名对照表·新莊里",
+        "url": "https://www.luzhu-hro.tycg.gov.tw/cp.aspx?n=13153",
+        "status": "已核原文",
+        "detail": "户政资料把新庄仔对应到今新庄里（新莊里），并记王、游两族建立村落。谱目中的开基指温氏在此落户，不能据此认定温氏创建全村。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
-        "url": "/images/archive/fj-p3-zz-ph-maokeng.jpg",
-        "caption": "福建省 漳州市 平和县 芦溪镇（毗邻片区） 平和县茅坑（谱载古地名 · 温永昌/广真公支脉渡台祖地） 行政区位示意（非实景）",
-        "kind": "location_map",
-        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "龙海区石码行政区位示意（非实景）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
+    ],
+    "aliases": [
+      "平和茅坑"
     ]
   },
   {
@@ -462,240 +446,247 @@
   },
   {
     "id": "fj-p3-zz-lh-shima",
-    "name": "龙海区石码街道（石码太原堂温氏渡台祖地）",
+    "name": "龙海区石码街道（温氏渡台祖籍地）",
     "regionPath": [
       "福建省",
       "漳州市",
       "龙海区",
       "石码街道",
-      "石码古镇片区（太原堂温氏）"
+      "石码（谱载祖籍地）"
     ],
     "city": "漳州市",
     "district": "龙海区",
     "town": "石码街道",
     "coordinates": {
-      "lng": 117.818,
-      "lat": 24.447,
-      "precision": "town",
-      "note": "漳州市龙海区石码街道老城区示意坐标。"
+      "lng": 117.365462,
+      "lat": 24.516425,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "仅作县域参考，原居聚落位置待考。"
     },
     "clusterGroup": "闽南温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "历史居地",
     "tags": [
-      "福建省",
-      "漳州市",
-      "龙海区",
-      "闽南语区",
-      "太原堂",
-      "涉台族谱"
+      "石码",
+      "温天起",
+      "太原堂"
     ],
-    "summary": "龙海区治所在地石码古镇扼守九龙江下游口岸。漳台民俗与族谱网所藏涉台《温氏大族谱》明确记载漳州石码镇十五世温天起等太原堂支系聚居及渡台开基脉络。",
-    "introduction": "石码街道坐落于福建省漳州市龙海区九龙江入海口南岸，明清时期取代月港成为漳州府最繁华的内河海运枢纽，与古龙溪县、海澄县直接衔接。据漳台民俗与族谱网收录的涉台《温氏大族谱》记载，漳州石码镇历史上聚居有太原堂温氏家族，如十五世温天起等支系族人由此渡海赴台开基繁衍。\n\n石码古镇骑楼老街与周边古社至今保留鲜明的闽南滨海商埠肌理，石码太原堂温氏旧居与具体房支衔接尚待结合龙海区涉台族谱对接馆藏本进一步细查。",
+    "summary": "《温氏大族谱（上）》表二记一支温氏祖籍漳州石码，后迁台湾。",
+    "introduction": "《温氏大族谱（上）》表二记一支温氏祖籍漳州石码，后迁台湾。\n\n提要从十五世温天起记至二十三世，未列迁台者姓名、年代及台湾落脚地。同册表一另载平和茅坑温刚直，不能按堂号相同合并两支。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "龙海区石码街道古镇片区",
-      "description": "涉台《温氏大族谱》所载漳州石码太原堂温氏支系祖籍地，待实地核查祖厝旧址。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "尚未查到本支宗祠的祠名或地址。"
     },
     "lineage": {
-      "founder": "漳州石码太原堂温氏（谱载十五世温天起等渡台支系）",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-fj-p3-minnan-longxi-shisilang",
-      "branchName": "闽南漳州龙溪—安溪钟垟—罗源小获·三明清溪温十四郎（太原衍派）支脉",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "漳州府古龙溪/海澄一带",
-          "detail": "石码系九龙江口商埠，聚居太原堂温氏家族。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
       "to": [
         {
-          "place": "台湾地区",
-          "detail": "涉台族谱载漳州石码镇十五世温天起等太原堂温氏渡海赴台。",
-          "dynastyOrPeriod": "清代",
-          "ancestor": "十五世温天起等"
+          "place": "台湾（落脚地待考）",
+          "detail": "谱目仅载从石码迁往台湾，未指明哪一代渡台。",
+          "findingItem": "石码祖籍与迁台"
         }
-      ]
+      ],
+      "from": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "石码太原堂温氏渡台开基",
-        "detail": "漳台《温氏大族谱》记录漳州石码镇十五世温天起等支系由石码口岸渡台。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
-        "title": "漳州石码镇十五世温天起太原堂渡台族谱记录",
+        "title": "1975年《温氏大族谱（上）》表二（提要指向系234页）",
         "publisher": "漳台民俗与族谱网",
-        "summary": "记载漳州石码镇太原堂温氏及十五世温天起等支系向台湾播迁记录。",
-        "url": "https://xy.ztzupu.com/index.php?m=home&c=View&a=index&aid=19523",
-        "grade": "B"
+        "url": "https://www.ztzupu.com/ztzupu/zpView/id/130.html",
+        "grade": "B",
+        "summary": "祖居地为漳州石码镇，堂号太原堂，载十五世温天起至二十三世。开基祖姓名栏留空。"
+      },
+      {
+        "title": "福建省行政区划名录及代码（截至2026年6月30日）",
+        "publisher": "福建省民政厅",
+        "url": "https://mzt.fujian.gov.cn/gk/tzgg/202607/t20260710_7176497.htm",
+        "grade": "A",
+        "summary": "今龙海区石码街道代码为350604001，原谱中的石码镇未细到街巷。"
       }
     ],
     "findings": [
       {
-        "item": "石码太原堂温氏渡台谱载核证",
-        "source": "漳台民俗与族谱网",
-        "status": "公开网页核证",
-        "url": "https://xy.ztzupu.com/index.php?m=home&c=View&a=index&aid=19523",
-        "detail": "确认《温氏大族谱》收录漳州石码镇十五世温天起等太原堂温氏记录。"
+        "item": "石码祖籍与迁台",
+        "source": "1975年《温氏大族谱（上）》表二（提要指向系234页）",
+        "url": "https://www.ztzupu.com/ztzupu/zpView/id/130.html",
+        "status": "谱目待核",
+        "detail": "祖居地为漳州石码镇，堂号太原堂，载十五世温天起至二十三世。开基祖姓名栏留空。"
+      },
+      {
+        "item": "石码现行区划",
+        "source": "福建省行政区划名录及代码（截至2026年6月30日）",
+        "url": "https://mzt.fujian.gov.cn/gk/tzgg/202607/t20260710_7176497.htm",
+        "status": "已核原文",
+        "detail": "今龙海区石码街道代码为350604001，原谱中的石码镇未细到街巷。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-23",
     "images": [
       {
-        "url": "/images/archive/fj-p3-zz-lh-shima.jpg",
-        "caption": "福建省 漳州市 龙海区 石码街道 龙海区石码街道（石码太原堂温氏渡台祖地） 行政区位示意（非实景）",
-        "kind": "location_map",
-        "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "龙海区石码行政区位示意（非实景）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
     ]
   },
   {
     "id": "fj-p3-zz-xc-longxi25",
-    "name": "芗城区古龙溪二十五都（温福进·温十四郎太原温氏祖源地）",
+    "name": "漳州府龙溪县二十五都（谱载旧地）",
     "regionPath": [
       "福建省",
       "漳州市",
-      "芗城区",
-      "巷口街道（古龙溪治所片区）",
+      "华安县",
+      "古地名待考",
       "古龙溪二十五都（谱载祖源地）"
     ],
     "city": "漳州市",
-    "district": "芗城区",
-    "town": "巷口街道",
+    "district": "华安县",
+    "town": "古地名待考",
     "coordinates": {
-      "lng": 117.9748,
-      "lat": 24.63725,
-      "precision": "town",
-      "note": "GeoNames 镇域标准坐标（巷口 · ID 1975136）"
+      "lng": 117.53631,
+      "lat": 25.001416,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "按1928年置县范围取华安县参考点，未定祖居村址。"
     },
     "clusterGroup": "闽南温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "宗祠/片区聚落",
+    "settlementType": "历史居地",
     "tags": [
-      "福建省",
       "漳州市",
-      "芗城区",
-      "闽南语区",
-      "龙溪太原温氏总源",
-      "跨省播迁枢纽"
+      "历史区划",
+      "今址待核"
     ],
-    "summary": "多部清代馆藏《龙溪太原温氏衍派温氏族谱》与浙南温氏宗谱共同确证，明正统二年（1437）安溪迁祖温十四郎（良府，福进公苗裔）原籍“福建漳州龙溪二十五都”，后衍播安溪、沙县、罗源、浙南苍南瑞安及台湾。",
-    "introduction": "古龙溪县为漳州府附郭首县，辖区涵盖今漳州市芗城区、龙文区及龙海区大部。在海内外家谱档案馆（观书堂、美国犹他家谱图书馆、台湾涉台谱库）广为收藏的清嘉庆十八年（1813）、嘉庆二十二年（1817）版《龙溪太原温氏衍派温氏族谱》中，均清晰追溯其共同祖源地——“福建漳州府龙溪县二十五都”温福进公一脉。\n\n明正统二年（1437），龙溪二十五都温十四郎（名良府）北徙泉州安溪县清源里坑园内吴厝垄，正统五年转迁长泰里钟垟；其后裔不仅回播三明沙县、三元莘口清溪并渡台新竹，更于明中后期一支自安溪湖柳垟迁浙江苍南桥墩古树，另支由六世孙大珠公自福州罗源小获北徙浙江瑞安碗窑，成为联结闽南、闽中、闽东与浙南温台太原温氏的核心源头。",
+    "summary": "苍南古树谱目记温十四郎来自龙溪二十五都。1928年该都大深等保划入华安，暂按华安检索。",
+    "introduction": "安溪整理文称温福进字十四郎，曾居二十五都大深洋岭头保，后迁贞洋。苍南谱目则将十四郎记作良府，列坑园内、钟垟两处落脚地。两种记录不能直接拼接成同一个人的行程。\n\n漳州史志记载，1928年析大深等保置华安县。旧龙溪县治与二十五都分属不同地理概念，大深洋岭头保的今址仍需图籍核定。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "古龙溪太原堂温氏总源",
-      "locationNote": "漳州古龙溪县二十五都（今芗城/龙海旧辖区）",
-      "description": "清嘉庆《龙溪太原温氏衍派温氏族谱》所奉总祖地，现存二十五都对应古村落待进一步田野考证。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "温福进公（衍温十四郎良府支系）",
-      "generationNumber": 1,
-      "generationBase": "龙溪太原温氏衍派祖源",
-      "branchId": "branch-fj-p3-minnan-longxi-shisilang",
-      "branchName": "闽南漳州龙溪—安溪钟垟—罗源小获·三明清溪温十四郎（太原衍派）支脉",
-      "generationPoem": [
-        "宗",
-        "保",
-        "大",
-        "应",
-        "魁",
-        "孔",
-        "元",
-        "日",
-        "开",
-        "谟",
-        "烈",
-        "道",
-        "斯",
-        "存",
-        "云",
-        "礽",
-        "迪",
-        "哲",
-        "飞",
-        "鹏",
-        "志",
-        "忠",
-        "孝",
-        "相",
-        "承",
-        "定",
-        "永",
-        "敦"
-      ],
-      "generationPoemNote": "安溪、沙县等龙溪太原温氏衍派族谱通行字辈。"
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "待考",
+      "generationNumber": null,
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "中原太原郡望南迁入闽",
-          "detail": "太原温氏支脉落籍漳州府龙溪县二十五都。",
-          "dynastyOrPeriod": "宋元时期",
-          "ancestor": "温福进公先世"
-        }
-      ],
+      "from": [],
       "to": [
         {
-          "place": "泉州安溪清源里与长泰里钟垟、三明沙县与清溪、福州罗源小获、浙江苍南瑞安及台湾",
-          "detail": "构成横跨闽南、闽中、闽东至浙南温州及台湾的庞大太原温氏播迁网络。",
-          "dynastyOrPeriod": "明正统二年（1437）以降",
-          "ancestor": "温十四郎（良府）及其后裔大珠公等"
+          "place": "安溪清源里坑园内吴厝垄",
+          "dynastyOrPeriod": "1437年（苍南谱目）",
+          "detail": "据苍南古树谱目，温十四郎由龙溪迁安溪。",
+          "findingItem": "迁徙目录对照"
         }
       ]
     },
     "timeline": [
       {
-        "period": "明正统二年（1437年）",
-        "title": "温十四郎良府由龙溪二十五都徙居安溪",
-        "detail": "龙溪福进公苗裔温十四郎自漳州龙溪二十五都迁往安溪清源里、长泰里钟垟。"
-      },
-      {
-        "period": "清嘉庆十八年（1813年）",
-        "title": "纂修《龙溪太原温氏衍派温氏族谱》",
-        "detail": "清溪、沙县及浙南各房支均尊奉漳州龙溪二十五都为共同祖源地。"
+        "period": "1928年",
+        "title": "华安置县",
+        "detail": "1928年龙溪县二十五都大深、华丰、珍山等保参与组建华安县。"
       }
     ],
     "newsAndSources": [
       {
         "title": "清嘉庆十八年《龙溪太原温氏衍派温氏族谱》馆藏著录",
         "publisher": "观书堂家谱数据库",
-        "summary": "著录清嘉庆十八年（1813）与二十二年（1817）《龙溪太原温氏衍派温氏族谱》。",
+        "summary": "龙溪温氏谱目线索，未确定今村和派行。",
         "url": "http://www.guanshutang.com/NationalCondition/GenealogySurnameList?param=OLIxtg%2FfCAc%3D",
         "grade": "B"
       },
       {
         "title": "漳州龙溪二十五都温十四郎良府迁安溪及苍南考",
         "publisher": "家谱315网",
-        "summary": "明载温十四郎（名良府）原籍福建漳州龙溪二十五都，明正统二年徙安溪，后裔迁浙南苍南古树。",
+        "summary": "龙溪温氏谱目线索，未确定今村和派行。",
         "url": "https://www.jiapu315.com/article/3725.html",
         "grade": "B"
+      },
+      {
+        "title": "桥墩古树太原郡温氏九修宗谱（1994年）",
+        "publisher": "云家谱网",
+        "summary": "提要记温十四郎名良府，原籍龙溪二十五都，明正统二年迁清源里坑园内吴厝垄，后迁长泰里钟垟。另记温积威由湖柳垟迁桥墩，未指明从钟垟直接迁出。",
+        "url": "https://www.yunjiapu.com/index.php/goods/detail/843283.html",
+        "grade": "B"
+      },
+      {
+        "title": "龙溪太原温氏衍派温氏族谱（温克忠抄本，Z1089242）",
+        "publisher": "国学大师",
+        "summary": "编目分别列温福进、温十四郎和一世温佛赐，名行以“宗保大应”起，另载字行。不能据此给安溪各村统一定世。",
+        "url": "https://www.gxdq.com/jiapu/81794bzwg.html",
+        "grade": "B"
+      },
+      {
+        "title": "漳州建置沿革（民国十七年条）",
+        "publisher": "漳州史志网",
+        "summary": "1928年龙溪县二十五都大深、华丰、珍山等保参与组建华安县。",
+        "url": "https://zz.fjdsfzw.org.cn/2021-04-12/content_103088.html",
+        "grade": "A"
+      },
+      {
+        "title": "寻祖溯源之安溪温姓（上）",
+        "publisher": "族谱网",
+        "summary": "该文称温福进字十四郎，1439年由岭头保迁往贞洋。与苍南谱目并存，未合并人物。",
+        "url": "https://wen1.zupu.cn/yuanliu/649561.jhtml",
+        "grade": "C"
       }
     ],
     "findings": [
       {
-        "item": "龙溪二十五都温氏总源多谱互证",
+        "item": "祖籍目录线索",
         "source": "观书堂家谱数据库 / 家谱315网",
-        "status": "公开网页核证",
+        "status": "二手资料待核",
         "url": "http://www.guanshutang.com/NationalCondition/GenealogySurnameList?param=OLIxtg%2FfCAc%3D",
-        "detail": "清嘉庆多本《龙溪太原温氏衍派温氏族谱》与安溪、浙南谱牒一致确证龙溪二十五都为该大脉祖源地。"
+        "detail": "旧录所引为目录索引，二十五都原居地须对读谱页。"
+      },
+      {
+        "item": "迁徙目录对照",
+        "source": "云家谱网《桥墩古树太原郡温氏九修宗谱（1994年）》",
+        "url": "https://www.yunjiapu.com/index.php/goods/detail/843283.html",
+        "status": "目录待核",
+        "detail": "提要记温十四郎名良府，原籍龙溪二十五都，明正统二年迁清源里坑园内吴厝垄，后迁长泰里钟垟。另记温积威由湖柳垟迁桥墩，未指明从钟垟直接迁出。"
+      },
+      {
+        "item": "世系及字辈目录对照",
+        "source": "国学大师《龙溪太原温氏衍派温氏族谱（温克忠抄本，Z1089242）》",
+        "url": "https://www.gxdq.com/jiapu/81794bzwg.html",
+        "status": "目录待核",
+        "detail": "编目分别列温福进、温十四郎和一世温佛赐，名行以“宗保大应”起，另载字行。不能据此给安溪各村统一定世。"
+      },
+      {
+        "item": "行政区划沿革",
+        "source": "漳州史志网《漳州建置沿革（民国十七年条）》",
+        "url": "https://zz.fjdsfzw.org.cn/2021-04-12/content_103088.html",
+        "status": "已核原文",
+        "detail": "1928年龙溪县二十五都大深、华丰、珍山等保参与组建华安县。"
+      },
+      {
+        "item": "贞洋迁徙异文",
+        "source": "族谱网《寻祖溯源之安溪温姓（上）》",
+        "url": "https://wen1.zupu.cn/yuanliu/649561.jhtml",
+        "status": "二手资料待核",
+        "detail": "该文称温福进字十四郎，1439年由岭头保迁往贞洋。与苍南谱目并存，未合并人物。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/ai/villages/fj-p3-zz-xc-longxi25.jpg",
-        "caption": "漳州市芗城区（古龙溪县治）闽南历史街区意向图（AI写实示意，非实景）",
+        "caption": "漳州旧城街区意向图，非二十五都村景（AI示意）。",
         "kind": "ai_realistic",
         "source": "AI写实生成 · 非实景（中华温氏村落志 P3.4 配图）"
       }
@@ -728,117 +719,79 @@
     "dialectGroup": "客家民系",
     "settlementType": "多姓合居含温姓",
     "tags": [
-      "福建省",
-      "漳州市",
-      "平和县",
-      "客家温氏",
-      "漳州平和",
       "芦溪镇",
-      "梅县丙村回迁",
-      "P4下沉村组"
+      "蕉路半岭",
+      "台中雾峰"
     ],
-    "summary": "半岭自然村属平和县芦溪镇蕉路村，地方志及村落源流明确记载该自然村温氏族人源自广东梅县丙村，属粤东回迁客家温氏。",
-    "introduction": "半岭自然村隶属于福建省漳州市平和县芦溪镇蕉路村。芦溪镇地处平和县西部闽粤交界山区，毗邻永定与广东大埔，是平和客家话核心聚居区（镇内亦有双峰村、古茅坑等温氏支脉）。据维基百科引述的平和芦溪地方姓氏志资料明确记载，蕉路村半岭自然村的温氏族人系自「广东梅县丙村」迁入开基，属于典型的明清粤东客家温氏（梅县丙村仁厚温公祠支系周边）东向回迁闽西闽南山区的历史例证。",
+    "summary": "据吴中杰研究，蕉路半岭温氏来自广东梅县丙村，后有一支分迁台中雾峰。",
+    "introduction": "吴中杰在《全球客家研究》第15期讨论芦溪镇时，提到半岭温氏的迁入和分迁，并记下2008年对后裔的访谈。文章未交代首迁者姓名及确切世次。\n\n旧录所述桃园、淡水两地缺对应段落，暂不连接。蕉路半岭与双峰温氏是否同支，仍需分查村谱。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "太原堂（蕉路半岭温氏）",
-      "locationNote": "平和县芦溪镇",
-      "description": "明清时期（待核确年）；待核；源出广东梅县丙村，本自然村支祠现状待实地查证。"
+      "hallName": "待考"
     },
     "lineage": {
-      "founder": "待核（广东梅县丙村迁平和支祖）",
-      "generationNumber": null,
+      "founder": "待考",
       "branchId": "",
-      "branchName": "平和县芦溪镇蕉路村半岭自然村温氏，系自广东梅县丙村迁入的客家温氏支系。",
-      "generationPoem": [],
-      "generationPoemNote": "待核蕉路半岭温氏支谱，可与梅县丙村温氏谱牒对接。"
+      "branchName": "待考",
+      "generationNumber": null,
+      "generationPoem": []
     },
     "migrations": {
       "from": [
         {
           "place": "广东梅县丙村",
-          "dynastyOrPeriod": "明清时期（待核确年）",
-          "detail": "平和县芦溪镇蕉路村半岭自然村温氏，系自广东梅县丙村迁入的客家温氏支系。"
+          "detail": "论文记半岭温氏祖籍，迁入年代待核。",
+          "findingItem": "温氏迁徙与居住"
         }
       ],
-      "to": []
+      "to": [
+        {
+          "place": "台湾台中雾峰",
+          "detail": "论文记雾峰支系，尚无房祖姓名和迁台纪年。",
+          "findingItem": "温氏迁徙与居住"
+        }
+      ]
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "温氏族人自广东梅县丙村东迁福建平和芦溪蕉路村",
-        "detail": "温氏族人自广东梅县丙村东迁福建平和芦溪蕉路村半岭自然村开基。"
-      },
-      {
-        "period": "明清时期",
-        "title": "广东梅县丙村温氏迁入平和芦溪蕉路半岭并渡台",
-        "detail": "蕉路半岭温氏源自广东梅县丙村（仁厚温公祠原乡）迁入平和芦溪开基，清代更有部分后裔渡海赴台定居桃园、淡水等地。"
+        "period": "2008年",
+        "title": "后裔访谈",
+        "detail": "论文作者访谈半岭温氏后裔，讨论家族认同。"
       }
     ],
     "images": [
       {
-        "url": "/images/ai/regions/p4a-hakka-fj-tulou.jpg",
-        "caption": "闽西汀江流域土楼客家山村区域风貌示意（AI 写实，非本村实拍）",
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵风貌示意（AI生成，非本村实拍）",
         "kind": "ai_realistic",
-        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）",
+        "regionalFallback": true
       }
     ],
     "newsAndSources": [
       {
-        "title": "平和县芦溪镇蕉路村半岭自然村温氏源自广东梅县丙村记载",
-        "publisher": "维基百科（平和芦溪镇志条目）",
-        "date": "2024",
-        "summary": "平和县芦溪镇蕉路村半岭自然村温氏源自广东梅县丙村记载",
-        "url": "https://zh.wikipedia.org/zh-tw/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)",
+        "title": "析辨闽、臺漳州平和裔家族的族群背景（第89—90页）",
+        "publisher": "吴中杰《全球客家研究》第15期",
+        "summary": "文中记来自梅县丙村的温氏迁入平和蕉路半岭，后分衍台中雾峰。2008年受访者是其后裔。",
+        "url": "https://ir.lib.nycu.edu.tw/server/api/core/bitstreams/8ed234ff-e479-47da-a405-d3984d954021/content#page=21",
         "grade": "A"
-      },
-      {
-        "title": "闽台漳州平和人族群析辨（蕉路半岭温氏自梅县丙村迁入及渡台）",
-        "publisher": "国立阳明交通大学客家文化学院",
-        "date": "2026-12-19",
-        "summary": "学术考证平和芦溪蕉路半岭温氏由粤东梅县丙村迁闽再渡台之双向迁徙链。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf",
-        "grade": "A"
-      },
-      {
-        "title": "平和县芦溪镇（含蕉路村温氏渊源）",
-        "publisher": "维基百科",
-        "date": "2026-12-19",
-        "summary": "记载平和芦溪镇蕉路村半岭温氏梅县丙村祖源。",
-        "url": "https://zh.wikipedia.org/zh-cn/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)",
-        "grade": "B"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "自然村源流与迁出地核证",
-        "source": "维基百科",
+        "item": "温氏迁徙与居住",
+        "source": "吴中杰《全球客家研究》第15期《析辨闽、臺漳州平和裔家族的族群背景（第89—90页）》",
+        "url": "https://ir.lib.nycu.edu.tw/server/api/core/bitstreams/8ed234ff-e479-47da-a405-d3984d954021/content#page=21",
         "status": "已核原文",
-        "detail": "明确记载平和县芦溪镇蕉路村半岭自然村温氏源自广东梅县丙村。",
-        "url": "https://zh.wikipedia.org/zh-tw/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)"
-      },
-      {
-        "item": "迁徙",
-        "source": "国立阳明交通大学学术论文《闽台漳州平和人族群析辨》",
-        "status": "已核原文",
-        "detail": "学术实证平和芦溪蕉路半岭温氏源自广东梅县丙村迁入，并在清代向台湾桃园、淡水等地播迁。",
-        "url": "https://ghk.hakka.nycu.edu.tw/word/%E9%96%A9%E5%8F%B0%E6%BC%B3%E5%B7%9E%E5%B9%B3%E5%92%8C%E4%BA%BA%E6%97%8F%E7%BE%A4%E6%9E%90%E8%BE%A8-1.pdf"
-      },
-      {
-        "item": "村名区划",
-        "source": "维基百科《芦溪镇（平和县）》",
-        "status": "已核目录",
-        "detail": "核证平和县芦溪镇蕉路村半岭温氏源自广东梅县丙村之村史记载。",
-        "url": "https://zh.wikipedia.org/zh-cn/%E8%8A%A6%E6%BA%AA%E9%95%87_(%E5%B9%B3%E5%92%8C%E5%8E%BF)"
+        "detail": "文中记来自梅县丙村的温氏迁入平和蕉路半岭，后分衍台中雾峰。2008年受访者是其后裔。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-zz-ph-erduwencuo",
-    "name": "平和县古二都温厝（谱载渡台古地名）",
+    "name": "平和县古二都温厝（周姓谱载地名）",
     "aliases": [
       "平和二都温厝"
     ],
@@ -846,92 +799,75 @@
       "福建省",
       "漳州市",
       "平和县",
-      "九峰片区（古平和二都）",
+      "古地名待考",
       "古二都温厝"
     ],
     "city": "漳州市",
     "district": "平和县",
-    "town": "九峰片区（古平和二都）",
+    "town": "古地名待考",
     "coordinates": {
-      "lng": 117.07,
-      "lat": 24.36,
-      "precision": "town",
-      "note": "古平和二都参考坐标"
+      "lng": 117.313549,
+      "lat": 24.366158,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "仅作县域参考，原居聚落位置待考。"
     },
     "clusterGroup": "闽南漳州温氏",
-    "dialectGroup": "客家民系",
+    "dialectGroup": "待考",
     "settlementType": "待考",
     "tags": [
-      "福建省",
-      "漳州市",
-      "平和县",
-      "漳州平和",
-      "古二都温厝",
-      "涉台谱牒",
-      "P4下沉村组"
+      "二都温厝",
+      "周昭",
+      "地名待考"
     ],
-    "summary": "漳台民俗与族谱网收录的明清闽台宗谱明确载有「平和县二都温厝」地名，并与迁居台湾彰化的漳台宗亲脉络相连。",
-    "introduction": "「平和县二都温厝」见载于漳台民俗与族谱网（ztzupu.com）收录的涉台谱牒资料（如《苏周连氏族谱》等提及平和县二都温厝分支外迁台湾彰化）。明清时期平和县下设诸都，二都位于平和中南部，而「温厝」地名直接以温姓大厝命名，与平和霞寨彭林温厝社相互呼应，证实了明清时期平和县多处聚落存在以温厝为地标的闽台渡海祖源点。其现今精确对应的建制村落尚待进一步核考。",
+    "summary": "1965年修《苏周连氏（周）族谱》的提要提到平和二都温厝。迁往彰化汝南堂的是周昭。",
+    "introduction": "1965年修《苏周连氏（周）族谱》的提要提到平和二都温厝。迁往彰化汝南堂的是周昭。\n\n温厝在这里是地名。这条材料不能证明温姓在当地居住或迁台，也不足以把古二都温厝定位到今日某镇。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "平和县九峰片区（古平和二都）",
-      "description": "谱载古地名；具体今地与祠址待结合平和县地名志核查。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "尚未查到本支宗祠的祠名或地址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "漳台谱牒载明的平和县古二都温厝聚落地名，关联清代漳台移民史。",
-      "generationPoem": [],
-      "generationPoemNote": "待核平和二都温氏专谱。"
+      "branchName": "待考",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建平和县二都",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "漳台谱牒载明的平和县古二都温厝聚落地名，关联清代漳台移民史。"
-        }
-      ],
-      "to": []
+      "to": [],
+      "from": []
     },
-    "timeline": [
-      {
-        "period": "清代",
-        "title": "漳台族谱记载平和县二都温厝居民分支渡海迁台至",
-        "detail": "漳台族谱记载平和县二都温厝居民分支渡海迁台至彰化等地。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
-        "caption": "闽南丘陵茶山古厝村落区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "龙海区石码行政区位示意（非实景）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "漳台民俗与族谱网关于平和县二都温厝分支渡台彰化记载",
+        "title": "《苏周连氏（周）族谱》提要第1条（指向谱第5页）",
         "publisher": "漳台民俗与族谱网",
-        "date": "2024",
-        "summary": "漳台民俗与族谱网关于平和县二都温厝分支渡台彰化记载",
         "url": "https://www.ztzupu.com/ztzupu/zpView/id/201.html",
-        "grade": "B"
+        "grade": "B",
+        "summary": "谱目标明周姓。平和县二都温厝是周昭一支的来处，未列温姓迁台人。"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "涉台古地名核证",
-        "source": "漳台民俗与族谱网",
-        "status": "已核原文",
-        "detail": "谱牒原文明确载有「平和县二都温厝」地名及迁台彰化记录。",
-        "url": "https://www.ztzupu.com/ztzupu/zpView/id/201.html"
+        "item": "地名与姓氏辨析",
+        "source": "《苏周连氏（周）族谱》提要第1条（指向谱第5页）",
+        "url": "https://www.ztzupu.com/ztzupu/zpView/id/201.html",
+        "status": "公开网页核证",
+        "detail": "谱目标明周姓。平和县二都温厝是周昭一支的来处，未列温姓迁台人。"
       }
     ],
-    "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-zz-lh-hepingwenkeng",
@@ -1042,7 +978,7 @@
   },
   {
     "id": "fj-p4-zz-nj-wenhuo",
-    "name": "南靖县温氏渡台祖籍片区（清雍正温活支系）",
+    "name": "南靖县温氏渡台籍贯线索（温秀、温活）",
     "aliases": [
       "南靖温氏"
     ],
@@ -1050,93 +986,119 @@
       "福建省",
       "漳州市",
       "南靖县",
-      "山城镇（南靖县域）",
+      "乡镇待考",
       "南靖县域片区"
     ],
     "city": "漳州市",
     "district": "南靖县",
-    "town": "山城镇（南靖县域）",
+    "town": "乡镇待考",
     "coordinates": {
-      "lng": 117.36,
-      "lat": 24.52,
-      "precision": "town",
-      "note": "南靖县山城镇参考坐标"
+      "lng": 117.365462,
+      "lat": 24.516425,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "仅作县域参考，原居聚落位置待考。"
     },
     "clusterGroup": "闽南客家过渡带温氏",
-    "dialectGroup": "客家民系",
-    "settlementType": "待考",
+    "dialectGroup": "待考",
+    "settlementType": "历史居地",
     "tags": [
-      "福建省",
-      "漳州市",
-      "南靖县",
-      "漳州南靖",
-      "渡台祖地",
-      "清雍正温活",
-      "P4下沉村组"
+      "南靖",
+      "温秀",
+      "大里",
+      "温活",
+      "彰化",
+      "南投"
     ],
-    "summary": "台湾姓氏移民史料记载清代雍正年间福建南靖温活渡海入垦台湾，后裔播迁南投等地，证实南靖县清代即有温氏族人聚居。",
-    "introduction": "南靖县位于福建省漳州市西北部，西接永定土楼群、南毗平和县，历来是闽南与客家移民交汇及清代渡台的重要祖籍地。据台湾温氏源流与拓垦史料记载，清雍正年间（1723—1735年）即有福建南靖籍温氏族人「温活」渡海赴台拓垦，其后裔繁衍并进一步向台湾南投等地播迁。南靖温氏多与邻近平和、龙岩永定太原堂温氏同源，具体在南靖县内所居之自然村社名尚待结合《南靖县志》与台湾南投温氏族谱进一步对证。",
+    "summary": "《大里市史》记载，清乾隆年间，漳州南靖人温秀到大里一带开垦。",
+    "introduction": "《大里市史》记载，清乾隆年间，漳州南靖人温秀到大里一带开垦。\n\n宗亲文章还提到另一位南靖人温活，称其入垦彰化，后裔迁往南投。尚未查到二人的祖居村名或彼此亲缘。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "太原堂",
-      "locationNote": "南靖县山城镇（南靖县域）",
-      "description": "待核；待核；具体南靖原籍村社与宗祠尚待对接台湾南投温氏族谱核实。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "尚未查到本支宗祠的祠名或地址。"
     },
     "lineage": {
-      "founder": "温活（清雍正年间渡台始祖）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清雍正年间自漳州南靖渡台拓垦南投的温活支系祖籍地，填补南靖县温氏空白。",
-      "generationPoem": [],
-      "generationPoemNote": "待核台湾南投南靖派温氏族谱。"
+      "branchName": "南靖渡台线索（亲缘待考）",
+      "generationPoem": []
     },
     "migrations": {
-      "from": [
+      "to": [
         {
-          "place": "福建漳州府南靖县",
-          "dynastyOrPeriod": "清雍正以前（1723年前已在南靖居住）",
-          "detail": "清雍正年间自漳州南靖渡台拓垦南投的温活支系祖籍地，填补南靖县温氏空白。"
+          "place": "台湾彰化",
+          "detail": "宗亲文章称温活入垦彰化，迁往南投的是后裔，待查原谱。",
+          "findingItem": "温活迁台传述",
+          "dynastyOrPeriod": "清雍正年间",
+          "ancestor": "温活"
+        },
+        {
+          "place": "台湾台中大里",
+          "detail": "据《大里市史》，南靖温秀入垦大里一带。",
+          "findingItem": "温秀迁入大里开垦",
+          "dynastyOrPeriod": "清乾隆年间",
+          "ancestor": "温秀",
+          "villageId": "tw-p3-tc-dl-dl"
         }
       ],
-      "to": []
+      "from": []
     },
     "timeline": [
       {
-        "period": "清雍正年间（1723—1735年）",
-        "title": "福建南靖温活渡海入垦台湾，后裔分衍南投等地",
-        "detail": "福建南靖温活渡海入垦台湾，后裔分衍南投等地。"
+        "period": "清雍正年间",
+        "title": "温活入垦彰化的传述",
+        "detail": "宗亲文章称雍正年间南靖温活入垦彰化，其后裔迁往南投。未列后裔姓名、迁居年代或村里。"
+      },
+      {
+        "period": "清乾隆年间",
+        "title": "南靖温秀入垦大里",
+        "detail": "市史列南靖人李忠直、温秀为乾隆年间入垦者。段末注27引洪敏麟《台湾旧地名之沿革》第二册第104至105页。"
       }
     ],
     "images": [
       {
-        "url": "/images/ai/regions/p4a-hakka-fj-tulou.jpg",
-        "caption": "闽西汀江流域土楼客家山村区域风貌示意（AI 写实，非本村实拍）",
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "龙海区石码行政区位示意（非实景）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）"
       }
     ],
     "newsAndSources": [
       {
-        "title": "清雍正年间福建南靖温活渡台拓垦南投历史记载",
-        "publisher": "台湾姓氏拓垦文史资料（pixnet）",
-        "date": "2024",
-        "summary": "清雍正年间福建南靖温活渡台拓垦南投历史记载",
+        "title": "寻根溯祖·温姓由来与族人渡海迁台之情况",
+        "publisher": "六堆温姓园地",
         "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
-        "grade": "B"
+        "grade": "C",
+        "summary": "宗亲文章称雍正年间南靖温活入垦彰化，其后裔迁往南投。未列后裔姓名、迁居年代或村里。"
+      },
+      {
+        "title": "《大里市史》上册·沿革篇第77页，注27",
+        "publisher": "台中市政府",
+        "url": "https://www.taichung.gov.tw/media/267665/3351701771.pdf#page=39",
+        "grade": "A",
+        "summary": "市史列南靖人李忠直、温秀为乾隆年间入垦者。段末注27引洪敏麟《台湾旧地名之沿革》第二册第104至105页。"
       }
     ],
     "auditGroup": "P4.1 福建客家与闽中南核心县下沉",
     "findings": [
       {
-        "item": "清代渡台籍贯核证",
-        "source": "台湾姓氏拓垦文史资料",
+        "item": "温活迁台传述",
+        "source": "寻根溯祖·温姓由来与族人渡海迁台之情况",
+        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480",
+        "status": "二手资料待核",
+        "detail": "宗亲文章称雍正年间南靖温活入垦彰化，其后裔迁往南投。未列后裔姓名、迁居年代或村里。"
+      },
+      {
+        "item": "温秀迁入大里开垦",
+        "source": "《大里市史》上册·沿革篇第77页，注27",
+        "url": "https://www.taichung.gov.tw/media/267665/3351701771.pdf#page=39",
         "status": "已核原文",
-        "detail": "明确记载清雍正年间福建南靖温活入垦台湾，后向南投播迁。",
-        "url": "https://jearsarkwen.pixnet.net/blog/posts/13227332480"
+        "detail": "市史列南靖人李忠直、温秀为乾隆年间入垦者。段末注27引洪敏麟《台湾旧地名之沿革》第二册第104至105页。"
       }
     ],
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "fj-p4-zz-za-wenyong",
@@ -1234,5 +1196,205 @@
     ],
     "verificationStatus": "partial",
     "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "fj-zz-ph-lx-lianyi",
+    "name": "平和县芦溪镇连益村",
+    "aliases": [
+      "连益村"
+    ],
+    "regionPath": [
+      "福建省",
+      "漳州市",
+      "平和县",
+      "芦溪镇",
+      "连益村"
+    ],
+    "city": "漳州市",
+    "district": "平和县",
+    "town": "芦溪镇",
+    "coordinates": {
+      "lng": 117.313549,
+      "lat": 24.366158,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "平和县参考点，非村址。"
+    },
+    "clusterGroup": "平和芦溪",
+    "dialectGroup": "待考",
+    "settlementType": "温姓居住待核",
+    "tags": [
+      "平和县",
+      "芦溪镇",
+      "村情",
+      "姓氏待核"
+    ],
+    "summary": "2020年福建省开发区协会与平和县芦溪镇连益村结对，开展老区村帮扶。黄武疆的走访文提到当地温姓，仍待本村资料核实。",
+    "introduction": "2020年福建省开发区协会与平和县芦溪镇连益村结对，开展老区村帮扶。\n\n黄武疆走访霞寨镇彭林村温厝寨时，把芦溪镇的连益、双峰、芦丰并列为温姓聚居地。文中未逐村说明户数、房支或始迁世次。连益村单独保留为线索，暂不套用双峰的开基祖或蕉路半岭的迁徙记录。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "待考",
+      "generationNumber": null,
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2020年",
+        "title": "省商务厅积极组织开展帮扶老区村行动",
+        "detail": "2020年福建省开发区协会与平和县芦溪镇连益村结对，开展老区村帮扶。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵风貌示意（AI生成，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）",
+        "regionalFallback": true
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "省商务厅积极组织开展帮扶老区村行动",
+        "publisher": "福建省商务厅",
+        "summary": "2020年福建省开发区协会与平和县芦溪镇连益村结对，开展老区村帮扶。",
+        "url": "https://swt.fj.gov.cn/xxgk/jgzn/jgcs/rsc/tzgg_1697/202008/t20200807_5344250.htm",
+        "grade": "A"
+      },
+      {
+        "title": "平和温姓宗族聚落旧址——小坪温厝寨",
+        "publisher": "黄武疆（微精选转载）",
+        "summary": "文章提到芦溪镇连益村为温姓聚居地，未取得本村村情姓氏表、族谱或祠碑。",
+        "url": "https://www.fanshouji.com/ping-he-wen-xing-zong-zu-ju-luo-jiu-zhi-xiao-ping-wen-cuo",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "F4 平和县芦溪镇复核",
+    "findings": [
+      {
+        "item": "村名区划与村情",
+        "source": "福建省商务厅《省商务厅积极组织开展帮扶老区村行动》",
+        "url": "https://swt.fj.gov.cn/xxgk/jgzn/jgcs/rsc/tzgg_1697/202008/t20200807_5344250.htm",
+        "status": "已核原文",
+        "detail": "2020年福建省开发区协会与平和县芦溪镇连益村结对，开展老区村帮扶。"
+      },
+      {
+        "item": "温姓居住线索",
+        "source": "黄武疆（微精选转载）《平和温姓宗族聚落旧址——小坪温厝寨》",
+        "url": "https://www.fanshouji.com/ping-he-wen-xing-zong-zu-ju-luo-jiu-zhi-xiao-ping-wen-cuo",
+        "status": "二手资料待核",
+        "detail": "文章提到芦溪镇连益村为温姓聚居地，未取得本村村情姓氏表、族谱或祠碑。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "id": "fj-zz-ph-lx-lufeng",
+    "name": "平和县芦溪镇芦丰村",
+    "aliases": [
+      "芦丰村"
+    ],
+    "regionPath": [
+      "福建省",
+      "漳州市",
+      "平和县",
+      "芦溪镇",
+      "芦丰村"
+    ],
+    "city": "漳州市",
+    "district": "平和县",
+    "town": "芦溪镇",
+    "coordinates": {
+      "lng": 117.313549,
+      "lat": 24.366158,
+      "precision": "county",
+      "source": "https://geo.datav.aliyun.com/areas_v3/bound/350600_full.json",
+      "note": "平和县参考点，非村址。"
+    },
+    "clusterGroup": "平和芦溪",
+    "dialectGroup": "待考",
+    "settlementType": "温姓居住待核",
+    "tags": [
+      "平和县",
+      "芦溪镇",
+      "村情",
+      "姓氏待核"
+    ],
+    "summary": "2023年回乡创业报道走访平和县芦溪镇芦丰村，介绍当地百亩稻田蛙养殖示范基地。黄武疆的走访文提到当地温姓，仍待本村资料核实。",
+    "introduction": "2023年回乡创业报道走访平和县芦溪镇芦丰村，介绍当地百亩稻田蛙养殖示范基地。\n\n黄武疆走访霞寨镇彭林村温厝寨时，把芦溪镇的连益、双峰、芦丰并列为温姓聚居地。文中未逐村说明户数、房支或始迁世次。芦丰村单独保留为线索，暂不套用双峰的开基祖或蕉路半岭的迁徙记录。",
+    "ancestralHall": {
+      "hallName": "待考"
+    },
+    "lineage": {
+      "founder": "待考",
+      "branchId": "",
+      "branchName": "待考",
+      "generationNumber": null,
+      "generationPoem": []
+    },
+    "migrations": {
+      "from": [],
+      "to": []
+    },
+    "timeline": [
+      {
+        "period": "2023年",
+        "title": "漳州：回乡有无限可能",
+        "detail": "2023年回乡创业报道走访平和县芦溪镇芦丰村，介绍当地百亩稻田蛙养殖示范基地。"
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/ai/regions/p4a-hakka-fj-minnan.jpg",
+        "caption": "闽南丘陵风貌示意（AI生成，非本村实拍）",
+        "kind": "ai_realistic",
+        "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.1 方案 A 区域配图）",
+        "regionalFallback": true
+      }
+    ],
+    "newsAndSources": [
+      {
+        "title": "漳州：回乡有无限可能",
+        "publisher": "福建省人民政府",
+        "summary": "2023年回乡创业报道走访平和县芦溪镇芦丰村，介绍当地百亩稻田蛙养殖示范基地。",
+        "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202302/t20230216_6110902.htm",
+        "grade": "A"
+      },
+      {
+        "title": "平和温姓宗族聚落旧址——小坪温厝寨",
+        "publisher": "黄武疆（微精选转载）",
+        "summary": "文章提到芦溪镇芦丰村为温姓聚居地，未取得本村村情姓氏表、族谱或祠碑。",
+        "url": "https://www.fanshouji.com/ping-he-wen-xing-zong-zu-ju-luo-jiu-zhi-xiao-ping-wen-cuo",
+        "grade": "C"
+      }
+    ],
+    "auditGroup": "F4 平和县芦溪镇复核",
+    "findings": [
+      {
+        "item": "村名区划与村情",
+        "source": "福建省人民政府《漳州：回乡有无限可能》",
+        "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202302/t20230216_6110902.htm",
+        "status": "已核原文",
+        "detail": "2023年回乡创业报道走访平和县芦溪镇芦丰村，介绍当地百亩稻田蛙养殖示范基地。"
+      },
+      {
+        "item": "温姓居住线索",
+        "source": "黄武疆（微精选转载）《平和温姓宗族聚落旧址——小坪温厝寨》",
+        "url": "https://www.fanshouji.com/ping-he-wen-xing-zong-zu-ju-luo-jiu-zhi-xiao-ping-wen-cuo",
+        "status": "二手资料待核",
+        "detail": "文章提到芦溪镇芦丰村为温姓聚居地，未取得本村村情姓氏表、族谱或祠碑。"
+      }
+    ],
+    "verificationStatus": "clue",
+    "updatedAt": "2026-12-23"
   }
 ]
