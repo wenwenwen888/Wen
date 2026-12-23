@@ -58,6 +58,18 @@ test('书目、口述、重复引文和 AI 示意图不增加直接证据得分'
  assert.deepEqual(c4.complete,['村名区划','迁徙'])
  assert.deepEqual(c4.pending,['宗祠'])
  assert.equal(c4.score,29)
+ // 站内实拍与高清族谱原页书影支持计入直接证据；但「待复核」与无原件仍严格拦截
+ const localArchival={
+   findings:[
+     {item:'祠名',status:'宗亲实拍与文献已核',source:'宗亲实拍及村史',detail:'秉習温公祠实拍已核'},
+     {item:'万一郎至大所字辈谱页原件',status:'族谱原页书影已核',source:'万一郎族谱原书影',detail:'原书影实录世次与字辈'},
+     {item:'世系',status:'宗亲文献实录（原谱待复核）',source:'村史',detail:'中间两代待核老谱'}
+   ],
+   images:[{kind:'historical_doc',url:'/images/real/genealogy/test.jpg',source:'族谱原页',caption:'书影'}]
+ }
+ const ca=coverage(localArchival)
+ assert.deepEqual(ca.complete,['宗祠','世系','字辈','实拍或原件'])
+ assert.equal(ca.score,57)
 })
 test('人物与祠名双向检索，不创建亲属关系',()=>{
  const p=[{id:'p',name:'以霖公',villageId:'j'}]

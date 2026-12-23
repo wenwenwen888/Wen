@@ -14,13 +14,14 @@ const topicMatchers = [
   f => /迁徙|迁入|分迁|播迁|迁居|迁出|外迁|分衍|渡台|入闽|入川|入粤|入桂|入赣|祖籍地|首站|迁[合奉云粤桂闽赣川台杨]|移民/.test(f.item || '') ||
        (/来历|谱载/.test(f.item || '') && /迁|徙|移居|开基/.test(f.detail || '')),
   // 4: 世系
-  f => (!/书目|谱目/.test(f.item || '') && /世系|世次|谱系|始祖|开基祖|房支|支派|支系|世祖|古谱|族谱实证|族谱史料|族谱.*互证|派系|开基|脉络|支脉|纪年|四大派/.test(f.item || '')),
+  f => (!/书目|谱目/.test(f.item || '') && /世系|世次|谱系|始祖|开基祖|房支|支派|支系|世祖|古谱|族谱实证|族谱史料|族谱.*互证|谱页原件|分支|派系|开基|脉络|支脉|纪年|四大派/.test(f.item || '')),
   // 5: 字辈
   f => /字辈|派行|班辈|辈分|排行/.test(f.item || ''),
 ]
 
-const pendingRe = /待核|待考|待查|待辨|待实地|待补|二手|目录|线索|转引|AI\s*示意|谱目|待勘/
-const verifiedRe = /已核原文|已核实|已核政务|已核官方|已核志书|已核文献|已核权威|已核保护名录|已核在册|已核双官方|已核两源|已核多源|已核交叉|已核村名表|已核现况|已核村情|已核点位|已核区划|已核官媒|已核报道|公开网页核证|公开资料核证|公开资料有据|政府公开文件|政府公开信息|公开工程文件|官方\/政务公开核证|政务公开核证|区划已核|地图与地名库核证|工程与区划互证|地名实证/
+const pendingRe = /待核|待考|待查|待辨|待实地|待补|待复核|二手|目录|线索|转引|AI\s*示意|谱目|待勘/
+const localPrimaryRe = /族谱原页书影已核|宗亲实拍与文献已核|宗亲实拍已核|宗亲文献实录/
+const verifiedRe = /已核原文|已核实|已核政务|已核官方|已核志书|已核文献|已核权威|已核保护名录|已核在册|已核双官方|已核两源|已核多源|已核交叉|已核村名表|已核现况|已核村情|已核点位|已核区划|已核官媒|已核报道|公开网页核证|公开资料核证|公开资料有据|政府公开文件|政府公开信息|公开工程文件|官方\/政务公开核证|政务公开核证|区划已核|地图与地名库核证|工程与区划互证|地名实证|族谱原页书影已核|宗亲实拍与文献已核|宗亲实拍已核|宗亲文献实录/
 
 export function coverage(v) {
   if (v && '_cov' in v && !v._detailLoaded) {
@@ -38,20 +39,22 @@ export function coverage(v) {
   }
   if (['普查入口','文物线索'].includes(v.auditGroup))
     return {score:null,missing:[],pending:[],complete:[]}
+  const hasOriginalArtifact = (v.images||[]).some(m=>['public_photo','historical_doc'].includes(m.kind) &&
+    m.source?.trim() && m.caption?.trim() && m.url && !m.url.startsWith('/images/ai/'))
   const missing=[],pending=[],complete=[]
   for(const [i,topic] of topics.entries()){
     if(i===6){
-      const original = (v.images||[]).some(m=>['public_photo','historical_doc'].includes(m.kind) &&
-        m.source?.trim() && m.caption?.trim() && m.url && !m.url.startsWith('/images/ai/'))
-      ;(original?complete:missing).push(topic)
+      ;(hasOriginalArtifact?complete:missing).push(topic)
       continue
     }
     const rows=(v.findings||[]).filter(topicMatchers[i])
     const supported=rows.some(f=>{
       const status=f.status||''
       const source=f.source||''
+      const hasUrl=/^https?:\/\//.test(f.url||'')
+      const hasLocalArtifactEvidence=hasOriginalArtifact && localPrimaryRe.test(status)
       return !pendingRe.test(status) && !/口述/.test(source) && verifiedRe.test(status) &&
-        /^https?:\/\//.test(f.url||'') && (f.detail||'').trim().length>0
+        (hasUrl || hasLocalArtifactEvidence) && (f.detail||'').trim().length>0
     })
     const lead=rows.some(f=>(f.detail||'').trim() && (/口述/.test(f.source||'') ||
       pendingRe.test(f.status||'') || (!f.url && verifiedRe.test(f.status||''))))
