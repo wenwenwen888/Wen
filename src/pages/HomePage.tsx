@@ -595,12 +595,23 @@ export const HomePage: React.FC = () => {
 
       {/* 展厅二：历史演变时间轴（带 AI 国风插画） */}
       <section id="gallery-timeline" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
-        <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-          Gallery 02 · 历史演变
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <div className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+              Gallery 02 · 历史演变
+            </div>
+            <h2 className="mt-1.5 font-serif text-2xl font-bold text-ink sm:text-3xl">
+              从先秦古温邑到播迁四海：温姓三千年演变时间轴
+            </h2>
+          </div>
+          <Link
+            to="/lineage#migration-map"
+            className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent-soft px-3.5 py-1.5 text-xs font-semibold text-accent transition hover:bg-accent hover:text-white"
+          >
+            <Compass className="h-3.5 w-3.5 shrink-0" />
+            <span>观看三千年迁徙动态飞线地图 →</span>
+          </Link>
         </div>
-        <h2 className="mt-1.5 font-serif text-2xl font-bold text-ink sm:text-3xl">
-          从先秦古温邑到播迁四海：温姓三千年演变时间轴
-        </h2>
 
         <div className="mt-8 space-y-6">
           {historyData.timeline.map((epoch, index) => (

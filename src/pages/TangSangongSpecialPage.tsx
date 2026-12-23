@@ -17,6 +17,7 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { FamilyTreeGraph } from '../components/FamilyTreeGraph';
 import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { PrintButton, PrintChronicleSheetHeader } from '../components/PrintChronicleBar';
 import { SpecialExhibitionNav } from '../components/SpecialExhibitionNav';
 import { VerificationBadge } from '../components/StatusBadges';
 import type { Family } from '../kinship.js';
@@ -266,6 +267,12 @@ export const TangSangongSpecialPage: React.FC = () => {
         }}
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
+          <PrintChronicleSheetHeader
+            title="盛唐一门三公 · 太原郡望与济源左山金石特展"
+            region="河南温县 · 山西太原祁县 · 陕西礼泉昭陵 · 河南济源左山 · 南京"
+            subtitle="正史与欧阳询碑、温峤墓志、温邈墓志铭双重实证 · 十世 22 人金石链"
+            eyebrow="中华温氏村落志 · 标杆特展典藏印本"
+          />
           <SpecialExhibitionNav
             current="tang-sangong"
             badgeText="标杆数字特展 · 正史与金石碑刻双证"
@@ -323,6 +330,7 @@ export const TangSangongSpecialPage: React.FC = () => {
                   <Camera className="h-4 w-4 shrink-0 text-accent" />
                   <span>高清品读碑刻拓本与古迹</span>
                 </a>
+                <PrintButton label="打印 / 导出 PDF" />
               </div>
             </div>
 

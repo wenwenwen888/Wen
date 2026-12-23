@@ -1,0 +1,27 @@
+{
+  "name": "中华温氏村落志",
+  "short_name": "温氏村落志",
+  "description": "中华温氏村落志 · 全国 34 省 2,673 座温姓村落、403 村字辈排行、145 位实证先祖与三大数字文化特展",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F2E8",
+  "theme_color": "#8E281C",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

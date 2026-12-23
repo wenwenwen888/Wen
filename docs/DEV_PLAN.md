@@ -234,3 +234,15 @@
   - 通过 269 条永久官方/地名库/原谱直链将 84 处村落正式升级为 `宁都 · 四房与村情已核`（覆盖 19 乡镇、八大温姓密集镇），破解「鹅湖→田头松山村（40字辈）」「1555 虎溪宗祠（60字辈）」「培坑温氏宗祠→田埠王沙村」「新坊/赤沙塘现行村属」与翠微罗家村李园底温颙/温誗祖墓。
 - [x] **P13.3 67 处县级粗坐标精修与区划校核**：
   - 精修 7 处至 `exact`/`town` 级（含香港大埔樟树滩、平和霞寨彭林、台北大源商号、北海福成圩、渭源五竹、信丰铁石口长远/极富，非县级坐标达 **2,613 处**），其余 60 处确属全县普查或无确址古地名诚实保留 `county`；全库总考证跃升至 **8,215 条 / 7,819 条永久直链 / 4,712 个独立来源**，≥43% 精品档案达 **757 村**。
+
+---
+
+### P14 · 组合 A：四大宗亲实用工具与传播体验王牌升级（✅ 已完成）
+- [x] **P14-A1 A4 典藏村志 / 特展志排版打印与 PDF 导出（[print.css](../src/styles/print.css) / [PrintChronicleBar.tsx](../src/components/PrintChronicleBar.tsx)）**：
+  - 村落详情页与三大数字特展均接入「打印 / 导出 PDF」按钮，打印态自动隐藏顶栏/底栏/地图控件并生成带温字朱砂印、整理日期、动态回看二维码与刊记落款的 A4 方志印本，且自动展开全部折叠考证条目。
+- [x] **P14-A2 互动「温氏字辈辈分计算器」与「太原堂 · 温氏字辈卡」海报（[GenerationCalculatorModal.tsx](../src/components/GenerationCalculatorModal.tsx) / [generationCardPoster.ts](../src/utils/generationCardPoster.ts)）**：
+  - 覆盖全站 403 村与 82 条支脉字辈，支持详情页点击任意字辈方格直达，实时推算九族上下五代（高祖至玄孙）与宗亲辈分差礼仪称谓，并本地 Canvas 绘制 `1080×1560` 朱砂宣纸 / 黛青博物双风格竖版字辈卡 PNG 供微信长按转发家族群。
+- [x] **P14-A3 跨朝代「温氏三千年迁徙动态演进地图」（[MigrationHistoryMap.tsx](../src/components/MigrationHistoryMap.tsx)）**：
+  - 基于离线全国底图动态演绎先秦、汉魏、晋唐、唐末宋元、明代、清至现当代六大朝代 30 处历史地理节点与 28 条真实史载流光飞线，支持一键演进播放/暂停、1×/1.5× 节奏、累计/当朝切换、全屏沉浸、高清 PNG 导出与 31 处村档/三大特展一键直达。
+- [x] **P14-A4 PWA 离线安装与 1200×630 微信横版 OG 封面（[manifest.webmanifest](../public/manifest.webmanifest) / [sw.js](../public/sw.js) / [og-cover.jpg](../public/images/og-cover.jpg)）**：
+  - 补齐双尺寸 PWA 图标（`192×192` / `512×512`）、网络优先防白屏 Service Worker（已访问村档分片、GeoJSON 与缩略图断网可查）及 1200×630 典雅横版社交分享封面，并同步优化 [edgeone.json](../edgeone.json) 响应头。

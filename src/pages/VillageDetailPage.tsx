@@ -1,13 +1,14 @@
 import { FamilyTree } from '../components/FamilyTree';
 import {coverage,relatedRecords} from '../coverage.js';
 import peopleDb from '../../data/people/people.json';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
   Building2,
+  Calculator,
   Calendar,
   Camera,
   ChevronDown,
@@ -33,6 +34,7 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { useUserShelf } from '../hooks/useUserShelf';
 import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { PrintButton, PrintChronicleSheetHeader } from '../components/PrintChronicleBar';
 import { DetailPageSkeleton } from '../components/ParchmentSkeleton';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
@@ -41,6 +43,12 @@ import {
   VerificationBadge,
 } from '../components/StatusBadges';
 import { buildAmapNavigationUrl, getVillageCity, shortCityName } from '../utils/region';
+
+const GenerationCalculatorModal = lazy(() =>
+  import('../components/GenerationCalculatorModal').then((m) => ({
+    default: m.GenerationCalculatorModal,
+  }))
+);
 
 export const VillageDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -60,6 +68,8 @@ export const VillageDetailPage: React.FC = () => {
   } = useApp();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [calcChar, setCalcChar] = useState<string>('');
   const [detailMapTab, setDetailMapTab] = useState<'photo' | 'offline' | 'amap'>('offline');
   const [loadingDetail, setLoadingDetail] = useState(false);
   const { favoriteIds, isFavorite, toggleFavorite, recordRecent } = useUserShelf();
@@ -278,8 +288,20 @@ export const VillageDetailPage: React.FC = () => {
       </div>
 
       <div className="mx-auto max-w-7xl px-3 pt-4 sm:px-6 sm:pt-6">
+        {/* A4 打印/PDF 专用方志抬头（屏幕隐藏，打印时显现） */}
+        <PrintChronicleSheetHeader
+          title={village.name}
+          region={village.regionPath.filter((s, i, a) => Boolean(s) && s !== a[i - 1]).join(' · ')}
+          subtitle={
+            village.ancestralHall?.shrineName
+              ? `${village.ancestralHall.hallName || '太原堂'} · ${village.ancestralHall.shrineName}`
+              : village.ancestralHall?.hallName || '太原堂'
+          }
+          eyebrow="中华温氏村落志 · 单村典藏方志印本"
+        />
+
         {/* 面包屑（移动端单行清爽滑动） */}
-        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto whitespace-nowrap text-xs text-ink-muted">
+        <div className="print-hidden no-scrollbar flex items-center gap-1.5 overflow-x-auto whitespace-nowrap text-xs text-ink-muted">
           <Link to="/" className="hover:text-accent">
             首页
           </Link>
@@ -313,7 +335,7 @@ export const VillageDetailPage: React.FC = () => {
                 <h1 className="min-w-0 flex-1 font-serif text-2xl font-bold leading-snug text-ink sm:text-3xl lg:text-4xl">
                   {village.name}
                 </h1>
-                <div className="flex shrink-0 flex-wrap items-center gap-1.5">
+                <div className="print-hidden flex shrink-0 flex-wrap items-center gap-1.5">
                   <button
                     type="button"
                     onClick={() => toggleFavorite(village.id)}
@@ -332,6 +354,12 @@ export const VillageDetailPage: React.FC = () => {
                     />
                     <span>{isFavorite(village.id) ? '已收藏' : '收藏本村'}</span>
                   </button>
+                  <PrintButton
+                    compact
+                    label="打印/PDF"
+                    onBeforePrint={() => setShowAllFindings(true)}
+                    className="rounded-full"
+                  />
                   {isFavorite(village.id) && (
                     <Link
                       to="/villages?feature=favorites"
@@ -445,7 +473,7 @@ export const VillageDetailPage: React.FC = () => {
           {/* 右侧展窗：宗祠实拍前置（有实拍时默认展示） ↔ 离线行政群落图 ↔ 高德村口导航 */}
           <div className="min-w-0 lg:col-span-5">
             <div className="overflow-hidden rounded-xl border border-borderc bg-canvas">
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted px-3 py-2 text-xs">
+              <div className="print-hidden flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted px-3 py-2 text-xs">
                 <div className="inline-flex flex-wrap items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-[11px]">
                   {hasRealPhotos && (
                     <button
@@ -863,35 +891,59 @@ export const VillageDetailPage: React.FC = () => {
                   </button>
                 </h3>
                 {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
-                  <Link
-                    to={`/lineage?poem=${encodeURIComponent(village.lineage.generationPoem.join(''))}&from=${encodeURIComponent(village.name)}#lineage-poem`}
-                    className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
-                  >
-                    <Users className="h-3 w-3 shrink-0" />
-                    <span>以此字辈比对全国同宗</span>
-                    <ArrowRight className="h-3 w-3 shrink-0" />
-                  </Link>
+                  <div className="print-hidden flex flex-wrap items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setCalcChar('');
+                        setCalcOpen(true);
+                      }}
+                      className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-[11px] font-semibold text-white shadow-sm transition hover:opacity-95"
+                    >
+                      <Calculator className="h-3 w-3 shrink-0" />
+                      <span>排辈计算 & 字辈卡</span>
+                    </button>
+                    <Link
+                      to={`/lineage?poem=${encodeURIComponent(village.lineage.generationPoem.join(''))}&from=${encodeURIComponent(village.name)}#lineage-poem`}
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                    >
+                      <Users className="h-3 w-3 shrink-0" />
+                      <span>比对全国同宗</span>
+                      <ArrowRight className="h-3 w-3 shrink-0" />
+                    </Link>
+                  </div>
                 ) : (
                   <span className="text-[11px] text-ink-muted">按顺序逐代排列</span>
                 )}
               </div>
 
               {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {village.lineage.generationPoem.map((char, i) => (
-                    <div
-                      key={`${char}-${i}`}
-                      className="flex min-w-[46px] flex-col items-center justify-center rounded-lg border border-borderc bg-surface px-2 py-1.5 shadow-sm"
-                    >
-                      <span className="text-[10px] leading-tight text-ink-muted">
-                        {village.lineage.poemStartGeneration
-                          ? `${village.lineage.poemStartGeneration + i}世`
-                          : `第${i + 1}字`}
-                      </span>
-                      <span className="mt-0.5 font-serif text-base font-bold leading-none text-ink">{char}</span>
-                    </div>
-                  ))}
-                </div>
+                <>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {village.lineage.generationPoem.map((char, i) => (
+                      <button
+                        key={`${char}-${i}`}
+                        type="button"
+                        onClick={() => {
+                          setCalcChar(char);
+                          setCalcOpen(true);
+                        }}
+                        title={`点击「${char}」字辈测算上下五代称谓并生成专属字辈卡`}
+                        className="flex min-w-[46px] flex-col items-center justify-center rounded-lg border border-borderc bg-surface px-2 py-1.5 shadow-sm transition hover:-translate-y-0.5 hover:border-accent hover:bg-accent-soft/60"
+                      >
+                        <span className="text-[10px] leading-tight text-ink-muted">
+                          {village.lineage.poemStartGeneration
+                            ? `${village.lineage.poemStartGeneration + i}世`
+                            : `第${i + 1}字`}
+                        </span>
+                        <span className="mt-0.5 font-serif text-base font-bold leading-none text-ink">{char}</span>
+                      </button>
+                    ))}
+                  </div>
+                  <p className="print-hidden mt-2 text-[11px] text-ink-muted">
+                    提示：点击任意字辈方格，即可测算上下五代辈分称谓并生成「太原堂 · 温氏字辈卡」海报。
+                  </p>
+                </>
               ) : (
                 <p className="mt-2 text-xs text-ink-muted">
                   当前暂缺公开网络核实的本村字辈诗，待补充原谱。
@@ -1143,7 +1195,7 @@ export const VillageDetailPage: React.FC = () => {
       </div>
 
       {/* 底部便捷返回栏 */}
-      <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borderc bg-surface px-4 py-3.5 text-xs sm:px-6">
+      <div className="print-hidden mt-8 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-borderc bg-surface px-4 py-3.5 text-xs sm:px-6">
         <Link
           to={`/villages?province=${encodeURIComponent(village.regionPath[0])}&city=${encodeURIComponent(villageCity)}&district=${encodeURIComponent(village.district)}`}
           className="inline-flex items-center gap-1.5 font-medium text-accent hover:underline"
@@ -1168,6 +1220,17 @@ export const VillageDetailPage: React.FC = () => {
         onChangeIndex={setLightboxIndex}
         onClose={() => setLightboxIndex(null)}
       />
+
+      {calcOpen && (
+        <Suspense fallback={null}>
+          <GenerationCalculatorModal
+            open={calcOpen}
+            onClose={() => setCalcOpen(false)}
+            initialVillage={village}
+            initialChar={calcChar}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

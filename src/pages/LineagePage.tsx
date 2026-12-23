@@ -7,6 +7,7 @@ import * as echarts from 'echarts';
 import {
   ArrowRight,
   BookOpen,
+  Calculator,
   Compass,
   Download,
   GitBranch,
@@ -26,9 +27,18 @@ import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import type { ExportMode } from '../utils/exportDiagramPng';
+import type { Village } from '../types/wen';
 
 const GraphExportModal = lazy(() =>
   import('../components/GraphExportModal').then((m) => ({ default: m.GraphExportModal }))
+);
+const MigrationHistoryMap = lazy(() =>
+  import('../components/MigrationHistoryMap').then((m) => ({ default: m.MigrationHistoryMap }))
+);
+const GenerationCalculatorModal = lazy(() =>
+  import('../components/GenerationCalculatorModal').then((m) => ({
+    default: m.GenerationCalculatorModal,
+  }))
 );
 
 export const LineagePage: React.FC = () => {
@@ -38,6 +48,7 @@ export const LineagePage: React.FC = () => {
     void ensureLineageLoaded();
   }, [ensureLineageLoaded]);
   const activeSection = useScrollSpy([
+    'migration-map',
     'lineage-graph',
     'routes',
     'family',
@@ -45,6 +56,8 @@ export const LineagePage: React.FC = () => {
     'lineage-poem',
     'lineage-glossary',
   ]);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [calcVillage, setCalcVillage] = useState<Village | null>(null);
   useDocumentMeta({
     title: '全国迁徙脉络、实证世系树与字辈反查',
     description:
@@ -753,11 +766,12 @@ export const LineagePage: React.FC = () => {
           </div>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
             {[
-              { id: 'lineage-graph', href: '#lineage-graph', label: '迁徙图谱' },
+              { id: 'migration-map', href: '#migration-map', label: '三千年动态图' },
+              { id: 'lineage-graph', href: '#lineage-graph', label: '迁徙关系网' },
               { id: 'routes', href: '#routes', label: '迁徙出处' },
               { id: 'family', href: '#family', label: '人物世系' },
               { id: 'ningdu', href: '#ningdu', label: '宁都四房' },
-              { id: 'lineage-poem', href: '#lineage-poem', label: '字辈反查' },
+              { id: 'lineage-poem', href: '#lineage-poem', label: '字辈与排辈' },
               { id: 'lineage-glossary', href: '#lineage-glossary', label: '白话词典' },
             ].map((item) => {
               const active = activeSection === item.id;
@@ -785,8 +799,21 @@ export const LineagePage: React.FC = () => {
           温氏迁徙脉络图谱与辈分字辈反查
         </h1>
         <p className="mt-1.5 text-xs text-ink-muted sm:text-sm">
-          图谱保留旧档迁徙假说，连线和字辈匹配仅供寻根比对。各项核实范围见村落详情。
+          包含温氏三千年跨朝代动态地理演进地图、440 节点迁徙关系网络、145 位实证先祖世系树与 403 村字辈派行排辈计算器。
         </p>
+
+        {/* 0. 跨朝代「温氏三千年迁徙动态演进地图」 */}
+        <section id="migration-map" className="anchor-section mt-5 sm:mt-6">
+          <Suspense
+            fallback={
+              <div className="exhibit-card rounded-2xl p-8 text-center text-xs text-ink-muted">
+                正在加载温氏三千年迁徙动态演进地图…
+              </div>
+            }
+          >
+            <MigrationHistoryMap />
+          </Suspense>
+        </section>
 
         {/* 1. ECharts 迁徙关系网络图（支持全屏操作 + 底部节点详情导航卡） */}
         <section
@@ -1347,6 +1374,17 @@ export const LineagePage: React.FC = () => {
               <GitBranch className="h-3.5 w-3.5 shrink-0" />
               <span>支脉字辈库（{matchedBranches.length}）</span>
             </button>
+            <button
+              type="button"
+              onClick={() => {
+                setCalcVillage(null);
+                setCalcOpen(true);
+              }}
+              className="ml-auto inline-flex items-center gap-1.5 rounded-full border border-accent bg-accent-soft px-3.5 py-1.5 font-semibold text-accent shadow-sm transition hover:bg-accent hover:text-white"
+            >
+              <Calculator className="h-3.5 w-3.5 shrink-0" />
+              <span>排辈计算器 & 生成字辈卡</span>
+            </button>
           </div>
 
           {/* 快捷派语速查 */}
@@ -1521,6 +1559,19 @@ export const LineagePage: React.FC = () => {
                               {v.lineage.generationPoemNote}
                             </p>
                           )}
+                          <div className="mt-2.5 flex justify-end">
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setCalcVillage(v);
+                                setCalcOpen(true);
+                              }}
+                              className="inline-flex items-center gap-1 rounded-full border border-accent/35 bg-surface px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                            >
+                              <Calculator className="h-3 w-3 shrink-0" />
+                              <span>按此村排辈 / 生成字辈卡</span>
+                            </button>
+                          </div>
                         </div>
 
                         <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-borderc pt-2.5 text-xs">
@@ -1836,6 +1887,16 @@ export const LineagePage: React.FC = () => {
                 : undefined
             }
             renderPng={renderMigrationGraphPng}
+          />
+        </Suspense>
+      )}
+
+      {calcOpen && (
+        <Suspense fallback={null}>
+          <GenerationCalculatorModal
+            open={calcOpen}
+            onClose={() => setCalcOpen(false)}
+            initialVillage={calcVillage}
           />
         </Suspense>
       )}

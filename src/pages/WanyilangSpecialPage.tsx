@@ -16,6 +16,7 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { FamilyTreeGraph } from '../components/FamilyTreeGraph';
 import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { PrintButton, PrintChronicleSheetHeader } from '../components/PrintChronicleBar';
 import { SpecialExhibitionNav } from '../components/SpecialExhibitionNav';
 import { VerificationBadge } from '../components/StatusBadges';
 import type { Family } from '../kinship.js';
@@ -352,6 +353,12 @@ export const WanyilangSpecialPage: React.FC = () => {
         }}
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
+          <PrintChronicleSheetHeader
+            title="万一郎公 · 粤北至清远支脉数字特展"
+            region="江西石城 · 福建上杭 · 广东翁源 / 新丰 / 清远 / 广州"
+            subtitle="明成化六年（1470）入粤开基 · 二十世实证世系与 22 村同源档案"
+            eyebrow="中华温氏村落志 · 标杆特展典藏印本"
+          />
           <SpecialExhibitionNav
             current="wanyilang"
             badgeText="标杆支脉数字特展 · 一手谱影与实拍策展"
@@ -409,6 +416,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                   <Camera className="h-4 w-4 shrink-0 text-accent" />
                   <span>查看 4 页谱影与 9 张实拍</span>
                 </a>
+                <PrintButton label="打印 / 导出 PDF" />
               </div>
             </div>
 

@@ -3,9 +3,17 @@ import ReactDOM from 'react-dom/client';
 import App from './App';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import './index.css';
+import './styles/print.css';
 
 // 标记前端入口已成功接管，防止 index.html 兜底看门狗误触发
 (window as unknown as { __WEN_MOUNTED__?: boolean }).__WEN_MOUNTED__ = true;
+
+// 仅在生产环境注册 PWA Service Worker（支持离线查阅已访问村落与地图，网络优先防白屏）
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch(() => {});
+  });
+}
 
 // 清理自动恢复刷新时附带的临时 _r 参数，保持地址栏干净
 try {

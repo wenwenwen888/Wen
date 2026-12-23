@@ -114,7 +114,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
   return (
     <div className="flex min-h-screen flex-col bg-canvas text-ink">
-      <header className="sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc bg-surface/95 backdrop-blur-md">
+      <header className="print-hidden sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc bg-surface/95 backdrop-blur-md">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-5 lg:px-6">
           <div className="flex min-w-0 items-center gap-2 lg:gap-4">
             <Link
@@ -313,7 +313,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
       <main className="flex-1 pb-16 lg:pb-0">{children}</main>
 
-      <footer className="mt-16 border-t border-borderc bg-surface pb-24 pt-10 lg:pb-10">
+      <footer className="print-hidden mt-16 border-t border-borderc bg-surface pb-24 pt-10 lg:pb-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid gap-6 md:grid-cols-3">
             <div>
@@ -396,7 +396,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="返回顶部"
           title="返回顶部"
-          className="fixed bottom-20 right-4 z-40 inline-flex h-10 w-10 items-center justify-center rounded-full border border-borderc bg-surface/95 text-accent shadow-lg backdrop-blur-md transition hover:border-accent hover:bg-accent hover:text-white lg:bottom-6 lg:right-6"
+          className="print-hidden fixed bottom-20 right-4 z-40 inline-flex h-10 w-10 items-center justify-center rounded-full border border-borderc bg-surface/95 text-accent shadow-lg backdrop-blur-md transition hover:border-accent hover:bg-accent hover:text-white lg:bottom-6 lg:right-6"
         >
           <ArrowUp className="h-4 w-4 shrink-0" />
         </button>
@@ -405,7 +405,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       {/* 移动端底部原生感 Tab 导航栏（五栏直达全站核心展厅） */}
       <nav
         aria-label="移动端快捷导航"
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-borderc bg-surface/[0.98] shadow-[0_-6px_22px_-10px_rgba(35,29,23,0.16)] backdrop-blur-md lg:hidden"
+        className="print-hidden fixed inset-x-0 bottom-0 z-40 border-t border-borderc bg-surface/[0.98] shadow-[0_-6px_22px_-10px_rgba(35,29,23,0.16)] backdrop-blur-md lg:hidden"
         style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
       >
         <div className="mx-auto grid max-w-lg grid-cols-5">

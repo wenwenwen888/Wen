@@ -16,6 +16,7 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { FamilyTreeGraph } from '../components/FamilyTreeGraph';
 import { ImageLightbox, type LightboxItem } from '../components/ImageLightbox';
+import { PrintButton, PrintChronicleSheetHeader } from '../components/PrintChronicleBar';
 import { SpecialExhibitionNav } from '../components/SpecialExhibitionNav';
 import { VerificationBadge } from '../components/StatusBadges';
 import type { Family } from '../kinship.js';
@@ -315,6 +316,12 @@ export const HakkaShichengSpecialPage: React.FC = () => {
         }}
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
+          <PrintChronicleSheetHeader
+            title="赣闽粤客家祖地 · 石城温坊、宁都四房与粤东大宗特展"
+            region="江西石城 / 宁都 · 福建上杭 / 永定 · 广东梅州 / 揭阳 / 深圳 · 香港 / 台湾"
+            subtitle="唐末宋元南迁大动脉 · 五大客家实证世系树与跨省宗祠名录"
+            eyebrow="中华温氏村落志 · 标杆特展典藏印本"
+          />
           <SpecialExhibitionNav
             current="hakka-shicheng"
             badgeText="标杆数字特展 · 赣闽粤客家千年宗脉"
@@ -372,6 +379,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                   <ScrollText className="h-4 w-4 shrink-0 text-accent" />
                   <span>查看宁都四房与字辈反查</span>
                 </Link>
+                <PrintButton label="打印 / 导出 PDF" />
               </div>
             </div>
 

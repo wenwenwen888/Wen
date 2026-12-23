@@ -1,0 +1,224 @@
+/* ==========================================================================
+   中华温氏村落志 · A4 典藏方志打印与 PDF 导出排版样式
+   专供 @media print 及浏览器「另存为 PDF」使用，兼顾宣纸古籍美学与省墨清晰度
+   ========================================================================== */
+
+/* 屏幕态默认隐藏纯打印元素 */
+.print-only {
+  display: none !important;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  /* 强制精确还原朱砂印章、细线与浅色标注 */
+  *,
+  *::before,
+  *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  /* 重置双主题变量为洁净白纸黑字 + 朱砂点缀（清晰省墨，避免深色块） */
+  :root,
+  [data-theme='chronicle'],
+  [data-theme='museum'] {
+    --bg-canvas: #ffffff !important;
+    --bg-surface: #ffffff !important;
+    --bg-surface-muted: #faf7f0 !important;
+    --text-ink: #1a1510 !important;
+    --text-muted: #4a4035 !important;
+    --accent: #8e281c !important;
+    --accent-soft: #fbf3f1 !important;
+    --accent-secondary: #2a475e !important;
+    --border-color: #d6cbb8 !important;
+  }
+
+  html,
+  body {
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #1a1510 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.65 !important;
+    overflow: visible !important;
+  }
+
+  /* 显示仅打印可见的方志抬头与落款 */
+  .print-only {
+    display: block !important;
+  }
+
+  /* 彻底隐藏交互控件、顶栏、吸顶条、底栏、悬浮按钮、地图控件与弹窗 */
+  .print-hidden,
+  .sticky-subbar,
+  .modal-backdrop,
+  [role='dialog'],
+  [aria-modal='true'],
+  .amap-controls,
+  .amap-toolbar,
+  .amap-copyright,
+  .amap-logo {
+    display: none !important;
+  }
+
+  /* 解除吸顶定位与滚动裁剪，防止分页截断 */
+  main,
+  #root,
+  .sticky,
+  [class*='sticky'] {
+    position: static !important;
+    overflow: visible !important;
+    max-height: none !important;
+  }
+
+  main {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* 避免深色/重彩背景块浪费碳粉，统一转为洁净底色 + 朱砂/古铜细框 */
+  .exhibit-card {
+    background-color: #ffffff !important;
+    border: 1px solid #d6cbb8 !important;
+    box-shadow: none !important;
+  }
+
+  .exhibit-plaque {
+    background-color: #faf7f0 !important;
+    border-left: 3px solid #8e281c !important;
+  }
+
+  /* 典籍标题层次与朱砂眉饰 */
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #1a1510 !important;
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  p,
+  li,
+  blockquote {
+    orphans: 3;
+    widows: 3;
+  }
+
+  a {
+    color: #1a1510 !important;
+    text-decoration: none !important;
+  }
+
+  /* 合理分页：卡片、独立章节与图文块尽量不跨页腰斩 */
+  article,
+  section,
+  figure,
+  .exhibit-card {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  /* 大型容器内部允许多页延展，避免整页大留白 */
+  section.print-allow-split,
+  article.print-allow-split {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  /* 图片与图表约束在 A4 版心之内 */
+  img,
+  svg,
+  canvas {
+    max-width: 100% !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* ========================================================================
+     .print-expand-all：打印时自动展开所有折叠考证项、截断文本与隐藏面板
+     ======================================================================== */
+  .print-expand-all,
+  .print-expand-all > *,
+  .print-expand-all [data-collapsed],
+  .print-expand-all [aria-hidden='true'],
+  .print-expand-all [hidden],
+  .print-expand-all .hidden,
+  .print-expand-all .print-expand-content {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .print-expand-all [class*='line-clamp-'],
+  .print-expand-all .truncate {
+    display: block !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    text-overflow: clip !important;
+    -webkit-line-clamp: unset !important;
+    line-clamp: unset !important;
+  }
+
+  .print-expand-all details {
+    display: block !important;
+  }
+
+  .print-expand-all details > :not(summary) {
+    display: block !important;
+  }
+
+  /* ========================================================================
+     A4 方志典藏封面抬头（配合 PrintChronicleSheetHeader）
+     ======================================================================== */
+  .print-chronicle-header {
+    display: block !important;
+    margin: 0 0 14pt 0 !important;
+    padding: 12pt 14pt 10pt 14pt !important;
+    background-color: #ffffff !important;
+    border: 1.25pt solid #8e281c !important;
+    outline: 0.5pt solid #c49a52 !important;
+    outline-offset: -3.5pt !important;
+    border-radius: 2pt !important;
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .print-chronicle-colophon {
+    margin-top: 8pt !important;
+    padding-top: 6pt !important;
+    border-top: 0.6pt solid #d6cbb8 !important;
+    color: #5c4d40 !important;
+    font-size: 8.5pt !important;
+  }
+}
