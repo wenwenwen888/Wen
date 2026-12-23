@@ -1,3 +1,5 @@
+import { hallEvidence } from './hallEvidence.js';
+import { flattenPoemChars, poemCautions } from './poemEvidence.js';
 import QRCode from 'qrcode';
 
 export type PosterStyle = 'cinnabar' | 'museum';
@@ -15,11 +17,14 @@ export interface VillagePosterPayload {
   founder?: string;
   branchName?: string;
   generationPoem?: string[];
+  generationPoemNote?: string;
   dialectGroup?: string;
   settlementType?: string;
   migrationFrom?: string;
   timelineHighlight?: string;
   coverImageUrl?: string;
+  coverLabel?: string;
+  evidenceLabel?: string;
   findingsCount?: number;
   tags?: string[];
 }
@@ -469,7 +474,7 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
     const locFull = [village.province, village.city, village.district, village.town]
       .filter(Boolean)
       .join(' · ');
-    const subLine = `${locFull}  |  温氏聚落数字档案`;
+    const subLine = `${locFull}  |  温氏文化数字档案`;
     ctx.fillStyle = '#E5CB96';
     ctx.font = `500 24px ${SANS}`;
     ctx.fillText(truncateText(ctx, subLine, W - 120), W / 2, 408);
@@ -511,10 +516,10 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
     ctx.font = `700 34px ${SERIF}`;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText('村落简介 · 温氏聚落志', cardX + 58, curY + 51);
+    ctx.fillText(village.evidenceLabel || '专题简介', cardX + 58, curY + 51);
 
     const rightMeta = [
-      isMeaningful(village.settlementType) ? village.settlementType : '温姓聚落',
+      isMeaningful(village.settlementType) ? village.settlementType : '',
       isMeaningful(village.dialectGroup) ? village.dialectGroup : '',
     ]
       .filter(Boolean)
@@ -558,6 +563,20 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
 
       drawImageCover(ctx, villageCoverImg, thumbX, thumbY, thumbW, thumbH, 13);
 
+      if (village.coverLabel) {
+        ctx.save();
+        ctx.font = `600 18px ${SANS}`;
+        const labelWidth = ctx.measureText(village.coverLabel).width + 20;
+        drawRoundedRect(ctx, thumbX + 8, thumbY + thumbH - 40, labelWidth, 32, 6);
+        ctx.fillStyle = 'rgba(0,0,0,0.75)';
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(village.coverLabel, thumbX + 18, thumbY + thumbH - 24);
+        ctx.restore();
+      }
+
       // Village intro text flowing cleanly beside the thumbnail
       const textX = thumbX + thumbW + 28;
       const textW = cardX + cardW - 38 - textX;
@@ -591,8 +610,7 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
       [village.province, village.city, village.district, village.town]
         .filter(Boolean)
         .join(' · ') || '全国温姓村落档案';
-    const shrinePart = isMeaningful(village.shrineName) ? village.shrineName!.trim() : '';
-    const hallPart = isMeaningful(village.hallName) ? village.hallName!.trim() : '';
+    const { shrineName: shrinePart, hallName: hallPart } = hallEvidence(village);
     const shrineText =
       shrinePart && hallPart && !shrinePart.includes(hallPart)
         ? `${shrinePart} / ${hallPart}`
@@ -603,26 +621,24 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
         ? village.branchName!
         : '入谱世系持续考证中';
 
-    const poemStr =
-      village.generationPoem && village.generationPoem.length > 0
-        ? village.generationPoem.slice(0, 12).join(' ') +
-          (village.generationPoem.length > 12 ? '…' : '')
-        : '';
+    const chars = flattenPoemChars(village.generationPoem);
+    const poemStr = chars.slice(0, 12).join(' ') + (chars.length > 12 ? '…' : '');
+    const caution = poemCautions(village.generationPoemNote) || '供核对';
 
     const fourthCard = poemStr
-      ? { title: '字辈排行', sub: poemStr }
+      ? { title: `字辈节选 · ${caution}`, sub: poemStr }
       : isMeaningful(village.migrationFrom)
-        ? { title: '迁徙渊源', sub: `源自 ${village.migrationFrom}` }
+        ? { title: '迁徙线索', sub: village.migrationFrom! }
         : isMeaningful(village.timelineHighlight)
           ? { title: '历史沿革', sub: village.timelineHighlight! }
           : {
               title: '所属支脉',
-              sub: isMeaningful(village.branchName) ? village.branchName! : '中华温氏太原堂一脉',
+              sub: isMeaningful(village.branchName) ? village.branchName! : '支脉待核',
             };
 
     const villagePills = [
       { title: '行政归属', sub: locShort },
-      { title: '宗祠堂号', sub: shrineText || '太原堂 · 温氏聚落' },
+      { title: '宗祠堂号', sub: shrineText || '宗祠及堂号待核' },
       { title: '开基与支脉', sub: founderText },
       fourthCard,
     ];
@@ -652,7 +668,7 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
       ctx.font = `700 23px ${SERIF}`;
       ctx.textAlign = 'left';
       ctx.textBaseline = 'top';
-      ctx.fillText(item.title, px + 32, py + 15);
+      ctx.fillText(truncateText(ctx, item.title, pillW - 46), px + 32, py + 15);
 
       ctx.fillStyle = p.inkMuted;
       ctx.font = `400 20px ${SANS}`;
@@ -671,10 +687,10 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
 
     const highlightTitle =
       isMeaningful(village.migrationFrom) && poemStr
-        ? `迁徙脉络：源自 ${village.migrationFrom}  ·  已录史料 ${village.findingsCount || 1} 项`
+        ? `迁徙线索：${village.migrationFrom}${village.findingsCount ? `  ·  收录材料 ${village.findingsCount} 项` : ''}`
         : isMeaningful(village.timelineHighlight)
           ? `历史印记：${village.timelineHighlight}`
-          : `中华温氏村落志 · 已收录全国 ${options.provinceCount} 省 ${options.villageCount.toLocaleString('zh-CN')} 座温姓村落`;
+          : `中华温氏村落志 · 已收录全国 ${options.provinceCount} 省 ${options.villageCount.toLocaleString('zh-CN')} 条档案`;
 
     ctx.fillStyle = p.primary;
     ctx.font = `700 22px ${SANS}`;
@@ -687,7 +703,7 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
     );
 
     const subNote =
-      '“ 凡我温氏宗亲，无论身在何方，扫码即可查阅本村源流、同宗字辈与全国迁徙图谱 ”';
+      '“ 凡我温氏宗亲，无论身在何方，扫码即可查阅本村源流、字辈线索与全国迁徙图谱 ”';
     ctx.fillStyle = p.inkMuted;
     ctx.font = `400 20px ${SERIF}`;
     ctx.fillText(truncateText(ctx, subNote, cardW - 118), cardX + 58, ribbonY + 56);
@@ -909,12 +925,12 @@ export async function renderSharePoster(options: SharePosterOptions): Promise<st
     ? [
         '• 查阅本村详细历史沿革、宗祠与风貌图',
         '• 查看先祖迁徙脉络、世系房支与字辈',
-        `• 一键比对全国 ${(options.villageCount || 2664).toLocaleString()} 座温姓同宗村落`,
+        `• 检索全国 ${options.villageCount.toLocaleString()} 条村落档案`,
       ]
     : [
         '• 查全国温姓村落、宗祠与高清图志',
         '• 看跨省迁徙脉络与历史名贤世系',
-        '• 输字辈一键检索全国同宗亲族',
+        '• 按字辈查找全国村落线索',
       ];
   ctx.fillStyle = p.inkMuted;
   ctx.font = `400 22px ${SANS}`;

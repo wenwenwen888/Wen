@@ -137,8 +137,9 @@ export const RootFinderSection: React.FC = () => {
             </h2>
             <p className="mt-1 text-xs leading-relaxed text-ink-muted sm:text-sm">
               任填一项或多项线索（家乡省市、自家辈分字、堂号或始祖名），实时比对全国{' '}
-              {villages.length > 0 ? villages.length.toLocaleString() : '2,664'} 座温姓村落、字辈库与{' '}
+              {villages.length > 0 ? villages.length.toLocaleString() : '…'} 份温姓村落档案、字辈库与{' '}
               {familyData.people.length} 位实证先祖世系。
+              <Link className="ml-1 inline-block py-2 font-medium text-accent underline" to="/roots" state={{poem}}>深入寻根 · 对读村档与生成报告 →</Link>
             </p>
           </div>
           {hasInput && (

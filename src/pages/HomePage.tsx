@@ -73,7 +73,7 @@ export const HomePage: React.FC = () => {
       const row = map.get(prov)!;
       row.total++;
       const cov = coverage(v);
-      if (cov.score === null || cov.score > 0) row.covered++;
+      if (cov.complete.includes('温姓居住')) row.covered++;
       if (cov.complete.includes('实拍或原件')) row.realPhotoCount++;
       if (Array.isArray(v.lineage?.generationPoem) && v.lineage.generationPoem.length > 0) row.poemCount++;
     }
@@ -190,7 +190,7 @@ export const HomePage: React.FC = () => {
                 </span>
               </div>
               <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
-                {villages.length > 0 ? villages.length : siteStats?.villages || (loadingVillages ? '2,673' : 0)}{' '}
+                {villages.length > 0 ? villages.length : siteStats?.villages || (loadingVillages ? '…' : 0)}{' '}
                 <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </Link>
@@ -797,7 +797,7 @@ export const HomePage: React.FC = () => {
                 全国 {provinceBoard.length} 个省级行政区收录与考证进度
               </h2>
               <p className="mt-1 text-xs text-ink-muted">
-                已收录 {villages.length} 处村档 · {totalRealPhotoVillages} 处含公版实拍/文物原件（覆盖 {totalRealPhotoProvs} 省区）· 点击任意省份直达村落名录与地图
+                已收录 {villages.length} 处村档 · {totalRealPhotoVillages} 处含公版实拍/文物原件（覆盖 {totalRealPhotoProvs} 省区）· 进度条表示有温姓居住记载的档案占比，含历史迁居，不代表现住人口
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -849,7 +849,7 @@ export const HomePage: React.FC = () => {
                     />
                   </div>
                   <div className="mt-1.5 flex items-center justify-between text-[10px] text-ink-muted">
-                    <span>一手 {rate}%</span>
+                    <span>居住记载 {rate}%</span>
                     <span className="truncate">
                       {row.realPhotoCount > 0 ? `实拍 ${row.realPhotoCount}` : row.poemCount > 0 ? `字辈 ${row.poemCount}` : '已建档'}
                     </span>

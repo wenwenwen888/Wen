@@ -1,3 +1,5 @@
+import { flattenPoemChars, generationAt } from '../utils/poemEvidence.js';
+import { hallEvidence } from '../utils/hallEvidence.js';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeftRight,
@@ -23,7 +25,6 @@ import type { LineageBranch, Village } from '../types/wen';
 import {
   compareKinshipGap,
   computeNineGenerations,
-  flattenPoemChars,
   isMeaningfulText,
   renderGenerationCardPoster,
   type GenerationCardStyle,
@@ -34,7 +35,7 @@ export interface GenerationCalculatorModalProps {
   onClose: () => void;
   initialVillage?: Village | null;
   initialBranch?: LineageBranch | null;
-  initialChar?: string;
+  initialIndex?: number;
 }
 
 type SourceMode = 'village' | 'branch';
@@ -79,7 +80,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
   onClose,
   initialVillage,
   initialBranch,
-  initialChar,
+  initialIndex,
 }) => {
   const { villages, lineageData, ensureLineageLoaded, theme } = useApp();
 
@@ -156,7 +157,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
     }
   }, [open, ensureLineageLoaded]);
 
-  // 打开时根据 initialVillage / initialBranch / initialChar 初始化选中状态
+  // 打开时根据 initialVillage / initialBranch / initialIndex 初始化选中状态
   useEffect(() => {
     if (!open) return;
     setActiveTab('calculator');
@@ -198,19 +199,14 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
       nextChars = flattenPoemChars(poemBranches[0].generationPoem);
     }
 
-    if (initialChar && nextChars.length > 0) {
-      const hits = findCharIndices(nextChars, initialChar);
-      setCharInput(Array.from(initialChar.trim())[0] || '');
-      if (hits.length > 0) {
-        setSelectedIndex(hits[0]);
-      } else {
-        setSelectedIndex(Math.min(4, Math.max(0, nextChars.length - 1)));
-      }
+    if (initialIndex !== undefined && nextChars[initialIndex]) {
+      setCharInput(nextChars[initialIndex]);
+      setSelectedIndex(initialIndex);
     } else {
       setCharInput('');
       setSelectedIndex(nextChars.length >= 6 ? 3 : 0);
     }
-  }, [open, initialVillage, initialBranch, initialChar, theme]);
+  }, [open, initialVillage, initialBranch, initialIndex, theme]);
 
   // 当异步数据首次就绪且尚未选中有效项时补齐默认项（不覆盖由 initialVillage / initialBranch 触发的初始化）
   useEffect(() => {
@@ -250,16 +246,14 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
         id: activeVillage.id,
         title: activeVillage.name,
         regionLabel: getVillageRegionLabel(activeVillage),
-        hallName: isMeaningfulText(activeVillage.ancestralHall?.hallName)
-          ? activeVillage.ancestralHall.hallName.trim()
-          : '太原堂',
+        hallName: hallEvidence(activeVillage.ancestralHall).hallName,
         founder: isMeaningfulText(activeVillage.lineage?.founder)
           ? activeVillage.lineage.founder.trim()
           : isMeaningfulText(activeVillage.lineage?.branchName)
             ? activeVillage.lineage.branchName.trim()
             : '',
         poemChars: chars,
-        poemStartGeneration: activeVillage.lineage?.poemStartGeneration ?? null,
+        poemStartGeneration: generationAt(activeVillage.lineage?.poemStartGeneration),
         poemNote: activeVillage.lineage?.generationPoemNote || '',
       };
     }
@@ -270,9 +264,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
         id: activeBranch.id,
         title: activeBranch.name,
         regionLabel: activeBranch.representativeAreas?.slice(0, 3).join(' · ') || '',
-        hallName: isMeaningfulText(activeBranch.hallName)
-          ? activeBranch.hallName.trim()
-          : '太原堂',
+        hallName: hallEvidence(activeBranch).hallName,
         founder: isMeaningfulText(activeBranch.baseAncestor)
           ? activeBranch.baseAncestor.trim()
           : '',
@@ -287,12 +279,11 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
   const poemChars = activeSource?.poemChars ?? [];
   const safeSelectedIndex =
     poemChars.length > 0 ? Math.max(0, Math.min(selectedIndex, poemChars.length - 1)) : 0;
+  const hallPrefix = activeSource?.hallName ? activeSource.hallName + ' · ' : '';
   const myChar = poemChars[safeSelectedIndex] || '';
 
   const hasExactStart =
-    typeof activeSource?.poemStartGeneration === 'number' &&
-    Number.isFinite(activeSource.poemStartGeneration) &&
-    activeSource.poemStartGeneration > 0;
+    activeSource?.poemStartGeneration != null;
 
   // 输入字匹配列表（兼容繁简、拼音输入法上屏与同字多处出现）
   const activeSelfQueryChar = useMemo(() => extractTargetChar(charInput), [charInput]);
@@ -391,6 +382,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
       return;
     }
     let cancelled = false;
+    setPosterUrl('');
     setGenerating(true);
     setPosterError(null);
 
@@ -502,7 +494,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
   const handleDownloadPoster = () => {
     if (!posterUrl || !activeSource) return;
     const link = document.createElement('a');
-    link.download = `${activeSource.hallName}-温氏字辈卡-${activeSource.title}-${myChar}字辈.png`;
+    link.download = `${hallPrefix}温氏字辈卡-${activeSource.title}-${myChar}字辈.png`;
     link.href = posterUrl;
     document.body.appendChild(link);
     link.click();
@@ -539,12 +531,12 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
       const blob = await res.blob();
       const file = new File(
         [blob],
-        `${activeSource.hallName}-温氏字辈卡-${myChar}字辈.png`,
+        `${hallPrefix}温氏字辈卡-${myChar}字辈.png`,
         { type: 'image/png' }
       );
       const shareData: ShareData = {
-        title: `${activeSource.hallName} · 温氏字辈卡（${myChar}字辈）`,
-        text: `${activeSource.title}派行「${myChar}」字辈传承卡 · 中华温氏村落志`,
+        title: `${hallPrefix}温氏字辈卡（${myChar}字辈）`,
+        text: `${activeSource.title}派行「${myChar}」字辈传承卡 · ${activeSource.poemNote || "出处待补，仅供核对"}`,
         url: targetUrl,
       };
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
@@ -582,7 +574,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 温氏字辈辈分计算器 · 专属字辈卡
               </h3>
               <p className="truncate text-[11px] text-ink-muted">
-                点选字辈算九族上下五代、宗亲辈分差，一键生成太原堂字辈卡
+                点选字辈算九族上下五代、宗亲辈分差，一键生成温氏字辈卡
               </p>
             </div>
           </div>
@@ -653,9 +645,9 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
             <div className="rounded-xl border border-borderc bg-canvas/75 p-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex min-w-0 flex-wrap items-center gap-1.5">
-                  <span className="inline-flex items-center rounded-md bg-accent px-2 py-0.5 font-serif text-[11px] font-bold text-white">
+                  {activeSource.hallName && <span className="inline-flex items-center rounded-md bg-accent px-2 py-0.5 font-serif text-[11px] font-bold text-white">
                     {activeSource.hallName}
-                  </span>
+                  </span>}
                   <span className="inline-flex items-center gap-1 rounded-md border border-borderc bg-surface px-2 py-0.5 text-[11px] text-ink-muted">
                     {activeSource.type === 'village' ? (
                       <>
@@ -684,7 +676,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                     <span className="break-words">地域：{activeSource.regionLabel}</span>
                   )}
                   {activeSource.founder && (
-                    <span className="break-words">始祖：{activeSource.founder}</span>
+                    <span className="break-words">先祖或支系：{activeSource.founder}</span>
                   )}
                 </div>
               )}
@@ -790,7 +782,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                                 <span className="truncate font-serif text-xs font-bold text-ink sm:text-sm">
                                   {v.name}
                                 </span>
-                                {isMeaningfulText(v.ancestralHall?.hallName) && (
+                                {hallEvidence(v.ancestralHall).hallName && (
                                   <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-[10px] text-ink-muted">
                                     {v.ancestralHall.hallName}
                                   </span>
@@ -847,7 +839,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                               <span className="truncate font-serif text-xs font-bold text-ink sm:text-sm">
                                 {b.name}
                               </span>
-                              {isMeaningfulText(b.hallName) && (
+                              {hallEvidence(b).hallName && (
                                 <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-[10px] text-ink-muted">
                                   {b.hallName}
                                 </span>
@@ -950,7 +942,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                     <span className="font-serif text-base font-bold leading-none">{myChar}</span>
                     <span className="text-[11px] font-medium">
                       {hasExactStart
-                        ? `第${Math.round(activeSource.poemStartGeneration!) + safeSelectedIndex}世`
+                        ? `第${generationAt(activeSource.poemStartGeneration, safeSelectedIndex)}世`
                         : `派行第${safeSelectedIndex + 1}字`}
                     </span>
                   </div>
@@ -975,7 +967,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                       >
                         第 {order + 1} 处（
                         {hasExactStart
-                          ? `第${Math.round(activeSource.poemStartGeneration!) + idx}世`
+                          ? `第${generationAt(activeSource.poemStartGeneration, idx)}世`
                           : `第${idx + 1}字`}
                         ）
                       </button>
@@ -1006,7 +998,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                     const isPeer = peerIndex !== null && idx === peerIndex;
                     const isNear = !isMe && !isPeer && Math.abs(idx - safeSelectedIndex) <= 2;
                     const genLabel = hasExactStart
-                      ? `第${Math.round(activeSource.poemStartGeneration!) + idx}世`
+                      ? `第${generationAt(activeSource.poemStartGeneration, idx)}世`
                       : `第${idx + 1}字`;
 
                     return (
@@ -1016,7 +1008,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                         onClick={() => handleCellClick(idx)}
                         title={
                           hasExactStart
-                            ? `第${Math.round(activeSource.poemStartGeneration!) + idx}世 · 派行第${idx + 1}字「${ch}」`
+                            ? `第${generationAt(activeSource.poemStartGeneration, idx)}世 · 派行第${idx + 1}字「${ch}」`
                             : `派行第${idx + 1}字「${ch}」`
                         }
                         className={`relative flex min-w-0 flex-col items-center justify-center rounded-lg border px-1 py-1.5 transition ${
@@ -1056,7 +1048,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
 
                 {activeSource.poemNote && (
                   <p className="mt-2.5 rounded-lg bg-canvas/75 px-2.5 py-1.5 text-[11px] leading-relaxed text-ink-muted">
-                    <span className="font-semibold text-ink">原谱说明：</span>
+                    <span className="font-semibold text-ink">资料说明：</span>
                     {activeSource.poemNote}
                   </p>
                 )}
@@ -1073,8 +1065,8 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                   </div>
                   <span className="text-[11px] text-ink-muted">
                     {hasExactStart
-                      ? '依原谱确切世次推演'
-                      : '依派行字序推演（原谱未注起排世次，绝不虚构）'}
+                      ? '依档案起排世次推演'
+                      : '依派行字序推演（起排世次待核）'}
                   </span>
                 </div>
 
@@ -1200,7 +1192,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                     {poemChars.map((ch, idx) => (
                       <option key={`${ch}-${idx}`} value={idx}>
                         {hasExactStart
-                          ? `第${Math.round(activeSource.poemStartGeneration!) + idx}世「${ch}」`
+                          ? `第${generationAt(activeSource.poemStartGeneration, idx)}世「${ch}」`
                           : `第${idx + 1}字「${ch}」`}
                       </option>
                     ))}
@@ -1223,7 +1215,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                       >
                         第{order + 1}处（
                         {hasExactStart
-                          ? `第${Math.round(activeSource.poemStartGeneration!) + idx}世`
+                          ? `第${generationAt(activeSource.poemStartGeneration, idx)}世`
                           : `第${idx + 1}字`}
                         ）
                       </button>
@@ -1278,7 +1270,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
             </div>
           )}
 
-          {/* ===================== TAB 2: 生成「太原堂 · 温氏字辈卡」海报 ===================== */}
+          {/* ===================== TAB 2: 生成「温氏字辈卡」海报 ===================== */}
           {activeTab === 'poster' && activeSource && poemChars.length > 0 && (
             <div className="mt-3.5 space-y-3">
               {/* 称呼输入 & 双风格切换 */}
@@ -1335,7 +1327,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 {generating && !posterUrl && (
                   <div className="flex flex-col items-center gap-2 py-20 text-xs text-ink-muted">
                     <Loader2 className="h-6 w-6 animate-spin text-accent" />
-                    <span>正在绘制 1080×1560 高清「{activeSource.hallName} · 温氏字辈卡」…</span>
+                    <span>正在绘制 1080×1560 高清「{hallPrefix}温氏字辈卡」…</span>
                   </div>
                 )}
 
@@ -1386,7 +1378,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
               >
                 <Sparkles className="h-4 w-4 shrink-0" />
                 <span className="truncate">
-                  生成我的「{activeSource?.hallName || '太原堂'} · {myChar || '温'}字辈卡」海报
+                  生成我的「{hallPrefix}{myChar || '温'}字辈卡」海报
                 </span>
               </button>
               <button

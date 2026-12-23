@@ -1,3 +1,4 @@
+import { coverage, evidenceStatus, isOriginalArtifact } from '../coverage.js';
 import React, { useEffect, useMemo, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Check, Copy, Download, Loader2, Share2, Sparkles, X } from 'lucide-react';
@@ -50,7 +51,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
       return `${window.location.origin}/`;
     }
     return window.location.href;
-  }, [shareScope, isOnHome, location.pathname, location.search]);
+  }, [shareScope, isOnHome, location.pathname, location.search, location.hash]);
 
   const provinceCount = useMemo(() => {
     const provinces = regionIndex?.provinces?.length;
@@ -88,9 +89,11 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
   useEffect(() => {
     if (!open || !targetUrl) return;
     let cancelled = false;
+    setPosterUrl('');
     setGenerating(true);
     setError(null);
 
+    const cover = activeVillage?.images?.[0];
     const villagePayload: VillagePosterPayload | null =
       shareScope === 'current' && activeVillage
         ? {
@@ -106,13 +109,22 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
             founder: activeVillage.lineage?.founder,
             branchName: activeVillage.lineage?.branchName,
             generationPoem: activeVillage.lineage?.generationPoem,
+            generationPoemNote: activeVillage.lineage?.generationPoemNote,
             dialectGroup: activeVillage.dialectGroup,
             settlementType: activeVillage.settlementType,
             migrationFrom: activeVillage.migrations?.from?.[0]?.place,
             timelineHighlight: activeVillage.timeline?.[0]
               ? `${activeVillage.timeline[0].period} · ${activeVillage.timeline[0].title}`
               : undefined,
-            coverImageUrl: activeVillage.images?.[0]?.url,
+            coverImageUrl: cover?.url,
+            coverLabel: cover?.kind?.startsWith('ai_') ? 'AI 示意图 · 非实拍'
+              : cover?.kind === 'location_map' ? '区位示意'
+              : cover && isOriginalArtifact(cover) ? '实拍或原件' : '参考配图',
+            evidenceLabel: {
+              verified: '有温姓居住记载',
+              partial: '其他材料有据 · 居住待核',
+              clue: '仅有线索或未评分',
+            }[evidenceStatus(coverage(activeVillage))],
             findingsCount:
               activeVillage._fc ?? activeVillage.findings?.length ?? activeVillage._sc ?? activeVillage.newsAndSources?.length ?? 0,
             tags: activeVillage.tags,

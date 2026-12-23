@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { projectArchive } from '../src/kinship.js';
-import { coverage, topics } from '../src/coverage.js';
+import { auditNavigation } from '../src/navigation.js';
+import { coverage, topics, evidenceStatus } from '../src/coverage.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -82,6 +83,7 @@ function buildIndexEntry(v, shardRel) {
           lng: Number(v.coordinates.lng.toFixed(5)),
           lat: Number(v.coordinates.lat.toFixed(5)),
           precision: v.coordinates.precision,
+          navigation: v.coordinates.navigation,
         }
       : undefined,
     settlementType: v.settlementType,
@@ -93,6 +95,8 @@ function buildIndexEntry(v, shardRel) {
       ...(v.ancestralHall?.shrineName ? { shrineName: v.ancestralHall.shrineName } : {}),
     },
     lineage: {
+      poemStartGeneration: v.lineage?.poemStartGeneration,
+      generationPoemNote: v.lineage?.generationPoemNote,
       branchId: v.lineage?.branchId || '',
       branchName: v.lineage?.branchName || '',
       founder: v.lineage?.founder || '',
@@ -113,13 +117,21 @@ function buildIndexEntry(v, shardRel) {
   if (v.auditGroup) entry.auditGroup = v.auditGroup;
   if (v.migrations?.from?.length || v.migrations?.to?.length) {
     entry.migrations = {
-      from: (v.migrations?.from || []).slice(0, 2).map((m) => ({
+      from: (v.migrations?.from || []).map((m) => ({
         place: m.place,
+        ancestor: m.ancestor,
+        dynastyOrPeriod: m.dynastyOrPeriod,
+        findingItem: m.findingItem,
+        derived: m.derived,
         ...(m.villageId ? { villageId: m.villageId } : {}),
         detail: '',
       })),
-      to: (v.migrations?.to || []).slice(0, 2).map((m) => ({
+      to: (v.migrations?.to || []).map((m) => ({
         place: m.place,
+        ancestor: m.ancestor,
+        dynastyOrPeriod: m.dynastyOrPeriod,
+        findingItem: m.findingItem,
+        derived: m.derived,
         ...(m.villageId ? { villageId: m.villageId } : {}),
         detail: '',
       })),
@@ -150,6 +162,11 @@ const { villages: projectedVillages, graph: projectedLineage } = projectArchive(
   rawVillages,
   baseLineage
 );
+
+console.log('导航核查', auditNavigation(projectedVillages));
+for (const v of projectedVillages) {
+  v.verificationStatus = evidenceStatus(coverage(v));
+}
 
 projectedVillages.sort(
   (a, b) =>

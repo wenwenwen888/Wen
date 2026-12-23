@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 const SITE_ORIGIN = 'https://www.wenxing.wiki';
 const DEFAULT_TITLE = '中华温氏村落志 · 温姓源流与村落数字文化展厅';
 const DEFAULT_DESC =
-  '搜集并整理全国（含港澳台）34 省 2,664 座温姓聚居村落、宗祠堂号、迁徙脉络、交互式族谱树与字辈反查的数字文化展厅。';
+  '搜集并整理全国（含港澳台）34 省 温姓村落档案、宗祠堂号、迁徙脉络、交互式族谱树与字辈反查的数字文化展厅。';
 
 interface DocumentMetaOptions {
   title?: string;

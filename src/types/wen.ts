@@ -9,6 +9,12 @@ export interface Coordinates {
   lng: number;
   lat: number;
   precision: CoordinatePrecision;
+  target?: 'entrance' | 'center' | 'shrine';
+  entranceVerified?: boolean;
+  crs?: 'GCJ-02' | 'WGS84' | 'BD-09';
+  source?: string;
+  /** Recomputed across the full archive by auditNavigation. */
+  navigation?: 'shared' | 'invalid' | 'restricted' | 'entrance' | 'center' | 'shrine';
   note?: string;
 }
 
@@ -31,6 +37,7 @@ export interface LineageInfo {
 }
 
 export interface MigrationNodeRef {
+  derived?: boolean;
   findingItem?: string;
   graphLabel?: string;
   place: string;

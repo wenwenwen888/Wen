@@ -61,6 +61,7 @@ const sortedProvinces = [...provinces].sort((a, b) => a.localeCompare(b, 'zh-CN'
 const urls = [
   { loc: `${SITE_ORIGIN}/`, lastmod: today, changefreq: 'weekly', priority: '1.0' },
   { loc: `${SITE_ORIGIN}/villages`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
+  { loc: `${SITE_ORIGIN}/roots`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/lineage`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/gallery`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/special/wanyilang`, lastmod: today, changefreq: 'weekly', priority: '0.9' },

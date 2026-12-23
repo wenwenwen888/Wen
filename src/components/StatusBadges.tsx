@@ -4,15 +4,15 @@ import type { ImageKind, SourceGrade, VerificationStatus } from '../types/wen';
 export const VerificationBadge: React.FC<{ status: VerificationStatus }> = ({ status }) => {
   const config: Record<VerificationStatus, { label: string; className: string }> = {
     verified: {
-      label: '史志/公开资料已核实',
+      label: '有温姓居住记载',
       className: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     },
     partial: {
-      label: '部分事项有据',
+      label: '其他材料有据',
       className: 'bg-amber-50 text-amber-800 border-amber-200',
     },
     clue: {
-      label: '地方线索 · 待进一步考证',
+      label: '仅有线索或未评分',
       className: 'bg-stone-100 text-stone-700 border-stone-300',
     },
   };

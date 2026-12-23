@@ -250,8 +250,8 @@ export const GalleryPage: React.FC = () => {
               </h1>
               <p className="mt-2 max-w-2xl text-xs leading-relaxed text-ink-muted sm:text-sm">
                 集中陈列全库覆盖全国{' '}
-                <strong>{provinceStats.length || 34}</strong> 个省级行政区（含港澳台）的{' '}
-                <strong>{exhibits.length || 108}</strong>{' '}
+                <strong>{loadingVillages ? '…' : provinceStats.length}</strong> 个省级行政区（含港澳台）的{' '}
+                <strong>{loadingVillages ? '…' : exhibits.length}</strong>{' '}
                 幅真实宗祠实拍、古村航拍、族谱原页书影、古籍县志与文保史迹影像；每幅展品均可高清放大并一键跳转对应村落档案。
               </p>
             </div>

@@ -1,3 +1,5 @@
+import { flattenPoemChars, generationAt, posterNote } from './poemEvidence.js';
+import { hallEvidence } from './hallEvidence.js';
 import QRCode from 'qrcode';
 
 export type GenerationCardStyle = 'cinnabar' | 'museum';
@@ -63,22 +65,6 @@ export function isMeaningfulText(val?: string | null): boolean {
   return !MEANINGLESS_VALUES.has(trimmed);
 }
 
-/**
- * 将字辈数组统一展平为单字序列（兼容单字数组与整句诗行数组，剔除空白与标点，保留缺字占位符「□」）。
- */
-export function flattenPoemChars(poem?: string[] | null): string[] {
-  if (!Array.isArray(poem) || poem.length === 0) return [];
-  const chars: string[] = [];
-  for (const item of poem) {
-    for (const ch of Array.from(String(item ?? ''))) {
-      if (!/[\s，。、,.;；·\-—/]/u.test(ch)) {
-        chars.push(ch);
-      }
-    }
-  }
-  return chars;
-}
-
 const NINE_GEN_SPEC: ReadonlyArray<{ offset: number; label: string; tierLabel: string }> = [
   { offset: -4, label: '高祖', tierLabel: '上四代' },
   { offset: -3, label: '曾祖', tierLabel: '上三代' },
@@ -100,10 +86,6 @@ export function computeNineGenerations(
   selectedIndex: number,
   poemStartGeneration?: number | null
 ): GenerationRankRow[] {
-  const hasExactStart =
-    typeof poemStartGeneration === 'number' &&
-    Number.isFinite(poemStartGeneration) &&
-    poemStartGeneration > 0;
 
   return NINE_GEN_SPEC.map(({ offset, label, tierLabel }) => {
     const targetIdx = selectedIndex + offset;
@@ -135,7 +117,7 @@ export function computeNineGenerations(
       tierLabel,
       char: poemChars[targetIdx],
       index: targetIdx,
-      generationNumber: hasExactStart ? Math.round(poemStartGeneration) + targetIdx : null,
+      generationNumber: generationAt(poemStartGeneration, targetIdx),
       outOfBounds: null,
     };
   });
@@ -405,7 +387,7 @@ function formatDisplayUrl(rawUrl: string): string {
 }
 
 /**
- * 绘制 1080×1560 高清竖版「太原堂 · 温氏字辈传承卡」PNG（DataURL）。
+ * 绘制 1080×1560 高清竖版「温氏字辈传承卡」PNG（DataURL）。
  */
 export async function renderGenerationCardPoster(
   options: GenerationCardPosterOptions
@@ -421,17 +403,9 @@ export async function renderGenerationCardPoster(
 
   const safeIdx = Math.max(0, Math.min(options.selectedIndex, poemChars.length - 1));
   const myChar = poemChars[safeIdx];
-  const hasExactStart =
-    typeof options.poemStartGeneration === 'number' &&
-    Number.isFinite(options.poemStartGeneration) &&
-    options.poemStartGeneration > 0;
-  const myGenNumber = hasExactStart
-    ? Math.round(options.poemStartGeneration!) + safeIdx
-    : null;
-
-  const cleanHall = isMeaningfulText(options.hallName)
-    ? options.hallName!.trim()
-    : '太原堂';
+  const myGenNumber = generationAt(options.poemStartGeneration, safeIdx);
+  const cleanHall = hallEvidence({hallName: options.hallName}).hallName;
+  const prefix = cleanHall ? cleanHall + ' · ' : '';
   const cleanUser = (options.userName || '').trim();
   const cleanFounder = isMeaningfulText(options.founder) ? options.founder!.trim() : '';
   const cleanRegion = (options.regionLabel || '').trim();
@@ -487,7 +461,7 @@ export async function renderGenerationCardPoster(
 
   // 顶部眉标胶囊
   ctx.save();
-  const eyebrowText = `中华温氏村落志 · ${cleanHall} · 派行世系`;
+  const eyebrowText = `中华温氏村落志 · ${prefix}派行世系`;
   ctx.font = `500 22px ${SANS}`;
   const ebW = Math.min(W - 140, ctx.measureText(eyebrowText).width + 52);
   drawRoundedRect(ctx, (W - ebW) / 2, 52, ebW, 42, 21);
@@ -511,7 +485,7 @@ export async function renderGenerationCardPoster(
   const sealY = 112;
 
   ctx.save();
-  const leftFlank = `${cleanHall} · 郡望流芳`;
+  const leftFlank = `${prefix}郡望流芳`;
   const rightFlank = cleanUser ? `${cleanUser} · 专属藏卡` : '薪火相传 · 寻根问祖';
 
   ctx.fillStyle = 'rgba(235, 211, 162, 0.9)';
@@ -567,7 +541,7 @@ export async function renderGenerationCardPoster(
   ctx.textBaseline = 'alphabetic';
   ctx.fillStyle = '#FFF9EE';
   ctx.font = `700 50px ${SERIF}`;
-  ctx.fillText(`${cleanHall} · 温氏字辈传承卡`, W / 2, 276);
+  ctx.fillText(`${prefix}温氏字辈传承卡`, W / 2, 276);
 
   const subText = cleanRegion
     ? `${options.sourceTitle}  |  ${cleanRegion}`
@@ -695,8 +669,8 @@ export async function renderGenerationCardPoster(
     const isSelf = offset === 0;
     const ch = inBounds ? poemChars[targetIdx] : '—';
     const footLabel = inBounds
-      ? hasExactStart
-        ? `第${Math.round(options.poemStartGeneration!) + targetIdx}世`
+      ? myGenNumber !== null
+        ? `第${generationAt(options.poemStartGeneration, targetIdx)}世`
         : `第${targetIdx + 1}字`
       : targetIdx < 0
         ? '派行首外'
@@ -765,7 +739,7 @@ export async function renderGenerationCardPoster(
   ctx.font = `600 20px ${SANS}`;
   ctx.textAlign = 'right';
   ctx.fillText(
-    `堂号：${cleanHall}  ·  共 ${poemChars.length} 字`,
+    `${cleanHall ? '堂号：' + cleanHall + '  ·  ' : ''}共 ${poemChars.length} 字`,
     cardX + cardW - 34,
     poemCardY + 45
   );
@@ -843,8 +817,8 @@ export async function renderGenerationCardPoster(
     }
 
     // 格子顶部序次标注（若原谱有 poemStartGeneration 则标确切世次，否则只标序位）
-    const topTag = hasExactStart
-      ? `${Math.round(options.poemStartGeneration!) + idx}世`
+    const topTag = myGenNumber !== null
+      ? `${generationAt(options.poemStartGeneration, idx)}世`
       : `${idx + 1}`;
     ctx.fillStyle = isMe ? '#F7E3BC' : p.inkMuted;
     ctx.font = `${isMe ? 700 : 500} ${idxFontSize}px ${SANS}`;
@@ -869,9 +843,7 @@ export async function renderGenerationCardPoster(
   ctx.lineTo(cardX + cardW - 34, noteY - 12);
   ctx.stroke();
 
-  const footerNote = options.poemNote?.trim()
-    ? `谱注：${options.poemNote.trim()}`
-    : '说明：朱砂印框标示当前「我的字辈」，浅红底纹为上下二代直系辈分，世次仅依原谱实录标注。';
+  const footerNote = posterNote(options.poemNote);
   ctx.fillStyle = p.inkMuted;
   ctx.font = `400 18px ${SANS}`;
   ctx.textAlign = 'left';
@@ -969,7 +941,7 @@ export async function renderGenerationCardPoster(
   ctx.fillStyle = p.sealRed;
   ctx.font = `700 24px ${SERIF}`;
   ctx.fillText(
-    truncateText(ctx, `查阅「${options.sourceTitle}」同宗字辈`, infoMaxW),
+    truncateText(ctx, `查阅「${options.sourceTitle}」字辈线索`, infoMaxW),
     infoX,
     qrY + 92
   );
@@ -982,7 +954,7 @@ export async function renderGenerationCardPoster(
     qrY + 132
   );
   ctx.fillText(
-    truncateText(ctx, '• 免费定制并转发专属「太原堂 · 温氏字辈卡」', infoMaxW),
+    truncateText(ctx, '• 请查阅完整资料说明，并与本支原谱核对', infoMaxW),
     infoX,
     qrY + 162
   );

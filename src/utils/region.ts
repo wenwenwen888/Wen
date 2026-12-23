@@ -1,3 +1,4 @@
+import { navigationLabel } from '../navigation.js';
 import type { Village } from '../types/wen';
 
 export const GUANGDONG_21_CITIES = [
@@ -56,13 +57,17 @@ export function shortCityName(city: string): string {
   return city.replace(/市$/, '');
 }
 
-export function buildAmapMarkerUrl(lng: number, lat: number, name: string): string {
+export function buildAmapMarkerUrl({ coordinates, name }: Village): string {
+  const { lng, lat } = coordinates;
+  name = navigationLabel(coordinates) + ' · ' + name;
   return `https://uri.amap.com/marker?position=${lng.toFixed(6)},${lat.toFixed(6)}&name=${encodeURIComponent(
     name
   )}&src=wen-village-chronicle&coordinate=gaode&callnative=1`;
 }
 
-export function buildAmapNavigationUrl(lng: number, lat: number, name: string): string {
+export function buildAmapNavigationUrl(village?: Village | null): string | undefined {
+  if (village?.coordinates.precision !== 'exact' || village.coordinates.navigation !== 'entrance') return;
+  const { coordinates: { lng, lat }, name } = village;
   return `https://uri.amap.com/navigation?to=${lng.toFixed(6)},${lat.toFixed(6)},${encodeURIComponent(
     name
   )}&mode=car&policy=1&src=wen-village-chronicle&coordinate=gaode&callnative=1`;

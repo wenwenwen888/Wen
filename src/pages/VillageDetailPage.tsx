@@ -1,8 +1,11 @@
+import { flattenPoemChars, generationAt } from '../utils/poemEvidence.js';
+import { hallEvidence } from '../utils/hallEvidence.js';
+import { navigationLabel } from '../navigation.js';
 import { FamilyTree } from '../components/FamilyTree';
-import {coverage,relatedRecords} from '../coverage.js';
+import {coverage,relatedRecords,findingEvidence,isOriginalArtifact} from '../coverage.js';
 import peopleDb from '../../data/people/people.json';
 import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
@@ -53,6 +56,7 @@ const GenerationCalculatorModal = lazy(() =>
 export const VillageDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const location = useLocation();
   const {
     isLocalEditable,
     villages,
@@ -69,7 +73,7 @@ export const VillageDetailPage: React.FC = () => {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [showAllFindings, setShowAllFindings] = useState(false);
   const [calcOpen, setCalcOpen] = useState(false);
-  const [calcChar, setCalcChar] = useState<string>('');
+  const [calcIndex, setCalcIndex] = useState<number>();
   const [detailMapTab, setDetailMapTab] = useState<'photo' | 'offline' | 'amap'>('offline');
   const [loadingDetail, setLoadingDetail] = useState(false);
   const { favoriteIds, isFavorite, toggleFavorite, recordRecent } = useUserShelf();
@@ -82,7 +86,19 @@ export const VillageDetailPage: React.FC = () => {
     'sec-news',
   ]);
 
+  const [cachedId,setCachedId] = useState('');
   const village = id ? getVillageDetail(id) : undefined;
+
+  useEffect(()=>{
+    if (!import.meta.env.PROD || !village?._detailLoaded || !village._shard || !('serviceWorker' in navigator)) return;
+    const channel = new MessageChannel();
+    let active = true;
+    channel.port1.onmessage = e=>{ if (active && e.data===true) setCachedId(village.id); };
+    void navigator.serviceWorker.ready.then(reg=>{
+      if (active) reg.active?.postMessage({type:'SAVE_DETAIL',shard:village._shard,id:village.id},[channel.port2]);
+    }).catch(()=>{});
+    return ()=>{ active=false; channel.port1.close(); };
+  },[village?.id,village?._shard,village?._detailLoaded]);
 
   useEffect(() => {
     void ensureLineageLoaded();
@@ -110,12 +126,7 @@ export const VillageDetailPage: React.FC = () => {
     if (!village) return [];
     return village.images
       .map((img, idx) => ({ img, idx }))
-      .filter(
-        ({ img }) =>
-          ['public_photo', 'historical_doc'].includes(img.kind) &&
-          Boolean(img.url) &&
-          !img.url.startsWith('/images/ai/')
-      );
+      .filter(({ img }) => isOriginalArtifact(img));
   }, [village]);
 
   const hasRealPhotos = realPhotos.length > 0;
@@ -142,6 +153,8 @@ export const VillageDetailPage: React.FC = () => {
     });
   }, [village]);
 
+  const { hallName, shrineName } = hallEvidence(village?.ancestralHall);
+  const poemChars = flattenPoemChars(village?.lineage?.generationPoem);
   const seoRegionLabel = village
     ? [village.regionPath[0], shortCityName(getVillageCity(village)), village.district]
         .filter((s, i, a) => Boolean(s) && s !== a[i - 1])
@@ -150,7 +163,7 @@ export const VillageDetailPage: React.FC = () => {
   useDocumentMeta({
     title: village ? `${village.name}（${seoRegionLabel}）` : '村落档案',
     description: village
-      ? `${seoRegionLabel}${village.town}${village.name}温姓村落档案：${village.ancestralHall?.shrineName ? `${village.ancestralHall.shrineName}，` : ''}${village.summary}`
+      ? `${seoRegionLabel}${village.town}${village.name}温姓村落档案：${shrineName ? `${shrineName}，` : ''}${village.summary}`
       : undefined,
     canonicalPath: id ? `/villages/${encodeURIComponent(id)}` : '/villages',
   });
@@ -165,15 +178,15 @@ export const VillageDetailPage: React.FC = () => {
   }, [village?.id, hasRealPhotos]);
 
   useEffect(() => {
-    if (village?.id) recordRecent(village.id);
-  }, [village?.id, recordRecent]);
+    if (village?._detailLoaded) recordRecent(village.id);
+  }, [village?.id, village?._detailLoaded, recordRecent]);
 
   const sortedFindings = useMemo(() => {
-    const list = village?.findings ?? [];
-    const isPri = (status = '') =>
-      /已核原文|已核实|公开网页核证|公开资料有据/.test(status) && !/待核|线索|二手|目录/.test(status);
-    return [...list].sort((a, b) => Number(isPri(b.status)) - Number(isPri(a.status)));
-  }, [village?.findings]);
+    if (!village) return [];
+    return (village.findings ?? [])
+      .map(f => ({ f, evidence: findingEvidence(village, f) }))
+      .sort((a, b) => b.evidence.complete.length - a.evidence.complete.length);
+  }, [village]);
 
   if (!village || (!village._detailLoaded && loadingDetail)) {
     if (loadingDetail || (loadingVillages && villages.length === 0)) {
@@ -209,8 +222,18 @@ export const VillageDetailPage: React.FC = () => {
     );
   }
 
+  if (!village._detailLoaded) return (
+    <section className="mx-auto max-w-xl p-8 text-center">
+      <h1 className="font-serif text-xl">{village.name}</h1>
+      <p className="my-4">当前设备尚未载入完整村档，请联网后重试。</p>
+      <button className="mr-4 text-accent underline" onClick={()=>window.location.reload()}>重新加载</button>
+      <Link to="/villages">返回名录</Link>
+    </section>
+  );
+
   const inGuangdong = village.regionPath[0] === '广东省';
   const villageCity = getVillageCity(village);
+  const navigationUrl = buildAmapNavigationUrl(village);
   const isQingyuanVillage = villageCity === '清远市';
   const materials = coverage(village);
   const nearbyVillages = villages
@@ -228,6 +251,12 @@ export const VillageDetailPage: React.FC = () => {
               <Link
                 to={`/villages?province=${encodeURIComponent(village.regionPath[0])}&city=${encodeURIComponent(villageCity)}${isQingyuanVillage ? `&district=${encodeURIComponent(village.district)}` : ''}`}
                 className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink hover:border-accent hover:text-accent"
+                onClick={event=>{
+                  if (location.state?.fromDirectory && !event.metaKey && !event.ctrlKey && !event.shiftKey) {
+                    event.preventDefault();
+                    navigate(-1);
+                  }
+                }}
                 aria-label="返回村落列表"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
@@ -262,9 +291,10 @@ export const VillageDetailPage: React.FC = () => {
             ].map((item) => {
               const active = activeSection === item.id;
               return (
-                <a
+                <Link
                   key={item.href}
-                  href={item.href}
+                  replace state={location.state}
+                  to={location.pathname+location.search+item.href}
                   aria-current={active ? 'location' : undefined}
                   className={`shrink-0 rounded-full border px-2.5 py-1 font-medium transition ${
                     active
@@ -273,7 +303,7 @@ export const VillageDetailPage: React.FC = () => {
                   }`}
                 >
                   {item.label}
-                </a>
+                </Link>
               );
             })}
             {isLocalEditable && inGuangdong && (<Link
@@ -292,11 +322,7 @@ export const VillageDetailPage: React.FC = () => {
         <PrintChronicleSheetHeader
           title={village.name}
           region={village.regionPath.filter((s, i, a) => Boolean(s) && s !== a[i - 1]).join(' · ')}
-          subtitle={
-            village.ancestralHall?.shrineName
-              ? `${village.ancestralHall.hallName || '太原堂'} · ${village.ancestralHall.shrineName}`
-              : village.ancestralHall?.hallName || '太原堂'
-          }
+          subtitle={[hallName, shrineName].filter(Boolean).join(' · ')}
           eyebrow="中华温氏村落志 · 单村典藏方志印本"
         />
 
@@ -379,9 +405,27 @@ export const VillageDetailPage: React.FC = () => {
 
               <div className="mt-3 flex flex-wrap items-center gap-1.5 sm:gap-2">
                 <VerificationBadge status={village.verificationStatus} />
+                <Link className="rounded-full border border-accent/40 px-3 py-1 text-xs font-medium text-accent" to={'/roots?tab=read&ids='+encodeURIComponent(village.id)}>以此村寻根 →</Link>
+                {cachedId===village.id && <span className="text-[11px] text-ink-muted">文字已缓存，可离线回看 · 图片和地图可能需联网</span>}
+                {materials.score !== null && !materials.complete.includes('温姓居住') &&
+                  sortedFindings.some(({ evidence }) => evidence.reason.includes('农业登记')) && (
+                    <span className="rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-[11px] text-amber-800">
+                      有农业登记 · 居住待核
+                    </span>
+                  )}
+                {sortedFindings.some(({ f, evidence }) => evidence.complete.includes('世系') &&
+                  /族谱|谱页|家谱|宗谱/.test(f.source + f.item)) && materials.score !== null && (
+                    <span className="rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
+                      世系有谱牒依据
+                    </span>
+                  )}
                 {materials.score !== null && (
                   <a
                     href="#sec-lineage"
+                    onClick={e=>{
+                      e.preventDefault();
+                      navigate(location.pathname+location.search+'#sec-lineage',{replace:true,state:location.state});
+                    }}
                     className="inline-flex items-center rounded-full border border-accent/30 bg-accent-soft/70 px-2.5 py-0.5 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
                   >
                     材料覆盖 {materials.score}%
@@ -428,11 +472,11 @@ export const VillageDetailPage: React.FC = () => {
                   </span>
                 </div>
                 <div className="mt-1 font-serif text-base font-bold text-ink">
-                  {village.ancestralHall.hallName}
+                  {hallName || '堂号待核'}
                 </div>
-                {village.ancestralHall.shrineName && (
+                {shrineName && (
                   <div className="mt-0.5 text-xs font-medium text-accent">
-                    {village.ancestralHall.shrineName}
+                    {shrineName}
                   </div>
                 )}
                 {village.ancestralHall.locationNote && (
@@ -453,7 +497,9 @@ export const VillageDetailPage: React.FC = () => {
                   {village.coordinates.lat.toFixed(3)}°N
                 </div>
                 <div className="mt-1 text-[11px] text-accent-secondary">
-                  {village.coordinates.note || '参考区位坐标标注'}
+                  {navigationLabel(village.coordinates)}
+                  {village.coordinates.note && <div>{village.coordinates.note}</div>}
+                  {village.coordinates.source && <div>坐标来源 · {village.coordinates.source}</div>}
                 </div>
               </div>
             </div>
@@ -515,16 +561,12 @@ export const VillageDetailPage: React.FC = () => {
                     }`}
                   >
                     <Satellite className="h-3 w-3 shrink-0" />
-                    <span>{village.coordinates.precision === 'exact' ? '高德村口' : '高德参考'}</span>
+                    <span>{navigationUrl ? '高德村口' : '高德参考'}</span>
                   </button>
                 </div>
 
-                {village.coordinates.precision === 'exact' && <a
-                  href={buildAmapNavigationUrl(
-                    village.coordinates.lng,
-                    village.coordinates.lat,
-                    village.name
-                  )}
+                {navigationUrl && <a
+                  href={navigationUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
@@ -634,10 +676,10 @@ export const VillageDetailPage: React.FC = () => {
               <section className="my-4 rounded-xl border border-borderc bg-canvas/60 p-4 text-sm">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-semibold text-ink">
-                    材料覆盖 <strong className="text-accent">{materials.score}%</strong> · {materials.complete.length}/7 项有直接依据
+                    材料覆盖 <strong className="text-accent">{materials.score}%</strong> · {materials.complete.length}/7 项有材料依据
                   </span>
                   <span className="text-[11px] text-ink-muted">
-                    口述、目录、线索与 AI 配图不计分
+                    每项最多计一次，覆盖率不表示可信度
                   </span>
                 </div>
                 <div className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-surface-muted">
@@ -647,6 +689,7 @@ export const VillageDetailPage: React.FC = () => {
                   />
                 </div>
                 <div className="mt-3 space-y-1.5 text-xs">
+                  <p className="leading-relaxed text-ink-muted">居住记载含历史迁居，不能据此判断现居人口。登记、口述与区域统计仅作居住线索。下方逐项列出依据。</p>
                   {materials.complete.length > 0 && (
                     <div className="flex flex-wrap items-baseline gap-1.5">
                       <span className="shrink-0 font-medium text-emerald-700">已有依据：</span>
@@ -661,6 +704,10 @@ export const VillageDetailPage: React.FC = () => {
                     <span className="shrink-0 font-medium text-ink-muted">缺直接材料：</span>
                     <span className="text-ink-muted">{materials.missing.join('、') || '无'}</span>
                   </div>
+                  {village.images.map((img, index) => isOriginalArtifact(img) && (
+                    <button key={index} type="button" onClick={() => setLightboxIndex(index)}
+                      className="block text-left text-accent underline">实拍或原件 · {img.caption}（{img.source}）</button>
+                  ))}
                 </div>
               </section>
             )}
@@ -668,11 +715,11 @@ export const VillageDetailPage: React.FC = () => {
               <div className="mt-4 rounded-xl border border-borderc bg-canvas p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h3 className="font-bold text-accent">逐项考证（{sortedFindings.length} 项）</h3>
-                  <span className="text-[11px] text-ink-muted">优先展示一手原文，未列证据均待复核</span>
+                  <span className="text-[11px] text-ink-muted">按支持项目数排序，原核查状态随出处保留</span>
                 </div>
                 <div className="mt-3 space-y-2.5">
-                  {(showAllFindings ? sortedFindings : sortedFindings.slice(0, 4)).map((f, fIdx) => {
-                    const isPrimary = /已核原文|已核实|公开网页核证|公开资料有据/.test(f.status || '') && !/待核|线索|二手|目录/.test(f.status || '');
+                  {(showAllFindings ? sortedFindings : sortedFindings.slice(0, 4)).map(({ f, evidence }, fIdx) => {
+                    const isPrimary = evidence.complete.length > 0;
                     return (
                       <div
                         key={`${f.item}-${fIdx}`}
@@ -703,6 +750,14 @@ export const VillageDetailPage: React.FC = () => {
                           )}
                         </div>
                         <p className="mt-1.5 text-sm leading-relaxed text-ink">{f.detail}</p>
+                        {materials.score !== null && (
+                          <div className="mt-2 text-xs leading-relaxed">
+                            {isPrimary && <p className="text-emerald-700">支持项目 · {evidence.complete.join('、')}</p>}
+                            {evidence.pending.length > 0 && <p className="text-amber-700">待核项目 · {evidence.pending.join('、')}</p>}
+                            {evidence.reason && <p className="text-ink-muted">{evidence.reason}</p>}
+                            {!isPrimary && !evidence.pending.length && <p className="text-ink-muted">背景材料，未计入覆盖率</p>}
+                          </div>
+                        )}
                         {village.images
                           .map((img, imgIdx) => ({ img, imgIdx }))
                           .filter(({ img }) => img.subject?.trim() === f.item.trim())
@@ -890,12 +945,12 @@ export const VillageDetailPage: React.FC = () => {
                     辈分排序（字辈 / 派行）
                   </button>
                 </h3>
-                {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
+                {poemChars.length > 0 ? (
                   <div className="print-hidden flex flex-wrap items-center gap-1.5">
                     <button
                       type="button"
                       onClick={() => {
-                        setCalcChar('');
+                        setCalcIndex(undefined);
                         setCalcOpen(true);
                       }}
                       className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-[11px] font-semibold text-white shadow-sm transition hover:opacity-95"
@@ -904,11 +959,11 @@ export const VillageDetailPage: React.FC = () => {
                       <span>排辈计算 & 字辈卡</span>
                     </button>
                     <Link
-                      to={`/lineage?poem=${encodeURIComponent(village.lineage.generationPoem.join(''))}&from=${encodeURIComponent(village.name)}#lineage-poem`}
+                      to={`/lineage?poem=${encodeURIComponent(poemChars.join(''))}&from=${encodeURIComponent(village.name)}#lineage-poem`}
                       className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
                     >
                       <Users className="h-3 w-3 shrink-0" />
-                      <span>比对全国同宗</span>
+                      <span>比对全国字辈</span>
                       <ArrowRight className="h-3 w-3 shrink-0" />
                     </Link>
                   </div>
@@ -917,23 +972,23 @@ export const VillageDetailPage: React.FC = () => {
                 )}
               </div>
 
-              {village.lineage.generationPoem && village.lineage.generationPoem.length > 0 ? (
+              {poemChars.length > 0 ? (
                 <>
                   <div className="mt-3 flex flex-wrap gap-2">
-                    {village.lineage.generationPoem.map((char, i) => (
+                    {poemChars.map((char, i) => (
                       <button
                         key={`${char}-${i}`}
                         type="button"
                         onClick={() => {
-                          setCalcChar(char);
+                          setCalcIndex(i);
                           setCalcOpen(true);
                         }}
                         title={`点击「${char}」字辈测算上下五代称谓并生成专属字辈卡`}
                         className="flex min-w-[46px] flex-col items-center justify-center rounded-lg border border-borderc bg-surface px-2 py-1.5 shadow-sm transition hover:-translate-y-0.5 hover:border-accent hover:bg-accent-soft/60"
                       >
                         <span className="text-[10px] leading-tight text-ink-muted">
-                          {village.lineage.poemStartGeneration
-                            ? `${village.lineage.poemStartGeneration + i}世`
+                          {generationAt(village.lineage.poemStartGeneration, i)
+                            ? `${generationAt(village.lineage.poemStartGeneration, i)}世`
                             : `第${i + 1}字`}
                         </span>
                         <span className="mt-0.5 font-serif text-base font-bold leading-none text-ink">{char}</span>
@@ -941,7 +996,7 @@ export const VillageDetailPage: React.FC = () => {
                     ))}
                   </div>
                   <p className="print-hidden mt-2 text-[11px] text-ink-muted">
-                    提示：点击任意字辈方格，即可测算上下五代辈分称谓并生成「太原堂 · 温氏字辈卡」海报。
+                    提示：点击任意字辈方格，即可测算上下五代辈分称谓并生成「温氏字辈卡」海报。
                   </p>
                 </>
               ) : (
@@ -1227,7 +1282,7 @@ export const VillageDetailPage: React.FC = () => {
             open={calcOpen}
             onClose={() => setCalcOpen(false)}
             initialVillage={village}
-            initialChar={calcChar}
+            initialIndex={calcIndex}
           />
         </Suspense>
       )}

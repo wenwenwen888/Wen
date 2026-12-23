@@ -1,3 +1,4 @@
+import { navigationLabel } from '../navigation.js';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Compass,
@@ -161,7 +162,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
               : [113.45, 23.2];
 
         const map = new AMap.Map(mapContainerRef.current, {
-          zoom: focusVillage ? 16 : isWideNational ? 4.3 : 7.5,
+          zoom: focusVillage ? (buildAmapNavigationUrl(focusVillage) ? 16 : 12) : isWideNational ? 4.3 : 7.5,
           center,
           dragEnable: roamEnabled,
           scrollWheel: roamEnabled,
@@ -182,8 +183,8 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
 
         const openVillageInfo = (v: Village, pos: unknown) => {
           const city = getVillageCity(v);
-          const markerUrl = buildAmapMarkerUrl(v.coordinates.lng, v.coordinates.lat, v.name);
-          const navUrl = buildAmapNavigationUrl(v.coordinates.lng, v.coordinates.lat, v.name);
+          const markerUrl = buildAmapMarkerUrl(v);
+          const navUrl = buildAmapNavigationUrl(v);
           const html = `
             <div style="font-family:system-ui;min-width:210px;max-width:260px;padding:2px 4px;">
               <div style="font-weight:700;font-size:14px;color:#1a2326;">${v.name}</div>
@@ -191,7 +192,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
               <div style="font-size:11px;color:#1d5456;margin-top:4px;">${v.ancestralHall.shrineName || v.ancestralHall.hallName}</div>
               <div style="font-size:11px;color:#7a6a58;margin-top:2px;">坐标：${v.coordinates.lng.toFixed(4)}°E, ${v.coordinates.lat.toFixed(4)}°N</div>
               <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
-                ${v.coordinates.precision === 'exact' ? `<a href="${navUrl}" target="_blank" rel="noopener noreferrer" style="background:#1d5456;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德导航到村口 ↗</a>` : '区域参考点，非村口'}
+                ${navUrl ? `<a href="${navUrl}" target="_blank" rel="noopener noreferrer" style="background:#1d5456;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德导航到村口 ↗</a>` : navigationLabel(v.coordinates)}
                 <a href="${markerUrl}" target="_blank" rel="noopener noreferrer" style="border:1px solid #cbd2c6;color:#1a2326;padding:4px 8px;border-radius:6px;font-size:11px;text-decoration:none;">高德打开 ↗</a>
               </div>
             </div>
@@ -309,16 +310,14 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
     setShowKeyForm(false);
   };
 
-  // 无 Key 或加载报错时：提供“零 Key 直达高德精准村口”体验 + 一键配置 Key 入口
+  const route = buildAmapNavigationUrl(focusVillage);
   if (!apiKey || sdkStatus === 'error') {
-    const precisionLabel = (p?: string) =>
-      p === 'exact' ? '精确村口/宗祠坐标' : p === 'town' ? '镇街级近似坐标' : '区县级近似坐标';
 
     return (
       <div className="rounded-xl bg-canvas/80 p-3.5 sm:p-5">
         {sdkStatus === 'error' && (
           <div className="mb-3 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900">
-            站内高德图层未能加载（{sdkError}），已自动切换为免 Key 直达高德精准村口模式。
+            站内高德图层未能加载（{sdkError}），已自动切换为高德地图外链模式。
           </div>
         )}
 
@@ -328,7 +327,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
               <div>
                 <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent">
                   <Satellite className="h-3.5 w-3.5" />
-                  <span>{focusVillage.coordinates.precision === 'exact' ? '高德精准村口定位与一键导航' : '区域参考点，非村口'}</span>
+                  <span>{navigationLabel(focusVillage.coordinates)}</span>
                 </div>
                 <div className="mt-1 font-serif text-base font-bold text-ink">
                   {focusVillage.name}
@@ -338,8 +337,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                 </div>
                 <div className="mt-1 text-xs text-ink-muted">
                   经纬度：{focusVillage.coordinates.lng.toFixed(4)}°E,{' '}
-                  {focusVillage.coordinates.lat.toFixed(4)}°N（
-                  {precisionLabel(focusVillage.coordinates.precision)}）
+                  {focusVillage.coordinates.lat.toFixed(4)}°N
                 </div>
                 {focusVillage.coordinates.note && (
                   <div className="mt-0.5 text-[11px] text-accent-secondary">
@@ -351,11 +349,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
 
             <div className="grid gap-2 sm:grid-cols-2">
               <a
-                href={buildAmapMarkerUrl(
-                  focusVillage.coordinates.lng,
-                  focusVillage.coordinates.lat,
-                  focusVillage.name
-                )}
+                href={buildAmapMarkerUrl(focusVillage)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-accent px-3.5 py-2.5 text-xs font-medium text-white shadow-sm transition hover:opacity-95"
@@ -364,12 +358,8 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                 <span>高德地图查看位置</span>
                 <ExternalLink className="h-3 w-3" />
               </a>
-              {focusVillage.coordinates.precision === 'exact' && <a
-                href={buildAmapNavigationUrl(
-                  focusVillage.coordinates.lng,
-                  focusVillage.coordinates.lat,
-                  focusVillage.name
-                )}
+              {route && <a
+                href={route}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-accent bg-surface px-3.5 py-2.5 text-xs font-medium text-accent transition hover:bg-accent-soft"
@@ -389,7 +379,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                   <span>高德地图快速查看（免 Key 即刻可用）</span>
                 </div>
                 <p className="mt-1 text-xs text-ink-muted">
-                  镇街和区县参考点不代表村口。点击可在高德地图查看位置；若配置免费高德
+                  仅已核实的村口提供路线导航。点击可在高德地图查看位置；若配置免费高德
                   Web JS Key，还可直接在本页嵌入可交互卫星地图。
                 </p>
               </div>
@@ -425,13 +415,13 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                   </div>
                   <div className="mt-2.5 flex items-center gap-1.5">
                     <a
-                      href={buildAmapMarkerUrl(v.coordinates.lng, v.coordinates.lat, v.name)}
+                      href={buildAmapMarkerUrl(v)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex flex-1 items-center justify-center gap-1 rounded-md bg-accent px-2 py-1.5 text-[11px] font-medium text-white hover:opacity-95"
                     >
                       <Compass className="h-3 w-3" />
-                      <span>{v.coordinates.precision === 'exact' ? '高德看村口' : '高德看区域'} ↗</span>
+                      <span>{navigationLabel(v.coordinates)} ↗</span>
                     </a>
                     {onSelectVillage && (
                       <button
@@ -448,7 +438,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             </div>
             {mappedVillages.length > 12 && (
               <p className="mt-3 text-center text-[11px] text-ink-muted">
-                当前筛选共 {mappedVillages.length} 处村落，以上展示前 12 处快捷入口；可按地市或区县缩小范围，或点入任意村落详情页一键高德导航。
+                当前筛选共 {mappedVillages.length} 处村落，以上展示前 12 处快捷入口；可按地市或区县缩小范围，或进入村落详情页核对坐标依据。
               </p>
             )}
           </div>
@@ -540,7 +530,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
 
       {sdkStatus === 'loading' && (
         <div className="absolute inset-0 z-20 flex items-center justify-center bg-canvas/80 text-xs text-ink-muted backdrop-blur-sm">
-          正在加载高德精准村口卫星图...
+          正在加载高德卫星图...
         </div>
       )}
 
@@ -554,7 +544,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
           }`}
         >
           <Satellite className="h-3 w-3" />
-          <span>卫星村口</span>
+          <span>卫星地图</span>
         </button>
         <button
           type="button"
@@ -570,13 +560,9 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
 
       {/* 右上角快捷：单村高德直达（站点环境变量已配置 Key 时绝不暴露设置与密钥表单） */}
       <div className="absolute right-2.5 top-2.5 z-10 flex items-center gap-1">
-        {focusVillage?.coordinates.precision === 'exact' && (
+        {route && (
           <a
-            href={buildAmapNavigationUrl(
-              focusVillage.coordinates.lng,
-              focusVillage.coordinates.lat,
-              focusVillage.name
-            )}
+            href={route}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 rounded-lg bg-accent px-2.5 py-1.5 text-[11px] font-medium text-white shadow-sm hover:opacity-95"

@@ -1,3 +1,4 @@
+import { hallEvidence } from './utils/hallEvidence.js'
 // 仅衡量材料覆盖，未核线索、二手转引、目录、口述和 AI 示意图不作为直接证据。
 export const topics = ['村名区划','温姓居住','宗祠','迁徙','世系','字辈','实拍或原件']
 
@@ -23,6 +24,50 @@ const pendingRe = /待核|待考|待查|待辨|待实地|待补|待复核|二手
 const localPrimaryRe = /族谱原页书影已核|宗亲实拍与文献已核|宗亲实拍已核|宗亲文献实录/
 const verifiedRe = /已核原文|已核实|已核政务|已核官方|已核志书|已核文献|已核权威|已核保护名录|已核在册|已核双官方|已核两源|已核多源|已核交叉|已核村名表|已核现况|已核村情|已核点位|已核区划|已核官媒|已核报道|公开网页核证|公开资料核证|公开资料有据|政府公开文件|政府公开信息|公开工程文件|官方\/政务公开核证|政务公开核证|区划已核|地图与地名库核证|工程与区划互证|地名实证|族谱原页书影已核|宗亲实拍与文献已核|宗亲实拍已核|宗亲文献实录/
 
+export function isOriginalArtifact(m) {
+  return ['public_photo','historical_doc'].includes(m.kind) && !m.regionalFallback &&
+    !!(m.source?.trim() && m.caption?.trim() && m.url) && !m.url.startsWith('/images/ai/') &&
+    !/镇域参考|乡域参考|区域参考|所在区域地貌|非本村|非该村|示意图/.test(m.caption)
+}
+
+// A historical account of settlement does not establish current residence.
+function residenceLimit(f) {
+  if (/补贴|登记地|耕地地力/.test(f.item) || /仅用于核对登记地/.test(f.detail))
+    return '农业登记不能确认居住'
+  if (/聚居背景|人口规模背景|镇情核实|全县概况/.test(f.item) || /全乡|全镇|全县|镇情简介/.test(f.detail))
+    return '区域统计不能确认本村居住'
+  if (/不以地名|需村志|不能据此|未能确认|无法确认|尚无|未见|待核实居住|无温姓/.test(f.detail))
+    return '材料未确认居住'
+  if (/^(?:相传|传说|据说|据传)|地名来源于温氏|报道转引/.test(f.detail))
+    return '传说、转引或命名缘由仍需本村材料佐证'
+  if (!/温/.test(f.detail) ||
+      !/居住|聚居|定居|居多|大部分人姓温|多数人姓温|迁移至此|立屯|建屯|开居|宗族聚落|住户|住有|居于|居此|原居民|村民|世居|落户|安家|迁入|迁来|迁居|迁至|迁此|建村|立村|开基|开村|主姓|大姓|为主|户籍|温姓.{0,8}\d+户/.test(f.detail))
+    return '仅凭姓氏、人物或地名不能确认居住'
+  return ''
+}
+
+export function findingEvidence(v, f) {
+  const status = f.status || ''
+  const local = localPrimaryRe.test(status) && (v.images || []).some(isOriginalArtifact)
+  const eligible = !!(f.detail?.trim() && f.source?.trim() && !pendingRe.test(status) &&
+    !/口述/.test(f.source) && verifiedRe.test(status) && (/^https?:\/\//.test(f.url || '') || local))
+  const complete = [], pending = []
+  let reason = ''
+  topicMatchers.forEach((match, i) => {
+    if (!match(f) || !f.detail?.trim()) return
+    if (i === 1) reason = residenceLimit(f)
+    if (eligible && !(i === 1 && reason)) complete.push(topics[i])
+    else pending.push(topics[i])
+  })
+  return {complete, pending, reason}
+}
+
+// Public status only. Never overwrite the archival reviewer's decision.
+export function evidenceStatus(cov) {
+  if (cov.complete.includes('温姓居住')) return 'verified'
+  return cov.complete.length ? 'partial' : 'clue'
+}
+
 export function coverage(v) {
   if (v && '_cov' in v && !v._detailLoaded) {
     if (v._cov === null) return { score: null, missing: [], pending: [], complete: [] }
@@ -39,27 +84,14 @@ export function coverage(v) {
   }
   if (['普查入口','文物线索'].includes(v.auditGroup))
     return {score:null,missing:[],pending:[],complete:[]}
-  const hasOriginalArtifact = (v.images||[]).some(m=>['public_photo','historical_doc'].includes(m.kind) &&
-    m.source?.trim() && m.caption?.trim() && m.url && !m.url.startsWith('/images/ai/'))
-  const missing=[],pending=[],complete=[]
-  for(const [i,topic] of topics.entries()){
-    if(i===6){
-      ;(hasOriginalArtifact?complete:missing).push(topic)
-      continue
-    }
-    const rows=(v.findings||[]).filter(topicMatchers[i])
-    const supported=rows.some(f=>{
-      const status=f.status||''
-      const source=f.source||''
-      const hasUrl=/^https?:\/\//.test(f.url||'')
-      const hasLocalArtifactEvidence=hasOriginalArtifact && localPrimaryRe.test(status)
-      return !pendingRe.test(status) && !/口述/.test(source) && verifiedRe.test(status) &&
-        (hasUrl || hasLocalArtifactEvidence) && (f.detail||'').trim().length>0
-    })
-    const lead=rows.some(f=>(f.detail||'').trim() && (/口述/.test(f.source||'') ||
-      pendingRe.test(f.status||'') || (!f.url && verifiedRe.test(f.status||''))))
-    if(supported)complete.push(topic)
-    else if(lead)pending.push(topic)
+  const rows = (v.findings || []).map(f => findingEvidence(v, f))
+  const missing = [], pending = [], complete = []
+  for (const topic of topics) {
+    const supported = topic === '实拍或原件'
+      ? (v.images || []).some(isOriginalArtifact)
+      : rows.some(row => row.complete.includes(topic))
+    if (supported) complete.push(topic)
+    else if (rows.some(row => row.pending.includes(topic))) pending.push(topic)
     else missing.push(topic)
   }
   return {score: Math.round(100*complete.length/topics.length),missing,pending,complete}
@@ -67,12 +99,13 @@ export function coverage(v) {
 
 // 仅按已录祠名与人物同名提供检索提示，不据此构造祖先关系。
 export function hallMatches(v,people){
-  const hall=v.ancestralHall?.shrineName||v.ancestralHall?.hallName||''
+  const hall=hallEvidence(v.ancestralHall).shrineName
   return people.filter(p=>p.name.length>=3 && hall.includes(p.name.replace(/公$/,'')+'温公祠'))
 }
 export function relatedRecords(v,all,people){
-  const ids = new Set(hallMatches(v,people).map(p=>p.id))
+  const linked = new Set(hallMatches(v,people).map(p=>p.villageId))
+  const local = people.filter(p=>p.villageId===v.id)
+  if (!linked.size && !local.length) return []
   return all.filter(other=>other.id!==v.id && (
-    people.some(p=>p.villageId===other.id && ids.has(p.id)) ||
-    hallMatches(other,people).some(p=>p.villageId===v.id)))
+    linked.has(other.id) || (local.length && hallMatches(other,local).length)))
 }

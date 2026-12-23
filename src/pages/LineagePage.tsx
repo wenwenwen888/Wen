@@ -1,3 +1,5 @@
+import { flattenPoemChars, generationAt } from '../utils/poemEvidence.js';
+import { hallEvidence } from '../utils/hallEvidence.js';
 import { NingduGenealogy } from '../components/NingduGenealogy';
 import { FamilyTree } from '../components/FamilyTree';
 import { findSharedPoemRuns, normalizeText, poemIndex } from '../search.js';
@@ -61,7 +63,7 @@ export const LineagePage: React.FC = () => {
   useDocumentMeta({
     title: '全国迁徙脉络、实证世系树与字辈反查',
     description:
-      '浏览全国温氏迁徙关系图谱、万一郎—新丰—清远与盛唐三公等交互式世系树图、宁都四房考证及跨省同宗字辈智能反查。',
+      '浏览全国温氏迁徙关系图谱、万一郎—新丰—清远与盛唐三公等交互式世系树图、宁都四房考证及跨省字辈反查。',
     canonicalPath: '/lineage',
   });
   const [searchParams] = useSearchParams();
@@ -612,17 +614,17 @@ export const LineagePage: React.FC = () => {
       if (poemProvince !== '全部' && (v.regionPath?.[0] || '') !== poemProvince) return false;
       if (!query) return true;
       return (
-        poemIndex(v.lineage.generationPoem, query) >= 0 ||
+        poemIndex(flattenPoemChars(v.lineage.generationPoem), query) >= 0 ||
         normalizeText(v.name).includes(query) ||
         normalizeText(v.regionPath?.join('') || '').includes(query) ||
-        normalizeText(v.ancestralHall?.hallName || '').includes(query) ||
-        normalizeText(v.ancestralHall?.shrineName || '').includes(query) ||
+        normalizeText(hallEvidence(v.ancestralHall).hallName).includes(query) ||
+        normalizeText(hallEvidence(v.ancestralHall).shrineName).includes(query) ||
         normalizeText(v.lineage?.founder || '').includes(query)
       );
     });
   }, [allVillagesWithPoem, poemProvince, query]);
 
-  // 跨省同宗智能比对：基于输入字辈（或选定村落字辈）检索全国连续子串重合（>=2字）或单字精确命中
+  // 跨省字辈比对：基于输入字辈（或选定村落字辈）检索全国连续子串重合（>=2字）或单字精确命中
   const kinshipMatches = useMemo(() => {
     if (!query) return [];
     const results: Array<{
@@ -635,7 +637,7 @@ export const LineagePage: React.FC = () => {
     }> = [];
 
     for (const v of allVillagesWithPoem) {
-      const poem = v.lineage.generationPoem || [];
+      const poem = flattenPoemChars(v.lineage.generationPoem);
       const exactIndex = poemIndex(poem, query);
       const runs =
         exactIndex >= 0
@@ -645,8 +647,8 @@ export const LineagePage: React.FC = () => {
             : [];
       const hallOrFounderHit =
         query.length >= 2 &&
-        (normalizeText(v.ancestralHall?.shrineName || '').includes(query) ||
-          normalizeText(v.ancestralHall?.hallName || '').includes(query) ||
+        (normalizeText(hallEvidence(v.ancestralHall).shrineName).includes(query) ||
+          normalizeText(hallEvidence(v.ancestralHall).hallName).includes(query) ||
           normalizeText(v.lineage?.founder || '').includes(query));
 
       if (exactIndex >= 0 || runs.length > 0 || hallOrFounderHit) {
@@ -686,9 +688,9 @@ export const LineagePage: React.FC = () => {
       return (
         poemIndex(bPoem, query) >= 0 ||
         normalizeText(b.name).includes(query) ||
-        normalizeText(b.hallName || '').includes(query) ||
+        normalizeText(hallEvidence(b).hallName).includes(query) ||
         normalizeText(b.baseAncestor || '').includes(query) ||
-        villages.some((v) => v.lineage.branchId === b.id && poemIndex(v.lineage.generationPoem, query) >= 0)
+        villages.some((v) => v.lineage.branchId === b.id && poemIndex(flattenPoemChars(v.lineage.generationPoem), query) >= 0)
       );
     }
     return onlyWithPoem ? bPoem.length > 0 : true;
@@ -799,7 +801,7 @@ export const LineagePage: React.FC = () => {
           温氏迁徙脉络图谱与辈分字辈反查
         </h1>
         <p className="mt-1.5 text-xs text-ink-muted sm:text-sm">
-          包含温氏三千年跨朝代动态地理演进地图、440 节点迁徙关系网络、145 位实证先祖世系树与 403 村字辈派行排辈计算器。
+          包含温氏三千年跨朝代动态地理演进地图、{lineageData.graphNodes.length} 节点迁徙关系网络、先祖世系树与字辈派行计算器。
         </p>
 
         {/* 0. 跨朝代「温氏三千年迁徙动态演进地图」 */}
@@ -1288,7 +1290,7 @@ export const LineagePage: React.FC = () => {
         </section>
         <FamilyTree />
         <NingduGenealogy />
-        {/* 2. 全国字辈反查与跨省同宗智能比对中心 */}
+        {/* 2. 全国字辈反查与跨省字辈比对中心 */}
         <section
           id="lineage-poem"
           className="anchor-section exhibit-card mt-6 rounded-2xl p-4 sm:mt-8 sm:p-6 lg:p-7"
@@ -1297,11 +1299,12 @@ export const LineagePage: React.FC = () => {
             <div>
               <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-ink sm:text-xl">
                 <Sparkles className="h-5 w-5 text-accent" />
-                <span>全国跨省字辈反查与同宗智能比对库</span>
+                <span>全国字辈反查与跨省比对</span>
               </h2>
               <p className="mt-1 text-xs text-ink-muted">
                 全库已收录 <strong className="text-ink">{allVillagesWithPoem.length}</strong> 处村落字辈、
-                <strong className="text-ink">{totalBranchesWithPoem}</strong> 套支脉派行（覆盖 {poemProvinceStats.length} 个省级行政区）。支持繁简体检索、连续字辈跨省同宗比对与堂号始祖反查。
+                <strong className="text-ink">{totalBranchesWithPoem}</strong> 套支脉派行（覆盖 {poemProvinceStats.length} 个省级行政区）。支持繁简体检索、连续字辈跨省比对与堂号始祖反查。
+                <Link className="inline-block py-2 text-accent underline" to="/roots" state={{poem:poemQuery}}>继续寻根并生成报告 →</Link>
               </p>
             </div>
 
@@ -1359,7 +1362,7 @@ export const LineagePage: React.FC = () => {
             >
               <Users className="h-3.5 w-3.5 shrink-0" />
               <span>
-                跨省同宗智能比对{query ? `（命中 ${kinshipMatches.length} 村）` : ''}
+                跨省字辈比对{query ? `（命中 ${kinshipMatches.length} 村）` : ''}
               </span>
             </button>
             <button
@@ -1497,12 +1500,14 @@ export const LineagePage: React.FC = () => {
 
               {filteredVillagePoems.length === 0 ? (
                 <div className="mt-4 rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
-                  暂未在村档字辈库中匹配到「{poemQuery}」。可切换到「跨省同宗智能比对」按连续子串模糊比对，或缩短字数重试。
+                  暂未在村档字辈库中匹配到「{poemQuery}」。可切换到「跨省字辈比对」按连续子串模糊比对，或缩短字数重试。
                 </div>
               ) : (
                 <div className="mt-4 grid gap-3.5 md:grid-cols-2">
                   {filteredVillagePoems.slice(0, villagePoemLimit).map((v) => {
-                    const chars = v.lineage.generationPoem!;
+                    const chars = flattenPoemChars(v.lineage.generationPoem);
+                    const { hallName, shrineName } = hallEvidence(v.ancestralHall);
+                    const first = generationAt(v.lineage.poemStartGeneration);
                     const start = poemIndex(chars, query);
                     const provShort = (v.regionPath?.[0] || '').replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '');
                     return (
@@ -1524,7 +1529,7 @@ export const LineagePage: React.FC = () => {
                               </p>
                             </div>
                             <span className="max-w-full break-words rounded bg-surface px-2 py-0.5 text-[11px] font-medium text-accent">
-                              {v.ancestralHall?.shrineName || v.ancestralHall?.hallName || '太原堂'}
+                              {[hallName, shrineName, first && '第' + first + '世起排'].filter(Boolean).join(' · ') || '起排世次待核'}
                             </span>
                           </div>
 
@@ -1555,7 +1560,7 @@ export const LineagePage: React.FC = () => {
                           </div>
 
                           {v.lineage.generationPoemNote && (
-                            <p className="mt-2 line-clamp-2 text-[11px] leading-relaxed text-ink-muted">
+                            <p className="mt-2 text-[11px] leading-relaxed text-ink-muted">
                               {v.lineage.generationPoemNote}
                             </p>
                           )}
@@ -1581,7 +1586,7 @@ export const LineagePage: React.FC = () => {
                             className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
                           >
                             <Users className="h-3 w-3 shrink-0" />
-                            <span>以此字辈找全国同宗</span>
+                            <span>以此字辈找相似村落</span>
                           </button>
                           <Link
                             to={`/villages/${v.id}#sec-poem`}
@@ -1611,7 +1616,7 @@ export const LineagePage: React.FC = () => {
             </div>
           )}
 
-          {/* 模式 2：跨省同宗智能比对 */}
+          {/* 模式 2：跨省字辈比对 */}
           {poemTab === 'kinship' && (
             <div className="mt-4">
               {!query ? (
@@ -1619,7 +1624,7 @@ export const LineagePage: React.FC = () => {
                   <Users className="mx-auto h-7 w-7 text-accent/70" />
                   <p className="mt-2 font-serif text-sm font-bold text-ink">输入您家族的 2 个及以上连续辈分字，自动比对全国 34 省温氏村落</p>
                   <p className="mt-1 text-xs text-ink-muted">
-                    也支持输入堂号/开基祖（如「三公堂」「六龙堂」「温九郎」），或点击上方常用字辈、任意村落的「以此字辈找全国同宗」。
+                    也支持输入堂号/开基祖（如「三公堂」「六龙堂」「温九郎」），或点击上方常用字辈、任意村落的「以此字辈找相似村落」。
                   </p>
                 </div>
               ) : kinshipMatches.length === 0 ? (
@@ -1655,7 +1660,8 @@ export const LineagePage: React.FC = () => {
                   {/* 比对结果列表 */}
                   <div className="grid gap-3.5 md:grid-cols-2">
                     {kinshipMatches.slice(0, 36).map(({ village: v, exactIndex, runs, hallOrFounderHit }) => {
-                      const chars = v.lineage.generationPoem || [];
+                      const chars = flattenPoemChars(v.lineage.generationPoem);
+                      const { hallName, shrineName } = hallEvidence(v.ancestralHall);
                       const highlightIndices = new Set<number>();
                       for (const r of runs) {
                         for (let k = r.indexInB; k < r.indexInB + r.length; k++) highlightIndices.add(k);
@@ -1703,8 +1709,7 @@ export const LineagePage: React.FC = () => {
 
                           <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-ink-muted">
                             <span>
-                              堂号：{v.ancestralHall?.shrineName || v.ancestralHall?.hallName || '太原堂'}
-                              {v.lineage?.founder ? ` · 始祖：${v.lineage.founder}` : ''}
+                              {[hallName && '堂号：' + hallName, shrineName && '宗祠：' + shrineName, v.lineage?.founder && '先祖：' + v.lineage.founder].filter(Boolean).join(' · ')}
                             </span>
                             <Link
                               to={`/villages/${v.id}#sec-poem`}
@@ -1728,7 +1733,7 @@ export const LineagePage: React.FC = () => {
             <div className="mt-5 space-y-4 sm:mt-6 sm:space-y-5">
               {matchedBranches.length === 0 ? (
                 <div className="rounded-xl border border-dashed border-borderc bg-canvas p-6 text-center text-sm text-ink-muted">
-                  暂未在支脉字辈库中匹配到「{poemQuery}」。可切换到「村档字辈库」或「跨省同宗智能比对」。
+                  暂未在支脉字辈库中匹配到「{poemQuery}」。可切换到「村档字辈库」或「跨省字辈比对」。
                 </div>
               ) : (
                 displayedBranches.map((branch) => {
@@ -1737,7 +1742,7 @@ export const LineagePage: React.FC = () => {
                   const relatedVillages = villages.filter(
                     (v) =>
                       v.lineage.branchId === branch.id &&
-                      (!query || poemIndex(v.lineage.generationPoem, query) >= 0)
+                      (!query || poemIndex(flattenPoemChars(v.lineage.generationPoem), query) >= 0)
                   );
                   return (
                     <div
@@ -1756,7 +1761,7 @@ export const LineagePage: React.FC = () => {
                           </h3>
                         </div>
                         <span className="rounded bg-surface px-2.5 py-0.5 text-xs font-medium text-accent">
-                          堂号：{branch.hallName}
+                          堂号：{hallEvidence(branch).hallName || '待核'}
                         </span>
                       </div>
 
@@ -1796,7 +1801,7 @@ export const LineagePage: React.FC = () => {
                               className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
                             >
                               <Users className="h-3 w-3 shrink-0" />
-                              <span>跨省比对同宗村落</span>
+                              <span>跨省比对字辈</span>
                             </button>
                           </div>
                         </div>

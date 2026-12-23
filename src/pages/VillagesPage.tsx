@@ -1,5 +1,8 @@
+import { directoryParams, groupMatches, compareSelection } from '../utils/directory.js';
+import { CompareVillages } from '../components/CompareVillages';
+import { hallEvidence } from '../utils/hallEvidence.js';
 import peopleDb from '../../data/people/people.json';
-import { coverage, hallMatches } from '../coverage.js';
+import { coverage } from '../coverage.js';
 import { matchesPerson, normalizeText, poemIndex } from '../search.js';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
@@ -11,6 +14,7 @@ import {
   ChevronDown,
   ChevronUp,
   Compass,
+  Clock,
   FilePlus2,
   Filter,
   Landmark,
@@ -40,14 +44,17 @@ import type { Village } from '../types/wen';
 
 type ViewMode = 'split' | 'map' | 'list';
 type MapEngine = 'offline' | 'amap';
-type FeatureFilter = '' | 'favorites' | 'real_photo' | 'poem' | 'hall' | 'high_cov' | 'people';
+type FeatureFilter = '' | 'recent' | 'favorites' | 'real_photo' | 'poem' | 'hall' | 'hall_name' | 'hall_clue' | 'high_cov' | 'people';
 type SortBy = 'default' | 'coverage_desc' | 'findings_desc' | 'real_first';
 
 const FEATURE_LABELS: Record<Exclude<FeatureFilter, ''>, string> = {
+  recent: '最近浏览',
   favorites: '我的收藏',
   real_photo: '有公版实拍/原件',
   poem: '有字辈派行',
-  hall: '有专属宗祠',
+  hall: '有宗祠名称',
+  hall_name: '有堂号',
+  hall_clue: '另有宗祠材料',
   high_cov: '高丰度（≥43%）',
   people: '关联实证人物',
 };
@@ -73,16 +80,15 @@ export const VillagesPage: React.FC = () => {
     void ensureLineageLoaded();
   }, [ensureRegionsLoaded, ensureLineageLoaded]);
 
-  const initialDistrict = searchParams.get('district') || '';
-  const initialCity = searchParams.get('city') || '';
-
-  const [selectedProvince, setSelectedProvince] = useState(searchParams.get('province') || '');
+  const read = (key: string) => searchParams.get(key) || '';
+  const update = (values: Record<string,string>, keepPage = false) => {
+    setSearchParams(directoryParams(searchParams,values,keepPage), {replace:true});
+  };
+  const field = (key: string) => (value: string) => update({[key]:value});
+  const selectedProvince = read('province'), selectedCity = read('city'), selectedDistrict = read('district');
   const villages = useMemo(() => selectedProvince
     ? allVillages.filter(v => v.regionPath[0] === selectedProvince)
     : allVillages, [selectedProvince, allVillages]);
-  const [selectedCity, setSelectedCity] = useState(initialCity);
-  const [selectedDistrict, setSelectedDistrict] = useState(initialDistrict);
-
   const seoPlace = [selectedProvince, selectedCity, selectedDistrict]
     .filter((s, i, a) => Boolean(s) && s !== a[i - 1])
     .join('');
@@ -90,35 +96,29 @@ export const VillagesPage: React.FC = () => {
     title: seoPlace ? `${seoPlace}温姓村落名录与地图` : '全国温姓村落名录与群落地图',
     description: seoPlace
       ? `查阅${seoPlace}温姓聚居村落、宗祠堂号、世系字辈与地方志史料。`
-      : `按省/市/县/镇逐级筛选全国 34 省 ${allVillages.length || 2664} 座温姓聚居村落，支持地图定位、宗祠与字辈检索。`,
+      : `按省/市/县/镇逐级筛选全国 34 省温姓村落档案，支持地图定位、宗祠与字辈检索。`,
     canonicalPath: selectedProvince
       ? `/villages?province=${encodeURIComponent(selectedProvince)}`
       : '/villages',
   });
-  const [selectedTown, setSelectedTown] = useState('');
-  const [selectedVillageId, setSelectedVillageId] = useState('');
-  const [selectedBranch, setSelectedBranch] = useState(searchParams.get('branch') || '');
-  const [auditGroup, setAuditGroup] = useState('');
-  const [selectedStatus, setSelectedStatus] = useState('');
-  const [selectedDialect, setSelectedDialect] = useState('');
-  const [featureFilter, setFeatureFilter] = useState<FeatureFilter>(
-    () => (searchParams.get('feature') as FeatureFilter) || ''
-  );
-  const { favoriteIds } = useUserShelf();
+  const selectedTown = read('town'), setSelectedTown = field('town');
+  const selectedBranch = read('branch'), setSelectedBranch = field('branch');
+  const auditGroup = read('audit'), setAuditGroup = field('audit');
+  const selectedStatus = read('status'), setSelectedStatus = field('status');
+  const selectedDialect = read('dialect'), setSelectedDialect = field('dialect');
+  const featureFilter = (Object.prototype.hasOwnProperty.call(FEATURE_LABELS, read('feature')) ? read('feature') : '') as FeatureFilter;
+  const { favoriteIds, recentIds, toggleFavorite } = useUserShelf();
   const favoriteIdSet = useMemo(() => new Set(favoriteIds), [favoriteIds]);
-  useEffect(() => {
-    const paramFeature = (searchParams.get('feature') as FeatureFilter) || '';
-    if (paramFeature !== featureFilter) {
-      setFeatureFilter(paramFeature);
-    }
-  }, [searchParams, featureFilter]);
-  const [sortBy, setSortBy] = useState<SortBy>(() => {
-    const raw = searchParams.get('sort');
-    return raw === 'coverage_desc' || raw === 'findings_desc' || raw === 'real_first'
-      ? raw
-      : 'default';
-  });
-  const [query, setQuery] = useState(searchParams.get('q') || '');
+  const sortBy = (['coverage_desc','findings_desc','real_first'].includes(read('sort')) ? read('sort') : 'default') as SortBy;
+  const setSortBy = field('sort');
+  const query = read('q'), setQuery = (q:string) => update({q, fuzzy:''});
+  const showFuzzy = read('fuzzy') === '1';
+  const selected = [...new Set(read('compare').split(',').slice(0,3))].map(id => allVillages.find(v=>v.id===id))
+    .filter((v):v is Village => !!v).slice(0,3);
+  const compareIds = selected.map(v=>v.id);
+  const toggleCompare = (id:string) => update({compare:compareSelection(compareIds,id).join(',')},true);
+  const listState = {fromDirectory:true};
+  const ningdu = useMemo(()=>allVillages.filter(v=>v.district==='宁都县'),[allVillages]);
 
   // 预计算当前省/全国村落特征指标（快速支撑精选胶囊统计与多维排序）
   const personVillageIds = useMemo(() => {
@@ -137,23 +137,23 @@ export const VillagesPage: React.FC = () => {
         score: number;
         hasRealPhoto: boolean;
         hasPoem: boolean;
-        hasHall: boolean;
+        shrineName: string;
+        hallName: string;
+        hasHallClue: boolean;
         hasPerson: boolean;
         findingsCount: number;
       }
     >();
     for (const v of allVillages) {
       const cov = coverage(v);
-      const shrine = (v.ancestralHall?.shrineName || '').trim();
-      const hallName = (v.ancestralHall?.hallName || '').trim();
-      const hasHall =
-        (shrine.length > 0 && !/待核|待查|暂无/.test(shrine)) ||
-        (hallName.length > 0 && hallName !== '太原堂' && !/待核|待查|暂无/.test(hallName));
+      const { shrineName, hallName } = hallEvidence(v.ancestralHall);
       map.set(v.id, {
         score: cov.score ?? -1,
         hasRealPhoto: cov.complete.includes('实拍或原件'),
         hasPoem: Array.isArray(v.lineage?.generationPoem) && v.lineage.generationPoem.length > 0,
-        hasHall,
+        shrineName,
+        hallName,
+        hasHallClue: !shrineName && cov.complete.includes('宗祠'),
         hasPerson: personVillageIds.has(v.id),
         findingsCount: v._fc ?? v.findings?.length ?? 0,
       });
@@ -162,22 +162,26 @@ export const VillagesPage: React.FC = () => {
   }, [allVillages, personVillageIds]);
 
   const featureCounts = useMemo(() => {
-    const counts = { real_photo: 0, poem: 0, hall: 0, high_cov: 0, people: 0 };
+    const counts = { real_photo: 0, poem: 0, hall: 0, hall_name: 0, hall_clue: 0, high_cov: 0, people: 0 };
     for (const v of villages) {
       const m = villageMetaMap.get(v.id);
       if (!m) continue;
       if (m.hasRealPhoto) counts.real_photo++;
       if (m.hasPoem) counts.poem++;
-      if (m.hasHall) counts.hall++;
+      if (m.shrineName) counts.hall++;
+      if (m.hallName) counts.hall_name++;
+      if (m.hasHallClue) counts.hall_clue++;
       if (m.score >= 43) counts.high_cov++;
       if (m.hasPerson) counts.people++;
     }
     return counts;
   }, [villages, villageMetaMap]);
-  const [viewMode, setViewMode] = useState<ViewMode>('split');
-  const [mapEngine, setMapEngine] = useState<MapEngine>('offline');
+  const viewMode = (['list','map'].includes(read('view')) ? read('view') : 'split') as ViewMode;
+  const setViewMode = field('view');
+  const mapEngine: MapEngine = read('map')==='amap' ? 'amap' : 'offline';
+  const setMapEngine = field('map');
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
-  const [visibleCount, setVisibleCount] = useState(36);
+  const visibleCount = Math.max(36, Math.min(3600, parseInt(read('limit'),10)||36));
 
   const availableCities = useMemo(() => {
     return regionIndex.provinces
@@ -255,6 +259,7 @@ export const VillagesPage: React.FC = () => {
           { name: 'lineage.founder', weight: 1.6 },
           { name: 'lineage.branchName', weight: 1.2 },
           { name: 'ancestralHall.shrineName', weight: 1.8 },
+          { name: 'ancestralHall.hallName', weight: 1.2 },
           { name: 'findings.detail', weight: 1.6 },
           { name: 'tags', weight: 1.2 },
           { name: 'summary', weight: 0.9 },
@@ -263,35 +268,37 @@ export const VillagesPage: React.FC = () => {
     [villages]
   );
 
-  const filteredVillages = useMemo(() => {
-    let base: Village[] = villages;
-    const trimmed = normalizeText(query);
-    if (trimmed) {
-      const poemMatches = villages.filter(
-        (v) =>
-          hallMatches(v, peopleDb.people).some((p) => normalizeText(p.name).includes(trimmed)) ||
-          peopleDb.people.some(
-            (p) => (p.villageId === v.id || p.relatedVillageId === v.id) && matchesPerson(p, trimmed)
-          ) ||
-          poemIndex(v.lineage.generationPoem, trimmed) >= 0 ||
-          v.regionPath.some(s => normalizeText(s).includes(trimmed)) ||
-          v.aliases?.some(s => normalizeText(s).includes(trimmed)) ||
-          normalizeText(v.ancestralHall.shrineName).includes(trimmed) ||
-          v.findings?.some((f) => normalizeText(f.detail).includes(trimmed))
-      );
-      const fuseResults = fuse.search(trimmed).map((r) => r.item);
-      const mergedMap = new Map<string, Village>();
-      for (const v of [...poemMatches, ...fuseResults]) {
-        mergedMap.set(v.id, v);
-      }
-      base = Array.from(mergedMap.values());
+  const matches = useMemo(() => {
+    const term = normalizeText(query);
+    const hits = new Map<string,string>();
+    if (!term) return hits;
+    for (const v of villages) {
+      const has = (s?:string) => normalizeText(s).includes(term);
+      const hall = hallEvidence(v.ancestralHall);
+      const field = normalizeText(v.name)===term ? '村名精确' : has(v.name) ? '村名'
+        : v.aliases?.some(has) ? '别名' : poemIndex(v.lineage.generationPoem,term)>=0 ? '字辈'
+        : has(hall.shrineName) ? '祠名' : has(hall.hallName) ? '堂号'
+        : has(v.lineage.founder) || has(v.lineage.branchName) ? '先祖或支脉'
+        : v.regionPath.some(has) ? '地名' : has(v.summary) || v.findings?.some(f=>has(f.detail)) ? '资料'
+        : v.tags.some(has) ? '标签' : '';
+      if (field) hits.set(v.id,field);
     }
+    for (const p of peopleDb.people.filter(p=>matchesPerson(p,term))) {
+      for (const id of [p.villageId,p.relatedVillageId]) if (id && !hits.has(id)) hits.set(id,'人物');
+    }
+    for (const {item} of fuse.search(term)) if (!hits.has(item.id)) hits.set(item.id,'近似');
+    return hits;
+  }, [villages, fuse, query]);
 
+  const candidates = useMemo(() => {
+    const base = villages;
+    const searching = !!normalizeText(query);
     const filtered = base.filter((v) => {
       if (selectedCity && getVillageCity(v) !== selectedCity) return false;
       if (selectedDistrict && v.district !== selectedDistrict) return false;
       if (selectedTown && v.town !== selectedTown) return false;
-      if (selectedVillageId && v.id !== selectedVillageId) return false;
+      if (searching && !matches.has(v.id)) return false;
+      if (featureFilter==='recent' && !recentIds.includes(v.id)) return false;
       if (selectedBranch && v.lineage.branchId !== selectedBranch) return false;
       if (auditGroup && v.auditGroup !== auditGroup) return false;
       if (selectedStatus && v.verificationStatus !== selectedStatus) return false;
@@ -304,7 +311,9 @@ export const VillagesPage: React.FC = () => {
           if (!m) return false;
           if (featureFilter === 'real_photo' && !m.hasRealPhoto) return false;
           if (featureFilter === 'poem' && !m.hasPoem) return false;
-          if (featureFilter === 'hall' && !m.hasHall) return false;
+          if (featureFilter === 'hall' && !m.shrineName) return false;
+          if (featureFilter === 'hall_name' && !m.hallName) return false;
+          if (featureFilter === 'hall_clue' && !m.hasHallClue) return false;
           if (featureFilter === 'high_cov' && m.score < 43) return false;
           if (featureFilter === 'people' && !m.hasPerson) return false;
         }
@@ -313,8 +322,13 @@ export const VillagesPage: React.FC = () => {
     });
 
     if (sortBy === 'default') {
-      if (query.trim()) return filtered;
-      // 默认浏览态优先展示有实拍/原件、已核实、含字辈与高材料覆盖的精品村档
+      if (normalizeText(query)) {
+        const order = ['村名精确','村名','别名','字辈','祠名','堂号','先祖或支脉','人物','地名','标签','资料','近似'];
+        const rank = (v:Village) => order.indexOf(matches.get(v.id)||'');
+        return filtered.sort((a,b)=>rank(a)-rank(b));
+      }
+      if (featureFilter==='recent') return filtered.sort((a,b)=>recentIds.indexOf(a.id)-recentIds.indexOf(b.id));
+      // 默认浏览态优先展示有实拍/原件、有温姓居住记载、含字辈与高材料覆盖的精品村档
       return [...filtered].sort((a, b) => {
         const ma = villageMetaMap.get(a.id);
         const mb = villageMetaMap.get(b.id);
@@ -353,12 +367,11 @@ export const VillagesPage: React.FC = () => {
     });
   }, [
     villages,
-    fuse,
     query,
     selectedCity,
     selectedDistrict,
     selectedTown,
-    selectedVillageId,
+    matches, recentIds,
     selectedBranch,
     selectedDialect,
     auditGroup,
@@ -369,6 +382,8 @@ export const VillagesPage: React.FC = () => {
     villageMetaMap,
   ]);
 
+  const {direct,fuzzy,filteredVillages} = useMemo(()=>groupMatches(candidates,matches,showFuzzy),
+    [candidates, matches, showFuzzy]);
   const activeFilterCount = [
     selectedProvince,
     selectedCity,
@@ -382,57 +397,11 @@ export const VillagesPage: React.FC = () => {
     query.trim(),
   ].filter(Boolean).length;
 
-  const handleProvinceChange = (province: string) => {
-    setSelectedProvince(province);
-    setSelectedCity('');
-    setSelectedDistrict('');
-    setSelectedTown('');
-    setSelectedVillageId('');
-    setAuditGroup('');
-    setSelectedBranch('');
-    setSelectedDialect('');
-    setSearchParams({ ...(province ? {province} : {}), ...(query ? {q: query} : {}) }, { replace: true });
-  };
-
-  const handleCityChange = (city: string) => {
-    setAuditGroup('');
-    setSelectedCity(city);
-    setSelectedDistrict('');
-    setSelectedTown('');
-    setSelectedVillageId('');
-    const next = new URLSearchParams(searchParams);
-    if (city) next.set('city', city);
-    else next.delete('city');
-    next.delete('district');
-    setSearchParams(next, { replace: true });
-  };
-
-  const handleDistrictChange = (district: string) => {
-    setAuditGroup('');
-    setSelectedDistrict(district);
-    setSelectedTown('');
-    setSelectedVillageId('');
-    const next = new URLSearchParams(searchParams);
-    if (district) next.set('district', district);
-    else next.delete('district');
-    setSearchParams(next, { replace: true });
-  };
-
-  const resetAllFilters = () => {
-    setSelectedProvince('');
-    setSelectedCity('');
-    setSelectedDistrict('');
-    setSelectedTown('');
-    setSelectedVillageId('');
-    setSelectedBranch('');
-    setSelectedDialect('');
-    setAuditGroup('');
-    setSelectedStatus('');
-    setFeatureFilter('');
-    setSortBy('default');
-    setQuery('');
-    setSearchParams({}, { replace: true });
-  };
+  const handleDistrictChange = (district:string) => update({district,town:'',audit:''});
+  const handleCityChange = (city:string) => update({city,district:'',town:'',audit:''});
+  const handleProvinceChange = (province:string) => update({province,city:'',district:'',town:'',audit:'',branch:'',dialect:''});
+  const resetAllFilters = () => setSearchParams(new URLSearchParams(
+    [...searchParams].filter(([k])=>['view','map','compare'].includes(k))),{replace:true});
 
   const scope = selectedProvince || '全国';
   const showGuangdong = selectedProvince === '广东省' ||
@@ -459,12 +428,9 @@ export const VillagesPage: React.FC = () => {
     return map;
   }, [allVillages]);
 
-  useEffect(() => {
-    setVisibleCount(36);
-  }, [selectedProvince, selectedCity, selectedDistrict, selectedTown, selectedBranch, selectedDialect, auditGroup, selectedStatus, query, viewMode]);
-
   return (
-    <div className="pb-10">
+    <div className={selected.length?'pb-32':'pb-10'}>
+      <CompareVillages villages={selected} remove={toggleCompare} clear={()=>update({compare:''},true)} />
       {/* 下滑吸顶：地区筛选与视图切换标题栏 */}
       <div className="sticky-subbar">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-3 py-2.5 sm:px-6">
@@ -486,7 +452,11 @@ export const VillagesPage: React.FC = () => {
           <div className="flex shrink-0 items-center gap-1.5">
             <button
               type="button"
-              onClick={() => setMobileFiltersOpen((v) => !v)}
+              aria-expanded={mobileFiltersOpen} aria-controls="directory-filters"
+              onClick={() => {
+                setMobileFiltersOpen(!mobileFiltersOpen);
+                if (!mobileFiltersOpen) requestAnimationFrame(()=>document.getElementById('directory-filters')?.scrollIntoView());
+              }}
               className={`inline-flex h-8 items-center justify-center gap-1 rounded-lg border px-2.5 text-xs font-medium lg:hidden ${
                 mobileFiltersOpen || activeFilterCount > 0
                   ? 'border-accent bg-accent-soft text-accent'
@@ -697,7 +667,7 @@ export const VillagesPage: React.FC = () => {
 
         {/* 五级行政区划完整筛选面板 */}
         <div
-          className={`exhibit-card mt-4 rounded-2xl p-4 sm:p-5 ${
+          id="directory-filters" className={`exhibit-card mt-4 scroll-mt-32 rounded-2xl p-4 sm:p-5 ${
             mobileFiltersOpen ? 'block' : 'hidden lg:block'
           }`}
         >
@@ -786,7 +756,7 @@ export const VillagesPage: React.FC = () => {
                 value={selectedTown}
                 onChange={(e) => {
                   setSelectedTown(e.target.value);
-                  setSelectedVillageId('');
+
                 }}
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
@@ -804,12 +774,12 @@ export const VillagesPage: React.FC = () => {
                 5. 具体村落 / 地名
               </label>
               <select
-                value={selectedVillageId}
+                value=""
                 onChange={(e) => {
                   const id = e.target.value;
-                  setSelectedVillageId(id);
+
                   if (id) {
-                    navigate(`/villages/${id}`);
+                    navigate(`/villages/${id}`,{state:listState});
                   }
                 }}
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
@@ -867,9 +837,9 @@ export const VillagesPage: React.FC = () => {
                 className="w-full rounded-lg border border-borderc bg-canvas px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
               >
                 <option value="">按核验状态筛选（全部）</option>
-                <option value="verified">已核实档案</option>
-                <option value="partial">部分核实</option>
-                <option value="clue">待考线索</option>
+                <option value="verified">有温姓居住记载</option>
+                <option value="partial">其他材料有据</option>
+                <option value="clue">仅有线索或未评分</option>
               </select>
             </div>
             <div className="sm:col-span-2 lg:col-span-2">
@@ -887,6 +857,10 @@ export const VillagesPage: React.FC = () => {
               </select>
             </div>
           </div>
+          <button className="mt-3 w-full rounded-lg bg-accent py-3 text-sm text-white lg:hidden" onClick={()=>{
+            setMobileFiltersOpen(false);
+            requestAnimationFrame(()=>document.getElementById('directory-results')?.scrollIntoView());
+          }}>查看 {filteredVillages.length} 条结果</button>
         </div>
 
         {/* 精品特征快捷筛选 + 智能排序条（移动端与桌面端常驻） */}
@@ -900,9 +874,12 @@ export const VillagesPage: React.FC = () => {
                   count: villages.filter((v) => favoriteIdSet.has(v.id)).length,
                   Icon: Star,
                 },
+                { id:'recent', label:'最近浏览', count:villages.filter(v=>recentIds.includes(v.id)).length, Icon:Clock },
                 { id: 'real_photo', label: '实拍/原件', count: featureCounts.real_photo, Icon: Camera },
                 { id: 'poem', label: '有字辈', count: featureCounts.poem, Icon: ScrollText },
-                { id: 'hall', label: '有专属宗祠', count: featureCounts.hall, Icon: Landmark },
+                { id: 'hall', label: FEATURE_LABELS.hall, count: featureCounts.hall, Icon: Landmark },
+                { id: 'hall_name', label: FEATURE_LABELS.hall_name, count: featureCounts.hall_name, Icon: ScrollText },
+                { id: 'hall_clue', label: FEATURE_LABELS.hall_clue, count: featureCounts.hall_clue, Icon: Landmark },
                 { id: 'high_cov', label: '高丰度 ≥43%', count: featureCounts.high_cov, Icon: Sparkles },
                 { id: 'people', label: '关联人物', count: featureCounts.people, Icon: Users },
               ] as const
@@ -912,14 +889,11 @@ export const VillagesPage: React.FC = () => {
               return (
                 <button
                   key={id}
+                  aria-pressed={active}
                   type="button"
                   onClick={() => {
                     const next = active ? '' : id;
-                    setFeatureFilter(next);
-                    const params = new URLSearchParams(searchParams);
-                    if (next) params.set('feature', next);
-                    else params.delete('feature');
-                    setSearchParams(params, { replace: true });
+                    field('feature')(next);
                   }}
                   className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-3 py-1 font-medium transition ${
                     active
@@ -945,10 +919,7 @@ export const VillagesPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => {
-                  setFeatureFilter('');
-                  const params = new URLSearchParams(searchParams);
-                  params.delete('feature');
-                  setSearchParams(params, { replace: true });
+                  field('feature')('');
                 }}
                 className="shrink-0 rounded-full px-2 py-1 text-xs font-medium text-accent hover:underline"
               >
@@ -973,6 +944,21 @@ export const VillagesPage: React.FC = () => {
           </div>
         </div>
 
+        {featureFilter === 'hall' && (
+          <p className="mt-2 text-xs leading-relaxed text-ink-muted">按祠名栏筛选，包括多村共祀和历史记载，建筑是否现存请查村档。</p>
+        )}
+        {featureFilter === 'hall_name' && (
+          <p className="mt-2 text-xs leading-relaxed text-ink-muted">堂号是家族称号。不同村落可共用同一堂号，不能据此认定同支或当地建有宗祠。</p>
+        )}
+        {featureFilter === 'hall_clue' && (
+          <p className="mt-2 text-xs leading-relaxed text-ink-muted">这些村档有宗祠、祖屋或祭祀材料，但未识别出明确祠名。请查看村档中的考证依据。</p>
+        )}
+
+        {normalizeText(query) && <div className="mt-3 flex flex-wrap items-center gap-3 text-xs text-ink-muted" aria-live="polite">
+          <span>直接命中 {direct.length} 条 · 近似 {fuzzy.length} 条</span>
+          {!!fuzzy.length && (direct.length ? <button className="text-accent underline" onClick={()=>field('fuzzy')(showFuzzy?'':'1')}>{showFuzzy?'收起近似结果':'同时显示近似结果'}</button> : <span>未找到直接命中，以下为近似结果</span>)}
+        </div>}
+        <div id="directory-results" className="scroll-mt-32" />
         {/* 主体：双模地图 + 列表（桌面端图列对照左右严格等高对齐） */}
         <div
           className={`mt-5 grid gap-5 sm:mt-6 sm:gap-6 ${
@@ -1050,14 +1036,14 @@ export const VillagesPage: React.FC = () => {
                       onSelectDistrict={handleDistrictChange}
                       onBackToNational={() => handleProvinceChange('')}
                       onBackToProvince={() => handleCityChange('')}
-                      onSelectVillage={(v) => navigate(`/villages/${v.id}`)}
+                      onSelectVillage={(v) => navigate(`/villages/${v.id}`,{state:listState})}
                     />
                   ) : (
                     <AmapVillageMap
                       villages={filteredVillages}
                       branches={lineageData.branches}
                       height={viewMode === 'map' ? 540 : 450}
-                      onSelectVillage={(v) => navigate(`/villages/${v.id}`)}
+                      onSelectVillage={(v) => navigate(`/villages/${v.id}`,{state:listState})}
                     />
                   )}
                 </div>
@@ -1278,10 +1264,10 @@ export const VillagesPage: React.FC = () => {
                     >
                       <span>
                         {selectedStatus === 'verified'
-                          ? '已核实档案'
+                          ? '有温姓居住记载'
                           : selectedStatus === 'partial'
-                            ? '部分核实'
-                            : '待考线索'}
+                            ? '其他材料有据'
+                            : '仅有线索或未评分'}
                       </span>
                       <X className="h-3 w-3 shrink-0" />
                     </button>
@@ -1318,11 +1304,11 @@ export const VillagesPage: React.FC = () => {
                     提到 169 个村居，未附名单。下列登记线索来自 2024、2025 年农业公示，可能涉及异地耕作，不能据此确认常住、祖籍或宗支。
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
-                    {['', '宁都 · 村情或实地报道', '宁都 · 多组登记待核', '宁都 · 单组登记待核'].map(group => (
+                    {['', ...new Set(ningdu.map(v=>v.auditGroup || '').filter(Boolean))].map(group => (
                       <button key={group} type="button" aria-pressed={auditGroup === group}
                         className="rounded-lg border border-borderc px-3 py-1 text-xs aria-pressed:bg-accent aria-pressed:text-white"
                         onClick={() => setAuditGroup(group)}>
-                        {group.replace('宁都 · ', '') || '全部依据'}
+                        {group.replace('宁都 · ', '') || '全部依据'} · {group ? ningdu.filter(v=>v.auditGroup===group).length : ningdu.length}
                       </button>
                     ))}
                   </div>
@@ -1396,7 +1382,7 @@ export const VillagesPage: React.FC = () => {
                 </div>
               ) : (
                 <div
-                  className={
+                  id="directory-cards" className={
                     viewMode === 'list'
                       ? 'grid gap-4 sm:grid-cols-2 lg:grid-cols-3'
                       : 'grid gap-3.5 sm:grid-cols-2 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:overflow-y-auto lg:pr-1'
@@ -1404,12 +1390,13 @@ export const VillagesPage: React.FC = () => {
                 >
                   {filteredVillages.slice(0, visibleCount).map((v) => {
                     const city = getVillageCity(v);
+                    const meta = villageMetaMap.get(v.id);
                     return (
-                      <Link
-                        key={v.id}
+                      <article key={v.id} className="flex min-w-0 shrink-0 flex-col">
+                      <Link state={listState}
                         to={`/villages/${v.id}`}
                         className={`exhibit-card group flex flex-col overflow-hidden rounded-xl hover:border-accent ${
-                          viewMode === 'list' ? 'h-full' : 'shrink-0'
+                          viewMode === 'list' ? 'flex-1' : 'shrink-0'
                         }`}
                       >
                         {v.images[0] && (
@@ -1437,10 +1424,17 @@ export const VillagesPage: React.FC = () => {
                             </div>
                           </div>
 
+                          {matches.has(v.id) && <p className="mt-2 text-xs text-accent">{matches.get(v.id)==='近似'?'近似结果':matches.get(v.id)+'匹配'}</p>}
                           <h3 className="mt-2 font-serif text-base font-bold text-ink group-hover:text-accent sm:text-lg">
                             {v.name}
                           </h3>
 
+                          {featureFilter === 'hall' && meta?.shrineName && (
+                            <p className="mt-1 text-xs leading-relaxed text-accent">祠名 · {meta.shrineName}</p>
+                          )}
+                          {featureFilter === 'hall_name' && meta?.hallName && (
+                            <p className="mt-1 text-xs leading-relaxed text-accent">堂号 · {meta.hallName}</p>
+                          )}
                           <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-ink-muted">
                             {v.summary}
                           </p>
@@ -1457,7 +1451,6 @@ export const VillagesPage: React.FC = () => {
                               </span>
                             )}
                             {v.tags
-                              .filter((tag) => !(v.verificationStatus === 'verified' && /待考|待核/.test(tag)))
                               .slice(0, 2)
                               .map((tag) => (
                               <span
@@ -1470,13 +1463,18 @@ export const VillagesPage: React.FC = () => {
                           </div>
                         </div>
                       </Link>
+                      <div className="flex justify-between px-2 text-xs text-accent">
+                        <button className="px-2 py-3" aria-pressed={favoriteIdSet.has(v.id)} onClick={()=>toggleFavorite(v.id)}>{favoriteIdSet.has(v.id)?'★ 已收藏':'☆ 收藏'}</button>
+                        <button className="px-2 py-3 disabled:opacity-50" aria-pressed={compareIds.includes(v.id)} disabled={selected.length>=3&&!compareIds.includes(v.id)} onClick={()=>toggleCompare(v.id)}>{compareIds.includes(v.id)?'移出对比':'加入对比'}</button>
+                      </div>
+                      </article>
                     );
                   })}
                   {filteredVillages.length > visibleCount && (
                     <div className={viewMode === 'list' ? 'col-span-full pt-2 text-center' : 'col-span-full py-2 text-center'}>
                       <button
                         type="button"
-                        onClick={() => setVisibleCount((n) => n + 36)}
+                        onClick={() => update({limit:String(visibleCount+36)},true)}
                         className="inline-flex items-center justify-center gap-1.5 rounded-full border border-accent bg-surface px-5 py-2 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
                       >
                         <span>加载更多（已显示 {visibleCount} / {filteredVillages.length} 处）</span>

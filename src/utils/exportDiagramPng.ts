@@ -545,7 +545,7 @@ async function drawFramedChrome(
 
   ctx.fillStyle = p.gold;
   ctx.font = `600 ${Math.round(13 * chromeScale)}px ${SANS}`;
-  ctx.fillText('中华温氏村落志 · 全国 34 省 2,664 村 · 101 位实证先祖世系', infoX, qrY + 94 * chromeScale);
+  ctx.fillText('中华温氏村落志 · 全国温姓村落档案 · 迁徙与世系', infoX, qrY + 94 * chromeScale);
 
   void pad;
 }

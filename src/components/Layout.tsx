@@ -102,6 +102,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     { to: '/', label: '起源展厅', mobileLabel: '起源展厅', icon: Landmark, end: true },
     { to: '/villages', label: '全国村落', mobileLabel: '地区筛选与群落地图', icon: Compass, end: false },
     { to: '/lineage', label: '迁徙世系', mobileLabel: '迁徙脉络与字辈', icon: GitBranch, end: false },
+    { to: '/roots', label: '寻根', mobileLabel: '个人寻根与村档对读', icon: BookOpen, end: false },
     { to: '/gallery', label: '影像画廊', mobileLabel: '宗祠影像画廊', icon: Camera, end: false },
     {
       to: '/editor',
@@ -139,7 +140,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                     to={item.to}
                     end={item.end}
                     className={({ isActive }) =>
-                      `inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 text-sm font-medium transition ${
+                      `inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-1.5 xl:px-3 text-sm font-medium transition ${
                         isActive
                           ? 'bg-accent text-white shadow-sm'
                           : 'text-ink-muted hover:bg-surface-muted hover:text-ink'

@@ -9,6 +9,8 @@ import type {
   WenHistoryData,
 } from '../types/wen';
 import type { ContributionPrefill } from '../components/ContributionModal';
+import { auditNavigation } from '../navigation.js';
+import { coverage, evidenceStatus } from '../coverage.js';
 import { projectArchive } from '../kinship.js';
 import {
   clearStaticDataCaches,
@@ -101,7 +103,13 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const historyData = historyJson as WenHistoryData;
 
-  const villages = rawVillages;
+  // Keep the local editor's original decisions separate from directory labels.
+  const villages = useMemo(()=> {
+    if (!isLocalEditable) return rawVillages;
+    const display = rawVillages.map(v=>({...v, coordinates:{...v.coordinates}, verificationStatus:evidenceStatus(coverage(v))}));
+    auditNavigation(display);
+    return display;
+  },[rawVillages,isLocalEditable]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);

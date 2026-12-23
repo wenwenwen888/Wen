@@ -7,13 +7,8 @@
    3. 严格放行 /api/、/film/ 流媒体及高德地图等第三方域名，不污染缓存。
    ========================================================================== */
 
-const CACHE_NAME = 'wen-chronicle-v1';
-
-const PRECACHE_CORE = [
-  '/manifest.webmanifest',
-  '/icon-192.png',
-  '/images/wen-seal.png',
-];
+const CACHE_NAME = 'wen-chronicle-__BUILD_ID__';
+const PRECACHE_CORE = [/* APP_SHELL */];
 
 const AMAP_HOST_PATTERN = /(^|\.)(amap\.com|autonavi\.com)$/i;
 
@@ -71,15 +66,15 @@ async function networkFirst(request, { expectHtml = false, fallbackPath = null }
     }
     return networkResponse;
   } catch {
-    const cached = await cache.match(request);
+    const cached = await cache.match(request, {ignoreVary:true});
     if (cached) return cached;
     if (fallbackPath) {
-      const shell = (await cache.match(fallbackPath)) || (await cache.match('/index.html'));
+      const shell = (await cache.match(fallbackPath,{ignoreVary:true})) || (await cache.match('/index.html'));
       if (shell) return shell;
     }
     return new Response(
       expectHtml
-        ? '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>离线提示 · 中华温氏村落志</title><body style="font-family:sans-serif;padding:2rem;background:#F7F2E8;color:#231D17;text-align:center;"><h2>当前网络已断开</h2><p>请恢复网络后刷新重试，您此前查阅过的村落与字辈数据已自动缓存。</p></body></html>'
+        ? '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>离线提示 · 中华温氏村落志</title><body style="font-family:sans-serif;padding:2rem;background:#F7F2E8;color:#231D17;text-align:center;"><h2>当前网络已断开</h2><p>当前页面尚未缓存，请联网后重新打开。</p></body></html>'
         : JSON.stringify({ offline: true, message: '网络暂不可用' }),
       {
         status: 503,
@@ -95,13 +90,13 @@ async function networkFirst(request, { expectHtml = false, fallbackPath = null }
 /** Cache-First：命中即秒开；可选在后台静默更新缓存，未命中则联网拉取并落盘 */
 async function cacheFirst(request, { revalidateInBackground = false, event = null } = {}) {
   const cache = await caches.open(CACHE_NAME);
-  const cached = await cache.match(request);
+  const cached = await cache.match(request, {ignoreVary:true});
 
   const fetchAndUpdate = async () => {
     try {
       const networkResponse = await fetch(request);
       if (isCacheableResponse(networkResponse, false)) {
-        await cache.put(request, networkResponse.clone());
+        await cache.put(request, networkResponse.clone()).catch(() => {});
       }
       return networkResponse;
     } catch {
@@ -122,28 +117,28 @@ async function cacheFirst(request, { revalidateInBackground = false, event = nul
   const fresh = await fetchAndUpdate();
   if (fresh) return fresh;
 
+  if (request.destination === 'image') return offlineImage();
   return new Response('Offline resource unavailable', {
     status: 504,
     statusText: 'Gateway Timeout',
   });
 }
 
+function offlineImage() {
+  return new Response('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270"><rect width="100%" height="100%" fill="#f1efe7"/><text x="50%" y="52%" text-anchor="middle" font-size="22" fill="#625d51">联网后查看图片</text></svg>',
+    {headers:{'Content-Type':'image/svg+xml','Cache-Control':'no-store'}});
+}
+
 self.addEventListener('install', (event) => {
-  self.skipWaiting();
-  event.waitUntil(
-    caches
-      .open(CACHE_NAME)
-      .then((cache) =>
-        Promise.all(
-          PRECACHE_CORE.map((path) =>
-            cache.add(path).catch(() => {
-              // 静默忽略单个预缓存失败，绝不阻塞安装
-            })
-          )
-        )
-      )
-      .catch(() => {})
-  );
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await Promise.all(PRECACHE_CORE.map(async path => {
+      const response = await fetch(path, {cache:'reload'});
+      if (!isCacheableResponse(response, path === '/')) throw Error('Invalid shell resource '+path);
+      await cache.put(path, response);
+    }));
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (event) => {
@@ -153,7 +148,7 @@ self.addEventListener('activate', (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key !== CACHE_NAME)
+            .filter((key) => key.startsWith('wen-chronicle-') && key !== CACHE_NAME)
             .map((staleKey) => caches.delete(staleKey))
         )
       )
@@ -162,6 +157,28 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SAVE_DETAIL' && event.ports[0]) {
+    const reply = event.ports[0];
+    event.waitUntil((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      const manifest = await (await cache.match('/data/manifest.json',{ignoreVary:true})).json();
+      const url = new URL(manifest.shardsBase+'/'+event.data.shard, self.location.origin);
+      if (url.origin !== self.location.origin || !url.pathname.startsWith('/data/shards/') ||
+          !url.pathname.endsWith('.json')) throw Error('Invalid shard');
+      url.searchParams.set('v', manifest.version);
+      let data = await cache.match(url,{ignoreVary:true});
+      if (!data) {
+        data = await fetch(url);
+        if (!isCacheableResponse(data,false)) throw Error('Invalid detail');
+        const records = await data.clone().json();
+        if (!records.some(v=>v.id === event.data.id)) throw Error('Missing detail');
+        await cache.put(url,data);
+      }
+      const ready = await Promise.all(PRECACHE_CORE.map(path=>cache.match(path,{ignoreVary:true})));
+      reply.postMessage(ready.every(Boolean));
+    })().catch(()=>reply.postMessage(false)));
+    return;
+  }
   if (event.data && event.data.type === 'SKIP_WAITING') {
     self.skipWaiting();
   }
@@ -205,7 +222,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // 2. 带内容哈希的不可变资源：Cache-First + 自动落盘
-  if (isHashedImmutableAsset(pathname)) {
+  if (isHashedImmutableAsset(pathname) || pathname === '/favicon.png' || pathname === '/favicon-64.png') {
     event.respondWith(cacheFirst(request, { revalidateInBackground: false, event }));
     return;
   }
@@ -214,5 +231,8 @@ self.addEventListener('fetch', (event) => {
   if (isCacheFirstRevalidateAsset(pathname)) {
     event.respondWith(cacheFirst(request, { revalidateInBackground: true, event }));
     return;
+  }
+  if (request.destination === 'image' && pathname.startsWith('/images/')) {
+    event.respondWith(fetch(request).catch(offlineImage));
   }
 });
