@@ -1,3 +1,4 @@
+import { publicRootLink } from '../utils/rootShare.js';
 import { coverage, evidenceStatus, isOriginalArtifact } from '../coverage.js';
 import React, { useEffect, useMemo, useState } from 'react';
 import { useLocation } from 'react-router-dom';
@@ -31,7 +32,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
 
   // Detect if user is currently viewing a specific village detail page or the Wanyilang special exhibition
   const activeVillage = useMemo(() => {
-    const match = location.pathname.match(/^\/villages\/([^/]+)$/);
+    const match = location.pathname.match(/^\/villages\/([^/]+)(?:\/booklet)?$/);
     if (!match) return null;
     const id = decodeURIComponent(match[1]);
     return getVillageDetail(id) || villages.find((v) => v.id === id) || null;
@@ -50,8 +51,14 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
     if (shareScope === 'home' || isOnHome) {
       return `${window.location.origin}/`;
     }
+    if (/^\/roots\/?$/.test(location.pathname)) {
+      const params = new URLSearchParams(location.search);
+      const ids = (params.get('ids') || '').split(',').filter(id=>villages.some(v=>v.id===id));
+      const view = params.get('tab')==='report' ? 'report' : params.get('view') || 'records';
+      return publicRootLink(window.location.origin,ids,view)?.url || window.location.origin+'/roots';
+    }
     return window.location.href;
-  }, [shareScope, isOnHome, location.pathname, location.search, location.hash]);
+  }, [shareScope, isOnHome, location.pathname, location.search, location.hash, villages]);
 
   const provinceCount = useMemo(() => {
     const provinces = regionIndex?.provinces?.length;

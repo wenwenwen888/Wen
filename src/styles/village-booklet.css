@@ -1,0 +1,63 @@
+.village-book {
+  width: min(100%, 53rem);
+  margin: auto;
+  padding: 1rem .8rem 5rem;
+  overflow-wrap: anywhere;
+  color: var(--text-ink);
+}
+.village-book nav,.village-book .book-running {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  font-size: .85rem;
+  color: var(--accent);
+}
+.village-book nav { margin-bottom: 1rem; }
+.village-book nav :is(a,button) { display: inline-flex; min-height: 44px; align-items: center; gap: .4rem; }
+.village-book nav button { color: white; background: var(--accent); padding: .5rem .85rem; border-radius: .6rem; }
+.village-book nav span { flex-basis: 100%; }
+.village-book nav span:empty { display: none; }
+.village-book article {
+  border: 1px solid var(--border-color);
+  padding: clamp(1rem,5vw,3.8rem);
+  background: var(--bg-surface);
+  line-height: 1.85;
+  box-shadow: 0 10px 30px #231d1710;
+}
+.village-book article a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.village-book .book-running { border-block: 3px double currentColor; padding: .4rem 0; letter-spacing: .15em; }
+.village-book header { text-align: center; margin-bottom: 1.2rem; }
+.village-book :is(h1,h2,h3,.book-poem,.book-running) {
+  font-family: 'Noto Serif SC','Songti SC',serif;
+  font-weight: 700;
+}
+.village-book h1 { font-size: clamp(1.7rem,6vw,2.8rem); letter-spacing: .08em; margin: 1.5rem auto .7rem; line-height: 1.35; }
+.village-book h2 { border-bottom: 1px solid var(--border-color); font-size: 1.25rem; color: var(--accent); padding-bottom: .35rem; margin: 1.75rem 0 .65rem; }
+.village-book h3 { margin-top: .8rem; }
+.village-book p { white-space: pre-wrap; margin-block: .35rem; }
+.village-book figure { margin-block: 1rem; }
+.village-book img { display: block; max-height: 23rem; margin: auto; object-fit: contain; }
+.village-book figcaption { padding-top: .4rem; text-align: center; }
+.village-book figcaption b, .village-book small { color: var(--accent); }
+.village-book :is(figcaption,.book-note,footer,small) { color: var(--text-muted); font-size: .875rem; line-height: 1.65; }
+.village-book dl { margin-block: 1rem; }
+.village-book dl div { display: grid; grid-template-columns: 7em minmax(0,1fr); border-bottom: 1px dotted var(--border-color); padding: .35rem 0; }
+.village-book dt { color: var(--text-muted); }
+.village-book .book-poem { color: var(--accent); padding: .75rem 1rem; font-size: 1.1em; letter-spacing: .2em; background: var(--bg-surface-muted); }
+.village-book .book-entry { margin: .8rem 0; padding-left: .85rem; border-left: 2px solid var(--border-color); }
+.village-book footer { border-top: 3px double var(--accent); padding-top: .8rem; margin-top: 2rem; }
+@media print {
+  .village-book { width: 100%; padding: 0; }
+  .village-book article { border: none; padding: 0; line-height: 1.65; }
+  .village-book h1 { font-size: 22pt; margin: 10pt 0 5pt; }
+  .village-book h2 { font-size: 14pt; margin-top: 12pt; }
+  .village-book :is(.book-note,footer,figcaption,small) { font-size: 9pt; }
+  .village-book img { max-height: 68mm; }
+  .village-book :is(.book-entry,dl div,header,footer,.book-poem) { break-inside: avoid-page; }
+  .village-book .print-only { font-size: 8pt; }
+}
+
+.village-book .book-region { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .5em; font-size: .92rem; }
+.village-book .book-region span + span::before { content: '·'; margin-right: .5em; }

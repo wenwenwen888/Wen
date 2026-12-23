@@ -10,8 +10,8 @@ export function mapStation(v) {
 }
 
 /** Keep missing stops in their original slots. Never connect across a gap.
- * @param {Village[]} stops */
-export function mapLayout(stops) {
+ * @param {Village[]} stops @param {number[][]} [edges] */
+export function mapLayout(stops,edges=stops.slice(1).map((_,i)=>[i,i+1])) {
   const coordinates=stops.map(mapStation)
   const valid=coordinates.filter(/** @returns {c is NonNullable<typeof c>} */ c=>!!c)
   if (!valid.length) return null
@@ -32,8 +32,8 @@ export function mapLayout(stops) {
     if (near) near.numbers.push(i+1)
     else labels.push({x:p.x,y:p.y,numbers:[i+1]})
   })
-  const legs=points.slice(1).map((to,i)=>{
-    const from=points[i]
+  const legs=edges.map(([i,j])=>{
+    const from=points[i],to=points[j]
     return from && to && (from.lng!==to.lng || from.lat!==to.lat) ? {from,to} : null
   })
   return {points,labels,legs,project,transform:'translate(240 145) scale('+sx+' '+(-sy)+') translate('+(-midX)+' '+(-midY)+')'}

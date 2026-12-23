@@ -1,7 +1,10 @@
+import {storyNotes} from './migrationStory.js'
+import {originNotes} from './commonOrigins.js'
+import {timelineNotes} from './migrationTimeline.js'
 import {describeRootMatch,rankRoots} from './smartRoots.js'
 import {ancestorNotes} from './ancestorClues.js'
 import {routeNotes} from './crossRoutes.js'
-import {coverage, findingEvidence} from '../coverage.js'
+import {coverage, findingEvidence, residenceNote} from '../coverage.js'
 import {hallEvidence} from './hallEvidence.js'
 import {flattenPoemChars, generationAt} from './poemEvidence.js'
 import {sharedRuns} from './lineageReading.js'
@@ -24,17 +27,23 @@ function positions(v,query) {
   return (hit.exact ? '所查字辈 · ' : '仅部分重合 '+hit.length+' 字 · ')+hits.join('、')+'起'
 }
 
-/** @param {Village[]} villages @param {Clues} clues @param {string} site @param {string} date @param {import("../kinship").Family} [family] @param {Village[]} [indexVillages] */
-export function rootReport(villages, clues, site, date, family, indexVillages) {
-  if (!villages.length || villages.some(v=>!v._detailLoaded)) throw Error('请先载入完整村档')
+/** @param {Clues} clues */
+export function clueLines(clues) {
   const lines = [
     ['祖籍或所在地',clues.region||''],['姓名、堂号或支脉',clues.keyword||''],['字辈',clues.poem],['先祖',clues.founder],['迁出地',clues.origin],['迁入地',clues.destination],['个人笔记',clues.notes],
   ].filter(([,value])=>value.trim()).map(([key,value])=>key+' · '+value.trim())
+  return lines.length ? lines : ['未填写，按所选村档整理。']
+}
+
+/** @param {Village[]} villages @param {Clues} clues @param {string} site @param {string} date @param {import("../kinship").Family} [family] @param {Village[]} [indexVillages] */
+export function rootReport(villages, clues, site, date, family, indexVillages) {
+  if (!villages.length || villages.some(v=>!v._detailLoaded)) throw Error('请先载入完整村档')
+  const lines = clueLines(clues)
   const sections = [{
     title:'个人寻根报告',
     lines:['中华温氏村落志　'+date+'　'+villages.length+' 份村档',
       '本报告整理所选村档。相同字辈、地名或堂号不能单独证明同宗，历史迁居也不能确认当前居住地。'],
-  },{title:'我提供的线索（未经核实）',lines:lines.length?lines:['未填写，按所选村档整理。']}]
+  },{title:'我提供的线索（未经核实）',lines}]
   const hits = rankRoots(villages,family?.people || [],clues)
   if (hits.length) {
     const summary = ['按祖籍或所在地、姓名或堂号、字辈核对。材料状态仅指主题覆盖，不能证明具体人物身份或亲缘。']
@@ -48,6 +57,14 @@ export function rootReport(villages, clues, site, date, family, indexVillages) {
     sections.push({title:'智能寻根 · 已选村档中的匹配线索',lines:summary})
   }
   if (indexVillages) {
+    if (villages.length>1) {
+      const shared = originNotes(indexVillages,villages)
+      if (shared.length) sections.push({title:'共同祖源地图 · 上游村档对照',lines:shared})
+    }
+    const story = storyNotes(indexVillages,villages)
+    if (story.length) sections.push({title:'迁徙故事 · 分段记载',lines:story})
+    const timeline = timelineNotes(indexVillages,villages)
+    if (timeline.length) sections.push({title:'迁徙时间轴 · 据原记录整理',lines:timeline})
     const routes = routeNotes(indexVillages,villages)
     if (routes.length) sections.push({title:'跨村迁徙 · 按村档引用追踪',lines:routes})
   }
@@ -75,6 +92,7 @@ export function rootReport(villages, clues, site, date, family, indexVillages) {
     const start = generationAt(l.poemStartGeneration)
     const body = [
       v.regionPath.join(' / '),
+      residenceNote(cov),
       '村档更新 · '+(v.updatedAt || '未注明'),
       '支脉 · '+(l.branchName || '待考')+'　开基祖 · '+(l.founder || '待考'),
       '宗祠 · '+(hall.shrineName || '待核')+'　堂号 · '+(hall.hallName || '待核'),

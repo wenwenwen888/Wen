@@ -3,7 +3,7 @@ import { flattenPoemChars, generationAt } from '../utils/poemEvidence.js';
 import { hallEvidence } from '../utils/hallEvidence.js';
 import { navigationLabel } from '../navigation.js';
 import { FamilyTree } from '../components/FamilyTree';
-import {topics,coverage,relatedRecords,findingEvidence,isOriginalArtifact} from '../coverage.js';
+import {topics,coverage,residenceNote,relatedRecords,findingEvidence,isOriginalArtifact} from '../coverage.js';
 import peopleDb from '../../data/people/people.json';
 import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
@@ -416,6 +416,7 @@ export const VillageDetailPage: React.FC = () => {
               <div className="mt-3 flex flex-wrap items-center gap-1.5 sm:gap-2">
                 <VerificationBadge status={village.verificationStatus} />
                 <Link className="rounded-full border border-accent/40 px-3 py-1 text-xs font-medium text-accent" to={'/roots?tab=read&ids='+encodeURIComponent(village.id)}>以此村寻根 →</Link>
+                <Link className="rounded-full border border-accent/40 px-3 py-2 text-xs font-medium text-accent" to={'/villages/'+encodeURIComponent(village.id)+'/booklet'}>村落档案册 · 查看与打印</Link>
                 {cachedId===village.id && <span className="text-[11px] text-ink-muted">文字已缓存，可离线回看 · 图片和地图可能需联网</span>}
                 {materials.score !== null && !materials.complete.includes('温姓居住') &&
                   sortedFindings.some(({ evidence }) => evidence.reason.includes('农业登记')) && (
@@ -462,6 +463,9 @@ export const VillageDetailPage: React.FC = () => {
               <span className="font-medium">{village.regionPath.filter((s,i,a) => s !== a[i-1]).join(' / ')}</span>
             </div>
 
+            {!materials.complete.includes('温姓居住') && <p className="mt-4 border-l-2 border-accent pl-3 text-sm text-ink">
+              {residenceNote(materials)} <Link className="text-accent underline" state={location.state} to="?topic=温姓居住#sec-evidence">核对材料</Link>
+            </p>}
             <p className="mt-4 text-sm leading-relaxed text-ink-muted">{village.summary}</p>
 
             {/* 堂号与宗祠速览卡片 */}

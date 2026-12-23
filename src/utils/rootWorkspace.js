@@ -1,4 +1,5 @@
-/** @typedef {{clues: Record<'region'|'keyword'|'poem'|'founder'|'origin'|'destination'|'notes',string>,selectedIds:string[],tab:'smart'|'poem'|'migration'|'read'|'report',panel:'records'|'routes'|'ancestors'}} RootSnapshot */
+import {readingPanel} from './readingPanels.js'
+/** @typedef {{clues: Record<'region'|'keyword'|'poem'|'founder'|'origin'|'destination'|'notes',string>,selectedIds:string[],tab:'smart'|'poem'|'migration'|'read'|'report',panel:typeof import('./readingPanels.js').readingPanels[number][0]}} RootSnapshot */
 /** @typedef {{id:string,title:string,saved:number,snapshot:RootSnapshot,questions:Array<{text:string,done:boolean}>}} Progress */
 
 export const workspaceKey = 'wen-root-workspace-v1'
@@ -8,7 +9,7 @@ function valid(entry) {
   const s = entry?.snapshot
   return nonempty(entry?.id) && nonempty(entry.title) && Number.isFinite(new Date(entry.saved).getTime()) &&
     Number.isSafeInteger(entry.saved) && ['smart','poem','migration','read','report'].includes(s?.tab) &&
-    ['records','routes','ancestors'].includes(s.panel) && fields.every(k=>typeof s.clues?.[k]==='string') &&
+    !!readingPanel(s.panel) && fields.every(k=>typeof s.clues?.[k]==='string') &&
     Array.isArray(s.selectedIds) && s.selectedIds.length<=3 && s.selectedIds.every(nonempty) &&
     new Set(s.selectedIds).size===s.selectedIds.length &&
     Array.isArray(entry.questions) && entry.questions.every(q=>nonempty(q?.text) && typeof q.done==='boolean')

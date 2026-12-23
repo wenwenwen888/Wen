@@ -1,3 +1,4 @@
+import {readingPanel} from './readingPanels.js'
 /** @typedef {import('./rootWorkspace.js').Progress} Progress */
 const format = 'wen-root-workspace'
 export const maxBackupBytes = 8 * 1024 * 1024
@@ -15,7 +16,7 @@ function validItem(item) {
     Number.isSafeInteger(item.saved) && item.saved>=0 && Number.isFinite(new Date(item.saved).getTime()) &&
     exact(s,['clues','selectedIds','tab','panel']) &&
     ['smart','poem','migration','read','report'].includes(s.tab) &&
-    ['records','routes','ancestors'].includes(s.panel) &&
+    !!readingPanel(s.panel) &&
     exact(s.clues,fields) && fields.every(k=>typeof s.clues[k]==='string' && s.clues[k].length<=8192) &&
     Array.isArray(s.selectedIds) && s.selectedIds.length<=3 && new Set(s.selectedIds).size===s.selectedIds.length &&
     s.selectedIds.every(id=>typeof id==='string' && /^[a-zA-Z0-9_-]{1,160}$/.test(id)) &&

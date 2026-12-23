@@ -1,3 +1,4 @@
+import { readingPanel } from '../utils/readingPanels.js';
 import { WorkspaceBackup } from './WorkspaceBackup';
 import { useMemo, useState } from 'react';
 import type { Village } from '../types/wen';
@@ -16,6 +17,10 @@ const input = 'min-w-0 flex-1 rounded-lg border border-borderc bg-canvas px-3 py
 const action = 'rounded-lg border border-borderc px-3 py-2 text-accent disabled:opacity-50';
 const primary = 'rounded-lg bg-accent px-3 py-2 text-white disabled:opacity-50';
 const tabs = {smart:'智能寻根',poem:'字辈反查',migration:'迁徙寻踪',read:'世系对读',report:'寻根报告'};
+
+function viewLabel(s:RootSnapshot) {
+  return s.tab==='read' ? readingPanel(s.panel)?.[1] : tabs[s.tab];
+}
 
 export function RootWorkspace({villages,snapshot,onRestore,onToggle,onRead}:Props) {
   const { favoriteIds,toggleFavorite } = useUserShelf();
@@ -68,7 +73,7 @@ export function RootWorkspace({villages,snapshot,onRestore,onToggle,onRead}:Prop
         <input className={input} autoComplete="off" aria-label="进度名称" maxLength={60} placeholder="进度名称（可选）" value={title} onChange={e=>setTitle(e.target.value)}/>
         <button className={primary} disabled={!hasContent}>另存进度</button>
       </form>
-      <p className="break-words text-xs text-ink-muted">{hasContent ? [tabs[snapshot.tab],names(selectedIds),clues.notes.trim() && '含笔记'].filter(Boolean).join(' · ') : '先输入线索或选择村档，再保存进度。'}</p>
+      <p className="break-words text-xs text-ink-muted">{hasContent ? [viewLabel(snapshot),names(selectedIds),clues.notes.trim() && '含笔记'].filter(Boolean).join(' · ') : '先输入线索或选择村档，再保存进度。'}</p>
       <WorkspaceBackup items={store.items} names={names} commit={commit}/>
     </>}
     <p role="status" className="text-xs font-medium text-accent">{notice}</p>
@@ -82,7 +87,7 @@ export function RootWorkspace({villages,snapshot,onRestore,onToggle,onRead}:Prop
         return <details key={item.id} className="rounded-lg border border-borderc px-3">
           <summary className="cursor-pointer break-words py-3 font-medium">
             {item.id.startsWith('copy-') && <span className="mr-2 text-xs text-accent">导入副本</span>}{item.title} · 待核 {remaining}/{item.questions.length}
-            <span className="mt-1 block text-xs text-ink-muted">{new Date(item.saved).toLocaleString('zh-CN')} · {tabs[item.snapshot.tab]} {names(item.snapshot.selectedIds)}</span>
+            <span className="mt-1 block text-xs text-ink-muted">{new Date(item.saved).toLocaleString('zh-CN')} · {viewLabel(item.snapshot)} {names(item.snapshot.selectedIds)}</span>
           </summary>
           {!!lost && <p className="text-xs">恢复时将跳过 {lost} 份失效村档，原进度仍然保留。</p>}
           <div className="flex flex-wrap gap-2">

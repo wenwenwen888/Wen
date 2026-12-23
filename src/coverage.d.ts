@@ -7,3 +7,4 @@ export function relatedRecords<T extends Pick<Person,'id'|'name'|'villageId'>>(v
 export function findingEvidence(v:Village, f:NonNullable<Village['findings']>[number]):{complete:string[];pending:string[];reason:string}
 export function isOriginalArtifact(m:Village['images'][number]):boolean
 export function evidenceStatus(cov:ReturnType<typeof coverage>):Village['verificationStatus']
+export function residenceNote(cov:ReturnType<typeof coverage>):string

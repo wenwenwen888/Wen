@@ -1,3 +1,8 @@
+import { MigrationStory } from '../components/MigrationStory';
+import { RootShare } from '../components/RootShare';
+import { OriginMap } from '../components/OriginMap';
+import { MigrationTimeline } from '../components/MigrationTimeline';
+import { readingPanels, readingPanel } from '../utils/readingPanels.js';
 import { RouteGraph } from '../components/RouteGraph';
 import { FamilyGraph } from '../components/FamilyGraph';
 import { RootWorkspace, type RootSnapshot } from '../components/RootWorkspace';
@@ -22,7 +27,6 @@ const tabs = [
   ['smart','智能寻根',Compass], ['poem','字辈反查',ScrollText], ['migration','迁徙寻踪',Route],
   ['read','世系对读',BookOpen], ['report','寻根报告',FileText],
 ] as const;
-const panels = [['records','村档对读'],['routes','跨村迁徙'],['ancestors','共同祖先线索']] as const;
 const blank = {region:'',keyword:'',poem:'',founder:'',origin:'',destination:'',notes:''};
 
 export default function RootsPage() {
@@ -33,7 +37,7 @@ export default function RootsPage() {
   const [clues,setClues] = useState(()=>({...blank,region:typeof location.state?.region==='string'?location.state.region:'',keyword:typeof location.state?.keyword==='string'?location.state.keyword:'',poem:typeof location.state?.poem==='string'?location.state.poem:''}));
   const change = (key:keyof typeof blank,value:string)=>setClues(old=>({...old,[key]:value}));
   const tab = tabs.find(([key])=>key===params.get('tab'))?.[0] || (location.state?.poem ? 'poem' : 'smart');
-  const panel = panels.find(([key])=>key===params.get('view'))?.[0] || 'records';
+  const panel = readingPanel(params.get('view'))?.[0] || 'records';
   const workspace = params.get('workspace')==='1';
   const controls = useRef<HTMLDivElement>(null);
   const jumpToControls = ()=>{
@@ -68,7 +72,7 @@ export default function RootsPage() {
     if (view!=='records' && ids.length) q.set('view',view);
     if (open) q.set('workspace','1');
     setParams(q,{replace:true});
-    if (workspace !== open || next!==tab || view!==panel) {
+    if (workspace !== open || next!==tab) {
       if (workspace && !open) workspaceButton.current?.focus({preventScroll:true});
       controls.current?.scrollIntoView?.({block:'start',behavior:'instant'});
     }
@@ -104,7 +108,7 @@ export default function RootsPage() {
         <span className="text-xs text-ink-muted">{villages.length.toLocaleString()} 份村档 · {villages.filter(v=>v.lineage.generationPoem?.length).length} 份含字辈</span>
         <span className="text-xs text-ink-muted">在工作台查看收藏、保存进度和管理待核问题</span>
       </div>
-      <p className="mt-2 text-sm leading-6 text-ink-muted">从家里记得的几个辈字或一个旧地名开始。选出候选村档，在世系对读中追踪跨村迁徙、核对共同祖先线索，再带着报告向长辈求证。</p>
+      <p className="mt-2 text-sm leading-6 text-ink-muted">从家里记得的几个辈字或一个旧地名开始。选出候选村档，在世系对读中按年代追踪迁徙，对照共同上游村和人物记载，再带着报告向长辈求证。</p>
       <div tabIndex={-1} ref={controls} className="mt-4 grid scroll-mt-[calc(var(--header-h)+8px)] grid-cols-5 gap-1 rounded-xl border border-borderc bg-surface p-1">
         {tabs.map(([key,name,Icon])=><button key={key} type="button" aria-pressed={!workspace && key===tab} onClick={()=>select(selectedIds,key)}
           className="flex flex-col items-center justify-center gap-1 rounded-lg py-3 text-xs font-medium text-ink-muted aria-pressed:bg-accent aria-pressed:text-white sm:flex-row sm:gap-2 sm:text-sm">
@@ -136,6 +140,11 @@ export default function RootsPage() {
             <span className="mb-1 block font-medium text-accent">试读 · 共同祖先线索 →</span>
             合胜村与花街巷村的亲属记载，哪一条仍待核？
           </button>}
+      </div>}
+      {!workspace && tab==='read' && !selectedIds.length && <div className="flex flex-wrap gap-x-5 text-sm text-accent">
+        {sampleAncestors.every(id=>byId.has(id)) && <button className="py-2 underline underline-offset-4" onClick={()=>select(sampleAncestors,'read','origins')}>看两村共同祖源地图 →</button>}
+        {sampleRoute.every(id=>byId.has(id)) && <button className="py-2 underline underline-offset-4" onClick={()=>select(sampleRoute,'read','story')}>读定公围至合胜村的迁徙故事 →</button>}
+        {sampleRoute.every(id=>byId.has(id)) && <button className="py-2 underline underline-offset-4" onClick={()=>select(sampleRoute,'read','timeline')}>按年代读迁徙记录 →</button>}
       </div>}
       {!workspace && reading && selectedIds.length<3 && <div className="mt-2">
         <input className="w-full rounded-lg border border-borderc bg-surface px-3 py-2.5 text-base" type="search" aria-label="按村名添加村档" placeholder="按村名或别名添加村档，如井头寮村" value={villageQuery} onChange={e=>setVillageQuery(e.target.value)}/>
@@ -169,18 +178,22 @@ export default function RootsPage() {
         </div>
         <MigrationLookup {...lookup} onTrace={ids=>select(ids,'read','routes')} founder={clues.founder} origin={clues.origin} destination={clues.destination} onChange={change}/>
       </section>}
+      {reading && ready && <RootShare selected={details} panel={tab==='report'?'report':panel}/>}
       {reading && (!selectedIds.length ? <p className="rounded-xl border border-dashed border-borderc p-6 text-center text-sm">请先添加村档。选一村可查本支记载，选两至三村可对读。</p>
         : failed ? <p role="alert">部分详情未能载入，请联网后<button className="p-2 text-accent underline" onClick={()=>setRetry(n=>n+1)}>重试</button></p>
         : !ready ? <p role="status">正在载入考证与原注…</p>
         : tab==='read' ? <div className="min-w-0 space-y-4">
-          <div role="group" aria-label="选择对读内容" className="grid grid-cols-[1fr_1fr_1.4fr] gap-1 border-b border-borderc pb-3 sm:flex sm:gap-2">
-            {panels.map(([key,label])=><button key={key} aria-pressed={panel===key}
+          <div role="group" aria-label="选择对读内容" className="grid grid-cols-3 gap-1 border-b border-borderc pb-3 sm:gap-2 lg:grid-cols-6">
+            {readingPanels.map(([key,label,short])=><button key={key} aria-label={label} aria-pressed={panel===key}
               onClick={()=>select(selectedIds,'read',key)}
               className="rounded-lg border border-borderc bg-surface px-1 py-2 text-xs text-accent sm:px-3 sm:text-sm aria-pressed:bg-accent aria-pressed:text-white">
-              {label}
+              <span className="min-[360px]:hidden">{short}</span><span className="hidden min-[360px]:inline">{label}</span>
             </button>)}
           </div>
-          {panel==='routes' ? <>
+          {panel==='story' ? <MigrationStory villages={villages} selected={details}/>
+            : panel==='origins' ? <OriginMap villages={villages} selected={details}/>
+            : panel==='timeline' ? <MigrationTimeline villages={villages} selected={details}/>
+            : panel==='routes' ? <>
             <RouteGraph villages={villages} selected={details} onAdd={onToggle}/>
             <CrossRoutes onAdd={onToggle} villages={villages} selected={details}/>
           </> : panel==='ancestors' ? <>

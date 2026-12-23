@@ -42,8 +42,25 @@ function residenceLimit(f) {
     return '材料未确认居住'
   if (/^(?:相传|传说|据说|据传)|地名来源于温氏|报道转引/.test(f.detail))
     return '传说、转引或命名缘由仍需本村材料佐证'
-  if (!/温/.test(f.detail) ||
-      !/居住|聚居|定居|居多|大部分人姓温|多数人姓温|迁移至此|立屯|建屯|开居|宗族聚落|住户|住有|居于|居此|原居民|村民|世居|落户|安家|迁入|迁来|迁居|迁至|迁此|建村|立村|开基|开村|主姓|大姓|为主|户籍|温姓.{0,8}\d+户/.test(f.detail))
+  if (/不动产档案|确权记录|宅基地使用权|房屋所有权登记/.test([f.item,f.source,f.detail].join(' ')) ||
+      (/自然资源/.test(f.source) && /公示|登记/.test(f.detail)))
+    return '房地权属或登记记录不能单独确认居住'
+  if (/并未出现.{1,12}二字|线索尚待查核/.test(f.detail))
+    return '原文未确认目标地名，仍需查核'
+  if (/具体镇村自然村名待补录|县域.{0,15}温氏聚居|具体行政村名待核|具体落籍村屯仍待|镇温氏聚居的.{0,8}旁证/.test(f.detail))
+    return '县镇或片区材料未定位到本村'
+  if (/代理人为温|留存.{0,20}户籍.{0,10}线索/.test(f.detail))
+    return '代理人或档案检索线索不能确认居住'
+  // Exclude etymology and unresolved founding claims before looking for a
+  // residence statement. Keep independent village-level clauses in the record.
+  const detail = f.detail
+    .replace(/古温地，因温泉而得名，最早居于此处的氏族遂称温氏族。/g,'')
+    .replace(/[^。；，]*开基[^。；，]*(?:待核|待补|待查|仍需)[^。；，]*/g,'')
+    .replace(/村民(?:小组|组(?!织))|原居民代表/g,'')
+  if (/原居民代表/.test(f.detail) && !/温氏所建.{0,10}古村|温氏聚落相互印证|温姓客家村史相互印证|世居|定居|建村|迁居/.test(detail))
+    return '代表或候选人姓名不能单独确认本村居住'
+  if (!/温/.test(detail) ||
+      !/居住|聚居|定居|居多|大部分人姓温|多数人姓温|迁移至此|立屯|建屯|开居|宗族聚落|住户|住有|居于|居此|原居民|村民|世居|落户|安家|迁入|迁来|迁居|迁至|迁此|建村|立村|开基|开村|主姓|大姓|为主|户籍|温姓.{0,8}\d+户|温氏所建.{0,10}古村|温氏聚落相互印证|温姓客家村史相互印证|主要姓氏.{0,24}温|主要由.{0,20}温.{0,15}姓组成/.test(detail))
     return '仅凭姓氏、人物或地名不能确认居住'
   return ''
 }
@@ -111,4 +128,13 @@ export function relatedRecords(v,all,people){
   if (!linked.size && !local.length) return []
   return all.filter(other=>other.id!==v.id && (
     linked.has(other.id) || (local.length && hallMatches(other,local).length)))
+}
+
+// Use the same qualification beside archival wording in detail, print and text.
+export function residenceNote(cov) {
+  if (cov.score === null) return '本档暂未评估，温姓居住情况仍需核对。'
+  if (cov.complete.includes('温姓居住')) return '本村有温姓居住记载，记载年代与现居情况请分别核对。'
+  return cov.pending.includes('温姓居住')
+    ? '温姓居住线索待核。下文保留原材料的说法，尚不足以确认本村温姓居住情况。'
+    : '尚缺本村温姓居住依据，不能仅凭村名或其他材料认定。'
 }

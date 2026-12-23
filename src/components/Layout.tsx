@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, useEffect, useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
   ArrowUp,
   BookOpen,
@@ -60,6 +60,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const [sourceModalOpen, setSourceModalOpen] = useState(false);
   const { favoriteIds } = useUserShelf();
   const [emailCopied, setEmailCopied] = useState(false);
+  const {pathname,search} = useLocation();
+  const rootParams = new URLSearchParams(search);
+  const hasReadingBar = pathname==='/roots' && rootParams.has('ids') && rootParams.get('workspace')!=='1';
   const [showBackTop, setShowBackTop] = useState(false);
 
   // 全局 Cmd/Ctrl + K 快捷搜索
@@ -397,7 +400,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="返回顶部"
           title="返回顶部"
-          className="print-hidden fixed bottom-20 right-4 z-40 inline-flex h-10 w-10 items-center justify-center rounded-full border border-borderc bg-surface/95 text-accent shadow-lg backdrop-blur-md transition hover:border-accent hover:bg-accent hover:text-white lg:bottom-6 lg:right-6"
+          className={(hasReadingBar?'hidden md:inline-flex ':'inline-flex ')+"print-hidden fixed bottom-20 right-4 z-40 h-10 w-10 items-center justify-center rounded-full border border-borderc bg-surface/95 text-accent shadow-lg backdrop-blur-md transition hover:border-accent hover:bg-accent hover:text-white lg:bottom-6 lg:right-6"}
         >
           <ArrowUp className="h-4 w-4 shrink-0" />
         </button>
