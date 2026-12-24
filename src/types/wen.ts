@@ -153,6 +153,12 @@ export interface WenHistoryData {
     subtitle: string;
     lead: string;
     coverImage: MediaAsset;
+    coverImages?: {
+      url: string;
+      caption: string;
+      region?: string;
+      kind?: ImageKind;
+    }[];
   };
   origins: HistoryOriginCard[];
   hallMarks: {

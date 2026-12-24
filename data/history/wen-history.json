@@ -5,11 +5,37 @@
     "subtitle": "从黄河古温邑、太原郡望，到赣闽粤客与华夏四方宗祠",
     "lead": "用人人看得懂的现代语言、清晰地图与交互世系树，串联温姓三千年起源迁徙、各地村落档案、宗祠风物与祖辈世系字辈。",
     "coverImage": {
-      "url": "/images/ai/lingnan-ancestral-realistic.jpg",
-      "caption": "岭南青砖黛瓦宗祠与粤北山水晨光风貌（历史写实风格）",
+      "url": "/images/ai/hero-banner-lingnan.jpg",
+      "caption": "岭南青砖镬耳温氏宗祠 · 粤北山水晨光",
       "kind": "ai_realistic",
-      "source": "AI 生成示意（岭南宗祠文化氛围还原，非特指某一现实建筑）"
-    }
+      "source": ""
+    },
+    "coverImages": [
+      {
+        "url": "/images/ai/hero-banner-lingnan.jpg",
+        "caption": "岭南青砖镬耳温氏宗祠 · 粤北山水晨光",
+        "region": "岭南 · 晨光",
+        "kind": "ai_realistic"
+      },
+      {
+        "url": "/images/ai/hero-banner-taiyuan.jpg",
+        "caption": "晋韵斗拱飞檐温氏宗祠 · 太原郡望气象",
+        "region": "晋韵 · 晴昼",
+        "kind": "ai_realistic"
+      },
+      {
+        "url": "/images/ai/hero-banner-hakka.jpg",
+        "caption": "赣闽客家半月池温氏宗祠 · 山村暮色灯火",
+        "region": "赣闽 · 暮色",
+        "kind": "ai_realistic"
+      },
+      {
+        "url": "/images/ai/hero-banner-jiangnan.jpg",
+        "caption": "江南粉墙黛瓦温氏宗祠 · 水乡春雨初晴",
+        "region": "江南 · 春晴",
+        "kind": "ai_realistic"
+      }
+    ]
   },
   "origins": [
     {

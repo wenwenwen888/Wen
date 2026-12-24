@@ -20,6 +20,8 @@ import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { coverage } from '../coverage.js';
 import { VerificationBadge } from '../components/StatusBadges';
+import { HlsVideoPlayer } from '../components/HlsVideoPlayer';
+import { HeroBannerCarousel } from '../components/HeroBannerCarousel';
 import { RootFinderSection } from '../components/RootFinderSection';
 import { useCompactReading } from '../hooks/useCompactReading';
 import { getCardThumbUrl } from '../utils/thumbUrl';
@@ -31,14 +33,22 @@ export const HomePage: React.FC = () => {
   const compact = useCompactReading();
   const provinceLimit = compact ? 6 : 12;
   const activeSection = useScrollSpy([
+    'gallery-film',
     'root-finder',
     'special-exhibit',
     'gallery-origins',
     'gallery-timeline',
-    'gallery-explore',
+    'gallery-figures',
     'gallery-provinces',
     'gallery-qingyuan',
   ]);
+  const heroSlides = useMemo(
+    () =>
+      historyData.hero.coverImages && historyData.hero.coverImages.length > 0
+        ? historyData.hero.coverImages
+        : [{ url: historyData.hero.coverImage.url, caption: historyData.hero.coverImage.caption }],
+    [historyData.hero]
+  );
 
   useDocumentMeta({
     description: `公益数字文化展厅，收录全国 34 省级行政区（含港澳台）${villages.length || 2679} 份温姓村落与历史地名档案、宗祠堂号、迁徙脉络、可视化世系树与字辈反查。`,
@@ -133,50 +143,41 @@ export const HomePage: React.FC = () => {
                 {historyData.hero.lead}
               </p>
 
-              <div className="mt-5 flex flex-col gap-2 sm:mt-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-2.5">
+              <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:flex-wrap sm:items-center sm:gap-2">
                 <a
                   href="#root-finder"
-                  className="inline-flex w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 active:scale-[0.98] sm:w-auto"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-accent px-3 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 active:scale-[0.98] sm:px-3.5 sm:text-sm"
                 >
-                  <Sparkles className="h-4 w-4 shrink-0" />
+                  <Sparkles className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
                   <span>30 秒寻根匹配</span>
-                  <ArrowRight className="h-4 w-4 shrink-0" />
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
                 </a>
-                <div className="grid grid-cols-2 gap-2 sm:contents">
-                  <Link
-                    to="/villages"
-                    className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3.5 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-4 sm:text-sm"
-                  >
-                    <Compass className="h-4 w-4 shrink-0 text-accent" />
-                    <span>全国村落地图</span>
-                  </Link>
-                  <Link
-                    to="/lineage"
-                    className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3.5 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-4 sm:text-sm"
-                  >
-                    <GitBranch className="h-4 w-4 shrink-0 text-accent" />
-                    <span>世系树与字辈</span>
-                  </Link>
-                </div>
+                <a
+                  href="#gallery-film"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-accent/40 bg-accent-soft/75 px-3 py-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                >
+                  <Play className="h-3.5 w-3.5 shrink-0 fill-current" />
+                  <span>看源流短片</span>
+                </a>
+                <Link
+                  to="/villages"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                >
+                  <Compass className="h-3.5 w-3.5 shrink-0 text-accent sm:h-4 sm:w-4" />
+                  <span>全国村落地图</span>
+                </Link>
+                <Link
+                  to="/lineage"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                >
+                  <GitBranch className="h-3.5 w-3.5 shrink-0 text-accent sm:h-4 sm:w-4" />
+                  <span>世系树与字辈</span>
+                </Link>
               </div>
             </div>
 
             <div className="min-w-0 lg:col-span-6">
-              <figure className="exhibit-card overflow-hidden rounded-2xl p-2.5">
-                <div className="relative overflow-hidden rounded-xl bg-surface-muted">
-                  <img
-                    src={historyData.hero.coverImage.url}
-                    alt={historyData.hero.coverImage.caption}
-                    {...{ fetchpriority: 'high' }}
-                    decoding="async"
-                    className="aspect-[16/10] w-full object-cover"
-                  />
-                </div>
-                <figcaption className="flex flex-wrap items-center justify-between gap-2 px-2 pb-1 pt-3 text-xs text-ink-muted">
-                  <span>{historyData.hero.coverImage.caption}</span>
-                  <span className="text-2xs opacity-80">{historyData.hero.coverImage.source}</span>
-                </figcaption>
-              </figure>
+              <HeroBannerCarousel slides={heroSlides} />
             </div>
           </div>
 
@@ -256,11 +257,12 @@ export const HomePage: React.FC = () => {
           </span>
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
             {[
+              { id: 'gallery-film', href: '#gallery-film', label: '短片 · 04:16' },
               { id: 'root-finder', href: '#root-finder', label: '寻根匹配' },
               { id: 'special-exhibit', href: '#special-exhibit', label: '五大特展' },
               { id: 'gallery-origins', href: '#gallery-origins', label: '三大渊源' },
               { id: 'gallery-timeline', href: '#gallery-timeline', label: '三千年演变' },
-              { id: 'gallery-explore', href: '#gallery-explore', label: '继续探索' },
+              { id: 'gallery-figures', href: '#gallery-figures', label: '先贤风范' },
               { id: 'gallery-provinces', href: '#gallery-provinces', label: '全国大盘' },
               { id: 'gallery-qingyuan', href: '#gallery-qingyuan', label: '村落精选' },
             ].map((tab) => {
@@ -289,6 +291,84 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
       </div>
+
+      {/* 开篇纪录短片《一字乡关》：置于首页主内容首位，四分钟宏观总览温氏三千年 */}
+      <section
+        id="gallery-film"
+        className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8"
+      >
+        <div
+          className="exhibit-card grid items-center gap-5 overflow-hidden rounded-2xl border-accent/25 p-4 sm:gap-6 sm:p-6 lg:grid-cols-12"
+          style={{
+            backgroundImage:
+              'linear-gradient(125deg, color-mix(in srgb, var(--accent) 5%, var(--bg-surface)) 0%, var(--bg-surface) 58%)',
+          }}
+        >
+          <div className="min-w-0 lg:col-span-5">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-0.5 text-2xs font-semibold text-white">
+              <Play className="h-3 w-3 shrink-0 fill-current" />
+              <span>开篇导览 · 温氏源流纪录短片 · 04:16</span>
+            </div>
+            <h2 className="mt-3 font-serif text-2xl font-bold tracking-wide text-ink sm:text-3xl">
+              一字乡关
+            </h2>
+            <p className="mt-1 font-serif text-sm text-accent-secondary">
+              四分钟宏观读懂中华温氏三千年源流与迁徙
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+              从黄河之滨的古温邑，到山西太原郡望，再到东晋南渡、盛唐「一门三公」、唐宋入闽入粤与明清播迁全国及港澳台——一脉相承的温氏迁徙史诗，由此展开。
+            </p>
+
+            <div className="mt-4 grid grid-cols-2 gap-2 text-2xs">
+              {[
+                ['01', '河内古温邑得姓'],
+                ['02', '山西太原郡望'],
+                ['03', '盛唐一门三公'],
+                ['04', '南迁入粤播四海'],
+              ].map(([num, label]) => (
+                <div
+                  key={num}
+                  className="flex items-center gap-2 rounded-lg border border-borderc bg-canvas/85 px-2.5 py-1.5 text-ink"
+                >
+                  <span className="font-mono font-bold text-accent">{num}</span>
+                  <span className="truncate font-medium">{label}</span>
+                </div>
+              ))}
+            </div>
+
+            <details className="mt-4 text-xs leading-relaxed text-ink-muted">
+              <summary className="cursor-pointer py-1 font-medium text-accent">
+                史料、画面与声音来源
+              </summary>
+              <p className="mt-2">
+                姓源脉络参考宋代邓名世{' '}
+                <a
+                  className="underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href="https://www.shidianguji.com/book/SK1964/chapter/1m1ei4crj3v9l"
+                >
+                  《古今姓氏书辩证》温条
+                </a>
+                ，太原祁县温峤事迹见《晋书》，唐初温大雅、温彦博、温大有“一门三公”与温庭筠传记见《旧唐书》《新唐书》。
+              </p>
+              <p className="mt-2">
+                实景素材来自 Wikimedia Commons 公版/CC 摄影（河南黄河段、福建客家土楼、广东梅州兴宁围龙屋、广州陈家祠，遵循 CC BY-SA 4.0），其余历史场景为 AI 文案插画示意。旁白采用神经网络央视播音男声，配乐选用古典中国风曲目《Shenyang》（Kevin MacLeod, CC BY 3.0）与《Guzheng Morning》（Antti Luode, CC BY 3.0）。
+              </p>
+            </details>
+          </div>
+
+          <div className="min-w-0 overflow-hidden rounded-xl bg-black shadow-md ring-1 ring-black/10 lg:col-span-7">
+            <HlsVideoPlayer
+              src="/film/hls/wen.m3u8"
+              poster="/film/poster.jpg"
+              vttSrc="/film/wen.vtt"
+              vttLabel="中文字幕（画面已内嵌字幕）"
+              ariaLabel="一字乡关，中华温氏三千年源流与发展，含中文字幕"
+            />
+          </div>
+        </div>
+      </section>
 
       {/* 30 秒跨省寻根智能匹配助手 */}
       <RootFinderSection />
@@ -588,13 +668,46 @@ export const HomePage: React.FC = () => {
           ))}
         </div>
 
-        <Link
-          to="/origins#origins"
-          className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
-        >
-          <span>读完整姓源、郡望与堂号</span>
-          <ArrowRight className="h-4 w-4" />
-        </Link>
+        {/* 郡望与堂号速览条 */}
+        <div className="exhibit-card mt-5 rounded-xl p-4 sm:p-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="font-serif text-sm font-bold text-ink">
+                一眼认出温氏宗祠：
+                <button type="button" onClick={() => openGlossary('郡望')} className="glossary-trigger mx-1">
+                  郡望
+                </button>
+                与
+                <button type="button" onClick={() => openGlossary('堂号')} className="glossary-trigger mx-1">
+                  堂号
+                </button>
+              </span>
+            </div>
+            <Link
+              to="/origins#origins"
+              className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
+            >
+              <span>读完整姓源与堂号详解</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+          <div className="mt-3 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+            {historyData.hallMarks.map((hm) => (
+              <div
+                key={hm.name}
+                className="rounded-lg border border-borderc bg-canvas/75 px-3 py-2.5"
+              >
+                <div className="flex items-center justify-between gap-1">
+                  <span className="font-serif text-sm font-bold text-ink">{hm.name}</span>
+                  <span className="rounded bg-accent-soft px-1.5 py-0.5 text-2xs font-medium text-accent">
+                    {hm.type}
+                  </span>
+                </div>
+                <p className="mt-1 line-clamp-2 text-2xs leading-relaxed text-ink-muted">{hm.meaning}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* 展厅二：三千年演变（精简时间条，完整插画版见 /origins#timeline） */}
@@ -650,51 +763,46 @@ export const HomePage: React.FC = () => {
         </Link>
       </section>
 
-      {/* 继续探索：短片、先贤、画廊、字辈等次级内容的统一入口 */}
-      <section id="gallery-explore" className="anchor-section mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-14">
-        <div className="text-xs font-semibold tracking-[0.2em] text-accent">继续探索</div>
-        <h2 className="mt-1.5 font-serif text-2xl font-bold text-ink sm:text-3xl">还想了解更多？</h2>
-        <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      {/* 展厅三：历史代表人物与岭南迁徙关键先祖（直接展示，移动端横向轻滑） */}
+      <section id="gallery-figures" className="anchor-section mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-14">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <div className="text-xs font-semibold tracking-[0.2em] text-accent">第三展 · 先贤风范</div>
+            <h2 className="mt-1.5 font-serif text-2xl font-bold text-ink sm:text-3xl">
+              温氏历史代表人物与岭南迁徙关键先祖
+            </h2>
+          </div>
           <Link
-            to="/origins#film"
-            className="exhibit-card group col-span-2 flex flex-col overflow-hidden rounded-xl hover:border-accent lg:col-span-1"
+            to="/lineage#family"
+            className="inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
           >
-            <div className="relative aspect-[16/9] overflow-hidden bg-black">
-              <img
-                src="/film/poster.jpg"
-                alt="一字乡关 · 温氏源流短片封面"
-                loading="lazy"
-                className="h-full w-full object-cover opacity-90 transition duration-300 group-hover:scale-105"
-              />
-              <span className="absolute inset-0 flex items-center justify-center">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-accent shadow-lg">
-                  <Play className="ml-0.5 h-5 w-5 fill-current" />
-                </span>
-              </span>
-              <span className="absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-0.5 text-2xs text-white">04:16</span>
-            </div>
-            <div className="p-3.5">
-              <p className="font-serif text-sm font-bold text-ink group-hover:text-accent">短片 · 一字乡关</p>
-              <p className="mt-1 text-xs text-ink-muted">四分钟看懂温氏三千年源流</p>
-            </div>
+            <Users className="h-4 w-4 shrink-0" />
+            <span>查看 199 位实证先祖世系树</span>
+            <ArrowRight className="h-4 w-4 shrink-0" />
           </Link>
-          {[
-            { to: '/origins#figures', icon: Users, title: '先贤风范', desc: `温峤、温大雅等 ${historyData.figures.length} 位代表人物` },
-            { to: '/gallery', icon: Camera, title: '宗祠实拍画廊', desc: '各地宗祠、族谱原件与古村航拍' },
-            { to: '/lineage#lineage-poem', icon: ScrollText, title: '字辈与排辈', desc: '输入几个辈分字，反查所属支派' },
-          ].map(({ to, icon: Icon, title, desc }) => (
-            <Link
-              key={to}
-              to={to}
-              className="exhibit-card group flex flex-col rounded-xl p-4 transition hover:border-accent"
+        </div>
+
+        <div className="no-scrollbar -mx-4 mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-4">
+          {historyData.figures.map((fig) => (
+            <article
+              key={fig.name}
+              className="exhibit-card flex w-[82%] shrink-0 snap-start flex-col rounded-xl p-5 sm:w-auto"
             >
-              <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent-soft text-accent">
-                <Icon className="h-5 w-5" />
-              </span>
-              <p className="mt-3 font-serif text-sm font-bold text-ink group-hover:text-accent sm:text-base">{title}</p>
-              <p className="mt-1 text-xs leading-relaxed text-ink-muted">{desc}</p>
-              <ArrowRight className="mt-auto h-4 w-4 pt-0 text-accent opacity-60 transition group-hover:translate-x-0.5 group-hover:opacity-100" />
-            </Link>
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="font-serif text-lg font-bold text-ink">{fig.name}</h3>
+                <span className="shrink-0 whitespace-nowrap rounded-full border border-borderc bg-canvas px-2 py-0.5 text-2xs text-ink-muted">
+                  {fig.era}
+                </span>
+              </div>
+              <div className="mt-1 text-xs font-medium text-accent">{fig.title}</div>
+              <p className="mt-2.5 text-xs leading-relaxed text-ink-muted">{fig.brief}</p>
+              <div className="mt-auto pt-3.5">
+                <div className="rounded-lg bg-surface-muted p-2.5 text-2xs leading-relaxed text-ink">
+                  <span className="font-semibold text-accent-secondary">文化印记：</span>
+                  {fig.culturalImpact}
+                </div>
+              </div>
+            </article>
           ))}
         </div>
       </section>
