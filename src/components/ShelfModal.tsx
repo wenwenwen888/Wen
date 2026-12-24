@@ -72,7 +72,7 @@ export const ShelfModal: React.FC<ShelfModalProps> = ({ open, onClose }) => {
               <h2 className="font-serif text-base font-bold text-ink sm:text-lg">
                 我的收藏夹与寻根足迹
               </h2>
-              <p className="text-[11px] text-ink-muted">
+              <p className="text-2xs text-ink-muted">
                 保存在当前浏览器本地 · 无需登录，随时回看家乡与待核谱村落
               </p>
             </div>
@@ -182,12 +182,12 @@ export const ShelfModal: React.FC<ShelfModalProps> = ({ open, onClose }) => {
                           {v.name}
                         </span>
                         {v.ancestralHall?.shrineName && (
-                          <span className="hidden shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[10px] font-medium text-accent sm:inline">
+                          <span className="hidden shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-2xs font-medium text-accent sm:inline">
                             {v.ancestralHall.shrineName}
                           </span>
                         )}
                       </div>
-                      <div className="mt-0.5 flex items-center gap-1 truncate text-[11px] text-ink-muted">
+                      <div className="mt-0.5 flex items-center gap-1 truncate text-2xs text-ink-muted">
                         <MapPin className="h-3 w-3 shrink-0 text-accent" />
                         <span className="truncate">{v.regionPath.slice(0, 4).join(' · ')}</span>
                       </div>
@@ -235,7 +235,7 @@ export const ShelfModal: React.FC<ShelfModalProps> = ({ open, onClose }) => {
                 >
                   <div className="min-w-0">
                     <div className="truncate font-serif text-sm font-bold text-ink">{v.name}</div>
-                    <div className="mt-0.5 truncate text-[11px] text-ink-muted">
+                    <div className="mt-0.5 truncate text-2xs text-ink-muted">
                       {v.regionPath.slice(0, 4).join(' · ')}
                     </div>
                   </div>

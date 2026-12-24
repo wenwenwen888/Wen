@@ -366,7 +366,7 @@ export const WanyilangSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>明成化六年（1470）入粤 · 五百五十六年源流实录</span>
               </div>
@@ -396,7 +396,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-[11px] text-ink-muted">{stat.label}</div>
+                    <div className="mt-1.5 text-2xs text-ink-muted">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -437,7 +437,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">祖源地 · 韶关新丰</div>
+                    <div className="text-2xs opacity-85">祖源地 · 韶关新丰</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">遥田定公围门楼</div>
                   </div>
                 </button>
@@ -455,12 +455,12 @@ export const WanyilangSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">南播支脉 · 清远清城</div>
+                    <div className="text-2xs opacity-85">南播支脉 · 清远清城</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">定安秉習温公祠</div>
                   </div>
                 </button>
               </div>
-              <p className="mt-2 px-1 text-center text-[11px] text-ink-muted">
+              <p className="mt-2 px-1 text-center text-2xs text-ink-muted">
                 点击图片可高清放大查阅 · 点击右上角「分享」可一键生成本特展专属二维码海报
               </p>
             </div>
@@ -559,7 +559,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                         <Link
                           key={v.id}
                           to={`/villages/${v.id}`}
-                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink transition hover:border-accent hover:text-accent"
+                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-2xs font-medium text-ink transition hover:border-accent hover:text-accent"
                         >
                           <MapPin className="h-3 w-3 shrink-0 text-accent" />
                           <span>{v.name}</span>
@@ -661,7 +661,7 @@ export const WanyilangSpecialPage: React.FC = () => {
               <p className="mt-1.5 break-words text-sm leading-relaxed text-ink">
                 {focusedPerson.note}
               </p>
-              <div className="mt-2 text-[11px] text-ink-muted">
+              <div className="mt-2 text-2xs text-ink-muted">
                 出处：{focusedPerson.source} · {focusedPerson.status}
               </div>
             </div>
@@ -698,7 +698,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                   >
                     <span className="font-serif text-sm font-bold sm:text-base">{ch}</span>
                     <span
-                      className={`text-[9px] ${isKey ? 'text-white/85' : 'text-ink-muted'}`}
+                      className={`text-2xs ${isKey ? 'text-white/85' : 'text-ink-muted'}`}
                     >
                       {i + 1}
                     </span>
@@ -706,7 +706,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                 );
               })}
             </div>
-            <p className="mt-2.5 text-[11px] leading-relaxed text-ink-muted">
+            <p className="mt-2.5 text-2xs leading-relaxed text-ink-muted">
               《井头寮村文稿》称秉習公为万一郎第十一代孙。现有世系表书影可见“大”“所”等字，尚缺逐代连到秉習公的谱页。派行按宗亲提供的顺序列出。
             </p>
           </div>
@@ -770,7 +770,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                   loading="lazy"
                   className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
                 />
-                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                   {item.tag}
                 </span>
               </button>
@@ -781,7 +781,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                     {item.caption}
                   </p>
                 </div>
-                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-[11px]">
+                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-2xs">
                   <span className="truncate text-ink-muted">{item.source}</span>
                   {item.villageId && (
                     <Link
@@ -856,7 +856,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                               <div className="truncate font-serif text-sm font-bold text-ink group-hover:text-accent sm:text-base">
                                 {v.name}
                               </div>
-                              <div className="mt-0.5 truncate text-[11px] text-ink-muted">
+                              <div className="mt-0.5 truncate text-2xs text-ink-muted">
                                 {v.regionPath.slice(1, 3).join(' · ')}
                                 {v.town ? ` · ${v.town}` : ''}
                               </div>
@@ -867,7 +867,7 @@ export const WanyilangSpecialPage: React.FC = () => {
                             {v.summary}
                           </p>
                         </div>
-                        <div className="mt-3 flex items-center justify-between border-t border-borderc/60 pt-2 text-[11px]">
+                        <div className="mt-3 flex items-center justify-between border-t border-borderc/60 pt-2 text-2xs">
                           <span className="truncate text-ink-muted">
                             {v.ancestralHall?.shrineName || v.lineage?.founder || '查看完整考证'}
                           </span>

@@ -329,7 +329,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>唐末入赣 · 宋迁闽西 · 明清开枝粤东与港澳台</span>
               </div>
@@ -359,7 +359,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-[11px] text-ink-muted">{stat.label}</div>
+                    <div className="mt-1.5 text-2xs text-ink-muted">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -400,7 +400,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">客家首府 · 福建汀州</div>
+                    <div className="text-2xs opacity-85">客家首府 · 福建汀州</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">长汀古城与闽西祖地</div>
                   </div>
                 </button>
@@ -418,12 +418,12 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">香江三级历史建筑</div>
+                    <div className="text-2xs opacity-85">香江三级历史建筑</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">大埔樟树滩温氏宗祠</div>
                   </div>
                 </button>
               </div>
-              <p className="mt-2 px-1 text-center text-[11px] text-ink-muted">
+              <p className="mt-2 px-1 text-center text-2xs text-ink-muted">
                 点击图片高清放大查阅 · 右上角「分享」可一键生成客家祖地特展二维码海报
               </p>
             </div>
@@ -522,7 +522,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                         <Link
                           key={v.id}
                           to={`/villages/${v.id}`}
-                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink transition hover:border-accent hover:text-accent"
+                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-2xs font-medium text-ink transition hover:border-accent hover:text-accent"
                         >
                           <MapPin className="h-3 w-3 shrink-0 text-accent" />
                           <span>{v.name}</span>
@@ -603,7 +603,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
               <p className="mt-1.5 break-words text-sm leading-relaxed text-ink">
                 {focusedPerson.note}
               </p>
-              <div className="mt-2 text-[11px] text-ink-muted">
+              <div className="mt-2 text-2xs text-ink-muted">
                 出处：{focusedPerson.source} · {focusedPerson.status}
               </div>
             </div>
@@ -635,7 +635,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                   to={`/lineage?poem=${encodeURIComponent(p.poem.slice(0, 6))}#lineage-poem`}
                   className="rounded-lg border border-borderc bg-surface p-3 transition hover:border-accent"
                 >
-                  <div className="text-[11px] font-semibold text-accent">{p.label}</div>
+                  <div className="text-2xs font-semibold text-accent">{p.label}</div>
                   <div className="mt-1 font-serif text-sm font-bold tracking-widest text-ink">
                     {p.poem}
                   </div>
@@ -703,7 +703,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                   loading="lazy"
                   className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
                 />
-                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                   {item.tag}
                 </span>
               </button>
@@ -714,7 +714,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                     {item.caption}
                   </p>
                 </div>
-                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-[11px]">
+                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-2xs">
                   <span className="truncate text-ink-muted">{item.source}</span>
                   {item.villageId && (
                     <Link
@@ -786,7 +786,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                             <div className="truncate font-serif text-sm font-bold text-ink group-hover:text-accent sm:text-base">
                               {v.name}
                             </div>
-                            <div className="mt-0.5 truncate text-[11px] text-ink-muted">
+                            <div className="mt-0.5 truncate text-2xs text-ink-muted">
                               {v.regionPath.slice(0, 3).join(' · ')}
                             </div>
                           </div>
@@ -796,7 +796,7 @@ export const HakkaShichengSpecialPage: React.FC = () => {
                           {v.summary}
                         </p>
                       </div>
-                      <div className="mt-3 flex items-center justify-between border-t border-borderc/60 pt-2 text-[11px]">
+                      <div className="mt-3 flex items-center justify-between border-t border-borderc/60 pt-2 text-2xs">
                         <span className="truncate text-ink-muted">
                           {v.ancestralHall?.shrineName || v.lineage?.founder || '查看完整考证'}
                         </span>

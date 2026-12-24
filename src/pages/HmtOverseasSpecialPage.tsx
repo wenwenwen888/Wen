@@ -580,7 +580,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
                 <Globe2 className="h-3.5 w-3.5 shrink-0" />
                 <span>香江古祠 · 濠江百年街区 · 渡台开垦 · 下南洋赤子</span>
               </div>
@@ -631,8 +631,8 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-[11px] font-medium text-ink">{stat.label}</div>
-                    <div className="mt-0.5 text-[10px] text-ink-muted">{stat.sub}</div>
+                    <div className="mt-1.5 text-2xs font-medium text-ink">{stat.label}</div>
+                    <div className="mt-0.5 text-2xs text-ink-muted">{stat.sub}</div>
                   </div>
                 ))}
               </div>
@@ -670,7 +670,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">香港三级历史建筑 · 编号 1068</div>
+                    <div className="text-2xs opacity-85">香港三级历史建筑 · 编号 1068</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">
                       大埔樟树滩温氏宗祠
                     </div>
@@ -687,14 +687,14 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">台南南门碑林 · 嘉庆二十一年</div>
+                    <div className="text-2xs opacity-85">台南南门碑林 · 嘉庆二十一年</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">
                       台湾县知县温溶原碑
                     </div>
                   </div>
                 </button>
               </div>
-              <p className="mt-2 px-1 text-center text-[11px] text-ink-muted">
+              <p className="mt-2 px-1 text-center text-2xs text-ink-muted">
                 港澳台共收录 {hmtStats.totalVillages} 处村落古祠与 {hmtStats.totalRealPhotos} 幅高清实拍 · 点击展图进入灯箱细览原图
               </p>
             </div>
@@ -804,7 +804,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                         <Link
                           key={v.id}
                           to={`/villages/${v.id}`}
-                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink transition hover:border-accent hover:text-accent"
+                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-2xs font-medium text-ink transition hover:border-accent hover:text-accent"
                         >
                           <MapPin className="h-3 w-3 shrink-0 text-accent" />
                           <span>{v.name}</span>
@@ -878,7 +878,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                   loading="lazy"
                   className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
                 />
-                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                   {item.tag}
                 </span>
               </button>
@@ -889,7 +889,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                     {item.caption}
                   </p>
                 </div>
-                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-[11px]">
+                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-2xs">
                   <span className="truncate text-ink-muted">{item.source}</span>
                   <Link
                     to={`/villages/${item.villageId}`}
@@ -971,7 +971,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
               <p className="mt-1.5 break-words text-sm leading-relaxed text-ink">
                 {focusedPerson.note}
               </p>
-              <div className="mt-2 flex items-center gap-1.5 text-[11px] text-ink-muted">
+              <div className="mt-2 flex items-center gap-1.5 text-2xs text-ink-muted">
                 <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
                 <span>
                   出处：{focusedPerson.source} · {focusedPerson.status}
@@ -989,7 +989,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                   港澳台与南洋海外实证先贤录（{standaloneNotables.length} 位）
                 </h3>
               </div>
-              <span className="text-[11px] text-ink-muted">
+              <span className="text-2xs text-ink-muted">
                 以下先贤均为本库已核原文独立人物，绝不强行跨代拉线拼接
               </span>
             </div>
@@ -1004,10 +1004,10 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
-                        <span className="rounded-full bg-accent-soft px-2 py-0.5 text-[10px] font-semibold text-accent">
+                        <span className="rounded-full bg-accent-soft px-2 py-0.5 text-2xs font-semibold text-accent">
                           {regionTag}
                         </span>
-                        <span className="text-[10px] text-ink-muted">{eraTag}</span>
+                        <span className="text-2xs text-ink-muted">{eraTag}</span>
                       </div>
                       <h4 className="mt-2 font-serif text-base font-bold text-ink">
                         {person.name}
@@ -1019,7 +1019,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                         {person.note}
                       </p>
                     </div>
-                    <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-[11px]">
+                    <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-2xs">
                       <span className="truncate text-ink-muted">{person.source}</span>
                       {v && (
                         <Link
@@ -1096,7 +1096,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                       loading="lazy"
                       className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                     />
-                    <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                    <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                       {groupLabel} · 实拍
                     </span>
                   </div>
@@ -1105,7 +1105,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                 <div className="flex flex-1 flex-col justify-between p-4">
                   <div className="min-w-0">
                     {!realCover && (
-                      <div className="mb-1.5 inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-[10px] font-semibold text-accent">
+                      <div className="mb-1.5 inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-2xs font-semibold text-accent">
                         <Landmark className="h-3 w-3 shrink-0" />
                         <span>{groupLabel}</span>
                       </div>
@@ -1115,7 +1115,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                         <div className="truncate font-serif text-sm font-bold text-ink group-hover:text-accent sm:text-base">
                           {v.name}
                         </div>
-                        <div className="mt-0.5 truncate text-[11px] text-ink-muted">
+                        <div className="mt-0.5 truncate text-2xs text-ink-muted">
                           {v.regionPath.slice(0, 3).join(' · ')}
                         </div>
                       </div>
@@ -1126,7 +1126,7 @@ export const HmtOverseasSpecialPage: React.FC = () => {
                     </p>
                   </div>
 
-                  <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-[11px]">
+                  <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-2xs">
                     <span className="truncate text-ink-muted">
                       {v.ancestralHall?.shrineName || v.lineage?.founder || '查看完整考证'}
                     </span>

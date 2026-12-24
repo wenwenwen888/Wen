@@ -440,7 +440,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
               left: 12,
               bottom: 12,
               seriesIndex: [0],
-              textStyle: { color: isMuseum ? '#5a6468' : '#665a4c', fontSize: 10 },
+              textStyle: { color: isMuseum ? '#5a6468' : '#665a4c', fontSize: 11 },
               itemWidth: 12,
               itemHeight: 10,
               itemGap: 4,
@@ -680,7 +680,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
                   ? '清远市 8 县市区下钻群落图'
                   : `${resolvedProvince}温姓群落分布图`}
             </div>
-            <div className="text-[11px] text-ink-muted">
+            <div className="text-2xs text-ink-muted">
               全屏模式已解锁单指拖动与双指/滚轮缩放，点击标点可查看详情
             </div>
           </div>
@@ -742,7 +742,7 @@ export const RegionClusterMap: React.FC<RegionClusterMapProps> = ({
 
       {/* 防滑动冲突手势开关 + 便捷缩放 + 全屏按钮 */}
       {!compact && (
-        <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+        <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-2xs shadow-sm backdrop-blur-sm">
           {!isFullscreen && (
             <button
               type="button"

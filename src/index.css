@@ -13,6 +13,15 @@
   --accent-soft: #f7e6e3;
   --accent-secondary: #2e506b;
   --border-color: #dfd3bc;
+  --bg-canvas-rgb: 247 242 231;
+  --bg-surface-rgb: 255 253 247;
+  --bg-surface-muted-rgb: 239 230 212;
+  --text-ink-rgb: 35 29 23;
+  --text-muted-rgb: 102 90 76;
+  --accent-rgb: 154 51 40;
+  --accent-soft-rgb: 247 230 227;
+  --accent-secondary-rgb: 46 80 107;
+  --border-color-rgb: 223 211 188;
   --header-h: 56px;
 }
 
@@ -34,6 +43,15 @@
   --accent-soft: #e3efef;
   --accent-secondary: #9c7938;
   --border-color: #dcd6ca;
+  --bg-canvas-rgb: 243 241 236;
+  --bg-surface-rgb: 255 255 255;
+  --bg-surface-muted-rgb: 234 230 222;
+  --text-ink-rgb: 26 35 38;
+  --text-muted-rgb: 90 100 104;
+  --accent-rgb: 29 84 86;
+  --accent-soft-rgb: 227 239 239;
+  --accent-secondary-rgb: 156 121 56;
+  --border-color-rgb: 220 214 202;
   --header-h: 56px;
 }
 
@@ -75,6 +93,35 @@ a.exhibit-card:hover {
 
 button:not(:disabled):active {
   transform: scale(0.985);
+}
+
+/* 全站键盘焦点：鼠标点击不出现，Tab 键导航时清晰可见 */
+:where(a, button, summary, select, input, textarea, [role='button'], [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: inherit;
+}
+
+/* 表单输入获得焦点时补一圈柔和光晕，比单纯换边框色更容易察觉 */
+:where(input, select, textarea)[class*='focus:border-accent']:focus {
+  box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / 0.14);
+}
+
+/* 系统开启「减少动态效果」时，关闭平滑滚动与过渡动画 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 .exhibit-plaque {

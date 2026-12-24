@@ -66,14 +66,14 @@ export const SpecialExhibitionNav: React.FC<SpecialExhibitionNavProps> = ({
           <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
           <span>返回中华温氏村落志首页</span>
         </Link>
-        <span className="rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+        <span className="rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 text-2xs font-semibold text-accent">
           {badgeText}
         </span>
       </div>
 
       {/* 五大标杆数字特展一键互切栏 */}
       <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 text-xs">
-        <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-ink-muted">
+        <span className="inline-flex shrink-0 items-center gap-1 text-2xs font-medium text-ink-muted">
           <Landmark className="h-3.5 w-3.5 shrink-0 text-accent" />
           <span>系列特展：</span>
         </span>
@@ -91,7 +91,7 @@ export const SpecialExhibitionNav: React.FC<SpecialExhibitionNavProps> = ({
               }`}
             >
               <span>{ex.shortTitle}</span>
-              <span className={`hidden text-[10px] 2xl:inline ${active ? 'text-white/80' : 'text-ink-muted'}`}>
+              <span className={`hidden text-2xs 2xl:inline ${active ? 'text-white/80' : 'text-ink-muted'}`}>
                 · {ex.era}
               </span>
             </Link>

@@ -55,7 +55,7 @@ interface TreeLayout {
   componentIds: Set<string>
 }
 
-const NODE_W = 166
+const NODE_W = 176
 const NODE_H = 70
 const GAP_X = 18
 const ROW_STEP_Y = 116
@@ -727,11 +727,11 @@ export function FamilyTreeGraph({
           <div className="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-ink sm:text-sm">
             <GitBranch className="h-4 w-4 shrink-0 text-accent" />
             <span className="font-serif leading-snug">{treeTitle}</span>
-            <span className="shrink-0 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+            <span className="shrink-0 rounded-full bg-accent-soft px-2 py-0.5 text-2xs font-medium text-accent">
               {layout.nodes.length} 人 · {layout.rowGens.length} 世
             </span>
           </div>
-          <p className="mt-0.5 text-[11px] leading-relaxed text-ink-muted">
+          <p className="mt-0.5 text-2xs leading-relaxed text-ink-muted">
             点击任意节点切换人物并高亮直系血脉，支持左右滑动、拖拽平移与缩放。
           </p>
         </div>
@@ -746,7 +746,7 @@ export function FamilyTreeGraph({
           >
             <ZoomOut className="h-3.5 w-3.5" />
           </button>
-          <span className="min-w-[44px] text-center text-[11px] font-medium tabular-nums text-ink-muted">
+          <span className="min-w-[44px] text-center text-2xs font-medium tabular-nums text-ink-muted">
             {Math.round(scale * 100)}%
           </span>
           <button
@@ -839,7 +839,7 @@ export function FamilyTreeGraph({
                   className="pointer-events-none absolute left-0 right-0 flex items-center"
                   style={{ top: rowY - 12 }}
                 >
-                  <div className="ml-2 flex w-[64px] shrink-0 items-center justify-center rounded-md border border-borderc/80 bg-surface/90 px-1.5 py-0.5 text-[10px] font-semibold tracking-wider text-ink-muted shadow-sm">
+                  <div className="ml-2 flex w-[64px] shrink-0 items-center justify-center rounded-md border border-borderc/80 bg-surface/90 px-1.5 py-0.5 text-2xs font-semibold tracking-wider text-ink-muted shadow-sm">
                     {label}
                   </div>
                   <div className="ml-2 h-px flex-1 border-t border-dashed border-borderc/60" />
@@ -913,7 +913,7 @@ export function FamilyTreeGraph({
                         <text
                           textAnchor="middle"
                           dominantBaseline="central"
-                          fontSize={10}
+                          fontSize={11}
                           fill="var(--accent)"
                           fontWeight={600}
                         >
@@ -939,6 +939,7 @@ export function FamilyTreeGraph({
                 <button
                   key={p.id}
                   type="button"
+                  title={[p.name, layout.rowLabels[node.rowIndex], node.shortMeta].filter(Boolean).join(' · ')}
                   onClick={() => {
                     if (dragStateRef.current.moved) return
                     onSelect(p.id)
@@ -957,25 +958,24 @@ export function FamilyTreeGraph({
                         : 'z-10 border-borderc bg-surface/95 hover:border-accent/70 hover:shadow-sm'
                   }`}
                 >
-                  <div className="flex items-start justify-between gap-1">
-                    <span
-                      className={`line-clamp-1 font-serif text-[13px] font-bold leading-snug ${
-                        isFocus ? 'text-accent' : 'text-ink group-hover:text-accent'
-                      }`}
-                    >
-                      {p.name}
+                  {/* 世次 / 本村标记做成压在上边框的小签，把整行宽度留给人名，避免「温万一郎公…」被截断 */}
+                  {isCurrentVillage ? (
+                    <span className="absolute -top-2 right-2 rounded bg-accent px-1.5 py-0.5 text-2xs font-semibold leading-none text-white shadow-sm">
+                      本村
                     </span>
-                    {isCurrentVillage ? (
-                      <span className="shrink-0 rounded bg-accent px-1 py-0.5 text-[9px] font-semibold leading-none text-white">
-                        本村
-                      </span>
-                    ) : (
-                      <span className="shrink-0 rounded border border-borderc/80 bg-canvas/80 px-1 py-0.5 text-[9px] font-medium leading-none text-ink-muted">
-                        {layout.rowLabels[node.rowIndex]}
-                      </span>
-                    )}
-                  </div>
-                  <div className="line-clamp-2 text-[10px] leading-tight text-ink-muted">
+                  ) : (
+                    <span className="absolute -top-2 right-2 rounded border border-borderc bg-surface px-1.5 py-0.5 text-2xs font-medium leading-none text-ink-muted">
+                      {layout.rowLabels[node.rowIndex]}
+                    </span>
+                  )}
+                  <span
+                    className={`block truncate font-serif text-[0.8125rem] font-bold leading-snug ${
+                      isFocus ? 'text-accent' : 'text-ink group-hover:text-accent'
+                    }`}
+                  >
+                    {p.name}
+                  </span>
+                  <div className="line-clamp-2 text-2xs leading-tight text-ink-muted">
                     {node.shortMeta}
                   </div>
                 </button>
@@ -995,7 +995,7 @@ export function FamilyTreeGraph({
                 key={act.id}
                 type="button"
                 onClick={() => onSelect(act.id)}
-                className="inline-flex items-center rounded-full border border-accent/40 bg-surface px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                className="inline-flex items-center rounded-full border border-accent/40 bg-surface px-2.5 py-1 text-2xs font-medium text-accent transition hover:bg-accent hover:text-white"
               >
                 {act.label} →
               </button>

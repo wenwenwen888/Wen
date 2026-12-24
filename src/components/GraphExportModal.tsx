@@ -179,7 +179,7 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
               <h3 className="truncate font-serif text-sm font-bold text-ink sm:text-base">
                 导出高清 PNG · {title}
               </h3>
-              <p className="truncate text-[11px] text-ink-muted">
+              <p className="truncate text-2xs text-ink-muted">
                 完整高清无裁切渲染 · 适合微信群转发、打印或编修族谱插图
               </p>
             </div>
@@ -223,11 +223,11 @@ export const GraphExportModal: React.FC<GraphExportModalProps> = ({
             </div>
             <div className="flex flex-wrap items-center gap-2">
               {imgDims && (
-                <span className="rounded-md border border-emerald-500/30 bg-emerald-50/80 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-800">
+                <span className="rounded-md border border-emerald-500/30 bg-emerald-50/80 px-2 py-0.5 font-mono text-2xs font-semibold text-emerald-800">
                   {imgDims.w} × {imgDims.h} px · 超清原图
                 </span>
               )}
-              {subtitle && <span className="text-[11px] text-ink-muted">{subtitle}</span>}
+              {subtitle && <span className="text-2xs text-ink-muted">{subtitle}</span>}
             </div>
           </div>
 

@@ -42,10 +42,8 @@ import { PrintButton, PrintChronicleSheetHeader } from '../components/PrintChron
 import { DetailPageSkeleton } from '../components/ParchmentSkeleton';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
-import {
-  SourceGradeBadge,
-  VerificationBadge,
-} from '../components/StatusBadges';
+import { CredibilityBadge } from '../components/CredibilityBadge';
+import { SourceGradeBadge } from '../components/StatusBadges';
 import { buildAmapNavigationUrl, getVillageCity, shortCityName } from '../utils/region';
 
 const GenerationCalculatorModal = lazy(() =>
@@ -275,7 +273,7 @@ export const VillageDetailPage: React.FC = () => {
                 <div className="truncate font-serif text-sm font-bold text-ink sm:text-base">
                   {village.name}
                 </div>
-                <div className="truncate text-[10px] text-ink-muted sm:text-[11px]">
+                <div className="truncate text-2xs text-ink-muted sm:text-2xs">
                   {[shortCityName(villageCity),village.district,village.town].filter((s,i,a) => s !== a[i-1]).join(' · ')}
                 </div>
               </div>
@@ -283,14 +281,14 @@ export const VillageDetailPage: React.FC = () => {
 
             {isLocalEditable && inGuangdong && (<Link
               to={`/editor?id=${encodeURIComponent(village.id)}`}
-              className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink hover:border-accent hover:text-accent sm:hidden"
+              className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-borderc bg-canvas px-2.5 py-1 text-2xs font-medium text-ink hover:border-accent hover:text-accent sm:hidden"
             >
               <FileEdit className="h-3 w-3" />
               <span>编辑</span>
             </Link>)}
           </div>
 
-          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-2xs sm:text-xs">
             {[
               { id: 'sec-intro', href: '#sec-intro', label: '概况' },
               { id: 'sec-lineage', href: '#sec-lineage', label: '迁徙世系' },
@@ -399,7 +397,7 @@ export const VillageDetailPage: React.FC = () => {
                   {isFavorite(village.id) && (
                     <Link
                       to="/villages?feature=favorites"
-                      className="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-borderc bg-canvas px-2.5 py-1.5 text-[11px] font-medium text-accent transition hover:border-accent hover:bg-accent-soft"
+                      className="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-borderc bg-canvas px-2.5 py-1.5 text-2xs font-medium text-accent transition hover:border-accent hover:bg-accent-soft"
                     >
                       <span>收藏夹 ({favoriteIds.length}) →</span>
                     </Link>
@@ -414,53 +412,58 @@ export const VillageDetailPage: React.FC = () => {
               )}
 
               <div className="mt-3 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                <VerificationBadge status={village.verificationStatus} />
-                <Link className="rounded-full border border-accent/40 px-3 py-1 text-xs font-medium text-accent" to={'/roots?tab=read&ids='+encodeURIComponent(village.id)}>以此村寻根 →</Link>
-                <Link className="rounded-full border border-accent/40 px-3 py-2 text-xs font-medium text-accent" to={'/villages/'+encodeURIComponent(village.id)+'/booklet'}>村落档案册 · 查看与打印</Link>
-                {cachedId===village.id && <span className="text-[11px] text-ink-muted">文字已缓存，可离线回看 · 图片和地图可能需联网</span>}
-                {materials.score !== null && !materials.complete.includes('温姓居住') &&
-                  sortedFindings.some(({ evidence }) => evidence.reason.includes('农业登记')) && (
-                    <span className="rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-[11px] text-amber-800">
-                      有农业登记 · 居住待核
-                    </span>
-                  )}
-                {sortedFindings.some(({ f, evidence }) => evidence.complete.includes('世系') &&
-                  /族谱|谱页|家谱|宗谱/.test(f.source + f.item)) && materials.score !== null && (
-                    <span className="rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
-                      世系有谱牒依据
-                    </span>
-                  )}
-                {materials.score !== null && (
-                  <a
-                    href="#sec-lineage"
-                    onClick={e=>{
-                      e.preventDefault();
-                      navigate(location.pathname+location.search+'#sec-lineage',{replace:true,state:location.state});
-                    }}
-                    className="inline-flex items-center rounded-full border border-accent/30 bg-accent-soft/70 px-2.5 py-0.5 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
-                  >
-                    材料覆盖 {materials.score}%
-                  </a>
+                <CredibilityBadge
+                  status={village.verificationStatus}
+                  materials={materials}
+                  notes={[
+                    ...(materials.score !== null && !materials.complete.includes('温姓居住') &&
+                    sortedFindings.some(({ evidence }) => evidence.reason.includes('农业登记'))
+                      ? ['有农业补贴登记，但居住情况仍待核对']
+                      : []),
+                    ...(materials.score !== null && sortedFindings.some(({ f, evidence }) => evidence.complete.includes('世系') &&
+                      /族谱|谱页|家谱|宗谱/.test(f.source + f.item))
+                      ? ['世系条目有族谱、谱页依据']
+                      : []),
+                    ...(village.auditGroup && !/P\d|逐县|深挖|扫盲|下沉|补录|补查|普查|收录|深化|2026/.test(village.auditGroup)
+                      ? ['核查分组：' + village.auditGroup]
+                      : []),
+                  ]}
+                />
+                {village.settlementType && !/待考/.test(village.settlementType) && (
+                  <span className="inline-flex items-center rounded-full border border-borderc bg-canvas px-2.5 py-1 text-xs text-ink-muted">
+                    {village.settlementType}
+                  </span>
                 )}
                 {village.dialectGroup && !/待考|待核|未知/.test(village.dialectGroup) && (
-                  <span className="inline-flex items-center rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent">
+                  <span className="inline-flex items-center rounded-full bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent">
                     {village.dialectGroup}
                   </span>
                 )}
-                <span className="inline-flex items-center rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] text-ink-muted">
-                  {village.settlementType}
-                </span>
-                {village.auditGroup &&
-                  !/P\d|逐县|深挖|扫盲|下沉|补录|补查|普查|收录|深化|2026/.test(village.auditGroup) && (
-                    <span className="inline-flex items-center rounded-full border border-borderc bg-surface-muted px-2.5 py-0.5 text-[11px] font-medium text-ink-muted">
-                      {village.auditGroup}
-                    </span>
-                  )}
+                {cachedId===village.id && <span className="text-2xs text-ink-muted">文字已缓存，可离线回看 · 图片和地图可能需联网</span>}
               </div>
 
             <div className="mt-4 flex items-start gap-2 text-sm text-ink">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
               <span className="font-medium">{village.regionPath.filter((s,i,a) => s !== a[i-1]).join(' / ')}</span>
+            </div>
+
+            {/* 主要操作：与状态标签分开，避免「能点的」和「只是说明的」混在一起 */}
+            <div className="print-hidden mt-4 flex flex-wrap items-center gap-2">
+              <Link
+                className="inline-flex items-center gap-1.5 rounded-xl bg-accent px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 sm:text-sm"
+                to={'/roots?tab=read&ids='+encodeURIComponent(village.id)}
+              >
+                <GitBranch className="h-4 w-4 shrink-0" />
+                <span>以此村寻根</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+              </Link>
+              <Link
+                className="inline-flex items-center gap-1.5 rounded-xl border border-borderc bg-canvas px-3.5 py-2 text-xs font-medium text-ink transition hover:border-accent hover:text-accent sm:text-sm"
+                to={'/villages/'+encodeURIComponent(village.id)+'/booklet'}
+              >
+                <BookOpen className="h-4 w-4 shrink-0 text-accent" />
+                <span>村落档案册</span>
+              </Link>
             </div>
 
             {!materials.complete.includes('温姓居住') && <p className="mt-4 border-l-2 border-accent pl-3 text-sm text-ink">
@@ -494,7 +497,7 @@ export const VillageDetailPage: React.FC = () => {
                   </div>
                 )}
                 {village.ancestralHall.locationNote && (
-                  <div className="mt-1 text-[11px] text-ink-muted">
+                  <div className="mt-1 text-2xs text-ink-muted">
                     {village.ancestralHall.locationNote}
                   </div>
                 )}
@@ -506,11 +509,11 @@ export const VillageDetailPage: React.FC = () => {
                   <span>所属温氏支脉群落</span>
                 </div>
                 <div className="mt-1 text-sm font-bold text-ink">{village.lineage.branchName}</div>
-                <div className="mt-1 text-[11px] text-ink-muted">
+                <div className="mt-1 text-2xs text-ink-muted">
                   参考坐标：{village.coordinates.lng.toFixed(3)}°E,{' '}
                   {village.coordinates.lat.toFixed(3)}°N
                 </div>
-                <div className="mt-1 text-[11px] text-accent-secondary">
+                <div className="mt-1 text-2xs text-accent-secondary">
                   {navigationLabel(village.coordinates)}
                   {village.coordinates.note && <div>{village.coordinates.note}</div>}
                   {village.coordinates.source && <div>坐标来源 · {village.coordinates.source}</div>}
@@ -534,7 +537,7 @@ export const VillageDetailPage: React.FC = () => {
           <div className="min-w-0 lg:col-span-5">
             <div className="overflow-hidden rounded-xl border border-borderc bg-canvas">
               <div className="print-hidden flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface-muted px-3 py-2 text-xs">
-                <div className="inline-flex flex-wrap items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-[11px]">
+                <div className="inline-flex flex-wrap items-center gap-1 rounded-md border border-borderc bg-surface p-0.5 text-2xs">
                   {hasRealPhotos && (
                     <button
                       type="button"
@@ -583,7 +586,7 @@ export const VillageDetailPage: React.FC = () => {
                   href={navigationUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
+                  className="inline-flex items-center gap-1 text-2xs font-medium text-accent hover:underline"
                 >
                   <Navigation className="h-3 w-3 shrink-0" />
                   <span>高德导航去村口 ↗</span>
@@ -603,13 +606,13 @@ export const VillageDetailPage: React.FC = () => {
                       alt={heroPhoto.img.caption}
                       className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                    <div className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                       <Camera className="h-3 w-3 shrink-0" />
                       <span>
                         {heroPhoto.img.kind === 'historical_doc' ? '历史原件' : '宗祠 / 村貌实拍'}
                       </span>
                     </div>
-                    <div className="absolute right-2.5 top-2.5 rounded-md bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                    <div className="absolute right-2.5 top-2.5 rounded-md bg-black/60 px-2 py-0.5 text-2xs font-medium text-white backdrop-blur-sm">
                       {realPhotos.length > 1
                         ? `共 ${realPhotos.length} 张实拍 · 点击高清放大`
                         : '点击高清放大'}
@@ -618,7 +621,7 @@ export const VillageDetailPage: React.FC = () => {
                       <div className="line-clamp-1 font-serif text-sm font-bold leading-snug">
                         {heroPhoto.img.caption}
                       </div>
-                      <div className="mt-0.5 truncate text-[11px] text-white/80">
+                      <div className="mt-0.5 truncate text-2xs text-white/80">
                         来源：{heroPhoto.img.source}
                       </div>
                     </div>
@@ -692,7 +695,7 @@ export const VillageDetailPage: React.FC = () => {
                   <span className="font-semibold text-ink">
                     材料覆盖 <strong className="text-accent">{materials.score}%</strong> · {materials.complete.length}/7 项有材料依据
                   </span>
-                  <span className="text-[11px] text-ink-muted">
+                  <span className="text-2xs text-ink-muted">
                     每项最多计一次，覆盖率不表示可信度
                   </span>
                 </div>
@@ -729,7 +732,7 @@ export const VillageDetailPage: React.FC = () => {
               <div id="sec-evidence" className="anchor-section mt-4 rounded-xl border border-borderc bg-canvas p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h3 className="font-bold text-accent">逐项考证（{sortedFindings.length} 项）</h3>
-                  <span className="text-[11px] text-ink-muted">按支持项目数排序，原核查状态随出处保留</span>
+                  <span className="text-2xs text-ink-muted">按支持项目数排序，原核查状态随出处保留</span>
                 </div>
                 <div className="mt-3 space-y-2.5">
                   <nav aria-label="按考证主题筛选" className="flex flex-wrap gap-2">
@@ -754,7 +757,7 @@ export const VillageDetailPage: React.FC = () => {
                         <div className="flex flex-wrap items-center justify-between gap-1.5">
                           <b className="text-sm text-ink">{f.item}</b>
                           <span
-                            className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[11px] font-medium ${
+                            className={`inline-flex items-center rounded-full border px-2 py-0.5 text-2xs font-medium ${
                               isPrimary
                                 ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
                                 : 'border-amber-200 bg-amber-50 text-amber-800'
@@ -885,13 +888,13 @@ export const VillageDetailPage: React.FC = () => {
                           <div className="flex items-center justify-between gap-2">
                             <span className="font-semibold text-ink">{m.place}</span>
                             {m.dynastyOrPeriod && (
-                              <span className="text-[11px] text-accent-secondary">
+                              <span className="text-2xs text-accent-secondary">
                                 {m.dynastyOrPeriod}
                               </span>
                             )}
                           </div>
                           {m.ancestor && (
-                            <div className="mt-1 text-[11px] text-accent">
+                            <div className="mt-1 text-2xs text-accent">
                               相关先祖：{m.ancestor}
                             </div>
                           )}
@@ -937,7 +940,7 @@ export const VillageDetailPage: React.FC = () => {
                           <div className="flex items-center justify-between gap-2">
                             <span className="font-semibold text-ink">{m.place}</span>
                             {m.dynastyOrPeriod && (
-                              <span className="text-[11px] text-accent-secondary">
+                              <span className="text-2xs text-accent-secondary">
                                 {m.dynastyOrPeriod}
                               </span>
                             )}
@@ -981,14 +984,14 @@ export const VillageDetailPage: React.FC = () => {
                         setCalcIndex(undefined);
                         setCalcOpen(true);
                       }}
-                      className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-[11px] font-semibold text-white shadow-sm transition hover:opacity-95"
+                      className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-2xs font-semibold text-white shadow-sm transition hover:opacity-95"
                     >
                       <Calculator className="h-3 w-3 shrink-0" />
                       <span>排辈计算 & 字辈卡</span>
                     </button>
                     <Link
                       to={`/lineage?poem=${encodeURIComponent(poemChars.join(''))}&from=${encodeURIComponent(village.name)}#lineage-poem`}
-                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                      className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-2xs font-medium text-accent transition hover:bg-accent hover:text-white"
                     >
                       <Users className="h-3 w-3 shrink-0" />
                       <span>比对全国字辈</span>
@@ -996,7 +999,7 @@ export const VillageDetailPage: React.FC = () => {
                     </Link>
                   </div>
                 ) : (
-                  <span className="text-[11px] text-ink-muted">按顺序逐代排列</span>
+                  <span className="text-2xs text-ink-muted">按顺序逐代排列</span>
                 )}
               </div>
 
@@ -1014,7 +1017,7 @@ export const VillageDetailPage: React.FC = () => {
                         title={`点击「${char}」字辈测算上下五代称谓并生成专属字辈卡`}
                         className="flex min-w-[46px] flex-col items-center justify-center rounded-lg border border-borderc bg-surface px-2 py-1.5 shadow-sm transition hover:-translate-y-0.5 hover:border-accent hover:bg-accent-soft/60"
                       >
-                        <span className="text-[10px] leading-tight text-ink-muted">
+                        <span className="text-2xs leading-tight text-ink-muted">
                           {generationAt(village.lineage.poemStartGeneration, i)
                             ? `${generationAt(village.lineage.poemStartGeneration, i)}世`
                             : `第${i + 1}字`}
@@ -1023,7 +1026,7 @@ export const VillageDetailPage: React.FC = () => {
                       </button>
                     ))}
                   </div>
-                  <p className="print-hidden mt-2 text-[11px] text-ink-muted">
+                  <p className="print-hidden mt-2 text-2xs text-ink-muted">
                     提示：点击任意字辈方格，即可测算上下五代辈分称谓并生成「温氏字辈卡」海报。
                   </p>
                 </>
@@ -1117,7 +1120,7 @@ export const VillageDetailPage: React.FC = () => {
                       <div className="flex flex-1 flex-col p-3">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <span
-                            className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-medium ${
+                            className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-2xs font-medium ${
                               isReal
                                 ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
                                 : 'bg-surface-muted text-ink-muted'
@@ -1128,7 +1131,7 @@ export const VillageDetailPage: React.FC = () => {
                           </span>
                           <span className="text-xs font-medium text-ink">{img.caption}</span>
                         </div>
-                        <div className="mt-1 text-[11px] text-ink-muted">
+                        <div className="mt-1 text-2xs text-ink-muted">
                           来源：{img.source}
                           {img.subject ? ` · ${img.subject}` : ''}
                         </div>
@@ -1137,7 +1140,7 @@ export const VillageDetailPage: React.FC = () => {
                             href={img.sourceUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
+                            className="mt-1.5 inline-flex items-center gap-1 text-2xs font-medium text-accent hover:underline"
                           >
                             <span>查看公开图源档案</span>
                             <ExternalLink className="h-3 w-3 shrink-0" />
@@ -1159,7 +1162,7 @@ export const VillageDetailPage: React.FC = () => {
               <Newspaper className="h-4 w-4 text-accent" />
               <span>相关新闻与资料来源</span>
             </h2>
-            <p className="mt-1 text-[11px] text-ink-muted">
+            <p className="mt-1 text-2xs text-ink-muted">
               标明 A/B/C 可信度分级，确保每条村史有据可查
             </p>
 
@@ -1171,7 +1174,7 @@ export const VillageDetailPage: React.FC = () => {
                 >
                   <div className="flex flex-wrap items-center justify-between gap-1.5">
                     <SourceGradeBadge grade={src.grade} />
-                    {src.date && <span className="text-[11px] text-ink-muted">{src.date}</span>}
+                    {src.date && <span className="text-2xs text-ink-muted">{src.date}</span>}
                   </div>
                   <h3 className="mt-2 break-words font-semibold text-ink">
                     {src.url ? (
@@ -1187,14 +1190,14 @@ export const VillageDetailPage: React.FC = () => {
                       src.title
                     )}
                   </h3>
-                  <div className="mt-0.5 text-[11px] text-accent-secondary">{src.publisher}</div>
+                  <div className="mt-0.5 text-2xs text-accent-secondary">{src.publisher}</div>
                   <p className="mt-1.5 leading-relaxed text-ink-muted">{src.summary}</p>
                   {src.url && (
                     <a
                       href={src.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-2.5 inline-flex items-center gap-1.5 rounded-md border border-borderc bg-surface px-2.5 py-1 text-[11px] font-medium text-accent transition hover:border-accent hover:bg-accent hover:text-white"
+                      className="mt-2.5 inline-flex items-center gap-1.5 rounded-md border border-borderc bg-surface px-2.5 py-1 text-2xs font-medium text-accent transition hover:border-accent hover:bg-accent hover:text-white"
                     >
                       <span>跳转阅读公开原文</span>
                       <ExternalLink className="h-3 w-3" />
@@ -1266,9 +1269,9 @@ export const VillageDetailPage: React.FC = () => {
                   >
                     <div className="flex min-w-0 items-center justify-between gap-2">
                       <span className="min-w-0 flex-1 truncate font-serif text-sm font-bold text-ink">{nv.name}</span>
-                      <span className="shrink-0 text-[11px] text-ink-muted">{nv.town}</span>
+                      <span className="shrink-0 text-2xs text-ink-muted">{nv.town}</span>
                     </div>
-                    <p className="mt-1 line-clamp-2 break-words text-[11px] text-ink-muted">{nv.summary}</p>
+                    <p className="mt-1 line-clamp-2 break-words text-2xs text-ink-muted">{nv.summary}</p>
                   </Link>
                 ))}
               </div>

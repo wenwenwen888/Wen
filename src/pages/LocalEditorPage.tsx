@@ -439,7 +439,7 @@ export const LocalEditorPage: React.FC = () => {
               const items = groupedByCity[city] || [];
               return (
                 <div key={city}>
-                  <div className="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-accent-secondary">
+                  <div className="mb-1.5 flex items-center justify-between text-2xs font-semibold text-accent-secondary">
                     <span>{city}</span>
                     <span>{items.length}</span>
                   </div>
@@ -457,7 +457,7 @@ export const LocalEditorPage: React.FC = () => {
                       >
                         <div className="truncate">{v.name}</div>
                         <div
-                          className={`text-[10px] ${selectedId === v.id ? 'text-white/80' : 'text-ink-muted'}`}
+                          className={`text-2xs ${selectedId === v.id ? 'text-white/80' : 'text-ink-muted'}`}
                         >
                           {v.district} · {v.town}
                         </div>

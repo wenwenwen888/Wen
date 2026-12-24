@@ -34,7 +34,7 @@ export function SmartLookup({villages,query,onChange,selectedIds,onToggle,onRead
       <div className="mt-3 grid gap-3 sm:grid-cols-3">
         {([['region','祖籍或所在地','如 清远 龙塘'],['keyword','先祖姓名、堂号或支脉','如 秉习'],['poem','连续字辈','如 大所道秉观能']] as const).map(([key,label,hint])=>
           <label key={key} className="text-sm font-medium">{label}
-            <input type="search" autoComplete="off" className="mt-2 w-full rounded-lg border border-borderc bg-canvas px-3 py-2.5 text-base" placeholder={hint}
+            <input type="search" autoComplete="off" className="mt-2 w-full rounded-lg border border-borderc bg-canvas px-3 py-2.5 text-base focus:border-accent focus:outline-none" placeholder={hint}
               value={query[key]} onChange={e=>update({region,keyword,poem,[key]:e.target.value})}/>
           </label>)}
       </div>
@@ -43,6 +43,31 @@ export function SmartLookup({villages,query,onChange,selectedIds,onToggle,onRead
         <p className="text-ink-muted">任填一项，多词用空格隔开。按完整匹配的项数排序，同名、同字不能证明亲缘。</p>
       </div>
     </div>
+    {!error && !(region.trim()||keyword.trim()||poem.trim()) && <div className="grid gap-3 sm:grid-cols-3">
+      {([
+        ['1','填一条记得的线索','祖籍地、太公名字、祖祠堂号或几个连续辈分字，任填一项即可开始。'],
+        ['2','勾选最多三个候选村','结果按符合项数排序，可打开村档看原文出处，再加入对比。'],
+        ['3','对读世系、生成报告','在「世系对读」里核对年代与迁徙，带着「寻根报告」向长辈求证。'],
+      ] as const).map(([n,title,desc])=>
+        <div key={n} className="rounded-xl border border-dashed border-borderc bg-surface/60 p-4">
+          <div className="flex items-center gap-2">
+            <span className="seal-mark h-6 w-6 rounded-md text-xs text-accent">{n}</span>
+            <span className="font-serif text-sm font-bold text-ink">{title}</span>
+          </div>
+          <p className="mt-2 text-xs leading-relaxed text-ink-muted">{desc}</p>
+        </div>)}
+      <div className="flex flex-wrap items-center gap-2 text-xs sm:col-span-3">
+        <span className="text-ink-muted">试试看：</span>
+        {([
+          ['清远 · 大所道秉观能',{region:'清远',keyword:'',poem:'大所道秉观能'}],
+          ['新丰 · 万一郎',{region:'新丰',keyword:'万一郎',poem:''}],
+          ['宁都',{region:'宁都',keyword:'',poem:''}],
+          ['太原堂',{region:'',keyword:'太原堂',poem:''}],
+        ] as const).map(([label,value])=>
+          <button key={label} type="button" onClick={()=>update({...value})}
+            className="rounded-full border border-borderc bg-canvas px-3 py-1.5 font-medium text-ink transition hover:border-accent hover:text-accent">{label}</button>)}
+      </div>
+    </div>}
     {error ? <p role="alert">{error}</p> : !!(region.trim()||keyword.trim()||poem.trim()) && <>
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
         <p role="status">全部符合 <b className="text-accent">{complete.length}</b> 份 · 其他线索 {results.length-complete.length} 份</p>

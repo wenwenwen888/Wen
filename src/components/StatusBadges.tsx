@@ -19,7 +19,7 @@ export const VerificationBadge: React.FC<{ status: VerificationStatus }> = ({ st
   const item = config[status] || config.clue;
   return (
     <span
-      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${item.className}`}
+      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-2xs font-medium ${item.className}`}
     >
       {item.label}
     </span>
@@ -35,7 +35,7 @@ export const SourceGradeBadge: React.FC<{ grade: SourceGrade }> = ({ grade }) =>
   const item = config[grade] || config.B;
   return (
     <span
-      className={`inline-flex items-center rounded border px-2 py-0.5 text-[11px] font-medium ${item.className}`}
+      className={`inline-flex items-center rounded border px-2 py-0.5 text-2xs font-medium ${item.className}`}
     >
       {item.label}
     </span>
@@ -54,7 +54,7 @@ export const ImageKindBadge: React.FC<{ kind: ImageKind }> = ({ kind }) => {
   const item = map[kind] || map.ai_realistic;
   return (
     <span
-      className={`inline-flex items-center rounded px-2 py-0.5 text-[11px] font-medium backdrop-blur-sm ${item.className}`}
+      className={`inline-flex items-center rounded px-2 py-0.5 text-2xs font-medium backdrop-blur-sm ${item.className}`}
     >
       {item.label}
     </span>

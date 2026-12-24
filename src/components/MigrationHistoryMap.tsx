@@ -1270,7 +1270,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
             formatter: (p: unknown) =>
               (p as { data?: { nodeInfo?: MigrationNode } }).data?.nodeInfo?.shortLabel || '',
             position: 'top',
-            fontSize: 10,
+            fontSize: 11,
             color: palette.labelText,
             backgroundColor: palette.labelBg,
             padding: [2, 5],
@@ -1472,7 +1472,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
         scaleLimit: { min: 0.9, max: 5.5 },
         label: {
           show: !isSmallScreen,
-          fontSize: 8.5,
+          fontSize: 10.5,
           color: palette.provinceLabel,
           formatter: (p: { name: string }) => shortProvinceName(p.name),
         },
@@ -1597,11 +1597,11 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 text-2xs font-semibold text-accent">
                 <Compass className="h-3.5 w-3.5 shrink-0" />
                 <span>三千年迁徙动态演进</span>
               </span>
-              <span className="text-[11px] text-ink-muted">
+              <span className="text-2xs text-ink-muted">
                 离线全国行政底图 · 真实史料六大朝代 · 第 {activeStage + 1} /{' '}
                 {MIGRATION_STAGES.length} 阶段
               </span>
@@ -1734,7 +1734,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
                 >
                   <div className="flex items-center gap-1.5 text-xs font-semibold">
                     <span
-                      className={`inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-bold ${
+                      className={`inline-flex h-4 w-4 items-center justify-center rounded-full text-2xs font-bold ${
                         isActive
                           ? 'bg-white/20 text-white'
                           : isPassed && viewMode === 'cumulative'
@@ -1747,7 +1747,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
                     <span className="whitespace-nowrap">{stage.shortEra}</span>
                   </div>
                   <div
-                    className={`mt-0.5 whitespace-nowrap font-mono text-[10px] ${
+                    className={`mt-0.5 whitespace-nowrap font-mono text-2xs ${
                       isActive ? 'text-white/85' : 'text-ink-muted'
                     }`}
                   >
@@ -1783,7 +1783,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
               <div className="truncate font-serif text-sm font-bold text-ink sm:text-base">
                 温氏三千年迁徙演进图 · {currentStage.era}（{currentStage.years}）
               </div>
-              <div className="truncate text-[11px] text-ink-muted">
+              <div className="truncate text-2xs text-ink-muted">
                 {currentStage.title} · 全屏沉浸模式已解锁单指拖动与滚轮缩放
               </div>
             </div>
@@ -1831,7 +1831,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
           {/* 左上角朝代纪年浮标与图例提示 */}
           <div className="pointer-events-none absolute left-3 top-3 z-10 max-w-[78%] sm:max-w-xs">
             <div className="rounded-xl border border-borderc/90 bg-surface/92 px-3 py-2 shadow-sm backdrop-blur-sm">
-              <div className="flex items-center gap-1.5 text-[11px] font-semibold text-accent">
+              <div className="flex items-center gap-1.5 text-2xs font-semibold text-accent">
                 <span
                   className={`inline-block h-2 w-2 rounded-full bg-accent ${
                     isPlaying ? 'animate-pulse' : ''
@@ -1842,7 +1842,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
                 </span>
               </div>
               <div className="mt-0.5 text-xs font-bold text-ink">{currentStage.title}</div>
-              <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] text-ink-muted">
+              <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-2xs text-ink-muted">
                 <span className="inline-flex items-center gap-1">
                   <span className="inline-block h-2 w-2 rounded-full bg-accent" />
                   核心枢纽
@@ -1892,7 +1892,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
           />
 
           {/* 右下角防滑动冲突开关 + 缩放 + 导出 + 全屏工具条 */}
-          <div className="absolute bottom-2.5 right-2.5 z-10 flex flex-wrap items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+          <div className="absolute bottom-2.5 right-2.5 z-10 flex flex-wrap items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-2xs shadow-sm backdrop-blur-sm">
             {!isFullscreen && (
               <button
                 type="button"
@@ -2010,7 +2010,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
           {focusedNode.linkTo && (
             <Link
               to={focusedNode.linkTo}
-              className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-accent px-2.5 py-1 text-[11px] font-semibold text-white transition hover:opacity-95"
+              className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-accent px-2.5 py-1 text-2xs font-semibold text-white transition hover:opacity-95"
             >
               <span>直达档案</span>
               <ArrowRight className="h-3 w-3 shrink-0" />
@@ -2038,14 +2038,14 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
 
             {/* 核心先祖标签 */}
             <div className="mt-3 flex flex-wrap items-center gap-1.5">
-              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-ink-muted">
+              <span className="inline-flex items-center gap-1 text-2xs font-semibold text-ink-muted">
                 <Users className="h-3.5 w-3.5 shrink-0 text-accent" />
                 <span>核心先祖：</span>
               </span>
               {currentStage.ancestors.map((ancestor) => (
                 <span
                   key={ancestor}
-                  className="rounded-md border border-borderc bg-canvas px-2 py-0.5 text-[11px] font-medium text-ink"
+                  className="rounded-md border border-borderc bg-canvas px-2 py-0.5 text-2xs font-medium text-ink"
                 >
                   {ancestor}
                 </span>
@@ -2057,7 +2057,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
           <div className="min-w-0 rounded-xl border border-borderc bg-canvas/75 p-3 lg:col-span-5">
             <div className="flex items-center justify-between text-xs font-semibold text-ink">
               <span>当朝主干迁徙脉络</span>
-              <span className="font-mono text-[11px] text-ink-muted">
+              <span className="font-mono text-2xs text-ink-muted">
                 {currentRoutes.length > 0 ? `${currentRoutes.length} 条史载路线` : '肇基原点'}
               </span>
             </div>
@@ -2078,11 +2078,11 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-semibold text-ink">{route.label}</span>
-                      <span className="shrink-0 font-mono text-[10px] text-accent">
+                      <span className="shrink-0 font-mono text-2xs text-accent">
                         {route.yearTag}
                       </span>
                     </div>
-                    <p className="mt-0.5 text-[11px] leading-snug text-ink-muted">{route.detail}</p>
+                    <p className="mt-0.5 text-2xs leading-snug text-ink-muted">{route.detail}</p>
                   </li>
                 ))}
               </ul>
@@ -2092,7 +2092,7 @@ export const MigrationHistoryMap: React.FC<MigrationHistoryMapProps> = ({
 
         {/* 底部可点击直达对应村档与数字特展的跳转胶囊 */}
         <div className="mt-4 border-t border-borderc/80 pt-3.5">
-          <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-ink-muted">
+          <div className="mb-2 flex items-center gap-1.5 text-2xs font-semibold text-ink-muted">
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-accent" />
             <span>直达本朝关联数字特展与实录村档</span>
           </div>

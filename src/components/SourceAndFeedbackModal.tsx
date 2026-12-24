@@ -70,7 +70,7 @@ export const SourceAndFeedbackModal: React.FC<SourceAndFeedbackModalProps> = ({
               <h2 className="font-serif text-base font-bold text-ink sm:text-lg">
                 数据来源与纠错说明
               </h2>
-              <p className="text-[11px] text-ink-muted">
+              <p className="text-2xs text-ink-muted">
                 公开史料溯源 · 分级可信核验 · 欢迎温氏宗亲共同完善
               </p>
             </div>
@@ -121,19 +121,19 @@ export const SourceAndFeedbackModal: React.FC<SourceAndFeedbackModalProps> = ({
             <div className="grid gap-2.5 sm:grid-cols-3">
               <div className="rounded-xl border border-borderc bg-canvas/70 p-3">
                 <div className="text-xs font-bold text-accent">A 级 · 权威政务志书</div>
-                <p className="mt-1 text-[11px] text-ink-muted">
+                <p className="mt-1 text-2xs text-ink-muted">
                   国家地名库、政府官网、文保名录、正史及公开古籍地方志原文。
                 </p>
               </div>
               <div className="rounded-xl border border-borderc bg-canvas/70 p-3">
                 <div className="text-xs font-bold text-accent-secondary">B 级 · 族谱媒体文献</div>
-                <p className="mt-1 text-[11px] text-ink-muted">
+                <p className="mt-1 text-2xs text-ink-muted">
                   公开族谱录文、地方新闻报道、宗亲会公开考证与学术论文。
                 </p>
               </div>
               <div className="rounded-xl border border-borderc bg-canvas/70 p-3">
                 <div className="text-xs font-bold text-amber-700">C 级 · 民间待考线索</div>
-                <p className="mt-1 text-[11px] text-ink-muted">
+                <p className="mt-1 text-2xs text-ink-muted">
                   口述回忆、目录索引或二手转引，仅作线索留存，待对接原谱复核。
                 </p>
               </div>
@@ -187,7 +187,7 @@ export const SourceAndFeedbackModal: React.FC<SourceAndFeedbackModalProps> = ({
                 )}
               </button>
             </div>
-            <p className="mt-2.5 text-[11px] text-ink-muted">
+            <p className="mt-2.5 text-2xs text-ink-muted">
               来信可附：村落准确行政地名（省/市/县/镇/村）、宗祠与堂号、开基祖与迁徙来源、字辈派行或族谱书影、本村实景/宗祠照片（注明拍摄者及授权署名方式）；核实后将第一时间更新入库。
             </p>
           </section>

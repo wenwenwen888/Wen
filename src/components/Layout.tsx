@@ -13,14 +13,13 @@ import {
   Mail,
   Menu,
   MessageSquarePlus,
-  Palette,
   Search,
   Share2,
   ShieldCheck,
   Star,
-  Type,
   X,
 } from 'lucide-react';
+import { ReadingSettingsMenu } from './ReadingSettingsMenu';
 import { useApp } from '../context/AppContext';
 import { useUserShelf } from '../hooks/useUserShelf';
 import { GlossaryModal } from './GlossaryModal';
@@ -42,10 +41,6 @@ const ShelfModal = lazy(() =>
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const {
-    theme,
-    toggleTheme,
-    fontScale,
-    toggleFontScale,
     openGlossary,
     isLocalEditable,
     contributionOpen,
@@ -64,6 +59,24 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const rootParams = new URLSearchParams(search);
   const hasReadingBar = pathname==='/roots' && rootParams.has('ids') && rootParams.get('workspace')!=='1';
   const [showBackTop, setShowBackTop] = useState(false);
+
+  // 切换页面时自动收起移动端菜单
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [pathname]);
+
+  // 移动端菜单展开时：锁定背景滚动，Esc 关闭
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMobileMenuOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [mobileMenuOpen]);
 
   // 全局 Cmd/Ctrl + K 快捷搜索
   useEffect(() => {
@@ -164,11 +177,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               onClick={() => setSearchOpen(true)}
               title="全站快捷搜索（支持 Cmd/Ctrl + K）"
               aria-label="全站快捷搜索"
-              className="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-auto sm:px-2.5"
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:w-auto sm:px-2.5"
             >
-              <Search className="h-3.5 w-3.5 shrink-0 text-accent" />
+              <Search className="h-4 w-4 shrink-0 text-accent" />
               <span className="hidden text-ink-muted xl:inline">搜索</span>
-              <kbd className="hidden rounded border border-borderc bg-surface px-1 py-0.5 font-mono text-[10px] leading-none text-ink-muted lg:inline">
+              <kbd className="hidden rounded border border-borderc bg-surface px-1 py-0.5 font-mono text-2xs leading-none text-ink-muted lg:inline">
                 ⌘K
               </kbd>
             </button>
@@ -178,80 +191,45 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               onClick={() => setShelfOpen(true)}
               title="查看我收藏的温姓村落与最近浏览足迹"
               aria-label="我的收藏与足迹"
-              className={`relative inline-flex h-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
+              className={`relative hidden h-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border px-2.5 text-xs font-medium transition sm:inline-flex ${
                 favoriteIds.length > 0
                   ? 'border-amber-500/45 bg-amber-50/90 text-amber-800 hover:border-amber-500'
                   : 'border-borderc bg-canvas text-ink hover:border-accent'
               }`}
             >
               <Star
-                className={`h-3.5 w-3.5 shrink-0 ${
+                className={`h-4 w-4 shrink-0 ${
                   favoriteIds.length > 0 ? 'fill-amber-500 text-amber-500' : 'text-accent'
                 }`}
               />
               <span className="hidden xl:inline">收藏</span>
               {favoriteIds.length > 0 && (
-                <span className="inline-flex min-w-[16px] items-center justify-center rounded-full bg-amber-500 px-1 text-[10px] font-bold leading-4 text-white">
+                <span className="inline-flex min-w-[16px] items-center justify-center rounded-full bg-amber-500 px-1 text-2xs font-bold leading-4 text-white">
                   {favoriteIds.length}
                 </span>
               )}
             </button>
 
-            <button
-              type="button"
-              onClick={toggleTheme}
-              title={`当前：${theme === 'museum' ? '博物馆展陈' : '新中式方志'}，点击切换`}
-              aria-label="切换页面视觉风格"
-              className="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent sm:h-9 sm:w-9 xl:w-auto xl:px-2.5"
-            >
-              <Palette className="h-3.5 w-3.5 shrink-0 text-accent" />
-              <span className="hidden xl:inline">
-                {theme === 'museum' ? '博物馆' : '方志风'}
-              </span>
-            </button>
-
-            <button
-              type="button"
-              onClick={toggleFontScale}
-              title="切换标准或大字阅读模式"
-              aria-label="切换字号模式"
-              className={`inline-flex h-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border px-2 text-xs font-medium transition sm:h-9 sm:px-2.5 ${
-                fontScale === 'large'
-                  ? 'border-accent bg-accent-soft text-accent'
-                  : 'border-borderc bg-canvas text-ink hover:border-accent'
-              }`}
-            >
-              <Type className="h-3.5 w-3.5 shrink-0" />
-              <span>{fontScale === 'large' ? '大字' : '标准'}</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => openGlossary()}
-              title="打开宗族文化白话小词典"
-              aria-label="宗族文化词典"
-              className="hidden h-9 w-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border border-borderc bg-canvas text-xs font-medium text-ink transition hover:border-accent md:inline-flex xl:w-auto xl:px-2.5"
-            >
-              <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
-              <span className="hidden xl:inline">词典</span>
-            </button>
+            <ReadingSettingsMenu />
 
             <button
               type="button"
               onClick={() => setShareOpen(true)}
               title="生成温氏寻根分享海报与二维码"
               aria-label="分享海报"
-              className="inline-flex h-8 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border border-accent/40 bg-accent-soft px-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white sm:h-9 sm:px-3"
+              className="inline-flex h-9 shrink-0 items-center justify-center gap-1 whitespace-nowrap rounded-lg border border-accent/40 bg-accent-soft px-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white sm:px-3"
             >
-              <Share2 className="h-3.5 w-3.5 shrink-0" />
+              <Share2 className="h-4 w-4 shrink-0" />
               <span>分享</span>
             </button>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen((v) => !v)}
-              className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent sm:h-9 sm:w-9 lg:hidden"
-              aria-label="展开导航菜单"
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink transition hover:border-accent lg:hidden"
+              aria-label={mobileMenuOpen ? '收起导航菜单' : '展开导航菜单'}
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-nav-drawer"
             >
               {mobileMenuOpen ? <X className="h-4 w-4 shrink-0" /> : <Menu className="h-4 w-4 shrink-0" />}
             </button>
@@ -259,7 +237,10 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         </div>
 
         {mobileMenuOpen && (
-          <div className="border-t border-borderc bg-surface px-4 py-3 lg:hidden">
+          <div
+            id="mobile-nav-drawer"
+            className="modal-panel max-h-[calc(100dvh-var(--header-h))] overflow-y-auto rounded-b-2xl border-t border-borderc bg-surface px-4 py-3 shadow-lg lg:hidden"
+          >
             <div className="flex flex-col gap-1.5">
               {navItems.map((item) => {
                 const Icon = item.icon;
@@ -314,6 +295,15 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         )}
         <ReadingProgressBar />
       </header>
+
+      {/* 移动端菜单遮罩：放在 header 之外，避免 backdrop-filter 改变 fixed 定位参照 */}
+      {mobileMenuOpen && (
+        <div
+          aria-hidden
+          onClick={() => setMobileMenuOpen(false)}
+          className="modal-backdrop print-hidden fixed inset-0 z-30 bg-black/35 lg:hidden"
+        />
+      )}
 
       <main className="flex-1 pb-16 lg:pb-0">{children}</main>
 
@@ -374,7 +364,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <button
                   type="button"
                   onClick={handleCopyContactEmail}
-                  className="inline-flex items-center gap-1 rounded-md border border-borderc bg-canvas px-2 py-0.5 text-[11px] font-medium text-ink-muted transition hover:border-accent hover:text-ink"
+                  className="inline-flex items-center gap-1 rounded-md border border-borderc bg-canvas px-2 py-0.5 text-2xs font-medium text-ink-muted transition hover:border-accent hover:text-ink"
                 >
                   {emailCopied ? (
                     <>
@@ -416,6 +406,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           {[
             { to: '/', label: '起源展厅', icon: Landmark, end: true },
             { to: '/villages', label: '全国村落', icon: Compass, end: false },
+            { to: '/roots', label: '寻根', icon: BookOpen, end: false },
             { to: '/lineage', label: '迁徙字辈', icon: GitBranch, end: false },
             { to: '/gallery', label: '影像画廊', icon: Camera, end: false },
           ].map((item) => {
@@ -427,27 +418,26 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 end={item.end}
                 onClick={() => setMobileMenuOpen(false)}
                 className={({ isActive }) =>
-                  `flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-medium transition ${
+                  `relative flex min-h-[52px] flex-col items-center justify-center gap-0.5 py-2 text-2xs font-medium transition ${
                     isActive ? 'font-semibold text-accent' : 'text-ink-muted hover:text-ink'
                   }`
                 }
               >
-                <Icon className="h-4 w-4 shrink-0" />
-                <span>{item.label}</span>
+                {({ isActive }) => (
+                  <>
+                    <span
+                      aria-hidden
+                      className={`absolute top-0 h-0.5 w-8 rounded-full bg-accent transition-opacity ${
+                        isActive ? 'opacity-100' : 'opacity-0'
+                      }`}
+                    />
+                    <Icon className="h-5 w-5 shrink-0" />
+                    <span>{item.label}</span>
+                  </>
+                )}
               </NavLink>
             );
           })}
-          <button
-            type="button"
-            onClick={() => {
-              setMobileMenuOpen(false);
-              openGlossary();
-            }}
-            className="flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-medium text-ink-muted transition hover:text-accent"
-          >
-            <BookOpen className="h-4 w-4 shrink-0" />
-            <span>文化词典</span>
-          </button>
         </div>
       </nav>
 

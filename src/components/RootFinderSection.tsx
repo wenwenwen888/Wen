@@ -63,7 +63,7 @@ function renderHighlightedPoem(poem: string[], matchedText: string, start = 0) {
   const endIdx = startIdx+length;
 
   return (
-    <div className="mt-2 flex flex-wrap items-center gap-1 text-[11px]">
+    <div className="mt-2 flex flex-wrap items-center gap-1 text-2xs">
       <span className="mr-0.5 text-ink-muted">字辈：{offset>0 && "…"}</span>
       {display.map((ch, i) => {
         const hit = startIdx >= 0 && i >= startIdx && i < endIdx;
@@ -73,14 +73,14 @@ function renderHighlightedPoem(poem: string[], matchedText: string, start = 0) {
             className={
               hit
                 ? 'inline-flex h-5 w-5 items-center justify-center rounded bg-accent font-serif text-xs font-bold text-white shadow-sm'
-                : 'inline-flex h-5 w-5 items-center justify-center rounded border border-borderc/80 bg-canvas font-serif text-[11px] text-ink'
+                : 'inline-flex h-5 w-5 items-center justify-center rounded border border-borderc/80 bg-canvas font-serif text-2xs text-ink'
             }
           >
             {ch}
           </span>
         );
       })}
-      {chars.length > display.length && <span className="text-[10px] text-ink-muted">共{chars.length}字</span>}
+      {chars.length > display.length && <span className="text-2xs text-ink-muted">共{chars.length}字</span>}
     </div>
   );
 }
@@ -131,7 +131,7 @@ export const RootFinderSection: React.FC = () => {
         {/* 标题区 */}
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0 flex-1">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-2.5 py-0.5 text-2xs font-semibold text-accent">
               <Sparkles className="h-3.5 w-3.5 shrink-0" />
               <span>全国村档检索</span>
             </div>
@@ -213,13 +213,13 @@ export const RootFinderSection: React.FC = () => {
 
         {/* 一键示例体验条 */}
         <div className="mt-3 flex flex-wrap items-center gap-1.5 text-xs">
-          <span className="text-[11px] font-medium text-ink-muted">试试看：</span>
+          <span className="text-2xs font-medium text-ink-muted">试试看：</span>
           {PRESETS.map((p) => (
             <button
               key={p.label}
               type="button"
               onClick={() => applyPreset(p.query)}
-              className="rounded-full border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink transition hover:border-accent hover:bg-accent-soft hover:text-accent"
+              className="rounded-full border border-borderc bg-canvas px-2.5 py-1 text-2xs font-medium text-ink transition hover:border-accent hover:bg-accent-soft hover:text-accent"
             >
               {p.label}
             </button>
@@ -267,7 +267,7 @@ export const RootFinderSection: React.FC = () => {
                   </div>
 
                   {result.topOrigins.length > 0 && (
-                    <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-muted">
+                    <div className="mt-2 flex flex-wrap items-center gap-1.5 text-2xs text-ink-muted">
                       <GitBranch className="h-3.5 w-3.5 shrink-0 text-accent" />
                       <span className="font-medium text-ink">高频明载迁出祖源：</span>
                       {result.topOrigins.map((o) => (
@@ -282,7 +282,7 @@ export const RootFinderSection: React.FC = () => {
                     </div>
                   )}
 
-                  <p className="mt-2 text-[11px] leading-relaxed text-ink-muted">
+                  <p className="mt-2 text-2xs leading-relaxed text-ink-muted">
                     提示：跨省同字辈或同堂号仅作寻根核谱线索，严守不强行攀附原则，最终世次衔接仍以本支老族谱为准。
                   </p>
                 </div>
@@ -307,12 +307,12 @@ export const RootFinderSection: React.FC = () => {
                                 {person.name}
                               </span>
                               {villageName && (
-                                <span className="truncate rounded bg-surface-muted px-1.5 py-0.5 text-[10px] text-ink-muted">
+                                <span className="truncate rounded bg-surface-muted px-1.5 py-0.5 text-2xs text-ink-muted">
                                   {villageName}
                                 </span>
                               )}
                             </div>
-                            <div className="mt-0.5 truncate text-[11px] text-accent">{reason}</div>
+                            <div className="mt-0.5 truncate text-2xs text-accent">{reason}</div>
                           </div>
                           <ArrowRight className="h-3.5 w-3.5 shrink-0 text-accent" />
                         </Link>
@@ -336,7 +336,7 @@ export const RootFinderSection: React.FC = () => {
                               <h3 className="truncate font-serif text-base font-bold text-ink group-hover:text-accent">
                                 {village.name}
                               </h3>
-                              <p className="mt-0.5 truncate text-[11px] text-ink-muted">
+                              <p className="mt-0.5 truncate text-2xs text-ink-muted">
                                 {village.regionPath.slice(0, 3).join(' · ')}
                                 {village.town ? ` · ${village.town}` : ''}
                               </p>
@@ -348,7 +348,7 @@ export const RootFinderSection: React.FC = () => {
                             {reasons.map((r) => (
                               <span
                                 key={r}
-                                className="rounded-md bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent"
+                                className="rounded-md bg-accent-soft px-2 py-0.5 text-2xs font-medium text-accent"
                               >
                                 {r}
                               </span>
@@ -368,7 +368,7 @@ export const RootFinderSection: React.FC = () => {
                           </p>
                         </div>
 
-                        <div className="mt-3 flex items-center justify-between border-t border-borderc/70 pt-2 text-[11px]">
+                        <div className="mt-3 flex items-center justify-between border-t border-borderc/70 pt-2 text-2xs">
                           <span className="truncate text-ink-muted">
                             {village.ancestralHall?.shrineName
                               ? `宗祠：${village.ancestralHall.shrineName}`

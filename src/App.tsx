@@ -5,6 +5,7 @@ import { Layout } from './components/Layout';
 import { ScrollToTop } from './components/ScrollToTop';
 import { HomePage } from './pages/HomePage';
 
+const OriginsPage = lazy(() => import('./pages/OriginsPage'));
 const BookletPage = lazy(() => import('./pages/BookletPage'));
 const RootsPage = lazy(() => import('./pages/RootsPage'));
 const VillagesPage = lazy(() =>
@@ -53,6 +54,7 @@ export const App: React.FC = () => {
           <Suspense fallback={<RouteFallback />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
+              <Route path="/origins" element={<OriginsPage />} />
               <Route path="/roots" element={<RootsPage />} />
               <Route path="/villages" element={<VillagesPage />} />
               <Route path="/villages/:id/booklet" element={<BookletPage />} />

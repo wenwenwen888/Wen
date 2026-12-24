@@ -11,12 +11,14 @@ import {
   ArrowLeft,
   ArrowUpDown,
   Camera,
+  Check,
   ChevronDown,
   ChevronUp,
   Compass,
   Clock,
   FilePlus2,
   Filter,
+  GitCompareArrows,
   Landmark,
   LayoutGrid,
   Map as MapIcon,
@@ -34,6 +36,7 @@ import {
 import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useUserShelf } from '../hooks/useUserShelf';
+import { useCompactReading } from '../hooks/useCompactReading';
 import { RegionClusterMap } from '../components/RegionClusterMap';
 import { AmapVillageMap } from '../components/AmapVillageMap';
 import { CardSkeletonGrid } from '../components/ParchmentSkeleton';
@@ -106,6 +109,11 @@ export const VillagesPage: React.FC = () => {
   const auditGroup = read('audit'), setAuditGroup = field('audit');
   const selectedStatus = read('status'), setSelectedStatus = field('status');
   const selectedDialect = read('dialect'), setSelectedDialect = field('dialect');
+  // 低频筛选项（镇街、直达村落、支脉、核验状态、民系）默认收起；已有取值时自动展开
+  const advancedFilterCount = [selectedTown, selectedBranch, selectedStatus, selectedDialect].filter(Boolean).length;
+  const [moreFiltersOpen, setMoreFiltersOpen] = useState(false);
+  const showMoreFilters = moreFiltersOpen || advancedFilterCount > 0;
+  const [moreFeatures, setMoreFeatures] = useState(false);
   const featureFilter = (Object.prototype.hasOwnProperty.call(FEATURE_LABELS, read('feature')) ? read('feature') : '') as FeatureFilter;
   const { favoriteIds, recentIds, toggleFavorite } = useUserShelf();
   const favoriteIdSet = useMemo(() => new Set(favoriteIds), [favoriteIds]);
@@ -181,6 +189,7 @@ export const VillagesPage: React.FC = () => {
   const mapEngine: MapEngine = read('map')==='amap' ? 'amap' : 'offline';
   const setMapEngine = field('map');
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const compactMap = useCompactReading();
   const visibleCount = Math.max(36, Math.min(3600, parseInt(read('limit'),10)||36));
 
   const availableCities = useMemo(() => {
@@ -443,7 +452,7 @@ export const VillagesPage: React.FC = () => {
                   : selectedCity || scope}
               </span>
               {selectedTown && <span className="text-ink-muted"> · {selectedTown}</span>}
-              <span className="ml-1.5 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-semibold text-accent">
+              <span className="ml-1.5 rounded-full bg-accent-soft px-2 py-0.5 text-2xs font-semibold text-accent">
                 {filteredVillages.length} 处
               </span>
             </div>
@@ -472,7 +481,7 @@ export const VillagesPage: React.FC = () => {
               )}
             </button>
 
-            <div className="inline-flex h-8 items-center rounded-lg border border-borderc bg-canvas p-0.5 text-[11px] sm:text-xs">
+            <div className="inline-flex h-8 items-center rounded-lg border border-borderc bg-canvas p-0.5 text-2xs sm:text-xs">
               <button
                 type="button"
                 onClick={() => setViewMode('split')}
@@ -686,9 +695,9 @@ export const VillagesPage: React.FC = () => {
             </button>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <div className={`grid gap-3 sm:grid-cols-2 ${showMoreFilters ? 'lg:grid-cols-5' : 'lg:grid-cols-3'}`}>
             <div>
-              <label className="mb-1 block text-[11px] font-medium text-ink-muted">
+              <label className="mb-1 block text-2xs font-medium text-ink-muted">
                 1. 省 / 直辖市 / 港澳台
               </label>
               <select
@@ -706,7 +715,7 @@ export const VillagesPage: React.FC = () => {
             </div>
 
             <div>
-              <label className="mb-1 block text-[11px] font-medium text-ink-muted">
+              <label className="mb-1 block text-2xs font-medium text-ink-muted">
                 2. 市 / 地区
               </label>
               <select
@@ -727,7 +736,7 @@ export const VillagesPage: React.FC = () => {
             </div>
 
             <div>
-              <label className="mb-1 block text-[11px] font-medium text-ink-muted">
+              <label className="mb-1 block text-2xs font-medium text-ink-muted">
                 3. 区 / 县 / 县级市
               </label>
               <select
@@ -748,8 +757,9 @@ export const VillagesPage: React.FC = () => {
               </select>
             </div>
 
+            {showMoreFilters && (<>
             <div>
-              <label className="mb-1 block text-[11px] font-medium text-ink-muted">
+              <label className="mb-1 block text-2xs font-medium text-ink-muted">
                 4. 镇 / 街道
               </label>
               <select
@@ -770,7 +780,7 @@ export const VillagesPage: React.FC = () => {
             </div>
 
             <div>
-              <label className="mb-1 block text-[11px] font-medium text-ink-muted">
+              <label className="mb-1 block text-2xs font-medium text-ink-muted">
                 5. 具体村落 / 地名
               </label>
               <select
@@ -792,6 +802,7 @@ export const VillagesPage: React.FC = () => {
                 ))}
               </select>
             </div>
+            </>)}
           </div>
 
           <div className="mt-4 grid gap-3 border-t border-borderc pt-4 sm:grid-cols-2 lg:grid-cols-12">
@@ -815,6 +826,7 @@ export const VillagesPage: React.FC = () => {
                 </button>
               )}
             </div>
+            {showMoreFilters ? (<>
             <div className="lg:col-span-3">
               <select
                 value={selectedBranch}
@@ -856,6 +868,22 @@ export const VillagesPage: React.FC = () => {
                 <option value="潮汕与客家交融">潮汕与客家交融</option>
               </select>
             </div>
+            </>) : null}
+            <div className={`flex items-center ${showMoreFilters ? 'sm:col-span-2 lg:col-span-12' : 'sm:col-span-2 lg:col-span-8'}`}>
+              <button
+                type="button"
+                aria-expanded={showMoreFilters}
+                disabled={advancedFilterCount > 0}
+                onClick={() => setMoreFiltersOpen((v) => !v)}
+                className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-xs font-medium text-accent transition hover:bg-accent-soft disabled:cursor-default disabled:hover:bg-transparent"
+              >
+                {showMoreFilters ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
+                <span>{showMoreFilters ? (advancedFilterCount > 0 ? '更多筛选已启用' : '收起更多筛选') : '更多筛选：镇街、支脉、核验状态、民系'}</span>
+                {advancedFilterCount > 0 && (
+                  <span className="rounded-full bg-accent px-1.5 text-2xs font-semibold leading-4 text-white">{advancedFilterCount}</span>
+                )}
+              </button>
+            </div>
           </div>
           <button className="mt-3 w-full rounded-lg bg-accent py-3 text-sm text-white lg:hidden" onClick={()=>{
             setMobileFiltersOpen(false);
@@ -883,7 +911,7 @@ export const VillagesPage: React.FC = () => {
                 { id: 'high_cov', label: '高丰度 ≥43%', count: featureCounts.high_cov, Icon: Sparkles },
                 { id: 'people', label: '关联人物', count: featureCounts.people, Icon: Users },
               ] as const
-            ).map(({ id, label, count, Icon }) => {
+            ).filter(({ id }, i) => moreFeatures || i < 5 || featureFilter === id).map(({ id, label, count, Icon }) => {
               const active = featureFilter === id;
               const isFavChip = id === 'favorites';
               return (
@@ -909,12 +937,21 @@ export const VillagesPage: React.FC = () => {
                     }`}
                   />
                   <span>{label}</span>
-                  <span className={`tabular-nums text-[11px] ${active ? 'text-white/85' : 'text-ink-muted'}`}>
+                  <span className={`tabular-nums text-2xs ${active ? 'text-white/85' : 'text-ink-muted'}`}>
                     {count}
                   </span>
                 </button>
               );
             })}
+            <button
+              type="button"
+              onClick={() => setMoreFeatures((v) => !v)}
+              aria-expanded={moreFeatures}
+              className="inline-flex shrink-0 items-center gap-0.5 rounded-full px-2 py-1 font-medium text-accent hover:underline"
+            >
+              {moreFeatures ? '收起' : '更多特征'}
+              {moreFeatures ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
+            </button>
             {featureFilter && (
               <button
                 type="button"
@@ -979,7 +1016,7 @@ export const VillagesPage: React.FC = () => {
                             ? '清远市 8 县市区下钻群落图'
                             : `${resolvedMapProvince}温姓群落分布图`}
                     </h2>
-                    <p className="text-[11px] text-ink-muted">
+                    <p className="text-2xs text-ink-muted">
                       {mapEngine === 'amap'
                         ? '区县参考点仅表示大致区域，不能用于村口导航。'
                         : currentMapScope === 'china'
@@ -992,7 +1029,7 @@ export const VillagesPage: React.FC = () => {
                     </p>
                   </div>
 
-                  <div className="inline-flex items-center gap-1 rounded-lg border border-borderc bg-surface p-0.5 text-[11px]">
+                  <div className="inline-flex items-center gap-1 rounded-lg border border-borderc bg-surface p-0.5 text-2xs">
                     <button
                       type="button"
                       onClick={() => setMapEngine('offline')}
@@ -1030,7 +1067,7 @@ export const VillagesPage: React.FC = () => {
                       selectedProvince={selectedProvince}
                       selectedCity={selectedCity}
                       selectedDistrict={selectedDistrict}
-                      height={viewMode === 'map' ? 540 : 450}
+                      height={viewMode === 'map' ? (compactMap ? 420 : 600) : compactMap ? 380 : 580}
                       onSelectProvince={handleProvinceChange}
                       onSelectCity={handleCityChange}
                       onSelectDistrict={handleDistrictChange}
@@ -1042,7 +1079,7 @@ export const VillagesPage: React.FC = () => {
                     <AmapVillageMap
                       villages={filteredVillages}
                       branches={lineageData.branches}
-                      height={viewMode === 'map' ? 540 : 450}
+                      height={viewMode === 'map' ? (compactMap ? 420 : 600) : compactMap ? 380 : 580}
                       onSelectVillage={(v) => navigate(`/villages/${v.id}`,{state:listState})}
                     />
                   )}
@@ -1195,7 +1232,7 @@ export const VillagesPage: React.FC = () => {
                 <div className={viewMode === 'split' ? 'flex min-h-0 flex-1 flex-col p-3.5' : ''}>
 
               {activeFilterCount > 0 && (
-                <div className="mb-3 flex flex-wrap items-center gap-1.5 text-[11px]">
+                <div className="mb-3 flex flex-wrap items-center gap-1.5 text-2xs">
                   {selectedProvince && (
                     <button
                       type="button"
@@ -1392,12 +1429,10 @@ export const VillagesPage: React.FC = () => {
                     const city = getVillageCity(v);
                     const meta = villageMetaMap.get(v.id);
                     return (
-                      <article key={v.id} className="flex min-w-0 shrink-0 flex-col">
+                      <article key={v.id} className="exhibit-card group flex min-w-0 shrink-0 flex-col overflow-hidden rounded-xl hover:border-accent">
                       <Link state={listState}
                         to={`/villages/${v.id}`}
-                        className={`exhibit-card group flex flex-col overflow-hidden rounded-xl hover:border-accent ${
-                          viewMode === 'list' ? 'flex-1' : 'shrink-0'
-                        }`}
+                        className="flex flex-1 flex-col"
                       >
                         {v.images[0] && (
                           <div className="relative h-36 w-full shrink-0 overflow-hidden bg-surface-muted">
@@ -1408,14 +1443,14 @@ export const VillagesPage: React.FC = () => {
                               decoding="async"
                               className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                             />
-                            <div className="absolute left-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                            <div className="absolute left-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-2xs font-medium text-white backdrop-blur-sm">
                               {shortCityName(city)}
                             </div>
                           </div>
                         )}
                         <div className="flex flex-1 flex-col p-3.5 sm:p-4">
                           <div className="flex flex-wrap items-start justify-between gap-1.5">
-                            <span className="inline-flex min-w-0 items-start gap-1 text-[11px] font-medium leading-snug text-ink-muted">
+                            <span className="inline-flex min-w-0 items-start gap-1 text-2xs font-medium leading-snug text-ink-muted">
                               <MapPin className="mt-0.5 h-3 w-3 shrink-0 text-accent" />
                               <span>{[v.regionPath[0], shortCityName(city), v.district, v.district === v.town ? '' : v.town].filter(Boolean).join(' · ')}</span>
                             </span>
@@ -1441,12 +1476,12 @@ export const VillagesPage: React.FC = () => {
 
                           <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-3">
                             {v.dialectGroup && !/待考|待核|未知/.test(v.dialectGroup) && (
-                              <span className="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                              <span className="rounded bg-accent-soft px-2 py-0.5 text-2xs font-medium text-accent">
                                 {v.dialectGroup}
                               </span>
                             )}
                             {(v._fc ?? v.findings?.length ?? 0) >= 2 && (
-                              <span className="rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-800">
+                              <span className="rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-2xs font-medium text-emerald-800">
                                 {v._fc ?? v.findings?.length ?? 0} 项考证
                               </span>
                             )}
@@ -1455,7 +1490,7 @@ export const VillagesPage: React.FC = () => {
                               .map((tag) => (
                               <span
                                 key={tag}
-                                className="rounded border border-borderc bg-canvas px-2 py-0.5 text-[11px] text-ink-muted"
+                                className="rounded border border-borderc bg-canvas px-2 py-0.5 text-2xs text-ink-muted"
                               >
                                 {tag}
                               </span>
@@ -1463,9 +1498,33 @@ export const VillagesPage: React.FC = () => {
                           </div>
                         </div>
                       </Link>
-                      <div className="flex justify-between px-2 text-xs text-accent">
-                        <button className="px-2 py-3" aria-pressed={favoriteIdSet.has(v.id)} onClick={()=>toggleFavorite(v.id)}>{favoriteIdSet.has(v.id)?'★ 已收藏':'☆ 收藏'}</button>
-                        <button className="px-2 py-3 disabled:opacity-50" aria-pressed={compareIds.includes(v.id)} disabled={selected.length>=3&&!compareIds.includes(v.id)} onClick={()=>toggleCompare(v.id)}>{compareIds.includes(v.id)?'移出对比':'加入对比'}</button>
+                      {/* 收藏 / 对比放进卡片底栏，与卡片成为一体 */}
+                      <div className="flex items-stretch border-t border-borderc/70 text-xs">
+                        <button
+                          type="button"
+                          aria-pressed={favoriteIdSet.has(v.id)}
+                          aria-label={(favoriteIdSet.has(v.id) ? '取消收藏' : '收藏') + v.name}
+                          onClick={() => toggleFavorite(v.id)}
+                          className={`inline-flex flex-1 items-center justify-center gap-1.5 py-2.5 font-medium transition hover:bg-surface-muted/60 ${
+                            favoriteIdSet.has(v.id) ? 'text-amber-700' : 'text-ink-muted hover:text-accent'
+                          }`}
+                        >
+                          <Star className={`h-4 w-4 ${favoriteIdSet.has(v.id) ? 'fill-amber-500 text-amber-500' : ''}`} />
+                          <span>{favoriteIdSet.has(v.id) ? '已收藏' : '收藏'}</span>
+                        </button>
+                        <span aria-hidden className="my-2 w-px bg-borderc/70" />
+                        <button
+                          type="button"
+                          aria-pressed={compareIds.includes(v.id)}
+                          disabled={selected.length >= 3 && !compareIds.includes(v.id)}
+                          onClick={() => toggleCompare(v.id)}
+                          className={`inline-flex flex-1 items-center justify-center gap-1.5 py-2.5 font-medium transition hover:bg-surface-muted/60 disabled:cursor-not-allowed disabled:opacity-45 ${
+                            compareIds.includes(v.id) ? 'text-accent' : 'text-ink-muted hover:text-accent'
+                          }`}
+                        >
+                          {compareIds.includes(v.id) ? <Check className="h-4 w-4" /> : <GitCompareArrows className="h-4 w-4" />}
+                          <span>{compareIds.includes(v.id) ? '已加入对比' : selected.length >= 3 ? '对比已满 3 村' : '加入对比'}</span>
+                        </button>
                       </div>
                       </article>
                     );

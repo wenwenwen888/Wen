@@ -275,7 +275,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
     if (!items.length) return null;
     return (
       <div>
-        <div className="mb-1.5 flex items-center gap-1.5 px-1 text-[11px] font-semibold tracking-wider text-ink-muted">
+        <div className="mb-1.5 flex items-center gap-1.5 px-1 text-2xs font-semibold tracking-wider text-ink-muted">
           <Icon className="h-3.5 w-3.5 shrink-0 text-accent" />
           <span>{title}</span>
         </div>
@@ -301,12 +301,12 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
                       {item.title}
                     </span>
                     {item.badge && (
-                      <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-[10px] font-medium text-accent">
+                      <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-2xs font-medium text-accent">
                         {item.badge}
                       </span>
                     )}
                   </div>
-                  <p className="mt-0.5 truncate text-[11px] text-ink-muted">{item.subtitle}</p>
+                  <p className="mt-0.5 truncate text-2xs text-ink-muted">{item.subtitle}</p>
                 </div>
                 <ArrowRight className="h-3.5 w-3.5 shrink-0 text-accent" />
               </button>
@@ -354,7 +354,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
             type="button"
             onClick={onClose}
             aria-label="关闭搜索"
-            className="inline-flex h-7 items-center justify-center rounded-lg border border-borderc bg-canvas px-2 text-[11px] font-medium text-ink-muted hover:border-accent hover:text-ink"
+            className="inline-flex h-7 items-center justify-center rounded-lg border border-borderc bg-canvas px-2 text-2xs font-medium text-ink-muted hover:border-accent hover:text-ink"
           >
             ESC
           </button>
@@ -365,7 +365,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
           {!grouped ? (
             <>
               <div>
-                <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-ink-muted">
+                <div className="mb-2 flex items-center gap-1.5 text-2xs font-semibold text-ink-muted">
                   <Sparkles className="h-3.5 w-3.5 shrink-0 text-accent" />
                   <span>热门寻根直达</span>
                 </div>
@@ -416,7 +416,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
               {/* 我的收藏村落 */}
               {favoriteVillages.length > 0 && (
                 <div>
-                  <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-ink-muted">
+                  <div className="mb-2 flex items-center gap-1.5 text-2xs font-semibold text-ink-muted">
                     <Star className="h-3.5 w-3.5 shrink-0 fill-amber-500 text-amber-500" />
                     <span>我收藏的温姓村落（{favoriteVillages.length}）</span>
                   </div>
@@ -435,7 +435,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
                           <div className="truncate font-serif text-xs font-bold text-ink sm:text-sm">
                             {v.name}
                           </div>
-                          <div className="truncate text-[10px] text-ink-muted">
+                          <div className="truncate text-2xs text-ink-muted">
                             {v.regionPath.slice(0, 3).join(' · ')}
                           </div>
                         </div>
@@ -450,14 +450,14 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
               {recentVillages.length > 0 && (
                 <div>
                   <div className="mb-2 flex items-center justify-between">
-                    <span className="flex items-center gap-1.5 text-[11px] font-semibold text-ink-muted">
+                    <span className="flex items-center gap-1.5 text-2xs font-semibold text-ink-muted">
                       <Clock className="h-3.5 w-3.5 shrink-0 text-accent" />
                       <span>最近浏览的村落足迹（{recentVillages.length}）</span>
                     </span>
                     <button
                       type="button"
                       onClick={clearRecent}
-                      className="inline-flex items-center gap-1 text-[11px] text-ink-muted hover:text-accent"
+                      className="inline-flex items-center gap-1 text-2xs text-ink-muted hover:text-accent"
                     >
                       <Trash2 className="h-3 w-3 shrink-0" />
                       <span>清空足迹</span>
@@ -512,7 +512,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ open, onCl
         </div>
 
         {/* 底部快捷键提示条 */}
-        <div className="hidden items-center justify-between border-t border-borderc bg-canvas/75 px-4 py-2 text-[11px] text-ink-muted sm:flex">
+        <div className="hidden items-center justify-between border-t border-borderc bg-canvas/75 px-4 py-2 text-2xs text-ink-muted sm:flex">
           <span>↑ ↓ 选择条目 · Enter 立即跳转 · ESC 关闭</span>
           <span>支持繁简通用检索全库 {villages.length || 2679} 份档案 · {familyData.people.length} 位先祖</span>
         </div>

@@ -29,7 +29,98 @@ import { useApp } from '../context/AppContext';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import type { ExportMode } from '../utils/exportDiagramPng';
-import type { Village } from '../types/wen';
+import type { MigrationGraphEdge, MigrationGraphNode, Village } from '../types/wen';
+
+/** 省级汇总节点 id 前缀：`prov:广东省` */
+const PROVINCE_NODE_PREFIX = 'prov:';
+const TRUNK_CATEGORIES = new Set(['发源地', '中转祖地', '广东枢纽']);
+type ViewNode = Omit<MigrationGraphNode, 'category'> & {
+  category: MigrationGraphNode['category'] | '省级汇总';
+  count?: number;
+};
+type ViewEdge = MigrationGraphEdge & { count?: number };
+
+/** 节点大小：发源地最大，省级汇总按折叠数量放大，清远村落略小 */
+const graphNodeSize = (n: ViewNode, isSmall: boolean) =>
+  n.category === '省级汇总'
+    ? Math.min(isSmall ? 40 : 52, (isSmall ? 16 : 20) + Math.sqrt(n.count ?? 1) * 3)
+    : n.category === '发源地'
+      ? isSmall ? 26 : 34
+      : n.category === '清远支脉/村落'
+        ? isSmall ? 16 : 22
+        : isSmall ? 19 : 24;
+
+const shortProvince = (p: string) =>
+  p.replace(/特别行政区$|维吾尔自治区$|壮族自治区$|回族自治区$|自治区$|[省市]$/, '');
+
+/**
+ * 省级主干视图：保留发源地、中转祖地与广东枢纽，其余村落节点按所在省份折叠成一个汇总节点；
+ * 指定 expanded 时只展开该省村落。250+ 节点的力导向图因此降到约 70 个节点，一眼看清主干。
+ */
+function buildProvinceTrunk(
+  nodes: MigrationGraphNode[],
+  edges: MigrationGraphEdge[],
+  villageProvince: Map<string, string>,
+  expanded: string | null
+): { visibleNodes: ViewNode[]; visibleEdges: ViewEdge[] } {
+  const provinceOf = (n: MigrationGraphNode): string | undefined => {
+    if (n.villageId && villageProvince.has(n.villageId)) return villageProvince.get(n.villageId);
+    // origin-<村档id>-<地名>：逐段回退匹配村档 id
+    if (n.id.startsWith('origin-')) {
+      const parts = n.id.slice(7).split('-');
+      for (let i = parts.length - 1; i > 0; i--) {
+        const p = villageProvince.get(parts.slice(0, i).join('-'));
+        if (p) return p;
+      }
+    }
+    return undefined;
+  };
+
+  const mapTo = new Map<string, string>();
+  const provinceMembers = new Map<string, number>();
+  const kept: ViewNode[] = [];
+  for (const n of nodes) {
+    const prov = TRUNK_CATEGORIES.has(n.category) ? undefined : provinceOf(n);
+    if (!prov || prov === expanded) {
+      mapTo.set(n.id, n.id);
+      kept.push(n);
+    } else {
+      mapTo.set(n.id, PROVINCE_NODE_PREFIX + prov);
+      provinceMembers.set(prov, (provinceMembers.get(prov) || 0) + 1);
+    }
+  }
+
+  const merged = new Map<string, ViewEdge>();
+  for (const e of edges) {
+    const s = mapTo.get(e.source);
+    const t = mapTo.get(e.target);
+    if (!s || !t || s === t) continue;
+    const key = s + '→' + t;
+    const prev = merged.get(key);
+    if (!prev) merged.set(key, { ...e, source: s, target: t, count: 1 });
+    else {
+      prev.count = (prev.count || 1) + 1;
+      prev.label = `${prev.count} 条迁徙记录`;
+      if (prev.status !== e.status) prev.status = '';
+    }
+  }
+  const visibleEdges = [...merged.values()];
+  const connected = new Set(visibleEdges.flatMap((e) => [e.source, e.target]));
+
+  const aggregates: ViewNode[] = [...provinceMembers].map(([prov, count]) => ({
+    id: PROVINCE_NODE_PREFIX + prov,
+    name: `${shortProvince(prov)} · ${count} 处`,
+    category: '省级汇总',
+    era: '',
+    description: `${prov}共 ${count} 个迁徙节点已折叠。点击展开该省村落，再点一次收起。`,
+    count,
+  }));
+
+  return {
+    visibleNodes: [...kept, ...aggregates].filter((n) => connected.has(n.id)),
+    visibleEdges,
+  };
+}
 
 const GraphExportModal = lazy(() =>
   import('../components/GraphExportModal').then((m) => ({ default: m.GraphExportModal }))
@@ -44,7 +135,11 @@ const GenerationCalculatorModal = lazy(() =>
 );
 
 export const LineagePage: React.FC = () => {
-  const { lineageData, villages, historyData, theme, ensureLineageLoaded } = useApp();
+  const { lineageData, villages, historyData, theme, fontScale, ensureLineageLoaded } = useApp();
+  const villageProvince = useMemo(
+    () => new Map(villages.map((v) => [v.id, v.regionPath[0]])),
+    [villages]
+  );
 
   useEffect(() => {
     void ensureLineageLoaded();
@@ -93,7 +188,9 @@ export const LineagePage: React.FC = () => {
   const [routeQuery, setRouteQuery] = useState('');
   const [routeProvince, setRouteProvince] = useState('全部');
   const [routeLimit, setRouteLimit] = useState(12);
-  const [graphScope, setGraphScope] = useState<'national' | 'guangdong' | 'all'>('national');
+  const [graphScope, setGraphScope] = useState<'trunk' | 'national' | 'guangdong' | 'all'>('trunk');
+  // 省级主干视图下当前展开的省份（其余省份仍折叠为一个汇总节点）
+  const [expandedProvince, setExpandedProvince] = useState<string | null>(null);
   const [nodeSearch, setNodeSearch] = useState('');
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [focusSubgraph, setFocusSubgraph] = useState(false);
@@ -128,7 +225,7 @@ export const LineagePage: React.FC = () => {
     }
   }, []);
 
-  const { visibleNodes, visibleEdges } = useMemo(() => {
+  const { visibleNodes, visibleEdges } = useMemo<{ visibleNodes: ViewNode[]; visibleEdges: ViewEdge[] }>(() => {
     // 若开启「只看关联子图」，聚焦选中节点的 1~2 跳上下游迁徙链，画布极度清朗且适合高清导出
     if (focusSubgraph && selectedNodeId) {
       const subIds = new Set<string>([selectedNodeId]);
@@ -151,6 +248,9 @@ export const LineagePage: React.FC = () => {
       );
       return { visibleNodes: nodes, visibleEdges: edges };
     }
+    if (graphScope === 'trunk') {
+      return buildProvinceTrunk(lineageData.graphNodes, lineageData.graphEdges, villageProvince, expandedProvince);
+    }
 
     const keepCategories =
       graphScope === 'national'
@@ -169,7 +269,7 @@ export const LineagePage: React.FC = () => {
       visibleNodes: keepCategories ? nodes.filter(n => connected.has(n.id)) : nodes,
       visibleEdges: edges,
     };
-  }, [lineageData, graphScope, focusSubgraph, selectedNodeId]);
+  }, [lineageData, graphScope, focusSubgraph, selectedNodeId, villageProvince, expandedProvince]);
 
   const matchedGraphNodes = useMemo(() => {
     const q = normalizeText(nodeSearch);
@@ -221,6 +321,8 @@ export const LineagePage: React.FC = () => {
 
       // 给命中节点加上持久醒目金边光晕与朱红标签，确保在全部 440 个节点中一眼锁定
       const isSmall = typeof window !== 'undefined' && window.innerWidth < 640;
+    // 大字模式下图谱文字同步放大（ECharts 画在 canvas 上，不跟随 rem）
+    const fsk = fontScale === 'large' ? 1.15 : 1;
       const isMuseum = theme === 'museum';
       const catIndexMap: Record<string, number> = {
         发源地: 0,
@@ -231,18 +333,7 @@ export const LineagePage: React.FC = () => {
         广东其他地市村落: 5,
       };
       const styledData = visibleNodes.map((n) => {
-        const baseSize =
-          n.category === '发源地'
-            ? isSmall
-              ? 26
-              : 34
-            : n.category === '清远支脉/村落'
-              ? isSmall
-                ? 16
-                : 22
-              : isSmall
-                ? 19
-                : 24;
+        const baseSize = graphNodeSize(n, isSmall);
         const isHit = n.id === nodeId;
         return {
           id: n.id,
@@ -287,7 +378,7 @@ export const LineagePage: React.FC = () => {
                   backgroundColor: 'transparent',
                   borderWidth: 0,
                   padding: 0,
-                  fontSize: isSmall ? 9.5 : 10.5,
+                  fontSize: (isSmall ? 11 : 11.5) * fsk,
                   fontWeight: 600,
                 },
               }),
@@ -307,7 +398,7 @@ export const LineagePage: React.FC = () => {
       chart.dispatchAction({ type: 'highlight', seriesIndex: 0, dataIndex });
       chart.dispatchAction({ type: 'hideTip' });
     },
-    [visibleNodes, theme, patchFullCanvasRoam]
+    [visibleNodes, theme, fontScale, patchFullCanvasRoam]
   );
 
   const focusNodeOnGraph = useCallback(
@@ -316,13 +407,20 @@ export const LineagePage: React.FC = () => {
       pendingFocusRef.current = nodeId;
       const inCurrent = visibleNodes.some((n) => n.id === nodeId);
       if (!inCurrent) {
+        // 省级主干视图：优先展开目标所在省份，而不是直接跳到 400+ 节点的全部视图
+        const target = lineageData.graphNodes.find((n) => n.id === nodeId);
+        const prov = target?.villageId ? villageProvince.get(target.villageId) : undefined;
+        if (graphScope === 'trunk' && prov && prov !== expandedProvince) {
+          setExpandedProvince(prov);
+          return;
+        }
         setGraphScope('all');
         return;
       }
       applyCenterAndHighlight(graph.current, nodeId);
       pendingFocusRef.current = null;
     },
-    [visibleNodes, applyCenterAndHighlight]
+    [visibleNodes, applyCenterAndHighlight, lineageData.graphNodes, villageProvince, graphScope, expandedProvince]
   );
 
   // 全屏时锁定背景滚动并支持 ESC 键退出，同时触发图谱自适应尺寸与全画布手势响应
@@ -356,6 +454,8 @@ export const LineagePage: React.FC = () => {
     setZoom(100);
     const isMuseum = theme === 'museum';
     const isSmall = typeof window !== 'undefined' && window.innerWidth < 640;
+    // 大字模式下图谱文字同步放大（ECharts 画在 canvas 上，不跟随 rem）
+    const fsk = fontScale === 'large' ? 1.15 : 1;
 
     const categories = [
       { name: '发源地', itemStyle: { color: '#9A3328' } },
@@ -364,6 +464,7 @@ export const LineagePage: React.FC = () => {
       { name: '清远支脉/村落', itemStyle: { color: isMuseum ? '#1D5456' : '#2F6F5E' } },
       { name: '全国迁徙记录', itemStyle: { color: '#685593' } },
       { name: '广东其他地市村落', itemStyle: { color: '#C86D3B' } },
+      { name: '省级汇总', itemStyle: { color: '#4F3F86', borderColor: '#fff', borderWidth: 2, shadowBlur: 6, shadowColor: 'rgba(79,63,134,0.35)' } },
     ];
     const catIndexMap: Record<string, number> = {
       发源地: 0,
@@ -372,6 +473,7 @@ export const LineagePage: React.FC = () => {
       '清远支脉/村落': 3,
       全国迁徙记录: 4,
       广东其他地市村落: 5,
+      省级汇总: 6,
     };
 
     const option: echarts.EChartsOption = {
@@ -413,7 +515,14 @@ export const LineagePage: React.FC = () => {
         top: 6,
         type: 'scroll',
         data: categories.map((c) => c.name),
-        textStyle: { color: isMuseum ? '#39464a' : '#4a3d31', fontSize: 11 },
+        textStyle: { color: isMuseum ? '#39464a' : '#4a3d31', fontSize: 11 * fsk },
+        // 图例浮于节点之上，加半透明底板避免与节点文字互相遮挡
+        backgroundColor: isMuseum ? 'rgba(255,255,255,0.92)' : 'rgba(255,253,247,0.92)',
+        borderColor: isMuseum ? '#dcd6ca' : '#dfd3bc',
+        borderWidth: 1,
+        borderRadius: 8,
+        padding: [5, 10],
+        z: 10,
       },
       series: [
         {
@@ -422,6 +531,10 @@ export const LineagePage: React.FC = () => {
           roam: false,
           draggable: false,
           scaleLimit: { min: 0.45, max: 4.5 },
+          top: 46,
+          bottom: 18,
+          left: 18,
+          right: 18,
           categories,
           force: {
             repulsion: isSmall ? 260 : visibleNodes.length > 180 ? 340 : 460,
@@ -433,7 +546,7 @@ export const LineagePage: React.FC = () => {
           edgeSymbolSize: [4, 9],
           edgeLabel: {
             show: !isSmall && visibleEdges.length <= 55,
-            fontSize: 10,
+            fontSize: 11 * fsk,
             color: isMuseum ? '#5a6468' : '#665a4c',
             formatter: (params: unknown) => {
               const p = params as { data?: { labelText?: string } };
@@ -446,7 +559,7 @@ export const LineagePage: React.FC = () => {
           label: {
             show: !(isSmall && visibleNodes.length > 150),
             position: 'bottom',
-            fontSize: isSmall ? 9.5 : 10.5,
+            fontSize: (isSmall ? 11 : 11.5) * fsk,
             fontWeight: 600,
             color: isMuseum ? '#1a2326' : '#231d17',
             width: isSmall ? 88 : 118,
@@ -466,18 +579,7 @@ export const LineagePage: React.FC = () => {
             id: n.id,
             name: n.name,
             category: catIndexMap[n.category],
-            symbolSize:
-              n.category === '发源地'
-                ? isSmall
-                  ? 26
-                  : 34
-                : n.category === '清远支脉/村落'
-                  ? isSmall
-                    ? 16
-                    : 22
-                  : isSmall
-                    ? 19
-                    : 24,
+            symbolSize: graphNodeSize(n, isSmall),
             era: n.era,
             description: n.description,
             villageId: n.villageId,
@@ -486,7 +588,11 @@ export const LineagePage: React.FC = () => {
             source: e.source,
             target: e.target,
             labelText: e.label + (e.status ? ' · ' + e.status : ''),
-            lineStyle: { type: e.status === '已核原文' ? 'solid' : 'dashed', opacity: e.status ? 0.95 : 0.55 },
+            lineStyle: {
+              type: e.status === '已核原文' ? 'solid' : 'dashed',
+              opacity: e.status || (e.count ?? 1) > 1 ? 0.95 : 0.55,
+              ...((e.count ?? 1) > 1 && { width: Math.min(6, 1.5 + Math.sqrt(e.count ?? 1)) }),
+            },
             era: e.era,
           })),
         },
@@ -506,6 +612,13 @@ export const LineagePage: React.FC = () => {
         data?: { id?: string; villageId?: string };
       };
       if (p.dataType === 'node' && p.data?.id) {
+        // 省级汇总节点：点击展开该省村落，再点收起
+        if (p.data.id.startsWith(PROVINCE_NODE_PREFIX)) {
+          const prov = p.data.id.slice(PROVINCE_NODE_PREFIX.length);
+          setSelectedNodeId(null);
+          setExpandedProvince((cur) => (cur === prov ? null : prov));
+          return;
+        }
         // 单击仅选中节点并弹出底部详情与上下游导航卡，避免拖动或探索时误跳转
         setSelectedNodeId(p.data.id);
       }
@@ -535,7 +648,7 @@ export const LineagePage: React.FC = () => {
       graph.current = null;
       chart.dispose();
     };
-  }, [visibleNodes, visibleEdges, theme, patchFullCanvasRoam, applyCenterAndHighlight]);
+  }, [visibleNodes, visibleEdges, theme, fontScale, patchFullCanvasRoam, applyCenterAndHighlight]);
 
   const openMigrationGraphExport = useCallback(() => {
     const chart = graph.current;
@@ -555,8 +668,10 @@ export const LineagePage: React.FC = () => {
   const migrationScopeLabel =
     focusSubgraph && selectedNodeId
       ? `单点聚焦 · ${lineageData.graphNodes.find((n) => n.id === selectedNodeId)?.name || '关联子图'}`
+      : graphScope === 'trunk'
+        ? `省级主干${expandedProvince ? ` · 已展开${expandedProvince}` : ''}`
       : graphScope === 'national'
-        ? '全国主干与跨省脉络'
+        ? '全国全部跨省脉络'
         : graphScope === 'guangdong'
           ? '广东与清远详图'
           : `全部节点（${lineageData.graphNodes.length}）`;
@@ -771,7 +886,7 @@ export const LineagePage: React.FC = () => {
             <GitBranch className="h-4 w-4 shrink-0 text-accent" />
             <span className="whitespace-nowrap">迁徙脉络与字辈反查</span>
           </div>
-          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-[11px] sm:text-xs">
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-2xs sm:text-xs">
             {[
               { id: 'migration-map', href: '#migration-map', label: '三千年动态图' },
               { id: 'lineage-graph', href: '#lineage-graph', label: '迁徙关系网' },
@@ -836,7 +951,7 @@ export const LineagePage: React.FC = () => {
               <h2 className="font-serif text-sm font-bold text-ink sm:text-base">
                 温氏全国迁徙与村落关系图
               </h2>
-              <p className="text-[11px] text-ink-muted">
+              <p className="text-2xs text-ink-muted">
                 当前 {visibleNodes.length} 节点 / {visibleEdges.length} 连线 ·{' '}
                 {isGraphFullscreen
                   ? '全屏自由操作：单指/鼠标拖动画布，双指/滚轮缩放，点击节点查上下游'
@@ -940,7 +1055,8 @@ export const LineagePage: React.FC = () => {
             <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
               {(
                 [
-                  { id: 'national', label: '全国主干与跨省脉络' },
+                  { id: 'trunk', label: '省级主干（推荐）' },
+                  { id: 'national', label: '全国全部跨省脉络' },
                   { id: 'guangdong', label: '广东与清远详图' },
                   { id: 'all', label: `全部节点（${lineageData.graphNodes.length}）` },
                 ] as const
@@ -961,6 +1077,19 @@ export const LineagePage: React.FC = () => {
                   {tab.label}
                 </button>
               ))}
+              {graphScope === 'trunk' && !focusSubgraph && (
+                expandedProvince ? (
+                  <button
+                    type="button"
+                    onClick={() => setExpandedProvince(null)}
+                    className="shrink-0 rounded-full border border-accent/40 bg-accent-soft px-3 py-1 font-semibold text-accent transition hover:bg-accent hover:text-white"
+                  >
+                    已展开 {expandedProvince} · 收起 ×
+                  </button>
+                ) : (
+                  <span className="shrink-0 text-ink-muted">点击省份圆点可展开该省村落</span>
+                )
+              )}
               {selectedNodeId && (
                 <button
                   type="button"
@@ -1047,11 +1176,11 @@ export const LineagePage: React.FC = () => {
                         {selectedNode.name}
                       </h3>
                       {selectedNode.era && (
-                        <span className="rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                        <span className="rounded-full bg-accent-soft px-2 py-0.5 text-2xs font-medium text-accent">
                           {selectedNode.era}
                         </span>
                       )}
-                      <span className="rounded-full border border-borderc bg-canvas px-2 py-0.5 text-[10px] text-ink-muted">
+                      <span className="rounded-full border border-borderc bg-canvas px-2 py-0.5 text-2xs text-ink-muted">
                         {selectedNode.category}
                       </span>
                     </div>
@@ -1075,7 +1204,7 @@ export const LineagePage: React.FC = () => {
                 </div>
 
                 {(selectedUpstream.length > 0 || selectedDownstream.length > 0) && (
-                  <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-borderc pt-2 text-[11px]">
+                  <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-borderc pt-2 text-2xs">
                     {selectedUpstream.length > 0 && (
                       <div className="flex flex-wrap items-center gap-1">
                         <span className="text-ink-muted">上游源流：</span>
@@ -1234,12 +1363,12 @@ export const LineagePage: React.FC = () => {
                   >
                     <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 leading-relaxed">
                       <span className="font-medium text-ink">
-                        <span className="mr-1.5 rounded bg-surface-muted px-1.5 py-0.5 text-[10px] font-normal text-ink-muted">
+                        <span className="mr-1.5 rounded bg-surface-muted px-1.5 py-0.5 text-2xs font-normal text-ink-muted">
                           {province.replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '')}
                         </span>
                         {from.name} <span className="mx-1 text-accent">→</span> {to.name}
                       </span>
-                      <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px]">
+                      <span className="inline-flex shrink-0 items-center gap-1.5 text-2xs">
                         {edge.era && (
                           <span className="rounded-full bg-accent-soft px-2 py-0.5 font-medium text-accent">
                             {edge.era}
@@ -1529,17 +1658,17 @@ export const LineagePage: React.FC = () => {
                               >
                                 {v.name}
                               </Link>
-                              <p className="mt-0.5 text-[11px] text-ink-muted">
+                              <p className="mt-0.5 text-2xs text-ink-muted">
                                 {provShort} · {v.city} · {v.district} · {v.town}
                               </p>
                             </div>
-                            <span className="max-w-full break-words rounded bg-surface px-2 py-0.5 text-[11px] font-medium text-accent">
+                            <span className="max-w-full break-words rounded bg-surface px-2 py-0.5 text-2xs font-medium text-accent">
                               {[hallName, shrineName, first && '第' + first + '世起排'].filter(Boolean).join(' · ') || '起排世次待核'}
                             </span>
                           </div>
 
                           {(v.lineage?.founder || v.lineage?.generationNumber) && (
-                            <p className="mt-1.5 text-[11px] text-ink-muted">
+                            <p className="mt-1.5 text-2xs text-ink-muted">
                               {v.lineage?.founder ? `始祖/先祖：${v.lineage.founder}` : ''}
                               {v.lineage?.founder && v.lineage?.generationNumber ? ' · ' : ''}
                               {v.lineage?.generationNumber ? `世次：${v.lineage.generationNumber}` : ''}
@@ -1565,7 +1694,7 @@ export const LineagePage: React.FC = () => {
                           </div>
 
                           {v.lineage.generationPoemNote && (
-                            <p className="mt-2 text-[11px] leading-relaxed text-ink-muted">
+                            <p className="mt-2 text-2xs leading-relaxed text-ink-muted">
                               {v.lineage.generationPoemNote}
                             </p>
                           )}
@@ -1576,7 +1705,7 @@ export const LineagePage: React.FC = () => {
                                 setCalcVillage(v);
                                 setCalcOpen(true);
                               }}
-                              className="inline-flex items-center gap-1 rounded-full border border-accent/35 bg-surface px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                              className="inline-flex items-center gap-1 rounded-full border border-accent/35 bg-surface px-2.5 py-1 text-2xs font-medium text-accent transition hover:bg-accent hover:text-white"
                             >
                               <Calculator className="h-3 w-3 shrink-0" />
                               <span>按此村排辈 / 生成字辈卡</span>
@@ -1588,14 +1717,14 @@ export const LineagePage: React.FC = () => {
                           <button
                             type="button"
                             onClick={() => startKinshipCompare(chars, `${provShort} ${v.name}`)}
-                            className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                            className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-1 text-2xs font-medium text-accent transition hover:bg-accent hover:text-white"
                           >
                             <Users className="h-3 w-3 shrink-0" />
                             <span>以此字辈找相似村落</span>
                           </button>
                           <Link
                             to={`/villages/${v.id}#sec-poem`}
-                            className="inline-flex items-center gap-1 text-[11px] font-medium text-accent hover:underline"
+                            className="inline-flex items-center gap-1 text-2xs font-medium text-accent hover:underline"
                           >
                             <span>查看村档考证</span>
                             <ArrowRight className="h-3 w-3 shrink-0" />
@@ -1646,7 +1775,7 @@ export const LineagePage: React.FC = () => {
                         共命中 <strong className="text-accent">{kinshipProvinceSummary.length} 个省区</strong>、
                         <strong className="text-accent">{kinshipMatches.length} 座村落</strong>
                       </span>
-                      <span className="text-[11px] text-ink-muted">
+                      <span className="text-2xs text-ink-muted">
                         注：字辈或堂号重合仅作寻根核谱线索，不等同于已证实同宗世系
                       </span>
                     </div>
@@ -1654,7 +1783,7 @@ export const LineagePage: React.FC = () => {
                       {kinshipProvinceSummary.map(([prov, count]) => (
                         <span
                           key={prov}
-                          className="rounded-full border border-accent/30 bg-surface px-2.5 py-0.5 text-[11px] font-medium text-ink"
+                          className="rounded-full border border-accent/30 bg-surface px-2.5 py-0.5 text-2xs font-medium text-ink"
                         >
                           {prov.replace(/省|市|壮族自治区|维吾尔自治区|回族自治区|自治区|特别行政区/g, '')}（{count}）
                         </span>
@@ -1682,11 +1811,11 @@ export const LineagePage: React.FC = () => {
                               >
                                 {v.name}
                               </Link>
-                              <p className="mt-0.5 text-[11px] text-ink-muted">
+                              <p className="mt-0.5 text-2xs text-ink-muted">
                                 {provShort} · {v.city} · {v.district} · {v.town}
                               </p>
                             </div>
-                            <span className="shrink-0 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent">
+                            <span className="shrink-0 rounded-full bg-accent-soft px-2 py-0.5 text-2xs font-medium text-accent">
                               {exactIndex >= 0
                                 ? `整段命中 · 第${exactIndex + 1}字起`
                                 : runs.length > 0
@@ -1712,7 +1841,7 @@ export const LineagePage: React.FC = () => {
                             ))}
                           </div>
 
-                          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-ink-muted">
+                          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-2xs text-ink-muted">
                             <span>
                               {[hallName && '堂号：' + hallName, shrineName && '宗祠：' + shrineName, v.lineage?.founder && '先祖：' + v.lineage.founder].filter(Boolean).join(' · ')}
                             </span>
@@ -1799,11 +1928,11 @@ export const LineagePage: React.FC = () => {
                             })}
                           </div>
                           <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-                            <p className="text-[11px] text-ink-muted">{branch.poemSourceNote}</p>
+                            <p className="text-2xs text-ink-muted">{branch.poemSourceNote}</p>
                             <button
                               type="button"
                               onClick={() => startKinshipCompare(bPoem, branch.name)}
-                              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 text-[11px] font-medium text-accent transition hover:bg-accent hover:text-white"
+                              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-accent/40 bg-accent-soft px-2.5 py-0.5 text-2xs font-medium text-accent transition hover:bg-accent hover:text-white"
                             >
                               <Users className="h-3 w-3 shrink-0" />
                               <span>跨省比对字辈</span>

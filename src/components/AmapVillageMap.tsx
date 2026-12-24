@@ -340,7 +340,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                   {focusVillage.coordinates.lat.toFixed(4)}°N
                 </div>
                 {focusVillage.coordinates.note && (
-                  <div className="mt-0.5 text-[11px] text-accent-secondary">
+                  <div className="mt-0.5 text-2xs text-accent-secondary">
                     {focusVillage.coordinates.note}
                   </div>
                 )}
@@ -400,16 +400,16 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                   className="flex flex-col justify-between rounded-xl border border-borderc bg-surface p-3 text-xs"
                 >
                   <div>
-                    <div className="flex items-center justify-between gap-1 text-[11px] text-ink-muted">
+                    <div className="flex items-center justify-between gap-1 text-2xs text-ink-muted">
                       <span>
                         {getVillageCity(v)} · {v.district}
                       </span>
-                      <span className="font-mono text-[10px]">
+                      <span className="font-mono text-2xs">
                         {v.coordinates.lng.toFixed(2)}, {v.coordinates.lat.toFixed(2)}
                       </span>
                     </div>
                     <div className="mt-1 font-serif text-sm font-bold text-ink">{v.name}</div>
-                    <div className="mt-0.5 truncate text-[11px] text-accent-secondary">
+                    <div className="mt-0.5 truncate text-2xs text-accent-secondary">
                       {v.ancestralHall.shrineName || v.town}
                     </div>
                   </div>
@@ -418,7 +418,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                       href={buildAmapMarkerUrl(v)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex flex-1 items-center justify-center gap-1 rounded-md bg-accent px-2 py-1.5 text-[11px] font-medium text-white hover:opacity-95"
+                      className="inline-flex flex-1 items-center justify-center gap-1 rounded-md bg-accent px-2 py-1.5 text-2xs font-medium text-white hover:opacity-95"
                     >
                       <Compass className="h-3 w-3" />
                       <span>{navigationLabel(v.coordinates)} ↗</span>
@@ -427,7 +427,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
                       <button
                         type="button"
                         onClick={() => onSelectVillage(v)}
-                        className="rounded-md border border-borderc bg-canvas px-2 py-1.5 text-[11px] text-ink hover:border-accent"
+                        className="rounded-md border border-borderc bg-canvas px-2 py-1.5 text-2xs text-ink hover:border-accent"
                       >
                         档案
                       </button>
@@ -437,7 +437,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
               ))}
             </div>
             {mappedVillages.length > 12 && (
-              <p className="mt-3 text-center text-[11px] text-ink-muted">
+              <p className="mt-3 text-center text-2xs text-ink-muted">
                 当前筛选共 {mappedVillages.length} 处村落，以上展示前 12 处快捷入口；可按地市或区县缩小范围，或进入村落详情页核对坐标依据。
               </p>
             )}
@@ -450,7 +450,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             <button
               type="button"
               onClick={() => setShowKeyForm((v) => !v)}
-              className="inline-flex items-center gap-1 text-[11px] font-medium text-ink-muted hover:text-accent"
+              className="inline-flex items-center gap-1 text-2xs font-medium text-ink-muted hover:text-accent"
             >
               <KeyRound className="h-3 w-3" />
               <span>{showKeyForm ? '收起站内卫星图 Key 设置' : '有高德 Web JS Key？点此开启站内交互卫星图'}</span>
@@ -466,7 +466,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             <div className="font-semibold text-ink">
               配置高德开放平台 Web 端 (JS API) Key（仅保存在本机浏览器）
             </div>
-            <p className="mt-1 text-[11px] text-ink-muted">
+            <p className="mt-1 text-2xs text-ink-muted">
               也可在项目根目录 `.env.local` 中写入 `VITE_AMAP_KEY` 与 `VITE_AMAP_SECURITY_CODE`。
             </p>
             <div className="mt-2.5 grid gap-2 sm:grid-cols-2">
@@ -535,7 +535,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
       )}
 
       {/* 左上角图层切换：卫星影像 ↔ 标准地图 */}
-      <div className="absolute left-2.5 top-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+      <div className="absolute left-2.5 top-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-2xs shadow-sm backdrop-blur-sm">
         <button
           type="button"
           onClick={() => setLayerMode('satellite')}
@@ -565,7 +565,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
             href={route}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 rounded-lg bg-accent px-2.5 py-1.5 text-[11px] font-medium text-white shadow-sm hover:opacity-95"
+            className="inline-flex items-center gap-1 rounded-lg bg-accent px-2.5 py-1.5 text-2xs font-medium text-white shadow-sm hover:opacity-95"
           >
             <Navigation className="h-3 w-3" />
             <span>导航去村口</span>
@@ -627,7 +627,7 @@ export const AmapVillageMap: React.FC<AmapVillageMapProps> = ({
       )}
 
       {/* 右下角：交互锁定切换 + 放大缩小 + 重置 */}
-      <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-[11px] shadow-sm backdrop-blur-sm">
+      <div className="absolute bottom-2.5 right-2.5 z-10 flex items-center gap-1 rounded-lg border border-borderc bg-surface/95 p-1 text-2xs shadow-sm backdrop-blur-sm">
         {!compact && (
           <button
             type="button"

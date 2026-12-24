@@ -212,9 +212,9 @@ export const GalleryPage: React.FC = () => {
     () =>
       filtered.map((ex) => ({
         url: ex.url,
-        title: ex.provinces.map(shortProv).join(' · '),
-        caption: ex.caption,
-        badgeText: CATEGORY_BADGE[ex.category].label,
+        title: ex.caption,
+        caption: '',
+        badgeText: `${CATEGORY_BADGE[ex.category].label} · ${ex.provinces.map(shortProv).join('、')}`,
         badgeTone: 'accent',
         source: ex.source,
         sourceUrl: ex.sourceUrl,
@@ -241,7 +241,7 @@ export const GalleryPage: React.FC = () => {
         <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-9">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
             <div className="min-w-0">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
                 <Camera className="h-3.5 w-3.5 shrink-0" />
                 <span>纯真实影像策展 · 绝不混入 AI 示意图</span>
               </div>
@@ -335,7 +335,7 @@ export const GalleryPage: React.FC = () => {
           {/* 34 省地区筛选条 */}
           {provinceStats.length > 0 && (
             <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-borderc/70 pt-3 text-xs">
-              <span className="inline-flex items-center gap-1 text-[11px] font-medium text-ink-muted">
+              <span className="inline-flex items-center gap-1 text-2xs font-medium text-ink-muted">
                 <MapPin className="h-3 w-3 shrink-0 text-accent" />
                 <span>按省区：</span>
               </span>
@@ -345,7 +345,7 @@ export const GalleryPage: React.FC = () => {
                   setProvince('全部');
                   setVisibleLimit(24);
                 }}
-                className={`rounded-md border px-2 py-0.5 text-[11px] font-medium transition ${
+                className={`rounded-md border px-2 py-0.5 text-2xs font-medium transition ${
                   province === '全部'
                     ? 'border-accent bg-accent text-white'
                     : 'border-borderc bg-canvas text-ink hover:border-accent'
@@ -361,7 +361,7 @@ export const GalleryPage: React.FC = () => {
                     setProvince(p);
                     setVisibleLimit(24);
                   }}
-                  className={`rounded-md border px-2 py-0.5 text-[11px] font-medium transition ${
+                  className={`rounded-md border px-2 py-0.5 text-2xs font-medium transition ${
                     province === p
                       ? 'border-accent bg-accent text-white'
                       : 'border-borderc bg-canvas text-ink hover:border-accent'
@@ -377,7 +377,7 @@ export const GalleryPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setShowAllProvs((v) => !v)}
-                  className="rounded-md px-2 py-0.5 text-[11px] font-semibold text-accent hover:underline"
+                  className="rounded-md px-2 py-0.5 text-2xs font-semibold text-accent hover:underline"
                 >
                   {showAllProvs ? '收起省区' : `展开全部 ${provinceStats.length} 省 →`}
                 </button>
@@ -470,11 +470,11 @@ export const GalleryPage: React.FC = () => {
                       />
                       <div className="absolute left-2.5 top-2.5 flex items-center gap-1.5">
                         <span
-                          className={`rounded-md px-2 py-0.5 text-[10px] font-semibold backdrop-blur-sm ${badge.cls}`}
+                          className={`rounded-md px-2 py-0.5 text-2xs font-semibold backdrop-blur-sm ${badge.cls}`}
                         >
                           {badge.label}
                         </span>
-                        <span className="rounded-md bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-sm">
+                        <span className="rounded-md bg-black/60 px-2 py-0.5 text-2xs font-medium text-white backdrop-blur-sm">
                           {shortProv(ex.primaryProvince)}
                         </span>
                       </div>
@@ -485,7 +485,7 @@ export const GalleryPage: React.FC = () => {
                         <p className="line-clamp-2 break-words font-serif text-sm font-bold leading-snug text-ink">
                           {ex.caption}
                         </p>
-                        <p className="mt-1.5 truncate text-[11px] text-ink-muted">
+                        <p className="mt-1.5 truncate text-2xs text-ink-muted">
                           来源：{ex.source}
                         </p>
                       </div>
@@ -495,14 +495,14 @@ export const GalleryPage: React.FC = () => {
                           <Link
                             key={v.id}
                             to={`/villages/${v.id}`}
-                            className="inline-flex max-w-full items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-[11px] font-medium text-ink transition hover:border-accent hover:text-accent"
+                            className="inline-flex max-w-full items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-0.5 text-2xs font-medium text-ink transition hover:border-accent hover:text-accent"
                           >
                             <span className="truncate">{v.name}</span>
                             <ArrowRight className="h-3 w-3 shrink-0 text-accent" />
                           </Link>
                         ))}
                         {ex.villages.length > 3 && (
-                          <span className="text-[10px] text-ink-muted">
+                          <span className="text-2xs text-ink-muted">
                             +{ex.villages.length - 3} 关联村
                           </span>
                         )}

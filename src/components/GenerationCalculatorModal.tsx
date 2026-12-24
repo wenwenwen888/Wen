@@ -573,7 +573,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
               <h3 className="truncate font-serif text-sm font-bold text-ink sm:text-base">
                 温氏字辈辈分计算器 · 专属字辈卡
               </h3>
-              <p className="truncate text-[11px] text-ink-muted">
+              <p className="truncate text-2xs text-ink-muted">
                 点选字辈算九族上下五代、宗亲辈分差，一键生成温氏字辈卡
               </p>
             </div>
@@ -645,10 +645,10 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
             <div className="rounded-xl border border-borderc bg-canvas/75 p-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex min-w-0 flex-wrap items-center gap-1.5">
-                  {activeSource.hallName && <span className="inline-flex items-center rounded-md bg-accent px-2 py-0.5 font-serif text-[11px] font-bold text-white">
+                  {activeSource.hallName && <span className="inline-flex items-center rounded-md bg-accent px-2 py-0.5 font-serif text-2xs font-bold text-white">
                     {activeSource.hallName}
                   </span>}
-                  <span className="inline-flex items-center gap-1 rounded-md border border-borderc bg-surface px-2 py-0.5 text-[11px] text-ink-muted">
+                  <span className="inline-flex items-center gap-1 rounded-md border border-borderc bg-surface px-2 py-0.5 text-2xs text-ink-muted">
                     {activeSource.type === 'village' ? (
                       <>
                         <MapPin className="h-3 w-3 text-accent" />
@@ -665,13 +665,13 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                     {activeSource.title}
                   </h4>
                 </div>
-                <span className="shrink-0 text-[11px] font-medium text-ink-muted">
+                <span className="shrink-0 text-2xs font-medium text-ink-muted">
                   共 {poemChars.length} 字
                 </span>
               </div>
 
               {(activeSource.regionLabel || activeSource.founder) && (
-                <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-ink-muted">
+                <div className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-2xs text-ink-muted">
                   {activeSource.regionLabel && (
                     <span className="break-words">地域：{activeSource.regionLabel}</span>
                   )}
@@ -783,12 +783,12 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                                   {v.name}
                                 </span>
                                 {hallEvidence(v.ancestralHall).hallName && (
-                                  <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-[10px] text-ink-muted">
+                                  <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-2xs text-ink-muted">
                                     {v.ancestralHall.hallName}
                                   </span>
                                 )}
                               </div>
-                              <p className="mt-0.5 truncate text-[11px] text-ink-muted">
+                              <p className="mt-0.5 truncate text-2xs text-ink-muted">
                                 {getVillageRegionLabel(v)}
                               </p>
                               <p className="mt-1 truncate font-serif text-xs tracking-wider text-accent">
@@ -796,7 +796,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                                 {chars.length > 14 ? ' …' : ''}
                               </p>
                             </div>
-                            <span className="shrink-0 rounded-full bg-surface px-2 py-0.5 text-[10px] text-ink-muted">
+                            <span className="shrink-0 rounded-full bg-surface px-2 py-0.5 text-2xs text-ink-muted">
                               {chars.length}字
                             </span>
                           </button>
@@ -840,13 +840,13 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                                 {b.name}
                               </span>
                               {hallEvidence(b).hallName && (
-                                <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-[10px] text-ink-muted">
+                                <span className="shrink-0 rounded bg-surface px-1.5 py-0.5 text-2xs text-ink-muted">
                                   {b.hallName}
                                 </span>
                               )}
                             </div>
                             {b.representativeAreas?.length > 0 && (
-                              <p className="mt-0.5 truncate text-[11px] text-ink-muted">
+                              <p className="mt-0.5 truncate text-2xs text-ink-muted">
                                 分布：{b.representativeAreas.slice(0, 3).join(' · ')}
                               </p>
                             )}
@@ -855,7 +855,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                               {chars.length > 14 ? ' …' : ''}
                             </p>
                           </div>
-                          <span className="shrink-0 rounded-full bg-surface px-2 py-0.5 text-[10px] text-ink-muted">
+                          <span className="shrink-0 rounded-full bg-surface px-2 py-0.5 text-2xs text-ink-muted">
                             {chars.length}字
                           </span>
                         </button>
@@ -890,7 +890,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                   </div>
 
                   {/* 点选字格模式切换（本人 vs 宗亲） */}
-                  <div className="inline-flex rounded-lg border border-borderc bg-canvas p-0.5 text-[11px]">
+                  <div className="inline-flex rounded-lg border border-borderc bg-canvas p-0.5 text-2xs">
                     <button
                       type="button"
                       onClick={() => setPickTarget('self')}
@@ -940,7 +940,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                   <div className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-accent/35 bg-accent-soft px-2.5 py-1.5 text-xs font-semibold text-accent">
                     <span>已选：</span>
                     <span className="font-serif text-base font-bold leading-none">{myChar}</span>
-                    <span className="text-[11px] font-medium">
+                    <span className="text-2xs font-medium">
                       {hasExactStart
                         ? `第${generationAt(activeSource.poemStartGeneration, safeSelectedIndex)}世`
                         : `派行第${safeSelectedIndex + 1}字`}
@@ -950,7 +950,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
 
                 {/* 若该字在字辈诗中出现多次，允许自由切换 */}
                 {activeSelfQueryChar && selfInputMatches.length > 1 && (
-                  <div className="mt-2 flex flex-wrap items-center gap-1.5 rounded-lg bg-accent-soft/60 px-2.5 py-1.5 text-[11px] text-ink">
+                  <div className="mt-2 flex flex-wrap items-center gap-1.5 rounded-lg bg-accent-soft/60 px-2.5 py-1.5 text-2xs text-ink">
                     <span>
                       「{activeSelfQueryChar}」在本派行出现 {selfInputMatches.length} 次，请选定位置：
                     </span>
@@ -977,7 +977,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
 
                 {/* 若输入字不在当前字辈诗中，友好提示并支持全库反查 */}
                 {activeSelfQueryChar && selfInputMatches.length === 0 && (
-                  <div className="mt-2 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-amber-500/30 bg-amber-50/70 px-2.5 py-1.5 text-[11px] text-amber-900">
+                  <div className="mt-2 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-amber-500/30 bg-amber-50/70 px-2.5 py-1.5 text-2xs text-amber-900">
                     <span>
                       当前派行未收录「{activeSelfQueryChar}」字，可直接点选下方字格或跨村查找。
                     </span>
@@ -1022,17 +1022,17 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                         }`}
                       >
                         {isMe && (
-                          <span className="absolute -right-1 -top-1 inline-flex h-4 w-4 items-center justify-center rounded-full border border-white bg-[#C49A52] text-[9px] font-bold text-[#3D120C]">
+                          <span className="absolute -right-1 -top-1 inline-flex h-4 w-4 items-center justify-center rounded-full border border-white bg-[#C49A52] text-2xs font-bold text-[#3D120C]">
                             我
                           </span>
                         )}
                         {!isMe && isPeer && (
-                          <span className="absolute -right-1 -top-1 inline-flex h-4 w-4 items-center justify-center rounded-full border border-white bg-amber-300 text-[9px] font-bold text-slate-900">
+                          <span className="absolute -right-1 -top-1 inline-flex h-4 w-4 items-center justify-center rounded-full border border-white bg-amber-300 text-2xs font-bold text-slate-900">
                             亲
                           </span>
                         )}
                         <span
-                          className={`truncate text-[9px] leading-tight ${
+                          className={`truncate text-2xs leading-tight ${
                             isMe || isPeer ? 'text-white/85' : 'text-ink-muted'
                           }`}
                         >
@@ -1047,7 +1047,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 </div>
 
                 {activeSource.poemNote && (
-                  <p className="mt-2.5 rounded-lg bg-canvas/75 px-2.5 py-1.5 text-[11px] leading-relaxed text-ink-muted">
+                  <p className="mt-2.5 rounded-lg bg-canvas/75 px-2.5 py-1.5 text-2xs leading-relaxed text-ink-muted">
                     <span className="font-semibold text-ink">资料说明：</span>
                     {activeSource.poemNote}
                   </p>
@@ -1063,7 +1063,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                       二、九族上下五代辈分图谱
                     </h4>
                   </div>
-                  <span className="text-[11px] text-ink-muted">
+                  <span className="text-2xs text-ink-muted">
                     {hasExactStart
                       ? '依档案起排世次推演'
                       : '依派行字序推演（起排世次待核）'}
@@ -1090,14 +1090,14 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                       >
                         <div className="flex flex-col items-center">
                           <span
-                            className={`text-[11px] font-bold leading-tight ${
+                            className={`text-2xs font-bold leading-tight ${
                               isSelf ? 'text-amber-100' : 'text-ink'
                             }`}
                           >
                             {row.label}
                           </span>
                           <span
-                            className={`text-[9px] leading-tight ${
+                            className={`text-2xs leading-tight ${
                               isSelf ? 'text-white/80' : 'text-ink-muted'
                             }`}
                           >
@@ -1118,7 +1118,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                         </div>
 
                         <span
-                          className={`w-full truncate text-[9px] leading-tight ${
+                          className={`w-full truncate text-2xs leading-tight ${
                             isSelf
                               ? 'font-medium text-amber-100'
                               : isOut
@@ -1156,7 +1156,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                         setPeerIndex(null);
                         setPeerInput('');
                       }}
-                      className="text-[11px] text-ink-muted hover:text-accent"
+                      className="text-2xs text-ink-muted hover:text-accent"
                     >
                       重置对比
                     </button>
@@ -1200,7 +1200,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 </div>
 
                 {activePeerQueryChar && peerInputMatches.length > 1 && (
-                  <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-muted">
+                  <div className="mt-2 flex flex-wrap items-center gap-1.5 text-2xs text-ink-muted">
                     <span>对方「{activePeerQueryChar}」字出现多处：</span>
                     {peerInputMatches.map((idx, order) => (
                       <button
@@ -1224,7 +1224,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 )}
 
                 {activePeerQueryChar && peerInputMatches.length === 0 && (
-                  <p className="mt-2 text-[11px] text-amber-800">
+                  <p className="mt-2 text-2xs text-amber-800">
                     本派行未见「{activePeerQueryChar}」字，请从上方下拉框或切换「点格选宗亲」选取。
                   </p>
                 )}
@@ -1236,7 +1236,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                         {kinshipResult.headline}
                       </span>
                       <span
-                        className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
+                        className={`rounded-full px-2.5 py-0.5 text-2xs font-semibold ${
                           kinshipResult.relation === 'elder'
                             ? 'bg-accent text-white'
                             : kinshipResult.relation === 'peer'
@@ -1257,12 +1257,12 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                         {kinshipResult.etiquetteTitle}
                       </span>
                     </div>
-                    <p className="mt-1 text-[11px] leading-relaxed text-ink-muted">
+                    <p className="mt-1 text-2xs leading-relaxed text-ink-muted">
                       {kinshipResult.etiquetteNote}
                     </p>
                   </div>
                 ) : (
-                  <p className="mt-2.5 text-[11px] text-ink-muted">
+                  <p className="mt-2.5 text-2xs text-ink-muted">
                     选定第二位宗亲字辈后，将即时推算长幼辈差并给出传统宗族礼仪称谓参考（也可点击上方「点格选宗亲」直接在字格中选取）。
                   </p>
                 )}
@@ -1278,7 +1278,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 <div className="min-w-0 flex-1">
                   <label
                     htmlFor="wen-gen-card-name"
-                    className="block text-[11px] font-medium text-ink-muted"
+                    className="block text-2xs font-medium text-ink-muted"
                   >
                     卡面署名 / 称呼（选填，留空则显示通用宗亲款）
                   </label>
@@ -1294,7 +1294,7 @@ export const GenerationCalculatorModal: React.FC<GenerationCalculatorModalProps>
                 </div>
 
                 <div className="shrink-0">
-                  <span className="block text-[11px] font-medium text-ink-muted">字辈卡风格</span>
+                  <span className="block text-2xs font-medium text-ink-muted">字辈卡风格</span>
                   <div className="mt-1 inline-flex rounded-lg border border-borderc bg-surface p-0.5 text-xs">
                     <button
                       type="button"

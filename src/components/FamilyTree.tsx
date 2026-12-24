@@ -216,7 +216,7 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
   const renderRelativeGroup = (title: string, items: typeof links) =>
     items.length > 0 && (
       <div className="space-y-2">
-        <div className="text-[11px] font-semibold tracking-wider text-ink-muted">{title}</div>
+        <div className="text-2xs font-semibold tracking-wider text-ink-muted">{title}</div>
         <div className="grid gap-2 sm:grid-cols-2">
           {items.map(r => (
             <button
@@ -226,20 +226,20 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
               className="flex min-h-[48px] flex-col items-start justify-center rounded-xl border border-borderc bg-canvas px-3.5 py-2.5 text-left transition hover:border-accent"
             >
               {Math.abs(r.gap) === 3 && (
-                <span className="mb-1 text-[11px] text-ink-muted">
+                <span className="mb-1 text-2xs text-ink-muted">
                   {r.gap > 0 ? '隔两代（中间两代名讳待核）' : '上溯三代（中间两代名讳待核）'}
                 </span>
               )}
               <div className="flex w-full items-center justify-between gap-2 text-sm">
                 <span>
-                  <span className="mr-1.5 rounded bg-accent-soft px-1.5 py-0.5 text-[11px] font-medium text-accent">
+                  <span className="mr-1.5 rounded bg-accent-soft px-1.5 py-0.5 text-2xs font-medium text-accent">
                     {r.role}
                   </span>
                   <b className="font-serif text-ink">{r.person.name}</b>
                 </span>
                 <ArrowRight className="h-3.5 w-3.5 shrink-0 text-accent" />
               </div>
-              <span className="mt-1 line-clamp-1 text-[11px] text-ink-muted">
+              <span className="mt-1 line-clamp-1 text-2xs text-ink-muted">
                 {r.source} · {r.status}
               </span>
             </button>
@@ -411,7 +411,7 @@ export function FamilyTree({ villageId }: { villageId?: string }) {
                   focus.source
                 )}
               </span>
-              <span className="rounded-full border border-borderc bg-surface px-2 py-0.5 text-[11px]">
+              <span className="rounded-full border border-borderc bg-surface px-2 py-0.5 text-2xs">
                 {focus.status}
               </span>
             </div>

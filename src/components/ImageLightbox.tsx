@@ -148,30 +148,30 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
 
   return (
     <div
-      className="modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-2.5 backdrop-blur-sm sm:p-5"
+      className="modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/90 backdrop-blur-sm sm:bg-black/85 sm:p-5"
       role="dialog"
       aria-modal="true"
       aria-label="高清展品灯箱查看"
       onClick={onClose}
     >
       <div
-        className="modal-panel relative flex max-h-[95vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-borderc bg-surface shadow-2xl"
+        className="modal-panel relative flex h-[100dvh] w-full max-w-5xl flex-col overflow-hidden bg-surface shadow-2xl sm:h-auto sm:max-h-[95vh] sm:rounded-2xl sm:border sm:border-borderc"
         onClick={(e) => e.stopPropagation()}
       >
         {/* 顶部工具栏：页码 + 放大镜缩放控件 + 关闭 */}
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface px-3 py-2 sm:px-4">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc bg-surface px-3 py-2 sm:px-4" style={{ paddingTop: 'max(0.5rem, env(safe-area-inset-top))' }}>
           <div className="flex items-center gap-1.5 text-xs">
             {total > 1 && (
-              <span className="rounded-full bg-surface-muted px-2.5 py-0.5 font-mono text-[11px] font-semibold text-ink">
+              <span className="rounded-full bg-surface-muted px-2.5 py-0.5 font-mono text-2xs font-semibold text-ink">
                 {index + 1} / {total}
               </span>
             )}
             {current.badgeText && (
-              <span className={`rounded px-2 py-0.5 text-[10px] font-semibold ${badgeCls}`}>
+              <span className={`rounded px-2 py-0.5 text-2xs font-semibold ${badgeCls}`}>
                 {current.badgeText}
               </span>
             )}
-            <span className="hidden text-[11px] text-ink-muted sm:inline">
+            <span className="hidden text-2xs text-ink-muted sm:inline">
               双击图片或点放大镜可查看族谱细字，放大后可拖拽平移
             </span>
           </div>
@@ -186,7 +186,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
             >
               <ZoomOut className="h-3.5 w-3.5 shrink-0" />
             </button>
-            <span className="min-w-[44px] text-center font-mono text-[11px] font-semibold text-ink">
+            <span className="min-w-[44px] text-center font-mono text-2xs font-semibold text-ink">
               {Math.round(scale * 100)}%
             </span>
             <button
@@ -213,7 +213,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
               type="button"
               onClick={onClose}
               aria-label="关闭灯箱"
-              className="ml-1 inline-flex h-8 w-8 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink-muted transition hover:border-accent hover:text-ink"
+              className="ml-1 inline-flex h-9 w-9 items-center justify-center rounded-lg border border-borderc bg-canvas text-ink-muted transition hover:border-accent hover:text-ink"
             >
               <X className="h-4 w-4 shrink-0" />
             </button>
@@ -250,7 +250,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
             src={current.url}
             alt={current.title || current.caption}
             draggable={false}
-            className="max-h-[64vh] max-w-full object-contain transition-transform duration-150"
+            className="max-h-[calc(100dvh-14rem)] max-w-full object-contain transition-transform duration-150 sm:max-h-[64vh]"
             style={{
               transform: `translate3d(${offset.x}px, ${offset.y}px, 0) scale(${scale})`,
             }}
@@ -273,12 +273,12 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
         </div>
 
         {/* 底部展品说明、出处与关联村档直达 */}
-        <div className="max-h-[24vh] space-y-1.5 overflow-y-auto border-t border-borderc bg-surface px-3.5 py-3 text-xs sm:px-5">
+        <div className="max-h-[30vh] space-y-1.5 overflow-y-auto border-t border-borderc bg-surface px-3.5 py-3 text-xs sm:max-h-[24vh] sm:px-5" style={{ paddingBottom: 'max(0.75rem, env(safe-area-inset-bottom))' }}>
           {current.title && (
-            <div className="font-serif text-sm font-bold text-ink">{current.title}</div>
+            <div className="font-serif text-sm font-bold leading-snug text-ink sm:text-base">{current.title}</div>
           )}
-          <p className="leading-relaxed text-ink-muted">{current.caption}</p>
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5 text-[11px] text-ink-muted">
+          {current.caption && <p className="leading-relaxed text-ink-muted">{current.caption}</p>}
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5 text-2xs text-ink-muted">
             <div className="flex flex-wrap items-center gap-2">
               {current.source && <span>来源：{current.source}</span>}
               {current.sourceUrl && /^https?:\/\//.test(current.sourceUrl) && (
@@ -300,7 +300,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
                     key={v.id}
                     to={`/villages/${v.id}`}
                     onClick={onClose}
-                    className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent hover:bg-accent hover:text-white"
+                    className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-2xs font-semibold text-accent hover:bg-accent hover:text-white"
                   >
                     <span>{v.label}</span>
                     <ArrowRight className="h-3 w-3 shrink-0" />

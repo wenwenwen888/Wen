@@ -566,7 +566,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-[11px] font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>川 · 渝 · 湘 · 鄂四省联动 · 古籍方志与世系双证</span>
               </div>
@@ -613,13 +613,13 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-[11px] text-ink-muted">{stat.label}</div>
+                    <div className="mt-1.5 text-2xs text-ink-muted">{stat.label}</div>
                   </div>
                 ))}
               </div>
 
               {/* 四省实时村落分布小胶囊 */}
-              <div className="mt-3 flex flex-wrap items-center gap-1.5 text-[11px]">
+              <div className="mt-3 flex flex-wrap items-center gap-1.5 text-2xs">
                 <span className="text-ink-muted">四省在库实绩：</span>
                 {BASHU_HUGUANG_PROVINCES.map((prov) => (
                   <Link
@@ -672,7 +672,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">古籍刻本 · 四川新都</div>
+                    <div className="text-2xs opacity-85">古籍刻本 · 四川新都</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">
                       清代《新都县志》原件
                     </div>
@@ -692,14 +692,14 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                     className="aspect-[4/5] w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-2.5 text-white">
-                    <div className="text-[10px] opacity-85">国保石刻 · 古合州地标</div>
+                    <div className="text-2xs opacity-85">国保石刻 · 古合州地标</div>
                     <div className="font-serif text-xs font-bold sm:text-sm">
                       合川钓鱼城与温恂治绩
                     </div>
                   </div>
                 </button>
               </div>
-              <p className="mt-2 px-1 text-center text-[11px] text-ink-muted">
+              <p className="mt-2 px-1 text-center text-2xs text-ink-muted">
                 网格卡片采用轻量 WebP 缩略图极速加载 · 点击任意展品呼出高清原图放大灯箱
               </p>
             </div>
@@ -811,7 +811,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                         <Link
                           key={v.id}
                           to={`/villages/${v.id}`}
-                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-[11px] font-medium text-ink transition hover:border-accent hover:text-accent"
+                          className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-1 text-2xs font-medium text-ink transition hover:border-accent hover:text-accent"
                         >
                           <MapPin className="h-3 w-3 shrink-0 text-accent" />
                           <span className="max-w-[220px] truncate">{v.name}</span>
@@ -882,10 +882,10 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                   loading="lazy"
                   className="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105"
                 />
-                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                   {item.tag}
                 </span>
-                <span className="absolute right-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-[10px] text-white/90 backdrop-blur-sm">
+                <span className="absolute right-2.5 top-2.5 rounded-md bg-black/55 px-2 py-0.5 text-2xs text-white/90 backdrop-blur-sm">
                   {item.category === 'document' ? '方志原件' : '文保实拍'}
                 </span>
               </button>
@@ -896,7 +896,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                     {item.caption}
                   </p>
                 </div>
-                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-[11px]">
+                <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/70 pt-2 text-2xs">
                   <span className="truncate text-ink-muted">{item.source}</span>
                   <Link
                     to={`/villages/${item.villageId}`}
@@ -953,7 +953,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                 {BASHU_TREE_TABS.find((t) => t.key === activeTreeTab)?.shortDesc}
               </span>
             </span>
-            <span className="text-[11px] text-ink-muted">
+            <span className="text-2xs text-ink-muted">
               点击图谱任意节点可联动查阅下方先祖史料与对应村档
             </span>
           </div>
@@ -991,7 +991,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
               <p className="mt-1.5 break-words text-sm leading-relaxed text-ink">
                 {focusedPerson.note}
               </p>
-              <div className="mt-2 flex items-center gap-1.5 text-[11px] text-ink-muted">
+              <div className="mt-2 flex items-center gap-1.5 text-2xs text-ink-muted">
                 <BookOpen className="h-3.5 w-3.5 shrink-0 text-accent" />
                 <span>
                   出处：{focusedPerson.source} · {focusedPerson.status}
@@ -1044,7 +1044,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                         <div className="font-serif text-base font-bold text-ink">
                           {person.name}
                         </div>
-                        <span className="shrink-0 rounded-full border border-accent/30 bg-accent-soft px-2 py-0.5 text-[10px] font-semibold text-accent">
+                        <span className="shrink-0 rounded-full border border-accent/30 bg-accent-soft px-2 py-0.5 text-2xs font-semibold text-accent">
                           {person.status || '已核实证'}
                         </span>
                       </div>
@@ -1055,7 +1055,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                         {person.note}
                       </p>
                     </div>
-                    <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-[11px]">
+                    <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-2xs">
                       <span className="truncate text-ink-muted" title={person.source}>
                         出处：{person.source}
                       </span>
@@ -1101,7 +1101,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                   to={`/lineage?poem=${encodeURIComponent(p.poem.slice(0, 5))}#lineage-poem`}
                   className="rounded-lg border border-borderc bg-surface p-3 transition hover:border-accent"
                 >
-                  <div className="text-[11px] font-semibold text-accent">{p.label}</div>
+                  <div className="text-2xs font-semibold text-accent">{p.label}</div>
                   <div className="mt-1 font-serif text-sm font-bold tracking-widest text-ink">
                     {p.poem}
                   </div>
@@ -1182,17 +1182,17 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                       loading="lazy"
                       className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-105"
                     />
-                    <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+                    <span className="absolute left-2.5 top-2.5 rounded-md bg-black/65 px-2 py-0.5 text-2xs font-semibold text-white backdrop-blur-sm">
                       {v.regionPath.slice(0, 2).join(' · ')}
                     </span>
                   </div>
                 ) : (
-                  <div className="flex items-center justify-between border-b border-borderc/70 bg-canvas/85 px-3.5 py-2 text-[11px] text-ink-muted">
+                  <div className="flex items-center justify-between border-b border-borderc/70 bg-canvas/85 px-3.5 py-2 text-2xs text-ink-muted">
                     <span className="inline-flex items-center gap-1 font-medium text-accent">
                       <MapPin className="h-3 w-3 shrink-0" />
                       <span>{v.regionPath.slice(0, 3).join(' · ')}</span>
                     </span>
-                    <span className="text-[10px]">文献实证村档</span>
+                    <span className="text-2xs">文献实证村档</span>
                   </div>
                 )}
 
@@ -1203,7 +1203,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                         <div className="line-clamp-1 font-serif text-sm font-bold text-ink group-hover:text-accent sm:text-base">
                           {v.name}
                         </div>
-                        <div className="mt-0.5 truncate text-[11px] text-ink-muted">
+                        <div className="mt-0.5 truncate text-2xs text-ink-muted">
                           {v.regionPath.slice(0, 3).join(' · ')}
                         </div>
                       </div>
@@ -1214,7 +1214,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                     </p>
                   </div>
 
-                  <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-[11px]">
+                  <div className="mt-3 flex items-center justify-between gap-2 border-t border-borderc/60 pt-2 text-2xs">
                     <span className="truncate text-ink-muted">
                       {v.ancestralHall?.shrineName ||
                         v.ancestralHall?.hallName ||

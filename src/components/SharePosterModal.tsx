@@ -421,7 +421,7 @@ export const SharePosterModal: React.FC<SharePosterModalProps> = ({ open, onClos
                               ? '全国宗祠实拍画廊 · 专属分享海报'
                               : '温氏寻根 · 专属分享海报'}
               </h3>
-              <p className="text-[11px] text-ink-muted">
+              <p className="text-2xs text-ink-muted">
                 长按海报图片可直接保存或转发微信 / 朋友圈
               </p>
             </div>
