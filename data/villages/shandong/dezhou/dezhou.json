@@ -316,9 +316,9 @@
       "precision": "exact",
       "note": "民政部国家地名信息库实体坐标（小温社区，代码 37140200722100000003）"
     },
-    "clusterGroup": "山东德州温姓分布",
+    "clusterGroup": "德州市 · 德城区",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "德州市",
@@ -327,20 +327,20 @@
       "600年历史古村",
       "天衢新区"
     ],
-    "summary": "小温庄社区隶属山东省德州市德城区长河街道（现由德州天衢新区代管），据德州广播电视台官方报道为一座拥有600余年历史的明初古村落，早年因温姓先祖立村得名，近年完成棚改回迁向现代化城市社区「蝶变」。",
-    "introduction": "小温庄社区位于山东省德州市东部德城区长河街道（原德州经济技术开发区、现整合为德州天衢新区代管片区）。据德州广播电视台（dztv.tv）专题报道，小温庄拥有600余年建村历史，源起于元末明初华北平原移民屯垦时期，由温姓先祖择此立村繁衍，因初期聚落规模精巧而称「小温庄」。历代曾先后隶属德县、陵县、德城区等，近年随德州东部新城开发实现整体改造与城市社区化转型。与德州北营回族苏禄王守陵温氏（明永乐十五年）分属不同历史脉络，具体明初汉族温氏始祖与族谱留存待实地寻访社区长老核证。",
+    "summary": "地名档案记温姓居此最早，明永乐间又迁来唐、郭、孙三姓。原址重建后的社区人口另待核查。",
+    "introduction": "小温庄社区位于山东省德州市东部德城区长河街道（原德州经济技术开发区、现整合为德州天衢新区代管片区）。地名档案记温姓居此最早，明永乐间又迁来唐、郭、孙三姓。原址重建后的社区人口另待核查。当地电视台的报道还提到村落已有六百余年历史。",
     "ancestralHall": {
-      "hallName": "待考",
+      "hallName": "待核",
       "shrineName": "待考",
       "locationNote": "德城区长河街道小温庄社区（原村已城市化改造）",
       "description": "随城市化回迁改造，传统农耕村落形态已转为城市社区，历史宗祠与老谱待走访社区长者核查。"
     },
     "lineage": {
-      "founder": "待考",
+      "founder": "待核",
       "generationNumber": null,
       "generationBase": "待考（明初建村，距今约600余年）",
       "branchId": "",
-      "branchName": "鲁北德州小温庄明初待考支",
+      "branchName": "待核",
       "generationPoem": [],
       "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
     },
@@ -350,9 +350,9 @@
     },
     "timeline": [
       {
-        "period": "明代初期（约600余年前）",
-        "title": "温姓先祖立村建小温庄",
-        "detail": "据德州广电地方村史报道，明初大移民背景下温姓先祖在此立村定居，延续600余年。"
+        "period": "明永乐年间",
+        "title": "小温庄早期姓氏",
+        "detail": "地名档案记温姓居此最早，明永乐间又迁来唐、郭、孙三姓。原址重建后的社区人口另待核查。"
       },
       {
         "period": "当代",
@@ -429,10 +429,17 @@
         "status": "已核原文",
         "detail": "《德州志》卷四坊里村社条目明确记载德州境内“温家庄”，与西张庄、大刘庄、荣家寨、小屯李家庄并载，为今德城区温庄聚落清代建村入志实证。",
         "url": "https://www.shidianguji.com/book/HY4240/chapter/1krvsz5ofkwen"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=aa923894d6edb451bb631794b2f4c9af&year=0",
+        "detail": "地名档案记温姓居此最早，明永乐间又迁来唐、郭、孙三姓。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sd-p3-dz-lc-mizhen-wenjia",
@@ -947,39 +954,34 @@
     },
     "clusterGroup": "鲁西北平原温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "德州市",
       "陵城区",
-      "鲁西北温氏",
       "德州陵城",
-      "平原郡古境",
-      "P4扫村档案"
+      "平原郡古境"
     ],
-    "summary": "位于德州市陵城区于集乡，系官方登记行政村（代码371403202217），地处温氏古郡望“平原郡”核心辖域内。",
-    "introduction": "温庄村隶属山东省德州市陵城区于集乡，国家统计局村庄代码371403202217（与同区糜镇温家村分属不同乡镇）。陵城区古属汉晋平原郡腹地，而平原郡正是中华温氏历史四大郡望之一。于集乡温庄村作为当地官方建制温姓行政村，已获维基百科与博雅地名网双重确认，但具体迁徙世系、始祖名讳及字辈排次尚待查阅《陵县志》与村中旧谱核实。",
+    "summary": "于集乡温庄可查行政区划代码，旧郡望不能直接用于判断本地住户姓氏。",
+    "introduction": "于集乡温庄可查行政区划代码，旧郡望不能直接用于判断本地住户姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "陵城区于集乡"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "德州市陵城区于集乡行政村，与糜镇温家村同处古平原郡辐射区，具体世系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温姓聚居立村，隶属陵县辖境",
-        "detail": "温姓聚居立村，隶属陵县辖境。"
-      },
       {
         "period": "当代",
         "title": "属德州市陵城区于集乡下辖行政村（371403",
@@ -1023,7 +1025,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "sd-p4-dz-yc-wentun",
@@ -1183,45 +1185,34 @@
     },
     "clusterGroup": "鲁西北平原温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "德州市",
       "武城县",
-      "鲁西北温氏",
       "德州武城",
-      "郝王庄镇",
-      "P4扫村档案"
+      "郝王庄镇"
     ],
-    "summary": "位于德州市武城县东北部郝王庄镇（邮编253314），与县境西部运河畔四女寺镇温庄村分属不同乡镇，共同构成武城温姓聚落。",
-    "introduction": "温庄村隶属山东省德州市武城县郝王庄镇，位于武城县东北部平原地带，邮政编码253314（与已有档案中的四女寺镇温庄村分属县域东西两端不同乡镇）。武城地处京杭大运河东岸，汉晋以来即是清河郡与平原郡交汇之温姓播迁通道，历史上温姓迁居活跃。目前郝王庄镇温庄村的区划归属与邮政编码已获中国邮编库确认，始迁祖及是否与四女寺镇温庄村同宗尚待查考当地族谱。",
+    "summary": "邮编材料将温庄列在郝王庄镇。另有沿革记温庄后属四女寺镇，两条是否同村待核。",
+    "introduction": "邮编材料将温庄列在郝王庄镇。另有沿革记温庄后属四女寺镇，两条是否同村待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "武城县郝王庄镇"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "德州市武城县郝王庄镇温姓村落，与四女寺镇温庄村分属不同乡镇，具体支脉渊源待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温姓定居成村，隶属武城县辖境",
-        "detail": "温姓定居成村，隶属武城县辖境。"
-      },
-      {
-        "period": "当代",
-        "title": "属德州市武城县郝王庄镇管辖，邮编253314",
-        "detail": "属德州市武城县郝王庄镇管辖，邮编253314。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/regions/p4b-north-sd-luxi.jpg",
@@ -1262,7 +1253,7 @@
         "item": "邮编与乡镇隶属核验",
         "source": "中国邮编库与维基百科",
         "status": "已核原文",
-        "detail": "确认德州市武城县郝王庄镇辖有温庄村（邮编253314），有别于四女寺镇温庄村。",
+        "detail": "邮编材料将温庄列在郝王庄镇。另有沿革记温庄后属四女寺镇，两条是否同村待核。",
         "url": "https://tw.youbianku.com/%E5%B1%B1%E4%B8%9C%E7%9C%81%E5%BE%B7%E5%B7%9E%E5%B8%82%E6%AD%A6%E5%9F%8E%E5%8E%BF%E9%83%9D%E7%8E%8B%E5%BA%84%E9%95%87%E6%B8%A9%E5%BA%84%E6%9D%91"
       },
       {
@@ -1274,6 +1265,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   }
 ]

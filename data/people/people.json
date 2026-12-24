@@ -5,7 +5,7 @@
       "name": "秉習公",
       "villageId": "gd-qy-qc-lt-jtl",
       "role": "清城龙塘定安井头寮开基始祖 · 秉習温公祠奉祀先祖",
-      "note": "原籍古长宁（今韶关新丰县遥田镇定公围村），明末清初南迁清远龙塘定安鱼仔埇（鸡母石/井头寮）开基，育长子观恭、次子观敬、三子观昌三大房（衍十七孙），传至当代逾十二代。",
+      "note": "村史和井头寮村稿均记长宁来历，迁年分别有崇祯至顺治间、乾隆年间两说。两文均记三子观恭、观敬、观昌。村史另载三房共十七孙。",
       "source": "温记荣《鸡母石村秉习公支系村史》及《井头寮村文稿（初1）》",
       "status": "待核",
       "relatedVillageId": "gd-sg-xf-yt-dgw"
@@ -15,9 +15,9 @@
       "name": "以霖公",
       "villageId": "gd-qy-qc-lt-jtl",
       "relatedVillageId": "gd-qy-qc-lt-hs",
-      "role": "秉習公曾孙 · 合胜村以霖温公祠先祖",
-      "note": "合胜村「以霖温公祠」始建于清末，2011年列为清城区不可移动文物；据宗亲口述与文稿为秉習公曾孙，中间两代名讳待核老谱。",
-      "source": "《合胜村文稿（初1）》及清城区不可移动文物名录",
+      "role": "合胜村以霖温公祠所纪念的先祖",
+      "note": "宗亲相传以霖公是秉習公曾孙，尚缺中间两代谱页。合胜村稿和文物名录记祠名与建筑年代，未据此推断亲缘。",
+      "source": "定安宗亲口述、合胜村稿与清远市历史文化保护传承专项规划第159项",
       "status": "待核"
     },
     {
@@ -52,28 +52,68 @@
       "id": "wen-nangang",
       "name": "温南纲",
       "villageId": "gd-qy-yd-hyd",
-      "role": "清远井塘谱目所列始祖",
+      "role": "〈井塘系〉所记始祖",
       "aliases": [
         "念五",
         "温南纲公"
       ],
-      "note": "字念五。二手条目称其由嘉应州经英德花园墩迁至清远滨江井塘。花园墩为途中地名，今址待核。",
-      "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
-      "status": "已核目录 · 世系待核",
-      "url": "https://www.jiapudata.com/jiapu/19779.html",
-      "routeUrl": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309",
+      "note": "字念五。族志记原籍嘉应州，经英德花园墩迁清远滨江井塘乡，定居松柏塱。迁年及花园墩今址未明。",
+      "source": "《清远温氏族志略》第15页〈井塘系〉",
+      "status": "族谱原页书影已核",
+      "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/ecf4666aa66a87dc56ad69a0d547fd6e.webp",
+      "routeUrl": "https://cdn.lulugu.com/wp-content/uploads/2026/11/ecf4666aa66a87dc56ad69a0d547fd6e.webp",
       "relatedVillageId": "gd-qy-qx-th-jt"
+    },
+    {
+      "id": "wen-guangjie-qy",
+      "name": "温光捷",
+      "villageId": "gd-qy-qx-th-jt",
+      "role": "清代滨江井塘人 · 即用卫千总",
+      "note": "县志记载，咸丰七年（1857），温光捷奉命到滨江招降时遇害。按旧籍贯列入井塘，具体居处及所属房支待考。",
+      "source": "光绪六年《清远县志》卷十〈列传〉第二十五叶背面（扫描第24页）",
+      "status": "已核原文",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NLC403-312001086044-68776_清遠縣誌_清光緒6年%281880%29_卷一十一.pdf#page=24"
+    },
+    {
+      "id": "wen-mingshu-qy",
+      "name": "温明述",
+      "villageId": "gd-qy-qx-th-jt",
+      "role": "清代滨江井塘人 · 军功六品",
+      "note": "县志记载，温明述于咸丰十一年（1861）阵亡。原条未载阵亡地点，亦未列父祖、房支或世次。",
+      "source": "光绪六年《清远县志》卷十〈列传〉第二十六叶背面（扫描第25页）",
+      "status": "已核原文",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NLC403-312001086044-68776_清遠縣誌_清光緒6年%281880%29_卷一十一.pdf#page=25"
+    },
+    {
+      "id": "wen-xingkui-qy",
+      "name": "温兴魁",
+      "villageId": "gd-qy-qx-sk-st",
+      "role": "金亭基 · 县志〈耆寿表〉所列人物",
+      "note": "民国县志在姓名下标“金亭基”。光绪县志卷二将金亭基列在迴岐太平乡。按旧地名关联至金亭基片区，尚不能确定具体房支、今址或祖先。",
+      "source": "民国二十六年《清远县志》卷七〈耆寿表〉第23叶背面下排（扫描第23页）",
+      "status": "已核原文",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC403-312001086013-68970_清遠縣誌_民國26年%281937%29_卷八.pdf#page=23"
+    },
+    {
+      "id": "wen-qingtai-qy",
+      "name": "温清泰",
+      "villageId": "gd-qy-qx-th-jt",
+      "role": "松柏塱 · 县志〈耆寿表〉所列人物",
+      "note": "民国县志在姓名下标“松柏塱”。光绪县志卷二在滨江井塘堡下列松柏塱。同表第二十六叶另有一条温清泰，署井塘人，是否重录仍需比对原访册。",
+      "source": "民国二十六年《清远县志》卷七〈耆寿表〉第24叶正面下排（扫描第24页）",
+      "status": "已核原文",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/NLC403-312001086013-68970_清遠縣誌_民國26年%281937%29_卷八.pdf#page=24"
     },
     {
       "id": "wen-zhaoji",
       "name": "温肇基",
       "villageId": "gd-qy-qx-th-jt",
-      "role": "井塘一世祖",
+      "role": "肇基派表第四世 · 旁注原井塘一世开基祖",
       "aliases": [],
-      "note": "书目以温肇基为井塘一世祖。与温南纲之间的代距及亲属关系待核，不能仅凭堂号推定。",
-      "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
-      "status": "已核目录 · 世系待核",
-      "url": "https://www.jiapudata.com/jiapu/19779.html"
+      "note": "第45页总表从九郎公起算，第46页肇基派表将肇基列为第四世，旁注又称原井塘一世开基祖。第15页仅就相关记载举出巧合，未据此认定肇基与南纲为同一人或直系亲属。",
+      "source": "《清远温氏族志略》第46页〈肇基派系表〉及旁注",
+      "status": "族谱原页书影已核",
+      "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/05e69761121d9e48e4daaae39e2a83d4.webp"
     },
     {
       "id": "wen-jiulang",
@@ -83,10 +123,10 @@
       "aliases": [
         "九郎公"
       ],
-      "note": "此称谓见井塘相关谱目，仅作上游人物索引。是否与长宁支脉同名人物为同一人、是否到过井塘，均待考。",
-      "source": "中华家谱数据库 · 《清远温氏族志略》MT5779",
-      "status": "已核目录 · 世系待核",
-      "url": "https://www.jiapudata.com/jiapu/19779.html"
+      "note": "第45页以九郎公为第一世，第四世列肇基。表内世次不能直接套到井塘本支，也不能证明九郎到过井塘或与长宁支同名人物相同。",
+      "source": "《清远温氏族志略》第45页〈大始祖九郎公世系总表〉",
+      "status": "族谱原页书影已核",
+      "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/f865d5a749df5122f87d5b7b938158e9.webp"
     },
     {
       "id": "wen-gong",
@@ -662,7 +702,7 @@
       "villageId": "gd-p4-sg-wy-wc-ml",
       "relatedVillageId": "gd-sg-xf-yt-dgw",
       "role": "二十七世祖（上杭九郎十五世 / 总125世）· 迁广东翁源墨岭始祖",
-      "note": "字永良，千八郎公长子。明成化六年（1470年）自福建上杭县瓦子巷棉村迁广东韶州府翁源县墨岭村开基，与妣吕氏一娘合葬墨岭田面「八贤拜相」（1923、1986年重修）。生百一郎、百二郎、百三郎、百四郎。",
+      "note": "字永良，千八郎公长子。明成化六年（1470年）自福建上杭县瓦子巷棉村迁广东韶州府翁源县墨岭村开基，与妣吕氏一娘合葬墨岭田面「八贤拜相」（1923、1986年重修）。第32页记三子百一郎、百二郎、百三郎。第58页记四子，另列百四郎（念四郎）。两处记载有别。",
       "source": "《太原温氏万一郎（永良）公族谱》原书影（第32、57—58页）",
       "status": "族谱原页书影已核"
     },

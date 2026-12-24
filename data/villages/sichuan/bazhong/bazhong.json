@@ -480,33 +480,31 @@
     "coordinates": {
       "lng": 107.448911,
       "lat": 31.62179,
-      "precision": "exact",
-      "note": "民政部国家地名信息库实体坐标（温家洞，代码 51192320821760000001）"
+      "precision": "town",
+      "note": "坐标来自庄子村同名地片，土坝村位置待核，勿作导航。"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "四川省",
       "巴中市",
       "平昌县",
-      "巴蜀温氏",
-      "米仓山南麓",
-      "自然村落",
-      "P4扫村档案"
+      "米仓山南麓"
     ],
-    "summary": "“亿个村”地名库明确收录巴中市平昌县原岩口乡（今岩口镇）土坝村下辖自然地名“温家洞”，为平昌县北部山区确凿温姓自然聚落地名。",
-    "introduction": "岩口镇土坝村位于巴中市平昌县东北部米仓山南麓丘陵河谷地带。根据“亿个村（yigecun.com）”乡村地名档案收录，土坝村下辖及周边地点明确包含“温家洞”。巴蜀山区地貌多溶洞岩穴，“温家洞”多因历史上温姓先民傍洞结庐或避兵筑寨而得名，进一步充实了平昌全县温氏自然聚落版图。",
+    "summary": "土坝村周边名录列温家洞，地名库同名地片的沿革却写庄子村。两处是否同址待核，不能合用坐标或推断姓氏。",
+    "introduction": "地名库记庄子村十组调整为一组。来历栏提到住户姓氏，含义栏解释为洞中泉水冬暖夏凉。两栏均未明确温姓人家在此居住。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "平昌县岩口镇"
+      "hallName": "待考",
+      "locationNote": "待查祠额或文保登记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "平昌县岩口镇土坝村温家洞自然聚落，始迁祖及支系待访查。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -537,7 +535,7 @@
         "grade": "A"
       },
       {
-        "title": "民政部《中国·国家地名信息库》 · 四川省巴中市平昌县岩口镇（原岩口乡）土坝村温家洞",
+        "title": "国家地名信息库 · 平昌县温家洞（沿革记庄子村）",
         "publisher": "民政部《中国·国家地名信息库》",
         "date": "2026-12-18",
         "summary": "标准地名代码 51192320821760000001（地片）；来历：因此地住户姓氏得名。；含义：因此地有股山泉从洞中流出，水质较好，冬暖夏凉像温泉一样，故名。；沿革：原属于庄子村10组，于2003年，县域规划调整将原庄子村12个村民小组调整为6个组。现属于庄子村1组。",
@@ -555,15 +553,15 @@
         "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=61E4FC5E67A7790B"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "同名地名辨析",
         "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "status": "同址待核",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d713c7ba12cb98e7eae71aafe3b02d08&year=0",
         "detail": "标准地名代码 51192320821760000001（地片）；来历：因此地住户姓氏得名。；含义：因此地有股山泉从洞中流出，水质较好，冬暖夏凉像温泉一样，故名。；沿革：原属于庄子村10组，于2003年，县域规划调整将原庄子村12个村民小组调整为6个组。现属于庄子村1组。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-bz-tj-wjh",
@@ -590,29 +588,26 @@
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "四川省",
       "巴中市",
       "通江县",
-      "巴蜀温氏",
-      "通江破零",
-      "川陕苏区",
-      "自然村落",
-      "P4扫村档案"
+      "川陕苏区"
     ],
-    "summary": "“亿个村”乡村地名库明确收录巴中市通江县原草池乡（今草池镇）城子坪村下辖自然聚落“温家河”，打破通江县温氏村落零记录，使巴中三县两区全域贯通。",
-    "introduction": "草池镇城子坪村位于巴中市通江县中南部大通江河畔山区。此前巴中市已收录南江、平昌与巴州区，独缺通江县。据“亿个村（yigecun.com）”地名库精准收录，通江县原草池乡城子坪村下辖及周边地点明确载有“温家河”。该自然聚落的入档正式打破通江县空白，与南江正直温家坡、平昌西兴温家坪共同勾勒出米仓山南麓巴中温氏山谷沿河聚居带。",
+    "summary": "草池乡城子坪村周边地点名录列有温家河。村情页未区分水名和居民点名称。",
+    "introduction": "旧乡名见于城子坪村地点资料。核对时需把草池乡时期的记录与今天的村组名录对照。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "通江县草池镇"
+      "hallName": "待考",
+      "locationNote": "待查祠额或文保登记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "通江县草池镇城子坪村温家河自然聚落，实现通江县温氏村落破零。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -646,15 +641,15 @@
     "auditGroup": "P4.3 巴蜀川渝填川温氏下沉",
     "findings": [
       {
-        "item": "自然村落破零实证",
+        "item": "地名记录",
         "source": "亿个村 yigecun.com",
         "status": "已核原文",
-        "detail": "明确收录巴中市通江县草池乡城子坪村温家河，实现通江县破零。",
+        "detail": "明确收录巴中市通江县草池乡城子坪村温家河。",
         "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=4E8ECD14D8A3BECE"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-bz-nj-wjl",
@@ -676,33 +671,32 @@
     "coordinates": {
       "lng": 106.74,
       "lat": 32.14,
-      "precision": "exact",
-      "note": "Falling Rain国际地名库实测坐标（32.14°N, 106.74°E，巴中南江沙河/乐坝交界丘陵）"
+      "precision": "town",
+      "note": "区域参考点，不能定位历史遗址或人物住所。"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "四川省",
       "巴中市",
       "南江县",
-      "巴蜀温氏",
       "米仓山麓",
-      "国际地名库坐标",
-      "P4扫村档案"
+      "国际地名库坐标"
     ],
-    "summary": "国际地理地名数据库Falling Rain精确著录川东北巴中南江境地名“温家梁”（32.14°N, 106.74°E），区别于正直镇温家坡及达州大竹温家梁，系川东北高丘山梁温姓聚落。",
-    "introduction": "温家梁位于四川省巴中市南江县西南部乐坝、沙河交界低中山梁地带，国际标准地理地名库Falling Rain标定其精确经纬度为北纬32.14度、东经106.74度。米仓山南麓素有“梁”“坪”“坡”聚居命名传统，此温家梁与南江东南部正直镇面罗溪村温家坡（清代温家祠堂所在地）相距数十里，彼此独立，共同反映巴中南江山区温氏沿梁坡垦殖定居的地理特征。",
+    "summary": "南江一带的地名索引收录温家梁。索引坐标只作查找线索，需核对乡镇归属和居民姓氏。",
+    "introduction": "现有记录来自地理索引。比对时应区分南江温家梁、大竹温家梁和正直温家坡。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "南江县乐坝镇"
+      "hallName": "待考",
+      "locationNote": "待查祠额或文保登记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "川东北南江丘陵温家梁自然聚落，与正直镇温家坡宗支关系待田野访查。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -711,8 +705,8 @@
     "timeline": [
       {
         "period": "当代",
-        "title": "Falling Rain国际地名库著录川东北",
-        "detail": "Falling Rain国际地名库著录川东北巴中南江温家梁及精确经纬度坐标。"
+        "title": "地名记录",
+        "detail": "南江一带的地名索引收录温家梁。索引坐标只作查找线索，需核对乡镇归属和居民姓氏。"
       }
     ],
     "images": [
@@ -744,11 +738,11 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sc-p4-bz-bz-hf",
-    "name": "四川省巴中市巴州区回风街道古巴州（《四川通志》巴州温氏节孝脉络）",
+    "name": "古巴州温氏人物（杨先春妻）",
     "aliases": [
       "古巴州温氏节孝脉络"
     ],
@@ -757,7 +751,7 @@
       "巴中市",
       "巴州区",
       "回风街道",
-      "回风街道古巴州城（《四川通志》温氏节孝脉络）"
+      "古巴州温氏人物（杨先春妻）"
     ],
     "city": "巴中市",
     "district": "巴州区",
@@ -766,32 +760,31 @@
       "lng": 106.7536,
       "lat": 31.8652,
       "precision": "town",
-      "note": "巴中市巴州区古巴州城参考坐标"
+      "note": "区域参考点，不能定位历史遗址或人物住所。"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "四川省",
       "巴中市",
       "巴州区",
-      "巴蜀温氏",
       "古巴州",
-      "省志原文实录",
-      "P4扫村档案"
+      "省志原文实录"
     ],
-    "summary": "清代《四川通志》暨《保宁府志》列女传原文实录：“温氏，巴州人，年十六适杨先春，越八载先春卒，子甫六岁，历节三十四年”，为巴州主城古巴州确凿省志温氏记录。",
-    "introduction": "巴州区历为古巴州治所，隶属清代保宁府。既有档案仅录巴州区温家院线索（镇址待考）；据古籍原文数据库收录清代官修《四川通志》与《保宁府志》列女传，明文实录：“温氏，巴州人，年十六适杨先春，越八载先春卒，子甫六岁，氏泣誓守节，事姑克孝，抚子成立，历节三十四年。”此省府两级官修方志原文铁证，为巴中市主城巴州区确立了清晰的清代温氏世居史料依据。",
+    "summary": "《四川通志》等记杨先春妻温氏为巴州人。籍贯仅到旧州，未定位到今天的回风街道。",
+    "introduction": "旧志以杨先春妻的身份记述这位温氏女子，并记其抚子经历。查找其娘家所在村落还需婚书、房谱或更具体的里甲记录。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "巴州区回风街道"
+      "hallName": "待考",
+      "locationNote": "待查祠额或文保登记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "《四川通志》及《保宁府志》原文实录巴州人杨先春妻温氏历节三十四年。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -839,7 +832,7 @@
         "url": "https://shijie.study/books/b628edde-3076-40ad-ae41-63f47930b209/33"
       },
       {
-        "item": "温姓居住",
+        "item": "方志人物摘录",
         "source": "清《四川通志》《保宁府志》列女传（古籍文献库）",
         "status": "已核原文",
         "detail": "原文实载：“温氏，巴州人，年十六适杨先春，越八载先春卒，子甫六岁，氏泣誓守节，事姑克孝，抚子成立，历节三十四载”，实证清代古巴州境温姓实名志书记录。",
@@ -847,6 +840,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   }
 ]

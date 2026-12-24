@@ -214,7 +214,7 @@
   },
   {
     "id": "tw-p4-tc-hl-guiyu",
-    "name": "台中市后里区十一世祖温桂昱派下聚落",
+    "name": "台中市后里区十一世祖温桂昱派下谱目",
     "aliases": [
       "臺中市后里區溫桂昱派下",
       "后里溫氏族譜"
@@ -237,27 +237,25 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "台中市",
       "后里区",
       "温桂昱派",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国73年《温氏族谱》与1975年《温姓大族谱》互证，台中市后里区聚居有十一世祖温桂昱派下温氏，自十一世延续至十八世。",
-    "introduction": "后里区位于台湾省台中市北端大安溪与大甲溪之间的台地平原，北接苗栗三义，南临丰原，为台中盆地北缘重要的客闽交汇农垦区。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0027327，美国犹他家谱学会编号1392273）收录之民国73年（1984）《温氏族谱》著录，后里温氏以第11世祖温桂昱为派下始祖，记载11至18世代传承；1975年《温姓大族谱》亦专列“桂昱公渡台祖派下世系说明及世系表”，双重印证后里区温氏自清代渡台立基的悠久脉络。",
+    "summary": "后里乡两条检索链接指向同一馆藏登记号。目录列温桂昱为十一世祖，尚须对照渡台祖谱页与居址。",
+    "introduction": "后里乡两条检索链接指向同一馆藏登记号。目录列温桂昱为十一世祖，尚须对照渡台祖谱页与居址。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "台湾省台中市后里区（十一世祖温桂昱派下聚落）",
-      "description": "台湾国家图书馆「古籍与特藏文献资源」典藏由美国犹他家谱学会（GSU）早期微缩翻拍之台中后里温氏族谱，清晰著录后里温氏以第11世祖温桂昱为起点、世代连续涵盖第11世至第18世之世系体系。"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温桂昱（11世渡台祖）",
-      "generationNumber": 11,
+      "founder": "谱目人物：温桂昱（本地开基待核）",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "台中市后里台地温桂昱公派下支脉，兼见于国图地方家谱与1975年全台《温姓大族谱》。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。",
       "generationBase": "据台湾国家图书馆藏美国犹他家谱学会（GSU）微缩翻拍《温氏族谱》，明确以第11世温桂昱为开录始祖，连续著录后里派下第11世至第18世共八代世系"
@@ -267,11 +265,6 @@
       "to": []
     },
     "timeline": [
-      {
-        "period": "1975年（民国64年）",
-        "title": "《温姓大族谱》专篇收录桂昱公渡台祖派下世系说",
-        "detail": "《温姓大族谱》专篇收录桂昱公渡台祖派下世系说明及世系表。"
-      },
       {
         "period": "1984年（民国73年）",
         "title": "林丽娟于台中县后里乡面访微缩《温氏族谱》（n",
@@ -320,9 +313,9 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "后里温桂昱派族谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0027327载始祖温桂昱（11世祖），11~18世代，包含地区台中县后里乡。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=08f151a132734a8abf8189ae9740436efDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=&SourceID=3&HasImage="
       },
@@ -339,10 +332,17 @@
         "status": "已核目录",
         "detail": "国家图书馆官方家谱著录明确记录台中后里温氏以温桂昱为第11世祖，谱录世代起讫涵盖第11至18世，补实本条明确世次。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=e3a0ba96d55742a0a61398fb70a2824bfDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=1297&whereString=IChOVUxMSUYoRGF0ZV9DcmVhdGVkLCAnICcpIGlzIE5VTEwgYW5kIE5VTExJRihEb2N1bWVudF9ZZWFyLCAnICcpIGlzIE5VTEwgKSA1.uQrV5XxqrHh4fOCXMwOuuzssvPVRwJbumFyT4mFEUCA_&sourceWhereString=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=08f151a132734a8abf8189ae9740436efDM4Mzc40.Ui_9TkjxDl8luh4bHKmulQ2wYPqv2GXoyjJrBbBj6hU_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512910_13，微缩片编号 1392273，世代栏原录“11~18世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-tc-lj-hucuo",
@@ -442,7 +442,7 @@
   },
   {
     "id": "tw-p4-tc-fy-meixi",
-    "name": "台中市丰原区嘉应州梅溪宫地温氏聚落（异支《温氏家谱》）",
+    "name": "台中市丰原区嘉应州梅溪宫地温氏谱目（异支《温氏家谱》）",
     "aliases": [
       "臺中市豐原區嘉應州溫氏",
       "豐原梅溪宮地溫氏"
@@ -465,37 +465,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "台中市",
       "丰原区",
       "嘉应州温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "丰原区除现有建档的温润柏派下外，台湾国家图书馆另收两部丰原《温氏家谱》与《太原温家族谱》，确载原籍“嘉应州南门河背历琳保梅溪宫地”客籍支脉。",
-    "introduction": "丰原区（古称葫芦墩）位于台中盆地东北角，扼大甲溪出山谷口，系清代粤东客属与闽南移民商贸交汇重镇。除前已建档之温润柏派下源流区外，据台湾国家图书馆“台湾地区家谱联合目录数据库”另收两部丰原温氏谱册（编号070《温氏家谱》、编号071《太原温家族谱》）著录，其中清晰标明原籍为“嘉应州南门河背历琳保梅溪宫地”，确证丰原地区尚有自梅州城南梅溪宫地渡台之太原堂客家温氏支系繁衍。",
+    "summary": "丰原两份谱目涉及梅溪宫地等地名，与温润柏一支的关系待对谱。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。国图目录载原籍嘉应州南门河背历琳保梅溪宫地、包含地区台中县丰原市。\n\n丰原两份谱目涉及梅溪宫地等地名，与温润柏一支的关系待对谱。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "丰原区丰原区"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "待核（嘉应州南门梅溪宫地迁台丰原先祖）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "广东梅州城南梅溪宫地迁居台中丰原之太原堂客家温氏支脉。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省嘉应州南门河背历琳保梅溪宫地（今梅州市梅江区）",
-          "dynastyOrPeriod": "清代至民国延续",
-          "detail": "广东梅州城南梅溪宫地迁居台中丰原之太原堂客家温氏支脉。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -534,14 +527,21 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "丰原嘉应州梅溪宫地家谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "国图目录载原籍嘉应州南门河背历琳保梅溪宫地、包含地区台中县丰原市。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=f9c94d61c17b456f8da3e9c6e4567c45fDM4MjYy0.SRVMfgGXg_BNO_6yH0Xf_sWRWYoWoFINLG6_5EgibRs_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=f9c94d61c17b456f8da3e9c6e4567c45fDM4MjYy0.SRVMfgGXg_BNO_6yH0Xf_sWRWYoWoFINLG6_5EgibRs_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512903_25，微缩片编号 1392193，世代栏原录“15~20世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

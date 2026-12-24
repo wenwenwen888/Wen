@@ -24,16 +24,15 @@
     },
     "clusterGroup": "江淮滁宁温姓聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "安徽省",
       "滁州市",
       "来安县",
-      "标准行政村",
       "皖东毗邻南京"
     ],
-    "summary": "安徽省滁州市来安县汊河镇下辖标准行政村“温楼村”（村庄代码220），地处皖东滁河流域、毗邻南京江北，系江淮东部以温姓命名的标准建制村。",
-    "introduction": "温楼村隶属安徽省滁州市来安县汊河镇，为汊河镇现行标准行政村（统计用村级代码后缀220），下辖张堡组等村民小组。村庄位于滁河流域平原，紧邻江苏省南京市江北新区，自古属江淮水陆交通要冲。\n\n“温楼”为淮河—滁河流域典型的姓氏聚落村名，反映早期温姓人家建楼立庄的历史源起；本村温姓占比、始迁祖及宗谱情况待实地调研补充。",
+    "summary": "来安汊河镇1996年的区划资料列有温楼，2006年的村级名录列温楼村，2015年名录未单列。今天的村组归属尚待核实。",
+    "introduction": "来安汊河镇1996年的区划资料列有温楼，2006年的村级名录列温楼村，2015年名录未单列。今天的村组归属尚待核实。",
     "ancestralHall": {
       "hallName": "待考"
     },
@@ -41,8 +40,9 @@
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "皖东来安温氏支脉待考",
-      "generationPoem": []
+      "branchName": "本地房支待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -50,9 +50,9 @@
     },
     "timeline": [
       {
-        "period": "当代",
-        "title": "来安县汊河镇建制行政村",
-        "detail": "现行国家区划代码中列为安徽省滁州市来安县汊河镇温楼村。"
+        "period": "1996年至2015年",
+        "title": "历年行政村名录变化",
+        "detail": "来安汊河镇1996年的区划资料列有温楼，2006年的村级名录列温楼村，2015年名录未单列。今天的村组归属尚待核实。"
       }
     ],
     "images": [
@@ -65,16 +65,16 @@
     ],
     "newsAndSources": [
       {
-        "title": "滁州市来安县汊河镇温楼村行政区划条目",
-        "publisher": "博雅地名网（tcmap.com.cn）",
-        "summary": "核验温楼村为滁州市来安县汊河镇下辖标准行政村（村庄代码220）。",
-        "url": "http://www.tcmap.com.cn/shandong/guangraoxian_huaguanxiang.html",
+        "title": "行政区划网《来安县汊河镇》",
+        "publisher": "行政区划网",
+        "summary": "来安汊河镇1996年的区划资料列有温楼，2006年的村级名录列温楼村，2015年名录未单列。今天的村组归属尚待核实。",
+        "url": "https://www.xzqh.org/html/show/ah/31695.html",
         "grade": "B"
       },
       {
         "title": "来安县汊河镇温楼村邮政区划代码信息",
         "publisher": "邮编库（youbianku.com）",
-        "summary": "互证安徽省滁州市来安县汊河镇温楼村标准区划隶属。",
+        "summary": "邮寄地址留存温楼村地名。",
         "url": "https://tw.youbianku.com/%E5%AE%89%E5%BE%BD%E7%9C%81%E6%BB%81%E5%B7%9E%E5%B8%82%E6%9D%A5%E5%AE%89%E5%8E%BF%E6%B1%8A%E6%B2%B3%E9%95%87%E6%B8%A9%E6%A5%BC%E6%9D%91",
         "grade": "B"
       }
@@ -82,14 +82,14 @@
     "auditGroup": "全国深挖 · 浙苏皖沪",
     "findings": [
       {
-        "item": "汊河镇温楼村行政建制核验",
-        "source": "博雅地名网（tcmap.com.cn）",
-        "url": "http://www.tcmap.com.cn/shandong/guangraoxian_huaguanxiang.html",
-        "status": "公开网页核证",
-        "detail": "确认温楼村为来安县汊河镇标准行政村（代码220）。"
+        "item": "历年村名区划",
+        "source": "行政区划网《来安县汊河镇》",
+        "url": "https://www.xzqh.org/html/show/ah/31695.html",
+        "status": "已核原文",
+        "detail": "来安汊河镇1996年的区划资料列有温楼，2006年的村级名录列温楼村，2015年名录未单列。今天的村组归属尚待核实。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-23"
   }
 ]

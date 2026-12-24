@@ -4,8 +4,7 @@
     "name": "井塘村（松柏塱 · 肇基堂）",
     "aliases": [
       "清远滨江井塘",
-      "松柏塱温氏",
-      "廻岐金亭基温氏"
+      "松柏塱温氏"
     ],
     "regionPath": [
       "广东省",
@@ -24,38 +23,26 @@
     },
     "clusterGroup": "嘉应州—英德—清远井塘支脉",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "宗祠/片区聚落",
     "tags": [
       "《清远温氏族志略》",
-      "肇基堂",
-      "明代开基",
-      "30字字辈明确",
+      "松柏塱",
+      "十九传起二十字",
       "太和镇"
     ],
-    "summary": "井塘一世祖与上游始祖须分开起算。书目提要列温肇基为井塘一世祖，温南纲迁徙路线见二手资料。",
-    "introduction": "太和镇井塘村有公开地名记录。1981年《清远温氏族志略》的目录区分梅县大始祖温九郎、始祖温南纲与井塘一世祖温肇基。三者的世次间隔与亲属关系待核。另见温奇峯、温接峯及廻岐金亭基的旧档线索，尚未查得相应谱页。",
+    "summary": "《井塘系》记温南纲经英德花园墩迁至清远县滨江区井塘乡，定居松柏塱。旧乡和现村范围需分辨。",
+    "introduction": "今天的井塘村委会位于清新区太和镇，河长名单列有滨江河井塘村段。族志所称松柏塱的具体位置仍需旧地图比对。第44页把井塘、大浦、金亭基和县城分列。清城龙塘的井头寮另有村史，不能凭地名相近接入井塘世系。",
     "ancestralHall": {
-      "hallName": "肇基堂（太原郡望）",
-      "shrineName": "井塘温氏肇基堂宗祠",
-      "locationNote": "清新区太和镇井塘村（原松柏塱一带）",
-      "description": "肇基堂为旧档所记，堂号及祠名待祠额、碑记或谱页核验。"
+      "hallName": "肇基堂（谱载）",
+      "description": "第15页在松柏塱定居叙述中提到肇基堂。现存祠名、祠址仍需碑记或祠额核实。"
     },
     "lineage": {
-      "founder": "温肇基（井塘一世祖，见谱目）",
+      "founder": "温肇基（肇基派表旁注的井塘一世开基祖）",
       "generationNumber": 1,
-      "generationBase": "按书目所列井塘一世祖温肇基起算，不与梅县世次混算。",
+      "generationBase": "第45页总表从九郎公起算，第46页肇基派表将肇基列为第四世，旁注又称原井塘一世开基祖。第15页仅就相关记载举出巧合，未据此认定肇基与南纲为同一人或直系亲属。",
       "branchId": "branch-jiaying-yingde-binjiang",
       "branchName": "嘉应州—英德—清远井塘支脉",
       "generationPoem": [
-        "元",
-        "裔",
-        "润",
-        "和",
-        "魁",
-        "子",
-        "贞",
-        "信",
-        "国",
         "作",
         "述",
         "诒",
@@ -77,42 +64,39 @@
         "超",
         "常"
       ],
-      "generationPoemNote": "旧档收录的派行仅作比对。公开条目可对照“作述诒谋”至“大超常”一段，尚不能证明各房共用完整派行。"
+      "generationPoemNote": "《清远温氏族志略》第23页记井塘、大浦、金亭基三处父老议定自十九传起的二十字。首字“作”对应十九传，第三字暂读“诒”。旧档前九字“元裔润和魁子贞信国”未按此表连续核定。",
+      "poemStartGeneration": 19
     },
     "migrations": {
       "from": [
         {
           "place": "清远 · 英德市（花园墩）",
-          "dynastyOrPeriod": "明代",
+          "dynastyOrPeriod": "年代未详",
           "ancestor": "温南纲（字念五）",
-          "detail": "二手资料记温南纲由嘉应州经英德花园墩迁井塘。具体落脚点及年代待核谱页。",
-          "villageId": "gd-qy-yd-hyd"
+          "detail": "《井塘系》记始祖温南纲原籍嘉应州，先迁英德县花园墩，再迁清远县滨江区井塘乡，定居松柏塱。",
+          "villageId": "gd-qy-yd-hyd",
+          "findingItem": "迁徙"
         },
         {
-          "place": "广东嘉应州（今梅州市梅县区）",
-          "dynastyOrPeriod": "明代以前",
+          "place": "嘉应州（谱注广东省梅县）",
+          "dynastyOrPeriod": "年代未详",
           "ancestor": "温南纲公原籍",
-          "detail": "二手资料记为上游出发地，与花园墩属同一条迁徙叙述。"
+          "detail": "嘉应州是谱载原籍。迁入井塘前先到英德花园墩。",
+          "findingItem": "迁徙"
         }
       ],
-      "to": [
-        {
-          "place": "香港及广东大浦（大埔）等分支",
-          "dynastyOrPeriod": "年代待考",
-          "detail": "目录提及大浦（另写大埔）、香港等地，仅提供查访方向。尚不能确认是从井塘直接分迁。"
-        }
-      ]
+      "to": []
     },
     "timeline": [
       {
-        "period": "明代",
-        "title": "温南纲迁井塘的二手线索",
-        "detail": "二手资料记温南纲由嘉应州经英德花园墩迁井塘。具体落脚点及年代待核谱页。"
+        "period": "迁年未详",
+        "title": "温南纲经英德花园墩迁井塘",
+        "detail": "《井塘系》记始祖温南纲原籍嘉应州，先迁英德县花园墩，再迁清远县滨江区井塘乡，定居松柏塱。"
       },
       {
         "period": "1981年",
         "title": "《清远温氏族志略》书目记事年份",
-        "detail": "目录有温伯强撰、温成显跋与温成显纂修两种著录。待查书衣、序跋。"
+        "detail": "第47页附记署年1981年，追记清远合族祠筹建经过。编纂分工仍需对照书衣与序跋。"
       },
       {
         "period": "当代",
@@ -129,6 +113,38 @@
       }
     ],
     "newsAndSources": [
+      {
+        "title": "《清远温氏族志略》第15页〈井塘系〉",
+        "publisher": "《清远温氏族志略》公开书影",
+        "summary": "《井塘系》记始祖温南纲原籍嘉应州，先迁英德县花园墩，再迁清远县滨江区井塘乡，定居松柏塱。",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/ecf4666aa66a87dc56ad69a0d547fd6e.webp",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "《清远温氏族志略》第23页〈金亭基系〉命名字序",
+        "publisher": "《清远温氏族志略》公开书影",
+        "summary": "十九传起按“作述诒谋善、光华衍庆长、宏基崇远厚、兴发大超常”排列。《清远温氏族志略》第23页记井塘、大浦、金亭基三处父老议定自十九传起的二十字。首字“作”对应十九传，第三字暂读“诒”。旧档前九字“元裔润和魁子贞信国”未按此表连续核定。",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "《清远温氏族志略》第44–45页〈清遠溫氏子孫居住村落簡列〉及世系总表",
+        "publisher": "《清远温氏族志略》公开书影",
+        "summary": "第44页分别列井塘、大浦、金亭基、县城。第45页九郎公世系总表以九郎为第一世，不能套用为井塘本支的世次。",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/f865d5a749df5122f87d5b7b938158e9.webp",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "太和镇级主要负责河流镇、村二级河长名单 · 第1页",
+        "publisher": "清新区政府网站",
+        "summary": "太和镇河长名单列井塘村委会及滨江河井塘村段，只能定位到村级。",
+        "url": "https://www.qingxin.gov.cn/qyqxslj/attachment/0/164/164626/1949653.pdf#page=1",
+        "grade": "A",
+        "reviewed": true
+      },
       {
         "title": "23魔方 · 广东清远温氏家族条目",
         "publisher": "www.23mofang.com",
@@ -206,11 +222,62 @@
         "summary": "香港温氏条目列温尚辉为始迁祖。尚缺迁出村、时间及连续世系，暂不绘制井塘直迁香港的连线。",
         "url": "https://www.23mofang.com/ancestry/family/5de4c1b67999ca68ffba1312?origin=false&type=",
         "grade": "C"
+      },
+      {
+        "title": "光绪《清远县志》卷二 · 识典古籍转录（井塘堡）",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001086044/chapter/1lix7z86tt15n",
+        "summary": "卷二乡村条在井塘堡下列利田村、松柏塱等。族志第44页井塘项亦列利田。只用于比对旧地名，不据此认定今村界或亲缘。",
+        "grade": "B",
+        "publisher": "识典古籍"
+      },
+      {
+        "title": "《清远温氏族志略》第46页〈肇基派系表〉及旁注",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/05e69761121d9e48e4daaae39e2a83d4.webp",
+        "publisher": "族志公开书影",
+        "grade": "A",
+        "reviewed": true,
+        "summary": "第45页总表从九郎公起算，第46页肇基派表将肇基列为第四世，旁注又称原井塘一世开基祖。第15页仅就相关记载举出巧合，未据此认定肇基与南纲为同一人或直系亲属。"
+      },
+      {
+        "title": "光绪六年《清远县志》卷二〈舆地〉第八叶背 · 扫描第19页",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NLC403-312001086044-60725_清遠縣誌_清光緒6年%281880%29_卷三.pdf#page=19",
+        "publisher": "国家图书馆藏本 · 维基共享资源",
+        "grade": "A",
+        "reviewed": true,
+        "summary": "井塘堡条列利田村、松柏塱、迴龍岡、大圍、烏石岡。原刻将松柏塱和迴龍岡分列，未记两地温姓关系。"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-23",
     "findings": [
+      {
+        "item": "迁徙",
+        "detail": "《井塘系》记始祖温南纲原籍嘉应州，先迁英德县花园墩，再迁清远县滨江区井塘乡，定居松柏塱。",
+        "source": "《清远温氏族志略》第15页〈井塘系〉",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/ecf4666aa66a87dc56ad69a0d547fd6e.webp",
+        "status": "族谱原页书影已核"
+      },
+      {
+        "item": "字辈原页",
+        "detail": "十九传起按“作述诒谋善、光华衍庆长、宏基崇远厚、兴发大超常”排列。《清远温氏族志略》第23页记井塘、大浦、金亭基三处父老议定自十九传起的二十字。首字“作”对应十九传，第三字暂读“诒”。旧档前九字“元裔润和魁子贞信国”未按此表连续核定。",
+        "source": "《清远温氏族志略》第23页〈金亭基系〉命名字序",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp",
+        "status": "族谱原页书影已核"
+      },
+      {
+        "item": "支系与居住地",
+        "detail": "第44页分别列井塘、大浦、金亭基、县城。第45页九郎公世系总表以九郎为第一世，不能套用为井塘本支的世次。",
+        "source": "《清远温氏族志略》第44–45页〈清遠溫氏子孫居住村落簡列〉及世系总表",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/f865d5a749df5122f87d5b7b938158e9.webp",
+        "status": "族谱原页书影已核"
+      },
+      {
+        "item": "村名区划与河段",
+        "detail": "太和镇河长名单列井塘村委会及滨江河井塘村段，只能定位到村级。",
+        "source": "太和镇级主要负责河流镇、村二级河长名单 · 第1页",
+        "url": "https://www.qingxin.gov.cn/qyqxslj/attachment/0/164/164626/1949653.pdf#page=1",
+        "status": "已核原文"
+      },
       {
         "item": "地名",
         "detail": "太和镇井塘村委会见卫生站公示。",
@@ -241,7 +308,7 @@
       },
       {
         "item": "温姓居住",
-        "detail": "有井塘系谱目，今村房支范围待核。",
+        "detail": "族志第44页列井塘系居地，今日各自然村的温姓分布仍需村志核对。",
         "source": "原档线索，缺直接凭证",
         "status": "待核"
       },
@@ -250,13 +317,6 @@
         "detail": "待补祠额、祠碑或文物登记原件。",
         "source": "原档线索，缺直接凭证",
         "status": "待核"
-      },
-      {
-        "item": "迁徙",
-        "detail": "二手资料记温南纲由嘉应州经英德花园墩迁井塘。具体落脚点及年代待核谱页。",
-        "source": "23魔方 · 广东清远温氏家族条目",
-        "status": "二手线索",
-        "url": "https://www.23mofang.com/ancestry/family/5de4c1b47999ca68ffba1309"
       },
       {
         "item": "配图",
@@ -287,10 +347,38 @@
       },
       {
         "item": "房支线索",
-        "detail": "香港温氏条目列温尚辉为始迁祖。尚缺迁出村、时间及连续世系，暂不绘制井塘直迁香港的连线。",
+        "detail": "香港温氏条目列温尚辉为始迁祖。尚缺迁出村、时间及连续世系，暂不绘制井塘直迁香港的连线。 书目散居地中的大埔县与第16页三坑大浦须分查。",
         "source": "23魔方 · 香港温氏",
         "url": "https://www.23mofang.com/ancestry/family/5de4c1b67999ca68ffba1312?origin=false&type=",
         "status": "二手线索"
+      },
+      {
+        "item": "井塘堡旧地名",
+        "source": "光绪《清远县志》卷二 · 识典古籍转录（井塘堡）",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001086044/chapter/1lix7z86tt15n",
+        "detail": "卷二乡村条在井塘堡下列利田村、松柏塱等。族志第44页井塘项亦列利田。只用于比对旧地名，不据此认定今村界或亲缘。",
+        "status": "古籍转录，另列原刻"
+      },
+      {
+        "item": "肇基派世次",
+        "detail": "第45页总表从九郎公起算，第46页肇基派表将肇基列为第四世，旁注又称原井塘一世开基祖。第15页仅就相关记载举出巧合，未据此认定肇基与南纲为同一人或直系亲属。",
+        "source": "《清远温氏族志略》第46页〈肇基派系表〉及旁注",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/05e69761121d9e48e4daaae39e2a83d4.webp",
+        "status": "已核原文"
+      },
+      {
+        "item": "井塘堡原刻地名",
+        "detail": "井塘堡条列利田村、松柏塱、迴龍岡、大圍、烏石岡。原刻将松柏塱和迴龍岡分列，未记两地温姓关系。",
+        "source": "光绪六年《清远县志》卷二〈舆地〉第八叶背 · 扫描第19页",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NLC403-312001086044-60725_清遠縣誌_清光緒6年%281880%29_卷三.pdf#page=19",
+        "status": "已核原文"
+      },
+      {
+        "item": "温姓历史居住（谱载）",
+        "detail": "《井塘系》记温南纲经英德花园墩迁至清远县滨江区井塘乡，定居松柏塱。旧乡和现村范围需分辨。",
+        "source": "《清远温氏族志略》第15页〈井塘系〉",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/ecf4666aa66a87dc56ad69a0d547fd6e.webp",
+        "status": "族谱原页书影已核"
       }
     ],
     "auditGroup": "谱牒线索"
@@ -747,7 +835,9 @@
     "name": "沙河 · 新洲 · 三坑 · 浸潭温氏支派片区",
     "aliases": [
       "清新三坑山塘温氏",
-      "清新沙河新洲温氏"
+      "清新沙河新洲温氏",
+      "三坑大浦系",
+      "迴岐金亭基系"
     ],
     "regionPath": [
       "广东省",
@@ -768,69 +858,55 @@
     "dialectGroup": "广府与客家交融",
     "settlementType": "宗祠/片区聚落",
     "tags": [
-      "字辈明确",
-      "26字派行",
+      "大浦系",
+      "金亭基系",
       "三坑镇",
       "山塘镇",
       "浸潭镇"
     ],
-    "summary": "村头村档案可追溯到山塘镇。片区其他村组及共同字辈尚未确认。",
-    "introduction": "村头村档案可追溯到山塘镇。片区其他村组及共同字辈尚未确认。 原档摘记（以下尚待复核）　在清新区中西部与南部的三坑、山塘、浸潭以及原沙河、新洲等乡镇，温姓作为常见姓氏散居于多处丘陵与水乡自然村。根据家谱公开字辈档案，该片区温氏与清新区太和镇井塘村（廻岐金亭基支派）共享“魁子贞信国作述诒谋善，光华衍庆长，宏基崇远厚，兴发大超常”字辈体系，显示出清新区各镇温氏在历史上的紧密同宗脉络。",
+    "summary": "《清远温氏族志略》分列三坑大浦和迴岐金亭基两支。今天的大浦新围村、山塘金亭下围村可供寻访，旧址仍待核对。",
+    "introduction": "大浦系记载，南纲公之孙云庄公从滨江井塘松柏塱南迁至三坑大浦。第22页列南纲公曾孙奇峯、接峯为同父兄弟，奇峯居长，接峯居次。二人迁迴岐金亭基，另两兄弟留居井塘。父名末字尚待高清本复核。族志提到井塘、大浦和金亭基三处商定命名字序，尚无依据把这套字序推广到沙河、新洲、浸潭等地。",
     "ancestralHall": {
-      "hallName": "太原堂 / 肇基堂",
-      "locationNote": "清新区三坑、山塘、浸潭、沙河、新洲片区"
+      "hallName": "金亭基祖祠（祠额待核）",
+      "locationNote": "族志第23页记初建于下围村，后重建于横山村前。现址和存续情况待核。"
     },
     "lineage": {
-      "founder": "各镇分迁先祖（与太和井塘金亭基派系共用后段 25 字派行）",
+      "founder": "大浦系云庄公，金亭基系奇峰公、接峰公（据族志分列）",
       "generationNumber": null,
-      "generationBase": "同清远井塘—金亭基派系（以“魁”字辈以下 25 字联宗）",
+      "generationBase": "云庄公列三世。第22页列南纲公曾孙奇峯、接峯为同父兄弟，奇峯居长，接峯居次。二人迁迴岐金亭基，另两兄弟留居井塘。父名末字尚待高清本复核。",
       "branchId": "branch-jiaying-yingde-binjiang",
       "branchName": "嘉应州—英德—清远井塘支脉",
-      "generationPoem": [
-        "魁",
-        "子",
-        "贞",
-        "信",
-        "国",
-        "作",
-        "述",
-        "诒",
-        "谋",
-        "善",
-        "光",
-        "华",
-        "衍",
-        "庆",
-        "长",
-        "宏",
-        "基",
-        "崇",
-        "远",
-        "厚",
-        "兴",
-        "发",
-        "大",
-        "超",
-        "常"
-      ],
-      "generationPoemNote": "据公开家谱网站“清新沙河、新洲、太平、三坑、山塘、浸潭等支派字辈”收录，与井塘金亭基派系完全衔接。"
+      "generationPoem": [],
+      "generationPoemNote": "《清远温氏族志略》第23页记井塘、大浦、金亭基三处自十九传起按所定字序命名。原档25字仅作比对，未确认片区各镇通用。"
     },
     "migrations": {
       "from": [
         {
-          "place": "清新区太和镇 · 井塘村（松柏塱 / 金亭基）",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "字辈完全承接井塘金亭基派系“魁子贞信国作述诒谋善……”25 字。",
-          "villageId": "gd-qy-qx-th-jt"
+          "place": "滨江井塘松柏塱",
+          "dynastyOrPeriod": "迁年待考",
+          "detail": "第17页记云庄公为南纲公之孙，由滨江井塘松柏塱迁三坑大浦。此处按族志录历史地名，未指定现代村址。",
+          "villageId": "gd-qy-qx-th-jt",
+          "ancestor": "温云庄",
+          "findingItem": "大浦系迁徙",
+          "ownerPlace": "三坑大浦"
+        },
+        {
+          "place": "滨江井塘",
+          "villageId": "gd-qy-qx-th-jt",
+          "ancestor": "温奇峯、温接峯",
+          "dynastyOrPeriod": "年代未详",
+          "detail": "第22页记奇峯、接峯由井塘迁迴岐金亭基。本条仅指金亭基一支。",
+          "findingItem": "金亭基系迁徙",
+          "ownerPlace": "迴岐金亭基"
         }
       ],
       "to": []
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "金亭基派系向三坑、山塘、浸潭、沙河播迁",
-        "detail": "族人沿滨江与漫水河流域开枝散叶，统一使用 25 字辈分排序。"
+        "period": "光绪二十七至二十八年间（1901–1902年）",
+        "title": "金亭基祖祠重建",
+        "detail": "《清远温氏族志略》第23页记祖祠从下围村迁至横山村前重建。此为建祠年代，迁居年代仍待考。"
       }
     ],
     "images": [
@@ -848,6 +924,78 @@
       }
     ],
     "newsAndSources": [
+      {
+        "title": "《清远温氏族志略》大浦系（第16–17页）",
+        "publisher": "族志公开书影",
+        "summary": "三世祖雲庄公为南綱公之孙，由滨江井塘松柏塱南迁三坑大浦。",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/37616f71e8dc864b4403118945d168f2.webp",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "《清远温氏族志略》金亭基系（第22–23页）",
+        "publisher": "族志公开书影",
+        "summary": "第22页列南纲公曾孙奇峯、接峯为同父兄弟，奇峯居长，接峯居次。二人迁迴岐金亭基，另两兄弟留居井塘。父名末字尚待高清本复核。第23页另记三处命名字序和祖祠迁建。",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "好易联汽车安全带项目环评第30页表3-5",
+        "publisher": "清新区政府门户网站",
+        "summary": "大浦新围村和旧围村分列为两个居民点，未记姓氏。",
+        "url": "https://www.qingxin.gov.cn/attachment/0/161/161967/1935117.pdf#page=30",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "清远港湾电子项目环评附图6（印刷第106页）",
+        "publisher": "清新区政府门户网站",
+        "summary": "图中分别标出大浦新围村、旧围村民理事会和安庆村委会，不能据图认定隶属。",
+        "url": "https://www.qingxin.gov.cn/attachment/0/128/128713/1766257.pdf#page=108",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "关于清新县不可移动文物名录的公告",
+        "publisher": "清新区政府门户网站",
+        "summary": "山塘下围村水井列在山塘镇金亭村委会下围村，提供现代地名旁证。",
+        "url": "https://www.qingxin.gov.cn/bmxz/bm/qxqwhgdlytyj/gzwj/zcwj/content/post_669998.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "《清远市地名志》聚落地名编目录",
+        "publisher": "史志库",
+        "summary": "清新县三坑镇下列大浦，未核条目正文。",
+        "url": "https://shizhiku.com/p/detail/wpecf7fe6da6/",
+        "grade": "B",
+        "reviewed": true
+      },
+      {
+        "title": "关于启用道路交通技术监控设备的通告（2026年3月18日）",
+        "publisher": "清远市公安局清新分局",
+        "summary": "通告记清四公路与大浦新围村平交路口。",
+        "url": "https://www.qingxin.gov.cn/qyqxgaj/gkmlpt/content/2/2127/post_2127081.html",
+        "grade": "A",
+        "reviewed": true
+      },
+      {
+        "title": "《清遠縣誌》卷二乡村转录",
+        "publisher": "识典古籍",
+        "summary": "迴岐太平乡列金亭基、大圃冈，善化乡另列大圃村。",
+        "url": "https://www.shidianguji.com/zh/book/NLG312001086044/chapter/1lix7z86tt15n",
+        "grade": "B",
+        "reviewed": true
+      },
+      {
+        "title": "《广东图说》卷十二转录",
+        "publisher": "识典古籍",
+        "summary": "太平乡所列大埔与三坑大浦是否同地待核。",
+        "url": "https://www.shidianguji.com/book/NLG312001081019/chapter/1licmjlm4bcj6",
+        "grade": "B",
+        "reviewed": true
+      },
       {
         "title": "《清远县志》第三章旧镇索引",
         "publisher": "lscangku.com",
@@ -877,10 +1025,18 @@
         "publisher": "温氏万一郎（永良）公后裔理事会 / 清远井头寮村秉習公后人提供",
         "summary": "明载遥田定公围温政公次子温宗奎（逵）居定公围，后分支清远三坑、秦皇、源潭；温记荣信函亦提及沙河、山塘、三坑镇同步修谱。",
         "grade": "B"
+      },
+      {
+        "title": "光绪六年《清远县志》卷二〈舆地〉第六叶背至第七叶正面",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NLC403-312001086044-60725_清遠縣誌_清光緒6年%281880%29_卷三.pdf#page=18",
+        "summary": "迴岐太平乡条下列金亭基，与族志第22页所记旧地名相合。今行政村及祖祠位置尚未确定。",
+        "publisher": "国家图书馆藏本 · 维基共享资源",
+        "grade": "A",
+        "reviewed": true
       }
     ],
-    "verificationStatus": "verified",
-    "updatedAt": "2026-12-22",
+    "verificationStatus": "partial",
+    "updatedAt": "2026-12-23",
     "findings": [
       {
         "item": "山塘迁出线索",
@@ -891,33 +1047,38 @@
       },
       {
         "item": "地名与归属",
-        "detail": "村头村档案可追溯到山塘镇。片区其他村组及共同字辈尚未确认。",
-        "source": "原档及地方线索",
-        "status": "待核"
+        "detail": "文物名录明确记录山塘镇金亭村委会下围村。与族志下围村是否同址待核。",
+        "source": "关于清新县不可移动文物名录的公告",
+        "status": "已核原文",
+        "url": "https://www.qingxin.gov.cn/bmxz/bm/qxqwhgdlytyj/gzwj/zcwj/content/post_669998.html"
       },
       {
         "item": "温姓居住",
-        "detail": "需村志姓氏表、房谱或访谈印证，不以地名或单户记录推算聚居。",
-        "source": "原档线索，缺直接凭证",
-        "status": "待核"
+        "detail": "族志记温氏迁入三坑大浦。今日大浦新围村的温姓户数及支派待核。",
+        "source": "《清远温氏族志略》大浦系（第16–17页）",
+        "status": "已核原文",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/37616f71e8dc864b4403118945d168f2.webp"
       },
       {
         "item": "祠名",
-        "detail": "待补祠额、祠碑或文物登记原件。",
-        "source": "原档线索，缺直接凭证",
-        "status": "待核"
+        "detail": "金亭基祖祠初建于下围村，后在横山村前重建。祠额和现址待核。",
+        "source": "《清远温氏族志略》金亭基系（第22–23页）",
+        "status": "已核原文",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp"
       },
       {
         "item": "世系",
-        "detail": "待核世次起算祖及连续谱页。",
-        "source": "原档线索，缺直接凭证",
-        "status": "待核"
+        "detail": "第22页列南纲公曾孙奇峯、接峯为同父兄弟，奇峯居长，接峯居次。二人迁迴岐金亭基，另两兄弟留居井塘。父名末字尚待高清本复核。",
+        "source": "《清远温氏族志略》金亭基系（第22–23页）",
+        "status": "已核原文",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp"
       },
       {
         "item": "字辈",
-        "detail": "原档派行仅作对照，待查本房谱序。",
-        "source": "原档线索，缺直接凭证",
-        "status": "待核"
+        "detail": "第23页记井塘、大浦、金亭基三处议定十九传起的命名字序。其他各镇是否沿用待核。",
+        "source": "《清远温氏族志略》金亭基系（第22–23页）",
+        "status": "已核原文",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp"
       },
       {
         "item": "配图",
@@ -937,6 +1098,34 @@
         "source": "《太原温氏万一郎公族谱》原书影（第59页）",
         "status": "族谱原页书影已核",
         "detail": "明载「二祖公温宗奎（逵），居定公围，后分支清远三坑、秦皇、源潭」。"
+      },
+      {
+        "item": "大浦现代地名",
+        "detail": "大浦新围村和旧围村分列为两个居民点，未记姓氏。",
+        "source": "好易联汽车安全带项目环评第30页表3-5",
+        "url": "https://www.qingxin.gov.cn/attachment/0/161/161967/1935117.pdf#page=30",
+        "status": "已核原文"
+      },
+      {
+        "item": "大浦系迁徙",
+        "detail": "第17页记云庄公为南纲公之孙，由滨江井塘松柏塱迁三坑大浦。此处按族志录历史地名，未指定现代村址。",
+        "source": "《清远温氏族志略》第16–17页〈大浦系〉",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/37616f71e8dc864b4403118945d168f2.webp",
+        "status": "族谱原页书影已核"
+      },
+      {
+        "item": "金亭基系迁徙",
+        "source": "《清远温氏族志略》金亭基系（第22–23页）",
+        "url": "https://cdn.lulugu.com/wp-content/uploads/2026/11/95deec8c6cb146449d2363c377dc24ab.webp",
+        "status": "族谱原页书影已核",
+        "detail": "四世兄弟中长子奇峯、次子接峯迁迴岐金亭基，三子与四子仍居滨江井塘。"
+      },
+      {
+        "item": "金亭基旧地名",
+        "source": "光绪六年《清远县志》卷二〈舆地〉第六叶背至第七叶正面",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NLC403-312001086044-60725_清遠縣誌_清光緒6年%281880%29_卷三.pdf#page=18",
+        "status": "已核原文",
+        "detail": "迴岐太平乡条下列金亭基，与族志第22页所记旧地名相合。今行政村及祖祠位置尚未确定。"
       }
     ],
     "auditGroup": "待核线索"
@@ -964,53 +1153,35 @@
       "precision": "town",
       "note": "清新区龙颈镇原石马片区参考坐标"
     },
-    "clusterGroup": "嘉应州—英德—清远井塘支脉",
+    "clusterGroup": "待考",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "宗祠/片区聚落",
     "tags": [
       "旧志自然村名",
       "含温字地名",
       "原石马镇",
       "待补充详史"
     ],
-    "summary": "温罗陂、温安庆围为地名线索，须核原地名、所属村委及姓氏。",
-    "introduction": "温罗陂、温安庆围为地名线索，须核原地名、所属村委及姓氏。 原档摘记（以下尚待复核）　在原清远县及清新县石马、龙颈、禾云周边的地方志自然村名录中，留存有一组直接以“温”冠名的传统村落与围屋地名，如“温罗陂”、“温安庆围”、“温上营下”、“温下新”、“温屋”等。因历经撤并乡镇（如原石马镇并入龙颈镇）与村庄重组，部分老地名如今归入不同村委会管辖，特予以归档保留，以便后续实地核对具体门牌与世系。",
+    "summary": "原石马片区的温罗陂和温安庆围为两条地名线索。镇域沿革可查，所属村委及姓氏仍需核对。",
+    "introduction": "石马与龙颈的区划曾调整。查旧地名时需对照原石马镇和现龙颈镇的村名索引，分开查找“陂”和“围”。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "清新区龙颈镇（原石马片区）"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
-      "founder": "各围村开基先祖（待核查《广东省自然村落历史人文普查》清新卷）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "待核实（地理上紧邻太和井塘温氏，源流待考）",
-      "branchId": "branch-jiaying-yingde-binjiang",
-      "branchName": "嘉应州—英德—清远井塘支脉",
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "本地房支待核",
       "generationPoem": [],
-      "generationPoemNote": "暂无公开字辈资料。"
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "清新区太和镇 · 井塘村（松柏塱）",
-          "dynastyOrPeriod": "明清时期",
-          "detail": "同处清新区滨江水系片区，疑有渊源。",
-          "villageId": "gd-qy-qx-th-jt"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清—民国",
-        "title": "以姓氏冠名建围立村",
-        "detail": "形成温罗陂、温安庆围、温上营下、温下新等传统聚居村落。"
-      },
-      {
-        "period": "2004年",
-        "title": "行政区划调整（原石马镇并入龙颈镇）",
-        "detail": "原石马片区行政村划归龙颈镇管辖，老地名留存于地方志档案。"
-      }
-    ],
+    "timeline": [],
     "images": [
       {
         "url": "/images/ai/villages/qx-wenluopi.jpg",
@@ -1048,13 +1219,13 @@
         "title": "清远市清新区人民政府门户网站（龙颈镇石马部门公开文件） · 温罗陂 · 温安庆围（原石马龙颈片区）",
         "publisher": "清远市清新区人民政府门户网站（龙颈镇石马部门公开文件）",
         "date": "2026-12-19",
-        "summary": "清新区政府官网公开文件实证原石马镇已并入今清远市清新区龙颈镇石马片区（存龙颈镇石马卫生院、石马村、石马社区建制）；温罗陂、温安庆围二自然村温姓分布仍待查阅《清远县志》原页及《全粤村情·清新区卷》核实。",
+        "summary": "原石马片区的温罗陂和温安庆围为两条地名线索。镇域沿革可查，所属村委及姓氏仍需核对。",
         "url": "https://www.qingxin.gov.cn/zwgk/czxx/bmyjs/content/post_2066780.html",
         "grade": "A"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-24",
     "findings": [
       {
         "item": "地名与归属",

@@ -103,7 +103,7 @@
   },
   {
     "id": "sc-p4-gy-jg-pa",
-    "name": "四川省广元市剑阁县普安镇（《同治剑州志》廪生温恭脉络）",
+    "name": "剑州廪生温恭（旧里待考）",
     "aliases": [
       "古剑州温恭脉络",
       "剑阁普安温氏"
@@ -113,7 +113,7 @@
       "广元市",
       "剑阁县",
       "普安镇",
-      "普安镇古剑州城（《同治剑州志》廪生温恭脉络）"
+      "剑州廪生温恭（旧里待考）"
     ],
     "city": "广元市",
     "district": "剑阁县",
@@ -122,33 +122,31 @@
       "lng": 105.4752,
       "lat": 32.0241,
       "precision": "town",
-      "note": "广元市剑阁县普安镇（古剑州城）参考坐标"
+      "note": "区域参考点，不能定位历史遗址或人物住所。"
     },
     "clusterGroup": "巴蜀填川温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "四川省",
       "广元市",
       "剑阁县",
-      "巴蜀温氏",
-      "剑阁破零",
       "金牛蜀道",
-      "学宫廪生",
-      "P4扫村档案"
+      "学宫廪生"
     ],
-    "summary": "清同治癸酉重修《剑州志》卷一学宫生员名录原文著录“温恭，廪生”，实证清代蜀道雄关古剑州（今广元市剑阁县普安镇）已有温氏士子入籍州学，填补剑阁县空白。",
-    "introduction": "普安镇地处川北金牛古蜀道腹地，自唐宋至清历为剑州州治所在（今剑阁老县城）。此前广元市仅苍溪县高坡镇茯苓村温家河一处入档，蜀道核心剑阁县尚为空白。据识典古籍收录清同治癸酉年李梅宾纂修《剑州志》卷一学宫生员及绅士名录明文记载：“温恭，廪生。”清代廪膳生员须具本地州县土著或入籍学额资格，此条铁证确认清代古剑州境内已有读书温氏定居繁衍，成功打破广元市剑阁县零记录。",
+    "summary": "《同治剑州志》学宫名录列廪生温恭。普安镇是旧州治的定位参考，温恭家乡仍待查。",
+    "introduction": "剑州州治在今天剑阁县普安镇一带，州学收录的学生可能来自州内不同地方。廪生是温恭在学宫名录中的身份。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "剑阁县普安镇"
+      "hallName": "待考",
+      "locationNote": "待查祠额或文保登记"
     },
     "lineage": {
-      "founder": "温恭（清代剑州学宫廪生，始迁祖待核）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清《同治剑州志》卷一录学宫廪生温恭，打破广元市剑阁县温氏零记录。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -185,7 +183,7 @@
         "item": "州志廪生实证",
         "source": "《同治剑州志》卷一",
         "status": "已核原文",
-        "detail": "原文记载“温恭，廪生”，打破广元剑阁县温氏零记录。",
+        "detail": "原文记载“温恭，廪生”。",
         "url": "https://www.shidianguji.com/zh/book/NLG311998003219/chapter/1l2bkn8n4lf6t"
       },
       {
@@ -196,14 +194,14 @@
         "url": "https://www.shidianguji.com/zh/book/NLG311998003219/chapter/1l2bkn8n4lf6t"
       },
       {
-        "item": "温姓居住",
+        "item": "方志人物摘录",
         "source": "清《同治剑州志》卷一（识典古籍）",
         "status": "已核原文",
-        "detail": "原文实录“温恭，廪生”，打破广元剑阁县方志温姓零记录，确证清代古剑州本地温姓士人脉络。",
+        "detail": "原文实录“温恭，廪生”。",
         "url": "https://www.shidianguji.com/zh/book/NLG311998003219/chapter/1l2bkn8n4lf6t"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   }
 ]

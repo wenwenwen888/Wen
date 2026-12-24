@@ -329,7 +329,7 @@
   },
   {
     "id": "tw-p4-tt-tml-jiulang",
-    "name": "台东县太麻里乡福建永定温九郎派下聚落",
+    "name": "台东县太麻里乡福建永定温九郎派下谱目",
     "aliases": [
       "臺東縣太麻里鄉溫九郎派下",
       "太麻里永定溫氏"
@@ -352,37 +352,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "台东县",
       "太麻里乡",
       "永定温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国74年《温姓祖谱》（nclfamily0016883）著录，台东县南回海岸太麻里乡聚居有原籍福建省永定县、始祖温九郎派下（1至18世代）温氏家族。",
-    "introduction": "太麻里乡位于台湾省台东县南端太平洋西岸，背倚大武山脉，为东台湾南回走廊重镇。台东温氏除现有建档的成功镇成广澳温泰坤家族及鹿野乡永安村温家茶厂外，据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0016883，美国犹他家谱学会编号1411463）收录之民国74年（1985）太麻里乡《温姓祖谱》著录，当地聚居有原籍福建省永定县、尊温九郎为始祖并记录1至18世代之闽西客家温氏支脉，将台东温氏版图由纵谷与东海岸进一步拓展至南回太平洋畔。",
+    "summary": "太麻里乡谱目以永定温九郎为始祖，不能据同名始祖与关西温氏直接连支。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0016883明载始祖温九郎、原籍福建省永定县、1~18世代、包含地区台东县太麻里乡。\n\n太麻里乡谱目以永定温九郎为始祖，不能据同名始祖与关西温氏直接连支。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "太麻里乡太麻里乡"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温九郎（闽西永定渊源始祖，在台开基祖待核原谱）",
+      "founder": "谱目人物：温九郎（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "福建永定县温九郎派下移居台东太麻里乡之闽西客属温氏支脉。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建省汀州府永定县",
-          "dynastyOrPeriod": "日治至战后移居太麻里（谱记1至18世代）",
-          "detail": "福建永定县温九郎派下移居台东太麻里乡之闽西客属温氏支脉。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -413,15 +406,22 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "太麻里永定温氏祖谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0016883明载始祖温九郎、原籍福建省永定县、1~18世代、包含地区台东县太麻里乡。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=7e46410b6a77471ab012b00ab8bb11c1fDI3OTM00.iZIZOn1DIZyRHDagZoUgd53x65yh0lFz4tS8FNE9OHM_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=7e46410b6a77471ab012b00ab8bb11c1fDI3OTM00.iZIZOn1DIZyRHDagZoUgd53x65yh0lFz4tS8FNE9OHM_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00513044_24，微缩片编号 1411463，世代栏原录“1~18世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-tt-gs-xinfu",

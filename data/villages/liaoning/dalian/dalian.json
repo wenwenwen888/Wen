@@ -115,55 +115,46 @@
       "lat": 39.822,
       "precision": "town",
       "source": "原档乡镇示意点（4337056）",
-      "note": "条目为温家屯，尚无与土城乡温家村对应的证明。恢复原档乡镇参考点，非村口。"
+      "note": "仅作土城乡参考点。吴沙村温家屯与本村分列。"
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "大连补强",
       "建制行政村",
       "央广网北国网实证",
       "辽南渤海果乡",
       "独立于杨家吴沙"
     ],
-    "summary": "辽宁省大连市瓦房店市土城乡下辖现行标准行政村（统计用区划代码210281203207），位于瓦房店市北部三面环山、西临渤海的优质果业带。央广网（cnr.cn）、北国网（lnd.com.cn）及区划地名网（xzqh.org）均多次明确报道土城乡温家村的葡萄与果树种植乡村振兴产业，与既有入库档案瓦房店杨家满族乡吴沙村温家屯（ln-dl-wjt）分属不同乡镇。",
-    "introduction": "温家村位于大连市瓦房店市西北部土城乡（清代复州辖境），三面环山、西濒渤海辽东湾，周边与土城村、王崴村、富大村、北营村、冯沟村等相邻。历史上山东登州、莱州一带移民跨渤海“闯关东”在复州西海岸登陆开荒，温姓先民择山海平缓坡地定居立村，延续至今为正式建制行政村（代码210281203207）。当代温家村依托瓦房店优越的海岸低山丘陵小气候，大力发展优质葡萄、苹果等现代特色林果产业，其果农科技种植与乡村产业振兴事迹屡见央广网、北国网等权威官媒报道。",
+    "summary": "瓦房店市土城乡温家村有果业种植报道和行政村名录。杨家满族乡吴沙村的温家屯另属一地。",
+    "introduction": "瓦房店市土城乡温家村有果业种植报道和行政村名录。杨家满族乡吴沙村的温家屯另属一地。\n\n土城乡一栏将温家村与李大村、冯沟村等并列，表中没有各村的姓氏统计。",
     "ancestralHall": {
       "hallName": "待考",
-      "shrineName": "待考",
-      "locationNote": "大连市瓦房店市土城乡温家村",
-      "description": "温家村为现行独立建制行政村，开基温姓始祖渡海原籍、老坟碑刻及现居温姓人口占比待进村实地采集。"
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "清代跨渤海迁入复州西海岸（今瓦房店土城乡）之温姓先民",
-      "branchId": "ln-guandong",
-      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待查本地谱页",
       "generationPoem": [],
-      "generationPoemNote": "瓦房店土城乡温家村温氏与杨家满族乡吴沙村温家屯温氏是否同源自胶东登莱，待两村联访核谱。"
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "山东登州府、莱州府（横渡渤海登陆复州西海岸）",
-          "detail": "胶东温姓先民泛海至辽南复州（今瓦房店）渤海沿岸开荒立庄，成温家村。",
-          "dynastyOrPeriod": "清康熙至道光年间"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "清代",
-        "title": "胶东渡海垦殖建温家村",
-        "detail": "温姓移民在复州西北部临海丘陵定居成村，形成“温家村”村名。"
-      },
-      {
         "period": "当代",
         "title": "建制行政村发展特色果业登央媒省媒",
         "detail": "设土城乡温家村（代码210281203207），央广网、北国网相继报道该村葡萄与果树种植振兴成效。"
+      },
+      {
+        "period": "2021年",
+        "title": "温家村列在土城乡名下",
+        "detail": "土城乡一栏将温家村与李大村、冯沟村等并列，表中没有各村的姓氏统计。"
       }
     ],
     "newsAndSources": [
@@ -195,14 +186,22 @@
         "summary": "条目为温家屯，尚无与土城乡温家村对应的证明。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
         "grade": "A"
+      },
+      {
+        "title": "瓦房店市征地区片村名表第7页",
+        "url": "https://www.dlhitech.gov.cn/resources/news/newsConstantImages/20211026131334690.pdf#page=7",
+        "publisher": "大连高新区政府网站",
+        "date": "2021",
+        "grade": "A",
+        "summary": "土城乡一栏将温家村与李大村、冯沟村等并列，表中没有各村的姓氏统计。"
       }
     ],
     "findings": [
       {
-        "item": "瓦房店市土城乡温家村央媒、省媒及区划代码三重核实",
+        "item": "村名区划",
         "source": "央广网（cnr.cn）",
         "status": "已核原文",
-        "detail": "确认瓦房店市土城乡下辖标准行政村“温家村”（210281203207），完全独立于既有瓦房店杨家满族乡吴沙村温家屯。",
+        "detail": "土城乡温家村有行政村名录和果业报道。杨家满族乡吴沙村温家屯的资料不适用于此村。",
         "url": "https://dl.cnr.cn/rdzt/dlyc/gdxw/20231108/t20231108_526478927.shtml"
       },
       {
@@ -217,11 +216,18 @@
         "source": "国家地名信息库 · 温家屯（21028121222200000040）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
         "detail": "条目为温家屯，尚无与土城乡温家村对应的证明。不计作本村地名、居住或迁徙证据。"
+      },
+      {
+        "item": "村名与区划对读",
+        "source": "大连高新区政府网站《瓦房店市征地区片村名表第7页》",
+        "url": "https://www.dlhitech.gov.cn/resources/news/newsConstantImages/20211026131334690.pdf#page=7",
+        "status": "已核原文",
+        "detail": "土城乡一栏将温家村与李大村、冯沟村等并列，表中没有各村的姓氏统计。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/ln-p3-dl-wfd-tcwjc.jpg",
@@ -253,47 +259,33 @@
     },
     "clusterGroup": "辽南辽东半岛温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "大连补强",
       "原碧流河乡行政村",
       "邮编库区划网双证",
       "辽南历史文化名镇",
       "黄海北岸"
     ],
-    "summary": "位于辽宁省大连市普兰店区城子坦街道（省级历史文化名镇，旧称城子疃）碧流河畔的传统温姓村落，原为碧流河乡下辖行政村“温家村”（1999年碧流河乡并入城子坦镇/街道）。邮编库（youbianku.com，邮编116224）、区划地名网（xzqh.org）与安居客现行乡村房源均明确收录其名。",
-    "introduction": "温家村坐落于大连市普兰店区最东端黄海北岸、碧流河入海口西侧的城子坦街道辖域。城子坦（古称城子疃）为清代民国辽南繁华商埠与省级历史文化名镇，清初以来大量山东登莱移民经黄海沿岸登陆普兰店、庄河一带开垦农田与盐滩。温家村历史上作为原碧流河乡正式建制行政村长期存续，1999年碧流河乡整体并入城子坦镇（今城子坦街道）后，其村名仍保留在邮政编码（116224）及现行民间自建房地名体系中，是普兰店区最具代表性的温姓实体村落。",
+    "summary": "原碧流河乡有温家村，1999年原乡并入城子坦镇。行政沿革与房源地址均未列该村各姓户数。",
+    "introduction": "邮编库（116224）与普兰店乡村自建房信息持续保留“城子坦温家村”实体地名。",
     "ancestralHall": {
       "hallName": "待考",
-      "shrineName": "待考",
-      "locationNote": "大连市普兰店区城子坦街道（原碧流河乡）温家村",
-      "description": "原碧流河乡温家村在并镇后地名犹存，村内温姓老户规模、渡海族谱与旧宅遗存待实地访查记录。"
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "清代渡海迁居辽南城子疃—碧流河口之温姓先民",
-      "branchId": "ln-guandong",
-      "branchName": "辽宁闯关东及辽东温氏支脉",
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "待查本地谱页",
       "generationPoem": [],
-      "generationPoemNote": "与上游庄河桂云花温家沟、盖州万福温家沟同属碧流河流域温氏，彼此宗支渊源待联访核谱。"
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "山东登州府、莱州府（黄海北岸水路闯关东登陆）",
-          "detail": "胶东温姓先民经城子疃古商埠与碧流河口登陆垦荒，建立温家村。",
-          "dynastyOrPeriod": "清代康乾至道光年间"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代",
-        "title": "碧流河下游形成温家村",
-        "detail": "山东渡海移民于城子疃东侧碧流河下游平原聚族建村，定名温家村。"
-      },
       {
         "period": "1999年",
         "title": "随原碧流河乡并入城子坦镇",
@@ -330,22 +322,22 @@
     ],
     "findings": [
       {
-        "item": "普兰店区城子坦街道（原碧流河乡）温家村双源核实",
+        "item": "村名区划",
         "source": "区划地名网（xzqh.org）",
         "status": "公开网页核证",
-        "detail": "确认温家村系原碧流河乡行政村、1999年并入城子坦镇（邮编116224），系普兰店区实证温姓村落。",
+        "detail": "原碧流河乡有温家村，1999年原乡并入城子坦镇。行政沿革与房源地址均未列该村各姓户数。",
         "url": "http://www.xzqh.org/html/show/ln/26838.html"
       },
       {
         "item": "并村后温家村现所属社区/行政村及温姓户数待实地核查",
         "source": "P3.7 辽宁专项组核查备注",
         "status": "待实地核查",
-        "detail": "需赴城子坦街道走访原碧流河乡温家村片区，核实温姓人口与渡海族谱。"
+        "detail": "需核对并乡后的村级沿革及居民分布。"
       }
     ],
     "auditGroup": "P3.7 逐县深挖 · 辽宁",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/ln-p3-dl-pld-cztwjc.jpg",
@@ -636,40 +628,34 @@
     },
     "clusterGroup": "东北关东温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "辽宁省",
       "大连市",
       "庄河市",
-      "胶辽闯关东",
       "建制行政村",
-      "三库互证",
-      "P4扫盲档案"
+      "三库互证"
     ],
-    "summary": "位于辽宁省大连市庄河市东部鞍子山乡，系国家统计局正式建制行政村（编码210283204205），获NBS、OSM与GeoNames三库互证。",
-    "introduction": "温楼村隶属辽宁省大连市庄河市鞍子山乡，国家统计局12位区划代码为210283204205，并在 OpenStreetMap（node/4803096307）与 GeoNames（11827397）中均有精确坐标标绘。庄河地处辽东半岛东南部黄海北岸，清代以来大量山东登莱胶东移民渡海登岸定居，方言属胶辽官话。温楼村为庄河市域内少有的冠“温”字正式建制行政村，与西侧桂云花满族乡温家沟屯遥相呼应，具体立村始祖及是否建有老楼宅院待进一步核查。",
+    "summary": "鞍子山乡温楼村据地名释义取名于温楼庙，庙名来历和村民姓氏尚待查证。",
+    "introduction": "核定辽宁省大连市庄河市鞍子山乡下辖正式建制村“温楼村”，国家统计局12位区划代码为 210283204205。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "庄河市鞍子山乡",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
-        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温楼村”为名的传统聚落，具体建村年代待查县志复核。"
-      },
       {
         "period": "当代",
         "title": "属辽宁省大连市庄河市鞍子山乡管辖范围，地理坐",
@@ -750,7 +736,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "ln-p4-dl-zh-wenjiatun",
@@ -901,38 +887,32 @@
     },
     "clusterGroup": "东北关东温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "辽宁省",
       "大连市",
-      "瓦房店市",
-      "胶辽闯关东",
-      "P4扫盲档案"
+      "瓦房店市"
     ],
-    "summary": "位于辽宁省大连市瓦房店市西部驼山乡渤海东岸丘陵带，与既有土城乡温家村、杨家满族乡温家屯分属不同乡镇。",
-    "introduction": "温家沟坐落于辽宁省大连市瓦房店市西境驼山乡郎屯、王屯一带，西临渤海辽东湾海岸。瓦房店古称复州，自明代复州卫设屯及清代山东移民渡海以来，境内温姓村落密布，除既有土城乡温家村及杨家满族乡吴沙村温家屯外，西境驼山乡此温家沟亦见录于 GeoNames 中国地名库（11478815），具体温氏族源与迁入年代待查《复县志》复核。",
+    "summary": "驼山乡温家沟见于地理索引。锡伯族调查提到的驼山乡居地为龙河村，另记杨家满族乡吴沙村温家屯。",
+    "introduction": "驼山乡温家沟见于地理索引。锡伯族调查提到的驼山乡居地为龙河村，另记杨家满族乡吴沙村温家屯。调查所记高力沟一支迁往龙河村。三处名称有别，不能把这条分迁路线接到温家沟。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "瓦房店市驼山乡",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
-        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
-      },
       {
         "period": "当代",
         "title": "属辽宁省大连市瓦房店市驼山乡管辖范围，地理坐",
@@ -971,6 +951,14 @@
         "summary": "条目为温家屯，不能代替温家沟村史。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
         "grade": "A"
+      },
+      {
+        "title": "新疆维吾尔自治区锡伯语言学会 · 辽宁温姓锡伯族调查",
+        "publisher": "新疆维吾尔自治区锡伯语言学会",
+        "summary": "驼山乡温家沟见于地理索引。锡伯族调查提到的驼山乡居地为龙河村，另记杨家满族乡吴沙村温家屯。调查所记高力沟一支迁往龙河村。三处名称有别，不能把这条分迁路线接到温家沟。",
+        "url": "https://xjxbyyxh.com/articles/show/1064",
+        "date": "未详",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -988,10 +976,17 @@
         "source": "国家地名信息库 · 温家屯（21028121222200000040）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=ed389af253ba43ed13fabae0e56cb9f1&year=0",
         "detail": "条目为温家屯，不能代替温家沟村史。不计作本村地名、居住或迁徙证据。"
+      },
+      {
+        "item": "同名地名辨析",
+        "status": "二手资料待核",
+        "source": "新疆维吾尔自治区锡伯语言学会 · 辽宁温姓锡伯族调查",
+        "detail": "驼山乡温家沟见于地理索引。锡伯族调查提到的驼山乡居地为龙河村，另记杨家满族乡吴沙村温家屯。调查所记高力沟一支迁往龙河村。三处名称有别，不能把这条分迁路线接到温家沟。",
+        "url": "https://xjxbyyxh.com/articles/show/1064"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "ln-p4-dl-wfd-wenbeigou",
@@ -1018,38 +1013,32 @@
     },
     "clusterGroup": "东北关东温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "辽宁省",
       "大连市",
-      "瓦房店市",
-      "胶辽闯关东",
-      "P4扫盲档案"
+      "瓦房店市"
     ],
-    "summary": "位于辽宁省大连市瓦房店市中部祝华街道曲店村附近丘陵沟谷，系GeoNames实录自然村屯。",
-    "introduction": "温北沟位于辽宁省大连市瓦房店市祝华街道曲店村、曲王线沿线浅山区，地处瓦房店城区东侧。该聚落见载于 GeoNames 中国地名数据库（11481113），与瓦房店西部驼山乡温家沟、北境杨家满族乡温家屯及南境土城乡温家村呈多点分布，印证辽南复州地区温姓聚落的深厚分布基础，具体村名来历与户族世系待核。",
+    "summary": "祝华街道一带的温北沟有地理坐标，村名中“温”字的来历待查。",
+    "introduction": "GeoNames 中国地名库（CN）收录居民点“温北沟”，坐标 (122.056, 39.678)，与瓦房店市祝华街道空间方位吻合。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "瓦房店市祝华街道",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
-        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温北沟”为名的传统聚落，具体建村年代待查县志复核。"
-      },
       {
         "period": "当代",
         "title": "属辽宁省大连市瓦房店市祝华街道管辖范围，地理",
@@ -1093,6 +1082,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   }
 ]

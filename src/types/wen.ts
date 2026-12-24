@@ -40,6 +40,7 @@ export interface MigrationNodeRef {
   derived?: boolean;
   findingItem?: string;
   targetFindingItem?: string;
+  ownerPlace?: string; // 片区合档时，仅用该路线对应的本地地名
   graphLabel?: string;
   place: string;
   dynastyOrPeriod?: string;

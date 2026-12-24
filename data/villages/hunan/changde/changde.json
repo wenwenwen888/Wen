@@ -267,29 +267,29 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "常德市",
       "澧县",
-      "湖广温氏",
       "湖南",
       "常德",
-      "澧阳平原边缘",
-      "P4扫村档案"
+      "澧阳平原边缘"
     ],
-    "summary": "常德市澧县乡村涉农企业“澧县温家岭农业发展有限公司”冠名印证的基层山岭聚落地名“温家岭”，具体所属乡镇与村组待核。",
-    "introduction": "澧县位于湖南省西北部常德市境、澧水下游澧阳平原及周边丘岗地带，历史农业底蕴深厚。公开政务与企业公示信息中出现“澧县温家岭农业发展有限公司”，反映澧县境内某丘岗乡村保留有以“温家岭”为名的传统山岭地名。因“温家岭”未列入澧县现行行政村标准名录，属于村级以下自然山岭或居民点称谓，故暂以线索级建档，其具体所属镇街及温姓居住现状待结合《澧县地名志》查实。",
+    "summary": "澧县一家农业发展公司以温家岭冠名。",
+    "introduction": "企业名称仅作查找地名的线索，尚缺乡镇或村组资料。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "澧县乡镇待考"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属常德澧县企业冠名印证的温家岭微观地名线索，宗族世系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -323,15 +323,15 @@
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
     "findings": [
       {
-        "item": "地名企业印证",
+        "item": "企业名称线索",
         "source": "地方政务信息网",
-        "status": "已核原文",
-        "detail": "公开信息载有“澧县温家岭农业发展有限公司”，印证常德澧县存在温家岭地名，具体村镇待核。",
+        "status": "地名待核",
+        "detail": "澧县一家农业发展公司以温家岭冠名。企业名称仅作查找地名的线索，尚缺乡镇或村组资料。",
         "url": "http://223.151.55.58:8087/webapp/enterpriseHealth/searchList.jsp?entname=&uniscid=&lerep=&enterpriseHealthList.offset=37130&enterpriseHealthList.desc=false"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-cd-wl-wuling-wenshi",

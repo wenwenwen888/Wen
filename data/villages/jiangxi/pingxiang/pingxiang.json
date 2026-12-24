@@ -150,68 +150,90 @@
       "precision": "town",
       "note": "定位至上栗县桐木镇枣木村片区"
     },
-    "clusterGroup": "赣北赣东赣西温氏群落",
+    "clusterGroup": "待考",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "湘赣合院大屋",
       "客赣交融",
       "自然村"
     ],
-    "summary": "萍乡市上栗县桐木镇枣木村下辖“温家大屋”自然村落，保留湘赣边界以宗族合院大屋命名的典型温姓聚居遗痕。",
-    "introduction": "温家大屋位于江西省萍乡市上栗县桐木镇枣木村境内，地处赣湘省界丘陵地带，邻近湖南浏阳。上栗县北部乡镇历史上受闽粤赣客属北迁及湘东移民交融影响，同姓宗族往往兴建大型合院式土木砖木民居聚族而居，称作“某家大屋”。枣木村温家大屋在萍乡地方地质灾害隐患排查与乡村基层名录中确有登记，是湘赣边温姓宗族大屋聚落的实体见证。",
+    "summary": "上栗县桐木镇枣木村因枣木桥得名。温家大屋是四组滑坡监测点的地名，尚不确定建筑用途和居民姓氏。",
+    "introduction": "村名来自枣木桥。2021年9月7日的避险报道记录了事发地点和受威胁人数，不能据此推算大屋的住户总数。",
     "ancestralHall": {
-      "hallName": "温家大屋祖厅",
-      "locationNote": "上栗县桐木镇枣木村温家大屋",
-      "description": "传统湘赣合院式宗族大屋聚落形态，兼具居住与祭祀堂屋功能。"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "",
+      "generationBase": "待考",
       "branchId": "",
-      "branchName": "上栗桐木枣木温氏",
+      "branchName": "本地房支待核",
       "generationPoem": [],
-      "generationPoemNote": "毗邻湘东浏阳客属区，具体开基世系待查族谱。"
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "赣南或闽粤赣边（待考）",
-          "detail": "温姓宗族迁居上栗桐木山区，建温家大屋聚族而居。",
-          "dynastyOrPeriod": "清代（待考）"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "当代",
-        "title": "载入上栗县桐木镇枣木村基层地名记录",
-        "detail": "地方公开隐患排查与村落信息明载桐木镇枣木村“温家大屋”自然村落。"
+        "period": "2021年9月7日",
+        "title": "温家大屋滑坡监测预警",
+        "detail": "报道记2021年9月7日桐木镇枣木村4组温家大屋滑坡监测预警。"
       }
     ],
     "newsAndSources": [
       {
         "title": "萍乡地方信息网：上栗县桐木镇枣木村温家大屋记录",
         "publisher": "萍乡地方信息网",
-        "summary": "记载上栗县桐木镇枣木村辖内自然村落“温家大屋”。",
+        "summary": "旧链接重定向，未能核实温家大屋是否为自然村。",
         "url": "http://www.pxsxsy.com/m/article.php?id=14606",
         "grade": "C"
+      },
+      {
+        "url": "https://px.jxnews.com.cn/system/2023/05/09/020058917.shtml",
+        "title": "上栗县自然资源和规划局“三防同治”打造地灾防范共同体",
+        "publisher": "大江网",
+        "date": "2023-05-09",
+        "summary": "报道记2021年9月7日桐木镇枣木村4组温家大屋滑坡监测预警。",
+        "grade": "B"
+      },
+      {
+        "title": "枣木村地名介绍",
+        "url": "https://wap.dm.ttdm.cn/jiangxi/shanglixian_tongmuzhen_zaomucun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "summary": "枣木村因枣木桥得名，1955年从周田分出，1984年改制为村委会。",
+        "grade": "B"
       }
     ],
     "findings": [
       {
         "item": "桐木镇枣木村温家大屋自然村核证",
         "source": "萍乡地方信息网",
-        "status": "公开网页核证",
+        "status": "原文待核",
         "url": "http://www.pxsxsy.com/m/article.php?id=14606",
-        "detail": "确认枣木村内存在“温家大屋”自然聚落名称。"
+        "detail": "旧链接重定向，未能核实温家大屋是否为自然村。"
+      },
+      {
+        "url": "https://px.jxnews.com.cn/system/2023/05/09/020058917.shtml",
+        "item": "村名区划",
+        "source": "大江网 · 上栗县自然资源和规划局“三防同治”打造地灾防范共同体",
+        "detail": "报道记2021年9月7日桐木镇枣木村4组温家大屋滑坡监测预警。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://wap.dm.ttdm.cn/jiangxi/shanglixian_tongmuzhen_zaomucun.html",
+        "source": "枣木村地名介绍",
+        "detail": "枣木村因枣木桥得名，1955年从周田分出，1984年改制为村委会。",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/jx-p3-px-sl-zaomu-wenjiadawu.jpg",

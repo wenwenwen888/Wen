@@ -315,35 +315,29 @@
       "河南省",
       "新乡市",
       "卫辉市",
-      "中原温氏",
       "新乡卫辉",
-      "明代洪门寺",
-      "汲郡温氏故里",
-      "P4重点村档"
+      "明代洪门寺"
     ],
-    "summary": "位于河南省新乡市卫辉市太公镇东南部。据地名志记载，明代该地建有洪门寺，寺设四门渐成四村总称“寺门”，因本村温姓居民较多而得名“温寺门村”。",
-    "introduction": "温寺门村隶属河南省新乡市卫辉市太公镇，坐落于太行山南麓古汲郡（卫辉）腹地，紧邻太公镇东南。据博雅地名网收录的卫辉市地名志详载：明代当地修建洪门寺，寺院开辟四座山门，日久环绕四门各成村落，统称“寺门”；其中本村因聚居温姓村民最多，遂正式定名为“温寺门村”。卫辉古称汲郡，为中华温氏历史上著名的“汲郡望族”所在，温寺门村正是卫辉乡土保存至今的典型温姓古村。",
+    "summary": "洪门寺四门外形成四村。地名资料记温寺门得名时居住在本村的温姓人家较多，未列当代分姓人数。",
+    "introduction": "地名释义把村名与洪门寺的四个出入口联系起来。村情页在现况段另举侯、王等姓，没有公布温姓户数。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "卫辉市太公镇"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "明代环洪门寺四门建村，因温姓族人居多得名温寺门村，地处古汲郡温氏望族文化圈。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明代",
-        "title": "洪门寺建成后四门渐成村落，本村因温姓聚居较多",
-        "detail": "洪门寺建成后四门渐成村落，本村因温姓聚居较多定名“温寺门村”。"
-      },
       {
         "period": "当代",
         "title": "现为新乡市卫辉市太公镇下辖行政村",
@@ -398,10 +392,17 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=bdcd3da14f91dff9613dc4c80dbd6b24&year=0",
         "detail": "明代此地建有洪门寺，寺有四个门，形成四个村落，总称寺门，该村温姓较多，故名。"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "博雅地名网",
+        "status": "已核原文",
+        "detail": "洪门寺四门外形成四村。地名资料记温寺门得名时居住在本村的温姓人家较多，未列当代分姓人数。",
+        "url": "http://www.tcmap.com.cn/henan/weihuishi_taigongquanzhen_wensimencun.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "ha-p4-xx-wh-jishui-jijun",

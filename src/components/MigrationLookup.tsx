@@ -89,7 +89,7 @@ export function MigrationLookup(props:Props) {
         const pair = peer && (row.direction==='from' ? withRoute(selectedIds,peer.id,v.id) : withRoute(selectedIds,v.id,peer.id));
         return <article key={row.id} className="min-w-0 break-words rounded-xl border border-borderc bg-surface p-4">
           <p className="text-xs text-ink-muted">{v.regionPath.slice(0,4).join(' · ')} · {ref.dynastyOrPeriod || '年代待考'}</p>
-          <h3 className="mt-2 font-serif text-base font-bold">{row.direction==='from'?ref.place:v.name} → {row.direction==='from'?v.name:ref.place}</h3>
+          <h3 className="mt-2 font-serif text-base font-bold">{row.direction==='from'?ref.place:(ref.ownerPlace || v.name)} → {row.direction==='from'?(ref.ownerPlace || v.name):ref.place}</h3>
           <p className="mt-2 text-xs leading-relaxed">{ref.ancestor?'迁徙人物 · '+ref.ancestor:'村档开基祖栏 · '+(v.lineage.founder || '待考')}</p>
           <RouteMaterial row={row}/>
           <div className="mt-3 space-y-1 border-t border-borderc pt-2 text-xs">

@@ -145,7 +145,7 @@
   },
   {
     "id": "ha-p4-kf-qx-wenjiatan",
-    "name": "杞县温家坛（清《河南通志》杞县温庄故址）",
+    "name": "杞县温家坛与温庄村（旧地名）",
     "aliases": [
       "温家坛",
       "杞县温庄村旧址"
@@ -168,29 +168,31 @@
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河南省",
       "开封市",
       "杞县",
-      "中原温氏",
       "开封杞县",
       "清代方志",
       "黄河故道",
       "P4扫村档案"
     ],
-    "summary": "见载于清代《河南通志》杞县水利河渠卷，明确记录开封府杞县旧黄河沟渠流经温庄村、温家坛一带，为开封杞县境内有确切官修方志可考的清代温姓聚落地名。",
-    "introduction": "杞县古属开封府，境内旧黄河与惠济河、小温河等水系纵横。据清代官修《河南通志》有关开封府杞县水利河渠及旧黄河沟渠地段记载，明确列有“温庄村”“温家坛”等沿渠村庄地名。虽因清末至民国黄河泛滥与区划变迁，现代杞县行政村名录中已不见同名行政村，但该方志实录与邻县民权、兰考仪封温氏在黄河故道沿线反复迁徙的历史高度吻合，为开封市杞县境内珍贵的清代温姓聚落历史档案。",
+    "summary": "《河南通志》记杞县水道经过温庄村、温家坛。两处旧地名分别保留，是否同址及当地居民姓氏待查。",
+    "introduction": "《河南通志》记杞县水道经过温庄村、温家坛。两处旧地名分别保留，是否同址及当地居民姓氏待查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "杞县城关镇一带（古旧黄河沟渠沿线）"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "见载于清代《河南通志》杞县水利沟渠沿线，系清代开封府杞县境内温姓古村聚落线索。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -247,11 +249,11 @@
         "item": "方志电子文本互证",
         "source": "中国哲学书电子化计划",
         "status": "已核原文",
-        "detail": "ctext《河南通志》收录杞县段温氏相关旧地名记录。",
+        "detail": "电子文本列水道沿线地名，未说明居民姓氏。",
         "url": "https://ctext.org/wiki.pl?if=gb&chapter=501269"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

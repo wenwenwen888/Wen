@@ -196,35 +196,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖北省",
       "咸宁市",
       "赤壁市",
-      "湖广温氏",
       "湖北",
       "咸宁",
       "赤壁",
       "自然湾组"
     ],
-    "summary": "咸宁市赤壁市中伙铺镇中伙村下辖自然湾组“山下温家”，紧邻前面田家与京广高铁沿线，中国移动基站数据与 GeoView 国际地理库交叉确证。",
-    "introduction": "山下温家位于湖北省咸宁市赤壁市东北部中伙铺镇中伙村，地处幕阜山北麓丘陵与陆水河谷交汇走廊，毗邻京广高铁及传统驿道重镇中伙铺。据中国移动湖北公司基站及地理站点数据与 GeoView（geoview.info）国际地理数据库双重实证，中伙铺镇中伙村下辖有“山下温家”自然村落，与相邻的“前面田家”依山并列。该自然湾是咸宁市继嘉鱼县官桥镇跑马岭村温家之外又一精准落地至行政村级的实体温姓湾落，其具体户数与迁入渊源待实地查证。",
+    "summary": "中伙铺镇中伙村山下温家见于站点公示和地理资料。",
+    "introduction": "两处资料可相互核对地名，仍需村志或房谱核对姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "赤壁市中伙铺镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属咸宁赤壁市中伙铺镇中伙村依山自然湾落，温氏具体迁入年代与房支待核。",
-      "generationPoem": [
-        "天守志儒进",
-        "朝国福洪成",
-        "克希美玉良田",
-        "润德明震远方"
-      ],
-      "generationPoemNote": "系中国家谱网收录咸宁市温氏通用字辈，赤壁山下温家是否同用待核"
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -271,10 +266,16 @@
         "status": "已核原文",
         "detail": "中国移动站点与 GeoView 国际地理库交叉确证咸宁赤壁市中伙铺镇中伙村下辖自然湾组“山下温家”。",
         "url": "https://www.10086.cn/uploadBaseDir/content/pdf/20241227/20241227172618165PW5.pdf"
+      },
+      {
+        "item": "区域派语参考",
+        "source": "旧档区域字辈摘录",
+        "status": "本村适用性待核",
+        "detail": "旧录派语“天守志儒进 朝国福洪成 克希美玉良田 润德明震远方”，未取得本村传承依据。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hb-p4-xn-cy-wenqianyue",

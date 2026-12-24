@@ -158,26 +158,25 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "高雄市",
       "旗山区",
       "中寮里",
-      "国家文化记忆库",
-      "P4扫盲档案"
+      "国家文化记忆库"
     ],
-    "summary": "位于高雄市旗山区中寮里的传统村落“温庄（un-tsng）”，获台湾国家文化记忆库《金蕉故乡的故事—溪洲老照片集》影像档案确载，系旗山溪洲片区具代表性之温姓庄头。",
-    "introduction": "温庄（台语读作un-tsng）位于台湾省高雄市旗山区中寮里辖内，地处楠梓仙溪中下游溪洲肥沃蕉乡平原。据台湾文化部“国家文化记忆库”收录之旗山中寮里老照片档案（典藏号334224，原刊于高雄市旗山区南新社区发展协会出版《金蕉故乡的故事—溪洲老照片集》第63页）明确记载：中寮里大鼓阵至屏东里港进香请火后，即返回里内传统聚落“温庄（un-tsng）”巡庄。该档案以翔实的口述与民俗影像实证了高雄旗山区中寮里传统温姓庄头的存在与香火社群记忆。",
+    "summary": "旗山中寮里的老照片说明提到大鼓阵回到温庄，照片可核地名，不能确定居民姓氏。",
+    "introduction": "旗山中寮里的老照片说明提到大鼓阵回到温庄，照片可核地名，不能确定居民姓氏。\n\n中寮121与原录中寮122均出自《金蕉故乡的故事》，两张照片同记温庄，只作地名证据。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "旗山区中寮里"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "高雄旗山溪洲中寮里传统聚落“温庄”，具体渡台先祖与族谱待实地核实。",
+      "branchName": "房支待考",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
@@ -208,6 +207,14 @@
         "summary": "国家文化记忆库：【中寮122】中寮里大鼓阵老照片（载旗山区中寮里温庄un-tsng）",
         "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=334224",
         "grade": "A"
+      },
+      {
+        "title": "中寮121 · 中寮里大鼓阵老照片",
+        "publisher": "国家文化记忆库",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=334223&indexCode=Culture_Object",
+        "date": "未详",
+        "summary": "中寮121与原录中寮122均出自《金蕉故乡的故事》，两张照片同记温庄，只作地名证据。",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -218,14 +225,21 @@
         "status": "已核原文",
         "detail": "老照片说明确载中寮里大鼓阵进香后回到里内“温庄（un-tsng）”。",
         "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=334224"
+      },
+      {
+        "item": "地名对读",
+        "source": "国家文化记忆库 · 中寮121 · 中寮里大鼓阵老照片",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=334223&indexCode=Culture_Object",
+        "status": "检索摘要待核",
+        "detail": "中寮121与原录中寮122均出自《金蕉故乡的故事》，两张照片同记温庄，只作地名证据。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "tw-p4-kh-lg-wanliulang",
-    "name": "高雄市六龟区太原堂温万六郎派下聚落",
+    "name": "高雄市六龟区太原堂温万六郎派下谱目",
     "aliases": [
       "高雄市六龜區溫氏",
       "六龜太原堂溫萬六郎派下"
@@ -248,39 +262,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "高雄市",
       "六龟区",
       "太原堂",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国74年《太原堂温氏历代始太高曾祖考妣之神位》抄录档，高雄六龟客庄聚居有始祖温万六郎派下太原堂温氏，延续十至十八世代。",
-    "introduction": "六龟区位于台湾省高雄市东北部荖浓溪谷地，紧邻美浓，是清末至日治时期六堆客家先民深入山林拓垦与樟脑农作的重镇。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0016618，美国犹他家谱学会编号1411165）所收民国74年（1985）由李小芳代抄之《太堂原（太原堂）温氏历代始太高曾祖考妣之神位》著录，高雄县六龟乡（今高雄市六龟区）保存有太原堂温氏祖牌世系，尊温万六郎为始祖，录存第10至18世代昭穆，为高屏溪上游六龟客庄温氏扎根的珍贵神位谱档。",
+    "summary": "六龟乡神位抄录档列太原堂与温万六郎，堂号不等于当地有同名祠堂。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0016618载始祖温万六郎，10~18世代，包含地区高雄县六龟乡。\n\n六龟乡神位抄录档列太原堂与温万六郎，堂号不等于当地有同名祠堂。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "六龟太原堂温氏历代祖考妣神位（家堂公厅）",
-      "locationNote": "六龟区六龟区",
-      "description": "民国74年（1985）抄录；祖牌世系入藏国图微缩片；原件标题题“太堂原温氏历代始太高曾祖考妣之神位”（系太原堂笔误）。"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温万六郎（谱记10至18世代）",
+      "founder": "谱目人物：温万六郎（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "高雄六龟荖浓溪谷地太原堂温万六郎派下客家温氏支脉。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东客属地区（具体县份待核）",
-          "dynastyOrPeriod": "清末至日治时期（待核）",
-          "detail": "高雄六龟荖浓溪谷地太原堂温万六郎派下客家温氏支脉。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -311,19 +316,26 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "六龟太原堂祖牌谱档核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0016618载始祖温万六郎，10~18世代，包含地区高雄县六龟乡。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=de692458d51740aca222554ce24ae5c2fDI3NjY50.dEEi1V3Plshk4Bou4WpOY0H1ixYN7Dd7aXlULBH8kSU_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=de692458d51740aca222554ce24ae5c2fDI3NjY50.dEEi1V3Plshk4Bou4WpOY0H1ixYN7Dd7aXlULBH8kSU_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00513006_10，微缩片编号 1411165，世代栏原录“10~18世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-kh-mn-caiwen",
-    "name": "高雄市美浓区镇平温彩文公派下聚落",
+    "name": "高雄市美浓区镇平温彩文公派下谱目",
     "aliases": [
       "高雄市美濃區溫彩文公派下",
       "美濃鎮平溫氏"
@@ -346,37 +358,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "高雄市",
       "美浓区",
       "镇平温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国73年《本家温姓在台始祖彩文公传下后裔系列芳名录》，原籍广东嘉应州镇平县十五世祖温南候、在台始祖温彩文公派下世居美浓，传至二十三世。",
-    "introduction": "美浓区为南台湾六堆右堆核心客庄，除九芎林温氏外，尚有多个由嘉应州镇平、松源迁入的独立温氏派下。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0017446，美国犹他家谱学会编号1418712）收录之民国73年（1984）《本家温姓在台始祖彩文公传下后裔系列芳名录》（温廷辉藏铅印本）著录，本支原籍广东省嘉应州镇平县（今蕉岭县），尊15世祖温南候与在台始祖温彩文公，自15世传衍至23世，是美浓客庄具清晰原籍与九代连贯芳名录的镇平温氏支派。",
+    "summary": "美浓温彩文派芳名录涉及嘉应州镇平，需核本支在美浓的具体落脚地。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0017446明载始祖温南候（15世）、在台始祖彩文公，原籍广东嘉应州镇平县，15~23世代，高雄县美浓镇。\n\n美浓温彩文派芳名录涉及嘉应州镇平，需核本支在美浓的具体落脚地。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "美浓区美浓区"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温南候（15世祖）、温彩文（在台始祖）",
+      "founder": "谱目人物：温南候（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "广东镇平县迁居高雄美浓之温彩文公派下，与九芎林支、松源温佑俊支并立于美浓客庄。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省嘉应州镇平县（今梅州市蕉岭县）",
-          "dynastyOrPeriod": "清代（15世传至23世）",
-          "detail": "广东镇平县迁居高雄美浓之温彩文公派下，与九芎林支、松源温佑俊支并立于美浓客庄。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -414,19 +419,26 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "美浓温彩文公派芳名录核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0017446明载始祖温南候（15世）、在台始祖彩文公，原籍广东嘉应州镇平县，15~23世代，高雄县美浓镇。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=229ff5921d8248bdb6a2bc127f245d51fDI4NDk30.hBhZuCf4SIbzDJd_GFpNcXBgBS8ucXXwOiQT1hjcZog_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=229ff5921d8248bdb6a2bc127f245d51fDI4NDk30.hBhZuCf4SIbzDJd_GFpNcXBgBS8ucXXwOiQT1hjcZog_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00513053_18，微缩片编号 1418712，世代栏原录“15~23世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-kh-mn-youjun",
-    "name": "高雄市美浓区松源堡温佑俊公派下聚落",
+    "name": "高雄市美浓区松源堡温佑俊公派下谱目",
     "aliases": [
       "高雄市美濃區溫佑俊公派下",
       "美濃松源溫氏"
@@ -449,37 +461,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "高雄市",
       "美浓区",
       "松源温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国73年《来台祖温佑俊传下代子孙昌隆世代书香万古流芳族谱》，广东嘉应州松原堡十八世温佑俊渡台落籍美浓，传至二十三世。",
-    "introduction": "除镇平县支脉外，高雄美浓亦聚居着源自广东梅县松源堡的温氏家族。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0017472，美国犹他家谱学会编号1418713）及温庚荣藏抄本著录，《来台祖温佑俊传下代子孙昌隆世代书香万古流芳族谱》详载本支原籍广东省嘉应州松原堡携岗下由元乡，以第18世祖温佑俊为来台开基祖，于高雄美浓繁衍第18至23世代，清晰保存了梅州松源横岗下温氏南迁高屏右堆美浓的谱系实证。",
+    "summary": "美浓温佑俊谱目记录松原堡原籍，原籍地与来台后落脚的村里需分辨。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0017472明载18世祖温佑俊，原籍广东嘉应州松原堡携岗下由元乡，18~23世代，高雄县美浓镇。\n\n美浓温佑俊谱目记录松原堡原籍，原籍地与来台后落脚的村里需分辨。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "美浓区美浓区"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温佑俊（18世来台祖）",
+      "founder": "谱目人物：温佑俊（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "广东梅县松源堡迁台美浓支脉，尊18世温佑俊为来台祖，民国间由温庚荣藏谱传世。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省嘉应州松原堡携岗下由元乡（今梅县区松源镇）",
-          "dynastyOrPeriod": "清代（18世传至23世）",
-          "detail": "广东梅县松源堡迁台美浓支脉，尊18世温佑俊为来台祖，民国间由温庚荣藏谱传世。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -510,15 +515,22 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "美浓温佑俊公族谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0017472明载18世祖温佑俊，原籍广东嘉应州松原堡携岗下由元乡，18~23世代，高雄县美浓镇。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=4a97f6e35c344676bb3bcb94cdded53afDI4NTIz0.3slp6XthVBe88nASmt6SLJ6hqVyRH4Xw5NA_6detpKI_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=4a97f6e35c344676bb3bcb94cdded53afDI4NTIz0.3slp6XthVBe88nASmt6SLJ6hqVyRH4Xw5NA_6detpKI_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00513054_12，微缩片编号 1418713，世代栏原录“18~23世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-kh-qz-yamuliao",

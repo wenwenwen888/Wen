@@ -24,30 +24,43 @@
     },
     "clusterGroup": "苏北黄淮温庄聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "徐州市",
       "丰县",
       "标准行政村"
     ],
-    "summary": "首羡镇温庄村与山东金乡、鱼台相邻，行政村内另有一个同名自然村。",
-    "introduction": "首羡镇温庄村与山东金乡、鱼台相邻，行政村内另有一个同名自然村。\n\n2018年村情列袁堂、温庄、周庄、陈楼、王楼五处，全村人口3307人。该数涵盖所有姓氏，不能用来估算温姓人口。",
+    "summary": "地名资料记载，清康熙年间温姓先祖在这里置产建村。1962年从张集大队分出后，新大队以驻地温庄命名，1983年改设温庄村委会。",
+    "introduction": "地名资料记载，清康熙年间温姓先祖在这里置产建村。1962年从张集大队分出后，新大队以驻地温庄命名，1983年改设温庄村委会。\n\n首羡镇政务服务网列温庄、袁堂、周庄、陈楼和王楼五个自然村。温庄的建村记述不能推及其余四村，今天各村的姓氏分布仍待调查。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "branchId": "",
       "branchName": "待考",
       "generationNumber": null,
-      "generationPoem": []
+      "generationPoem": [],
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
+      {
+        "period": "清康熙年间",
+        "title": "温庄得名",
+        "detail": "地名资料记载，清康熙年间温姓先祖在这里置产建村。"
+      },
+      {
+        "period": "1962年、1983年",
+        "title": "大队与村委会沿革",
+        "detail": "1962年从张集大队分出后，新大队以驻地温庄命名，1983年改设温庄村委会。"
+      },
       {
         "period": "2018年",
         "title": "镇政务服务网刊载村情",
@@ -98,6 +111,22 @@
         "url": "https://fxsxz.jszwfw.gov.cn/art/2018/8/16/art_160454_20262.html",
         "summary": "温庄自然村是首羡镇温庄行政村下辖五个自然村之一。",
         "grade": "A"
+      },
+      {
+        "title": "首羡镇温庄村地名由来与历史沿革",
+        "url": "https://wap.dm.ttdm.cn/jiangsu/fengxian_shouxianzhen_wenzhuangcun.html",
+        "summary": "地名资料记载，清康熙年间温姓先祖在这里置产建村。1962年从张集大队分出后，新大队以驻地温庄命名，1983年改设温庄村委会。",
+        "grade": "B",
+        "date": "未详",
+        "publisher": "拓天达梦说地名"
+      },
+      {
+        "title": "首羡镇葛庄村村情",
+        "url": "https://fxsxz.jszwfw.gov.cn/art/2018/8/15/art_160454_19505.html",
+        "summary": "葛庄村西靠温庄村。",
+        "grade": "A",
+        "date": "2018",
+        "publisher": "首羡镇政务服务网"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -136,6 +165,20 @@
         "status": "已核原文",
         "source": "首羡镇政务服务网《温庄村辖区简介》",
         "detail": "温庄自然村是首羡镇温庄行政村下辖五个自然村之一。"
+      },
+      {
+        "item": "温姓建村",
+        "source": "拓天达梦说地名 · 首羡镇温庄村地名由来与历史沿革",
+        "url": "https://wap.dm.ttdm.cn/jiangsu/fengxian_shouxianzhen_wenzhuangcun.html",
+        "status": "已核原文",
+        "detail": "地名资料记载，清康熙年间温姓先祖在这里置产建村。1962年从张集大队分出后，新大队以驻地温庄命名，1983年改设温庄村委会。"
+      },
+      {
+        "item": "邻村方位",
+        "source": "首羡镇政务服务网 · 首羡镇葛庄村村情",
+        "url": "https://fxsxz.jszwfw.gov.cn/art/2018/8/15/art_160454_19505.html",
+        "status": "已核原文",
+        "detail": "葛庄村西靠温庄村。"
       }
     ],
     "verificationStatus": "verified",
@@ -163,24 +206,27 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "丰县",
       "欢口镇",
       "自然村"
     ],
-    "summary": "欢口镇邓庄村下辖温寨等四个自然村。",
-    "introduction": "欢口镇邓庄村下辖温寨等四个自然村。\n\n中国江苏网引地方族谱，将温寨温氏列在元代迁徐的姓氏中。地名库则把立寨得名记在明熹宗年间。两条材料分别涉及迁入徐州和在此立寨，原谱未核，不能确定是同一代人。",
+    "summary": "欢口镇邓庄村下辖温寨，地名库记温姓先人在此立寨。",
+    "introduction": "欢口镇政务服务网将邓庄、温寨、青年连、邓刘庄列为四个自然村。中国江苏网引谱记温寨温氏元代迁徐，地名库把立寨得名记在明熹宗年间。迁入徐州和本地立寨可分属不同时期，尚缺连续谱页。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "branchId": "",
       "branchName": "待考",
       "generationNumber": null,
-      "generationPoem": []
+      "generationPoem": [],
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -278,7 +324,7 @@
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=a8e9042b6b7f373068aae3fa19cb4749&year=0",
-        "detail": "以温姓先祖在此占产立寨，故名温寨村。"
+        "detail": "地名资料记温姓先人在此占产立寨，形成温寨聚落，是本地温姓早期定居的记载。"
       },
       {
         "item": "迁徙史转引",
@@ -448,7 +494,7 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "徐州沛县",
       "安国镇",
@@ -456,21 +502,21 @@
       "自然村",
       "中原官话徐淮片"
     ],
-    "summary": "徐州市沛县安国镇灌婴社区下辖自然村（与梁庙、苇元、任满庄、辛庄并列），获博雅地名网明确收录，填补沛县温氏自然村落档案空白。",
-    "introduction": "灌婴·温庄位于江苏省徐州市沛县西南部安国镇灌婴社区境内。安国镇相传为汉代开国名将灌婴故里，旧有灌婴寺，今设灌婴社区。据博雅地名网村情资料载明，灌婴社区下辖梁庙、温庄、苇元、任满庄、辛庄等多个自然村。温庄地处丰沛交界平原，距丰县温姓聚落带甚近，反映出黄淮丰沛地区温氏村落连片分布的区域特征。",
+    "summary": "安国镇灌婴社区地名资料列有温庄。",
+    "introduction": "温庄与梁庙、苇元、任满庄等地同列。现有名录没有交代立庄者和居民姓氏，与大屯温庄的关系待考。",
     "ancestralHall": {
-      "hallName": "待核（未见公开宗祠著录）",
-      "locationNote": "徐州市沛县安国镇灌婴社区温庄自然村",
-      "description": "暂未见宗祠或私家家谱公开文献记载，待田野采录。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "徐州沛县温氏",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待实地访查核录。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -505,12 +551,12 @@
         "source": "博雅地名网",
         "status": "公开网页核证",
         "url": "http://wap.tcmap.com.cn/jiangsu/peixian_anguozhen_guanyingshequ.html",
-        "detail": "确认灌婴社区下辖温庄自然村，补齐沛县温姓村落记录。"
+        "detail": "安国镇灌婴社区地名资料列有温庄。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-xz-px-anguowenzhuang.jpg",
@@ -647,28 +693,28 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "徐州沛县",
       "大屯街道",
       "清代联防旧庄",
       "中原官话徐淮片"
     ],
-    "summary": "徐州市沛县大屯街道（原大屯镇）境内历史自然村，见于清代大屯魏家营联防村落及地方族谱文献记载（与叶庄、李庙并列），因近代矿区发展与撤镇设街导致现行自然村存续形态待踏查，按partial分级。",
-    "introduction": "大屯·温庄位于江苏省徐州市沛县北部大屯街道（原为大屯镇，2014年经江苏省政府批复撤镇设街道）境内、微山湖西滨片区。据族谱录收录之沛县大屯魏家营地方志与族谱文献记载，清代大屯所属魏家营寨主统辖及毗邻的联防自然庄包括「温庄、叶庄、李庙」等村落，足证清代沛北湖滨一带即有温姓聚居成庄。随着近现代大屯煤电矿区开发及城镇化推进，该旧庄现今归属或搬迁去向尚待核查《沛县地名志》，故本档案实事求是定级为partial。",
+    "summary": "沛县大屯片区旧有温庄，见于魏家营联防资料。",
+    "introduction": "温庄与叶庄、李庙并列，今址与矿区发展后的村落变动仍需查核。另有安国镇同名地点，两处分别留档。",
     "ancestralHall": {
-      "hallName": "待核（历史旧庄未见宗祠著录）",
-      "locationNote": "徐州市沛县大屯街道（原大屯镇魏家营片区）",
-      "description": "清代文献见载温庄为大屯魏家营联防自然村之一，具体祠堂遗存待核。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "generationBase": "清代已见于沛县大屯联防庄落记录",
       "branchId": "",
-      "branchName": "徐州沛县温氏",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待查阅沛北地方志及矿区搬迁村档。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -713,7 +759,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-xz-px-datunwenzhuang.jpg",
@@ -879,7 +925,7 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "温庄分迁",
       "400年村史",
@@ -887,47 +933,36 @@
       "徐州铜山",
       "中原官话徐淮片"
     ],
-    "summary": "徐州市铜山区房村镇温刘村下辖自然村，据我苏网与江苏人文地名志记载，系400多年前由房村镇温庄自然村分迁一户至刘土井西侧定居繁衍而成，是江苏境内清晰记录镇内二次分庄迁徙史的罕见温氏自然村。",
-    "introduction": "温刘·西温家坐落于江苏省徐州市铜山区房村镇温刘村境内，位于同村刘土井自然村西侧。据我苏网及江苏地方人文地名记载，大约400多年前（约当明代晚期至清代初期），原房村镇温庄自然村有一户温姓人家向西分迁，定居于刘土井西侧垦荒立户，历经十余代繁衍逐渐成庄，因方位与姓氏得名「西温家」。后世基层行政建制中，西温家与相邻刘土井等自然村合置「温刘村」，保留了完整的温氏母村（温庄）—子村（西温家）微观迁徙链条。",
+    "summary": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。",
+    "introduction": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。",
     "ancestralHall": {
-      "hallName": "待核（房村温庄分迁子支）",
-      "locationNote": "徐州市铜山区房村镇温刘村西温家自然村",
-      "description": "系温庄分迁之温姓子村，待实地访谈核查分迁始祖名讳及是否与温庄合修族谱。"
+      "hallName": "待考",
+      "locationNote": "待核",
+      "description": "待查祠额、碑记和奉祀对象。"
     },
     "lineage": {
-      "founder": "待考（约400多年前自温庄分迁之温姓始迁户）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "明末清初（约400多年前分迁立庄）",
-      "branchId": "branch-js-p3-tongshan-fangcun",
-      "branchName": "徐州铜山房村黄河故道温氏支脉",
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "房支待考",
       "generationPoem": [],
-      "generationPoemNote": "待田野采录。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "徐州市铜山区房村镇窦家村·温庄",
-          "detail": "原温庄自然村分迁出一户温姓人家，定居刘土井西侧，繁衍形成「西温家」自然村。",
-          "dynastyOrPeriod": "明末清初（约400多年前）"
-        }
-      ],
-      "to": []
+      "to": [],
+      "from": []
     },
     "timeline": [
       {
-        "period": "明末清初（约400多年前）",
-        "title": "自温庄分迁至刘土井西侧立庄",
-        "detail": "温姓一户从温庄迁居刘土井西侧，逐步发展为「西温家」自然村。"
+        "period": "年代待核",
+        "title": "地名与来源辨析",
+        "detail": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。"
       },
       {
         "period": "现当代",
         "title": "与刘土井合称温刘行政村",
         "detail": "西温家作为温刘村核心自然村之一，成为「温刘村」村名中「温」字的直接来源。"
-      },
-      {
-        "period": "明末清初（约400多年前）",
-        "title": "温庄一户温姓西迁刘土井西侧开基「西温家」",
-        "detail": "自本镇母村温庄分枝西迁至刘土井西侧定居，繁衍成「西温家」自然村，后与刘姓聚落合建房村镇温刘行政村。"
       },
       {
         "period": "2024—2025年",
@@ -939,7 +974,7 @@
       {
         "title": "我苏网·徐州铜山房村镇温刘村西温家400余年分迁村史记载",
         "publisher": "我苏网",
-        "summary": "明确记载西温家约400多年前由温庄自然村分迁出一户定居于刘土井西侧形成，现隶属温刘村。",
+        "summary": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。",
         "url": "http://www.ourjiangsu.com/a/20190321/1553135554678.shtml",
         "grade": "A"
       },
@@ -954,7 +989,7 @@
         "title": "房村镇西温家：约400年前由温庄西迁刘土井而成村",
         "publisher": "我苏网",
         "date": "2019-03-21",
-        "summary": "官方地名考证实西温家为房村温庄温氏析居子村落，理清房村温庄—西温家—温刘村演变链。",
+        "summary": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。",
         "url": "https://www.ourjiangsu.com/a/20190321/1553135554678.shtml",
         "grade": "A"
       },
@@ -969,17 +1004,17 @@
     ],
     "findings": [
       {
-        "item": "西温家自温庄分迁400余年历史核证",
+        "item": "地名故事",
         "source": "我苏网",
         "status": "公开网页核证",
         "url": "http://www.ourjiangsu.com/a/20190321/1553135554678.shtml",
-        "detail": "确认西温家系房村镇温庄400余年前分迁出的一支温姓自然村，并直接促成温刘行政村得名。"
+        "detail": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。"
       },
       {
-        "item": "迁徙",
+        "item": "地名故事",
         "source": "我苏网《徐州铜山房村地名考：西温家由温庄分迁实录》",
         "status": "已核原文",
-        "detail": "清晰记述西温家系约400多年前由当地温庄自然村分迁一户至刘土井西侧定居繁衍而成，构成房村温氏母子村分迁铁证。",
+        "detail": "房村镇温刘村的西温家位于刘土井西侧。地名故事记一户从温庄迁来，未写明这户人家的姓氏。",
         "url": "https://www.ourjiangsu.com/a/20190321/1553135554678.shtml"
       },
       {
@@ -992,7 +1027,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-xz-ts-xiwenjia.jpg",
@@ -1025,55 +1060,43 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "黄河故道起点",
       "温庄闸",
-      "房村温氏母村",
       "徐州铜山",
       "中原官话徐淮片"
     ],
-    "summary": "徐州市铜山区房村镇窦家村下辖温庄自然村（邮编221115），坐落废黄河（黄河故道）沿岸，境旁建有骨干水利枢纽「温庄闸」，系徐州黄河故道生态富民廊道西起点，亦是西温家400多年前分迁之母村。",
-    "introduction": "窦家·温庄位于江苏省徐州市铜山区房村镇东部、铜山区与睢宁县交界的废黄河（黄河故道）沿岸，行政隶属房村镇窦家村，邮政编码221115。该村作为房村镇温姓最早立足的母村，400多年前曾分迁一户至刘土井西侧形成今温刘村西温家。村旁废黄河干流建有重要水利控制工程「温庄闸」（见于淮河水利委员会巡查与流域工程资料），徐州市规划的黄河故道生态富民廊道亦明确界定「西起铜山区温庄，东至宿迁市宿豫区朱海」，使温庄成为徐睢交界黄河故道沿线最具地理标识性的温姓村落。",
+    "summary": "房村镇窦家村温庄位于黄河故道沿线，附近有温庄闸。当地地名故事记一户从温庄迁往刘土井西侧，未写明姓氏。",
+    "introduction": "房村镇窦家村温庄位于黄河故道沿线，附近有温庄闸。当地地名故事记一户从温庄迁往刘土井西侧，未写明姓氏。",
     "ancestralHall": {
-      "hallName": "待核（房村黄河故道温氏母村）",
-      "locationNote": "徐州市铜山区房村镇窦家村温庄及废黄河温庄闸旁",
-      "description": "作为分迁出西温家的400年母村，村落与黄河故道治水史紧密相连，宗祠与老谱待实地访查。"
+      "hallName": "待考",
+      "locationNote": "待核",
+      "description": "待查祠额、碑记和奉祀对象。"
     },
     "lineage": {
-      "founder": "待考（明代已定居房村温庄）",
+      "founder": "待考",
       "generationNumber": null,
-      "generationBase": "明代晚期以前立庄",
-      "branchId": "branch-js-p3-tongshan-fangcun",
-      "branchName": "徐州铜山房村黄河故道温氏支脉",
+      "generationBase": "待考",
+      "branchId": "",
+      "branchName": "房支待考",
       "generationPoem": [],
-      "generationPoemNote": "待实地采录。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [],
-      "to": [
-        {
-          "place": "徐州市铜山区房村镇温刘村·西温家",
-          "detail": "由温庄分迁一户至刘土井西侧定居，繁衍成为今温刘村西温家自然村。",
-          "dynastyOrPeriod": "明末清初（约400多年前）"
-        }
-      ]
+      "to": [],
+      "from": []
     },
     "timeline": [
       {
-        "period": "明代晚期以前",
-        "title": "黄河故道沿线形成温庄",
-        "detail": "温姓族人于今房村镇窦家村温庄一带立庄定居，并约于400多年前分迁出西温家。"
+        "period": "年代待核",
+        "title": "地名与来源辨析",
+        "detail": "房村镇窦家村温庄位于黄河故道沿线，附近有温庄闸。当地地名故事记一户从温庄迁往刘土井西侧，未写明姓氏。"
       },
       {
         "period": "当代",
         "title": "建成温庄闸并成为黄河故道廊道西起点",
         "detail": "废黄河设「温庄闸」，徐州黄河故道生态富民廊道以铜山区温庄为西端起点。"
-      },
-      {
-        "period": "明代（约400多年前）",
-        "title": "温氏先祖定居徐州铜山房村镇温庄，后分迁西温家",
-        "detail": "据江苏地名志考证，距今约400多年前房村镇温庄自然村已有温氏聚族定居，其中一户西迁刘土井西侧析居成「西温家」，为房村黄河故道温氏母村。"
       },
       {
         "period": "现代",
@@ -1107,7 +1130,7 @@
         "title": "徐州铜山房村地名掌故：明代温庄与西温家400年分迁脉络",
         "publisher": "我苏网",
         "date": "2019-03-21",
-        "summary": "江苏广电官方平台披露铜山房村镇温庄400余年定居及向西分迁刘土井形成西温家之详实村史。",
+        "summary": "房村镇窦家村温庄位于黄河故道沿线，附近有温庄闸。当地地名故事记一户从温庄迁往刘土井西侧，未写明姓氏。",
         "url": "https://www.ourjiangsu.com/a/20190321/1553135554678.shtml",
         "grade": "A"
       },
@@ -1115,7 +1138,7 @@
         "title": "徐州市铜山区房村镇建制与窦家村、温刘村区划",
         "publisher": "维基百科",
         "date": "2026-01-01",
-        "summary": "载录铜山区房村镇现行行政村区划，涵盖窦家与温刘温氏聚落片区。",
+        "summary": "房村镇窦家村温庄位于黄河故道沿线，附近有温庄闸。当地地名故事记一户从温庄迁往刘土井西侧，未写明姓氏。",
         "url": "https://zh.wikipedia.org/zh-tw/%E6%88%BF%E6%9D%91%E9%95%87_(%E5%BE%90%E5%B7%9E%E5%B8%82)",
         "grade": "B"
       },
@@ -1137,10 +1160,10 @@
         "detail": "邮编库、官媒廊道规划与淮委水利文件三重确证铜山区房村镇温庄及温庄闸实体存在。"
       },
       {
-        "item": "迁徙",
+        "item": "地名故事",
         "source": "我苏网（江苏广电总台）《徐州铜山房村地名志：温庄与西温家分迁考》",
         "status": "已核原文",
-        "detail": "江苏省官方媒体引录铜山房村地名志，明确记载约400多年前房村温庄已成温氏母村，后有一户温姓由此分迁刘土井西侧形成西温家。",
+        "detail": "房村镇窦家村温庄位于黄河故道沿线，附近有温庄闸。当地地名故事记一户从温庄迁往刘土井西侧，未写明姓氏。",
         "url": "https://www.ourjiangsu.com/a/20190321/1553135554678.shtml"
       },
       {
@@ -1618,7 +1641,7 @@
   },
   {
     "id": "js-p4-xz-sn-wenbai",
-    "name": "徐州市睢宁县观音镇（原双沟镇）温白村",
+    "name": "徐州市睢宁县双沟镇温白村（旧村名）",
     "aliases": [
       "双沟温白村",
       "温白村"
@@ -1627,45 +1650,42 @@
       "江苏省",
       "徐州市",
       "睢宁县",
-      "观音镇",
+      "双沟镇",
       "温白村"
     ],
     "city": "徐州市",
     "district": "睢宁县",
-    "town": "观音镇",
+    "town": "双沟镇",
     "coordinates": {
       "lng": 117.648,
       "lat": 34.041,
       "precision": "town",
-      "note": "睢宁县观音镇（原双沟镇）G2513淮徐高速沿线参考坐标"
+      "note": "双沟镇高速公路沿线参考坐标，旧村址待核。"
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "徐州市",
       "睢宁县",
-      "苏皖温氏",
       "江苏",
-      "睢宁破零",
-      "徐州",
-      "双姓合村"
+      "徐州"
     ],
-    "summary": "江苏省徐州市睢宁县观音镇（原双沟镇）境内自然村，地处G2513淮徐高速沿线，见载于中国电信江苏基站电磁环境监测公示档案，系睢宁县首次建档的温姓相关村落。",
-    "introduction": "温白村位于江苏省徐州市睢宁县西北部观音镇（原双沟镇，后经区划调整更名观音镇）境内，紧邻G2513淮徐高速公路走廊。在中国电信江苏分公司公开的通信基站电磁辐射环境监测公示文件中，明确登记有“睢宁县_温白村_宏站型”及对应5G基站监测点，标明其位于“江苏省徐州市睢宁县双沟镇G2513淮徐高速”附近。村名采用淮海平原典型的“温、白”双姓合称格局，与皖北阜南温白村命名方式如出一辙，填补了徐州睢宁县温氏村落档案的空白。",
+    "summary": "睢宁县双沟镇旧行政村名录和基站监测材料均列有温白村。",
+    "introduction": "1996年双沟镇行政村名录列有温白。基站监测资料使用温白村站名，现行镇名可查双沟镇政务服务网。旧村今属和名称由来待核，不能直接拆作温、白两姓。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "睢宁县观音镇",
-      "description": "待核；暂无公开宗祠建制记录，待结合睢宁地方地名志核实。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "淮海平原典型温、白合居自然村落，衔接徐州铜山房村温刘村、温庄闸至宿迁运河沿线温氏分布带。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核睢宁观音镇温姓支脉字辈。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -1673,20 +1693,15 @@
     },
     "timeline": [
       {
-        "period": "清代至近现代",
-        "title": "形成睢宁西北双沟片区“温白村”双姓自然聚落",
-        "detail": "形成睢宁西北双沟片区“温白村”双姓自然聚落。"
-      },
-      {
-        "period": "当代",
-        "title": "原双沟镇区划更名为观音镇，中国电信江苏公司基",
-        "detail": "原双沟镇区划更名为观音镇，中国电信江苏公司基站监测公示文档登记“睢宁县_温白村_宏站型”。"
+        "period": "1996年",
+        "title": "双沟镇行政村名录",
+        "detail": "温白列于双沟镇当年所辖行政村中。"
       }
     ],
     "images": [
       {
         "url": "/images/ai/villages/js-p4-xz-sn-wenbai.jpg",
-        "caption": "徐州市睢宁县观音镇（原双沟镇）温白村风貌示意（AI 写实，非现场实拍）",
+        "caption": "徐州市睢宁县双沟镇温白村风貌示意（AI 写实，非现场实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.3 重点村独立配图）"
       }
@@ -1701,11 +1716,27 @@
         "grade": "A"
       },
       {
-        "title": "睢宁县观音镇（原双沟镇）行政区划沿革条目",
+        "title": "观音镇（睢宁县）旧区划条目",
         "publisher": "维基百科",
         "date": "2024",
-        "summary": "睢宁县观音镇（原双沟镇）行政区划沿革条目",
+        "summary": "旧引条目涉及观音镇，不能据此认定现行镇名。",
         "url": "https://zh.wikipedia.org/zh-tw/%E8%A7%82%E9%9F%B3%E9%95%87_(%E7%9D%A2%E5%AE%81%E5%8E%BF)",
+        "grade": "C"
+      },
+      {
+        "title": "睢宁县双沟镇沿革",
+        "publisher": "行政区划网",
+        "date": "未详",
+        "url": "https://xzqh.org/html/show/js/5668.html",
+        "summary": "1996年行政村名录列温白。",
+        "grade": "B"
+      },
+      {
+        "title": "睢宁县双沟镇政务服务网",
+        "publisher": "江苏政务服务网",
+        "date": "未详",
+        "url": "https://snxsgz.jszwfw.gov.cn/index.html",
+        "summary": "镇级服务门户使用双沟镇名称，观音机场位于镇内。",
         "grade": "A"
       }
     ],
@@ -1721,13 +1752,27 @@
       {
         "item": "乡镇沿革核对",
         "source": "维基百科",
-        "status": "已核原文",
-        "detail": "确认睢宁县原双沟镇已调整更名为观音镇。",
+        "status": "旧区划待核",
+        "detail": "旧引条目涉及观音镇，不能据此认定现行镇名。",
         "url": "https://zh.wikipedia.org/zh-tw/%E8%A7%82%E9%9F%B3%E9%95%87_(%E7%9D%A2%E5%AE%81%E5%8E%BF)"
+      },
+      {
+        "item": "村名区划",
+        "source": "睢宁县双沟镇沿革",
+        "url": "https://xzqh.org/html/show/js/5668.html",
+        "status": "已核原文",
+        "detail": "1996年行政村名录列温白。"
+      },
+      {
+        "item": "村名区划",
+        "source": "睢宁县双沟镇政务服务网",
+        "url": "https://snxsgz.jszwfw.gov.cn/index.html",
+        "status": "已核原文",
+        "detail": "镇级服务门户使用双沟镇名称，观音机场位于镇内。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "js-p4-xz-fx-wenyuanqizhuang",
@@ -1754,63 +1799,37 @@
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "徐州市",
       "丰县",
-      "苏皖温氏",
       "江苏",
       "徐州",
       "城郊老村",
       "P4扫村档案"
     ],
-    "summary": "江苏省徐州市丰县县城中阳里街道辖区内的温姓老村落区块，以先民人名“温元齐”冠名，近年随丰县城市更新纳入温元齐庄二期整体征收改造。",
-    "introduction": "温元齐庄位于江苏省徐州市丰县县城核心片区中阳里街道辖内，是以温氏先人名讳直接命名的城郊传统自然村落，与丰县境内首羡温庄、欢口温寨、师寨温庙共同构成丰县厚重的温氏村落集群。公开的丰县城市更新及棚改项目报道明确记录了中阳里街道“温元齐庄二期区块”的房屋征收与搬迁实施动态。该村落虽因城镇化进程逐步纳入城区更新，但其独具辨识度的“温元齐庄”原名保存了丰县温氏先民定居县城近郊的鲜活历史印记。",
+    "summary": "丰县中阳里街道征收材料记有温元齐庄。地名的由来及其与温元齐本人的关系待核。",
+    "introduction": "丰县中阳里街道征收材料记有温元齐庄。地名的由来及其与温元齐本人的关系待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "丰县中阳里街道",
-      "description": "待核；老村已随城市更新区块征收改造，旧祠遗存待核。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "温元齐（待核生平与世代）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以温氏先人“温元齐”直接命名的丰县县城近郊自然庄，属丰县温氏核心分布区重要节点。",
-      "generationPoem": [
-        "世",
-        "守",
-        "祖",
-        "宗",
-        "法",
-        "永",
-        "尊",
-        "宽",
-        "厚",
-        "全",
-        "成",
-        "新",
-        "存",
-        "友",
-        "爱",
-        "立",
-        "志",
-        "扬",
-        "先",
-        "贤"
-      ],
-      "generationPoemNote": "据家谱网（2018）、名门修谱网（2020）及头条百科三方一致著录之「江苏丰县温氏一支字辈」（共20字），对应江苏省徐州市丰县中阳里街道温元齐庄（系县域级谱录）。"
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代至近现代",
-        "title": "丰县城关近郊形成以人名命名的“温元齐庄”温姓",
-        "detail": "丰县城关近郊形成以人名命名的“温元齐庄”温姓聚落。"
-      },
       {
         "period": "当代",
         "title": "隶属丰县中阳里街道，纳入丰县城市更新“温元齐",
@@ -1863,13 +1882,13 @@
       {
         "item": "字辈派行",
         "source": "家谱网《温氏字辈大全》",
-        "status": "已核原文",
+        "status": "本地适用性待核",
         "url": "https://www.jiapuweb.com/html/2018827/n318211762.html",
         "detail": "原文直载：「江苏丰县温氏一支字辈：世守祖宗法，永尊宽厚全，成新存友爱，立志扬先贤。」"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "js-p4-sq-siy-wenzhuang",

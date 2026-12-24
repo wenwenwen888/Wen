@@ -156,52 +156,39 @@
       "precision": "town",
       "note": "定位至南昌县向塘镇梁西村片区"
     },
-    "clusterGroup": "赣北赣东赣西温氏群落",
+    "clusterGroup": "待考",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "赣语区",
       "自然村",
       "鄱阳湖平原"
     ],
-    "summary": "位于南昌市南昌县向塘镇梁西村下辖的温家自然村，为赣语区鄱阳湖平原南缘实存的温姓血缘自然村。",
-    "introduction": "梁西村温家自然村隶属南昌市南昌县向塘镇梁西村委会，地处赣抚平原腹地、向塘铁路枢纽周边农业片区。据地方行政区划及乡村经营主体地理登记资料显示，梁西村下辖包括温家自然村在内的多个传统血缘自然村落，保留赣中北农村“以姓立庄”的聚落格局，邻近进贤温圳镇，共同构成南昌南部赣语区温姓村落带。",
+    "summary": "向塘镇梁西村在1958年称梁西大队。温家自然村见于企业名录旧摘，居民姓氏待核。",
+    "introduction": "梁西村1958年属超英人民公社，1961年属剑霞人民公社。查找温家自然村的旧记录，可按相应年代检索梁西大队。",
     "ancestralHall": {
-      "hallName": "温家自然村宗祠（待考）",
-      "locationNote": "南昌县向塘镇梁西村温家自然村",
-      "description": "乡村基层宗族礼仪空间，具体堂号与存续状况待田野核查。"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "",
+      "generationBase": "待考",
       "branchId": "",
-      "branchName": "南昌向塘梁西温氏",
+      "branchName": "本地房支待核",
       "generationPoem": [],
-      "generationPoemNote": "赣语区自然村落，宗谱世系待入村采集。"
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "赣中北鄱阳湖平原一带",
-          "detail": "温姓支脉迁居向塘镇梁西片区，形成温家自然村。",
-          "dynastyOrPeriod": "明清时期（待考）"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "梁西村温家自然村地名登记",
-        "detail": "公开地理与乡村农业主体注册资料实证南昌县向塘镇梁西村下辖温家自然村。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "南昌县向塘镇梁西村温家自然村地理主体登记",
         "publisher": "顺企网企业名录",
-        "summary": "公开地址信息实证南昌县向塘镇梁西村下辖温家自然村。",
+        "summary": "南昌县向塘镇梁西村的企业名录出现温家自然村，尚缺本村居民姓氏资料。",
         "url": "https://www.11467.com/qiye/257108470.htm",
         "grade": "C"
       },
@@ -211,20 +198,35 @@
         "summary": "确认向塘镇下辖梁西村等行政村建制。",
         "url": "https://www.xzqh.org/html/show/jx/9793.html",
         "grade": "B"
+      },
+      {
+        "title": "梁西村地名介绍",
+        "url": "https://wap.dm.ttdm.cn/jiangxi/nanchangxian_xiangtangzhen_liangxicun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "summary": "梁西村1958年属超英人民公社，1961年属剑霞人民公社。查找温家自然村的旧记录，可按相应年代检索梁西大队。",
+        "grade": "B"
       }
     ],
     "findings": [
       {
-        "item": "向塘镇梁西村温家自然村实体核证",
+        "item": "地址地名记录",
         "source": "顺企网企业名录",
-        "status": "公开网页核证",
+        "status": "原文待核",
         "url": "https://www.11467.com/qiye/257108470.htm",
-        "detail": "核实梁西村确有下辖“温家自然村”地址登记。"
+        "detail": "南昌县向塘镇梁西村的企业名录出现温家自然村，尚缺本村居民姓氏资料。"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://wap.dm.ttdm.cn/jiangxi/nanchangxian_xiangtangzhen_liangxicun.html",
+        "source": "梁西村地名介绍",
+        "detail": "梁西村1958年属超英人民公社，1961年属剑霞人民公社。查找温家自然村的旧记录，可按相应年代检索梁西大队。",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/jx-p3-nc-ncx-liangxi-wenjia.jpg",

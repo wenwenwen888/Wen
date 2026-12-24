@@ -296,15 +296,15 @@
     },
     "clusterGroup": "关中平原温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "宝鸡县志古地名",
       "北庵堡温家寨",
       "金台区官方名录",
       "西府古寨"
     ],
-    "summary": "见载于古籍《宝鸡县志》北庵堡的传统村寨，位于今宝鸡市金台区西关街道北侧胜利塬、宝平路片区，多次出现于宝鸡市政府及金台区政府学区与环境规划公文。",
-    "introduction": "温家寨村位于陕西省宝鸡市金台区西关街道北郊、胜利塬与宝平路、北环路口及八里村交界一带。该地名历史源流清晰，清代《宝鸡县志》明确记载北庵堡辖设“温家寨”。在当代宝鸡市人民政府声环境功能区划及金台区人民政府中小学学区划分（如金台中学片区“北至胜利塬、温家寨”）等官方政务文件中，“温家寨村/温家寨”一直作为城郊重要地片与村落坐标沿用至今，是西府宝鸡除岐山凤鸣温家村外的又一处官志双重实证的温姓聚落。",
+    "summary": "《宝鸡县志》卷三列温家寨，金台区2024年招生公告也使用温家寨及北环路口作划片边界。地名延续可查，尚不能由学区推断温姓分布。",
+    "introduction": "《宝鸡县志》卷三列温家寨，金台区2024年招生公告也使用温家寨及北环路口作划片边界。地名延续可查，尚不能由学区推断温姓分布。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "宝鸡市金台区西关街道胜利塬下温家寨村"
@@ -313,7 +313,7 @@
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": ""
+      "branchName": "待考"
     },
     "migrations": {
       "from": [],
@@ -393,11 +393,25 @@
         "status": "二手资料待核",
         "detail": "记载宝鸡金台区西北胜利塬下温家寨村区位变迁及邻近北首岭—温家寨距今7000余年仰韶文化遗址群。",
         "url": "https://www.sohu.com/a/459664058_120214191"
+      },
+      {
+        "item": "资料范围辨析",
+        "status": "已核原文",
+        "source": "金台区人民政府学区划分中关于西关街道及胜利塬温家寨界址公告",
+        "url": "http://www.jintai.gov.cn/col10250/col10286/col10331/col10334/202407/t20240718_185649.html",
+        "detail": "《宝鸡县志》卷三列温家寨，金台区2024年招生公告也使用温家寨及北环路口作划片边界。地名延续可查，尚不能由学区推断温姓分布。"
+      },
+      {
+        "item": "资料范围辨析",
+        "status": "已核原文",
+        "source": "金台区人民政府学区划分中关于西关街道及胜利塬温家寨界址公告",
+        "url": "http://www.jintai.gov.cn/col10250/col10286/col10331/col10334/202407/t20240718_185649.html",
+        "detail": "《宝鸡县志》卷三列温家寨，金台区2024年招生公告也使用温家寨及北环路口作划片边界。地名延续可查，尚不能由学区推断温姓分布。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/sn-p3-bj-jt-wenjiazhai.jpg",
@@ -550,28 +564,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "宝鸡市",
       "陇县",
-      "秦陇温氏",
       "陕西",
       "宝鸡",
-      "陇县破零",
       "土堡古村"
     ],
-    "summary": "位于陕西省宝鸡市陇县东风镇，据民政部国家地名信息库记载，温姓人家居住在土堡内，故名，为当地有据可查的温姓聚落。",
+    "summary": "东风镇温家堡1912年建村，温姓人家曾在土堡内居住。地名库记2009至2013年间搬迁至西沟村，旧址已无人居住。",
     "introduction": "陇县东风镇温家堡（旧址）地处陕西省宝鸡市陇县东风镇（东经106.9634°、北纬34.7917°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家堡”（地名代码61032710122200000176，地名类别：农村居民点）。据地名库原文记载，温姓人家居住在土堡内，故名。历史沿革方面，1912年命名为温家堡，于2009年至2013年大湾相继实施易地搬迁至西沟村，现在村庄已经荒废无人居住。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "陇县东风镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西宝鸡陇县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -616,10 +629,17 @@
         "status": "已核原文",
         "detail": "地名含义：温姓人家居住在土堡内，故名。；地名来历：1912年建村，命名为温家堡。以温姓居住在土堡内而得名。；历史沿革：1912年命名为温家堡，于2009年至2013年大湾相继实施易地搬迁至西沟村，现在村庄已经荒废无人居住。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=76664f6bff93590c14b29cbbd71b0740&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "东风镇温家堡1912年建村，温姓人家曾在土堡内居住。地名库记2009至2013年间搬迁至西沟村，旧址已无人居住。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=76664f6bff93590c14b29cbbd71b0740&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-bj-qy-wenjiabanshan",
@@ -642,28 +662,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "宝鸡市",
       "千阳县",
-      "秦陇温氏",
       "陕西",
       "宝鸡",
-      "千阳破零",
       "清道光建村"
     ],
-    "summary": "位于陕西省宝鸡市千阳县水沟镇，据民政部国家地名信息库记载，温家：温姓人家，半山：阴坡梁后的半山坡上。该名称指温姓人家在阴坡梁后的半山坡上建村，为当地有据可查的温姓聚落。",
+    "summary": "水沟镇温家半山的地名来历记温姓人家在阴坡梁后的半山坡上建村。",
     "introduction": "千阳县水沟镇温家半山地处陕西省宝鸡市千阳县水沟镇（东经107.0018°、北纬34.7590°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家半山”（地名代码61032810422200000011，地名类别：农村居民点）。据地名库原文记载，温家：温姓人家，半山：阴坡梁后的半山坡上。该名称指温姓人家在阴坡梁后的半山坡上建村。历史沿革方面，清道光年间（1845年）建村，命名为温家半山。命名以来，名称沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "千阳县水沟镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西宝鸡千阳县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -708,10 +727,17 @@
         "status": "已核原文",
         "detail": "地名含义：温家：温姓人家，半山：阴坡梁后的半山坡上。该名称指温姓人家在阴坡梁后的半山坡上建村。；地名来历：因温姓人家将村庄建在阴坡梁后的半山坡上，故名。；历史沿革：清道光年间（1845年）建村，命名为温家半山。命名以来，名称沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=131eac86d4a3f602e990b4fd767efeea&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "水沟镇温家半山的地名来历记温姓人家在阴坡梁后的半山坡上建村。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=131eac86d4a3f602e990b4fd767efeea&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-bj-wb-wenjiatan",
@@ -734,28 +760,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "宝鸡市",
       "渭滨区",
-      "秦陇温氏",
       "陕西",
       "宝鸡",
-      "渭滨破零",
       "渭河滩涂"
     ],
-    "summary": "位于陕西省宝鸡市渭滨区高家镇，据民政部国家地名信息库记载，温是姓氏，滩是地形特征，为当地有据可查的温姓聚落。",
+    "summary": "高家镇温家滩的地名来历记温家氏族最早在此居住。",
     "introduction": "渭滨区高家镇温家滩地处陕西省宝鸡市渭滨区高家镇（东经106.9591°、北纬34.3445°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家滩”（地名代码61030210322200000213，地名类别：农村居民点）。据地名库原文记载，温是姓氏，滩是地形特征。历史沿革方面，得名以来，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "渭滨区高家镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西宝鸡渭滨区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -800,10 +825,17 @@
         "status": "已核原文",
         "detail": "地名含义：温是姓氏，滩是地形特征。；地名来历：温家氏族最早在此居住而得名。；历史沿革：得名以来，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3ec420b77f7cc0405c77e5870a8cce9&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "高家镇温家滩的地名来历记温家氏族最早在此居住。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d3ec420b77f7cc0405c77e5870a8cce9&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-bj-fx-wenjiagou",
@@ -826,28 +858,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "宝鸡市",
       "凤县",
-      "秦陇温氏",
       "陕西",
       "宝鸡",
-      "凤县破零",
       "秦岭腹地"
     ],
-    "summary": "位于陕西省宝鸡市凤县双石铺镇，据民政部国家地名信息库记载，此沟曾有温姓人家于此居住，为当地有据可查的温姓聚落。",
+    "summary": "双石铺镇温家沟的地名释义记沟内曾有温姓人家居住。",
     "introduction": "凤县双石铺镇温家沟地处陕西省宝鸡市凤县双石铺镇（东经106.5456°、北纬33.7834°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61033011113420000002，地名类别：山谷、谷地）。据地名库原文记载，此沟曾有温姓人家于此居住。历史沿革方面，自清朝（约1644年）得名以来，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "凤县双石铺镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西宝鸡凤县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -907,9 +938,16 @@
         "status": "已核原文",
         "detail": "GeoNames ID 7391050 标注凤县温江寺南侧温家沟（106.5477, 33.7933），与民政部清初温姓居此记载相符。",
         "url": "https://www.geonames.org/7391050/"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "双石铺镇温家沟的地名释义记沟内曾有温姓人家居住。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=6c922c6a7f25079dd6a95d253979588e&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

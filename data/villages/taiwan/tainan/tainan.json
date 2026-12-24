@@ -152,57 +152,43 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "台南市",
       "麻豆区",
       "康熙早期",
-      "台湾地名辞书",
-      "P4重点村档"
+      "台湾地名辞书"
     ],
-    "summary": "清康熙二十年（1681）福建人温邻入垦今台南市麻豆区北势里，兼营杂货致富并广置田园邸宅，形成“温邻宅”与“温邻巷”，为台湾官修地名辞书所载最早温姓古庄之一。",
-    "introduction": "温邻宅位于台湾省台南市麻豆区北势里，庄内通往过港仔的传统巷道亦因之名为“温邻巷”（坐标120.2463, 23.1938）。据台湾内政部《台湾地名辞书》权威条目记载：“康熙二十年（1681）福建人温邻入垦兼营杂货因而致富，广置田園邸宅，故名。”清初康熙二十年尚属明郑晚期末叶，温邻即由福建渡海入垦倒风内海畔的麻豆平原并建庄立宅，早于清代康熙中期以后大规模粤东客家渡台潮，是台湾西南平原罕见有确切1681年纪年的早期闽籍温氏开基聚落。",
+    "summary": "麻豆地方史记温邻参与入垦，温邻宅可作人物与旧地名线索，仍缺村内温姓户数资料。",
+    "introduction": "麻豆地方史记温邻参与入垦，温邻宅可作人物与旧地名线索，仍缺村内温姓户数资料。\n\n2006年巡行路线从永安宫经温邻巷进入北势里武福宫。巷名沿用可查，未说明温邻后人分布。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "麻豆北势里温邻宅聚落（明郑永历年间温邻入垦故址）",
-      "locationNote": "台湾省台南市麻豆区北势里（含温邻巷一带）",
-      "description": "据台湾地方开发史文献，明永历十九年（1665年）福建同安人黄庭柳入垦麻豆后牛潮，十六年后即明永历三十五年（1681年）温邻等人续入垦北势一带，成为明郑时期台南麻豆极早以汉人垦户名讳定名之「温邻宅」聚落，现并入北势里散居角头。"
+      "hallName": "待考",
+      "locationNote": "祠址待查"
     },
     "lineage": {
-      "founder": "温邻（1681年福建入垦先祖）",
-      "generationNumber": 1,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "1681年福建籍温邻入垦麻豆北势里所建之早期闽籍温氏聚落。",
+      "branchName": "房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。",
-      "generationBase": "以明永历三十五年（1681年，继1665年福建同安人黄庭柳入垦后牛潮十六年之后）入垦麻豆北势形成「温邻宅」之先驱温邻为一世"
+      "generationBase": "待核"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建省（具体县份待核）",
-          "dynastyOrPeriod": "清康熙二十年（1681）",
-          "detail": "1681年福建籍温邻入垦麻豆北势里所建之早期闽籍温氏聚落。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "清康熙二十年（1681）",
-        "title": "福建人温邻入垦麻豆北势一带，兼营杂货致富，广",
-        "detail": "福建人温邻入垦麻豆北势一带，兼营杂货致富，广置田园邸宅，形成温邻宅与温邻巷。"
+        "period": "1681年",
+        "title": "温邻等人参与开垦",
+        "detail": "《人间福报》记黄庭柳于1665年入垦后牛潮，十六年后温邻等人续垦。此处只记录垦殖先后。"
       },
       {
-        "period": "当代",
-        "title": "《台湾地名辞书》与内政部聚落地名库正式登录“",
-        "detail": "《台湾地名辞书》与内政部聚落地名库正式登录“温邻宅”与“温邻巷”。"
-      },
-      {
-        "period": "明永历三十五年（1681年）",
-        "title": "温邻入垦台南麻豆北势形成「温邻宅」地名",
-        "detail": "继明永历十九年（1665年）黄庭柳入垦后牛潮十六年后，温邻等人接续入垦麻豆北势一带，所居遂称「温邻宅」。"
+        "period": "2006年",
+        "title": "绕境路线记温邻巷",
+        "detail": "2006年巡行路线从永安宫经温邻巷进入北势里武福宫。巷名沿用可查，未说明温邻后人分布。"
       }
     ],
     "images": [
@@ -226,8 +212,16 @@
         "title": "《人间福报》：麻豆早期开发史与明永历年间温邻入垦考",
         "publisher": "人间福报",
         "date": "2018-08-01",
-        "summary": "考述1665年黄庭柳入垦麻豆后牛潮十六年后，温邻等人续入垦形成温邻宅之历史。",
+        "summary": "《人间福报》记黄庭柳于1665年入垦后牛潮，十六年后温邻等人续垦。此处只记录垦殖先后。",
         "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=521122",
+        "grade": "B"
+      },
+      {
+        "title": "麻豆代天府2006年出巡绕境路线",
+        "publisher": "鹿耳门天后宫",
+        "url": "https://luerhmen.org.tw/topic_view.php?item_id=983",
+        "date": "2006",
+        "summary": "2006年巡行路线从永安宫经温邻巷进入北势里武福宫。巷名沿用可查，未说明温邻后人分布。",
         "grade": "B"
       }
     ],
@@ -241,19 +235,26 @@
         "url": "https://data.gov.tw/dataset/53677"
       },
       {
-        "item": "迁徙",
-        "source": "《人间福报》台湾地方开发史专栏《麻豆古社与后牛潮、温邻入垦考》",
+        "item": "地方开发史",
+        "source": "人间福报《地名逸闻》麻豆镇",
         "status": "已核原文",
-        "detail": "明确记述明永历十九年（1665）福建同安人黄庭柳入垦麻豆后牛潮后十六年（1681年），温邻等人接续入垦，佐证台南麻豆北势里「温邻宅」之明郑拓垦纪年。",
+        "detail": "《人间福报》记黄庭柳于1665年入垦后牛潮，十六年后温邻等人续垦。此处只记录垦殖先后。",
         "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=521122"
+      },
+      {
+        "item": "地名对读",
+        "source": "鹿耳门天后宫 · 麻豆代天府2006年出巡绕境路线",
+        "url": "https://luerhmen.org.tw/topic_view.php?item_id=983",
+        "status": "检索摘要待核",
+        "detail": "2006年巡行路线从永安宫经温邻巷进入北势里武福宫。巷名沿用可查，未说明温邻后人分布。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "tw-p4-tn-nx-meixian",
-    "name": "台南市楠西区广东梅县迁台温氏聚落",
+    "name": "台南市楠西区广东梅县迁台温氏谱目",
     "aliases": [
       "臺南市楠西區溫氏",
       "楠西溫氏族譜"
@@ -276,37 +277,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "台南市",
       "楠西区",
       "梅县温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆台湾地区家谱联合目录民国72年《温氏族谱》著录，台南市楠西区居有原籍广东梅县之客家温氏支系，在当地传衍五代以上。",
-    "introduction": "楠西区位于台湾省台南市东北隅曾文溪上游山间盆地，清末以来吸引不少客籍与闽籍先民入山拓垦果园与山林。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0026825，美国犹他家谱学会编号1392109）收录之民国72年（1983）《温氏族谱》著录，本支宗亲由温瑞亮提供、赵振绩面访，明载原籍广东省梅县，落籍台南县楠西乡（今台南市楠西区），记述五世代世系，为台南近山浅山区客家温氏定居的重要谱牒佐证。",
+    "summary": "楠西乡谱目涉及广东梅县，尚缺家族定居村庄及始迁祖资料。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0026825载原籍广东省梅县，5世代，包含地区台南县楠西乡。\n\n楠西乡谱目涉及广东梅县，尚缺家族定居村庄及始迁祖资料。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "楠西区楠西区"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "待核（广东梅县迁台先祖）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "广东梅县迁台落籍台南楠西山间盆地之客家温氏支脉。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省梅县",
-          "dynastyOrPeriod": "清末至日治时期（民国72年已传5世）",
-          "detail": "广东梅县迁台落籍台南楠西山间盆地之客家温氏支脉。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -337,15 +331,22 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "楠西梅县温氏族谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0026825载原籍广东省梅县，5世代，包含地区台南县楠西乡。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ffcc060d31a047d8a8cf75f741204344fDM3ODc20.8yuz9ntXcQ7MkRLUAbGBf8HlFc_mI5b1z4nS5EmZCpk_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ffcc060d31a047d8a8cf75f741204344fDM3ODc20.8yuz9ntXcQ7MkRLUAbGBf8HlFc_mI5b1z4nS5EmZCpk_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512893_10，微缩片编号 1392109，世代栏原录“5世代”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-tn-zx-futougang",

@@ -637,28 +637,28 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "西安市",
       "临潼区",
-      "秦陇温氏",
       "陕西",
       "西安",
       "行政村",
       "清末建村"
     ],
-    "summary": "位于西安市临潼区北田街道，国家统计局行政村代码610115018208，因温姓与梁姓居民居多得名，下辖清末成村的温家村自然村。",
-    "introduction": "温梁村位于陕西省西安市临潼区北田街道（渭河以北关中平原，与已建档的斜口街道温家寨相距逾15公里），国家统计局城乡划分代码610115018208，系西安市现存正式行政村。据地名档案记载，该村“因温姓和梁姓的人居多，所以叫温梁村”；另据中华人民共和国民政部《中国·国家地名信息库》“温家村”条（坐标东经109.1931°、北纬34.4761°）记载，该自然村“属温梁村民委员会下辖的农村居民点，清末有村，一直沿用至今”。村内温氏具体迁入源流待核。",
+    "summary": "北田街道温梁村下辖的温家村因温姓人居住得名，清末已有村。此条仅指自然村。",
+    "introduction": "北田街道温梁村下辖的温家村因温姓人居住得名，清末已有村。此条仅指自然村。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "临潼区北田街道"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西西安临潼区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -668,8 +668,8 @@
     "timeline": [
       {
         "period": "清末",
-        "title": "温家村自然村成村，温姓与梁姓聚居成片，渐称温",
-        "detail": "温家村自然村成村，温姓与梁姓聚居成片，渐称温梁村。"
+        "title": "清末已有温家村",
+        "detail": "北田街道温梁村下辖的温家村因温姓人居住得名，清末已有村。此条仅指自然村。"
       },
       {
         "period": "当代",
@@ -726,10 +726,17 @@
         "status": "已核原文",
         "detail": "国家统计局代码610115018208确认为西安市临潼区北田街道温梁村委会，GeoNames ID 2001839 与民政部温家村自然村坐标重合。",
         "url": "https://www.geonames.org/2001839/"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "北田街道温梁村下辖的温家村因温姓人居住得名，清末已有村。此条仅指自然村。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=cdb17edbcdd5afa3e9027afed2260ef7&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-xa-lt-xinfeng-wjc",
@@ -755,28 +762,28 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "西安市",
       "临潼区",
-      "秦陇温氏",
       "陕西",
       "西安",
       "民国建村",
       "关中温氏"
     ],
-    "summary": "位于陕西省西安市临潼区新丰街道，据民政部国家地名信息库记载，属皂安村委会下辖的农村居民点，为当地有据可查的温姓聚落。",
+    "summary": "新丰街道皂安村下辖温家村，地名来历记温姓村民居住于此，民国时已有村。",
     "introduction": "临潼区新丰街道皂安村温家村地处陕西省西安市临潼区新丰街道（东经109.3062°、北纬34.4630°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家村”（地名代码61011500322200000072，地名类别：农村居民点）。据地名库原文记载，属皂安村委会下辖的农村居民点。历史沿革方面，自民国年间有村，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "临潼区新丰街道"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西西安临潼区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -821,9 +828,16 @@
         "status": "已核原文",
         "detail": "地名含义：属皂安村委会下辖的农村居民点。；地名来历：以温姓村民居住而得名。；历史沿革：自民国年间有村，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=1c10d68d49d6da7a9a9c53f5a0392abf&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "新丰街道皂安村下辖温家村，地名来历记温姓村民居住于此，民国时已有村。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=1c10d68d49d6da7a9a9c53f5a0392abf&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

@@ -687,7 +687,7 @@
   },
   {
     "id": "tw-p4-tp-wh-wanda",
-    "name": "台北市万华区万大路温氏宗亲聚落（杨梅支北迁脉络）",
+    "name": "台北市万华区万大路温氏功德榜著录",
     "aliases": [
       "臺北市萬華區萬大路溫氏",
       "溫涂慈順功德榜"
@@ -710,37 +710,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "台北市",
       "万华区",
       "桃园北迁",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏《温涂慈顺功德榜》（nclfamily0023223）著录，桃园杨梅温氏裔孙北迁定居台北市万华区万大路423巷一带，维系客属传统功德榜祭祀仪轨。",
-    "introduction": "万华区（古艋舺、加蚋仔）为台北市西区最早开发的传统城区之一，战后亦汇集不少来自桃园杨梅等地的客籍家庭。据台湾国家图书馆“台湾地区家谱联合目录数据库”（编号054，源自美国犹他家谱学会台湾家谱微缩资料）收录之《温涂慈顺功德榜》著录，该宗族文献明载包含地区为杨梅，而族人居址登记为“台湾省台北市万大路423巷”（今台北市万华区），为桃园杨梅温氏战后北迁台北万华并延续客家功德榜礼俗的具象微观实录。",
+    "summary": "万华万大路见于温涂慈顺功德榜著录。单一地址不足以说明杨梅温氏集体北迁。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。国图目录载《温涂慈顺功德榜》，记居址台北市万大路423巷，并关联杨梅温氏。\n\n万华万大路见于温涂慈顺功德榜著录。单一地址不足以说明杨梅温氏集体北迁。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "万华区万大路片区"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "待核（杨梅温氏北迁台北万华支系）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "桃园杨梅客属温氏北迁定居台北市万华区万大路一带的宗族延伸节点。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "桃园市杨梅区（客属温氏）",
-          "dynastyOrPeriod": "战后北迁定居",
-          "detail": "桃园杨梅客属温氏北迁定居台北市万华区万大路一带的宗族延伸节点。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -771,14 +764,14 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "万华万大路温氏功德榜核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "国图目录载《温涂慈顺功德榜》，记居址台北市万大路423巷，并关联杨梅温氏。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=b4b267130d3744d08a714b2b3913c1d5fDM0MjY50.Yi8ZYAv8_tW_bXbE5OFN4GywTzGoU0uY57FjVtURDB8_&page=&SourceID=3&HasImage="
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

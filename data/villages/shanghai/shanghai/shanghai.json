@@ -2132,7 +2132,7 @@
     },
     "clusterGroup": "上海江南温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "上海市",
       "金山区",
@@ -2141,11 +2141,12 @@
       "国家地名库",
       "P4重点村档"
     ],
-    "summary": "朱泾镇温河村有稻田和密集河网。温河泾与温姓聚居的关系仍待核实。",
-    "introduction": "温河村以水稻种植和农耕体验为特色，入选上海市农业农村委2022年示范村专题。村里设河长工作站，退休干部也参与河道巡查和议事。\n\n旧录提到温河泾可能因温姓得名，但所附链接只到地名库首页，尚缺直接词条和本地谱牒。",
+    "summary": "金山区朱泾镇温河村沿用村内温河泾的名字。",
+    "introduction": "地方报道记温河泾北接大泖港，1978年另开新河，旧河道后来改作鱼塘。现村由多个村及部分村域合并而成。河名是否源自温姓仍待查。",
     "ancestralHall": {
       "hallName": "待考",
-      "description": "暂无本村祠堂原件。"
+      "description": "待查当地祠额、碑刻及族谱。",
+      "locationNote": "待考"
     },
     "lineage": {
       "founder": "待核",
@@ -2153,7 +2154,7 @@
       "branchId": "",
       "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -2198,6 +2199,14 @@
         "date": "2022-08-31",
         "summary": "报道记述温河村的河长工作站及2017年成立的老村官议事园。",
         "grade": "A"
+      },
+      {
+        "title": "有颜值，有乡愁，有故事，你去过金山这个村吗？",
+        "publisher": "澎湃新闻",
+        "date": "2021",
+        "url": "https://m.thepaper.cn/newsDetail_forward_15425435",
+        "summary": "温河村因温河泾得名，另记河道改建与村庄合并。",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -2222,6 +2231,13 @@
         "source": "上海市农业农村委员会《金山温河村：多重“保险”共护河道长治长效》",
         "url": "https://nyncw.sh.gov.cn/mtbd/20220831/0dc2ee119b60460ba4a4aad765c24510.html",
         "detail": "报道记述温河村的河长工作站及2017年成立的老村官议事园。"
+      },
+      {
+        "item": "村名区划",
+        "source": "有颜值，有乡愁，有故事，你去过金山这个村吗？",
+        "url": "https://m.thepaper.cn/newsDetail_forward_15425435",
+        "status": "已核原文",
+        "detail": "温河村因温河泾得名，另记河道改建与村庄合并。"
       }
     ],
     "verificationStatus": "verified",

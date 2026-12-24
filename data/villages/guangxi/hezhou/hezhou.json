@@ -21,44 +21,31 @@
     },
     "clusterGroup": "桂北桂东贺桂柳温氏群落",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "贺州破零",
-      "实名温屋",
       "湘粤桂客家走廊",
       "八步莲塘"
     ],
-    "summary": "贺州市八步区莲塘镇美仪村下辖实名自然村“温屋”，地处湘粤桂客家围屋核心走廊，是此前空白的贺州市罕见可核实到行政村的实名温屋聚落。",
-    "introduction": "美仪村温屋隶属贺州市八步区莲塘镇美仪村委会，位于贺州市区东侧、贺江流域客家文化腹地（毗邻全国重点文保单位贺州江氏客家围屋所在的莲塘镇区）。莲塘镇是贺州客家民系聚居最集中的乡镇之一，美仪村下辖明确以温姓命名的“温屋”自然村，直接印证了温氏客家先民沿湘粤桂古道进入原贺县莲塘盆地筑屋聚居的真实历史。",
+    "summary": "莲塘镇美仪村周边地点名录列温屋，仍需核对村组隶属及居民姓氏。",
+    "introduction": "莲塘镇美仪村周边地点名录列温屋，仍需核对村组隶属及居民姓氏。",
     "ancestralHall": {
-      "hallName": "美仪村温屋祖屋/围屋（待实地核查）",
-      "locationNote": "贺州市八步区莲塘镇美仪村温屋",
-      "description": "位于贺州客家围屋核心乡镇莲塘镇内，具体传统民居形制与宗祠堂号待实地踏查。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "同处原贺县（今八步区），是否与同区桂岭温氏或广东揭西马辂迁贺县温氏同源待查村谱。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤东（梅州・揭西）或闽赣经湘粤桂走廊迁入贺县",
-          "detail": "明清时期大批客家移民入垦贺县莲塘盆地，温姓于美仪村一带建屋聚居得名“温屋”。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "客家温氏落籍莲塘美仪",
-        "detail": "温姓先民择居原贺县莲塘盆地，聚族建屋形成“温屋”自然村。"
-      },
       {
         "period": "当代",
         "title": "载入八步区莲塘镇美仪村乡村地名库",
@@ -76,16 +63,16 @@
     ],
     "findings": [
       {
-        "item": "八步区莲塘镇美仪村温屋实名自然村核证",
+        "item": "村名与地名记录",
         "source": "亿个村（yigecun.com）",
         "status": "公开网页核证",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=BFD1926DDE65B7A5",
-        "detail": "确认贺州市八步区莲塘镇美仪村存在实名“温屋”自然聚落，实现贺州市精确至行政村的温屋破零。"
+        "detail": "莲塘镇美仪村周边地点名录列温屋，仍需核对村组隶属及居民姓氏。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/ai/villages/gx-p3-hz-bb-meiyi-wenwu.jpg",

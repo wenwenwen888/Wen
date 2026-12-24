@@ -174,29 +174,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "株洲市",
       "醴陵市",
-      "湖广温氏",
       "湖南",
       "株洲",
       "待核用字",
       "湘东丘陵"
     ],
-    "summary": "开源地理数据库标注位于株洲市醴陵市左权镇（原仙霞镇）周边的小型聚落点位，与醴陵、衡山交界太原堂温氏联宗线索相呼应，温、文用字待田野复核。",
+    "summary": "醴陵左权镇附近地图点位 Wenjia Dawu 的汉字写法待核，不能直接判为温姓大屋。",
     "introduction": "左权镇位于湖南省株洲市醴陵市东南部，原称仙霞镇，地处湘赣边界低山丘陵地带。在基于 OpenStreetMap 与 GeoNames 构建的 Mapcarta 地理数据库中，仙霞/左权一带标注有一处名为“Wenjia Dawu”的小型乡村居民点；同时云家谱网亦存衡山、醴陵交界处太原堂温氏联宗活动记录。因拉丁拼音“Wenjia”在湖南地名中可能对应“温家”或“文家”，故本条目暂按线索级收录，具体姓氏构成、古大屋建筑遗存及准确汉字地名尚需结合《醴陵市地名志》实地核实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "醴陵市左权镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属湘东醴陵丘陵带待核聚落线索，可能与衡山、醴陵交界太原堂温氏支脉有关，亦需排除同音文氏。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -281,6 +282,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   }
 ]

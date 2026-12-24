@@ -1920,7 +1920,7 @@
   },
   {
     "id": "tw-p4-hsq-zd-yuanshan",
-    "name": "新竹县竹东镇员山里（上员山·松源温昇贤公派下聚落）",
+    "name": "新竹县竹东镇二重里（上员山·松源温昇贤公派下谱目）",
     "aliases": [
       "新竹縣竹東鎮上員山溫氏",
       "竹塹城上員山溫昇賢公派下",
@@ -1930,59 +1930,47 @@
       "台湾省",
       "新竹县",
       "竹东镇",
-      "员山里",
+      "二重里",
       "上员山温昇贤公派下"
     ],
     "city": "新竹县",
     "district": "竹东镇",
-    "town": "员山里",
+    "town": "二重里",
     "coordinates": {
-      "lng": 121.0458,
-      "lat": 24.7745,
+      "lng": 121.05358,
+      "lat": 24.76496,
       "precision": "town",
-      "note": "台湾省新竹县竹东镇员山里（旧称上员山）参考坐标"
+      "note": "竹东镇二重里参考点，非祖居位置"
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "新竹县",
       "竹东镇",
       "松源温氏",
-      "国家图书馆家谱",
-      "P4重点村档"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国57年《松原分温氏族谱》确载，广东程乡县（梅县）松源横岗下松源小都六郎公后裔十七世温昇贤公渡台，择居“台湾竹堑城上员山”（今竹东镇员山里）。",
-    "introduction": "员山里（旧称上员山）坐落于台湾省新竹县竹东镇西北部头前溪南岸，紧邻竹堑东郊。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0020439，美国犹他家谱学会编号1211174）典藏之民国57年（1968）22世孙为结集合《松原分温氏族谱》原文著录：本支尊广东程乡县（后改梅县）松源小都始祖六郎公、妣刘氏，原籍松源横岗下，由第17世来台祖温昇贤公偕妣黄氏渡海来台，“迁台湾竹堑城上员山居处”，传至24世并分衍新竹市、北埔乡及苗栗头份镇，与《温姓大族谱》昇贤公世系表相互呼应。",
+    "summary": "地名译写表将上员山列在竹东镇二重里。松原分温氏谱目提到上员山居处，原谱住址和今里界仍须对照。",
+    "introduction": "地名译写表将上员山列在竹东镇二重里。松原分温氏谱目提到上员山居处，原谱住址和今里界仍须对照。目录另记来台祖为十七世昇贤公，包含地区列新竹市及苗栗县头份镇，原籍栏另述竹堑城上员山。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "竹东镇员山里"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温昇贤（17世来台祖，上溯松源始祖六郎公）",
+      "founder": "谱目人物：温昇贤（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "广东梅县松源横岗下六郎公派下17世温昇贤公渡台首居竹东上员山，后枝叶繁衍竹苗各地。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省程乡县（今梅县区）松源横岗下",
-          "dynastyOrPeriod": "清代（17世渡台传至24世）",
-          "detail": "广东梅县松源横岗下六郎公派下17世温昇贤公渡台首居竹东上员山，后枝叶繁衍竹苗各地。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代",
-        "title": "17世温昇贤公偕妣黄氏自广东程乡县松源横岗下",
-        "detail": "17世温昇贤公偕妣黄氏自广东程乡县松源横岗下渡台，定居竹堑城上员山（今竹东镇员山里）。"
-      },
       {
         "period": "1968年（民国57年）",
         "title": "22世孙集合成《松原分温氏族谱》，录24世",
@@ -1992,7 +1980,7 @@
     "images": [
       {
         "url": "/images/ai/villages/tw-p4-hsq-zd-yuanshan.jpg",
-        "caption": "新竹县竹东镇员山里（上员山·松源温昇贤公派下聚落）风貌示意（AI 写实，非现场实拍）",
+        "caption": "新竹县竹东镇区域风貌示意（AI 写实，非现场实拍）",
         "kind": "ai_realistic",
         "source": "AI 根据当地历史地理风貌生成示意，非现场实拍（P4.4 重点村独立配图）"
       }
@@ -2013,24 +2001,61 @@
         "summary": "《温姓大族谱》目次（载昇贤公渡台祖派下世系表）",
         "url": "https://ens.phlib.nat.gov.tw/genealogy/index-1.asp?Parser=99,18,39,,,,46094,,,,20",
         "grade": "A"
+      },
+      {
+        "title": "大叶大学公告附件·新竹县聚落地名表第37项",
+        "publisher": "大叶大学公告附件",
+        "summary": "上员山与二重埔分别列为第37、36项，均属竹东镇二重里。",
+        "date": "未详",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDI3OC8xNjIxMDYucGRm",
+        "grade": "B"
+      },
+      {
+        "title": "Maplogs·竹东镇二重里地形图",
+        "publisher": "Maplogs",
+        "summary": "二重里参考点，不作谱载居所定位。",
+        "date": "未详",
+        "url": "https://elevation.maplogs.com/poi/taiwan_.85964.html",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "上员山来台祖温昇贤核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0020439原文明载“原籍:广东省程乡县松源横岗下（迁台湾竹堑城上员山居处）”，来台祖17世昇贤公。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=4ae84053f2b04585802438440cf6fe64fDMxNDkw0.VLO0ywgXsQLjaOsLTSoVPXxmys3GwH5j6USecrMdiL4_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=4ae84053f2b04585802438440cf6fe64fDMxNDkw0.VLO0ywgXsQLjaOsLTSoVPXxmys3GwH5j6USecrMdiL4_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512534_11，微缩片编号 1211174，世代栏原录“24世”。收录范围不能单独确定村址。"
+      },
+      {
+        "item": "地名对读",
+        "source": "大叶大学公告附件·新竹县聚落地名表第37项",
+        "status": "已核原文",
+        "url": "https://bulletin.dyu.edu.tw/view.php?file=ZmlsZS9BMDI3OC8xNjIxMDYucGRm",
+        "detail": "上员山与二重埔分别列为第37、36项，均属竹东镇二重里。"
+      },
+      {
+        "item": "地名对读",
+        "source": "Maplogs·竹东镇二重里地形图",
+        "status": "已核原文",
+        "url": "https://elevation.maplogs.com/poi/taiwan_.85964.html",
+        "detail": "二重里参考点，不作谱载居所定位。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-hsq-zd-kanyi",
-    "name": "新竹县竹东镇广东镇平温侃怡公派下聚落",
+    "name": "新竹县竹东镇广东镇平温侃怡公派下谱目",
     "aliases": [
       "新竹縣竹東鎮溫侃怡公派下",
       "竹東鎮平溫氏"
@@ -2053,71 +2078,33 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "新竹县",
       "竹东镇",
       "镇平温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国72年《温氏家族谱》与1975年《温姓大族谱》双证，竹东镇除上馆里殿尊公与上员山昇贤公外，尚有广东嘉应州镇平县温侃怡公派下繁衍。",
-    "introduction": "竹东镇（古称树杞林）系新竹县客家族群核心市镇，汇聚多支粤东嘉应、惠州渡台温氏。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0025221，美国犹他家谱学会编号1390094）所收民国72年（1983）竹东镇《温氏家族谱》著录，本支原籍广东省嘉应州镇平县（今蕉岭县），尊温侃怡公为始祖，记述至21世；1975年《温姓大族谱》亦单列“侃怡公渡台祖派下世系表”，确证其为竹东镇独立于陆丰殿尊公支的嘉应州镇平温氏宗族支脉。",
+    "summary": "竹东温侃怡谱目涉及镇平县，尚需确认与当地其他温氏及梅县系字辈的关系。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0025221明载始祖温侃怡、原籍广东嘉应州镇平县、21世、包含地区新竹县竹东镇。\n\n竹东温侃怡谱目涉及镇平县，尚需确认与当地其他温氏及梅县系字辈的关系。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "竹东镇竹东镇"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温侃怡（侃怡公渡台祖）",
+      "founder": "谱目人物：温侃怡（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "广东镇平迁台竹东温侃怡公派下，与同镇上馆里殿尊公、上员山昇贤公三支并立。",
-      "generationPoem": [
-        "立",
-        "清",
-        "星",
-        "碧",
-        "明",
-        "世",
-        "德",
-        "昭",
-        "祥",
-        "瑞",
-        "文",
-        "华",
-        "炳",
-        "国",
-        "光",
-        "本",
-        "源",
-        "勋",
-        "远",
-        "绍",
-        "发",
-        "大",
-        "汉",
-        "家",
-        "昌"
-      ],
-      "generationPoemNote": "据23魔方家谱库收录太原堂「侃怡公来台派」字辈实录（共25字，原库归于广东梅县/镇平系，始祖温贵和、温元朝），与本聚落新竹县竹东镇广东镇平温侃怡公渡台支系直接对应。"
+      "branchName": "谱目线索，村级房支待核",
+      "generationPoem": [],
+      "generationPoemNote": "比对用派语保留在考证摘录，适用范围待核。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省嘉应州镇平县（今梅州市蕉岭县）",
-          "dynastyOrPeriod": "清代（传至21世）",
-          "detail": "广东镇平迁台竹东温侃怡公派下，与同镇上馆里殿尊公、上员山昇贤公三支并立。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "1975年（民国64年）",
-        "title": "《温姓大族谱》单列“侃怡公渡台祖派下世系表”",
-        "detail": "《温姓大族谱》单列“侃怡公渡台祖派下世系表”。"
-      },
       {
         "period": "1983年（民国72年）",
         "title": "林美嫔于新竹县竹东镇面访微缩《温氏家族谱》（",
@@ -2161,26 +2148,33 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "竹东温侃怡公族谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0025221明载始祖温侃怡、原籍广东嘉应州镇平县、21世、包含地区新竹县竹东镇。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=4b8c2cfd73ed4aceb577c5863b5b514bfDM2Mjcy0.ubB90aYvFdHb0mDIk32QfWzmCPSJtHYcOBz0b9Nz6W8_&page=&SourceID=3&HasImage="
       },
       {
         "item": "字辈派行",
         "source": "23魔方祖源家谱库（太原堂侃怡公来台派）",
-        "status": "已核原文",
+        "status": "本地适用范围待核",
         "url": "https://www.23mofang.com/ancestry/family/5d68c60db6854263215779bc",
         "detail": "原文直载堂号「太原堂」、派系「广东梅县系：侃怡公来台派」、始祖温贵和（宋），字辈为「立清星碧明世德昭祥瑞文华炳国光本源勋远绍发大汉家昌」。"
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=4b8c2cfd73ed4aceb577c5863b5b514bfDM2Mjcy0.ubB90aYvFdHb0mDIk32QfWzmCPSJtHYcOBz0b9Nz6W8_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512799_04，微缩片编号 1390094，世代栏原录“21世”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-hsq-bs-baodouren",
-    "name": "新竹县宝山乡宝斗仁温家厝（清咸丰古契聚落）",
+    "name": "新竹县宝山乡宝斗仁温家厝（古契线索）",
     "aliases": [
       "新竹縣寶山鄉寶斗仁溫家厝",
       "寶斗仁溫家厝"
@@ -2203,28 +2197,25 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "新竹县",
       "宝山乡",
       "清咸丰古契",
-      "国家文化记忆库",
-      "P4扫盲档案"
+      "国家文化记忆库"
     ],
-    "summary": "据台湾国家文化记忆库藏清咸丰元年（1851）《郑振祖公仝立归管股份字》原始古契，新竹县宝山乡宝斗仁早于清咸丰年间已有“温家厝”经济与宗族实体记载。",
-    "introduction": "宝斗村（旧称宝斗仁）位于台湾省新竹县宝山乡西南部丘陵谷地，南接峨眉与苗栗头份，为清代道光至咸丰年间竹堑近山客籍垦区。据台湾文化部“国家文化记忆库”典藏之清咸丰元年（1851年）《郑振祖公仝立归管股份字》（典藏号107000018789）原文记载：郑振祖公裔孙向黄盘铭购置宝斗仁田园山林埔业一所，分旧宝斗仁与新城庄各四股，“今因乏银偿还温家厝”，遂议将旧宝斗仁四股归管抵价。此通原件古契确证清咸丰元年宝山宝斗仁地区已立有具相当资力的“温家厝”，填补宝山乡温氏建档空白。",
+    "summary": "宝斗仁咸丰元年的股份字在偿债条款中提及温家厝，尚不能确定其位置和实际住户。",
+    "introduction": "宝斗仁咸丰元年的股份字在偿债条款中提及温家厝，尚不能确定其位置和实际住户。\n\n研究区分旧宝斗仁庄与今宝斗村中部的宝斗仁。旧庄曾涵盖深井、崎林等地，尚不能据契文定位温家厝。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "清咸丰宝斗仁温家厝（古契见载）",
-      "locationNote": "宝山乡宝斗村",
-      "description": "清咸丰元年（1851）前已建；见载于清代古契，现存遗址待实地查核；1851年古契明载“乏银偿还温家厝”。"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "待核（清咸丰宝斗仁温家厝先祖）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清咸丰年间位于新竹宝山乡宝斗仁（今宝斗村）之温家厝垦户实证。",
+      "branchName": "房支待考",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
@@ -2255,6 +2246,14 @@
         "summary": "国家文化记忆库：咸丰元年郑振祖公仝立归管股份字（载宝斗仁温家厝）",
         "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018789",
         "grade": "A"
+      },
+      {
+        "title": "范明焕《竹东地区旧地名之研究》",
+        "publisher": "客家委员会",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/84118454571.pdf#page=197",
+        "date": "未详",
+        "summary": "研究区分旧宝斗仁庄与今宝斗村中部的宝斗仁。旧庄曾涵盖深井、崎林等地，尚不能据契文定位温家厝。",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
@@ -2265,10 +2264,17 @@
         "status": "已核原文",
         "detail": "咸丰元年归管股份字原文明载宝斗仁埔业“今因乏银偿还温家厝”。",
         "url": "https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=107000018789"
+      },
+      {
+        "item": "地名对读",
+        "source": "客家委员会 · 范明焕《竹东地区旧地名之研究》",
+        "url": "https://cloud.hakka.gov.tw/Attachment/1/84118454571.pdf#page=197",
+        "status": "检索摘要待核",
+        "detail": "研究区分旧宝斗仁庄与今宝斗村中部的宝斗仁。旧庄曾涵盖深井、崎林等地，尚不能据契文定位温家厝。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "tw-p4-hsq-ql-wulong",
@@ -2501,7 +2507,7 @@
   },
   {
     "id": "tw-p4-hsq-gx-jiulang",
-    "name": "新竹县关西镇福建永定温九郎派下聚落",
+    "name": "新竹县关西镇福建永定温九郎派下谱目",
     "aliases": [
       "新竹縣關西鎮溫九郎派下",
       "關西永定溫氏族譜"
@@ -2524,37 +2530,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "新竹县",
       "关西镇",
       "永定温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏《温氏族谱》（nclfamily0025158）著录，新竹县关西镇除拱子沟曰千公派下外，尚有原籍福建省永定县、尊温九郎为始祖之闽西客家温氏支脉。",
-    "introduction": "关西镇位于台湾省新竹县东北部凤山溪上游，古称咸菜硼，是新竹县闽西与粤东客家族群交汇的重要古镇。据台湾国家图书馆“台湾地区家谱联合目录数据库”（登录号nclfamily0025158，美国犹他家谱学会编号1365295，1982年微缩复制）收录之关西《温氏族谱》著录，本支原籍福建省永定县，以闽西客家温氏共祖“温九郎”为始祖，统记世系并传布于关西地区。该谱确证关西镇不仅有广东迁台拱子沟曰千公派下公厅，亦有源自福建永定的闽西客家温氏一支扎根繁衍。",
+    "summary": "关西谱目列永定温九郎，渡台祖、落脚地及与当地其他温氏的关系待核。",
+    "introduction": "台湾国家图书馆台湾家谱联合目录。登录号nclfamily0025158明载始祖温九郎、原籍福建省永定县、包含地区关西，GSU编号1365295。\n\n关西谱目列永定温九郎，渡台祖、落脚地及与当地其他温氏的关系待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "关西镇关西镇"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温九郎（闽西永定渊源始祖，渡台祖待查原谱）",
+      "founder": "谱目人物：温九郎（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "福建永定县温九郎派下迁台新竹关西支脉，独立于关西拱子沟曰千公支。",
+      "branchName": "谱目线索，村级房支待核",
       "generationPoem": [],
       "generationPoemNote": "现存公开目录及文献未录完整字辈诗，待查原始谱牒核实。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "福建省汀州府永定县",
-          "dynastyOrPeriod": "清代",
-          "detail": "福建永定县温九郎派下迁台新竹关西支脉，独立于关西拱子沟曰千公支。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -2585,19 +2584,26 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "关西永定温氏族谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0025158明载始祖温九郎、原籍福建省永定县、包含地区关西，GSU编号1365295。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=502fbe01b8954cdf82c0929db9248d60fDM2MjA50.mWy3fQqadcVQQ8dg62HCKKo2fDg6rBKGjBNgodXs8tE_&page=&SourceID=3&HasImage="
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=502fbe01b8954cdf82c0929db9248d60fDM2MjA50.mWy3fQqadcVQQ8dg62HCKKo2fDg6rBKGjBNgodXs8tE_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512768_01，微缩片编号 1365295，世代栏原录“118世”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-hsq-zd-daokai",
-    "name": "新竹县竹东镇广东长乐温道开公派下聚落",
+    "name": "新竹县竹东镇广东长乐温道开公派下谱目",
     "aliases": [
       "新竹縣竹東鎮溫道開公派下",
       "竹東太原溫氏家譜"
@@ -2620,54 +2626,30 @@
     },
     "clusterGroup": "台湾渡台温氏",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "台湾省",
       "新竹县",
       "竹东镇",
       "长乐陆丰温氏",
-      "国家图书馆家谱",
-      "P4扫盲档案"
+      "国家图书馆家谱"
     ],
-    "summary": "据台湾国家图书馆藏民国72年竹东《太原温氏家谱》与《昭和拾四年总抄簿温家族谱》双证，陆丰/长乐道开公派下除峨眉赤柯坪外，亦大量分衍聚居于竹东镇。",
-    "introduction": "峨眉乡赤柯坪温氏道开公派下开基大隘后，其裔孙沿头前溪谷北拓至竹东镇街市及近郊定居。据台湾国家图书馆“台湾地区家谱联合目录数据库”两部竹东谱档互证：民国72年（1983）侯秀娃、林美嫔面访微缩之竹东镇《太原温氏家谱》（nclfamily0025263）明载原籍广东长乐县、始祖温道开、传至二十世；另据《昭和拾四年乙卯年总抄簿温家族谱》（nclfamily0015588）亦确载道开公派下同时涵盖峨眉乡、新竹市与竹东镇，完整呈现大隘道开公支向竹东核心城镇扩展的迁徙链。",
+    "summary": "两条谱目均有道开之名，一条原籍广东长乐，一条原籍陆丰吉康都横岭阁。世代分别录廿世、22代，不能直接合为一人。",
+    "introduction": "两条谱目均有道开之名，一条原籍广东长乐，一条原籍陆丰吉康都横岭阁。世代分别录廿世、22代，不能直接合为一人。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "竹东镇竹东镇"
+      "hallName": "待考",
+      "locationNote": "祠址及奉祀对象待查。"
     },
     "lineage": {
-      "founder": "温道开（名亚启，19世来台祖）",
+      "founder": "谱目人物：温道开（本地开基待核）",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "道开公派下由峨眉赤柯坪向北拓展至竹东镇之分居聚落支脉。",
-      "generationPoem": [
-        "仁",
-        "义",
-        "道",
-        "德",
-        "兆",
-        "端",
-        "思",
-        "宏",
-        "在",
-        "邦",
-        "必",
-        "达",
-        "永",
-        "振",
-        "家",
-        "声"
-      ],
-      "generationPoemNote": "据阳明交通大学硕士论文对峨眉赤柯坪温道开公派下世系之实证（19世「道」开→20世五「德」→21世「兆」→22世「端」青→23世「思」胜/思典），与23魔方家谱库新竹陆丰贵和公派下《温氏大族谱》16字字辈（17世「仁」起算）逐代吻合。本聚落为新竹县竹东镇温道开公派下（19世来台祖），属陆丰道开公直系支脉，世次严格对应「道、德、兆、端、思」字辈。"
+      "branchName": "谱目线索，村级房支待核",
+      "generationPoem": [],
+      "generationPoemNote": "比对用派语保留在考证摘录，适用范围待核。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "广东省长乐县／惠州府陆丰县吉康都横岭阁",
-          "dynastyOrPeriod": "清代渡台，传至22世（来台4代以上）",
-          "detail": "道开公派下由峨眉赤柯坪向北拓展至竹东镇之分居聚落支脉。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -2719,22 +2701,36 @@
     "auditGroup": "P4.4 港澳台琼沪空白区县扫盲",
     "findings": [
       {
-        "item": "竹东温道开派家谱核实",
+        "item": "家谱目录与收录地区",
         "source": "台湾国家图书馆台湾家谱联合目录",
-        "status": "已核原文",
+        "status": "已核目录",
         "detail": "登录号nclfamily0025263载始祖温道开、原籍广东省长乐县、廿世、包含地区新竹县竹东镇。",
         "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ddc0fe7503684926b9f9e3377cf432d0fDM2MzE00.QMdC0YE1H8fiehryV7sFzywr9O_herbN5uOJh0tfIZk_&page=&SourceID=3&HasImage="
       },
       {
         "item": "字辈派行",
         "source": "阳明交通大学硕士论文（新竹峨眉赤柯坪道开公派下研究）暨《温氏大族谱》",
-        "status": "已核原文",
+        "status": "本地适用范围待核",
         "url": "https://thesis.lib.nycu.edu.tw/bitstreams/4bc35c05-c544-4fb3-942a-76a30b412ece/download",
         "detail": "论文详录19世来台祖温道开、20世温五德（德庆/德解/德钟/德珍/德润）、22世端青温公、23世温思胜/温思典世系，并与《温氏大族谱》（https://www.23mofang.com/ancestry/family/5ddb80955da740157e20c795）所载16字字辈「仁义道德兆端思宏在邦必达永振家声」完全印证。"
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ddc0fe7503684926b9f9e3377cf432d0fDM2MzE00.QMdC0YE1H8fiehryV7sFzywr9O_herbN5uOJh0tfIZk_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512803_04，微缩片编号 1390181，世代栏原录“廿世”。收录范围不能单独确定村址。"
+      },
+      {
+        "item": "微缩谱目定位",
+        "source": "台湾地区家谱联合目录",
+        "status": "已核目录",
+        "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=3f8638c08cb84c708612e9e42d25ccfafDI2NjM50.yz7aXCBl2g6H6Oqq35xFmKEzaOMAMYjbPTndub55C_Y_&page=&SourceID=3&HasImage=",
+        "detail": "馆藏登记号 m00512428_11，微缩片编号 1088638，世代栏原录“22代(來臺4代)”。收录范围不能单独确定村址。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "tw-p4-hsq-zd-zongqinhui",

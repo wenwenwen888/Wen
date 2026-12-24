@@ -475,66 +475,59 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋",
       "贵港港南",
-      "木格镇东坡村",
-      "跨市温屋带"
+      "木格镇东坡村"
     ],
-    "summary": "贵港市港南区木格镇东坡村下辖实名自然村组“新刘队温屋”，南接玉林兴业高峰民安村温屋与沙塘村温屋，填补港南区空白。",
-    "introduction": "东坡村温屋（又称“新刘队温屋”）隶属贵港市港南区木格镇东坡村委会，地处贵港市南部、郁江南岸丘陵平原，南面与玉林市兴业县沙塘镇、高峰镇接壤。港南木格东坡村温屋与兴业沙塘温屋、高峰民安温屋直线距离相近，共同印证了郁江南岸至兴业北部的温氏连片聚居走廊。",
+    "summary": "东坡村周边地点表列新刘队温屋，未列居民姓氏或始迁户。",
+    "introduction": "东坡村周边地点表列新刘队温屋，未列居民姓氏或始迁户。",
     "ancestralHall": {
-      "hallName": "东坡村温屋祖堂（待核）",
-      "locationNote": "贵港市港南区木格镇东坡村新刘队温屋",
-      "description": "港南区木格镇实名温屋自然聚落，具体祠堂及谱系信息待实地走访核实。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "原贵县南部木格片区温氏分支，待查当地族谱。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "古贵县南部与郁林交界客家・粤籍移民带",
-          "detail": "温姓先民在木格东坡一带定居形成温屋聚落。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清至当代",
-        "title": "东坡村温屋自然村延续",
-        "detail": "以“港南区木格镇东坡村新刘队温屋”载入全国乡村地理名录。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "广西贵港市港南区木格镇东坡村（含新刘队温屋）村情档案",
         "publisher": "亿个村（yigecun.com）",
-        "summary": "明确收录贵港市港南区木格镇东坡村辖内包含“新刘队温屋”自然地点。",
+        "summary": "东坡村周边地点表列新刘队温屋，未列居民姓氏或始迁户。",
         "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=956D21B3D3BF0072",
         "grade": "B"
       }
     ],
     "findings": [
       {
-        "item": "木格镇东坡村温屋自然村核证",
+        "item": "村名与地名记录",
         "source": "亿个村（yigecun.com）",
         "status": "公开网页核证",
         "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=956D21B3D3BF0072",
-        "detail": "证实港南区木格镇东坡村内存在实名“新刘队温屋”，填补贵港港南区档案空白。"
+        "detail": "木格镇东坡村周边地点名录列新刘队温屋，未说明住户姓氏或与兴业各温屋的关系。"
+      },
+      {
+        "item": "地点及记载范围",
+        "source": "广西贵港市港南区木格镇东坡村（含新刘队温屋）村情档案",
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=956D21B3D3BF0072",
+        "status": "已核原文",
+        "detail": "东坡村周边地点表列新刘队温屋，未列居民姓氏或始迁户。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-gg-gn-dongpo-wenwu.jpg",

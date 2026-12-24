@@ -24,7 +24,7 @@
     },
     "clusterGroup": "苏南吴地水乡温姓聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "苏州市",
@@ -32,17 +32,20 @@
       "江南水乡自然村",
       "政府规划公告"
     ],
-    "summary": "常熟市自然资源和规划局官方征收及不动产公告实载“莫城镇湖村六组温家浜”，系昆承湖西侧江南水乡沿浜聚居之传统温姓自然村落，近年因城市道路与农宅归并逐步转型。",
-    "introduction": "温家浜位于江苏省苏州市常熟市莫城街道（原莫城镇）原湖村六组，紧邻昆承湖西侧水网片区。江南吴语区称小河沟为“浜”，“温家浜”即早期温姓人家临水浜聚居而成的传统自然村落。\n\n常熟市人民政府及自然资源和规划局公开的土地征收、不动产登记与农宅归并移位公告中，均明确载有“莫城镇湖村六组温家浜”之标准自然村称谓。伴随昆承湖西路建设与城乡一体化推进，原自然村宅基地已陆续实施规划归并；另苏州温氏宗亲流传“文明开世泽，孝友振家声”派语，与常熟温家浜的具体支派对应待实地考证。",
+    "summary": "常熟湖村六组有温家浜，居民点沿用了旁边河浜的名字。",
+    "introduction": "征收公告可以核对湖村六组的地址。地名库把温家浜河列为命名来源，河名与当地居民姓氏的关系仍需查证。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "苏南常熟温氏支脉待考",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -112,7 +115,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "js-sz-cs-wenjianong",
@@ -560,31 +563,30 @@
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "苏州市",
       "昆山市",
-      "苏皖温氏",
       "江苏",
       "苏州",
       "昆山",
       "江南水乡"
     ],
-    "summary": "江苏省苏州市昆山市巴城镇茅沙塘行政村下辖自然村，与北温焦泾成对分布在阳澄湖东岸水网泾浜两侧，属典型的太湖平原水乡聚落。",
-    "introduction": "南温焦泾隶属江苏省苏州市昆山市巴城镇茅沙塘行政村，地处阳澄湖东侧水网密布的江南圩田平原。据博雅地名网收录的昆山市巴城镇茅沙塘村区划资料，该行政村下辖包含南温焦泾、北温焦泾等自然村落。江南吴语区以“泾”称中小支流河浜，“温焦泾”系河流名与沿河聚落合称，分南北两岸成村，体现了苏南昆山、常熟一带“因姓命浜泾、依泾立村宅”的水乡地名特征，弥补了昆山地区温姓相关村落建档空白。",
+    "summary": "茅沙塘村南温焦泾沿用河名，位于温焦泾河南岸。",
+    "introduction": "《巴溪志》记温焦泾水道连接雉城湖与县城。地方志可帮助辨认旧河道，住户姓氏还需另查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "昆山市巴城镇",
-      "description": "待核；江南水乡自然村，暂无公开温氏宗祠记录。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "昆山巴城阳澄湖水系“温焦泾”南岸自然聚落，与北温焦泾隔泾相望。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核昆山巴城地方村志及“温焦泾”得名渊源。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -605,7 +607,7 @@
     "images": [
       {
         "url": "/images/ai/regions/p4c-js-subei.jpg",
-        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "异地乡村风貌参考（非本地）（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
       }
@@ -676,7 +678,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "js-p4-sz-ks-beiwenjiaojing",
@@ -702,31 +704,30 @@
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "苏州市",
       "昆山市",
-      "苏皖温氏",
       "江苏",
       "苏州",
       "昆山",
       "江南水乡"
     ],
-    "summary": "江苏省苏州市昆山市巴城镇茅沙塘行政村下辖自然村，位于温焦泾北岸，与南温焦泾构成江南阳澄湖水网对称双村格局。",
-    "introduction": "北温焦泾位于江苏省苏州市昆山市巴城镇茅沙塘村北侧水网地带，与南温焦泾同载于博雅地名网巴城镇茅沙塘村自然村名录。两村以河浜“温焦泾”为轴分居南北，属于江南太湖流域典型的线状临水自然村形态。在苏州大市范围内，除姑苏平江温家岸、白塔西路温宅及常熟莫城温家浜、虞山温家弄外，昆山巴城南、北温焦泾进一步丰富了苏南水网温字地名与潜在温姓聚落的地理谱系。",
+    "summary": "北温焦泾位于茅沙塘村一带，因地处温焦泾河北岸得名。",
+    "introduction": "南、北温焦泾沿用河名并以方位区分。地名资料记两处居民点在1983年地名普查时获认定，并非始建于该年。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "昆山市巴城镇",
-      "description": "待核；自然村聚落，暂无公开温氏宗祠记录。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "昆山巴城“温焦泾”北岸自然村，与南温焦泾成对分布。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核昆山巴城地方志对温焦泾姓氏源流之考释。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -742,7 +743,7 @@
     "images": [
       {
         "url": "/images/ai/regions/p4c-js-subei.jpg",
-        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "异地乡村风貌参考（非本地）（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
       }
@@ -783,7 +784,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "js-p4-sz-wz-wenbang",
@@ -810,31 +811,30 @@
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "苏州市",
       "吴中区（古吴中水系片）",
-      "苏皖温氏",
       "江苏",
       "苏州",
       "明代水利文献",
       "江南水乡"
     ],
-    "summary": "明代张国维《吴中水利全书》卷五著录之苏州吴中圩田水系古地名“温浜”，印证明代江南太湖流域即已有以温姓冠名之河浜圩落。",
-    "introduction": "温浜见载于明代应天巡抚张国维编纂的江南水利巨著《吴中水利全书》卷五。该书系统详录明代苏州府及太湖流域诸县圩田河浜名称与疏浚水系，其中明确著录“温浜”之名。江南水乡素有以沿岸首垦大户姓氏命名小河支浜的习俗，如苏州姑苏温家岸、常熟莫城温家浜、昆山巴城温焦泾皆循此例；明代官修水利全书对“温浜”的著录，将苏州地区温姓水乡聚落地名的可靠文献上限明确推至明代崇祯以前。",
+    "summary": "《吴中水利全书》卷五记有水名温浜。",
+    "introduction": "温浜见于明代圩田浜港名录，需结合河道图辨认。该条没有直接记录沿岸村庄或住户姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "吴中区（古吴中水系片）古吴中圩区水系",
-      "description": "待核；明代水利典籍古水乡地名，今对应具体村落位置待考。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "明代《吴中水利全书》所录江南吴中河浜地名，反映明代太湖流域温姓依浜定居之历史存在。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核苏州府旧志以精确定位古“温浜”所属都图。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -850,7 +850,7 @@
     "images": [
       {
         "url": "/images/ai/regions/p4c-js-subei.jpg",
-        "caption": "苏北黄淮平原传统村落区域风貌示意（AI 写实，非本村实拍）",
+        "caption": "异地乡村风貌参考（非本地）（AI 写实，非本村实拍）",
         "kind": "ai_realistic",
         "source": "AI 按地域风貌分型生成示意，非本村现场实拍（P4.3 方案 A 区域配图）"
       }
@@ -876,6 +876,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

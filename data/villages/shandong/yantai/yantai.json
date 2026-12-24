@@ -1386,39 +1386,34 @@
     },
     "clusterGroup": "胶东温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "烟台市",
       "莱州市",
-      "胶东温氏",
       "烟台莱州",
-      "莱州夏邱",
-      "P4扫村档案"
+      "莱州夏邱"
     ],
-    "summary": "位于烟台市莱州市夏邱镇，系夏邱镇下辖行政村，紧邻新温家村，为莱州南部石材与农耕带上的传统温姓命名村落。",
-    "introduction": "温家村隶属山东省烟台市莱州市夏邱镇，位于莱州城区南部丘陵平原过渡地带，紧邻同镇的新温家村。作为明清莱州府附郭掖县（今莱州市）辖区内的温姓命名行政村，该村与胶东西部招远、平度、昌邑的温氏聚落共同构成环莱州湾温姓分布带。烟台市公开政务与行政区划名录均明确载录夏邱镇温家村村民委员会，但该村具体始迁祖名讳、入村年代及字辈排次尚待查阅《莱州市地名志》与村中旧谱核实。",
+    "summary": "《莱州市志》烈士名录在夏邱镇下分别列温家与新温家。温家条列温日进、温宝元、温宝登、温书江，新温家条列温风君。",
+    "introduction": "《莱州市志》烈士名录在夏邱镇下分别列温家与新温家。温家条列温日进、温宝元、温宝登、温书江，新温家条列温风君。\n\n名录能区分两地的人物归属，不能确定两村的分迁关系、世系或常住人口。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "莱州市夏邱镇"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "莱州市夏邱镇传统温姓命名村落，与相邻新温家村同源关联，具体立村年代与族谱世系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温姓定居成村，隶属莱州府掖县辖境",
-        "detail": "温姓定居成村，隶属莱州府掖县辖境。"
-      },
       {
         "period": "当代",
         "title": "属烟台市莱州市夏邱镇管辖，设温家村村民委员会",
@@ -1449,6 +1444,14 @@
         "summary": "莱州市夏邱镇温家村相关政务公开信息",
         "url": "https://www.yantai.gov.cn/jact/front/mobile_maildetail.action?keyword=&clientType=2&startrecord=1871&iid=658215&sysid=6&perpage=10&isopen=1&pagetype=maillist",
         "grade": "A"
+      },
+      {
+        "title": "《莱州市志》烈士名录 · 夏邱镇",
+        "url": "https://shandong-chorography.org/database/c69/section/1/article/778/",
+        "publisher": "山东地情档案",
+        "summary": "《莱州市志》烈士名录在夏邱镇下分别列温家与新温家。温家条列温日进、温宝元、温宝登、温书江，新温家条列温风君。名录能区分两地的人物归属，不能确定两村的分迁关系、世系或常住人口。",
+        "grade": "A",
+        "date": "未详"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
@@ -1466,10 +1469,17 @@
         "status": "已核原文",
         "detail": "烟台政务信息明确指向莱州市夏邱镇温家村。",
         "url": "https://www.yantai.gov.cn/jact/front/mobile_maildetail.action?keyword=&clientType=2&startrecord=1871&iid=658215&sysid=6&perpage=10&isopen=1&pagetype=maillist"
+      },
+      {
+        "item": "人物归属",
+        "source": "《莱州市志》烈士名录 · 夏邱镇",
+        "status": "居住待核",
+        "detail": "《莱州市志》烈士名录在夏邱镇下分别列温家与新温家。温家条列温日进、温宝元、温宝登、温书江，新温家条列温风君。名录能区分两地的人物归属，不能确定两村的分迁关系、世系或常住人口。",
+        "url": "https://shandong-chorography.org/database/c69/section/1/article/778/"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "sd-p4-yt-lz-xinwenjia",

@@ -1359,32 +1359,33 @@
     },
     "clusterGroup": "京津蒙温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "北京市",
       "怀柔区",
-      "京北燕山温氏",
       "建制行政村",
       "三库互证",
       "P4重点村档"
     ],
-    "summary": "位于北京市怀柔区最北端宝山镇白河上游燕山深谷，系国家统计局正式建制行政村（编码110116111215），获NBS、OSM与GeoNames三库互证。",
-    "introduction": "温栅子村隶属北京市怀柔区宝山镇，地处燕山深处白河支流谷地、111国道西侧，北邻河北省丰宁满族自治县，与怀柔南麓既有建档的渤海镇田仙峪村相距逾六十公里。本村为国家统计局正式建制行政村（区划代码110116111215），同时获 OpenStreetMap（node/2958280749）与 GeoNames（10313366）精确坐标互证，村前尚有“道温路”及温栅子公交站地标。明清京北边关山区常以姓氏加“栅子”（木栅围护聚落）名村，展现燕山北麓温姓先民傍溪立村的历史印记，具体开基祖籍与族谱待核。",
+    "summary": "宝山镇温栅子村的区划可查。“栅子”与山区防护设施有关，仍缺本村姓氏材料。",
+    "introduction": "宝山镇温栅子村的区划可查。“栅子”与山区防护设施有关，仍缺本村姓氏材料。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "怀柔区宝山镇",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待核",
+      "description": "待查祠额、碑记和奉祀对象。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "房支待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [],
-      "to": []
+      "to": [],
+      "from": []
     },
     "timeline": [
       {
@@ -1398,9 +1399,9 @@
         "detail": "属北京市北京市怀柔区宝山镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
       },
       {
-        "period": "清代至近现代",
-        "title": "原属承德府滦平县深山木栅防兽聚落，后划归怀柔宝山镇",
-        "detail": "宝山镇一带清代曾属承德府滦平县，后划入怀柔；深山区先民以砍伐木枝围建防御木栅抵御野兽与匪患，因早年温姓开荒围栅俗称“温家栅子”，简称“温栅子村”，村旁有温栅子沟。"
+        "period": "年代待核",
+        "title": "地名与来源辨析",
+        "detail": "宝山镇温栅子村的区划可查。“栅子”与山区防护设施有关，仍缺本村姓氏材料。"
       }
     ],
     "images": [
@@ -1492,9 +1493,9 @@
         "url": "https://www.bjhr.gov.cn/zwgk/zfxxgkjg/qzfbmdh/qswjdh/swzdgz/swqtzd/202112/t20211207_2555025.html"
       },
       {
-        "item": "迁徙",
+        "item": "区域史背景",
         "source": "北京日报客户端《怀柔深山“栅子”地名由来考》",
-        "status": "已核原文",
+        "status": "本村关系待核",
         "detail": "考释怀柔北部山区温栅子、郑栅子、孙栅子等“栅子”村名源自明清移民深山垦荒时立木栅防野兽与外险的聚落传统。",
         "url": "https://peking.bjd.com.cn/content/s68d0d8f7e4b0221b9bed32f7.html"
       },
@@ -1507,6 +1508,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   }
 ]

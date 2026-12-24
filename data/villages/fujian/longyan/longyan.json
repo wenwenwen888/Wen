@@ -1462,7 +1462,7 @@
   },
   {
     "id": "fj-p3-ly-yd-shangjing",
-    "name": "永定区洪山镇尚径村温屋自然村（温屋祠堂）",
+    "name": "永定区洪山镇尚径村温屋自然村",
     "regionPath": [
       "福建省",
       "龙岩市",
@@ -1481,91 +1481,87 @@
     },
     "clusterGroup": "闽西客家温氏祖源群落",
     "dialectGroup": "客家民系",
-    "settlementType": "温姓聚居村",
+    "settlementType": "宗祠/片区聚落",
     "tags": [
       "福建省",
       "龙岩市",
       "永定区",
       "客家民系",
-      "温屋祠堂",
       "闽粤交界"
     ],
-    "summary": "永定区洪山镇（2021 年撤乡设镇）尚径村下辖温屋自然村，毗邻广东梅县松源镇与上杭下都镇，村内保留温屋祠堂并依托温屋建有老年文化活动中心与长者食堂，系永定西南部核心客家温氏聚居点。",
-    "introduction": "尚径村（亦作尚迳村）隶属于福建省龙岩市永定区洪山镇，地处闽粤两省三县交界处，与广东梅县松源镇、上杭县下都镇山水相连。其下辖的“温屋”自然村是典型单姓血缘客家聚落，村内建有“温屋祠堂”，近代及当代宗族凝聚力深厚，并依托温屋古建筑片区建成尚径温屋文化活动中心与长者食堂。\n\n洪山镇一带聚居着温九郎派下客家温氏宗亲，在地理上直接衔接上杭洪山塘与广东梅县松源、石坑温氏大聚落，成为闽西与粤东温氏血缘、方言和民俗无缝相连的活态节点。",
+    "summary": "2013年尚径村简介列温屋老年文化活动中心及读书社。2021年报道提到拟捐建温屋文化活动中心，未说明两者是否同址。",
+    "introduction": "2013年尚径村简介列温屋老年文化活动中心及读书社。2021年报道提到拟捐建温屋文化活动中心，未说明两者是否同址。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "shrineName": "尚径温屋祠堂",
-      "locationNote": "永定区洪山镇尚径村温屋自然村",
-      "description": "温屋自然村核心宗祠，并配套建有尚径温屋文化活动中心与长者食堂。"
+      "hallName": "待核",
+      "locationNote": "待核",
+      "description": "现有两份来源未说明文化活动中心是否设在祠堂。"
     },
     "lineage": {
-      "founder": "温九郎派下洪山温屋支祖",
+      "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-fj-p3-minxi-jiulang",
-      "branchName": "闽西宁化石壁—上杭安乡—永定·武平温九郎（含温林五郎）客家大宗支脉",
-      "generationPoem": []
+      "branchId": "",
+      "branchName": "房支待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "上杭安乡与永定双井边",
-          "detail": "九郎公后裔沿永定西南部与上杭、梅县交界山谷聚居形成洪山尚径温屋。",
-          "dynastyOrPeriod": "宋元明间",
-          "ancestor": "温九郎后裔"
-        }
-      ],
-      "to": [
-        {
-          "place": "广东梅县松源、石坑等粤东客家区",
-          "detail": "洪山尚径与梅县松源唇齿相依，明清间宗亲往来迁徙密切。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ]
+      "to": [],
+      "from": []
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "洪山尚径温屋成村建祠",
-        "detail": "温氏客家先民在尚径村建温屋聚落与温屋祠堂，毗邻梅县松源与上杭下都。"
+        "period": "2013年",
+        "title": "尚径村基本情况简介",
+        "detail": "尚径村设温屋老年文化活动中心及读书社，另设径心老年文化活动中心。"
       },
       {
         "period": "2021年",
-        "title": "洪山撤乡设镇与温屋文化中心建设",
-        "detail": "洪山乡改设洪山镇，尚径村依托温屋祠堂建设温屋文化活动中心与长者食堂。"
+        "title": "尚径温屋文化活动中心捐建计划",
+        "detail": "报道记温屋文化活动中心征地，另提捐建计划。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "永定区洪山镇尚径村温屋文化活动中心与祠堂报道",
+        "title": "永定新闻网·尚径温屋文化活动中心捐建计划",
         "publisher": "永定新闻网",
-        "summary": "报道洪山镇尚径村温屋自然村及温屋祠堂、文化活动中心建设实况。",
+        "summary": "报道记温屋文化活动中心征地，另提捐建计划。",
         "url": "https://www.fjydnews.com/wap/2021-08/18/content_1143627.htm",
-        "grade": "A"
+        "grade": "A",
+        "date": "2021"
       },
       {
-        "title": "洪山镇尚径村温屋区位与基层文化建设",
+        "title": "永定阳光村务网·尚径村基本情况简介",
         "publisher": "永定区纪委监委网",
-        "summary": "确认尚径村温屋毗邻广东梅县松源镇、上杭下都乡，系闽粤边客家温氏聚落。",
+        "summary": "尚径村设温屋老年文化活动中心及读书社，另设径心老年文化活动中心。",
         "url": "http://www.ydjw.gov.cn/Articlehtml/?newsid=2061",
-        "grade": "A"
+        "grade": "A",
+        "date": "2013"
       }
     ],
     "findings": [
       {
-        "item": "尚径村温屋自然村与祠堂官媒核证",
-        "source": "永定新闻网 / 永定区纪委监委网",
-        "status": "已核原文",
+        "item": "温屋地名与公共设施",
+        "source": "永定新闻网·尚径温屋文化活动中心捐建计划",
         "url": "https://www.fjydnews.com/wap/2021-08/18/content_1143627.htm",
-        "detail": "多篇地方官方报道确证洪山镇尚径村存在温屋自然村及温屋祠堂。"
+        "detail": "报道记温屋文化活动中心征地，另提捐建计划。",
+        "status": "已核原文"
+      },
+      {
+        "item": "温屋地名与公共设施",
+        "source": "永定阳光村务网·尚径村基本情况简介",
+        "url": "http://www.ydjw.gov.cn/Articlehtml/?newsid=2061",
+        "detail": "尚径村设温屋老年文化活动中心及读书社，另设径心老年文化活动中心。",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 福建",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/fj-p3-ly-yd-shangjing.jpg",
-        "caption": "福建省 龙岩市 永定区 洪山镇 永定区洪山镇尚径村温屋自然村（温屋祠堂） 行政区位示意（非实景）",
+        "caption": "福建省龙岩市永定区洪山镇尚径村温屋行政区位示意（非实景）",
         "kind": "location_map",
         "source": "行政区划底图 · 阿里云 DataV（中华温氏村落志 P3.4 制图）"
       }

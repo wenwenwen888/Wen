@@ -340,15 +340,14 @@
     },
     "clusterGroup": "皖中江淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "巢湖柘皋古镇",
       "邮编核证",
-      "新温村",
-      "环巢湖温氏"
+      "新温村"
     ],
-    "summary": "隶属合肥市巢湖市柘皋镇锦旗村的自然村（邮编 238062），独立于已入库的中垾镇温村/温家套，系环巢湖柘皋河流域温氏衍生新村。",
-    "introduction": "新温村位于安徽省合肥市巢湖市西北部的千年古镇柘皋镇，属锦旗村委会管辖的自然村/村民小组，邮政编码 238062，同时见载于邮编库（youbianku.com）与资环数据网（maps4gis.com）柘皋镇乡村名录。柘皋镇地处柘皋河中上游，而此前已入库的中垾镇温村/温家套位于柘皋河入巢湖口一带，两地同处柘皋河水系沿线，“新温村”之名极可能源自近代或历史上巢湖温氏由老温村支分迁建或水系沿岸衍生的新聚落，具有重要的环巢湖温氏地缘关联研究价值。",
+    "summary": "柘皋镇锦旗村有新温村，邮编238062。中垾镇温村另有记录，不能仅凭新旧村名推定分迁。",
+    "introduction": "柘皋镇锦旗村有新温村，邮编238062。中垾镇温村另有记录，不能仅凭新旧村名推定分迁。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "巢湖市柘皋镇锦旗村新温村",
@@ -357,19 +356,13 @@
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-ah-jianghuai-hefei-anqing",
-      "branchName": "皖中江淮巢湖—安庆温氏宗支",
+      "branchId": "",
+      "branchName": "本地房支待考",
       "generationPoem": [],
-      "generationPoemNote": "待核实是否与中垾温村/巢湖温氏同谱。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "巢湖流域老温村或周边江淮聚落（待考）",
-          "detail": "“新温村”命名与下游柘皋河口老温村形成呼应，可能系支分另立新庄，待实地访谈求证。",
-          "dynastyOrPeriod": "清末—现代（推测）"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -448,31 +441,28 @@
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "安徽省",
       "合肥市",
       "长丰县",
-      "苏皖温氏",
       "安徽",
       "合肥",
       "长丰",
       "明清古桥"
     ],
-    "summary": "安徽省合肥市长丰县下塘镇西葛社区下辖村民小组，博雅地名网明确记载辖区内留存有明清古桥及百年古树，系江淮分水岭沿线珍贵的温姓桥落遗存。",
-    "introduction": "温桥组位于安徽省合肥市长丰县下塘镇西葛社区境内，地处江淮分水岭丘陵岗地。据博雅地名网（tcmap.com.cn）收录的长丰县下塘镇西葛社区村情档案，明确记载“温桥组”为社区下辖重要自然聚落组，并特别提及境内保留有历史悠久的明清古桥与百年古树。此前长丰县仅建档左店镇陆桥村温岗组一处，下塘镇西葛社区温桥组的发现，以明清古桥与古树实物印证了温氏先民早年即在合肥北郊江淮岗地修桥筑村的历史脉络。",
+    "summary": "下塘镇西葛社区的村情资料列有温桥组，并提到古桥和古树。温桥的得名及建桥人待考。",
+    "introduction": "下塘镇西葛社区的村情资料列有温桥组，并提到古桥和古树。温桥的得名及建桥人待考。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "长丰县下塘镇",
-      "description": "待核；组内遗存明清古桥与百年古树，独立温氏宗祠待核。"
+      "hallName": "待考"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "合肥长丰下塘江淮岗地以古桥命名的温姓相关自然村组，与左店温岗组形成长丰温姓双点呼应。",
+      "branchName": "本地房支待考",
       "generationPoem": [],
-      "generationPoemNote": "待核合肥长丰下塘西葛温氏人口与世系。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -547,6 +537,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   }
 ]

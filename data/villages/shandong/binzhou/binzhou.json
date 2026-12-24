@@ -839,29 +839,28 @@
       "precision": "exact",
       "note": "GeoNames 中国标准地名库村级实测坐标（温孟村 · ID 12374422）"
     },
-    "clusterGroup": "鲁中北平原温氏聚落",
+    "clusterGroup": "滨州市 · 邹平市",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "多姓合居含温姓",
     "tags": [
       "山东省",
       "滨州市",
       "邹平市",
-      "鲁北温氏",
       "滨州邹平",
       "高新街道",
       "P4扫村档案"
     ],
-    "summary": "位于滨州市邹平市高新街道，系温、孟二姓合称的官方行政村，填补了邹平市温姓聚落建档空白。",
-    "introduction": "温孟村隶属山东省滨州市邹平市高新街道办事处，地处邹平城区东北部小清河以南平原农工融合带。邹平古属济南府，历史上温姓亦见散播；高新街道温孟村以温、孟二姓合称且温姓列前，为官方登记的独立建制行政村，见载于维基百科高新街道行政区划名录。该村填补了滨州南部邹平市温姓村落空白，具体立村年代与族谱渊源待查《邹平县志》。",
+    "summary": "地名档案记温、孟两姓居多。洪武二年从枣强迁来的是孟姓，温姓迁入时间待查。",
+    "introduction": "山东省滨州市邹平市高新街道温孟村。地名档案记温、孟两姓居多。洪武二年从枣强迁来的是孟姓，温姓迁入时间待查。",
     "ancestralHall": {
-      "hallName": "太原堂",
+      "hallName": "待核",
       "locationNote": "邹平市高新街道"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "滨州邹平市高新街道温、孟合名行政村，具体立村始祖及字辈待核。",
+      "branchName": "待核",
       "generationPoem": []
     },
     "migrations": {
@@ -870,9 +869,9 @@
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "温、孟二姓聚居成村，名温孟村",
-        "detail": "温、孟二姓聚居成村，名温孟村。"
+        "period": "1369年",
+        "title": "孟姓自枣强迁来",
+        "detail": "地名档案记温、孟两姓居多。洪武二年从枣强迁来的是孟姓，温姓迁入时间待查。"
       },
       {
         "period": "当代",
@@ -916,21 +915,28 @@
         "url": "https://zh.wikipedia.org/zh-cn/%E9%AB%98%E6%96%B0%E8%A1%97%E9%81%93_(%E9%82%B9%E5%B9%B3%E5%B8%82)"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "国家标准地名建档与沿革核实",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=85a6c0c3b03d701e4159854578a1981f&year=0",
         "detail": "标准地名代码 37162600322200000027（农村居民点）；来历：明洪武二年（1369）孟姓居民由直隶枣强县迁此。据清代《长山县志》记载，该村自明、清以来称孟爱庄，以姓氏得名。今称温孟村。；含义：因温、孟两姓人姓氏居多的村落。；沿革：1369年立村。1981年地名普查，因处理重名，更名温孟，今称温孟村，沿用至今。"
       },
       {
-        "item": "迁徙",
+        "item": "村名沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=85a6c0c3b03d701e4159854578a1981f&year=0",
         "detail": "明洪武二年（1369）孟姓居民由直隶枣强县迁此"
+      },
+      {
+        "item": "温姓居住",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=85a6c0c3b03d701e4159854578a1981f&year=0",
+        "detail": "地名档案记温、孟两姓居多。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

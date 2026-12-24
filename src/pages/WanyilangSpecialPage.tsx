@@ -106,7 +106,7 @@ const EXHIBITION_GALLERY: GalleryArtifact[] = [
     category: 'photo',
     tag: '宗祠实拍 · 清城',
     caption:
-      '奉祀万一郎第十一世孙、定安开基祖秉習公。1995—1996 年合族重修，见证定安三大房四百年薪火相传。',
+      '村稿记秉習温公祠于1996年重修，村史记1995年，仍需核对题刻。',
     source: '清远井头寮宗亲实地拍摄',
     villageId: 'gd-qy-qc-lt-jtl',
   },
@@ -141,11 +141,11 @@ const EXHIBITION_GALLERY: GalleryArtifact[] = [
   },
   {
     url: '/images/real/qingyuan/hesheng-citang.jpg',
-    title: '清城龙塘陂坑合胜村 · 以霖温公祠实拍',
+    title: '清城龙塘定安合胜村 · 以霖温公祠实拍',
     category: 'photo',
     tag: '文保宗祠 · 清城',
     caption:
-      '始建于清末，奉祀秉習公曾孙以霖公，2011 年公布为清城区不可移动文物，建筑工艺精美。',
+      '合胜村稿记祠建于清末，麻石门框刻有祠名。以霖公为秉習公曾孙的说法来自宗亲口述。',
     source: '清远井头寮宗亲实地拍摄',
     villageId: 'gd-qy-qc-lt-hs',
   },
@@ -218,11 +218,11 @@ const MIGRATION_CHAPTERS = [
   },
   {
     step: '第五站',
-    era: '明末清初 → 1996 寻根认祖',
-    title: '定公围平行南迁 → 清远龙塘定安（秉習公三大房与合胜、花街巷）',
-    ancestors: '万一郎第十一世孙 秉習公 → 长子观恭、次子观敬、三子观昌 → 曾孙以霖公',
+    era: '迁年有异说 · 1996 年寻根',
+    title: '村稿所记定公围南迁 → 清远龙塘定安（秉習公三大房与合胜、花街巷）',
+    ancestors: '秉習公 → 长子观恭、次子观敬、三子观昌',
     summary:
-      '据温记荣撰《鸡母石村秉习公支系村史》及《井头寮村文稿》，秉習公原籍古长宁（今新丰遥田定公围），系与佛冈水头仓边温宗昂支系同源的平行分支（非经仓边中转），明末清初南迁清远龙塘定安鱼仔埇（鸡母石/井头寮）开基，育观恭、观敬（花街巷观敬温公祠）、观昌三大房（衍十七孙），后分衍合胜村以霖温公祠及周边坳仔、石角横坑、尖山脚等秉字辈村落。1995—1996 年重修秉習祖祠，并于 1996 年 12 月赴新丰定公围寻根接谱。',
+      '井头寮村稿记秉習公由长宁遥田定公围迁居定安，时间写作乾隆年间。鸡母石村史另记崇祯至顺治间。两文均列三子观恭、观敬、观昌。合胜村稿记清末建村，相传温姓由鸡乸石迁来。两村稿均提到花街巷存有2013年纂修的《温氏族谱》。',
     villageIds: [
       'gd-qy-qc-lt-jtl',
       'gd-qy-qc-lt-hjx',
@@ -250,7 +250,7 @@ const VILLAGE_CLUSTERS: Array<{ title: string; subtitle: string; ids: string[] }
   },
   {
     title: '清远繁盛诸支 · 清城定安 / 石角 / 佛冈 / 英德 / 清新',
-    subtitle: '清远龙塘定安秉習公三大房平行支系，以及温宗昂、宗岳、宗赳、宗奎与温端公清远分支',
+    subtitle: '清远龙塘定安秉習公三大房，以及温宗昂、宗岳、宗赳、宗奎与温端公清远分支',
     ids: [
       'gd-qy-qc-lt-jtl',
       'gd-qy-qc-lt-hs',
@@ -292,7 +292,7 @@ export const WanyilangSpecialPage: React.FC = () => {
   useDocumentMeta({
     title: '万一郎公 · 粤北至清远支脉数字特展',
     description:
-      '全景展示明成化六年（1470）温万一郎公由福建上杭迁广东翁源墨岭、新丰遥田定公围，分衍清远龙塘定安秉習公三大房及佛冈、英德、增城、从化 22 座同源村落的族谱原书影、交互世系树与宗祠实拍。',
+      '查阅万一郎公迁翁源墨岭的谱页、清远定安秉習公三大房的村史记载及粤北温氏宗祠实拍。',
     canonicalPath: '/special/wanyilang',
   });
 
@@ -376,7 +376,7 @@ export const WanyilangSpecialPage: React.FC = () => {
               </h1>
 
               <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                汇集《太原温氏万一郎（永良）公族谱》原页书影、温记荣宗亲一手村史文稿与粤北清远祠堂实拍，完整呈现自<strong>福建上杭</strong>入粤<strong>翁源墨岭</strong>、<strong>新丰遥田定公围</strong>，再平行南播<strong>清远定安秉習公三大房</strong>及<strong>佛冈、英德、增城、从化、曲江</strong>的真实血脉图卷。
+                对读温氏族谱书影、宗亲村稿与祠堂实拍，查阅福建上杭、翁源墨岭、新丰遥田与清远定安等地的迁居记载和待考房支。
               </p>
 
               <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
@@ -707,7 +707,7 @@ export const WanyilangSpecialPage: React.FC = () => {
               })}
             </div>
             <p className="mt-2.5 text-[11px] leading-relaxed text-ink-muted">
-              注：据《千八郎公世系表》与《井头寮村文稿》互证，万一郎第 8 世起「大」、9 世「所」、10 世「道」、11 世「秉」（清远定安始祖秉習公）、12 世「观」（观恭、观敬、观昌三大房），下传「能、以、正、立、定…」，至今逾十二代。
+              《井头寮村文稿》称秉習公为万一郎第十一代孙。现有世系表书影可见“大”“所”等字，尚缺逐代连到秉習公的谱页。派行按宗亲提供的顺序列出。
             </p>
           </div>
         </div>
@@ -798,7 +798,7 @@ export const WanyilangSpecialPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 第四展厅：22 座同源村落专档名录 */}
+      '查阅万一郎公迁翁源墨岭的谱页、清远定安秉習公三大房的村史记载及粤北温氏宗祠实拍。',
       <section
         id="hall-villages"
         className="anchor-section mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-12"

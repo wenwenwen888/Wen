@@ -123,29 +123,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "娄底市",
       "新化县",
-      "湖广温氏",
       "湖南",
       "娄底",
       "新化",
       "村民小组"
     ],
-    "summary": "娄底市新化县吉庆镇长排村下辖村民小组“温山组”，水利招标采购网公告该组山塘维修工程项目，系梅山腹地基层冠温字村组实证。",
-    "introduction": "温山组隶属于湖南省娄底市新化县吉庆镇长排村，位于新化县西北部古梅山山地丘陵带，以山地梯田与山塘农业为主。据水利招标采购网公开的《新化县吉庆镇长排村温山组山塘维修工程项目》招标信息，长排村村民委员会针对温山组山塘实施了清淤、浆砌挡土墙与砼护坡等农田水利加固工程。该官方工程记录确证了长排村温山组这一基层村民小组的真实存在，与同县已建档的圳上镇东风村温家冲组形成呼应，其温姓户数及迁入源流尚待进一步田野查证。",
+    "summary": "吉庆镇长排村温山组见于工程公告。",
+    "introduction": "地名库记温山因山下有温泉水而得名，不能从山名推断姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "新化县吉庆镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属新化县吉庆镇长排村基层村民小组，温姓开基历史待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -202,7 +203,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-ld-sf-wenjiachong",
@@ -228,29 +229,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "娄底市",
       "双峰县",
-      "湖广温氏",
       "湖南",
       "娄底",
       "双峰",
       "自然冲谷"
     ],
-    "summary": "娄底市双峰县乡村自然冲谷聚落“温家冲”，当地依法注册有“双峰县温家冲种养专业合作社”，印证湘中双峰丘陵区存在温家冲实体地名。",
-    "introduction": "双峰县地处湖南省中部娄底市东南部，历史上长期隶属湘乡县，境内低山丘陵连绵，村落多依冲谷成聚。在公开工商招聘与涉农经营主体信息中，登记有“双峰县温家冲种养专业合作社”，直接印证双峰县境内存在以“温家冲”命名的乡村自然聚落或山冲片区。鉴于双峰与湘乡地缘相连、历史上巴江温杨氏及湘中温氏往来频密，双峰温家冲具有较高的进一步下沉考证价值，其具体所属乡镇、行政村及现住温姓人口比例待查核县级工商与地名档案。",
+    "summary": "双峰县有种养合作社以温家冲冠名，仍需地名志或村级资料确认是否对应自然村。",
+    "introduction": "双峰县有种养合作社以温家冲冠名，仍需地名志或村级资料确认是否对应自然村。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "双峰县乡镇待考"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属娄底双峰县涉农合作社冠名印证的温家冲聚落，所属乡镇及世系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -292,14 +294,14 @@
     "auditGroup": "P4.3 湖广湘鄂核心县下沉",
     "findings": [
       {
-        "item": "合作社地名实证",
+        "item": "企业名称线索",
         "source": "企业信息库",
-        "status": "已核原文",
-        "detail": "确证娄底市双峰县存在冠名“温家冲”的种养专业合作社，所属具体乡镇与村组待核。",
+        "status": "地名待核",
+        "detail": "双峰县有种养合作社以温家冲冠名，仍需地名志或村级资料确认是否对应自然村。",
         "url": "https://www.liepin.com/city-xuancheng/companylist-H0049/"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

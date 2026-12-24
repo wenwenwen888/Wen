@@ -268,15 +268,14 @@
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "宿州灵璧新覆盖",
       "朝阳镇",
       "楼子聚落",
       "自然村"
     ],
-    "summary": "见载于宿州市灵璧县朝阳镇村庄名录的自然村地名，“楼子”为皖北传统炮楼或高屋庄院特征称谓，反映灵璧北部温姓早期聚居痕迹。",
-    "introduction": "温楼子位于安徽省宿州市灵璧县北部的朝阳镇辖区内。在皖北宿州、灵璧一带农村地名中，以“某楼”或“某楼子”命名往往指清代至民国初年该姓大户或聚落曾建有砖瓦楼房或防匪土楼，如温楼子即以温姓楼院得名。资环数据网（maps4gis.com）收录的灵璧县朝阳镇自然村名录中明确载有“温楼子”，与同县尹集镇“后温家”南北呼应，共同勾勒出灵璧县温姓村落的分布线索。",
+    "summary": "灵璧朝阳镇乡村名录列温楼子。尚需核对行政村归属、是否曾有楼屋及居民姓氏。",
+    "introduction": "灵璧朝阳镇乡村名录列温楼子。尚需核对行政村归属、是否曾有楼屋及居民姓氏。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "宿州市灵璧县朝阳镇温楼子",
@@ -285,19 +284,13 @@
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-ah-bozhou-suzhou-huaibei",
-      "branchName": "皖北亳宿淮涡浍流域温氏宗支",
+      "branchId": "",
+      "branchName": "本地房支待考",
       "generationPoem": [],
-      "generationPoemNote": "待核实是否与同县尹集镇后温家温氏同源。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "黄淮平原及灵璧北境（待考）",
-          "detail": "具体迁入来源待对照《灵璧县地名录》与民间族谱核考。",
-          "dynastyOrPeriod": "明清时期（推测）"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -327,7 +320,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/ah-p3-sz-lb-wenlouzi.jpg",
@@ -359,14 +352,13 @@
     },
     "clusterGroup": "皖北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "宿州灵璧新覆盖",
       "尹集镇尹楼村",
       "圩区自然村"
     ],
-    "summary": "隶属宿州市灵璧县尹集镇尹楼村的自然村，与相邻“圩东”等自然村共处同一行政村单元，为灵璧中北部确切的温姓聚居庄点。",
-    "introduction": "后温家坐落于安徽省宿州市灵璧县尹集镇尹楼行政村境内。尹楼村为尹集镇下辖 17 个行政村之一，据基层地名与村组资料显示，尹楼村下辖“后温家”以及邻近的“圩东”等自然村落。“后温家”之称带有鲜明的家族分居方位标记，通常意味着周边历史上曾存在“前温家”或老温家聚落，后因人丁繁衍向北或向后拓建新庄而定名，是灵璧县境内行政村归属最清晰的温姓自然村。",
+    "summary": "灵璧尹集镇尹楼村的村庄名录列有后温家。地名中的“家”字不能确定本村房支。",
+    "introduction": "灵璧尹集镇尹楼村的村庄名录列有后温家。地名中的“家”字不能确定本村房支。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "宿州市灵璧县尹集镇尹楼村后温家",
@@ -375,19 +367,13 @@
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "branchId": "branch-ah-bozhou-suzhou-huaibei",
-      "branchName": "皖北亳宿淮涡浍流域温氏宗支",
+      "branchId": "",
+      "branchName": "本地房支待考",
       "generationPoem": [],
-      "generationPoemNote": "待实地考察尹楼村后温家温氏行辈。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "古灵璧境或淮北平原（待考）",
-          "detail": "具体迁入年代与源流待实地查阅家谱考证。",
-          "dynastyOrPeriod": "明清时期（推测）"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
@@ -419,12 +405,12 @@
         "source": "地名区划信息网（best.org.cn）",
         "status": "公开网页核证",
         "url": "https://www.best.org.cn/village/341323105209.html",
-        "detail": "确认尹集镇尹楼村下辖“后温家”自然村，补齐宿州灵璧县温姓村落空白。"
+        "detail": "灵璧尹集镇尹楼村的村庄名录列有后温家。地名中的“家”字不能确定本村房支。"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 安徽",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/ah-p3-sz-lb-houwenjia.jpg",

@@ -369,28 +369,27 @@
     },
     "clusterGroup": "云贵高原温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "多姓合居含温姓",
     "tags": [
       "云南省",
       "曲靖市",
       "会泽县",
-      "云贵温氏",
-      "云南",
-      "P4扫盲档案"
+      "云南"
     ],
-    "summary": "云南省曲靖市会泽县迤车镇温家沟，始得名于民国时期，坐落于南北高山夹峙的东西向小河谷地，曾为温姓聚居地，现与刘姓等合居，系会泽迤车镇新增的独立温姓自然村。",
-    "introduction": "温家沟位于云南省曲靖市会泽县迤车镇境内，距既往档案所录高笕村温家村约2.2千米，属独立建档的农村居民点。据民政部《中国·国家地名信息库》（标准地名代码53032610222200000398）记载，该村地名源自姓氏与河谷地形：村庄南北两侧均为高山，中间有东西流向的小河穿过，温姓人家曾在此河沟边聚居，故得名“温家沟”；现村中除温姓外还居住有刘姓等他姓村民。该地名自民国时期定名并一直沿用至今。",
+    "summary": "会泽县迤车镇温家沟地处两山之间，温姓人家曾在河沟边聚居。地名材料还记有刘姓等居民。",
+    "introduction": "地名资料所录沿革：自民国时期得名以来，名称沿用至今。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "会泽县迤车镇",
-      "description": "待核"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "民国时期温姓人家于迤车镇东西向河沟谷地聚居建村，现为温、刘等多姓合居山谷聚落，与约2.2千米外的高笕村温家村分属不同自然",
-      "generationPoem": []
+      "branchName": "本地房支待核",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
       "from": [],
@@ -399,13 +398,13 @@
     "timeline": [
       {
         "period": "民国时期",
-        "title": "温姓人家在南北高山间的东西向小河沟旁聚居，得",
-        "detail": "温姓人家在南北高山间的东西向小河沟旁聚居，得名温家沟。"
+        "title": "地名由来",
+        "detail": "会泽县迤车镇温家沟地处两山之间，温姓人家曾在河沟边聚居。地名材料还记有刘姓等居民。"
       },
       {
         "period": "当代",
-        "title": "发展为含温、刘等姓的多姓合居山村，收录于国家",
-        "detail": "发展为含温、刘等姓的多姓合居山村，收录于国家地名信息库。"
+        "title": "地名库所记其他姓氏",
+        "detail": "资料还列刘姓等，未提供分姓户数。"
       }
     ],
     "images": [
@@ -434,10 +433,17 @@
         "status": "已核原文",
         "detail": "官方收录为“温家沟”（农村居民点，代码53032610222200000398）。地名来历：因姓氏及地形得名。 地名含义：村庄南北都是高山，东西是一条小河，温姓人家曾在此河沟边聚居，现村中还居住有刘姓等。 历史沿革：自民国时期得名以来，名称沿用至今。",
         "url": "https://dmfw.mca.gov.cn/search.html"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中国·国家地名信息库（民政部，标准代码 53032610222200000398）",
+        "status": "已核原文",
+        "detail": "会泽县迤车镇温家沟地处两山之间，温姓人家曾在河沟边聚居。地名材料还记有刘姓等居民。",
+        "url": "https://dmfw.mca.gov.cn/search.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "yn-p4-qj-xw-wenjiacun",
@@ -463,7 +469,7 @@
     },
     "clusterGroup": "云贵高原温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "云南省",
       "曲靖市",
@@ -473,7 +479,7 @@
       "清代建村",
       "P4扫盲档案"
     ],
-    "summary": "云南省曲靖市宣威市海岱镇温家村，始建于清朝时期，因温姓人家迁居于此而得名，填补了曲靖宣威市在温氏村落志中的空白县记录。",
+    "summary": "宣威市海岱镇温家村因温姓人家迁居于此得名，地名资料记村落始建于清代。",
     "introduction": "温家村位于云南省曲靖市宣威市海岱镇境内（石山片区附近），地处滇黔交界乌蒙山南段高寒山区。据民政部《中国·国家地名信息库》（标准地名代码53038110922200000232）记载，该农村居民点以姓氏得名，“因温姓人家迁居于此，故名”，始建于清朝时期，名称沿用至今。宣威市此前在云贵温氏村落志中尚属空白县，海岱镇温家村的官方建档证实了清代温姓族人沿滇黔古道向宣威高原迁徙定居的历史足迹。",
     "ancestralHall": {
       "hallName": "太原堂",
@@ -529,10 +535,17 @@
         "status": "已核原文",
         "detail": "官方收录为“温家村”（农村居民点，代码53038110922200000232）。地名来历：因姓氏得名。 地名含义：因温姓人家迁居于此，故名。 历史沿革：始建于清朝时期，名称沿用至今。",
         "url": "https://dmfw.mca.gov.cn/search.html"
+      },
+      {
+        "item": "温姓居住（地名库记载）",
+        "source": "中国·国家地名信息库（民政部，标准代码 53038110922200000232）",
+        "status": "已核原文",
+        "detail": "宣威市海岱镇温家村因温姓人家迁居于此得名，地名资料记村落始建于清代。",
+        "url": "https://dmfw.mca.gov.cn/search.html"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "yn-p4-qj-fy-shengjing-wenjia",
@@ -559,27 +572,28 @@
     },
     "clusterGroup": "云贵高原温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "云南省",
       "曲靖市",
       "富源县",
-      "云贵温氏",
       "云南",
-      "清代建村",
-      "P4扫盲档案"
+      "清代建村"
     ],
-    "summary": "地名库载富源温家建于清代，地名与温姓居住有关。",
-    "introduction": "地名代码53032500222100000057对应温家城镇居民点。四屯社区同属胜境街道，旧名录所载四屯温家村或指同一地点，需以社区小组名册进一步确认。",
+    "summary": "富源县胜境街道温家的地名释义记温姓人家在此居住，建村时间记为清代。",
+    "introduction": "地名资料所录沿革：建于清朝，名称沿用至今。",
     "ancestralHall": {
-      "hallName": "待考"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "胜境温家支系待核",
-      "generationPoem": []
+      "branchName": "本地房支待核",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
       "from": [],
@@ -588,8 +602,8 @@
     "timeline": [
       {
         "period": "清代",
-        "title": "温姓人家在富源胜境片区建村，定名温家",
-        "detail": "温姓人家在富源胜境片区建村，定名温家。"
+        "title": "地名由来",
+        "detail": "富源县胜境街道温家的地名释义记温姓人家在此居住，建村时间记为清代。"
       },
       {
         "period": "当代",
@@ -638,10 +652,17 @@
         "status": "已核原文",
         "url": "https://www.yncaw.gov.cn/html/2021/pajs_1108/79970.html",
         "detail": "2021年报道将四屯社区列在胜境街道。旧中安镇资料不能直接套用到中安街道。"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中国·国家地名信息库（民政部，标准代码 53032500222100000057）",
+        "status": "已核原文",
+        "detail": "富源县胜境街道温家的地名释义记温姓人家在此居住，建村时间记为清代。",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=90959e7ee6142364e60ba1c1862d593b&year=0"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "yn-p4-qj-fy-wenjiafennaozi",

@@ -21,29 +21,28 @@
     },
     "clusterGroup": "苏中江淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "淮安首录",
       "盱眙马坝",
       "村民小组",
       "政务核证",
       "江淮官话洪巢片"
     ],
-    "summary": "淮安市盱眙县马坝镇大众村下辖「温庄组」，见于盱眙县人民政府网公开农业高产片区名录，是淮安市唯一经官方县级政务网直接核证的现行「温庄」基层村落单位，打破淮安温氏村落档案空白。",
-    "introduction": "大众·温庄组位于江苏省淮安市盱眙县东南部马坝镇大众村境内，地处洪泽湖南侧江淮丘陵与农田平原交错带，农业以稻麦种植为主。经逐县排查淮安市清江浦、淮安区、淮阴、洪泽、涟水、盱眙、金湖七个区县，盱眙县人民政府官网公开的小麦高产优质片区基本情况表及种植户统计文件明确载录「马坝镇大众村温庄组」，确证其为现行基层村民小组（自然村）聚落。马坝镇历史悠久、水陆通达，温庄组作为村内冠姓庄台，体现了苏皖交界江淮丘陵区温姓家族的基层分布。",
+    "summary": "盱眙县马坝镇大众村的农业资料列有温庄组。",
+    "introduction": "该组见于当地农业生产片区名录。村组名称与马坝镇区划沿革可分开查核，目前缺乏本组姓氏统计。",
     "ancestralHall": {
-      "hallName": "待核（未见公开宗祠著录）",
-      "locationNote": "淮安市盱眙县马坝镇大众村温庄组",
-      "description": "公开县级政务资料暂未见温庄组独立宗祠或家谱著录，宗族迁徙世系待实地访查。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "淮安盱眙马坝温氏（待考支系）",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "暂未见公开字辈记载。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -103,7 +102,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/ai/villages/js-p3-ha-xy-wenzhuangzu.jpg",
@@ -138,31 +137,30 @@
     },
     "clusterGroup": "苏皖淮海江淮温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "淮安市",
       "涟水县",
-      "苏皖温氏",
       "江苏",
       "淮安",
       "涟水",
       "清末文献"
     ],
-    "summary": "清光绪十九年（1893年）《申报》记载之苏北安东（今淮安涟水）与阜宁、海州交界处历史地名“温家墩”，系淮安市除盱眙温庄组外的重要历史村落线索。",
-    "introduction": "涟水（古安东）温家墩系见于清末权威报刊文献的苏北历史聚落地名。据维基文库所录清光绪十九年（1893年）《申报》关于苏北安东（今淮安市涟水县）、阜宁、海州、宿迁交界一带清军防务辑捕报道，明确记有“温家墩”一地，作为当时淮海与里下河交汇低洼平原上的乡间土墩聚落地标。淮安市此前仅建档盱眙马坝大众温庄组一处，该清末史料为涟水废黄河与盐河走廊温姓历史聚落补充了关键文献依据。",
+    "summary": "1893年《申报》在安东一带的报道中提到温家墩。",
+    "introduction": "旧安东县对应今涟水一带。准确位置需与旧河道图对照，不能和射阳温家墩子或盐都温家墩直接合并。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "涟水县涟水古境片（古安东县）",
-      "description": "待核；清末文献古地名，今村组对应及旧祠遗存待核。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "清末淮安府安东县（今涟水）境域文献记载之温姓土墩地名，邻近灌南新集温庄村。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核涟水地名志及周边灌南新集温庄同源线索。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -212,6 +210,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

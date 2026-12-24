@@ -593,7 +593,7 @@
     },
     "clusterGroup": "东北关东温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "多姓合居含温姓",
     "tags": [
       "辽宁省",
       "锦州市",
@@ -603,7 +603,7 @@
       "三库互证",
       "P4扫盲档案"
     ],
-    "summary": "位于辽宁省锦州市义县南部七里河镇，大凌河东岸平原，系国家统计局正式建制行政村（编码210727102210），获NBS、OSM与GeoNames三库互证。",
+    "summary": "明初刘、温两姓由山东迁来落户成屯，刘温屯因两姓得名。",
     "introduction": "刘温屯村隶属辽宁省锦州市义县七里河镇，国家统计局12位区划代码为210727102210，并同时见录于 OpenStreetMap（node/13373513674）与 GeoNames（7403612、11515049），三方数据高度一致。义县明清为义州卫、义州，地处大凌河中下游农耕沃土，既有头道河镇温家沟等传统温姓聚落；刘温屯村以刘、温二姓合名，体现辽西多姓同屯立村的历史传统，现存温姓户族与来历待核。",
     "ancestralHall": {
       "hallName": "太原堂",
@@ -734,9 +734,9 @@
         "detail": "明初，刘、温两姓由山东迁此落户成屯，故名刘温屯"
       },
       {
-        "item": "世系",
+        "item": "地方文献背景",
         "source": "民国十九年（1930年）铅印本《义县志》卷三影印本",
-        "status": "已核原文",
+        "status": "本村关系待核",
         "detail": "原版影印件反映清末温广泰等纂《义州乡土志》暨民国十九年《义县志》对义县村屯户口与地方大姓的编纂传统。",
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/SSID-12931068_%E7%BE%A9%E7%B8%A3%E8%AA%8C_3.pdf"
       },
@@ -746,9 +746,16 @@
         "status": "已核原文",
         "detail": "载清乾隆二十四年满洲正蓝旗温敏任锦州副都统，互证清代锦州义州一带满汉温氏职官与村屯分布背景。",
         "url": "https://zh.wikisource.org/zh-hans/%E6%AC%BD%E5%AE%9A%E7%9B%9B%E4%BA%AC%E9%80%9A%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7040"
+      },
+      {
+        "item": "温姓居住（地名库记载）",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=f689e8bb62b0a0af40e7c9f22083877f&year=0",
+        "detail": "明初刘、温两姓由山东迁来落户成屯，刘温屯因两姓得名。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   }
 ]

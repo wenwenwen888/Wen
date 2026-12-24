@@ -25,7 +25,7 @@
     },
     "clusterGroup": "山东东营温姓分布",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "多姓合居含温姓",
     "tags": [
       "山东省",
       "东营市",
@@ -34,37 +34,41 @@
       "原属史口镇",
       "原空白市新填"
     ],
-    "summary": "温家村现属山东省东营市东营区胜园街道，历史上长期隶属史口镇，2003年11月11日经山东省政府批准随北高、卢家、丁家等8村划归新设胜园街道管辖；系黄河三角洲腹地因温姓定居立村得名的代表性聚落，填补东营市空白。",
-    "introduction": "温家村位于山东省东营市东营区胜园街道境内，地处黄河三角洲冲积平原。该村历史上长期隶属于东营区史口镇；2003年11月11日，经山东省人民政府批准调整行政区划，将原史口镇下辖的北高、卢家、丁家、姜王、南王、温家、东商、赵家等8个村及原黄河路街道部分村居划归新设立的胜园街道办事处管辖。按鲁北黄河三角洲一带村庄以姓氏命名之传统，温家村由早年迁此垦荒的温姓家族立村延续至今，具体始迁祖与家谱世系待查阅东营区地名志与实地走访补证。",
+    "summary": "《东营区志》记明永乐四年（1406年）温英成、温英奎兄弟由枣强迁来立村，名录列温、商为主要姓氏。2003年11月温家村从史口镇划入胜园街道。",
+    "introduction": "温家在区志中列为油郭乡政府驻地，邻近东商村。年鉴另记从史口镇划入胜园街道的经过。旧名录人口不能用作今天的温姓人数。",
     "ancestralHall": {
       "hallName": "待考",
-      "shrineName": "待考",
-      "locationNote": "东营区胜园街道温家村（待实地排查）",
-      "description": "本次公开检索未见独立宗祠记载，待实地核查。"
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待考",
+      "founder": "温英成、温英奎兄弟（区志记立村者）",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "鲁北东营胜园温家待考支",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "未见公开族谱与字辈记载，待实地走访补充。"
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
-      "from": [],
+      "from": [
+        {
+          "place": "枣强县",
+          "dynastyOrPeriod": "明永乐四年（1406年）",
+          "detail": "温家条记温英成、温英奎兄弟于明永乐四年由枣强迁来立村，主要姓氏为温、商。表内271人为全村人口。"
+        }
+      ],
       "to": []
     },
     "timeline": [
       {
-        "period": "2003年11月11日以前",
-        "title": "长期隶属东营区史口镇",
-        "detail": "作为传统农耕村落长期归属东营区史口镇管辖。"
+        "period": "1406年",
+        "title": "温氏兄弟迁来立村",
+        "detail": "温家条记温英成、温英奎兄弟于明永乐四年由枣强迁来立村，主要姓氏为温、商。表内271人为全村人口。"
       },
       {
-        "period": "2003年11月11日",
-        "title": "划归新设胜园街道办事处",
-        "detail": "经山东省人民政府批准，随北高、卢家、丁家、东商、赵家等8村自史口镇划归东营区胜园街道管辖至今。"
+        "period": "2003年11月",
+        "title": "划入胜园街道",
+        "detail": "2003年11月，史口镇温家等八村划入胜园街道；2009年底胜园街道村委会名录仍列温家。"
       }
     ],
     "images": [
@@ -99,6 +103,22 @@
         "summary": "标准地名代码 37050200621610000010（行政村）；来历：1984年4月，我国实行政社分设。同年7月，撤销温家生产大队，设立温家村，简称温家。；含义：以所在居民点名称（温家）而得名。；沿革：1961年11月，设立温家生产大队。1984年7月，撤销温家生产大队，设立温",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b77630421fe85e26a3d59dcd8b5330aa&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《东营区志》油郭乡村名录",
+        "publisher": "山东地情档案",
+        "summary": "温家条记温英成、温英奎兄弟于明永乐四年由枣强迁来立村，主要姓氏为温、商。表内271人为全村人口。",
+        "date": "未详",
+        "url": "https://shandong-chorography.org/database/c51/section/1/article/17/",
+        "grade": "A"
+      },
+      {
+        "title": "《东营区年鉴》2010年卷",
+        "publisher": "山东地情档案",
+        "summary": "2003年11月，史口镇温家等八村划入胜园街道；2009年底胜园街道村委会名录仍列温家。",
+        "date": "未详",
+        "url": "https://shandong-chorography.org/database/c51/section/12/article/5/",
+        "grade": "A"
       }
     ],
     "auditGroup": "P3.2 逐县深挖 · 山东",
@@ -108,7 +128,7 @@
         "source": "行政区划网（xzqh.org）",
         "status": "已核原文",
         "url": "https://www.xzqh.org/show/china/37/370502.html",
-        "detail": "确认温家村原属史口镇，2003年11月划归东营区胜园街道，填补东营市空白。"
+        "detail": "温家村原属史口镇，2003年11月划归胜园街道。"
       },
       {
         "item": "国家标准地名建档与来历核实",
@@ -123,10 +143,24 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=b77630421fe85e26a3d59dcd8b5330aa&year=0",
         "detail": "以所在居民点名称（温家）而得名。"
+      },
+      {
+        "item": "温姓迁居与村名考略",
+        "source": "《东营区志》油郭乡村名录",
+        "status": "已核原文",
+        "detail": "温家条记温英成、温英奎兄弟于明永乐四年由枣强迁来立村，主要姓氏为温、商。表内271人为全村人口。",
+        "url": "https://shandong-chorography.org/database/c51/section/1/article/17/"
+      },
+      {
+        "item": "村名区划",
+        "source": "《东营区年鉴》2010年卷",
+        "status": "已核原文",
+        "detail": "2003年11月，史口镇温家等八村划入胜园街道；2009年底胜园街道村委会名录仍列温家。",
+        "url": "https://shandong-chorography.org/database/c51/section/12/article/5/"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "sd-p3-dy-gr-huaguan-wenlou",
@@ -294,40 +328,35 @@
     },
     "clusterGroup": "鲁北黄河三角洲温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "东营市",
       "广饶县",
-      "鲁北温氏",
       "东营广饶",
       "丁庄街道",
-      "东西温庄",
-      "P4扫村档案"
+      "东西温庄"
     ],
-    "summary": "位于东营市广饶县东北部丁庄街道，与温庄西村东西毗邻，系山东省官方政务名录确认的广饶温姓行政村。",
-    "introduction": "温庄东村隶属山东省东营市广饶县丁庄街道（原丁庄镇），地处广饶东北部黄河三角洲南缘退海平原（与已有建档的广饶县花官镇温楼村分处不同镇街）。该村与西侧温庄西村原为同一温庄聚落，后因人口繁衍按东西方位析置为两个独立行政村，均明确见载于山东省人民政府公开名录及凤凰网地方报道。广饶古称乐安县，明初山西、枣强移民众多，具体温庄析村年代与字辈待核《广饶县志》。",
+    "summary": "丁庄街道温庄东村与温庄西村分别列入区划名录。两村的姓氏构成及分村原因待核。",
+    "introduction": "丁庄街道温庄东村与温庄西村分别列入区划名录。两村的姓氏构成及分村原因待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "广饶县丁庄街道"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "与相邻温庄西村同源分治，属广饶县丁庄街道温姓对村，具体立村年代与世系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温姓在古乐安县（广饶）丁庄一带定居成村，后析",
-        "detail": "温姓在古乐安县（广饶）丁庄一带定居成村，后析分为东西二村。"
-      },
       {
         "period": "当代",
         "title": "隶属东营市广饶县丁庄街道下辖独立行政村",
@@ -371,7 +400,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "sd-p4-dy-gr-wenzhuangxi",
@@ -397,40 +426,35 @@
     },
     "clusterGroup": "鲁北黄河三角洲温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "东营市",
       "广饶县",
-      "鲁北温氏",
       "东营广饶",
       "丁庄街道",
-      "东西温庄",
-      "P4扫村档案"
+      "东西温庄"
     ],
-    "summary": "位于东营市广饶县丁庄街道，与温庄东村东西并立，同为山东省官方公开名录确认的独立行政村。",
-    "introduction": "温庄西村隶属山东省东营市广饶县丁庄街道，与温庄东村隔街相望，地处黄河三角洲南缘平原农耕区。两村原系同源温姓聚落“温庄”，随宗族与村落规模扩大而按方位拆分为温庄东村与温庄西村，现均为丁庄街道独立行政村，见载于山东省人民政府网公开政务名录及媒体报道。该村与同县花官镇温楼村、东营区胜园街道温家村共同勾勒出东营市温姓村落的主要分布脉络。",
+    "summary": "丁庄街道温庄西村与温庄东村相邻。方位名称不能确定两村同宗。",
+    "introduction": "丁庄街道温庄西村与温庄东村相邻。方位名称不能确定两村同宗。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "广饶县丁庄街道"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "与温庄东村同属广饶丁庄温庄原村分立之东西两村，具体始迁祖与字辈待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温庄聚落随人口扩展析出温庄西村",
-        "detail": "温庄聚落随人口扩展析出温庄西村。"
-      },
       {
         "period": "当代",
         "title": "隶属东营市广饶县丁庄街道下辖独立行政村",
@@ -474,7 +498,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "sd-p4-dy-dyq-dasong",
@@ -498,30 +522,28 @@
       "precision": "exact",
       "note": "GeoNames 中国标准地名库村级实测坐标（大宋村 · ID 9276958）"
     },
-    "clusterGroup": "鲁北黄河三角洲温氏聚落",
+    "clusterGroup": "东营市 · 东营区",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "山东省",
       "东营市",
       "东营区",
-      "鲁北温氏",
       "东营东营区",
       "史口镇",
-      "地名志明载",
       "P4扫村档案"
     ],
-    "summary": "位于东营市东营区西部史口镇，博雅地名网村情档案明确记载该村人口姓氏组成中包含温姓。",
-    "introduction": "大宋村隶属山东省东营市东营区史口镇，地处东营城区西部传统农耕古镇史口片区（邻近同区胜园街道温家村）。据博雅地名网收录的地方村情资料记载，该村为多姓聚居村落，人口姓氏构成中明确载有温姓居民。史口镇历史上以传统集镇与“史口烧鸡”闻名鲁北，大宋村温姓记录补充了东营区除胜园街道温家村之外的温姓乡土分布，具体入村年代与支系源流尚待查阅当地志书核实。",
+    "summary": "史口镇大宋村的村情资料在“人口与姓氏”栏列出温姓居民。",
+    "introduction": "史口镇大宋村的村情资料在“人口与姓氏”栏列出温姓居民。同页第16条为泗水泗张镇大宋村。第17条的明永乐年间建村记载指宋氏。《东营区志》油郭乡村名录仅列宋、张、刘为主要姓氏，两表范围不同。村情网页未标统计年，不能据此推算温姓人数。",
     "ancestralHall": {
-      "hallName": "太原堂",
+      "hallName": "待核",
       "locationNote": "东营区史口镇"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "博雅地名网载史口镇大宋村人口姓氏包含温姓，具体迁入年代与字辈待核。",
+      "branchName": "待核",
       "generationPoem": []
     },
     "migrations": {
@@ -530,14 +552,14 @@
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "多姓聚居成村，形成史口大宋聚落",
-        "detail": "多姓聚居成村，形成史口大宋聚落。"
+        "period": "明永乐年间",
+        "title": "宋姓立村",
+        "detail": "大宋村由宋姓在明永乐年间从枣强迁来立村。名录所列主要姓氏为宋、张、刘。"
       },
       {
-        "period": "当代",
-        "title": "隶属东营市东营区史口镇管辖，村内人口包含温姓",
-        "detail": "隶属东营市东营区史口镇管辖，村内人口包含温姓。"
+        "period": "2009年底",
+        "title": "史口镇行政区划",
+        "detail": "2009年底史口镇村委会名录列有大宋。"
       }
     ],
     "images": [
@@ -550,12 +572,12 @@
     ],
     "newsAndSources": [
       {
-        "title": "东营区史口镇大宋村村情与人口姓氏构成档案",
-        "publisher": "博雅地名网",
-        "date": "2023",
-        "summary": "东营区史口镇大宋村村情与人口姓氏构成档案",
-        "url": "http://www.tcmap.com.cn/quhua/dasongcun4768041.html",
-        "grade": "A"
+        "title": "大宋村同名列表第17条 · 史口镇",
+        "publisher": "拓天达梦地名网",
+        "summary": "史口镇大宋村的村情资料在“人口与姓氏”栏列出温姓居民。同页第16条为泗水泗张镇大宋村。第17条的明永乐年间建村记载指宋氏。《东营区志》油郭乡村名录仅列宋、张、刘为主要姓氏，两表范围不同。村情网页未标统计年，不能据此推算温姓人数。",
+        "url": "https://www.dm.ttdm.cn/quhua/dasongcun4768041.html",
+        "date": "未详",
+        "grade": "B"
       },
       {
         "title": "民政部《中国·国家地名信息库》 · 东营区史口镇大宋村",
@@ -564,33 +586,63 @@
         "summary": "标准地名代码 37050210421610000039（行政村）；来历：1984年4月，我国实行政社分设。同年7月，撤销大宋生产大队，设立大宋村。；含义：以所在居民点名称（大宋）而得名。明永乐年间，宋氏由直隶省枣强县迁此居住，因东南3里有宋姓村，便名西宋，后因村落相对较大，更名大",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=593da5cdb776b3c05875bb72cd7f9657&year=0",
         "grade": "A"
+      },
+      {
+        "title": "《东营区志》油郭乡村名录",
+        "publisher": "山东地情档案",
+        "summary": "大宋村由宋姓在明永乐年间从枣强迁来立村。名录所列主要姓氏为宋、张、刘。",
+        "date": "未详",
+        "url": "https://shandong-chorography.org/database/c51/section/1/article/17/",
+        "grade": "A"
+      },
+      {
+        "title": "《东营区年鉴》2010年卷",
+        "publisher": "山东地情档案",
+        "summary": "2009年底史口镇村委会名录列有大宋。",
+        "date": "未详",
+        "url": "https://shandong-chorography.org/database/c51/section/12/article/5/",
+        "grade": "A"
       }
     ],
     "auditGroup": "P4.2 山东温姓大省逐县扫村",
     "findings": [
       {
-        "item": "村内温姓实证",
-        "source": "博雅地名网",
+        "item": "温姓居住",
         "status": "已核原文",
-        "detail": "村情档案明载东营市东营区史口镇大宋村人口组成含温姓。",
-        "url": "http://www.tcmap.com.cn/quhua/dasongcun4768041.html"
+        "source": "大宋村同名列表第17条 · 史口镇",
+        "detail": "村情页第17条记录东营区史口镇大宋村住有温姓居民，主要姓氏名单中温列在王、谭之间。统计年份未详。",
+        "url": "https://www.dm.ttdm.cn/quhua/dasongcun4768041.html"
       },
       {
-        "item": "国家标准地名建档与来历核实",
+        "item": "国家标准地名建档与沿革核实",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=593da5cdb776b3c05875bb72cd7f9657&year=0",
         "detail": "标准地名代码 37050210421610000039（行政村）；来历：1984年4月，我国实行政社分设。同年7月，撤销大宋生产大队，设立大宋村。；含义：以所在居民点名称（大宋）而得名。明永乐年间，宋氏由直隶省枣强县迁此居住，因东南3里有宋姓村，便名西宋，后因村落相对较大，更名大宋。；沿革：1961年11月，设立大宋生产大队。1984年7月，撤销大宋生产大队，设立大宋村，沿用至今。"
       },
       {
-        "item": "迁徙",
+        "item": "村名沿革",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=593da5cdb776b3c05875bb72cd7f9657&year=0",
         "detail": "明永乐年间，宋氏由直隶省枣强县迁此居住，因东南3里有宋姓村，便名西宋，后因村落相对较大，更名大宋"
+      },
+      {
+        "item": "大宋村名考略",
+        "source": "《东营区志》油郭乡村名录",
+        "status": "已核原文",
+        "detail": "大宋村由宋姓在明永乐年间从枣强迁来立村。名录所列主要姓氏为宋、张、刘。",
+        "url": "https://shandong-chorography.org/database/c51/section/1/article/17/"
+      },
+      {
+        "item": "村名区划",
+        "source": "《东营区年鉴》2010年卷",
+        "status": "已核原文",
+        "detail": "2009年底史口镇村委会名录列有大宋。",
+        "url": "https://shandong-chorography.org/database/c51/section/12/article/5/"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   }
 ]

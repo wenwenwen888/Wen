@@ -15,12 +15,14 @@ export function migrationIndex(villages) {
   /** @param {Village | undefined} v */
   const names = v => v ? [v.name, ...v.regionPath, v.regionPath.join(''), ...(v.aliases || [])].map(norm) : []
   return villages.flatMap(v=>{
-    const owner = names(v)
+    const ownerNames = names(v)
     const founder = person(v.lineage.founder)
     /** @param {Ref} m @param {'from'|'to'} direction @param {number} index */
     function route(m,direction,index) {
       const peer = m.villageId ? records.get(m.villageId) : undefined
       const places = [norm(m.place),...names(peer)]
+      // An area record may cover unrelated destinations. Keep only their shared administrative prefix.
+      const owner = m.ownerPlace ? [...v.regionPath.slice(0,3),m.ownerPlace].map(norm) : ownerNames
       return {id:v.id+'/'+direction+'/'+index, v, peer, founder, ancestor:person(m.ancestor),
         ref:m, direction, index, origin:direction==='from'?places:owner,
         destination:direction==='from'?owner:places}
@@ -51,7 +53,7 @@ export function migrationMatches(rows,query) {
 export function migrationCitation(full,row) {
   if (full.id !== row.v.id) return null
   const ref = full.migrations[row.direction][row.index]
-  if (!ref || ref.place!==row.ref.place || ref.villageId!==row.ref.villageId ||
+  if (!ref || ref.place!==row.ref.place || ref.ownerPlace!==row.ref.ownerPlace || ref.villageId!==row.ref.villageId ||
       ref.findingItem!==row.ref.findingItem) return null
   const matches = ref.findingItem ? full.findings?.filter(f=>f.item===ref.findingItem) : []
   const finding = matches?.length===1 ? matches[0] : undefined

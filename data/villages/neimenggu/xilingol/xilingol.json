@@ -145,35 +145,28 @@
     "tags": [
       "内蒙古自治区",
       "锡林郭勒盟",
-      "正蓝旗",
-      "走西口温氏",
-      "空白县破零",
-      "P4扫盲档案"
+      "正蓝旗"
     ],
-    "summary": "位于内蒙古自治区锡林郭勒盟正蓝旗南部哈毕日嘎镇，浑善达克沙地南缘农牧过渡带，实现正蓝旗温氏聚落档案破零。",
-    "introduction": "温家沟位于内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇境内，南接多伦县与太仆寺旗，地处元上都故城西南侧丘陵农牧交错区。哈毕日嘎镇历史上系清代察哈尔正蓝旗南部最早农垦的乡镇之一，吸引不少山西、河北口外移民定居。本聚落已由 OpenStreetMap 精确标绘（node/8448030204），填补锡林郭勒盟正蓝旗空白，与西南邻境太仆寺旗三处温家营子遥相呼应，具体世系待核。",
+    "summary": "哈毕日嘎镇温家沟周围有山沟，地名库记姓温的村民居多，2001年属乌兰霍图勒村。",
+    "introduction": "属于姓氏地名，姓温的村民居多命名。\n地名含义：意为此村周围有山沟并姓温的人住的多，故得名。\n沿革：1956年，隶属于南围子乡下辖的乌兰村；1984年，隶属于哈毕日嘎乡下辖的乌兰霍图勒村；2001年，隶属于哈毕日嘎镇乌兰霍图勒村。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "正蓝旗哈毕日嘎镇",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
-        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家沟”为名的传统聚落，具体建村年代待查县志复核。"
-      },
       {
         "period": "当代",
         "title": "属内蒙古自治区锡林郭勒盟正蓝旗哈毕日嘎镇管辖",
@@ -235,11 +228,11 @@
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=628ffe68ccb281861a34b2aef2fd62e3&year=0",
-        "detail": "意为此村周围有山沟并姓温的人住的多，故得名。"
+        "detail": "哈毕日嘎镇温家沟周围有山沟，地名库记姓温的村民居多，2001年属乌兰霍图勒村。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "nm-p4-xlgl-tps-yongfeng",
@@ -393,31 +386,30 @@
       "lng": 115.085452,
       "lat": 42.09999,
       "precision": "exact",
-      "note": "OpenStreetMap 自然村精确坐标（太仆寺旗红旗镇）"
+      "note": "OpenStreetMap 同名节点位置，行政归属待核。"
     },
     "clusterGroup": "京津蒙温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "内蒙古自治区",
       "锡林郭勒盟",
-      "太仆寺旗",
-      "走西口温氏",
-      "P4扫盲档案"
+      "太仆寺旗"
     ],
-    "summary": "位于内蒙古自治区锡林郭勒盟太仆寺旗西部红旗镇，距永丰镇温家营子西约二十五公里，系坝上草原农垦自然村。",
-    "introduction": "温家营子位于内蒙古自治区锡林郭勒盟太仆寺旗西部红旗镇，西南紧邻河北省沽源、康保坝上草原带，距离东侧永丰镇温家营子约二十五公里、距骆驼山镇温家营子逾三十六公里。本聚落已获 OpenStreetMap 独立标绘（node/8451903457），与永丰、骆驼山及正蓝旗哈毕日嘎温家沟共同勾勒出内蒙古察哈尔—坝上草原带温姓营子群的宏阔分布图景，具体族谱字辈待进一步查考。",
+    "summary": "太仆寺旗红旗镇附近标有温家营子。交通部门提到的同名村未注明乡镇，是否同一处仍需核对路线图。",
+    "introduction": "太仆寺旗红旗镇附近标有温家营子。交通部门提到的同名村未注明乡镇，是否同一处仍需核对路线图。\n\n2024年旗交通运输局报道黑山庙至四联公路经过温家营子村、巴彦宝力格村等地。报道只明确起点黑山庙在骆驼山镇。 2019年红旗镇、骆驼山镇和永丰镇分别列出，村级表未列温家营子。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "太仆寺旗红旗镇",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
       "from": [],
@@ -425,14 +417,9 @@
     },
     "timeline": [
       {
-        "period": "清代至民国",
-        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
-        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家营子”为名的传统聚落，具体建村年代待查县志复核。"
-      },
-      {
-        "period": "当代",
-        "title": "属内蒙古自治区锡林郭勒盟太仆寺旗红旗镇管辖范",
-        "detail": "属内蒙古自治区锡林郭勒盟太仆寺旗红旗镇管辖范围，地理坐标与村名已获公开地名数据库核录。"
+        "period": "2019年",
+        "title": "行政村名录对照",
+        "detail": "2019年红旗镇、骆驼山镇和永丰镇分别列出，村级表未列温家营子。"
       }
     ],
     "images": [
@@ -459,6 +446,22 @@
         "summary": "OpenStreetMap 地名要素记录：太仆寺旗温家营子",
         "url": "https://www.openstreetmap.org/node/8451903457",
         "grade": "A"
+      },
+      {
+        "title": "修路暖民心，铺筑“幸福路”",
+        "publisher": "太仆寺旗交通运输局",
+        "date": "2024-10-18",
+        "url": "https://www.tpsq.gov.cn/tpsq/zwdt/bmdt/2024101815533456690/index.html",
+        "summary": "2024年旗交通运输局报道黑山庙至四联公路经过温家营子村、巴彦宝力格村等地。报道只明确起点黑山庙在骆驼山镇。",
+        "grade": "A"
+      },
+      {
+        "title": "太仆寺旗行政区划（2019年）",
+        "publisher": "区划地名网",
+        "date": "2019",
+        "url": "https://www.xzqh.org/show/china/2019/15/152527.html",
+        "summary": "2019年红旗镇、骆驼山镇和永丰镇分别列出，村级表未列温家营子。",
+        "grade": "B"
       }
     ],
     "auditGroup": "P4.4 东北京津蒙与青宁新藏扫盲",
@@ -469,9 +472,23 @@
         "status": "已核原文",
         "detail": "实核 OpenStreetMap 节点收录“温家营子”，位于内蒙古自治区锡林郭勒盟太仆寺旗红旗镇一带，经纬度 (115.085452, 42.09999)。",
         "url": "https://www.openstreetmap.org/node/8451903457"
+      },
+      {
+        "item": "地名与范围核对",
+        "source": "修路暖民心，铺筑“幸福路”",
+        "detail": "2024年旗交通运输局报道黑山庙至四联公路经过温家营子村、巴彦宝力格村等地。报道只明确起点黑山庙在骆驼山镇。",
+        "url": "https://www.tpsq.gov.cn/tpsq/zwdt/bmdt/2024101815533456690/index.html",
+        "status": "同名待核"
+      },
+      {
+        "item": "地名与范围核对",
+        "source": "太仆寺旗行政区划（2019年）",
+        "detail": "2019年红旗镇、骆驼山镇和永丰镇分别列出，村级表未列温家营子。",
+        "url": "https://www.xzqh.org/show/china/2019/15/152527.html",
+        "status": "已核原文"
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   }
 ]

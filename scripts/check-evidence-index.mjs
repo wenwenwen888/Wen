@@ -24,8 +24,8 @@ for (const v of index) {
   assert.equal(v.coordinates?.navigation,detail.coordinates?.navigation,v.id)
   assert.equal(savedNavigation.get(v.id),detail.coordinates?.navigation,v.id)
   for (const direction of ['from','to']) {
-    const trace = ({place,ancestor,dynastyOrPeriod,findingItem,derived,villageId}) =>
-      [place,ancestor,dynastyOrPeriod,findingItem,derived,villageId]
+    const trace = ({place,ownerPlace,ancestor,dynastyOrPeriod,findingItem,derived,villageId}) =>
+      [place,ownerPlace,ancestor,dynastyOrPeriod,findingItem,derived,villageId]
     assert.deepEqual((v.migrations?.[direction]||[]).map(trace),
       (detail.migrations?.[direction]||[]).map(trace),v.id+' '+direction)
   }

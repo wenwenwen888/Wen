@@ -303,15 +303,15 @@
     },
     "clusterGroup": "陕北黄土高原温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "行政村",
       "黄陵隆坊",
       "桥山北麓",
       "陕北南部村落"
     ],
-    "summary": "延安市黄陵县北部隆坊镇下辖正式行政村，地处渭北高原向陕北黄土高原过渡地带，村内建有村卫生室与农业合作社，系延安南部唯一独立“温家”建制村。",
-    "introduction": "温家咀村隶属陕西省延安市黄陵县隆坊镇，位于黄陵县北部黄土梁咀地带，紧邻关中与陕北分界线上的桥山（黄帝陵）文化带。作为隆坊镇正式建制行政村，该村收录于国家行政区划名录，村内建有温家咀村卫生室及果农合作社，地名以温姓先民择黄土山咀聚居而得名，填补了延安南部（黄陵、洛川一带）温姓聚落的地理空白。",
+    "summary": "《黄陵县志》1985年地名普查段落将温家咀列入隆坊镇行政村及自然村名单。当地以温姓居民得名的传说仍待查。",
+    "introduction": "《黄陵县志》1985年地名普查段落将温家咀列入隆坊镇行政村及自然村名单。当地以温姓居民得名的传说仍待查。两张名单对应不同层级，暂按同一档案保留。",
     "ancestralHall": {
       "hallName": "待考",
       "locationNote": "延安市黄陵县隆坊镇温家咀村"
@@ -320,7 +320,7 @@
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": ""
+      "branchName": "待考"
     },
     "migrations": {
       "from": [],
@@ -370,6 +370,14 @@
         "summary": "标准地名代码 61063210222200000055（农村居民点）；来历：以居民姓氏和所处地理位置命名。；含义：传说，有一姓温的在山口居住得名。；沿革：1959年属隆坊人民公社管辖；1984年属隆坊镇管辖；1998年至今属隆坊镇普乐寺村村民委员会管辖。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d92b540dfcc2faac5257481b2b91aa2a&year=0",
         "grade": "A"
+      },
+      {
+        "title": "黄陵县志第71页·隆坊镇村目",
+        "publisher": "陕西省地方志办公室",
+        "date": "未详",
+        "summary": "《黄陵县志》1985年地名普查段落将温家咀列入隆坊镇行政村及自然村名单。当地以温姓居民得名的传说仍待查。",
+        "grade": "B",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/yas_16203/201405/P020240923614901523342.pdf#page=71"
       }
     ],
     "findings": [
@@ -390,14 +398,21 @@
       {
         "item": "温姓居住",
         "source": "民政部《中国·国家地名信息库》",
-        "status": "已核原文",
+        "status": "传说待核",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=d92b540dfcc2faac5257481b2b91aa2a&year=0",
         "detail": "传说，有一姓温的在山口居住得名。"
+      },
+      {
+        "item": "村名区划",
+        "source": "黄陵县志第71页·隆坊镇村目",
+        "status": "检索文本待核原页",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/yas_16203/201405/P020240923614901523342.pdf#page=71",
+        "detail": "《黄陵县志》1985年地名普查段落将温家咀列入隆坊镇行政村及自然村名单。当地以温姓居民得名的传说仍待查。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 陕西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/sn-p3-ya-hl-wenjiazui.jpg",

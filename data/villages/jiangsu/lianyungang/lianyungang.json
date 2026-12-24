@@ -1,7 +1,7 @@
 [
   {
     "id": "js-lyg-gy-dongwenzhuang",
-    "name": "连云港市赣榆区石桥镇东温庄村（含大温庄村）",
+    "name": "连云港市赣榆区石桥镇东温庄村",
     "aliases": [
       "东温庄村",
       "大温庄村"
@@ -24,7 +24,7 @@
     },
     "clusterGroup": "苏北黄淮温庄聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "江苏省",
       "连云港市",
@@ -32,20 +32,21 @@
       "全国文明村",
       "大温庄汉墓群"
     ],
-    "summary": "连云港市赣榆区石桥镇下辖东温庄村与大温庄村两座行政村，紧邻东温庄水库；东温庄村获评“全国文明村镇”，大温庄村东北存“大温庄汉墓群”（1972年发掘出土汉代陶器、铜印与五铢钱）。",
-    "introduction": "东温庄村与大温庄村同属江苏省连云港市赣榆区石桥镇（旧属海州/淮安府辖境），位于石桥镇驻地南侧约2.5公里处，地处苏鲁交界、海州湾畔丘陵与平原过渡带，毗邻东温庄水库。\n\n两村系早期温姓立庄后按方位与规模析分形成的相邻行政村：东温庄村获评“全国文明村镇”荣誉，以优质稻麦及特色农业著称；大温庄村东北果园外分布有“大温庄汉墓群”，1972年抢救性发掘出土陶器、铜印、铁剑、五铢钱等汉代文物，见证当地深厚历史底蕴。该片区温氏始迁世系待查《赣榆县地名志》及村谱。",
+    "summary": "石桥镇东温庄因位于大温庄以东得名。地名资料将温姓建村的说法记在大温庄条下，东温庄条只解释方位。",
+    "introduction": "石桥镇东温庄因位于大温庄以东得名。地名资料将温姓建村的说法记在大温庄条下，东温庄条只解释方位。\n\n两村分别建档。大温庄汉墓群也在邻村，不能用其年代推定东温庄的建村时间。",
     "ancestralHall": {
-      "hallName": "太原堂",
+      "hallName": "待考",
       "shrineName": "大温庄汉墓群（1972年抢救清理汉代木椁墓）与石桥温庄古聚落",
-      "locationNote": "江苏省连云港市赣榆区石桥镇东温庄村及大温庄村东北果园外",
-      "description": "石桥镇大温庄村东北果园外分布「大温庄汉墓群」，占地百余亩、封土高约1米；1972年抢救清理两座汉代木椁墓，出土汉代陶器、铜印、铁剑及五铢钱等珍贵文物，印证该片区自汉代海州湾盐业聚落以来即人烟稠密；今辖大温庄、东温庄等行政村并建有东温庄水库。"
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "苏北赣榆温氏支脉待考",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -53,24 +54,9 @@
     },
     "timeline": [
       {
-        "period": "1972年",
-        "title": "大温庄汉墓群抢救性发掘",
-        "detail": "大温庄村东北部果园外清理汉墓群，出土陶器、铜印、铁剑、五铢钱等珍贵文物。"
-      },
-      {
         "period": "当代",
         "title": "东温庄村获评全国文明村镇",
         "detail": "石桥镇东温庄村以生态农业与乡风文明入选全国文明村镇名录。"
-      },
-      {
-        "period": "汉代",
-        "title": "大温庄片区形成规模宏大之汉代墓群",
-        "detail": "墓群占地百余亩，与周边汉代盐仓城遗址盐业交通体系紧密相连。"
-      },
-      {
-        "period": "1972年",
-        "title": "考古抢救发掘大温庄汉墓群两座木椁墓",
-        "detail": "出土汉代陶器、铜印、铁剑及五铢钱等文物，载入《赣榆县志》与赣榆区文物志。"
       },
       {
         "period": "2026年",
@@ -131,6 +117,30 @@
         "summary": "省级官方文件佐证赣榆温庄片区水利地理节点地位。",
         "url": "https://www.jsrd.gov.cn/qwfb/bgsm/202608/t20260811_1350850.shtml",
         "grade": "A"
+      },
+      {
+        "title": "赣榆区石桥镇大温庄村村庄建设规划公示公告",
+        "publisher": "赣榆区人民政府",
+        "date": "2020-07-02",
+        "url": "https://www.ganyu.gov.cn/gyqsqzrmzf/zfwj/content/8587d779-6c88-4ed6-a5f9-a4ed37c33a9d.html",
+        "summary": "规划以大温庄行政村为范围，东邻东温庄。",
+        "grade": "A"
+      },
+      {
+        "title": "石桥镇东温庄村",
+        "url": "https://wap.dm.ttdm.cn/jiangsu/ganyu_shiqiaozhen_dongwenzhuangcun.html",
+        "summary": "石桥镇东温庄因位于大温庄以东得名。",
+        "grade": "B",
+        "date": "未详",
+        "publisher": "拓天达梦说地名"
+      },
+      {
+        "title": "石桥镇大温庄村",
+        "url": "https://wap.dm.ttdm.cn/jiangsu/ganyu_shiqiaozhen_dawenzhuangcun.html",
+        "summary": "大温庄条所记建村者只适用于邻村，东温庄的居民姓氏另考。",
+        "grade": "B",
+        "date": "未详",
+        "publisher": "拓天达梦说地名"
       }
     ],
     "auditGroup": "全国深挖 · 浙苏皖沪",
@@ -176,10 +186,31 @@
         "status": "已核原文",
         "detail": "江苏省人大官网文件实证赣榆温庄水利站所及石桥温庄片区水系布局。",
         "url": "https://www.jsrd.gov.cn/qwfb/bgsm/202608/t20260811_1350850.shtml"
+      },
+      {
+        "item": "村名区划",
+        "source": "赣榆区石桥镇大温庄村村庄建设规划公示公告",
+        "url": "https://www.ganyu.gov.cn/gyqsqzrmzf/zfwj/content/8587d779-6c88-4ed6-a5f9-a4ed37c33a9d.html",
+        "status": "已核原文",
+        "detail": "规划以大温庄行政村为范围，东邻东温庄。"
+      },
+      {
+        "item": "地名由来",
+        "source": "拓天达梦说地名 · 石桥镇东温庄村",
+        "url": "https://wap.dm.ttdm.cn/jiangsu/ganyu_shiqiaozhen_dongwenzhuangcun.html",
+        "status": "已核原文",
+        "detail": "石桥镇东温庄因位于大温庄以东得名。"
+      },
+      {
+        "item": "邻村辨析",
+        "source": "拓天达梦说地名 · 石桥镇大温庄村",
+        "url": "https://wap.dm.ttdm.cn/jiangsu/ganyu_shiqiaozhen_dawenzhuangcun.html",
+        "status": "已核原文",
+        "detail": "大温庄条所记建村者只适用于邻村，东温庄的居民姓氏另考。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "js-lyg-gn-wenzhuang",
@@ -332,7 +363,7 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "连云港灌云",
       "东王集镇",
@@ -340,21 +371,21 @@
       "政务税务核证",
       "江淮官话洪巢片"
     ],
-    "summary": "连云港市灌云县东王集镇伊东村下辖自然村，与下温庄构成姊妹聚落，获江苏省税务局多批次定期定额公示与地名库交叉核证，填补连云港灌云县温氏村落空白。",
-    "introduction": "伊东·上温庄位于江苏省连云港市灌云县东南部东王集镇（原东王集乡，2015年撤乡设镇）伊东村境内。国家税务总局江苏省税务局多次在纳税人登记及定期定额核定公告中载明「灌云县东王集镇伊东村上温庄」精确村落地址（涉及多家商行与服装加工厂），同时获维基百科行政区划、亿个村及资环地名库交叉确认。上温庄与毗邻的下温庄地缘相连，同属伊东村内以温姓命名的传统苏北平原庄台，与邻县灌南新集镇（原花园乡）温庄村遥相呼应，反映出灌河、善后河流域温姓宗族的连片分布。",
+    "summary": "灌云县东王集镇伊东村有上温庄，税务公示可核对地名。",
+    "introduction": "多批次登记材料出现上温庄的商户地址。这些记录可供核址，不能代替住户姓氏分布调查。",
     "ancestralHall": {
-      "hallName": "待核（未见公开宗祠著录）",
-      "locationNote": "连云港市灌云县东王集镇伊东村上温庄",
-      "description": "暂未检索到实体宗祠著录，待结合《灌云县地名志》及当地温姓家谱核查其与邻县灌南温庄的渊源。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "连云港灌云东王集温氏",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "暂未检索到灌云东王集温氏公开字辈。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -415,7 +446,7 @@
         "item": "东王集镇伊东村上温庄官方地址核证",
         "source": "国家税务总局江苏省税务局",
         "status": "公开网页核证",
-        "detail": "江苏省税务局多条公示直接出现「灌云县东王集镇伊东村上温庄」，确证为灌云县实存温姓自然村。"
+        "detail": "灌云县东王集镇伊东村有上温庄，税务公示可核对地名。"
       },
       {
         "item": "村名区划核实",
@@ -434,7 +465,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-lyg-gyun-shangwenzhuang.jpg",
@@ -466,28 +497,27 @@
     },
     "clusterGroup": "苏北黄淮温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "连云港灌云",
       "东王集镇",
-      "姊妹庄落",
       "江淮官话洪巢片"
     ],
-    "summary": "连云港市灌云县东王集镇伊东村下辖自然村，与上温庄分居上下片区、相望成群，由多源地名库与区划资料交叉核证。",
-    "introduction": "伊东·下温庄坐落于连云港市灌云县东王集镇伊东村境内，与同村「上温庄」依河沟地势上下分称，构成伊东村内成对的温姓传统自然庄落。在苏北海滨垦殖平原中，同宗家族因人口繁衍沿河渠延伸分庄，往往以上/下、前/后或大/小冠称。下温庄与上温庄共同印证了灌云县东南部存在稳定的温姓聚落带。",
+    "summary": "下温庄与上温庄同见于伊东村地名资料。",
+    "introduction": "上、下之分可用于查找自然村。双方是否有分户、分庄或同宗关系，仍需村志、家谱或老地图相互印证。",
     "ancestralHall": {
-      "hallName": "待核（未见公开宗祠著录）",
-      "locationNote": "连云港市灌云县东王集镇伊东村下温庄",
-      "description": "暂未见宗祠建筑公开记录，其与上温庄分庄渊源待实地踏查核实。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "连云港灌云东王集温氏",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待实地采录。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -496,8 +526,8 @@
     "timeline": [
       {
         "period": "历史沿革",
-        "title": "伊东片区分设上、下温庄",
-        "detail": "温姓族人于今东王集镇伊东村一带依水势结庄，形成上温庄、下温庄两个相邻自然村。"
+        "title": "地名记录",
+        "detail": "下温庄与上温庄同见于伊东村地名资料。"
       }
     ],
     "newsAndSources": [
@@ -534,7 +564,7 @@
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-lyg-gyun-xiawenzhuang.jpg",

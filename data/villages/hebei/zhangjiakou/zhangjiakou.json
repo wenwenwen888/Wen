@@ -703,30 +703,28 @@
     },
     "clusterGroup": "燕赵河北温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河北省",
       "张家口市",
       "赤城县",
-      "燕赵温氏",
       "张家口赤城",
-      "燕山北麓",
-      "P4扫村档案"
+      "燕山北麓"
     ],
-    "summary": "位于河北省张家口市赤城县炮梁乡的山区自然村落，区别于同县后城镇温家店村，系燕山北麓赤城境内的温姓山谷聚落。",
-    "introduction": "炮梁乡温家沟村位于河北省张家口市赤城县炮梁乡境内，地处燕山北麓与张家口东北部山区交界地带，区别于同县后城镇的温家店村。在公开的赤城县炮梁乡矿业安全及生态档案中，明确载有位于炮梁乡温家沟村的地理坐标与尾矿库地名记录，证实该地为赤城炮梁乡实际存在的温姓沟谷自然村，其建村时代与温姓户数尚待结合《赤城县地名志》核查。",
+    "summary": "炮梁乡可查温家沟地名，与后城镇温家店分列。沟名来源和住户姓氏待核。",
+    "introduction": "炮梁乡可查温家沟地名，与后城镇温家店分列。沟名来源和住户姓氏待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "赤城县炮梁乡",
-      "description": "未见宗祠记载"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "赤城县炮梁乡温姓自然沟谷聚落，与后城镇温家店村形成县域双点分布。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核《赤城县地名志》"
+      "generationPoemNote": "待核本村谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -776,7 +774,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "he-p4-zj-cl-xiwanzi-wenjiazhuang",
@@ -802,30 +800,30 @@
     },
     "clusterGroup": "燕赵河北温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河北省",
       "张家口市",
       "崇礼区",
-      "燕赵温氏",
       "张家口崇礼",
       "西湾子旧档",
       "P4扫村档案"
     ],
-    "summary": "见载于旧西湾子教区历史村落名录的张家口崇礼—察哈尔交界一带温家庄聚落线索，反映清末民国坝上口外温姓村落分布。",
-    "introduction": "西湾子温家庄见载于梳理张家口及察哈尔地区历史教友村落的《幽燕西洋》档案，归属旧西湾子教区（核心教座位于今河北省张家口市崇礼区西湾子镇）下辖聚落范围。清代中后期至民国初年，大量晋冀移民出张家口赴崇礼、坝上开荒筑堡，形成诸多姓氏村庄。由于崇礼区现行标准行政村名录未单列温家庄，该旧村系自然村或已撤并迁建，暂列为线索档案，待查阅《崇礼县地名志》进一步考证。",
+    "summary": "旧西湾子教区名录有温家庄。教区跨越多地，尚不能判定该庄位于今天的崇礼区。",
+    "introduction": "旧西湾子教区名录有温家庄。教区跨越多地，尚不能判定该庄位于今天的崇礼区。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "崇礼区西湾子镇一带",
-      "description": "未见宗祠记载"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "旧西湾子教区历史档案所载崇礼一带温家庄聚落线索。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核《崇礼县地名志》"
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -833,9 +831,9 @@
     },
     "timeline": [
       {
-        "period": "清末至民国",
-        "title": "作为旧西湾子教区属村载入冀西北历史教友村落分",
-        "detail": "作为旧西湾子教区属村载入冀西北历史教友村落分布资料。"
+        "period": "资料记载",
+        "title": "地名与记载范围",
+        "detail": "旧西湾子教区名录有温家庄。教区跨越多地，尚不能判定该庄位于今天的崇礼区。"
       }
     ],
     "images": [
@@ -875,6 +873,6 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

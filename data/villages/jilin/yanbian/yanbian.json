@@ -187,39 +187,33 @@
     },
     "clusterGroup": "东北关东温氏",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "吉林省",
       "延边朝鲜族自治州",
       "龙井市",
-      "闯关东温氏",
-      "朝汉双语地名",
-      "P4重点村档"
+      "朝汉双语地名"
     ],
-    "summary": "位于吉林省延边朝鲜族自治州龙井市东盛涌镇海兰江谷地，以朝汉双语“温家村 온가촌”实录于开源地理库，展现延边多民族交融聚落风貌。",
-    "introduction": "温家村（朝鲜语标绘为 온가촌）位于吉林省延边朝鲜族自治州龙井市东盛涌镇境内，地处长白山东麓海兰江冲积盆地，地势平坦、水田广布。东盛涌镇为延边重要稻作农区，清末民初以来山东、河北汉族移民与朝鲜族居民比邻垦殖，形成众多汉朝交融村屯。该村在 OpenStreetMap 中明确保留汉文“温家村”与谚文“온가촌”双语地名标绘，系延边州除珲春温特赫部古城外极具特色的当代温姓命名自然聚落，具体建屯世系待进一步访查。",
+    "summary": "东盛涌镇附近的温家村在地图上标有中朝文名称，居民姓氏及家族来源待查。",
+    "introduction": "OpenStreetMap 节点收录“温家村”，位于吉林省延边朝鲜族自治州龙井市东盛涌镇一带，经纬度 (129.49445, 42.822437)。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "龙井市东盛涌镇",
-      "description": "公开文献暂未检出实体宗祠建筑记录，待田野访查核实。"
+      "hallName": "待考",
+      "locationNote": "待查当地祠额或碑刻"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "以村名地名建档与开源地理/区划实录为据，具体开基始祖、原籍及世系字辈待对接地方志与族谱复核。",
-      "generationPoem": []
+      "branchName": "待查本地谱页",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "字辈待核。"
     },
     "migrations": {
       "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "清代至民国",
-        "title": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温",
-        "detail": "东北/塞北农垦与村屯拓殖进程中逐步形成以“温家村”为名的传统聚落，具体建村年代待查县志复核。"
-      },
       {
         "period": "当代",
         "title": "属吉林省延边朝鲜族自治州龙井市东盛涌镇管辖范",
@@ -263,6 +257,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   }
 ]

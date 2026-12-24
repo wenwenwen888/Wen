@@ -1089,7 +1089,7 @@
     },
     "clusterGroup": "陇东南天水陇南温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -1098,40 +1098,28 @@
       "行政村",
       "西秦岭沟谷村落"
     ],
-    "summary": "秦州区汪川镇温家沟村系天水秦州区南部山区确凿建制行政村，为“姓氏+沟谷”型温氏聚落，当代积极开展玉米科学施肥“三新”农技示范与专业合作社建设。",
-    "introduction": "温家沟村位于甘肃省天水市秦州区西南部的汪川镇境内，地处西秦岭北坡浅山沟壑区，系秦州区现行建制行政村。\n\n村落沿山沟台地布局，遵循陇东南典型的“姓氏+沟”命名传统，因温姓先民择沟定居而得名。行政区划网及甘肃省三农在线等农业农村公开信息显示，该村农业生产基础扎实，近年来落地实施玉米科学施肥增效“三新”技术示范等现代农业项目并培育本地种养殖合作社，填补了天水市秦州区在既有档案中的空白。",
+    "summary": "1996年汪川镇所辖28个行政村中列有温家沟。镇名的姓氏来历不能说明温家沟的命名缘由。",
+    "introduction": "1996年汪川镇所辖28个行政村中列有温家沟。镇名的姓氏来历不能说明温家沟的命名缘由。河北沙河同名村的温氏迁入记录不能移用于天水。区划网站的转载资料按一条线索计。",
     "ancestralHall": {
-      "hallName": "太原堂（待核本村私谱）",
+      "hallName": "待考",
       "shrineName": "待考",
-      "locationNote": "位于甘肃省天水市秦州区汪川镇温家沟村委会片区。",
-      "description": "秦州区汪川镇建制行政村，传统宗族祭祀与碑刻史料待实地田野核查。"
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待考（温姓先民开基温家沟）",
+      "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
-      "branchId": "branch-gs-tianshui-weihe",
-      "branchName": "陇东南天水渭河流域温氏",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核秦州区汪川镇温家沟村温氏家谱及字辈排行。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "天水古秦州地区内部析居或关陇迁入（待考）",
-          "detail": "温姓家族于西秦岭北麓汪川沟谷开荒建村，延续至今成为建制行政村。",
-          "dynastyOrPeriod": "明清时期",
-          "ancestor": "待考"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温家沟聚落形成",
-        "detail": "温姓先民在古秦州汪川一带沟谷定居垦作，渐成温家沟村。"
-      },
       {
         "period": "当代",
         "title": "开展农业科技“三新”示范与合作社发展",
@@ -1152,6 +1140,14 @@
         "summary": "报道秦州区汪川镇温家沟村推进玉米科学施肥增效“三新”技术示范等基层农事动态。",
         "grade": "B",
         "url": "http://www.gssnzx.com/a/jstg/47756.html"
+      },
+      {
+        "title": "汪川镇沿革（1996年村目）",
+        "publisher": "中国行政区划网",
+        "date": "2020-10-10",
+        "summary": "1996年汪川镇所辖28个行政村中列有温家沟。镇名的姓氏来历不能说明温家沟的命名缘由。",
+        "grade": "B",
+        "url": "https://www.com300.com/620000/620500/620502/33524.html"
       }
     ],
     "findings": [
@@ -1161,11 +1157,18 @@
         "status": "已核原文",
         "detail": "行政区划网与甘肃三农在线双源互证秦州区汪川镇温家沟村为现行建制行政村。",
         "url": "https://www.xzqh.org/html/show/gs/28812.html"
+      },
+      {
+        "item": "村名区划",
+        "source": "汪川镇沿革（1996年村目）",
+        "status": "已核原文",
+        "url": "https://www.com300.com/620000/620500/620502/33524.html",
+        "detail": "1996年汪川镇所辖28个行政村中列有温家沟。镇名的姓氏来历不能说明温家沟的命名缘由。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/gs-p3-ts-qz-wjg.jpg",
@@ -1201,7 +1204,7 @@
     },
     "clusterGroup": "陇东南天水陇南温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -1211,45 +1214,28 @@
       "温坡片区",
       "花椒果蔬种植"
     ],
-    "summary": "清水县郭川镇（原郭川乡，2015年撤乡设镇）下辖温家坡村，系与既有永清镇温沟村呼应的清水县又一温姓建制村落，辖马家地等小组并发展花椒果蔬合作社产业，县域电网亦以“温坡片区”命名。",
+    "summary": "地名库的来历栏记温家坡以前有温姓人居住。含义栏另述古温地，不能用来判断本村世系。",
     "introduction": "温家坡村位于甘肃省天水市清水县西部的郭川镇境内（2015年郭川乡撤乡设镇），地处陇山南麓牛头河支流丘陵缓坡地带，下辖马家地等村民小组。\n\n清水县地处陕甘交界陇山要冲，历史上温氏分布较广，除已入库的永清镇温沟村外，郭川镇温家坡村亦以温姓定居山坡得名，人民网报道清水县农网运维时亦以“温坡片区”指代该地。工商与合作社公开资料实录“清水县郭川乡温家坡村马家地1号”设有清水县晟发源种植农民专业合作社，主营经济苗木、果蔬与花椒种植初加工。",
     "ancestralHall": {
-      "hallName": "太原堂（待核本村私谱）",
+      "hallName": "待考",
       "shrineName": "待考",
-      "locationNote": "位于甘肃省天水市清水县郭川镇温家坡村片区（含马家地等组）。",
-      "description": "清水县郭川镇丘陵缓坡温姓村落，宗祠遗址与家谱传承待实地访查。"
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待考（温姓先民开基温家坡）",
+      "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
-      "branchId": "branch-gs-tianshui-weihe",
-      "branchName": "陇东南天水渭河流域温氏",
+      "branchId": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核本村与同县永清镇温沟村温氏之宗族联谱关系。"
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "关中陇山廊道西迁清水县境（待考）",
-          "detail": "温姓家族迁居清水县郭川丘陵山坡，开垦梯田定居形成温家坡村。",
-          "dynastyOrPeriod": "明清时期",
-          "ancestor": "待考"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温姓定居形成温家坡聚落",
-        "detail": "温姓先民落户清水郭川丘陵山坡，以姓氏地貌名村。"
-      },
-      {
-        "period": "2015年",
-        "title": "随郭川乡撤乡设镇归属郭川镇",
-        "detail": "清水县郭川乡撤乡设镇，温家坡村隶属郭川镇管辖。"
-      },
       {
         "period": "当代",
         "title": "发展果蔬花椒合作社与温坡片区电网升级",
@@ -1289,10 +1275,10 @@
     ],
     "findings": [
       {
-        "item": "清水县郭川镇温家坡村地名与“温坡片区”多源印证",
+        "item": "温家坡区划与地名",
         "source": "人民网",
         "status": "公开网页核证",
-        "detail": "结合人民网清水县温坡片区报道与企业登记地址“清水县郭川乡温家坡村马家地1号”，确认温家坡村为清水县真实温姓聚落。",
+        "detail": "温坡片区报道和地址资料用于定位，居民姓氏另查地名库。",
         "url": "http://gs.people.com.cn/n2/2026/0908/c400745-41689787.html"
       },
       {
@@ -1303,16 +1289,23 @@
         "detail": "标准地名代码 62052120522200000038（农村居民点）；来历：因该村以前为温姓人居住，故而得名温家坡。；含义：温的本义是河名和地名。古温地，因温泉而得名，最早居于此处的氏族遂称温氏族。；沿革：1950年属郭川村辖，1965年属郭川大队，1984年属郭川村辖，2015年属郭川镇郭川村村民委员会至今。"
       },
       {
-        "item": "温姓居住",
+        "item": "古温地释义",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "本村关联待核",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=792b7a9d49bafbf68c5bcc128ed550af&year=0",
+        "detail": "温的本义是河名和地名。古温地，因温泉而得名，最早居于此处的氏族遂称温氏族。"
+      },
+      {
+        "item": "温姓历史居住",
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=792b7a9d49bafbf68c5bcc128ed550af&year=0",
-        "detail": "温的本义是河名和地名。古温地，因温泉而得名，最早居于此处的氏族遂称温氏族。"
+        "detail": "地名库的来历栏记温家坡以前有温姓人居住。含义栏另述古温地，不能用来判断本村世系。"
       }
     ],
     "auditGroup": "P3.6 逐县深挖 · 甘肃",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/gs-p3-ts-qs-wjp.jpg",
@@ -1800,29 +1793,31 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
       "清水县",
-      "秦陇温氏",
       "甘肃",
       "天水",
       "清水新点",
       "P4扫盲档案"
     ],
-    "summary": "位于甘肃省天水市清水县永清镇，据民政部国家地名信息库记载，因该地临近居住多为温姓村民，故而得名，为当地有据可查的温姓聚落。",
-    "introduction": "清水县永清镇杜沟村温家堡自然村地处甘肃省天水市清水县永清镇（东经106.1908°、北纬34.7198°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家堡自然村”（地名代码62052110022200000110，地名类别：农村居民点）。据地名库原文记载，因该地临近居住多为温姓村民，故而得名。历史沿革方面，1949年时属上邽镇。1950年属上邽区城关镇，1954年属上邽乡杜沟村，1958年属城关公社城关管理区，1961年属和平公社杜沟大队，1965年属城关公社杜沟大队，1983年属上邽乡杜沟村，2006年属永清镇杜沟村至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "summary": "温家堡得名与附近温姓居民有关，记载没有明确本村居民的姓氏。",
+    "introduction": "温家堡得名与附近温姓居民有关，记载没有明确本村居民的姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "清水县永清镇"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃天水清水县本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -1869,7 +1864,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-ts-qs-wenjiaxiazhuang",
@@ -1895,7 +1890,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -1906,18 +1901,21 @@
       "清水新点",
       "P4扫盲档案"
     ],
-    "summary": "位于天水市清水县秦亭镇刘峡村，据民政部国家地名库记载因温姓村民居于温家尧庄下方得名温家下庄，现为刘峡村温家下庄组。",
+    "summary": "地名库记载，温姓村民居住温家尧庄下面，故而得名温家下庄。",
     "introduction": "温家下庄位于甘肃省天水市清水县秦亭镇刘峡村（东经106.3071°、北纬34.7249°），收录于民政部《中国·国家地名信息库》。据地名来历原文记载，因温姓村民居住在温家尧庄下面，故而得名温家下庄。历史沿革方面，1960年为刘峡大队温家下庄生产队，1984年改为刘峡村温家下庄组，2004年撤乡并镇后隶属秦亭镇刘峡村管辖至今。具体温氏始迁世系待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "清水县秦亭镇"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃天水清水县本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -1961,10 +1959,17 @@
         "status": "已核原文",
         "detail": "地名来历：因温姓村民居住温家尧庄下面，故而得名温家下庄。；历史沿革：1960年为刘峡大队温家下庄生产队，1984年为刘峡村温家下庄组，2004年撤乡并镇后改为秦亭镇刘峡村温家下庄组至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=eb0be30dd80b90eadbc95270ec93e4ee&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，温姓村民居住温家尧庄下面，故而得名温家下庄。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=eb0be30dd80b90eadbc95270ec93e4ee&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-ts-qz-niangniangba-wjg",
@@ -1990,7 +1995,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -2001,18 +2006,21 @@
       "秦州新点",
       "P4扫盲档案"
     ],
-    "summary": "位于天水市秦州区娘娘坝镇刘斜村，据民政部国家地名库记载因温姓人氏最早在此山沟居住得名，1958年后历属刘斜村至今。",
+    "summary": "地名库记载，温姓人氏最早在此地山沟居住，故而得名温家沟。",
     "introduction": "温家沟位于甘肃省天水市秦州区娘娘坝镇刘斜村（与已建档的汪川镇温家沟村分属不同乡镇），收录于民政部《中国·国家地名信息库》。据地名来历原文记载，因温姓人氏最早在此地山沟居住，故而得名温家沟。1949年后沿称温家沟，1958年公社化后属刘斜村大队，1983年公社改乡后隶属刘斜村管辖至今。具体迁入始祖与字辈谱系有待田野核补。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "秦州区娘娘坝镇"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃天水秦州区本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -2056,10 +2064,17 @@
         "status": "已核原文",
         "detail": "地名来历：因温姓人氏最早在此地山沟居住，故而得名温家沟。；历史沿革：1949年后称温家沟；1958年公社化后，属刘斜村大队；1983年公社改乡后，属刘斜村。名称沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d00cc02dc8eda2b1cf5fc65bf8816d23&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，温姓人氏最早在此地山沟居住，故而得名温家沟。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d00cc02dc8eda2b1cf5fc65bf8816d23&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-ts-qz-zaojiao-wjy",
@@ -2086,7 +2101,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -2097,18 +2112,21 @@
       "秦州新点",
       "窑洞古村"
     ],
-    "summary": "位于天水市秦州区皂郊镇董家崖村，据民政部地名库记载最早因温姓在此挖窑居住得名温家窑，后演化为温家尧，历属董家崖村。",
+    "summary": "地名来历记温姓人氏在此挖窑洞居住，温家窑后写作温家尧。另述河南古温地的文字与本村来历分开。",
     "introduction": "温家尧（原名温家窑）位于甘肃省天水市秦州区皂郊镇董家崖村，收录于民政部《中国·国家地名信息库》。据地名来历原文记载，因温姓人氏最早在此挖掘窑洞居住，故而得名温家窑，后演化写作温家尧。1949年前即称温家尧，1958年公社化后属董家崖大队，1983年公社改乡后隶属董家崖村管辖至今。该村留存了陇东南温姓早期窑居聚落的地名印记，具体世系待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "秦州区皂郊镇"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃天水秦州区本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -2152,10 +2170,17 @@
         "status": "已核原文",
         "detail": "古温地，因温泉而得名，在今河南温县。最早居于此处的氏族遂称温氏族。；地名来历：因温姓人氏最早在此的挖掘窑洞居住，故而得名温家窑，后演化为温家尧。；历史沿革：1949年前称温家尧；1958年公社化后，属董家崖大队；1983年公社改乡后，董家崖村，名称沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=3a145e926d7986e7a28ac5af86117e6&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名来历记温姓人氏在此挖窑洞居住，温家窑后写作温家尧。另述河南古温地的文字与本村来历分开。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=3a145e926d7986e7a28ac5af86117e6&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-ts-mj-hongluo-wjz",
@@ -2181,7 +2206,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -2192,18 +2217,21 @@
       "麦积新点",
       "P4扫盲档案"
     ],
-    "summary": "位于天水市麦积区麦积镇宏罗村，据民政部国家地名库记载因温姓人氏最早居此得名温家庄，并获OSM地理节点坐标互证。",
+    "summary": "地名库记载，温姓人氏最早居于此，故而得名温家庄。",
     "introduction": "温家庄位于甘肃省天水市麦积区麦积镇宏罗村（东经106.0278°、北纬34.4539°），同时收录于民政部《中国·国家地名信息库》与OpenStreetMap（node/4342261124）。据地名来历原文记载，因温姓人氏最早居于此而得名温家庄。历史沿革方面，1958年属天水县麦积公社宏罗大队，1961年属街子公社宏罗大队，1985年属北道区街子乡宏罗村，2003年后划归麦积镇宏罗村管辖至今。具体谱系待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "麦积区麦积镇（宏罗村）"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃天水麦积区本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -2262,10 +2290,17 @@
         "status": "已核原文",
         "detail": "OSM node/4342261124 标注天水市麦积区麦积镇温家庄（106.0278, 34.4539），与民政部地名库宏罗村管辖记载一致。",
         "url": "https://www.openstreetmap.org/node/4342261124"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，温姓人氏最早居于此，故而得名温家庄。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2bf8bbbf9d68de75831820f7aea3bc02&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-ts-ws-wenjiapo",
@@ -2291,7 +2326,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "天水市",
@@ -2302,18 +2337,21 @@
       "武山新点",
       "P4扫盲档案"
     ],
-    "summary": "位于天水市武山县滩歌镇杏湾村，据民政部地名库记载因温姓村民居于此地山坡得名温家坡，并获GeoNames精确坐标互证。",
+    "summary": "地名库记载，温姓村民居于此地山坡，故得名温家坡。",
     "introduction": "温家坡位于甘肃省天水市武山县滩歌镇杏湾村（东经104.8225°、北纬34.6699°），收录于民政部《中国·国家地名信息库》及GeoNames（ID 7517329）。据地名来历原文记载，因温姓村民居于此地山坡，故得名温家坡。历史沿革方面，1958年属滩歌公社杏湾大队，1983年属滩歌乡杏湾村，2001年撤乡并镇后隶属滩歌镇杏湾村民委员会管辖至今。具体温氏迁入始祖与支派脉络待核。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "武山县滩歌镇（杏湾村）"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃天水武山县本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -2372,9 +2410,16 @@
         "status": "已核原文",
         "detail": "GeoNames ID 7517329 标注武山县滩歌镇温家坡（104.8225, 34.6699），与民政部杏湾村温家坡位置重合。",
         "url": "https://www.geonames.org/7517329/"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，温姓村民居于此地山坡，故得名温家坡。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=3bfb784cf5f0048ce85e6a3e00650351&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

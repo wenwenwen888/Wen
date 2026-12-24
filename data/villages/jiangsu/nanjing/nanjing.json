@@ -502,7 +502,7 @@
     },
     "clusterGroup": "苏南江南温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "南京江宁",
       "湖熟文化区",
@@ -510,21 +510,21 @@
       "自然村",
       "江淮官话洪巢片"
     ],
-    "summary": "南京市江宁区东南部湖熟街道东阳社区下辖自然村，江宁公交917路专设「温家庄」站点（毗邻东阳村站），地处秦淮河上游湖熟水乡，与已入库的江宁区西南端江宁街道陆郎社区温家庄分属不同街道、相距逾40公里。",
-    "introduction": "湖熟东阳·温家庄位于江苏省南京市江宁区东南部湖熟街道（原湖熟镇）东阳社区（原东阳村）境内，地处秦淮河上游肥沃平原与「湖熟文化」核心发源带。江宁区城乡公交917路（原湖龙线）明确依次停靠「湖熟镇—温家庄—东阳村」，多家本地地址登记亦指向「江宁区湖熟街道东阳社区温家庄」。需特别辨明：本村坐落于江宁区东南部湖熟街道，与已入库档案 `js-nj-jn-wenjiazhuang`（位于江宁区西南部江宁街道陆郎社区的温家庄）一东一西相距逾40公里，分属两个独立街道与自然聚落。",
+    "summary": "江宁湖熟一带有温家庄公交站，需与陆郎社区的同名村区别。",
+    "introduction": "公交线路资料同时列温家庄与东阳村。站点相邻不足以确定村界，也不宜将江宁其他温家庄的税务地址移用到这里。",
     "ancestralHall": {
-      "hallName": "待核（未见公开宗祠著录）",
-      "locationNote": "南京市江宁区湖熟街道东阳社区温家庄自然村",
-      "description": "暂未见湖熟温家庄实体宗祠或家谱公开文献记载，其是否与江宁陆郎温家庄同宗待田野核查。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查当地祠额、碑刻及族谱。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "generationBase": "待考",
       "branchId": "",
-      "branchName": "南京江宁湖熟温氏",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待实地访谈补录。"
+      "generationPoemNote": "本地派语待核。"
     },
     "migrations": {
       "from": [],
@@ -538,8 +538,8 @@
       },
       {
         "period": "商周时期至明清",
-        "title": "湖熟文化腹地与江宁水乡圩区温姓村落形成",
-        "detail": "湖熟街道为长江下游商周「湖熟文化」发源地，境内东阳社区及金桥社区一带依秦淮河支流水网圩田垦殖，形成温家庄等传统自然村落，与江宁街道陆郎社区温家庄遥相呼应。"
+        "title": "地名记录",
+        "detail": "江宁湖熟一带有温家庄公交站，需与陆郎社区的同名村区别。"
       }
     ],
     "newsAndSources": [
@@ -589,16 +589,16 @@
         "url": "https://zh.wikipedia.org/zh-tw/%E6%B9%96%E7%86%9F%E8%A1%97%E9%81%93"
       },
       {
-        "item": "温姓居住",
+        "item": "同名地名辨析",
         "source": "国家税务总局江苏省税务局江宁街道陆郎社区温家庄涉税清册",
-        "status": "已核原文",
-        "detail": "江苏省税务局官方公告文档实证江宁区境内温家庄基层自然村地名与聚落存续，与湖熟温家庄同属江宁温姓自然村落脉络。",
+        "status": "本村关系待核",
+        "detail": "江宁区税务记录提及同名地点，具体归属待核。",
         "url": "https://jiangsu.chinatax.gov.cn/module/download/downfile.jsp?classid=0&filename=fb16c07a64bd4e0f806031e7b3c693cd.xlsx"
       }
     ],
     "auditGroup": "P3.3 逐县深挖 · 江苏",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/js-p3-nj-jn-hushuwenjiazhuang.jpg",

@@ -333,68 +333,70 @@
       "precision": "town",
       "note": "定位至吉安县横江镇彭家村片区"
     },
-    "clusterGroup": "赣中吉抚温氏群落",
+    "clusterGroup": "待考",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "赣语区",
       "自然村",
       "古庐陵县域"
     ],
-    "summary": "位于古庐陵县治核心区吉安县横江镇彭家村下辖的温家自然村，为吉安盆地中部实存的温姓自然村落。",
-    "introduction": "彭家村温家自然村隶属江西省吉安市吉安县横江镇。吉安县古称庐陵县，历史上为中原士族南迁入赣、再向闽粤两湖播迁的著名中转枢纽，全国多地温氏族谱常见“祖籍吉安府庐陵县”记载。横江镇彭家村下辖温家自然村见于公开地理与农村服务网点登记信息，实证古庐陵腹地至今仍存温姓血缘自然村。",
+    "summary": "横江镇彭家村在1984年由彭家大队改置。村内温家自然村的线索来自企业地址，仍需核对自然村名册。",
+    "introduction": "地名页记1984年彭家大队改置为彭家村委会。此年对应村级建制变化，温家自然村形成时间另考。",
     "ancestralHall": {
-      "hallName": "彭家村温家祖堂（待考）",
-      "locationNote": "吉安县横江镇彭家村温家自然村",
-      "description": "庐陵乡村自然村落，宗祠遗存待实地寻访。"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "",
+      "generationBase": "待考",
       "branchId": "",
-      "branchName": "吉安县横江温氏",
+      "branchName": "本地房支待核",
       "generationPoem": [],
-      "generationPoemNote": "属古庐陵县域赣语聚落，族谱待查。"
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "古吉安府庐陵县境",
-          "detail": "温姓族人在横江彭家一带立村聚居，形成温家自然村。",
-          "dynastyOrPeriod": "宋明以来（待考）"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "温家自然村见载于横江镇地理注册信息",
-        "detail": "公开地理与基层主体登记信息实证吉安县横江镇彭家村下辖温家自然村。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "顺企网：吉安县横江镇彭家村温家自然村地理登记",
         "publisher": "顺企网",
-        "summary": "实证吉安县横江镇彭家村下辖温家自然村具体地名。",
+        "summary": "吉安县横江镇彭家村的企业地址出现温家自然村，登记地址不能说明村民姓氏。",
         "url": "https://jian.11467.com/jian/hengjiangzhen/pn7",
         "grade": "C"
+      },
+      {
+        "title": "彭家村地名介绍",
+        "url": "https://wap.dm.ttdm.cn/jiangxi/jianxian_hengjiangzhen_pengjiacun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "summary": "地名页记1984年彭家大队改置为彭家村委会。此年对应村级建制变化，温家自然村形成时间另考。",
+        "grade": "B"
       }
     ],
     "findings": [
       {
-        "item": "横江镇彭家村温家自然村实体核证",
+        "item": "地址地名记录",
         "source": "顺企网",
-        "status": "公开网页核证",
+        "status": "原文待核",
         "url": "https://jian.11467.com/jian/hengjiangzhen/pn7",
-        "detail": "明确列有吉安县横江镇彭家村温家自然村地址。"
+        "detail": "吉安县横江镇彭家村的企业地址出现温家自然村，登记地址不能说明村民姓氏。"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://wap.dm.ttdm.cn/jiangxi/jianxian_hengjiangzhen_pengjiacun.html",
+        "source": "彭家村地名介绍",
+        "detail": "地名页记1984年彭家大队改置为彭家村委会。此年对应村级建制变化，温家自然村形成时间另考。",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/jx-p3-ja-jax-pengjia-wenjia.jpg",

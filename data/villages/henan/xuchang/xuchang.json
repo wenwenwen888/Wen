@@ -238,29 +238,29 @@
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河南省",
       "许昌市",
       "襄城县",
-      "中原温氏",
       "许昌襄城",
       "政府环评公示",
-      "邮编461701",
-      "P4扫村档案"
+      "邮编461701"
     ],
-    "summary": "位于河南省许昌市襄城县十里铺镇（原十里铺乡），邮编461701。襄城县人民政府先进制造业开发区规划环评官方文件明确标注“温庄”居民点，填补了许昌襄城县温姓村落记录。",
-    "introduction": "温庄地处河南省许昌市襄城县城东十里铺镇（原十里铺乡）平原地带，邮政编码461701。据襄城县人民政府官方网站发布的先进制造业开发区规划环境影响评价公示文件明确列示，开发区及周边敏感居民点中包含“温庄”，IP138邮编库亦独立建档“许昌市襄城县十里铺乡温庄村（461701）”。该村与禹州神垕温堂村东西遥望，完善了许昌市温氏聚落图谱。",
+    "summary": "十里铺镇的环评资料列温庄为居民点，未列家庭姓氏。",
+    "introduction": "十里铺镇的环评资料列温庄为居民点，未列家庭姓氏。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "襄城县十里铺镇"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "许昌市襄城县十里铺镇温姓传统自然村聚落。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
@@ -317,6 +317,6 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   }
 ]

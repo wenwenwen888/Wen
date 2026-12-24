@@ -18,47 +18,34 @@
       "precision": "town",
       "note": "定位至宜黄县圳口乡郊源村片区"
     },
-    "clusterGroup": "赣中吉抚温氏群落",
+    "clusterGroup": "待考",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "赣语区",
       "村民小组",
       "工程公告核证"
     ],
-    "summary": "抚州市宜黄县圳口乡郊源村下辖“温坊组”，见载于宜黄县水利排洪渠工程招投标公告，系抚州腹地实存的温姓立坊聚居村组。",
-    "introduction": "郊源村温坊组隶属江西省抚州市宜黄县圳口乡，地处抚州中南部丘陵山区。宜黄县乡村多沿溪谷分坊聚居，以姓氏冠名“某坊”者皆具鲜明血缘聚落特征。宜黄县公共资源工程招标公告明确记载“宜黄县圳口乡郊源村温坊组暗坑排洪渠”建设项目，为抚州中南片区确证落地的温姓实体村组档案。",
+    "summary": "宜黄县圳口乡郊源村温坊组见于工程公告，具体姓氏和得名由来待查。",
+    "introduction": "工程记录使用“郊源村温坊组”这一名称，仍需地名志解释“坊”字的由来。",
     "ancestralHall": {
-      "hallName": "郊源温坊祖屋（待考）",
-      "locationNote": "宜黄县圳口乡郊源村温坊组",
-      "description": "传统抚州溪谷村落聚居组，宗祠与堂号待田野核查。"
+      "hallName": "待考",
+      "locationNote": "本地祠堂待查。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
-      "generationBase": "",
+      "generationBase": "待考",
       "branchId": "",
-      "branchName": "宜黄圳口郊源温氏",
+      "branchName": "本地房支待核",
       "generationPoem": [],
-      "generationPoemNote": "抚州赣语区山区聚落，具体始迁祖待考。"
+      "generationPoemNote": "待查本村谱页。"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "赣东抚州及毗邻赣南山区",
-          "detail": "温姓支脉迁入宜黄圳口溪谷立坊，形成郊源村温坊组。",
-          "dynastyOrPeriod": "明清时期（待考）"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "当代",
-        "title": "温坊组载入宜黄县水利工程公开招标公告",
-        "detail": "圳口乡郊源村温坊组暗坑排洪渠项目公开发布，实证该村组实体存在。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "中国招投标网：宜黄县圳口乡郊源村温坊组暗坑排洪渠项目公告",
@@ -79,7 +66,7 @@
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/jx-p3-fz-yh-jiaoyuan-wenfang.jpg",
@@ -110,13 +97,13 @@
     },
     "clusterGroup": "赣中吉抚温氏群落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "赣语区",
       "古村大县",
       "自然村"
     ],
-    "summary": "位于素有“没有围墙的古村落博物馆”之称的抚州市金溪县秀谷镇境内，地理信息库及环保验收报告实证存在“山背温家”自然村。",
+    "summary": "乾隆三十五年（1770），温国华从广信府铅弋迁至山背温家，村名兼取地形和姓氏。",
     "introduction": "山背温家自然村坐落于江西省抚州市金溪县秀谷镇（紧邻金溪城西生态高新产业园周边）。金溪县以保存海量明清赣派古村落闻名全国，村落多依山背水而建、冠以姓氏称谓。据地理空间POI数据、村庄地名库及地方企业环保验收监测报告交叉记载，金溪县秀谷镇确存“山背温家”自然村落，成为赣东抚州北部温姓实体聚落的重要一环。",
     "ancestralHall": {
       "hallName": "山背温家祖屋（待考）",
@@ -199,11 +186,18 @@
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=33e3c30641b6b8ee63ae9665f18c51e7&year=0",
         "detail": "清乾隆三十五年（1770），温国华从广信府铅弋徙此"
+      },
+      {
+        "item": "温姓居住（地名库记载）",
+        "source": "民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=33e3c30641b6b8ee63ae9665f18c51e7&year=0",
+        "detail": "乾隆三十五年（1770），温国华从广信府铅弋迁至山背温家，村名兼取地形和姓氏。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 江西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-23",
     "images": [
       {
         "url": "/images/archive/jx-p3-fz-jx-shanbeiwenjia.jpg",

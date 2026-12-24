@@ -728,32 +728,34 @@
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河南省",
       "濮阳市",
       "濮阳县",
-      "中原温氏",
       "濮阳濮阳县",
       "红色抗战史迹",
       "P4扫村档案"
     ],
-    "summary": "位于河南省濮阳市濮阳县柳屯镇（古柳下屯）一带，为抗日战争史料明确记载的1942年4至5月“濮县柳下屯、温庙战斗”发生地，兼具温姓传统村落与冀鲁豫抗战历史价值。",
-    "introduction": "温庙地处河南省濮阳市濮阳县东部柳屯镇（古称柳下屯）一带，历史上属原濮县辖境，系冀鲁豫抗日根据地核心腹地。据抗日战争纪念网等权威抗战史料记载，1942年4月至5月间，侵华日军合围扫荡河南濮县柳下屯、温庙一带，当地抗日军民依托村落顽强坚守，史称“柳下屯、温庙战斗”。该地名留存了濮阳东部温姓建庙立村的乡土史迹与光荣抗战记忆。",
+    "summary": "濮县柳下屯一带的战事记载提到温庙。战时地名不能说明当地姓氏及庙宇归属。",
+    "introduction": "濮县柳下屯一带的战事记载提到温庙。战时地名不能说明当地姓氏及庙宇归属。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "濮阳县柳屯镇"
+      "hallName": "待考",
+      "locationNote": "待核",
+      "description": "待查祠额、碑记和奉祀对象。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "濮阳县柳屯镇一带传统温姓村落，1942年抗战史迹见载于权威史料。",
-      "generationPoem": []
+      "branchName": "房支待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
-      "from": [],
-      "to": []
+      "to": [],
+      "from": []
     },
     "timeline": [
       {
@@ -831,7 +833,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "ha-p4-py-fx-wenxiaotun",

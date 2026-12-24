@@ -667,48 +667,34 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋",
-      "温泉镇辖内实名村组",
-      "城郊聚落",
       "排雷区分"
     ],
-    "summary": "陆川县城关镇温泉镇东山村下辖实名温姓村民小组“温屋队”。须区分“温泉镇”系地热地名，而东山村温屋队确为温姓实名自然聚落。",
-    "introduction": "东山村温屋队隶属玉林市陆川县温泉镇东山村委会，地处陆川县城近郊。虽然上级乡镇“温泉镇”因地热温泉闻名并非以温姓得名，但公开地方政务通告与一村一档信息确凿记录其辖内东山村设有以温姓聚居形成的“温屋队”自然村组，体现了陆川县城周边温氏族人的长期聚居与城乡融合脉络。",
+    "summary": "陆川县2026年城区初中招生划片资料把温屋列为温泉镇东山村的村民小组。组内居民姓氏待核。",
+    "introduction": "招生资料将温屋与黎屋、陈屋等组并列。东山村分列在多个招生片区，单个片区的组数不能当作全村合计。",
     "ancestralHall": {
-      "hallName": "东山温屋队祖屋/房祠（待核）",
-      "locationNote": "陆川县温泉镇东山村温屋队",
-      "description": "城郊温姓村民小组聚落，具体房支与乔西公/景清公支系之关系尚待查阅当地村谱。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
-      "founder": "待考（陆川县城近郊温氏分支）",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核实是否属陆川乔西公、肇西公或景清公支系分衍。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "陆川县域客家温氏或粤闽迁桂支系",
-          "detail": "陆川温姓多于明清自福建上杭及粤西廉江迁入，并分播至县城周边东山村一带成队聚居。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "清至民国",
-        "title": "东山温屋聚落形成",
-        "detail": "温姓族人于陆川县城近郊东山村聚居成屋场。"
-      },
-      {
-        "period": "当代",
-        "title": "基层区划建制为温屋队",
-        "detail": "以“陆川县温泉镇东山村温屋队”见诸当地公开政务及村组档案。"
+        "period": "2026年",
+        "title": "温屋列入东山村招生片区名录",
+        "detail": "招生资料将温屋与黎屋、陈屋等组并列。东山村分列在多个招生片区，单个片区的组数不能当作全村合计。"
       }
     ],
     "newsAndSources": [
@@ -725,20 +711,35 @@
         "summary": "核实东山村隶属玉林市陆川县温泉镇，且温泉镇因境内温泉资源得名。",
         "url": "https://zh.wikipedia.org/zh-cn/%E6%B8%A9%E6%B3%89%E9%95%87_(%E9%99%86%E5%B7%9D%E5%8E%BF)",
         "grade": "B"
+      },
+      {
+        "title": "2026年陆川县城区初中招生学区划片范围一览",
+        "url": "https://www.jjnz.com/fw/202606/11443.html",
+        "publisher": "加加网",
+        "date": "2026-06-29",
+        "summary": "陆川县2026年城区初中招生划片资料把温屋列为温泉镇东山村的村民小组。组内居民姓氏待核。",
+        "grade": "B"
       }
     ],
     "findings": [
       {
-        "item": "东山村温屋队实名村组核证",
+        "item": "村名与地名记录",
         "source": "腾讯网公开通告 / 维基百科陆川温泉镇条目",
-        "status": "公开网页核证",
+        "status": "原文待核",
         "url": "https://news.qq.com/rain/a/20211030A03HHO00",
-        "detail": "确认陆川温泉镇辖内东山村确有实名“温屋队”村民小组，与镇名“温泉”作严格区分。"
+        "detail": "东山村有温屋队地名。温泉镇的镇名和村组的姓氏需分别核对。"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://www.jjnz.com/fw/202606/11443.html",
+        "source": "2026年陆川县城区初中招生学区划片范围一览",
+        "detail": "陆川县2026年城区初中招生划片资料把温屋列为温泉镇东山村的村民小组。组内居民姓氏待核。",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-lc-dongshan-wenwu.jpg",
@@ -1013,42 +1014,29 @@
     "dialectGroup": "广府与客家交融",
     "settlementType": "温姓聚居村",
     "tags": [
-      "实名温屋村",
       "玉林福绵",
-      "南流江流域",
-      "行政村/自然村"
+      "南流江流域"
     ],
-    "summary": "广西罕见直接以“温屋村”见于多处公开地理与村镇名录的玉林福绵聚落，地处南流江上游福绵盆地。",
-    "introduction": "温屋村位于玉林市福绵区福绵镇境内（毗邻罗田村周边与六万大山生态辐射带），是桂东南少有的直接以“温屋村”命名的显性温姓地名聚落。该村坐落于南流江上游盆地与丘陵结合部，传统上受玉林白话（勾漏粤语）与客家移民文化双重浸润，当代依托福绵纺织服装产业与乡村振兴农业蓬勃发展。",
+    "summary": "福绵温屋村包括老温、新温、竹窝三个小村。地名库记温姓人口居首，未列各姓户数。",
+    "introduction": "地名库登记类型为农村居民点。人口排序属于合并记载，不能分别推断三个小村的姓氏比例。",
     "ancestralHall": {
-      "hallName": "福绵温屋村温氏宗祠（待实地核查）",
-      "locationNote": "玉林市福绵区福绵镇温屋村",
-      "description": "实名温姓聚居村落，祠堂规模、堂号及入桂始祖谱系有待进一步田野查证。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "原属旧郁林州辖地，宗族源流待对接当地手抄族谱。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤闽赣移民经旧郁林州迁入",
-          "detail": "旧郁林州（今玉林、福绵一带）明清吸纳大量粤、赣移民，温姓于福绵镇聚族而居形成“温屋村”。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
-      {
-        "period": "明清时期",
-        "title": "温屋立村",
-        "detail": "温姓先民择居南流江上游福绵盆地，聚族建村得名“温屋”。"
-      },
       {
         "period": "当代",
         "title": "录入多平台公开地名名录",
@@ -1099,12 +1087,12 @@
         "source": "民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1704478dfc418661d1ccb5ec20de6a7e&year=0",
-        "detail": "村内有老温、新温，竹窝三个小村，温姓人口属首，故名。"
+        "detail": "地名库记老温、新温和竹窝三个小村中，温姓人口居首，是当地第一大姓。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-fm-wenwucun.jpg",
@@ -1136,66 +1124,75 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋",
       "兴业沙塘",
       "自然村组",
       "旧郁林片区"
     ],
-    "summary": "玉林市兴业县沙塘镇沙塘村下辖以温姓命名的“温屋”自然村/村民小组。",
-    "introduction": "沙塘村温屋自然村隶属玉林市兴业县沙塘镇沙塘村委会。沙塘镇位于兴业县北部丘陵谷地，毗邻贵港港南区，历史上广府白话族群与客家移民在此长期交融。据公开百科村情条目记载，沙塘村下辖众多以姓氏命名的自然村落，其中明确包含“温屋”自然村，为兴业县境内可核实的实名温姓聚居点之一。",
+    "summary": "沙塘村介绍在24个自然村中列温屋。民安村另有温屋地名，不合并。",
+    "introduction": "地名页把沙塘村与沙塘社区分别列出。村情介绍把温屋、罗屋等列在沙塘村名下，未交代温屋居民姓氏。\n\n沙塘村介绍在24个自然村中列温屋。民安村另有温屋地名，不合并。",
     "ancestralHall": {
-      "hallName": "沙塘温屋祖屋/宗祠（待实地核查）",
-      "locationNote": "玉林市兴业县沙塘镇沙塘村温屋自然村",
-      "description": "自然村级温姓聚落，具体建村年代与宗祠存续状态待实地调研。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待对接兴业县及周边贵港、玉林温氏族谱。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "桂东南郁林—浔州移民带",
-          "detail": "兴业原属郁林州西部，温姓聚落随桂东南人口播迁形成。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清至当代",
-        "title": "沙塘村温屋自然村延续",
-        "detail": "作为兴业县沙塘镇沙塘村下辖自然村载入公开百科村情词条。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "兴业县沙塘镇沙塘村下辖自然村（含温屋）词条",
         "publisher": "抖音百科/互动百科（baike.com）",
-        "summary": "记载玉林市兴业县沙塘镇沙塘村下辖自然村名录中包含“温屋”。",
+        "summary": "沙塘村介绍在24个自然村中列温屋。民安村另有温屋地名，不合并。",
         "url": "https://m.baike.com/wikiid/1767537726860735510",
+        "grade": "B"
+      },
+      {
+        "title": "沙塘村地名介绍",
+        "url": "https://wap.dm.ttdm.cn/guangxi/xingyexian_shatangzhen_shatangcun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "summary": "沙塘村区划代码450924105201，沙塘社区另列。",
         "grade": "B"
       }
     ],
     "findings": [
       {
-        "item": "沙塘村温屋自然村名录核证",
+        "item": "村名与地名记录",
         "source": "百科村情词条（baike.com）",
         "status": "公开网页核证",
         "url": "https://m.baike.com/wikiid/1767537726860735510",
-        "detail": "确认沙塘村下辖自然村中含有实名“温屋”，族谱与宗祠细节待实地补充。"
+        "detail": "沙塘村的自然村名录列有温屋，地名由来及居民姓氏待查。"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://wap.dm.ttdm.cn/guangxi/xingyexian_shatangzhen_shatangcun.html",
+        "source": "沙塘村地名介绍",
+        "detail": "沙塘村区划代码450924105201，沙塘社区另列。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地点及记载范围",
+        "source": "兴业县沙塘镇沙塘村下辖自然村（含温屋）词条",
+        "url": "https://m.baike.com/wikiid/1767537726860735510",
+        "status": "已核原文",
+        "detail": "沙塘村介绍在24个自然村中列温屋。民安村另有温屋地名，不合并。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-xy-shatang-wenwu.jpg",
@@ -1227,45 +1224,31 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋",
       "兴业高峰",
-      "与沙塘温屋毗邻",
       "村情名录核证"
     ],
-    "summary": "玉林市兴业县高峰镇民安村下辖实名“温屋”自然村，与沙塘镇沙塘村温屋南北毗邻，形成兴业北部温屋聚落小群。",
-    "introduction": "民安村温屋位于玉林市兴业县高峰镇民安村委会辖区内，地处兴业县最北部，紧邻沙塘镇与贵港港南区木格镇（木格东坡村亦有温屋聚落）。该区域跨玉林兴业与贵港港南边界，构成了一条连片的“温屋”自然村带，反映了明清时期温氏宗族沿桂东南丘陵通道逐点开基的地缘特征。",
+    "summary": "高峰镇民安村周边地点名录列温屋，与沙塘镇同名地点的关系待查。",
+    "introduction": "高峰镇民安村周边地点名录列温屋，与沙塘镇同名地点的关系待查。",
     "ancestralHall": {
-      "hallName": "民安村温屋宗祠/祖堂（待核）",
-      "locationNote": "玉林市兴业县高峰镇民安村温屋",
-      "description": "位于高峰镇民安村内，邻近高峰乡民安小学，祠堂及谱系信息待实地核查。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "毗邻兴业沙塘温屋与港南木格东坡温屋，可能存在同宗联脉关系，待核谱。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "桂东南郁林—贵县交界移民带",
-          "detail": "高峰镇与沙塘、木格连片，温姓先民择地农耕形成实名温屋聚落。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清至当代",
-        "title": "民安村温屋聚落存续",
-        "detail": "以“兴业县高峰镇民安村（温屋）”载入全国乡村地名数据库。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "玉林市兴业县高峰镇民安村（温屋）村落档案",
@@ -1277,16 +1260,16 @@
     ],
     "findings": [
       {
-        "item": "高峰镇民安村温屋地理实体核证",
+        "item": "村名与地名记录",
         "source": "亿个村（yigecun.com）",
         "status": "公开网页核证",
         "url": "https://m.yigecun.com/cityfild/showcun.aspx?id=F5BC04ECD3A89E48",
-        "detail": "确认兴业县高峰镇民安村内确有“温屋”自然村，周边可见民安小学等参照地标。"
+        "detail": "高峰镇民安村周边地点名录列温屋，与沙塘镇同名地点的关系待查。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-xy-minan-wenwu.jpg",
@@ -1318,67 +1301,55 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "实名温屋队",
-      "实名温姓户主互证",
-      "容县县城近郊",
-      "备案公告实锤"
+      "容县县城近郊"
     ],
-    "summary": "玉林市容县容州镇东光村下辖实名温姓村民小组“温屋队”，公开项目审批备案中直接出现本队温姓户主（温国远），实锤确系温姓聚居村组。",
-    "introduction": "东光村温屋队位于玉林市容县县城所在地容州镇东光村委会。容县古称容州，为岭南历史名城与著名侨乡。公开政务审批备案记录明确显示“玉林市容县容州镇东光村温屋队13号温国远”户用住宅分布式光伏发电项目，既坐实了“温屋队”这一实名自然村组的存在，也通过世居温姓户主姓名实现了地名与姓氏的双重互证。",
+    "summary": "东光村温屋队见于项目备案，一位温姓申请人的登记地址不足以证明常住或全队姓氏分布。",
+    "introduction": "东光村温屋队见于项目备案，一位温姓申请人的登记地址不足以证明常住或全队姓氏分布。",
     "ancestralHall": {
-      "hallName": "东光村温屋队祖屋/宗祠（待核）",
-      "locationNote": "玉林市容县容州镇东光村温屋队",
-      "description": "容州镇东光村实名温姓生产队聚落，宗祠堂号及谱系源流待实地查阅村谱。"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待向东光村温屋队宗长核查先祖迁入容州年代与字辈。"
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤西信宜・化州或粤东迁入古容州",
-          "detail": "容县毗邻广东信宜，历史上粤籍与客家温氏迁居容州近郊成队繁衍。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "明清至民国",
-        "title": "容州近郊温屋形成",
-        "detail": "温姓族人在容州镇东光村一带聚居立队。"
-      },
-      {
-        "period": "2026年11月",
-        "title": "公开审批备案坐实温姓世居",
-        "detail": "项目审批备案信息公开“容州镇东光村温屋队13号温国远”，证实温屋队至今仍为温姓聚居。"
+        "period": "资料记载",
+        "title": "地名与记载范围",
+        "detail": "东光村温屋队见于项目备案，一位温姓申请人的登记地址不足以证明常住或全队姓氏分布。"
       }
     ],
     "newsAndSources": [
       {
-        "title": "玉林市容县容州镇东光村温屋队13号温国远户用分布式光伏项目备案",
+        "title": "容县东光村温屋队项目备案",
         "publisher": "中国招标采购导航网（bidchance.com）",
         "date": "2026-11-19",
-        "summary": "项目审批备案信息明确载录“玉林市容县容州镇东光村温屋队13号温国远”，双证地名与温姓聚居事实。",
+        "summary": "东光村温屋队见于项目备案，一位温姓申请人的登记地址不足以证明常住或全队姓氏分布。",
         "url": "http://tianjin.bidchance.com/tsp_450900_0_06_130009_3.html",
         "grade": "A"
       }
     ],
     "findings": [
       {
-        "item": "东光村温屋队地名与温姓居民双重实锤",
+        "item": "地名与村组记录",
         "source": "中国招标采购导航网项目备案（bidchance.com）",
         "status": "公开网页核证",
         "url": "http://tianjin.bidchance.com/tsp_450900_0_06_130009_3.html",
-        "detail": "备案原文明确出现“玉林市容县容州镇东光村温屋队13号温国远”，确凿证明该自然村组为实名温姓聚落。"
+        "detail": "东光村温屋队见于项目备案，一位温姓申请人的登记地址不足以证明常住或全队姓氏分布。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
@@ -1533,52 +1504,32 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋村",
       "北流塘岸",
       "凉亭村片区",
       "粤桂商道"
     ],
-    "summary": "玉林市北流市塘岸镇凉亭村周边实名自然村“温屋村”，与吴屋、大旺垌温屋相望，为北流境内罕见明确可核的实名温屋聚落。",
-    "introduction": "凉亭村温屋村位于玉林市北流市塘岸镇凉亭村一带（凉亭村同时是国家地理标志产品“凉亭鸡”原产地）。据亿个村地名名录记载，凉亭村周边分布有温屋村、吴屋、大旺垌温屋、陂头、水窿口村等单姓与地貌型自然聚落，反映了北流盆地边缘以单姓血缘村落为主的传统定居格局。",
+    "summary": "凉亭村周边地点名录分别列出温屋村和大旺垌温屋。清代北流县志另列禾塘，三者的位置关系待核。",
+    "introduction": "温屋村和大旺垌温屋在同一份名录中分别出现。尚缺将禾塘与其中一处相连的旧地图或村界资料。",
     "ancestralHall": {
-      "hallName": "塘岸凉亭温屋宗祠（待核）",
-      "locationNote": "玉林市北流市塘岸镇凉亭村温屋村",
-      "description": "民国二十四年《北流县志》明载二厢禾塘温族建有温衡仁祠一间，族人散居大坡塘、凉亭、琵琶等处，凉亭村温屋即其方志所载分居聚落。",
-      "shrineName": "温衡仁祠（二厢禾塘共祀）"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
-      "founder": "温衡仁支脉（清康熙间自陆川迁北流二厢禾塘分衍凉亭）",
-      "generationNumber": 11,
+      "founder": "待考",
+      "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "北流温氏多于明清由粤东及粤西高州、信宜、化州迁入，待核该村原谱。",
-      "generationBase": "清康熙间由陆川迁北流二厢禾塘，至民国二十四年（1935年）已历十一世"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "粤西高州・信宜或粤东梅州",
-          "detail": "北流盆地及上里明清吸纳大量粤籍温氏移民落籍建村。",
-          "dynastyOrPeriod": "明清时期"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "明清至当代",
-        "title": "凉亭片区温屋立村",
-        "detail": "温姓族人于塘岸镇凉亭村周边形成实名“温屋村”。"
-      },
-      {
-        "period": "清康熙年间至民国二十四年（1935年）",
-        "title": "陆川迁北流禾塘温族分居凉亭",
-        "detail": "民国二十四年《北流县志》载：“二厢禾塘温族，清康熙间由陆川迁来，现历十一世，建有温衡仁祠一间，散居大坡塘、凉亭、琵琶等处。”"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "北流市塘岸镇凉亭村周边地名（含温屋村、大旺垌温屋）",
@@ -1600,6 +1551,22 @@
         "date": "2026-12-19",
         "summary": "证实北流凉亭温屋为清康熙间自陆川迁北流二厢禾塘温族分居点，共祀温衡仁祠。",
         "url": "https://www.sohu.com/a/328853103_704467",
+        "grade": "B"
+      },
+      {
+        "title": "凉亭村地名介绍",
+        "url": "https://wap.dm.ttdm.cn/guangxi/beiliushi_tanganzhen_liangtingcun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "summary": "凉亭村属北流市塘岸镇，村级区划代码450981108203。",
+        "grade": "B"
+      },
+      {
+        "title": "重修北流县志卷一",
+        "url": "https://www.shidianguji.com/book/HY4805/chapter/1kshonf6f3wu8",
+        "publisher": "识典古籍",
+        "date": "清代",
+        "summary": "卷一列禾塘、良塘等地名，此段未交代禾塘与凉亭温屋的关系。",
         "grade": "B"
       }
     ],
@@ -1624,11 +1591,25 @@
         "status": "二手资料待核",
         "detail": "明确凉亭温屋先祖于清康熙年间自陆川迁入北流二厢禾塘后分居凉亭，至1935年已传十一世。",
         "url": "https://www.sohu.com/a/328853103_704467"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://wap.dm.ttdm.cn/guangxi/beiliushi_tanganzhen_liangtingcun.html",
+        "source": "凉亭村地名介绍",
+        "detail": "凉亭村属北流市塘岸镇，村级区划代码450981108203。",
+        "status": "已核原文"
+      },
+      {
+        "item": "地名与沿革",
+        "url": "https://www.shidianguji.com/book/HY4805/chapter/1kshonf6f3wu8",
+        "source": "重修北流县志卷一",
+        "detail": "卷一列禾塘、良塘等地名，此段未交代禾塘与凉亭温屋的关系。",
+        "status": "已核原文"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-bl-liangting-wenwu.jpg",
@@ -1660,45 +1641,31 @@
     },
     "clusterGroup": "桂东南玉梧贵客广温氏群落",
     "dialectGroup": "广府与客家交融",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
-      "实名温屋",
       "岭南垌名",
-      "北流塘岸",
-      "与凉亭温屋相邻"
+      "北流塘岸"
     ],
-    "summary": "位于北流市塘岸镇凉亭片区的“大旺垌温屋”，为典型桂东南“田垌+姓氏屋场”双构地名自然聚落。",
-    "introduction": "大旺垌温屋坐落于玉林市北流市塘岸镇凉亭村周边地片。“垌”在两广粤语与客家方言中指山间小盆地或连片水田，“大旺垌温屋”兼具农耕地貌与温姓聚族建屋的双重地名印记，与邻近的温屋村共同展现北流塘岸片区温氏分支的拓垦分布。",
+    "summary": "塘岸镇凉亭一带有大旺垌温屋地名。名录还列温屋村，两地是否有房支联系待考。",
+    "introduction": "塘岸镇凉亭一带有大旺垌温屋地名。名录还列温屋村，两地是否有房支联系待考。",
     "ancestralHall": {
-      "hallName": "大旺垌温屋房支祖屋（待核）",
-      "locationNote": "玉林市北流市塘岸镇大旺垌温屋",
-      "description": "毗邻凉亭村温屋村之垌口温姓聚居点，可能为同一支温氏分房扩建，待核家谱。"
+      "hallName": "待考",
+      "locationNote": "待核"
     },
     "lineage": {
       "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "与邻近凉亭温屋村或系同支分衍，待实地核查。"
+      "generationPoemNote": "待核本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "北流塘岸片区或粤籍迁桂温氏",
-          "detail": "随农耕拓垦在塘岸大旺垌建屋立村。",
-          "dynastyOrPeriod": "清代至近代"
-        }
-      ],
+      "from": [],
       "to": []
     },
-    "timeline": [
-      {
-        "period": "清至当代",
-        "title": "大旺垌温屋地名延续",
-        "detail": "作为塘岸镇凉亭村周边明确地名载入乡村地理数据库。"
-      }
-    ],
+    "timeline": [],
     "newsAndSources": [
       {
         "title": "北流市塘岸镇凉亭村周边地点（含大旺垌温屋）",
@@ -1710,16 +1677,16 @@
     ],
     "findings": [
       {
-        "item": "大旺垌温屋地名核证",
+        "item": "村名与地名记录",
         "source": "亿个村（yigecun.com）",
         "status": "公开网页核证",
         "url": "http://www.yigecun.com/cityfild/showcun.aspx?id=089863CAA02101F0",
-        "detail": "确认塘岸镇凉亭周边独立存在“大旺垌温屋”地名，具体户数与宗谱归属待核实。"
+        "detail": "塘岸镇凉亭一带有大旺垌温屋地名。名录还列温屋村，两地是否有房支联系待考。"
       }
     ],
     "auditGroup": "P3.4 逐县深挖 · 广西",
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "images": [
       {
         "url": "/images/archive/gx-p3-yl-bl-dawangdong-wenwu.jpg",

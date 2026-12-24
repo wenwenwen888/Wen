@@ -489,31 +489,30 @@
       "陕西省",
       "安康市",
       "紫阳县",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "太原祖籍实证",
       "川陕移民"
     ],
-    "summary": "位于安康市紫阳县洄水镇联沟村，民政部地名库明载该支温姓原籍山西太原、经四川迁入，清末民初建院聚居，后分家增建温家新房院子。",
-    "introduction": "温家老院子位于陕西省安康市紫阳县洄水镇联沟村，与相邻分家新建的温家院子（温家新房院子）共同构成陕南巴山深处罕见的单姓宗族院落群。据中华人民共和国民政部《中国·国家地名信息库》原文记载：“温姓人户原籍山西太原，从四川迁入到此居住，全部姓温，1949年前便已在此建房，取名温家老院子”；同库“温家院子”条亦载：“此处居住的温姓一族，人口较发达，由老院子分家，并在此新建造土木结构的房子，故称温家新房院子。”两处档案完整呈现了“太原郡望—入川—迁陕南紫阳—分家扩院”的宗族迁徙与聚落生长链条。",
+    "summary": "洄水镇联沟村温家老院子的地名资料记温姓人户从四川迁入，1949年前已建房，院内全部姓温。另条记新房院子由老院子分家而来。",
+    "introduction": "联沟村有两条相关院落记录。老院子的地名释义把山西太原列为原籍，写明由四川迁入；这两个地点与迁入时间需分别查谱。另一条记录提到从老院子分家后另建土木结构房屋，称温家新房院子。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "紫阳县洄水镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "原籍山西太原、经四川北迁陕南紫阳洄水的单姓温氏聚居支脉，由老院子分枝扩建新房院子。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
       "from": [
         {
-          "place": "山西太原（经四川迁入）",
-          "dynastyOrPeriod": "1949年前（具体年代待核）",
-          "detail": "原籍山西太原、经四川北迁陕南紫阳洄水的单姓温氏聚居支脉，由老院子分枝扩建新房院子。"
+          "place": "四川（具体地点待核）",
+          "dynastyOrPeriod": "1949年前",
+          "detail": "地名库记温姓从四川迁入，另记原籍山西太原。太原至四川的路线及世次待核。"
         }
       ],
       "to": []
@@ -521,8 +520,8 @@
     "timeline": [
       {
         "period": "1949年前",
-        "title": "原籍山西太原的温姓族人由四川迁入紫阳洄水建房",
-        "detail": "原籍山西太原的温姓族人由四川迁入紫阳洄水建房定居，称温家老院子，后分家另建土木结构温家新房院子。"
+        "title": "温姓人家从四川迁入",
+        "detail": "洄水镇联沟村温家老院子的地名资料记温姓人户从四川迁入，1949年前已建房，院内全部姓温。另条记新房院子由老院子分家而来。"
       },
       {
         "period": "1983年—1999年",
@@ -566,15 +565,22 @@
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b6934f25473b5a90236cbb17e410bd2b&url=9095%2Fstname%2FdetailsPub"
       },
       {
-        "item": "宗族分家扩院实证",
+        "item": "新房院子分家记录",
         "source": "中华人民共和国民政部《中国·国家地名信息库》",
         "status": "已核原文",
         "detail": "“温家院子”条载：此处居住的温姓一族人口较发达，由温家老院子分家，新建土木结构房屋，故称温家新房院子。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d8224d4d76d009f2479bc4c9e5bbc936&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓迁徙与居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "洄水镇联沟村温家老院子的地名资料记温姓人户从四川迁入，1949年前已建房，院内全部姓温。另条记新房院子由老院子分家而来。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=b6934f25473b5a90236cbb17e410bd2b&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-hb-yinghu-wjw",
@@ -597,28 +603,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "汉滨区",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "汉滨破零",
       "汉江流域"
     ],
-    "summary": "位于陕西省安康市汉滨区瀛湖镇，据民政部国家地名信息库记载，因早年间温氏家族初始迁居此湾，故名，为当地有据可查的温姓聚落。",
+    "summary": "瀛湖镇温家湾的地名来历记早年温氏家族迁居此湾。",
     "introduction": "汉滨区瀛湖镇温家湾地处陕西省安康市汉滨区瀛湖镇（东经108.9273°、北纬32.5975°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家湾”（地名代码61090210222200000235，地名类别：农村居民点）。据地名库原文记载，因早年间温氏家族初始迁居此湾，故名。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "汉滨区瀛湖镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康汉滨区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -663,10 +668,17 @@
         "status": "已核原文",
         "detail": "地名含义：因早年间温氏家族初始迁居此湾，故名。；地名来历：以原居民姓氏而得名。；历史沿革：自得名，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=5141ad400693c27336f8fc35bb2dc7d0&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓迁徙与居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "瀛湖镇温家湾的地名来历记早年温氏家族迁居此湾。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=5141ad400693c27336f8fc35bb2dc7d0&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-hb-xianhe-wjs",
@@ -694,28 +706,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "汉滨区",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "汉滨破零",
       "秦巴聚落"
     ],
-    "summary": "位于陕西省安康市汉滨区县河镇，据民政部国家地名信息库记载，因据了解，自建立村庄时，是温姓人家所建，故名温家山，为当地有据可查的温姓聚落。",
+    "summary": "县河镇温家山的地名资料称温姓人家建村，温家后院是否属于同一支系仍待核。",
     "introduction": "汉滨区县河镇温家山（含温家后院）地处陕西省安康市汉滨区县河镇（东经109.0973°、北纬32.8306°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家山”（地名代码61090212022200000238，地名类别：农村居民点）。据地名库原文记载，因据了解，自建立村庄时，是温姓人家所建，故名温家山。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "汉滨区县河镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康汉滨区本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -760,10 +771,17 @@
         "status": "已核原文",
         "detail": "地名含义：因据了解，自建立村庄时，是温姓人家所建，故名温家山。；地名来历：以原居民姓氏居多而得名。；历史沿革：自得名，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=fad92c31882047e3df1100db82b0b98f&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "县河镇温家山的地名资料称温姓人家建村，温家后院是否属于同一支系仍待核。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=fad92c31882047e3df1100db82b0b98f&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-sq-yundou-wjg",
@@ -786,28 +804,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "石泉县",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "石泉破零",
       "巴山古镇片区"
     ],
-    "summary": "位于陕西省安康市石泉县熨斗镇，据民政部国家地名信息库记载，早年温姓居住此沟故名，为当地有据可查的温姓聚落。",
+    "summary": "熨斗镇温家沟的地名资料记早年温姓居住在沟内。",
     "introduction": "石泉县熨斗镇温家沟地处陕西省安康市石泉县熨斗镇（东经108.1556°、北纬32.8002°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61092210722200000042，地名类别：农村居民点）。据地名库原文记载，早年温姓居住此沟故名。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "石泉县熨斗镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康石泉县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -852,10 +869,17 @@
         "status": "已核原文",
         "detail": "地名含义：早年温姓居住此沟故名。；地名来历：因姓氏而得名。；历史沿革：自得名，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=f55416acbd2a9c4f6d927fe91d0415ea&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "熨斗镇温家沟的地名资料记早年温姓居住在沟内。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=f55416acbd2a9c4f6d927fe91d0415ea&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-sq-yundou-wjc",
@@ -878,28 +902,26 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "石泉县",
-      "秦陇温氏",
       "陕西",
-      "安康",
-      "石泉破零",
-      "P4扫盲档案"
+      "安康"
     ],
-    "summary": "位于陕西省安康市石泉县熨斗镇，据民政部国家地名信息库记载，早年此地有温姓人家居住故名，为当地有据可查的温姓聚落。",
+    "summary": "熨斗镇温家曹的地名资料记早年有温姓人家居住。与同镇温家沟分别记录。",
     "introduction": "石泉县熨斗镇温家曹地处陕西省安康市石泉县熨斗镇（东经108.1087°、北纬32.8293°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家曹”（地名代码61092210722200000109，地名类别：农村居民点）。据地名库原文记载，早年此地有温姓人家居住故名。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "石泉县熨斗镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康石泉县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -944,10 +966,17 @@
         "status": "已核原文",
         "detail": "地名含义：早年此地有温姓人家居住故名。；地名来历：因姓氏而得名。；历史沿革：自得名，沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=fd3ac7c62b7efe7cf26c66dcf2acbd81&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "熨斗镇温家曹的地名资料记早年有温姓人家居住。与同镇温家沟分别记录。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=fd3ac7c62b7efe7cf26c66dcf2acbd81&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-ns-wenjiawan",
@@ -970,28 +999,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "宁陕县",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "宁陕破零",
       "清乾隆建村"
     ],
-    "summary": "位于陕西省安康市宁陕县皇冠镇，据民政部国家地名信息库记载，因湾中有温姓人居住，故得名温家湾，为当地有据可查的温姓聚落。",
+    "summary": "皇冠镇温家湾因湾内有温姓人居住得名，地名库记名称始于清乾隆年间。",
     "introduction": "宁陕县皇冠镇温家湾地处陕西省安康市宁陕县皇冠镇（东经108.5153°、北纬33.1891°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家湾”（地名代码61092310513420000054，地名类别：山谷、谷地）。据地名库原文记载，因湾中有温姓人居住，故得名温家湾。历史沿革方面，清乾隆年间（1736）得名沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "宁陕县皇冠镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康宁陕县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -1036,10 +1064,17 @@
         "status": "已核原文",
         "detail": "地名含义：因湾中有温姓人居住，故得名温家湾。；地名来历：因温姓人而得名。；历史沿革：清乾隆年间（1736）得名沿用至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=8fd67ddd08fbe87537301997928b4e1e&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "皇冠镇温家湾因湾内有温姓人居住得名，地名库记名称始于清乾隆年间。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=8fd67ddd08fbe87537301997928b4e1e&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-hy-guanyinhe-wjg",
@@ -1062,28 +1097,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "汉阴县",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "汉阴新点",
-      "P4扫盲档案"
+      "汉阴新点"
     ],
-    "summary": "位于陕西省安康市汉阴县观音河镇，据民政部国家地名信息库记载，此沟原有一姓温人户，故命名为温家沟，为当地有据可查的温姓聚落。",
+    "summary": "观音河镇温家沟的地名资料记原有一户温姓人家居住，1958年得名。",
     "introduction": "汉阴县观音河镇温家沟地处陕西省安康市汉阴县观音河镇（东经108.5113°、北纬32.9549°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61092111222200000089，地名类别：农村居民点）。据地名库原文记载，此沟原有一姓温人户，故命名为温家沟。历史沿革方面，1958年得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "汉阴县观音河镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康汉阴县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -1143,10 +1177,17 @@
         "status": "已核原文",
         "detail": "OSM node/8934576528 标注汉阴县观音河镇温家沟（108.5103, 32.9553）。",
         "url": "https://www.openstreetmap.org/node/8934576528"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "观音河镇温家沟的地名资料记原有一户温姓人家居住，1958年得名。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=c11314836004d44409e44f31a0b9fa2e&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-hy-jianchi-wjp",
@@ -1169,28 +1210,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "汉阴县",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "汉阴新点",
-      "P4扫盲档案"
+      "汉阴新点"
     ],
-    "summary": "位于陕西省安康市汉阴县涧池镇，据民政部国家地名信息库记载，相传解放前，有一姓温的大户人家在此坡居住，故起名温家坡，为当地有据可查的温姓聚落。",
-    "introduction": "汉阴县涧池镇温家坡地处陕西省安康市汉阴县涧池镇（东经108.5838°、北纬32.9125°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家坡”（地名代码61092110122200000130，地名类别：农村居民点）。据地名库原文记载，相传解放前，有一姓温的大户人家在此坡居住，故起名温家坡。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
+    "summary": "涧池镇温家坡的地名资料把一户温姓大户在此居住的说法列为传闻。",
+    "introduction": "涧池镇温家坡的地名资料把一户温姓大户在此居住的说法列为传闻。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "汉阴县涧池镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康汉阴县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -1238,7 +1278,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-hy-shuanghekou-wjg",
@@ -1264,7 +1304,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
@@ -1275,7 +1315,7 @@
       "汉阴新点",
       "P4扫盲档案"
     ],
-    "summary": "位于陕西省安康市汉阴县双河口镇，据民政部国家地名信息库记载，该处居住一温姓人家而得名，为当地有据可查的温姓聚落。",
+    "summary": "双河口镇温家沟的地名释义记当地曾居住一户温姓人家。",
     "introduction": "汉阴县双河口镇温家沟地处陕西省安康市汉阴县双河口镇（东经108.5488°、北纬32.9442°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61092111022200000075，地名类别：农村居民点）。据地名库原文记载，该处居住一温姓人家而得名。历史沿革方面，自得名，沿用至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
       "hallName": "太原堂",
@@ -1345,15 +1385,22 @@
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2fa3ccdf11fff15313e72e8bf6d1cc4&url=9095%2Fstname%2FdetailsPub"
       },
       {
-        "item": "迁徙",
+        "item": "地名来历",
         "source": "人民网陕西频道《汉阴双河口古镇：六百年“日出斗金”商埠记忆》",
         "status": "已核原文",
         "detail": "官媒详载双河口古镇始建明初、双河交汇商贸兴盛与湘楚、徽派古民居建筑群，折射明清“湖广填陕南”移民入驻汉阴山沟开基之历史背景。",
         "url": "https://sn.people.com.cn/n2/2020/0529/c378288-34049627.html"
+      },
+      {
+        "item": "温姓居住（地名库记载）",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "双河口镇温家沟的地名释义记当地曾居住一户温姓人家。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=2fa3ccdf11fff15313e72e8bf6d1cc4&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-zy-xiangyang-wjg",
@@ -1385,23 +1432,23 @@
       "陕西省",
       "安康市",
       "紫阳县",
-      "秦陇温氏",
       "陕西",
       "安康",
       "紫阳新点",
       "古商道"
     ],
-    "summary": "位于陕西省安康市紫阳县向阳镇，据民政部国家地名信息库记载，在渔紫公路未通之前是客商过往的必经之道，沟口设有临时旅店、食店供客商食宿，温姓人家居多，故名温家沟，为当地有据可查的温姓聚落。",
+    "summary": "向阳镇天生桥村温家沟曾是客商通道，地名资料记温姓人家居多，沟口曾有旅店、食店。",
     "introduction": "紫阳县向阳镇天生桥村温家沟地处陕西省安康市紫阳县向阳镇（东经108.3871°、北纬32.4580°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码61092410422200000139，地名类别：农村居民点）。据地名库原文记载，在渔紫公路未通之前是客商过往的必经之道，沟口设有临时旅店、食店供客商食宿，温姓人家居多，故名温家沟。历史沿革方面，建国前得名。解放后属于芭蕉乡，现属于向阳镇天生桥村管辖至今。地名至今沿用。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "紫阳县向阳镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康紫阳县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -1446,10 +1493,17 @@
         "status": "已核原文",
         "detail": "地名含义：在渔紫公路未通之前是客商过往的必经之道，沟口设有临时旅店、食店供客商食宿，温姓人家居多，故名温家沟。；地名来历：以地形特征和姓氏结合命名。；历史沿革：建国前得名。解放后属于芭蕉乡，现属于向阳镇天生桥村管辖至今。地名至今沿用。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d1f63b52bd44637a1d304d489faccf27&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "向阳镇天生桥村温家沟曾是客商通道，地名资料记温姓人家居多，沟口曾有旅店、食店。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=d1f63b52bd44637a1d304d489faccf27&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "sn-p4-ak-zy-hanwang-wjl",
@@ -1475,28 +1529,27 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "陕西省",
       "安康市",
       "紫阳县",
-      "秦陇温氏",
       "陕西",
       "安康",
-      "紫阳新点",
-      "P4扫盲档案"
+      "紫阳新点"
     ],
-    "summary": "位于陕西省安康市紫阳县汉王镇，据民政部国家地名信息库记载，此地早年有温姓人氏居住在这个山石梁上，故名，为当地有据可查的温姓聚落。",
+    "summary": "汉王镇马家营村温家梁的地名释义记早年有温姓人家居住在山石梁上。",
     "introduction": "紫阳县汉王镇马家营村温家梁地处陕西省安康市紫阳县汉王镇（东经108.4281°、北纬32.7311°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家梁”（地名代码61092410222200000064，地名类别：农村居民点）。据地名库原文记载，此地早年有温姓人氏居住在这个山石梁上，故名。历史沿革方面，1999年以前属双营村，现属马家营村管辖至今。地名至今沿用。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "紫阳县汉王镇"
+      "hallName": "待考",
+      "locationNote": "待查本地碑记。",
+      "description": "未核得本村温氏宗祠。"
     },
     "lineage": {
       "founder": "待核",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属陕西安康紫阳县本土温姓聚落，具体始迁祖与字辈谱系待核。",
+      "branchName": "待考",
       "generationPoem": []
     },
     "migrations": {
@@ -1541,9 +1594,16 @@
         "status": "已核原文",
         "detail": "地名含义：此地早年有温姓人氏居住在这个山石梁上，故名。；地名来历：以地形特征和姓氏命名。；历史沿革：1999年以前属双营村，现属马家营村管辖至今。地名至今沿用。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=919da703fae7e1d9f1ab73373ff57ae5&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "汉王镇马家营村温家梁的地名释义记早年有温姓人家居住在山石梁上。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=919da703fae7e1d9f1ab73373ff57ae5&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

@@ -1216,62 +1216,38 @@
     },
     "clusterGroup": "燕赵河北温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河北省",
       "邢台市",
       "南宫市",
-      "燕赵温氏",
       "邢台南宫",
-      "清道光合村",
-      "南宫县志",
-      "P4重点村档"
+      "两庄分合"
     ],
-    "summary": "位于河北省邢台市南宫市西丁街道的行政村，旧《南宫县志》作“温张家庄”；早年由温家庄分迁定居，清道光年间东扩与张家庄连片合称温张庄。",
-    "introduction": "温张庄村隶属于河北省邢台市代管南宫市西丁街道，明清《南宫县志》卷一洚水漳河故道地理条作“温张家庄”，与许张家庄、王周屯、栗梁屯等村并列。据博雅地名网及地方地名资料记载，该村早年系由温家庄迁来定居的温姓居民所建，因沿袭祖籍旧称而名温家庄；至清代道光年间，随着村域不断向东扩展，与东侧紧邻的张家庄连成一片、逐渐融为一体，遂合称为“温张庄（温张家庄）”。该村与同街道温家庄村、北胡街道温家屯村构成南宫市三处清晰的温氏宗族聚落。",
+    "summary": "温张庄与温家庄现为相邻两村。温张庄曾名张家庄，曾与温家庄合称温张庄，分开后复用张家庄之名，1981年为避重名改称温张庄。",
+    "introduction": "温张庄与温家庄现为相邻两村。温张庄曾名张家庄，曾与温家庄合称温张庄，分开后复用张家庄之名，1981年为避重名改称温张庄。\n\n两村地名资料把分开时间分别记为清末、民国。温开泰的记载见于温家庄条，不能移作今温张庄的始迁记录。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "南宫市西丁街道",
-      "description": "未见宗祠记载"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "早年自南宫温家庄分迁定居，清道光年间与东邻张家庄连片合称温张庄，明清《南宫县志》有载。",
+      "branchName": "待考",
       "generationPoem": [],
-      "generationPoemNote": "待核南宫温氏家谱"
+      "generationPoemNote": "待核本村谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
-      "from": [
-        {
-          "place": "南宫温家庄（分迁立村）",
-          "dynastyOrPeriod": "清道光以前",
-          "detail": "早年自南宫温家庄分迁定居，清道光年间与东邻张家庄连片合称温张庄，明清《南宫县志》有载。"
-        }
-      ],
+      "from": [],
       "to": []
     },
     "timeline": [
       {
-        "period": "明清时期",
-        "title": "温家庄温姓分迁此地立庄，并见载于《南宫县志》",
-        "detail": "温家庄温姓分迁此地立庄，并见载于《南宫县志》卷一（称温张家庄）。"
-      },
-      {
-        "period": "清道光年间",
-        "title": "村域东扩与东邻张家庄连为一体，合称温张庄",
-        "detail": "村域东扩与东邻张家庄连为一体，合称温张庄。"
-      },
-      {
         "period": "当代",
         "title": "列为河北省邢台市南宫市西丁街道下辖行政村",
         "detail": "列为河北省邢台市南宫市西丁街道下辖行政村。"
-      },
-      {
-        "period": "清代",
-        "title": "清《南宫县志》卷一坊里明载“温张家庄”",
-        "detail": "清《南宫县志》卷一建置坊里村庄名录原文载录“温张家庄”，印证早年温家庄分迁并与张家庄连片合村的清代旧称。"
       }
     ],
     "images": [
@@ -1284,18 +1260,18 @@
     ],
     "newsAndSources": [
       {
-        "title": "南宫市西丁街道温张庄村地名由来（载清道光与张家庄合称）",
+        "title": "西丁街道地名资料",
         "publisher": "博雅地名网",
         "date": "2024",
-        "summary": "南宫市西丁街道温张庄村地名由来（载清道光与张家庄合称）",
+        "summary": "两村地名资料把分开时间分别记为清末、民国。温开泰的记载见于温家庄条，不能移作今温张庄的始迁记录。",
         "url": "http://wap.tcmap.com.cn/hebei/nangongshi_xidingjiedao.html",
         "grade": "A"
       },
       {
-        "title": "《南宫县志》卷一地理洚水故道条（载温张家庄）",
+        "title": "南宫县志（旧引待定位）",
         "publisher": "识典古籍",
         "date": "明清古籍数字化本",
-        "summary": "《南宫县志》卷一地理洚水故道条（载温张家庄）",
+        "summary": "旧录称县志列温张家庄，本次打开的是书目页，未定位到具体条文。",
         "url": "https://www.shidianguji.com/zh/book/NLG312001063808/chapter/1l55t2s8o37e6",
         "grade": "A"
       },
@@ -1314,15 +1290,31 @@
         "summary": "标准地名代码 13058100421610000008（行政村）；来历：1984年依据《中共中央、国务院关于实行政社分开建立乡政府的通知》（中发〔1983〕35号）设立。；含义：明永乐二年（1404年），张姓由山西洪洞县迁此定居，以姓氏取名张家庄。后村域扩大，与温家庄合称温张庄。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=1c7e99ffe5da175529cfc9008c770b21&year=0",
         "grade": "A"
+      },
+      {
+        "title": "西丁街道温张庄村",
+        "url": "https://wap.dm.ttdm.cn/hebei/nangongshi_xidingjiedao_wenzhangzhuangcun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "grade": "B",
+        "summary": "温张庄与温家庄现为相邻两村。温张庄曾名张家庄，曾与温家庄合称温张庄，分开后复用张家庄之名，1981年为避重名改称温张庄。"
+      },
+      {
+        "title": "邻村温家庄",
+        "url": "https://wap.dm.ttdm.cn/hebei/nangongshi_xidingjiedao_wenjiazhuangcun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "grade": "B",
+        "summary": "两村地名资料把分开时间分别记为清末、民国。温开泰的记载见于温家庄条，不能移作今温张庄的始迁记录。"
       }
     ],
     "auditGroup": "P4.2 河北燕赵温姓逐县扫村",
     "findings": [
       {
-        "item": "古志与清道光合村核验",
+        "item": "两庄沿革异说",
         "source": "博雅地名网及《南宫县志》卷一",
-        "status": "已核原文",
-        "detail": "确证南宫市西丁街道温张庄村由温家庄分迁而成，清道光年间与张家庄连片合称温张庄，《南宫县志》作温张家庄。",
+        "status": "对应关系待核",
+        "detail": "两村地名资料把分开时间分别记为清末、民国。温开泰的记载见于温家庄条，不能移作今温张庄的始迁记录。",
         "url": "http://wap.tcmap.com.cn/hebei/nangongshi_xidingjiedao.html"
       },
       {
@@ -1349,13 +1341,27 @@
       {
         "item": "村名区划",
         "source": "识典古籍《南宫县志》卷一（建置·坊里村庄）",
-        "status": "已核原文",
-        "detail": "古籍原文确载“温张家庄”，与许张家庄、王周屯、栗梁屯等并列，提供清代官修方志原件直链实证。",
+        "status": "卷页待核",
+        "detail": "旧录称县志列温张家庄，本次打开的是书目页，未定位到具体条文。",
         "url": "https://www.shidianguji.com/zh/book/NLG312001063808/chapter/1l55t2s8o37e6"
+      },
+      {
+        "item": "村名区划",
+        "status": "已核原文",
+        "source": "西丁街道温张庄村",
+        "url": "https://wap.dm.ttdm.cn/hebei/nangongshi_xidingjiedao_wenzhangzhuangcun.html",
+        "detail": "温张庄与温家庄现为相邻两村。温张庄曾名张家庄，曾与温家庄合称温张庄，分开后复用张家庄之名，1981年为避重名改称温张庄。"
+      },
+      {
+        "item": "邻村辨析",
+        "status": "本村关系待核",
+        "source": "邻村温家庄",
+        "url": "https://wap.dm.ttdm.cn/hebei/nangongshi_xidingjiedao_wenjiazhuangcun.html",
+        "detail": "两村地名资料把分开时间分别记为清末、民国。温开泰的记载见于温家庄条，不能移作今温张庄的始迁记录。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "he-p4-xt-sh-wenyaocun",

@@ -119,6 +119,7 @@ function buildIndexEntry(v, shardRel) {
     entry.migrations = {
       from: (v.migrations?.from || []).map((m) => ({
         place: m.place,
+        ownerPlace: m.ownerPlace,
         ancestor: m.ancestor,
         dynastyOrPeriod: m.dynastyOrPeriod,
         findingItem: m.findingItem,
@@ -128,6 +129,7 @@ function buildIndexEntry(v, shardRel) {
       })),
       to: (v.migrations?.to || []).map((m) => ({
         place: m.place,
+        ownerPlace: m.ownerPlace,
         ancestor: m.ancestor,
         dynastyOrPeriod: m.dynastyOrPeriod,
         findingItem: m.findingItem,

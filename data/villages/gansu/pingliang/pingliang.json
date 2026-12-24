@@ -403,7 +403,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "平凉市",
@@ -414,7 +414,7 @@
       "崆峒破零",
       "陕甘回族迁徙"
     ],
-    "summary": "位于平凉市崆峒区北原寨河/西阳片区，民政部国家地名库明确记载清同治年间陕西温姓回族西迁至此定居，历属西阳乡西阳村温家腰岘组。",
+    "summary": "地名库记载，在清同治年间，陕西温姓回族迁移到此定居。",
     "introduction": "温家崾岘（亦作温家腰岘）位于甘肃省平凉市崆峒区北部黄土高原崾岘地带，系平凉市崆峒区首次建档的温姓定居聚落。据中华人民共和国民政部《中国·国家地名信息库》原文记载：“在清同治年间，陕西温姓回族迁移到此定居。”1949年属西阳乡管辖，1958年属西阳公社西阳大队庙咀子生产队，1983年改为西阳乡西阳村温家腰岘村民小组，1984年属西阳回族乡西阳村管辖（后片区划归寨河回族乡相关代码域）。该村官方档案明确记录了清同治年间陕西回族温氏西迁陇东平凉的史实，与关中大荔青池村温氏西迁线索相衔接。",
     "ancestralHall": {
       "hallName": "太原堂",
@@ -475,10 +475,17 @@
         "status": "已核原文",
         "detail": "地名含义：在清同治年间，陕西温姓回族迁移到此定居。；地名来历：因姓氏、地形得名。；历史沿革：1949年属西阳乡管辖，1958年6月属西阳乡所属的农业生产合作社，1958年9月成立人民公社，属西阳公社西阳大队庙咀子生产队，1983年人民公社改乡称西阳乡西阳村温家腰岘村民小组，1984年属西阳回族乡西阳村温家腰岘村民小组。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=61e0cde9f33e5ffc4a45e2a81712e096&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓迁居",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，在清同治年间，陕西温姓回族迁移到此定居。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=61e0cde9f33e5ffc4a45e2a81712e096&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-pl-kt-wenjiagou",
@@ -505,7 +512,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "平凉市",
@@ -516,18 +523,21 @@
       "崆峒破零",
       "泾河流域"
     ],
-    "summary": "位于甘肃省平凉市崆峒区四十里铺镇（花所村），据民政部国家地名信息库记载，此地早年住有温姓人家，地势呈沟沟状，为当地有据可查的温姓聚落。",
+    "summary": "地名库记载，此地早年住有温姓人家，地势呈沟沟状。",
     "introduction": "崆峒区四十里铺镇花所村温家沟地处甘肃省平凉市崆峒区四十里铺镇（花所村）（东经107.0870°、北纬35.4021°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家沟”（地名代码62080220422200000032，地名类别：农村居民点）。据地名库原文记载，此地早年住有温姓人家，地势呈沟沟状。历史沿革方面，1949年后为花所乡的一个自然村，1955年并入白水区设立花所乡，1958年属泾河公社，1961年成立花所公社，温家沟属花所生产大队，1965年并入白水公社，同年又从白水公社分出恢复花所公社，1966年属光明公社，1981年恢复花所公社旧称，1983年7月人民公社改乡时，归花所村委会管理至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "崆峒区四十里铺镇（花所村）"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃平凉崆峒区本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -571,10 +581,17 @@
         "status": "已核原文",
         "detail": "地名含义：此地早年住有温姓人家，地势呈沟沟状。；地名来历：以姓氏和地理位置命名。；历史沿革：1949年后为花所乡的一个自然村，1955年并入白水区设立花所乡，1958年属泾河公社，1961年成立花所公社，温家沟属花所生产大队，1965年并入白水公社，同年又从白水公社分出恢复花所公社，1966年属光明公社，1981年恢复花所公社旧称，1983年7月人民公社改乡时，归花所村委会管理至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=fba9afc2c387da0ccb45a987d630057b&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，此地早年住有温姓人家，地势呈沟沟状。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=fba9afc2c387da0ccb45a987d630057b&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-pl-zl-wenjiazhuang",
@@ -600,7 +617,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "平凉市",
@@ -611,18 +628,21 @@
       "庄浪破零",
       "陇东梯田"
     ],
-    "summary": "位于甘肃省平凉市庄浪县赵墩乡，据民政部国家地名信息库记载，最早居住温姓人家故名，为当地有据可查的温姓聚落。",
+    "summary": "地名库记载，最早居住温姓人家故名。",
     "introduction": "庄浪县赵墩乡裴堡村温家庄地处甘肃省平凉市庄浪县赵墩乡（东经105.8872°、北纬35.3645°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家庄”（地名代码62082520222200000060，地名类别：农村居民点）。据地名库原文记载，最早居住温姓人家故名。历史沿革方面，1958年属庄浪公社裴堡大队，1960年属赵墩公社裴堡大队，1983年属赵墩乡裴堡村委会。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "庄浪县赵墩乡"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃平凉庄浪县本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -686,10 +706,17 @@
         "status": "已核原文",
         "detail": "省级官方媒体报道庄浪县赵墩乡裴堡村依托黄土高原梯田文化打造农耕民俗展馆及和美乡村示范点实况。",
         "url": "https://gansu.gscn.com.cn/system/2025/11/10/013409096.shtml"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，最早居住温姓人家故名。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=52cac2c5fb464be770ef29a5dba7c91&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-pl-cx-wenjiaxinzhuang",
@@ -715,7 +742,7 @@
     },
     "clusterGroup": "秦陇陕甘温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "甘肃省",
       "平凉市",
@@ -726,18 +753,21 @@
       "崇信新点",
       "P4扫盲档案"
     ],
-    "summary": "位于甘肃省平凉市崇信县新窑镇，据民政部国家地名信息库记载，温姓人氏在此居住建立村寨，故名，为当地有据可查的温姓聚落。",
+    "summary": "地名库记载，温姓人氏在此居住建立村寨，故名。",
     "introduction": "崇信县新窑镇黄庄村温家新庄地处甘肃省平凉市崇信县新窑镇（东经106.9547°、北纬35.1786°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家新庄”（地名代码62082310122200000067，地名类别：农村居民点）。据地名库原文记载，温姓人氏在此居住建立村寨，故名。历史沿革方面，1949年为温家新庄自然村。1951年为温家新庄互助组。1961年归属黄庄大队。1983年11月归三槐合作社，属黄庄村民委员会。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "崇信县新窑镇"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃平凉崇信县本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -781,10 +811,17 @@
         "status": "已核原文",
         "detail": "地名含义：温姓人氏在此居住建立村寨，故名。；地名来历：以姓氏得名。；历史沿革：1949年为温家新庄自然村。1951年为温家新庄互助组。1961年归属黄庄大队。1983年11月归三槐合作社，属黄庄村民委员会。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=c7117ce64c8b4e5d601768d28882b443&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，温姓人氏在此居住建立村寨，故名。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=c7117ce64c8b4e5d601768d28882b443&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "gs-p4-pl-lt-puwo-wjz",
@@ -821,18 +858,21 @@
       "灵台新点",
       "P4扫盲档案"
     ],
-    "summary": "位于甘肃省平凉市灵台县蒲窝镇，据民政部国家地名信息库记载，因温姓人家居多，而得名，为当地有据可查的温姓聚落。",
+    "summary": "地名库记载，因温姓人家居多，而得名。",
     "introduction": "灵台县蒲窝镇塔岘村温家庄地处甘肃省平凉市灵台县蒲窝镇（东经107.5022°、北纬34.9530°），在中华人民共和国民政部《中国·国家地名信息库》中标准地名登记为“温家庄”（地名代码62082221222200000068，地名类别：农村居民点）。据地名库原文记载，因温姓人家居多，而得名。历史沿革方面，1956年农业合作化时设温家庄农业生产合作社。1958年人民公社化时设温家庄生产队，属塔岘大队。1983年撤生产大队设村民委员会时，设温家庄村民小组，属塔岘村至今。关于该支温氏迁入始祖、支派世系与字辈源流，目前公开档案尚未详载，有待后续结合地方族谱与田野口碑进一步考实。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "灵台县蒲窝镇"
+      "hallName": "待考",
+      "locationNote": "待考",
+      "description": "待查本地祠堂与碑刻。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属甘肃平凉灵台县本土温姓聚落，具体始迁祖与字辈谱系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待查本地谱页。"
     },
     "migrations": {
       "from": [],
@@ -876,9 +916,16 @@
         "status": "已核原文",
         "detail": "地名含义：因温姓人家居多，而得名。；地名来历：以姓氏而命名。；历史沿革：1956年农业合作化时设温家庄农业生产合作社。1958年人民公社化时设温家庄生产队，属塔岘大队。1983年撤生产大队设村民委员会时，设温家庄村民小组，属塔岘村至今。",
         "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=8b5ce433dac9934366a9f1a4fe9596ff&url=9095%2Fstname%2FdetailsPub"
+      },
+      {
+        "item": "温姓历史居住",
+        "source": "中华人民共和国民政部《中国·国家地名信息库》",
+        "status": "已核原文",
+        "detail": "地名库记载，因温姓人家居多，而得名。",
+        "url": "https://dmfw.mca.gov.cn/details.html?type=1&id=8b5ce433dac9934366a9f1a4fe9596ff&url=9095%2Fstname%2FdetailsPub"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

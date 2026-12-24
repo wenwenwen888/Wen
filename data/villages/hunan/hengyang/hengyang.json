@@ -977,29 +977,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "衡阳市",
       "衡山县",
-      "湖广温氏",
       "湖南",
       "衡阳",
       "衡山",
       "山坳聚落"
     ],
-    "summary": "衡阳市衡山县西北部江东乡境内自然村落“温家坳”，紧邻李家岭，系湘江东岸丘陵带以温姓命名的传统山坳聚落，独立于江东村温家组。",
-    "introduction": "温家坳位于湖南省衡阳市衡山县江东乡境内，地处南岳衡山东北侧、湘江东岸低山丘陵区。据百科地理词条与衡山县乡村地名记载，江东乡境内存在名为“温家坳”的自然聚落片区，与李家岭等传统农耕村组相邻。衡山县历史上温氏繁衍兴盛，明洪武年间始迁祖温嗣良由江西庐陵迁入衡山，清乾隆、同治、宣统年间多次续修太原堂《衡山温氏族谱》，江东乡一带的温家坳与邻近温家组共同构成衡山温氏在湘江东岸的乡村地名群落。",
+    "summary": "江东乡温家坳与李家岭相邻。",
+    "introduction": "附近另有温家组，两个地名的关系及各自居民来源待查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "衡山县江东乡"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属衡山县江东乡自然山坳聚落，与衡山太原堂温氏历史分布区高度重合，具体房派待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -1049,7 +1050,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-hy-hn-quanhu-wenjiayan",
@@ -1075,29 +1076,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "衡阳市",
       "衡南县",
-      "湖广温氏",
       "湖南",
       "衡阳",
       "衡南",
       "村民小组"
     ],
-    "summary": "衡阳市衡南县泉湖镇凤山村下辖村民小组“温家堰组”，见于当地农村宽带村村通新闻报道，系湘南丘陵农田塘堰畔传统温姓命名村组。",
-    "introduction": "温家堰组隶属于湖南省衡阳市衡南县泉湖镇凤山村，位于衡南县西部、蒸水南岸丘陵农作区。在中国农村水利地名体系中，“堰”指拦蓄溪水以资农田灌溉的陂塘堤堰。据地方公开新闻报道，衡南县在推进农村宽带“村村通”及基层通信基础设施覆盖时，明确记录了泉湖镇凤山村温家堰组这一基层村民小组。该组名直观反映了早期温姓农户傍堰筑居、垦田兴农的聚落起源，具体户数及迁入年代待结合衡南地名普查资料核实。",
+    "summary": "凤山村光纤宽带与高清电视开通仪式在温家堰组举行。报道可核村组关系，居民姓氏仍待查。",
+    "introduction": "凤山村光纤宽带与高清电视开通仪式在温家堰组举行。报道可核村组关系，居民姓氏仍待查。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "衡南县泉湖镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属衡南县泉湖镇凤山村基层村民小组，温姓开基年代与世系待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -1136,10 +1138,24 @@
         "status": "已核原文",
         "detail": "公开新闻报道确切载明湖南省衡阳市衡南县泉湖镇凤山村温家堰组地名。",
         "url": "http://www.dyzgwcnns.com/news/?2845.html"
+      },
+      {
+        "item": "资料范围辨析",
+        "status": "已核原文",
+        "source": "衡南县泉湖镇凤山村温家堰组宽带村村通建设报道",
+        "url": "http://www.dyzgwcnns.com/news/?2845.html",
+        "detail": "凤山村光纤宽带与高清电视开通仪式在温家堰组举行。报道可核村组关系，居民姓氏仍待查。"
+      },
+      {
+        "item": "资料范围辨析",
+        "status": "已核原文",
+        "source": "衡南县泉湖镇凤山村温家堰组宽带村村通建设报道",
+        "url": "http://www.dyzgwcnns.com/news/?2845.html",
+        "detail": "凤山村光纤宽带与高清电视开通仪式在温家堰组举行。报道可核村组关系，居民姓氏仍待查。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-hy-qd-niaojiang-wentangchong",
@@ -1165,29 +1181,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "衡阳市",
       "祁东县",
-      "湖广温氏",
       "湖南",
       "衡阳",
       "祁东",
       "待核温姓或水塘得名"
     ],
-    "summary": "衡阳市祁东县鸟江镇丁字村下辖自然冲垅“温塘冲”，收录于亿个村数据库，与桥老头、路阿冲、曾阿冲毗邻，具体是否由温姓开基待实地核验。",
+    "summary": "鸟江镇丁字村周边有温塘冲地名，其得名是否与姓氏相关待查。",
     "introduction": "温塘冲位于湖南省衡阳市祁东县西北部鸟江镇丁字村，地处祁东与邵东交界丘陵谷地。据维基百科鸟江镇行政区划条目及亿个村中国村庄数据库记载，丁字村下辖及周边自然冲垅包含温塘冲、桥老头、路阿冲、曾阿冲等典型湘中南姓氏—地形复合地名。需要谨慎甄别的是，湖南境内部分“温塘”地名源于冬暖泉眼（如洞口、隆回、新化温塘村），而丁字村温塘冲与曾阿冲等姓氏冲垅并列，究竟源自温姓人家池塘抑或温润山塘，尚待查阅《祁东县地名志》复核，故暂以线索级建档。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "祁东县鸟江镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属祁东县鸟江镇丁字村自然冲垅，是否温姓开基抑或水文得名待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -1237,7 +1254,7 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-hy-hyx-jinlan-jinzhu",
@@ -1263,29 +1280,29 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "衡阳市",
       "衡阳县",
-      "湖广温氏",
       "湖南",
       "衡阳",
-      "自然地名线索",
-      "P4扫村档案"
+      "自然地名线索"
     ],
-    "summary": "衡阳市衡阳县西北部金兰镇金竺村周边记载的“温”姓相关自然地名线索，地处蒸水上游丘陵农耕区，具体户数与支脉待实地复核。",
-    "introduction": "金竺村隶属于湖南省衡阳市衡阳县金兰镇，位于衡阳县西北部、与邵东和双峰接壤的丘陵地带。据维基百科金兰镇行政区划及村庄数据库相关线索记载，金竺村一带存在涉及“温”姓的自然聚落标注，处于衡山、衡阳县、祁东等衡阳地区温氏历史分布带之内。因现有公开数字文献仅留有村级周边地名索引，缺乏详细宗谱及村民小组户籍记载，故暂标为线索级存档，待后续结合《衡阳县地名志》查实。",
+    "summary": "衡阳县金兰镇金竺村可按区划资料定位，周边涉温地名仍缺确切村组和姓氏记录。",
+    "introduction": "衡阳县金兰镇金竺村可按区划资料定位，周边涉温地名仍缺确切村组和姓氏记录。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "衡阳县金兰镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "衡阳县金兰镇金竺村涉温自然地名线索，具体房支待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -1335,7 +1352,7 @@
       }
     ],
     "verificationStatus": "clue",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "hn-p4-hy-ly-huangshi-wenjiawan",
@@ -1361,29 +1378,30 @@
     },
     "clusterGroup": "湖广湘鄂温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "湖南省",
       "衡阳市",
       "耒阳市",
-      "湖广温氏",
       "湖南",
       "衡阳",
       "耒阳",
       "耒水竹海"
     ],
-    "summary": "衡阳市耒阳市黄市镇蔡伦竹海景区耒水流域周边的自然湾落“温家湾”，独立于外省族谱所载耒阳温氏泛称祖源地，属湘南竹林河谷聚落。",
-    "introduction": "黄市镇位于湖南省衡阳市耒阳市东南部、耒水中游两岸，境内连片楠竹林达十余万亩，系国家4A级景区蔡伦竹海主体所在。据携程旅游地理及耒阳地方区划信息记载，黄市镇竹海沿线及耒水河湾分布有被称为“温家湾”的自然村落或村民小组片区。历史上耒阳亦见温氏播迁记载（如山西沁县《唐村温氏家谱》即溯源湖南耒阳），黄市镇温家湾为耒水河谷中保留至今的具体温姓自然湾名，其所属具体行政村及现住温姓人口尚待田野核查。",
+    "summary": "黄市镇蔡伦竹海一带的旅游资料提到温家湾，具体隶属村和住户情况仍待核对。",
+    "introduction": "黄市镇蔡伦竹海一带的旅游资料提到温家湾，具体隶属村和住户情况仍待核对。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "耒阳市黄市镇"
+      "hallName": "待考",
+      "locationNote": "待核本地祠址。"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "属耒阳市黄市镇耒水沿岸自然湾落，与耒阳历史温氏迁徙脉络是否同源待核。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationPoemNote": "待查本地谱页。",
+      "generationBase": "待考"
     },
     "migrations": {
       "from": [],
@@ -1433,6 +1451,6 @@
       }
     ],
     "verificationStatus": "partial",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   }
 ]

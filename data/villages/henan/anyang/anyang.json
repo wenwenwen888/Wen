@@ -513,29 +513,29 @@
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河南省",
       "安阳市",
       "滑县",
-      "中原温氏",
       "安阳滑县",
-      "行政村",
-      "红薯种苗基地",
-      "P4扫村档案"
+      "村名沿革",
+      "红薯种苗基地"
     ],
-    "summary": "位于河南省安阳市滑县东北部枣村乡（有别于滑县留固镇温庄村），为正式建制行政村。村内脱毒红薯种苗产业特色鲜明，见载于滑县人民政府与河南省政务服务网。",
-    "introduction": "温庄村隶属河南省安阳市滑县枣村乡，位于滑县东北部豫北黄河故道冲积平原，行政上完全独立于滑县西南留固镇的同名温庄村。该村以温姓先民建庄得名，现为枣村乡建制行政村。据滑县人民政府及河南省政务服务网公开资料，枣村乡温庄村近年来大力发展脱毒红薯育苗与现代设施农业，成为当地颇具影响力的乡村振兴示范村之一。",
+    "summary": "枣村乡温庄的地名介绍记郑氏在沙河堤南定居，地势向阳，冬季温暖，因而得名温庄。",
+    "introduction": "枣村乡温庄的地名介绍记郑氏在沙河堤南定居，地势向阳，冬季温暖，因而得名温庄。\n\n2020年《安阳日报》报道温庄村、马靳庄村合并为温马靳村。2023年滑县政府报道红薯育苗时仍用温庄村名。现行建制还需核对民政名录。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "滑县枣村乡"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "滑县东北部枣村乡温姓聚居村，与留固镇温庄村、白道口镇温村共构滑县温氏分布网络。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
@@ -543,9 +543,14 @@
     },
     "timeline": [
       {
-        "period": "当代",
-        "title": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯",
-        "detail": "现为安阳市滑县枣村乡下辖行政村，建有脱毒红薯种苗产业基地。"
+        "period": "2020年4月",
+        "title": "报载两村合并",
+        "detail": "枣村乡首批行政村规模调整中，温庄村与马靳庄村合并为温马靳村。"
+      },
+      {
+        "period": "2023年",
+        "title": "温庄红薯育苗",
+        "detail": "滑县政府网明确报道枣村乡温庄村脱毒红薯种苗产业。"
       }
     ],
     "images": [
@@ -588,6 +593,22 @@
         "summary": "沿革记留固公社、留固乡，不能把留固温庄的迁居传说用于枣村乡。",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
         "grade": "A"
+      },
+      {
+        "title": "枣村乡温庄村",
+        "url": "https://wap.dm.ttdm.cn/henan/huaxian_zaocunxiang_wenzhuangcun.html",
+        "publisher": "拓天达梦地名网",
+        "date": "未详",
+        "grade": "B",
+        "summary": "枣村乡温庄的地名介绍记郑氏在沙河堤南定居，地势向阳，冬季温暖，因而得名温庄。"
+      },
+      {
+        "title": "安阳日报第5版枣村乡合村报道",
+        "url": "https://www.ayrbs.com/epaper/page/1/2020-04/24/05/2020042405_pdf.pdf#page=1",
+        "publisher": "安阳日报",
+        "date": "2020-04-24",
+        "grade": "B",
+        "summary": "枣村乡首批行政村规模调整中，温庄村与马靳庄村合并为温马靳村。"
       }
     ],
     "auditGroup": "P4.2 河南温姓发源大省逐县扫村",
@@ -602,8 +623,8 @@
       {
         "item": "河南省政务服务网建制核验",
         "source": "河南省政务服务网",
-        "status": "已核原文",
-        "detail": "确认为安阳市滑县枣村乡下辖行政村，与留固镇温庄村相区隔。",
+        "status": "建制待核",
+        "detail": "枣村乡与留固同名村需分开辨识。温庄村在合并报道后的建制待查。",
         "url": "https://www.hnzwfw.gov.cn/410526200000/detail.html"
       },
       {
@@ -612,10 +633,24 @@
         "source": "国家地名信息库 · 温庄（41052610322200000050）",
         "url": "https://dmfw.mca.gov.cn/9095/stname/detailsPub?id=5fa912316cfe17df70e0ff64a9fd0397&year=0",
         "detail": "沿革记留固公社、留固乡，不能把留固温庄的迁居传说用于枣村乡。不计作本村地名、居住或迁徙证据。"
+      },
+      {
+        "item": "地名由来",
+        "status": "已核原文",
+        "source": "枣村乡温庄村",
+        "url": "https://wap.dm.ttdm.cn/henan/huaxian_zaocunxiang_wenzhuangcun.html",
+        "detail": "枣村乡温庄的地名介绍记郑氏在沙河堤南定居，地势向阳，冬季温暖，因而得名温庄。"
+      },
+      {
+        "item": "村名区划",
+        "status": "已核原文",
+        "source": "安阳日报第5版枣村乡合村报道",
+        "url": "https://www.ayrbs.com/epaper/page/1/2020-04/24/05/2020042405_pdf.pdf#page=1",
+        "detail": "枣村乡首批行政村规模调整中，温庄村与马靳庄村合并为温马靳村。"
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "ha-p4-ay-hx-baliying-wenjiazhuang",
@@ -642,28 +677,28 @@
     },
     "clusterGroup": "中原河南温氏聚落",
     "dialectGroup": "待考",
-    "settlementType": "温姓聚居村",
+    "settlementType": "待考",
     "tags": [
       "河南省",
       "安阳市",
       "滑县",
-      "中原温氏",
       "安阳滑县",
-      "自然村",
-      "P4扫村档案"
+      "自然村"
     ],
-    "summary": "位于河南省安阳市滑县南部八里营镇西齐继村辖域周边，为亿个村地名库与滑县农村农业合作社登记档案共同印证的温姓自然村落。",
-    "introduction": "温家庄自然村地处河南省安阳市滑县八里营镇西齐继村一带，位于滑县南部平原农区。虽未单设行政村，但在亿个村地名库的滑县八里营镇西齐继村周边地点名录中明确列有“温家庄村”，同时工商档案亦登载有“滑县温家庄种植农民专业合作社”。该村与留固镇温庄、枣村乡温庄、白道口镇温村共同印证滑县温氏的广泛乡土扎根。",
+    "summary": "八里营镇西齐继村周边地名有温家庄，尚需核实所属村组。",
+    "introduction": "八里营镇西齐继村周边地名有温家庄，尚需核实所属村组。",
     "ancestralHall": {
-      "hallName": "太原堂",
-      "locationNote": "滑县八里营镇"
+      "hallName": "待考",
+      "locationNote": "待核村内祠址与碑记"
     },
     "lineage": {
-      "founder": "待核",
+      "founder": "待考",
       "generationNumber": null,
       "branchId": "",
-      "branchName": "滑县八里营镇西齐继村一带之温家庄自然村，支脉待考。",
-      "generationPoem": []
+      "branchName": "待考",
+      "generationPoem": [],
+      "generationBase": "待考",
+      "generationPoemNote": "待核本村谱页。"
     },
     "migrations": {
       "from": [],
@@ -720,7 +755,7 @@
       }
     ],
     "verificationStatus": "verified",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "ha-p4-ay-lz-dafujie-wenjiazhang",
