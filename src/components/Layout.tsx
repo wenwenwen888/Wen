@@ -41,6 +41,7 @@ const ShelfModal = lazy(() =>
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const {
+    theme,
     openGlossary,
     isLocalEditable,
     contributionOpen,
@@ -130,8 +131,13 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   ].filter(item => item.to !== '/editor' || isLocalEditable);
 
   return (
-    <div className="flex min-h-screen flex-col bg-canvas text-ink">
-      <header className="print-hidden sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc bg-surface/95 backdrop-blur-md">
+    <div
+      data-han-scope=""
+      data-theme={theme === 'museum' ? 'celadon' : 'song'}
+      data-han-intensity="2"
+      className="flex min-h-screen flex-col bg-canvas text-ink"
+    >
+      <header className="print-hidden sticky top-0 z-40 h-[var(--header-h)] border-b border-borderc border-t-[3px] border-t-accent bg-surface/95 backdrop-blur-md">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 px-3 sm:gap-3 sm:px-5 lg:px-6">
           <div className="flex min-w-0 items-center gap-2 lg:gap-4">
             <Link
@@ -156,10 +162,10 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                     to={item.to}
                     end={item.end}
                     className={({ isActive }) =>
-                      `inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-1.5 xl:px-3 text-sm font-medium transition ${
+                      `inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-2 xl:px-3 text-sm font-medium transition ${
                         isActive
-                          ? 'bg-accent text-white shadow-sm'
-                          : 'text-ink-muted hover:bg-surface-muted hover:text-ink'
+                          ? 'bg-accent text-white shadow-sm ring-1 ring-inset ring-white/20'
+                          : 'wen-nav-ink text-ink-muted hover:text-ink'
                       }`
                     }
                   >
@@ -307,56 +313,63 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
       <main className="flex-1 pb-16 lg:pb-0">{children}</main>
 
-      <footer className="print-hidden mt-16 border-t border-borderc bg-surface pb-24 pt-10 lg:pb-10">
+      <footer className="print-hidden wen-colophon-footer relative mt-16 pb-24 pt-12 lg:pb-12">
+        <div aria-hidden className="wen-footer-huiwen pointer-events-none absolute inset-x-0 top-1.5" />
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-7 md:grid-cols-3">
             <div>
-              <div className="flex items-center gap-2 font-serif text-base font-bold text-ink">
-                <span className="seal-mark h-6 w-6 rounded text-xs text-accent">温</span>
-                <span>中华温氏村落志</span>
+              <div className="flex items-center gap-2.5 font-serif text-lg font-bold text-[#fdf7eb]">
+                <span
+                  className="han-stamp"
+                  style={{ width: '30px', height: '30px', fontSize: '0.9rem', padding: 0 }}
+                  aria-hidden
+                >
+                  温
+                </span>
+                <span className="tracking-[0.12em]">中华温氏村落志</span>
               </div>
-              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
+              <p className="wen-ink-stage-muted mt-3 text-xs leading-[1.8]">
                 公益数字文化展厅，以通俗、严谨、可视化的方式整理全国 34 省级行政区（含港澳台）温姓村落、宗祠、历史迁徙脉络与世系字辈，方便海内外温氏宗亲寻根问祖。
               </p>
-              <p className="mt-2.5 inline-block rounded-md border border-borderc bg-canvas/80 px-2.5 py-1 text-xs font-medium text-ink">
+              <p className="mt-3 inline-block rounded border border-[#d4ae6a]/40 bg-black/25 px-3 py-1 text-xs font-medium text-[#f3d9a4]">
                 本网站资料由清远井头寮村秉習公后人收集整理
               </p>
             </div>
             <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">
+              <h4 className="font-serif text-sm font-semibold tracking-wider text-[#f3d9a4]">
                 数据来源与核验规范
               </h4>
-              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
+              <p className="wen-ink-stage-muted mt-2.5 text-xs leading-[1.8]">
                 全站资料整理自民政部国家地名信息库、各级政务与文保官网、历代古籍县志及公开族谱文献，按 A/B/C 分级并附原文出处；实拍与示意配图均清晰标注来源属性，不虚构世系与字辈。
               </p>
               <button
                 type="button"
                 onClick={() => setSourceModalOpen(true)}
-                className="mt-2.5 inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
+                className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#e8c682] hover:text-[#fdf7eb] hover:underline"
               >
                 <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
                 <span>查看完整数据来源与纠错说明 →</span>
               </button>
             </div>
             <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider text-ink">
+              <h4 className="font-serif text-sm font-semibold tracking-wider text-[#f3d9a4]">
                 资料纠错与宗亲投稿
               </h4>
-              <p className="mt-2 text-xs leading-relaxed text-ink-muted">
+              <p className="wen-ink-stage-muted mt-2.5 text-xs leading-[1.8]">
                 因大量老族谱与自然村现状尚未上网，公开史料难免有遗漏或误差。欢迎提供家乡村落信息、族谱字辈、宗祠实拍或勘误建议，核实后将第一时间更新入库。
               </p>
-              <div className="mt-2.5 flex flex-wrap items-center gap-2">
+              <div className="mt-3 flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   onClick={() => openContribution({ mode: 'new_village' })}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95"
+                  className="wen-seal-cta inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold text-white transition"
                 >
                   <MessageSquarePlus className="h-3.5 w-3.5 shrink-0" />
                   <span>在线投稿 / 村落纠错</span>
                 </button>
                 <a
                   href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('中华温氏村落志 · 资料补录/勘误')}`}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#e8c682] hover:text-[#fdf7eb] hover:underline"
                 >
                   <Mail className="h-3.5 w-3.5 shrink-0" />
                   <span>{CONTACT_EMAIL}</span>
@@ -364,12 +377,12 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <button
                   type="button"
                   onClick={handleCopyContactEmail}
-                  className="inline-flex items-center gap-1 rounded-md border border-borderc bg-canvas px-2 py-0.5 text-2xs font-medium text-ink-muted transition hover:border-accent hover:text-ink"
+                  className="inline-flex items-center gap-1 rounded border border-[#d4ae6a]/35 bg-black/25 px-2 py-0.5 text-2xs font-medium text-[#e3d6c0] transition hover:border-[#d4ae6a] hover:text-white"
                 >
                   {emailCopied ? (
                     <>
-                      <Check className="h-3 w-3 shrink-0 text-emerald-600" />
-                      <span className="text-emerald-700">已复制</span>
+                      <Check className="h-3 w-3 shrink-0 text-emerald-400" />
+                      <span className="text-emerald-300">已复制</span>
                     </>
                   ) : (
                     <>

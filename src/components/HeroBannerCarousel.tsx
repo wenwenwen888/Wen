@@ -54,7 +54,7 @@ export const HeroBannerCarousel: React.FC<HeroBannerCarouselProps> = ({
 
   return (
     <figure
-      className="exhibit-card overflow-hidden rounded-2xl p-2.5"
+      className="wen-museum-frame overflow-hidden"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}

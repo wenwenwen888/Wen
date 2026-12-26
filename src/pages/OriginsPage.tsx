@@ -25,14 +25,23 @@ export const OriginsPage: React.FC = () => {
 
   return (
     <div className="pb-12">
-      <section className="border-b border-borderc bg-surface">
-        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
+      <section className="wen-hero-atmosphere border-b border-borderc bg-surface">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
           <Link to="/" className="inline-flex items-center gap-1 text-xs text-ink-muted hover:text-accent">
             <ArrowRight className="h-3.5 w-3.5 rotate-180" />
             <span>返回起源展厅</span>
           </Link>
-          <h1 className="mt-3 font-serif text-3xl font-bold text-ink sm:text-4xl">温氏源流</h1>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-muted sm:text-base">
+          <div className="mt-3 flex items-center gap-3">
+            <h1 className="font-serif text-3xl font-bold tracking-wide text-ink sm:text-4xl">温氏源流</h1>
+            <span
+              className="han-stamp"
+              style={{ width: '30px', height: '30px', fontSize: '0.8rem', padding: 0 }}
+              aria-hidden
+            >
+              源
+            </span>
+          </div>
+          <p className="mt-2 max-w-3xl text-sm leading-[1.8] text-ink-muted sm:text-base">
             从黄河之滨的古温邑，到太原郡望、唐宋南迁与明清播迁四海。先看四分钟短片，再按渊源、演变、人物三个展厅慢慢读。
           </p>
         </div>

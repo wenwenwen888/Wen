@@ -361,8 +361,8 @@ export const VillageDetailPage: React.FC = () => {
           <span className="font-medium text-ink">{village.name}</span>
         </div>
 
-        {/* 1. 基础名片 + 迷你区位群落图 */}
-        <section className="exhibit-card mt-4 overflow-hidden rounded-2xl">
+        {/* 1. 基础名片 + 迷你区位群落图（Han 线装古籍册页装帧） */}
+        <section className="wen-han-album mt-4 overflow-hidden rounded-xl">
           <div className="grid gap-5 p-4 sm:p-6 lg:grid-cols-12 lg:gap-6 lg:p-8">
             <div className="min-w-0 lg:col-span-7">
               <div className="flex flex-wrap items-start justify-between gap-2.5">

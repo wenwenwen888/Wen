@@ -117,36 +117,51 @@ export const HomePage: React.FC = () => {
     <div className="pb-12">
       {/* 博物馆展厅英雄区 */}
       <section
-        className="border-b border-borderc bg-surface"
+        className="wen-hero-atmosphere border-b border-borderc bg-surface"
         style={{
           backgroundImage:
             'radial-gradient(circle at 88% 12%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 46%)',
         }}
       >
-        <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10 lg:py-14">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10 lg:py-14">
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent sm:text-xs">
+              <div className="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-canvas px-3 py-1 text-2xs font-medium text-accent sm:text-xs">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>{historyData.hero.badge}</span>
               </div>
 
-              <h1 className="mt-4 font-serif text-2xl font-bold leading-snug tracking-wide text-ink sm:text-4xl lg:text-5xl">
-                {historyData.hero.title}
-              </h1>
+              <div className="mt-4 flex items-start gap-3">
+                <h1 className="font-serif text-3xl font-bold leading-tight tracking-[0.06em] text-ink sm:text-4xl lg:text-[2.85rem]">
+                  {historyData.hero.title}
+                </h1>
+                <span
+                  aria-hidden
+                  className="han-stamp mt-1 hidden shrink-0 sm:inline-flex"
+                  style={{ width: '34px', height: '34px', fontSize: '0.85rem', padding: 0 }}
+                >
+                  太原
+                </span>
+              </div>
 
-              <p className="mt-3 font-serif text-base text-accent-secondary sm:text-lg">
+              {/* 古籍书眉双线 */}
+              <div className="mt-3.5 flex items-center gap-2" aria-hidden="true">
+                <span className="h-[2px] w-12 bg-accent" />
+                <span className="h-px flex-1 max-w-[140px] bg-gradient-to-r from-borderc to-transparent" />
+              </div>
+
+              <p className="mt-3 font-serif text-base tracking-wide text-accent-secondary sm:text-lg">
                 {historyData.hero.subtitle}
               </p>
 
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
+              <p className="mt-3 max-w-xl text-sm leading-[1.8] text-ink-muted sm:text-base">
                 {historyData.hero.lead}
               </p>
 
               <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:flex-wrap sm:items-center sm:gap-2">
                 <a
                   href="#root-finder"
-                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-accent px-3 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                  className="wen-seal-cta inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-3.5 py-2.5 text-xs font-semibold text-white transition active:scale-[0.98] sm:px-4 sm:text-sm"
                 >
                   <Sparkles className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
                   <span>30 秒寻根匹配</span>
@@ -154,21 +169,21 @@ export const HomePage: React.FC = () => {
                 </a>
                 <a
                   href="#gallery-film"
-                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-accent/40 bg-accent-soft/75 px-3 py-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-accent/45 bg-accent-soft/80 px-3 py-2.5 text-xs font-semibold text-accent transition hover:border-accent hover:bg-accent hover:text-white active:scale-[0.98] sm:px-3.5 sm:text-sm"
                 >
                   <Play className="h-3.5 w-3.5 shrink-0 fill-current" />
                   <span>看源流短片</span>
                 </a>
                 <Link
                   to="/villages"
-                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas px-3 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-3.5 sm:text-sm"
                 >
                   <Compass className="h-3.5 w-3.5 shrink-0 text-accent sm:h-4 sm:w-4" />
                   <span>全国村落地图</span>
                 </Link>
                 <Link
                   to="/lineage"
-                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-borderc bg-canvas px-3 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-3.5 sm:text-sm"
+                  className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-borderc bg-canvas px-3 py-2.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent active:scale-[0.98] sm:px-3.5 sm:text-sm"
                 >
                   <GitBranch className="h-3.5 w-3.5 shrink-0 text-accent sm:h-4 sm:w-4" />
                   <span>世系树与字辈</span>
@@ -181,34 +196,34 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
 
-          {/* 展厅数据概览条（四卡均可直接点击钻取对应名录与展厅） */}
-          <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:grid-cols-4">
+          {/* 展厅数据碑帖条（一体式方志四格铭牌，均可点击钻取） */}
+          <div className="wen-stele-bar mt-8 grid grid-cols-2 divide-x divide-y divide-borderc/80 overflow-hidden rounded-lg sm:mt-10 sm:grid-cols-4 sm:divide-y-0">
             <Link
               to="/villages"
-              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+              className="group flex flex-col justify-between p-3.5 transition hover:bg-accent-soft/35 sm:p-4"
             >
-              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
-                <span>当前收录温姓村落/聚落</span>
-                <span className="text-2xs text-accent opacity-70 transition group-hover:translate-x-0.5 group-hover:opacity-100">
-                  ↗
+              <div className="flex items-center justify-between gap-2 text-xs text-ink-muted">
+                <span className="truncate">收录温姓村落</span>
+                <span className="shrink-0 whitespace-nowrap font-serif text-2xs text-accent/80 transition group-hover:translate-x-0.5 group-hover:text-accent">
+                  壹 · ↗
                 </span>
               </div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent">
+              <div className="mt-2 font-serif text-2xl font-bold leading-none text-accent sm:text-[1.7rem]">
                 {villages.length > 0 ? villages.length : siteStats?.villages || (loadingVillages ? '…' : 0)}{' '}
                 <span className="text-sm font-normal text-ink-muted">处</span>
               </div>
             </Link>
             <a
               href="#gallery-provinces"
-              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+              className="group flex flex-col justify-between p-3.5 transition hover:bg-accent-soft/35 sm:p-4"
             >
-              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
-                <span>已覆盖省 / 地市</span>
-                <span className="text-2xs text-accent opacity-70 transition group-hover:translate-y-0.5 group-hover:opacity-100">
-                  ↓
+              <div className="flex items-center justify-between gap-2 text-xs text-ink-muted">
+                <span className="truncate">覆盖省 / 地市</span>
+                <span className="shrink-0 whitespace-nowrap font-serif text-2xs text-accent/80 transition group-hover:translate-y-0.5 group-hover:text-accent">
+                  贰 · ↓
                 </span>
               </div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent">
+              <div className="mt-2 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent sm:text-[1.7rem]">
                 {coveredProvinces.length > 0 ? coveredProvinces.length : loadingVillages ? 34 : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">
                   省 · {coveredCitiesCount > 0 ? coveredCitiesCount : loadingVillages ? '300+' : 0} 市
@@ -217,30 +232,30 @@ export const HomePage: React.FC = () => {
             </a>
             <Link
               to="/lineage"
-              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+              className="group flex flex-col justify-between p-3.5 transition hover:bg-accent-soft/35 sm:p-4"
             >
-              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
-                <span>已梳理主要迁徙支脉</span>
-                <span className="text-2xs text-accent opacity-70 transition group-hover:translate-x-0.5 group-hover:opacity-100">
-                  ↗
+              <div className="flex items-center justify-between gap-2 text-xs text-ink-muted">
+                <span className="truncate">梳理主要迁徙支脉</span>
+                <span className="shrink-0 whitespace-nowrap font-serif text-2xs text-accent/80 transition group-hover:translate-x-0.5 group-hover:text-accent">
+                  叁 · ↗
                 </span>
               </div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent">
+              <div className="mt-2 font-serif text-2xl font-bold leading-none text-ink group-hover:text-accent sm:text-[1.7rem]">
                 {lineageData.branches.length > 0 ? lineageData.branches.length : siteStats?.branches || 192}{' '}
                 <span className="text-sm font-normal text-ink-muted">支</span>
               </div>
             </Link>
             <Link
               to="/villages?sort=findings_desc"
-              className="group flex flex-col justify-between rounded-xl border border-borderc bg-canvas/85 p-3.5 transition hover:-translate-y-0.5 hover:border-accent hover:bg-surface hover:shadow-sm sm:p-4"
+              className="group flex flex-col justify-between p-3.5 transition hover:bg-accent-soft/35 sm:p-4"
             >
-              <div className="flex items-center justify-between gap-1 text-xs text-ink-muted">
-                <span>逐条史料考证记录</span>
-                <span className="text-2xs text-accent opacity-70 transition group-hover:translate-x-0.5 group-hover:opacity-100">
-                  ↗
+              <div className="flex items-center justify-between gap-2 text-xs text-ink-muted">
+                <span className="truncate">逐条史料考证记录</span>
+                <span className="shrink-0 whitespace-nowrap font-serif text-2xs text-accent/80 transition group-hover:translate-x-0.5 group-hover:text-accent">
+                  肆 · ↗
                 </span>
               </div>
-              <div className="mt-1.5 font-serif text-2xl font-bold leading-none text-accent-secondary group-hover:text-accent">
+              <div className="mt-2 font-serif text-2xl font-bold leading-none text-accent-secondary group-hover:text-accent sm:text-[1.7rem]">
                 {totalFindingsCount > 0 ? totalFindingsCount.toLocaleString() : siteStats?.findings ? siteStats.findings.toLocaleString() : loadingVillages ? '8,215' : 0}{' '}
                 <span className="text-sm font-normal text-ink-muted">项</span>
               </div>
@@ -292,58 +307,62 @@ export const HomePage: React.FC = () => {
         </div>
       </div>
 
-      {/* 开篇纪录短片《一字乡关》：置于首页主内容首位，四分钟宏观总览温氏三千年 */}
+      {/* 开篇纪录短片《一字乡关》：Han 玄墨鎏金放映展厅，形成强烈明暗展陈对比 */}
       <section
         id="gallery-film"
         className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8"
       >
-        <div
-          className="exhibit-card grid items-center gap-5 overflow-hidden rounded-2xl border-accent/25 p-4 sm:gap-6 sm:p-6 lg:grid-cols-12"
-          style={{
-            backgroundImage:
-              'linear-gradient(125deg, color-mix(in srgb, var(--accent) 5%, var(--bg-surface)) 0%, var(--bg-surface) 58%)',
-          }}
-        >
-          <div className="min-w-0 lg:col-span-5">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-0.5 text-2xs font-semibold text-white">
-              <Play className="h-3 w-3 shrink-0 fill-current" />
-              <span>开篇导览 · 温氏源流纪录短片 · 04:16</span>
+        <div className="wen-ink-stage grid items-center gap-5 rounded-xl p-5 sm:gap-7 sm:p-7 lg:grid-cols-12">
+          <div className="relative z-10 min-w-0 lg:col-span-5">
+            <div className="flex items-center justify-between gap-2">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-[#d4ae6a]/45 bg-[#d4ae6a]/15 px-3 py-0.5 text-2xs font-semibold text-[#f3d9a4]">
+                <Play className="h-3 w-3 shrink-0 fill-current" />
+                <span>序厅放映 · 温氏源流纪录短片 · 04:16</span>
+              </div>
+              <span
+                aria-hidden
+                className="han-stamp hidden shrink-0 sm:inline-flex"
+                style={{ width: '28px', height: '28px', fontSize: '0.75rem', padding: 0 }}
+              >
+                影
+              </span>
             </div>
-            <h2 className="mt-3 font-serif text-2xl font-bold tracking-wide text-ink sm:text-3xl">
+
+            <h2 className="mt-3.5 font-serif text-2xl font-bold tracking-[0.1em] text-[#fdf7eb] sm:text-3xl">
               一字乡关
             </h2>
-            <p className="mt-1 font-serif text-sm text-accent-secondary">
+            <p className="wen-ink-stage-gold mt-1.5 font-serif text-sm tracking-wide">
               四分钟宏观读懂中华温氏三千年源流与迁徙
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+            <p className="wen-ink-stage-muted mt-3 text-sm leading-[1.8]">
               从黄河之滨的古温邑，到山西太原郡望，再到东晋南渡、盛唐「一门三公」、唐宋入闽入粤与明清播迁全国及港澳台——一脉相承的温氏迁徙史诗，由此展开。
             </p>
 
             <div className="mt-4 grid grid-cols-2 gap-2 text-2xs">
               {[
-                ['01', '河内古温邑得姓'],
-                ['02', '山西太原郡望'],
-                ['03', '盛唐一门三公'],
-                ['04', '南迁入粤播四海'],
+                ['壹', '河内古温邑得姓'],
+                ['贰', '山西太原郡望'],
+                ['叁', '盛唐一门三公'],
+                ['肆', '南迁入粤播四海'],
               ].map(([num, label]) => (
                 <div
                   key={num}
-                  className="flex items-center gap-2 rounded-lg border border-borderc bg-canvas/85 px-2.5 py-1.5 text-ink"
+                  className="flex items-center gap-2 rounded-md border border-[#d4ae6a]/25 bg-black/25 px-2.5 py-1.5 text-[#f3ead8]"
                 >
-                  <span className="font-mono font-bold text-accent">{num}</span>
-                  <span className="truncate font-medium">{label}</span>
+                  <span className="font-serif font-bold text-[#e3be7a]">{num}</span>
+                  <span className="truncate">{label}</span>
                 </div>
               ))}
             </div>
 
-            <details className="mt-4 text-xs leading-relaxed text-ink-muted">
-              <summary className="cursor-pointer py-1 font-medium text-accent">
+            <details className="wen-ink-stage-muted mt-4 text-xs leading-relaxed">
+              <summary className="cursor-pointer py-1 font-medium text-[#e3be7a] hover:underline">
                 史料、画面与声音来源
               </summary>
               <p className="mt-2">
                 姓源脉络参考宋代邓名世{' '}
                 <a
-                  className="underline"
+                  className="text-[#f3d9a4] underline"
                   target="_blank"
                   rel="noopener noreferrer"
                   href="https://www.shidianguji.com/book/SK1964/chapter/1m1ei4crj3v9l"
@@ -358,7 +377,7 @@ export const HomePage: React.FC = () => {
             </details>
           </div>
 
-          <div className="min-w-0 overflow-hidden rounded-xl bg-black shadow-md ring-1 ring-black/10 lg:col-span-7">
+          <div className="relative z-10 min-w-0 overflow-hidden rounded-lg border border-[#d4ae6a]/40 bg-black shadow-2xl lg:col-span-7">
             <HlsVideoPlayer
               src="/film/hls/wen.m3u8"
               poster="/film/poster.jpg"
@@ -373,10 +392,17 @@ export const HomePage: React.FC = () => {
       {/* 30 秒跨省寻根智能匹配助手 */}
       <RootFinderSection />
 
+      {/* Han 水墨印章分章线 */}
+      <div className="wen-chapter-divider" aria-hidden="true">
+        <div className="han-divider-ink han-divider-ink--double han-divider-ink--seal">
+          <span className="han-divider-dot">展</span>
+        </div>
+      </div>
+
       {/* 五大标杆数字特展联展入口 */}
       <section
         id="special-exhibit"
-        className="anchor-section mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8"
+        className="anchor-section mx-auto max-w-7xl px-4 pt-4 sm:px-6 sm:pt-5"
       >
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <div>
@@ -397,14 +423,10 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
 
-        {/* 主推旗舰特展：万一郎公 */}
+        {/* 主推旗舰特展：Han 线装古籍册页风 */}
         <Link
           to="/special/wanyilang"
-          className="exhibit-card group grid items-center gap-4 overflow-hidden rounded-2xl border-accent/30 p-4 transition hover:border-accent hover:shadow-md sm:gap-6 sm:p-6 lg:grid-cols-12"
-          style={{
-            backgroundImage:
-              'linear-gradient(120deg, color-mix(in srgb, var(--accent) 6%, var(--bg-surface)) 0%, var(--bg-surface) 60%)',
-          }}
+          className="wen-han-album group grid items-center gap-4 overflow-hidden rounded-xl p-4 transition hover:border-accent hover:shadow-lg sm:gap-6 sm:p-6 lg:grid-cols-12"
         >
           <div className="min-w-0 lg:col-span-7">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-0.5 text-2xs font-semibold text-white">
@@ -631,8 +653,15 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* Han 水墨印章分章线 */}
+      <div className="wen-chapter-divider" aria-hidden="true">
+        <div className="han-divider-ink han-divider-ink--double han-divider-ink--seal">
+          <span className="han-divider-dot">源</span>
+        </div>
+      </div>
+
       {/* 展厅一：温姓的来源（首页精简版，完整内容见 /origins） */}
-      <section id="gallery-origins" className="anchor-section mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-14">
+      <section id="gallery-origins" className="anchor-section mx-auto max-w-7xl px-4 pt-5 sm:px-6 sm:pt-6">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <div className="text-xs font-semibold tracking-[0.2em] text-accent">第一展 · 姓氏源流</div>
@@ -652,14 +681,16 @@ export const HomePage: React.FC = () => {
           {historyData.origins.map((item, idx) => (
             <article
               key={item.id}
-              className="exhibit-card flex w-[84%] shrink-0 snap-start flex-col rounded-xl p-5 md:w-auto"
+              className="exhibit-card flex w-[84%] shrink-0 snap-start flex-col rounded-lg border-t-2 border-t-accent/70 p-5 md:w-auto"
             >
-              <div className="flex items-center gap-2">
-                <span className="seal-mark h-6 w-6 rounded-md text-xs text-accent">{idx + 1}</span>
+              <div className="flex items-center gap-2.5">
+                <span className="seal-mark h-7 w-7 rounded text-xs font-bold text-accent">
+                  {['壹', '贰', '叁'][idx] ?? idx + 1}
+                </span>
                 <h3 className="font-serif text-base font-bold text-ink sm:text-lg">{item.title}</h3>
               </div>
-              <p className="mt-1 text-xs font-medium text-accent-secondary">{item.subtitle}</p>
-              <div className="exhibit-plaque mt-3 rounded-r-lg p-3 text-xs leading-relaxed text-ink sm:text-sm">
+              <p className="mt-1.5 text-xs font-medium text-accent-secondary">{item.subtitle}</p>
+              <div className="exhibit-plaque mt-3 rounded-r-md p-3 text-xs leading-[1.75] text-ink sm:text-sm">
                 <span className="font-semibold text-accent">白话：</span>
                 {item.plainExplanation}
               </div>
@@ -668,11 +699,11 @@ export const HomePage: React.FC = () => {
           ))}
         </div>
 
-        {/* 郡望与堂号速览条 */}
-        <div className="exhibit-card mt-5 rounded-xl p-4 sm:p-5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
+        {/* Han 宗祠堂号黑漆鎏金小匾额展墙 */}
+        <div className="exhibit-card mt-6 rounded-xl p-4 sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-borderc/80 pb-3">
             <div className="flex flex-wrap items-center gap-2 text-xs">
-              <span className="font-serif text-sm font-bold text-ink">
+              <span className="font-serif text-base font-bold text-ink">
                 一眼认出温氏宗祠：
                 <button type="button" onClick={() => openGlossary('郡望')} className="glossary-trigger mx-1">
                   郡望
@@ -691,19 +722,21 @@ export const HomePage: React.FC = () => {
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
-          <div className="mt-3 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
+          <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
             {historyData.hallMarks.map((hm) => (
               <div
                 key={hm.name}
-                className="rounded-lg border border-borderc bg-canvas/75 px-3 py-2.5"
+                className="wen-mini-plaque flex flex-col items-center px-3.5 py-4 text-center"
               >
-                <div className="flex items-center justify-between gap-1">
-                  <span className="font-serif text-sm font-bold text-ink">{hm.name}</span>
-                  <span className="rounded bg-accent-soft px-1.5 py-0.5 text-2xs font-medium text-accent">
-                    {hm.type}
-                  </span>
-                </div>
-                <p className="mt-1 line-clamp-2 text-2xs leading-relaxed text-ink-muted">{hm.meaning}</p>
+                <span className="rounded border border-[#d4ae6a]/45 bg-[#d4ae6a]/15 px-2 py-0.5 text-2xs font-medium tracking-widest text-[#e8c682]">
+                  {hm.type}
+                </span>
+                <span className="mt-2 font-serif text-xl font-bold tracking-[0.22em] text-[#fdf6e7]">
+                  {hm.name}
+                </span>
+                <p className="mt-2 line-clamp-2 text-2xs leading-relaxed text-[#cfc2ab]">
+                  {hm.meaning}
+                </p>
               </div>
             ))}
           </div>
@@ -807,8 +840,15 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* Han 水墨印章分章线 */}
+      <div className="wen-chapter-divider" aria-hidden="true">
+        <div className="han-divider-ink han-divider-ink--double han-divider-ink--seal">
+          <span className="han-divider-dot">志</span>
+        </div>
+      </div>
+
       {/* 展厅三点五：全国 34 省收录与覆盖进度大盘 */}
-      <section id="gallery-provinces" className="anchor-section mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-16">
+      <section id="gallery-provinces" className="anchor-section mx-auto max-w-7xl px-4 pt-5 sm:px-6 sm:pt-6">
         <div className="exhibit-card rounded-2xl p-4 sm:p-6 lg:p-7">
           <div className="flex flex-wrap items-end justify-between gap-3 border-b border-borderc pb-4">
             <div>

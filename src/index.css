@@ -1,3 +1,9 @@
+@import './styles/han/tokens-scoped.css';
+@import './styles/han/themes-scoped.css';
+@import './styles/han/accessibility-scoped.css';
+@import './styles/han/patterns.css';
+@import './styles/han/components.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -82,12 +88,16 @@ body {
   overflow-wrap: break-word;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
-  box-shadow: 0 8px 28px -12px rgba(35, 29, 23, 0.09);
-  transition: border-color 0.2s ease, box-shadow 0.22s ease, transform 0.2s ease;
+  box-shadow:
+    0 8px 28px -14px rgba(35, 29, 23, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition: border-color 0.22s ease, box-shadow 0.25s ease, transform 0.22s ease;
 }
 
 a.exhibit-card:hover {
-  box-shadow: 0 14px 34px -14px rgba(35, 29, 23, 0.16);
+  box-shadow:
+    0 14px 34px -14px rgba(35, 29, 23, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
   transform: translateY(-1px);
 }
 
@@ -126,7 +136,14 @@ button:not(:disabled):active {
 
 .exhibit-plaque {
   border-left: 3px solid var(--accent);
-  background-color: var(--bg-surface-muted);
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 5%, var(--bg-surface-muted)) 0%,
+    var(--bg-surface-muted) 100%
+  );
+  border-top: 1px solid color-mix(in srgb, var(--border-color) 70%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--border-color) 70%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--border-color) 70%, transparent);
 }
 
 .seal-mark {
@@ -137,6 +154,375 @@ button:not(:disabled):active {
   font-family: 'Noto Serif SC', 'Songti SC', Georgia, serif;
   line-height: 1;
   user-select: none;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 18%, transparent);
+}
+
+/* ===== Han Design 东方美学桥接层（深度展陈版 · 作用域限定在 data-han-scope 内） ===== */
+[data-han-scope] {
+  --han-color-bg: var(--bg-canvas);
+  --han-color-bg-surface: var(--bg-surface);
+  --han-color-bg-elevated: var(--bg-surface-muted);
+  --han-color-text-primary: var(--text-ink);
+  --han-color-text-secondary: var(--text-muted);
+  --han-color-border: var(--border-color);
+  --han-color-border-strong: color-mix(in srgb, var(--border-color) 70%, var(--text-ink) 30%);
+  --han-color-accent: var(--accent);
+  --han-color-accent-decorative: var(--accent);
+  --han-color-accent-text: var(--accent);
+  --han-color-accent-control: var(--accent);
+  --han-color-on-accent: #fffdf7;
+  --han-focus-ring: var(--accent);
+  --han-stamp-bg: var(--accent);
+  --han-stamp-text: #fffdf7;
+  --han-nav-ink-color: var(--accent);
+  --han-color-paper-100: var(--bg-canvas);
+  --han-color-ink-300: var(--border-color);
+  --han-color-ink-400: color-mix(in srgb, var(--border-color) 40%, var(--accent) 32%);
+  --han-color-ink-500: color-mix(in srgb, var(--text-muted) 45%, var(--accent) 35%);
+  --han-color-ink-600: var(--text-muted);
+  --han-pattern-opacity: 0.34;
+  --han-font-kai: 'Noto Serif SC', 'Songti SC', 'STKaiti', 'KaiTi', Georgia, serif;
+  --han-font-song: 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+  --han-shadow-seal: 0 3px 10px -2px rgb(var(--accent-rgb) / 0.38);
+  /* 展陈深墨与鎏金语义色（双主题自适应） */
+  --wen-stage-bg: #201a16;
+  --wen-stage-bg-2: #2d231c;
+  --wen-stage-ink: #f7efe0;
+  --wen-stage-muted: #c8bca8;
+  --wen-stage-gold: #d4ae6a;
+  --wen-stage-border: rgba(212, 174, 106, 0.28);
+  --wen-wood-frame: #3b2c22;
+}
+
+[data-theme='museum'] [data-han-scope] {
+  --wen-stage-bg: #132527;
+  --wen-stage-bg-2: #1c3538;
+  --wen-stage-ink: #f2f5f2;
+  --wen-stage-muted: #b6c8c6;
+  --wen-stage-gold: #c9ab6b;
+  --wen-stage-border: rgba(201, 171, 107, 0.3);
+  --wen-wood-frame: #1c3538;
+}
+
+/* 宣纸微肌理与古韵底色 */
+[data-theme='chronicle'] body {
+  background-image:
+    radial-gradient(ellipse at 10% 0%, rgba(198, 138, 46, 0.08), transparent 48%),
+    radial-gradient(ellipse at 90% 100%, rgba(154, 51, 40, 0.06), transparent 48%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.45 0 0 0 0 0.32 0 0 0 0.032 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23p)'/%3E%3C/svg%3E");
+}
+
+[data-theme='museum'] body {
+  background-image:
+    radial-gradient(ellipse at 12% 0%, rgba(29, 84, 86, 0.06), transparent 50%),
+    radial-gradient(ellipse at 88% 100%, rgba(156, 121, 56, 0.05), transparent 50%);
+}
+
+/* 展厅首屏中式底纹（方志风用祥云、博物馆风用宋瓷冰裂） */
+.wen-hero-atmosphere {
+  position: relative;
+  overflow: hidden;
+}
+
+.wen-hero-atmosphere::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%238c7656' stroke-width='1' opacity='0.24'%3E%3Cpath d='M20 60 Q20 40 40 40 Q45 30 55 35 Q65 30 70 40 Q90 40 90 60 Q90 80 70 80 Q65 85 55 80 Q45 85 40 80 Q20 80 20 60'/%3E%3Ccircle cx='40' cy='55' r='8'/%3E%3Ccircle cx='60' cy='50' r='10'/%3E%3Ccircle cx='80' cy='55' r='8'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  opacity: 0.55;
+  -webkit-mask-image: radial-gradient(ellipse 92% 88% at 88% 22%, #000 0%, rgba(0, 0, 0, 0.35) 55%, transparent 88%);
+  mask-image: radial-gradient(ellipse 92% 88% at 88% 22%, #000 0%, rgba(0, 0, 0, 0.35) 55%, transparent 88%);
+}
+
+[data-theme='museum'] .wen-hero-atmosphere::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg stroke='%231d5456' stroke-width='0.75' fill='none' opacity='0.24'%3E%3Cpath d='M30 20 L80 60 L50 120 L110 160 L70 190'/%3E%3Cpath d='M150 10 L180 50 L140 80 L190 130 L160 180'/%3E%3Cpath d='M10 100 L40 140 L20 180'/%3E%3Cpath d='M120 40 L160 70 L130 110'/%3E%3Cpath d='M90 30 L110 90 L80 140'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.65;
+}
+
+/* Han 博物馆檀木装裱画框：深檀木外框 + 宣纸装裱卡纸 + 古金四角折线 */
+.wen-museum-frame {
+  position: relative;
+  background: var(--bg-surface);
+  border: 2px solid var(--wen-wood-frame);
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow:
+    0 20px 44px -20px rgba(28, 20, 14, 0.36),
+    inset 0 0 0 1px rgba(212, 174, 106, 0.45),
+    inset 0 0 0 6px var(--bg-surface),
+    inset 0 0 0 7px color-mix(in srgb, var(--border-color) 85%, transparent);
+}
+
+.wen-museum-frame::before,
+.wen-museum-frame::after {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.wen-museum-frame::before {
+  top: 7px;
+  left: 7px;
+  border-top: 2px solid var(--wen-stage-gold);
+  border-left: 2px solid var(--wen-stage-gold);
+}
+
+.wen-museum-frame::after {
+  bottom: 7px;
+  right: 7px;
+  border-bottom: 2px solid var(--wen-stage-gold);
+  border-right: 2px solid var(--wen-stage-gold);
+}
+
+/* 轻装裱画框（用于村落名片等） */
+.wen-frame-ancestral {
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--border-color) 65%, var(--accent) 35%);
+  box-shadow:
+    0 12px 30px -16px rgba(35, 29, 23, 0.14),
+    inset 0 0 0 3px var(--bg-surface),
+    inset 0 0 0 4px color-mix(in srgb, var(--border-color) 75%, transparent);
+}
+
+.wen-frame-ancestral::before,
+.wen-frame-ancestral::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.wen-frame-ancestral::before {
+  top: 5px;
+  left: 5px;
+  border-top: 2px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  border-left: 2px solid color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+.wen-frame-ancestral::after {
+  bottom: 5px;
+  right: 5px;
+  border-bottom: 2px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  border-right: 2px solid color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+/* Han 玄墨鎏金影院展厅（开篇纪录短片《一字乡关》专用） */
+.wen-ink-stage {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 18% 15%, rgba(212, 174, 106, 0.14), transparent 52%),
+    radial-gradient(ellipse at 88% 92%, rgb(var(--accent-rgb) / 0.18), transparent 48%),
+    linear-gradient(135deg, var(--wen-stage-bg) 0%, var(--wen-stage-bg-2) 100%);
+  border: 1px solid var(--wen-stage-border);
+  color: var(--wen-stage-ink);
+  box-shadow:
+    0 22px 48px -22px rgba(20, 14, 10, 0.55),
+    inset 0 0 0 1px rgba(255, 248, 234, 0.06);
+}
+
+.wen-ink-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23d4ae6a' stroke-width='0.75' opacity='0.1'%3E%3Cpath d='M20 60 Q20 40 40 40 Q45 30 55 35 Q65 30 70 40 Q90 40 90 60 Q90 80 70 80 Q65 85 55 80 Q45 85 40 80 Q20 80 20 60'/%3E%3Ccircle cx='60' cy='50' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  opacity: 0.65;
+}
+
+.wen-ink-stage-gold {
+  color: var(--wen-stage-gold);
+}
+
+.wen-ink-stage-muted {
+  color: var(--wen-stage-muted);
+}
+
+/* Han 线装古籍册页卡（旗舰特展与村落首卡：左侧仿古籍四孔线装书脊） */
+.wen-han-album {
+  position: relative;
+  border: 1.5px solid color-mix(in srgb, var(--border-color) 55%, var(--wen-wood-frame) 45%);
+  background:
+    linear-gradient(115deg, color-mix(in srgb, var(--accent) 5%, var(--bg-surface)) 0%, var(--bg-surface) 58%);
+  box-shadow:
+    0 14px 32px -16px rgba(35, 29, 23, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+@media (min-width: 768px) {
+  .wen-han-album {
+    padding-left: 2.75rem !important;
+  }
+  .wen-han-album::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 24px;
+    background: linear-gradient(
+      90deg,
+      var(--wen-wood-frame) 0%,
+      color-mix(in srgb, var(--wen-wood-frame) 82%, #6e5a47 18%) 78%,
+      rgba(0, 0, 0, 0.35) 100%
+    );
+    border-right: 1px solid rgba(212, 174, 106, 0.45);
+    pointer-events: none;
+  }
+  /* 古籍四道白色线装订痕 */
+  .wen-han-album::after {
+    content: '';
+    position: absolute;
+    left: 11px;
+    top: 18%;
+    bottom: 18%;
+    width: 2px;
+    background: repeating-linear-gradient(
+      180deg,
+      rgba(247, 239, 224, 0.72) 0px,
+      rgba(247, 239, 224, 0.72) 10px,
+      transparent 10px,
+      transparent 34px
+    );
+    pointer-events: none;
+  }
+}
+
+/* Han 宗祠堂号黑漆鎏金小匾额（太原郡 / 太原堂 / 三公堂 / 六龙堂） */
+.wen-mini-plaque {
+  position: relative;
+  background: linear-gradient(180deg, var(--wen-stage-bg-2) 0%, var(--wen-stage-bg) 100%);
+  border: 1.5px solid color-mix(in srgb, var(--wen-stage-gold) 55%, var(--wen-stage-bg));
+  border-radius: 8px;
+  color: var(--wen-stage-ink);
+  box-shadow:
+    0 8px 18px -10px rgba(20, 14, 10, 0.45),
+    inset 0 0 0 3px rgba(212, 174, 106, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wen-mini-plaque:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 12px 24px -10px rgba(20, 14, 10, 0.55),
+    inset 0 0 0 3px rgba(212, 174, 106, 0.32);
+}
+
+/* Han 一体式方志碑帖四格数据栏 */
+.wen-stele-bar {
+  border: 1px solid color-mix(in srgb, var(--border-color) 70%, var(--accent) 30%);
+  border-top: 2.5px solid var(--accent);
+  background: linear-gradient(180deg, var(--bg-surface) 0%, color-mix(in srgb, var(--bg-canvas) 65%, var(--bg-surface)) 100%);
+  box-shadow: 0 10px 26px -16px rgba(35, 29, 23, 0.15);
+}
+
+/* Han 朱砂印章主按钮微强化 */
+.wen-seal-cta {
+  position: relative;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 92%, #fff 8%) 0%, var(--accent) 100%);
+  box-shadow:
+    0 6px 16px -6px rgb(var(--accent-rgb) / 0.55),
+    inset 0 0 0 1px rgba(255, 250, 240, 0.24);
+}
+
+.wen-seal-cta:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 10px 22px -6px rgb(var(--accent-rgb) / 0.65),
+    inset 0 0 0 1px rgba(255, 250, 240, 0.34);
+}
+
+/* Han 水墨导航渐隐下划线 */
+.wen-nav-ink {
+  position: relative;
+}
+
+.wen-nav-ink::after {
+  content: '';
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent 0%, var(--accent) 22%, var(--accent) 78%, transparent 100%);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.wen-nav-ink:hover::after {
+  transform: scaleX(1);
+}
+
+/* Han 水墨印章分章线 */
+.wen-chapter-divider {
+  margin: 2rem auto 0;
+  max-width: 80rem;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .wen-chapter-divider {
+    margin-top: 2.5rem;
+    padding: 0 1.5rem;
+  }
+}
+
+.wen-chapter-divider .han-divider-ink {
+  margin: 0;
+  height: 30px;
+}
+
+.wen-chapter-divider .han-divider-ink::before,
+.wen-chapter-divider .han-divider-ink::after {
+  max-width: 38%;
+  opacity: 0.78;
+  filter: none;
+}
+
+.wen-chapter-divider .han-divider-ink--seal > .han-divider-dot {
+  width: 28px;
+  height: 28px;
+  font-size: 0.8rem;
+  border-radius: 5px;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(255, 253, 247, 0.36),
+    0 3px 10px -2px rgb(var(--accent-rgb) / 0.42);
+}
+
+/* 竖排古籍题签 */
+.wen-vertical-tag {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 0.18em;
+  font-family: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+}
+
+/* 玄墨古籍刊记页脚 */
+.wen-colophon-footer {
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(212, 174, 106, 0.1), transparent 46%),
+    linear-gradient(180deg, var(--wen-stage-bg-2) 0%, var(--wen-stage-bg) 100%);
+  color: var(--wen-stage-ink);
+  border-top: 2px solid var(--wen-stage-gold);
+}
+
+/* 页脚鎏金回纹装饰带 */
+.wen-footer-huiwen {
+  height: 12px;
+  opacity: 0.42;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='12' viewBox='0 0 36 12'%3E%3Cg fill='none' stroke='%23d4ae6a' stroke-width='1.1'%3E%3Cpath d='M0 6 L0 1 L8 1 L8 8 L3 8 L3 4 L5 4 M12 6 L12 1 L20 1 L20 8 L15 8 L15 4 L17 4 M24 6 L24 1 L32 1 L32 8 L27 8 L27 4 L29 4'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
 }
 
 /* 防止任意 Lucide SVG 图标在移动端窄屏或弹性布局中被挤压变形 */
