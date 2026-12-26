@@ -546,14 +546,10 @@ export const BashuHuguangSpecialPage: React.FC = () => {
 
   return (
     <div className="pb-14">
-      {/* 特展英雄区 · 展厅导言 */}
+      {/* 特展英雄区 · 展厅导言（Han 云纹/青瓷展厅 + 檀木装裱双拼展品） */}
       <section
         id="bh-intro"
-        className="anchor-section border-b border-borderc bg-surface"
-        style={{
-          backgroundImage:
-            'radial-gradient(circle at 86% 14%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 46%)',
-        }}
+        className="anchor-section wen-hero-atmosphere border-b border-borderc"
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
           <PrintChronicleSheetHeader
@@ -566,54 +562,68 @@ export const BashuHuguangSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-surface/90 px-3 py-1 text-2xs font-medium text-accent shadow-sm">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>川 · 渝 · 湘 · 鄂四省联动 · 古籍方志与世系双证</span>
               </div>
 
               <h1 className="mt-3.5 font-serif text-2xl font-bold leading-snug tracking-wide text-ink sm:text-4xl">
                 巴蜀湖广 · 湖广填四川与两湖温氏大迁徙特展
+                <span
+                  className="han-stamp han-stamp-square han-stamp-sm ml-2.5 hidden align-middle sm:inline-grid"
+                  aria-hidden="true"
+                >
+                  川湖
+                </span>
               </h1>
+              <div className="mt-2.5 flex items-center gap-2" aria-hidden="true">
+                <span className="h-[2px] w-10 bg-accent" />
+                <span className="h-[1px] w-20 bg-borderc" />
+              </div>
 
               <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
                 西起岷江沱江、东接大别山与洞庭湖，全景勾勒长江中上游温氏六百年大迁徙：从明永乐初<strong>鄂东清河堂</strong>（旧黄冈石屋山、今武汉新洲关圣寨与麻城沙河）、<strong>湖广湘楚大宗</strong>（衡山、湘乡巴江、资兴东冲、浏阳与桂阳），到南宋广安与明代<strong>成都华阳五世尚书家门</strong>，再到清初<strong>湖广填四川与粤客入川</strong>及辛亥先驱<strong>黔江温朝钟</strong>家国风骨。
               </p>
 
-              {/* 四省动态实时统计卡片 */}
-              <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+              {/* 四省动态实时统计碑帖栏 */}
+              <div className="wen-stele-bar mt-5 grid grid-cols-2 divide-x divide-y divide-borderc/80 overflow-hidden rounded-lg sm:grid-cols-4 sm:divide-y-0">
                 {[
                   {
+                    numeral: '壹',
                     num: String(regionStats.totalVillages || 314),
                     unit: '座',
                     label: '川渝湘鄂收录村落',
                   },
                   {
+                    numeral: '贰',
                     num: String(regionStats.realPhotoCount || BASHU_GALLERY.length),
                     unit: '幅',
                     label: '四省实拍与方志影',
                   },
                   {
+                    numeral: '叁',
                     num: String(regionStats.regionPeopleCount || 29),
                     unit: '位',
                     label: '入库实证先祖人物',
                   },
                   {
+                    numeral: '肆',
                     num: String(regionStats.poemVillageCount || 150),
                     unit: '村',
                     label: '字辈派行覆盖档案',
                   },
                 ].map((stat) => (
-                  <div
-                    key={stat.label}
-                    className="rounded-xl border border-borderc bg-canvas/85 p-3"
-                  >
-                    <div className="font-serif text-xl font-bold leading-none text-accent sm:text-2xl">
+                  <div key={stat.label} className="p-3">
+                    <div className="flex items-center justify-between gap-1 text-2xs text-ink-muted">
+                      <span className="truncate">{stat.label}</span>
+                      <span className="shrink-0 font-serif text-accent/80">{stat.numeral}</span>
+                    </div>
+                    <div className="mt-1.5 font-serif text-xl font-bold leading-none text-accent sm:text-2xl">
                       {stat.num}
                       <span className="ml-0.5 text-xs font-normal text-ink-muted">
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-2xs text-ink-muted">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -625,7 +635,7 @@ export const BashuHuguangSpecialPage: React.FC = () => {
                   <Link
                     key={prov}
                     to={`/villages?province=${encodeURIComponent(prov)}`}
-                    className="inline-flex items-center gap-1 rounded-full border border-borderc bg-canvas px-2.5 py-0.5 font-medium text-ink transition hover:border-accent hover:text-accent"
+                    className="inline-flex items-center gap-1 rounded-full border border-borderc bg-surface/90 px-2.5 py-0.5 font-medium text-ink transition hover:border-accent hover:text-accent"
                   >
                     <span>{prov.replace(/[省市]/g, '')}</span>
                     <span className="font-serif font-bold text-accent">
@@ -639,14 +649,14 @@ export const BashuHuguangSpecialPage: React.FC = () => {
               <div className="mt-5 flex flex-wrap gap-2.5">
                 <a
                   href="#bh-family"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 sm:text-sm"
+                  className="wen-seal-cta inline-flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-xs font-semibold text-white transition sm:text-sm"
                 >
                   <GitBranch className="h-4 w-4 shrink-0" />
                   <span>交互浏览五大实证世系树</span>
                 </a>
                 <a
                   href="#bh-gallery"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-canvas px-4 py-2.5 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-4 py-2.5 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
                 >
                   <Camera className="h-4 w-4 shrink-0 text-accent" />
                   <span>品读方志原件与文保实拍</span>
@@ -655,9 +665,9 @@ export const BashuHuguangSpecialPage: React.FC = () => {
               </div>
             </div>
 
-            {/* 右侧双拼展厅封面（方志原件 + 文保地标） */}
+            {/* 右侧双拼展厅封面（Han 檀木鎏金装裱画框） */}
             <div className="min-w-0 lg:col-span-6">
-              <div className="exhibit-card grid grid-cols-2 gap-2 overflow-hidden rounded-2xl p-2.5">
+              <div className="wen-museum-frame grid grid-cols-2 gap-2.5 overflow-hidden rounded-xl">
                 <button
                   type="button"
                   onClick={() => {

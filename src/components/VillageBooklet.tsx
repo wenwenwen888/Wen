@@ -47,7 +47,15 @@ export function VillageBooklet({village:v}:{village:Village}) {
     </nav>
     <article className="print-allow-split">
       <header>
-        <div className="book-running"><span>中华温氏村落志</span><span>村落档案册</span></div>
+        <div className="book-running">
+          <span>中华温氏村落志</span>
+          <span className="inline-flex items-center gap-2">
+            <span>村落档案册</span>
+            <span className="han-stamp han-stamp-square han-stamp-sm print-hidden" aria-hidden="true">
+              档册
+            </span>
+          </span>
+        </div>
         <h1>{v.name}</h1>
         <p className="book-region">{v.regionPath.slice(0,4).map((part,i)=><span key={i}>{part}</span>)}</p>
         <p className="book-note">档案更新　{v.updatedAt || '日期待补'}</p>

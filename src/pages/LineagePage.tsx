@@ -916,13 +916,31 @@ export const LineagePage: React.FC = () => {
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-3 pt-5 sm:px-6 sm:pt-7">
-        <h1 className="font-serif text-xl font-bold text-ink sm:text-3xl">
-          温氏迁徙脉络图谱与辈分字辈反查
-        </h1>
-        <p className="mt-1.5 text-xs text-ink-muted sm:text-sm">
-          包含温氏三千年跨朝代动态地理演进地图、{lineageData.graphNodes.length} 节点迁徙关系网络、先祖世系树与字辈派行计算器。
-        </p>
+      {/* 展厅云纹页头 */}
+      <section className="wen-hero-atmosphere border-b border-borderc">
+        <div className="mx-auto max-w-7xl px-3 py-5 sm:px-6 sm:py-7">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h1 className="font-serif text-xl font-bold tracking-wide text-ink sm:text-3xl">
+              温氏迁徙脉络图谱与辈分字辈反查
+            </h1>
+            <span
+              className="han-stamp han-stamp-square han-stamp-sm hidden sm:inline-grid"
+              aria-hidden="true"
+            >
+              世系
+            </span>
+          </div>
+          <div className="mt-2 flex items-center gap-2" aria-hidden="true">
+            <span className="h-[2px] w-10 bg-accent" />
+            <span className="h-[1px] w-20 bg-borderc" />
+          </div>
+          <p className="mt-2 max-w-3xl text-xs leading-relaxed text-ink-muted sm:text-sm">
+            包含温氏三千年跨朝代动态地理演进地图、{lineageData.graphNodes.length} 节点迁徙关系网络、先祖世系树与字辈派行计算器。
+          </p>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-7xl px-3 pt-4 sm:px-6 sm:pt-6">
 
         {/* 0. 跨朝代「温氏三千年迁徙动态演进地图」 */}
         <section id="migration-map" className="anchor-section mt-5 sm:mt-6">

@@ -230,25 +230,31 @@ export const GalleryPage: React.FC = () => {
 
   return (
     <div className="pb-14">
-      {/* 画廊头部展牌 */}
-      <section
-        className="border-b border-borderc bg-surface"
-        style={{
-          backgroundImage:
-            'radial-gradient(circle at 88% 15%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 45%)',
-        }}
-      >
+      {/* 画廊头部展牌（Han 云纹/青瓷展厅题头） */}
+      <section className="wen-hero-atmosphere border-b border-borderc">
         <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-9">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
             <div className="min-w-0">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-surface/90 px-3 py-1 text-2xs font-medium text-accent shadow-sm">
                 <Camera className="h-3.5 w-3.5 shrink-0" />
                 <span>纯真实影像策展 · 绝不混入 AI 示意图</span>
               </div>
-              <h1 className="mt-3 font-serif text-2xl font-bold text-ink sm:text-4xl">
-                全国温氏宗祠与原件实拍总画廊
-              </h1>
-              <p className="mt-2 max-w-2xl text-xs leading-relaxed text-ink-muted sm:text-sm">
+              <div className="mt-3 flex flex-wrap items-center gap-3">
+                <h1 className="font-serif text-2xl font-bold tracking-wide text-ink sm:text-4xl">
+                  全国温氏宗祠与原件实拍总画廊
+                </h1>
+                <span
+                  className="han-stamp han-stamp-square han-stamp-sm hidden sm:inline-grid"
+                  aria-hidden="true"
+                >
+                  画廊
+                </span>
+              </div>
+              <div className="mt-2.5 flex items-center gap-2" aria-hidden="true">
+                <span className="h-[2px] w-10 bg-accent" />
+                <span className="h-[1px] w-20 bg-borderc" />
+              </div>
+              <p className="mt-2.5 max-w-2xl text-xs leading-relaxed text-ink-muted sm:text-sm">
                 集中陈列全库覆盖全国{' '}
                 <strong>{loadingVillages ? '…' : provinceStats.length}</strong> 个省级行政区（含港澳台）的{' '}
                 <strong>{loadingVillages ? '…' : exhibits.length}</strong>{' '}
@@ -267,7 +273,7 @@ export const GalleryPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => openContribution({ mode: 'photo_genealogy' })}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-accent px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:opacity-95"
+                className="wen-seal-cta inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-white transition"
               >
                 <MessageSquarePlus className="h-3.5 w-3.5 shrink-0" />
                 <span>投稿家乡宗祠实拍</span>
@@ -454,7 +460,7 @@ export const GalleryPage: React.FC = () => {
                 return (
                   <figure
                     key={ex.url}
-                    className="exhibit-card group flex min-w-0 flex-col overflow-hidden rounded-2xl"
+                    className="exhibit-card wen-frame-ancestral group flex min-w-0 flex-col overflow-hidden rounded-xl"
                   >
                     <button
                       type="button"

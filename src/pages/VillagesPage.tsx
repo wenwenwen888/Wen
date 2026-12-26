@@ -518,28 +518,45 @@ export const VillagesPage: React.FC = () => {
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-3 pt-5 sm:px-6 sm:pt-7">
-        {/* 页头简介 */}
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h1 className="font-serif text-xl font-bold text-ink sm:text-3xl">
-              全国温姓村落与宗祠
-            </h1>
-            <p className="mt-1 text-xs text-ink-muted sm:text-sm">
-              已收录 {new Set(allVillages.map(v => v.regionPath[0])).size} 个省级地区的 {allVillages.length} 条档案，含历史地名和待核线索。
-            </p>
+      {/* 展厅云纹页头 */}
+      <section className="wen-hero-atmosphere border-b border-borderc">
+        <div className="mx-auto max-w-7xl px-3 py-5 sm:px-6 sm:py-7">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <h1 className="font-serif text-xl font-bold tracking-wide text-ink sm:text-3xl">
+                  全国温姓村落与宗祠
+                </h1>
+                <span
+                  className="han-stamp han-stamp-square han-stamp-sm hidden sm:inline-grid"
+                  aria-hidden="true"
+                >
+                  名录
+                </span>
+              </div>
+              <div className="mt-2 flex items-center gap-2" aria-hidden="true">
+                <span className="h-[2px] w-10 bg-accent" />
+                <span className="h-[1px] w-20 bg-borderc" />
+              </div>
+              <p className="mt-2 text-xs text-ink-muted sm:text-sm">
+                已收录 {new Set(allVillages.map(v => v.regionPath[0])).size} 个省级地区的 {allVillages.length} 条档案，含历史地名和待核线索。
+              </p>
+            </div>
+            {activeFilterCount > 0 && (
+              <button
+                type="button"
+                onClick={resetAllFilters}
+                className="inline-flex items-center gap-1 rounded-lg border border-accent/35 bg-surface px-3 py-1.5 text-xs font-medium text-accent transition hover:bg-accent hover:text-white"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                <span>重置筛选</span>
+              </button>
+            )}
           </div>
-          {activeFilterCount > 0 && (
-            <button
-              type="button"
-              onClick={resetAllFilters}
-              className="inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
-            >
-              <RotateCcw className="h-3.5 w-3.5" />
-              <span>重置筛选</span>
-            </button>
-          )}
         </div>
+      </section>
+
+      <div className="mx-auto max-w-7xl px-3 pt-4 sm:px-6 sm:pt-6">
 
         {/* 移动端常驻搜索框 + 地市/区县横向胶囊条 */}
         <div className="mt-4 space-y-2.5 lg:hidden">

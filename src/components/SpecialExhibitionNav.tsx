@@ -57,7 +57,7 @@ export const SpecialExhibitionNav: React.FC<SpecialExhibitionNavProps> = ({
   badgeText,
 }) => {
   return (
-    <div className="mb-5 space-y-2.5">
+    <div className="mb-6 space-y-2.5 border-b border-borderc/80 pb-3.5">
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
         <Link
           to="/"
@@ -66,7 +66,7 @@ export const SpecialExhibitionNav: React.FC<SpecialExhibitionNavProps> = ({
           <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
           <span>返回中华温氏村落志首页</span>
         </Link>
-        <span className="rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 text-2xs font-semibold text-accent">
+        <span className="rounded-full border border-accent/30 bg-surface/90 px-2.5 py-0.5 text-2xs font-semibold text-accent shadow-sm">
           {badgeText}
         </span>
       </div>
@@ -86,8 +86,8 @@ export const SpecialExhibitionNav: React.FC<SpecialExhibitionNavProps> = ({
               aria-current={active ? 'page' : undefined}
               className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 font-medium transition ${
                 active
-                  ? 'border-accent bg-accent text-white shadow-sm'
-                  : 'border-borderc bg-canvas text-ink hover:border-accent hover:text-accent'
+                  ? 'wen-seal-cta border-accent text-white'
+                  : 'border-borderc bg-surface/85 text-ink hover:border-accent hover:text-accent'
               }`}
             >
               <span>{ex.shortTitle}</span>

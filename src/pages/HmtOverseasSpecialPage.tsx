@@ -560,14 +560,10 @@ export const HmtOverseasSpecialPage: React.FC = () => {
 
   return (
     <div className="pb-14">
-      {/* 01 Hero 展厅导言 */}
+      {/* 01 Hero 展厅导言（Han 云纹/青瓷展厅 + 檀木装裱双拼展品） */}
       <section
         id="hmt-hero"
-        className="anchor-section border-b border-borderc bg-surface"
-        style={{
-          backgroundImage:
-            'radial-gradient(circle at 86% 14%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 46%)',
-        }}
+        className="anchor-section wen-hero-atmosphere border-b border-borderc"
       >
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
           <PrintChronicleSheetHeader
@@ -580,59 +576,73 @@ export const HmtOverseasSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-surface/90 px-3 py-1 text-2xs font-medium text-accent shadow-sm">
                 <Globe2 className="h-3.5 w-3.5 shrink-0" />
                 <span>香江古祠 · 濠江百年街区 · 渡台开垦 · 下南洋赤子</span>
               </div>
 
               <h1 className="mt-3.5 font-serif text-2xl font-bold leading-snug tracking-wide text-ink sm:text-4xl">
                 跨海越洋 · 港澳台温氏古祠与海外华侨脉络特展
+                <span
+                  className="han-stamp han-stamp-square han-stamp-sm ml-2.5 hidden align-middle sm:inline-grid"
+                  aria-hidden="true"
+                >
+                  侨脉
+                </span>
               </h1>
+              <div className="mt-2.5 flex items-center gap-2" aria-hidden="true">
+                <span className="h-[2px] w-10 bg-accent" />
+                <span className="h-[1px] w-20 bg-borderc" />
+              </div>
 
               <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
                 自明清以降，粤东与闽南太原堂温氏扬帆跨海：在香港新界留下<strong>樟树滩</strong>与<strong>狮头岭</strong>百年古祠、在澳门半岛写下<strong>同善堂总理温连</strong>与<strong>新桥三盏灯</strong>商贸公益记忆、在台湾岛内开辟<strong>屏东六堆「温半庄」</strong>、<strong>新竹峨眉「温五德」</strong>与<strong>台东鹿野新元昌茶乡</strong>，更远渡<strong>雅加达、马来亚霹雳与槟城</strong>，绵延四海同宗的血脉与家国情怀。
               </p>
 
-              {/* 港澳台实时统计卡片 */}
-              <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+              {/* 港澳台实时统计碑帖栏 */}
+              <div className="wen-stele-bar mt-5 grid grid-cols-2 divide-x divide-y divide-borderc/80 overflow-hidden rounded-lg sm:grid-cols-4 sm:divide-y-0">
                 {[
                   {
+                    numeral: '壹',
                     num: String(hmtStats.hkCount),
                     unit: '处',
-                    label: '香港收录古祠村落',
+                    label: '香港古祠村落',
                     sub: `${hmtStats.hkPhotoCount} 幅实拍`,
                   },
                   {
+                    numeral: '贰',
                     num: String(hmtStats.twCount),
                     unit: '处',
-                    label: '台湾收录客庄聚落',
+                    label: '台湾客庄聚落',
                     sub: `${hmtStats.twPhotoCount} 幅实拍`,
                   },
                   {
+                    numeral: '叁',
                     num: String(hmtStats.moCount),
                     unit: '处',
-                    label: '澳门百年史迹街区',
+                    label: '澳门百年史迹',
                     sub: `${hmtStats.moPhotoCount} 幅实拍`,
                   },
                   {
+                    numeral: '肆',
                     num: String(hmtStats.verifiedAncestors),
                     unit: '位',
-                    label: '港澳台与海外实证先祖',
+                    label: '跨海实证先祖',
                     sub: `共 ${hmtStats.totalRealPhotos} 幅实拍`,
                   },
                 ].map((stat) => (
-                  <div
-                    key={stat.label}
-                    className="rounded-xl border border-borderc bg-canvas/85 p-3"
-                  >
-                    <div className="font-serif text-xl font-bold leading-none text-accent sm:text-2xl">
+                  <div key={stat.label} className="p-3">
+                    <div className="flex items-center justify-between gap-1 text-2xs text-ink-muted">
+                      <span className="truncate">{stat.label}</span>
+                      <span className="shrink-0 font-serif text-accent/80">{stat.numeral}</span>
+                    </div>
+                    <div className="mt-1.5 font-serif text-xl font-bold leading-none text-accent sm:text-2xl">
                       {stat.num}
                       <span className="ml-0.5 text-xs font-normal text-ink-muted">
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-2xs font-medium text-ink">{stat.label}</div>
-                    <div className="mt-0.5 text-2xs text-ink-muted">{stat.sub}</div>
+                    <div className="mt-1 text-2xs text-ink-muted">{stat.sub}</div>
                   </div>
                 ))}
               </div>
@@ -640,14 +650,14 @@ export const HmtOverseasSpecialPage: React.FC = () => {
               <div className="mt-5 flex flex-wrap gap-2.5">
                 <a
                   href="#hmt-family"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 sm:text-sm"
+                  className="wen-seal-cta inline-flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-xs font-semibold text-white transition sm:text-sm"
                 >
                   <GitBranch className="h-4 w-4 shrink-0" />
                   <span>浏览五大跨海世系树</span>
                 </a>
                 <a
                   href="#hmt-gallery"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-canvas px-4 py-2.5 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-4 py-2.5 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
                 >
                   <Camera className="h-4 w-4 shrink-0 text-accent" />
                   <span>高清品读 {HMT_GALLERY.length} 幅实拍原件</span>
@@ -656,9 +666,9 @@ export const HmtOverseasSpecialPage: React.FC = () => {
               </div>
             </div>
 
-            {/* 双拼港澳台文物古祠封面 */}
+            {/* 双拼港澳台文物古祠封面（Han 檀木鎏金装裱画框） */}
             <div className="min-w-0 lg:col-span-6">
-              <div className="exhibit-card grid grid-cols-2 gap-2 overflow-hidden rounded-2xl p-2.5">
+              <div className="wen-museum-frame grid grid-cols-2 gap-2.5 overflow-hidden rounded-xl">
                 <button
                   type="button"
                   onClick={() => openHeroPhoto('/images/real/hk-tp-zst.jpg')}

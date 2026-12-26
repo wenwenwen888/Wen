@@ -344,14 +344,8 @@ export const WanyilangSpecialPage: React.FC = () => {
 
   return (
     <div className="pb-14">
-      {/* 特展英雄区 */}
-      <section
-        className="border-b border-borderc bg-surface"
-        style={{
-          backgroundImage:
-            'radial-gradient(circle at 86% 14%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 46%)',
-        }}
-      >
+      {/* 特展英雄区（Han 云纹/青瓷展厅 + 檀木装裱双拼展品） */}
+      <section className="wen-hero-atmosphere border-b border-borderc">
         <div className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
           <PrintChronicleSheetHeader
             title="万一郎公 · 粤北至清远支脉数字特展"
@@ -366,37 +360,47 @@ export const WanyilangSpecialPage: React.FC = () => {
 
           <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-9">
             <div className="min-w-0 lg:col-span-6">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-borderc bg-canvas px-3 py-1 text-2xs font-medium text-accent">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-surface/90 px-3 py-1 text-2xs font-medium text-accent shadow-sm">
                 <Landmark className="h-3.5 w-3.5 shrink-0" />
                 <span>明成化六年（1470）入粤 · 五百五十六年源流实录</span>
               </div>
 
               <h1 className="mt-3.5 font-serif text-2xl font-bold leading-snug tracking-wide text-ink sm:text-4xl">
                 万一郎公 · 粤北至清远支脉数字特展
+                <span
+                  className="han-stamp han-stamp-square han-stamp-sm ml-2.5 hidden align-middle sm:inline-grid"
+                  aria-hidden="true"
+                >
+                  粤北
+                </span>
               </h1>
+              <div className="mt-2.5 flex items-center gap-2" aria-hidden="true">
+                <span className="h-[2px] w-10 bg-accent" />
+                <span className="h-[1px] w-20 bg-borderc" />
+              </div>
 
               <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
                 对读温氏族谱书影、宗亲村稿与祠堂实拍，查阅福建上杭、翁源墨岭、新丰遥田与清远定安等地的迁居记载和待考房支。
               </p>
 
-              <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+              <div className="wen-stele-bar mt-5 grid grid-cols-2 divide-x divide-y divide-borderc/80 overflow-hidden rounded-lg sm:grid-cols-4 sm:divide-y-0">
                 {[
-                  { num: '1470', unit: '年', label: '万一郎入粤墨岭' },
-                  { num: String(totalLinkedVillages), unit: '座', label: '同源村落专档' },
-                  { num: '47', unit: '位', label: '二十世实证先祖' },
-                  { num: String(EXHIBITION_GALLERY.length), unit: '幅', label: '原页书影与实拍' },
+                  { numeral: '壹', num: '1470', unit: '年', label: '万一郎入粤墨岭' },
+                  { numeral: '贰', num: String(totalLinkedVillages), unit: '座', label: '同源村落专档' },
+                  { numeral: '叁', num: '47', unit: '位', label: '二十世实证先祖' },
+                  { numeral: '肆', num: String(EXHIBITION_GALLERY.length), unit: '幅', label: '原页书影与实拍' },
                 ].map((stat) => (
-                  <div
-                    key={stat.label}
-                    className="rounded-xl border border-borderc bg-canvas/85 p-3"
-                  >
-                    <div className="font-serif text-xl font-bold leading-none text-accent sm:text-2xl">
+                  <div key={stat.label} className="p-3">
+                    <div className="flex items-center justify-between gap-1 text-2xs text-ink-muted">
+                      <span className="truncate">{stat.label}</span>
+                      <span className="shrink-0 font-serif text-accent/80">{stat.numeral}</span>
+                    </div>
+                    <div className="mt-1.5 font-serif text-xl font-bold leading-none text-accent sm:text-2xl">
                       {stat.num}
                       <span className="ml-0.5 text-xs font-normal text-ink-muted">
                         {stat.unit}
                       </span>
                     </div>
-                    <div className="mt-1.5 text-2xs text-ink-muted">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -404,14 +408,14 @@ export const WanyilangSpecialPage: React.FC = () => {
               <div className="mt-5 flex flex-wrap gap-2.5">
                 <a
                   href="#hall-tree"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition hover:opacity-95 sm:text-sm"
+                  className="wen-seal-cta inline-flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-xs font-semibold text-white transition sm:text-sm"
                 >
                   <GitBranch className="h-4 w-4 shrink-0" />
                   <span>浏览七世交互族谱树</span>
                 </a>
                 <a
                   href="#hall-gallery"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-canvas px-4 py-2.5 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-borderc bg-surface px-4 py-2.5 text-xs font-medium text-ink transition hover:border-accent sm:text-sm"
                 >
                   <Camera className="h-4 w-4 shrink-0 text-accent" />
                   <span>查看 4 页谱影与 9 张实拍</span>
@@ -420,9 +424,9 @@ export const WanyilangSpecialPage: React.FC = () => {
               </div>
             </div>
 
-            {/* 双拼实拍展陈封面 */}
+            {/* 双拼实拍展陈封面（Han 檀木鎏金装裱画框） */}
             <div className="min-w-0 lg:col-span-6">
-              <div className="exhibit-card grid grid-cols-2 gap-2 overflow-hidden rounded-2xl p-2.5">
+              <div className="wen-museum-frame grid grid-cols-2 gap-2.5 overflow-hidden rounded-xl">
                 <button
                   type="button"
                   onClick={() => {

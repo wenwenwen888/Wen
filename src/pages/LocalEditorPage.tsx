@@ -352,7 +352,7 @@ export const LocalEditorPage: React.FC = () => {
               type="submit"
               form="village-editor-form"
               disabled={saving}
-              className="inline-flex items-center gap-1 rounded-lg bg-accent px-3 py-1.5 text-xs font-medium text-white shadow-sm hover:opacity-95 disabled:opacity-60"
+              className="wen-seal-cta inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium text-white transition disabled:opacity-60"
             >
               <Save className="h-3.5 w-3.5" />
               <span>{saving ? '保存中...' : '保存'}</span>
@@ -362,11 +362,23 @@ export const LocalEditorPage: React.FC = () => {
       </div>
 
       <div className="mx-auto max-w-7xl px-3 pt-5 sm:px-6 sm:pt-7">
-        <div>
-          <h1 className="font-serif text-xl font-bold text-ink sm:text-3xl">
-            本地温姓村落数据录入与编辑表单
-          </h1>
-          <p className="mt-1 text-xs text-ink-muted sm:text-sm">
+        <div className="wen-hero-atmosphere mb-4 rounded-2xl border border-borderc p-4 sm:p-5">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h1 className="font-serif text-xl font-bold tracking-wide text-ink sm:text-3xl">
+              本地温姓村落数据录入与编辑表单
+            </h1>
+            <span
+              className="han-stamp han-stamp-square han-stamp-sm hidden sm:inline-grid"
+              aria-hidden="true"
+            >
+              编修
+            </span>
+          </div>
+          <div className="mt-2 flex items-center gap-2" aria-hidden="true">
+            <span className="h-[2px] w-10 bg-accent" />
+            <span className="h-[1px] w-20 bg-borderc" />
+          </div>
+          <p className="mt-2 text-xs text-ink-muted sm:text-sm">
             保存后会更新本机村落文件。修改前可先导出全库备份。
           </p>
         </div>

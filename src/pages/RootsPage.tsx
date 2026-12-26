@@ -94,24 +94,38 @@ export default function RootsPage() {
   const reading = tab==='read' || tab==='report';
   if (loadingVillages) return <p role="status" className="p-8 text-center">正在查阅村落名录…</p>;
   if (villagesError) return <p className="p-8 text-center">村档载入失败。<button className="text-accent underline" onClick={()=>void refreshVillages()}>重新载入</button></p>;
-  return <div className="roots-page mx-auto min-w-0 max-w-6xl px-3 pb-28 pt-6 sm:px-6 sm:pt-9">
+  return <div className="roots-page mx-auto min-w-0 max-w-6xl px-3 pb-28 pt-5 sm:px-6 sm:pt-8">
     <div className="print-hidden mb-5">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h1 className="font-serif text-2xl font-bold sm:text-3xl">温氏寻根</h1>
-        <button ref={workspaceButton} type="button" aria-expanded={workspace} aria-controls="root-workspace"
-          onClick={()=>select(selectedIds,tab,panel,!workspace)}
-          className="inline-flex items-center gap-2 rounded-lg border border-accent/40 px-3 py-2 text-sm font-medium text-accent aria-expanded:bg-accent aria-expanded:text-white">
-          <FolderOpen size={16} aria-hidden/>{workspace?'收起工作台':'寻根工作台'}
-        </button>
+      <div className="wen-han-album wen-hero-atmosphere overflow-hidden rounded-2xl p-4 sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h1 className="font-serif text-2xl font-bold tracking-wide text-ink sm:text-3xl">温氏寻根</h1>
+            <span
+              className="han-stamp han-stamp-square han-stamp-sm hidden sm:inline-grid"
+              aria-hidden="true"
+            >
+              寻根
+            </span>
+          </div>
+          <button ref={workspaceButton} type="button" aria-expanded={workspace} aria-controls="root-workspace"
+            onClick={()=>select(selectedIds,tab,panel,!workspace)}
+            className="inline-flex items-center gap-2 rounded-lg border border-accent/40 bg-surface px-3 py-2 text-sm font-medium text-accent shadow-sm transition hover:bg-accent-soft aria-expanded:bg-accent aria-expanded:text-white">
+            <FolderOpen size={16} aria-hidden/>{workspace?'收起工作台':'寻根工作台'}
+          </button>
+        </div>
+        <div className="mt-2 flex items-center gap-2" aria-hidden="true">
+          <span className="h-[2px] w-10 bg-accent" />
+          <span className="h-[1px] w-20 bg-borderc" />
+        </div>
+        <div className="mt-2.5 flex flex-wrap justify-between gap-2">
+          <span className="text-xs font-medium text-accent">{villages.length.toLocaleString()} 份村档 · {villages.filter(v=>v.lineage.generationPoem?.length).length} 份含字辈</span>
+          <span className="text-xs text-ink-muted">在工作台查看收藏、保存进度和管理待核问题</span>
+        </div>
+        <p className="mt-2 text-sm leading-6 text-ink-muted">从家里记得的几个辈字或一个旧地名开始。选出候选村档，在世系对读中按年代追踪迁徙，对照共同上游村和人物记载，再带着报告向长辈求证。</p>
       </div>
-      <div className="mt-2 flex flex-wrap justify-between gap-2">
-        <span className="text-xs text-ink-muted">{villages.length.toLocaleString()} 份村档 · {villages.filter(v=>v.lineage.generationPoem?.length).length} 份含字辈</span>
-        <span className="text-xs text-ink-muted">在工作台查看收藏、保存进度和管理待核问题</span>
-      </div>
-      <p className="mt-2 text-sm leading-6 text-ink-muted">从家里记得的几个辈字或一个旧地名开始。选出候选村档，在世系对读中按年代追踪迁徙，对照共同上游村和人物记载，再带着报告向长辈求证。</p>
-      <div tabIndex={-1} ref={controls} className="mt-4 grid scroll-mt-[calc(var(--header-h)+8px)] grid-cols-5 gap-1 rounded-xl border border-borderc bg-surface p-1">
+      <div tabIndex={-1} ref={controls} className="wen-stele-bar mt-4 grid scroll-mt-[calc(var(--header-h)+8px)] grid-cols-5 gap-1 rounded-xl p-1">
         {tabs.map(([key,name,Icon])=><button key={key} type="button" aria-pressed={!workspace && key===tab} onClick={()=>select(selectedIds,key)}
-          className="flex flex-col items-center justify-center gap-1 rounded-lg py-3 text-xs font-medium text-ink-muted aria-pressed:bg-accent aria-pressed:text-white sm:flex-row sm:gap-2 sm:text-sm">
+          className="flex flex-col items-center justify-center gap-1 rounded-lg py-3 text-xs font-medium text-ink-muted transition hover:text-accent aria-pressed:bg-accent aria-pressed:text-white aria-pressed:shadow-sm sm:flex-row sm:gap-2 sm:text-sm">
           <Icon size={17}/>{name}
         </button>)}
       </div>
